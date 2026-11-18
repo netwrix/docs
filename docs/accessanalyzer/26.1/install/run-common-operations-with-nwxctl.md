@@ -10,6 +10,8 @@ Every Access Analyzer service runs as a pod on the server's Kubernetes cluster. 
 
 The installer adds `nwxctl` to the server when it installs Access Analyzer. `/usr/local/bin/nwxctl` is a link to the host binary at `/var/lib/dspm/installer/nwxctl`. Before every command, the host binary compares its version with the cluster's and refreshes itself when the cluster is newer, so it always matches the release the server runs. `nwxctl uninstall` removes Access Analyzer from the server.
 
+If you used `aa` on an earlier release, see [Coming from dspm-installer, dspmctl, and aa](installer-reference.md#coming-from-dspm-installer-dspmctl-and-aa). `aa` is gone, and each of its commands has an `nwxctl` form.
+
 ## Before You Begin
 
 - Sign in to the Access Analyzer server with an account that can run `sudo`.

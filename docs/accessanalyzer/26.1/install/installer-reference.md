@@ -482,3 +482,93 @@ For the logs of the Access Analyzer services themselves, and for support bundles
 |---|---|
 | The `--log-path` file (default `/var/log/dspm-installer.log`) | Everything the installer does, as one JavaScript Object Notation (JSON) object per line, at the detail `--log-level` sets. The installer appends to the file on every run, with mode `0640`, and rejects a symlink at that path. At the default path, a write failure is non-fatal and the installer sends the same output to the terminal's standard error as text instead; with `--log-path` set explicitly, the same failure stops the installer with an error. |
 | `/var/log/dspm-preflight.json` | The full result of the most recent preflight run: `timestamp`, `overallStatus`, and a `checks` list with `name`, `status`, and `message` for every check, including the ones that passed. `--dry-run` doesn't write it. |
+
+## Coming from dspm-installer, dspmctl, and aa
+
+{/* TODO: name the Access Analyzer release whose installer replaces dspm-installer, dspmctl, and aa with nwxctl */}
+
+`nwxctl` replaces three older tools: `dspm-installer`, `dspmctl`, and `aa`. `dspm-installer` and `dspmctl` still work as old names for the same binary. When you type one, it runs the `nwxctl` command and, on a terminal, prints the new spelling:
+
+```text
+note: 'dspm-installer install-agent' is now 'nwxctl agent install'
+```
+
+A later release removes the old names, so move scripts to `nwxctl` now. The old environment selectors, such as `DSPM_PREFLIGHT`, `DSPM_UNINSTALL`, `DSPM_REPAIR`, `DRY_RUN`, `DSPM_ASSUME_YES`, and `DSPM_FORCE`, work only through the old names. They have no effect on `nwxctl`: `DSPM_UNINSTALL=1 nwxctl install` installs.
+
+`aa` is removed. An install or upgrade deletes the `/usr/local/bin/aa` link and its Bash completion file. The old `aa` ran itself with `sudo` on every command. `nwxctl` doesn't, so run it with `sudo`. Only `nwxctl kubectl` re-runs itself on a terminal.
+
+### dspm-installer
+
+| Old | New |
+|---|---|
+| `dspm-installer` | `nwxctl install` |
+| `dspm-installer --preflight` | `nwxctl preflight` |
+| `dspm-installer --repair` | `nwxctl repair` |
+| `dspm-installer --uninstall --force` | `nwxctl uninstall --yes` |
+| `dspm-installer --assume-yes` | `nwxctl install --yes` |
+| `dspm-installer --airgap --bundle-dir <dir>` | `nwxctl install --mode airgap --bundle-dir <dir>` |
+| `dspm-installer --cert-manager-issuer-mode acme` | `nwxctl install --issuer-mode acme`, later `nwxctl cert issuer set` |
+| `dspm-installer --connector-proxy <name>=<url>` | The same flag on `nwxctl install`, later `nwxctl proxy set` |
+| `dspm-installer --target-revision 1.4.*` | `nwxctl install --target-revision 1.4.*`, later `nwxctl auto-update on 1.4.*` |
+| `dspm-installer --use-mirrored-images` | Refused: registry mode was removed |
+| `dspm-installer --version` | `nwxctl version` |
+| `dspm-installer wait-for-apps` | `nwxctl status --wait` |
+| `dspm-installer upgrade --bundle-dir <dir>` | `nwxctl upgrade --bundle-dir <dir>` |
+| `dspm-installer upgrade --download --target-revision <version>` | `nwxctl upgrade --to <version>` |
+| `dspm-installer upgrade --connect` | `nwxctl connect` or `nwxctl mode set hybrid` |
+| `dspm-installer install-agent` | `nwxctl agent install` |
+| `dspm-installer update-cert` | `nwxctl cert update` |
+| `dspm-installer rollback-cert --list` | `nwxctl cert history` |
+| `dspm-installer rollback-cert --latest` | `nwxctl cert rollback --latest` |
+| `dspm-installer connector-proxies` | `nwxctl proxy list`, `proxy set`, `proxy unset`, `proxy clear` |
+| `dspm-installer logs <service>` | `nwxctl log view <service>` |
+| `dspm-installer export-logs` | `nwxctl log export`, or `nwxctl support bundle` for the support bundle |
+| `dspm-installer restore postgres --latest` | `nwxctl backup restore postgres --latest` |
+| `dspm-installer stage-agent-kit --download` | `nwxctl agent stage-kit --download` |
+| `dspm-installer kubelet-reservation --size large` | `nwxctl host kubelet-reservation --size large` |
+| `dspm-installer completion bash` | `nwxctl completion bash` |
+
+The other install flags keep their names on `nwxctl install`. `--kubeconfig`, `--argocd-namespace`, and `--tmp-dir` are global flags. The old spellings `--license`, `--admin-email`, `--admin-name`, `--self-signed`, and `--cert-days` still work as aliases.
+
+### dspmctl
+
+| Old | New |
+|---|---|
+| `dspmctl auto-status` | `nwxctl component list --all` |
+| `dspmctl enable-auto <component>`, `dspmctl disable-auto <component>` | `nwxctl component resume <component>`, `nwxctl component pause <component>`. For `netwrix`: `nwxctl auto-update on`, `nwxctl auto-update off` |
+| `dspmctl sync <component> --prune --dry-run` | `nwxctl component sync <component> --prune --dry-run` |
+| `dspmctl set-revision netwrix 1.*` | `nwxctl auto-update on 1.*` |
+| `dspmctl set-revision netwrix <version> --wait` | `nwxctl upgrade --to <version> --wait` |
+| `dspmctl upgrade-status --wait` | `nwxctl upgrade-status --wait` |
+| `dspmctl set-helm-param <component> <key> <value>` | `nwxctl component set <component> <key>=<value>` |
+| `dspmctl backup postgres` | `nwxctl backup create postgres` |
+| `dspmctl backups postgres` | `nwxctl backup list postgres` |
+| `dspmctl restore postgres --latest` | `nwxctl backup restore postgres --latest` |
+| `dspmctl resize large` | `nwxctl resize large` |
+| `dspmctl get-secret clickhouse-external-secret password` | `nwxctl db secret password` |
+| `dspmctl version` | `nwxctl version` |
+
+### aa
+
+| You used to run | Run |
+|---|---|
+| `aa` | `nwxctl menu` |
+| `aa version` | `nwxctl version` |
+| `aa status` | `nwxctl status` |
+| `aa doctor` | `sudo nwxctl doctor` |
+| `aa why <service>` | `nwxctl service why <service>` |
+| `aa scans`, `aa scans --failed` | `nwxctl scan list`, `nwxctl scan list --failed` |
+| `aa scan <name>` | `nwxctl scan why <name>` |
+| `aa psql`, `aa ch`, `aa redis` | `nwxctl db shell postgres`, `nwxctl db shell clickhouse`, `nwxctl db shell redis` |
+| `aa db size`, `aa db migrations` | `nwxctl db size`, `nwxctl db migrations` |
+| `aa restart <service>` | `sudo nwxctl service restart <service>` |
+| `aa sh <service> -- <command>` | `sudo nwxctl service shell <service> -- <command>` |
+| `aa logs <service>` | `nwxctl log view <service>` |
+| `aa export-logs` | `nwxctl log export`, or `nwxctl support bundle` for the extra reports |
+| `aa events -w` | `nwxctl log events -f` |
+| `aa top` | `nwxctl host resources` |
+| `aa apps --all` | `nwxctl component list --all` |
+| `aa k get pods`, `aa k` | `nwxctl kubectl get pods`, `nwxctl kubectl` |
+| `aa completion bash` | `nwxctl completion bash` |
+
+`aa scans -w` has no replacement, because `nwxctl scan list` has no watch mode. Run it again. For the new commands in context, see [Run common operations with nwxctl](run-common-operations-with-nwxctl.md).
