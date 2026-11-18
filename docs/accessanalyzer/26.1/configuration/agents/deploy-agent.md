@@ -13,41 +13,41 @@ You need the Admin role for everything on this page. Viewers can see the Agents 
 
 ## How the Install Command Works
 
-The command is `dspm-installer install-agent`, the same installer binary you used on the server. It carries a registration bundle in its `--token` value. The bundle holds what the host needs to join the installation and to name itself afterward.
+The command is `nwxctl agent install`, the same binary you use on the server. It carries a registration bundle in its `--token` value. The bundle holds what the host needs to join the installation and to name itself afterward.
 
-A bundle is valid for 30 minutes. `install-agent` refuses to start a bundle with less than 10 minutes left, so you have about 20 minutes to start the command after you generate it. The panel shows the latest start time next to the command. If that time passes, click **Regenerate command** and use the new command.
+A bundle is valid for 30 minutes. `nwxctl agent install` refuses to start a bundle with less than 10 minutes left, so you have about 20 minutes to start the command after you generate it. The panel shows the latest start time next to the command. If that time passes, click **Regenerate command** and use the new command.
 
 Which steps the command takes on the host depends on how you installed the server:
 
 | Server installed | What the agent host does |
 |---|---|
-| From downloaded media (a connected install) | Downloads the release's offline media from Netwrix, about 3.5 GB, and installs from it. |
-| From offline media with `--airgap` | Installs from offline media that you copy to the host and name with `--bundle-dir`. |
+| In hybrid mode (a connected install) | Downloads the Kubernetes distribution (k3s) and the agent kit from the server, and installs from them. |
+| In air-gapped mode | Installs from offline media that you copy to the host and name with `--bundle-dir`. |
 | From the Netwrix registry | Downloads k3s and the scan components from the internet and the Netwrix registry. |
 
 The panel text under the command tells you which case applies. For a server that runs from offline media, it says either that the cluster is offline (air-gapped) or that the machine downloads the release's offline media (about 3.5 GB, needing about 8 GB of free disk). For a registry install, it only gives the latest start time.
 
 ## Prepare the Host
 
-The agent host needs a Linux server of its own. You can't run `install-agent` on the Access Analyzer server.
+The agent host needs a Linux server of its own. You can't run `nwxctl agent install` on the Access Analyzer server.
 
 | Requirement | Details |
 |---|---|
 | Operating system | A RHEL-family or Debian-family Linux distribution. Preflight warns on a distribution it doesn't recognize. |
-| Access | Root, either directly or through `sudo`. `install-agent` stops with `install-agent must run as root: re-run it with sudo` otherwise. |
-| Architecture | The same CPU architecture as the server when the server runs from offline media. The in-cluster registry holds connector images only for the server's architecture, so `install-agent` refuses a host with another one. |
+| Access | Root, either directly or through `sudo`. Without root, `nwxctl agent install` exits with code `3`. |
+| Architecture | The same CPU architecture as the server when the server runs from offline media. The in-cluster registry holds connector images only for the server's architecture, so `nwxctl agent install` refuses a host with another one. |
 | CPU | 2 cores. |
 | Memory | 4 GB. |
 | Disk | 5 GB free. A server that runs from offline media also needs room for the media and its unpacked copy, about 7 GB. The panel says about 8 GB of free disk, and preflight warns below 8 GB. |
-| Installer | The `dspm-installer` binary for the host's architecture. See [Download the installer](../../install/run-the-installer.md#download-the-installer). |
-| Not the server | The host can't be the Access Analyzer server. `install-agent` refuses to run where `/etc/rancher/k3s/k3s.yaml` exists. |
+| Installer | The `nwxctl` binary for the host's architecture. See [Download the installer](../../install/run-the-installer.md#download-the-installer). |
+| Not the server | The host can't be the Access Analyzer server. `nwxctl agent install` refuses to run where `/etc/rancher/k3s/k3s.yaml` exists. |
 | Antivirus | The same real-time scanning exclusions as the server. See [Antivirus Exclusions](../../requirements/index.md#antivirus-exclusions). |
 
 For example, an arm64 host can't join a server that runs from offline media on an x86 machine. Use an x86 host, or build the server on matching hardware.
 
 ### Network Paths
 
-Every port in this table is open on the agent host or between the agent host and the server. `install-agent` opens the host-firewall rules itself; it doesn't open rules on network firewalls between the hosts.
+Every port in this table is open on the agent host or between the agent host and the server. `nwxctl agent install` opens the host-firewall rules itself; it doesn't open rules on network firewalls between the hosts.
 
 | Direction | Port | Purpose |
 |---|---|---|
@@ -57,7 +57,7 @@ Every port in this table is open on the agent host or between the agent host and
 
 On a server that runs from offline media, connector images reach the agent over the pod network. If UDP 8472 is blocked, the agent's scan pods stay in `ImagePullBackOff`.
 
-When firewalld or ufw is active on the agent host, `install-agent` adds what is missing before it joins: the pod and service networks (`10.42.0.0/16` and `10.43.0.0/16`) and the ports `10250/tcp`, `8472/udp`, and `51820/udp`. It exits with code `80` if it can't. The [firewalld steps for the server](../../install/installer-reference.md#firewalld) don't apply to the agent host.
+When firewalld or ufw is active on the agent host, `nwxctl agent install` adds what is missing before it joins: the pod and service networks (`10.42.0.0/16` and `10.43.0.0/16`) and the ports `10250/tcp`, `8472/udp`, and `51820/udp`. It stops with an error if it can't. The [firewalld steps for the server](../../install/installer-reference.md#firewalld) don't apply to the agent host.
 
 ### Outbound Access
 
@@ -66,7 +66,7 @@ The tabs list what the host needs to install the agent. Preflight tests the host
 <Tabs groupId="install-mode">
 <TabItem value="connected" label="Connected install">
 
-The host needs TCP 443 to the same two hosts that [Requirements](../../requirements/index.md#outbound) lists for the media download: `api.keygen.sh` and the media download host. It needs nothing else, including `get.k3s.io`, GitHub, and Docker Hub. If you pass `--bundle-dir`, nothing downloads, and preflight tests only the connection to the server.
+The host downloads k3s and the agent kit from the Access Analyzer server over TCP 6443. If you pass `--bundle-dir`, nothing downloads, and preflight tests only the connection to the server.
 
 </TabItem>
 <TabItem value="airgap" label="Air-gapped install">
@@ -107,7 +107,7 @@ The panel stays open. Leave it open until you have pasted the command into a ter
 A generated command looks like this:
 
 ```bash
-sudo dspm-installer install-agent --server=https://aa.corp.example.com:6443 --token=<registration-bundle> --name='Edge agent' --label=region=eu
+sudo nwxctl agent install --server https://aa.corp.example.com:6443 --token <registration-bundle> --name 'Edge agent' --label region=eu
 ```
 
 The panel quotes the name for the shell and adds one `--label` for each label. Run the command exactly as the panel gives it.
@@ -122,7 +122,7 @@ If you close the panel with unsaved changes, Access Analyzer asks you to confirm
 :::warning
 The `--token` value is a credential. A bundle on a server installed from the Netwrix registry or from downloaded media contains your organization's license key. The key is base64-encoded, not encrypted, and unlike the rest of the bundle it doesn't expire. Don't paste the command into tickets, chat, or anywhere else it could persist.
 
-While `install-agent` runs, the bundle is visible in the process list and in `sudo` logs on the host. Run the command only on a host where you trust everyone who can list processes or read those logs.
+While `nwxctl agent install` runs, the bundle is visible in the process list and in `sudo` logs on the host. Run the command only on a host where you trust everyone who can list processes or read those logs.
 :::
 
 ## Run the Command
@@ -130,27 +130,25 @@ While `install-agent` runs, the bundle is visible in the process list and in `su
 Run the command as root on the agent host before the start time that the panel shows.
 
 :::note
-On RHEL and similar distributions, `/usr/local/bin` usually isn't on the `PATH`, so `dspm-installer` can fail with `command not found`. Run it by its full path instead, for example `sudo /usr/local/bin/dspm-installer install-agent …`.
+On RHEL and similar distributions, `/usr/local/bin` usually isn't on the `PATH`, so `nwxctl` can fail with `command not found`. Run it by its full path instead, for example `sudo /usr/local/bin/nwxctl agent install …`.
 :::
 
 <Tabs groupId="install-mode">
 <TabItem value="connected" label="Connected install">
 
-1. On the agent host, confirm that `dspm-installer` runs.
+1. On the agent host, confirm that `nwxctl` runs.
 
    ```bash
-   dspm-installer --version
+   nwxctl version
    ```
 
 2. Paste the command from the panel and press Enter.
 
-   `install-agent` downloads the release's media from Netwrix into `/var/lib/dspm/media`. The download resumes after an interruption, and the installer verifies the checksum when it finishes. The download must finish before the start time the panel shows, so start the command right away.
+   `nwxctl agent install` downloads k3s and the agent kit from the server, joins the node, and waits for it to be Ready. The download must finish before the start time the panel shows, so start the command right away.
 
-   To use media that's already on the host, add `--bundle-dir=<path>` to the command. The path is the archive, such as `/etc/dspm/media/dspm-airgap-media-v<version>-<arch>.tar.gz`, or the extracted directory.
+   To use media that's already on the host, add `--bundle-dir <path>` to the command. The path is the archive, such as `/etc/dspm/media/dspm-airgap-media-v<version>-<arch>.tar.gz`, or the extracted directory.
 
-3. Wait for the line `✓ Agent node "<name>" registered as <registration-ID>`.
-
-The installer doesn't write the license key to the host in this case. It deletes the media it downloaded after the agent joins. If the command fails, it keeps the media so the next run reuses it.
+3. Wait for the line `Agent node "<name>" is Ready.` A node that joined but isn't Ready yet makes the command exit with code `0` and say so.
 
 </TabItem>
 <TabItem value="airgap" label="Air-gapped install">
@@ -158,32 +156,32 @@ The installer doesn't write the license key to the host in this case. It deletes
 An air-gapped server has no license key, so its bundles carry none and the host can't download anything. Copy the release's offline media to the host first.
 
 1. On a connected machine, download the offline media for the **agent host's** architecture and the release that the server runs. The panel shows the release in parentheses after "copy this release's offline media". The download commands are in [Download the installer](../../install/run-the-installer.md#download-the-installer) on the **Air-gapped install** tab. Keep the archive name as downloaded: the installer reads the version and architecture from it.
-2. Copy `dspm-installer` and the media archive to the agent host with `scp` or removable media.
+2. Copy `nwxctl` and the media archive to the agent host with `scp` or removable media.
 3. In the command from the panel, add `--bundle-dir` with the path to the archive or to the extracted directory.
 
    ```bash
-   sudo /usr/local/bin/dspm-installer install-agent --server=https://aa.corp.example.com:6443 --token=<registration-bundle> --name='Edge agent' --label=region=eu --bundle-dir=/etc/dspm/media/dspm-airgap-media-v<version>-<arch>.tar.gz
+   sudo /usr/local/bin/nwxctl agent install --server https://aa.corp.example.com:6443 --token <registration-bundle> --name 'Edge agent' --label region=eu --bundle-dir /etc/dspm/media/dspm-airgap-media-v<version>-<arch>.tar.gz
    ```
 
    If you give an archive, the installer unpacks it into `/var/lib/dspm/media`.
-4. Run the command and wait for the line `✓ Agent node "<name>" registered as <registration-ID>`.
+4. Run the command and wait for the line `Agent node "<name>" is Ready.`
 
 The installer deletes the media it unpacked after the agent joins. An extracted directory that you supplied stays.
 
 </TabItem>
 <TabItem value="registry" label="Registry install">
 
-1. On the agent host, confirm that `dspm-installer` runs.
+1. On the agent host, confirm that `nwxctl` runs.
 
    ```bash
-   dspm-installer --version
+   nwxctl version
    ```
 
 2. Paste the command from the panel and press Enter.
 
-   `install-agent` downloads k3s, then writes `/etc/rancher/k3s/registries.yaml`, which points the host at the Netwrix registry with your license key. Only root can read the file. Don't pass `--bundle-dir`; a server installed from the registry refuses it.
+   `nwxctl agent install` downloads k3s, then writes `/etc/rancher/k3s/registries.yaml`, which points the host at the Netwrix registry with your license key. Only root can read the file. Don't pass `--bundle-dir`; a server installed from the registry refuses it.
 
-3. Wait for the line `✓ Agent node "<name>" registered as <registration-ID>`.
+3. Wait for the line `Agent node "<name>" is Ready.`
 
 </TabItem>
 </Tabs>
@@ -196,10 +194,10 @@ If the command stops at a preflight warning, it asks whether to continue. Add `-
 2. Stops if the host is the Access Analyzer server, if the command isn't running as root, or if the `--bundle-dir` setting doesn't match the server.
 3. Runs the agent preflight: the same checks as the server's [Preflight Checks](../../install/installer-reference.md#preflight-checks), including the antivirus check, with the agent's sizing minimums and network targets. [Prepare the host](#prepare-the-host) lists the requirements.
 4. Checks that the server's certificate covers the address that the host joins. See [The certificate doesn't cover the join address](#the-certificate-doesnt-cover-the-join-address).
-5. On a server that runs from offline media, either downloads or unpacks the media, and stops if the media's k3s is newer than the server's.
+5. Downloads k3s and the agent kit from the server, or unpacks the offline media you name with `--bundle-dir`, and stops if the media's k3s is newer than the server's.
 6. Opens the host firewall if firewalld or ufw is active.
 7. Checks the bundle's time again, then joins the installation as a k3s agent. The new node carries the label and taint `dspm.netwrix.com/agent=true`, so only scan work runs on it.
-8. Sets the name and labels you chose on its own node, and prints `✓ Agent node "<name>" registered as <registration-ID>`.
+8. Sets the name and labels you chose on its own node, waits for the node to be Ready, and prints `Agent node "<name>" is Ready.`
 
 Joining takes up to about five minutes. When the command finishes, close the panel. The agent appears in the list on the Agents page and shows **Healthy** and a **Last Heartbeat** after it reports to the server. See [Agents](index.md) for the list columns.
 
@@ -228,26 +226,26 @@ The agent checks the server's certificate against the address in `--server`, as 
   ```
 
   The restart interrupts the API server briefly.
-- **Join by IP address.** Run `install-agent` again with `--server=https://<server-ip>:6443`. The certificate already covers the server's IP address.
+- **Join by IP address.** Run `nwxctl agent install` again with `--server https://<server-ip>:6443`. The certificate already covers the server's IP address.
 
 ### The Firewall Blocks the Agent
 
-Exit code `80` means preflight failed, you didn't accept its warnings, or `install-agent` couldn't open the host firewall rules for firewalld or ufw. Read the message that `install-agent` prints before it exits. Open the pod and service networks (`10.42.0.0/16` and `10.43.0.0/16`) and the ports `10250/tcp`, `8472/udp`, and `51820/udp` yourself, or fix the cause the message names, and run the command again. If a network firewall sits between the hosts, open TCP 6443, TCP 10250, and UDP 8472 on it too.
+Exit code `30` means preflight failed or you didn't accept its warnings. If `nwxctl agent install` couldn't open the host firewall rules for firewalld or ufw, it also stops. Read the message that `nwxctl agent install` prints before it exits. Open the pod and service networks (`10.42.0.0/16` and `10.43.0.0/16`) and the ports `10250/tcp`, `8472/udp`, and `51820/udp` yourself, or fix the cause the message names, and run the command again. If a network firewall sits between the hosts, open TCP 6443, TCP 10250, and UDP 8472 on it too.
 
 ### The Command Refuses to Run
 
-`install-agent` stops before it changes the host in these cases.
+`nwxctl agent install` stops before it changes the host in these cases.
 
 | Message or cause | What to do |
 |---|---|
 | `this host runs the DSPM k3s server: run install-agent on a separate host` | Run the command on a different Linux host. |
-| `install-agent must run as root: re-run it with sudo` | Run the command with `sudo`. |
+| Exit code `3` | Run the command with `sudo`. |
 | `this host's architecture differs from the cluster's; its in-cluster registry holds no connector images for it` | Use a host with the server's CPU architecture. |
-| `the media's k3s is newer than the cluster's` (exit code `16`) | The release that the server runs from media moved k3s forward after you installed it. See [Agents can't join after a k3s change](#agents-cant-join-after-a-k3s-change). |
+| `the media's k3s is newer than the cluster's` | The release that the server runs from media moved k3s forward after you installed it. See [Agents can't join after a k3s change](#agents-cant-join-after-a-k3s-change). |
 | `--bundle-dir is only for a cluster running from offline media; this cluster pulls connector images from the registry, so run the command without it` | Remove `--bundle-dir`. |
 | `this cluster has no license key to download its media with (it was installed with --airgap): pass --bundle-dir with the release's offline media` | Copy the media to the host and add `--bundle-dir`. |
-| Too little disk for the media (exit code `16`) | Free space on the volume that holds `/var/lib/dspm/media`. |
-| Media can't download, verify, or unpack (exit code `17`) | Run the command again. The download resumes. |
+| Too little disk for the media | Free space on the volume that holds `/var/lib/dspm/media`. |
+| Media can't download, verify, or unpack | Run the command again. The download resumes. |
 | Preflight can't reach the server | Open TCP 6443 from the host to the server, and check DNS for the server's hostname. |
 
 ### The Host Joined but Its Name and Labels Are Missing
@@ -269,7 +267,7 @@ The pod network between the server and the agent host is blocked. Open UDP 8472 
 
 ### Agents Can't Join After a k3s Change
 
-`dspm-installer upgrade` leaves the server's k3s as it was installed and has no k3s upgrade. A node can't run a newer kubelet than its API server. After a release that moves k3s forward, agents can't join a media cluster that you installed from an earlier release, and `install-agent` exits with code `16`. This check doesn't affect an agent that already joined. The server accepts agents that use an older k3s than its own.
+`nwxctl upgrade` leaves the server's k3s as it was installed and has no k3s upgrade. A node can't run a newer kubelet than its API server. After a release that moves k3s forward, agents can't join a media cluster that you installed from an earlier release, and `nwxctl agent install` stops with an error. This check doesn't affect an agent that already joined. The server accepts agents that use an older k3s than its own.
 
 ### Servers Installed Before the Hostname Change
 
@@ -298,7 +296,7 @@ You can't rename or relabel the System agent, listed as **Default Agent**; openi
 
 A notification reads `Agent "<name>" deleted`, and the agent leaves the list.
 
-Removal takes the agent out of Access Analyzer. The server doesn't connect to the host again, and the agent software stays installed there until you remove it yourself.
+Removal takes the agent out of Access Analyzer. The server doesn't connect to the host again, and the agent software stays installed there until you remove it yourself. On the host, run `sudo nwxctl agent uninstall`. It stops the agent's pods without draining them and ends with the command to run on the server, such as `nwxctl kubectl delete node <node-name>`, because an agent can't delete its own node.
 
 You can't remove an agent while a scan is running on it; the attempt fails with **Failed to delete agent**. Wait for the execution to finish, or stop it from [Scan executions](../../admin/scans/scan-executions.md), then try again.
 

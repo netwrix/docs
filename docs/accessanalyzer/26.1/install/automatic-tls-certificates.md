@@ -4,7 +4,7 @@ description: Let Access Analyzer obtain and renew its TLS certificate automatica
 sidebar_position: 4.5
 ---
 
-Instead of supplying a certificate file and rotating it by hand, you can hand certificate issuance and renewal to the cluster itself. Pass `--cert-manager-issuer-mode` to the installer and Access Analyzer obtains its own certificate, renews it before it expires, and reloads it without a restart — no maintenance window, no `update-cert` runs.
+Instead of supplying a certificate file and rotating it by hand, you can hand certificate issuance and renewal to the cluster itself. Pass `--issuer-mode` to `nwxctl install`, or run `nwxctl cert issuer set`, and Access Analyzer obtains its own certificate, renews it before it expires, and reloads it without a restart — no maintenance window, no `nwxctl cert update` runs.
 
 Three automatic modes are available:
 
@@ -14,9 +14,9 @@ Three automatic modes are available:
 | `adcs` | Your Active Directory Certificate Services CA | Enterprises with an existing Microsoft public key infrastructure (PKI) |
 | `selfsigned` | An internal CA the cluster creates and manages itself | Demos, labs, and isolated environments |
 
-If you don't pass the flag, nothing changes: the installer uses the certificate files you supply, and you rotate them yourself with [`update-cert`](rotate-the-tls-certificate.md).
+If you don't pass the flag, nothing changes: the installer uses the certificate files you supply, and you rotate them yourself with [`nwxctl cert update`](rotate-the-tls-certificate.md).
 
-This page covers the `acme` mode. For `adcs`, see [AD CS TLS Certificates](adcs-tls-certificates.md). For `selfsigned`, see the [Installer reference](installer-reference.md).
+This page covers the `acme` mode. For `adcs`, see [AD CS TLS Certificates](adcs-tls-certificates.md). For `selfsigned`, see the [Installer reference](installer-reference.md) and run `nwxctl cert issuer set selfsigned`.
 
 ## About Let's Encrypt and ACME
 
@@ -38,7 +38,7 @@ The `acme` mode with Let's Encrypt has requirements the manual certificate path 
 
 3. **An email address** for the ACME account. Let's Encrypt sends certificate expiry warnings and incident notices there.
 
-4. **A bootstrap certificate.** The web server needs something to serve during the minute or two before the first Let's Encrypt certificate arrives. The simplest choice is `--generate-self-signed-cert`, which creates a temporary self-signed pair; you can pass `--tls-cert`/`--tls-key` with existing files instead. Use `--tls-cert-validity-days` (alias `--cert-days`) to set the bootstrap certificate's validity period — the default is 365 days, and the maximum is 36500. See the [Installer reference](installer-reference.md) for both flags.
+4. **A bootstrap certificate.** The web server needs something to serve during the minute or two before the first Let's Encrypt certificate arrives. The simplest choice is `--generate-self-signed-cert`, which creates a temporary self-signed pair; you can pass `--tls-cert`/`--tls-key` with existing files instead. Use `--tls-cert-validity-days` to set the bootstrap certificate's validity period — the default is 365 days, and the maximum is 36500. See the [Installer reference](installer-reference.md) for both flags.
 
 :::warning
 The installer checks that the ACME flags are present, but it can't check that Let's Encrypt can actually reach your server. If DNS or the firewall is wrong, the install completes but the certificate stays pending and the site keeps serving the bootstrap certificate. See [If the certificate stays pending](#if-the-certificate-stays-pending).
@@ -49,15 +49,15 @@ The installer checks that the ACME flags are present, but it can't check that Le
 Follow [Install Access Analyzer](run-the-installer.md) as usual, adding the ACME flags. You can skip the "Copy the TLS Certificate to the Server" step — `--generate-self-signed-cert` replaces it.
 
 ```bash
-sudo --preserve-env=LICENSE_KEY dspm-installer \
+sudo --preserve-env=LICENSE_KEY nwxctl install \
   --hostname dspm.example.com \
   --first-admin-email admin@example.com \
-  --cert-manager-issuer-mode acme \
+  --issuer-mode acme \
   --acme-email ops@example.com \
   --generate-self-signed-cert
 ```
 
-- `--cert-manager-issuer-mode acme` turns on automatic issuance.
+- `--issuer-mode acme` turns on automatic issuance.
 - This mode requires `--acme-email`.
 - `--generate-self-signed-cert` provides the bootstrap certificate.
 
@@ -104,9 +104,9 @@ If your organization runs its own ACME-compatible certificate authority (for exa
 The bootstrap certificate must also chain to that bundle, so get one for the hostname from the same CA and pass it with `--tls-cert` and `--tls-key`. `--generate-self-signed-cert` doesn't work here: the installer rejects it whenever you supply a CA bundle.
 
 ```bash
-sudo --preserve-env=LICENSE_KEY dspm-installer \
+sudo --preserve-env=LICENSE_KEY nwxctl install \
   --hostname dspm.corp.example.com \
-  --cert-manager-issuer-mode acme \
+  --issuer-mode acme \
   --acme-server https://ca.corp.example.com/acme/acme/directory \
   --acme-email pki-admins@corp.example.com \
   --ca-bundle /etc/dspm/corp-root-ca.pem \
@@ -122,6 +122,6 @@ Let's Encrypt's **staging** environment (`https://acme-staging-v02.api.letsencry
 
 ## Switch an existing installation
 
-**From manual certificates to ACME** — re-run the installer with the `acme` flags. The new certificate replaces the existing one automatically at first issuance; you don't need any manual cleanup, and the web server loads it without a restart. If the previous setup used `--ca-bundle` and you're moving to public Let's Encrypt, also delete the `ca-bundle` line from `/etc/dspm/installer.yaml` so the installer doesn't reapply the old trust anchor.
+**From manual certificates to ACME** — run `nwxctl cert issuer set acme --acme-email <address>`, adding `--acme-server` for a private ACME certificate authority. The new certificate replaces the existing one automatically at first issuance; you don't need any manual cleanup, and the web server loads it without a restart. If the previous setup used `--ca-bundle` and you're moving to public Let's Encrypt, also delete the `ca-bundle` line from `/etc/dspm/installer.yaml` so the old trust anchor isn't reapplied.
 
-**From ACME back to manual certificates** — delete the `cert-manager-issuer-mode` line from `/etc/dspm/installer.yaml`, then re-run the installer without `--cert-manager-issuer-mode`, supplying `--tls-cert`/`--tls-key` as usual, plus `--ca-bundle` if a private CA issued the certificate. From then on you rotate it yourself with [`update-cert`](rotate-the-tls-certificate.md).
+**From ACME back to manual certificates** — run `nwxctl cert issuer set none`, then `nwxctl cert update` with `--tls-cert` and `--tls-key`, plus `--ca-bundle` if a private CA issued the certificate. From then on you rotate it yourself with [`nwxctl cert update`](rotate-the-tls-certificate.md).

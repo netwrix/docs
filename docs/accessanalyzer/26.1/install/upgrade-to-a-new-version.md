@@ -1,6 +1,6 @@
 ---
 title: Upgrade to a New Version
-description: How to upgrade Access Analyzer from the Settings page, automatically, or with dspm-installer upgrade, including air-gapped and registry installs, rollback, exit codes, and how to check the result.
+description: How to upgrade Access Analyzer from the Settings page, automatically, or with nwxctl upgrade, including air-gapped and registry installs, rollback, exit codes, and how to check the result.
 sidebar_position: 4
 ---
 
@@ -8,30 +8,30 @@ import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
 :::warning
-To upgrade to 1.2.0 from an earlier release, you must run `dspm-installer upgrade` on the server, whatever your install type. The **Settings** page, automatic updates, and `dspmctl` can't make this upgrade. See [Upgrade to 1.2.0](#upgrade-to-120).
+To upgrade to 1.2.0 from an earlier release, you must run `nwxctl upgrade` on the server, whatever your install type. The **Settings** page and automatic updates can't make this upgrade. See [Upgrade to 1.2.0](#upgrade-to-120).
 :::
 
 How you upgrade Access Analyzer depends on how you installed it.
 
 | Install | How it upgrades |
 |---|---|
-| **Connected** (the default) | The upgrade downloads the new release's offline media from Netwrix, verifies it, and loads it into the cluster. Start it from the **Settings** page, let the version poller start it, or run `dspm-installer upgrade --download` on the host. |
-| **Air-gapped** | You download the new media on a connected machine, copy it to the server, and run `dspm-installer upgrade --bundle-dir`. |
-| **Registry** (a connected install made before media installs, or with `DSPM_MEDIA_INSTALL=false`) | ArgoCD pulls new releases from the Netwrix registry. You tell it which version to run with `dspmctl`. [Convert a registry install](convert-or-connect-an-install.md) to downloaded media to upgrade the same way as any connected install. |
+| **Connected** (the default) | The upgrade downloads the new release's offline media from Netwrix, verifies it, and loads it into the cluster. Start it from the **Settings** page, let the version poller start it, or run `nwxctl upgrade` on the host. |
+| **Air-gapped** | You download the new media on a connected machine, copy it to the server, and run `nwxctl upgrade --bundle-dir`. |
+| **Registry** (a connected install made before media installs, or with `DSPM_MEDIA_INSTALL=false`) | ArgoCD pulls new releases from the Netwrix registry. You tell it which version to run with `nwxctl upgrade --to`. [Convert a registry install](convert-or-connect-an-install.md) to downloaded media to upgrade the same way as any connected install. |
 
 Pick the tab that matches your install. You upgrade only the server: deployed agents run the new release's connectors from their next scan. See [Agents and upgrades](../configuration/agents/index.md#agents-and-upgrades).
 
-The installer installs `dspmctl` at `/usr/local/bin/dspmctl`. It's a small shell wrapper that runs `kubectl exec` into the `dspmctl` pod in the `argocd` namespace. The `dspmctl` program in that pod changes the ArgoCD applications through the Kubernetes API, with its own service account. It doesn't sign in to ArgoCD, and you don't need the `argocd` command-line interface (CLI) on the host.
+`nwxctl` is the one command for installing and operating Access Analyzer. Cluster commands such as `nwxctl upgrade` run in the `nwxctl` pod in the `argocd` namespace. The binary on the host forwards them and passes the terminal and the exit code through. Before every command, the host binary compares its version with the pod's, and when the pod is newer it replaces itself with the pod's binary. You don't need the `argocd` command-line interface (CLI) on the host.
 
-Run `dspmctl` and `dspm-installer` with `sudo`. Only root can read the default kubeconfig at `/etc/rancher/k3s/k3s.yaml`, so without `sudo`, kubectl falls back to `localhost:8080` and fails with "connection refused."
+Run `nwxctl` with `sudo`. Only root can read the default kubeconfig at `/etc/rancher/k3s/k3s.yaml`, so without `sudo`, a cluster command exits with code `3`.
 
 :::note
-On Red Hat Enterprise Linux (RHEL) and similar distributions, `/usr/local/bin` usually isn't on the `PATH`, so `dspm-installer` and `dspmctl` can fail with `command not found`. Run them by their full paths instead, for example `sudo /usr/local/bin/dspm-installer` or `sudo /usr/local/bin/dspmctl`.
+On Red Hat Enterprise Linux (RHEL) and similar distributions, `/usr/local/bin` usually isn't on the `PATH`, so `nwxctl` can fail with `command not found`. Run it by its full path instead, for example `sudo /usr/local/bin/nwxctl`.
 :::
 
 ## Download the Latest Installer
 
-Before every upgrade, whatever your install type, download the latest `dspm-installer` and run the upgrade with it. The `upgrade` command exists only in newer installers, and an installer from an older release can reject newer media.
+Confirm that the host runs a current `nwxctl` before you upgrade. A server that already runs `nwxctl` refreshes the host binary from the cluster before every command, so you don't need to download it. Download the latest binary when you upgrade from a release that doesn't have `nwxctl` yet, or on an air-gapped host.
 
 1. Read your license key into an environment variable.
 
@@ -45,8 +45,8 @@ Before every upgrade, whatever your install type, download the latest `dspm-inst
    ARCH=$(uname -m | sed 's/x86_64/amd64/;s/aarch64/arm64/')
    TMP_FILE=$(mktemp)
    curl -Lf -o "$TMP_FILE" \
-     "https://raw.pkg.keygen.sh/v1/accounts/netwrix/artifacts/dspm-installer-linux-$ARCH?auth=license:${LICENSE_KEY}&channel=stable"
-   sudo install -m 0755 "$TMP_FILE" "/usr/local/bin/dspm-installer"
+     "https://raw.pkg.keygen.sh/v1/accounts/netwrix/artifacts/nwxctl-linux-$ARCH?auth=license:${LICENSE_KEY}&channel=stable"
+   sudo install -m 0755 "$TMP_FILE" "/usr/local/bin/nwxctl"
    rm -f "$TMP_FILE"
    ```
 
@@ -55,64 +55,64 @@ Before every upgrade, whatever your install type, download the latest `dspm-inst
 3. Confirm the version.
 
    ```bash
-   dspm-installer --version
+   nwxctl version
    ```
 
-   The output should show `dspm-installer version {{installerVersion}}` or later. [Release and installer versions](../release-notes/versions.md) lists the installer for each release.
+   The `Host binary` row should show `{{installerVersion}}` or later. [Release and installer versions](../release-notes/versions.md) lists the installer for each release.
 
-If the server has no network access, run these commands on a connected machine with the same architecture, then copy `/usr/local/bin/dspm-installer` to the same path on the server with `scp` or removable media.
+If the server has no network access, run these commands on a connected machine with the same architecture, then copy `/usr/local/bin/nwxctl` to the same path on the server with `scp` or removable media. On an air-gapped server, you can also take the host binary from extracted release media with `sudo nwxctl self-update --bundle-dir <path-to-media>`.
 
 ## Check Which Version Is Running
 
 Check which version is running:
 
 ```bash
-sudo dspmctl version
+sudo nwxctl version
 ```
 
-Compare the output with the latest release, {{appVersion}}. If they match, Access Analyzer is already up to date. [Release and installer versions](../release-notes/versions.md) lists every release.
+Compare the `Release` row with the latest release, {{appVersion}}. If they match, Access Analyzer is already up to date. [Release and installer versions](../release-notes/versions.md) lists every release.
 
 ## Upgrade to 1.2.0
 
-An install on a release earlier than 1.2.0 can upgrade to 1.2.0, or to any later release, only with `dspm-installer upgrade` on the server. This applies to every install type. The **Settings** page, automatic updates, and `dspmctl` can't make this upgrade.
+An install on a release earlier than 1.2.0 can upgrade to 1.2.0, or to any later release, only with `nwxctl upgrade` on the server. This applies to every install type. The **Settings** page and automatic updates can't make this upgrade.
 
 [Download the latest installer](#download-the-latest-installer) first, then run the command for your install type:
 
 | Install | Run |
 |---|---|
-| **Connected** | `sudo dspm-installer upgrade --download` |
-| **Air-gapped** | `sudo dspm-installer upgrade --bundle-dir <path-to-archive>`, after you [download the new release](#download-the-new-release) |
-| **Registry** | `sudo dspm-installer upgrade --download`, which also [converts the install](convert-or-connect-an-install.md#convert-a-registry-install) to downloaded media |
+| **Connected** | `sudo nwxctl upgrade` |
+| **Air-gapped** | `sudo nwxctl upgrade --bundle-dir <path-to-archive>`, after you [download the new release](#download-the-new-release) |
+| **Registry** | `sudo nwxctl upgrade`, which also [converts the install](convert-or-connect-an-install.md#convert-a-registry-install) to downloaded media |
 
-These commands upgrade to the newest stable release. To upgrade to a specific release, add `--target-revision <version>` to the connected or registry command.
+These commands upgrade to the newest release the install's version constraint allows. To upgrade to a specific release, add `--to <version>` to the connected or registry command.
 
 After the install runs 1.2.0 or later, every upgrade method on this page works.
 
 ## Choose an Upgrade Command
 
-Find your situation in the table and run its command on the server. Every command in the table runs `dspm-installer upgrade`.
+Find your situation in the table and run its command on the server. Every command in the table runs `nwxctl upgrade`, except the ones that connect an air-gapped install.
 
 | You want to | Run |
 |---|---|
-| Upgrade a connected install to the newest stable release | `sudo dspm-installer upgrade --download` |
-| Upgrade a connected install to a specific release | `sudo dspm-installer upgrade --download --target-revision <version>` |
-| Upgrade a connected install from media you copied to the server | `sudo dspm-installer upgrade --bundle-dir <path-to-archive>` |
-| Upgrade an air-gapped install | `sudo dspm-installer upgrade --bundle-dir <path-to-archive>` |
-| Convert a registry install to downloaded media and upgrade it | `sudo dspm-installer upgrade --download --target-revision <version>` |
-| Convert a registry install to downloaded media on the same release | `sudo dspm-installer upgrade --download --target-revision <installed-version>` |
-| Connect an air-gapped install | `sudo --preserve-env=LICENSE_KEY dspm-installer upgrade --connect` |
-| Connect an air-gapped install and upgrade it | Run `upgrade --connect`, then `upgrade --download --target-revision <version>` as a second command |
-| Redeploy the installed release, or downgrade | Add `--allow-downgrade` to the upgrade command |
+| Upgrade a connected install to the newest release the constraint allows | `sudo nwxctl upgrade` |
+| Upgrade a connected install to a specific release | `sudo nwxctl upgrade --to <version>` |
+| Upgrade a connected install from media you copied to the server | `sudo nwxctl upgrade --bundle-dir <path-to-archive>` |
+| Upgrade an air-gapped install | `sudo nwxctl upgrade --bundle-dir <path-to-archive>` |
+| Convert a registry install to downloaded media and upgrade it | `sudo nwxctl upgrade --to <version>` |
+| Convert a registry install to downloaded media on the same release | `sudo nwxctl upgrade --to <installed-version>` |
+| Connect an air-gapped install | `sudo nwxctl connect --yes --license-key "$LICENSE_KEY"` |
+| Connect an air-gapped install and upgrade it | Run `nwxctl connect`, then `nwxctl upgrade --to <version>` as a second command |
+| Redeploy the installed release, or downgrade | Add `--allow-downgrade` to the upgrade command, or run `nwxctl downgrade` |
 | Preview any of these without changing anything | Add `--dry-run` |
 
-Without `--target-revision`, `upgrade --download` upgrades to the newest stable release. For converting and connecting, see [Convert or connect an install](convert-or-connect-an-install.md).
+Without `--to`, `nwxctl upgrade` upgrades to the newest release that matches the install's version constraint. `--to` takes an exact release. To follow a constraint such as `1.*` automatically, run `nwxctl auto-update on 1.*`. For converting and connecting, see [Convert or connect an install](convert-or-connect-an-install.md).
 
 These changes have no command:
 
-- **Connected to air-gapped.** `--connect` works in one direction only, so returning to air-gapped takes a reinstall. `upgrade --bundle-dir` works on a connected install, but the install stays connected: the version poller stays on and the license key stays saved.
-- **Connect and upgrade in one run.** `--connect` doesn't redeploy or change the release, so the upgrade is a second command.
-- **Registry install straight to air-gapped media.** Converting needs `--download`, so convert the registry install while it's online first.
-- **`upgrade --download` on an air-gapped install.** The command refuses and exits with code `16`. Run `upgrade --connect` first.
+- **Connected to air-gapped.** `nwxctl connect` works in one direction only, so returning to air-gapped takes a reinstall. `upgrade --bundle-dir` works on a connected install, but the install stays connected: the version poller stays on and the license key stays saved.
+- **Connect and upgrade in one run.** `nwxctl connect` doesn't redeploy or change the release, so the upgrade is a second command.
+- **Registry install straight to air-gapped media.** Converting downloads the media, so convert the registry install while it's online first.
+- **`nwxctl upgrade` without `--bundle-dir` on an air-gapped install.** The command refuses. Use `--bundle-dir`, or run `nwxctl connect` first.
 
 ## Upgrade
 
@@ -150,44 +150,51 @@ The version poller checks for new releases every 12 hours. When a newer release 
 
 Automatic updates can't upgrade an install on a release earlier than 1.2.0 to 1.2.0. [Upgrade it with the installer](#upgrade-to-120) instead.
 
-If an upgrade fails partway through deploying, the poller doesn't retry it. Fix the cause, then run `sudo dspm-installer upgrade --download` on the host.
+If an upgrade fails partway through deploying, the poller doesn't retry it. Fix the cause, then run `sudo nwxctl upgrade` on the host. `nwxctl auto-update` shows whether automatic updates are on, the constraint they follow, and when the poller last checked. `nwxctl auto-update off` turns them off.
 
 ### Upgrade from the host
 
-Upgrade to the newest stable release:
+Preview the upgrade first. `--dry-run` prints the plan and changes nothing:
 
 ```bash
-sudo dspm-installer upgrade --download
+sudo nwxctl upgrade --dry-run
 ```
 
-Upgrade to a specific release:
+Upgrade to the newest release that matches the install's version constraint:
 
 ```bash
-sudo dspm-installer upgrade --download --target-revision {{appVersion}}
+sudo nwxctl upgrade
 ```
 
-`--download` reads the license key from `/etc/dspm/installer.yaml`. On a host without a saved key, pass the key through the environment, as the install does:
+Upgrade to a specific release and follow it until it finishes, which takes 15 to 20 minutes:
 
 ```bash
-read -rs LICENSE_KEY && export LICENSE_KEY
-sudo --preserve-env=LICENSE_KEY dspm-installer upgrade --download
+sudo nwxctl upgrade --to {{appVersion}} --wait
 ```
 
-To upgrade a connected install from media you already copied to the server, pass the archive instead of `--download`:
+Without `--wait`, the command returns when it has recorded the upgrade, and prints how to follow it:
+
+```text
+Upgrade 1.4.2 -> 1.5.0 started.
+Check on it with: nwxctl upgrade-status --wait
+The host binary refreshes itself from the cluster once the upgrade is done.
+```
+
+`nwxctl upgrade-status` shows the latest upgrade as `Idle`, `Running`, `Held`, `Succeeded`, or `Failed`, whoever started it. `nwxctl upgrade-status --wait` follows a running upgrade and exits with its code: `0` on success, `60` when the upgrade is held, and the upgrade's own code on failure. A `Held` upgrade names the reason, such as `automated sync is off for netwrix`, with the command that fixes it.
+
+`nwxctl upgrade` uses the license key the install already holds. It refuses `--license-key`, because a key on the command line is visible in the process list. `nwxctl license show` prints the stored key, masked.
+
+To upgrade a connected install from media you already copied to the server, pass the archive:
 
 ```bash
-sudo dspm-installer upgrade --bundle-dir /etc/dspm/media/dspm-airgap-media-v<version>-<arch>.tar.gz
+sudo nwxctl upgrade --bundle-dir /etc/dspm/media/dspm-airgap-media-v<version>-<arch>.tar.gz
 ```
 
 The install stays connected afterwards. See [Download the new release](#download-the-new-release) for how to get the archive.
 
-If the cluster already runs the newest release, the command prints `The cluster is already on the newest release (v<version>); nothing was changed.` and exits `0`. A scheduled run can use this to distinguish "nothing to do" from a failure.
-
-Add `--dry-run` to check the preconditions and free space and print the upgrade plan without downloading anything.
-
 ### What an upgrade does
 
-1. Checks the preconditions: the cluster runs from offline media, the root application's automated sync is on, the release is newer than the installed one, and the server has enough disk space. If any check fails, the upgrade exits with code `16` and changes nothing.
+1. Checks the preconditions: the cluster runs from offline media, the root application's automated sync is on, the release is newer than the installed one, and the server has enough disk space. If any check fails, the upgrade stops and changes nothing.
 2. Downloads and checks the media, or reuses media already on disk.
 3. Pauses automated sync, so ArgoCD doesn't act on a half-loaded release.
 4. Removes images older than the previous release from the in-cluster registry. The registry keeps the current release and the one before it.
@@ -195,14 +202,14 @@ Add `--dry-run` to check the preconditions and free space and print the upgrade 
 6. Turns automated sync back on and waits for every application to become healthy.
 7. Deletes the downloaded media.
 
-If something interrupts the upgrade (Ctrl-C, a dropped SSH session, or a stopped pod), the upgrade turns automated sync back on before it exits. Run the same command again to finish the upgrade.
+If something interrupts the upgrade (a dropped SSH session or a stopped pod), the upgrade turns automated sync back on before it exits. Run the same command again to finish the upgrade.
 
 </TabItem>
 <TabItem value="airgap" label="Air-gapped upgrade">
 
 An air-gapped upgrade loads the new release into the cluster from the newer offline media archive. The upgrade reads only the cluster and the media, so it needs no network access. It upgrades the Access Analyzer services and ArgoCD. It doesn't upgrade the underlying k3s platform or the offline package manager. If the media targets a different version of either, the command prints a warning that names both versions and continues with the installed ones.
 
-Before it changes anything, the command checks that the server runs from offline media, that the media carries a newer version than the one installed, and that automated sync is on for the `netwrix` app. If any check fails, it exits with code `16` and nothing in the cluster changes.
+Before it changes anything, the command checks that the server runs from offline media, that the media carries a newer version than the one installed, and that automated sync is on for the `netwrix` app. If any check fails, it stops and nothing in the cluster changes.
 
 ### Download the new release
 
@@ -239,7 +246,7 @@ Before it changes anything, the command checks that the server runs from offline
 1. Preview the upgrade. `--dry-run` validates the media and the preconditions and prints the planned changes without touching the cluster.
 
    ```bash
-   sudo dspm-installer upgrade --bundle-dir /etc/dspm/media/dspm-airgap-media-v<version>-<arch>.tar.gz --dry-run
+   sudo nwxctl upgrade --bundle-dir /etc/dspm/media/dspm-airgap-media-v<version>-<arch>.tar.gz --dry-run
    ```
 
    The summary shows the installed version, the version in the media, and the k3s, offline package manager, and ArgoCD versions on each side. Fix anything it reports before you continue.
@@ -247,14 +254,14 @@ Before it changes anything, the command checks that the server runs from offline
 2. Run the upgrade.
 
    ```bash
-   sudo dspm-installer upgrade --bundle-dir /etc/dspm/media/dspm-airgap-media-v<version>-<arch>.tar.gz
+   sudo nwxctl upgrade --bundle-dir /etc/dspm/media/dspm-airgap-media-v<version>-<arch>.tar.gz
    ```
 
-   The command loads the chart snapshot and container images into the cluster, applies the bundled ArgoCD manifest, and re-seeds the registry pull secret into every application namespace. It then re-pins the `netwrix` app to the new version and records the previous version in the `dspm.netwrix.com/previous-target-revision` annotation. Finally, it waits for every application to become Synced and Healthy. The wait defaults to 30 minutes. Pass `--timeout` with a duration such as `45m` to change it.
+   The command loads the chart snapshot and container images into the cluster, applies the bundled ArgoCD manifest, and re-seeds the registry pull secret into every application namespace. It then re-pins the `netwrix` app to the new version and records the previous version in the `dspm.netwrix.com/previous-target-revision` annotation. Finally, it waits for every application to become Synced and Healthy. Add `--wait` to follow the upgrade to the end. The wait defaults to 30 minutes. Pass `--timeout` with a duration such as `45m` to change it.
 
    Exit code `0` means the cluster runs the new release and every application is healthy. For any other code, see [Upgrade exit codes](#upgrade-exit-codes).
 
-`--bundle-dir` takes the archive directly. An extracted media directory also works. `--allow-downgrade` lifts the "newer version" check for an intentional redeploy of the same version or a downgrade. `--kubeconfig` and `--argocd-namespace` override the defaults if you installed with non-default values. See [The `upgrade` command](installer-reference.md#the-upgrade-command) for every flag.
+`--bundle-dir` takes the archive directly. An extracted media directory also works, and `nwxctl media verify <directory>` checks one before you use it. `--allow-downgrade` lifts the "newer version" check for an intentional redeploy of the same version or a downgrade. `--kubeconfig` and `--argocd-namespace` override the defaults if you installed with non-default values. See [The `upgrade` command](installer-reference.md#the-upgrade-command) for every flag.
 
 A host that later gains internet access can [connect the air-gapped install](convert-or-connect-an-install.md#connect-an-air-gapped-install) to upgrade like a connected install.
 
@@ -267,43 +274,42 @@ Any of these starts the upgrade and its conversion:
 
 - The **Settings** page: select the new version, then select **Update**.
 - The automatic updater: when a newer release that matches the install's version constraint appears, it starts the upgrade on its next run. It checks every 12 hours.
-- `dspmctl` on the host, with the following steps.
-- `dspm-installer upgrade --download`, as [Convert a registry install](convert-or-connect-an-install.md#convert-a-registry-install) shows.
+- `nwxctl upgrade` on the host, with the following steps, or as [Convert a registry install](convert-or-connect-an-install.md#convert-a-registry-install) shows.
 
-To upgrade with `dspmctl`:
+To upgrade from the host:
 
 1. Check that automated sync is on for the `netwrix` application. The upgrade refuses to start while it's off.
 
    ```bash
-   sudo dspmctl auto-status
+   sudo nwxctl component list --all
    ```
 
-   If it's off, turn it on:
+   The `AUTO-SYNC` column shows it. If it's off, turn it on:
 
    ```bash
-   sudo dspmctl enable-auto netwrix
+   sudo nwxctl auto-update on
    ```
 
 2. Start the upgrade and follow it until it finishes:
 
    ```bash
-   sudo dspmctl set-revision netwrix <version> --wait
+   sudo nwxctl upgrade --to <version> --wait
    ```
 
-   The command explains the conversion, starts the upgrade job, and prints its progress. It exits with the job's exit code. The job pauses automated sync while it deploys and turns it back on when it finishes, so you don't run `sync` or `enable-auto` yourself.
+   The command starts the upgrade job and prints its progress. It exits with the job's exit code. The job pauses automated sync while it deploys and turns it back on when it finishes, so you don't sync or resume anything yourself.
 
    If your session drops while the upgrade runs, the job keeps going. Check on it again with:
 
    ```bash
-   sudo dspmctl upgrade-status --wait
+   sudo nwxctl upgrade-status --wait
    ```
 
 :::note
 If you're upgrading from a version earlier than 1.1.7, the Apache Tika resources from the older release can remain in the cluster after the upgrade and keep the app showing as not healthy. Preview what a pruning sync removes, confirm that the output lists only the Tika resources, and then run the sync with `--prune`:
 
 ```bash
-sudo dspmctl sync netwrix --prune --dry-run
-sudo dspmctl sync netwrix --prune
+sudo nwxctl component sync netwrix --prune --dry-run
+sudo nwxctl component sync netwrix --prune
 ```
 :::
 
@@ -316,44 +322,43 @@ To roll a registry install back to an older release, see [Rolling back to a prev
 
 On a connected install, when an upgrade fails after it starts applying the new version, the **Settings** page offers **Roll back**. The button points the install back at the version the upgrade started from.
 
-From the host, a rollback is a re-pin. The previous chart tag and images stay in the cluster, so you don't need the old media. The in-cluster registry keeps only the previous release's images, so a rollback works one release back. To roll back further, you need that release's media again.
+From the host, run `nwxctl downgrade`. The previous chart tag and images stay in the cluster, so you don't need the old media. The in-cluster registry keeps only the previous release's images, so a rollback works one release back. To roll back further, you need that release's media again.
 
-For the precautions to take first and the full procedure, see [Rolling back to a previous version](roll-back-to-a-previous-version.md). Read the previous version from the annotation, then run all three `dspmctl` commands. `set-revision` turns off automated sync so self-heal doesn't immediately re-sync the new version, `sync` applies it, and `enable-auto` turns automated sync back on. If you skip `enable-auto`, the `netwrix` app never syncs again, and the next `dspm-installer upgrade` refuses to run.
+For the precautions to take first and the full procedure, see [Rolling back to a previous version](roll-back-to-a-previous-version.md). Roll back to the previous release, or name a release and follow it until it finishes:
 
 ```bash
-sudo kubectl -n argocd get application netwrix \
-  -o jsonpath='{.metadata.annotations.dspm\.netwrix\.com/previous-target-revision}'
-sudo dspmctl set-revision netwrix v<previous>
-sudo dspmctl sync netwrix
-sudo dspmctl enable-auto netwrix
-sudo dspm-installer wait-for-apps
+sudo nwxctl downgrade
+sudo nwxctl downgrade --to <previous> --wait
 ```
 
+`nwxctl downgrade` keeps automated sync on, so self-heal finishes the rollback and you turn nothing back on.
+
 :::warning
-A re-pin doesn't roll back database schema changes the new release made.
+A rollback follows database schema changes only where the release allows it, so it doesn't undo every schema change the new release made.
 :::
 
 ## Upgrade Exit Codes
 
 | Code | Meaning | What to do |
 |---|---|---|
-| `0` | The cluster runs the new release and every application is Synced and Healthy, or the cluster already runs the newest release. | Nothing. |
-| `10` | Netwrix rejected the license key. | Check the key, then run the command again. |
-| `15` | The command couldn't load or deploy the media, and the cluster is still on the previous release. When it converts a registry install, the command also exits with this code when an agent node runs on a different CPU architecture from the server. | Fix the cause and run the command again. The deploy is idempotent. |
-| `16` | A precondition failed, such as no cluster or root application, the install type doesn't match the command, the release isn't newer, automated sync is off, or the media volume lacks free space. Nothing changed. | Read the message. For automated sync, run `sudo dspmctl enable-auto netwrix` first. For a same-version redeploy, add `--allow-downgrade`. For free space, free space on the media volume or use `--tmp-dir`. |
-| `17` | The command couldn't download, verify, or unpack the media. Nothing changed. | Run the command again. It resumes the download. |
-| `20` | No release matches `--target-revision`, or the release has no media for this architecture. | Check the release number. |
-| `60` | The command couldn't apply the new version, couldn't switch to the in-cluster source, or couldn't turn automated sync back on. | Check `/var/log/dspm-installer.log`, run `sudo dspmctl enable-auto netwrix`, and run the command again. |
-| `70` | The new version applied, but ArgoCD didn't acknowledge it or the release didn't become healthy within `--timeout`. The new pin stays in place and ArgoCD keeps reconciling. | Run `sudo dspm-installer wait-for-apps` to keep waiting, or [roll back](#roll-back-an-upgrade). |
-| `71` | A pod failed to start. | Check the failing pod with `sudo kubectl get pods -A`, then roll back or fix the cause and run the command again. |
+| `0` | The cluster runs the new release and every application is Synced and Healthy. | Nothing. |
+| `1` | A check failed or the command couldn't do what you asked. The message says what, usually with a `Next:` line. | Read the message, or run `sudo nwxctl doctor`. |
+| `3` | The command needs root. | Run it with `sudo`. |
+| `10` | The install isn't reachable: the Kubernetes API is down, or `--kubeconfig` is wrong. | Run `systemctl status k3s-dspm`. Host commands such as `nwxctl preflight` still work. |
+| `16` | Automated sync is off for `netwrix`, so the upgrade would never apply. | On a connected install, run `sudo nwxctl auto-update on`. On an air-gapped install, run `sudo nwxctl component resume netwrix`. |
+| `20` | No release matches, or the release has no media for this architecture. | Check the release number. |
+| `21` | The media was rejected: it's missing, has a bad signature, or is for another architecture. | Run `nwxctl media verify <directory>` and read what it reports. |
+| `40` | The command timed out waiting. | Run `sudo nwxctl upgrade-status --wait` or `sudo nwxctl status --wait` to keep waiting, or [roll back](#roll-back-an-upgrade). |
+| `60` | The upgrade is held. | Read the `Held:` reason in `nwxctl upgrade-status`. |
+| `130` | You interrupted the command with Ctrl+C. | Run the same command again. |
 
 ## Troubleshooting an Upgrade
 
-**Automated sync is still off after a failed upgrade.** Run the same upgrade command to finish it, or turn sync back on with `sudo dspmctl enable-auto netwrix`. On the `netwrix` app, `enable-auto` also clears the pause an unfinished upgrade leaves.
+**Automated sync is still off after a failed upgrade.** Run the same upgrade command to finish it, or turn sync back on with `sudo nwxctl auto-update on`. On the `netwrix` app, `auto-update on` also clears the pause an unfinished upgrade leaves.
 
-**An upgrade exits with code `70`, and running it again says the cluster is already on that version.** The new version is in place but wasn't healthy in time. Run `sudo dspm-installer wait-for-apps`.
+**An upgrade exits with code `40`, and running it again says the cluster is already on that version.** The new version is in place but wasn't healthy in time. Run `sudo nwxctl status --wait`.
 
-**The upgrade stops with exit code `16` about free space.** Free space on the media volume, or point the media elsewhere with `--tmp-dir`. The check counts media from other releases as free, because the upgrade deletes them, but it deletes nothing unless the check passes.
+**The upgrade stops about free space.** Free space on the media volume, or point the media elsewhere with `--tmp-dir`. The check counts media from other releases as free, because the upgrade deletes them, but it deletes nothing unless the check passes.
 
 **The progress bar shows garbled characters.** Run with `--progress ascii`, or set `DSPM_PROGRESS=ascii`.
 
@@ -362,10 +367,10 @@ A re-pin doesn't roll back database schema changes the new release made.
 Wait one to five minutes for the pods to restart, then check the version again:
 
 ```bash
-sudo dspmctl version
+sudo nwxctl version
 ```
 
-The output should show the version you set. Pod restarts take longer on a busy server, so if the version hasn't changed after five minutes, wait another two or three minutes and run the command again.
+The `Release` row should show the version you set. Pod restarts take longer on a busy server, so if the version hasn't changed after five minutes, wait another two or three minutes and run the command again.
 
 For a detailed view of the sync, read the `netwrix` application's status:
 
@@ -374,16 +379,16 @@ sudo kubectl get application netwrix -n argocd \
   -o custom-columns='REVISION:.spec.source.targetRevision,SYNC:.status.sync.status,HEALTH:.status.health.status'
 ```
 
-Check that `REVISION` shows the version you set and `SYNC` shows `Synced`. The `netwrix` app manages only the child `Application` resources; each child still has to sync on its own to roll new pods. A child with auto-sync enabled syncs shortly after the parent. Otherwise, sync it directly, for example:
+`sudo nwxctl status` shows the same in one screen. Check that `REVISION` shows the version you set and `SYNC` shows `Synced`. The `netwrix` app manages only the child `Application` resources; each child still has to sync on its own to roll new pods. A child with auto-sync enabled syncs shortly after the parent. Otherwise, sync it directly, for example:
 
 ```bash
-sudo dspmctl sync netwrix.webapp
+sudo nwxctl component sync netwrix.webapp
 ```
 
 <details>
-<summary>Troubleshooting: dspmctl says an operation is already in progress</summary>
+<summary>Troubleshooting: nwxctl says an operation is already in progress</summary>
 
-If a `dspmctl` command fails with `an operation on <app> is already in progress`, ArgoCD is still running an earlier sync of that application. A sync keeps running in ArgoCD even if you press Ctrl-C while `dspmctl sync` waits for it. Wait for the sync to finish, then run the command again.
+If a `nwxctl` command fails because an operation on an application is already in progress, ArgoCD is still running an earlier sync of that application. A sync keeps running in ArgoCD even if you press Ctrl-C while `nwxctl component sync` waits for it. Wait for the sync to finish, then run the command again.
 
 If the operation makes no progress after the ArgoCD application controller restarted, the request is stale. Clear it, then run the command again:
 

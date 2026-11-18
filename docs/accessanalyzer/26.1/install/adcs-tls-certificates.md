@@ -6,7 +6,7 @@ sidebar_position: 4.6
 
 The `adcs` mode hands certificate issuance and renewal to your own Active Directory Certificate Services (AD CS) enterprise certificate authority (CA), instead of a certificate you rotate by hand or one from a public CA like Let's Encrypt. See [Automatic TLS Certificates](automatic-tls-certificates.md) for the full list of automatic modes and how they compare.
 
-cert-manager submits enrollment requests to your AD CS server's `/certsrv` web enrollment endpoint using NT LAN Manager (NTLM) authentication. cert-manager stores the certificate AD CS issues in the same location Access Analyzer already reads its TLS certificate from, and cert-manager renews it before it expires — no maintenance window, no `update-cert` runs.
+cert-manager submits enrollment requests to your AD CS server's `/certsrv` web enrollment endpoint using NT LAN Manager (NTLM) authentication. cert-manager stores the certificate AD CS issues in the same location Access Analyzer already reads its TLS certificate from, and cert-manager renews it before it expires — no maintenance window, no `nwxctl cert update` runs.
 
 This mode fits enterprises that already run a Microsoft public key infrastructure (PKI) and want Access Analyzer's certificate to come from it rather than from a public CA.
 
@@ -41,27 +41,27 @@ cert-manager's certificate signing request carries only Common Name and Organiza
 Follow [Install Access Analyzer](run-the-installer.md) as usual, adding the AD CS flags. You can skip the "Copy the TLS Certificate to the Server" step — `--generate-self-signed-cert` replaces it.
 
 ```bash
-export DSPM_ADCS_PASSWORD='<password>'
+export NWX_ADCS_PASSWORD='<password>'
 
-sudo --preserve-env=LICENSE_KEY,DSPM_ADCS_PASSWORD dspm-installer \
+sudo --preserve-env=LICENSE_KEY,NWX_ADCS_PASSWORD nwxctl install \
   --hostname dspm.corp.example.com \
   --first-admin-email admin@corp.example.com \
-  --cert-manager-issuer-mode adcs \
+  --issuer-mode adcs \
   --adcs-url https://ca.corp.example.com/certsrv \
   --adcs-username svc-adcs-enroll \
   --adcs-template WebServer \
   --generate-self-signed-cert
 ```
 
-- `--cert-manager-issuer-mode adcs` turns on AD CS issuance.
-- This mode requires `--adcs-url`, `--adcs-username`, and `--adcs-password` (here set through `DSPM_ADCS_PASSWORD`).
+- `--issuer-mode adcs` turns on AD CS issuance.
+- This mode requires `--adcs-url`, `--adcs-username`, and `--adcs-password` (here set through `NWX_ADCS_PASSWORD`).
 - Setting the password through the environment variable instead of `--adcs-password` keeps it out of shell history and process listings.
 - `--generate-self-signed-cert` provides the bootstrap certificate.
 
 The install proceeds exactly as [Install Access Analyzer](run-the-installer.md) describes. When the services are up, the cluster requests the certificate from your AD CS server; issuance typically completes within a minute or two. Browsers connecting during that window see the self-signed bootstrap certificate and show a trust warning — the warning stops when the AD CS certificate is in place.
 
 :::note
-The installer saves the issuance mode to `/etc/dspm/installer.yaml`. A later run that omits `--cert-manager-issuer-mode` uses the saved mode. Upgrading never changes the mode.
+The installer saves the issuance mode to `/etc/dspm/installer.yaml`. A later run that omits `--issuer-mode` uses the saved mode. Upgrading never changes the mode.
 :::
 
 ## Confirm the certificate

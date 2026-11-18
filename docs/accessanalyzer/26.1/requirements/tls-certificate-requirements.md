@@ -16,7 +16,7 @@ Use this page to prepare a CA-issued certificate and check it **before** install
 | Private key | `/etc/dspm/tls.key` | `--tls-key` | Yes |
 | Issuing root CA | None. The interactive wizard pre-fills `/etc/dspm/ca-bundle.pem`. | `--ca-bundle` | Yes, if an internal/private CA issued the certificate |
 
-If you have a PFX/P12 file, pass it with `--tls-pfx` instead of `--tls-cert` and `--tls-key`. The installer splits it into the certificate, key, and CA bundle itself. Supply the PFX password with `--tls-pfx-password-file`, the `DSPM_TLS_PFX_PASSWORD` environment variable, or the terminal prompt. `dspm-installer update-cert` accepts the same two flags.
+If you have a PFX/P12 file, pass it with `--tls-pfx` instead of `--tls-cert` and `--tls-key`. The installer splits it into the certificate, key, and CA bundle itself. Supply the PFX password with `--tls-pfx-password-file`, the `NWX_TLS_PFX_PASSWORD` environment variable, or the terminal prompt. `nwxctl cert update` accepts the same two flags.
 
 If the PFX ends at an intermediate CA rather than the root, the CA bundle the installer derives also ends at the intermediate. Go-based services in the cluster accept that, but Node and older Python clients may reject the certificate. Include the root in the PFX, or pass `--ca-bundle` alongside `--tls-pfx`.
 
@@ -41,7 +41,7 @@ Without the CA bundle, the install can finish, but the application never becomes
 
 Skip the CA bundle only if the certificate comes from a publicly trusted CA or is self-signed.
 
-`dspm-installer update-cert` is stricter. It requires `--ca-bundle` for any certificate that isn't self-signed, including one from a publicly trusted CA. Pass that CA's root certificate in PEM format. A PFX passed with `--tls-pfx` that includes the CA certificates supplies the bundle itself.
+`nwxctl cert update` is stricter. It requires `--ca-bundle` for any certificate that isn't self-signed, including one from a publicly trusted CA. Pass that CA's root certificate in PEM format. A PFX passed with `--tls-pfx` that includes the CA certificates supplies the bundle itself.
 
 ## Recommended Certificate Fields
 
@@ -53,7 +53,7 @@ A certificate for Access Analyzer should have the following fields. Most CA "Web
 | Subject CN | Same as the hostname | The installer doesn't check it. Include it for readability. |
 | Extended Key Usage (EKU) | `TLS Web Server Authentication` (serverAuth) | The installer requires this when it verifies the chain against your CA bundle, and browsers require it too. A certificate issued from a client-authentication or user template fails. |
 | Key Usage | `Digital Signature`, and `Key Encipherment` for RSA keys | Browsers expect these for a server certificate. |
-| Validity | Your CA's policy | Plan the renewal date. Rotate with `dspm-installer update-cert`. |
+| Validity | Your CA's policy | Plan the renewal date. Rotate with `nwxctl cert update`. |
 
 **Wildcards.** A wildcard SAN such as `*.example.com` covers `dspm.example.com`. It doesn't cover `example.com` or `dspm.sub.example.com`.
 
@@ -135,6 +135,8 @@ The CA bundle file holds the root:
 
 ### With the Installer
 
+{/* TODO: nwxctl preflight has no certificate check and takes no --hostname, --tls-cert, --tls-key or --ca-bundle; rewrite this section when the reference documents a certificate pre-check */}
+
 On the Access Analyzer host, run the installer's pre-install checks. They validate the certificate exactly as the install does, and change nothing:
 
 ```bash
@@ -211,7 +213,7 @@ You can run these checks on any machine with OpenSSL, before the files reach the
 | `TLS certificate has expired` | The certificate is past its end date. | Obtain a new certificate. |
 | `TLS certificate does not chain to the provided CA bundle` | The CA bundle holds the wrong root, an intermediate is missing from `tls.crt`, or the EKU lacks serverAuth. | Supply the root that issued the chain, add missing intermediates to `tls.crt`, or reissue from a Web Server template. |
 | `TLS CA bundle file contains no valid PEM certificates` | The bundle is DER, empty, or holds only non-certificate PEM blocks. | Supply the root CA certificate in PEM format. |
-| Install finishes but the app never becomes healthy | You installed a private-CA certificate without `--ca-bundle`. | Run `dspm-installer update-cert` with `--ca-bundle`. |
+| Install finishes but the app never becomes healthy | You installed a private-CA certificate without `--ca-bundle`. | Run `nwxctl cert update` with `--ca-bundle`. |
 
 ## Request a Certificate From Your CA
 
