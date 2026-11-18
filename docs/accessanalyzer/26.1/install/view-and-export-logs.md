@@ -146,4 +146,4 @@ Pod logs can contain credentials, and `nwxctl` redacts them on a best-effort bas
 
 ## Related Pages
 
-The [Installer reference](installer-reference.md#logs) describes the installer's own log file and the preflight results file. [Run common operations with nwxctl](run-common-operations-with-aa.md) describes `nwxctl service why` and the rest of the daily checks.
+The [Installer reference](installer-reference.md#logs) describes the installer's own log file and the preflight results file. [Run common operations with nwxctl](run-common-operations-with-nwxctl.md) describes `nwxctl service why` and the rest of the daily checks.

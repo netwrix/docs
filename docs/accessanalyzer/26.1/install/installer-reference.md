@@ -33,7 +33,7 @@ Run `nwxctl <command> --help` for what each command and flag does. Every command
 - Connect an air-gapped install that now has internet access: `nwxctl connect`. See [Convert or connect an install](convert-or-connect-an-install.md#connect-an-air-gapped-install).
 - Add an agent on a separate Linux host: `nwxctl agent install`. See [The `agent install` command](#the-agent-install-command).
 - Replace or roll back the TLS certificate: `nwxctl cert update` and `nwxctl cert rollback`. See [Rotate the TLS certificate](rotate-the-tls-certificate.md).
-- Check health, read logs, and run day-to-day checks: see [Run common operations with nwxctl](run-common-operations-with-aa.md) and [View and export logs](view-and-export-logs.md).
+- Check health, read logs, and run day-to-day checks: see [Run common operations with nwxctl](run-common-operations-with-nwxctl.md) and [View and export logs](view-and-export-logs.md).
 
 ## Flags
 
@@ -470,9 +470,9 @@ sudo nwxctl cert rollback --latest
 
 Other certificate commands read and set the issuer: `nwxctl cert show`, `nwxctl cert list`, `nwxctl cert issuer show`, `nwxctl cert issuer set`, and `nwxctl cert renew`.
 
-## The `aa` Command
+## Day-to-Day Operations
 
-The installer links `/usr/local/bin/aa` to `dspm-installer`. Run under that name, the binary checks service status, opens database shells, restarts services, and runs `kubectl` in the `access-analyzer` namespace, and it runs itself with `sudo` when you start it as another user. See [Run Common Operations with aa](run-common-operations-with-aa.md).
+`nwxctl` also checks service status, opens database shells, restarts services, and runs `kubectl` in the `access-analyzer` namespace. See [Run common operations with nwxctl](run-common-operations-with-nwxctl.md).
 
 ## Logs
 
