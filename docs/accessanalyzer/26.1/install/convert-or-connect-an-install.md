@@ -1,74 +1,29 @@
 ---
 title: Convert or Connect an Install
-description: How to convert a registry install onto downloaded media, or connect an air-gapped install so it can check for and download upgrades.
+description: How to connect an air-gapped install so it can check for and download upgrades, and what to do with a registry install before you upgrade it.
 sidebar_position: 4.2
 ---
 
-Two commands change how an existing install gets its upgrades. Both run on the server, with `nwxctl upgrade` and `nwxctl connect`, and neither reinstalls Access Analyzer.
+`nwxctl connect` changes how an existing air-gapped install gets its upgrades. It runs on the server and doesn't reinstall Access Analyzer.
 
 | You have | You want | Use |
 |---|---|---|
-| A registry install (made before media installs, or with `DSPM_MEDIA_INSTALL=false`) | Upgrades from downloaded media, like any connected install | [`nwxctl upgrade`](#convert-a-registry-install) |
 | An air-gapped install on a host that now has internet access | Upgrades from the **Settings** page, automatically, or with `nwxctl upgrade` | [`nwxctl connect`](#connect-an-air-gapped-install) |
+| A registry install (made before media installs, or with `DSPM_MEDIA_INSTALL=false`) | Upgrades from downloaded media, like any connected install | [Convert it before you upgrade](#registry-installs) |
 
-Both commands need the `nwxctl` binary from the release you're moving to. See [Download the installer](run-the-installer.md#download-the-installer).
+`nwxctl connect` needs the `nwxctl` binary from the release you're moving to. See [Download the installer](run-the-installer.md#download-the-installer).
 
-## Convert a Registry Install
+## Registry Installs
 
-A cluster installed from the registry can move onto downloaded media without a reinstall. Later upgrades then work as on any connected media install. The cluster stays online throughout.
+`nwxctl` has no registry mode, and it doesn't convert a registry install onto downloaded media. `nwxctl upgrade` refuses a registry install with exit code `16` and this message:
 
-```bash
-sudo nwxctl upgrade
+```text
+this cluster was installed from the registry, which is no longer supported; reinstall from media
 ```
 
-On a registry install, `nwxctl upgrade` converts the install on its own.
+Convert a registry install to downloaded media before you upgrade it to this release. Do the conversion on the release that still has it. A conversion has no way back to the registry.
 
-The recording runs `nwxctl upgrade --dry-run` first to print the plan, then converts a registry install. The command downloads the media, switches the cluster to it, and waits for every application to become healthy.
-
-![dspm-installer upgrade --download --migrate with --dry-run, then downloading the media, deploying it, switching the cluster to offline media, and reporting the migration](/images/accessanalyzer/26.1/install/upgrade-migrate.webp)
-
-To convert and upgrade to a specific release in the same run, add `--to`:
-
-```bash
-sudo nwxctl upgrade --to <version>
-```
-
-To convert without changing release, pass the installed release. Run `sudo nwxctl version` to find it.
-
-```bash
-sudo nwxctl upgrade --to <installed-version>
-```
-
-The conversion downloads the media, so a registry install can't convert straight to air-gapped media. Convert it while it's online.
-
-### Before You Start
-
-The command checks these conditions. If any fail, it changes nothing.
-
-- The root application is healthy.
-- Automated sync is on.
-- The `access-analyzer/dspm-license` Secret exists.
-- The target release isn't older than the installed release or the installer.
-
-The conversion also refuses while any agent node runs on a different CPU architecture from the server. The in-cluster registry holds images only for the server's architecture. The message names the nodes. A conversion that's already under way can still finish when you run it again.
-
-### What the Conversion Does
-
-1. Sets up the in-cluster registry and git server.
-2. Loads the media over the running release and takes ownership of what's already there.
-3. Switches the root application, and any child application that still points at the registry, to the in-cluster git server.
-4. Turns automated sync back on and waits for every application to become healthy.
-5. Deletes the old registry credentials (`argocd/keygen-oci-creds`).
-
-You can re-run every step. If the conversion stops partway, run the same command again.
-
-:::warning
-A conversion has no way back to the registry.
-:::
-
-### Convert Automatically
-
-To convert a cluster without running the command, set `versionPoller.migrateToMedia: true` in the apps chart. The version poller starts the conversion on its next run.
+{/* TODO(owner): confirm the wording for registry installs. This repository has no earlier version of this install section to link; add a link to the earlier version's conversion page when it exists. */}
 
 ## Connect an Air-Gapped Install
 
@@ -98,7 +53,7 @@ sudo nwxctl upgrade --to <version>
 
 Run `nwxctl connect` first. On an air-gapped install, `nwxctl upgrade` without `--bundle-dir` refuses.
 
-`nwxctl connect` refuses a cluster that's already connected, and a cluster installed from the registry, because that cluster converts with [`nwxctl upgrade`](#convert-a-registry-install).
+`nwxctl connect` refuses a cluster that's already connected, and a cluster installed from the registry, because that cluster has to be converted first. See [Registry installs](#registry-installs).
 
 :::warning
 Only a reinstall can return a connected install to air-gapped.
@@ -106,8 +61,5 @@ Only a reinstall can return a connected install to air-gapped.
 
 ## Troubleshooting
 
-**The command stops and says automated sync is off (exit code `16`).** Run `sudo nwxctl auto-update on`, then run the command again.
-
 **The command can't reach `api.keygen.sh`, or Netwrix rejects the license key.** Nothing changed. Check the key and the host's outbound access, then try again.
 
-**The conversion refuses because an agent node runs on a different CPU architecture from the server.** Read the message, fix the cause, and run the command again.

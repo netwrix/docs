@@ -29,7 +29,7 @@ Run `nwxctl <command> --help` for what each command and flag does. Every command
 - Upgrade a connected install: `nwxctl upgrade`. See [Upgrade to a new version](upgrade-to-a-new-version.md).
 - Upgrade an air-gapped install: `nwxctl upgrade --bundle-dir <path>`. See [Upgrade to a new version](upgrade-to-a-new-version.md).
 - Go back to an earlier release: `nwxctl downgrade`. See [Rolling back to a previous version](roll-back-to-a-previous-version.md).
-- Convert a registry install onto downloaded media: `nwxctl upgrade`. See [Convert or connect an install](convert-or-connect-an-install.md#convert-a-registry-install).
+- Upgrade a registry install: `nwxctl` can't. Convert it first. See [Registry installs](convert-or-connect-an-install.md#registry-installs). {/* TODO(owner): confirm the wording for registry installs */}
 - Connect an air-gapped install that now has internet access: `nwxctl connect`. See [Convert or connect an install](convert-or-connect-an-install.md#connect-an-air-gapped-install).
 - Add an agent on a separate Linux host: `nwxctl agent install`. See [The `agent install` command](#the-agent-install-command).
 - Replace or roll back the TLS certificate: `nwxctl cert update` and `nwxctl cert rollback`. See [Rotate the TLS certificate](rotate-the-tls-certificate.md).
@@ -213,11 +213,12 @@ When the file supplies every required value and the installer runs in a terminal
 | 2 | Bad usage: an unknown command or flag, a missing argument, or a missing required value without a terminal. Also preflight warnings under `--no-input`, which `--accept-warnings` accepts. |
 | 3 | The command needs root. Run it with `sudo`. |
 | 10 | The cluster isn't reachable: the Kubernetes API is down, or `--kubeconfig` is wrong. Host commands still run. |
-| 16 | Automated sync is off for `netwrix`, so an upgrade would never apply. |
+| 16 | Automated sync is off for `netwrix`, so an upgrade would never apply. `nwxctl upgrade` also exits with `16` for a registry install. |
 | 20 | No release matches, or the release has no media for this architecture. |
 | 21 | The media was rejected: it's missing, has a bad signature, or is for another architecture. |
 | 30 | Preflight checks failed (`--accept-warnings` covers only warnings). |
 | 40 | The command timed out waiting. |
+| 60 | The upgrade is held. `nwxctl upgrade-status` shows the reason. |
 | 130 | You interrupted the command. |
 
 The other commands add codes of their own. See [Upgrade exit codes](upgrade-to-a-new-version.md#upgrade-exit-codes) and [The `agent install` command](#the-agent-install-command).
@@ -226,7 +227,7 @@ The other commands add codes of their own. See [Upgrade exit codes](upgrade-to-a
 
 The following checks run before the installer changes anything on the server, in the order the table lists them. Which disk checks run depends on the install: a connected install adds `media-disk`, and setting `--storage-dir` adds `kubelet-disk`. Each ends as a pass (✓), a warning (⚠), or a failure (✗), and a warning or failure gets a `Next:` line that names the fix. Any failure stops the install with exit code `30`; `--accept-warnings` doesn't override it. Any warning stops it too unless you answer **Yes** to **Continue despite these warnings?** or pass `--accept-warnings`. Without a terminal, a warning exits with code `2`.
 
-The table names each check by its internal name, and its Result column says whether a miss is a WARN or a FAIL. `nwxctl preflight` prints a label for each check, such as `CPU`, `Memory`, `Disk`, `Media disk`, `Firewall`, `DNS`, `Time`, `OS`, `cgroups`, `Kernel modules`, `SELinux`, `Antivirus`, and `AD domain`. A connected install also checks `Releases`, and an air-gapped one checks `Bundle` and `Staging`.
+The table names each check by its internal name, and its Result column says whether a miss is a WARN or a FAIL. `nwxctl preflight` prints a label for each check, such as `CPU`, `Memory`, `Disk`, `Media disk`, `Firewall`, `DNS`, `Time`, `OS`, `cgroups`, `Kernel modules`, `HOME`, `SELinux`, `Antivirus`, and `AD domain`. A connected install also checks `Releases`, and an air-gapped one checks `Bundle` and `Staging`.
 
 The installer compares RAM and disk against their thresholds with a 5% tolerance, so a virtual machine provisioned at exactly the stated figure passes. It compares CPU cores exactly.
 
@@ -339,14 +340,14 @@ Exit codes: 0 when everything is healthy, 40 when the timeout passes, and 1 for 
 
 | Form | Use it to |
 |---|---|
-| `nwxctl upgrade` | Upgrade a connected install to the newest release its version constraint allows. On a registry install, it also converts the install onto downloaded media. |
+| `nwxctl upgrade` | Upgrade a connected install to the newest release its version constraint allows. A registry install is refused with exit code `16`. {/* TODO(owner): confirm the wording for registry installs */} |
 | `nwxctl upgrade --to <version>` | Upgrade a connected install to an exact release. `--to` doesn't take a constraint. |
 | `nwxctl upgrade --bundle-dir <path>` | Upgrade from media you downloaded, such as on an air-gapped install. |
 | `nwxctl connect` | Connect an air-gapped install so it can download upgrades. |
 
 The command starts the media upgrade job in the cluster and returns. Add `--wait` to follow it to the end, or run `nwxctl upgrade-status --wait` later. On an air-gapped install, `--bundle-dir` runs on the host and needs root, and a bare `nwxctl upgrade` refuses.
 
-An upgrade loads the new release's charts and container images into the cluster, applies the bundled ArgoCD manifest and the installer's ArgoCD overlay, re-seeds the registry pull secret into every application namespace, re-pins the `netwrix` ArgoCD application to the new version, and waits for every application to become Synced and Healthy. It records the previous version in the `dspm.netwrix.com/previous-target-revision` annotation on the `netwrix` application. See [Upgrade to a New Version](upgrade-to-a-new-version.md) for the full procedure, including the media download and rollback, and [Convert or Connect an Install](convert-or-connect-an-install.md) for converting a registry install and connecting an air-gapped one.
+An upgrade loads the new release's charts and container images into the cluster, applies the bundled ArgoCD manifest and the installer's ArgoCD overlay, re-seeds the registry pull secret into every application namespace, re-pins the `netwrix` ArgoCD application to the new version, and waits for every application to become Synced and Healthy. It records the previous version in the `dspm.netwrix.com/previous-target-revision` annotation on the `netwrix` application. See [Upgrade to a New Version](upgrade-to-a-new-version.md) for the full procedure, including the media download and rollback, and [Convert or Connect an Install](convert-or-connect-an-install.md) for connecting an air-gapped install and for registry installs.
 
 ```bash
 sudo nwxctl upgrade
@@ -371,6 +372,20 @@ Before it changes anything, it checks that the kubeconfig reaches a cluster with
 
 `--license-key`, `--issuer-mode`, and the `--acme-*` and `--adcs-*` flags appear in `--help` but `upgrade` refuses them. Use `nwxctl license show`, `nwxctl connect --license-key`, and `nwxctl cert issuer set` instead. The global `--kubeconfig`, `--argocd-namespace`, and `--tmp-dir` flags apply. For the exit codes, see [Upgrade exit codes](upgrade-to-a-new-version.md#upgrade-exit-codes).
 
+### Upgrade From a Release With No nwxctl Pod
+
+A cluster that still runs a release with no `nwxctl` pod has no pod to run the upgrade, so the host runs it, as `dspm-installer upgrade` did. `sudo nwxctl upgrade --to <version>` downloads the release, and `sudo nwxctl upgrade --bundle-dir <path>` reads media. The command needs root and prints `This release has no nwxctl pod yet, so the upgrade runs on this host.` It waits until the install is healthy and ends with `Upgrade finished in <time>.` On this path, `--license-key` and `--issuer-mode` reach the installer, and `--download` and `--migrate` are passed on. `dspm-installer upgrade` is the same command. Every other command that runs in the cluster exits with code `10` on such a release until the upgrade is done.
+
+### Move to an Older Release
+
+`nwxctl downgrade`, and `nwxctl upgrade --to <older-version> --allow-downgrade`, first stop a connected install that follows a release constraint from following it, because the version poller would otherwise install the newer release again at its next check. After its first line, the command prints:
+
+```text
+No longer following 1.*, so the version poller does not upgrade it again. To follow releases again: nwxctl auto-update on 1.*
+```
+
+An air-gapped install keeps its constraint, because it has no version poller. See [Rolling back to a previous version](roll-back-to-a-previous-version.md).
+
 ### Check Upgrade Status
 
 `nwxctl upgrade-status` shows the latest upgrade, whoever started it:
@@ -380,6 +395,14 @@ sudo nwxctl upgrade-status
 ```
 
 The output shows the steps and a state: `Idle`, `Running`, `Held`, `Succeeded`, or `Failed`. A held upgrade names the reason and the command that fixes it. Add `--wait` to follow a running upgrade and exit with its code, or `-o json` for `from`, `to`, `startedAgo`, `state`, `held`, and `steps`.
+
+On an air-gapped install, while `sudo nwxctl upgrade --bundle-dir <path>` runs in another session, or after it was interrupted, the state is `Held` with this reason:
+
+```text
+Held:  a host upgrade paused automated sync for netwrix and has not finished   Next: wait for it; if it was interrupted, run it again: sudo nwxctl upgrade --bundle-dir DIR
+```
+
+`--wait` then exits with code `60`. Wait for the upgrade, or run it again if it was interrupted. Don't resume automated sync while it runs.
 
 ## The `agent install` Command
 
@@ -401,7 +424,7 @@ The bundle expires 30 minutes after the panel generates it, and `nwxctl agent in
 | `--token` | none | Required. The registration bundle from the **Add agent** panel. |
 | `--name` | none | Required. The agent's display name. |
 | `--label` | none | An agent label as `key=value`. Repeat the flag for more labels. |
-| `--bundle-dir` | none | Offline media already on the host: the extracted directory, or the `dspm-airgap-media-v<version>-<arch>.tar.gz` archive, which the installer unpacks. Required for a server installed in air-gapped mode. `nwxctl agent install` refuses it for a server that pulls from the registry. Without it, the agent host downloads k3s and the agent kit from the Access Analyzer server. |
+| `--bundle-dir` | none | Offline media already on the host: the extracted directory, or the `dspm-airgap-media-v<version>-<arch>.tar.gz` archive, which the installer unpacks. Required for a server installed in air-gapped mode. Without it, the agent host downloads k3s and the agent kit from the Access Analyzer server. |
 | `--accept-warnings` | `false` | Continue past preflight warnings without the prompt. |
 
 Before it changes the host, `nwxctl agent install` stops if the host runs the Access Analyzer server, if you don't run it as root, if the host's CPU architecture differs from the server's on a media install, or if the server's certificate doesn't cover the address in `--server`. It then runs the agent preflight, opens the firewall ports on a host that runs firewalld or ufw, and joins the host. It waits for the node to be Ready.
@@ -448,7 +471,7 @@ sudo nwxctl cert update \
 | `--dry-run` | `false` | Validate the certificate files on the host and print the plan without changing the cluster. Doesn't need cluster access. |
 | `--no-rollback` | `false` | Leave the new certificate in place if verification fails, instead of restoring the previous one automatically. |
 
-If verification fails, `nwxctl cert update` restores the previous certificate from its snapshot unless you passed `--no-rollback`. It exits with a non-zero code. `nwxctl help exit-codes` lists the codes.
+If verification fails, `nwxctl cert update` restores the previous certificate from its snapshot unless you passed `--no-rollback`. It exits with a non-zero code. `nwxctl help exit-codes` lists the codes. A snapshot is kept only when the command changed the certificate: `cert update` keeps none when it fails before it writes anything, or when it puts the previous certificate back itself.
 
 ## The `cert rollback` Command
 
@@ -467,6 +490,8 @@ sudo nwxctl cert rollback --latest
 | `--timeout` | `30m` | Time budget for the restore. |
 
 `--latest` and `--snapshot` are mutually exclusive. Name one of them.
+
+A rollback that changes nothing keeps no snapshot, so `--latest` still names the certificate you meant. A rollback that wrote the certificate but couldn't verify it prints the exact command to try again, `nwxctl cert rollback --snapshot <directory>`, because `--latest` then names the certificate it replaced.
 
 Other certificate commands read and set the issuer: `nwxctl cert show`, `nwxctl cert list`, `nwxctl cert issuer show`, `nwxctl cert issuer set`, and `nwxctl cert renew`.
 
@@ -527,6 +552,8 @@ A later release removes the old names, so move scripts to `nwxctl` now. The old 
 | `dspm-installer stage-agent-kit --download` | `nwxctl agent stage-kit --download` |
 | `dspm-installer kubelet-reservation --size large` | `nwxctl host kubelet-reservation --size large` |
 | `dspm-installer completion bash` | `nwxctl completion bash` |
+
+On a cluster that still runs a release with no `nwxctl` pod, `nwxctl upgrade` and `dspm-installer upgrade --download --target-revision <version>` are the same command: the host runs the upgrade. See [Upgrade from a release with no nwxctl pod](#upgrade-from-a-release-with-no-nwxctl-pod).
 
 The other install flags keep their names on `nwxctl install`. `--kubeconfig`, `--argocd-namespace`, and `--tmp-dir` are global flags. The old spellings `--license`, `--admin-email`, `--admin-name`, `--self-signed`, and `--cert-days` still work as aliases.
 

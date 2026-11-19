@@ -40,7 +40,7 @@ You need the **Administrator** role.
 
 The app is unavailable for a short time while it redeploys. Reload the page when it finishes.
 
-This pins the install to the version you chose. Selecting a version also clears the annotation that lets the automatic updater move the install, so you don't need the extra step the `nwxctl` method requires. Automatic updates stop until you [resume them](#resume-automatic-updates).
+This pins the install to the version you chose. Selecting a version also clears the annotation that lets the automatic updater move the install, Automatic updates stop until you [resume them](#resume-automatic-updates).
 
 Air-gapped installs don't show a version picker. Use `nwxctl downgrade` instead.
 
@@ -57,17 +57,17 @@ Run these commands on the install host. `nwxctl` needs `sudo` because only root 
 
    `--to` takes an exact release without a `v` prefix, such as `{{previousAppVersion}}`. `--wait` follows the rollback until it finishes. Without `--to`, the command goes back to the release the last upgrade started from.
 
-   `nwxctl downgrade` leaves automated sync on, so ArgoCD doesn't undo the change and self-heal finishes it.
+   `nwxctl downgrade` leaves automated sync on, so ArgoCD doesn't undo the change and self-heal finishes it. `nwxctl upgrade --to <version> --allow-downgrade` with an older release does the same as `nwxctl downgrade --to <version>`.
 
-2. **Connected installs only:** stop the automatic updater from upgrading you again. Give it a constraint that excludes the newer release, for example the 1.4 line:
+   On a connected install that follows a release constraint, which is the default, the command first stops following the constraint. Otherwise the version poller would install the newer release again at its next check. After its first line, the command prints:
 
-   ```bash
-   sudo nwxctl auto-update on 1.4.*
+   ```text
+   No longer following 1.*, so the version poller does not upgrade it again. To follow releases again: nwxctl auto-update on 1.*
    ```
 
-   Skip this step and the updater upgrades the install back to the newest release within 12 hours. `nwxctl auto-update` shows the constraint the updater follows. You can [resume automatic updates](#resume-automatic-updates) later.
+   You don't change the constraint yourself. To [follow releases again](#resume-automatic-updates) afterwards, run the command the message names. An air-gapped install keeps its constraint, because it has no version poller.
 
-3. If leftover resources keep the app showing as not healthy after the rollback completes, preview what a pruning sync removes, then run it:
+2. If leftover resources keep the app showing as not healthy after the rollback completes, preview what a pruning sync removes, then run it:
 
    ```bash
    sudo nwxctl component sync netwrix --prune --dry-run
@@ -76,7 +76,7 @@ Run these commands on the install host. `nwxctl` needs `sudo` because only root 
 
    `--prune` deletes resources the older release doesn't include.
 
-4. Confirm that automatic sync is on. Every component should show `on` under `AUTO-SYNC`, `SELF-HEAL`, and `PRUNE`:
+3. Confirm that automatic sync is on. Every component should show `on` under `AUTO-SYNC`, `SELF-HEAL`, and `PRUNE`:
 
    ```bash
    sudo nwxctl component list --all
@@ -84,7 +84,7 @@ Run these commands on the install host. `nwxctl` needs `sudo` because only root 
 
    ![dspmctl auto-status listing every application with auto-sync, self-heal, and auto-prune turned on](/images/accessanalyzer/26.1/install/auto-status.webp)
 
-5. Wait for every application to become healthy:
+4. Wait for every application to become healthy:
 
    ```bash
    sudo nwxctl status --wait
@@ -105,13 +105,13 @@ Online upgrades don't record this. Check the release notes or your change record
 
 ## Resume Automatic Updates
 
-Connected installs only. After a rollback, the install stays on the version you chose. To return to automatic updates, give the updater a version constraint to follow again, such as `1.*` for every 1.x release:
+Connected installs only. After a rollback, the install stays on the version you chose. To return to automatic updates, give the updater a version constraint to follow again. The rollback message names the command, for example `1.*` for every 1.x release:
 
 ```bash
 sudo nwxctl auto-update on '1.*'
 ```
 
-The updater checks every 12 hours. On its next run it starts an upgrade to the newest release that matches the constraint, if one is newer than the installed version. It upgrades a registry install by converting it to downloaded media, as [Upgrade to a new version](upgrade-to-a-new-version.md) describes.
+The updater checks every 12 hours. On its next run it starts an upgrade to the newest release that matches the constraint, if one is newer than the installed version.
 
 ## Air-Gapped: Redeploy Older Offline Media
 
@@ -137,6 +137,6 @@ Without `--allow-downgrade`, `upgrade` refuses media that's the same as or older
 
 **`db-seeds` fails with "database schema is ahead of this release's newest migration."** The stored down migrations are missing or the chain between the current schema and the older release is broken, so `db-seeds` can't roll back safely. Contact Netwrix Support. Don't edit the schema by hand: the stored down migrations are the source of truth for the rollback, and manual changes break the chain `db-seeds` validates.
 
-**The install upgraded itself again after a rollback.** You skipped step 2 of the `nwxctl` rollback. Run it, then check the result with steps 4 and 5.
+**The install upgraded itself again after a rollback.** Something turned automatic updates back on with a constraint that includes the newer release, such as `nwxctl auto-update on 1.*`. Run `nwxctl auto-update` to see the constraint the updater follows, set one that excludes the newer release, then check the result with steps 3 and 4.
 
 **`nwxctl upgrade` exits with code 16 saying automated sync is off.** Automated sync was left off. On a connected install, run `sudo nwxctl auto-update on`. On an air-gapped install, run `sudo nwxctl component resume netwrix`. Then retry.

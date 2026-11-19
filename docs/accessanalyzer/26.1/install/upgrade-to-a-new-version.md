@@ -1,6 +1,6 @@
 ---
 title: Upgrade to a New Version
-description: How to upgrade Access Analyzer from the Settings page, automatically, or with nwxctl upgrade, including air-gapped and registry installs, rollback, exit codes, and how to check the result.
+description: How to upgrade Access Analyzer from the Settings page, automatically, or with nwxctl upgrade, including air-gapped installs, releases from before nwxctl, rollback, exit codes, and how to check the result.
 sidebar_position: 4
 ---
 
@@ -17,7 +17,9 @@ How you upgrade Access Analyzer depends on how you installed it.
 |---|---|
 | **Connected** (the default) | The upgrade downloads the new release's offline media from Netwrix, verifies it, and loads it into the cluster. Start it from the **Settings** page, let the version poller start it, or run `nwxctl upgrade` on the host. |
 | **Air-gapped** | You download the new media on a connected machine, copy it to the server, and run `nwxctl upgrade --bundle-dir`. |
-| **Registry** (a connected install made before media installs, or with `DSPM_MEDIA_INSTALL=false`) | ArgoCD pulls new releases from the Netwrix registry. You tell it which version to run with `nwxctl upgrade --to`. [Convert a registry install](convert-or-connect-an-install.md) to downloaded media to upgrade the same way as any connected install. |
+| **Registry** (a connected install made before media installs, or with `DSPM_MEDIA_INSTALL=false`) | Not supported by `nwxctl`. Convert the install before you upgrade it to this release. See the [Registry install](#upgrade) tab. |
+
+{/* TODO(owner): confirm the wording for registry installs */}
 
 Pick the tab that matches your install. You upgrade only the server: deployed agents run the new release's connectors from their next scan. See [Agents and upgrades](../configuration/agents/index.md#agents-and-upgrades).
 
@@ -45,12 +47,10 @@ Confirm that the host runs a current `nwxctl` before you upgrade. A server that 
    ARCH=$(uname -m | sed 's/x86_64/amd64/;s/aarch64/arm64/')
    TMP_FILE=$(mktemp)
    curl -Lf -o "$TMP_FILE" \
-     "https://raw.pkg.keygen.sh/v1/accounts/netwrix/artifacts/nwxctl-linux-$ARCH?auth=license:${LICENSE_KEY}&channel=stable"
+     "https://raw.pkg.keygen.sh/v1/accounts/netwrix/artifacts/nwxctl-linux-$ARCH?auth=license:${LICENSE_KEY}"
    sudo install -m 0755 "$TMP_FILE" "/usr/local/bin/nwxctl"
    rm -f "$TMP_FILE"
    ```
-
-   Keep the `channel=stable` parameter. Without it, the registry can return a pre-release build.
 
 3. Confirm the version.
 
@@ -82,11 +82,30 @@ An install on a release earlier than 1.2.0 can upgrade to 1.2.0, or to any later
 |---|---|
 | **Connected** | `sudo nwxctl upgrade` |
 | **Air-gapped** | `sudo nwxctl upgrade --bundle-dir <path-to-archive>`, after you [download the new release](#download-the-new-release) |
-| **Registry** | `sudo nwxctl upgrade`, which also [converts the install](convert-or-connect-an-install.md#convert-a-registry-install) to downloaded media |
+| **Registry** | Not supported by `nwxctl`. See the [Registry install](#upgrade) tab. |
 
-These commands upgrade to the newest release the install's version constraint allows. To upgrade to a specific release, add `--to <version>` to the connected or registry command.
+These commands upgrade to the newest release the install's version constraint allows. To upgrade to a specific release, add `--to <version>` to the connected command.
 
 After the install runs 1.2.0 or later, every upgrade method on this page works.
+
+## Upgrade From a Release With No nwxctl Pod
+
+A cluster that still runs a release with no `nwxctl` pod has no pod to run the upgrade, so the host runs it, as `dspm-installer upgrade` did. This is the same command you use on any other install:
+
+```bash
+sudo nwxctl upgrade --to <version>
+sudo nwxctl upgrade --bundle-dir <path-to-media>
+```
+
+The first command downloads the release. The second reads media you copied to the server. The command needs root. It prints:
+
+```text
+This release has no nwxctl pod yet, so the upgrade runs on this host.
+```
+
+It then waits until the install is healthy and ends with `Upgrade finished in <time>.` The old spelling `dspm-installer upgrade --download --target-revision <version>` is the same command.
+
+Every other `nwxctl` command that runs in the cluster exits with code `10` on such a release until the upgrade is done. Host commands such as `nwxctl preflight` still work.
 
 ## Choose an Upgrade Command
 
@@ -98,11 +117,9 @@ Find your situation in the table and run its command on the server. Every comman
 | Upgrade a connected install to a specific release | `sudo nwxctl upgrade --to <version>` |
 | Upgrade a connected install from media you copied to the server | `sudo nwxctl upgrade --bundle-dir <path-to-archive>` |
 | Upgrade an air-gapped install | `sudo nwxctl upgrade --bundle-dir <path-to-archive>` |
-| Convert a registry install to downloaded media and upgrade it | `sudo nwxctl upgrade --to <version>` |
-| Convert a registry install to downloaded media on the same release | `sudo nwxctl upgrade --to <installed-version>` |
 | Connect an air-gapped install | `sudo nwxctl connect --yes --license-key "$LICENSE_KEY"` |
 | Connect an air-gapped install and upgrade it | Run `nwxctl connect`, then `nwxctl upgrade --to <version>` as a second command |
-| Redeploy the installed release, or downgrade | Add `--allow-downgrade` to the upgrade command, or run `nwxctl downgrade` |
+| Redeploy the installed release, or downgrade | Add `--allow-downgrade` to the upgrade command, or run `nwxctl downgrade`. On a connected install, a downgrade stops the install from following its release constraint. See [Roll back an upgrade](#roll-back-an-upgrade). |
 | Preview any of these without changing anything | Add `--dry-run` |
 
 Without `--to`, `nwxctl upgrade` upgrades to the newest release that matches the install's version constraint. `--to` takes an exact release. To follow a constraint such as `1.*` automatically, run `nwxctl auto-update on 1.*`. For converting and connecting, see [Convert or connect an install](convert-or-connect-an-install.md).
@@ -111,7 +128,6 @@ These changes have no command:
 
 - **Connected to air-gapped.** `nwxctl connect` works in one direction only, so returning to air-gapped takes a reinstall. `upgrade --bundle-dir` works on a connected install, but the install stays connected: the version poller stays on and the license key stays saved.
 - **Connect and upgrade in one run.** `nwxctl connect` doesn't redeploy or change the release, so the upgrade is a second command.
-- **Registry install straight to air-gapped media.** Converting downloads the media, so convert the registry install while it's online first.
 - **`nwxctl upgrade` without `--bundle-dir` on an air-gapped install.** The command refuses. Use `--bundle-dir`, or run `nwxctl connect` first.
 
 ## Upgrade
@@ -263,57 +279,29 @@ Before it changes anything, the command checks that the server runs from offline
 
 `--bundle-dir` takes the archive directly. An extracted media directory also works, and `nwxctl media verify <directory>` checks one before you use it. `--allow-downgrade` lifts the "newer version" check for an intentional redeploy of the same version or a downgrade. `--kubeconfig` and `--argocd-namespace` override the defaults if you installed with non-default values. See [The `upgrade` command](installer-reference.md#the-upgrade-command) for every flag.
 
+While `sudo nwxctl upgrade --bundle-dir` runs in one session, or after it was interrupted, `nwxctl upgrade-status` in another session shows the state `Held`:
+
+```text
+State: Held
+Held:  a host upgrade paused automated sync for netwrix and has not finished   Next: wait for it; if it was interrupted, run it again: sudo nwxctl upgrade --bundle-dir DIR
+```
+
+`nwxctl upgrade-status --wait` exits with code `60` in that state. The rows `upgrade-status` shows are then the last recorded upgrade, because the host records its result only when the upgrade finishes. Wait for the upgrade, or run it again if it was interrupted. Don't resume automated sync while the upgrade runs.
+
 A host that later gains internet access can [connect the air-gapped install](convert-or-connect-an-install.md#connect-an-air-gapped-install) to upgrade like a connected install.
 
 </TabItem>
-<TabItem value="registry" label="Registry upgrade">
+<TabItem value="registry" label="Registry install">
 
-A registry install pulls releases from the Netwrix registry. Upgrading it to a newer release converts it to downloaded media first, so later upgrades work like any connected install. The conversion downloads about 3.5 GB of media, takes about 15 to 20 minutes, and makes the app briefly unavailable. You can't undo it. See [Convert a registry install](convert-or-connect-an-install.md#convert-a-registry-install) for what the conversion does.
+This release of `nwxctl` has no registry mode, so it can't upgrade or convert a registry install. `nwxctl upgrade` refuses it with exit code `16` and this message:
 
-Any of these starts the upgrade and its conversion:
-
-- The **Settings** page: select the new version, then select **Update**.
-- The automatic updater: when a newer release that matches the install's version constraint appears, it starts the upgrade on its next run. It checks every 12 hours.
-- `nwxctl upgrade` on the host, with the following steps, or as [Convert a registry install](convert-or-connect-an-install.md#convert-a-registry-install) shows.
-
-To upgrade from the host:
-
-1. Check that automated sync is on for the `netwrix` application. The upgrade refuses to start while it's off.
-
-   ```bash
-   sudo nwxctl component list --all
-   ```
-
-   The `AUTO-SYNC` column shows it. If it's off, turn it on:
-
-   ```bash
-   sudo nwxctl auto-update on
-   ```
-
-2. Start the upgrade and follow it until it finishes:
-
-   ```bash
-   sudo nwxctl upgrade --to <version> --wait
-   ```
-
-   The command starts the upgrade job and prints its progress. It exits with the job's exit code. The job pauses automated sync while it deploys and turns it back on when it finishes, so you don't sync or resume anything yourself.
-
-   If your session drops while the upgrade runs, the job keeps going. Check on it again with:
-
-   ```bash
-   sudo nwxctl upgrade-status --wait
-   ```
-
-:::note
-If you're upgrading from a version earlier than 1.1.7, the Apache Tika resources from the older release can remain in the cluster after the upgrade and keep the app showing as not healthy. Preview what a pruning sync removes, confirm that the output lists only the Tika resources, and then run the sync with `--prune`:
-
-```bash
-sudo nwxctl component sync netwrix --prune --dry-run
-sudo nwxctl component sync netwrix --prune
+```text
+this cluster was installed from the registry, which is no longer supported; reinstall from media
 ```
-:::
 
-To roll a registry install back to an older release, see [Rolling back to a previous version](roll-back-to-a-previous-version.md). A rollback re-pins the install in the registry, and its next upgrade converts it.
+Convert a registry install to downloaded media before you upgrade it to this release. Do the conversion on the release that still has it.
+
+{/* TODO(owner): confirm the wording for registry installs. This repository has no earlier version of this install section to link; add a link to the earlier version's conversion page when it exists. */}
 
 </TabItem>
 </Tabs>
@@ -333,6 +321,14 @@ sudo nwxctl downgrade --to <previous> --wait
 
 `nwxctl downgrade` keeps automated sync on, so self-heal finishes the rollback and you turn nothing back on.
 
+On a connected install that follows a release constraint, which is the default, the command stops following the constraint first, because the version poller would otherwise install the newer release again at its next check. After its first line, it prints:
+
+```text
+No longer following 1.*, so the version poller does not upgrade it again. To follow releases again: nwxctl auto-update on 1.*
+```
+
+You don't change the constraint yourself. Run the command the message names when you want the install to follow releases again. `nwxctl upgrade --to <version> --allow-downgrade` with an older release does the same. An air-gapped install keeps its constraint, because it has no version poller.
+
 :::warning
 A rollback follows database schema changes only where the release allows it, so it doesn't undo every schema change the new release made.
 :::
@@ -345,11 +341,11 @@ A rollback follows database schema changes only where the release allows it, so 
 | `1` | A check failed or the command couldn't do what you asked. The message says what, usually with a `Next:` line. | Read the message, or run `sudo nwxctl doctor`. |
 | `3` | The command needs root. | Run it with `sudo`. |
 | `10` | The install isn't reachable: the Kubernetes API is down, or `--kubeconfig` is wrong. | Run `systemctl status k3s-dspm`. Host commands such as `nwxctl preflight` still work. |
-| `16` | Automated sync is off for `netwrix`, so the upgrade would never apply. | On a connected install, run `sudo nwxctl auto-update on`. On an air-gapped install, run `sudo nwxctl component resume netwrix`. |
+| `16` | Automated sync is off for `netwrix`, so the upgrade would never apply. Also the exit code for a registry install, which `nwxctl upgrade` refuses. | On a connected install, run `sudo nwxctl auto-update on`. On an air-gapped install, run `sudo nwxctl component resume netwrix`. |
 | `20` | No release matches, or the release has no media for this architecture. | Check the release number. |
 | `21` | The media was rejected: it's missing, has a bad signature, or is for another architecture. | Run `nwxctl media verify <directory>` and read what it reports. |
 | `40` | The command timed out waiting. | Run `sudo nwxctl upgrade-status --wait` or `sudo nwxctl status --wait` to keep waiting, or [roll back](#roll-back-an-upgrade). |
-| `60` | The upgrade is held. | Read the `Held:` reason in `nwxctl upgrade-status`. |
+| `60` | The upgrade is held. | Read the `Held:` reason in `nwxctl upgrade-status`. If it says a host upgrade paused automated sync and hasn't finished, wait for it, or run `sudo nwxctl upgrade --bundle-dir <path>` again if it was interrupted. Don't resume sync while it runs. |
 | `130` | You interrupted the command with Ctrl+C. | Run the same command again. |
 
 ## Troubleshooting an Upgrade

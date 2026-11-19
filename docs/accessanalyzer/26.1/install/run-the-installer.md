@@ -41,7 +41,7 @@ On Red Hat Enterprise Linux (RHEL) and similar distributions, `/usr/local/bin` u
    ARCH=$(uname -m | sed 's/x86_64/amd64/;s/aarch64/arm64/')
    TMP_FILE=$(mktemp)
    curl -Lf -o "$TMP_FILE" \
-     "https://raw.pkg.keygen.sh/v1/accounts/netwrix/artifacts/nwxctl-linux-$ARCH?auth=license:${LICENSE_KEY}&channel=stable"
+     "https://raw.pkg.keygen.sh/v1/accounts/netwrix/artifacts/nwxctl-linux-$ARCH?auth=license:${LICENSE_KEY}"
    sudo install -m 0755 "$TMP_FILE" "/usr/local/bin/nwxctl"
    rm -f "$TMP_FILE"
    ```
@@ -68,7 +68,7 @@ On Red Hat Enterprise Linux (RHEL) and similar distributions, `/usr/local/bin` u
    VERSION='{{appVersion}}'  # the latest release; change it to install an earlier one
    TMP_FILE=$(mktemp)
    curl -Lf -o "$TMP_FILE" \
-     "https://raw.pkg.keygen.sh/v1/accounts/netwrix/artifacts/nwxctl-linux-$ARCH?auth=license:${LICENSE_KEY}&channel=stable"
+     "https://raw.pkg.keygen.sh/v1/accounts/netwrix/artifacts/nwxctl-linux-$ARCH?auth=license:${LICENSE_KEY}"
    sudo install -m 0755 "$TMP_FILE" "/usr/local/bin/nwxctl"
    rm -f "$TMP_FILE"
 
@@ -101,7 +101,7 @@ On Red Hat Enterprise Linux (RHEL) and similar distributions, `/usr/local/bin` u
 </Tabs>
 
 :::note
-Keep the `channel=stable` parameter on every download. Without it, the registry returns the newest artifact across all channels, which can be a pre-release or development build instead of the latest stable release.
+Keep the `channel=stable` parameter on the media download. Without it, the registry returns the newest artifact across all channels, which can be a pre-release or development build instead of the latest stable release.
 :::
 
 ## Copy the TLS Certificate to the Server
@@ -193,7 +193,9 @@ If the detection picks the wrong style, force one with `--progress` or `DSPM_PRO
 
 #### Registry Installs
 
-`nwxctl install` installs from media only: it has no registry mode. To move an install that was made from the Netwrix registry onto media, see [Convert or connect an install](convert-or-connect-an-install.md).
+`nwxctl install` installs from media only: it has no registry mode, and `nwxctl` doesn't convert a registry install. See [Registry installs](convert-or-connect-an-install.md#registry-installs).
+
+{/* TODO(owner): confirm the wording for registry installs */}
 
 </TabItem>
 <TabItem value="airgap" label="Air-gapped install">
@@ -220,10 +222,10 @@ The installer runs its preflight checks first, then collects any value it doesn'
 <Tabs groupId="install-method">
 <TabItem value="prompts" label="Answer the prompts">
 
-When you run the installer with no flags in a terminal, it asks for each value it needs, one screen at a time. It asks only for values it doesn't already have, so a re-run skips what you answered before.
+When you run the installer with no flags in a terminal, it asks for each value it needs, one screen at a time: the hostname, the mode, the license key, the first administrator, the size tier, and a certificate source. `--mode` and `--size` answer the mode and size prompts in advance. It asks only for values it doesn't already have, so a re-run skips what you answered before.
 
-1. **License Key** - paste your Netwrix license key in the form `XXXX-XXXX-XXXX-XXXX-XXXX-V3`. The installer validates it online before moving on. An air-gapped install skips this prompt.
-2. **Hostname** - enter the fully qualified domain name users open in their browsers, for example `dspm.corp.example.com`. If the server's own name is a valid choice, the installer offers it as a suggestion.
+1. **Hostname** - enter the fully qualified domain name users open in their browsers, for example `dspm.corp.example.com`. If the server's own name is a valid choice, the installer offers it as a suggestion.
+2. **License Key** - paste your Netwrix license key in the form `XXXX-XXXX-XXXX-XXXX-XXXX-V3`. The installer validates it online before moving on. An air-gapped install skips this prompt.
 3. **First Admin Email** and **First Admin Name** - enter the email address of the first administrator, and optionally their full name. The address becomes their username.
 4. **Generate a self-signed certificate?** - the installer asks this unless you set the certificate and key with `--tls-cert` and `--tls-key` or in `installer.yaml`, even if files already exist at the default paths. Answer **Yes** and it writes a self-signed certificate and key for your hostname to `/etc/dspm/tls.crt` and `/etc/dspm/tls.key`, valid for 365 days, and moves any existing pair to `.bak` files. Answer **No** if you placed your own certificate there, and you'll confirm its path in the next step. Browsers warn about a self-signed certificate, so use one for evaluation and replace it before production.
 5. **TLS Certificate File**, **TLS Private Key File**, and **CA Bundle File (optional)** - these appear only if you answered **No** to the previous prompt. Press Enter to accept `/etc/dspm/tls.crt` and `/etc/dspm/tls.key`, or enter other paths. Fill in the CA bundle only if a private certificate authority issued the certificate. The installer checks that the certificate and key match, that the certificate hasn't expired, and that it covers the hostname you entered.
@@ -339,7 +341,7 @@ Open `http://<server-address>:8080`, sign in as `admin` with the password you re
 
 ## Troubleshooting the Media Download
 
-**The install stops and says the cluster was installed from the registry.** This host already has a registry install. Convert it with `sudo nwxctl upgrade` instead. See [Convert or connect an install](convert-or-connect-an-install.md).
+**The install stops and says the cluster was installed from the registry.** This host already has a registry install, which `nwxctl` doesn't support. See [Registry installs](convert-or-connect-an-install.md#registry-installs). {/* TODO(owner): confirm the wording for registry installs */}
 
 **The install stops and mentions free space.** Free space on the media volume, or point the media elsewhere with `--tmp-dir`. The check counts media from other releases as free, because the installer would delete them, but it deletes nothing unless the check passes.
 

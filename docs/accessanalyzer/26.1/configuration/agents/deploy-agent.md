@@ -23,9 +23,12 @@ Which steps the command takes on the host depends on how you installed the serve
 |---|---|
 | In hybrid mode (a connected install) | Downloads the Kubernetes distribution (k3s) and the agent kit from the server, and installs from them. |
 | In air-gapped mode | Installs from offline media that you copy to the host and name with `--bundle-dir`. |
-| From the Netwrix registry | Downloads k3s and the scan components from the internet and the Netwrix registry. |
 
-The panel text under the command tells you which case applies. For a server that runs from offline media, it says either that the cluster is offline (air-gapped) or that the machine downloads the release's offline media (about 3.5 GB, needing about 8 GB of free disk). For a registry install, it only gives the latest start time.
+`nwxctl` has no registry mode, so a server installed from the Netwrix registry isn't supported. Convert it to downloaded media before you add agents to it, on the release that still has the conversion.
+
+{/* TODO(owner): confirm the wording for registry installs */}
+
+The panel text under the command tells you which case applies. For a server that runs from offline media, it says either that the cluster is offline (air-gapped) or that the machine downloads the release's offline media (about 3.5 GB, needing about 8 GB of free disk).
 
 ## Prepare the Host
 
@@ -74,21 +77,6 @@ The host downloads k3s and the agent kit from the Access Analyzer server over TC
 The host needs no outbound access. Preflight tests only the connection to the server on its join address.
 
 </TabItem>
-<TabItem value="registry" label="Registry install">
-
-The host needs TCP 443 to these hosts:
-
-- `get.k3s.io`
-- `github.com`
-- `release-assets.githubusercontent.com`
-- `oci.pkg.keygen.sh`
-- `auth.docker.io`
-- `registry-1.docker.io`
-- `production.cloudflare.docker.com`
-- `docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com`
-- `keygen-dist.c3c9112df8df715f42d1162cdce5dba1.r2.cloudflarestorage.com`
-
-</TabItem>
 </Tabs>
 
 Scans add outbound connections of their own, in every install mode. A scan that runs on the agent connects from the agent host to the systems it scans, so the host needs the same access to them that the server does. For example, an agent that scans SharePoint Online needs TCP 443 to `login.microsoftonline.com`, `graph.microsoft.com`, and `*.sharepoint.com`. [Requirements](../../requirements/index.md#outbound) lists the hosts and ports for each source type. **Test connection** always runs on the server, so a passing test doesn't show that the agent host can reach the source.
@@ -120,7 +108,7 @@ The panel quotes the name for the shell and adds one `--label` for each label. R
 If you close the panel with unsaved changes, Access Analyzer asks you to confirm. After you generate the command, closing the panel needs no confirmation.
 
 :::warning
-The `--token` value is a credential. A bundle on a server installed from the Netwrix registry or from downloaded media contains your organization's license key. The key is base64-encoded, not encrypted, and unlike the rest of the bundle it doesn't expire. Don't paste the command into tickets, chat, or anywhere else it could persist.
+The `--token` value is a credential. A bundle on a server installed from downloaded media contains your organization's license key. The key is base64-encoded, not encrypted, and unlike the rest of the bundle it doesn't expire. Don't paste the command into tickets, chat, or anywhere else it could persist.
 
 While `nwxctl agent install` runs, the bundle is visible in the process list and in `sudo` logs on the host. Run the command only on a host where you trust everyone who can list processes or read those logs.
 :::
@@ -167,21 +155,6 @@ An air-gapped server has no license key, so its bundles carry none and the host 
 4. Run the command and wait for the line `Agent node "<name>" is Ready.`
 
 The installer deletes the media it unpacked after the agent joins. An extracted directory that you supplied stays.
-
-</TabItem>
-<TabItem value="registry" label="Registry install">
-
-1. On the agent host, confirm that `nwxctl` runs.
-
-   ```bash
-   nwxctl version
-   ```
-
-2. Paste the command from the panel and press Enter.
-
-   `nwxctl agent install` downloads k3s, then writes `/etc/rancher/k3s/registries.yaml`, which points the host at the Netwrix registry with your license key. Only root can read the file. Don't pass `--bundle-dir`; a server installed from the registry refuses it.
-
-3. Wait for the line `Agent node "<name>" is Ready.`
 
 </TabItem>
 </Tabs>
@@ -242,7 +215,6 @@ Exit code `30` means preflight failed or you didn't accept its warnings. If `nwx
 | Exit code `3` | Run the command with `sudo`. |
 | `this host's architecture differs from the cluster's; its in-cluster registry holds no connector images for it` | Use a host with the server's CPU architecture. |
 | `the media's k3s is newer than the cluster's` | The release that the server runs from media moved k3s forward after you installed it. See [Agents can't join after a k3s change](#agents-cant-join-after-a-k3s-change). |
-| `--bundle-dir is only for a cluster running from offline media; this cluster pulls connector images from the registry, so run the command without it` | Remove `--bundle-dir`. |
 | `this cluster has no license key to download its media with (it was installed with --airgap): pass --bundle-dir with the release's offline media` | Copy the media to the host and add `--bundle-dir`. |
 | Too little disk for the media | Free space on the volume that holds `/var/lib/dspm/media`. |
 | Media can't download, verify, or unpack | Run the command again. The download resumes. |
@@ -272,10 +244,6 @@ The pod network between the server and the agent host is blocked. Open UDP 8472 
 ### Servers Installed Before the Hostname Change
 
 A server installed before the installer added the hostname to the server's certificate needs the fix in [The certificate doesn't cover the join address](#the-certificate-doesnt-cover-the-join-address), or agents must join by IP address.
-
-### Media Migrations With Mixed Architectures
-
-[Converting a registry install](../../install/convert-or-connect-an-install.md) to downloaded media refuses while any agent runs on a different CPU architecture from the server. Remove those agents, convert, then add them again from media for their architecture.
 
 ## Edit an Agent
 

@@ -105,7 +105,7 @@ If the new certificate turns out to be wrong, roll it back with `nwxctl cert rol
 
 ## Roll Back a Certificate
 
-Every rotation leaves a snapshot under `/etc/dspm/cert-snapshots/`. To restore a previous certificate:
+`nwxctl` keeps a snapshot under `/etc/dspm/cert-snapshots/` only when a command changed the certificate. `nwxctl cert update` and `nwxctl cert rollback` keep none when they fail before they write anything, and `nwxctl cert update` keeps none when it restores the previous certificate itself. To restore a previous certificate:
 
 1. List the available snapshots.
 
@@ -126,6 +126,14 @@ Every rotation leaves a snapshot under `/etc/dspm/cert-snapshots/`. To restore a
    ```
 
    `nwxctl cert rollback` restores the CA bundle along with the certificate and key, restarts the workloads that consume them, and verifies the result. See [The `cert rollback` command](installer-reference.md#the-cert-rollback-command) in the installer reference for its flags.
+
+   A rollback that changes nothing keeps no snapshot of the certificate it would have replaced, so `--latest` still names the certificate you meant. A rollback that wrote the certificate but couldn't verify it prints the exact command to try again:
+
+   ```bash
+   sudo nwxctl cert rollback --snapshot /etc/dspm/cert-snapshots/<timestamp>
+   ```
+
+   Use that command and not `--latest`, because `--latest` then names the certificate the failed rollback replaced.
 
 :::note
 Snapshots contain private key material. Access Analyzer writes them with restricted file permissions and never prunes them automatically. Remove ones you no longer need:
