@@ -339,7 +339,7 @@ With the script loaded, pressing **Tab** after `nwxctl scan why` offers the conn
 
 The recording shows the command names. It was made on a server with no scans, so it doesn't show the scan names.
 
-![Pressing Tab twice after nwxctl listing its commands](/images/accessanalyzer/26.1/install/nwxctl-completion.webp)
+![Pressing Tab twice after nwxctl completing the command names, each with a short description](/images/accessanalyzer/26.1/install/nwxctl-completion.webp)
 
 Completion reads the install's kubeconfig, so it offers names only to a user who can read it, which is root. For anyone else, and when the cluster doesn't answer within 3 seconds, it offers nothing, and never file names.
 
