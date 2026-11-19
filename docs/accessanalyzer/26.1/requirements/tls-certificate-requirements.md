@@ -151,11 +151,14 @@ Always pass `--hostname` before the install. The dry run takes the hostname and 
 
 The command checks that the certificate's names cover the hostname and that the key matches the certificate. When the certificate doesn't cover the hostname, or the files don't match, the command fails and says why.
 
-In this example, the certificate is for `dspm.corp.example.com`, so a check against `dspm.example.com` fails:
+In this example, the certificate is for `dspm.corp.example.com`, so a check against `dspm.example.com` fails. The command exits with code `2`, a usage error, not `1`, and prints:
 
-![dspm-installer --preflight failing the tls check because the certificate is valid for dspm.corp.example.com, not dspm.example.com](/images/accessanalyzer/26.1/install/preflight-tls.webp)
+```text
+error: the certificate does not cover dspm.example.com (it covers dspm.corp.example.com)
+Run 'nwxctl cert update --help' for usage.
+```
 
-{/* TODO(owner): the reference doesn't show the output of cert update --dry-run, so this section describes the result in words. Add the output and its exit codes when they are documented. */}
+![nwxctl cert update --dry-run failing because the certificate is valid for dspm.corp.example.com, not dspm.example.com](/images/accessanalyzer/26.1/install/nwxctl-cert-update-dry-run.webp)
 
 ### With OpenSSL
 

@@ -59,7 +59,7 @@ If you don't remember a command, run `nwxctl menu`. A menu lists 20 tasks in sev
 sudo nwxctl menu
 ```
 
-![The aa menu listing tasks grouped as Health, Logs, Databases, Services, Scans, kubectl, and Support, each with its command, and running aa events after the task is picked](/images/accessanalyzer/26.1/install/aa-menu.webp)
+![The nwxctl menu listing tasks grouped as Health, Logs, Databases, Services, Scans, kubectl, and Support, each with its command, and running nwxctl log events after the task is picked](/images/accessanalyzer/26.1/install/nwxctl-menu.webp)
 
 Without a terminal, or with `--no-input`, `nwxctl menu` lists the tasks and runs nothing. A task that needs root says so and exits with code `3` when you started the menu without `sudo`.
 
@@ -88,7 +88,7 @@ Start here when something is wrong. `nwxctl doctor` checks the server and every 
 sudo nwxctl doctor
 ```
 
-![aa doctor opening with the Access Analyzer, installer, Kubernetes, and operating system versions, then passing every check except one warning about a service that restarted recently, with the aa why command to run next](/images/accessanalyzer/26.1/install/aa-doctor.webp)
+![nwxctl doctor opening with the Access Analyzer, Kubernetes, and operating system versions, then passing every check except one warning, with the nwxctl service why command to run next](/images/accessanalyzer/26.1/install/nwxctl-doctor.webp)
 
 `nwxctl doctor` checks:
 
@@ -124,7 +124,9 @@ If the Kubernetes API doesn't respond, `nwxctl doctor` still checks the disk and
 sudo nwxctl service why metabase
 ```
 
-![aa why metabase showing a pod with 28 restarts, its last exit with code 137, its memory limit, liveness probe failures in its events, and the last log lines before the restart](/images/accessanalyzer/26.1/install/aa-why.webp)
+The recording adds `--tail 10` to keep the log short.
+
+![nwxctl service why metabase showing a pod that restarted 3 times, its last exit with code 137, its memory limit, startup probe failures and back-off in its events, and the last log lines before the restart](/images/accessanalyzer/26.1/install/nwxctl-service-why.webp)
 
 With no service name, `nwxctl service why` explains every pod that isn't ready. Add `--all` to explain every pod, or `--tail <lines>` to show more or fewer log lines. You can also name a pod, a Deployment, or a StatefulSet, such as `pod/<name>`, `deployment/<name>`, or `statefulset/<name>`. The output never prints environment values, and it redacts log text.
 
@@ -148,7 +150,7 @@ sudo nwxctl log events
 sudo nwxctl host resources
 ```
 
-![aa top listing CPU and memory per node and per pod, then each volume claim with its used space, requested size, and percentage](/images/accessanalyzer/26.1/install/aa-top.webp)
+![nwxctl host resources listing CPU and memory per node, then each volume claim with its used space, requested size, and percentage](/images/accessanalyzer/26.1/install/nwxctl-host-resources.webp)
 
 - Volume use is measured on the server, against the size each claim requested. Access Analyzer doesn't stop a volume from growing past its requested size, so a percentage above 100% means the volume uses more than it asked for, not that it's full. How full the disk itself is appears in `nwxctl host disk` and in `nwxctl doctor`.
 - Add `--no-metrics` to leave out CPU and memory from the Kubernetes metrics service, which is useful when that service doesn't answer.
@@ -165,7 +167,7 @@ sudo nwxctl component list
 
 Add `--all` to list every component with its sync status, health status, whether auto-sync, self-heal, and prune are on, and its revision.
 
-![aa apps --all listing every Argo CD application as Synced and Healthy with its version](/images/accessanalyzer/26.1/install/aa-apps.webp)
+![nwxctl component list --all listing every Argo CD component as Synced and Healthy with its revision](/images/accessanalyzer/26.1/install/nwxctl-component-list.webp)
 
 To sync a component, run `sudo nwxctl component sync <component>`. A child of the `netwrix` component is written `netwrix.webapp`.
 
@@ -177,7 +179,7 @@ To sync a component, run `sudo nwxctl component sync <component>`. A child of th
 sudo nwxctl status
 ```
 
-![aa status opening with a summary of ready services and healthy applications, then every Argo CD application as Synced and Healthy, followed by each Access Analyzer pod with its ready count, status, and restarts](/images/accessanalyzer/26.1/install/aa-status.webp)
+![nwxctl status opening with a summary of ready services and healthy components, then each service with its ready count, status, and restarts](/images/accessanalyzer/26.1/install/nwxctl-status.webp)
 
 Read the output this way:
 
@@ -201,7 +203,7 @@ Add `--wait` to block until everything is healthy, for example after an upgrade 
 sudo nwxctl db shell postgres
 ```
 
-![aa psql opening a psql session on the access_analyzer database, running two queries, and exiting with \q](/images/accessanalyzer/26.1/install/aa-psql.webp)
+![nwxctl db shell postgres opening a psql session on the access_analyzer database, running two queries, and exiting with \q](/images/accessanalyzer/26.1/install/nwxctl-db-shell-postgres.webp)
 
 Type `\q` to leave `psql`, `exit` to leave `clickhouse-client`, and `quit` to leave `redis-cli`. **Ctrl+C** cancels the running query and keeps the session open.
 
@@ -212,7 +214,7 @@ sudo nwxctl db shell clickhouse -- --query "SELECT name FROM system.databases OR
 sudo nwxctl db shell redis -- ping
 ```
 
-![aa ch running one query that lists the ClickHouse databases, then aa redis ping returning PONG](/images/accessanalyzer/26.1/install/aa-ch.webp)
+![nwxctl db shell clickhouse running one query that lists the ClickHouse databases, then nwxctl db shell redis -- ping returning PONG](/images/accessanalyzer/26.1/install/nwxctl-db-shell-ch-redis.webp)
 
 To run a file of statements, redirect it into the command, for example `sudo nwxctl db shell postgres < cleanup.sql`.
 
@@ -224,14 +226,14 @@ Changes you make in a database shell are permanent. Before you change or delete 
 
 ## Restart a Service
 
-`nwxctl service restart` performs a rolling restart of a service: Kubernetes starts a new pod, and stops the old one when the new pod is ready. The command waits for the restart and prints `Restarting <service> ... done`. Name the service by its service name or short name, such as `core-api`, `webapp`, or `clickhouse`.
+`nwxctl service restart` performs a rolling restart of a service: Kubernetes starts a new pod, and stops the old one when the new pod is ready. The command waits for the restart, prints `Restarting <service> ... done`, and then `<service> is Ready (<n> s).`. Name the service by its service name or short name, such as `core-api`, `webapp`, or `clickhouse`.
 
 ```bash
 sudo nwxctl service restart webapp
 sudo nwxctl service list
 ```
 
-![aa restart webapp restarting the web application, then aa k rollout status waiting until the new pod has rolled out](/images/accessanalyzer/26.1/install/aa-restart.webp)
+![nwxctl service restart webapp restarting the web application and waiting, then nwxctl service list showing the new pod ready](/images/accessanalyzer/26.1/install/nwxctl-service-restart.webp)
 
 Add `--no-wait` to return at once, and follow the new pod with `sudo nwxctl service watch <service>`. With no service name, `nwxctl service restart` offers a list to pick from. A name that doesn't match a service gets a suggestion.
 
@@ -243,11 +245,11 @@ Add `--no-wait` to return at once, and follow the new pod with `sudo nwxctl serv
 sudo nwxctl service shell clickhouse
 ```
 
-![aa sh clickhouse opening a shell in the ClickHouse pod, checking the size of the data directory, and exiting](/images/accessanalyzer/26.1/install/aa-sh.webp)
+![nwxctl service shell clickhouse opening a shell in the ClickHouse pod, checking the size of the data directory, and exiting](/images/accessanalyzer/26.1/install/nwxctl-service-shell.webp)
 
 To run one command instead of a shell, put it after `--`, for example `sudo nwxctl service shell postgres -- df -h`.
 
-The Access Analyzer application services, such as `core-api` and `connector-api`, run in minimal images that contain no shell, so `nwxctl service shell` fails for them with `executable file not found`. Read their logs with `nwxctl log view` instead.
+The Access Analyzer application services, such as `core-api` and `connector-api`, run in minimal images that contain no shell, so `nwxctl service shell` with a command fails for them with exit code `1` and a message such as `core-api has no <command> to run: its image may ship no shell`. Read their logs with `nwxctl log view` instead.
 
 ## List Scans
 
@@ -279,7 +281,7 @@ To list only the failed scans, with the reason each one failed, run `sudo nwxctl
 nwxctl kubectl get pvc
 ```
 
-![aa k get pvc listing the Access Analyzer persistent volume claims with their capacity](/images/accessanalyzer/26.1/install/aa-k.webp)
+![nwxctl kubectl get pvc listing the Access Analyzer persistent volume claims with their capacity](/images/accessanalyzer/26.1/install/nwxctl-kubectl-get-pvc.webp)
 
 To work in another namespace, add `-n <namespace>` or `-A` after `kubectl`, for example `nwxctl kubectl -n argocd get applications`. Your namespace takes the place of `access-analyzer`. On a terminal, `nwxctl kubectl` re-runs itself under `sudo` when you can't read the cluster credentials. In a script, run it with `sudo`.
 
@@ -291,7 +293,7 @@ Run `nwxctl kubectl` on its own to pick from a list of the `kubectl` commands th
 nwxctl kubectl
 ```
 
-![aa k listing common kubectl commands, picking Persistent volume claims, then printing aa k get pvc and its output](/images/accessanalyzer/26.1/install/aa-k-picker.webp)
+![nwxctl kubectl listing common kubectl commands, picking Persistent volume claims, then printing nwxctl kubectl get pvc and its output](/images/accessanalyzer/26.1/install/nwxctl-kubectl-picker.webp)
 
 When `nwxctl kubectl` runs in a script, with its output redirected, or with `--no-input`, it prints the list of commands and runs nothing.
 
@@ -331,9 +333,13 @@ Each support bundle also includes the output of `nwxctl doctor`, the version inf
 
 `nwxctl completion bash` prints a Bash completion script. `zsh`, `fish`, and `powershell` work in place of `bash`. With no shell, the command exits with code `2` and says `a shell is required: bash | zsh | fish | powershell`.
 
+The Bash script needs the `bash-completion` package, which provides `_get_comp_words_by_ref`. Without it, each **Tab** prints `-bash: _get_comp_words_by_ref: command not found`.
+
 With the script loaded, pressing **Tab** after `nwxctl scan why` offers the connectors and the scan job names of the scans the cluster still lists, newest first.
 
-![Pressing Tab after aa listing its commands, after aa restart c listing the matching services, and after aa k get pod listing the matching resource types](/images/accessanalyzer/26.1/install/aa-completion.webp)
+The recording shows the command names. It was made on a server with no scans, so it doesn't show the scan names.
+
+![Pressing Tab twice after nwxctl listing its commands](/images/accessanalyzer/26.1/install/nwxctl-completion.webp)
 
 Completion reads the install's kubeconfig, so it offers names only to a user who can read it, which is root. For anyone else, and when the cluster doesn't answer within 3 seconds, it offers nothing, and never file names.
 

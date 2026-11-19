@@ -72,9 +72,9 @@ These flags work on every command.
 | `--issuer-mode` (alias `--cert-manager-issuer-mode`) | `CERT_MANAGER_ISSUER_MODE` | `none` | Hand issuance and renewal of the `dspm-tls` certificate to cert-manager instead of managing it yourself: `none`, `selfsigned`, `adcs`, or `acme`. Don't combine it with a certificate flag. See [Automatic TLS Certificates](automatic-tls-certificates.md) for the `acme` mode. The installer saves this to `/etc/dspm/installer.yaml`, so later runs keep the mode — see [Configuration File](#configuration-file). |
 | `--connector-proxy` | `DSPM_CONNECTOR_PROXIES` (a comma-separated list of `NAME=URL`) | none | Route a connector through an HTTP proxy, as `NAME=URL`. `NAME` is `active-directory`, `entra-id`, `file-server`, or `sharepoint`. Repeat the flag for more connectors. Change proxies later with `nwxctl proxy set`. |
 | `--size` | `SIZE` | `medium` | Deployment size: `small`, `medium`, `large`, or `enterprise`. Case-insensitive. See [Size](../requirements/index.md#size) for the CPU, RAM, and disk each size requires. A re-run on an existing install never shrinks it. Without `--size`, `SIZE`, or a `size:` key in `/etc/dspm/installer.yaml`, the re-run keeps the installed size, and a smaller size exits with code `1`. To grow an install, pass a larger `--size`, or run `nwxctl resize`, which also grows the volume claims. See [Change the deployment size](change-the-deployment-size.md). |
-| `--target-revision` | `TARGET_REVISION` | `1.*` | The releases the version poller follows afterwards, as a constraint such as `1.*` or `1.4.*`, not an exact version. The default installs the latest 1.x release. Also appears as **Target Revision** under **Show advanced settings?**. |
+| `--target-revision` | `TARGET_REVISION` | `1.*` | The releases the version poller follows afterwards, as a constraint such as `1.*` or `1.4.*`, not an exact version. The default installs the latest 1.x release. |
 | `--progress` | `DSPM_PROGRESS` | `auto` | Download progress style: `auto`, `bar`, `ascii`, or `lines`. Also applies to `upgrade`. See [Download progress](run-the-installer.md#download-progress). |
-| `--storage-dir` | `DSPM_STORAGE_DIR` | `/var/lib` | Directory holding everything the Kubernetes platform writes: container image layers, the server datastore, and every persistent volume. Set it at install time only. It also moves the install media to `<dir>/dspm/media`. Also appears as **Storage Directory** under **Show advanced settings?**. See [Storage Location](#storage-location) and [Install media](../requirements/index.md#install-media). |
+| `--storage-dir` | `DSPM_STORAGE_DIR` | `/var/lib` | Directory holding everything the Kubernetes platform writes: container image layers, the server datastore, and every persistent volume. Set it at install time only. It also moves the install media to `<dir>/dspm/media`. See [Storage Location](#storage-location) and [Install media](../requirements/index.md#install-media). |
 | `--postgres-data-dir` | `POSTGRES_DATA_DIR` | none | Custom directory for the application database's data. |
 | `--clickhouse-data-dir` | `CLICKHOUSE_DATA_DIR` | none | Custom directory for the analytics store's data. |
 | `--log-exports-storage` | `LOG_EXPORTS_STORAGE` | none | Persistent volume claim (PVC) size for log exports, such as `10Gi`. |
@@ -110,7 +110,7 @@ This puts the platform's data directory at `/data/rancher/k3s` and the volumes a
 - **`nwxctl uninstall` deletes it.** The uninstall removes the relocated data directory and its volumes but leaves the `--storage-dir` parent itself in place. It preserves any directory that's a mountpoint, so it can leave the tree behind; the installer checks afterward and names the path if it survived instead of reporting a clean uninstall.
 - **`--postgres-data-dir` and `--clickhouse-data-dir` are independent.** Each replaces one service's volume with a static host-path volume, so a service with its own directory doesn't use the storage directory at all. `nwxctl uninstall` leaves those directories behind and says so.
 
-The interactive wizard asks for the value under **Show advanced settings?** as **Storage Directory**, and the installer saves it to the [configuration file](#configuration-file) as `storage-dir`, so re-runs keep it.
+The interactive wizard doesn't ask for the storage directory. Pass `--storage-dir`, and the installer saves it to the [configuration file](#configuration-file) as `storage-dir`, so re-runs keep it.
 
 ### Advanced Flags
 
@@ -200,7 +200,7 @@ The file holds the license key, so the installer creates it owned by root with m
 
 `nwxctl config show` prints the file with the license key hidden. `nwxctl config edit --set <key>=<value>` changes keys without an editor. The keys it accepts are `size`, `hostname`, `target-revision`, `issuer-mode`, and `connector-proxies.<name>`. `target-revision` and the proxies apply at once. `size`, `hostname`, and `issuer-mode` print the command to run, such as `nwxctl resize large`. Add `--dry-run` to preview the change.
 
-When the file supplies every required value and the installer runs in a terminal, it first asks **Show advanced settings?** (the default is **No**), then shows the review screen and asks **Everything look good?** before it starts. Declining the review prints `Config file /etc/dspm/installer.yaml was loaded — edit or delete that file, or override individual values with flags.` Pass `--yes` to skip both questions.
+When the file supplies every required value and the installer runs in a terminal, it shows the review screen and asks **Install?** before it starts. Declining the review exits with code `1` and `error: installation cancelled: review declined`, and the answers file stays. Pass `--yes` to skip the question.
 
 ## Exit Codes
 
@@ -256,15 +256,15 @@ The [Requirements](../requirements/index.md) page lists the hosts the `network` 
 
 Run `nwxctl preflight` to run the preflight checks and exit, without installing k3s, creating the cluster, or writing a configuration file. Use it to validate a server before you commit to an install. It runs on the host, so it works with the cluster down.
 
-Unlike an install, `nwxctl preflight` prints every check, including the ones that pass. In this example, a server passes every check but two warnings, for disk and clock sync, so the command exits with code `0`, because warnings alone don't fail it:
+Unlike an install, `nwxctl preflight` prints every check, including the ones that pass. It checks CPU, memory, and disk for the size tier the install will use. It reads the tier from the answers file, `/etc/dspm/installer.yaml`, or uses `medium` when that file doesn't exist. In this example, the server is meant for a smaller tier and no answers file sets it, so the CPU and memory checks fail for `medium` and the command exits with code `30`. Warnings alone, here for disk and clock sync, don't fail it:
 
 ```bash
 sudo nwxctl preflight
 ```
 
-![dspm-installer --preflight listing every check with two warnings, for disk and clock sync, and exiting with code 80](/images/accessanalyzer/26.1/install/preflight.webp)
+![nwxctl preflight on a host too small for the default medium size, listing every check with CPU and memory failing, two warnings for disk and clock sync, and exiting with code 30](/images/accessanalyzer/26.1/install/nwxctl-preflight.webp)
 
-`nwxctl preflight` runs the same checks this section lists. It takes `--airgap` and `--bundle-dir <path>` to check an offline host and its media, and `-o json` for a machine-readable report. `--accept-warnings` isn't a flag of `preflight`. It also writes the same `/var/log/dspm-installer.log` and `/var/log/dspm-preflight.json` files a regular install writes.
+`nwxctl preflight` runs the same checks this section lists. On a host meant for a smaller tier, run it after the answers file sets the tier. It has no `--size` flag. It takes `--airgap` and `--bundle-dir <path>` to check an offline host and its media, and `-o json` for a machine-readable report. `--accept-warnings` isn't a flag of `preflight`. It also writes the same `/var/log/dspm-installer.log` and `/var/log/dspm-preflight.json` files a regular install writes.
 
 An air-gapped check runs against the media instead of the release server: it verifies the bundle and checks that `--tmp-dir` can hold it, and it skips the `network` check, since an air-gapped host can't reach anything.
 
@@ -326,7 +326,7 @@ sudo nwxctl status --wait
 
 It exits when every service is healthy. On a server whose services are already healthy, it exits at once with code `0`:
 
-![dspm-installer wait-for-apps returning at once with exit code 0 on a healthy server](/images/accessanalyzer/26.1/install/wait-for-apps.webp)
+![nwxctl status --wait returning at once with exit code 0 on a healthy server](/images/accessanalyzer/26.1/install/nwxctl-status-wait.webp)
 
 | Flag | Default | Description |
 |---|---|---|
@@ -351,7 +351,7 @@ An upgrade loads the new release's charts and container images into the cluster,
 
 ```bash
 sudo nwxctl upgrade
-sudo nwxctl upgrade --bundle-dir /etc/dspm/media/dspm-airgap-media-v<version>-<arch>.tar.gz
+sudo nwxctl upgrade --bundle-dir /etc/dspm/media/extracted
 ```
 
 Each form works on only some installs. On an air-gapped cluster, a bare `nwxctl upgrade` refuses, and `--bundle-dir` refuses a bundle that isn't newer than the installed release unless you pass `--allow-downgrade`.
@@ -363,7 +363,7 @@ Before it changes anything, it checks that the kubeconfig reaches a cluster with
 | Flag | Default | Description |
 |---|---|---|
 | `--to` | newest the constraint allows | Exact release to upgrade to, such as `{{appVersion}}`. |
-| `--bundle-dir` | none | Path to the offline media of the release to upgrade to: the `.tar.gz` archive or an extracted directory. Also read from `DSPM_BUNDLE_DIR`. On an air-gapped install the bundle sets the version, and a `--to` that disagrees is refused. |
+| `--bundle-dir` | none | Path to the extracted offline media of the release to upgrade to. An archive is refused with exit code `21`. Also read from `DSPM_BUNDLE_DIR`. On an air-gapped install the bundle sets the version, and a `--to` that disagrees is refused. |
 | `--allow-downgrade` | `false` | Accept a release equal to or older than the installed release, for a redeploy or an intentional downgrade. |
 | `--wait` | `false` | Follow the upgrade until it finishes. |
 | `--timeout` | `30m` | How long `--wait` follows the upgrade. |

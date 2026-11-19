@@ -19,7 +19,7 @@ A rollback changes your database schema. The database setup job (`db-seeds`) run
    sudo nwxctl backup create all
    ```
 
-   A rollback can change the ClickHouse schema (scan results and reporting data) as well as the Postgres schema, so both backups matter. `sudo nwxctl backup list postgres` and `sudo nwxctl backup list clickhouse` show the backups you have.
+   A rollback can change the ClickHouse schema (scan results and reporting data) as well as the Postgres schema, so both backups matter. `sudo nwxctl backup list postgres` and `sudo nwxctl backup list clickhouse` show the backups you have. Both commands need a size that has backups turned on. On a size where backups are off, such as `micro`, `backup create` exits with code `1` and `no postgres-backup CronJob in access-analyzer (backups are off at this size); nothing to run`, `backup list postgres` exits with code `1` with the same kind of message, and `backup list` without a target exits with code `2` and `which backups is required`.
 3. **Note the version you're rolling back to**, for example `{{previousAppVersion}}`.
 
 ## Choose a Method
@@ -82,7 +82,7 @@ Run these commands on the install host. `nwxctl` needs `sudo` because only root 
    sudo nwxctl component list --all
    ```
 
-   ![dspmctl auto-status listing every application with auto-sync, self-heal, and auto-prune turned on](/images/accessanalyzer/26.1/install/auto-status.webp)
+   ![nwxctl component list --all listing every component with auto-sync, self-heal, and prune turned on](/images/accessanalyzer/26.1/install/nwxctl-component-list-all.webp)
 
 4. Wait for every application to become healthy:
 
@@ -122,7 +122,7 @@ sudo nwxctl upgrade --bundle-dir /path/to/older-dspm-airgap-media --allow-downgr
 sudo nwxctl upgrade --bundle-dir /path/to/older-dspm-airgap-media --allow-downgrade
 ```
 
-Without `--allow-downgrade`, `upgrade` refuses media that's the same as or older than the installed version and changes nothing. The command also requires automated sync to be on. If a previous rollback left it off, run `sudo nwxctl component resume netwrix` first.
+`--bundle-dir` takes the extracted media directory. Without `--allow-downgrade`, `upgrade` refuses media that's the same as or older than the installed version and changes nothing. The command, including `--dry-run`, also requires automated sync to be on. If a previous rollback left it off, run `sudo nwxctl component resume netwrix` first.
 
 `upgrade` doesn't downgrade k3s or the offline package manager. If the media ships different versions, it prints a warning and keeps the installed ones.
 

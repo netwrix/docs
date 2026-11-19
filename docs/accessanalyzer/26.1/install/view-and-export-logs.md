@@ -67,7 +67,7 @@ By default, `nwxctl log view` searches the `access-analyzer` namespace.
 sudo nwxctl log view core-api --tail 3
 ```
 
-![dspm-installer logs core-api printing the last three lines of each container in the core-api pod](/images/accessanalyzer/26.1/install/logs-target.webp)
+![nwxctl log view core-api printing the last three lines of the core-api pod](/images/accessanalyzer/26.1/install/nwxctl-log-view-target.webp)
 
 `--tail` sets the number of lines to print. Use `--tail -1` for every line the pods still hold.
 
@@ -79,7 +79,7 @@ Add `-f` to keep the command running and print each new line as the service writ
 sudo nwxctl log view webapp -f --tail 2
 ```
 
-![dspm-installer logs webapp -f printing new web application log lines until you press Ctrl+C](/images/accessanalyzer/26.1/install/logs-follow.webp)
+![nwxctl log view webapp -f printing new web application log lines until you press Ctrl+C](/images/accessanalyzer/26.1/install/nwxctl-log-view-follow.webp)
 
 ## Read the Logs from Before a Restart
 
@@ -89,20 +89,20 @@ When a service crashes, Kubernetes restarts its container, and the new container
 sudo nwxctl log view core-api --previous --tail 4
 ```
 
-![dspm-installer logs core-api --previous showing the core-api container's last lines before it restarted](/images/accessanalyzer/26.1/install/logs-previous.webp)
+![nwxctl log view core-api --previous showing the core-api container's last lines before it restarted](/images/accessanalyzer/26.1/install/nwxctl-log-view-previous.webp)
 
 The `RESTARTS` count in `nwxctl status` shows which services restarted. `nwxctl service why <service>` also prints the logs from before the last restart, together with the reason the container stopped.
 
 ## Narrow by Namespace and Time
 
-Use `-n` to read pods outside the default namespace, such as the cluster's DNS service in `kube-system`, and `--since` to skip older lines.
+Use `-n` to read the pods of another namespace, such as `kube-system`, and `--since` to skip older lines. `-n` reads every pod in the namespace, so `--tail 3` prints three lines for each of them and the output for `kube-system` is long.
 
 ```bash
 sudo nwxctl log view -n kube-system --tail 3
 sudo nwxctl log view clickhouse --since 10m --tail 4
 ```
 
-![dspm-installer logs reading coredns in kube-system, then ClickHouse logs from the last 10 minutes](/images/accessanalyzer/26.1/install/logs-scope.webp)
+![nwxctl log view reading every pod in the kube-system namespace, then ClickHouse logs from the last 10 minutes](/images/accessanalyzer/26.1/install/nwxctl-log-view-scope.webp)
 
 ## List Cluster Events
 
@@ -125,7 +125,7 @@ sudo nwxctl log export --since 2h
 sudo nwxctl log export core-api -o ./core-api-logs.tar.gz
 ```
 
-![dspm-installer export-logs collecting every pod into a compressed support bundle, then writing a core-api bundle to a folder](/images/accessanalyzer/26.1/install/export-logs.webp)
+![nwxctl log export collecting the logs of every pod into a compressed file, then writing a core-api file](/images/accessanalyzer/26.1/install/nwxctl-log-export.webp)
 
 By default the command names the file `nwx-logs-<date>-<time>.tar.gz` and saves it in the current folder. Use `-o` to choose the path: a file name ending in `.tar.gz`, or a directory, in which the command writes a new `nwx-logs-<date>-<time>.tar.gz`. The file also includes the host log, `/var/log/dspm-installer.log`. The command redacts the logs, and it writes the file with mode `0600`.
 

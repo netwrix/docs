@@ -54,9 +54,7 @@ On Red Hat Enterprise Linux (RHEL) and similar distributions, `/usr/local/bin` u
 
    A `Host binary` row with a version number means the binary is ready. Before the install, the `Release` row reads `(unreachable: ...)` because there's no cluster yet. An error means the download failed: check the license key and confirm the server can reach `raw.pkg.keygen.sh`, as [Outbound](../requirements/index.md#outbound) describes.
 
-   The recording runs these three steps. `curl` downloads the installer, `install` places it in `/usr/local/bin`, and `nwxctl version` prints the version.
-
-   ![Downloading the dspm-installer binary with curl, installing it to /usr/local/bin, and checking its version](/images/accessanalyzer/26.1/install/install-download.webp)
+   {/* TODO(owner): recording of the nwxctl download, install, and version check to be made at release, once nwxctl is published to Keygen (R4-report.md: row 1 not recorded) */}
 
 </TabItem>
 <TabItem value="airgap" label="Air-gapped install">
@@ -222,24 +220,24 @@ The installer runs its preflight checks first, then collects any value it doesn'
 <Tabs groupId="install-method">
 <TabItem value="prompts" label="Answer the prompts">
 
-When you run the installer with no flags in a terminal, it asks for each value it needs, one screen at a time: the hostname, the mode, the license key, the first administrator, the size tier, and a certificate source. `--mode` and `--size` answer the mode and size prompts in advance. It asks only for values it doesn't already have, so a re-run skips what you answered before.
+When you run the installer with no flags in a terminal, it asks for each value it needs, one screen at a time: the hostname, the mode, the first administrator, the size tier, and the certificate method. `--mode` and `--size` answer the mode and size prompts in advance. A connected install also asks for the license key unless `LICENSE_KEY` is set in the environment. Use `sudo --preserve-env=LICENSE_KEY` to pass it through `sudo`. It asks only for values it doesn't already have, so a re-run skips what you answered before.
 
 1. **Hostname** - enter the fully qualified domain name users open in their browsers, for example `dspm.corp.example.com`. If the server's own name is a valid choice, the installer offers it as a suggestion.
-2. **License Key** - paste your Netwrix license key in the form `XXXX-XXXX-XXXX-XXXX-XXXX-V3`. The installer validates it online before moving on. An air-gapped install skips this prompt.
-3. **First Admin Email** and **First Admin Name** - enter the email address of the first administrator, and optionally their full name. The address becomes their username.
-4. **Generate a self-signed certificate?** - the installer asks this unless you set the certificate and key with `--tls-cert` and `--tls-key` or in `installer.yaml`, even if files already exist at the default paths. Answer **Yes** and it writes a self-signed certificate and key for your hostname to `/etc/dspm/tls.crt` and `/etc/dspm/tls.key`, valid for 365 days, and moves any existing pair to `.bak` files. Answer **No** if you placed your own certificate there, and you'll confirm its path in the next step. Browsers warn about a self-signed certificate, so use one for evaluation and replace it before production.
-5. **TLS Certificate File**, **TLS Private Key File**, and **CA Bundle File (optional)** - these appear only if you answered **No** to the previous prompt. Press Enter to accept `/etc/dspm/tls.crt` and `/etc/dspm/tls.key`, or enter other paths. Fill in the CA bundle only if a private certificate authority issued the certificate. The installer checks that the certificate and key match, that the certificate hasn't expired, and that it covers the hostname you entered.
-6. **Show advanced settings?** - select **No**.
-7. Check the review screen. It lists the hostname, the certificate path (and the CA bundle path if you gave one), the first administrator, and a masked license key.
-8. Answer **Yes** to **Everything look good?**
+2. **Mode** - choose **hybrid** for a connected install or **airgap** for an install from downloaded media.
+3. **License Key** - appears only on a connected install when `LICENSE_KEY` isn't set in the environment. Paste your Netwrix license key in the form `XXXX-XXXX-XXXX-XXXX-XXXX-V3`. The installer validates it online before moving on. An air-gapped install skips this prompt.
+4. **First Admin Email** and **First Admin Name** - enter the email address of the first administrator, and optionally their full name. The address becomes their username.
+5. **Size** - choose the size tier. See [Size](../requirements/index.md#size).
+6. **Certificate** - choose how the installer gets the certificate: PEM files, a PFX file, a generated self-signed certificate, or ACME or AD CS. The installer asks this unless you set the certificate with flags or in `installer.yaml`. Choose the self-signed certificate and the installer writes a certificate and key for your hostname to `/etc/dspm/tls.crt` and `/etc/dspm/tls.key`, valid for 365 days, and moves any existing pair to `.bak` files. Browsers warn about a self-signed certificate, so use one for evaluation and replace it before production. If you choose PEM files, the installer then asks for **TLS Certificate File**, **TLS Private Key File**, and **CA Bundle File (optional)**. Press Enter to accept `/etc/dspm/tls.crt` and `/etc/dspm/tls.key`, or enter other paths. Fill in the CA bundle only if a private certificate authority issued the certificate. The installer checks that the certificate and key match, that the certificate hasn't expired, and that it covers the hostname you entered.
+7. Check the review screen. It lists the hostname, the mode, the size, the certificate, the first administrator, and the license key, shown as its first four and last four characters.
+8. Answer **Yes** to **Install?**. If you answer **No**, the installer exits with code `1` and `error: installation cancelled: review declined`, and installs nothing.
 
 Yes/No prompts submit as soon as you press `y` or `n`, so you don't need to press Enter afterwards.
 
-The recording walks through the prompts for a self-signed certificate.
+The recording walks through the prompts for a self-signed certificate, then declines at the review screen.
 
-![The dspm-installer wizard asking for the hostname, first administrator, and self-signed certificate, then showing the review screen](/images/accessanalyzer/26.1/install/install-wizard.webp)
+![The nwxctl install wizard asking for the hostname, mode, first administrator, size tier, and self-signed certificate, then showing the review screen and ending when the install is declined](/images/accessanalyzer/26.1/install/nwxctl-install-wizard.webp)
 
-The installer saves each answer to `/etc/dspm/installer.yaml` as soon as you confirm it. On the first save it prints `Progress saved to /etc/dspm/installer.yaml — future runs will pre-fill these values.` If you cancel with Esc or Ctrl-C, the installer exits with `installation cancelled`, and your answers stay in that file for the next run.
+The installer saves your answers to `/etc/dspm/installer.yaml` before it asks you to confirm the review. If you decline the review, or cancel with Esc or Ctrl-C, the installer exits with `installation cancelled`, and your answers stay in that file. The next run pre-fills them.
 
 </TabItem>
 <TabItem value="flags" label="Pass flags">
@@ -262,7 +260,7 @@ sudo --preserve-env=LICENSE_KEY nwxctl --no-input install \
 
 `--size` defaults to `medium` when you omit it. Pass `--tls-cert` and `--tls-key` together. Without a terminal there's no default certificate path, so give one certificate source: those two flags, `--tls-pfx`, `--generate-self-signed-cert`, or an `--issuer-mode` other than `none`. Add `--ca-bundle <path>` for a certificate from a private certificate authority.
 
-If `/etc/dspm/installer.yaml` exists from an earlier run and you're in a terminal, the installer still asks **Show advanced settings?** and shows the review screen before it starts. Add `--yes` to skip both.
+If `/etc/dspm/installer.yaml` exists from an earlier run and you're in a terminal, the installer still shows the review screen before it starts. Add `--yes` to skip it.
 
 Every flag also has an environment variable, listed in the [Installer reference](installer-reference.md).
 
@@ -297,7 +295,7 @@ The installer checks the server first. Each check prints one row marked ✓ for 
 14 passed, 1 warnings, 0 failed.
 ```
 
-To run the same checks without installing, use `sudo nwxctl preflight`. Add `--airgap --bundle-dir <path>` to check an air-gapped host and its media.
+To run the same checks without installing, use `sudo nwxctl preflight`. It checks CPU, memory, and disk for the size tier the install will use. It reads the tier from `/etc/dspm/installer.yaml`, or uses `medium` when that file doesn't exist, and it has no `--size` flag. On a host meant for a smaller tier, run it after the answers file sets the tier, or expect the CPU and memory checks to fail for `medium` with exit code `30`. Add `--airgap --bundle-dir <path>` to check an air-gapped host and its media.
 
 A ✗ stops the install with exit code `30`. There's no way to override it: fix the server or choose a smaller size, then run the installer again. Failures cover CPU cores, RAM, the 40 GB disk floor, DNS resolution of the hosts the installer connects to, and the availability of cgroups, a kernel feature the platform depends on.
 
@@ -309,7 +307,7 @@ The full list of checks, thresholds, and messages is in the [Installer reference
 
 After the checks and prompts, the installer validates the certificate and hostname, confirms the license key online, and saves your answers. Then it works through these phases, printing a progress line for each. The recording shows a full connected install from the media download to the install summary, sped up:
 
-![dspm-installer downloading the media, setting up the platform, starting every application, creating the first administrator, and printing the install summary](/images/accessanalyzer/26.1/install/install-phases.webp)
+![nwxctl install checking the host, installing the platform, deploying every component, creating the first administrator, and printing the install summary](/images/accessanalyzer/26.1/install/nwxctl-install-phases.webp)
 
 1. Downloads and verifies the install media on a connected install, as [Run the Installer](#run-the-installer) describes. An air-gapped install unpacks the archive you supplied instead.
 2. Sets up the platform Access Analyzer runs on, including the in-cluster registry and git server. The installer waits up to 5 minutes for the platform to become ready.

@@ -38,9 +38,7 @@ sudo nwxctl connect --yes --license-key "$LICENSE_KEY"
 
 The key travels in the arguments the host sends to the cluster, so the Kubernetes API server audit log can record it. `nwxctl connect` takes the license key, `--yes` to skip the confirmation, and `--dry-run`. Add `--dry-run` to run the checks without changing anything. `nwxctl connect` waits up to 5 minutes for the version poller's access, and exits with code `40` if it doesn't come. The install is hybrid either way. The output names the command to run if that happens.
 
-The recording runs `nwxctl connect --dry-run`, then the real `nwxctl connect`. Afterwards `nwxctl auto-update` shows that the install follows new releases.
-
-![dspm-installer upgrade --connect with --dry-run, then connecting the cluster to the release service, then upgrade --download finding nothing newer](/images/accessanalyzer/26.1/install/upgrade-connect.webp)
+{/* TODO(owner): recording of nwxctl connect --dry-run, nwxctl connect, and nwxctl auto-update to be made on an air-gapped install, after the release (R4-report.md: row 7 not recorded, the recording VM is hybrid) */}
 
 Afterwards, upgrade from the **Settings** page, automatically, or with `nwxctl upgrade`. See [Upgrade to a new version](upgrade-to-a-new-version.md).
 
@@ -53,7 +51,7 @@ sudo nwxctl upgrade --to <version>
 
 Run `nwxctl connect` first. On an air-gapped install, `nwxctl upgrade` without `--bundle-dir` refuses.
 
-`nwxctl connect` refuses a cluster that's already connected, and a cluster installed from the registry, because that cluster has to be converted first. See [Registry installs](#registry-installs).
+`nwxctl connect` refuses two kinds of cluster. It refuses one that's already connected, even under `--dry-run`, using exit code `2` and a message that the install is already hybrid. It also refuses one installed from the registry, because that cluster has to be converted first. See [Registry installs](#registry-installs).
 
 :::warning
 Only a reinstall can return a connected install to air-gapped.

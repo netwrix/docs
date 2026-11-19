@@ -73,6 +73,8 @@ If a load balancer, reverse proxy, or split-horizon DNS sits in front of the clu
 
    `nwxctl cert update` validates the certificate and key pair, confirms the certificate covers the hostname, and (with `--ca-bundle`) confirms the certificate chains to the bundle. It then snapshots the certificate the cluster serves to `/etc/dspm/cert-snapshots/<timestamp>/`, applies the new certificate and CA bundle, restarts every workload that mounts the CA bundle, and waits for the ingress. It then probes `<hostname>:443` and exits 0 when the new certificate is served. Pass `--port` if the ingress uses another port.
 
+   The rotation needs automated sync on for `netwrix`. With sync off, the command saves the snapshot and applies nothing: it prints `root auto-sync is off; run nwxctl component sync netwrix (or nwxctl auto-update on)` and keeps waiting for up to 30 minutes while the ingress still serves the old certificate. Stop it, turn automated sync on with `nwxctl auto-update on`, and run it again. The message ends with `undo with: nwxctl cert rollback --latest`.
+
 3. Confirm the certificate from a client machine. Substitute your installed hostname for `<hostname>`.
 
    ```bash

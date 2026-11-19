@@ -30,9 +30,9 @@ For example, to move an install to **small**:
 sudo nwxctl resize small
 ```
 
-The command prints one line for each step. This recording, played at four times its real speed, shows a resize to **small** on a server with host-path storage. The server passes the capacity check, every claim keeps its size, and about three minutes later every application runs the new size:
+The command prints one line for each step. This recording, played at four times its real speed, shows a resize to **small**. The server passes the capacity check, no volume claim is below the new size, and about four and a half minutes later every component runs the new size:
 
-![dspmctl resize small passing the capacity check, keeping the host-path claims, syncing every application, and exiting with code 0](/images/accessanalyzer/26.1/install/resize-grow.webp)
+![nwxctl resize small passing the capacity check, finding no volume to grow, rolling out every component, and reporting that the size tier is now small](/images/accessanalyzer/26.1/install/nwxctl-resize-grow.webp)
 
 The same output as text, shortened:
 
@@ -60,7 +60,7 @@ If the server is too small for the new size, the command stops at the first step
 sudo nwxctl resize enterprise
 ```
 
-![dspmctl resize enterprise refusing because the server has too few CPU cores and too little RAM, then exiting with code 1](/images/accessanalyzer/26.1/install/resize-capacity.webp)
+![nwxctl resize enterprise refusing because the server has too few CPU cores and too little RAM, then exiting with code 1](/images/accessanalyzer/26.1/install/nwxctl-resize-capacity.webp)
 
 ## What Happens to the Volumes
 
@@ -152,7 +152,7 @@ sudo nwxctl component list --all
 
 On the default host-path storage, every claim shows `local-path` and keeps its original size:
 
-![The volume claim list with requested size, capacity, and StorageClass, followed by dspmctl auto-status showing automated sync on for every app](/images/accessanalyzer/26.1/install/resize-check.webp)
+![The volume claim list with requested size, capacity, and StorageClass, followed by nwxctl component list --all showing automatic sync on for every component](/images/accessanalyzer/26.1/install/nwxctl-resize-check.webp)
 
 Confirm every pod is running before you restart scans:
 
