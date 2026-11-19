@@ -305,9 +305,9 @@ The full list of checks, thresholds, and messages is in the [Installer reference
 
 ## Install Phases
 
-After the checks and prompts, the installer validates the certificate and hostname, confirms the license key online, and saves your answers. Then it works through these phases, printing a progress line for each. The recording shows a full connected install from the media download to the install summary, sped up:
+After the checks and prompts, the installer validates the certificate and hostname, confirms the license key online, and saves your answers. Then it works through these phases, printing a progress line for each. The recording shows a connected install at the `micro` size from install media already on the server (`--bundle-dir`), sped up, from the command to the install summary:
 
-![nwxctl install checking the host, installing the platform, deploying every component, creating the first administrator, and printing the install summary](/images/accessanalyzer/26.1/install/nwxctl-install-phases.webp)
+![nwxctl install run with --bundle-dir at the micro size, checking the host, installing the platform, deploying every component, creating the first administrator, and printing the install summary](/images/accessanalyzer/26.1/install/nwxctl-install-phases.webp)
 
 1. Downloads and verifies the install media on a connected install, as [Run the Installer](#run-the-installer) describes. An air-gapped install unpacks the archive you supplied instead.
 2. Sets up the platform Access Analyzer runs on, including the in-cluster registry and git server. The installer waits up to 5 minutes for the platform to become ready.
