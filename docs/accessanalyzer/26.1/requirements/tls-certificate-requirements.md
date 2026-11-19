@@ -133,27 +133,29 @@ The CA bundle file holds the root:
 
 ## Check Your Certificate Before Install Day
 
-### With the Installer
+### With nwxctl
 
-{/* TODO: nwxctl preflight has no certificate check and takes no --hostname, --tls-cert, --tls-key or --ca-bundle; rewrite this section when the reference documents a certificate pre-check */}
-
-On the Access Analyzer host, run the installer's pre-install checks. They validate the certificate exactly as the install does, and change nothing:
+On the Access Analyzer host, run `nwxctl cert update` with `--dry-run`. It validates the certificate files on the host and changes nothing. It needs no cluster access, so it works before Access Analyzer is installed.
 
 ```bash
-sudo dspm-installer --preflight \
+sudo nwxctl cert update --dry-run \
   --hostname dspm.example.com \
   --tls-cert /etc/dspm/tls.crt \
   --tls-key  /etc/dspm/tls.key \
   --ca-bundle /etc/dspm/ca-bundle.pem
 ```
 
-Leave out `--ca-bundle` for a publicly trusted or self-signed certificate. Look for the TLS line in the output. A pass reads `certificate ... and key ... are valid; SANs cover dspm.example.com`. If the certificate expires within 30 days, the line also includes `, expires in <n> days so renew it before install day` before the SANs clause.
+Use `--tls-pfx` with `--tls-pfx-password-file` in place of `--tls-cert` and `--tls-key` if you have a PFX file. Leave out `--ca-bundle` for a publicly trusted or self-signed certificate.
 
-Always pass `--hostname`. Without it the installer skips the SAN comparison and the check still passes, with the message `; hostname not checked, pass --hostname to verify the SANs`.
+Always pass `--hostname` before the install. The dry run takes the hostname and the issuer mode from the answers file, `/etc/dspm/installer.yaml`. With no file, `--hostname` is required. A file that exists but that your user can't read stops the command with exit code `1` and the message `run this with sudo`.
 
-When the certificate doesn't cover the hostname, the TLS line fails and names the hostnames the certificate does cover. In this example, the certificate is for `dspm.corp.example.com`, so a check against `dspm.example.com` fails:
+The command checks that the certificate's names cover the hostname and that the key matches the certificate. When the certificate doesn't cover the hostname, or the files don't match, the command fails and says why.
+
+In this example, the certificate is for `dspm.corp.example.com`, so a check against `dspm.example.com` fails:
 
 ![dspm-installer --preflight failing the tls check because the certificate is valid for dspm.corp.example.com, not dspm.example.com](/images/accessanalyzer/26.1/install/preflight-tls.webp)
+
+{/* TODO(owner): the reference doesn't show the output of cert update --dry-run, so this section describes the result in words. Add the output and its exit codes when they are documented. */}
 
 ### With OpenSSL
 

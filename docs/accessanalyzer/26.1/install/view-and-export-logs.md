@@ -127,7 +127,9 @@ sudo nwxctl log export core-api -o ./core-api-logs.tar.gz
 
 ![dspm-installer export-logs collecting every pod into a compressed support bundle, then writing a core-api bundle to a folder](/images/accessanalyzer/26.1/install/export-logs.webp)
 
-By default the command names the file `nwx-logs-<date>-<time>.tar.gz` and saves it in the current folder. Use `-o` to choose the path. A path that ends in `.tar.gz` writes a compressed file, and a directory writes the same files uncompressed, so you can read them on the server. The file also includes the host log, and only root can read it.
+By default the command names the file `nwx-logs-<date>-<time>.tar.gz` and saves it in the current folder. Use `-o` to choose the path: a file name ending in `.tar.gz`, or a directory, in which the command writes a new `nwx-logs-<date>-<time>.tar.gz`. The file also includes the host log, `/var/log/dspm-installer.log`. The command redacts the logs, and it writes the file with mode `0600`.
+
+When the `access-analyzer` namespace is included, the file also holds `access-analyzer/_metabase.txt`: Metabase's version, license status and expiry, and the size of its application database. It never holds the license token or an API key.
 
 ## Create a Support Bundle
 
@@ -138,7 +140,21 @@ sudo nwxctl support bundle
 sudo nwxctl support bundle -o /root/support.tar.gz --since 2h
 ```
 
-By default the command names the file `nwx-support-<date>-<time>.tar.gz`. Use `-o` to choose the file, `--since` to shorten the events window, `--all` to include the platform namespaces, and `-n` to add namespaces. If the command can't read a part, it shows a `✗` or `⚠` with the reason and still writes the bundle. The pod that builds the bundle caps it at 256 MiB.
+The bundle holds these files:
+
+| File | Contents |
+|---|---|
+| `doctor.txt` | The output of `nwxctl doctor` |
+| `version.txt` | The output of `nwxctl info`, with `First admin` reading `(unknown)` |
+| `components.txt` | `nwxctl component list --all` |
+| `agents.txt` | `nwxctl agent list` |
+| `certs.txt` | `nwxctl cert list` |
+| `host.txt` | `nwxctl host disk`, `host resources`, and `host ports` |
+| `events-24h.txt` | `nwxctl log events --since 24h`. With `--since`, the file name shows that span, such as `events-2h.txt`. |
+| `scans.txt` | `nwxctl scan list` and `nwxctl scan list --failed` |
+| `logs/` | The current and previous logs of the pods that aren't healthy, and `logs/access-analyzer/_metabase.txt` |
+
+By default the command names the file `nwx-support-<date>-<time>.tar.gz`. Use `-o` to choose the file, which is always a file and never a directory, `--since` to shorten the events window, `--all` to include the platform namespaces, and `-n` to add namespaces. If the command can't read a part, it shows a `✗` or `⚠` with the reason and still writes the bundle, and the command exits with code `0`. It exits with code `1` only when every file failed. The pod that builds the bundle caps it at 256 MiB.
 
 :::warning
 Pod logs can contain credentials, and `nwxctl` redacts them on a best-effort basis only, so treat the logs and the bundle as sensitive. Send them to Netwrix Support over an encrypted channel, and delete them after Netwrix Support closes the case.

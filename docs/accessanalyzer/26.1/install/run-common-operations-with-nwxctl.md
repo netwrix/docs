@@ -329,24 +329,13 @@ Each support bundle also includes the output of `nwxctl doctor`, the version inf
 
 ## Turn On Tab Completion
 
-`nwxctl completion bash` prints a Bash completion script. Add it to your shell profile to load it each time you sign in:
+`nwxctl completion bash` prints a Bash completion script. `zsh`, `fish`, and `powershell` work in place of `bash`. With no shell, the command exits with code `2` and says `a shell is required: bash | zsh | fish | powershell`.
 
-```bash
-echo 'source <(nwxctl completion bash)' >> ~/.bashrc
-```
-
-`zsh`, `fish`, and `powershell` work in place of `bash`. With the script loaded, the **Tab** key completes command names, flags, and names such as the scans and connectors that `nwxctl scan why` takes.
+With the script loaded, pressing **Tab** after `nwxctl scan why` offers the connectors and the scan job names of the scans the cluster still lists, newest first.
 
 ![Pressing Tab after aa listing its commands, after aa restart c listing the matching services, and after aa k get pod listing the matching resource types](/images/accessanalyzer/26.1/install/aa-completion.webp)
 
-Completion needs the `bash-completion` package. Most Ubuntu Server installs include it. To add it:
-
-- Ubuntu: `sudo apt install bash-completion`
-- Red Hat Enterprise Linux (RHEL): `sudo dnf install bash-completion`
-
-Sign out and back in, or open a new shell, for completion to start working.
-
-Names come from the cluster, so completion offers them only to a user who can read the cluster credentials.
+Completion reads the install's kubeconfig, so it offers names only to a user who can read it, which is root. For anyone else, and when the cluster doesn't answer within 3 seconds, it offers nothing, and never file names.
 
 ## Troubleshooting
 
