@@ -351,7 +351,7 @@ An upgrade loads the new release's charts and container images into the cluster,
 
 ```bash
 sudo nwxctl upgrade
-sudo nwxctl upgrade --bundle-dir /etc/dspm/media/extracted
+sudo nwxctl upgrade --bundle-dir /etc/dspm/media/dspm-airgap-media-v<version>-<arch>.tar.gz
 ```
 
 Each form works on only some installs. On an air-gapped cluster, a bare `nwxctl upgrade` refuses, and `--bundle-dir` refuses a bundle that isn't newer than the installed release unless you pass `--allow-downgrade`.
@@ -363,7 +363,7 @@ Before it changes anything, it checks that the kubeconfig reaches a cluster with
 | Flag | Default | Description |
 |---|---|---|
 | `--to` | newest the constraint allows | Exact release to upgrade to, such as `{{appVersion}}`. |
-| `--bundle-dir` | none | Path to the extracted offline media of the release to upgrade to. An archive is refused with exit code `21`. Also read from `DSPM_BUNDLE_DIR`. On an air-gapped install the bundle sets the version, and a `--to` that disagrees is refused. |
+| `--bundle-dir` | none | Path to the offline media of the release to upgrade to. A connected install takes only the extracted directory and refuses an archive with exit code `21`. An air-gapped install takes the archive or the extracted directory. Also read from `DSPM_BUNDLE_DIR`. On an air-gapped install the bundle sets the version, and a `--to` that disagrees is refused. |
 | `--allow-downgrade` | `false` | Accept a release equal to or older than the installed release, for a redeploy or an intentional downgrade. |
 | `--wait` | `false` | Follow the upgrade until it finishes. |
 | `--timeout` | `30m` | How long `--wait` follows the upgrade. |

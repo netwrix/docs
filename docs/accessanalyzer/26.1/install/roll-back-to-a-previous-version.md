@@ -122,7 +122,7 @@ sudo nwxctl upgrade --bundle-dir /path/to/older-dspm-airgap-media --allow-downgr
 sudo nwxctl upgrade --bundle-dir /path/to/older-dspm-airgap-media --allow-downgrade
 ```
 
-`--bundle-dir` takes the extracted media directory. Without `--allow-downgrade`, `upgrade` refuses media that's the same as or older than the installed version and changes nothing. The command, including `--dry-run`, also requires automated sync to be on. If a previous rollback left it off, run `sudo nwxctl component resume netwrix` first.
+`--bundle-dir` takes the archive or the extracted media directory. Without `--allow-downgrade`, `upgrade` refuses media that's the same as or older than the installed version and changes nothing. The command, including `--dry-run`, also requires automated sync to be on. If a previous rollback left it off, run `sudo nwxctl component resume netwrix` first.
 
 `upgrade` doesn't downgrade k3s or the offline package manager. If the media ships different versions, it prints a warning and keeps the installed ones.
 

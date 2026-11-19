@@ -81,7 +81,7 @@ An install on a release earlier than 1.2.0 can upgrade to 1.2.0, or to any later
 | Install | Run |
 |---|---|
 | **Connected** | `sudo nwxctl upgrade` |
-| **Air-gapped** | `sudo nwxctl upgrade --bundle-dir <path-to-extracted-media>`, after you [download the new release](#download-the-new-release) |
+| **Air-gapped** | `sudo nwxctl upgrade --bundle-dir <path-to-archive>`, after you [download the new release](#download-the-new-release) |
 | **Registry** | Not supported by `nwxctl`. See the [Registry install](#upgrade) tab. |
 
 These commands upgrade to the newest release the install's version constraint allows. To upgrade to a specific release, add `--to <version>` to the connected command.
@@ -116,7 +116,7 @@ Find your situation in the table and run its command on the server. Every comman
 | Upgrade a connected install to the newest release the constraint allows | `sudo nwxctl upgrade` |
 | Upgrade a connected install to a specific release | `sudo nwxctl upgrade --to <version>` |
 | Upgrade a connected install from media you copied to the server | `sudo nwxctl upgrade --bundle-dir <path-to-extracted-media>` |
-| Upgrade an air-gapped install | `sudo nwxctl upgrade --bundle-dir <path-to-extracted-media>` |
+| Upgrade an air-gapped install | `sudo nwxctl upgrade --bundle-dir <path-to-archive>` |
 | Connect an air-gapped install | `sudo nwxctl connect --yes --license-key "$LICENSE_KEY"` |
 | Connect an air-gapped install and upgrade it | Run `nwxctl connect`, then `nwxctl upgrade --to <version>` as a second command |
 | Redeploy the installed release, or downgrade | Add `--allow-downgrade` to the upgrade command, or run `nwxctl downgrade`. On a connected install, a downgrade stops the install from following its release constraint. See [Roll back an upgrade](#roll-back-an-upgrade). |
@@ -202,13 +202,15 @@ The host binary refreshes itself from the cluster once the upgrade is done.
 
 `nwxctl upgrade` uses the license key the install already holds. It refuses `--license-key`, because a key on the command line is visible in the process list. `nwxctl license show` prints the stored key, masked.
 
-To upgrade a connected install from media you already copied to the server, extract the archive and pass the extracted directory:
+To upgrade a connected install from media you already copied to the server, extract the archive and pass the extracted directory. A connected install inspects the media before it upgrades, which works only on an extracted directory, so it refuses the archive with exit code `21` and `is a file; give the extracted bundle directory`:
 
 ```bash
+sudo mkdir -p /etc/dspm/media/extracted
+sudo tar -xzf /etc/dspm/media/dspm-airgap-media-v<version>-<arch>.tar.gz -C /etc/dspm/media/extracted
 sudo nwxctl upgrade --bundle-dir /etc/dspm/media/extracted
 ```
 
-The install stays connected afterwards. See [Download the new release](#download-the-new-release) for how to get the archive and [Run the upgrade](#run-the-upgrade) for how to extract it.
+The install stays connected afterwards. See [Download the new release](#download-the-new-release) for how to get the archive.
 
 ### What an upgrade does
 
@@ -249,7 +251,7 @@ Before it changes anything, the command checks that the server runs from offline
      "https://raw.pkg.keygen.sh/v1/accounts/netwrix/artifacts/dspm-airgap-media-v${VERSION}-${ARCH}.tar.gz?auth=license:${LICENSE_KEY}&channel=stable"
    ```
 
-   Keep its name as downloaded. An install reads the archive as it is, and the upgrade in [Run the upgrade](#run-the-upgrade) takes a copy you extract. If the server has no network access, run these commands on a connected machine with the same architecture, then copy the archive to the server with `scp` or removable media, along with the installer. Keep the `channel=stable` parameter. Without it, the registry can return a pre-release build.
+   Keep its name as downloaded. An install and an air-gapped upgrade read the archive as it is. If the server has no network access, run these commands on a connected machine with the same architecture, then copy the archive to the server with `scp` or removable media, along with the installer. Keep the `channel=stable` parameter. Without it, the registry can return a pre-release build.
 
 3. Confirm the archive downloaded completely.
 
@@ -261,7 +263,7 @@ Before it changes anything, the command checks that the server runs from offline
 
 ### Run the upgrade
 
-1. Extract the archive into an empty directory and check it. `nwxctl upgrade --bundle-dir` takes the extracted directory, not the archive, and exits with code `21` and `is a file; give the extracted bundle directory` when you pass the archive.
+1. Optionally, check the media first. `nwxctl media verify` takes only an extracted directory, so extract a copy of the archive into an empty directory. The upgrade itself takes the archive as it is.
 
    ```bash
    sudo mkdir -p /etc/dspm/media/extracted
@@ -272,7 +274,7 @@ Before it changes anything, the command checks that the server runs from offline
 2. Preview the upgrade. `--dry-run` validates the media and the preconditions and prints the planned changes without touching the cluster. It stops with the same refusals as the upgrade: exit code `2` when the media is the version already installed, which `--allow-downgrade` lifts, and exit code `16` when automated sync is off.
 
    ```bash
-   sudo nwxctl upgrade --bundle-dir /etc/dspm/media/extracted --dry-run
+   sudo nwxctl upgrade --bundle-dir /etc/dspm/media/dspm-airgap-media-v<version>-<arch>.tar.gz --dry-run
    ```
 
    The summary shows the installed version, the version in the media, and the k3s, offline package manager, and ArgoCD versions on each side. Fix anything it reports before you continue.
@@ -280,14 +282,14 @@ Before it changes anything, the command checks that the server runs from offline
 3. Run the upgrade.
 
    ```bash
-   sudo nwxctl upgrade --bundle-dir /etc/dspm/media/extracted
+   sudo nwxctl upgrade --bundle-dir /etc/dspm/media/dspm-airgap-media-v<version>-<arch>.tar.gz
    ```
 
    The command loads the chart snapshot and container images into the cluster, applies the bundled ArgoCD manifest, and re-seeds the registry pull secret into every application namespace. It then re-pins the `netwrix` app to the new version and records the previous version in the `dspm.netwrix.com/previous-target-revision` annotation. Finally, it waits for every application to become Synced and Healthy. Add `--wait` to follow the upgrade to the end. The wait defaults to 30 minutes. Pass `--timeout` with a duration such as `45m` to change it.
 
    Exit code `0` means the cluster runs the new release and every application is healthy. For any other code, see [Upgrade exit codes](#upgrade-exit-codes).
 
-`--bundle-dir` takes the extracted media directory. `nwxctl media verify <directory>` checks one before you use it. `--allow-downgrade` lifts the "newer version" check for an intentional redeploy of the same version or a downgrade. `--kubeconfig` and `--argocd-namespace` override the defaults if you installed with non-default values. See [The `upgrade` command](installer-reference.md#the-upgrade-command) for every flag.
+On an air-gapped install, `--bundle-dir` takes the archive or an extracted directory. An archive is unpacked into the media directory first, as for an install, and the unpacked copy is removed after a healthy upgrade. `nwxctl media verify <directory>` checks an extracted directory before you use it. `--allow-downgrade` lifts the "newer version" check for an intentional redeploy of the same version or a downgrade. `--kubeconfig` and `--argocd-namespace` override the defaults if you installed with non-default values. See [The `upgrade` command](installer-reference.md#the-upgrade-command) for every flag.
 
 While `sudo nwxctl upgrade --bundle-dir` deploys the release in one session, which turns automated sync off for that part and back on when it's done, or after it stopped before turning sync back on, `nwxctl upgrade-status` in another session shows the state `Held`:
 
@@ -353,7 +355,7 @@ A rollback follows database schema changes only where the release allows it, so 
 | `10` | The install isn't reachable: the Kubernetes API is down, or `--kubeconfig` is wrong. | Run `systemctl status k3s-dspm`. Host commands such as `nwxctl preflight` still work. |
 | `16` | Automated sync is off for `netwrix`, so the upgrade would never apply. Also the exit code for a registry install, which `nwxctl upgrade` refuses. | On a connected install, run `sudo nwxctl auto-update on`. On an air-gapped install, run `sudo nwxctl component resume netwrix`. |
 | `20` | No release matches, or the release has no media for this architecture. | Check the release number. |
-| `21` | The media was rejected: it's missing, is an archive instead of an extracted directory, has a bad signature, or is for another architecture. | Run `nwxctl media verify <directory>` and read what it reports. |
+| `21` | The media was rejected: it's missing, is an archive passed to a connected install, has a bad signature, or is for another architecture. | Run `nwxctl media verify <directory>` and read what it reports. |
 | `40` | The command timed out waiting. | Run `sudo nwxctl upgrade-status --wait` or `sudo nwxctl status --wait` to keep waiting, or [roll back](#roll-back-an-upgrade). |
 | `60` | The upgrade is held. | Read the `Held:` reason in `nwxctl upgrade-status`. If it says a host upgrade paused automated sync, wait for it if it's still running, and don't resume sync while it runs. If it was interrupted, run `sudo nwxctl upgrade --bundle-dir <path>` again. If it ended without restoring sync, run `sudo nwxctl component resume netwrix`. |
 | `130` | You interrupted the command with Ctrl+C. | Run the same command again. |
