@@ -396,13 +396,13 @@ sudo nwxctl upgrade-status
 
 The output shows the steps and a state: `Idle`, `Running`, `Held`, `Succeeded`, or `Failed`. A held upgrade names the reason and the command that fixes it. Add `--wait` to follow a running upgrade and exit with its code, or `-o json` for `from`, `to`, `startedAgo`, `state`, `held`, and `steps`.
 
-On an air-gapped install, while `sudo nwxctl upgrade --bundle-dir <path>` runs in another session, or after it was interrupted, the state is `Held` with this reason:
+On an air-gapped install, while `sudo nwxctl upgrade --bundle-dir <path>` deploys the release in another session, which turns automated sync off for that part and back on when it's done, or after it stopped before turning sync back on, the state is `Held` with this reason:
 
 ```text
-Held:  a host upgrade paused automated sync for netwrix and has not finished   Next: wait for it; if it was interrupted, run it again: sudo nwxctl upgrade --bundle-dir DIR
+Held:  a host upgrade paused automated sync for netwrix and has not turned it back on   Next: wait for it if it is still running; if it stopped, run it again: sudo nwxctl upgrade --bundle-dir DIR; if it ended without restoring sync, run: sudo nwxctl component resume netwrix
 ```
 
-`--wait` then exits with code `60`. Wait for the upgrade, or run it again if it was interrupted. Don't resume automated sync while it runs.
+`--wait` then exits with code `60`. If the upgrade is still running, wait for it, and don't resume automated sync while it runs. If it was interrupted, run it again. If it ended with `Automated sync on the root Application could not be restored. Restore it with: sudo nwxctl component resume netwrix`, run that command.
 
 ## The `agent install` Command
 

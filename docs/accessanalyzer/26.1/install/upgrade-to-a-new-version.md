@@ -279,14 +279,14 @@ Before it changes anything, the command checks that the server runs from offline
 
 `--bundle-dir` takes the archive directly. An extracted media directory also works, and `nwxctl media verify <directory>` checks one before you use it. `--allow-downgrade` lifts the "newer version" check for an intentional redeploy of the same version or a downgrade. `--kubeconfig` and `--argocd-namespace` override the defaults if you installed with non-default values. See [The `upgrade` command](installer-reference.md#the-upgrade-command) for every flag.
 
-While `sudo nwxctl upgrade --bundle-dir` runs in one session, or after it was interrupted, `nwxctl upgrade-status` in another session shows the state `Held`:
+While `sudo nwxctl upgrade --bundle-dir` deploys the release in one session, which turns automated sync off for that part and back on when it's done, or after it stopped before turning sync back on, `nwxctl upgrade-status` in another session shows the state `Held`:
 
 ```text
 State: Held
-Held:  a host upgrade paused automated sync for netwrix and has not finished   Next: wait for it; if it was interrupted, run it again: sudo nwxctl upgrade --bundle-dir DIR
+Held:  a host upgrade paused automated sync for netwrix and has not turned it back on   Next: wait for it if it is still running; if it stopped, run it again: sudo nwxctl upgrade --bundle-dir DIR; if it ended without restoring sync, run: sudo nwxctl component resume netwrix
 ```
 
-`nwxctl upgrade-status --wait` exits with code `60` in that state. The rows `upgrade-status` shows are then the last recorded upgrade, because the host records its result only when the upgrade finishes. Wait for the upgrade, or run it again if it was interrupted. Don't resume automated sync while the upgrade runs.
+`nwxctl upgrade-status --wait` exits with code `60` in that state. The rows `upgrade-status` shows are then the last recorded upgrade, because the host records its result only when the upgrade finishes. If the upgrade is still running, wait for it, and don't resume automated sync while it runs. If it was interrupted, run it again. If it ended with the message `Automated sync on the root Application could not be restored. Restore it with: sudo nwxctl component resume netwrix`, run that command.
 
 A host that later gains internet access can [connect the air-gapped install](convert-or-connect-an-install.md#connect-an-air-gapped-install) to upgrade like a connected install.
 
@@ -345,7 +345,7 @@ A rollback follows database schema changes only where the release allows it, so 
 | `20` | No release matches, or the release has no media for this architecture. | Check the release number. |
 | `21` | The media was rejected: it's missing, has a bad signature, or is for another architecture. | Run `nwxctl media verify <directory>` and read what it reports. |
 | `40` | The command timed out waiting. | Run `sudo nwxctl upgrade-status --wait` or `sudo nwxctl status --wait` to keep waiting, or [roll back](#roll-back-an-upgrade). |
-| `60` | The upgrade is held. | Read the `Held:` reason in `nwxctl upgrade-status`. If it says a host upgrade paused automated sync and hasn't finished, wait for it, or run `sudo nwxctl upgrade --bundle-dir <path>` again if it was interrupted. Don't resume sync while it runs. |
+| `60` | The upgrade is held. | Read the `Held:` reason in `nwxctl upgrade-status`. If it says a host upgrade paused automated sync, wait for it if it's still running, and don't resume sync while it runs. If it was interrupted, run `sudo nwxctl upgrade --bundle-dir <path>` again. If it ended without restoring sync, run `sudo nwxctl component resume netwrix`. |
 | `130` | You interrupted the command with Ctrl+C. | Run the same command again. |
 
 ## Troubleshooting an Upgrade
