@@ -47,7 +47,7 @@ Confirm that the host runs a current `nwxctl` before you upgrade. A server that 
    ARCH=$(uname -m | sed 's/x86_64/amd64/;s/aarch64/arm64/')
    TMP_FILE=$(mktemp)
    curl -Lf -o "$TMP_FILE" \
-     "https://raw.pkg.keygen.sh/v1/accounts/netwrix/artifacts/nwxctl-linux-$ARCH?auth=license:${LICENSE_KEY}"
+     "https://raw.pkg.keygen.sh/v1/accounts/netwrix/artifacts/nwxctl-linux-$ARCH?auth=license:${LICENSE_KEY}&channel=stable"
    sudo install -m 0755 "$TMP_FILE" "/usr/local/bin/nwxctl"
    rm -f "$TMP_FILE"
    ```
@@ -166,7 +166,7 @@ The version poller checks for new releases every 12 hours. When a newer release 
 
 Automatic updates can't upgrade an install on a release earlier than 1.2.0 to 1.2.0. [Upgrade it with the installer](#upgrade-to-120) instead.
 
-If an upgrade fails partway through deploying, the poller doesn't retry it. Fix the cause, then run `sudo nwxctl upgrade` on the host. `nwxctl auto-update` shows whether automatic updates are on, the constraint they follow, and when the poller last checked. `nwxctl auto-update off` turns them off.
+If an upgrade fails partway through deploying, the poller doesn't retry it. Fix the cause, then run `sudo nwxctl upgrade` on the host. `nwxctl auto-update` shows whether new releases install themselves and, if they don't, why, such as an install pinned to one release. It also shows whether Argo CD keeps the install matching its release (self-heal), whether the poller checks for releases and when it last checked, and the installed release. `nwxctl auto-update off` turns them off.
 
 ### Upgrade from the host
 

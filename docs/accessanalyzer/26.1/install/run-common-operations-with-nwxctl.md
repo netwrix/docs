@@ -98,9 +98,9 @@ sudo nwxctl doctor
 - That every service is ready.
 - That every persistent volume is healthy.
 - That PostgreSQL, ClickHouse, and Redis accept connections.
-- That the web application answers an HTTP probe.
+- That the web application answers an HTTPS request with a certificate that verifies, against the system's trusted roots or the install's own certificate, so a self-signed install passes. When the certificate doesn't verify, for example because it expired, the check also asks the `webapp` service and `core-api` directly and names any that don't answer.
 - How long the web TLS certificate stays valid.
-- Whether auto-update is on.
+- Whether auto-update is on, and if it's off, why, such as an install pinned to one release.
 
 The first line names the Access Analyzer version, the Kubernetes and operating system versions, and the hostname of the server, which Netwrix Support usually asks for first.
 
@@ -108,7 +108,7 @@ When a service is failing, `nwxctl doctor` ends with a `Likely cause` block that
 
 If the Kubernetes API doesn't respond, `nwxctl doctor` still checks the disk and the Kubernetes service on the host, reports the API as a problem, and points you to `systemctl status k3s-dspm`.
 
-`nwxctl doctor` only reads. It never restarts a service or changes a setting. It exits with code `1` when it finds a problem and with code `10` when the Kubernetes API isn't answering, so a script that tests for exit code `1` must accept `10` too.
+`nwxctl doctor` changes nothing. Before it checks the components, it asks Argo CD to compare each one with its release again, so the health it reports is current. It never restarts a service or changes a setting. It exits with code `1` when it finds a problem and with code `10` when the Kubernetes API isn't answering, so a script that tests for exit code `1` must accept `10` too.
 
 ## Explain Why a Service Isn't Running
 
@@ -159,7 +159,7 @@ Two other commands check the host and work when the cluster doesn't. `nwxctl hos
 
 ## Explain Argo CD Applications That Aren't Healthy
 
-Argo CD deploys Access Analyzer as a set of applications. `nwxctl` calls each one a component. When `nwxctl doctor` or `nwxctl status` shows a component that isn't `Synced` and `Healthy`, `nwxctl component list` shows which ones, and why.
+Argo CD deploys Access Analyzer as a set of applications. `nwxctl` calls each one a component. When `nwxctl doctor` or `nwxctl status` shows a component that isn't `Synced` and `Healthy`, `nwxctl component list` shows which ones, and why. It first asks Argo CD to compare every component with its release again, so a component Argo CD left `Progressing` after its pods became ready shows its real health. The line below the list names the command to run next: `nwxctl component sync <component>` for a component that's `OutOfSync`, once its cause is fixed, and `nwxctl service why` for one that's `Synced` but not `Healthy`.
 
 ```bash
 sudo nwxctl component list

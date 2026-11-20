@@ -41,7 +41,7 @@ On Red Hat Enterprise Linux (RHEL) and similar distributions, `/usr/local/bin` u
    ARCH=$(uname -m | sed 's/x86_64/amd64/;s/aarch64/arm64/')
    TMP_FILE=$(mktemp)
    curl -Lf -o "$TMP_FILE" \
-     "https://raw.pkg.keygen.sh/v1/accounts/netwrix/artifacts/nwxctl-linux-$ARCH?auth=license:${LICENSE_KEY}"
+     "https://raw.pkg.keygen.sh/v1/accounts/netwrix/artifacts/nwxctl-linux-$ARCH?auth=license:${LICENSE_KEY}&channel=stable"
    sudo install -m 0755 "$TMP_FILE" "/usr/local/bin/nwxctl"
    rm -f "$TMP_FILE"
    ```
@@ -66,7 +66,7 @@ On Red Hat Enterprise Linux (RHEL) and similar distributions, `/usr/local/bin` u
    VERSION='{{appVersion}}'  # the latest release; change it to install an earlier one
    TMP_FILE=$(mktemp)
    curl -Lf -o "$TMP_FILE" \
-     "https://raw.pkg.keygen.sh/v1/accounts/netwrix/artifacts/nwxctl-linux-$ARCH?auth=license:${LICENSE_KEY}"
+     "https://raw.pkg.keygen.sh/v1/accounts/netwrix/artifacts/nwxctl-linux-$ARCH?auth=license:${LICENSE_KEY}&channel=stable"
    sudo install -m 0755 "$TMP_FILE" "/usr/local/bin/nwxctl"
    rm -f "$TMP_FILE"
 
@@ -99,7 +99,7 @@ On Red Hat Enterprise Linux (RHEL) and similar distributions, `/usr/local/bin` u
 </Tabs>
 
 :::note
-Keep the `channel=stable` parameter on the media download. Without it, the registry returns the newest artifact across all channels, which can be a pre-release or development build instead of the latest stable release.
+Keep the `channel=stable` parameter on both downloads. Without it, the registry returns the newest artifact across all channels, which can be a pre-release or development build instead of the latest stable release.
 :::
 
 ## Copy the TLS Certificate to the Server
@@ -164,7 +164,7 @@ sudo --preserve-env=LICENSE_KEY nwxctl install --size <size>
 
 The installer:
 
-1. Checks the license key and finds the release to install. That's the newest stable release, or the newest one that matches the constraint you give with `--target-revision`, such as `1.4.*`. The installer refuses a release older than itself, because the app can't upgrade from older releases.
+1. Checks the license key and finds the release to install. That's the newest stable release, the newest one that matches the constraint you give with `--target-revision`, such as `1.4.*`, or the exact release you give it, such as `1.4.2`. The installer refuses a release older than itself, because the app can't upgrade from older releases.
 2. Downloads `dspm-airgap-media-v<version>-<arch>.tar.gz` and checks its SHA-512 checksum. An interrupted download resumes on the next run.
 3. Unpacks the media and installs from it.
 4. Deletes the media once every application is healthy, along with media from any other release in the same directory. If the install fails, the installer keeps the media, so the next run doesn't download it again.
@@ -174,6 +174,8 @@ To install from a release line other than the default `1.*`, add `--target-revis
 ```bash
 sudo --preserve-env=LICENSE_KEY nwxctl install --size <size> --target-revision <constraint>
 ```
+
+To install one release and keep the install on it, give `--target-revision` that release, such as `1.4.2`. Automatic updates don't move a pinned install: it stays on that release until you run `nwxctl upgrade --to <version>`, or `nwxctl auto-update on 1.*` to follow releases again.
 
 To preview the install without changing anything, add `--dry-run`. It prints the plan, for example `Would install Access Analyzer 1.* on dspm.corp.example.com (medium, hybrid, downloading 1.*, certificates: none). Nothing changed.`, and needs no root.
 

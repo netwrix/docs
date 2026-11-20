@@ -30,7 +30,7 @@ For example, to move an install to **small**:
 sudo nwxctl resize small
 ```
 
-The command prints one line for each step. This recording, played at four times its real speed, shows a resize to **small**. The server passes the capacity check, no volume claim is below the new size, and about four and a half minutes later every component runs the new size:
+While it works, the command prints timestamped progress lines, such as the components it's still waiting for, then one line for each step. This recording, played at four times its real speed, shows a resize to **small**. The server passes the capacity check, no volume claim is below the new size, and about four and a half minutes later every component runs the new size:
 
 ![nwxctl resize small passing the capacity check, finding no volume to grow, rolling out every component, and reporting that the size tier is now small](/images/accessanalyzer/26.1/install/nwxctl-resize-grow.webp)
 
@@ -51,7 +51,7 @@ Exit code `0` means every component runs the new size. Restart the scans you sto
 
 1. Checks the server's CPU cores and RAM against the new size. It counts only server nodes that are Ready, not cordoned, and carry no `NoSchedule` or `NoExecute` taint. [Agent](../configuration/agents/index.md) nodes don't count. If the server lacks either, the command names the shortfall and stops without changing anything.
 2. Checks every volume claim. When a volume has to grow, takes a backup first, then grows the claims the storage can grow. See [What Happens to the Volumes](#what-happens-to-the-volumes).
-3. Records the new size and syncs `netwrix`, then waits until every component runs the new size. The wait lasts up to 20 minutes.
+3. Records the new size and syncs `netwrix`, then waits until every component runs the new size, printing the components it's still waiting for. The wait lasts up to 20 minutes.
 4. Applies the kubelet CPU and memory reservation for the new size on the host. The reservation restarts k3s; the pods keep running.
 
 If the server is too small for the new size, the command stops at the first step and changes nothing. In this example, a server with 14 CPU cores and 29.4 GB of RAM refuses the **enterprise** size. It skips the agent node, prints each shortfall, and exits with code `1`:

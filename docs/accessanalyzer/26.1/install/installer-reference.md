@@ -72,7 +72,7 @@ These flags work on every command.
 | `--issuer-mode` (alias `--cert-manager-issuer-mode`) | `CERT_MANAGER_ISSUER_MODE` | `none` | Hand issuance and renewal of the `dspm-tls` certificate to cert-manager instead of managing it yourself: `none`, `selfsigned`, `adcs`, or `acme`. Don't combine it with a certificate flag. See [Automatic TLS Certificates](automatic-tls-certificates.md) for the `acme` mode. The installer saves this to `/etc/dspm/installer.yaml`, so later runs keep the mode — see [Configuration File](#configuration-file). |
 | `--connector-proxy` | `DSPM_CONNECTOR_PROXIES` (a comma-separated list of `NAME=URL`) | none | Route a connector through an HTTP proxy, as `NAME=URL`. `NAME` is `active-directory`, `entra-id`, `file-server`, or `sharepoint`. Repeat the flag for more connectors. Change proxies later with `nwxctl proxy set`. |
 | `--size` | `SIZE` | `medium` | Deployment size: `small`, `medium`, `large`, or `enterprise`. Case-insensitive. See [Size](../requirements/index.md#size) for the CPU, RAM, and disk each size requires. A re-run on an existing install never shrinks it. Without `--size`, `SIZE`, or a `size:` key in `/etc/dspm/installer.yaml`, the re-run keeps the installed size, and a smaller size exits with code `1`. To grow an install, pass a larger `--size`, or run `nwxctl resize`, which also grows the volume claims. See [Change the deployment size](change-the-deployment-size.md). |
-| `--target-revision` | `TARGET_REVISION` | `1.*` | The releases the version poller follows afterwards, as a constraint such as `1.*` or `1.4.*`, not an exact version. The default installs the latest 1.x release. |
+| `--target-revision` | `TARGET_REVISION` | `1.*` | The releases the version poller follows afterwards, as a constraint such as `1.*` or `1.4.*`, or one exact release such as `1.4.2`, which pins the install to it: automatic updates don't move it until `nwxctl upgrade --to <version>` or `nwxctl auto-update on 1.*`. The default installs the latest 1.x release. |
 | `--progress` | `DSPM_PROGRESS` | `auto` | Download progress style: `auto`, `bar`, `ascii`, or `lines`. Also applies to `upgrade`. See [Download progress](run-the-installer.md#download-progress). |
 | `--storage-dir` | `DSPM_STORAGE_DIR` | `/var/lib` | Directory holding everything the Kubernetes platform writes: container image layers, the server datastore, and every persistent volume. Set it at install time only. It also moves the install media to `<dir>/dspm/media`. See [Storage Location](#storage-location) and [Install media](../requirements/index.md#install-media). |
 | `--postgres-data-dir` | `POSTGRES_DATA_DIR` | none | Custom directory for the application database's data. |
@@ -184,7 +184,7 @@ The installer rejects bad values before it changes anything on the server.
 
 The installer keeps its answers in `/etc/dspm/installer.yaml`. `--config` names another file. It writes the file itself: after every confirmed prompt in an interactive run, or once after license validation in a flag-driven run. On the first save it prints `Progress saved to /etc/dspm/installer.yaml — future runs will pre-fill these values.` A later run reads the file and asks only for what's still missing, so a canceled install resumes where it stopped.
 
-Keys are the flag names. The installer writes `license-key`, `hostname`, `first-admin-email`, `first-admin-name`, `tls-cert`, `tls-key`, `ca-bundle`, and `cert-manager-issuer-mode`, plus `target-revision` when you pin a constraint other than `1.*`, `storage-dir` when you set one other than `/var/lib`, and `connector-proxies`, which maps each connector to its proxy URL. It keeps any keys you add, and never saves operational flags such as `--accept-warnings`, `--yes`, `--dry-run`, and `--skip-preflight`. You can also write the file by hand before the first run.
+Keys are the flag names. The installer writes `license-key`, `hostname`, `first-admin-email`, `first-admin-name`, `tls-cert`, `tls-key`, `ca-bundle`, and `cert-manager-issuer-mode`, plus `target-revision` when it's anything other than `1.*`, `storage-dir` when you set one other than `/var/lib`, and `connector-proxies`, which maps each connector to its proxy URL. It keeps any keys you add, and never saves operational flags such as `--accept-warnings`, `--yes`, `--dry-run`, and `--skip-preflight`. You can also write the file by hand before the first run.
 
 ```yaml title="/etc/dspm/installer.yaml"
 license-key: XXXX-XXXX-XXXX-XXXX-XXXX-V3
@@ -198,7 +198,7 @@ ca-bundle: /etc/dspm/ca-bundle.pem
 
 The file holds the license key, so the installer creates it owned by root with mode `0600` inside a `0755` directory. A later run without `sudo` can't read it; the error ends with `re-run with sudo, or remove the file`. If `/etc/dspm/installer.yaml` doesn't exist, the installer also looks for `~/.dspm/installer.yaml`. `--dry-run` never writes the file.
 
-`nwxctl config show` prints the file with the license key hidden. `nwxctl config edit --set <key>=<value>` changes keys without an editor. The keys it accepts are `size`, `hostname`, `target-revision`, `issuer-mode`, and `connector-proxies.<name>`. `target-revision` and the proxies apply at once. `size`, `hostname`, and `issuer-mode` print the command to run, such as `nwxctl resize large`. Add `--dry-run` to preview the change.
+`nwxctl config show` prints the file with the license key hidden. `nwxctl config edit --set <key>=<value>` changes keys without an editor. The keys it accepts are `size`, `hostname`, `target-revision`, `issuer-mode`, and `connector-proxies.<name>`. `target-revision` takes a constraint such as `1.*`, as `nwxctl auto-update on` does, not an exact release. It and the proxies apply at once. `size`, `hostname`, and `issuer-mode` print the command to run, such as `nwxctl resize large`. Add `--dry-run` to preview the change.
 
 When the file supplies every required value and the installer runs in a terminal, it shows the review screen and asks **Install?** before it starts. Declining the review exits with code `1` and `error: installation cancelled: review declined`, and the answers file stays. Pass `--yes` to skip the question.
 
@@ -443,7 +443,7 @@ Before it changes the host, `nwxctl agent install` stops if the host runs the Ac
 | 10 | The server isn't reachable on TCP 6443. |
 | 30 | Preflight failed. |
 
-The other `agent` commands manage the node after it joins. `sudo nwxctl agent upgrade` moves the agent's k3s to the server's version, `sudo nwxctl agent refresh` renews its credentials, and `sudo nwxctl agent uninstall` removes it from the host. On the server, `nwxctl agent list` and `nwxctl agent status` show the nodes and their health, and `nwxctl agent stage-kit` stages the agent kit when the server serves none.
+The other `agent` commands manage the node after it joins. `sudo nwxctl agent upgrade` moves the agent's k3s to the server's version, `sudo nwxctl agent refresh` renews its credentials, and `sudo nwxctl agent uninstall` removes it from the host. On the server, `nwxctl agent list` and `nwxctl agent status` show the nodes and their health, and `nwxctl agent stage-kit` stages the agent kit when the server serves none. When the server already serves a kit for its own k3s version with every file intact, `stage-kit` says so and changes nothing, so it needs `--bundle-dir` or `--download` only when no current kit is served. `--force` stages the kit again anyway.
 
 ## The `cert update` Command
 
@@ -535,6 +535,7 @@ A later release removes the old names, so move scripts to `nwxctl` now. The old 
 | `dspm-installer --cert-manager-issuer-mode acme` | `nwxctl install --issuer-mode acme`, later `nwxctl cert issuer set` |
 | `dspm-installer --connector-proxy <name>=<url>` | The same flag on `nwxctl install`, later `nwxctl proxy set` |
 | `dspm-installer --target-revision 1.4.*` | `nwxctl install --target-revision 1.4.*`, later `nwxctl auto-update on 1.4.*` |
+| `dspm-installer --target-revision 1.4.2` | `nwxctl install --target-revision 1.4.2` |
 | `dspm-installer --use-mirrored-images` | Refused: registry mode was removed |
 | `dspm-installer --version` | `nwxctl version` |
 | `dspm-installer wait-for-apps` | `nwxctl status --wait` |
