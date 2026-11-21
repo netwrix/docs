@@ -100,7 +100,7 @@ sudo nwxctl doctor
 - That PostgreSQL, ClickHouse, and Redis accept connections.
 - That the web application answers an HTTPS request with a certificate that verifies, against the system's trusted roots or the install's own certificate, so a self-signed install passes. When the certificate doesn't verify, for example because it expired, the check also asks the `webapp` service and `core-api` directly and names any that don't answer.
 - How long the web TLS certificate stays valid.
-- Whether auto-update is on, and if it's off, why, such as an install pinned to one release.
+- Whether auto-update is on, and if it's off, why, such as an install pinned to one release or a version poller that's missing or suspended.
 
 The first line names the Access Analyzer version, the Kubernetes and operating system versions, and the hostname of the server, which Netwrix Support usually asks for first.
 

@@ -30,7 +30,7 @@ For example, to move an install to **small**:
 sudo nwxctl resize small
 ```
 
-While it works, the command prints timestamped progress lines, such as the components it's still waiting for, then one line for each step. This recording, played at four times its real speed, shows a resize to **small**. The server passes the capacity check, no volume claim is below the new size, and about four and a half minutes later every component runs the new size:
+While it works, the command prints timestamped progress lines, such as the components it's still waiting for, then one line for each step. This recording, played at four times its real speed, shows a resize to **small**. The server passes the capacity check, no volume claim is below the new size, and about four minutes later every component runs the new size:
 
 ![nwxctl resize small passing the capacity check, finding no volume to grow, rolling out every component, and reporting that the size tier is now small](/images/accessanalyzer/26.1/install/nwxctl-resize-grow.webp)
 
