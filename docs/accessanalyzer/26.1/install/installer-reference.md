@@ -443,7 +443,7 @@ Before it changes the host, `nwxctl agent install` stops if the host runs the Ac
 | 10 | The server isn't reachable on TCP 6443. |
 | 30 | Preflight failed. |
 
-The other `agent` commands manage the node after it joins. `sudo nwxctl agent upgrade` moves the agent's k3s to the server's version, `sudo nwxctl agent refresh` renews its credentials, and `sudo nwxctl agent uninstall` removes it from the host. On the server, `nwxctl agent list` and `nwxctl agent status` show the nodes and their health, and `nwxctl agent stage-kit` stages the agent kit when the server serves none. When the server already serves a kit for its own k3s version with every file intact, `stage-kit` says so and changes nothing, so it needs `--bundle-dir` or `--download` only when no current kit is served. `--force` stages the kit again anyway.
+The other `agent` commands manage the node after it joins. `sudo nwxctl agent upgrade` moves the agent's k3s to the server's version, `sudo nwxctl agent refresh` renews its credentials, and `sudo nwxctl agent uninstall` removes it from the host. On the server, `nwxctl agent list` and `nwxctl agent status` show the nodes and their health, with each agent under the name the web app gives it and the Kubernetes node it runs on. The server shows as `server`, and it counts as an agent when it hosts the Default Agent. `nwxctl agent stage-kit` stages the agent kit when the server serves none. When the server already serves a kit for its own k3s version with every file intact, `stage-kit` says so and changes nothing, so it needs `--bundle-dir` or `--download` only when no current kit is served. `--force` stages the kit again anyway.
 
 ## The `cert update` Command
 
