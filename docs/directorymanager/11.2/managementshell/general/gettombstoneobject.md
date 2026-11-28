@@ -144,7 +144,7 @@ Specifies the separator for the values of multivalued attributes.
 
 ```yaml
 Type: System.String
-DefaultValue: ';'
+DefaultValue: ''
 SupportsWildcards: false
 Aliases: []
 ParameterSets:

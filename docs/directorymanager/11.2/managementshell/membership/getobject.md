@@ -143,7 +143,7 @@ Specifies the text that separates the values when you use ExportMultiValued. The
 
 ```yaml
 Type: System.String
-DefaultValue: ';'
+DefaultValue: ''
 SupportsWildcards: false
 Aliases: []
 ParameterSets:

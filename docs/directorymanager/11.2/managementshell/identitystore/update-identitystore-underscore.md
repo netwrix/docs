@@ -119,7 +119,7 @@ A separator string for exported values. This cmdlet doesn't use it.
 
 ```yaml
 Type: System.String
-DefaultValue: ';'
+DefaultValue: ''
 SupportsWildcards: false
 Aliases: []
 ParameterSets:
@@ -206,7 +206,7 @@ A maximum number of items. This cmdlet doesn't use it.
 
 ```yaml
 Type: System.Int32
-DefaultValue: '1000'
+DefaultValue: ''
 SupportsWildcards: false
 Aliases:
 - maximumItemsToDisplay

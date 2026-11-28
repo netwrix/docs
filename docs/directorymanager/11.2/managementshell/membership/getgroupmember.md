@@ -144,7 +144,7 @@ Specifies the text that separates the values when you use ExportMultiValued. The
 
 ```yaml
 Type: System.String
-DefaultValue: ';'
+DefaultValue: ''
 SupportsWildcards: false
 Aliases: []
 ParameterSets:
@@ -230,7 +230,7 @@ Specifies the maximum number of items to return.
 
 ```yaml
 Type: System.Int32
-DefaultValue: '1000'
+DefaultValue: ''
 SupportsWildcards: false
 Aliases:
 - maximumItemsToDisplay
@@ -316,7 +316,7 @@ Specifies the search scope for the containers in SearchContainer. Use 1 to searc
 
 ```yaml
 Type: System.String[]
-DefaultValue: '2'
+DefaultValue: ''
 SupportsWildcards: false
 Aliases: []
 ParameterSets:
