@@ -3,7 +3,7 @@ title: "Directory Manager Management Shell Overview and Access"
 description: "Learn what Directory Manager Management Shell does, then connect to an identity store and set up remote access to run its PowerShell cmdlets."
 keywords:
   - Directory Manager Management Shell
-  - PowerShell Core
+  - PowerShell 7
   - enable-psremoting
   - remote access
   - identity store connection
@@ -14,11 +14,11 @@ sidebar_position: 110
 
 Directory Manager Management Shell is a command-line interface for managing objects like users, contacts, mailboxes, groups, smart groups, and dynasties. It also performs other administrative tasks in Active Directory and Microsoft Entra ID-based identity stores.
 
-Built with PowerShell Core technology, it lets you perform many of the tasks you can perform with Directory Manager, and tasks that the console doesn't support.
+Built on PowerShell 7, it lets you perform many of the tasks you can perform with Directory Manager, and tasks that the console doesn't support.
 
 This documentation is a reference for the Directory Manager PowerShell cmdlets. It details their function, syntax, and parameters. It also gives ready-to-use examples that you can modify and test in your own environment.
 
-The documentation is for advanced users who know the Windows Command prompt and PowerShell Core.
+The documentation is for advanced users who know the Windows Command prompt and PowerShell.
 
 ## Identity store-based model
 

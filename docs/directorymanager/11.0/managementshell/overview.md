@@ -3,7 +3,7 @@ title: "GroupID Management Shell Overview and Access"
 description: "Learn what GroupID Management Shell does, then connect to an identity store and set up remote access to run its PowerShell cmdlets."
 keywords:
   - GroupID Management Shell
-  - PowerShell Core
+  - PowerShell 7
   - enable-psremoting
   - remote access
   - identity store connection
@@ -16,7 +16,7 @@ GroupID Management Shell is a command-line interface for managing objects like u
 contacts, mailboxes, groups, smart groups, and dynasties, and for performing other administrative
 tasks in Active Directory and Microsoft Entra ID-based identity stores.
 
-Built with PowerShell Core technology, GroupID Management Shell lets you perform many of
+Built on PowerShell 7, GroupID Management Shell lets you perform many of
 the tasks you can perform with GroupID, as well as tasks that the console doesn't support.
 
 This documentation is a reference for the GroupID PowerShell commands. It provides detail
@@ -24,7 +24,7 @@ on their function, syntax, and parameters, and gives ready-to-use examples that 
 test in your own environment.
 
 The documentation is intended for advanced users familiar with the use of the Windows Command prompt
-and PowerShell Core.
+and PowerShell.
 
 ## Identity Store-based Model
 
