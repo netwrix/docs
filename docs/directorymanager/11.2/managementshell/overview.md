@@ -43,8 +43,6 @@ To access Management Shell:
 
 2. If the sign-in window asks you to select an identity store, select the one to connect to.
 
-   ![Directory Manager Authenticate page with the identity store selection list](/images/directorymanager/11.2/managementshell/login.webp)
-
    :::note
    If your required identity store isn't listed, contact the Directory Manager administrator.
    :::
