@@ -63,6 +63,8 @@ The Management Shell window appears and displays information about the connected
 
 You can now run Directory Manager Management Shell cmdlets.
 
+Before you write a script, see [Before you script with the Management Shell](/docs/directorymanager/11.2/managementshell/beforeyouscript.md).
+
 ## Connect Directory Manager Management Shell remotely
 
 To enable remoting on a Directory Manager machine, the remote machine must have one of the following operating systems:
