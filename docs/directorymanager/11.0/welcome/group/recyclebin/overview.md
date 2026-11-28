@@ -19,8 +19,8 @@ The GroupID portal handles group deletion as either physical or logical.
 Physically deleted groups have Tombstone as type. Physical group deletion refers to manually
 deleting groups using the **Delete** option on the **Actions** menu or shortcut menu. GroupID
 moves a physically deleted group to the Recycle Bin while stripping it of most of its properties.
-You can delete or restore a group from the Recycle Bin. The restoration process not only restores
-the group to its original container, but it also reinstates the home container for the group, if
+You can delete or restore a group from the Recycle Bin. The restoration process restores
+the group to its original container and reinstates the home container for the group, if
 deleted.
 
 When restored, a physically deleted group is restored with limited attributes; its membership isn't
@@ -40,8 +40,8 @@ settings.
 
 Upon deletion, logically deleted groups are moved to the Recycle Bin, with all their attributes
 intact. As a result, a logically deleted group, when restored, returns to the state it had at the
-time of deletion. The restoration process not only restores the group to the container from where it
-was deleted, but it also reinstates the home container for the group, if deleted.
+time of deletion. The restoration process restores the group to the container from where it
+was deleted and reinstates the home container for the group, if deleted.
 
 You can also manually delete a logically deleted group in the Recycle Bin, making it physically
 deleted. Select the required group and select **Delete** on the shortcut menu.
