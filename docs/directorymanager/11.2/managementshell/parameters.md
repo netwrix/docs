@@ -63,10 +63,32 @@ Get-Group -Identity $groupDn -Resolved | Select-Object -Property AdditionalOwner
 
 ## Passwords
 
+### Use a PSCredential object for a sign-in
+
+Some cmdlets accept the user name and password of an account either as text or as one PSCredential object. Use the PSCredential object. `Get-Credential` prompts for the user name and password and returns this object, so the password isn't part of your command or script.
+
+| Cmdlet | Parameter | Account that the parameter specifies |
+|---|---|---|
+| `Get-AvailableMessagingServers` | Credential | The provider account |
+| `New-IdentityStore` | Credential | The service account of the identity store |
+| `Set-IdentityStore` | Credential | The service account of the identity store, which the command saves |
+| `Set-MessagingServer` | Credential | The messaging system account |
+| `New-Schedule` | Credentials | The account for the schedule |
+| `Set-Schedule` | Credentials | A new account for the schedule |
+
+In this table, the parameter doesn't run the command as another account. This example changes the account of a schedule:
+
+```powershell
+$scheduleCredential = Get-Credential -Message "Account for the schedule"
+Set-Schedule -ScheduleName "Weekly group update" -Credentials $scheduleCredential
+```
+
+For how to check the result, see [Check results](/docs/directorymanager/11.2/managementshell/beforeyouscript.md#check-results).
+
+### Provide a password as text
+
 Some parameters, such as the Password parameter of `New-User`, take a password as a text string. Don't put a password in a script or save it in a script file. Prompt for it when the script runs, or read it from a secure store that your organization approves. This example prompts for a password and keeps it in a variable for the current session:
 
 ```powershell
 $accountPassword = (Get-Credential -UserName "NewAccount" -Message "Enter the password for the new account").GetNetworkCredential().Password
 ```
-
-For parameters that accept a PSCredential object, such as Credential, pass the object that `Get-Credential` returns.
