@@ -26,8 +26,8 @@ Use the NDM11-ADV-2025-014 utility to do the following:
 
 The NDM11-ADV-2025-014 utility adds an IIS IP security rule to prevent remote access to internal Directory Manager services. The utility does the following:
 
-- Defines 127.0.0.1, ::1, and the host's primary public address as an IIS IP security rule.
-- Detects whether DHCP provides the primary public address and warns that dynamically assigned addresses may cause operational problems. Use a DHCP reservation or a statically configured IP address for the Directory Manager server.
+- Adds 127.0.0.1, ::1, and the IPv4 addresses of the server's network adapters to an IIS IP security rule.
+- Warns you if the server uses DHCP, and waits for you to press Enter before it continues. Dynamically assigned addresses may cause operational problems, so use a DHCP reservation or a statically configured IP address for the Directory Manager server.
 - Supports adding addresses for remote Directory Manager servers.
 - Applies the IP rule to the following services and virtual directories:
 
@@ -40,14 +40,20 @@ To restrict Directory Manager service access to specific IP addresses:
 
 1. On the Directory Manager server, run the `NDM11-ADV-2025-014-Utility.exe` utility from the command line as an administrator. The utility provides the following options:
 
-   - `AddIpSecurity` — Enables the IIS IP Security feature on the Directory Manager server
+   - `AddIpSecurity` — Enables the IIS IP Security feature on the Directory Manager server and sets the IP security rules
    - `GenerateSecurePassword` — Generates a secure password for the `GROUPID` user account
-   - `--help` — Displays details about a specific command
+   - `--help` — Displays the help and version options
    - `version` — Displays the NDM11-ADV-2025-014-Utility version
 
-2. Run the `NDM11-ADV-2025-014-Utility.exe AddIpSecurity` cmdlet. The cmdlet enables the IIS IP Security feature in Directory Manager and asks whether any machine other than the local one accesses `GroupIDDataService`. If one does, enter the IP address of that machine and press Enter.
+2. Run the `NDM11-ADV-2025-014-Utility.exe AddIpSecurity` command. If the server uses DHCP, read the warning, and then press Enter. The utility enables the IIS IP Security feature, and then prompts you for the allowed IP addresses. It adds the addresses of this server automatically.
+
+3. Enter the IP address of each other machine that must access Directory Manager services, and then press Enter. If no other machine needs access, press Enter without entering an address.
 
    For multiple machines, separate the IP addresses with commas and no spaces.
+
+   :::warning
+   Each time you run `AddIpSecurity`, it replaces the existing list of allowed IP addresses. Enter every other machine that needs access, including machines that you added earlier. An address that you don't enter again is removed from the list.
+   :::
 
    ![Command prompt showing the AddIpSecurity prompt for additional IP addresses](/images/directorymanager/11.1/install/iprestrict.webp)
 
@@ -55,14 +61,22 @@ To restrict Directory Manager service access to specific IP addresses:
    Use a static IP address for the Directory Manager server and for the additional IP addresses that you specify here for the IP security rules.
    :::
 
-3. After successful configuration, the utility displays the following message.
+4. After successful configuration, the utility displays the following message.
 
    ![Command prompt showing the IP security configuration success message](/images/directorymanager/11.1/install/success.webp)
+
+5. To check the list of allowed addresses, run this command in PowerShell as an administrator:
+
+   ```powershell
+   & "$env:windir\System32\inetsrv\appcmd.exe" list config "GroupIDSite11/GroupIDDataService" /section:system.webServer/security/ipSecurity
+   ```
+
+   Confirm that the output lists 127.0.0.1, ::1, the addresses of this server, and each address that you entered. To check another service, replace `GroupIDDataService` with its name. If an address is missing, contact Netwrix Support.
 
 If you have a Directory Manager multi-instance deployment, run the previous steps on each Directory Manager server in your environment.
 
 :::note
-If you deploy a new Directory Manager server or instance, add the IP address of the new server to the allowed list of the primary server's IP security rule. Run the NDM11-ADV-2025-014 utility on the primary server to add the additional IP. Do this before the new server connects to the Data service on the primary server (the new server needs this connection during configuration). After you configure the new server, you can remove its IP address from the primary server's allowed list.
+If you deploy a new Directory Manager server or instance, add the IP address of the new server to the allowed list of the primary server's IP security rule. To add it, run `AddIpSecurity` on the primary server, and enter the new address together with every other machine that needs access. Do this before the new server connects to the Data service on the primary server (the new server needs this connection during configuration). After you configure the new server, you can remove its IP address from the primary server's allowed list.
 :::
 
 ## Generate a secure password
