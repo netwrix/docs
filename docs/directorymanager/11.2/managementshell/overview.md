@@ -157,6 +157,15 @@ For more information, see [Get the identity store ID](/docs/directorymanager/11.
 
 You can now run Directory Manager cmdlets from your computer without signing in to the Directory Manager server. In a remote session, use `Credential` for AuthenticationMode, because commands that open a window don't work through PowerShell remoting.
 
+To use the properties of results from commands such as `Get-Group` and `Get-User`, run the command on the server in the same session with `Invoke-Command`, and select the properties there. This example gets the name and distinguished name of groups in a container, and then filters the results on your computer:
+
+```powershell
+$groups = Invoke-Command -Session $session -ScriptBlock {
+    Get-Group -SearchContainer "OU=Recruiting,DC=example,DC=com" | Select-Object -Property Name, DistinguishedName
+}
+$groups | Where-Object { $_.Name -like "S*" }
+```
+
 When you finish, close the session:
 
 ```powershell
