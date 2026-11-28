@@ -64,12 +64,12 @@ $credential = Get-Credential
 Get-Group -SearchContainer "OU=Recruiting,DC=example,DC=com","OU=Outsourcing,DC=example,DC=com" -SearchContainersScopeList "1","2" -LdapFilter "(DisplayName=S*)" -IdentityStoreId 2 -Credential $credential
 ```
 
-### Example 3: Find private groups and show names
+### Example 3: Find groups that aren't expired and show names
 
-This example returns up to 100 groups whose security type is Private and shows names instead of GUIDs for owners and members.
+This example returns up to 100 groups that match the smart filter for groups that aren't expired. It shows names instead of GUIDs for owners and members.
 
 ```powershell
-Get-Group -SmartFilter "(GroupSecurity=Private)" -Resolved -MaxItemsToDisplay 100
+Get-Group -SmartFilter "(IsExpired=False)" -Resolved -MaxItemsToDisplay 100
 ```
 
 ## PARAMETERS
@@ -379,7 +379,7 @@ HelpMessage: ''
 
 ### -SmartFilter
 
-Specifies a filter on group properties that Directory Manager stores, written in LDAP filter syntax. You can filter on GroupSecurity, ExpirationPolicy, ExpirationDate, and IsExpired. For example: (GroupSecurity=Private). GroupSecurity values are Private, Semi_Private, and Public. ExpirationPolicy is the number of days in the expiration policy. IsExpired is True or False. The value can't be empty.
+Specifies a filter on group properties that Directory Manager stores, written in LDAP filter syntax. You can filter on GroupSecurity, ExpirationPolicy, ExpirationDate, and IsExpired. For example: (IsExpired=False). GroupSecurity values are Private, Semi_Private, and Public. ExpirationPolicy is the number of days in the expiration policy. IsExpired is True or False. The value can't be empty.
 
 ```yaml
 Type: System.String
