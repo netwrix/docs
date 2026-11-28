@@ -12,13 +12,13 @@ sidebar_position: 110
 
 # Directory Manager Management Shell Overview and Access
 
-Directory Manager Management Shell is a command-line interface for managing objects like users, contacts, mailboxes, groups, smart groups, and dynasties. It also performs other administrative tasks in Active Directory and Microsoft Entra ID-based identity stores.
+Directory Manager Management Shell is a set of PowerShell cmdlets for managing users, contacts, mailboxes, groups, Smart Groups, and Dynasties, and for performing other administrative tasks in Active Directory and Microsoft Entra ID-based identity stores. It's built on PowerShell 7.
 
-Built on PowerShell 7, it lets you perform many of the tasks you can perform with Directory Manager, and tasks that the console doesn't support.
+To use the Management Shell, you need to know PowerShell. These pages help you write commands and scripts:
 
-This documentation is a reference for the Directory Manager PowerShell cmdlets. It details their function, syntax, and parameters. It also gives ready-to-use examples that you can modify and test in your own environment.
-
-The documentation is for advanced users who know the Windows Command prompt and PowerShell.
+- [Before you script with the Management Shell](/docs/directorymanager/11.2/managementshell/beforeyouscript.md): sign-in, credentials, and how to check the results of your commands.
+- [Directory Manager Management Shell Cmdlets](/docs/directorymanager/11.2/managementshell/commands.md): the cmdlets by category, with a short summary of each.
+- [Directory Manager Management Shell Parameters](/docs/directorymanager/11.2/managementshell/parameters.md): conventions that apply to many cmdlets.
 
 ## Identity store-based model
 
@@ -114,6 +114,8 @@ The remote connection needs the ID of the identity store. On the Directory Manag
 ```powershell
 Get-IdentityStore -All | Select-Object -Property Id, Name
 ```
+
+You can't run `Get-IdentityStore` while you're connected to an identity store of the Directory Manager (GroupID) provider type.
 
 For more information, see [Get the identity store ID](/docs/directorymanager/11.2/managementshell/beforeyouscript.md#get-the-identity-store-id).
 

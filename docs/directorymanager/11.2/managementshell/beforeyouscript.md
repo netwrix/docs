@@ -16,7 +16,7 @@ Review how the Directory Manager Management Shell loads, signs you in, and repor
 
 ## Use PowerShell 7
 
-The Management Shell module is named Imanami.GroupID.Management. Run your scripts in PowerShell 7.6.3, the version that the module is built with and that the [remote access steps](/docs/directorymanager/11.2/managementshell/overview.md#connect-directory-manager-management-shell-remotely) use. The module targets .NET 10, so Windows PowerShell 5.1 can't load it.
+The Management Shell module is named Imanami.GroupID.Management. Run your scripts in PowerShell 7.6.3 or a later 7.6 release. The module targets .NET 10, so Windows PowerShell 5.1 can't load it. To run cmdlets from another computer, see the [remote access steps](/docs/directorymanager/11.2/managementshell/overview.md#connect-directory-manager-management-shell-remotely).
 
 ## Load the module
 
@@ -59,7 +59,7 @@ You can't run `Get-IdentityStore` while you're connected to an identity store of
 
 ### Run one command as another account
 
-Some cmdlets have IdentityStoreId and Credential parameters. With a cmdlet such as `New-Container`, specify both to run one command against that identity store as another account. After the command finishes, the session returns to the earlier sign-in. If you also specify SecurityToken, it takes precedence over the credential. These parameters work differently on some cmdlets, so check the cmdlet's page.
+Many cmdlets have IdentityStoreId and Credential parameters. With a cmdlet such as `New-Container`, specify both to run one command against that identity store as another account. After the command completes, the session returns to the earlier sign-in. If you also specify SecurityToken, it takes precedence over the credential. These parameters work differently on some cmdlets, so check the cmdlet's page.
 
 ```powershell
 $credential = Get-Credential
@@ -72,14 +72,38 @@ No cmdlet in the module supports the `-WhatIf` or `-Confirm` parameter. You can'
 
 ## Check results
 
-Many cmdlets report results or failures as text in their output. A failure that a cmdlet returns as text isn't a PowerShell error, so `try` and `catch` blocks don't detect it. The OUTPUTS section of each cmdlet page describes what the cmdlet returns.
+PowerShell cmdlets don't use return codes. A script usually learns that a cmdlet failed from a PowerShell error, which `try` and `catch` blocks and the `$?` variable can detect.
 
-Don't rely on a message to confirm a change. Read the object back with a Get command, and compare the values with the ones you expect. For example, set the expiration policy and manager of a group, and then read back the values:
+Many Management Shell commands report a failure as text in their output instead. For these failures:
+
+- `try` and `catch` blocks don't run, even with `-ErrorAction Stop`.
+- `$?` stays `True`, and nothing is added to `$Error`.
+- A script that you run with `pwsh -File`, for example from a scheduled task, can finish with exit code 0.
+
+Some problems are PowerShell errors, such as a parameter value of the wrong type, or a command that isn't allowed for the connected identity store. The OUTPUTS section of each cmdlet page describes what the command returns.
+
+### Confirm each change
+
+A success message doesn't confirm a change. After a change, read the object back with a Get command, compare the values with the ones you expect, and stop the script if they don't match. When `Get-Group` can't return a group, it can return a message as text, so check for text before you read properties.
+
+This script changes the display name of a group and confirms the change. If the confirmation fails, `throw` stops the script, and `pwsh -File` returns exit code 1. The first line makes sure that your session settings can't suppress that error.
 
 ```powershell
-Set-Group -Identity "CN=Training,OU=Recruiting,DC=example,DC=com" -ExpirationPolicy 60 -ManagedBy "CN=John Smith,CN=Users,DC=example,DC=com"
-Get-Group -Identity "CN=Training,OU=Recruiting,DC=example,DC=com" -Resolved | Select-Object -Property ManagedBy,ExpirationPolicy,ExpirationDate
+$ErrorActionPreference = "Stop"
+$groupDn = "CN=Training,OU=Recruiting,DC=example,DC=com"
+$displayName = "Training Team"
+
+$result = Set-Group -Identity $groupDn -DisplayName $displayName
+$group = @(Get-Group -Identity $groupDn)
+
+if ($group.Count -ne 1 -or $group[0] -is [string] -or $group[0].DisplayName -cne $displayName) {
+    throw "Couldn't confirm the change to $groupDn. Set-Group returned: $result. Get-Group returned: $group"
+}
 ```
+
+If you use the Management Shell through PowerShell remoting, run the whole check on the server with `Invoke-Command`. For the reason, see [Access Directory Manager Management Shell remotely](/docs/directorymanager/11.2/managementshell/overview.md#access-directory-manager-management-shell-remotely).
+
+A text result from a Get command doesn't prove that an object doesn't exist, because a command can also return text for other failures, such as a missing sign-in. When your script must confirm a deletion, also check the directory with a tool that reports errors.
 
 ## Get help in the shell
 
