@@ -185,7 +185,7 @@ AttributesToLoad accepts this type from the pipeline.
 
 ### System.Collections.SortedList
 
-The settings, with each setting name as the key and its stored value as the value. The keys use Directory Manager's spelling of the setting names. When you omit Options and a setting has several stored values, the values are joined with commas.
+The settings, with each setting name as the key and its stored value as the value. The keys use Directory Manager's spelling of the setting names. When you omit Options and a setting has several stored values, the values are joined with commas. The command writes the list and the text described next as two separate outputs. If you store the whole output in one variable, such as $result, the list is the first element, so read a setting with `$result[0]["SupportEmail"]`.
 
 ### System.String
 

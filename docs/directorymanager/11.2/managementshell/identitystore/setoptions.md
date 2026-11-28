@@ -61,7 +61,7 @@ None.
 
 ## DESCRIPTION
 
-Set-Options changes the configuration settings of the connected identity store that you specify. For a single-value setting, the value you specify overwrites the stored value. Specify at least one setting.
+Set-Options changes the configuration settings that you specify in the connected identity store. For a single-value setting, the value you specify overwrites the stored value. Specify at least one setting.
 
 Many settings are string parameters that accept True or False. Pass them as 'True' or 'False'.
 
@@ -173,7 +173,7 @@ HelpMessage: ''
 
 ### -ConfiguredExchange
 
-The number that identifies the messaging system Directory Manager uses to create email addresses for mail-enabled objects. Values include 2013, 2016, and 2019 for those Exchange versions, 0 for an Active Directory-only domain, 1 for the latest installed Exchange version, and 2 for another messaging system.
+The messaging provider type ID of the identity store. To configure a messaging system, use Set-MessagingServer.
 
 ```yaml
 Type: System.Int32
@@ -573,7 +573,7 @@ HelpMessage: ''
 
 ### -EmailProviderDomain
 
-The domain name of an external email provider. It applies when ConfiguredExchange is 2.
+The domain name of an external email provider.
 
 ```yaml
 Type: System.String

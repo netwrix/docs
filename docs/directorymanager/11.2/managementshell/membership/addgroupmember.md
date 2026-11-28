@@ -60,7 +60,7 @@ Get-GroupMember -Identity "CN=Event Management,OU=Local Recruiting,OU=Recruiting
 
 ### Example 2: Add a temporary member
 
-This example adds a user as a temporary member from today until seven days from today, and lists the members of the group.
+This example adds a user as a temporary member from today until seven days from today, and lists the members of the group. The list shows that the user is a member.
 
 ```powershell
 Add-GroupMember -GroupIdentity "CN=Event Management,OU=Local Recruiting,OU=Recruiting,DC=example,DC=com" -Identity "CN=Brian Regan,CN=Users,DC=example,DC=com" -Type "Temporary Member" -StartDate (Get-Date) -EndDate (Get-Date).AddDays(7)
@@ -69,7 +69,7 @@ Get-GroupMember -Identity "CN=Event Management,OU=Local Recruiting,OU=Recruiting
 
 ### Example 3: Add all users from a container
 
-This example gets the users in the Local Recruiting container and its subcontainers (up to 1,000 by default), adds each one to the group by distinguished name, and lists the members.
+This example gets the objects of the user object class in the Local Recruiting container and its subcontainers (up to 1,000 by default), adds each one to the group by distinguished name, and lists the members. In Active Directory, this class also includes computer objects.
 
 ```powershell
 Get-Object -SearchContainer "OU=Local Recruiting,OU=Recruiting,DC=example,DC=com" -ObjectType "User" | ForEach-Object { Add-GroupMember -GroupIdentity "CN=Event Management,OU=Local Recruiting,OU=Recruiting,DC=example,DC=com" -Identity $_.DistinguishedName }

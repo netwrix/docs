@@ -50,7 +50,7 @@ You can view events for this cmdlet in the History area of the Directory Manager
 
 ### Example 1: Update a Smart Group
 
-This example starts an update of the Smart_Training group and then lists its members. Because the update runs after the command returns, new members might not appear immediately.
+This example starts an update of the Smart_Training group and then lists the members that Directory Manager returns for the group. Because the update runs after the command returns, the list can show the earlier membership, and it doesn't confirm that the update is complete.
 
 ```powershell
 Update-Group -Identity "CN=Smart_Training,OU=Recruiting,DC=example,DC=com"
@@ -59,7 +59,7 @@ Get-GroupMember -Identity "CN=Smart_Training,OU=Recruiting,DC=example,DC=com"
 
 ### Example 2: Update a group in another identity store
 
-This example looks for the group in the Recruiting container and updates it. It signs in to identity store 2 with the account that you enter, and then lists the members in that identity store.
+This example looks for the group in the Recruiting container and updates it. It signs in to identity store 2 with the account that you enter, and then lists the members in that identity store. As in Example 1, the list doesn't confirm that the update is complete.
 
 ```powershell
 $credential = Get-Credential

@@ -49,7 +49,7 @@ You can look up an object by its identity, or search containers and narrow the r
 
 ### Example 1: Search two containers for users
 
-This example returns users whose display name begins with S from two containers and their sub-containers.
+This example returns objects of the user object class whose display name begins with S from two containers and their sub-containers.
 
 ```powershell
 Get-Object -SearchContainer "OU=Recruiting,DC=example,DC=com","OU=Outsourcing,DC=example,DC=com" -ObjectType "user" -LdapFilter "(displayName=S*)"
@@ -65,7 +65,7 @@ Get-Object -Identity "CN=Event Management,OU=Recruiting,DC=example,DC=com" -Sear
 
 ### Example 3: Load more attributes and limit the results
 
-This example returns up to 50 users and also loads their department and company attributes.
+This example returns up to 50 objects of the user object class and also loads their department and company attributes.
 
 ```powershell
 Get-Object -ObjectType "user" -MaxItemsToDisplay 50 -AttributesToLoad "department","company"
@@ -247,7 +247,7 @@ HelpMessage: ''
 
 ### -ObjectType
 
-Specifies one or more object classes to return, such as user, group, or contact. If you specify several values, an object can match any of them.
+Specifies one or more object classes to return, such as user, group, or contact. If you specify several values, an object can match any of them. In Active Directory, computer objects also belong to the user object class, so the user value matches them too.
 
 ```yaml
 Type: System.String[]
@@ -435,7 +435,7 @@ You can pipe an identity to Identity.
 
 ### System.Dynamic.ExpandoObject
 
-One object for each result. Group results and other results have different property sets. By default, the command loads the distinguished name, common name, GUID, SID, display name, object class, container, and creation and change times. Other properties, such as the name, SAM account name, and description, have values only when you load their attributes with AttributesToLoad. A property is empty when the command has no value for it. Other loaded attributes appear as additional properties.
+One object for each result. Group results and other results have different property sets. By default, the command loads the distinguished name, common name, GUID, SID, display name, object class, container, and creation and change times. Other properties, such as the SAM account name and description, have values only when you load their attributes with AttributesToLoad. A property is empty when the command has no value for it. Other loaded attributes appear as additional properties.
 
 ### System.Collections.Generic.List[Imanami.GroupID.DataTransferObjects.DataContracts.Services.IdentityStoreObject]
 

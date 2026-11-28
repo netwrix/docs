@@ -202,9 +202,9 @@ You can't pipe objects to this command.
 
 ## OUTPUTS
 
-### System.Management.Automation.PSObject
+### System.Object
 
-Without Id, one object for each data source, with the Id, Name, Type, ProviderTypeName, CreatedAt, and UpdatedAt properties. With Id, one object with the Id, Name, Type, CreatedAt, UpdatedAt, FilePath, and FileServer properties. CreatedAt and UpdatedAt are text in local time. UpdatedAt is empty if there's no last update date. FilePath and FileServer come from the configuration values of the data source.
+The command returns objects of anonymous .NET types. Without Id, it returns one object for each data source, with the Id, Name, Type, ProviderTypeName, CreatedAt, and UpdatedAt properties. With Id, one object with the Id, Name, Type, CreatedAt, UpdatedAt, FilePath, and FileServer properties. CreatedAt and UpdatedAt are text in local time. UpdatedAt is empty if there's no last update date. FilePath and FileServer come from the configuration values of the data source.
 
 ### System.String
 

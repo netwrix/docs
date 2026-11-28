@@ -120,7 +120,7 @@ HelpMessage: ''
 
 ### -Identity
 
-Specifies the groups to upgrade, by distinguished name, GUID, SID, SAM account name, or name. The command resolves the values in the connected identity store. If none of the values resolve, the command returns the text "Identitie(s) cannot be resolved."
+Specifies the groups to upgrade, by distinguished name, GUID, SID, SAM account name, or name. The command resolves the values in the connected identity store. If none of the values resolve, the command returns the text "Identitie(s) cannot be resolved".
 
 ```yaml
 Type: System.Collections.Generic.List`1[System.String]

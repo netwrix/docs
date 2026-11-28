@@ -76,7 +76,7 @@ Set-Dynasty overwrites settings of an existing Dynasty, and some of its paramete
 
 SearchContainers and ObjectTypes replace the stored lists: values that you leave out are removed. LdapFilter replaces the stored filter. IncludeRecipients and ExcludeRecipients add to the current lists. To change individual values of lists and levels, use Add, Remove, Replace, and Clear. ChildContainer, Filters, and Separator apply to the levels that you name in GroupBy.
 
-You can also expire or renew the Dynasty with IsExpired. You can't change the attributes of an expired group. If the identity isn't a Dynasty, the command doesn't update it.
+You can also expire or renew the Dynasty with IsExpired. You can't change the attributes of an expired group. Except for IsExpired, the command updates only Dynasties.
 
 You can view events for this cmdlet in the History area of the Directory Manager portal.
 
@@ -84,18 +84,22 @@ You can view events for this cmdlet in the History area of the Directory Manager
 
 ### Example 1: Set the group-by attributes
 
-This example sets the group-by attributes of the Departmental Dynasty to department, company, and title.
+This example sets the group-by attributes of the Departmental Dynasty to department, company, and title, and then reads back the attribute of each level. ShouldReturnCollection returns the unformatted result, which keeps the level details.
 
 ```powershell
 Set-Dynasty -Identity "CN=Departmental,OU=Recruiting,DC=example,DC=com" -GroupBy "department","company","title"
+$result = Get-SmartGroup -Identity "CN=Departmental,OU=Recruiting,DC=example,DC=com" -AttributesToLoad "IMSGDynastyLevelAttributes" -ShouldReturnCollection
+$result[0].AttributesBusinessObject.AttributesCollection["IMSGDynastyLevelAttributes"] | ForEach-Object { $_.AttributeCollection["Attribute"] }
 ```
 
 ### Example 2: Change the child group templates and inheritance
 
-This example changes the alias and display name templates of the child groups and makes the child groups always inherit the selected attributes.
+This example changes the alias and display name templates of the child groups, makes the child groups always inherit the selected attributes, and then reads back the three values. ShouldReturnCollection returns the unformatted result, which keeps the stored values. The stored value for AlwaysInheritSelectedAttributes is AlwaysInherit.
 
 ```powershell
 Set-Dynasty -Identity "CN=Departmental,OU=Recruiting,DC=example,DC=com" -AliasTemplate "Departmental%GROUPBY%" -DisplayNameTemplate "Departmental %GROUPBY%" -InheritanceBehaviour AlwaysInheritSelectedAttributes
+$result = Get-SmartGroup -Identity "CN=Departmental,OU=Recruiting,DC=example,DC=com" -AttributesToLoad "IMSGDynastyAliasTemplate","IMSGDynastyDisplayNameTemplate","IMSGDynastyInheritance" -ShouldReturnCollection
+"IMSGDynastyAliasTemplate","IMSGDynastyDisplayNameTemplate","IMSGDynastyInheritance" | ForEach-Object { $result[0].AttributesBusinessObject.AttributesCollection[$_].Value }
 ```
 
 ### Example 3: Change the query filter and description

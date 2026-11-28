@@ -43,7 +43,7 @@ Send-Notification sends an email to the email address of the directory object th
 
 The content of the template file is the message body. If the file extension starts with .htm, such as .htm or .html, the command sends the body as HTML. Otherwise, it sends the body as plain text.
 
-The sender address is the email address of the account that the identity store uses to connect to the directory. The command passes the SMTP settings of the identity store to the notification service. If the SMTP server or the SMTP port isn't set, the command shows a message and doesn't send the email. To configure these settings, use Set-SmtpServer. The recipient needs an email address. If the command can't find the sender account, or can't get an email address for the recipient, it doesn't send the email.
+The sender address is the From address in the SMTP settings of the identity store. If the identity store has a CC email address, the message is also copied to it. The command passes the SMTP settings of the identity store to the notification service. If the SMTP server or the SMTP port isn't set, the command shows a message and doesn't send the email. To configure these settings, use Set-SmtpServer. The recipient needs an email address. If the command can't find the account that the identity store uses to connect to the directory, or can't get an email address for the recipient, it doesn't send the email.
 
 The command writes status messages to the console.
 
@@ -57,17 +57,9 @@ This example sends a notification to a user, using an HTML template.
 Send-Notification -Identity "CN=John Smith,CN=Users,DC=example,DC=com" -Subject "Expiry Notification" -TemplateFile "C:\Templates\ExpiringTemplate.html"
 ```
 
-### Example 2: Include an inline image
+### Example 2: Run the command as another account
 
-This example sends a welcome message to the New Arrivals group and passes an image file to embed in the message.
-
-```powershell
-Send-Notification -Identity "CN=New Arrivals,CN=Users,DC=example,DC=com" -Subject "Welcome" -TemplateFile "C:\Templates\Welcome.html" -InlineImageFile "C:\Templates\WelcomeNote.jpg"
-```
-
-### Example 3: Send as another account
-
-This example sends a notification under another account in the identity store with ID 2.
+This example sends a notification and runs the command under another account in the identity store with ID 2.
 
 ```powershell
 $credential = Get-Credential
@@ -144,7 +136,7 @@ HelpMessage: ''
 
 ### -InlineImageFile
 
-Specifies the full path of an image file that the command passes to the notification service to embed in the message.
+The value that the command passes to the notification service as the inline image.
 
 ```yaml
 Type: System.String

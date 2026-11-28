@@ -48,20 +48,20 @@ If the command finds no matching deleted object, it returns the text "No TombSto
 
 ### Example 1: Restore a deleted group by GUID
 
-This example restores a deleted group by its GUID and then reads the restored group.
+This example restores a deleted group by its GUID and then reads the restored group. The Get-Group line uses the hyphenated form of the same GUID.
 
 ```powershell
 Restore-TombstoneObject -Identity "3f2b8c1e5d474a9b9c0e7a1d2e6f4b83"
-Get-Group -Identity "3f2b8c1e5d474a9b9c0e7a1d2e6f4b83" | Select-Object -Property DistinguishedName,DisplayName
+Get-Group -Identity "3f2b8c1e-5d47-4a9b-9c0e-7a1d2e6f4b83" | Select-Object -Property DistinguishedName,DisplayName
 ```
 
 ### Example 2: Restore a group from the pipeline
 
-This example pipes the GUID of a deleted group to the command and then reads the restored group.
+This example pipes the GUID of a deleted group to the command and then reads the restored group. The Get-Group line uses the hyphenated form of the same GUID.
 
 ```powershell
 "9a6d4c201b8e4f53a7c90e2d5b814f6a" | Restore-TombstoneObject
-Get-Group -Identity "9a6d4c201b8e4f53a7c90e2d5b814f6a" | Select-Object -Property DistinguishedName,DisplayName
+Get-Group -Identity "9a6d4c20-1b8e-4f53-a7c9-0e2d5b814f6a" | Select-Object -Property DistinguishedName,DisplayName
 ```
 
 ## PARAMETERS

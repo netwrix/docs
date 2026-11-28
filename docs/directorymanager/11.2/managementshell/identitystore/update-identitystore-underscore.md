@@ -7,7 +7,7 @@ Module Name: Imanami.GroupID.Management
 ms.date: 11/27/2026
 PlatyPS schema version: 2024-05-01
 title: Update-IdentityStore_
-description: "Unsupported cmdlet that ends with an error and doesn't update an identity store."
+description: "Doesn't update an identity store. If its startup checks pass, it ends with a System.NotSupportedException error."
 keywords:
   - Update-IdentityStore_
   - identity store
@@ -20,7 +20,7 @@ unlisted: true
 
 ## SYNOPSIS
 
-This cmdlet isn't supported.
+Doesn't update an identity store. If its startup checks pass, it ends with a System.NotSupportedException error.
 
 ## SYNTAX
 
@@ -41,7 +41,7 @@ None.
 
 ## DESCRIPTION
 
-Update-IdentityStore_ isn't supported. It doesn't update an identity store. If the command passes its startup checks, it ends with a System.NotSupportedException error. The name of the cmdlet ends with an underscore.
+Update-IdentityStore_ doesn't update an identity store. If the command passes its startup checks, it ends with a System.NotSupportedException error. The name of the cmdlet ends with an underscore.
 
 ## EXAMPLES
 

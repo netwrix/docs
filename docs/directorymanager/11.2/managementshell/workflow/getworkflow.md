@@ -154,7 +154,7 @@ Without IncludeConfigurations, the cmdlet returns one object for each workflow. 
 
 ### Imanami.Groups.Management.Commands.NewCommands.DTOs.WorkflowWithConfigurations
 
-With IncludeConfigurations, the cmdlet returns one object. Its Workflows property contains the list of workflows. Its Configurations property contains RequestDeletionDays, DeleteApprovalRequests, DeleteDeniedRequests, DeletePendingRequests, ApproverAccelerationEnabled, MaximumAccelerationLevels, and AccelerationDays. RequestDeletionDays and AccelerationDays are objects with Quantity and Unit (Days, Weeks, Months, or Years). Call GetDays() to get the number of days. Each property is empty if the identity store has no value for it; RequestDeletionDays is also empty when the stored value is 0. If no workflow has the name you specify, the Workflows property is empty.
+With IncludeConfigurations, the cmdlet returns one object. Its Workflows property contains the list of workflows. Its Configurations property contains RequestDeletionDays, DeleteApprovalRequests, DeleteDeniedRequests, DeletePendingRequests, ApproverAccelerationEnabled, MaximumAccelerationLevels, and AccelerationDays. RequestDeletionDays and AccelerationDays are objects with Quantity and Unit (Days, Weeks, Months, or Years). Call GetDays() to get the number of days. If the identity store has no value for a setting, DeleteApprovalRequests, DeleteDeniedRequests, DeletePendingRequests, and ApproverAccelerationEnabled are False, MaximumAccelerationLevels is 0, and RequestDeletionDays and AccelerationDays are empty. RequestDeletionDays is also empty when the stored value is 0. If no workflow has the name you specify, the Workflows property is empty.
 
 ### System.String
 
