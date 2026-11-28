@@ -121,15 +121,14 @@ If you use the Management Shell through PowerShell remoting, run the whole check
 
 A text result from a Get command doesn't prove that an object doesn't exist, because a command can also return text for other failures, such as a missing sign-in. When your script must confirm a deletion, also check the directory with a tool that reports errors.
 
-## Get help in the shell
+## Get help with a cmdlet
 
-After you load the module, use `Get-Help` to read about a cmdlet:
+For full help for a cmdlet, including its parameters and examples, open the cmdlet's page from the [cmdlet list](/docs/directorymanager/11.2/managementshell/commands.md).
+
+To see a cmdlet's parameter names and types in the shell, load the module, and then run `Get-Command` with the `-Syntax` switch:
 
 ```powershell
-Get-Help Get-Group -Full
-Get-Help Get-Group -Examples
-Get-Help Get-Group -Parameter Identity
-Get-Help Get-Group -Online
+Get-Command -Name Get-Group -Syntax
 ```
 
-The `-Online` parameter opens the cmdlet's page on the documentation site in your browser. To list the commands in the module, run [Get-ImanamiCommand](/docs/directorymanager/11.2/managementshell/general/getimanamicommand.md).
+To list the commands in the module, run [Get-ImanamiCommand](/docs/directorymanager/11.2/managementshell/general/getimanamicommand.md).
