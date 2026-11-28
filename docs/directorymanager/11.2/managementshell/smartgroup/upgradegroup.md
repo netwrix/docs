@@ -95,7 +95,7 @@ HelpMessage: ''
 
 ### -GroupType
 
-Limits the upgrade to the listed group types. Specify 1 for unmanaged groups, 2 for Smart Groups, 3 for Dynasties, or 6 for Password Expiry groups. Other values cause the error Invalid group type. Middle and leaf Dynasty types (4 and 5) are not accepted.
+Limits the upgrade to the listed group types. Specify 1 for unmanaged groups, 2 for Smart Groups, 3 for Dynasties, or 6 for Password Expiry groups. Other values cause the error Invalid group type. Middle and leaf Dynasty types (4 and 5) aren't accepted.
 
 ```yaml
 Type: System.Collections.Generic.List`1[System.Int32]
@@ -120,7 +120,7 @@ HelpMessage: ''
 
 ### -Identity
 
-Specifies the groups to upgrade, by distinguished name, GUID, SID, SAM account name, or name. The command resolves the values in the connected identity store. If none of the values resolve, the command returns the text Identitie(s) cannot be resolved.
+Specifies the groups to upgrade, by distinguished name, GUID, SID, SAM account name, or name. The command resolves the values in the connected identity store. If none of the values resolve, the command returns the text "Identitie(s) cannot be resolved."
 
 ```yaml
 Type: System.Collections.Generic.List`1[System.String]

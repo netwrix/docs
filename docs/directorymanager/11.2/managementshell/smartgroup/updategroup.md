@@ -40,7 +40,7 @@ None.
 
 Update-Group changes group membership. It starts an update of a Smart Group, Dynasty, or Password Expiry group, so that the membership reflects the query of the group.
 
-The command starts the update and returns without waiting for it to finish. Membership changes appear later. If updates are disabled for the group, the command reports that the update is not enabled. If it finds no matching group of these types, it reports that it found no objects to update.
+The command starts the update and returns without waiting for it to finish. Membership changes appear later. If updates are disabled for the group, the command reports that the update isn't enabled. If it finds no matching group of these types, it reports that it found no objects to update.
 
 The SearchContainer parameter only limits where the command looks for the group that you specify in Identity. It doesn't search subcontainers, and it doesn't update the other groups in the container.
 
@@ -189,13 +189,13 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ### System.String
 
-You can pipe a group identity to Identity. By property name, Identity and SearchContainer also accept input.
+You can pipe a group identity to Identity. Identity and SearchContainer also accept input by property name.
 
 ## OUTPUTS
 
 ### System.String
 
-Returns status text. For each matching group, it says that the update event was triggered, or that the update is not enabled, or shows the message and status that the service returned. If no group matches, it returns No Objects Found To Be Updated. If the search fails, the command writes an error and then returns No Objects Found To Be Updated.
+Returns status text. For each matching group, it says that the update event was triggered, or that the update isn't enabled, or shows the message and status that the service returned. If no group matches, it returns No Objects Found To Be Updated. If the search fails, the command writes an error and then returns No Objects Found To Be Updated.
 
 ## NOTES
 

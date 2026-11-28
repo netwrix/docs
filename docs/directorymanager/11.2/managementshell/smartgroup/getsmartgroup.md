@@ -77,7 +77,7 @@ Get-SmartGroup -SearchContainer "OU=Recruiting,DC=example,DC=com","OU=Outsourcin
 
 ### -AttributesToLoad
 
-Specifies the attributes to load instead of the default set. The command also loads the include and exclude lists. Output properties for attributes that aren't loaded can be empty.
+Specifies the attributes to load instead of the default set. The command also loads the include list and the exclude list. Output properties for attributes that aren't loaded can be empty.
 
 ```yaml
 Type: System.String[]
@@ -270,7 +270,7 @@ HelpMessage: ''
 
 ### -Resolved
 
-Shows display names instead of raw identifiers for values such as the manager, include and exclude lists, additional owners, and members.
+Shows display names instead of raw identifiers for values such as the manager, include list and the exclude list, additional owners, and members.
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter

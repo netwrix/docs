@@ -44,7 +44,7 @@ None.
 
 New-Schedule creates an enabled schedule in the connected identity store. It also registers a client for the schedule in Directory Manager. The schedule name must be unique across identity stores, ignoring case.
 
-Specify the account for the schedule with Credentials, or with UserName and Password. Credentials is the recommended choice because you don't type the password in the command. If you specify Credentials, the command doesn't use UserName and Password.
+Specify the account for the schedule with Credentials, or with UserName and Password. Credentials is the recommended choice because you don't enter the password in the command. If you specify Credentials, the command doesn't use UserName and Password.
 
 The command creates one trigger:
 

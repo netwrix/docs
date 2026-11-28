@@ -65,7 +65,7 @@ Get-LogSettings -ClientName "Admin Center" -DeploymentName $deployments[0].Deplo
 
 ### -ClientName
 
-Specifies the name of the client. The name is not case-sensitive and must match exactly one client.
+Specifies the name of the client. The name isn't case-sensitive and must match exactly one client.
 
 ```yaml
 Type: System.String

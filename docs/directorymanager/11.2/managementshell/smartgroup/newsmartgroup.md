@@ -202,7 +202,7 @@ HelpMessage: ''
 
 ### -DataSourcePassword
 
-Specifies the password for a data source. Do not store the password in plain text in scripts.
+Specifies the password for a data source. Don't store the password in plain text in scripts.
 
 ```yaml
 Type: System.String
@@ -489,7 +489,7 @@ HelpMessage: ''
 
 ### -IncludeRecipients
 
-Specifies objects to add to the membership, even if the query does not return them. Specify each one by distinguished name, GUID, SID, SAM account name, or name.
+Specifies objects to add to the membership, even if the query doesn't return them. Specify each one by distinguished name, GUID, SID, SAM account name, or name.
 
 ```yaml
 Type: System.String[]
@@ -772,7 +772,7 @@ HelpMessage: ''
 
 ### -SamAccountName
 
-Specifies the SAM account name of the group. The command replaces characters that are not valid in a SAM account name.
+Specifies the SAM account name of the group. The command replaces characters that aren't valid in a SAM account name.
 
 ```yaml
 Type: System.String

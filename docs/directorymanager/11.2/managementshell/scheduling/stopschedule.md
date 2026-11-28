@@ -36,7 +36,7 @@ None.
 
 ## DESCRIPTION
 
-Stop-Schedule terminates the run of a schedule if it is in progress. You specify the schedule by name. The command looks for the schedule in the connected identity store, and the name match is not case-sensitive.
+Stop-Schedule terminates the run of a schedule if it is in progress. You specify the schedule by name. The command looks for the schedule in the connected identity store, and the name match isn't case-sensitive.
 
 The command sends the terminate request for the schedule and reports the result as text.
 

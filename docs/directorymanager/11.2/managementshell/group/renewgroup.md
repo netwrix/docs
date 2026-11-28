@@ -172,7 +172,7 @@ You can pipe group identity strings to Identity. By property name, Identity bind
 
 ### System.String
 
-Status messages for each group. The messages report that the group was renewed; that the renewal was unsuccessful, followed by the reason; or that the group does not exist in the identity store or is not expired. If an error occurs, the command returns the error message as text.
+Status messages for each group. The messages report that the group was renewed; that the renewal was unsuccessful, followed by the reason; or that the group doesn't exist in the identity store or isn't expired. If an error occurs, the command returns the error message as text.
 
 ## NOTES
 

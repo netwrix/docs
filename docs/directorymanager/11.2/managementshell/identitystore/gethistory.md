@@ -99,7 +99,7 @@ The last three properties are empty when no job run details are available. If th
 
 ## NOTES
 
-PowerShell also includes a built-in cmdlet named Get-History. To make sure that you run the Directory Manager cmdlet, use the module-qualified name Imanami.GroupID.Management\Get-History.
+PowerShell also includes a built-in cmdlet named Get-History. To ensure that you run the Directory Manager cmdlet, use the module-qualified name Imanami.GroupID.Management\Get-History.
 
 You can't run this cmdlet while you're connected to an identity store of the Directory Manager (GroupID) provider type.
 

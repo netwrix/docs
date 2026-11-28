@@ -129,7 +129,7 @@ The command returns the text "Schedule job has started." when the service accept
 
 ### System.Management.Automation.WarningRecord
 
-The command writes a warning if the service reports that it could not start the job.
+The command writes a warning if the service reports that it couldn't start the job.
 
 ## NOTES
 

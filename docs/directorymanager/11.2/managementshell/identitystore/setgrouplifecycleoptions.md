@@ -102,7 +102,7 @@ HelpMessage: ''
 
 ### -ContainersOperation
 
-Specifies what to do with the list of selected containers. With add, the command adds the containers in Containers with a one-level scope and skips values that are not containers in the identity store. With remove, it removes the containers in Containers. With remove all, it clears the list. add and remove require Containers. Enclose remove all in quotation marks.
+Specifies what to do with the list of selected containers. With add, the command adds the containers in Containers with a one-level scope and skips values that aren't containers in the identity store. With remove, it removes the containers in Containers. With remove all, it clears the list. add and remove require Containers. Enclose remove all in quotation marks.
 
 ```yaml
 Type: System.String
@@ -126,7 +126,7 @@ HelpMessage: ''
 
 ### -ContainersPolicy
 
-Specifies how the lifecycle policy treats the selected containers. With Include, the policy applies to the selected containers. With Exclude, it does not apply to them.
+Specifies how the lifecycle policy treats the selected containers. With Include, the policy applies to the selected containers. With Exclude, it doesn't apply to them.
 
 ```yaml
 Type: System.Nullable`1[Imanami.Groups.Management.Commands.NewCommands.Common.Enums.GLContainersPolicy]
@@ -514,7 +514,7 @@ HelpMessage: ''
 
 ### -NotifyOwnersXDaysBefore
 
-Specifies one or more numbers of days before expiry on which to notify group owners. The command adds notification days and does not remove days that are already set.
+Specifies one or more numbers of days before expiry on which to notify group owners. The command adds notification days and doesn't remove days that are already set.
 
 ```yaml
 Type: System.Int32[]
@@ -554,7 +554,7 @@ The command returns no output when it succeeds. If it can't validate or save the
 
 ## NOTES
 
-The identity store name is not case-sensitive. If no identity store has that name, the command stops with an error.
+The identity store name isn't case-sensitive. If no identity store has that name, the command stops with an error.
 
 ## RELATED LINKS
 

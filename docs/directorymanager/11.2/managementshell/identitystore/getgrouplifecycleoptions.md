@@ -100,7 +100,7 @@ One object with these properties: DefaultExpiryPolicy, ContainersPolicy (a sente
 
 ## NOTES
 
-The identity store name is not case-sensitive. If no identity store has that name, the command stops with an error.
+The identity store name isn't case-sensitive. If no identity store has that name, the command stops with an error.
 
 ## RELATED LINKS
 

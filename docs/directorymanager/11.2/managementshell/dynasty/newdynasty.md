@@ -532,7 +532,7 @@ HelpMessage: ''
 
 ### -GroupBy
 
-Specifies the directory attributes by which to create child groups, such as department. Each attribute adds one level, in the order given. Required for a Dynasty that is not managerial.
+Specifies the directory attributes by which to create child groups, such as department. Each attribute adds one level, in the order given. Required for a Dynasty that isn't managerial.
 
 ```yaml
 Type: System.String[]
@@ -1012,7 +1012,7 @@ HelpMessage: ''
 
 ### -SamAccountName
 
-Sets the SAM account name of the Dynasty. The command replaces characters that are not valid in a SAM account name.
+Sets the SAM account name of the Dynasty. The command replaces characters that aren't valid in a SAM account name.
 
 ```yaml
 Type: System.String
@@ -1462,7 +1462,7 @@ By property name, you can pipe values to Port, DomainExpiration, and ExpirationR
 
 ### System.String
 
-Status text that describes the result of the create operation, followed by a message when the service returns more detail. Error messages are also returned as text. The command does not return the new group object.
+Status text that describes the result of the create operation, followed by a message when the service returns more detail. Error messages are also returned as text. The command doesn't return the new group object.
 
 ## NOTES
 

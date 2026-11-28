@@ -94,7 +94,7 @@ Get-IdentityStoreRoles -IdentityStoreName "AdStore9" -RoleName "DemoRole2" | Sel
 Specifies criteria filters. Each filter has three parts, in this order:
 
 - The filter type: Name or Type.
-- The operator: is exactly or is not.
+- The operator: "is exactly" or "is not".
 - The value: for Name, the name of an available client, as shown in the Name property of Get-Client. For Type, an available client type name written without spaces, such as ManagementShell. Get-Client shows the Type with spaces between words, which you remove.
 
 Specify one filter as an array of the three parts. Specify several filters as an array of such arrays, for example `@(@('Type','is exactly','ManagementShell'), @('Name','is not','Admin Center'))`. Required when FilterOperation is Add or Remove.
@@ -320,7 +320,7 @@ HelpMessage: ''
 
 ### -Permissions
 
-Specifies permission names. To list them, use Get-RolePermissionNames. The names are not case-sensitive. Required when PermissionOperation is Grant, GrantExcept, Deny, or DenyExcept.
+Specifies permission names. To list them, use Get-RolePermissionNames. The names aren't case-sensitive. Required when PermissionOperation is Grant, GrantExcept, Deny, or DenyExcept.
 
 ```yaml
 Type: System.String[]

@@ -269,7 +269,7 @@ QueueEmail accepts pipeline input by property name.
 
 ### None
 
-The cmdlet returns no objects to the pipeline, whether or not it sends a request. Empty output doesn't show that the email was sent. When the command makes a send request, it writes the status to the console.
+The cmdlet returns no objects to the pipeline, regardless of whether it sends a request. Empty output doesn't show that the email was sent. When the command makes a send request, it writes the status to the console.
 
 ### System.String
 

@@ -79,7 +79,7 @@ You can view events for this cmdlet in the History area of the Directory Manager
 
 ### Example 1: Add a member to the include list
 
-This example adds the Administrator account to the include list, so it stays a member even if the query does not return it. Then it reads the include list.
+This example adds the Administrator account to the include list, so it stays a member even if the query doesn't return it. Then it reads the include list.
 
 ```powershell
 Set-SmartGroup -Identity "CN=Smart_Training,OU=Recruiting,DC=example,DC=com" -IncludeRecipients "CN=Administrator,CN=Users,DC=example,DC=com"
@@ -698,7 +698,7 @@ HelpMessage: ''
 
 ### -DataSourcePassword
 
-Specifies the password for a data source. Do not store the password in plain text in scripts.
+Specifies the password for a data source. Don't store the password in plain text in scripts.
 
 ```yaml
 Type: System.String
@@ -908,7 +908,7 @@ HelpMessage: ''
 
 ### -EnableUpdate
 
-Specifies whether membership updates are enabled for the group. Specify True or False. When updates are disabled, Update-Group reports that the update is not enabled.
+Specifies whether membership updates are enabled for the group. Specify True or False. When updates are disabled, Update-Group reports that the update isn't enabled.
 
 ```yaml
 Type: System.String
@@ -1209,7 +1209,7 @@ HelpMessage: ''
 
 ### -IncludeRecipients
 
-Adds objects to the include list. Members on this list belong to the group even if the query does not return them. Specify each one by distinguished name, GUID, SID, SAM account name, or name.
+Adds objects to the include list. Members on this list belong to the group even if the query doesn't return them. Specify each one by distinguished name, GUID, SID, SAM account name, or name.
 
 ```yaml
 Type: System.String[]
@@ -2123,7 +2123,7 @@ You can pipe a group identity string to Identity. By property name, Identity bin
 
 ### System.String
 
-Returns status messages, such as the result of the update. If the change starts a workflow, the messages say that the request was triggered. If the target is not a Smart Group or Password Expiry group, the message says that it is not a valid Smart Group. If there is nothing to change, the message says that no group attribute will be updated. Expire and renew operations also return text.
+Returns status messages, such as the result of the update. If the change starts a workflow, the messages say that the request was triggered. If the target isn't a Smart Group or Password Expiry group, the message says that it isn't a valid Smart Group. If there is nothing to change, the message says that no group attribute will be updated. Expire and renew operations also return text.
 
 ### System.Collections.Generic.List[Imanami.Groups.Management.Common.AttributeList+Group]
 

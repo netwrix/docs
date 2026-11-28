@@ -1789,7 +1789,7 @@ HelpMessage: ''
 
 ### -RoleCriteriaFilters
 
-Specifies client filters for the new role. Each filter is an array of three strings: the filter basis (name or type), the operator (is exactly or is not), and a client name or client type that's available for the identity store. For example: @('type','is not','managementshell').
+Specifies client filters for the new role. Each filter is an array of three strings: the filter basis (name or type), the operator ("is exactly" or "is not"), and a client name or client type that's available for the identity store. For example: `@('type','is not','managementshell')`.
 
 ```yaml
 Type: System.String[][]

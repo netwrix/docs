@@ -172,7 +172,7 @@ You can pipe group identity strings to Identity. By property name, Identity bind
 
 ### System.String
 
-A status message for each group. The message reports that the group was removed, that a workflow is triggered, that the removal succeeded partially (with details when available), that the removal was unsuccessful, or that the group does not exist in the identity store. If an error occurs, the command returns the error message as text.
+A status message for each group. The message reports that the group was removed, that a workflow is triggered, that the removal succeeded partially (with details when available), that the removal was unsuccessful, or that the group doesn't exist in the identity store. If an error occurs, the command returns the error message as text.
 
 ## NOTES
 

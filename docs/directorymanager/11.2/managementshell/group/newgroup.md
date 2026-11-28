@@ -366,7 +366,7 @@ HelpMessage: ''
 
 ### -SamAccountName
 
-Specifies the SAM account name of the group. The command replaces characters that a SAM account name does not allow.
+Specifies the SAM account name of the group. The command replaces characters that a SAM account name doesn't allow.
 
 ```yaml
 Type: System.String

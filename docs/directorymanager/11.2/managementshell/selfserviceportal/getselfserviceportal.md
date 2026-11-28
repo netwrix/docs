@@ -48,7 +48,7 @@ No example is provided for this cmdlet.
 
 ### -Name
 
-The name of the portal to get. The command matches the whole name and ignores case. If you omit it, the command doesn't filter by name. Wildcard characters are not supported.
+The name of the portal to get. The command matches the whole name and ignores case. If you omit it, the command doesn't filter by name. Wildcard characters aren't supported.
 
 ```yaml
 Type: System.String

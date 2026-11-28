@@ -460,7 +460,7 @@ HelpMessage: ''
 
 ### -MailEnabled
 
-Specify "true" to create a mail-enabled contact. Also specify Alias and EmailAddress. Without "true" and an alias, the command creates a contact that is not mail-enabled.
+Specify "true" to create a mail-enabled contact. Also specify Alias and EmailAddress. Without "true" and an alias, the command creates a contact that isn't mail-enabled.
 
 ```yaml
 Type: System.String
@@ -733,7 +733,7 @@ By property name, you can pipe values to Manager.
 
 ### System.String
 
-Status text that describes the result of the create operation. If the service returns more detail, such as an error, a second text line contains the message. Error messages are also returned as text. The command does not return the new contact object.
+Status text that describes the result of the create operation. If the service returns more detail, such as an error, a second text line contains the message. Error messages are also returned as text. The command doesn't return the new contact object.
 
 ## NOTES
 

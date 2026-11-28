@@ -109,7 +109,7 @@ HelpMessage: ''
 
 ### -Identity
 
-Specifies the user. Use a distinguished name, GUID, SID, SAM account name, DOMAIN\name, or name. A user principal name is not accepted, and wildcards are not supported.
+Specifies the user. Use a distinguished name, GUID, SID, SAM account name, DOMAIN\name, or name. A user principal name isn't accepted, and wildcards aren't supported.
 
 ```yaml
 Type: System.String[]

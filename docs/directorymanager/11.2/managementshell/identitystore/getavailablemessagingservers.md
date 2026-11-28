@@ -47,7 +47,7 @@ None.
 
 Get-AvailableMessagingServers returns the names of the messaging servers that are available for the messaging provider that you specify. The command doesn't change any settings.
 
-Specify the identity store by name, or omit IdentityStoreName to use the connected identity store. Supply the provider account in one of two ways: a PSCredential object in Credential, or a user name in UserName with its password in Password. The gsuite provider does not use Password.
+Specify the identity store by name, or omit IdentityStoreName to use the connected identity store. Supply the provider account in one of two ways: a PSCredential object in Credential, or a user name in UserName with its password in Password. The gsuite provider doesn't use Password.
 
 The value of Provider determines which other parameters the command accepts, and they're required:
 
@@ -214,7 +214,7 @@ HelpMessage: ''
 
 ### -Password
 
-Specifies the password for UserName as plain text. The gsuite provider does not use it. To avoid typing a password in plain text, use Credential.
+Specifies the password for UserName as plain text. The gsuite provider doesn't use it. To avoid typing a password in plain text, use Credential.
 
 ```yaml
 Type: System.String

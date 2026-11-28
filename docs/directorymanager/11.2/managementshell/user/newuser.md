@@ -488,7 +488,7 @@ HelpMessage: ''
 
 ### -MailEnabled
 
-Specifies whether to create a mail-enabled user. Enter true to create a mail-enabled user, and also specify Alias. Otherwise, the command creates a user that is not mail-enabled.
+Specifies whether to create a mail-enabled user. Enter true to create a mail-enabled user, and also specify Alias. Otherwise, the command creates a user that isn't mail-enabled.
 
 ```yaml
 Type: System.String

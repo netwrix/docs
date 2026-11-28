@@ -342,7 +342,7 @@ HelpMessage: ''
 
 ### -DefaultReportToMessageOrginator
 
-The default for sending reports to the message originator. Type the parameter name as spelled here. Specify True or False.
+The default for sending reports to the message originator. Enter the parameter name as spelled here. Specify True or False.
 
 ```yaml
 Type: System.String
@@ -1269,7 +1269,7 @@ HelpMessage: ''
 
 ### -SmtpPassword
 
-The password for SMTP authentication, as a string. Don't type a password directly into a script or command history.
+The password for SMTP authentication, as a string. Don't enter a password directly into a script or command history.
 
 ```yaml
 Type: System.String

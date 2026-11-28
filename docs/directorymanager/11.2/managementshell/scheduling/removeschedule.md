@@ -140,7 +140,7 @@ The command returns the text "The job has been deleted successfully." after it d
 
 ### System.Management.Automation.WarningRecord
 
-The command writes a warning if the service reports that it did not delete the job.
+The command writes a warning if the service reports that it didn't delete the job.
 
 ## NOTES
 

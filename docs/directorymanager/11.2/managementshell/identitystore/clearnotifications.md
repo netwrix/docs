@@ -67,7 +67,7 @@ Get-IdentityStoreNotificationConfigurations -IdentityStoreName AdStore9 |
 
 ### Example 2: Clear the recipient settings as a set
 
-This example removes the recipient settings of the AdStore9 identity store and reads back the recipients and the owner notification option. Type the set name as Recepients.
+This example removes the recipient settings of the AdStore9 identity store and reads back the recipients and the owner notification option. Enter the set name as Recepients.
 
 ```powershell
 Clear-Notifications -IdentityStoreName AdStore9 -ClearSet Recepients
@@ -103,7 +103,7 @@ HelpMessage: ''
 The set of settings to remove. The values are:
 
 - All: all of the following sets.
-- Recepients: the primary and CC recipients, and the options that notify logged-in users, owners and managers, modified objects, public group owners, and added members. Type the value as spelled here.
+- Recepients: the primary and CC recipients, and the options that notify logged-in users; owners and managers; modified objects; public group owners; and added members. Enter the value as spelled here.
 - PasswordExpiry: the password portal URL.
 - ML: the membership lifecycle notification settings.
 - MB: the "managed by" notification settings.
@@ -363,7 +363,7 @@ HelpMessage: ''
 
 ### -PrimaryRecepients
 
-Clears the primary recipients. Type the parameter name as spelled here.
+Clears the primary recipients. Enter the parameter name as spelled here.
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter

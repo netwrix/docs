@@ -38,7 +38,7 @@ None.
 
 Remove-Contact deletes contacts from the identity store.
 
-For each value in Identity, the command searches for a matching contact and deletes it. If no contact matches, including when the identity belongs to an object that isn't a contact, the command reports that it does not exist and deletes nothing for that value.
+For each value in Identity, the command searches for a matching contact and deletes it. If no contact matches, including when the identity belongs to an object that isn't a contact, the command reports that it doesn't exist and deletes nothing for that value.
 
 ## EXAMPLES
 
@@ -168,7 +168,7 @@ You can pipe identity strings to Identity. By property name, Identity binds from
 
 ### System.String
 
-One text message for each identity. The message says that the contact was removed, that a workflow was triggered, that the removal partly succeeded or was unsuccessful, or that the contact does not exist in the identity store. Error messages are also returned as text.
+One text message for each identity. The message says that the contact was removed, that a workflow was triggered, that the removal partly succeeded or was unsuccessful, or that the contact doesn't exist in the identity store. Error messages are also returned as text.
 
 ## NOTES
 

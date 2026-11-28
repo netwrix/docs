@@ -1071,7 +1071,7 @@ By property name, you can pipe values to Identity (or distinguishedName) and Del
 
 ### System.String
 
-Status text, such as the result of the update. If the change starts a workflow, the text says that the request was triggered. Failures return a message and a status. The command does not return the contact object.
+Status text, such as the result of the update. If the change starts a workflow, the text says that the request was triggered. Failures return a message and a status. The command doesn't return the contact object.
 
 ## NOTES
 

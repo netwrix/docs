@@ -82,7 +82,7 @@ Get-IdentityStoreAuthenticationTypes -IdentityStoreName "AdStore9"
 
 ### -AuthenticationType
 
-Specifies the name of one authentication type of the identity store, such as SMS Verification or Email Verification. The name is not case-sensitive. To list the types, use Get-IdentityStoreAuthenticationTypes.
+Specifies the name of one authentication type of the identity store, such as SMS Verification or Email Verification. The name isn't case-sensitive. To list the types, use Get-IdentityStoreAuthenticationTypes.
 
 ```yaml
 Type: System.String

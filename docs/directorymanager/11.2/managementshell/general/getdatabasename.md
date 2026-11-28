@@ -36,7 +36,7 @@ None.
 
 Gets the database name from the Directory Manager service configuration. This command doesn't change anything.
 
-If the command can't get the configuration, it stops with an error that asks you to make sure the product is properly configured.
+If the command can't get the configuration, it stops with an error that asks you to verify that the product is properly configured.
 
 ## EXAMPLES
 

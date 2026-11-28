@@ -245,7 +245,7 @@ HelpMessage: ''
 
 ### -Password
 
-Specifies the password for UserName as plain text. The gsuite provider does not use it. To avoid typing a password in plain text, use Credential.
+Specifies the password for UserName as plain text. The gsuite provider doesn't use it. To avoid typing a password in plain text, use Credential.
 
 ```yaml
 Type: System.String
@@ -314,7 +314,7 @@ HelpMessage: ''
 
 ### -SmtpServer
 
-Specifies the name of the messaging server. It must be one of the servers that the provider reports. The name is not case-sensitive.
+Specifies the name of the messaging server. It must be one of the servers that the provider reports. The name isn't case-sensitive.
 
 ```yaml
 Type: System.String

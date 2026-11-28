@@ -92,7 +92,7 @@ Returns a collection of attribute names, one lowercase string for each schema at
 
 ## NOTES
 
-The identity store name is not case-sensitive.
+The identity store name isn't case-sensitive.
 
 ## RELATED LINKS
 

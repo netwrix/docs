@@ -332,7 +332,7 @@ HelpMessage: ''
 
 ### -PrimaryRecepients
 
-One or more email addresses for the primary notification recipients. The list replaces the stored list. You can't specify an empty array. Type the parameter name as spelled here.
+One or more email addresses for the primary notification recipients. The list replaces the stored list. You can't specify an empty array. Enter the parameter name as spelled here.
 
 ```yaml
 Type: System.String[]

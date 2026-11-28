@@ -37,7 +37,7 @@ None.
 
 ## DESCRIPTION
 
-ConvertTo-StaticGroup removes the Smart Group, Dynasty, and Password Expiry settings from groups and changes them to static groups. The removed settings include the query, search containers, include and exclude lists, data source settings, script settings, Dynasty settings, password expiry settings, and the last membership update information. The command doesn't edit the member list.
+ConvertTo-StaticGroup removes the Smart Group, Dynasty, and Password Expiry settings from groups and changes them to static groups. The removed settings include the query, search containers, include list, exclude list, data source settings, script settings, Dynasty settings, password expiry settings, and the last membership update information. The command doesn't edit the member list.
 
 Specify GroupName, SearchContainers, or both. The command works on the connected identity store. It converts every matching Smart Group, Dynasty, and Password Expiry group, and it skips unmanaged groups. If you specify only SearchContainers, it converts all such groups in those containers. It searches only the containers that you name, not their subcontainers.
 

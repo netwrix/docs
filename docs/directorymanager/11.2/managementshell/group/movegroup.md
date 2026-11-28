@@ -192,7 +192,7 @@ You can pipe a group identity string to Identity. By property name, Identity bin
 
 ### System.String
 
-Status messages. After a successful move, the command returns a message that ends with Moved Successfully. If the move fails, it returns a Cannot Move message and a second message with the reason. If it can't resolve Identity to a single group, it returns a Does Not Exist In Identity Store message.
+Status messages. After a successful move, the command returns a message that ends with Moved Successfully. If the move fails, it returns a "Cannot Move" message and a second message with the reason. If it can't resolve Identity to a single group, it returns a "Does Not Exist In Identity Store" message.
 
 ## NOTES
 

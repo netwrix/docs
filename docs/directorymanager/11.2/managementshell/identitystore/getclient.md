@@ -37,7 +37,7 @@ None.
 
 ## DESCRIPTION
 
-Get-Client returns information about Directory Manager clients, such as Admin Center, portals, Management Shell, and services. The information includes the name, realm, type, enabled state, identity stores, and deployments of a client. The command doesn't change any data.
+Get-Client returns information about Directory Manager clients, such as Admin Center, portals, Management Shell, and services. The information includes the name, `Realm` value, type, enabled state, identity stores, and deployments of a client. The command doesn't change any data.
 
 Without ClientName, the command returns all clients. With ClientName, it returns the clients whose names match exactly, ignoring case. If no client matches, it writes a warning.
 
@@ -71,7 +71,7 @@ This example pipes two client names to the cmdlet.
 
 ### -ClientName
 
-Specifies the name of the client to get. The match is exact and ignores case. If you omit it, the command returns all clients. To see the exact names, run Get-Client without ClientName and read the Name property. Wildcard characters are not supported.
+Specifies the name of the client to get. The match is exact and ignores case. If you omit it, the command returns all clients. To see the exact names, run Get-Client without ClientName and read the Name property. Wildcard characters aren't supported.
 
 ```yaml
 Type: System.String
@@ -128,7 +128,7 @@ You can pipe a client name to ClientName, or pipe an object that has a ClientNam
 
 ### Imanami.Groups.Management.Commands.NewCommands.DTOs.Client
 
-One object for each matching client. Its properties are Name, Realm, Type, Enabled, IdentityStores, and Deployments. Use LoadDeployments to fill Deployments.
+One object for each matching client. Its properties are `Name`, `Realm`, `Type`, Enabled, IdentityStores, and Deployments. Use LoadDeployments to fill Deployments.
 
 ## NOTES
 

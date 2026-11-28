@@ -168,7 +168,7 @@ You can pipe user identity strings to Identity. By property name, Identity binds
 
 ### System.String
 
-Text messages that report the results. The forms are the identity followed by Removed Successfully, WorkFlow Is Triggered, Removal Unsuccessful, or Does Not Exist In Identity Store. A partial success message says Removal of, then the identity, then Succeeded Partially, followed by the service message. Error messages are also returned as text.
+Text messages that report the results. The forms are the identity followed by Removed Successfully, WorkFlow Is Triggered, Removal Unsuccessful, or "Does Not Exist In Identity Store". A partial success message says Removal of, then the identity, then Succeeded Partially, followed by the service message. Error messages are also returned as text.
 
 ## NOTES
 
