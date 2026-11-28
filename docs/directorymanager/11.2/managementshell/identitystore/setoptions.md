@@ -1495,7 +1495,7 @@ A list object that follows the status lines. It can be empty. To check saved val
 
 You must connect to an identity store before you run this cmdlet. The cmdlet changes the connected identity store.
 
-You can't run this cmdlet while you're connected to a Netwrix Directory Manager (GroupID) provider identity store.
+You can't run this cmdlet while you're connected to an identity store of the Directory Manager (GroupID) provider type.
 
 ## RELATED LINKS
 

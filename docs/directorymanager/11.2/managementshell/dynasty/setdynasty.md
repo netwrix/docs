@@ -1169,7 +1169,7 @@ HelpMessage: ''
 
 ### -Filters
 
-With GroupBy, specifies how to derive child groups from the group-by values, one entry for each level in the same order. An empty value creates a group for each distinct value. Left or Right followed by a number, such as Left 3, groups by that many characters from the start or end of the value. When you supply this parameter, levels without an entry have no filter.
+With GroupBy, specifies how to derive child groups from the group-by values, one entry for each level in the same order. An empty value creates a group for each distinct value. Left or Right followed by a number, such as Left 3, groups by that many characters from the start or end of the value. To keep only the part of each value before a separator character, use %GROUPBY% followed by the character and an asterisk, such as `%GROUPBY%-*`. To keep only the part after the character, use the form `*-%GROUPBY%`. For example, for the value Sales-East, `%GROUPBY%-*` gives Sales, and `*-%GROUPBY%` gives East. If a value doesn't contain the character, the whole value is used. When you supply this parameter, levels without an entry have no filter.
 
 ```yaml
 Type: System.String[]

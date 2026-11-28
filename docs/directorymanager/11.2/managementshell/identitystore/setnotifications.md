@@ -416,7 +416,7 @@ When the cmdlet saves the settings, it returns the text "Notifications configure
 
 The identity store must have a messaging server and an SMTP server configured. Use Set-MessagingServer and Set-SmtpServer to configure them. The cmdlet checks for both.
 
-You can't run this cmdlet while you're connected to a Netwrix Directory Manager (GroupID) provider identity store.
+You can't run this cmdlet while you're connected to an identity store of the Directory Manager (GroupID) provider type.
 
 ## RELATED LINKS
 

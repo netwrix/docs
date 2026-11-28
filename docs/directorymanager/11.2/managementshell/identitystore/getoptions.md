@@ -195,7 +195,7 @@ A second output after the list. It has a line for each requested setting that ha
 
 You must connect to an identity store before you run this cmdlet. The cmdlet reads the connected identity store.
 
-You can't run this cmdlet while you're connected to a Netwrix Directory Manager (GroupID) provider identity store.
+You can't run this cmdlet while you're connected to an identity store of the Directory Manager (GroupID) provider type.
 
 ## RELATED LINKS
 

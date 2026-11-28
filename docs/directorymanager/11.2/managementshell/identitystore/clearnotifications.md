@@ -449,7 +449,7 @@ The identity store must have a messaging server and an SMTP server configured. U
 
 Specify at least one switch or ClearSet. IdentityStoreName alone doesn't identify a parameter set.
 
-You can't run this cmdlet while you're connected to a Netwrix Directory Manager (GroupID) provider identity store.
+You can't run this cmdlet while you're connected to an identity store of the Directory Manager (GroupID) provider type.
 
 ## RELATED LINKS
 

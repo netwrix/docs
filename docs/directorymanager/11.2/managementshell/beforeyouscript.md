@@ -70,6 +70,22 @@ New-Container -ContainerName "Local Recruiting" -OrganizationalUnit "OU=Recruiti
 
 No cmdlet in the module supports the `-WhatIf` or `-Confirm` parameter. You can't use `-WhatIf` to preview a change, or `-Confirm` to require a prompt. Try your script on test objects first.
 
+## Check which cmdlets your identity store allows
+
+While you're connected to an identity store of the Directory Manager (GroupID) provider type, you can run only these cmdlets:
+
+- `Connect-IdentityStore`
+- `Get-ConnectedIdentityStore`
+- `Get-ConnectedUser`
+- `Get-ConnectedUserRole`
+- `Get-DatabaseName`
+- `Get-DatabaseServer`
+- `Get-GroupIdInformation`
+- `Get-GroupIdVersion`
+- `Get-LastReplicationRunTime`
+
+To run other cmdlets, connect to a different identity store.
+
 ## Check results
 
 PowerShell cmdlets don't use return codes. A script usually learns that a cmdlet failed from a PowerShell error, which `try` and `catch` blocks and the `$?` variable can detect.

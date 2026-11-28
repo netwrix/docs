@@ -277,7 +277,7 @@ After it saves the settings, the cmdlet returns the text "Out-of-Bounds settings
 
 ## NOTES
 
-You can't run this cmdlet while you're connected to a Netwrix Directory Manager (GroupID) provider identity store.
+You can't run this cmdlet while you're connected to an identity store of the Directory Manager (GroupID) provider type.
 
 ## RELATED LINKS
 

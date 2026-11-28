@@ -436,7 +436,7 @@ The cmdlet returns no output when it saves the settings. A failure causes a term
 
 ## NOTES
 
-You can't run this cmdlet while you're connected to a Netwrix Directory Manager (GroupID) provider identity store.
+You can't run this cmdlet while you're connected to an identity store of the Directory Manager (GroupID) provider type.
 
 ## RELATED LINKS
 
