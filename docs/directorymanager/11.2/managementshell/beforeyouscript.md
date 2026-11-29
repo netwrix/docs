@@ -72,7 +72,7 @@ No cmdlet in the module supports the `-WhatIf` or `-Confirm` parameter. You can'
 
 ## Check which cmdlets your identity store allows
 
-While you're connected to an identity store of the Directory Manager (GroupID) provider type, you can run only these cmdlets:
+Only these cmdlets can run against an identity store of the Directory Manager (GroupID) provider type:
 
 - `Connect-IdentityStore`
 - `Get-ConnectedIdentityStore`
@@ -84,7 +84,7 @@ While you're connected to an identity store of the Directory Manager (GroupID) p
 - `Get-GroupIdVersion`
 - `Get-LastReplicationRunTime`
 
-To run other cmdlets, connect to a different identity store.
+To run other cmdlets, connect to an identity store of another provider type. The limit applies to the identity store that a cmdlet runs against. With a cmdlet such as `New-Container`, if you specify IdentityStoreId and Credential, the limit applies to the store that you specify instead of the store that you're connected to. For more information, see [Run one command as another account](#run-one-command-as-another-account).
 
 ## Check results
 

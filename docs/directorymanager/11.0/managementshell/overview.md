@@ -165,15 +165,6 @@ Sign in to the computer that you want to use to access GroupID Management Shell 
 
 After the script runs, you can run GroupID cmdlets from your computer without signing in to the GroupID server.
 
-To use the properties of results from commands such as `Get-Group` and `Get-User`, run the command on the server in the same session with `Invoke-Command`, and select the properties there. This example gets the name and distinguished name of groups in a container, and then filters the results on your computer:
-
-```powershell
-$groups = Invoke-Command -Session $session -ScriptBlock {
-    Get-Group -SearchContainer "OU=Recruiting,DC=example,DC=com" | Select-Object -Property Name, DistinguishedName
-}
-$groups | Where-Object { $_.Name -like "S*" }
-```
-
 When you finish, close the session:
 
 ```powershell

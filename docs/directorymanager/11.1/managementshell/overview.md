@@ -107,6 +107,8 @@ The remote connection needs the ID of the identity store. On the Directory Manag
 Get-IdentityStore -All | Select-Object -Property Id, Name
 ```
 
+You can't run `Get-IdentityStore` while you're connected to an identity store of the Directory Manager (GroupID) provider type.
+
 ### Access Directory Manager Management Shell remotely
 
 1. On the computer that you connect from, open PowerShell 7.

@@ -52,7 +52,7 @@ To access Management Shell:
    ![Authenticate page with the Username and Password boxes and the Sign In button](/images/directorymanager/11.2/managementshell/login-2.webp)
 
    :::note
-   Click the **Edit** icon if you want to select another identity store to connect to.
+   If more than one identity store is available, click the **Edit** icon to select another one.
    :::
 
 The Management Shell window displays the details of the connected identity store, including its ID, as in this example:
