@@ -760,3 +760,27 @@ test('refresh-guide --apply needs a proposal file and never calls a model', () =
   assert.equal(missing.status, 1);
   assert.match(missing.stderr, /Not applied/);
 });
+
+// The script owns the list of pages it fetches
+import { SOURCE_URLS, allowedSource } from './seo/refresh-guide.mjs';
+import { readFileSync } from 'node:fs';
+
+test('allowedSource returns only the script\'s own URLs, never a look-alike from the guide', () => {
+  assert.equal(allowedSource('https://docusaurus.io/docs/seo'), 'https://docusaurus.io/docs/seo');
+  for (const bad of [
+    'http://docusaurus.io/docs/seo', // not https
+    'https://docusaurus.io/docs/seo/', // a different URL
+    'https://docusaurus.io.evil.example/docs/seo',
+    'https://evil.example/?u=https://docusaurus.io/docs/seo',
+    'https://developers.google.com/search/docs/other',
+    'http://169.254.169.254/latest/meta-data/',
+    '',
+  ]) assert.equal(allowedSource(bad), undefined, bad);
+});
+
+test('every source the SEO guide lists is one the script will fetch, and vice versa', () => {
+  const guide = readFileSync(new URL('../.claude/references/seo-guide.md', import.meta.url), 'utf8');
+  const listed = guideSources(guide);
+  assert.deepEqual(listed.filter(u => !allowedSource(u)), [], 'a guide source the script would refuse');
+  assert.deepEqual(SOURCE_URLS.filter(u => !listed.includes(u)), [], 'a script URL the guide does not list');
+});

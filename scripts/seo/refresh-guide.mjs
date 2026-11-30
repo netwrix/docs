@@ -29,6 +29,23 @@ import { getClient, textOf, hasApiKey } from '../quality/lib/llm.mjs';
 const config = JSON.parse(fs.readFileSync(new URL('../quality/config.json', import.meta.url), 'utf8'));
 const GUIDE = fileURLToPath(new URL('../../.claude/references/seo-guide.md', import.meta.url));
 const ALLOWED_HOSTS = ['developers.google.com', 'docusaurus.io'];
+
+/**
+ * The only pages this script will fetch. The guide's `sources` frontmatter says which of these to read; it cannot add
+ * one, so editing the guide can never make the script request an arbitrary URL. Adding a source is a code change:
+ * add it here and to the guide's `sources`.
+ */
+export const SOURCE_URLS = [
+  'https://developers.google.com/search/docs/fundamentals/seo-starter-guide',
+  'https://developers.google.com/search/docs/appearance/snippet',
+  'https://developers.google.com/search/docs/appearance/title-link',
+  'https://developers.google.com/search/docs/fundamentals/creating-helpful-content',
+  'https://developers.google.com/search/updates',
+  'https://docusaurus.io/docs/seo',
+];
+
+/** The allowed URL that a guide entry names, or undefined. Returns this script's own constant, never the guide's string. */
+export const allowedSource = entry => SOURCE_URLS.find(u => u === entry);
 const MAX_CHARS = 40_000; // per source; the updates page lists the newest entries first
 
 const SCHEMA = {
@@ -175,11 +192,17 @@ async function main() {
     console.error(`Guide not found: ${GUIDE}`);
     process.exit(2);
   }
-  const sources = guideSources(original);
-  if (!sources.length) {
+  const listed = guideSources(original);
+  if (!listed.length) {
     console.error('The guide lists no `sources` in its frontmatter.');
     process.exit(2);
   }
+  const unknown = listed.filter(entry => !allowedSource(entry));
+  if (unknown.length) {
+    console.error(`The guide lists sources this script does not fetch:\n${unknown.map(u => `  ${u}`).join('\n')}\nAdd each to SOURCE_URLS in scripts/seo/refresh-guide.mjs (a reviewed code change), or remove it from the guide.`);
+    process.exit(2);
+  }
+  const sources = listed.map(allowedSource);
 
   console.error(`Fetching ${sources.length} sources...`);
   const pages = await Promise.all(sources.map(async url => ({ url, text: await fetchSource(url) })));
