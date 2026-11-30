@@ -1,4 +1,5 @@
 ---
+description: "Add the RSA private key in PingCastle Enterprise so it can decrypt reports that agents encrypt with --encrypt, and match it to the agent's public key."
 sidebar_position: 4
 sidebar_label: Decryption keys
 ---

@@ -1,4 +1,5 @@
 ---
+description: "Create the first Admin user, then schedule your first Active Directory or Entra scan in PingCastle Enterprise using credential profiles and the Scheduler."
 sidebar_position: 1
 sidebar_label: First run
 ---

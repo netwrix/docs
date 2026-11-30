@@ -1,4 +1,5 @@
 ---
+description: "Install PingCastle Enterprise on Windows Server with the installer wizard, then set up SQL Server, HTTPS, authentication, and remote databases."
 sidebar_position: 1
 sidebar_label: Installation guide
 ---
