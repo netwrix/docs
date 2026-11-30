@@ -18,8 +18,8 @@ order, starting with the highest, is as follows:
 
 ![priortyorder](priortyorder.webp)
 
-This section relates to the entire system, allowing you to specify what Device Types and Speciﬁc
-Devices can be accessible. While Standard Rights Policies are the default ones, Outside Hours or
+This section applies to the entire system. Use it to specify which Device Types and Speciﬁc
+Devices are accessible. While Standard Rights Policies are the default ones, Outside Hours or
 Outside Network Policies are also available. These are dependent on ﬁrst activating settings from
 Global Settings.
 
@@ -185,7 +185,7 @@ detailed information on using the File Allowlist, refer to the File
 ## Outside Network
 
 :::note
-To use this setting, the feature needs to be enabled in the Global Settings section.
+To use this setting, enable the feature in the Global Settings section.
 :::
 
 
@@ -197,7 +197,7 @@ the functionalities are identical to the Standard section.
 ## Outside Hours
 
 :::note
-To use this setting, the feature needs to be enabled in the Global Settings section.
+To use this setting, enable the feature in the Global Settings section.
 :::
 
 

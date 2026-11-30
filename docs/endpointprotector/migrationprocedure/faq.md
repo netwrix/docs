@@ -273,7 +273,7 @@ Plan for a full business day of active migration work, plus a 24-hour monitoring
 
 **Yes, and Netwrix recommends it** — at least temporarily. The old server:
 - Retains all historical event logs and file shadows (not migrated to 2611).
-- Serves as your rollback if you discover critical issues post-migration.
+- Gives you a rollback option if you discover critical issues post-migration.
 - Provides a source for compliance or forensic purposes if any applicable regulation requires retention of historical data.
 
 :::tip

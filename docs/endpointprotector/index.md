@@ -14,7 +14,7 @@ Device Control lets organizations manage and monitor all device activities at th
 
 As AI chat tools and AI-powered browser assistants become part of everyday workflows, Content Aware Protection extends the same visibility and control to AI interactions. Administrators can define which AI applications end users may access, and monitor or block sensitive content — typed directly into a prompt or attached as a file — before it reaches an AI provider that isn't on the organization's approved list. For details, see [Content Aware Protection for AI Interactions](configuration/cap_module/capai.md).
 
-Endpoint Protector also helps with compliance with regulatory standards such as PCI-DSS, HIPAA, and GDPR through predefined discovery patterns and response strategies. It caters to diverse organizational needs, from protecting intellectual property and client lists to ensuring compliance with industry-specific regulations.
+Endpoint Protector also helps with compliance with regulatory standards such as PCI-DSS, HIPAA, and GDPR through predefined discovery patterns and response strategies. It also protects intellectual property and client lists, and supports compliance with industry-specific regulations.
 
 Endpoint Protector provides administrators with a centralized, web-based interface for managing and enforcing security policies across all endpoints — whether a small business with a handful of devices or an enterprise fleet spanning thousands of endpoints across multiple locations. It prevents accidental data leakage and mitigates risks from insider threats while safeguarding critical business data at any scale.
 

@@ -49,7 +49,7 @@ difference in the time zone).
 
 For the predefined duration, this adjustment isn't necessary. The Offline Temporary Password
 Code will be valid for that specific amount of time, starting with the moment it was redeemed. The
-only thing to consider is that the Offline Temporary Password Code needs to be redeemed the same day
+only thing to consider is that you must redeem the Offline Temporary Password Code the same day
 it was generated.
 
 :::note

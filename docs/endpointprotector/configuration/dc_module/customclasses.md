@@ -17,8 +17,8 @@ You can edit, duplicate, or delete a policy after selecting the policy.
 
 ![Provides you with the option to create new classes of devices for easier management](customclasses.webp)
 
-Before adding devices to a Custom Class, the Name, Description, Device Type (USB Storage Devices,
-Cameras, etc.), Device Right (Allow Access, Block Access, etc.) must be provided. After providing
+Before adding devices to a Custom Class, provide the Name, Description, Device Type (USB Storage Devices,
+Cameras, etc.), and Device Right (Allow Access, Block Access, etc.). After providing
 these, there are multiple ways of adding devices to a Custom Class:
 
 - New Device (VID, PID, Serial Number) – will allow at Step 2 to add new devices based on Vendor ID,

@@ -11,8 +11,7 @@ Deep Packet Inspection (DPI) gives Endpoint Protector native network traffic vis
 
 Starting with EPP Client version 2605, DPI supports content inspection over PQC-encrypted tunnels.
 
-The Deep Packet Inspection functionality provides a certain degree of granularity, allowing you to
-fine-tune the content inspection functionality to the network specifications.
+With Deep Packet Inspection, you can fine-tune content inspection to the network specifications.
 
 :::note
 Enabling Deep Packet Inspection could impact upload speed of inspected files. Use the

@@ -872,8 +872,8 @@ fallback policies, the Outside Network Policies supersede the Outside Hours Poli
 
 
 :::note
-For [Content Aware Protection](/docs/endpointprotector/configuration/cap_module/capmodule.md), the Outside Network
-and Outside Hours Policy Type also needs to be selected.
+For [Content Aware Protection](/docs/endpointprotector/configuration/cap_module/capmodule.md), also select the Outside Network
+and Outside Hours Policy Type.
 :::
 
 

@@ -634,7 +634,7 @@ The following are additional settings found under Policy Exit Points:
 4. **Printers**—applies to documents that contain confidential information and that users send to local and network shared printers. It doesn't include file type filters.
 
 :::info
-When enabled, it is recommended to enable the **Advanced Printer** and **MTP
+If you enable this setting, Netwrix recommends that you also enable the **Advanced Printer** and **MTP
 Scanning** option in Settings (Global, Groups, Computers, etc.)
 
 :::

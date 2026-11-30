@@ -93,7 +93,7 @@ If you fall behind on F&F or CSPs, applying the latest F&F patch will bring you 
 
 # Patch Composition and Strategy for Endpoint Protector Server
 
-Netwrix Endpoint Protector Server uses a structured patching model that separates planned product improvements from urgent security updates, while ensuring systems remain secure, supportable, and consistent.
+Netwrix Endpoint Protector Server uses a structured patching model that separates planned product improvements from urgent security updates.
 
 ## Patch Types
 
@@ -171,7 +171,7 @@ You miss three monthly security patches tied to the August Fixes & Features rele
 
 ## End-to-End Compatibility
 
-When a new server version or Patch Release is released, any new server-side features requiring updated functionality will only be truly 100% compatible with the latest agent version. This means that to achieve true end-to-end compatibility, security, and support, both the server and agent must be updated to their latest versions.
+When a new server version or Patch Release is released, any new server-side features requiring updated functionality will only be truly 100% compatible with the latest agent version. To achieve true end-to-end compatibility, security, and support, update both the server and agent to their latest versions.
 
 - Agent Compatibility: The latest server-side updates may introduce features or fixes that require the latest agent version. Using outdated agents could lead to functionality gaps or unsupported configurations. Older agents may continue to function but may not support new policy directives or features introduced in recent server updates.
 

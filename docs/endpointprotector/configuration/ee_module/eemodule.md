@@ -204,7 +204,7 @@ You'll find the **Update EasyLock** toggle in [Global Settings — Enforced Encr
 
 ## Enforced Encryption in Read-Only mode
 
-Netwrix Enforced Encryption Read-Only Mode for unmanaged computers maintains data security standards across non-corporate devices. It allows administrators to grant access to EE encrypted drives on personal computers, conference room setups, or exhibition areas while ensuring security through a Read-Only configuration. Users can read corporate data in different environments but can't modify it.
+Netwrix Enforced Encryption Read-Only Mode for unmanaged computers maintains data security standards across non-corporate devices. It allows administrators to grant access to EE encrypted drives on personal computers, conference room setups, or exhibition areas in a Read-Only configuration. Users can read corporate data in different environments but can't modify it.
 
 To activate this mode, navigate to the "Global Settings" section related to Enforced Encryption, and switch on the "EE Read-Only mode" toggle. refer to [Global Settings - EE configuration](/docs/endpointprotector/configuration/dc_module/globalsettings#enforced-encryption-easylock-settings).
 
