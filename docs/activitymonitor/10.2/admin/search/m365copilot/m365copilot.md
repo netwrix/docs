@@ -1,6 +1,6 @@
 ---
 title: "Microsoft 365 Copilot Search Query"
-description: "Microsoft 365 Copilot Search Query"
+description: "Search Microsoft 365 Copilot activity recorded to a File output in Activity Monitor by filtering on time frame, user, app host, plugins, and thread ID."
 sidebar_position: 70
 ---
 

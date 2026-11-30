@@ -1,6 +1,6 @@
 ---
 title: "Output for Monitored Domains"
-description: "Output for Monitored Domains"
+description: "Add File, Syslog, or Netwrix Threat Manager outputs to a monitored domain in Activity Monitor to send Active Directory events to logs or a SIEM."
 sidebar_position: 20
 ---
 

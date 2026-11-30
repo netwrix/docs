@@ -1,6 +1,6 @@
 ---
 title: "Agents Tab"
-description: "Agents Tab"
+description: "Use the Agents tab in Activity Monitor to deploy, upgrade, edit, and remove activity agents, check server status, and review agent error and warning messages."
 sidebar_position: 10
 ---
 

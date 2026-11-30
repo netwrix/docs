@@ -1,6 +1,6 @@
 ---
 title: "Connection Tab"
-description: "Connection Tab"
+description: "Change the agent host server name, port, and credentials in Activity Monitor, and review account permissions for Activity Agent and Linux agent."
 sidebar_position: 1
 ---
 

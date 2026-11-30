@@ -1,6 +1,6 @@
 ---
 title: "Qumulo"
-description: "Qumulo"
+description: "Learn how to add a Qumulo host to Activity Monitor, from choosing an agent and connecting to the device to sending activity to a log file or Syslog server."
 sidebar_position: 120
 ---
 

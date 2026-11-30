@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "See Activity Monitor Console and agent server requirements: supported Windows versions, RAM, disk space, .NET Framework, and permissions."
 sidebar_position: 20
 ---
 

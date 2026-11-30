@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Search Results"
-description: "Microsoft Entra ID Search Results"
+description: "Review Microsoft Entra ID search results in Activity Monitor, including event columns, search status, and filter, sort, and export options."
 sidebar_position: 10
 ---
 

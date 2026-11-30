@@ -1,6 +1,6 @@
 ---
 title: "Panzura Tab"
-description: "Panzura Tab"
+description: "Edit Panzura host settings in Netwrix Activity Monitor, including the filer name, credentials, protocol, and trusted server certificate options."
 sidebar_position: 120
 ---
 

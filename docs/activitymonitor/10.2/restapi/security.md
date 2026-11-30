@@ -1,6 +1,6 @@
 ---
 title: "Security and Access Control"
-description: "Security and Access Control"
+description: "Learn how the Activity Monitor API uses TLS, OAuth 2.0 client credentials, token expiration, and permissions to control client application access."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Customize FPolicy Policy Name"
-description: "Customize FPolicy Policy Name"
+description: "Change the default FPolicy object name from StealthAUDIT to a custom name in Activity Monitor using the Host properties FPolicy page."
 sidebar_position: 40
 ---
 

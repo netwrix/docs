@@ -1,6 +1,6 @@
 ---
 title: "Additional Properties Tab"
-description: "Additional Properties Tab"
+description: "Add comments and set the agent log trace level for Activity Agents and Linux Agents in Netwrix Activity Monitor; ETW debugging data is Activity Agent only."
 sidebar_position: 20
 ---
 

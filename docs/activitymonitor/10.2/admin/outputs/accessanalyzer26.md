@@ -1,6 +1,6 @@
 ---
 title: "Access Analyzer 26 Tab"
-description: "Access Analyzer 26 Tab"
+description: "Edit the Netwrix Access Analyzer 26 output in Activity Monitor: set the server and port, enroll with a token, and generate a new token."
 sidebar_position: 41
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Agent Restoration"
-description: "Agent Restoration"
+description: "Restore the configuration file, Active Directory event data file, and activity log files on Activity Monitor Agents by following these steps."
 sidebar_position: 20
 ---
 

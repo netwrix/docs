@@ -1,6 +1,6 @@
 ---
 title: "CTERA Activity Auditing Configuration"
-description: "CTERA Activity Auditing Configuration"
+description: "Set up Netwrix Activity Monitor to monitor CTERA Edge Filer file activity: provision a portal account, enable SMB auditing, and turn on Messaging and Syslog."
 sidebar_position: 10
 ---
 

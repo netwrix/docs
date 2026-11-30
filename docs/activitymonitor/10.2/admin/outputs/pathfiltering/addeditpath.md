@@ -1,6 +1,6 @@
 ---
 title: "Add or Edit Path Window"
-description: "Add or Edit Path Window"
+description: "Add or edit a path filter in Netwrix Activity Monitor: set the path, choose Included or Excluded, and use wildcards or the NAS C:\\ prefix."
 sidebar_position: 10
 ---
 

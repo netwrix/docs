@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Tab"
-description: "SharePoint Tab"
+description: "Change Netwrix Activity Monitor settings for a SharePoint host, including site collection auditing, URL scoping, polling interval, and credentials."
 sidebar_position: 140
 ---
 

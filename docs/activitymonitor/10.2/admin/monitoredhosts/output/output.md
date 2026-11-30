@@ -1,6 +1,6 @@
 ---
 title: "Output for Monitored Hosts/Services"
-description: "Output for Monitored Hosts/Services"
+description: "Add outputs for hosts monitored in Netwrix Activity Monitor and send events to 1Secure, Access Analyzer 26, a TSV or JSON file, or Syslog."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Nutanix"
-description: "Nutanix"
+description: "Learn how to add a Nutanix Files host to Activity Monitor, from choosing the agent and network adapter to configuring operations and log file or Syslog output."
 sidebar_position: 100
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Host"
-description: "Host"
+description: "Review the Activity Monitor API Host object attributes, including host type, credentials, auditing options, inactivity alerts, and NFS UID translation settings."
 sidebar_position: 30
 ---
 

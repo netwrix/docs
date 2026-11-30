@@ -1,6 +1,6 @@
 ---
 title: "Agent"
-description: "Agent"
+description: "Look up the Agent object attributes in the Netwrix Activity Monitor API, including connection, install state, AD Module, archive, and FPolicy settings."
 sidebar_position: 10
 ---
 

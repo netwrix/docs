@@ -1,6 +1,6 @@
 ---
 title: "AD Agent Server Requirements"
-description: "AD Agent Server Requirements"
+description: "Find the Windows Server versions, RAM, CPU, disk space, and permissions an Activity Monitor AD Agent needs, plus conflicting products."
 sidebar_position: 20
 ---
 

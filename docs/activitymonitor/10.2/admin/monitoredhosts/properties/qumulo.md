@@ -1,6 +1,6 @@
 ---
 title: "Qumulo Tab"
-description: "Qumulo Tab"
+description: "Edit a configured Qumulo host in Activity Monitor: change the cluster name, credentials, and protocol, and set HTTPS certificate verification options."
 sidebar_position: 130
 ---
 

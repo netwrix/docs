@@ -1,6 +1,6 @@
 ---
 title: "SQL Server"
-description: "SQL Server"
+description: "Learn how to add a Microsoft SQL Server host to Activity Monitor, from choosing an agent and creating the logon trigger to setting log file or Syslog output."
 sidebar_position: 150
 ---
 

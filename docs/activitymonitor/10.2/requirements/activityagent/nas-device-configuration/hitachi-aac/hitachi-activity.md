@@ -1,6 +1,6 @@
 ---
 title: "Hitachi Activity Auditing Configuration"
-description: "Hitachi Activity Auditing Configuration"
+description: "Learn how to enable auditing on a Hitachi NAS (HNAS) and set up Activity Monitor to collect file system activity from its audit logs."
 sidebar_position: 60
 ---
 
