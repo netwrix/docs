@@ -9,7 +9,7 @@ sidebar_label: Troubleshooting
 
 ### Viewing Application Logs and Errors
 
-When troubleshooting issues with PingCastle Enterprise, you need to view error messages and logs to diagnose problems.
+To diagnose problems with PingCastle Enterprise, view its error messages and logs.
 
 Configure logging from the web portal at **Configuration** > **Settings** > **Logging**:
 

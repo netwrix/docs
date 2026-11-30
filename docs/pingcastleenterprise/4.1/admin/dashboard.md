@@ -25,7 +25,7 @@ Each KPI for which the company AD is compliant gives 1 point in the total, endin
 
 ![](/images/pingcastleenterprise/4.1/user/image16.webp)
 
-To go into more detail, the tool computes this score on the first two levels of the Capability Maturity Model Integration (CMMI) methodology applied to AD:
+The tool computes this score on the first two levels of the Capability Maturity Model Integration (CMMI) methodology applied to AD:
 
 **Initial**
 
