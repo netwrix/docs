@@ -1,6 +1,6 @@
 ---
 title: "Get ERD"
-description: "Get ERD"
+description: "Use the Strongpoint Change Request API to get the ERD URLs for each customization attached to a change request, with request and response details."
 sidebar_position: 40
 ---
 

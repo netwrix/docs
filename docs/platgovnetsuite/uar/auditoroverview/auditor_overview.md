@@ -1,6 +1,6 @@
 ---
 title: "UAR Auditor"
-description: "UAR Auditor"
+description: "Learn how auditors log in to User Access Review in NetSuite and use the view-only UAR Auditor dashboard to see owner lists, review history, and role reviews."
 sidebar_position: 60
 ---
 

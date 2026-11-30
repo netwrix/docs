@@ -1,6 +1,6 @@
 ---
 title: "Investigating Through Saved Searches"
-description: "Investigating Through Saved Searches"
+description: "Build six saved searches in Strongpoint for NetSuite to identify customizations, with name, script ID, type, and date last used columns."
 sidebar_position: 50
 ---
 

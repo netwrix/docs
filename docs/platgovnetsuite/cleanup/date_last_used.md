@@ -1,6 +1,6 @@
 ---
 title: "Date Last Used"
-description: "Date Last Used"
+description: "Learn how Platform Governance for NetSuite calculates Date Last Used for fields, searches, scripts, and workflows to find unused customizations you can delete."
 sidebar_position: 50
 ---
 

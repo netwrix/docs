@@ -1,6 +1,6 @@
 ---
 title: "Final Tasks"
-description: "Final Tasks"
+description: "Review critical and non-critical sheets, test bundle removal in the sandbox, and run a post deployment check in Strongpoint for NetSuite."
 sidebar_position: 70
 ---
 

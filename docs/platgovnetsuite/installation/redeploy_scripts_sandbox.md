@@ -1,6 +1,6 @@
 ---
 title: "Redeploy Scripts After Sandbox Refresh"
-description: "Redeploy Scripts After Sandbox Refresh"
+description: "Reset the scheduled status of Platform Governance for NetSuite scripts after a sandbox refresh by running the Strongpoint Reset Schedule Deployments suitelet."
 sidebar_position: 120
 ---
 

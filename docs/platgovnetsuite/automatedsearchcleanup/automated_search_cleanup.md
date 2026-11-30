@@ -1,6 +1,6 @@
 ---
 title: "Automated Search Clean Up"
-description: "Automated Search Clean Up"
+description: "Create rules in Strongpoint for NetSuite to find unused Saved Searches, notify owners and users, and archive them on a schedule or on demand."
 sidebar_position: 60
 ---
 

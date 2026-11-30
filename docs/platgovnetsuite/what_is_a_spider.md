@@ -1,6 +1,6 @@
 ---
 title: "What is a spider"
-description: "What is a Spider?"
+description: "Learn how the Strongpoint for NetSuite Spider documents your customizations with Manual Spider, AutoSpider, and ReSpider Now."
 sidebar_position: 16
 ---
 

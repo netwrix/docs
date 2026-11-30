@@ -1,6 +1,6 @@
 ---
 title: "Example: Unresolved Control Incident"
-description: "Example: Unresolved Control Incident"
+description: "See how Strongpoint for NetSuite logs an unapproved purchase limit change as an unresolved control incident and how to open its Change Log."
 sidebar_position: 70
 ---
 

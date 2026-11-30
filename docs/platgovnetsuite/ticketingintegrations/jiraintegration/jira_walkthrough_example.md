@@ -1,6 +1,6 @@
 ---
 title: "Jira Walkthrough Example"
-description: "Jira Walkthrough Example"
+description: "Walk through a Jira ticket with Strongpoint NetSuite: add customizations, assess risk, push a change request, and complete the ticket."
 sidebar_position: 10
 ---
 

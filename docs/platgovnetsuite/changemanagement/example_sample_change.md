@@ -1,6 +1,6 @@
 ---
 title: "Example: Walkthrough Sample Changes"
-description: "Example: Walkthrough Sample Changes"
+description: "Follow a Strongpoint walkthrough to create compliant and non-compliant changes with a change request, then review them in the Non-Compliant Changes report."
 sidebar_position: 160
 ---
 

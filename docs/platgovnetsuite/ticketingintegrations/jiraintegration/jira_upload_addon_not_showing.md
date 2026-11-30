@@ -1,6 +1,6 @@
 ---
 title: "Jira Upload Add On Not Showing"
-description: "Jira Upload Add On Not Showing"
+description: "Troubleshoot the Jira Upload add on in Strongpoint for NetSuite: check you are a Jira administrator and enable development mode."
 sidebar_position: 30
 ---
 

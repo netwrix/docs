@@ -1,6 +1,6 @@
 ---
 title: "Delete Customizations in a Change Request"
-description: "Delete Customizations in a Change Request"
+description: "Use the Strongpoint for NetSuite Change Request API to remove attached and proposed customizations from a change request with a POST request to a RESTlet."
 sidebar_position: 30
 ---
 

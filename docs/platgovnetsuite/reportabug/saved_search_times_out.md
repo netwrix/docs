@@ -1,6 +1,6 @@
 ---
 title: "Saved Search Times Out"
-description: "Saved Search Times Out"
+description: "Fix a timed-out saved search in Strongpoint for NetSuite by scheduling it, emailing the results as a CSV, or using the Persist (CSV) link."
 sidebar_position: 40
 ---
 

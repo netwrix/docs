@@ -1,6 +1,6 @@
 ---
 title: "Creating a Change Request"
-description: "Creating a Change Request"
+description: "Create an ITGC Change Request in Strongpoint for NetSuite: add customizations, run Impact Analysis, route it for approval, and cancel it if needed."
 sidebar_position: 70
 ---
 

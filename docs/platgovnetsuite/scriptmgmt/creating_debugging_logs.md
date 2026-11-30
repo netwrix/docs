@@ -1,6 +1,6 @@
 ---
 title: "Creating Debugging Logs"
-description: "Creating Debugging Logs"
+description: "Learn how to set a script's deployment log to DEBUG in Strongpoint for NetSuite, then filter, view, and download the logs as CSV or Excel."
 sidebar_position: 40
 ---
 

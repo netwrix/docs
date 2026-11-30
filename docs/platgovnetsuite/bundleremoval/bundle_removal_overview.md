@@ -1,6 +1,6 @@
 ---
 title: "Bundle Removal Overview"
-description: "Bundle Removal Overview"
+description: "Learn how Strongpoint for NetSuite helps you remove bundles safely using mass updates and saved searches, from planning timelines to exporting results."
 sidebar_position: 80
 ---
 

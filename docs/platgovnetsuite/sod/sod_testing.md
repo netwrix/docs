@@ -1,6 +1,6 @@
 ---
 title: "SoD Testing Mode"
-description: "SoD Testing Mode"
+description: "Use Testing Mode in Strongpoint for NetSuite to test SoD rules on roles or employees without creating incidents, then review the test reports."
 sidebar_position: 100
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Core 7.3.2"
-description: "Core 7.3.2"
+description: "Review Netwrix Strongpoint for Netsuite 7.3 release notes covering Core, SoD, and User Access Review updates, fixes, and the Jira On-Prem change."
 sidebar_position: 10
 ---
 

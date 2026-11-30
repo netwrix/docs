@@ -1,6 +1,6 @@
 ---
 title: "Push Change Request"
-description: "Push Change Request"
+description: "Use the Strongpoint for NetSuite API to push external ticket details with a POST request and create a matching change request in NetSuite."
 sidebar_position: 60
 ---
 

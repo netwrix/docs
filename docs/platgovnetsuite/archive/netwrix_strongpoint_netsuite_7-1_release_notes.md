@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Strongpoint for Netsuite 7.1 Release Notes"
-description: "Netwrix Strongpoint for Netsuite 7.1 Release Notes"
+description: "Review Netwrix Strongpoint for Netsuite 7.1 updates for Core, SoD, Jira, ServiceNow, and User Access Review, including NetSuite 2023.2 support."
 sidebar_position: 30
 ---
 

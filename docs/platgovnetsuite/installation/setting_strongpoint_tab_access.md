@@ -1,6 +1,6 @@
 ---
 title: "Setting Tab Access"
-description: "Setting Tab Access"
+description: "Grant Strongpoint for NetSuite tab access to users and roles through Center Tabs and the Audience tab, and keep access after bundle updates."
 sidebar_position: 50
 ---
 

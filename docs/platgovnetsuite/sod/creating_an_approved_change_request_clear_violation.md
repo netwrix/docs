@@ -1,6 +1,6 @@
 ---
 title: "Creating an Approved Change Request to Clear a Violation"
-description: "Creating an Approved Change Request to Clear a Violation"
+description: "Learn how to assign a non-compliant role to an employee and create an approved change request in Strongpoint for NetSuite to clear the SoD violation."
 sidebar_position: 80
 ---
 

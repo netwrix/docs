@@ -1,6 +1,6 @@
 ---
 title: "Permission Reviews"
-description: "Permission Reviews"
+description: "Learn how to filter role permissions, change levels, add permissions, and complete a review in Strongpoint for NetSuite."
 sidebar_position: 50
 ---
 

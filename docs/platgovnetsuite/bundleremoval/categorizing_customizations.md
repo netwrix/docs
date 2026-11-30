@@ -1,6 +1,6 @@
 ---
 title: "Categorizing Customizations"
-description: "Categorizing Customizations"
+description: "Categorize customizations for bundle removal in Strongpoint for NetSuite using two saved searches, then update records with CSV exports and imports."
 sidebar_position: 30
 ---
 

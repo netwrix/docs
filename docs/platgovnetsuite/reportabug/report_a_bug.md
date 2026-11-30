@@ -1,6 +1,6 @@
 ---
 title: "Contact Support"
-description: "Contact Support"
+description: "Report problems or suggest improvements for Strongpoint for NetSuite by submitting a support case or commenting on any User Guide topic."
 sidebar_position: 100
 ---
 

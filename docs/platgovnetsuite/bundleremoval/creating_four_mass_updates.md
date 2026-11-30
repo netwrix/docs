@@ -1,6 +1,6 @@
 ---
 title: "Creating Four Mass Updates"
-description: "Creating Four Mass Updates"
+description: "Create mass updates for removal scenarios 3 through 6 in Strongpoint for NetSuite to flag bundle and non-bundle components during bundle removal."
 sidebar_position: 40
 ---
 

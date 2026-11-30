@@ -1,6 +1,6 @@
 ---
 title: "Using Custom Change Request Forms"
-description: "Using Custom Change Request Forms"
+description: "Learn how to apply custom change request forms in Strongpoint for NetSuite by editing the script deployment parameters for each change request type."
 sidebar_position: 80
 ---
 

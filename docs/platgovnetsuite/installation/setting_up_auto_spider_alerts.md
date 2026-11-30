@@ -1,6 +1,6 @@
 ---
 title: "Setting Up the AutoSpider and Alerts"
-description: "Setting Up the AutoSpider and Alerts"
+description: "Add the AutoSpider portlet to Administrator homepages and set up Customizations to ReSpider alerts in Strongpoint for NetSuite."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Installing SoD"
-description: "Installing SoD"
+description: "Install the Strongpoint SoD and SoD Library bundles in NetSuite through SuiteBundler using bundle IDs 311215 and 311216, then review permissions."
 sidebar_position: 10
 ---
 
