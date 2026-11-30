@@ -10,7 +10,7 @@ Identity Manager server or agent can be configured to go through a proxy server
 
 ## Introduction
 
-A Identity Manager agent often needs to access internal or external systems using the HTTP protocol. It may easily be configured to use a proxy server through which all or part of the HTTP traffic will be routed.
+A Identity Manager agent often needs to access internal or external systems using the HTTP protocol. You can configure it to use a proxy server that routes all or part of the HTTP traffic.
 
 ## Proxy Related Environment Variables
 
@@ -19,13 +19,13 @@ The proxy configuration is based on a set of standard dotnet environment variabl
 - `HTTPS_PROXY`: the proxy server used on HTTPS requests.
 - `NO_PROXY`: a comma-separated list of hostnames that should be excluded from proxying.
 
-The dotnet environment does not rely on the OS-wide proxy configuration. It is mandatory to use the above-mentioned environment variables to configure the proxy.
+The dotnet environment doesn't rely on the OS-wide proxy configuration. You must use the `HTTPS_PROXY` and `NO_PROXY` environment variables to configure the proxy.
 
 ### HTTPS_PROXY
 
 The `HTTPS_PROXY` environment variable may be the hostname or IP address, optionally followed by a colon and port number, or it may be an http URL, optionally including a username and password for Proxy Server authentication.
 
-The URL must start with `http`, **not https**, and cannot include any text after the hostname, IP, or port.
+The URL must start with `http`, **not https**, and can't include any text after the hostname, IP, or port.
 
 This example shows various ways to properly configure a proxy server using Powershell:
 
@@ -42,7 +42,7 @@ $env:HTTPS_PROXY="10.65.1.1:6060"
 $env:HTTPS_PROXY="http://proxy.contoso.com:6060"
 ```
 
-We recommend using the `<hostname>:<port>` syntax since it is not misleading. We discourage using the `http://<hostname>:<port>` syntax since it is not intuitive to indicate the `http` scheme to route `https` traffic. However, if you decide to use this syntax, do not forget to include a comment stating that `http` scheme is mandatory at the configuration level, even if it will not be used at runtime.
+Netwrix recommends using the `<hostname>:<port>` syntax since it isn't misleading. Avoid using the `http://<hostname>:<port>` syntax since it isn't intuitive to indicate the `http` scheme to route `https` traffic. However, if you decide to use this syntax, don't forget to include a comment stating that `http` scheme is mandatory at the configuration level, even if it will not be used at runtime.
 
 #### Do not do
 
@@ -68,7 +68,7 @@ $env:HTTPS_PROXY="http://mylogin:mypassword@proxy.contoso.com:6060"
 
 ### NO_PROXY
 
-The `NO_PROXY` environment variable is a comma-separated list of hostnames that should be excluded from proxying. To exclude all subdomains ("wildcard" exclusion), domains in the `NO_PROXY` list need to be prefixed with a dot (`.`), which is standard, but not particularly well documented. **Do not use the star (`*`) prefix !!!**
+The `NO_PROXY` environment variable is a comma-separated list of hostnames that should be excluded from proxying. To exclude all subdomains ("wildcard" exclusion), domains in the `NO_PROXY` list need to be prefixed with a dot (`.`), which is standard, but not particularly well documented. **Don't use the star (`*`) prefix !!!**
 
 This example shows various ways to exclude domains from proxying:
 
@@ -106,7 +106,7 @@ The proxy configuration is based on a set of standard dotnet environment variabl
 - At user level: for the user running the Identity Manager server or agent
 - At IIS level: in the application `web.config` file
 
-Note that when creating an environment variable in IIS `web.config` file, all child processes created by the IIS application will inherit from this environment variables. For example, while running the Identity Manager agent all tasks started by the agent will inherit the proxy environment variables.
+When you create an environment variable in the IIS `web.config` file, all child processes created by the IIS application inherit that environment variable. For example, while running the Identity Manager agent all tasks started by the agent will inherit the proxy environment variables.
 
 This example shows how to configure the proxy in the IIS `web.config` file:
 
@@ -129,7 +129,7 @@ To test that a Identity Manager agent using a proxy server can reach the Identit
 
 ```
 $env:HTTPS_PROXY="proxy.contoso.com"
-./Usercube-Invoke-Job.exe --api-url https://contoso.usercube.com/ --api-client-id Job --api-secret secret -j UnknownJob
+./Usercube-Invoke-Job.exe --api-url https://contoso.usercube.com/ --api-client-id Job -j UnknownJob
 
 # Given the credentials are valid, you should get an exception as follows:
 # ---> System.Exception: Job: UnknownJob is not found
@@ -161,7 +161,7 @@ exit
 
 ### Known errors when proxy is not properly configured
 
-When the proxy environment variables does not match the expected format, they will be **silently** ignored.
+When the proxy environment variables doesn't match the expected format, they will be **silently** ignored.
 
 - If `HTTPS_PROXY` is ignored, the network stack will try to directly access public URL's without
 going through the proxy.
@@ -172,9 +172,9 @@ When testing the proxy configuration, if you get one of the following error mess
 - ` No such host is known.`
 - `Hote inconnu`
 
-It means that the `HTTPS_PROXY` is not set or does not match the expected format. The HTTP client tries to directly resolve the public hostname instead of resolving the proxy hostname.
+It means that the `HTTPS_PROXY` isn't set or doesn't match the expected format. The HTTP client tries to directly resolve the public hostname instead of resolving the proxy hostname.
 
-Review the `HTTPS_PROXY` value, check that it does not:
+Review the `HTTPS_PROXY` value, check that it doesn't:
 
 - use the `https` scheme
 - include trailing slashes or characters after the hostname:port
