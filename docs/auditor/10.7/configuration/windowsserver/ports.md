@@ -8,7 +8,7 @@ sidebar_position: 10
 
 Review a full list of protocols and ports required for Netwrix Auditor for Windows Server.
 
-- Allow outbound connections from the dynamic (1024 - 65535) local port on the computer where
+- Allow outbound connections from the dynamic (ephemeral) local ports on the computer where
   Netwrix Auditor Server resides.
 - Allow outbound connections to remote ports on the source and inbound connections to local ports on
   the target.
@@ -20,8 +20,8 @@ inbound connections to local 139 TCP port.
 | Port                       | Protocol | Source                                                                         | Target                 | Purpose                                                                                                             |
 | -------------------------- | -------- | ------------------------------------------------------------------------------ | ---------------------- | ------------------------------------------------------------------------------------------------------------------- |
 | 139, 445                   | TCP      | Netwrix Auditor Server                                                         | Monitored computer     | Service Control Manager Remote Protocol (RPC) Remote registry                                                       |
-| 135 + Dynamic: 1024 -65535 | TCP      | Netwrix Auditor Server                                                         | Monitored computer     | Windows Management Instrumentation Collect objects                                                                  |
-| 135 + Dynamic: 1024 -65535 | TCP      | Netwrix Auditor Server                                                         | Monitored computer     | Collect removable storage insertions. Allow the following process to use the port: %systemroot%\system32\plasrv.exe |
+| 135 + dynamic RPC ports (default 49152–65535). See [Restrict the dynamic port range](#restrict-the-dynamic-port-range) | TCP      | Netwrix Auditor Server                                                         | Monitored computer     | Windows Management Instrumentation Collect objects                                                                  |
+| 135 + dynamic RPC ports (default 49152–65535). See [Restrict the dynamic port range](#restrict-the-dynamic-port-range) | TCP      | Netwrix Auditor Server                                                         | Monitored computer     | Collect removable storage insertions. Allow the following process to use the port: %systemroot%\system32\plasrv.exe |
 | 135                        | TCP      | Netwrix Auditor Server                                                         | Monitored computer     | Service Control Manager Remote Protocol (RPC) Core Service installation                                             |
 | 137 through 139            | UDP      | Netwrix Auditor Server                                                         | Monitored computer     | Service Control Manager Remote Protocol (RPC) Core Service installation                                             |
 | 445                        | TCP      | Netwrix Auditor Server                                                         | Monitored computer     | SMB 2.0/3.0                                                                                                         |
@@ -67,3 +67,29 @@ service, ensure the following inbound connection rules are enabled:
 
 - Remote Scheduled Tasks Management (RPC)
 - Remote Scheduled Tasks Management (RPC-EMAP)
+
+## Restrict the dynamic port range
+
+The dynamic ports in the table are Windows RPC (DCOM/WMI and Event Log) ports. Netwrix Auditor does
+not choose them: the RPC Endpoint Mapper (port 135) on the target computer hands out a free port
+from the Windows RPC dynamic range, which is `49152–65535` by default on Windows Server 2008 and
+later (`1025–5000` on earlier versions). If your security policy doesn't allow such a range, you can
+restrict it on the target computers by using the Windows registry. No Netwrix Auditor changes are
+needed.
+
+1. Open `regedit` and navigate to `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Rpc\Internet` (create the
+   key if it is missing).
+2. Set the following values:
+
+   | Value name | Type | Example data |
+   | ---------- | ---- | ------------ |
+   | `Ports` | `REG_MULTI_SZ` | `49152-49200` (the range you need) |
+   | `PortsInternetAvailable` | `REG_SZ` | `Y` |
+   | `UseInternetPorts` | `REG_SZ` | `Y` |
+
+3. Restart the computer, and allow TCP port 135 and the restricted range in the firewall.
+
+This setting affects all RPC-based services on the computer (for example, DCOM and WMI), not only
+Netwrix Auditor. Size the range for all concurrent RPC listeners. 20–50 ports are typically enough
+for Netwrix Auditor alone. For details, see the Microsoft article
+[KB929851](https://support.microsoft.com/kb/929851).
