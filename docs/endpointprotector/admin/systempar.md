@@ -1,6 +1,6 @@
 ---
 title: "System Parameters"
-description: "System Parameters"
+description: "Manage device types, notifications, advanced scanning exceptions, access rights, and logged events in Endpoint Protector system parameters."
 sidebar_position: 150
 ---
 

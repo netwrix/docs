@@ -1,6 +1,6 @@
 ---
 title: "Policy Configuration and Application"
-description: "Policy Configuration and Application"
+description: "Create, edit, and prioritize Endpoint Protector Content Aware Policies, set actions, thresholds, and severity, and see how policies are processed."
 sidebar_position: 10
 ---
 

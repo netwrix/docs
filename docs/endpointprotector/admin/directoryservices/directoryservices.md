@@ -1,6 +1,6 @@
 ---
 title: "Directory Services"
-description: "Directory Services"
+description: "Import and sync users, computers, and groups from Microsoft Active Directory or Microsoft Entra ID into Endpoint Protector, including app setup and sync jobs."
 sidebar_position: 110
 ---
 

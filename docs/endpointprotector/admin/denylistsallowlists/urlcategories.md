@@ -1,6 +1,6 @@
 ---
 title: "URL Categories"
-description: "URL Categories"
+description: "Create and manage custom URL category lists in Endpoint Protector to limit Deep Packet Inspection web traffic monitoring in Content Aware policies."
 sidebar_position: 30
 ---
 

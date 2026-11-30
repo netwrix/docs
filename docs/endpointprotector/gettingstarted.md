@@ -1,6 +1,6 @@
 ---
 title: "Getting Started"
-description: "Getting Started"
+description: "Set up Netwrix Endpoint Protector: stage the server, configure Device Control and Content Aware Protection, and deploy agents to endpoints."
 sidebar_position: 2
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Reports and Analysis"
-description: "Reports and Analysis"
+description: "View, filter, and export Endpoint Protector logs for Device Control, Content Aware, eDiscovery, file tracing, admin actions, and SCIM provisioning."
 sidebar_position: 90
 ---
 

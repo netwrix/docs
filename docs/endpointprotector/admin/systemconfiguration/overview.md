@@ -1,6 +1,6 @@
 ---
 title: "System Configuration"
-description: "System Configuration"
+description: "Apply Endpoint Protector server and security updates, download clients, upgrade Windows and macOS clients, and remotely uninstall clients."
 sidebar_position: 140
 ---
 # System Configuration

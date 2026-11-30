@@ -1,6 +1,6 @@
 ---
 title: "Allowlists"
-description: "Allowlists"
+description: "Configure Endpoint Protector allowlists for MIME types, files, file locations, network shares, e-mail domains, and DPI to cut false positives in policies."
 sidebar_position: 20
 ---
 

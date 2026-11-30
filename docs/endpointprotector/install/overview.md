@@ -1,6 +1,6 @@
 ---
 title: "Deployments"
-description: "Deployments"
+description: "Learn how to deploy Endpoint Protector on physical, virtual, and cloud servers, plus how to verify downloads, use an FQDN, and read version numbers."
 sidebar_position: 30
 ---
 

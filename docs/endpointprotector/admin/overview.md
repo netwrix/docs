@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Learn how to manage Netwrix Endpoint Protector components, including endpoint clients, devices, user accounts, and the central server, plus network policies."
 sidebar_position: 40
 ---
 

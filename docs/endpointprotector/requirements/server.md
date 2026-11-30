@@ -1,6 +1,6 @@
 ---
 title: "Server"
-description: "Server"
+description: "Find minimum CPU, RAM, and disk sizing for an Endpoint Protector server by endpoint count and enabled modules, up to 20,000 endpoints."
 sidebar_position: 20
 ---
 

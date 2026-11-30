@@ -1,6 +1,6 @@
 ---
 title: "Launching VM for Azure Deployment"
-description: "Launching VM for Azure Deployment"
+description: "Learn how to create an Azure storage account and container, configure a SAS token, and send the Blob SAS URL so Netwrix can upload the Endpoint Protector VM."
 sidebar_position: 10
 ---
 

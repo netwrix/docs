@@ -1,6 +1,6 @@
 ---
 title: "Linking the GPO to OU"
-description: "Linking the GPO to OU"
+description: "Link the Endpoint Protector 32-bit and 64-bit GPOs to an Organization Unit (OU) in Group Policy, with steps for selecting each existing GPO."
 sidebar_position: 40
 ---
 

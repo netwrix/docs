@@ -1,6 +1,6 @@
 ---
 title: "Oracle VM VirtualBox"
-description: "Oracle VM VirtualBox"
+description: "Learn how to import an Endpoint Protector virtual appliance into Oracle VM VirtualBox using the OVF file from the unzipped download package."
 sidebar_position: 30
 ---
 # Oracle VM VirtualBox

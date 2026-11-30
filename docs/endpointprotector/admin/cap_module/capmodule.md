@@ -1,6 +1,6 @@
 ---
 title: "Content Aware Protection"
-description: "Content Aware Protection"
+description: "Learn how Endpoint Protector Content Aware Protection enforces DLP policies on sensitive data sent to USB drives, email, browsers, cloud apps, and AI tools."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Custom Classes"
-description: "Custom Classes"
+description: "Create Custom Classes in Endpoint Protector to group devices by VID, PID, or serial number, and set access rights using five ways to add devices."
 sidebar_position: 50
 ---
 

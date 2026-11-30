@@ -1,6 +1,6 @@
 ---
 title: "Global Rights"
-description: "Global Rights"
+description: "Manage device type and specific device rights that apply globally in Endpoint Protector, including outside network and outside hours policies."
 sidebar_position: 30
 ---
 

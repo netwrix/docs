@@ -1,6 +1,6 @@
 ---
 title: "Virtual Appliance"
-description: "Virtual Appliance"
+description: "Learn how to configure, deploy, and manage the Endpoint Protector virtual appliance, with best practices and troubleshooting tips for administrators."
 sidebar_position: 10
 ---
 

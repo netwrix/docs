@@ -1,6 +1,6 @@
 ---
 title: "Devices and Computers"
-description: "Devices and Computers"
+description: "Set device and computer rights in Endpoint Protector, view history, import from Active Directory, and control Terminal Server RDP storage."
 sidebar_position: 10
 ---
 
