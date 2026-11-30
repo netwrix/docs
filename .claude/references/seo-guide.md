@@ -69,8 +69,8 @@ New pages are checked whole. For an existing page the change touches, the frontm
 `last_reviewed` is the date a person last confirmed the guide against `sources`. The quality check prints a note when it is older than `seo.guideMaxAgeDays` (180) in `scripts/quality/config.json`. Anyone who sees the note can refresh the guide on their own machine with their own Claude access:
 
 ```bash
-node scripts/seo/refresh-guide.mjs           # dry run: sources checked, proposed changes, evidence, diff
-node scripts/seo/refresh-guide.mjs --apply   # write the changes and set last_reviewed
+node scripts/seo/refresh-guide.mjs                          # checks the sources, shows proposed changes, evidence and a diff, saves the proposal
+node scripts/seo/refresh-guide.mjs --apply <proposal.json>  # writes exactly that saved proposal and sets last_reviewed (no new model call)
 ```
 
-Read the summary before you apply it, because `last_reviewed` records that a person checked. Then commit the guide in a PR (`git add -f` it if needed). The script refuses a proposal that changes the frontmatter or the rule table. Numeric limits, rule names, and the table mirror `scripts/quality/lib/seo.mjs`; the script lists changes to those as suggestions for you to make in code.
+Read the summary before you apply it, because `last_reviewed` records that a person checked. `--apply` writes the proposal you read, and refuses it if the guide has changed since. Then commit the guide in a PR (`git add -f` it if needed). The script refuses a proposal that changes the frontmatter or the rule table. Numeric limits, rule names, and the table mirror `scripts/quality/lib/seo.mjs`; the script lists changes to those as suggestions for you to make in code.

@@ -2,14 +2,17 @@
 /**
  * refresh-guide.mjs - check .claude/references/seo-guide.md against the sources it lists.
  *
- *   node scripts/seo/refresh-guide.mjs [--apply] [--model <id>]
+ *   node scripts/seo/refresh-guide.mjs [--model <id>]            check the sources and propose changes
+ *   node scripts/seo/refresh-guide.mjs --apply <proposal.json>   write a proposal you have read
  *
  * Runs on your machine with your Claude access (ANTHROPIC_API_KEY, or your Claude Code login).
- * It fetches each URL in the guide's `sources` frontmatter, gives the text to a model with no
- * tools, and shows what the model would change, the evidence for each change, and what it
- * checked. Without --apply nothing is written. With --apply it writes the revised guide and sets
- * `last_reviewed` to today: run it only after you have read the summary, because that date says a
- * person confirmed the guide against its sources. Then commit the guide like any other change.
+ * The first form fetches each URL in the guide's `sources` frontmatter, gives the text to a model
+ * with no tools, and shows what the model would change, the evidence for each change, and what it
+ * checked. It writes nothing to the guide: it saves the proposal to a new private temp folder and
+ * prints the path. The second form writes exactly that saved proposal and sets `last_reviewed` to
+ * today, with no new model call, so what you apply is what you read. It refuses a proposal made for
+ * an older version of the guide. `last_reviewed` says a person confirmed the guide against its
+ * sources, so apply only after reading the summary. Then commit the guide like any other change.
  *
  * The model may not change the guide's frontmatter or its rule table (they mirror
  * scripts/quality/lib/seo.mjs); a proposal that does is rejected. Changes to numeric limits are
@@ -19,6 +22,7 @@ import fs from 'fs';
 import os from 'os';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import crypto from 'crypto';
 import { spawnSync } from 'child_process';
 import { getClient, textOf, hasApiKey } from '../quality/lib/llm.mjs';
 
@@ -97,6 +101,22 @@ export function validateProposal(original, proposed) {
   return { ok: true };
 }
 
+export const guideHash = text => crypto.createHash('sha256').update(text).digest('hex');
+
+/**
+ * The guide text to write for a saved proposal, or an Error. The proposal must be for this exact guide (its hash),
+ * and must still pass validateProposal. `today` is the new last_reviewed date.
+ */
+export function applyProposal(currentGuide, proposal, today) {
+  if (proposal?.version !== 1 || typeof proposal.revisedGuide !== 'string' || typeof proposal.originalHash !== 'string') {
+    throw new Error('That is not a proposal file written by this script.');
+  }
+  if (proposal.originalHash !== guideHash(currentGuide)) throw new Error('The guide has changed since this proposal was made. Run the check again.');
+  const check = validateProposal(currentGuide, proposal.revisedGuide);
+  if (!check.ok) throw new Error(check.reason);
+  return withReviewed(proposal.revisedGuide, today);
+}
+
 /** Set `last_reviewed` in the frontmatter. */
 export const withReviewed = (markdown, date) => markdown.replace(/^last_reviewed:.*$/m, `last_reviewed: ${date}`);
 
@@ -121,8 +141,29 @@ Rules:
 
 async function main() {
   const args = process.argv.slice(2);
-  const apply = args.includes('--apply');
+  const applyAt = args.indexOf('--apply');
   const model = args.includes('--model') ? args[args.indexOf('--model') + 1] : config.models.rewrite;
+
+  // Apply a proposal that was already shown to you: no network, no model.
+  if (applyAt !== -1) {
+    const file = args[applyAt + 1];
+    if (!file || file.startsWith('--')) {
+      console.error('Usage: node scripts/seo/refresh-guide.mjs --apply <proposal.json>\nRun without --apply first: it saves the proposal and prints that path.');
+      process.exit(2);
+    }
+    try {
+      const current = fs.readFileSync(GUIDE, 'utf8'); // read directly: checking that it exists first would leave a gap for it to change
+      const proposal = JSON.parse(fs.readFileSync(file, 'utf8'));
+      const today = new Date().toISOString().slice(0, 10);
+      fs.writeFileSync(GUIDE, applyProposal(current, proposal, today));
+      console.log(`Wrote ${path.relative(process.cwd(), GUIDE)} (last_reviewed ${today}). Commit it with the rest of your change.`);
+    } catch (e) {
+      console.error(`Not applied: ${e.message}`);
+      process.exit(1);
+    }
+    return;
+  }
+
   if (!hasApiKey()) {
     console.error('No model available: set ANTHROPIC_API_KEY or sign in to Claude Code.');
     process.exit(2);
@@ -178,13 +219,11 @@ async function main() {
     fs.rmSync(tmp, { recursive: true, force: true });
   }
 
-  if (!apply) {
-    console.log(`\nDry run: nothing written. Read the above, then run with --apply to ${changed ? 'write these changes and ' : ''}set last_reviewed.`);
-    return;
-  }
-  const today = new Date().toISOString().slice(0, 10);
-  fs.writeFileSync(GUIDE, withReviewed(result.revisedGuide, today));
-  console.log(`\nWrote ${path.relative(process.cwd(), GUIDE)} (last_reviewed ${today}). Commit it with the rest of your change.`);
+  // Save exactly what was shown, so --apply writes it and not a fresh (different) model answer.
+  const saved = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'seo-guide-')), 'proposal.json');
+  fs.writeFileSync(saved, JSON.stringify({ version: 1, originalHash: guideHash(original), revisedGuide: result.revisedGuide, model }, null, 2));
+  console.log(`\nNothing written to the guide. Proposal saved: ${saved}`);
+  console.log(`After you have read the above, ${changed ? 'write these changes and ' : ''}set last_reviewed with:\n  node scripts/seo/refresh-guide.mjs --apply ${saved}`);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

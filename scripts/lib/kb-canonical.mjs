@@ -15,8 +15,11 @@
  * against a build.
  */
 
+// Docusaurus's DefaultNumberPrefixParser (plugin-content-docs/lib/numberPrefix.js): "0-doc" and "003 - doc" lose the
+// prefix, but date-like and version-like names ("2024-01-notes", "10.9-upgrade") are left alone.
+const IGNORED_PREFIX = /^\d+[-_.]\d+/;
 const NUMBER_PREFIX = /^(\d+)\s*[-_.]+\s*([^-_.\s].*)$/;
-const stripPrefix = s => s.match(NUMBER_PREFIX)?.[2] ?? s;
+const stripPrefix = s => (IGNORED_PREFIX.test(s) ? s : (s.match(NUMBER_PREFIX)?.[2] ?? s));
 const SAFE = /^[A-Za-z0-9._~-]+$/;
 
 /** The value of one top-level frontmatter key, unquoted, or undefined. */

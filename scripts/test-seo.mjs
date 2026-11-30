@@ -188,6 +188,17 @@ test('kbCanonicalPath matches Docusaurus: raw names, any case, and no dot segmen
   assert.equal(kbCanonicalPath('auditor/a/b.md', '---\nslug: /a/../x\n---\n'), null);
 });
 
+test('kbCanonicalPath leaves date-like and version-like prefixes alone, as Docusaurus does', () => {
+  const md = '---\ntitle: T\n---\n';
+  assert.equal(kbCanonicalPath('auditor/10_9-upgrade.md', md), '/docs/kb/auditor/10_9-upgrade');
+  assert.equal(kbCanonicalPath('auditor/2024-01-notes.md', md), '/docs/kb/auditor/2024-01-notes');
+  assert.equal(kbCanonicalPath('auditor/7.0-foo.md', md), '/docs/kb/auditor/7.0-foo');
+  assert.equal(kbCanonicalPath('auditor/10.9/a.md', md), '/docs/kb/auditor/10.9/a');
+  // A plain number prefix is still stripped, on a file or a folder.
+  assert.equal(kbCanonicalPath('auditor/403-ip-blocked.md', md), '/docs/kb/auditor/ip-blocked');
+  assert.equal(kbCanonicalPath('auditor/003 - setup/04-install.md', md), '/docs/kb/auditor/setup/install');
+});
+
 test('kbCanonicalPath follows slug and declines what it cannot predict', () => {
   assert.equal(kbCanonicalPath('auditor/a/b.md', '---\nslug: /custom/path\n---\n'), '/docs/kb/custom/path');
   assert.equal(kbCanonicalPath('auditor/a/b.md', '---\nslug: renamed\n---\n'), '/docs/kb/auditor/a/renamed');
@@ -724,4 +735,28 @@ test('firstParagraph skips comments that end with "--!>" and one-line comments, 
   assert.equal(firstParagraph(doc('T', '# T\n\n<!-- a\nmulti-line note --!>\n\nThis page covers policies.\n')).text, 'This page covers policies.');
   assert.equal(firstParagraph(doc('T', '# T\n\n{/* one line */}\n\nThis page covers policies.\n')).text, 'This page covers policies.');
   assert.equal(firstParagraph(doc('T', '# T\n\n<b>Bold</b> opening text.\n')).text, '<b>Bold</b> opening text.');
+});
+
+// refresh-guide applies exactly what was reviewed
+import { applyProposal, guideHash } from './seo/refresh-guide.mjs';
+
+test('applyProposal writes the saved proposal, but only for the exact guide it was made for', () => {
+  const revised = GUIDE_MD.replace('Some prose.', 'Better prose.');
+  const proposal = { version: 1, originalHash: guideHash(GUIDE_MD), revisedGuide: revised };
+  assert.equal(applyProposal(GUIDE_MD, proposal, '2027-02-03'), revised.replace('last_reviewed: 2026-11-30', 'last_reviewed: 2027-02-03'));
+  // The guide changed after the proposal was made.
+  assert.throws(() => applyProposal(GUIDE_MD.replace('Some prose.', 'Edited since.'), proposal, '2027-02-03'), /changed since this proposal/);
+  // Not one of our files, or one that no longer passes validation.
+  assert.throws(() => applyProposal(GUIDE_MD, { revisedGuide: revised }, '2027-02-03'), /not a proposal file/);
+  assert.throws(() => applyProposal(GUIDE_MD, { ...proposal, revisedGuide: GUIDE_MD.replace('no description', 'nothing') }, '2027-02-03'), /rule table/);
+});
+
+test('refresh-guide --apply needs a proposal file and never calls a model', () => {
+  const script = new URL('./seo/refresh-guide.mjs', import.meta.url).pathname;
+  const bare = spawnSync(process.execPath, [script, '--apply'], { encoding: 'utf8' });
+  assert.equal(bare.status, 2);
+  assert.match(bare.stderr, /Usage: .*--apply <proposal\.json>/);
+  const missing = spawnSync(process.execPath, [script, '--apply', '/nonexistent/proposal.json'], { encoding: 'utf8' });
+  assert.equal(missing.status, 1);
+  assert.match(missing.stderr, /Not applied/);
 });
