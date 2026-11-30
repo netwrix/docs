@@ -1,6 +1,6 @@
 ---
 title: "Certificate Services Threats"
-description: "Certificate Services Threats"
+description: "Learn which AD CS threats Threat Manager detects, including ESC1 and ESC3 enrollment, template changes, and CA permission changes."
 sidebar_position: 15
 ---
 

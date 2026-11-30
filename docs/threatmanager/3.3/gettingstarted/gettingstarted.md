@@ -1,6 +1,6 @@
 ---
 title: "Getting Started with Threat Manager"
-description: "Getting Started with Threat Manager"
+description: "Learn how to send file system, Active Directory, and Microsoft Entra ID activity to Threat Manager and enable console features such as SIEM and email."
 sidebar_position: 10
 ---
 

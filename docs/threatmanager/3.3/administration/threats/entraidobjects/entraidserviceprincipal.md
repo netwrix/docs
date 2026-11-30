@@ -1,6 +1,6 @@
 ---
 title: "Service Principal Details Page"
-description: "Service Principal Details Page"
+description: "Review a Microsoft Entra ID service principal in Threat Manager, including its threats, activity summary, owners, and AI agent identity sponsors and users."
 sidebar_position: 50
 ---
 

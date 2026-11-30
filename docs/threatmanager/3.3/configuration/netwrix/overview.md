@@ -1,6 +1,6 @@
 ---
 title: "Integration with Other Netwrix Products"
-description: "Integration with Other Netwrix Products"
+description: "Learn which Netwrix products can send file system, Active Directory, and sensitive data to Threat Manager, and which need an app token."
 sidebar_position: 35
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Type of Threats"
-description: "Type of Threats"
+description: "Learn how Netwrix Threat Manager organizes pre-configured and custom threats into Active Directory, Entra ID, File System, General, and Custom sections."
 sidebar_position: 20
 ---
 

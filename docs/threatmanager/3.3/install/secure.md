@@ -1,6 +1,6 @@
 ---
 title: "Secure the Threat Manager Console"
-description: "Secure the Threat Manager Console"
+description: "Enable HTTPS for the Netwrix Threat Manager console by importing an SSL certificate and updating the Web Service and Active Directory Service settings."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Updating Passwords"
-description: "Updating Passwords"
+description: "Learn how to update a Credential Profile password in the Threat Manager console from the Integrations page when passwords expire or security requires a change."
 sidebar_position: 20
 ---
 
