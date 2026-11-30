@@ -56,8 +56,8 @@ The dynamic ports in the table are Windows RPC (DCOM/WMI and Event Log) ports. N
 not choose them: the RPC Endpoint Mapper (port 135) on the target computer hands out a free port
 from the Windows RPC dynamic range, which is `49152–65535` by default on Windows Server 2008 and
 later (`1025–5000` on earlier versions). If your security policy doesn't allow such a range, you can
-restrict it on the target computers by using the Windows registry. No Netwrix Auditor changes are
-needed.
+restrict it on the target computers by using the Windows registry. You don't need to change any Netwrix Auditor
+settings.
 
 1. Open `regedit` and navigate to `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Rpc\Internet` (create the
    key if it is missing).
@@ -71,7 +71,7 @@ needed.
 
 3. Restart the computer, and allow TCP port 135 and the restricted range in the firewall.
 
-This setting affects all RPC-based services on the computer (for example, DCOM and WMI), not only
+This setting affects all RPC-based services on the computer (such as DCOM and WMI), not only
 Netwrix Auditor. Size the range for all concurrent RPC listeners. 20–50 ports are typically enough
 for Netwrix Auditor alone. For details, see the Microsoft article
 [KB929851](https://support.microsoft.com/kb/929851).
