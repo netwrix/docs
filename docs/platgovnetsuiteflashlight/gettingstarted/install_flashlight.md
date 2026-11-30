@@ -1,6 +1,6 @@
 ---
 title: "Installing the Flashlight Bundle"
-description: "Installing the Flashlight Bundle"
+description: "Install the Flashlight by Strongpoint bundle in NetSuite with Suite Bundler, search by bundle ID 297487, and confirm the installation completed."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Documenting your Account"
-description: "Documenting your Account"
+description: "Learn how to kick off the Flashlight spider to document your NetSuite account, set the Respider All Records option, and what to expect over 3-5 days."
 sidebar_position: 40
 ---
 

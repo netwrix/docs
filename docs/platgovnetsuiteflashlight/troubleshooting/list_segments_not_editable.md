@@ -1,6 +1,6 @@
 ---
 title: "List Segments Field Cannot be Edited"
-description: "List Segments Field Cannot be Edited"
+description: "Unlock the grayed-out Number of Rows in List Segments field in Strongpoint for NetSuite Flashlight using General Preferences and Overriding Preferences."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "User Management Reports"
-description: "User Management Reports"
+description: "Use Flashlight reports to find employees with standard roles, unused logins, access granted in the past week, and inactive users in NetSuite."
 sidebar_position: 80
 ---
 
