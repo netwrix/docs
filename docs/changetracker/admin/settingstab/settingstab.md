@@ -1,6 +1,6 @@
 ---
 title: "Settings Tab"
-description: "Settings Tab"
+description: "Use the Settings tab in Netwrix Change Tracker to manage devices, device groups, policy templates, users, alert routing, agent updates, and system settings."
 sidebar_position: 60
 ---
 

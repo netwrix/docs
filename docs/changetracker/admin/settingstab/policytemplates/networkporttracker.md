@@ -1,6 +1,6 @@
 ---
 title: "Policy Templates: Network Port Tracker"
-description: "Policy Templates: Network Port Tracker"
+description: "Learn how the Change Tracker Network Port Tracker detects open TCP and UDP port changes using Self-Scan, Remote Scan, or Network Scan with NMAP."
 sidebar_position: 120
 ---
 

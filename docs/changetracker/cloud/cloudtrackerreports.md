@@ -1,6 +1,6 @@
 ---
 title: "Cloud Tracker Reports"
-description: "Cloud Tracker Reports"
+description: "See an example Cloud Tracker Certified CIS Compliance Report in Change Tracker and find where to learn about report setup, scheduling, and retention."
 sidebar_position: 40
 ---
 

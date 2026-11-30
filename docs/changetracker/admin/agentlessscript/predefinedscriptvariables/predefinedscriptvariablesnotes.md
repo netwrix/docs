@@ -1,6 +1,6 @@
 ---
 title: "Notes"
-description: "Notes"
+description: "Look up Change Tracker script commands such as Capture, Execute, Send, MorePrompt, and HashMatchesWithComment, with syntax and examples for each."
 sidebar_position: 10
 ---
 

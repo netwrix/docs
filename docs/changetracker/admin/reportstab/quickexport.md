@@ -1,6 +1,6 @@
 ---
 title: "Quick Export"
-description: "Quick Export"
+description: "Export the events shown in Change Tracker to PDF, Excel, or CSV, and learn how filter settings decide which events are included in the export."
 sidebar_position: 10
 ---
 

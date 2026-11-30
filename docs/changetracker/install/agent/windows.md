@@ -1,6 +1,6 @@
 ---
 title: "Installing Gen 7 Agent for Windows"
-description: "Installing Gen 7 Agent for Windows"
+description: "Install the Gen 7 Agent for Windows, enter Hub API details and credentials, customize the agent name, test connectivity, and find the rolling-log.txt file."
 sidebar_position: 10
 ---
 

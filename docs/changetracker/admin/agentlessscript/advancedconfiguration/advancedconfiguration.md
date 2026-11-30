@@ -1,6 +1,6 @@
 ---
 title: "Advanced Configuration"
-description: "Advanced Configuration"
+description: "Use RegEx to define advanced prompts in Change Tracker logon scripts so simple prompts such as > or $ don't end the tracking operation early."
 sidebar_position: 20
 ---
 

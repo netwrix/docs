@@ -1,6 +1,6 @@
 ---
 title: "Agents"
-description: "Agents"
+description: "Use the Change Tracker agentsRanked API to get agent statuses, configurations, and group memberships, and export results with PowerShell."
 sidebar_position: 10
 ---
 

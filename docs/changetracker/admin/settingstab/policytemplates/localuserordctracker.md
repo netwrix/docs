@@ -1,6 +1,6 @@
 ---
 title: "Policy Templates: Local User/Domain Controller Account Tracker"
-description: "Policy Templates: Local User/Domain Controller Account Tracker"
+description: "Learn how to set up Netwrix Change Tracker to track local user account settings on Windows, including Domain Controller accounts, and alert on baseline changes."
 sidebar_position: 100
 ---
 
