@@ -62,7 +62,7 @@ New pages are checked whole. For an existing page the change touches, the frontm
 
 ## Fixing a description
 
-`node scripts/seo/describe.mjs --file <path>` writes a description from the page body, checks it against these rules, has a second model call confirm every claim appears on the page, and changes only the `description` line. Use `--dry-run` to preview.
+`node scripts/seo/describe.mjs --file <path>` writes a description from the page body, checks it against these rules, requires every number, acronym, identifier, and name in it to be on the page, has a second model call quote the exact text that states each claim (code checks each quote is really there), and changes only the `description` line. A page that cannot pass keeps its description. Use `--dry-run` to preview.
 
 ## Keeping this guide current
 

@@ -6,9 +6,12 @@
  *                                 [--dry-run] [--report out.json] [--concurrency 3] [--max <n>]
  *
  * A model drafts one sentence from the page body. The draft must pass the seo.mjs rules
- * (70-160 characters, not a copy of the title), and a second model call must confirm every
- * claim in it appears on the page. Only the `description` line of the frontmatter changes;
- * the script refuses to save if anything else in the file would differ.
+ * (70-160 characters, not a copy of the title) and Vale, and then it must be grounded in the page:
+ * every number, acronym, identifier, and name in it must be on the page, and a second model call
+ * must quote, from the page, the exact text that states each of its claims (code confirms each
+ * quote is really there). A draft that adds anything the page does not say is sent back, and a
+ * page that cannot pass keeps its current description. Only the `description` line of the
+ * frontmatter changes; the script refuses to save if anything else in the file would differ.
  * Exit 0 = every page fixed or already fine, 1 = a page could not be fixed.
  */
 import fs from 'fs';
@@ -33,13 +36,20 @@ const DRAFT_SCHEMA = {
   required: ['description'],
   additionalProperties: false,
 };
-const VERIFY_SCHEMA = {
+const EVIDENCE_SCHEMA = {
   type: 'object',
   properties: {
-    grounded: { type: 'boolean' },
-    unsupported: { type: 'array', items: { type: 'string' } },
+    claims: {
+      type: 'array',
+      items: {
+        type: 'object',
+        properties: { claim: { type: 'string' }, quote: { type: ['string', 'null'] } },
+        required: ['claim', 'quote'],
+        additionalProperties: false,
+      },
+    },
   },
-  required: ['grounded', 'unsupported'],
+  required: ['claims'],
   additionalProperties: false,
 };
 
@@ -92,14 +102,16 @@ const draftSystem = (product, cfg) =>
   `You write the meta description for one page of Netwrix product documentation. It is shown in search results and link previews.\n` +
   `Rules:\n- One sentence of about 100 to 145 characters. Never over ${cfg.descMax - 5} (the hard limit is ${cfg.descMax}), never under ${cfg.descMin}.\n- Say what the reader can do or learn on the page, using the words a searcher would type.\n` +
   (product ? `- Name the product. Spell it the way the page's own text does; if the page never names it, use "${product}".\n` : '') +
-  `- Use only facts the page states. Do not add features, versions, or claims it does not make.\n- Follow the Netwrix style: an Oxford comma in lists of three or more (A, B, and C); no "e.g." or "etc."; no "in order to"; no first person.\n- Do not repeat the title. No marketing words (powerful, seamless, robust, comprehensive).\n- Plain text only: no quotes around it, no markdown, no trailing ellipsis.\n` +
+  `- Use only what the page itself says. Every noun, number, protocol, standard, setting, vendor name, and adjective in the description must be on the page, in the page's own words. Do not add anything from your own knowledge of the product or its category, even if it is true and likely (for example "AI-powered", "enterprise", a protocol the page does not list). When unsure, say less.\n- Follow the Netwrix style: an Oxford comma in lists of three or more (A, B, and C); no "e.g." or "etc."; no "in order to"; no first person.\n- Do not repeat the title. No marketing words (powerful, seamless, robust, comprehensive).\n- Plain text only: no quotes around it, no markdown, no trailing ellipsis.\n` +
   `Return JSON: {"description": "..."}.`;
 
-const verifySystem = product =>
-  `You check a meta description against the page it describes. Set "grounded" to true only if every claim in the description is stated on the page. ` +
-  `List the unsupported claims in "unsupported": at most 3, each under 25 words. Wording differences are fine; invented features, products, or versions are not.\n` +
-  (product ? `The page belongs to the "${product}" product documentation, so that product name may appear in the description even if the page text does not repeat it. Do not list it as unsupported.\n` : '') +
-  `Return JSON.`;
+const evidenceSystem = product =>
+  `You are a strict fact-checker for the meta description of one documentation page. Do this:\n` +
+  `1. Split the description into its factual claims: every named product, feature, setting, protocol, standard, number, audience, action, or outcome it asserts. The opening verb (Learn how to, Find, Use, Set up, Review, Configure) is not a claim.` +
+  (product ? ` The product name "${product}" is not a claim.` : '') + `\n` +
+  `2. For each claim, set "quote" to text copied EXACTLY, character for character, from the page, that states that claim. One quote comes from one place on the page, 8 to 250 characters, with no ellipses and no joining of separate passages.\n` +
+  `3. If the page does not state the claim, set "quote" to null. A related idea elsewhere on the page, a plausible guess, or your own knowledge of the product is not a statement of the claim. Do not stretch a quote to cover a claim it does not make.\n` +
+  `Return JSON: {"claims": [{"claim": "...", "quote": "..." or null}]}.`;
 
 /** The model's JSON reply, or null when it is empty or was cut off. */
 const readJson = response => {
@@ -123,6 +135,105 @@ async function tracked(promise) {
   return response;
 }
 
+// ------------------------------------------------------------------ grounding: is every claim on the page?
+
+/** Text as a reader sees it: markdown link, image, emphasis, code, heading, and table marks and HTML tags removed. */
+export const readableText = text =>
+  String(text)
+    .replace(/[“”]/g, '"').replace(/[‘’]/g, "'")
+    .replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/<[^>]*>/g, ' ')
+    .replace(/[*`#>|]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+const norm = text => readableText(text).toLowerCase();
+
+/** The normalised text of a whole page (body and title), for checking quotes and terms against. */
+export const pageText = markdown => norm(`${parseFrontmatter(markdown).fields.title?.value ?? ''} ${markdown.slice(parseFrontmatter(markdown).bodyStart)}`);
+
+const escapeRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+/** Is `term` in `text` (normalised, lowercase)? Short terms and numbers must match as whole words, so "ID" is not found inside "valid". */
+export function present(term, text) {
+  const t = term.toLowerCase();
+  if (/^\d/.test(t) || t.length <= 3) return new RegExp(`(^|[^a-z0-9])${escapeRe(t)}(s|es)?([^a-z0-9]|$)`).test(text);
+  const forms = [t, t.replace(/ies$/, 'y'), t.replace(/(es|s)$/, ''), t.replace(/y$/, 'ies')];
+  return forms.some(f => f.length > 3 && text.includes(f));
+}
+
+/**
+ * Terms in a sentence that a page would have to state for the sentence to be true of it: numbers and versions,
+ * acronyms, identifiers (Get-SIPolicy, appsettings.json), capitalised names that do not start a sentence, and each
+ * part of a hyphenated word ("server-level" needs "server" and "level").
+ */
+export function checkableTerms(sentence) {
+  const out = new Set();
+  const words = sentence.replace(/[“”]/g, '"').split(/\s+/).filter(Boolean);
+  words.forEach((raw, i) => {
+    const w = raw.replace(/^[("'[]+|[)"'\].,;:!?]+$/g, '');
+    if (!w) return;
+    const startsSentence = i === 0 || /[.!?:]$/.test(words[i - 1]);
+    if (/\d/.test(w)) out.add(w);
+    else if (/[a-z][A-Z]|[A-Za-z][._][A-Za-z]/.test(w)) out.add(w);
+    else if (w.includes('-')) { for (const part of w.split('-')) if (part.length > 2 || /^[A-Z]{2,}$/.test(part)) out.add(part); }
+    else if (/^[A-Z]{2,}s?$/.test(w)) out.add(w.replace(/s$/, ''));
+    else if (/^[A-Z][a-z]+/.test(w) && !startsSentence) out.add(w);
+  });
+  return [...out];
+}
+
+/** A term that is specific enough to need its own evidence: it has a digit, is an acronym, or is an identifier (camelCase, dotted, underscored). */
+const isSpecific = t => /\d/.test(t) || /^[A-Z]{2,}$/.test(t) || /[a-z][A-Z]|[A-Za-z][._][A-Za-z]/.test(t);
+
+/** The words that may appear without being on the page: the product's own name, and Netwrix. */
+const allowedWords = product => new Set(['netwrix', ...(product ?? '').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean)]);
+
+/** Terms of the description that are not on the page. `text` is the page's normalised text (pageText). */
+export const termsNotInPage = (description, text, product) => {
+  const allowed = allowedWords(product);
+  return checkableTerms(description).filter(t => !allowed.has(t.toLowerCase().replace(/s$/, '')) && !allowed.has(t.toLowerCase()) && !present(t, text));
+};
+
+/**
+ * Is every claim in the description backed by the page? Two layers. First the description's own numbers, acronyms,
+ * identifiers, and names must be on the page. Then a model splits it into claims and must quote, from the page, the text
+ * that states each one; code confirms each quote is really on the page and contains the claim's own specific terms.
+ * A quote that is missing, invented, or about something else fails the claim. Returns { ok, reason?, claims? }.
+ */
+export async function checkGrounding({ description, title, readable, text, product, client }) {
+  const unknown = termsNotInPage(description, text, product);
+  if (unknown.length) return { ok: false, reason: `these terms are not on the page: ${unknown.join(', ')}. Remove them, or use the page's own words` };
+  const reply = readJson(await tracked(client.messages.create({
+    model: config.models.verify,
+    max_tokens: MAX_TOKENS,
+    system: evidenceSystem(product),
+    messages: [{ role: 'user', content: `Description: ${description}\n\nPage (title: ${title}):\n${readable}` }],
+    output_config: { format: { type: 'json_schema', schema: EVIDENCE_SCHEMA } },
+  })));
+  if (!Array.isArray(reply?.claims) || !reply.claims.length) return { ok: false, reason: 'the verifier reply was empty or cut off' };
+  const allowed = allowedWords(product);
+  const quotes = reply.claims.map(c => norm(c.quote ?? ''));
+  const bad = [];
+  reply.claims.forEach((c, i) => {
+    if (quotes[i].length < 8 || !text.includes(quotes[i])) bad.push(`"${c.claim}" has no matching text on the page`);
+  });
+  // Every specific term of the description (a number, acronym, or identifier) must be in the text quoted for some claim.
+  // Names and plain words only need to be on the page (checked above): a claim paraphrases, and its quote need not repeat
+  // each context word, but a number or a protocol name that no quote contains has nothing behind it.
+  for (const t of checkableTerms(description).filter(isSpecific)) {
+    if (!allowed.has(t.toLowerCase()) && !quotes.some(q => present(t, q))) bad.push(`"${t}" is in the description but in none of the quoted text`);
+  }
+  if (bad.length) return { ok: false, reason: `claims the page does not back up: ${bad.slice(0, 4).join('; ')}`, claims: reply.claims };
+  return { ok: true, claims: reply.claims };
+}
+
+/** Check an existing description against its page, without writing anything. For auditing descriptions already written. */
+export async function auditDescription(markdown, description, { client = getClient(), product } = {}) {
+  const fm = parseFrontmatter(markdown);
+  const readable = readableText(bodyOf(markdown));
+  return checkGrounding({ description, title: fm.fields.title?.value ?? '', readable, text: pageText(markdown), product, client });
+}
+
 /** The page body without frontmatter, cut to a size a description needs. */
 const bodyOf = markdown => markdown.slice(parseFrontmatter(markdown).bodyStart).slice(0, 12000);
 
@@ -136,7 +247,7 @@ export async function proposeDescription(file, markdown, { client = getClient(),
   for (let attempt = 0; attempt < 3; attempt++) {
     // A rejected draft is shown back to the model to fix, not regenerated from nothing: a page's facts don't change, only the wording.
     const retry = attempt && lastDraft
-      ? `Your last draft was rejected: ${reason}\nThat draft was: "${lastDraft}"\nWrite a better one${/characters/.test(reason) ? ' of 110 to 140 characters, keeping the most important facts' : ', using only facts the page states'}.\n\n`
+      ? `Your last draft was rejected: ${reason}\nThat draft was: "${lastDraft}"\nWrite a better one${/characters/.test(reason) ? ' of 110 to 140 characters, keeping the most important facts' : /not on the page|does not back up|no matching text/.test(reason) ? ' that drops everything the page does not state. A plainer, shorter description is fine, as long as every part of it is on the page' : ', using only facts the page states'}.\n\n`
       : '';
     const draft = await tracked(client.messages.create({
       model: config.models.rewrite,
@@ -158,17 +269,9 @@ export async function proposeDescription(file, markdown, { client = getClient(),
     const descLine = parseFrontmatter(trial).fields.description.line;
     const style = valeFn(trial, [[descLine, descLine]], { ignore: config.vale?.ignore });
     if (style.status === 'ok' && style.findings.length) { reason = `style rule ${style.findings[0].rule.replace('vale:', '')}: ${style.findings[0].message}`; continue; }
-    const check = await tracked(client.messages.create({
-      model: config.models.verify,
-      max_tokens: MAX_TOKENS,
-      system: verifySystem(product),
-      messages: [{ role: 'user', content: `Description: ${description}\n\nPage (title: ${title}):\n${body}` }],
-      output_config: { format: { type: 'json_schema', schema: VERIFY_SCHEMA } },
-    }));
-    const v = readJson(check);
-    if (!v || typeof v.grounded !== 'boolean') { reason = 'the verifier reply was empty or cut off'; continue; }
-    if (v.grounded) return { ok: true, description };
-    reason = `unsupported claims: ${(v.unsupported ?? []).join('; ')}`;
+    const grounded = await checkGrounding({ description, title, readable: readableText(body), text: pageText(markdown), product, client });
+    if (grounded.ok) return { ok: true, description };
+    reason = grounded.reason;
   }
   return { ok: false, reason };
 }
