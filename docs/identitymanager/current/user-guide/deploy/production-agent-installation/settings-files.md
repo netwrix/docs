@@ -20,10 +20,10 @@ Configure the agent's settings by proceeding as follows:
 
 1. From the `Runtime/Agent` folder, copy the files `*appsettings.json*`, `*appsettings.agent.json*` and
 `*web.config*` and paste them in the `Runtime` folder, thus replacing the pre-existing ones.
-2. Open `*web.config*` and make sure that, in the `aspNetCore` tag, the value of `arguments` is set to
+2. Open `*web.config*` and ensure that, in the `aspNetCore` tag, the value of `arguments` is set to
 `./Usercube-Agent.dll`.
 
-When needing to get the agent's logs, set also `stdoutLogEnabled` to `true`. See more details in [Microsoft's documentation](https://learn.microsoft.com/fr-fr/aspnet/core/host-and-deploy/iis/logging-and-diagnostics?view=aspnetcore-7.0).
+When needing to get the agent's logs, set also `stdoutLogEnabled` to `true`. See [Microsoft's documentation on IIS logging and diagnostics](https://learn.microsoft.com/fr-fr/aspnet/core/host-and-deploy/iis/logging-and-diagnostics?view=aspnetcore-7.0).
 
 ```
 ***web.config***
@@ -31,11 +31,11 @@ When needing to get the agent's logs, set also `stdoutLogEnabled` to `true`. See
 ... <aspNetCore processPath="dotnet" arguments="./Usercube-Agent.dll" stdoutLogEnabled="true" stdoutLogFile="../Temp/stdout-server.log" hostingModel="inprocess">     ... </aspNetCore> ...
 ```
 
-3. Open `*appsettings.json*` and make sure that:
+3. Open `*appsettings.json*` and ensure that:
 
     - **License** contains a valid license;
     - **IdentityServer** contains the encryption certificate's path and password provided by Netwrix
-Identity Manager (formerly Usercube) team, in order to secure agent/server identification;
+Identity Manager (formerly Usercube) team, to secure agent/server identification;
 
 For example (in `*appsettings.json*`):
 
@@ -56,42 +56,42 @@ If the certificates' passwords contain `@`, then they **must** be escaped via th
 For example (in `*appsettings.json*`):
 
 ```json "ApplicationUri": "http://localhost:5000" ```
-Do not write a `/` character at the end of the string.
+Don't write a `/` character at the end of the string.
 
     - **Cors** > **AllowAnyHeader**, **AllowAnyMethod** and **AllowCredentials** are set to `true`;
 
 For example (in `*appsettings.json*`):
 ```json "Cors": { "AllowAnyHeader": "true", "AllowAnyMethod": "true", "AllowCredentials": "true" } ```
 
-4. Open `*appsettings.agent.json*` and make sure that:
+4. Open `*appsettings.agent.json*` and ensure that:
 
-    - **OpenId** > **AgentIdentifier** specifies the agent's name which **must** match the XML
+    - **OpenID** > **AgentIdentifier** specifies the agent's name which **must** match the XML
 configuration. See the [appsettings.agent](../../../integration-guide/network-configuration/agent-configuration/appsettings-agent) topic for additional information..
 
 For example (in `*appsettings.agent.json*`):
 
-```json "OpenId": { "AgentIdentifier": "MyAgent" } ```
+```json "OpenID": { "AgentIdentifier": "MyAgent" } ```
 With the following configuration:
 
 For example (in XML):
 ```xml <Agent Identifier="MyAgent" DisplayName_L1="My Agent" URI="https://contoso.com" /> ```
 
-    - **OpenId** > **OpenIdClients** > **Job** contains the non-hashed value of the password of
+    - **OpenID** > **OpenIdClients** > **Job** contains the non-hashed value of the password of
 "Job-Remote" provided by NETWRIX' team
 
 For example (in `*appsettings.agent.json*`):
 
-```json "OpenId": { "AgentIdentifier": "MyAgent", "OpenIdClients": { "Job": "secret" } } ```
+```json "OpenID": { "AgentIdentifier": "MyAgent", "OpenIdClients": { "Job": "OPENID_CLIENT_SECRET" } } ```
 and add the hashed value of this password to the `OpenIdClient` named `Job` from the XML configuration;
 
 For example (in XML):
-```xml <OpenIdClient Identifier="Job" HashedSecret="K7gNU3sdo+OL0wNhqoVWhr3g6s1xYv72ol/pe/Unols=" ConsolidationMode="Merge" /> ```
+```xml <OpenIdClient Identifier="Job" HashedSecret="OPENID_CLIENT_HASH" ConsolidationMode="Merge" /> ```
 
-    - **OpenId** > **DefaultOpenIdClient** is set to `Job`;
+    - **OpenID** > **DefaultOpenIdClient** is set to `Job`;
 
 For example (in `*appsettings.agent.json*`):
 
-```json "OpenId": { "AgentIdentifier": "MyAgent", "OpenIdClients": { "Job": "secret" }, <b>"DefaultOpenIdClient": "Job"</b> } ```
+```json "OpenID": { "AgentIdentifier": "MyAgent", "OpenIdClients": { "Job": "OPENID_CLIENT_SECRET" }, <b>"DefaultOpenIdClient": "Job"</b> } ```
     - **PasswordResetSettings** > **TwoFactorSettings** > **ApplicationUri** contains the server's
 address, provided by NETWRIX' team when working in a SaaS environment;
 

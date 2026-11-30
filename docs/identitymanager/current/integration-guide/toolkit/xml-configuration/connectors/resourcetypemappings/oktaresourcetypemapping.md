@@ -1,7 +1,7 @@
 ---
 title: "OktaResourceTypeMapping"
 description: " "
-sidebar_position: 7
+sidebar_position: 8
 ---
 
  
