@@ -8,11 +8,11 @@ sidebar_position: 60
 
 The Customization Impact Search displays customizations and any impacted customizations. For
 example, it shows if a field is used in a script or a search. The Customization Impact Search tool
-helps you understand how your customizations are impacted by changes to other customizations.
+helps you understand how changes to other customizations affect your customizations.
 
 To access the Customization Quick Search:
 
-1. From the NetSuite main menu, hover over Flashlight -> Customizations and click on Customization
+1. From the NetSuite main menu, hover over Flashlight -> Customizations and click Customization
    Impact Search Form.
 2. Enter any criteria to filter the results as required.
 
@@ -24,5 +24,5 @@ To access the Customization Quick Search:
 
     ![Impact Analysis Results](/images/platgovnetsuiteflashlight/using_flashlight/impactanalysisresults_800x290.webp)
 
-4. Click on **View** to navigate to the customization record to understand the impact and the
+4. Click **View** to navigate to the customization record to understand the impact and the
    dependencies for each customizations.

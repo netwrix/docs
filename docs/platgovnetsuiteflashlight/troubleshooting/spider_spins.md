@@ -6,7 +6,7 @@ sidebar_position: 50
 
 # Spider Spins and Does Not Finish
 
-If you kick off a spider and the gears on the page spin for more than an hour, there are two likely
+If you start a spider and the gears on the page spin for more than an hour, there are two likely
 causes:
 
 - You closed the web browser tab where the spider was running, or switched roles before the gears

@@ -7,9 +7,8 @@ sidebar_position: 50
 # Understanding the Customization Record
 
 A Flashlight Customization Record contains all the information about a given customization in one
-place, giving you everything you need to know about your objects at your fingertips. Customization
-Records are created and maintained by Flashlight's spider as it documents your account. The records
-enable us to search customizations and to attach them to processes.
+place. Flashlight's spider creates and maintains Customization Records as it documents your account.
+The records make it possible to search customizations and to attach them to processes.
 
 Here is an example Customization Record for a Scheduled Script:
 
@@ -29,7 +28,7 @@ The top section summarizes the key data about the Object:
 
 - **Base Record**: parent record. For Saved Searches it displays the Object Type.
 - **Owner**: current owner of the record.
-- **Description**: description of the record. If the object does not have a description field, click
+- **Description**: description of the record. If the object doesn't have a description field, click
   **Edit** and add it to the record.
 - **Type**: NetSuite Object Type.
 - **Scriptid**: Script ID of the record.

@@ -6,11 +6,11 @@ sidebar_position: 70
 
 # Customization Reports
 
-Flashlight provides a set of useful reports to help you ensure that your account customizations
-follow NetSuite best practices. It is recommended to regular review these reports and take
-corrective action so that your customizations are aligned with NetSuite best practices.
+Flashlight provides reports that show whether your account customizations follow NetSuite best
+practices. Review these reports regularly and take corrective action so that your customizations
+align with NetSuite best practices.
 
-The following reports can be accessed from Flashlight main menu under the **Customizations** menu:
+You can access the following reports from the Flashlight main menu under the **Customizations** menu:
 
 - Customizations with Standard Script Ids
 - Customizations with Missing Descriptions
@@ -21,7 +21,7 @@ The following reports can be accessed from Flashlight main menu under the **Cust
 ## Customizations with Standard Script Ids
 
 It is a best practice to use Script IDs that are unique, short, and descriptive. Users often set
-Script IDs that do follow these best practices, or they do not set any Script IDs which causes
+Script IDs that do follow these best practices, or they don't set any Script IDs which causes
 NetSuite to apply a default value.
 
 This report provides a list of all customizations in the system that have Script IDs not aligned
@@ -54,7 +54,7 @@ To correct this issue on a specific customization record:
 It is very common for a record owner to be inactive in the system due to employees departing from
 the organization. If an inactive employee is the owner of a field or record in the system, it could
 be harmful for your account. This report displays a list of all customizations in the system that
-currently have inactive employees as owners.
+have inactive employees as owners.
 
 ![Customizations with Missing Active Owner](/images/platgovnetsuiteflashlight/using_flashlight/activeowners_800x314.webp)
 
@@ -82,7 +82,7 @@ To correct this issue on a specific customization record:
 
 ## Deleted Customizations
 
-This report displays a list of all customizations in your account that were deleted. This enables
-you to easily spot undesired removals and resolve them quickly.
+This report displays a list of all customizations in your account that were deleted. Use it to
+spot undesired removals and resolve them.
 
 ![Deleted Customizations](/images/platgovnetsuiteflashlight/using_flashlight/deletedcustos_800x309.webp)

@@ -6,21 +6,24 @@ sidebar_position: 10
 
 # Using the Spider
 
-While NetSuite is flexible and powerful, your account can quickly become out-of-sync and cluttered
+While NetSuite is flexible, your account can quickly become out-of-sync and cluttered
 with unused or undocumented customizations. Strongpoint’s Flashlight spider creates a searchable
 database of your customizations and displays them visually.
 
 - Rapid results in a few days, or faster, with minimal impact on system performance.
-- Automatically catalog all custom fields, scripts, forms, reports, records, workflows and
+- Automatically catalog all custom fields, scripts, forms, reports, records, workflows, and
   templates.
 
 ## Manual Spider
 
-Flashlight's spider documents your account by analyzing all customizations in the system. It is
-critical to run the spider on a regular basis to ensure your account documentation is up-to-date. We
-recommend running the spider on a weekly basis or more frequently depending on the amount of changes
-being made to your account. Note that updating your account documentation is much quicker after the
-first time the spider is run, since Flashlight is documenting new or modified customization.
+Flashlight's spider documents your account by analyzing all customizations in the system. To keep
+your account documentation up-to-date, run the spider weekly, or more often if you make many
+changes to your account.
+
+:::note
+Updating your account documentation is much quicker after the first time the spider is run, since
+Flashlight is documenting new or modified customization.
+:::
 
 Run the manual spider:
 
@@ -40,7 +43,7 @@ Run the manual spider:
 
 ## Re-spider Now
 
-You can also update the documentation for a specific customization record. Simply click **Respider
-Now** on the customization record and your documentation is updated in real time.
+You can also update the documentation for a specific customization record. Click **Respider
+Now** on the customization record to update your documentation in real time.
 
 ![Re-Spider Now](/images/platgovnetsuite/respider_now.webp)

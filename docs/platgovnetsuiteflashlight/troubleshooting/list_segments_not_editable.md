@@ -6,7 +6,7 @@ sidebar_position: 10
 
 # List Segments Field Cannot be Edited
 
-When setting the Number of Rows in List segments, sometimes the field cannot be edited.
+When you set the Number of Rows in List Segments, the field sometimes can't be edited.
 
 To resolve this:
 

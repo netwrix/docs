@@ -6,7 +6,7 @@ sidebar_position: 80
 
 # Uninstalling Flashlight
 
-Here is how to uninstall the Flashlight bundle from your account:
+To uninstall the Flashlight bundle from your account:
 
 1. From the NetSuite main menu, hover over **Customization** > **SuiteBundler** > **Search &
    Install** > **List**
