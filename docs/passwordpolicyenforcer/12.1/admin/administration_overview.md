@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Learn how Netwrix Password Policy Enforcer rejects weak passwords immediately, explains why, and keeps passwords compatible with other systems."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Install Password Policy Enforcer for Evaluation"
-description: "Install Password Policy Enforcer for Evaluation"
+description: "Learn how to install Password Policy Enforcer for evaluation on servers, domain controllers, and workstations, with no Active Directory schema extension."
 sidebar_position: 20
 ---
 

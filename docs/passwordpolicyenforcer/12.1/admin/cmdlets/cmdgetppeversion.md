@@ -1,6 +1,6 @@
 ---
 title: "Get-PPEVersion"
-description: "Get-PPEVersion"
+description: "Find out which version of the Password Policy Enforcer PowerShell module is installed, with the cmdlet syntax, supported common parameters, and an example."
 sidebar_position: 150
 ---
 

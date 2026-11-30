@@ -1,6 +1,6 @@
 ---
 title: "Get-PPEBulkPasswordTest"
-description: "Get-PPEBulkPasswordTest"
+description: "Run the Password Policy Enforcer bulk password test against a named policy from PowerShell and save the results as an HTML report in a folder you choose."
 sidebar_position: 50
 ---
 

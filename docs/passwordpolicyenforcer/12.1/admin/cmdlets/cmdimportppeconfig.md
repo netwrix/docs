@@ -1,6 +1,6 @@
 ---
 title: "Import-PPEConfig"
-description: "Import-PPEConfig"
+description: "Import a Password Policy Enforcer configuration file from PowerShell with Import-PPEConfig. Run it as administrator and set the -File parameter."
 sidebar_position: 160
 ---
 

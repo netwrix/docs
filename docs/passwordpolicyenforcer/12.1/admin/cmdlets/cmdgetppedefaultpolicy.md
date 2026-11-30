@@ -1,6 +1,6 @@
 ---
 title: "Get-PPEDefaultPolicy"
-description: "Get-PPEDefaultPolicy"
+description: "Learn how to run this PowerShell cmdlet to find the name of the default Policy in Password Policy Enforcer, with syntax, parameters, and an example."
 sidebar_position: 70
 ---
 

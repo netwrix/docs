@@ -1,6 +1,6 @@
 ---
 title: "Configuring the Password Policy Client"
-description: "Configuring the Password Policy Client"
+description: "Configure the Password Policy Client in Password Policy Enforcer: install the administrative template, apply it with GPOs, and change display settings."
 sidebar_position: 10
 ---
 

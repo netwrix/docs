@@ -1,6 +1,6 @@
 ---
 title: "Get-PPEPolicies"
-description: "Get-PPEPolicies"
+description: "Use the Get-PPEPolicies PowerShell cmdlet to list the policies defined in Password Policy Enforcer. See the syntax, common parameters, and an example."
 sidebar_position: 120
 ---
 
