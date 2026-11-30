@@ -21,7 +21,7 @@ enroll.
 
 Select the **Allow all users except members of these groups to enroll** option if users are
 permitted to enroll unless they belong to a specified group. Click **Add...** to choose which groups
-are not permitted to enroll.
+aren't permitted to enroll.
 
 To remove a group from the list, select it and then click **Remove**. Enrolled users can continue to
 reset their passwords and unlock their accounts even if they are no longer allowed to enroll.
