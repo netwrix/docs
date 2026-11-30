@@ -62,6 +62,8 @@ export function guideSources(markdown) {
   return [...block.matchAll(/^[ \t]+-[ \t]+(\S+)/gm)].map(m => m[1]);
 }
 
+const ENTITIES = { nbsp: ' ', amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'" };
+
 /** Visible text of an HTML page: scripts, styles, and tags removed, entities decoded, whitespace collapsed. */
 export function htmlToText(html) {
   return html
@@ -69,7 +71,7 @@ export function htmlToText(html) {
     .replace(/<!--[\s\S]*?-->/g, ' ')
     .replace(/<\/(p|div|li|h[1-6]|tr|section|article|br)>/gi, '\n')
     .replace(/<[^>]+>/g, ' ')
-    .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'")
+    .replace(/&(nbsp|amp|lt|gt|quot|#39);/g, (_, name) => ENTITIES[name]) // one pass: "&amp;lt;" must stay "&lt;", not become "<"
     .replace(/[ \t]+/g, ' ')
     .replace(/\s*\n\s*/g, '\n')
     .trim();
@@ -125,11 +127,13 @@ async function main() {
     console.error('No model available: set ANTHROPIC_API_KEY or sign in to Claude Code.');
     process.exit(2);
   }
-  if (!fs.existsSync(GUIDE)) {
+  let original;
+  try {
+    original = fs.readFileSync(GUIDE, 'utf8'); // read directly: checking that it exists first would leave a gap for it to change
+  } catch {
     console.error(`Guide not found: ${GUIDE}`);
     process.exit(2);
   }
-  const original = fs.readFileSync(GUIDE, 'utf8');
   const sources = guideSources(original);
   if (!sources.length) {
     console.error('The guide lists no `sources` in its frontmatter.');

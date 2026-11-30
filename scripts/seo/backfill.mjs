@@ -7,7 +7,7 @@
  *
  * Meant to run on a branch, one product per PR. It uses describe.mjs, so only each page's
  * `description` line changes and every new description is checked against the page. The report
- * (default <temp folder>/seo-backfill-<product>.json) lists path, old, new, and a reason for any page
+ * (default: a new private folder under the temp dir) lists path, old, new, and a reason for any page
  * that could not be fixed, so reviewers can spot-check and the PR body can name the leftovers.
  * Pages in docs/kb/, partials, and the gitignored KB copies under <version>/kb/ are skipped.
  */
@@ -67,8 +67,9 @@ async function main() {
     return r;
   });
 
-  // Default to the temp folder so a stray `git add -A` can't commit a report of every page's old and new description.
-  const report = val('--report') || path.join(os.tmpdir(), `seo-backfill-${product.id}.json`);
+  // Default to a new private folder under the temp dir (mkdtemp creates it with mode 0700 and a unique name), so a stray
+  // `git add -A` can't commit a report of every page's old and new description and another user can't pre-create the path.
+  const report = val('--report') || path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'seo-backfill-')), `${product.id}.json`);
   fs.mkdirSync(path.dirname(report), { recursive: true });
   fs.writeFileSync(report, JSON.stringify(results, null, 2));
   const count = s => results.filter(r => r.status === s).length;

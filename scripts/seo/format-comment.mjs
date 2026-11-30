@@ -6,7 +6,7 @@
  *   node scripts/seo/format-comment.mjs seo.json > comment.md
  *
  * Prints nothing when no changed page has an `seo:` finding, so the caller can tell "clean" from
- * "has a comment" by whether the output is empty. Used by the seo-check job in claude-doc-pr.yml.
+ * "has a comment" by whether the output is empty. Used by .github/workflows/seo-check.yml.
  * The comment is a heads-up, not a merge blocker.
  */
 import fs from 'fs';
@@ -22,9 +22,10 @@ const MAX_ROWS = 40;
  * markdown links and images (the brackets and "!"), and #123 issue references.
  * Backticks stay: the messages use them for code spans. A path is wrapped in a code span, so drop any backtick in it.
  */
-const ESCAPES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '@': '&#64;', '[': '&#91;', ']': '&#93;', '!': '&#33;', '#': '&#35;' };
-const safe = s => String(s).replace(/[&<>@[\]!#]/g, c => ESCAPES[c]); // one pass, so an inserted entity is not escaped again
-const cell = s => safe(s).replace(/\|/g, '\\|').replace(/\r?\n/g, ' ');
+// A backslash is escaped too, so input like "\|" cannot cancel the pipe's escape and break out of a table cell.
+const ESCAPES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '@': '&#64;', '[': '&#91;', ']': '&#93;', '!': '&#33;', '#': '&#35;', '\\': '&#92;', '|': '&#124;' };
+const safe = s => String(s).replace(/[&<>@[\]!#\\|]/g, c => ESCAPES[c]); // one pass, so an inserted entity is not escaped again
+const cell = s => safe(s).replace(/\r?\n/g, ' ');
 const codePath = p => String(p).replace(/[`\r\n|]/g, '');
 
 /** @param {{results?: {path: string, deterministic?: {findings?: object[]}}[]}} check output of check.mjs */

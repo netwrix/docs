@@ -413,7 +413,7 @@ test('formatComment separates must-fix from worth-a-look and keeps only seo find
   assert.match(md, /2 pages in this PR have SEO findings/);
   assert.match(md, /### Please fix[\s\S]*docs\/a\.md[\s\S]*### Worth a look[\s\S]*docs\/b\.md/);
   assert.ok(!md.includes('ignore me'));
-  assert.ok(md.includes('Same title as \\| another page.'), 'pipes in a message are escaped');
+  assert.ok(md.includes('Same title as &#124; another page.'), 'pipes in a message are escaped');
 });
 
 test('formatComment omits the must-fix section when nothing blocks, and caps long tables', () => {
@@ -705,4 +705,23 @@ test('check-canonicals accepts a closed (non-production) build that has no sitem
   const open = run('User-agent: *\nAllow: /\n\nSitemap: https://docs.netwrix.com/sitemap.xml\n');
   assert.equal(open.status, 1);
   assert.match(open.stdout, /sitemap\.xml is missing/);
+});
+
+// CodeQL findings on the PR
+test('formatComment escapes a backslash so "\\|" cannot cancel the escape and split a table cell', () => {
+  const md = formatComment({ results: [result('docs/a.md', [{ line: 2, rule: 'seo:title-h1-mismatch', severity: 'warn', message: 'The H1 ("a\\|b | c") differs.' }])] });
+  assert.ok(md.includes('a&#92;&#124;b &#124; c'));
+  const row = md.split('\n').find(l => l.includes('title-h1-mismatch'));
+  assert.equal(row.split('|').length, 5, 'one row, three cells: nothing in the page text added a column');
+});
+
+test('htmlToText decodes entities once: "&amp;lt;" stays "&lt;"', () => {
+  assert.equal(htmlToText('<p>a &amp;lt; b &amp; c &lt; d</p>'), 'a &lt; b & c < d');
+});
+
+test('firstParagraph skips comments that end with "--!>" and one-line comments, as plain strings', () => {
+  assert.equal(firstParagraph(doc('T', '# T\n\n<!-- note --!>\n\nThis page covers policies.\n')).text, 'This page covers policies.');
+  assert.equal(firstParagraph(doc('T', '# T\n\n<!-- a\nmulti-line note --!>\n\nThis page covers policies.\n')).text, 'This page covers policies.');
+  assert.equal(firstParagraph(doc('T', '# T\n\n{/* one line */}\n\nThis page covers policies.\n')).text, 'This page covers policies.');
+  assert.equal(firstParagraph(doc('T', '# T\n\n<b>Bold</b> opening text.\n')).text, '<b>Bold</b> opening text.');
 });

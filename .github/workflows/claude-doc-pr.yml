@@ -7,7 +7,6 @@ on:
       - dev
     paths:
       - 'docs/**/*.md'
-      - 'docs/**/*.mdx'
       - '!docs/**/CLAUDE.md'
       - '!docs/**/SKILL.md'
       - '!docs/kb/**'
@@ -120,77 +119,6 @@ jobs:
           echo "Review comments found: $COMMENTS"
           if [ "$COMMENTS" = "0" ]; then
             echo "::warning::No review comment was posted by Claude"
-          fi
-
-  # SEO findings on the PR's changed pages, as a comment. Plain code: no model, no API key, no commits.
-  # The same check runs locally before a commit; this catches pages that skipped it. It never fails the PR.
-  seo-check:
-    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.fork == false
-    concurrency:
-      group: seo-check-${{ github.event.pull_request.number }}
-      cancel-in-progress: true
-    runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      pull-requests: write
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          ref: ${{ github.event.pull_request.head.sha }}
-          fetch-depth: 0
-          persist-credentials: false # this job runs the PR's own scripts; don't leave the token in .git/config
-
-      - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
-        with:
-          node-version: '22.x'
-          cache: npm
-
-      - name: Install dependencies
-        continue-on-error: true # an advisory job must not turn the PR red
-        run: npm ci --ignore-scripts
-
-      - name: Run the SEO check on the changed pages
-        id: check
-        run: |
-          # Exit 1 means findings (expected). Anything else, or output the formatter can't read (a failed install
-          # makes the import fail with exit 1 and no JSON), means the check did not run: leave any existing comment alone.
-          set +e
-          node scripts/quality/check.mjs --no-model --no-lint --base origin/dev > /tmp/seo.json
-          CODE=$?
-          node scripts/seo/format-comment.mjs /tmp/seo.json > /tmp/seo-comment.md
-          FMT=$?
-          CRASHED=false
-          if [ "$CODE" -gt 1 ] || [ "$FMT" -ne 0 ]; then
-            CRASHED=true
-            : > /tmp/seo-comment.md
-            echo "::warning::The SEO check did not run cleanly (check exit $CODE, formatter exit $FMT); any existing comment is left as it is"
-          fi
-          echo "crashed=$CRASHED" >> "$GITHUB_OUTPUT"
-          if [ -s /tmp/seo-comment.md ]; then echo "has_comment=true" >> "$GITHUB_OUTPUT"; else echo "has_comment=false" >> "$GITHUB_OUTPUT"; fi
-
-      - name: Post, update, or remove the SEO comment
-        continue-on-error: true # a failed comment call (permissions, rate limit) must not turn the PR red
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          HAS_COMMENT: ${{ steps.check.outputs.has_comment }}
-          CRASHED: ${{ steps.check.outputs.crashed }}
-        run: |
-          if [ "$CRASHED" = "true" ]; then echo "The check did not run; leaving the SEO comment as it is."; exit 0; fi
-          PR=${{ github.event.pull_request.number }}
-          REPO=${{ github.repository }}
-          ID=$(gh api "repos/${REPO}/issues/${PR}/comments" --paginate \
-            --jq '[.[] | select(.user.login == "github-actions[bot]" and (.body | contains("<!-- seo-check -->"))) | .id] | first // empty' | head -1)
-          if [ "$HAS_COMMENT" = "true" ]; then
-            if [ -n "$ID" ]; then
-              gh api "repos/${REPO}/issues/comments/${ID}" -X PATCH -F body=@/tmp/seo-comment.md > /dev/null
-            else
-              gh pr comment "$PR" --repo "$REPO" --body-file /tmp/seo-comment.md
-            fi
-          elif [ -n "$ID" ]; then
-            # The findings are fixed: remove the old comment instead of leaving a stale one.
-            gh api "repos/${REPO}/issues/comments/${ID}" -X DELETE
           fi
 
   doc-followup:

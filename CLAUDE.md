@@ -78,7 +78,8 @@ PRs target `dev`. Never commit directly to `dev` or `main`. The `sync-dev-to-mai
 | `md-extension-autofix.yml` | PRs to dev | Adds missing `.md` extensions and frontmatter, and commits the fix |
 | `claude-code-review.yml` | PRs to dev that change non-doc files | Code review comment |
 | `claude-code-followup.yml` | `@claude` comment on a code PR (owners, members, collaborators) | Answers or applies a fix |
-| `claude-doc-pr.yml` | PRs to dev with `docs/` changes; `@claude` comments | Editorial review (`doc-review` job), a no-model SEO comment (`seo-check` job, never fails the PR), and `@claude` follow-up (`doc-followup` job) |
+| `claude-doc-pr.yml` | PRs to dev with `docs/` changes; `@claude` comments | Editorial review (`doc-review` job) and `@claude` follow-up (`doc-followup` job) |
+| `seo-check.yml` | PRs to dev that change `docs/` pages | Posts one advisory comment listing SEO findings for the changed pages. Plain code: no model, no secrets. It never fails the PR, updates its comment on each push, and removes it once the findings are fixed |
 | `claude-issue-labeler.yml` | Issues opened/edited, comments | Security screening, CoC check, auto-labeling, content fix automation |
 | `auto-create-pr-tracking-issues.yml` | Review requested on a PR | Creates the admin or KB tracking issue |
 | `slack-notify-pr.yml` | PR opened, review requested or re-requested, PR comment | Posts to #docs-gh and @-mentions the CODEOWNERS teams for the changed files; skips GitHub's automatic CODEOWNERS review requests at open |

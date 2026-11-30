@@ -37,6 +37,24 @@ export function productFor(file, products = loadProducts()) {
 
 // ---------------------------------------------------------------- opening paragraph
 
+// Comment delimiters and tags are handled as plain strings, not with HTML-filtering regexes: this only decides whether
+// a line is markup or prose, but a regex is the wrong tool for HTML. A browser also ends a comment with "--!>".
+const opensComment = l => l.startsWith('{/*') || l.startsWith('<!--');
+const closesComment = l => l.includes('*/}') || l.includes('-->') || l.includes('--!>');
+const endsComment = l => l.endsWith('*/}') || l.endsWith('-->') || l.endsWith('--!>');
+
+/** A line's text with every <...> tag taken out, scanned by hand. */
+function textOutsideTags(line) {
+  let out = '';
+  let depth = 0;
+  for (const ch of line) {
+    if (ch === '<') depth++;
+    else if (ch === '>' && depth > 0) depth--;
+    else if (depth === 0) out += ch;
+  }
+  return out;
+}
+
 /**
  * The first paragraph of prose after the frontmatter and H1: { text, startLine, endLine }, or null
  * when the page goes straight to a subheading, list, table, or code block. Skips imports, comments,
@@ -52,21 +70,20 @@ export function firstParagraph(markdown) {
   for (; i < lines.length; i++) {
     const line = lines[i].trim();
     if (!line) continue;
-    if (inComment) { if (/\*\/\}|-->/.test(line)) inComment = false; continue; }
+    if (inComment) { if (closesComment(line)) inComment = false; continue; }
     if (inTag) { if (line.includes('>')) inTag = false; continue; }
-    if (/^(\{\/\*|<!--)/.test(line) && !/(\*\/\}|-->)\s*$/.test(line)) { inComment = true; continue; }
+    if (opensComment(line)) { if (!endsComment(line)) inComment = true; continue; } // a one-line comment is skipped; a longer one until it closes
     const fence = line.match(/^:{3,}\s*(\S*)/);
     if (fence) { depth = fence[1] ? depth + 1 : Math.max(0, depth - 1); continue; }
     if (depth > 0) continue;
     if (/^(import|export)\s/.test(line)) continue;
-    if (/^(\{\/\*.*\*\/\}|<!--.*-->)$/.test(line)) continue;
     if (/^#\s/.test(line)) continue; // the H1
     if (/^#{2,6}\s/.test(line)) return null;
     if (/^(```|~~~)/.test(line) || /^([-*+]|\d+[.)])\s/.test(line) || line.startsWith('|') || line.startsWith('>')) return null;
     if (/^!\[.*\]\(.*\)$/.test(line)) continue;
     if (line.startsWith('<')) {
       if (!line.includes('>')) { inTag = true; continue; } // a tag that continues on the next lines
-      if (!line.replace(/<[^>]*>/g, '').trim()) continue; // a line of only tags
+      if (!textOutsideTags(line).trim()) continue; // a line of only tags
       // otherwise the line has prose after an inline tag, such as "<strong>Note</strong> text": it is the paragraph
     }
     break;
