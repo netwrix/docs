@@ -6,7 +6,7 @@ sidebar_position: 90
 
 # Uninstalling Flashlight
 
-Here is how to uninstall the Flashlight app from your org:
+To uninstall the Flashlight app from your org:
 
 1. Open **Setup** from the Salesforce main menu.
 2. Select **Apps** > **App Manager**

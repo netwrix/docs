@@ -7,7 +7,7 @@ sidebar_position: 30
 # Date Last Used
 
 Date Last Used (DLU) captures changes triggered by users or other customizations. Specifically, the
-last date the Customization, or the data it contains, was created, changed, accessed, processed or
+last date the Customization, or the data it contains, was created, changed, accessed, processed, or
 used.The DLU value indicates that the customization was used at least as late as the DLU. It does
 not indicate if it was used earlier. If DLU is blank, it indicates there in no verified date.
 
@@ -19,14 +19,14 @@ not indicate if it was used earlier. If DLU is blank, it indicates there in no 
 
 ## DLU CustomField Details
 
-CustomField usage data improves the accuracy and usefulness of the Date Last Used, enabling you to
-make better decisions about the value of maintaining specific CustomFields. Usage data includes:
+CustomField usage data improves the accuracy and usefulness of the Date Last Used, so you can
+decide whether specific CustomFields are worth maintaining. Usage data includes:
 
 - how often the field has data (_frequency_)
 - how recently the field has been used (_recency_)
 
 :::note
-DLU analysis should only be performed in Production orgs. Sandbox orgs do not reflect actual
+Only perform DLU analysis in Production orgs. Sandbox orgs don't reflect actual
 usage.
 :::
 
@@ -35,7 +35,7 @@ Usage data fields:
 - **% Populated** displays the percentage of Records with the field populated (not blank). Fields
   with low usage are clean up candidates. For example, if the field appears on 1000 records, but
   there is only data on 400 of the records, it is 40% populated.
-- **DLU** is now defined to be the last time the field was updated with **Field History Tracking**
+- **DLU** is the last time the field was updated with **Field History Tracking**
   enabled. Field History Tracking ensures the DLU is accurate. If Field History Tracking is later
   disabled, the DLU no longer updates and the data may not be accurate. The new Date DLU Analyzed
   and DLU Status provide additional insight.
@@ -55,7 +55,7 @@ Usage data fields:
 | Recent | Populated, May be stale | Disabled. Last scan when enabled was within the past three months. Three months is the default time period. See Setting the DLU Expiration. | Within set time period | Populated |
 | Expired | Populated, May be stale | Disabled. Last scan when enabled was longer than three months ago. Three months is the default time period. See Setting the DLU Expiration. | Older than set time period | Populated |
 
-If Field History Tracking is enabled for a CustomField with a **DLU Status** of either **Recent** or **Expired**, the status is changed to **Pending**. Here is an example:
+If Field History Tracking is enabled for a CustomField with a **DLU Status** of either **Recent** or **Expired**, the status changes to **Pending**. Here is an example:
 
   <!-- ![Example of the DLU status fields for a CustomField](/img/product_docs/platgovsalesforceflashlight/clean_up/dlu_status_example_customfield_800x294.webp) -->
 
@@ -90,7 +90,7 @@ has been disabled. To change the time period:
 ## DLU Metadata Types
 
 Metadata types marked with an **\*** must have the **Event Logs** enabled to gather DLU information.
-DLU can be used for the following metadata types:
+DLU supports the following metadata types:
 
 | Salesforce Family Types & Joins                | Metadata Types                                                                                       | DLU                                                                                               |
 | ---------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
@@ -151,7 +151,7 @@ DLU can be used for the following metadata types:
 
 ## Excluded Metadata Extended Types
 
-DLU is not used for the following metadata Extended Types:
+DLU isn't used for the following metadata Extended Types:
 
 |                             |                          |
 | --------------------------- | ------------------------ |
@@ -173,7 +173,7 @@ DLU is not used for the following metadata Extended Types:
 
 ## DLU Scheduler
 
-The [Scheduler](/docs/platgovsalesforceflashlight/gettingstarted/scheduler.md) is where you can add frequency, day and time for
+The [Scheduler](/docs/platgovsalesforceflashlight/gettingstarted/scheduler.md) is where you can add frequency, day, and time for
 processes to run. Under **Field Usage and DLU**, you can set up the scheduler to update the last
 used date field on customizations with the date the metadata was last used. It populates information
 for field usage on custom fields and custom objects and catch any permission set assignments related
@@ -181,5 +181,5 @@ to users.
 
 ![scheduler](/images/platgovsalesforce/clean_up/scheduler.webp)
 
-Once the scheduler has been set up, you can view the DLU under the **Metadata** tab on the
+After you set up the scheduler, you can view the DLU under the **Metadata** tab on the
 customization record.

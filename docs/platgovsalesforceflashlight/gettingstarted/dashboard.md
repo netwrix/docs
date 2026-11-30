@@ -6,9 +6,8 @@ sidebar_position: 30
 
 # Using the Dashboard
 
-Flashlight comes with a comprehensive dashboard with everything to manage your org at your
-fingertips. The dashboard provides key tools and reports to enable you to take full control of your
-org and action problematic areas as required.
+The Flashlight dashboard provides key tools and reports to manage your org and address problem
+areas as required.
 
 - Scanner Status
 - Recent Updates to Customizations
@@ -19,8 +18,8 @@ org and action problematic areas as required.
 ## Scanner Status
 
 Displays the current status of the scanner (Not Started, In Progress, Completed) and the number of
-days since the scanner was last run. It is recommended to run the scanner every week so your org
-documentation is up-to-date.
+days since the scanner was last run. Run the scanner every week to keep your org
+documentation up to date.
 ![Scanner status on the dashboard](/images/platgovsalesforceflashlight/getting_started/scanner_status.webp)
 
 ## Recent Updates to Customizations
@@ -28,9 +27,9 @@ documentation is up-to-date.
 Displays the number of New, Changed, and Deleted Customizations over the past seven days.
 ![Recent Updates to Customizations shown on the Dashboard](/images/platgovsalesforceflashlight/getting_started/dashboard_updates_800x167.webp)
 
-Click on number to drill down into a Report for more information. For example, here is the report
+Click a number to open the related Report for more information. For example, here is the report
 for the 10 New Analytics Customizations:
-![Drill down into a report for each number](/images/platgovsalesforceflashlight/getting_started/dashboard_updates_report_800x406.webp)
+![Report opened from a dashboard number](/images/platgovsalesforceflashlight/getting_started/dashboard_updates_report_800x406.webp)
 
 ## Resources
 
@@ -40,7 +39,7 @@ Links to key resources to help you learn to use Flashlight.
 
 ## Key Tools
 
-Links to useful Flashlight tools to give you more value out of your documentation.
+Links to Flashlight tools for working with your documentation.
 
 ![Key Tools](/images/platgovnetsuiteflashlight/getting_started/key_tools.webp)
 

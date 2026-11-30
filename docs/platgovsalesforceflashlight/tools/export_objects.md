@@ -31,9 +31,9 @@ information: **Permissions by Object** and **Object Permissions by Profile**
    the **Selected Objects** list, select it and click the left arrow.
 5. Select the **Settings to be exported**.
    ![export_object_settings](/images/platgovsalesforce/tools/export_object_settings.webp)
-6. Optional: Select one or more profiles to be included for more security
+6. Optional: Select one or more profiles to include for more security
    information.![export_object_profiles_800x685](/images/platgovsalesforceflashlight/tools/export_object_profiles_800x685.webp)
-7. Optional: Select one or more permission sets to be included for more security
+7. Optional: Select one or more permission sets to include for more security
    information.![export_object_permissions_800x130](/images/platgovsalesforceflashlight/tools/export_object_permissions_800x130.webp)
 8. **Click Download XLS** to export your selections. The file _ObjectExport.xls_ is created in your
    download folder.
