@@ -120,7 +120,7 @@ The **Values** tab displays the changes that occurred in the Change Log.
 To find out who has made changes, run any of the Change Reports and view who made a change in the **Change By** column.
 
 The **Change By** and **Actual Date** of the change logs are retrieved using System Notes Search for
-supported record types. If a System Note isn't available, **Change By** displays **Could Not Be
+supported record types. If a System Note isn't available, **Change By** displays **Couldn't Be
 Determined** in the Report List.
 
 Record types that aren't supported can be retrieved from the AutoSpider.

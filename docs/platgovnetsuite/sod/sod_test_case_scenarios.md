@@ -35,7 +35,7 @@ To assign an administrator role to a user:
 
 **Result**
 
-If the SoD rule is violated, the change is blocked immediately. A user can't be assigned an Administrator role without a pre-approved change request. The user trying to make the change sees a violation prompt and cannot proceed with saving.
+If the SoD rule is violated, the change is blocked immediately. A user can't be assigned an Administrator role without a pre-approved change request. The user trying to make the change sees a violation prompt and can't proceed with saving.
 
 ## Set Conflicting Global Permissions for a User
 

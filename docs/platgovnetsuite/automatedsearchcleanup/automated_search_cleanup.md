@@ -14,7 +14,7 @@ Review the [Automated Search Clean Up Considerations](/docs/platgovnetsuite/auto
 before using this feature.
 :::
 
-Saved Searches are powerful customizations used throughout NetSuite and interconnected to other
+Saved Searches are customizations used throughout NetSuite and interconnected to other
 customizations. As user-created Saved Searches proliferate, NetSuite accounts become inefficient and
 overall performance degrades. This rules-based tool enables administrators to identify and archive Saved Searches and keep NetSuite accounts organized, efficient, and easy to understand. Archived searches can be restored with limitations.
 

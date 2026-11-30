@@ -115,6 +115,6 @@ other customizations by type.
 
 ## Process Documentation
 
-Linking customizations to processes is a powerful way of understanding the function and impact of
+Linking customizations to processes helps you understand the function and impact of
 any customizations. The detailed step information in the **Process Assistant** shows the links to
 customizations for that process.

@@ -1,6 +1,6 @@
 ---
 title: "Change and Approval Policy"
-description: "Learn how Strongpoint for NetSuite policies set change levels, approvals, and approvers, and how non-material changes and managed bundles are handled."
+description: "Learn how Strongpoint for NetSuite policies set change levels, approvals, and approvers, and how they handle non-material changes and managed bundles."
 sidebar_position: 10
 ---
 

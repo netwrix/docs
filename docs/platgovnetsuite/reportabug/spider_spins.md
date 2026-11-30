@@ -1,6 +1,6 @@
 ---
 title: "Spider Spins and Doesn't Finish"
-description: "Troubleshoot a Strongpoint for NetSuite spider that keeps spinning for over an hour, which is likely caused by IP Restriction, and learn how to get help."
+description: "Troubleshoot a Strongpoint for NetSuite spider that keeps spinning for over an hour, likely because of IP Restriction, and learn how to get help."
 sidebar_position: 60
 ---
 

@@ -19,7 +19,7 @@ Bundle components that don't have relationships outside the bundle, or customiza
 | | Filter | Description |
 | --- | --- | --- |
 | Filter 1 | Inactive | Is false |
-| Filter 2 | Clean-Up Status | Is Not To Be Cleaned Up |
+| Filter 2 | Clean-Up Status | Isn't To Be Cleaned Up |
 
 4. On the **Criteria** tab, click **Summary** and add the following:
 
@@ -87,7 +87,7 @@ Bundle components that don't have relationships outside the bundle, or customiza
 | --- | --- | --- |
 | Filter 1 | Inactive | Is false |
 | Filter 2 | Clean-Up Status
-   | Is Not To Be Cleaned Up |
+   | Isn't To Be Cleaned Up |
 
 4. On the **Criteria** tab, click **Summary** and add the following:
 

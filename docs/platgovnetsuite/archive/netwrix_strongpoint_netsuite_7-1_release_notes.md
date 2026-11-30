@@ -65,7 +65,7 @@ September 20, 2023
 
     ![Refresh Changed By](/images/platgovnetsuite/change_management/change_log_refresh.webp)
 
-- Removed an extraneous Customization record link in Search Clean Up notification emails. Non-Strongpoint users who receive the notification cannot use the link.
+- Removed an extraneous Customization record link in Search Clean Up notification emails. Non-Strongpoint users who receive the notification can't use the link.
 
 ## Core 7.1
 
