@@ -1,6 +1,6 @@
 ---
 title: "Users and Security Settings"
-description: "Users and Security Settings"
+description: "Add users to restrict administrative functions in Netwrix Data Classification, manage crawl passwords, and limit API access."
 sidebar_position: 30
 ---
 

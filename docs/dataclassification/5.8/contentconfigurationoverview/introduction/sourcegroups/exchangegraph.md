@@ -1,6 +1,6 @@
 ---
 title: "Dynamic Source Groups — Exchange (Graph)"
-description: "Dynamic Source Groups — Exchange (Graph)"
+description: "Configure Exchange (Graph) dynamic source groups in Data Classification, including cloud environment, crawl range, match rules, and archive crawling."
 sidebar_position: 15
 ---
 

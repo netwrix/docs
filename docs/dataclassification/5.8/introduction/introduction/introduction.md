@@ -1,6 +1,6 @@
 ---
 title: "Configure IT Infrastructure"
-description: "Configure IT Infrastructure"
+description: "Configure your IT infrastructure so Netwrix Data Classification (NDC) can crawl Box, Dropbox, Exchange, NFS File Share, and Google Drive sources."
 sidebar_position: 70
 ---
 

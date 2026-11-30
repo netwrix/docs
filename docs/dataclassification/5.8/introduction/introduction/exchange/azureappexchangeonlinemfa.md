@@ -1,6 +1,6 @@
 ---
 title: "Create Entra ID app for Modern Authentication"
-description: "Create Entra ID app for Modern Authentication"
+description: "Learn how to register an Entra ID app, grant Exchange Online permissions, upload a certificate, and get the tenant ID for Netwrix Data Classification."
 sidebar_position: 10
 ---
 

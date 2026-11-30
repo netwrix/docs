@@ -1,6 +1,6 @@
 ---
 title: "General Options"
-description: "General Options"
+description: "Configure Netwrix Data Classification general engine settings, including max categories, metadata retention, change logs, and classifier thread counts."
 sidebar_position: 10
 ---
 

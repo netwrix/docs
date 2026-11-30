@@ -1,6 +1,6 @@
 ---
 title: "Database Configuration Wizard"
-description: "Database Configuration Wizard"
+description: "Use the Data Classification Database Configuration Wizard to enable security-based crawling of database sources, pick tables, and map text and metadata columns."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Manage Taxonomies"
-description: "Manage Taxonomies"
+description: "Learn how to create, import, merge, back up, compare, and delete taxonomies, and run bulk updates on clues, in Data Classification."
 sidebar_position: 5
 ---
 

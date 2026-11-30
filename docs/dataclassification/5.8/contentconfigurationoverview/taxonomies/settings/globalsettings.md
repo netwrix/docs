@@ -1,6 +1,6 @@
 ---
 title: "Global Settings"
-description: "Global Settings"
+description: "Use the Global Settings panel in Netwrix Data Classification to update, compare, back up, export, edit, or delete your taxonomies from one place."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Modify Migration action settings"
-description: "Modify Migration action settings"
+description: "Set up Migration action settings in Data Classification workflows, including destination, rename mode, redaction plan, and Google Drive or SharePoint options."
 sidebar_position: 20
 ---
 

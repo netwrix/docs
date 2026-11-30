@@ -1,6 +1,6 @@
 ---
 title: "Deployment Planning"
-description: "Deployment Planning"
+description: "Review Netwrix Data Classification deployment recommendations to choose a scenario and options that fit your IT infrastructure and data sources."
 sidebar_position: 20
 ---
 

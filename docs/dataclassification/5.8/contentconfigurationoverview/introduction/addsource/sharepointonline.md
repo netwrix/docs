@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online"
-description: "SharePoint Online"
+description: "Set up Netwrix Data Classification to detect and crawl SharePoint Online sites in Office 365 using Tenant admin credentials, match rules, and templates."
 sidebar_position: 100
 ---
 

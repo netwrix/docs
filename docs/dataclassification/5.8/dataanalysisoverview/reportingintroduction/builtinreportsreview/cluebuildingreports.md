@@ -1,6 +1,6 @@
 ---
 title: "Clue Building Reports"
-description: "Clue Building Reports"
+description: "Use Data Classification clue building reports to review tagged documents, near-miss classifications, clue usage, and RegEx performance."
 sidebar_position: 40
 ---
 

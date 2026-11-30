@@ -1,6 +1,6 @@
 ---
 title: "Advanced Actions for SharePoint"
-description: "Advanced Actions for SharePoint"
+description: "Configure advanced SharePoint actions in Data Classification, such as migrating documents, updating metadata fields, and writing O365 or MIP labels."
 sidebar_position: 80
 ---
 

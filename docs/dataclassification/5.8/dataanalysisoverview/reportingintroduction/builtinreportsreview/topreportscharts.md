@@ -1,6 +1,6 @@
 ---
 title: "Top Reports and Charts"
-description: "Top Reports and Charts"
+description: "See what the Netwrix Data Classification Dashboard, Content Distribution, Recent Tagging, and Term Cloud reports show about your content."
 sidebar_position: 20
 ---
 

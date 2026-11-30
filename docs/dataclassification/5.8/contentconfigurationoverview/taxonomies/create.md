@@ -1,6 +1,6 @@
 ---
 title: "Create a Taxonomy"
-description: "Create a Taxonomy"
+description: "Create SQL taxonomies in Data Classification, then import, merge, compare, back up, delete, or bulk update them from the Global Settings tab."
 sidebar_position: 60
 ---
 

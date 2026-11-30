@@ -1,6 +1,6 @@
 ---
 title: "DSAR Settings"
-description: "DSAR Settings"
+description: "Set the batch start time, output location, and email notification group for Netwrix Data Classification DSARs, and run queued searches immediately."
 sidebar_position: 20
 ---
 

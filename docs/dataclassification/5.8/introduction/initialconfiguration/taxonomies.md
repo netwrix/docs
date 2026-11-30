@@ -1,6 +1,6 @@
 ---
 title: "Add Taxonomy"
-description: "Add Taxonomy"
+description: "Load predefined taxonomies during initial setup in Netwrix Data Classification by searching and selecting one or several built-in taxonomies to add."
 sidebar_position: 30
 ---
 

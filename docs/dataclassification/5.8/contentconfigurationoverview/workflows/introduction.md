@@ -1,6 +1,6 @@
 ---
 title: "Understanding MIP Labels"
-description: "Understanding MIP Labels"
+description: "Learn how Netwrix Data Classification supports MIP labels as a Workflow action to mark file share and SharePoint documents after classification."
 sidebar_position: 10
 ---
 

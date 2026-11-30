@@ -1,6 +1,6 @@
 ---
 title: "Web Service Security"
-description: "Web Service Security"
+description: "Restrict external access to the Netwrix Data Classification APIs by choosing Allow All, Block All, or Allow Only Listed mode for users and groups."
 sidebar_position: 40
 ---
 

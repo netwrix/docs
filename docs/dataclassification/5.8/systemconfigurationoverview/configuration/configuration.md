@@ -1,6 +1,6 @@
 ---
 title: "Configuration Options"
-description: "Configuration Options"
+description: "Use the Config area in Data Classification to set global system settings, and show hidden options with the Advanced Settings wrench icon."
 sidebar_position: 20
 ---
 

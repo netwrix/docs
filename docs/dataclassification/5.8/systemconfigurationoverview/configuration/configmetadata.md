@@ -1,6 +1,6 @@
 ---
 title: "Metadata Configuration"
-description: "Metadata Configuration"
+description: "Configure document metadata in Data Classification: choose generated fields, map field names and values, and set owner mapping priorities."
 sidebar_position: 30
 ---
 

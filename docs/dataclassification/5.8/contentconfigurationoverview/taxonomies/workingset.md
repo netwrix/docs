@@ -1,6 +1,6 @@
 ---
 title: "Working Set"
-description: "Working Set"
+description: "Define a Working Set in Data Classification to test classification rule accuracy on a controlled set of documents, at either class or taxonomy level."
 sidebar_position: 140
 ---
 

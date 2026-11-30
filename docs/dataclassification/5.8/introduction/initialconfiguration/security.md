@@ -1,6 +1,6 @@
 ---
 title: "Security"
-description: "Security"
+description: "Choose how to control access to the NDC administrative web console: enable User Management with Super Users, or allow all users."
 sidebar_position: 40
 ---
 

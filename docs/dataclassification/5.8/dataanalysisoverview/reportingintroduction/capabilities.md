@@ -1,6 +1,6 @@
 ---
 title: "Reporting Capabilities"
-description: "Reporting Capabilities"
+description: "Use the Dashboard and Analysis reports in Netwrix Data Classification to track document progress, index size, and classification coverage."
 sidebar_position: 20
 ---
 

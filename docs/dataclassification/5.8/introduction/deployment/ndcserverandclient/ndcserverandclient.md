@@ -1,6 +1,6 @@
 ---
 title: "NDC Server"
-description: "NDC Server"
+description: "Learn where to deploy Netwrix Data Classification Server, why IIS is required, and when to use DQS mode for large environments of 16m+ objects."
 sidebar_position: 10
 ---
 
