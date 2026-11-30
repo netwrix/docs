@@ -1,6 +1,6 @@
 ---
 title: "Effective Policy Report"
-description: "Effective Policy Report"
+description: "See which users and groups are granted or denied access to a SharePoint web application through a policy in the Access Information Center report."
 sidebar_position: 10
 ---
 

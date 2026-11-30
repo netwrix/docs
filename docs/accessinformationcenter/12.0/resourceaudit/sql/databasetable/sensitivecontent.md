@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Report"
-description: "Sensitive Content Report"
+description: "Learn how the Access Information Center Sensitive Content report lists table paths, criteria matches, and hit counts for SQL databases and tables."
 sidebar_position: 30
 ---
 

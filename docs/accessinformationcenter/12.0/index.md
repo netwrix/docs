@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Access Analyzer (formerly Enterprise Auditor) v12.0 Access Information Center"
-description: "Netwrix Access Analyzer (formerly Enterprise Auditor) v12.0 Access Information Center"
+description: "Find Netwrix Access Analyzer Access Information Center v12.0 docs on installation, administration, resource audits, owners, reviews, and access requests."
 sidebar_position: 1
 ---
 

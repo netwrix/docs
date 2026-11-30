@@ -1,6 +1,6 @@
 ---
 title: "Modeled Access Changes Report"
-description: "Modeled Access Changes Report"
+description: "In Access Information Center, see enterprise-wide modeled access changes by trustee, with permission source and recent activity details."
 sidebar_position: 20
 ---
 

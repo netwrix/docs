@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Reports Quick Reference Guide"
-description: "SQL Server Reports Quick Reference Guide"
+description: "Find Access Information Center reports for SQL Server instances and databases, covering activity, permissions, and sensitive content."
 sidebar_position: 10
 ---
 

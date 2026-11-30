@@ -1,6 +1,6 @@
 ---
 title: "Update Credential Passwords"
-description: "Update Credential Passwords"
+description: "Learn how to update expired or reset passwords for the database, Active Directory, SMTP, and Builtin Administrator accounts in Access Information Center."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Activity Details Report"
-description: "Activity Details Report"
+description: "Review every activity event logged by an audited computer in a date range, plus permission changes, in the Access Information Center computer report."
 sidebar_position: 20
 ---
 

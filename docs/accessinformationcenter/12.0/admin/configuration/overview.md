@@ -1,6 +1,6 @@
 ---
 title: "Configuration Interface Overview"
-description: "Configuration Interface Overview"
+description: "Learn how Administrators open the Access Information Center Configuration interface and what its pages cover, from console access and licensing to diagnostics."
 sidebar_position: 40
 ---
 

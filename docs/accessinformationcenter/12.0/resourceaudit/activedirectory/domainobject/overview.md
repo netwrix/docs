@@ -1,6 +1,6 @@
 ---
 title: "Domain Object Level Reports"
-description: "Domain Object Level Reports"
+description: "Learn which Access Information Center reports appear at the Active Directory Domain Object level, including Access and Permissions, and which show no data."
 sidebar_position: 50
 ---
 

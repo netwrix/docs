@@ -1,6 +1,6 @@
 ---
 title: "Instance Level Reports"
-description: "Instance Level Reports"
+description: "Find which reports Access Information Center offers for MySQL instances, including the Sensitive Content Details and Sensitive Content Summary reports."
 sidebar_position: 30
 ---
 

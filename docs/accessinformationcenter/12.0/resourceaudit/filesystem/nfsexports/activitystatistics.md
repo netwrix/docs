@@ -1,6 +1,6 @@
 ---
 title: "Activity Statistics Report"
-description: "Activity Statistics Report"
+description: "Review user activity counts for reads, writes, manages, and deletes on NFS Exports shares in Access Information Center, with trend graphs."
 sidebar_position: 30
 ---
 

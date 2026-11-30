@@ -1,6 +1,6 @@
 ---
 title: "Perform an Access Review"
-description: "Perform an Access Review"
+description: "Review trustee access to a resource in Access Information Center, recommend changes or removal, and send them to the Review Administrator."
 sidebar_position: 10
 ---
 

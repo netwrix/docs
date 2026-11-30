@@ -1,6 +1,6 @@
 ---
 title: "Effective Access Report"
-description: "Effective Access Report"
+description: "See which trustees have access to a SharePoint resource in Access Information Center, their effective access levels, and each permission source."
 sidebar_position: 20
 ---
 

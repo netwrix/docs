@@ -1,6 +1,6 @@
 ---
 title: "Dropbox Reports Quick Reference Guide"
-description: "Dropbox Reports Quick Reference Guide"
+description: "See which Dropbox reports Access Information Center offers for the node, team, team member, and resource levels, covering permissions and sensitive content."
 sidebar_position: 10
 ---
 

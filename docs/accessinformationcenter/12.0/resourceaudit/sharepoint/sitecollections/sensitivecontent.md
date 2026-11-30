@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Report"
-description: "Sensitive Content Report"
+description: "View files and per-file hit counts for sensitive criteria matches on a SharePoint resource in Access Information Center, plus a Matches table."
 sidebar_position: 50
 ---
 

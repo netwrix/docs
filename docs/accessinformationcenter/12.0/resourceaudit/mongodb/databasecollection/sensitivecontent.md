@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Report"
-description: "Sensitive Content Report"
+description: "Review sensitive data criteria matches, paths, and hit counts per collection at the MongoDB database level in Access Information Center."
 sidebar_position: 20
 ---
 

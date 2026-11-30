@@ -1,6 +1,6 @@
 ---
 title: "First Launch"
-description: "First Launch"
+description: "Sign in to Access Information Center for the first time with the Builtin Administrator account, change its password, and set up console access for domain users."
 sidebar_position: 20
 ---
 

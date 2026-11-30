@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Details Report"
-description: "Sensitive Content Details Report"
+description: "Find files with sensitive data criteria matches on a Dropbox team in Access Information Center, with match text and sub file details."
 sidebar_position: 10
 ---
 

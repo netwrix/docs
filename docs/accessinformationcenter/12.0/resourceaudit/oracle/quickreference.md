@@ -1,6 +1,6 @@
 ---
 title: "Oracle Reports Quick Reference Guide"
-description: "Oracle Reports Quick Reference Guide"
+description: "Find which Oracle reports Access Information Center offers at the node, instance, and database levels, including permissions and sensitive content."
 sidebar_position: 10
 ---
 

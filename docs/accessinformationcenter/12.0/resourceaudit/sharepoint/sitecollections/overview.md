@@ -1,6 +1,6 @@
 ---
 title: "Site Collection, Site, List, Library, & Folder Level Reports"
-description: "Site Collection, Site, List, Library, & Folder Level Reports"
+description: "Access Information Center reports for SharePoint site collections, sites, lists, libraries, and folders, on-premise and Online, with six report types."
 sidebar_position: 90
 ---
 

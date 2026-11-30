@@ -1,6 +1,6 @@
 ---
 title: "Flexible Import Reports Quick Reference"
-description: "Flexible Import Reports Quick Reference"
+description: "See which imported data reports Access Information Center offers at the environment, host, and sub-level nodes, from activity to permissions."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "Permissions Report"
+description: "Review trustee permissions on an Oracle database or library in Access Information Center, including trustee details, rights, and allow and deny masks."
 sidebar_position: 10
 ---
 

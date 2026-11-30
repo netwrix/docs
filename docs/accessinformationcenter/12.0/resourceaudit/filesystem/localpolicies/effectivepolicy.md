@@ -1,6 +1,6 @@
 ---
 title: "Effective Policy Report"
-description: "Effective Policy Report"
+description: "View the Effective Policy report in Access Information Center to see which users and groups are granted or denied access through a selected local policy."
 sidebar_position: 10
 ---
 

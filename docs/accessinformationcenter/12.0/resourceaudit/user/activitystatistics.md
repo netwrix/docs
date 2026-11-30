@@ -1,6 +1,6 @@
 ---
 title: "Activity Statistics Report"
-description: "Activity Statistics Report"
+description: "Review reads, writes, manages, and deletes by server and path for an audited user, plus a Traffic Trend graph, in Access Information Center."
 sidebar_position: 40
 ---
 

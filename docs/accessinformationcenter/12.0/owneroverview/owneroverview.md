@@ -1,6 +1,6 @@
 ---
 title: "Resource Ownership with the Access Information Center"
-description: "Resource Ownership with the Access Information Center"
+description: "Learn how resource owners use the Netwrix Access Information Center to change access, complete Resource Review attestations, and process access requests."
 sidebar_position: 80
 ---
 

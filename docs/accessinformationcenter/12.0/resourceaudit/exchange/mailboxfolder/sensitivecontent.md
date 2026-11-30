@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Report"
-description: "Sensitive Content Report"
+description: "See which files on an Exchange mailbox or folder contain sensitive data, with hit counts, paths, and match context, in Access Information Center."
 sidebar_position: 20
 ---
 

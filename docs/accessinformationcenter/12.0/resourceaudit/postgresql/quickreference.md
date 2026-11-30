@@ -1,6 +1,6 @@
 ---
 title: "PostgreSQL Reports Quick Reference Guide"
-description: "PostgreSQL Reports Quick Reference Guide"
+description: "See which PostgreSQL reports Access Information Center offers for each resource level, including permissions and sensitive content."
 sidebar_position: 10
 ---
 

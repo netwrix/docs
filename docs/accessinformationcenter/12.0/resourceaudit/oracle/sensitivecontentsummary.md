@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "Sensitive Content Summary Report"
+description: "Use the Sensitive Content Summary report at the Oracle node in Access Information Center to see where criteria matches were found and review table details."
 sidebar_position: 20
 ---
 

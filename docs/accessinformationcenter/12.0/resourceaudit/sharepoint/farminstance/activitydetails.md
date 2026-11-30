@@ -1,6 +1,6 @@
 ---
 title: "Activity Details Report"
-description: "Activity Details Report"
+description: "Review user activity events on a SharePoint farm or online instance in Access Information Center, with column details and an Active Users Trend graph."
 sidebar_position: 10
 ---
 

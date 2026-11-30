@@ -1,6 +1,6 @@
 ---
 title: "Database & Collection Level Reports"
-description: "Database & Collection Level Reports"
+description: "Find which MongoDB reports Access Information Center offers at the database and collection levels, including Permissions and Sensitive Content reports."
 sidebar_position: 40
 ---
 

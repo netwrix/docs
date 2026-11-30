@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Reports Quick Reference Guide"
-description: "SharePoint Reports Quick Reference Guide"
+description: "Find which Access Information Center SharePoint reports exist at each level, from farm and instance to site collection, list, and folder, with descriptions."
 sidebar_position: 10
 ---
 

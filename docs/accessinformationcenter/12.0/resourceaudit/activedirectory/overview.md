@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Reports"
-description: "Active Directory Reports"
+description: "Use the Access Information Center Resource Audit interface to see Active Directory object counts, changes to users and groups, and permissions on resources."
 sidebar_position: 40
 ---
 

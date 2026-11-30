@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Report"
-description: "Sensitive Content Report"
+description: "View files and hit counts per file with sensitive data criteria matches on an AWS bucket in Access Information Center, including the Matches table."
 sidebar_position: 20
 ---
 

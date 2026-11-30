@@ -1,6 +1,6 @@
 ---
 title: "Instance Level Reports"
-description: "Instance Level Reports"
+description: "Find the reports available for a MongoDB instance in Access Information Center, including the two sensitive content reports and the unpopulated Activity report."
 sidebar_position: 30
 ---
 

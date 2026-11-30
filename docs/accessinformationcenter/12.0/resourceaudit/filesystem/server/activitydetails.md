@@ -1,6 +1,6 @@
 ---
 title: "Activity Details Report"
-description: "Activity Details Report"
+description: "Review every operation logged on a server in the selected date range, including trustee details and a Permission Changes table, in Access Information Center."
 sidebar_position: 10
 ---
 

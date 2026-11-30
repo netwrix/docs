@@ -1,6 +1,6 @@
 ---
 title: "Exchange Reports"
-description: "Exchange Reports"
+description: "Learn how to open Exchange permissions and sensitive data content reports in the Resource Audit interface of Netwrix Access Information Center."
 sidebar_position: 70
 ---
 

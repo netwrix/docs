@@ -1,6 +1,6 @@
 ---
 title: "Cancel Request Window"
-description: "Cancel Request Window"
+description: "Cancel a pending access request from the Request History page of the Your Access portal in Access Information Center and confirm its Canceled status."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Details Report"
-description: "Sensitive Content Details Report"
+description: "Review tables with sensitive data matches on a PostgreSQL instance, including criteria names, types, paths, and counts, in Access Information Center."
 sidebar_position: 10
 ---
 

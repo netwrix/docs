@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Report"
-description: "Sensitive Content Report"
+description: "Review criteria matches and hit counts per table for a selected Dropbox resource in Access Information Center, including prefix, match, and suffix details."
 sidebar_position: 20
 ---
 

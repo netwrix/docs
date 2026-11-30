@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting"
-description: "Troubleshooting"
+description: "Find troubleshooting tips for the Access Information Center, including service account delegation, log levels, and updating credential passwords."
 sidebar_position: 70
 ---
 

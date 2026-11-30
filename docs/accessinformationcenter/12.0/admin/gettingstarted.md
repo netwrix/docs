@@ -1,6 +1,6 @@
 ---
 title: "Getting Started"
-description: "Getting Started"
+description: "Get started with Access Information Center: set up console users, the Active Directory service account, and notifications, then enable owners."
 sidebar_position: 10
 ---
 

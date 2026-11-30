@@ -1,6 +1,6 @@
 ---
 title: "On-Premise Farm & Online Instance Levels Reports"
-description: "On-Premise Farm & Online Instance Levels Reports"
+description: "Find Access Information Center SharePoint reports for on-premise farms and online instances, such as activity, exceptions, external sharing, and scan summary."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Activity Details Report for Entra ID User"
-description: "Activity Details Report for Entra ID User"
+description: "Review every activity event logged by an Entra ID user in Access Information Center, including collector, server, access time, operation, and path details."
 sidebar_position: 30
 ---
 

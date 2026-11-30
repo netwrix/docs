@@ -1,6 +1,6 @@
 ---
 title: "Database & Library Level Reports"
-description: "Database & Library Level Reports"
+description: "See which reports Access Information Center offers at the Oracle database and library level, including the Permissions and Sensitive Content reports."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Select Access Window"
-description: "Select Access Window"
+description: "Approve a pending request in the Access Information Center with a different access level, and set temporary access or change the expiration date."
 sidebar_position: 20
 ---
 

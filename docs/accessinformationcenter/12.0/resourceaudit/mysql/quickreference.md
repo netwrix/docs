@@ -1,6 +1,6 @@
 ---
 title: "MySQL Reports Quick Reference Guide"
-description: "MySQL Reports Quick Reference Guide"
+description: "Find which MySQL reports Access Information Center offers for nodes, instances, databases, and tables, covering permissions and sensitive content."
 sidebar_position: 10
 ---
 

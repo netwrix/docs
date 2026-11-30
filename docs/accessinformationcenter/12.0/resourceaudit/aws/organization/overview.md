@@ -1,6 +1,6 @@
 ---
 title: "Organization Level Reports"
-description: "Organization Level Reports"
+description: "See which AWS reports Access Information Center offers at the Organization level, including Sensitive Content Details and Summary reports."
 sidebar_position: 30
 ---
 

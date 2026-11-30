@@ -1,6 +1,6 @@
 ---
 title: "MongoDB Reports Quick Reference Guide"
-description: "MongoDB Reports Quick Reference Guide"
+description: "Find which Access Information Center MongoDB reports exist at the node, instance, database, and collection levels, including permissions and sensitive content."
 sidebar_position: 10
 ---
 
