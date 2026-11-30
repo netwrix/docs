@@ -42,22 +42,33 @@ use one of the following options.
   required for deployment. See the
   [Install for User Activity Core Service](/docs/auditor/10.8/install/useractivitycoreservice.md)
   topic.
-- **Restrict the RPC dynamic port range** on the monitored computers. For example, to use ports
-  `50000–50255`, run in an elevated command prompt (Windows requires a range of at least 255
-  ports):
+- **Restrict the RPC port range** on the monitored computers by using the Windows registry. No
+  Netwrix Auditor changes are needed:
 
-  ```
-  netsh int ipv4 set dynamicport tcp start=50000 num=256
-  ```
+  1. Open `regedit` and navigate to `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Rpc\Internet`
+     (create the key if it is missing).
+  2. Set the following values:
 
-  This setting applies to all applications on the computer, not only to Netwrix Auditor.
+     | Value name | Type | Example data |
+     | ---------- | ---- | ------------ |
+     | `Ports` | `REG_MULTI_SZ` | `49152-49200` (the range you need) |
+     | `PortsInternetAvailable` | `REG_SZ` | `Y` |
+     | `UseInternetPorts` | `REG_SZ` | `Y` |
 
-- **Restrict the DCOM ports.** Use Component Services (`dcomcnfg`), or set the `Ports`,
-  `PortsInternetAvailable` and `UseInternetPorts` values under
-  `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Rpc\Internet`, to limit the ports DCOM uses.
+  3. Restart the computer, and allow TCP port 135 and the restricted range in the firewall.
+
+  This setting affects all RPC-based services on the computer (for example, DCOM and WMI), not only
+  Netwrix Auditor. Size the range for all concurrent RPC listeners. 20–50 ports are typically enough
+  for Netwrix Auditor alone.
+
+- **Change the Windows dynamic port range.** Alternatively, run
+  `netsh int ipv4 set dynamicport tcp start=50000 num=256` in an elevated command prompt. This
+  applies to all applications on the computer, and Windows requires a range of at least 255 ports.
+- **Restrict the DCOM ports.** Use Component Services (`dcomcnfg`) to limit the ports DCOM uses.
 - **Use a fixed WMI port.** Run `winmgmt /standalonehost` on the monitored computer to move WMI to a
   separate host process, then allow inbound TCP port `24158` instead of the dynamic range. Port
   135 is still required.
 
-See the Microsoft documentation on RPC dynamic port configuration and on setting up a fixed port for
-WMI for details.
+For details, see the Microsoft articles
+[KB929851](https://support.microsoft.com/kb/929851) (default dynamic port range) and
+[Setting up a fixed port for WMI](https://learn.microsoft.com/en-us/windows/win32/wmisdk/setting-up-a-fixed-port-for-wmi).
