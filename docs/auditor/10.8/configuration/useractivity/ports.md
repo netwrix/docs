@@ -24,21 +24,21 @@ allow inbound connections to local 9004 TCP port.
 | 135 | TCP | Netwrix Auditor Server | Monitored computer | RPC Endpoint Mapper, used by WMI (DCOM) to deploy User Activity Core Service |
 | Dynamic RPC ports (default 49152–65535). See [Restrict the dynamic port range](#restrict-the-dynamic-port-range) | TCP | Netwrix Auditor Server | Monitored computer | WMI (DCOM) connections negotiated through the RPC Endpoint Mapper on port 135, used to deploy User Activity Core Service |
 | 445 | TCP | Netwrix Auditor Server | Monitored computer | SMB: copies the User Activity Core Service installation package to the `ADMIN$` share, and remote registry access |
-| 139 | TCP | Netwrix Auditor Server | Monitored computer | NetBIOS Session Service (SMB over NetBIOS). Required only if SMB over TCP port 445 is not available |
+| 139 | TCP | Netwrix Auditor Server | Monitored computer | NetBIOS Session Service (SMB over NetBIOS). Required only if SMB over TCP port 445 isn't available |
 | 137, 138 | UDP | Netwrix Auditor Server | Monitored computer | NetBIOS Name Service and Datagram Service. Required only if NetBIOS name resolution is used |
 | – | ICMP (Echo Request) | Netwrix Auditor Server | Monitored computer | Availability check (ping) of the monitored computer |
 
 ## Restrict the dynamic port range
 
-The dynamic RPC ports are used only by WMI, when Netwrix Auditor Server deploys User Activity Core
-Service to a monitored computer. Netwrix Auditor does not use them for data collection afterwards.
-The range is not a Netwrix Auditor setting: the WMI service on the monitored computer picks a
+Only WMI uses the dynamic RPC ports, when Netwrix Auditor Server deploys User Activity Core
+Service to a monitored computer. Netwrix Auditor doesn't use them for data collection afterwards.
+The range isn't a Netwrix Auditor setting: the WMI service on the monitored computer picks a
 free port from the Windows RPC dynamic range, which is `49152–65535` by default on Windows Server 2008
-and later (`1025–5000` on earlier versions). If your security policy does not allow such a range,
+and later (`1025–5000` on earlier versions). If your security policy doesn't allow such a range,
 use one of the following options.
 
 - **Install User Activity Core Service manually.** If you install the service manually, Netwrix
-  Auditor does not need to deploy it through WMI, so port 135 and the dynamic range are not
+  Auditor doesn't need to deploy it through WMI, so port 135 and the dynamic range aren't
   required for deployment. See the
   [Install for User Activity Core Service](/docs/auditor/10.8/install/useractivitycoreservice.md)
   topic.
