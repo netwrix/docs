@@ -1,6 +1,6 @@
 ---
 title: "Data Tracking - Change Logs"
-description: "Data Tracking - Change Logs"
+description: "Learn how to view Data Tracking Change Logs in Netwrix Platform Governance, review data-record details, and filter logs with a report or Apex class."
 sidebar_position: 3
 ---
 

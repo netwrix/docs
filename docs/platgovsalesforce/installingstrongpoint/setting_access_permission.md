@@ -1,6 +1,6 @@
 ---
 title: "Set Access and Permissions"
-description: "Set Access and Permissions"
+description: "Learn how to give non-admin users access to Strongpoint for Salesforce by assigning the Netwrix Grant Permissions permission set in Salesforce Setup."
 sidebar_position: 60
 ---
 

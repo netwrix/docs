@@ -1,6 +1,6 @@
 ---
 title: "Change Management Overview"
-description: "Change Management Overview"
+description: "Learn how Strongpoint for Salesforce change management lets you set policies, route approvals, plan with change requests, and track deployment records."
 sidebar_position: 80
 ---
 

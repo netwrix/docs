@@ -1,6 +1,6 @@
 ---
 title: "Set Up the Jira Integration Forge"
-description: "Set Up the Jira Integration Forge"
+description: "Install the Strongpoint for Salesforce app in Jira Cloud, connect it to Salesforce, restrict project access, and map Jira statuses to Change Request statuses."
 sidebar_position: 3
 ---
 

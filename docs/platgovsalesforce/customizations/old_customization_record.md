@@ -1,6 +1,6 @@
 ---
 title: "Old Customization Record"
-description: "Old Customization Record"
+description: "Learn what the old-style Strongpoint for Salesforce customization record contains, from banner buttons and record fields to its Metadata and Control tabs."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Credentials"
-description: "Credentials"
+description: "Add, edit, search, and test user credentials for all environments in Strongpoint for Salesforce, including credentials for Environment Comparison."
 sidebar_position: 40
 ---
 

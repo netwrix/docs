@@ -1,6 +1,6 @@
 ---
 title: "Jira Integration Troubleshooting"
-description: "Jira Integration Troubleshooting"
+description: "Resolve Strongpoint for Salesforce Jira errors caused by invalid credentials, status mapping, connected app key, consumer secret, or redirect URI."
 sidebar_position: 50
 ---
 

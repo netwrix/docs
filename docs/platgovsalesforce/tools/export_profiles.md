@@ -1,6 +1,6 @@
 ---
 title: "Export Profiles and Permission Sets"
-description: "Export Profiles and Permission Sets"
+description: "Use Strongpoint for Salesforce to review all user permissions in one XLS file, then download it from the email link or Download Files."
 sidebar_position: 40
 ---
 

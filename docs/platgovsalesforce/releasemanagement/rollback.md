@@ -1,6 +1,6 @@
 ---
 title: "Rollback"
-description: "Rollback"
+description: "Learn how to roll back all or selected components of a completed deployment in Strongpoint for Salesforce, then execute and validate the rollback."
 sidebar_position: 20
 ---
 

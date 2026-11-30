@@ -1,6 +1,6 @@
 ---
 title: "Change and Approval Policy"
-description: "Change and Approval Policy"
+description: "Learn how Strongpoint Change and Approval Policies set the change level and approval required, flag non-compliant changes, and enforce a single Default Policy."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Manual Scanners"
-description: "Manual Scanners"
+description: "Run on demand scans of selected Metadata types in Strongpoint for Salesforce, and create a custom Apex Jobs view to track scanner status."
 sidebar_position: 40
 ---
 

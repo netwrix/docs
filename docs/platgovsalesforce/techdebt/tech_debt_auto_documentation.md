@@ -1,6 +1,6 @@
 ---
 title: "Automated Documentation"
-description: "Automated Documentation"
+description: "Learn how Strongpoint for Salesforce documents your org and use the DRD, Customization Record, Finder, and Object Exporter to trace downstream dependencies."
 sidebar_position: 20
 ---
 

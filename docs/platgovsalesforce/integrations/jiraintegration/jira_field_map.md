@@ -1,6 +1,6 @@
 ---
 title: "Jira Field Mapping"
-description: "Jira Field Mapping"
+description: "Map Jira custom fields to a Netwrix Change Request in Netwrix Strongpoint, from finding API names to creating the mapping record and verifying results."
 sidebar_position: 10
 ---
 

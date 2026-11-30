@@ -1,6 +1,6 @@
 ---
 title: "Minimum User Permissions"
-description: "Minimum User Permissions"
+description: "See which Salesforce system permissions Strongpoint needs beyond the Minimum Access profile to run scanners, configure Data Tracking, or both."
 sidebar_position: 5
 ---
 

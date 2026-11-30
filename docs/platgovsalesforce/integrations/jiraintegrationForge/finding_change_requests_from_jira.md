@@ -1,6 +1,6 @@
 ---
 title: "Find Change Requests from Jira"
-description: "Find Change Requests from Jira"
+description: "Build a Strongpoint for Salesforce report that filters the Change Requests report type by Change Type equals Jira, then save it for reuse."
 sidebar_position: 4
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Set Up the Initial Scan"
-description: "Set Up the Initial Scan"
+description: "Run the initial Metadata Scanner scan, set sandbox change log options, and schedule automatic scans in Platform Governance for Salesforce."
 sidebar_position: 30
 ---
 

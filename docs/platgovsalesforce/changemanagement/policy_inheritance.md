@@ -1,6 +1,6 @@
 ---
 title: "Policy Inheritance"
-description: "Policy Inheritance"
+description: "Learn how Strongpoint applies a parent's Change and Approval Policy to related customizations, and how to update existing ones with Set Policy."
 sidebar_position: 35
 ---
 

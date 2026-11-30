@@ -1,6 +1,6 @@
 ---
 title: "Access Review Assistant"
-description: "Access Review Assistant"
+description: "Use the Access Review Assistant in Strongpoint to view permissions and profiles by object, user, or profile or permission set, and export results to Excel."
 sidebar_position: 90
 ---
 

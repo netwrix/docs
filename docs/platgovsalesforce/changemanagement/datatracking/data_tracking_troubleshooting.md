@@ -1,6 +1,6 @@
 ---
 title: "Data Tracking - Troubleshooting"
-description: "Data Tracking - Troubleshooting"
+description: "Troubleshoot Data Tracking in Strongpoint for Salesforce: resolve missing Customizations, trigger deployment errors, and test class dependency issues."
 sidebar_position: 4
 ---
 
