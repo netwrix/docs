@@ -6,7 +6,7 @@ sidebar_position: 20
 
 # Single Sign On (SSO) Configuration with Okta
 
-Single Sign On (SSO) is a powerful authentication process that enhances security and improves user
+Single Sign On (SSO) is an authentication process that enhances security and improves user
 experience by allowing users to access multiple applications with a single set of login credentials.
 This guide focuses on configuring SSO using Okta, a leading identity management service, to
 streamline user access and secure your system effectively.

@@ -235,4 +235,4 @@ linux_install_certicates.sh
 epp_collect_dpi_info_linux.sh
 ```
 
-Applying these exclusions allows the Endpoint Protector Client to operate smoothly alongside other security products, ensuring both functionality and protection across endpoints.
+Applying these exclusions allows the Endpoint Protector Client to operate smoothly alongside other security products without reducing functionality or protection across endpoints.

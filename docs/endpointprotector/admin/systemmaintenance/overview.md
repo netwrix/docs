@@ -6,7 +6,7 @@ sidebar_position: 130
 
 # System Maintenance
 
-System Maintenance is crucial for ensuring the optimal performance and reliability of your server.
+System Maintenance helps maintain the performance and reliability of your server.
 This section covers essential maintenance tasks including file management, system snapshots, audit
 log backups, and external storage configurations. By effectively managing these components, you can
 maintain a well-organized system, facilitate recovery, and ensure data integrity.
