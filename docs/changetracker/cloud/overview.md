@@ -24,5 +24,5 @@ effective.
 But operating them to keep pace with, and stay ahead of, IT operations is where automation and
 technology can help. NNT's SecureOps™ solution offers the greatest value, using intelligent Change
 Control for your Cloud and Container environments. NNT SecureOps™ typically operates at the center
-of routine IT processes, and it not only helps maintain security standards constantly but also
+of routine IT processes, and it helps maintain security standards constantly and
 gives you an advantage in early breach detection, which can otherwise be highly damaging.

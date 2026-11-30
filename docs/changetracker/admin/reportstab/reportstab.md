@@ -6,7 +6,7 @@ sidebar_position: 50
 
 # Reports Tab
 
-To view all the reports, from compliance to the executive summary, click the **Reports** tab.
+To view all the reports, including compliance and executive summary reports, click the **Reports** tab.
 
 By default, Change Tracker adds the CIS compliance reports, but additional report types are
 available, as detailed later. Click **Run** to run the report; it becomes available below for

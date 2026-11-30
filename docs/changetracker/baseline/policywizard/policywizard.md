@@ -71,7 +71,7 @@ Add Rules:
 This is the penultimate stage, where you choose which configuration elements form the Baseline
 Policy and how, based on the Rule Options selected.
 
-The Rule Options are what make the Baseline Policy feature in Change Tracker so powerful. A basic
+The Rule Options let a Baseline Policy in Change Tracker express logic beyond a basic comparison. A basic
 comparison of a device to a predefined set of configuration rules is sufficient in some
 circumstances, but rule logic is necessary to convey the other requirements needed in a Baseline
 Policy.
