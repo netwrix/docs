@@ -1008,6 +1008,16 @@ export function getDefaultProduct() {
 }
 
 /**
+ * Folder under docs/kb/ that holds a product's KB articles. Legacy names differ from the product id.
+ * Shared by the KB copy script and the raw-Markdown link helper.
+ */
+export function getKbFolderName(productId) {
+  return productId === 'recoveryforactivedirectory' || productId === 'identityrecovery'
+    ? 'recoveryad'
+    : productId;
+}
+
+/**
  * Check if a product has KB content
  */
 export function hasKBContent(productId) {
