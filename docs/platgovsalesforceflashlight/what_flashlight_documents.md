@@ -1,6 +1,6 @@
 ---
 title: "What Does Flashlight Document?"
-description: "What Does Flashlight Document?"
+description: "Learn which Salesforce metadata types Flashlight documents, from Apex code to Flows and Profiles, and how they fall into eight categories in the app."
 sidebar_position: 20
 ---
 

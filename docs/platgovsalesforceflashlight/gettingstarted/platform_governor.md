@@ -1,6 +1,6 @@
 ---
 title: "Viewing the Platform Governor Status"
-description: "Viewing the Platform Governor Status"
+description: "View the live Strongpoint usage of the Salesforce governor limit in Platform Governance for Salesforce Flashlight, and set the daily Apex method threshold."
 sidebar_position: 50
 ---
 

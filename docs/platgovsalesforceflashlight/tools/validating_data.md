@@ -1,6 +1,6 @@
 ---
 title: "Validating the Data"
-description: "Validating the Data"
+description: "Validate customization data in Strongpoint using the Status Report, Dependency Relationship Diagram, or Customization Quick Search."
 sidebar_position: 90
 ---
 

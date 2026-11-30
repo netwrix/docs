@@ -1,6 +1,6 @@
 ---
 title: "Accessing Reports"
-description: "Accessing Reports"
+description: "Find predefined reports and log files in Flashlight's Reports / List Views tab, including Customizations and Clean Up reports, and save your own custom reports."
 sidebar_position: 80
 ---
 

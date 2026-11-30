@@ -1,6 +1,6 @@
 ---
 title: "Cleaning Up Customizations"
-description: "Cleaning Up Customizations"
+description: "Learn how to set a clean up status, add comments, and edit one or many customizations at once with list views in Platform Governance for Salesforce Flashlight."
 sidebar_position: 20
 ---
 
