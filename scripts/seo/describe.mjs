@@ -85,7 +85,7 @@ export function assertOnlyDescriptionChanged(before, after) {
 
 const draftSystem = (product, cfg) =>
   `You write the meta description for one page of Netwrix product documentation. It is shown in search results and link previews.\n` +
-  `Rules:\n- One sentence, ${cfg.descMin} to ${cfg.descMax} characters.\n- Say what the reader can do or learn on the page, using the words a searcher would type.\n` +
+  `Rules:\n- One sentence of about 100 to 145 characters. Never over ${cfg.descMax - 5} (the hard limit is ${cfg.descMax}), never under ${cfg.descMin}.\n- Say what the reader can do or learn on the page, using the words a searcher would type.\n` +
   (product ? `- Name the product "${product}".\n` : '') +
   `- Use only facts the page states. Do not add features, versions, or claims it does not make.\n- Do not repeat the title. No marketing words (powerful, seamless, robust, comprehensive).\n- Plain text only: no quotes around it, no markdown, no trailing ellipsis.\n` +
   `Return JSON: {"description": "..."}.`;
@@ -93,6 +93,19 @@ const draftSystem = (product, cfg) =>
 const verifySystem =
   `You check a meta description against the page it describes. Set "grounded" to true only if every claim in the description is stated on the page. ` +
   `List each unsupported claim in "unsupported". Wording differences are fine; invented features, products, or versions are not.\nReturn JSON.`;
+
+/**
+ * Tokens used by the model calls in this run, so a large run can be costed. Counted only when the client reports
+ * usage (the API does; the `claude -p` fallback does not).
+ */
+export const usage = { calls: 0, input: 0, output: 0 };
+async function tracked(promise) {
+  const response = await promise;
+  usage.calls++;
+  usage.input += response.usage?.input_tokens ?? 0;
+  usage.output += response.usage?.output_tokens ?? 0;
+  return response;
+}
 
 /** The page body without frontmatter, cut to a size a description needs. */
 const bodyOf = markdown => markdown.slice(parseFrontmatter(markdown).bodyStart).slice(0, 12000);
@@ -103,25 +116,31 @@ export async function proposeDescription(file, markdown, { client = getClient(),
   const title = fm.fields.title?.value ?? '';
   const body = bodyOf(markdown);
   let reason = 'no attempt';
-  for (let attempt = 0; attempt < 2; attempt++) {
-    const draft = await client.messages.create({
+  let lastDraft = '';
+  for (let attempt = 0; attempt < 3; attempt++) {
+    // A rejected draft is shown back to the model to fix, not regenerated from nothing: a page's facts don't change, only the wording.
+    const retry = attempt && lastDraft
+      ? `Your last draft was rejected: ${reason}\nThat draft was: "${lastDraft}"\nWrite a better one${/characters/.test(reason) ? ' of 110 to 140 characters, keeping the most important facts' : ', using only facts the page states'}.\n\n`
+      : '';
+    const draft = await tracked(client.messages.create({
       model: config.models.rewrite,
       max_tokens: 400,
       system: draftSystem(product, seoCfg),
-      messages: [{ role: 'user', content: `Title: ${title}\n\n${attempt ? `Your last draft was rejected: ${reason}. Try again.\n\n` : ''}Page body:\n${body}` }],
+      messages: [{ role: 'user', content: `Title: ${title}\n\n${retry}Page body:\n${body}` }],
       output_config: { format: { type: 'json_schema', schema: DRAFT_SCHEMA } },
-    });
+    }));
     const description = JSON.parse(textOf(draft)).description.replace(/\s+/g, ' ').trim().replace(/^["']|["']$/g, ''); // one line: a newline would break the quoted YAML value
     const trial = setDescription(markdown, description);
+    lastDraft = description;
     const bad = checkSeo(file, trial, null, seoCfg).find(f => f.rule.startsWith('seo:description-'));
     if (bad) { reason = bad.message; continue; }
-    const check = await client.messages.create({
+    const check = await tracked(client.messages.create({
       model: config.models.verify,
       max_tokens: 600,
       system: verifySystem,
       messages: [{ role: 'user', content: `Description: ${description}\n\nPage (title: ${title}):\n${body}` }],
       output_config: { format: { type: 'json_schema', schema: VERIFY_SCHEMA } },
-    });
+    }));
     const v = JSON.parse(textOf(check));
     if (v.grounded) return { ok: true, description };
     reason = `unsupported claims: ${v.unsupported.join('; ')}`;
@@ -129,16 +148,25 @@ export async function proposeDescription(file, markdown, { client = getClient(),
   return { ok: false, reason };
 }
 
-/** True when the page needs a new description. */
-export const needsDescription = (file, markdown) =>
-  checkSeo(file, markdown, null, seoCfg).some(f => f.rule.startsWith('seo:description-'));
+/** The rules a bulk backfill acts on: no description, or one that only repeats the title. A length-only miss is left alone. */
+export const BACKFILL_RULES = ['seo:description-missing', 'seo:description-copies-title'];
+
+/**
+ * True when the page needs a new description. `rules` limits which findings count: by default every
+ * `seo:description-*` rule (what a writer fixing one page wants); a backfill passes BACKFILL_RULES, so a
+ * description someone wrote is not replaced just for being a few characters over or under.
+ */
+export const needsDescription = (file, markdown, rules = null) =>
+  checkSeo(file, markdown, null, seoCfg).some(f => (rules ? rules.includes(f.rule) : f.rule.startsWith('seo:description-')));
 
 /** Fix one page. Returns { path, status: 'fixed' | 'ok' | 'failed' | 'dry-run', old, new, reason }. */
-export async function describePage(file, { dryRun = false, client } = {}) {
+export async function describePage(file, { dryRun = false, client, rules = null } = {}) {
   const markdown = fs.readFileSync(file, 'utf8');
   const old = parseFrontmatter(markdown).fields.description?.value ?? '';
   if (isPartial(file)) return { path: file, status: 'ok', old };
-  if (!needsDescription(file, markdown)) return { path: file, status: 'ok', old };
+  if (!needsDescription(file, markdown, rules)) return { path: file, status: 'ok', old };
+  // No frontmatter at all is a different problem (the page also has no title or sidebar position): report it, don't spend a model call.
+  if (!/^---\r?\n/.test(markdown)) return { path: file, status: 'skipped', old: '', reason: 'The page has no frontmatter. Add it first (title and sidebar_position), then run this again.' };
   const product = await productNameFor(file);
   const r = await proposeDescription(file, markdown, { client, product });
   if (!r.ok) return { path: file, status: 'failed', old, reason: r.reason };

@@ -784,3 +784,54 @@ test('every source the SEO guide lists is one the script will fetch, and vice ve
   assert.deepEqual(listed.filter(u => !allowedSource(u)), [], 'a guide source the script would refuse');
   assert.deepEqual(SOURCE_URLS.filter(u => !listed.includes(u)), [], 'a script URL the guide does not list');
 });
+
+// Backfill scope and usage reporting
+import { needsDescription, BACKFILL_RULES, usage } from './seo/describe.mjs';
+
+test('a backfill replaces a missing or title-copy description, but not an authored one that is only a little too long or short', () => {
+  const copy = page('title: "Policy APIs"\ndescription: "Policy APIs"');
+  const none = page('title: "Policy APIs"');
+  const longText = 'Install the agent without the MSI by preparing a database, extracting the files, creating an application pool, editing the settings file, and starting the service.';
+  assert.ok(longText.length > 160, `fixture must be over the limit, is ${longText.length}`);
+  const longButReal = page(`title: "Install the agent"\ndescription: "${longText}"`);
+  const shortButReal = page('title: "Upgrade the agent"\ndescription: "Upgrade the agent to a newer version."');
+  for (const md of [copy, none]) assert.equal(needsDescription('docs/x/a.md', md, BACKFILL_RULES), true);
+  for (const md of [longButReal, shortButReal]) {
+    assert.equal(needsDescription('docs/x/a.md', md, BACKFILL_RULES), false, 'authored text is left alone by the backfill');
+    assert.equal(needsDescription('docs/x/a.md', md), true, 'but a writer fixing one page still gets the length finding');
+  }
+});
+
+test('model usage is counted when the client reports it', async () => {
+  const before = { ...usage };
+  const answer = (obj, u) => ({ content: [{ type: 'text', text: JSON.stringify(obj) }], usage: u });
+  const answers = [answer({ description: GOOD }, { input_tokens: 1000, output_tokens: 40 }), answer({ grounded: true, unsupported: [] }, { input_tokens: 1200, output_tokens: 10 })];
+  const client = { messages: { create: async () => answers.shift() } };
+  const r = await proposeDescription('docs/x/a.md', page('title: "Policy APIs"\ndescription: "Policy APIs"'), { client });
+  assert.equal(r.ok, true);
+  assert.deepEqual([usage.calls - before.calls, usage.input - before.input, usage.output - before.output], [2, 2200, 50]);
+});
+
+// Backfill retries and skips
+import { describePage } from './seo/describe.mjs';
+
+test('a rejected draft goes back to the model to be fixed, with the draft and the reason', async () => {
+  const tooLong = `${GOOD} ${'And it keeps going well past the limit with extra detail. '.repeat(2)}`;
+  const client = stub([{ description: tooLong }, { description: GOOD }, { grounded: true, unsupported: [] }]);
+  const r = await proposeDescription('docs/x/a.md', page('title: "Policy APIs"\ndescription: "Policy APIs"'), { client });
+  assert.equal(r.ok, true);
+  const retryPrompt = client.seen[1].messages[0].content;
+  assert.ok(retryPrompt.includes(tooLong.trim()), 'the rejected draft is shown');
+  assert.match(retryPrompt, /rejected: The description is \d+ characters/);
+  assert.match(retryPrompt, /110 to 140 characters/);
+});
+
+test('a page with no frontmatter is skipped without a model call', async () => {
+  const dir = mkdtempSync(join(tmpdir(), 'seo-nofm-'));
+  const file = join(dir, 'page.md');
+  writeFileSync(file, '# A page\n\nNo frontmatter here.\n');
+  const client = { messages: { create: async () => { throw new Error('the model must not be called'); } } };
+  const r = await describePage(file, { client });
+  assert.equal(r.status, 'skipped');
+  assert.match(r.reason, /no frontmatter/);
+});
