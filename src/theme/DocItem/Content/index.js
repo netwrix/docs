@@ -12,7 +12,11 @@ function useMarkdown(url, enabled) {
     if (!enabled || !url) return undefined;
     let cancelled = false;
     fetch(url)
-      .then((res) => (res.ok ? res.text() : Promise.reject(new Error(String(res.status)))))
+      .then((res) => {
+        // The dev server answers unknown paths with index.html and a 200.
+        const isHtml = (res.headers.get('content-type') || '').includes('text/html');
+        return res.ok && !isHtml ? res.text() : Promise.reject(new Error(String(res.status)));
+      })
       .then((text) => !cancelled && setState({url, status: 'done', text}))
       .catch(() => !cancelled && setState({url, status: 'error', text: ''}));
     return () => {
@@ -28,6 +32,8 @@ export default function ContentWrapper(props) {
   const path = markdownSourcePath(metadata.editUrl);
   const markdownUrl = useBaseUrl(path || '/');
   const [view, setView] = useState('rendered');
+  // Start each page on the rendered view.
+  useEffect(() => setView('rendered'), [metadata.permalink]);
   const {status, text} = useMarkdown(markdownUrl, view === 'markdown');
 
   if (!path) return <Content {...props} />;
@@ -39,7 +45,12 @@ export default function ContentWrapper(props) {
       tabIndex={0}
       className={`tabs__item ${view === id ? 'tabs__item--active' : ''}`}
       onClick={() => setView(id)}
-      onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && setView(id)}>
+      onKeyDown={(e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          setView(id);
+        }
+      }}>
       {label}
     </li>
   );
