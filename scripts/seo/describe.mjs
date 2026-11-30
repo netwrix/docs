@@ -18,9 +18,14 @@ import { getClient, textOf, hasApiKey } from '../quality/lib/llm.mjs';
 import { mapPool } from '../quality/lib/pool.mjs';
 import { checkSeo, parseFrontmatter, isPartial, SEO_DEFAULTS } from '../quality/lib/seo.mjs';
 import { productFor } from '../quality/lib/seo-content.mjs';
+import { runVale } from '../quality/lib/vale.mjs';
 
 const config = JSON.parse(fs.readFileSync(new URL('../quality/config.json', import.meta.url), 'utf8'));
 const seoCfg = { ...SEO_DEFAULTS, ...config.seo };
+
+// The reply is one short sentence, but a model that thinks first spends part of this budget before writing it, and a cap
+// that is too small returns no text at all (stop_reason max_tokens). Most calls use well under 300; this only bounds the rare one.
+const MAX_TOKENS = 4000;
 
 const DRAFT_SCHEMA = {
   type: 'object',
@@ -86,13 +91,24 @@ export function assertOnlyDescriptionChanged(before, after) {
 const draftSystem = (product, cfg) =>
   `You write the meta description for one page of Netwrix product documentation. It is shown in search results and link previews.\n` +
   `Rules:\n- One sentence of about 100 to 145 characters. Never over ${cfg.descMax - 5} (the hard limit is ${cfg.descMax}), never under ${cfg.descMin}.\n- Say what the reader can do or learn on the page, using the words a searcher would type.\n` +
-  (product ? `- Name the product "${product}".\n` : '') +
-  `- Use only facts the page states. Do not add features, versions, or claims it does not make.\n- Do not repeat the title. No marketing words (powerful, seamless, robust, comprehensive).\n- Plain text only: no quotes around it, no markdown, no trailing ellipsis.\n` +
+  (product ? `- Name the product. Spell it the way the page's own text does; if the page never names it, use "${product}".\n` : '') +
+  `- Use only facts the page states. Do not add features, versions, or claims it does not make.\n- Follow the Netwrix style: an Oxford comma in lists of three or more (A, B, and C); no "e.g." or "etc."; no "in order to"; no first person.\n- Do not repeat the title. No marketing words (powerful, seamless, robust, comprehensive).\n- Plain text only: no quotes around it, no markdown, no trailing ellipsis.\n` +
   `Return JSON: {"description": "..."}.`;
 
-const verifySystem =
+const verifySystem = product =>
   `You check a meta description against the page it describes. Set "grounded" to true only if every claim in the description is stated on the page. ` +
-  `List each unsupported claim in "unsupported". Wording differences are fine; invented features, products, or versions are not.\nReturn JSON.`;
+  `List the unsupported claims in "unsupported": at most 3, each under 25 words. Wording differences are fine; invented features, products, or versions are not.\n` +
+  (product ? `The page belongs to the "${product}" product documentation, so that product name may appear in the description even if the page text does not repeat it. Do not list it as unsupported.\n` : '') +
+  `Return JSON.`;
+
+/** The model's JSON reply, or null when it is empty or was cut off. */
+const readJson = response => {
+  try {
+    return JSON.parse(textOf(response));
+  } catch {
+    return null;
+  }
+};
 
 /**
  * Tokens used by the model calls in this run, so a large run can be costed. Counted only when the client reports
@@ -111,7 +127,7 @@ async function tracked(promise) {
 const bodyOf = markdown => markdown.slice(parseFrontmatter(markdown).bodyStart).slice(0, 12000);
 
 /** Draft, validate, and verify one description. Returns { ok, description, reason }. */
-export async function proposeDescription(file, markdown, { client = getClient(), product } = {}) {
+export async function proposeDescription(file, markdown, { client = getClient(), product, valeFn = runVale } = {}) {
   const fm = parseFrontmatter(markdown);
   const title = fm.fields.title?.value ?? '';
   const body = bodyOf(markdown);
@@ -124,26 +140,35 @@ export async function proposeDescription(file, markdown, { client = getClient(),
       : '';
     const draft = await tracked(client.messages.create({
       model: config.models.rewrite,
-      max_tokens: 400,
+      max_tokens: MAX_TOKENS,
       system: draftSystem(product, seoCfg),
       messages: [{ role: 'user', content: `Title: ${title}\n\n${retry}Page body:\n${body}` }],
       output_config: { format: { type: 'json_schema', schema: DRAFT_SCHEMA } },
     }));
-    const description = JSON.parse(textOf(draft)).description.replace(/\s+/g, ' ').trim().replace(/^["']|["']$/g, ''); // one line: a newline would break the quoted YAML value
+    const drafted = readJson(draft);
+    if (typeof drafted?.description !== 'string') { reason = 'the model reply was empty or cut off'; continue; }
+    const description = drafted.description.replace(/\s+/g, ' ').trim().replace(/^["']|["']$/g, ''); // one line: a newline would break the quoted YAML value
     const trial = setDescription(markdown, description);
     lastDraft = description;
     const bad = checkSeo(file, trial, null, seoCfg).find(f => f.rule.startsWith('seo:description-'));
     if (bad) { reason = bad.message; continue; }
+    // The repo's own Vale rules (Oxford comma, Latin abbreviations, "make sure", ...), on just the description line. A
+    // violation goes back to the model like any other rejection, so the result already passes the pre-commit check.
+    // Skipped when Vale is not installed; the quality check then still runs on the result.
+    const descLine = parseFrontmatter(trial).fields.description.line;
+    const style = valeFn(trial, [[descLine, descLine]], { ignore: config.vale?.ignore });
+    if (style.status === 'ok' && style.findings.length) { reason = `style rule ${style.findings[0].rule.replace('vale:', '')}: ${style.findings[0].message}`; continue; }
     const check = await tracked(client.messages.create({
       model: config.models.verify,
-      max_tokens: 600,
-      system: verifySystem,
+      max_tokens: MAX_TOKENS,
+      system: verifySystem(product),
       messages: [{ role: 'user', content: `Description: ${description}\n\nPage (title: ${title}):\n${body}` }],
       output_config: { format: { type: 'json_schema', schema: VERIFY_SCHEMA } },
     }));
-    const v = JSON.parse(textOf(check));
+    const v = readJson(check);
+    if (!v || typeof v.grounded !== 'boolean') { reason = 'the verifier reply was empty or cut off'; continue; }
     if (v.grounded) return { ok: true, description };
-    reason = `unsupported claims: ${v.unsupported.join('; ')}`;
+    reason = `unsupported claims: ${(v.unsupported ?? []).join('; ')}`;
   }
   return { ok: false, reason };
 }

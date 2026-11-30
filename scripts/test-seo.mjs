@@ -835,3 +835,45 @@ test('a page with no frontmatter is skipped without a model call', async () => {
   assert.equal(r.status, 'skipped');
   assert.match(r.reason, /no frontmatter/);
 });
+
+// Unreadable model replies, and the product name
+test('an empty or cut-off model reply is a rejected attempt to retry, not a crash', async () => {
+  const text = t => ({ content: [{ type: 'text', text: t }] });
+  const answers = [text(''), text(JSON.stringify({ description: GOOD })), text('{"grounded": true, "unsupp'), text(JSON.stringify({ description: GOOD })), text(JSON.stringify({ grounded: true, unsupported: [] }))];
+  const client = { seen: [], messages: { create: async p => { client.seen.push(p); return answers.shift(); } } };
+  const r = await proposeDescription('docs/x/a.md', page('title: "Policy APIs"\ndescription: "Policy APIs"'), { client });
+  assert.deepEqual(r, { ok: true, description: GOOD });
+  assert.doesNotMatch(client.seen[1].messages[0].content, /rejected/, 'nothing to show back after an empty draft: a plain second attempt');
+  assert.match(client.seen[3].messages[0].content, /rejected: the verifier reply was empty or cut off/);
+});
+
+test('the verifier may accept the configured product name, and its reply has room for a list', async () => {
+  const client = stub([{ description: GOOD }, { grounded: true, unsupported: [] }]);
+  await proposeDescription('docs/x/a.md', page('title: "Policy APIs"\ndescription: "Policy APIs"'), { client, product: 'Strongpoint for NetSuite Flashlight' });
+  assert.match(client.seen[0].system, /Spell it the way the page's own text does; if the page never names it, use "Strongpoint for NetSuite Flashlight"/);
+  assert.match(client.seen[1].system, /product name may appear in the description even if the page text does not repeat it/);
+  assert.match(client.seen[1].system, /at most 3, each under 25 words/);
+  assert.equal(client.seen[1].max_tokens, 4000);
+  assert.equal(client.seen[0].max_tokens, 4000, 'room to think before the short answer');
+});
+
+// Vale inside the drafting loop
+test('a Vale finding on the draft sends it back to be fixed; no Vale means no style gate', async () => {
+  const noOxford = 'Create, update and delete Threat Prevention policies with the Policy REST API, including request examples.';
+  const asked = [];
+  const valeFn = (md, ranges) => {
+    asked.push(ranges);
+    return md.includes('update and delete')
+      ? { status: 'ok', findings: [{ line: ranges[0][0], rule: 'vale:Netwrix.OxfordComma', message: "'update and' appears to be missing an Oxford comma." }] }
+      : { status: 'ok', findings: [] };
+  };
+  const client = stub([{ description: noOxford }, { description: GOOD }, { grounded: true, unsupported: [] }]);
+  const r = await proposeDescription('docs/x/a.md', page('title: "Policy APIs"\ndescription: "Policy APIs"'), { client, valeFn });
+  assert.deepEqual(r, { ok: true, description: GOOD });
+  assert.deepEqual(asked[0], [[3, 3]], 'Vale looks only at the description line');
+  assert.match(client.seen[1].messages[0].content, /rejected: style rule Netwrix\.OxfordComma: 'update and' appears to be missing an Oxford comma/);
+  // Vale not installed: the draft is not blocked on it.
+  const client2 = stub([{ description: noOxford }, { grounded: true, unsupported: [] }]);
+  const r2 = await proposeDescription('docs/x/a.md', page('title: "Policy APIs"\ndescription: "Policy APIs"'), { client: client2, valeFn: () => ({ status: 'missing', findings: [] }) });
+  assert.equal(r2.ok, true);
+});
