@@ -26,7 +26,7 @@ hooks {
     fix = true
     stash = "git"
     steps = (docsSteps) {
-      // Blocks the commit on Vale, Dale, and AI-isms findings: new pages whole, existing
+      // Blocks the commit on Vale, Dale, AI-isms, and SEO (description) findings: new pages whole, existing
       // pages on the lines this commit changes. Reads the staged text, so no {{files}}.
       // Dale uses ANTHROPIC_API_KEY or the claude CLI; without either it skips Dale and says so.
       ["quality"] {
