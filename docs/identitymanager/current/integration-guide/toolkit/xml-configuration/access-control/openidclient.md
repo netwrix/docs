@@ -26,7 +26,7 @@ The following code declares a clientId with the Administrator profile.
 <OpenIdClient Identifier="Job" HashedSecret="OPENID_CLIENT_HASH" DisplayName_L1="ClientId for Jobs" Profile="Administrator" />
 ```
 
-The following code example declares a clientId with the RoleOfficerByCategory profile, restricted to the profile context defined below. The ContextId property must reference the Id of an existing Profile Context. Profile contexts don't have identifiers, so to avoid recalculation of the ProfileContext's Id property on configuration deployment, the Id should be declared manually as below. To be valid, it must be lower or equal to -2.
+The following code example declares a clientId with the RoleOfficerByCategory profile, restricted to the profile context defined in the same example. The ContextId property must reference the Id of an existing Profile Context. Profile contexts don't have identifiers, so to avoid recalculation of the ProfileContext's Id property on configuration deployment, declare the Id manually, as shown in the example. To be valid, it must be lower or equal to -2.
 ```xml
 <OpenIdClient Identifier="RoleOfficerByCategory" HashedSecret="OPENID_CLIENT_HASH" DisplayName_L1="Role Officer by Category" Profile="RoleOfficerByCategory" ContextId="-2" />
 <ProfileContext Id="-2" Category="IT Administration" D0="ORG0003" />

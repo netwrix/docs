@@ -16,7 +16,7 @@ Shared secret for '<generated secret>' is '<hash>'
 ```
 
 
-The output shows the client secret and its hashed version. The secret is displayed only once and cannot be provided by the user. The hash must be entered in the [OpenIdClient](../../../integration-guide/toolkit/xml-configuration/access-control/openidclient) configuration.
+The output shows the client secret and its hashed version. The secret is displayed only once and can't be provided by the user. The hash must be entered in the [OpenIdClient](../../../integration-guide/toolkit/xml-configuration/access-control/openidclient) configuration.
 
 ## Secret rotation
 

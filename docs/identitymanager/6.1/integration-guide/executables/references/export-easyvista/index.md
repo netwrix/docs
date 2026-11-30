@@ -16,7 +16,7 @@ to fetch an `internalquery`.
 
 ### Exporting entities by specifying attributes
 
-It is possible to export data by specifying the attribute names to fetch, for each exported table:
+Export data by specifying the attribute names to fetch, for each exported table:
 
 ```
 

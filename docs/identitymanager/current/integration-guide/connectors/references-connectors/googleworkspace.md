@@ -14,7 +14,7 @@ This page is about [Google Workspace](../../../integration-guide/connectors/refe
 
 ## Overview
 
-Google Workspace provides a set of software products developed by Google. The Google Workspace connector exports users, groups and user-group memberships from a Google Workspace instance, and provisions users, their passwords and their group memberships to it.
+Google Workspace provides a set of software products developed by Google. The Google Workspace connector exports users, groups, and user-group memberships from a Google Workspace instance, and provisions users, their passwords and their group memberships to it.
 
 | Scope | Export | Fulfill |
 | --- | --- | --- |
@@ -24,7 +24,7 @@ Google Workspace provides a set of software products developed by Google. The Go
 | Passwords | N/A | ✅ at creation and by reset |
 
 :::note
-Organizational units, roles and role assignments are neither exported nor fulfilled.
+Organizational units, roles, and role assignments are neither exported nor fulfilled.
 :::
 
 ## Prerequisites
@@ -48,14 +48,14 @@ See [Google's documentation](https://developers.google.com/workspace/guides/crea
 :::
 
 :::note
- Without the `admin.directory.userschema.readonly` scope, the schema refresh still returns all standard attributes but does not include custom schema columns.
+ Without the `admin.directory.userschema.readonly` scope, the schema refresh still returns all standard attributes but doesn't include custom schema columns.
 :::
 
 To fulfill users with passwords, the agent configuration must also contain the `MailSettings` and `PasswordResetSettings` sections (including the encryption certificate), as for the other connectors that support password reset.
 
 ## Export
 
-This connector extracts users, groups and user-group memberships from a Google Workspace instance, and writes the output to CSV files.
+This connector extracts users, groups, and user-group memberships from a Google Workspace instance, and writes the output to CSV files.
 
 ### Configuration
 
@@ -112,7 +112,7 @@ The identifier of the connection and thus the name of the subsection must:
 This connector is meant to generate to the [Application Settings](../../../integration-guide/network-configuration/agent-configuration/appsettings)Export Output folder the following CSV files:
 
 - `GoogleExportFulfillment_Users.csv` and `GoogleExportFulfillment_Groups.csv` whose headers come
-from the entity type mapping's `ConnectionColumn` and from the entity association mappings' columns which are not _members_ columns;
+from the entity type mapping's `ConnectionColumn` and from the entity association mappings' columns which aren't _members_ columns;
 - `GoogleExportFulfillment_Members.csv` with the following columns:
     - **value**: ID of the group;
     - **MemberId**: ID of the group member.
@@ -125,7 +125,7 @@ from the entity type mapping's `ConnectionColumn` and from the entity associatio
 | Structured list | `{list}:{property}` | `Phones:Value`, `Phones:Type` |
 | Text list | `{property}` | `Aliases`, `NonEditableAliases` |
 
-The character `":"` should not be used in other situations.
+The character `":"` shouldn't be used in other situations.
 
 > For example:
 >
@@ -135,7 +135,7 @@ The character `":"` should not be used in other situations.
 >
 > ```
 >
-> Note that we have here `AgreedToTerms` which is a single property, and `FamilyName` which is a
+> This example has `AgreedToTerms`, which is a single property, and `FamilyName` which is a
 > sub-property of `Name`, hence the name `Name:FamilyName` as the `ConnectionColumn`.
 
 #### Structured lists
@@ -239,8 +239,8 @@ Structured lists are provisioned with one rule per `{list}:{property}` column. E
 - The nth value of each column builds the nth element.
 - The order of the values must match the exported one, otherwise the provisioning is never verified: see [Focus on MultivaluedText](../../../integration-guide/connectors/entitypropertymapping-format#focus-on-multivaluedtext).
 - An empty value leaves the property unset. An element without any value is left out.
-- Only the properties exported by the connector are accepted. A value that does not match the property type raises an error naming the column and the value. Google validates the rest (types, `customType`).
-- Nested paths such as `Emails:PublicKeyEncryptionCertificates:*` are not supported.
+- Only the properties exported by the connector are accepted. A value that doesn't match the property type raises an error naming the column and the value. Google validates the rest (types, `customType`).
+- Nested paths such as `Emails:PublicKeyEncryptionCertificates:*` aren't supported.
 
 Google replaces a list as a whole. To clear:
 
@@ -253,7 +253,7 @@ Google replaces a list as a whole. To clear:
 A position missing at the end of a column is treated as unset, so a rule can leave a column shorter than the others.
 
 :::warning
-When a list is modified, the connector completes it with the current values of the resource. Values added manually in the Admin console that are not in the rule are overwritten.
+When a list is modified, the connector completes it with the current values of the resource. Values added manually in the Admin console that aren't in the rule are overwritten.
 :::
 
 Google accepts only one relation of type `manager`: the rules must send the manager of the main record only, otherwise Google rejects the order (HTTP 412).
@@ -287,17 +287,17 @@ The [password reset setting](../../../integration-guide/toolkit/xml-configuratio
 
 - Google requires a password to create an account. The throwaway password is always random: it ignores the configured default password.
 - Google validates the password. At creation, a rejection fails the provisioning order. At reset, the error is shown in the UI. Use `StrengthCheck` (for example `^.{8,100}$`) to filter passwords beforehand.
-- Changing the password and unlocking the account are not available: the Directory API cannot verify the old password and has no lock.
+- Changing the password and unlocking the account aren't available: the Directory API can't verify the old password and has no lock.
 
 ### Credential protection
 
-This connector has no credential attributes, and therefore does not use [RSA Encryption](../../../integration-guide/network-configuration/agent-configuration/rsa-encryption), nor a [CyberArk's AAM Credential Providers ](../../../integration-guide/network-configuration/agent-configuration/cyberark-application-access-manager-credential-providers)Vault.
+This connector has no credential attributes, and therefore doesn't use [RSA Encryption](../../../integration-guide/network-configuration/agent-configuration/rsa-encryption), nor a [CyberArk's AAM Credential Providers ](../../../integration-guide/network-configuration/agent-configuration/cyberark-application-access-manager-credential-providers)Vault.
 
 Still, data protection can be ensured through an [Azure Key Vault](../../../integration-guide/network-configuration/agent-configuration/azure-key-vault) safe.
 
 ## Limitations
 
-- Groups are not fulfilled, only their memberships.
-- Organizational units, roles and role assignments are neither exported nor fulfilled.
-- Nested paths in structured lists are not supported on write.
+- Groups aren't fulfilled, only their memberships.
+- Organizational units, roles, and role assignments are neither exported nor fulfilled.
+- Nested paths in structured lists aren't supported on write.
 - Only one `manager` relation per user.

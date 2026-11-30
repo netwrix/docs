@@ -12,7 +12,7 @@ This tool `Usercube-Protect-X509JsonFile` is used to encrypt a whole file, in co
 
 ## Examples
 
-The command below encrypts the `*appsettings.agent.json*` file from the `C:/identitymanagerTraining` folder and creates the `*appsettings.encrypted.agent.json*` file in the same folder.
+The following command encrypts the `*appsettings.agent.json*` file from the `C:/identitymanagerTraining` folder and creates the `*appsettings.encrypted.agent.json*` file in the same folder.
 
 ```json
 **./Usercube-Protect-X509JsonFile.exe --input-json-file-path "C:/identitymanagerTraining/*appsettings.agent.json*" --output-json-file-path "C:/identitymanagerTraining/*appsettings.encrypted.agent.json*"**

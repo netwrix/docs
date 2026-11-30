@@ -20,7 +20,7 @@ The following example declares a password reset settings.
 
 ### Default password
 
-When `AutoGenerate` is `false`, the default password is set in the agent configuration, not in the XML configuration. Each entry of `PasswordResetSettings:DefaultPasswords` is keyed by the `Identifier` of a `PasswordResetSettings` element: the example above (`Identifier="default"`) uses the `default` key, and an element declared with `Identifier="ToManager"` uses the `ToManager` key.
+When `AutoGenerate` is `false`, the default password is set in the agent configuration, not in the XML configuration. Each entry of `PasswordResetSettings:DefaultPasswords` is keyed by the `Identifier` of a `PasswordResetSettings` element: the previous example (`Identifier="default"`) uses the `default` key, and an element declared with `Identifier="ToManager"` uses the `ToManager` key.
 
 ```json
 {
