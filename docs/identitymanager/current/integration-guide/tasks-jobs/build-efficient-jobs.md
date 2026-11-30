@@ -9,7 +9,7 @@ sidebar_position: 30
 This topic shows how to build efficient jobs by minimizing their costs.
 
 :::note
- The rules below must be followed when creating a new job, otherwise the frequent launch of this scheduled job will trigger errors in a SaaS environment. 
+ The rules below must be followed when creating a new job, otherwise the frequent launch of this scheduled job will trigger errors in a SaaS environment.
 :::
 ### Prerequisites
 

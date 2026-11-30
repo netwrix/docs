@@ -702,7 +702,7 @@ The ```ClientId/Secret``` pair hence created must be associated with the profile
 The following example creates a ```ClientId/Secret``` pair to be used by the Agent to authenticate to the Server and complete Jobs. The secret is hashed with the [Usercube-New-OpenIDSecret](../../../integration-guide/executables/references/new-openidsecret) tool.
 
 ```xml
-Conf/OpenIdClients.xml ... <OpenIdClient Identifier="Job" HashedSecret="K7gNU3sdo+Op8wNhqoVWhr5v6s1xYv72ol/pe/Unols=" DisplayName_L1="ClientId for Jobs" DisplayName_L2="ClientId pour les jobs" Profile="Administrator" /> ...
+Conf/OpenIdClients.xml ... <OpenIdClient Identifier="Job" HashedSecret="OPENID_CLIENT_HASH" DisplayName_L1="ClientId for Jobs" DisplayName_L2="ClientId pour les jobs" Profile="Administrator" /> ...
 ````
 
 #### Set up the Agent to use ClientId/Secret pairs
@@ -724,7 +724,7 @@ The Job itself uses the `DefaultOpenIdClient` value.
 >
 >                             appsettings.agent.json
 >
-> { ... "OpenID":{ "OpenIdClients": { "Job": "secret" }, "DefaultOpenIdClient": "Job" } }
+> { ... "OpenID":{ "OpenIdClients": { "Job": "OPENID_CLIENT_SECRET" }, "DefaultOpenIdClient": "Job" } }
 >
 > ```
 >
@@ -769,7 +769,7 @@ using the "Job/secret" authentication pair to connect to the Identity Manager Se
 
                     ```
 
-./Usercube-Invoke-Job.exe -j "CyberArk_Synchronize_Complete_Manually" --api-secret secret
+./Usercube-Invoke-Job.exe -j "CyberArk_Synchronize_Complete_Manually"
 --api-client-id Job --api-url "http://identitymanager.contoso.com"
 
 ````

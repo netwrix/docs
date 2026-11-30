@@ -129,7 +129,7 @@ To test that a Identity Manager agent using a proxy server can reach the Identit
 
 ```
 $env:HTTPS_PROXY="proxy.contoso.com"
-./Usercube-Invoke-Job.exe --api-url https://contoso.usercube.com/ --api-client-id Job --api-secret secret -j UnknownJob
+./Usercube-Invoke-Job.exe --api-url https://contoso.usercube.com/ --api-client-id Job -j UnknownJob
 
 # Given the credentials are valid, you should get an exception as follows:
 # ---> System.Exception: Job: UnknownJob is not found

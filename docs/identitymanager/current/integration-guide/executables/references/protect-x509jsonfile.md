@@ -29,7 +29,7 @@ For example it takes this :
   },
   "OpenID": {
     "OpenIdClients": {
-      "Job": "secret"
+      "Job": "OPENID_CLIENT_SECRET"
     },
     "DefaultOpenIdClient": "Job"
   },

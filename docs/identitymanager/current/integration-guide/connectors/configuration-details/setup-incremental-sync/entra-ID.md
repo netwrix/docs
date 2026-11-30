@@ -88,7 +88,7 @@ An external scheduler relies on the [Usercube-Invoke-Job](../../../../integratio
 >
 >                         ```
 >
-> ./Usercube-Invoke-Job.exe -j "MicrosoftEntraID_Synchronization_Delta" --api-secret secret
+> ./Usercube-Invoke-Job.exe -j "MicrosoftEntraID_Synchronization_Delta"
 > --api-client-id Job --api-url "http://identitymanager.contoso.com"
 >
 > ```

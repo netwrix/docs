@@ -99,7 +99,7 @@ Usable `ClientId/Secret` pairs are configured through an [OpenIdClient](../../..
 >
 >                             Conf/OpenIdClients.xml
 >
-> <OpenIdClient Identifier="Job" HashedSecret="K7gNU3sdo+Op8wNhqoVWhr5v6s1xYv72ol/pe/Unols=" DisplayName_L1="ClientId for Jobs" Profile="Administrator" />
+> <OpenIdClient Identifier="Job" HashedSecret="OPENID_CLIENT_HASH" DisplayName_L1="ClientId for Jobs" Profile="Administrator" />
 >
 > ```
 >
@@ -115,7 +115,7 @@ Agents' settings are configured in their [appsettings.agent](../../../../integra
 >
 >                             appsettings.agent.json
 >
-> { ... "OpenId":{ "OpenIdClients": { "Job": "secret" }, "DefaultOpenIdClient": "Job" } }
+> { ... "OpenID":{ "OpenIdClients": { "Job": "OPENID_CLIENT_SECRET" }, "DefaultOpenIdClient": "Job" } }
 >
 > ```
 >

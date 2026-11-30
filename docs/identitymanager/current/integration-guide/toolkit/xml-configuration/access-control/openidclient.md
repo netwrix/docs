@@ -14,8 +14,8 @@ The secret must be strong enough to protect access to the API.
 :::
 
 
-The good practice is generating a random secret, for example a 32 characters string, from a tool like KeePass. Each clientId must have it's own secret.
-The tool [Usercube-New-OpenIDSecret](../../../executables/references/new-openidsecret) can be used to generate secrets and their hashes.
+Secrets must be generated with the [Usercube-New-OpenIDSecret](../../../executables/references/new-openidsecret) tool, which generates a cryptographically secure random secret and its hash. Each clientId must have its own secret.
+Rotating existing secrets regularly is recommended.
 
 Each clientId must have a scope of responsibility. The *Profile* and *ContextId* properties assign a required Profile and an optional Profile Context.
 
@@ -23,12 +23,12 @@ Each clientId must have a scope of responsibility. The *Profile* and *ContextId*
 ## Examples
 The following code declares a clientId with the Administrator profile.
 ```xml
-<OpenIdClient Identifier="Job" HashedSecret="K7gNU3sdo+OL0wNhqoVWhr3g6s1xYv72ol/pe/Unols=" DisplayName_L1="ClientId for Jobs" Profile="Administrator" />
+<OpenIdClient Identifier="Job" HashedSecret="OPENID_CLIENT_HASH" DisplayName_L1="ClientId for Jobs" Profile="Administrator" />
 ```
 
 The following code example declares a clientId with the RoleOfficerByCategory profile, restricted to the profile context defined below. The ContextId property must reference the Id of an existing Profile Context. Profile contexts don't have identifiers, so to avoid recalculation of the ProfileContext's Id property on configuration deployment, the Id should be declared manually as below. To be valid, it must be lower or equal to -2.
 ```xml
-<OpenIdClient Identifier="RoleOfficerByCategory" HashedSecret="K7gNU3sdo+OL0wNhqoVWhr3g6s1xYv72ol/pe/Unols=" DisplayName_L1="Role Officer by Category" Profile="RoleOfficerByCategory" ContextId="-2" />
+<OpenIdClient Identifier="RoleOfficerByCategory" HashedSecret="OPENID_CLIENT_HASH" DisplayName_L1="Role Officer by Category" Profile="RoleOfficerByCategory" ContextId="-2" />
 <ProfileContext Id="-2" Category="IT Administration" D0="ORG0003" />
 ```
 

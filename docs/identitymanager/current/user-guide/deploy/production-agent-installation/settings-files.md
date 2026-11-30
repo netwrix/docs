@@ -65,33 +65,33 @@ For example (in `*appsettings.json*`):
 
 4. Open `*appsettings.agent.json*` and make sure that:
 
-    - **OpenId** > **AgentIdentifier** specifies the agent's name which **must** match the XML
+    - **OpenID** > **AgentIdentifier** specifies the agent's name which **must** match the XML
 configuration. See the [appsettings.agent](../../../integration-guide/network-configuration/agent-configuration/appsettings-agent) topic for additional information..
 
 For example (in `*appsettings.agent.json*`):
 
-```json "OpenId": { "AgentIdentifier": "MyAgent" } ```
+```json "OpenID": { "AgentIdentifier": "MyAgent" } ```
 With the following configuration:
 
 For example (in XML):
 ```xml <Agent Identifier="MyAgent" DisplayName_L1="My Agent" URI="https://contoso.com" /> ```
 
-    - **OpenId** > **OpenIdClients** > **Job** contains the non-hashed value of the password of
+    - **OpenID** > **OpenIdClients** > **Job** contains the non-hashed value of the password of
 "Job-Remote" provided by NETWRIX' team
 
 For example (in `*appsettings.agent.json*`):
 
-```json "OpenId": { "AgentIdentifier": "MyAgent", "OpenIdClients": { "Job": "secret" } } ```
+```json "OpenID": { "AgentIdentifier": "MyAgent", "OpenIdClients": { "Job": "OPENID_CLIENT_SECRET" } } ```
 and add the hashed value of this password to the `OpenIdClient` named `Job` from the XML configuration;
 
 For example (in XML):
-```xml <OpenIdClient Identifier="Job" HashedSecret="K7gNU3sdo+OL0wNhqoVWhr3g6s1xYv72ol/pe/Unols=" ConsolidationMode="Merge" /> ```
+```xml <OpenIdClient Identifier="Job" HashedSecret="OPENID_CLIENT_HASH" ConsolidationMode="Merge" /> ```
 
-    - **OpenId** > **DefaultOpenIdClient** is set to `Job`;
+    - **OpenID** > **DefaultOpenIdClient** is set to `Job`;
 
 For example (in `*appsettings.agent.json*`):
 
-```json "OpenId": { "AgentIdentifier": "MyAgent", "OpenIdClients": { "Job": "secret" }, <b>"DefaultOpenIdClient": "Job"</b> } ```
+```json "OpenID": { "AgentIdentifier": "MyAgent", "OpenIdClients": { "Job": "OPENID_CLIENT_SECRET" }, <b>"DefaultOpenIdClient": "Job"</b> } ```
     - **PasswordResetSettings** > **TwoFactorSettings** > **ApplicationUri** contains the server's
 address, provided by NETWRIX' team when working in a SaaS environment;
 

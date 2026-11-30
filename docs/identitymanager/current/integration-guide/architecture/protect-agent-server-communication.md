@@ -94,7 +94,7 @@ secret and on server side in the XML configuration with the secret hashed by the
     > appsettings.agent.json
 >
     > {
-    >   "OpenId": {
+    >   "OpenID": {
     >       "OpenIdClients": {
     >           "Job": "newSecret"
     >       },
@@ -109,11 +109,11 @@ secret and on server side in the XML configuration with the secret hashed by the
 >
     > ```
 >
-    > ./Usercube-New-OpenIDSecret.exe --client-secret secret
+    > ./Usercube-New-OpenIDSecret.exe
 >
     > ```
 >
-    > `<OpenIdClient Identifier="Job" HashedSecret="K7gNU3sdo+OL0wNhqoVWhr3g6s1xYv72ol/pe/Unols=" DisplayName_L1="Permissions for jobs" Profile="Administrator" />`
+    > `<OpenIdClient Identifier="Job" HashedSecret="OPENID_CLIENT_HASH" DisplayName_L1="Permissions for jobs" Profile="Administrator" />`
 >
     > ```
 >

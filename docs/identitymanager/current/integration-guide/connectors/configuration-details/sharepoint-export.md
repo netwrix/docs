@@ -544,14 +544,14 @@ The following example creates a ```ClientId/Secret``` pair to be used by the Age
 
                         Conf/OpenIdClients.xml
 ...
- <OpenIdClient Identifier="Job" HashedSecret="K7gNU3sdo+Op8wNhqoVWhr5v6s1xYv72ol/pe/Unols=" DisplayName_L1="ClientId for Jobs" DisplayName_L2="ClientId pour les jobs" Profile="Administrator" />
+ <OpenIdClient Identifier="Job" HashedSecret="OPENID_CLIENT_HASH" DisplayName_L1="ClientId for Jobs" DisplayName_L2="ClientId pour les jobs" Profile="Administrator" />
 ...
 ````
 
 ```xml
 **Conf/OpenIdClients.xml**
 
-... <OpenIdClient Identifier="Job" HashedSecret="K7gNU3sdo+Op8wNhqoVWhr5v6s1xYv72ol/pe/Unols=" DisplayName_L1="ClientId for Jobs" DisplayName_L2="ClientId pour les jobs" Profile="Administrator" /> ...
+... <OpenIdClient Identifier="Job" HashedSecret="OPENID_CLIENT_HASH" DisplayName_L1="ClientId for Jobs" DisplayName_L2="ClientId pour les jobs" Profile="Administrator" /> ...
 ````
 
 
@@ -574,7 +574,7 @@ The Job itself uses the ```DefaultOpenIdClient``` value.
 >     ...
 >     "OpenID":{
 >         "OpenIdClients": {
->             "Job": "secret"
+>             "Job": "OPENID_CLIENT_SECRET"
 >          },
 >          "DefaultOpenIdClient": "Job"
 >     }
@@ -612,7 +612,7 @@ The following command can be scheduled. It executes the ```SharePoint_Synchroniz
 
                     ```
 
-./Usercube-Invoke-Job.exe -j "SharePoint_Synchronization_Delta" --api-secret secret --api-client-id Job --api-url "http://identitymanager.contoso.com"
+./Usercube-Invoke-Job.exe -j "SharePoint_Synchronization_Delta" --api-client-id Job --api-url "http://identitymanager.contoso.com"
 
 ````
 

@@ -37,7 +37,7 @@ As Identity Manager doesn't know any object named Identity ManagerAgent, its co
  | --- | --- | --- |
  | Connections optional | List of Connections | Connection information of all the systems managed by this agent, for synchronization and fulfillment configuration. This section contains a subsection for each connection containing the connection's agent settings. Code attributes enclosed with `<>` need to be replaced with a custom value before entering the script in the command line. `{     …     "Connections": {       …       "<ConnectionIdentifier>": {         "<AgentSetting>": "<Value>":          …       }     }   }` Example: `{     …     "Connections": {       …       "Directory": {         "Path": "C:\UsercubeDemo\Sources\Directory.xlsx"       },       "ServiceNowExportFulfillment": {         "Server": "https://INSTANCE.service-now.com/api/now/table",         "Login": "LOGIN",         "Password": "PASSWORD"       }     }   }` See the [Create a Connection](../../../user-guide/set-up/connect-system/connection-creation)and [Connection](../../../integration-guide/toolkit/xml-configuration/connectors/connection) topics for additional information. |
  | Databases optional | List of Databases | Names and connection strings of all databases used by the agent through InvokeSqlCommandTask, other than Identity Manager's database and other than the databases provided in Identity Manager's available packages. This subsection contains a subsection for each additional database. **NOTE:** The Database is a subsection of the Connections section mentioned above. Code attributes enclosed with `<>` need to be replaced with a custom value before entering the script in the command line. `{     …     "Databases": {       "<DatabaseName>": "<DatabaseConnectionString>"     }   }` Example: `{     …     "Databases": {       "UsercubeContoso": "data source=.;Database=Usercube;Integrated Security=SSPI;Min Pool Size=10;encrypt=false;"     }   }` |
- | OpenID optional | OpenID | OpenID information, i.e. the ClientIds and related ClientSecrets that the agent may use to authenticate to the server to launch jobs and tasks. to launch jobs and tasks, the profiles related to these OpenID credentials must possess the required permissions. |
+ | OpenID optional | OpenID | OpenID information, i.e. the ClientIds and related ClientSecrets that the agent may use to authenticate to the server to launch jobs and tasks. To launch jobs and tasks, the profiles related to these OpenID credentials must possess the required permissions. |
  | PasswordResetSettings optional | PasswordResetSettings | Parameters which configure the reset password process for the managed systems that support it. |
  | SourcesRootPaths optional | String Array | Whitelist of root folder paths from which the agent is allowed to read source files. File-based connectors (CSV, Excel, etc.) validate every configured path against this list. Paths are case-sensitive. **Default behavior:** on-premises agents default to an empty list — all connector source paths are blocked until this setting is explicitly configured. For SaaS installations, this is managed by Netwrix. Code attributes enclosed with `<>` need to be replaced with a custom value before entering the script in the command line. `{     …     "SourcesRootPaths": ["C:/identitymanagerContoso/SourceHR", "C:/identitymanagerContoso/SourcesPhone"]    }` |
  | TaskAgentConfiguration optional | TaskAgentConfiguration | Various settings to customize the behavior of some agent tasks. |
@@ -48,17 +48,38 @@ As Identity Manager doesn't know any object named Identity ManagerAgent, its co
  | --- | --- | --- |
  | AgentIdentifier required | String | Identifier of the agent, as it is named in the XML configuration. With the following configuration: Code attributes enclosed with `<>` need to be replaced with a custom value before entering the script in the command line. `<Agent Identifier="MyAgent" DisplayName_L1="My Agent" URI="https://contoso.com" />` We could have the following setting in the agent's appsettings.agent.json: Code attributes enclosed with `<>` need to be replaced with a custom value before entering the script in the command line. `{     …     "OpenID":{       …       "AgentIdentifier": "MyAgent"     }   }` |
  | DefaultOpenIdClient required | String | ClientId that defines the default OpenID pair, from the OpenIdClients section, used by the agent to authenticate to the server. Code attributes enclosed with `<>` need to be replaced with a custom value before entering the script in the command line. `{     …     "OpenID":{       "OpenIdClients": {         "Job": "secret1",         "Admin": "secret2",         "Agent": "secret3"       },       "DefaultOpenIdClient": "Agent"     }   }` |
- | OpenIdClients required | List of OpenIdClients | Pairs of ClientIds and non-hashed ClientSecrets, to override the corresponding secrets specified in the XML configuration. Code attributes enclosed with `<>` need to be replaced with a custom value before entering the script in the command line. `{     …     "OpenID":{       "OpenIdClients": {         "Job": "secret",         "Admin": "secret2"       }     }   }` |
+ | OpenIdClients required | List of OpenIdClients | Pairs of ClientIds and non-hashed ClientSecrets, to override the corresponding secrets specified in the XML configuration. Code attributes enclosed with `<>` need to be replaced with a custom value before entering the script in the command line. `{     …     "OpenID":{       "OpenIdClients": {         "Job": "OPENID_CLIENT_SECRET",         "Admin": "secret2"       }     }   }` |
 
 ## PasswordResetSettings
 
  | Name | Type | Description |
  | --- | --- | --- |
+ | DefaultPasswords optional | Dictionary of String | Default passwords to set when `AutoGenerate` is `false`, keyed by the `Identifier` of the corresponding `PasswordResetSettings` XML element. Replaces the deprecated `DefaultPassword` XML attribute. |
  | EncryptionCertificate required | EncryptionCertificate | Location of the public key certificate and the private key used to handle input and output files' encryption. |
  | MailSettings optional | MailSettings | Settings for configuring the SMTP server, used to send password reset email notifications. |
  | NotificationSettings optional | NotificationSettings | Settings to configure password reset notifications. |
  | TokenBuildingSettings optional | TokenBuildingSettings | Settings to build the confirmation token used by the password reset's **two-way** mode. The confirmation token is a base-64 encoded JSON Web Token (JWT) token that contains the information required to complete password reset when in **two-way** mode. It is appended to the confirmation Uri. |
  | TwoFactorSettings optional | TwoFactorSettings | Settings to configure the password reset's **two-way** mode, i.e. the process where Identity Manager sends emails containing links to users for them to click it and reset their passwords. |
+
+### DefaultPasswords
+
+A dictionary of default passwords, one entry per `PasswordResetSettings` XML element, keyed by that element's `Identifier` (case-insensitive). Replace the values enclosed with `<>` with your own.
+
+When a `PasswordResetSettings` has an entry here, its value is used. Otherwise, the value previously deployed through the deprecated `DefaultPassword` XML attribute is used.
+
+```
+{
+  …
+  "PasswordResetSettings": {
+    …
+    "DefaultPasswords": {
+      "<PasswordResetSettingsIdentifier>": "<DefaultPassword>"
+    }
+  }
+}
+```
+
+Netwrix recommends encrypting this value rather than storing it in plain text. Use [Usercube-Protect-X509JsonValue](../../../integration-guide/executables/references/protect-x509jsonvalue) to encrypt a single entry, or [Usercube-Protect-X509JsonFile](../../../integration-guide/executables/references/protect-x509jsonfile) to encrypt the whole file — see [RSA Encryption](../../../integration-guide/network-configuration/agent-configuration/rsa-encryption).
 
 ### EncryptionCertificate
 

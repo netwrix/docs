@@ -28,7 +28,7 @@ This page is about:
 System for Cross-domain Identity Management (SCIM) is a Request for Comments (RFC) standard. It describes a REST API with specific endpoints to get and set data in a web application for IGA purposes. It allows an identity provider to manage the web application's accounts. For more details about SCIM and RFC, see the [IETF document](https://tools.ietf.org/html/rfc7644).
 
 :::note
- Similarly to the Salesforce REST-based API, SCIM for Salesforce enables reading and writing attributes, but writes to a smaller subset. For example, the following properties are manageable by the Salesforce REST-based API but not SCIM: `PermissionSetGroup`, `PermissionSetLicense`, `UserPermissionsKnowledgeUser`, `UserPermissionsInteractionUser`, `UserPermissionsSupportUser`, `CallCenterId`, `SenderEmail`. 
+ Similarly to the Salesforce REST-based API, SCIM for Salesforce enables reading and writing attributes, but writes to a smaller subset. For example, the following properties are manageable by the Salesforce REST-based API but not SCIM: `PermissionSetGroup`, `PermissionSetLicense`, `UserPermissionsKnowledgeUser`, `UserPermissionsInteractionUser`, `UserPermissionsSupportUser`, `CallCenterId`, `SenderEmail`.
 :::
 See the [Salesforce's documentation](https://help.salesforce.com/s/articleView?id=sf.identity_scim_rest_api.htm&type=5) for additional information.
 
@@ -147,7 +147,7 @@ Code attributes enclosed with `<>` need to be replaced with a custom value befor
 ```
 
 :::tip
- Remember, the identifier of the connection and thus the name of the subsection must: 
+ Remember, the identifier of the connection and thus the name of the subsection must:
 :::
 - Be unique
 - Not begin with a digit
@@ -181,17 +181,17 @@ The filter `?filter=active eq \"true\"` retrieves active Users from the external
 
 #### Setting attributes
 
- | Name | Type | Description | 
- | --- | --- | --- | 
- | Filter optional | String | Filters applied in the SCIM request retrieving the entities. You should write the filters as you would write them in the URL (including the "?"). For more details on the syntax, see the [RFC document](https://tools.ietf.org/html/rfc7644#rfc-document). Syntax:EntityNameInSCIM1&#124;scimFilter1\*EntityNameInSCIM2&#124;scimFilter2\*EntityNameInSCIM3&#124;scimFilter3 | 
- | OAuth2Url optional | String | URL which get tokens for the requests. The system can usually find this information, but sometimes the system gets it wrong, like Salesforce for example. | 
- | PageSize default value: 200 | String | Maximum number of elements returned by one request. | 
- | Server required | String | URL of the SCIM endpoints of your application, excluding /v2. | 
- | ApplicationId optional | String | Login of the application or of the application's Id provider. | 
- | Login optional | String | Login of the account. | 
- | OAuthToken optional | String | Generated OAuth token to connect to the application. | 
- | Password optional | String | Password of the account. | 
- | ScimSyntax default value: RFC | String | Type of SCIM implementation: RFC - used for the systems that follow SCIM's rules; Salesforce - required when this connector targets Salesforce; <b>cyberark</b> - required when this connector targets <b>cyberark</b>. | 
+ | Name | Type | Description |
+ | --- | --- | --- |
+ | Filter optional | String | Filters applied in the SCIM request retrieving the entities. You should write the filters as you would write them in the URL (including the "?"). For more details on the syntax, see the [RFC document](https://tools.ietf.org/html/rfc7644#rfc-document). Syntax:EntityNameInSCIM1&#124;scimFilter1\*EntityNameInSCIM2&#124;scimFilter2\*EntityNameInSCIM3&#124;scimFilter3 |
+ | OAuth2Url optional | String | URL which get tokens for the requests. The system can usually find this information, but sometimes the system gets it wrong, like Salesforce for example. |
+ | PageSize default value: 200 | String | Maximum number of elements returned by one request. |
+ | Server required | String | URL of the SCIM endpoints of your application, excluding /v2. |
+ | ApplicationId optional | String | Login of the application or of the application's Id provider. |
+ | Login optional | String | Login of the account. |
+ | OAuthToken optional | String | Generated OAuth token to connect to the application. |
+ | Password optional | String | Password of the account. |
+ | ScimSyntax default value: RFC | String | Type of SCIM implementation: RFC - used for the systems that follow SCIM's rules; Salesforce - required when this connector targets Salesforce; <b>cyberark</b> - required when this connector targets <b>cyberark</b>. |
 
 The credential attributes (ApplicationId, ApplicationKey, Login and Password) are used to obtain a token from the application for our requests.
 
@@ -270,17 +270,17 @@ Same as for export, fulfill is configured through connections.
 
 #### Setting attributes
 
- | Name | Type | Description | 
- | --- | --- | --- | 
- | BulkMaxOperation optional | Int32 | Maximum number of operations which can be sent in one bulk request. | 
- | ServiceSupportBulk optional | Boolean | True to allow bulk requests. depends on the web application's SCIM implementation. See the [RFC document](https://tools.ietf.org/html/rfc7644#rfc-document) for additional information. | 
- | Server required | String | URL of the SCIM endpoints of your application, excluding /v2. | 
- | ApplicationId optional | String | Login of the application or of the application's Id provider. | 
- | ApplicationKey optional | String | Password of the application or of the application's Id provider. | 
- | Login optional | String | Login of the account. | 
- | OAuthToken optional | String | Generated OAuth token to connect to the application. | 
- | Password optional | String | Password of the account. | 
- | ScimSyntax default value: RFC | String | Type of SCIM implementation: RFC - used for the systems that follow SCIM's rules; Salesforce - required when this connector targets Salesforce; <b>cyberark</b> - required when this connector targets <b>cyberark</b>. | 
+ | Name | Type | Description |
+ | --- | --- | --- |
+ | BulkMaxOperation optional | Int32 | Maximum number of operations which can be sent in one bulk request. |
+ | ServiceSupportBulk optional | Boolean | True to allow bulk requests. depends on the web application's SCIM implementation. See the [RFC document](https://tools.ietf.org/html/rfc7644#rfc-document) for additional information. |
+ | Server required | String | URL of the SCIM endpoints of your application, excluding /v2. |
+ | ApplicationId optional | String | Login of the application or of the application's Id provider. |
+ | ApplicationKey optional | String | Password of the application or of the application's Id provider. |
+ | Login optional | String | Login of the account. |
+ | OAuthToken optional | String | Generated OAuth token to connect to the application. |
+ | Password optional | String | Password of the account. |
+ | ScimSyntax default value: RFC | String | Type of SCIM implementation: RFC - used for the systems that follow SCIM's rules; Salesforce - required when this connector targets Salesforce; <b>cyberark</b> - required when this connector targets <b>cyberark</b>. |
 
 The credential attributes (ApplicationId, ApplicationKey, Login, and Password) are used to obtain a token from the application for our requests.
 
@@ -295,15 +295,15 @@ Data protection can be ensured through:
 - RSA encryption, configured in the `appsettings.encrypted.agent.json` file
 - An Azure Key Vault safe
 
- | Attribute | Naming Convention for the Key in Azure Key Vault | 
- | --- | --- | 
- | ApplicationId | Connections--`<identifier>`--ApplicationId | 
- | ApplicationKey | Connections--`<identifier>`--ApplicationKey | 
- | BulkMaxOperation | Connections--`<identifier>`--BulkMaxOperation | 
- | Login | Connections--`<identifier>`--Login | 
- | Password | Connections--`<identifier>`--Password | 
- | ServiceSupportBulk | Connections--`<identifier>`--ServiceSupportBulk | 
- | Server | Connections--`<identifier>`--Server | 
+ | Attribute | Naming Convention for the Key in Azure Key Vault |
+ | --- | --- |
+ | ApplicationId | Connections--`<identifier>`--ApplicationId |
+ | ApplicationKey | Connections--`<identifier>`--ApplicationKey |
+ | BulkMaxOperation | Connections--`<identifier>`--BulkMaxOperation |
+ | Login | Connections--`<identifier>`--Login |
+ | Password | Connections--`<identifier>`--Password |
+ | ServiceSupportBulk | Connections--`<identifier>`--ServiceSupportBulk |
+ | Server | Connections--`<identifier>`--Server |
 
 - A <b>cyberark</b> Vault able to store Active Directory's Login, Password, and Server.
 

@@ -59,26 +59,26 @@ Any task launched by the **state machine** is linked to a job instance in order 
 ## Example
 
 ```shell
-./Usercube-Invoke-Job.exe -j "AccessCertificationEnd" --api-secret secret --api-client-id Job --api-url "http://localhost:5000"
+./Usercube-Invoke-Job.exe -j "AccessCertificationEnd" --api-client-id Job --api-url "http://localhost:5000"
 ```
 
 ## Arguments
 
- | Argument Name | Details | 
- | --- | --- | 
- |  |  | 
- | --- | --- | 
- | --job-identifier (-j) required | **Type** String **Description** Job's identifier to be launched. | 
- | --repair-job (-r) optional | **Type** No Value **Description** Bool to Decide launch Synchronization Validation or Provisioning with force. | 
- | --begin-job-step (-b) optional | **Type** String **Description** The step from which the job starts. | 
- | --end-job-step (-e) optional | **Type** String **Description** The step at which the job stops. | 
- | --task-identifier (-t) optional | **Type** String **Description** Specify the identification of the task to be started in the job (only this task will be started). | 
- | --force-synchronization-provisioning (-f) optional | **Type** Int64 **Description** Forces execution when the threshold is reached or exceeded. | 
- | --task-type (-c) optional | **Type** String **Description** The first task found with this type is launched. | 
- | --task-string-contains (-s) optional | **Type** String **Description** Launches all tasks with an identifier containing the given value. | 
- | --- | --- | 
- | --- | --- | 
- | --api-client-id required | **Type** String **Description** Login used to authenticate to the server. Every request from agent to server needs to be authenticated with an [OpenIdClient](../../../integration-guide/toolkit/xml-configuration/access-control/openidclient) Connect /Secret pair, linked to a profile with the relevant permissions. | 
- | --api-secret required | **Type** String **Description** Password used to authenticate to the server. Every request from agent to server needs to be authenticated with an [OpenIdClient](../../../integration-guide/toolkit/xml-configuration/access-control/openidclient) Connect /Secret pair/Secret pair, linked to a profile with the relevant permissions. | 
- | --api-url required | **Type** String **Description** URL of Identity Manager server. | 
+ | Argument Name | Details |
+ | --- | --- |
+ |  |  |
+ | --- | --- |
+ | --job-identifier (-j) required | **Type** String **Description** Job's identifier to be launched. |
+ | --repair-job (-r) optional | **Type** No Value **Description** Bool to Decide launch Synchronization Validation or Provisioning with force. |
+ | --begin-job-step (-b) optional | **Type** String **Description** The step from which the job starts. |
+ | --end-job-step (-e) optional | **Type** String **Description** The step at which the job stops. |
+ | --task-identifier (-t) optional | **Type** String **Description** Specify the identification of the task to be started in the job (only this task will be started). |
+ | --force-synchronization-provisioning (-f) optional | **Type** Int64 **Description** Forces execution when the threshold is reached or exceeded. |
+ | --task-type (-c) optional | **Type** String **Description** The first task found with this type is launched. |
+ | --task-string-contains (-s) optional | **Type** String **Description** Launches all tasks with an identifier containing the given value. |
+ | --- | --- |
+ | --- | --- |
+ | --api-client-id required | **Type** String **Description** Login used to authenticate to the server. Every request from agent to server needs to be authenticated with an [OpenIdClient](../../../integration-guide/toolkit/xml-configuration/access-control/openidclient) Connect /Secret pair, linked to a profile with the relevant permissions. |
+ | --api-secret optional | **Type** String **Description** Password used to authenticate to the server. When not set, the secret of the `--api-client-id` OpenIdClient is read from the **OpenID** > **OpenIdClients** section of the *appsettings.agent.json* file. Every request from agent to server needs to be authenticated with an [OpenIdClient](../../../integration-guide/toolkit/xml-configuration/access-control/openidclient) Connect /Secret pair/Secret pair, linked to a profile with the relevant permissions. |
+ | --api-url required | **Type** String **Description** URL of Identity Manager server. |
 
