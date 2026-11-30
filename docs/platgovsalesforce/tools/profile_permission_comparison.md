@@ -8,10 +8,8 @@ sidebar_position: 80
 
 Use the Profile / Permission Set Comparison to efficiently clean up and secure your Orgs.
 
-- _Clean Up Efficiency_: Identify inactive, unused, or excessive permissions, ensuring your Org is
-  streamlined and efficient.
-- _Enhanced Security_: Uncover potential security risks by identifying permission sets that grant
-  access to more than intended, providing an added layer of protection for your organization.
+- _Clean Up Efficiency_: Identify inactive, unused, or excessive permissions to remove from your Org.
+- _Enhanced Security_: Identify permission sets that grant access to more than intended.
 
 Comparison tool features include:
 
