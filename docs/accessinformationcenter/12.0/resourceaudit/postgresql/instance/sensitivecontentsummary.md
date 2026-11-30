@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "See how many PostgreSQL tables on an instance contain sensitive criteria matches, and drill into table paths and columns, in Access Information Center."
+description: "See how many PostgreSQL tables on an instance contain sensitive criteria matches, and review table paths and columns, in Access Information Center."
 sidebar_position: 20
 ---
 
