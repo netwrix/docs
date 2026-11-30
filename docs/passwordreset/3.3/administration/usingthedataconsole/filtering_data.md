@@ -1,6 +1,6 @@
 ---
 title: "Filtering Data"
-description: "Filtering Data"
+description: "Learn how to filter Audit Log and Users records in the Password Reset Data Console, use custom filters, then export visible rows or delete users."
 sidebar_position: 10
 ---
 

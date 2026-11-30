@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Learn how to install Password Reset V3.23 on a single server or across a DMZ, check system requirements, and upgrade from APR V3.x."
 sidebar_position: 20
 ---
 

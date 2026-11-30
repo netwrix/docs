@@ -1,6 +1,6 @@
 ---
 title: "Evaluation"
-description: "Evaluation"
+description: "Learn how to quickly install, configure, and test Password Reset, the self-service tool that lets users change passwords and unlock accounts on their own."
 sidebar_position: 30
 ---
 
