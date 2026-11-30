@@ -1,6 +1,6 @@
 ---
 title: "Restore Objects"
-description: "Restore Objects"
+description: "Learn how to restore a deleted Entra ID object in Identity Recovery by using the Object Restore wizard, from the Deleted Objects container to confirmation."
 sidebar_position: 11
 ---
 

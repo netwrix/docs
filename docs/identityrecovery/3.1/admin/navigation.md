@@ -1,6 +1,6 @@
 ---
 title: "Navigate the Console"
-description: "Navigate the Console"
+description: "Use the Identity Recovery console header and left navigation pane to reach Active Directory, Entra ID, Okta, Audit Logs, and Configuration."
 sidebar_position: 10
 ---
 

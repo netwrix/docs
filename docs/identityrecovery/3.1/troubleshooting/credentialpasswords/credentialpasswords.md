@@ -1,6 +1,6 @@
 ---
 title: "Update Account Passwords"
-description: "Update Account Passwords"
+description: "Learn when account passwords need updating in Identity Recovery and how to change the SQL Server and Recovery service account passwords after a reset."
 sidebar_position: 10
 ---
 

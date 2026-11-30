@@ -1,6 +1,6 @@
 ---
 title: "Install the RSAT Extension"
-description: "Install the RSAT Extension"
+description: "Learn how to manually install the Identity Recovery RSAT Extension on a remote machine with ADUC using the MSI installer, then verify it in ADUC."
 sidebar_position: 50
 ---
 
