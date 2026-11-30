@@ -28,6 +28,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { PRODUCTS, getActiveVersions } from '../src/config/products.js';
+import { kbCanonicalPath, withCanonicalUrl } from './lib/kb-canonical.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -334,7 +335,11 @@ function rewriteKbLinks(content, sourceFilePath, kbSourceRoot, productName) {
 function rewriteAndCopyMarkdownFile(srcPath, destPath, kbSourceRoot, productName, errorCount) {
   try {
     const content = fs.readFileSync(srcPath, 'utf8');
-    const transformedContent = rewriteKbLinks(content, srcPath, kbSourceRoot, productName);
+    let transformedContent = rewriteKbLinks(content, srcPath, kbSourceRoot, productName);
+    // The same article is served at /docs/kb/... and at every product version that receives it. Record the
+    // /docs/kb/... URL so src/theme/DocItem/Metadata can point search engines at it (rel="canonical").
+    const rel = path.relative(path.resolve(PROJECT_ROOT, 'docs/kb'), path.resolve(PROJECT_ROOT, srcPath));
+    transformedContent = withCanonicalUrl(transformedContent, kbCanonicalPath(rel, content));
     fs.writeFileSync(destPath, transformedContent, 'utf8');
     return true;
   } catch (err) {

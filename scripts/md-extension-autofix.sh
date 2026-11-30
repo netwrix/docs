@@ -62,6 +62,8 @@ calculate_sidebar_position() {
   echo $((position * 10))
 }
 
+# No `description` here: a copy of the title fails the SEO check (scripts/quality/lib/seo.mjs). The writer adds a real one,
+# or runs `node scripts/seo/describe.mjs --file <path>`; the PR's SEO comment says so. CI does not write descriptions.
 inject_frontmatter() {
   local file="$1"
   local title
@@ -73,7 +75,6 @@ inject_frontmatter() {
   {
     echo "---"
     echo "title: \"$title\""
-    echo "description: \"$title\""
     echo "sidebar_position: $position"
     echo "---"
     echo ""

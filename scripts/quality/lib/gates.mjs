@@ -1,35 +1,32 @@
 import fs from 'fs';
-import path from 'path';
 import { runSlopGate } from '../../doc-draft/slop.mjs';
 import { inRanges } from './scope.mjs';
+import { checkSeo, isPartial, isGenerated, SEO_DEFAULTS } from './seo.mjs';
+import { introFindings, duplicateTitleFindings } from './seo-content.mjs';
 
 /**
- * A new page needs a `description` in its frontmatter. Existing pages are not
- * checked, so a legacy page without one doesn't block an unrelated edit.
- * Partials (a leading underscore) are never rendered as pages.
+ * Deterministic gate for one page: SEO (seo.mjs) and AI-isms (slop.mjs).
+ *
+ * SEO findings come from the whole page, since the frontmatter belongs to the page,
+ * and carry a severity: 'warn' findings are shown but do not fail the page. Pass `{ seo: false }` to leave
+ * them out (the prose fix loop can't repair frontmatter, titles, or an opening paragraph).
+ * `ranges` limits an existing page's AI-isms to its changed lines: only lexical hits
+ * inside them count, and page-wide structural signals are skipped because they
+ * describe text the author didn't write. A new page (`ranges` null) gets everything.
  */
-export function missingDescription(file, markdown) {
-  if (path.basename(file).startsWith('_')) return [];
-  const fm = markdown.match(/^---\r?\n([\s\S]*?)\r?\n---/);
-  const desc = fm?.[1].match(/^description:[ \t]*(.*)$/m)?.[1].trim().replace(/^(['"])(.*)\1$/, '$2').trim();
-  if (desc) return [];
-  return [{
-    line: 1,
-    rule: 'frontmatter:description',
-    message: 'Add a `description:` to the frontmatter: one sentence saying what the reader can do or learn on this page.',
-  }];
-}
-
-/**
- * Deterministic AI-isms gate for one page (slop.mjs). `ranges` limits an
- * existing page to its changed lines: only lexical hits inside them count,
- * and page-wide structural signals are skipped because they describe text
- * the author didn't write. A new page (`ranges` null) gets everything.
- */
-export function checkDeterministic(file, _config, markdown = fs.readFileSync(file, 'utf8'), ranges = null) {
+export function checkDeterministic(file, config, markdown = fs.readFileSync(file, 'utf8'), ranges = null, { seo: withSeo = true } = {}) {
   const slop = runSlopGate(file, markdown);
-  const findings = ranges === null
-    ? [...missingDescription(file, markdown), ...slop.findings]
+  const cfg = { ...SEO_DEFAULTS, ...config?.seo };
+  const seo = withSeo ? checkSeo(file, markdown, ranges, cfg) : [];
+  // Content-level advisories (never blocking): the opening paragraph, and a title another page in the version already uses.
+  if (withSeo && !isPartial(file) && !isGenerated(file, markdown)) {
+    if (cfg.intro) seo.push(...introFindings(file, markdown, ranges));
+    if (cfg.duplicateTitles) seo.push(...duplicateTitleFindings(file, markdown, ranges, { generic: cfg.genericTitles }));
+  }
+  const slopFindings = ranges === null
+    ? slop.findings
     : slop.findings.filter(f => f.rule?.startsWith('slop-lexical:') && inRanges(f.line, ranges));
-  return { pass: findings.length === 0, metrics: { slop: slop.metrics }, findings };
+  const findings = [...seo, ...slopFindings];
+  const pass = !findings.some(f => f.severity !== 'warn');
+  return { pass, metrics: { slop: slop.metrics }, findings };
 }

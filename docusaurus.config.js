@@ -184,6 +184,11 @@ const config = {
         theme: {
           customCss: './src/css/custom.css',
         },
+        // The KB articles copied into each product version duplicate /docs/kb/...; list only the originals.
+        // /docs/<product>/kb/** is a single-version product, /docs/<product>/<version>/kb/** a versioned one.
+        sitemap: {
+          ignorePatterns: ['/docs/*/kb/**', '/docs/*/*/kb/**'],
+        },
       }),
     ],
   ],
