@@ -1,6 +1,6 @@
 ---
 title: "Select Active Directory Objects Window"
-description: "Select Active Directory Objects Window"
+description: "Learn how to browse or search for AD objects in Netwrix Threat Prevention, connect through an agent, and add selected objects to a policy filter."
 sidebar_position: 60
 ---
 

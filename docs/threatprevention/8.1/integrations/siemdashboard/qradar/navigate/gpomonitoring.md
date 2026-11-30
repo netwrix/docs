@@ -1,6 +1,6 @@
 ---
 title: "GPO Monitoring Dashboard"
-description: "GPO Monitoring Dashboard"
+description: "Review Group Policy Object changes in the Threat Prevention QRadar dashboard, including top GPOs, event status, changes by domain, and details."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Secure the Reporting Module Console"
-description: "Secure the Reporting Module Console"
+description: "Enable HTTPS for the Netwrix Threat Manager Reporting Module by importing an SSL certificate and editing the Web and AD service config files."
 sidebar_position: 30
 ---
 

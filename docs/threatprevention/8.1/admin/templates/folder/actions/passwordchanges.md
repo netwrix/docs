@@ -1,6 +1,6 @@
 ---
 title: "Password Changes Custom Script"
-description: "Password Changes Custom Script"
+description: "Use this Threat Prevention C# action script to email a user when their Active Directory password changes, and set the required SMTP variables."
 sidebar_position: 40
 ---
 

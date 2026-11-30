@@ -1,6 +1,6 @@
 ---
 title: "Password Rejection Custom Script"
-description: "Password Rejection Custom Script"
+description: "Threat Prevention C# script that emails users when their Active Directory password fails the Password Rules Filter, with SMTP variables to set."
 sidebar_position: 50
 ---
 

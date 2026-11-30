@@ -1,6 +1,6 @@
 ---
 title: "Agents Interface"
-description: "Agents Interface"
+description: "Deploy Threat Prevention Agents to domain controllers, then view Agent status, versions, and FSMO roles, and manage logging and auto deploy settings."
 sidebar_position: 40
 ---
 

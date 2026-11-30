@@ -1,6 +1,6 @@
 ---
 title: "EPE Rest Site"
-description: "EPE Rest Site"
+description: "Learn how third-party apps use the Threat Prevention EPE Rest Site to check candidate passwords against EPE rules and show rejection messages in 15 languages."
 sidebar_position: 80
 ---
 

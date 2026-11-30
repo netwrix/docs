@@ -1,6 +1,6 @@
 ---
 title: "Group Details"
-description: "Group Details Page"
+description: "See a group's profile, its direct members, all members including indirect ones, and the groups it belongs to in Netwrix Threat Prevention."
 sidebar_position: 10
 ---
 

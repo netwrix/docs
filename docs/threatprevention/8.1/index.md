@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Threat Prevention v8.1 Documentation"
-description: "Netwrix Threat Prevention v8.1 Documentation"
+description: "Learn how Netwrix Threat Prevention monitors and blocks risky activity in Active Directory, Exchange, and file systems, and sends alerts to SIEM tools."
 sidebar_position: 1
 ---
 

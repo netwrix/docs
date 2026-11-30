@@ -1,6 +1,6 @@
 ---
 title: "First Launch"
-description: "First Launch"
+description: "Learn what happens the first time you launch Netwrix Threat Prevention, including the license warning, policy template import, and Agent installation prompts."
 sidebar_position: 20
 ---
 

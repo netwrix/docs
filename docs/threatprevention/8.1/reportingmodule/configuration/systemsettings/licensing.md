@@ -1,6 +1,6 @@
 ---
 title: "Licensing"
-description: "Licensing Page"
+description: "View customer name, license type, and expiration date for the Netwrix Threat Manager Reporting Module in System Settings."
 sidebar_position: 30
 ---
 

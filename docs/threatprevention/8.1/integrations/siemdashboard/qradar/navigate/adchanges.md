@@ -1,6 +1,6 @@
 ---
 title: "AD Changes Dashboard"
-description: "AD Changes Dashboard"
+description: "Review Active Directory changes by type, status, domain, client IP, and perpetrator, and set the time interval, in the Threat Prevention QRadar dashboard."
 sidebar_position: 20
 ---
 

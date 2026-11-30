@@ -1,6 +1,6 @@
 ---
 title: "Investigation Reports"
-description: "Investigation Reports"
+description: "Learn how Threat Prevention investigation reports show event details, events over time, and top perpetrators and targets for the events your filters match."
 sidebar_position: 20
 ---
 

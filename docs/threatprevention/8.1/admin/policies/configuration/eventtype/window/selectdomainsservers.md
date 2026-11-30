@@ -1,6 +1,6 @@
 ---
 title: "Select Domains and Servers Window"
-description: "Select Domains and Servers Window"
+description: "Learn how to pick domains and servers to include in a Threat Prevention policy filter, move them between lists, and confirm the selection with OK."
 sidebar_position: 110
 ---
 

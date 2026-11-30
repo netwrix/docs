@@ -1,6 +1,6 @@
 ---
 title: "EPE Rest Site Requirements"
-description: "EPE Rest Site Requirements"
+description: "Review Netwrix Threat Prevention EPE Rest Site requirements, including IIS, .NET and ASP.NET prerequisites and the SQL Server database used for local accounts."
 sidebar_position: 60
 ---
 

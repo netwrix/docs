@@ -1,6 +1,6 @@
 ---
 title: "User Details"
-description: "User Details Page"
+description: "Review a user's profile details, such as DN, email, and Object GUID, and see their direct and indirect group memberships in Netwrix Threat Prevention."
 sidebar_position: 30
 ---
 

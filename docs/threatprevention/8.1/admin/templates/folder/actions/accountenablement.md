@@ -1,6 +1,6 @@
 ---
 title: "Account Enablement Custom Script"
-description: "Account Enablement Custom Script"
+description: "Use this C# action script in Threat Prevention to email an administrator when an Active Directory account is enabled, after setting SMTP variables."
 sidebar_position: 10
 ---
 

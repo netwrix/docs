@@ -1,6 +1,6 @@
 ---
 title: "ADCS Attribute List Window"
-description: "ADCS Attribute List Window"
+description: "Select certificate attributes to include or exclude in the ADCS Attributes filter of a Threat Prevention policy using the ADCS Attribute List window."
 sidebar_position: 25
 ---
 
