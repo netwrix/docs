@@ -1,6 +1,6 @@
 ---
 title: "Enrollment Secret Configuration Window"
-description: "Generate a one-hour enrollment secret and verify the EM cert when manually installing the Threat Prevention Agent."
+description: "Generate a one-hour enrollment secret and verify the Enterprise Manager certificate when you manually install the Threat Prevention Agent."
 sidebar_position: 30
 ---
 
