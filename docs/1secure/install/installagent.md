@@ -1,6 +1,6 @@
 ---
 title: "Install Agent"
-description: "Install Agent"
+description: "Learn how to download, install, and configure the Netwrix Cloud Agent in Netwrix 1Secure to collect data from Computer and Active Directory sources."
 sidebar_position: 10
 ---
 

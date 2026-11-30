@@ -1,6 +1,6 @@
 ---
 title: "System Reports"
-description: "System Reports"
+description: "Open the Billable Users system report in 1Secure to see AD and Microsoft Entra ID users counted for billing, and filter by account, source type, or user."
 sidebar_position: 40
 ---
 

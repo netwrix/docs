@@ -1,6 +1,6 @@
 ---
 title: "Configure Security Event Log Size and Retention Settings"
-description: "Configure Security Event Log Size and Retention Settings"
+description: "Set the maximum security log size to 4 GB and choose Overwrite events as needed in Group Policy for domain controllers monitored by 1Secure."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Microsoft 365 Permissions"
-description: "Microsoft 365 Permissions"
+description: "Find the API permissions a registered Entra ID app needs to audit Microsoft Entra ID, SharePoint Online, and Exchange Online in 1Secure."
 sidebar_position: 10
 ---
 

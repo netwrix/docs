@@ -1,6 +1,6 @@
 ---
 title: "Configure Non-Administrative Account to Collect Logon Activity"
-description: "Configure Non-Administrative Account to Collect Logon Activity"
+description: "Set up a least-privilege domain account for 1Secure Logon Activity collection, including the required user rights and registry key Read permissions."
 sidebar_position: 10
 ---
 

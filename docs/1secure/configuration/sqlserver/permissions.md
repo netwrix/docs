@@ -1,6 +1,6 @@
 ---
 title: "Permissions for SQL Server Auditing"
-description: "Permissions for SQL Server Auditing"
+description: "Learn which account requirements and permissions 1Secure needs for SQL Server auditing, and how to assign the System Administrator role in SSMS."
 sidebar_position: 20
 ---
 

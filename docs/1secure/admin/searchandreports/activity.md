@@ -1,6 +1,6 @@
 ---
 title: "Activity Reports"
-description: "Activity Reports"
+description: "Use 1Secure to track failed logons, deleted accounts, and other user activity across Active Directory, Microsoft Entra ID, and File Server."
 sidebar_position: 10
 ---
 

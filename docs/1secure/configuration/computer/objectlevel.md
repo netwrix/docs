@@ -1,6 +1,6 @@
 ---
 title: "Configure Object-Level Access Auditing"
-description: "Configure Object-Level Access Auditing"
+description: "Learn how to set up object-level access auditing for a file share on Windows Server 2012 and above so Netwrix 1Secure can report on user access."
 sidebar_position: 20
 ---
 

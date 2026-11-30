@@ -1,6 +1,6 @@
 ---
 title: "Compliance"
-description: "Compliance"
+description: "Learn how Netwrix 1Secure uses regional Azure datacenters that meet GDPR, ISO 27001, HIPAA, FedRAMP, and SOC 1 and SOC 2 standards."
 sidebar_position: 10
 ---
 

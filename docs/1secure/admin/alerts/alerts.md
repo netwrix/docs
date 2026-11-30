@@ -1,6 +1,6 @@
 ---
 title: "Alerts"
-description: "Alerts"
+description: "Learn how to view, add, modify, and delete alerts in a Netwrix 1Secure alert profile, including thresholds, grouping, and batching periods."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Manage My Organization"
-description: "Manage My Organization"
+description: "Review and edit your organization profile in 1Secure, enable MFA, configure reports branding, or request deletion of your organization and its data."
 sidebar_position: 30
 ---
 

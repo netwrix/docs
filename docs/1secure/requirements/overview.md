@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Find the requirements for installing Netwrix Cloud Agent and the prerequisites for configuring data sources that collect data from various environments."
 sidebar_position: 20
 ---
 
