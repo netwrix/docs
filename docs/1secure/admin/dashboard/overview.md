@@ -10,7 +10,7 @@ The Netwrix 1Secure dashboard provides an intuitive, single-pane-of-glass view o
 organizations, enabling managing organizations, such as Managed Service Providers (MSPs), to quickly
 identify and prioritize what requires immediate attention. It displays the alerts triggered by
 specific events, offering drill-down capabilities for accessing detailed information on
-specific alerts and issues, ensuring timely and effective responses. See the
+specific alerts and issues. See the
 [Alerts](/docs/1secure/admin/alerts/alerts.md) topic for additional information on alerts.
 
 Click **Home** at the top of the page to access the dashboard. This page is also the default landing

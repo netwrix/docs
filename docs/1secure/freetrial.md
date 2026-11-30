@@ -96,7 +96,7 @@ Netwrix website to reach the field success team.
 
 ## After the Trial
 
-If you purchase a subscription, your data and configurations transition seamlessly to production.
+If you purchase a subscription, your data and configurations carry over to production.
 If you don't continue, Netwrix permanently deletes your data 14 days after the trial ends.
 [Contact Sales](https://netwrix.com/en/contact/) to discuss next steps.
 

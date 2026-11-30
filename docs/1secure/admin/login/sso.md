@@ -6,7 +6,7 @@ sidebar_position: 10
 
 # Single Sign On
 
-Single Sign On (SSO) is a powerful authentication process that enhances security and improves user
+Single Sign On (SSO) is an authentication process that enhances security and improves user
 experience by allowing users to access multiple applications with a single set of login credentials.
 With Single Sign On (SSO), you can log in to 1Secure using Microsoft Entra ID or Open ID Connect
 credentials. It enhances the user experience by enabling access with existing organizational
