@@ -1,6 +1,6 @@
 ---
 title: "User Reports Quick Reference"
-description: "Find which Access Information Center user audit reports apply to Active Directory and Entra ID users, from activity and group membership to permissions."
+description: "Find which Access Information Center user audit reports apply to Active Directory and Entra ID users, including activity, group membership, and permissions."
 sidebar_position: 10
 ---
 
