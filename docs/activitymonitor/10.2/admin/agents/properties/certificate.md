@@ -1,6 +1,6 @@
 ---
 title: "Certificate Tab"
-description: "Check Activity Monitor agent certificate status, replace self-signed certificates with CA-issued ones, and manage certificates from the console or CLI."
+description: "View Activity Monitor Agent certificate status, replace the self-signed certificate with one from a Certification Authority, and use the command-line interface."
 sidebar_position: 5
 ---
 

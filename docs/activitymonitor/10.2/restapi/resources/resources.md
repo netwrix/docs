@@ -1,6 +1,6 @@
 ---
 title: "Schema and Resources"
-description: "Learn the Activity Monitor 10.2 REST API resources, such as agents, hosts, domains, and outputs, plus its HTTP requests and JSON formats."
+description: "Schema and Resources"
 sidebar_position: 20
 ---
 

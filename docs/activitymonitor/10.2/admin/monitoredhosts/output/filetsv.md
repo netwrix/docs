@@ -1,6 +1,6 @@
 ---
 title: "File TSV Log File"
-description: "Reference for every column File Activity Monitor writes to a TSV log file, including operation types, user IDs, paths, and attribute details for Windows hosts."
+description: "Look up every column File Activity Monitor writes to a TSV log file, with descriptions for operation types, object types, and attribute details."
 sidebar_position: 10
 ---
 

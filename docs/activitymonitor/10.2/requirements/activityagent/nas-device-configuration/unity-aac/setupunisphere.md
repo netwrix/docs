@@ -1,6 +1,6 @@
 ---
 title: "Unity Initial Setup with Unisphere"
-description: "Configure a Dell Unity device in Unisphere for Activity Monitor by adding the CEPA server, enabling events for CIFS and NFS, and turning on publishing."
+description: "Configure a Unity device in Unisphere for Activity Monitor: add the CEPA server, enable required events, and turn on NFS and SMB events publishing."
 sidebar_position: 20
 ---
 

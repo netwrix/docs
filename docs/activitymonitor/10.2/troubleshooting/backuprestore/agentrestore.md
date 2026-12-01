@@ -1,6 +1,6 @@
 ---
 title: "Agent Restoration"
-description: "Restore the configuration file, Active Directory event data file, and activity log files on Activity Monitor Agents after you reinstall them."
+description: "Restore the configuration file, Active Directory event data file, and activity log files on Activity Monitor Agents by following these steps."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SQL Server"
-description: "Learn how to add a Microsoft SQL Server host to Activity Monitor, from choosing an agent and creating the logon trigger to setting log file or Syslog output."
+description: "Learn how to add a SQL Server host to Netwrix Activity Monitor, set up the logon trigger, choose a Log File or Syslog Server output, and edit host properties."
 sidebar_position: 150
 ---
 

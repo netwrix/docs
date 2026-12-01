@@ -1,6 +1,6 @@
 ---
 title: "Linux Agent Server Requirements"
-description: "Review Activity Monitor Linux Agent server requirements, including supported RHEL versions, protocols, installation permissions, and auditd immutable mode."
+description: "Check Activity Monitor Linux agent requirements: supported Red Hat Enterprise Linux versions, protocols, installation permissions, and immutable mode."
 sidebar_position: 30
 ---
 

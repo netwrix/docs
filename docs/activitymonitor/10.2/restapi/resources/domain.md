@@ -1,6 +1,6 @@
 ---
 title: "Domain"
-description: "Review the Activity Monitor API Domain object, including its attributes, outputs, master agent, and policies, with a JSON response example."
+description: "Look up the Domain object in Activity Monitor, including its attributes, outputs, policies, and master agent, with a response example."
 sidebar_position: 20
 ---
 

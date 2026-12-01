@@ -1,6 +1,6 @@
 ---
 title: "Configure Audit Logs on HNAS"
-description: "Learn how to enable file services, set Mixed security mode, and configure the audit policy and log size on Hitachi HNAS for use with Activity Monitor."
+description: "Set up audit logging on Hitachi NAS Platform (HNAS) in Storage Navigator for Activity Monitor: enable CIFS, set security mode, and configure audit policies."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online Search Results"
-description: "Review SharePoint Online search results in Activity Monitor, including event columns, search status, and options to filter, sort, and export results."
+description: "SharePoint Online Search Results"
 sidebar_position: 10
 ---
 

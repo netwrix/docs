@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "See Activity Monitor Console and agent server requirements: supported Windows versions, RAM, disk space, .NET Framework, and permissions."
+description: "Review Activity Monitor Console requirements for production, including supported Windows versions, RAM, processor, disk space, and agent deployment types."
 sidebar_position: 20
 ---
 

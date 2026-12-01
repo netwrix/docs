@@ -1,6 +1,6 @@
 ---
 title: "Specify Unix Account Window"
-description: "Learn how to add Unix accounts in Netwrix Activity Monitor by entering one or more UIDs separated by semicolons, commas, or spaces, then clicking OK."
+description: "Learn how to add Unix accounts in Activity Monitor by entering one or more UIDs separated by a semicolon, a comma, or a space, then clicking OK."
 sidebar_position: 40
 ---
 
