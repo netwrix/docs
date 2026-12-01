@@ -1,6 +1,6 @@
 ---
 title: "Access Requests Overview"
-description: "Learn how Request Administrators manage Self-Service Access Requests in Access Information Center, from prerequisites to owner reminders."
+description: "Learn how Request Administrators manage Self-Service Access Requests in Access Information Center, including prerequisites and owner reminders."
 sidebar_position: 70
 ---
 
