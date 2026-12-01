@@ -6,7 +6,7 @@ sidebar_position: 110
 
 # Automated Report Clean Up
 
-Reports are used throughout Salesforce and interconnected to other customizations. As
+Reports are powerful tools used throughout Salesforce and interconnected to other customizations. As
 user-created Reports proliferate, Salesforce accounts become inefficient and overall performance
 degrades. This rules-based tool lets administrators identify and archive Reports
 and keep Salesforce accounts organized, efficient, and high-performing.
