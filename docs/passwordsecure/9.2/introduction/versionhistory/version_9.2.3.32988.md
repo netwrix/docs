@@ -1,6 +1,6 @@
 ---
 title: "Version 9.2.3.32988"
-description: "Version 9.2.3.32988"
+description: "Password Secure adds the INSTALL_WIN_APP setup parameter, publishes binaries via releases.netwrix.com, and includes improvements and fixes."
 sidebar_position: 8
 ---
 

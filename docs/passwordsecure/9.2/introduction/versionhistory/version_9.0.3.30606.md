@@ -1,6 +1,6 @@
 ---
 title: "Version 9.0.3.30606"
-description: "Version 9.0.3.30606"
+description: "See what was fixed in Password Secure version 9.0.3.30606: the PuTTY Client in the DesktopClient has been updated to version 0.81."
 sidebar_position: 70
 ---
 
