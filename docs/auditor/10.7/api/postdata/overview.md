@@ -1,6 +1,6 @@
 ---
 title: "Post Data"
-description: "Post Data"
+description: "Learn how to post data to Netwrix Auditor Integration API endpoints in XML or JSON, including which symbols need XML entities and JSON escaping."
 sidebar_position: 90
 ---
 

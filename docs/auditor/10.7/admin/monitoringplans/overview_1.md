@@ -1,6 +1,6 @@
 ---
 title: "User Activity"
-description: "User Activity"
+description: "Configure the User Activity data source in Auditor: collect session events, notify users about monitoring, and record video with quality and duration settings."
 sidebar_position: 180
 ---
 

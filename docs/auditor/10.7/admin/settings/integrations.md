@@ -1,6 +1,6 @@
 ---
 title: "Integrations"
-description: "Integrations"
+description: "Learn how the Netwrix Auditor Integration API gives REST access to audit data, brings in third-party data, and how to change the port 9699 settings."
 sidebar_position: 60
 ---
 

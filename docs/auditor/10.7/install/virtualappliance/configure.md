@@ -1,6 +1,6 @@
 ---
 title: "Configure Virtual Appliance"
-description: "Configure Virtual Appliance"
+description: "Configure the Auditor virtual appliance: accept the license agreement, set an administrator password, rename the machine, set up the network, and join a domain."
 sidebar_position: 30
 ---
 

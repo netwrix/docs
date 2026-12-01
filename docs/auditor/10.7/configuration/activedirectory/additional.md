@@ -1,6 +1,6 @@
 ---
 title: "Additional Configuration to Review Changes Made via Exchange Server"
-description: "Additional Configuration to Review Changes Made via Exchange Server"
+description: "Set the account requirements and policies Auditor needs to report who made changes through an on-premises Exchange server, including gMSA considerations."
 sidebar_position: 40
 ---
 

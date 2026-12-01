@@ -1,6 +1,6 @@
 ---
 title: "Monitored Events"
-description: "Monitored Events"
+description: "See the CyberArk PAS syslog events the Auditor Add-On monitors, including password verification, retrieval, and session activity."
 sidebar_position: 40
 ---
 

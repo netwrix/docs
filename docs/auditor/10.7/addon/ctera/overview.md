@@ -1,6 +1,6 @@
 ---
 title: "Ctera"
-description: "Ctera"
+description: "Learn how the Netwrix Auditor add-on for Ctera captures Syslog messages from Ctera-based devices and sends them as Activity Records to Auditor."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure Audit Settings for CIFS File Shares"
-description: "Configure Audit Settings for CIFS File Shares"
+description: "Choose whether Netwrix Auditor tracks successful and failed changes and read access on file shares, and set the matching Auditing Entries step by step."
 sidebar_position: 50
 ---
 

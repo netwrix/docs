@@ -1,6 +1,6 @@
 ---
 title: "Password Expiration Notifier"
-description: "Password Expiration Notifier"
+description: "Set up Password Expiration Notifier in Auditor to notify users of expiring passwords and send reports to administrators and users' managers."
 sidebar_position: 50
 ---
 

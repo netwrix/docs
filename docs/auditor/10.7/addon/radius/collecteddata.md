@@ -1,6 +1,6 @@
 ---
 title: "Work with Collected Data"
-description: "Work with Collected Data"
+description: "Use Search in the Auditor client to review RADIUS server logons and analyze user activity data, with an optional filter for the RADIUS Logon object type."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Deployment Scenarios"
-description: "Deployment Scenarios"
+description: "Choose where to run the Netwrix Auditor Add-on for Nutanix AHV, on the Auditor Server or a remote machine, and set the settings.xml parameters."
 sidebar_position: 20
 ---
 
