@@ -1,6 +1,6 @@
 ---
 title: "File System"
-description: "File System"
+description: "Learn how Threat Prevention for File System records audit trails, alerts in real-time, and optionally blocks change and access events on Windows file systems."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Agent Safe Mode"
-description: "Agent Safe Mode"
+description: "Learn how Threat Prevention Agent Safe Mode keeps LSASS DLL changes from loading AD monitoring, and how to start pending modules and enable email alerts."
 sidebar_position: 10
 ---
 

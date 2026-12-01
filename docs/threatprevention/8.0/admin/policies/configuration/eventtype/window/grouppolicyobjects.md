@@ -1,6 +1,6 @@
 ---
 title: "Select Active Directory Group Policy Objects Window"
-description: "Select Active Directory Group Policy Objects Window"
+description: "In Threat Prevention, select an Agent, connect, navigate the domain tree, and check items in the Results pane to add them to a filter."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Overview Dashboard"
-description: "Overview Dashboard"
+description: "Learn what each card on the Threat Prevention Overview Dashboard in QRadar shows about Active Directory events, attacks, and changes from the past three hours."
 sidebar_position: 10
 ---
 

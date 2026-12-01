@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Read Monitoring"
-description: "Active Directory Read Monitoring Event Type"
+description: "Learn how the Threat Prevention Active Directory Read Monitoring event type reports reads of security-related attributes and how to scope it with filters."
 sidebar_position: 30
 ---
 

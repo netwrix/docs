@@ -1,6 +1,6 @@
 ---
 title: "Harden Agent"
-description: "Harden Agent"
+description: "Harden an Agent in Threat Prevention to protect it from being altered, stopped, or started from within the local Service Control Manager."
 sidebar_position: 40
 ---
 
