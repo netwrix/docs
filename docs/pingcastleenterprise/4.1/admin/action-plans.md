@@ -27,13 +27,13 @@ The following chart shows how the number of rules per maturity level changes ove
 
 ## Exceptions
 
-Exceptions let an administrator adapt PingCastle Enterprise to your organization's context by controlling how it handles findings specific to your perimeter.
+Exceptions control how PingCastle Enterprise handles findings specific to your perimeter.
 
 ![The exceptions management interface showing a list of configured exceptions for a domain.](/images/pingcastleenterprise/4.1/user/image54.webp)
 
 ### Rule exceptions
 
-You can set `**Rule exceptions**` to completely disable a rule within a specific domain. The application then doesn't apply this rule for a period that you specify.
+`**Rule exceptions**` disables a rule within a specific domain for a period that you specify.
 
 Use this only for specific reasons, such as when a rule doesn't apply in your organization.
 
@@ -43,9 +43,9 @@ If you define no start date and no end date, the exception applies to all report
 
 ### Excluding specific findings with wildcards
 
-Instead of disabling a rule entirely, you can exclude specific findings from it by editing the **Rule Item to Handle** field on the exception.
+Instead of disabling a rule, exclude specific findings from it by editing the **Rule Item to Handle** field on the exception.
 
-From the report, click **No Action Plan** next to the specific finding you want to exclude. This pre-fills the **Rule Item to Handle** field with the data from that finding. Edit this pre-filled value to add wildcards.
+Click **No Action Plan** on the finding you want to exclude. PingCastle pre-fills the **Rule Item to Handle** field with data from that finding. Edit the pre-filled value to add wildcards.
 
 :::note
 Don't fill in the **Rule Item to Handle** field yourself, starting from nothing. This field is complex and easy to get wrong if you write it manually. Always start from the value PingCastle pre-fills after you click **No Action Plan** on a finding, then add wildcards to it.
@@ -58,7 +58,7 @@ Two wildcard characters are available:
 
 For example, `svc-*` matches every account name that starts with `svc-`.
 
-Wildcards can only match data that appears in the finding's own output. PingCastle formats this output as `Column: Data` pairs — a single-word column label followed by its value, which runs up to the next column label. For example, an output of `Account: jdoe SID: S-1-5-...` only gives you an account name and a SID to build a wildcard from. If the output only shows an `Account:` value, you can wildcard the account name, but you can't substitute a distinguished name pattern, since that data was never part of the output for that finding.
+Wildcards can only match data that appears in the finding's own output. PingCastle formats this output as `Column: Data` pairs — a single-word column label followed by its value, running up to the next column label. For example, an output of `Account: jdoe SID: S-1-5-...` only gives you an account name and a SID to build a wildcard from. If the output only shows an `Account:` value, you can wildcard the account name, but you can't substitute a distinguished name pattern, since that data was never part of the output for that finding.
 
 :::note
 Some output values change from scan to scan even though the underlying risk stays the same — for example, `LastLogonDate` or a service principal name (SPN). These are good candidates for a wildcard exception. Contact Netwrix support to log a ticket for these cases, so the team can evaluate updating the rule to generate wildcards for this data automatically in the future.

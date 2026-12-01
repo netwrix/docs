@@ -13,12 +13,12 @@ The downloadable file is named `PingCastle-Enterprise-Installer-<version>.exe` o
 
 ## How It Works
 
-`PingCastleEnterpriseInstaller.exe` is a thin wrapper around an embedded Windows Installer (MSI) package. The wrapper requires elevation: running it triggers a UAC prompt, and nothing runs until you accept it. After that, the wrapper:
+`PingCastleEnterpriseInstaller.exe` is a thin wrapper around an embedded Windows Installer (MSI) package. The wrapper requires elevation — running it triggers a UAC prompt, and nothing runs until you accept — then it:
 
 1. Extracts the embedded MSI to `%ProgramData%\PingCastle\Installer\<version>\`.
 2. Runs `msiexec.exe /i` against the extracted MSI, forwarding every command-line argument you passed to the wrapper unchanged.
 
-Because the wrapper forwards its arguments verbatim, `PingCastleEnterpriseInstaller.exe` passes every install option and every logging switch through to `msiexec` as an MSI switch or property. The wrapper also preserves quoting verbatim, so quote any property value that contains spaces exactly as you would for `msiexec` directly.
+The wrapper forwards its arguments verbatim to `msiexec`, so every switch and property you pass reaches the MSI installer unchanged. Quote any property value that contains spaces exactly as you would for `msiexec` directly.
 
 ## Prerequisites
 
@@ -49,7 +49,7 @@ The following tables list the switches and MSI properties that control a silent 
 | `/norestart` | Suppresses any restart the install would otherwise trigger. |
 | `SERIALNUMBERPROPERTY="<key>"` | Sets the license key. Required. |
 | `CUSTOM_INSTALL_PATH="<dir>"` | Sets a custom install directory. Optional. |
-| `SKIP_PREREQUISITE_CHECK=1` | Bypasses the prerequisite validation the wizard normally runs. Optional. The installer skips the IIS and ASP.NET Hosting Bundle checks, but any missing prerequisite still prevents PingCastle Enterprise from running. |
+| `SKIP_PREREQUISITE_CHECK=1` | Skips the IIS and ASP.NET Hosting Bundle checks. Optional. If you skip these checks and a prerequisite is missing, PingCastle Enterprise can't start after the install finishes. |
 
 ### Database Connection Properties
 

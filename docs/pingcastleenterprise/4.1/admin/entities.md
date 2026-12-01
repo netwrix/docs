@@ -5,7 +5,7 @@ sidebar_label: Entities
 ---
 # PingCastle Enterprise Entities
 
-The "Configuration" view of the PingCastle Enterprise application lets you set up the tool completely. In this view, you can also personalize settings so the tool better fits your company's needs.
+The **Configuration** view lets you set up PingCastle Enterprise and adapt it to your organization.
 
 ## Entities
 
@@ -13,7 +13,7 @@ On the "Entities" page, you can create and configure the entities within the com
 
 ![](/images/pingcastleenterprise/4.1/user/image46.webp)
 
-Use entities to best represent the company organization, so that the Active Directory configuration matches the company configuration.
+Use entities to represent your company organization, so that the Active Directory configuration matches the company configuration.
 
 PingCastle Enterprise configures a default entity named "Default" where it assigns auto-created domains. You can create additional entities and build a hierarchy by setting parent relationships.
 

@@ -9,11 +9,7 @@ sidebar_label: Troubleshooting
 
 ### Viewing Application Logs and Errors
 
-To diagnose problems with PingCastle Enterprise, view its error messages and logs.
-
-:::tip
-See [Collecting Support Logs](support-logs.md) for where to find and how to download application, CloudAPI, and scheduler logs, and how to capture installer logs.
-:::
+To diagnose problems with PingCastle Enterprise, view its error messages and logs. See [Collecting Support Logs](support-logs.md) for where to find and how to download application, CloudAPI, and scheduler logs, and how to capture installer logs.
 
 ### Editing the appsettings.Production.json File
 
