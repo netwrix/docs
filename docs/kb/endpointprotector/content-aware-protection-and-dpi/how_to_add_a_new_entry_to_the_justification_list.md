@@ -34,9 +34,7 @@ For the full reference, see [Justifications List](/docs/endpointprotector/admin/
    - Change the status to **Enable** and set the reason to **Yes**.
    - Click **Save**.
 
-:::note
-You can add up to a maximum of 10 justifications. Several justifications are already added by default — make sure at least one justification stays enabled at all times.
-:::
+    > **NOTE:** You can add up to a maximum of 10 justifications. Several justifications are already added by default — make sure at least one justification stays enabled at all times.
 
 3. After saving the Justification list, navigate to the top of the console and select the **Content Aware Protection** menu.
 

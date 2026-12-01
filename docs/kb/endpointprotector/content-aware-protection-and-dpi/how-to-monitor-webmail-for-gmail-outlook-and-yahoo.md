@@ -37,6 +37,4 @@ When you enable this setting, it allows monitoring of the subject and body field
 
 ![Deep Packet Inspection settings page with Monitor webmail option highlighted](../0-images/ka0Qk000000Drsv_0EMQk00000CB41O.png)
 
-:::note
-If a webmail provider changes its page structure and subject or body extraction stops working, Endpoint Protector uses a JSON parser to locate these fields. See [Monitor Webmail JSON Format Parser Usage](/docs/endpointprotector/configuration/cap_module/deeppacket#monitor-webmail-json-format-parser-usage) for the parser syntax and examples. Only adjust the parser if Monitor webmail stops working — do not change it otherwise.
-:::
+> **NOTE:** If a webmail provider changes its page structure and subject or body extraction stops working, Endpoint Protector uses a JSON parser to locate these fields. See [Monitor Webmail JSON Format Parser Usage](/docs/endpointprotector/configuration/cap_module/deeppacket#monitor-webmail-json-format-parser-usage) for the parser syntax and examples. Only adjust the parser if Monitor webmail stops working — do not change it otherwise.

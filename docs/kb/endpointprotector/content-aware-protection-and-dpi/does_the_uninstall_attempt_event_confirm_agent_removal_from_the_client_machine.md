@@ -25,13 +25,11 @@ Does the **Uninstall Attempt** event confirm that the agent was removed from the
 
 No, the **Uninstall Attempt** event does not confirm successful agent removal. There is no confirmation of the final result of an attempted agent removal because if the removal is successful, the agent is no longer present to communicate back to the Endpoint Protector Server.
 
-:::note
-If the agent still "PINGs" the server after an **Uninstall Attempt** event, this indicates that the agent removal process failed.
-:::
+> **NOTE:** If the agent still "PINGs" the server after an **Uninstall Attempt** event, this indicates that the agent removal process failed.
 
 ### How Endpoint Protector Classifies Uninstall Events
 
-If the EPP Client service isn't stopped cleanly, the client evaluates the state of its files, registry keys, and drivers to determine what happened, and reports one of three event types:
+If the EPP Client service is not stopped cleanly, the client evaluates the state of its files, registry keys, and drivers to determine what happened, and reports one of three event types:
 
 | Event Type | Condition & Meaning |
 |---|---|
@@ -41,6 +39,4 @@ If the EPP Client service isn't stopped cleanly, the client evaluates the state 
 
 Each of these classifications is based on evaluating file, registry, and driver state, not on confirmation of a completed removal — which is why none of them guarantee the outcome of the uninstall attempt. See [Client Termination Event Types](/docs/endpointprotector/admin/eppclientevents#client-termination-event-types) for the full explanation.
 
-:::tip
-If your organization has a Security Password for Uninstall Protection configured globally, an **Uninstall Attempt** without the correct password fails, and the agent continues running and communicating with the server. See [Security Password for Uninstall Protection](/docs/endpointprotector/admin/systemconfiguration/systemsecurity#security-password-for-uninstall-protection) to configure this setting.
-:::
+> **NOTE:** If your organization has a Security Password for Uninstall Protection configured globally, an **Uninstall Attempt** without the correct password fails, and the agent continues running and communicating with the server. See [Security Password for Uninstall Protection](/docs/endpointprotector/admin/systemconfiguration/systemsecurity#security-password-for-uninstall-protection) to configure this setting.

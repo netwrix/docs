@@ -42,9 +42,8 @@ For the full reference, see [Deep Packet Inspection](/docs/endpointprotector/con
 4. Fill in all required fields to define your authentication resource(s) (e.g., ADFS), then click **Save**.  
    ![Defining authentication resource in DPI allowlist](../0-images/ka0Qk000000Eb4X_0EMQk00000CAOIH.png)
 
-   :::note
-   Use `*` as a wildcard to match subdomains or partial matches — for example, `*.yourcompany.com` to cover an ADFS federation subdomain. The `?` character can't be used as a wildcard. You can create or import up to 100 allowlists, each with up to 50,000 web domains.
-   :::
+    > **NOTE:** Use `*` as a wildcard to match subdomains or partial matches — for example, `*.yourcompany.com` to cover an ADFS federation subdomain. The `?` character cannot be used as a wildcard. You can create or import up to 100 allowlists, each with up to 50,000 web domains.
+
 5. Go to **Content Aware Protection** > **Content Aware Policies** and select your policy then click **Edit**.
 6. Navigate to the **Policy Allowlists** section and click the **Deep Packet Inspection** tab.
 7. Select the entry defined in step 4 and verify the accuracy of your selected policy entities.  

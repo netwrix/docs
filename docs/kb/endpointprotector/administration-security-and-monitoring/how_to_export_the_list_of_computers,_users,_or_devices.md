@@ -23,9 +23,7 @@ products:
 
 This article explains how to export the list of computers, users, or devices from the console. You can perform a manual export or schedule an export, and the exported lists are accessible from the **Exported Entities** section.
 
-:::note
-For large exports, Endpoint Protector schedules the export as a backend task to improve performance. The console reports the results when the task completes. Large exports can take significant time to complete — plan accordingly.
-:::
+> **NOTE:** For large exports, Endpoint Protector schedules the export as a backend task to improve performance. The console reports the results when the task completes. Large exports can take significant time to complete — plan accordingly.
 
 ## Instructions
 

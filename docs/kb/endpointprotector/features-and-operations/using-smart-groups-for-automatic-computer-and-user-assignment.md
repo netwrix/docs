@@ -41,9 +41,7 @@ For the full reference, see [Groups](/docs/endpointprotector/configuration/dc_mo
 1. Navigate to **System Configuration** > **System Settings** > **Smart Groups** section.
 2. Scroll to the bottom of the page and click **Save**.
 
-:::note
-Enabling Smart Groups means Computers and Users are no longer automatically assigned to the Default Group unless you create a Smart Group.
-:::
+> **NOTE:** Enabling Smart Groups means Computers and Users are no longer automatically assigned to the Default Group unless you create a Smart Group.
 
 ### Step 2: Create a Smart Group
 
@@ -73,27 +71,21 @@ Computers and Users support similar, but slightly different, sets of filterable 
 | Terminal Server | |
 | Certificate added to Keychain/store | |
 
-:::warning
-Rule values are case-sensitive. After defining your rules, click **Validate** to check the conditions — if they're built correctly, the top ten matching results are displayed.
-:::
+> **IMPORTANT:** Rule values are case-sensitive. After defining your rules, click **Validate** to check the conditions — if they are built correctly, the top ten matching results are displayed.
 
-:::note
-Once created, you can manage a Smart Group's priority relative to other Smart Groups by dragging and dropping it in the list.
-:::
+> **NOTE:** Once created, you can manage a Smart Group's priority relative to other Smart Groups by dragging and dropping it in the list.
 
 6. Click **Save**.
 
 ### Step 3: Synchronize entities to the Smart Group
 
-Smart Groups don't remove entities from regular groups to reassign them — entities are added to a Smart Group only through synchronization.
+Smart Groups do not remove entities from regular groups to reassign them — entities are added to a Smart Group only through synchronization.
 
 1. After creating the Smart Group, click **Sync** to start synchronization. Synchronization then runs automatically at a 1-minute interval.
 
-If a newly registered computer matches a Smart Group's rules, Endpoint Protector automatically assigns it to that group. If it doesn't match any rule, it's assigned to the Default Group instead, provided Default Groups are enabled.
+If a newly registered computer matches a Smart Group's rules, Endpoint Protector automatically assigns it to that group. If it does not match any rule, it is assigned to the Default Group instead, provided Default Groups are enabled.
 
-:::note
-Synchronization doesn't change settings for regular groups.
-:::
+> **NOTE:** Synchronization does not change settings for regular groups.
 
 ### Step 4: Delete a Smart Group
 
@@ -101,26 +93,24 @@ Select the group from the list and click **Delete** in the **Actions** column, o
 
 ## Limitations
 
-- Smart Groups don't display their assigned computers or users.
-- You can't manually add an entity to a Smart Group.
-- Smart Groups belong to the Default Department and don't use Departments themselves.
+- Smart Groups do not display their assigned computers or users.
+- You cannot manually add an entity to a Smart Group.
+- Smart Groups belong to the Default Department and do not use Departments themselves.
 - If you disable Smart Groups from System Settings, each Smart Group converts to a Regular Group — this preserves its settings, rights, and other configuration, but the group loses its entities, and the Default Group for Computers and Default Group for Users are removed.
 - User entities are only assigned to Smart Groups through the synchronization process, not at the moment a computer registers. This is because Endpoint Protector receives computer information at registration, but user information is relayed later through events, logs, or regular pings — and is inherently volatile, since different users can log in or out of the same computer over time.
 
 ## Default Groups
 
-Default Groups hold Computers and Users that don't match any Smart Group's rules. Default Groups are only available when Smart Groups are enabled.
+Default Groups hold Computers and Users that do not match any Smart Group's rules. Default Groups are only available when Smart Groups are enabled.
 
 1. Navigate to **System Configuration** > **System Settings** > **Smart Groups** section, enable Default Groups for Computers and Users, scroll to the bottom, and click **Save**.
 
-:::tip
-You don't need to manually create Default Groups — enabling this setting automatically creates the Default Group for Users and the Default Group for Computers.
-:::
+    > **NOTE:** You do not need to manually create Default Groups — enabling this setting automatically creates the Default Group for Users and the Default Group for Computers.
 
 2. To synchronize entities into the Default Groups, navigate to **Device Control** > **Groups**, find the group in the **List of Groups**, select **Edit** from the **Actions** column, and click **Sync**.
 
 Default Groups have the following limitations:
 
 - You can only edit a Default Group's description, not its name.
-- Default Groups can't be deleted, but they can be disabled from **System Configuration** > **System Settings** > **Smart Groups** section.
+- Default Groups cannot be deleted, but they can be disabled from **System Configuration** > **System Settings** > **Smart Groups** section.
 - Disabling Default Groups deletes them along with all their dependencies.

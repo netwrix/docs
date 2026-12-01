@@ -35,15 +35,11 @@ For the full reference, see [System Backup](/docs/endpointprotector/admin/system
 6. Confirm that you have saved the System Backup Key by selecting **Yes, I saved the System Backup Key**.
 7. The system backup (excluding logs) will be created and listed in the **List of System Backups**. You can view, download, or delete the backup as needed.
 
-:::warning
-For security purposes, Endpoint Protector doesn't store the System Backup Key. If you lose it, you can't recover it and won't be able to restore this backup.
-:::
+> **IMPORTANT:** For security purposes, Endpoint Protector does not store the System Backup Key. If you lose it, you cannot recover it and will not be able to restore this backup.
 
 ### Restore Process
 
-:::note
-Before restoring, use the Audit Log Backup feature because logs will not be retained. Download any previous system backups, as only the backup you import and restore will remain.
-:::
+> **NOTE:** Before restoring, use the Audit Log Backup feature because logs will not be retained. Download any previous system backups, as only the backup you import and restore will remain.
 
 1. On the Endpoint Protector Server, navigate to **System Maintenance** > **System Backup v2** > **System Backup Information**.
 2. Click **Import and Restore (Migrate)**.
@@ -55,9 +51,7 @@ Before restoring, use the Audit Log Backup feature because logs will not be reta
 8. If necessary, use the Audit Log Backup feature to restore logs.
 9. For eDiscovery module users: After restoring the backup, use the **re-read rights and settings for all computers** feature (**Dashboard** > **System Status** > **System Functionality**). This ensures accurate correlation between previously discovered items and actions (such as Encrypt, Decrypt, Delete, etc.) that can be performed on these files.
 
-:::info
-The Endpoint Protector Server can't process backup files larger than 200 MB. If your backup exceeds this limit, contact Netwrix Customer Support for assistance.
-:::
+> **NOTE:** The Endpoint Protector Server cannot process backup files larger than 200 MB. If your backup exceeds this limit, contact Netwrix Customer Support for assistance.
 
 By following these steps, you can successfully perform a backup and restore for Endpoint Protector, ensuring data accuracy and integrity throughout the process.
 

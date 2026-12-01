@@ -23,9 +23,7 @@ This article outlines how to create a backup of all settings, rights, policies, 
 
 For the full reference, see [System Backup](/docs/endpointprotector/admin/systemmaintenance/backup).
 
-:::note
-If you're creating this backup as part of a migration to a new appliance, review the full migration readiness checklist — including source and target appliance prerequisites — in [Migration readiness checklist (preflight validation)](/docs/endpointprotector/admin/systemmaintenance/backup#migration-readiness-checklist-preflight-validation).
-:::
+> **NOTE:** If you are creating this backup as part of a migration to a new appliance, review the full migration readiness checklist — including source and target appliance prerequisites — in [Migration readiness checklist (preflight validation)](/docs/endpointprotector/admin/systemmaintenance/backup#migration-readiness-checklist-preflight-validation).
 
 ## Instructions
 
@@ -35,13 +33,9 @@ If you're creating this backup as part of a migration to a new appliance, review
 4. After saving, a pop-up will display the backup key. Record and take note of this key because it is required for importing the backup.
 5. The backup will appear in the list and begin running. Once complete, download the backup locally for safekeeping.
 
-:::warning
-For security purposes, Endpoint Protector doesn't store the backup key. If you lose it, you can't recover it and won't be able to restore this backup.
-:::
+> **IMPORTANT:** For security purposes, Endpoint Protector does not store the backup key. If you lose it, you cannot recover it and will not be able to restore this backup.
 
-:::info
-The Endpoint Protector Server can't process backup files larger than 200 MB. If your backup exceeds this limit, contact Netwrix Customer Support for assistance.
-:::
+> **NOTE:** The Endpoint Protector Server cannot process backup files larger than 200 MB. If your backup exceeds this limit, contact Netwrix Customer Support for assistance.
 
 ## Related Links
 

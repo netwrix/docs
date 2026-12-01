@@ -23,9 +23,7 @@ This article explains how to set up a **Report Only** Content Aware Protection (
 
 For the full reference, see [Policy Configuration and Application](/docs/endpointprotector/configuration/cap_module/cappolicies).
 
-:::important
-Report Only policies generate a large volume of logs and should be used on a limited number of computers.
-:::
+> **IMPORTANT:** Report Only policies generate a large volume of logs and should be used on a limited number of computers.
 
 ## Instructions
 
@@ -55,9 +53,7 @@ Report Only policies generate a large volume of logs and should be used on a lim
 4. Click **Save** for each Report Only policy you create.
 5. After deploying agents, return to the policies and assign them to the target client systems.
 
-:::tip
-If you plan to later add a **Block & Report** policy alongside this Report Only policy for the same entity, place the Block & Report policy at a higher priority. See [Policy Processing Order](/docs/endpointprotector/configuration/cap_module/cappolicies#policy-processing-order) — Endpoint Protector evaluates policies by entity level first, then by priority within that level, regardless of the configured policy action.
-:::
+> **NOTE:** If you plan to later add a **Block & Report** policy alongside this Report Only policy for the same entity, place the Block & Report policy at a higher priority. See [Policy Processing Order](/docs/endpointprotector/configuration/cap_module/cappolicies#policy-processing-order) — Endpoint Protector evaluates policies by entity level first, then by priority within that level, regardless of the configured policy action.
 
 ## Details
 

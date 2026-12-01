@@ -27,7 +27,7 @@ This article explains the default credentials for the Endpoint Protector Reporti
    - **Username:** `root`
    - **Password:** `epp2011`
    
-   > **IMPORTANT:** Change the default username and password immediately after system setup to maintain security.
+    > **IMPORTANT:** Change the default username and password immediately after system setup to maintain security.
 
 2. To modify the credentials, navigate to **System Configuration**.
 

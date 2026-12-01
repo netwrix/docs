@@ -24,9 +24,7 @@ knowledge_article_id: kA0Qk0000001EfFKAU
 
 # How to Update Netwrix Endpoint Protector or Unify Server
 
-:::note
-Netwrix removed the Live Update feature from Endpoint Protector (EPP) starting with EPP Server version 2509. You can only apply updates through the [Offline Patch Uploader](/docs/endpointprotector/admin/systemconfiguration/systemdashboard#software-update).
-:::
+> **NOTE:** Netwrix removed the Live Update feature from Endpoint Protector (EPP) starting with EPP Server version 2509. You can only apply updates through the [Offline Patch Uploader](/docs/endpointprotector/admin/systemconfiguration/systemdashboard#software-update).
 
 ## Finding the Current Version
 

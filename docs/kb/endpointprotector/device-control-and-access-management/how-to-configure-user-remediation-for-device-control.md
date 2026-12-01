@@ -47,7 +47,7 @@ For the full reference, see [User Remediation](/docs/endpointprotector/admin/sys
 ### Create a Custom Notification
 
 1. Go to **System Parameters** > **Device Types and Notifications** > **Custom Device Control User Remediation Notifications**.
-2. Click **Create**, fill in the mandatory fields, and click **Save**. You'll select this notification in the next section when you enable the User Remediation Pop-up.
+2. Click **Create**, fill in the mandatory fields, and click **Save**. You will select this notification in the next section when you enable the User Remediation Pop-up.
 
 ### Set Device-Specific Rights and Notifications
 
@@ -56,9 +56,7 @@ For the full reference, see [User Remediation](/docs/endpointprotector/admin/sys
    - To set rights for a specific group, computer, or user, select the appropriate target.  
    Set **User Remediation** to **On** for the desired devices.
 
-   :::note
-   User Remediation only applies to devices with limited-access rights. Devices with full access permission can't use User Remediation. Built-in devices such as Webcam and Network Share don't support User Remediation at all.
-   :::
+    > **NOTE:** User Remediation only applies to devices with limited-access rights. Devices with full access permission cannot use User Remediation. Built-in devices such as Webcam and Network Share do not support User Remediation at all.
 
 2. Go to **Device Control** > **Settings**.
    - To configure global settings, select **Global Settings**.
@@ -66,8 +64,6 @@ For the full reference, see [User Remediation](/docs/endpointprotector/admin/sys
    Enable the **User Remediation Pop-up** and select the custom notification you created earlier from the **User Remediation Notification Template** dropdown list.
 3. Optional: Enable the **Enforce User Remediation Pop-up** setting. When this is enabled, end users cannot disable **User Remediation Pop-up** notifications.
 
-:::note
-If the **User Remediation Pop-up** is set to **OFF**, end users can still self-remediate from the client UI using the dedicated button.
-:::
+> **NOTE:** If the **User Remediation Pop-up** is set to **OFF**, end users can still self-remediate from the client UI using the dedicated button.
 
 

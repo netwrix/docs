@@ -53,6 +53,4 @@ For the full reference, see [Applications](/docs/endpointprotector/configuration
    ![Assigning the Applications Denylist policy to target computers](../0-images/ka0Qk000000Dzor_0EMQk00000CAgof.png)
 8. Attempt to open the WhatsApp Desktop application to confirm it is blocked.
 
-:::note
-The Applications Denylist matches on the application name and, optionally, the command-line arguments used to launch it. Using the wildcard `*` in the **Parameters** field, as in these steps, blocks the application regardless of the arguments used to launch it. The Endpoint Protector Client has limited visibility into launches from PowerShell, PowerShell ISE, and basic command-line operations on macOS and Linux — see [Applications](/docs/endpointprotector/configuration/denylistsallowlists/denylists#applications) for details.
-:::
+> **NOTE:** The Applications Denylist matches on the application name and, optionally, the command-line arguments used to launch it. Using the wildcard `*` in the **Parameters** field, as in these steps, blocks the application regardless of the arguments used to launch it. The Endpoint Protector Client has limited visibility into launches from PowerShell, PowerShell ISE, and basic command-line operations on macOS and Linux — see [Applications](/docs/endpointprotector/configuration/denylistsallowlists/denylists#applications) for details.

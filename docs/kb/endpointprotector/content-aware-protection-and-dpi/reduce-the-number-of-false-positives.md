@@ -44,13 +44,9 @@ This article explains how to reduce the number of false positives by enabling an
    - **Unrelated File Size (MB)** – The unrelated file size, in megabytes.
    - **Maximum Matches** – The value above which the rule will not be validated (recommended value is 0).
 
-:::warning
-Global Contextual Rules are superseded by per-policy Contextual Rules. If at least one Content Aware Protection or eDiscovery policy has its own individual Contextual Rule set, Endpoint Protector Clients no longer receive the Global Contextual Rules configured here for that policy. Verify whether the affected policy already has a per-policy Contextual Rule before relying on the global configuration to reduce its false positives.
-:::
+> **IMPORTANT:** Global Contextual Rules are superseded by per-policy Contextual Rules. If at least one Content Aware Protection or eDiscovery policy has its own individual Contextual Rule set, Endpoint Protector Clients no longer receive the Global Contextual Rules configured here for that policy. Verify whether the affected policy already has a per-policy Contextual Rule before relying on the global configuration to reduce its false positives.
 
-:::note
-For more information, see [Contextual Detection](/docs/endpointprotector/admin/systempar#contextual-detection) in the System Parameters documentation.
-:::
+> **NOTE:** For more information, see [Contextual Detection](/docs/endpointprotector/admin/systempar#contextual-detection) in the System Parameters documentation.
 
 ## Related Links
 

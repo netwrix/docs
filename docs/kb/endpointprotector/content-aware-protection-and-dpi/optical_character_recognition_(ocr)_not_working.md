@@ -32,8 +32,6 @@ To resolve OCR issues, follow the steps below:
 3. To check the dpi of an image on Windows, open the image in **Paint**, go to **File** > **Properties**, and review the **Resolution** field (in dpi).
 4. Make sure you are using the latest version of the Endpoint Protector client.
 
-:::note
-Starting with EPP Client 5.9.4.3 Hotfix 1, Endpoint Protector uses an improved native OCR engine with faster and more accurate detection, plus support for images embedded in PDF files (Windows and macOS) and HEIC images (macOS). If OCR results are inaccurate or slow, upgrading the client can resolve this without any additional configuration.
-:::
+    > **NOTE:** Starting with EPP Client 5.9.4.3 Hotfix 1, Endpoint Protector uses an improved native OCR engine with faster and more accurate detection, plus support for images embedded in PDF files (Windows and macOS) and HEIC images (macOS). If OCR results are inaccurate or slow, upgrading the client can resolve this without any additional configuration.
 
 5. On Windows, confirm the document's language is supported by the built-in Windows OCR engine (`Windows.Media.Ocr`), and that the corresponding OCR language pack is installed on the endpoint — OCR only recognizes languages with an installed language pack. See Microsoft's [OcrEngine.AvailableRecognizerLanguages](https://learn.microsoft.com/en-us/uwp/api/windows.media.ocr.ocrengine.availablerecognizerlanguages) reference for the current supported-language list.

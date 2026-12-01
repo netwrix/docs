@@ -36,11 +36,9 @@ This issue occurs when there are no Content Aware Policies (CAP) applied to the 
 2. In the left-side pane under **Device Control**, navigate to the **Content Aware Protection** section.  
 3. Review and configure your Content Aware Policies (CAP) so that a policy applies to the affected computer and includes the browser as an Exit Point.
 4. Confirm the EPP Client installed correctly on the endpoint. See [Install the EPP Client](/docs/endpointprotector/install/eppclient/installeppclient) — on macOS, Deep Packet Inspection also requires the EPP Client to have **Full Disk Access** granted under **System Preferences** > **Security & Privacy** > **Privacy**.
-5. Visit a website in the affected browser. Endpoint Protector generates the DPI certificate the first time a monitored browser visits a site and caches it for later visits, so the certificate won't appear until a monitored transfer actually occurs.
+5. Visit a website in the affected browser. Endpoint Protector generates the DPI certificate the first time a monitored browser visits a site and caches it for later visits, so the certificate will not appear until a monitored transfer actually occurs.
 
-:::note
-The DPI certificate deploys automatically and transparently on Windows. On macOS and Linux, it requires manual installation. See [Deep Packet Inspection Certificate](/docs/endpointprotector/configuration/cap_module/deeppacket#deep-packet-inspection-certificate) for the OS-specific installation steps and the certificate status matrix used to diagnose availability and trust issues.
-:::
+> **NOTE:** The DPI certificate deploys automatically and transparently on Windows. On macOS and Linux, it requires manual installation. See [Deep Packet Inspection Certificate](/docs/endpointprotector/configuration/cap_module/deeppacket#deep-packet-inspection-certificate) for the OS-specific installation steps and the certificate status matrix used to diagnose availability and trust issues.
 
 For detailed information and step-by-step instructions on configuring Content Aware Policies (CAP), refer to the following documentation:
 

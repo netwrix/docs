@@ -56,13 +56,9 @@ For the full Deep Packet Inspection reference, including Text Inspection, DPI Ap
 
 ![Deep Packet Inspection Applications list with Enable DPI action](../0-images/ka0Qk000000DzDl_0EMQk00000BuWGb.png)
 
-:::note
-You must enable DPI for each application on every operating system where the EPP Client is installed (Windows, macOS, Linux).
-:::
+> **NOTE:** You must enable DPI for each application on every operating system where the EPP Client is installed (Windows, macOS, Linux).
 
-:::warning
-In blocking mode, platforms such as **Slack** and **Google Chat** might generate Instant Messaging events multiple times. This is expected behavior — it results from these tools' retry mechanisms when a message is blocked, and Endpoint Protector blocks each retry attempt for enhanced security.
-:::
+> **IMPORTANT:** In blocking mode, platforms such as **Slack** and **Google Chat** might generate Instant Messaging events multiple times. This is expected behavior — it results from these tools' retry mechanisms when a message is blocked, and Endpoint Protector blocks each retry attempt for enhanced security.
 
 ### Configure Content Aware Policies for Instant Messaging Applications
 
@@ -73,6 +69,4 @@ In blocking mode, platforms such as **Slack** and **Google Chat** might generate
 
 ![Content Aware Policies configuration with instant messaging apps selected](../0-images/ka0Qk000000DzDl_0EMQk00000BuWID.png)
 
-:::tip
-For comprehensive visibility into **Teams over web** in Microsoft Edge, also enable **Edge** under **Policy Exit Points** > **Applications** > **Web Browser** in the Content Aware Policy.
-:::
+> **NOTE:** For comprehensive visibility into **Teams over web** in Microsoft Edge, also enable **Edge** under **Policy Exit Points** > **Applications** > **Web Browser** in the Content Aware Policy.
