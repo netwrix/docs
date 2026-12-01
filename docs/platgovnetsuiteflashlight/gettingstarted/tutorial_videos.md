@@ -6,8 +6,8 @@ sidebar_position: 70
 
 # How To Videos
 
-These videos show how to use Flashlight to document, troubleshoot, and analyze your NetSuite
-account.
+We have a series of videos to help you learn to use Flashlight to get the most out of your account
+documentation.
 
 How to: [Troubleshoot NetSuite](#troubleshoot-netsuite)
 

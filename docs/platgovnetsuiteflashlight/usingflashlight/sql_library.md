@@ -6,8 +6,8 @@ sidebar_position: 40
 
 # Using the Strongpoint SQL Library
 
-Use the SQL Library to locate formulas used across the Saved Searches in
-your account. For example, locate a formula to reuse it in another search.
+The SQL Library is a powerful tool to help you locate formulas used across the Saved Searches in
+your account. An example is to locate a formula to reuse it in another search.
 
 To access the SQL Library:
 

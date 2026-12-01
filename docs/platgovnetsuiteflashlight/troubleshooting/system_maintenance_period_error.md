@@ -11,7 +11,7 @@ maintenance mode, which blocks the display of all HTML content. If your web site
 maintenance, you can resume using Flashlight once your maintenance is complete and your web site is
 online again.
 
-In most cases, if you aren't using NetSuite web sites there is no impact on your system so you can
+In most cases, if you are not using NetSuite web sites there is no impact on your system so you can
 do the following:
 
 1. Open **Setup** > **Site Builder** > **Set Up Website**

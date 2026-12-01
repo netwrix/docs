@@ -6,8 +6,9 @@ sidebar_position: 60
 
 # Dashboard
 
-Flashlight includes a dashboard with key tools and reports for managing your account and taking
-action on problem areas as required.
+Flashlight comes with a comprehensive dashboard with everything to manage your account at your
+fingertips. The dashboard provides key tools and reports to enable you to take full control of your
+account and action problematic areas as required.
 
 These are the Dashboard portlets:
 
@@ -23,15 +24,15 @@ These are the Dashboard portlets:
 ## Spider Status
 
 Displays the current status of the Spider (Not Started, In Progress, Completed) and the number of
-days since the spider was last run. Run the Spider every week so your account documentation is
-up-to-date.
+days since the spider was last run. It is recommended to run the Spider every week so your account
+documentation is up-to-date.
 
 ![Spider Status](/images/platgovnetsuiteflashlight/getting_started/spider_status.webp)
 
 ## Reminders
 
 Reminders are key system warnings and metrics that Flashlight has detected in your account over the
-last week since the Spider was run last run. You can click each metric to drill-into the details
+last week since the Spider was run last run. You can click on each metric to drill-into the details
 and take corrective action where needed.
 
 ![Reminders](/images/platgovnetsuiteflashlight/getting_started/reminders_800x88.webp)
@@ -45,7 +46,7 @@ last run.
   on your account.
 - **Customizations Updated**: Summarizes the customizations that have been modified recently. As you
   tailor your account to meet the business needs of your organization it is very common to generate
-  hundreds of changes to Fields, Automations, or Records. This tool helps keep track of the changes
+  hundreds of changes to Fields, Automations or Records. This tool helps keep track of the changes
   to your customizations.
 
 ### Reminders with Red Highlight
@@ -54,9 +55,10 @@ Reminders highlighted in red represent a potential security or stability problem
 which should be reviewed.
 
 - **Deleted Customizations this Week**: Summarizes Customizations that have been recently deleted
-  from the system. With this reminder, you can spot undesired removals and resolve them quickly.
-- **Script Errors from Yesterday**: Summarizes script errors that occurred in the past day, so you
-  can resolve any operational risks associated with these errors.
+  from the system. This enables you to easily spot undesired removals and resolve them quickly.
+- **Script Errors from Yesterday**: Summarizes script errors that occurred in the past day, enabling
+  you to take immediate action to resolve any potential operational risks associated with these
+  errors.
 - **New Critical API Risks**: Summarizes the Scripts and Workflows that can potentially risk sending
   your organization's data to an external system or entity. This includes Scripts and Workflows that
   use the email API, HTTP requests or REST connections.
@@ -65,42 +67,42 @@ which should be reviewed.
   to delete company data.
 - **Undelivered Email Errors**: Summarizes Script errors from the NetSuite logs associated with
   email failures.
-- **New Employee Permission Changes**: Summarizes changes to Employee permissions, so you can see who
-  has granted access to the account.
+- **New Employee Permission Changes**: Summarizes changes to Employee permissions, ensuring you have
+  full visibility into who has granted access to the account.
 - **Critical Permission Changes**: Summarizes changes to permissions that allow employees to modify
   Business Processes, Workflows, and Scripts. Critical permissions are defined as the ability to
-  create, modify, or delete customizations and critical configuration within the account such as the
+  create, modify or delete customizations and critical configuration within the account such as the
   listed before.
 - **Deleted Records**: Summarizes all records that have been deleted from the system.
 
 ### Reminders with Yellow Highlight
 
-Reminders highlighted in yellow represent areas of the account that don't adhere to NetSuite best
-practices. Review these reports regularly and take corrective action so that your customizations
-align with NetSuite best practices.
+Reminders highlighted in yellow represent areas of the account that do not adhere to NetSuite best
+practices. It is recommended to regularly review these reports and take corrective action so that
+your customizations are aligned with NetSuite best practices.
 
 - **New Public Saved Searches used in Scripts**: Summarizes Saved Searches that are actively used by
   one or more Scripts. This tools help you understand new searches that can be seen and potentially
   edited by anyone in the organization and shouldn’t be modified without proper review from IT.
 - **New Customizations with Poor Script IDs**: Summarizes recently created customizations with
-  default Script IDs. These are customizations that don't follow NetSuite best practices and can
+  default Script IDs. These are customizations that do not follow NetSuite best practices and can
   impact the maintainability of the customizations in your account. This can be a problem when you
   move dependent customizations (for example, a field referenced by script) between your
   environments because referenced Script IDs may not match across the accounts.
-- **New Customizations with Missing Descriptions**: Summarizes customizations that don't have any
+- **New Customizations with Missing Descriptions**: Summarizes customizations that do not have any
   associated Description text
-- **New Customizations with Missing Help**: Summarizes customizations that don't have any
+- **New Customizations with Missing Help**: Summarizes customizations that do not have any
   associated Help text.
-- **New Customizations with Missing Active Owners**: Summarizes customizations that don't have
+- **New Customizations with Missing Active Owners**: Summarizes customizations that do not have
   active employees as the Owner. This happens when an employee departs from your organization. It is
   a standard best practice to reassign an active employee to these records.
 
 ### Reminders with No Highlight
 
-Informational reminders don't have any highlighted color. Flashlight provides these reminders for
+Informational reminders do not have any highlighted color. Flashlight provides these reminders for
 added visibility into your account.
 
-- **​New Scripts**: Summarizes new Scripts that have been created. Use this tool
+- **​New Scripts**: Summarizes new Scripts that have been created. This is a powerful tool to use
   when there are script conflicts, as it helps your developers understand newly introduced scripts
   that are potentially interfering with existing scripts.
 - **New Customizations used by Workflows**: Summarizes new customizations that are actively used by
@@ -113,13 +115,13 @@ added visibility into your account.
   account from a different IP address. This mitigates the risk of your account being unintentionally
   shared with others or hacked.
 - **New Workflows**: Summarizes new Workflows that have been created in your account. It is very
-  common to have several Workflows associated with a single record. Use this tool
+  common to have several Workflows associated with a single record. This is a powerful tool to use
   when there are workflow conflicts or bugs in your system due to newly introduced Workflows. This
   helps developers understand the newly introduced workflows that are potentially interfering with
   other customizations in the account.
 - **New Customizations Used by Scripts**: Summarizes new critical customizations that are used by
   automations, such as getting/setting field values, creating/modifying records, and reading
-  searches. This report displays all new scripted Records.
+  searches. All new scripted Records are displayed in this report.
 - **New Public Saved Searches**: Summarizes new Saved Searches that are publicly available in your
   account
 - **New Transactions Saved Searches**: Summarizes new Saved Searches that query the Transactions
@@ -130,7 +132,7 @@ added visibility into your account.
   access but have not logged in.
 
 :::note
-If a reminder from the list doesn't have any detected records, it doesn't appear on the
+If a reminder from the list does not have any detected records, it does not appear on the
 dashboard.
 :::
 
@@ -150,9 +152,9 @@ segments in the chart for additional details.
 
 This chart summarizes the newly created customizations by Object Type. Hover over each segment in
 the chart to understand how many customizations have been created for the selected Object Type. This
-doesn't include customizations from Saved Searches and Reports. Click a segment in the chart to
+does not include customizations from Saved Searches and Reports. Click on a segment in the chart to
 drill into the details and see the list of specific customizations for the selected Object Type.
-Use this chart to understand what customizations have been created over a given time period.
+This allows you to easily understand what customizations have been created over a given time period.
 
 ![New Customizations by Type](/images/platgovnetsuiteflashlight/getting_started/new_customizations_by_type.webp)
 
@@ -160,8 +162,8 @@ Use this chart to understand what customizations have been created over a given 
 
 This chart summarizes the newly created Saved Searches and Reports by Object Type. Hover over each
 segment in the chart to understand how many Saved Searches and Reports have been created for the
-selected Object Type. Click a segment in the chart to drill into the details and see the list of
-specific customizations for the selected Object Type. Use this chart to understand what
+selected Object Type. Click on a segment in the chart to drill into the details and see the list of
+specific customizations for the selected Object Type. This allows you to easily understand what
 Saved Searches and Reports have been created over a given time period.
 
 ![New Searches and Reports by Type](/images/platgovnetsuiteflashlight/getting_started/new_searches_by_type.webp)
@@ -170,24 +172,24 @@ Saved Searches and Reports have been created over a given time period.
 
 This chart summarizes the newly created customizations by Object Type. Hover over each segment in
 the chart to understand how many customizations have been created for the selected Object Type. This
-doesn't include customizations from Saved Searches and Reports. Click a segment in the chart to
+does not include customizations from Saved Searches and Reports. Click on a segment in the chart to
 drill into the details and see the list of specific customizations for the selected Object Type.
-Use this chart to understand what customizations have been created over a given time period.
+This allows you to easily understand what customizations have been created over a given time period.
 
 ![Customizations Updated by Type](/images/platgovnetsuiteflashlight/getting_started/customizations_updated_by_type.webp)
 
 ## Key Tools
 
-Links to Flashlight tools for working with your documentation.
+Links to useful Flashlight tools to give you more value out of your documentation.
 
 ![Key Tools](/images/platgovnetsuiteflashlight/getting_started/key_tools.webp)
 
 - **ERD**: Explore your customizations with Flashlight’s visual ERD and understand how
   customizations relate to each other.
-- **Customization Impact Search**: Understand how changes to other customizations affect your
-  customizations.
-- **Standard Field Impact Search**: Understand how changes to standard NetSuite fields affect your
-  customizations.
+- **Customization Impact Search**: Understand how your customizations are impacted by changes to
+  other customizations.
+- **Standard Field Impact Search**: Understand how your customizations are impacted by changes to
+  standard NetSuite fields.
 - **SQL Library**: Locate formulas used across the Saved Searches in your account.
 
 ## ERD Generator
@@ -224,7 +226,7 @@ sending your organization's data to an external system or entity. This includes 
 that use the email API, HTTP requests or REST connections.
 
 **Customizations with Poor Script IDs**: Displays the total number of customizations with default
-Script IDs. These are customizations that don't follow NetSuite best practices and can impact the
+Script IDs. These are customizations that do not follow NetSuite best practices and can impact the
 maintainability of the customizations in your account. This can also be a problem when you move
 dependent customizations (eg. fields referenced by script) between your environments because
 referenced Script IDs may not match across the accounts.
@@ -234,7 +236,7 @@ associated Description text
 
 **Customizations Updated**: Displays the total number of modified customizations. As you tailor your
 account to meet the business needs of your organization it is very common to generate hundreds of
-changes to Fields, Automations, or Records. This tool helps keep track of the changes to your
+changes to Fields, Automations or Records. This tool helps keep track of the changes to your
 customizations.
 
 **Total Dependencies**: Displays the total number of customizations used by other customizations in
@@ -262,10 +264,10 @@ employee.
 
 ### Users Summary
 
-The Users Summary section summarizes key metrics related to your Employees. In addition to
-documentation, Flashlight provides key information needed to manage your employee roles and
-permissions, so you can evaluate security-related risks to your organization. It contains the
-following metrics:
+The Users Summary section summarizes key metrics related to your Employees. Flashlight is not just a
+solution for Documentation, it also provides key information needed to manage your employee roles
+and permissions, thereby enabling you to evaluating security-related risks to your organization. It
+contains the following metrics:
 
 **Employees with Standard Operational Roles**: Displays the total number of Employees with standard
 operational roles. When new users are onboarded into NetSuite they can be automatically assigned
@@ -281,11 +283,11 @@ with others or hacked.
 account but they have not logged in.
 
 **Employee Permission Changes**: Displays the total number of changes to Employee permissions,
-so you can see who has granted access to the account.
+ensuring you have full visibility into who has granted access to the account.
 
 **Critical Permission Changes**: Displays the total number of changes to permissions that allow
 employees to modify Business Processes, Workflows, and Scripts. Critical permissions are defined as
-the ability to create, modify, or delete customizations and critical configuration within the account
+the ability to create, modify or delete customizations and critical configuration within the account
 such as the listed before.
 
 ## Search Form
