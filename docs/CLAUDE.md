@@ -68,7 +68,7 @@ The four core qualities:
 
 ### Vale
 
-Vale enforces 43 Netwrix-specific rules in `.vale/styles/Netwrix/` covering word choice, punctuation, formatting, and common writing issues. Vale runs before the PR: the pre-commit hook blocks a commit while Vale flags a new page, or the lines you changed on an existing page. CI (`vale-autofix.yml`) lints again on the PR as a backstop, but fix findings before you push. Vale must be installed. Vale and Dale skip bold text (UI labels) and double-quoted text (verbatim product messages), so write each label exactly as the product shows it, in bold, and never reword either to clear a finding. If a UI label is flagged because it isn't bold, bold it. For exact product text that is neither, wrap the line in `<!-- vale Netwrix.<Rule> = NO -->` and `<!-- vale Netwrix.<Rule> = YES -->` for that one rule. Preview issues with:
+Vale enforces 43 Netwrix-specific rules in `.vale/styles/Netwrix/` covering word choice, punctuation, formatting, and common writing issues. Vale runs before the PR: the pre-commit hook blocks a commit while Vale flags a new page, or the lines you changed on an existing page. CI (`vale-autofix.yml`) lints again on the PR as a backstop, but only on the lines the PR added or edited (a new page counts whole), and fix findings before you push. Vale must be installed. Vale and Dale skip bold text (UI labels) and double-quoted text (verbatim product messages), so write each label exactly as the product shows it, in bold, and never reword either to clear a finding. If a UI label is flagged because it isn't bold, bold it. For exact product text that is neither, wrap the line in `<!-- vale Netwrix.<Rule> = NO -->` and `<!-- vale Netwrix.<Rule> = YES -->` for that one rule. Preview issues with:
 
 ```bash
 vale <file>
@@ -94,7 +94,7 @@ Run Dale locally with `/dale <file>`.
 
 ### Pre-PR style check (local, required)
 
-Every docs contribution is linted before it reaches a PR: Vale, Dale, and a check for signs of AI writing. It runs on your machine; if a change skips it, `vale-autofix.yml` still runs Vale and Dale on the PR. Run it on a page with `npm run quality:check -- --file <path>`. The hook is installed by `npm install`. Skipping it on purpose (`git commit --no-verify`) is allowed.
+Every docs contribution is linted before it reaches a PR: Vale, Dale, and a check for signs of AI writing. It runs on your machine; if a change skips it, `vale-autofix.yml` still runs Vale and Dale on the PR. It checks and fixes only the lines the PR added or edited, so a one-line edit never rewrites the rest of the page. If a fix would touch any other line, the workflow puts that file back as you wrote it and says so in its comment. Run it on a page with `npm run quality:check -- --file <path>`. The hook is installed by `npm install`. Skipping it on purpose (`git commit --no-verify`) is allowed.
 
 - **Scope:** a new page is checked whole. An existing page is checked only on the lines the change adds or rewrites; text it already had is never flagged. A page git detects as a copy or rename (50% or more similar) counts as existing, so cloning a version directory only checks what differs. `docs/kb/` is out of scope.
 - **Vale:** the repo's Vale rules, from the page text (so the staged version is checked). Vale must be installed, or the commit is blocked with install steps. The Stop hook runs without that requirement.
