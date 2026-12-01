@@ -40,5 +40,5 @@ This limitation applies specifically to uncontrolled, end-user-installed browser
 :::
 
 :::tip
-If third-party software (including certain VPN or firewall clients) has trouble handling or blocking traffic redirected to Endpoint Protector's local proxy, switching from Regular DPI to **Stealthy DPI** on Windows can resolve some of these conflicts. See [Stealthy DPI vs. regular DPI](/docs/endpointprotector/configuration/cap_module/deeppacket#stealthy-dpi-vs-regular-dpi) for the comparison. This doesn't extend DPI support to unmanaged, end-user browser VPN add-ons.
+If third-party software (including certain VPN or firewall clients) has trouble handling or blocking traffic redirected to Endpoint Protector's local proxy, switching from Regular DPI to **Stealthy DPI** on Windows can resolve some of these conflicts. See [Stealthy DPI vs. regular DPI](/docs/endpointprotector/configuration/cap_module/deeppacket#stealthy-dpi-vs-regular-dpi) for the comparison. This does not extend DPI support to unmanaged, end-user browser VPN add-ons.
 :::

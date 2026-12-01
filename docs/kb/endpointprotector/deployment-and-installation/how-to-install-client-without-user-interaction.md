@@ -24,7 +24,7 @@ knowledge_article_id: kA0Qk0000002Ay3KAE
 # How to Install Client Without User Interaction
 
 ## Question
-Can you install the Netwrix Endpoint Protector client, without user interaction?
+Can you install the Netwrix Endpoint Protector client without user interaction?
 
 ## Answer
 Yes, you can install the Netwrix Endpoint Protector client via the command line interface with administrative privileges. This method installs the client without user interaction and does not require a system restart.

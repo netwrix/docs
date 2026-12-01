@@ -58,7 +58,7 @@ The URL allowlist is used to allow uploads to specific websites.
 2. Click **Add** to create a list of URLs to allow uploads. Set a name and description for the list, add the URLs, and click **Save**.
 
 :::note
-You can use `*` as a wildcard to match anything before or after the domain. For example, `*example*` allows uploads to any website with "example" in the URL. The `?` character can't be used as a wildcard. You can create or import up to 100 allowlists, each with up to 50,000 web domains. See [Deep Packet Inspection](/docs/endpointprotector/configuration/denylistsallowlists/allowlists#deep-packet-inspection) for the full reference, including a wildcard matching examples table.
+You can use `*` as a wildcard to match anything before or after the domain. For example, `*example*` allows uploads to any website with "example" in the URL. The `?` character cannot be used as a wildcard. You can create or import up to 100 allowlists, each with up to 50,000 web domains. See [Deep Packet Inspection](/docs/endpointprotector/configuration/denylistsallowlists/allowlists#deep-packet-inspection) for the full reference, including a wildcard matching examples table.
 :::
 
 :::tip

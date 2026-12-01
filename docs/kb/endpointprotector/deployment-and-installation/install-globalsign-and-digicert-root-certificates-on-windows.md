@@ -34,7 +34,7 @@ This article explains how to install GlobalSign and DigiCert root certificates o
 Installing the correct root certificates ensures that Windows recognizes the digital signatures used by Netwrix Endpoint Protector components.
 
 :::note
-This same underlying issue — Windows 11 requiring the full DigiCert certificate chain to trust Netwrix-signed binaries — can also surface **after** installation as a policy synchronization failure, especially in air-gapped or offline environments where Windows can't automatically fetch missing chain certificates. If the EPP Client installs successfully but later shows **"Policies update failed!"** on Windows 11, see [Policies Update Fails on Windows 11 EPP Client (Code Signature Verification Error)](/docs/endpointprotector/migrationprocedure/troubleshooting#policies-update-fails-on-windows-11-epp-client-code-signature-verification-error) for the full certificate chain (including intermediate and timestamping certificates) and thumbprints to import.
+This same underlying issue — Windows 11 requiring the full DigiCert certificate chain to trust Netwrix-signed binaries — can also surface **after** installation as a policy synchronization failure, especially in air-gapped or offline environments where Windows cannot automatically fetch missing chain certificates. If the EPP Client installs successfully but later shows **"Policies update failed!"** on Windows 11, see [Policies Update Fails on Windows 11 EPP Client (Code Signature Verification Error)](/docs/endpointprotector/migrationprocedure/troubleshooting#policies-update-fails-on-windows-11-epp-client-code-signature-verification-error) for the full certificate chain (including intermediate and timestamping certificates) and thumbprints to import.
 :::
 
 ## Instructions
