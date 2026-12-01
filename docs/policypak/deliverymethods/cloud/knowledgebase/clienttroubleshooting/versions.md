@@ -1,6 +1,6 @@
 ---
 title: "The Incorrect (non-matching) version of PPPUPDATE is installed on a PPC endpoint"
-description: "The Incorrect (non-matching) version of PPPUPDATE is installed on a PPC endpoint"
+description: "Fix a PPUPDATE version that doesn't match the installed PolicyPak CSE on a Netwrix PolicyPak Cloud endpoint by repairing or reinstalling the CSE."
 sidebar_position: 190
 ---
 

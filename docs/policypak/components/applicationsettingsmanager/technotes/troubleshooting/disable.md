@@ -1,6 +1,6 @@
 ---
 title: "How do I turn AppLock off or on based upon the CSE version I'm using?"
-description: "How do I turn AppLock off or on based upon the CSE version I'm using?"
+description: "Learn how to turn PolicyPak AppLock off or on for Win32 applications, depending on your CSE version, using the ADMX setting that was renamed in newer versions."
 sidebar_position: 160
 ---
 

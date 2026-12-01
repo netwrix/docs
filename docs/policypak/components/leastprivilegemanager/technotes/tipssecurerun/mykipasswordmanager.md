@@ -1,6 +1,6 @@
 ---
 title: "How to install and run MYKI Password Manager as regular user when SecureRun is enabled"
-description: "How to install and run MYKI Password Manager as regular user when SecureRun is enabled"
+description: "Learn how to install and run MYKI Password Manager as a standard user with SecureRun enabled, using Least Privilege Manager elevation or Allow and log rules."
 sidebar_position: 60
 ---
 

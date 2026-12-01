@@ -1,6 +1,6 @@
 ---
 title: "How can I uninstall the Least Privilege Manager client for MacOS?"
-description: "How can I uninstall the Least Privilege Manager client for MacOS?"
+description: "Learn how to uninstall the Least Privilege Manager client for Mac by running the sudo policypak uninstall command in Terminal as an administrator."
 sidebar_position: 30
 ---
 

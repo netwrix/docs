@@ -1,6 +1,6 @@
 ---
 title: "How can I make applications install sequentially / in order (and how does it work?)"
-description: "How can I make applications install sequentially / in order (and how does it work?)"
+description: "Make Netwrix PolicyPak Remote Work Delivery Manager install applications in order by using a Collection with Process policies sequentially selected."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPakSolution Methods: Group Policy, MDM, UEM Tools, and PolicyPak Cloud compared"
-description: "PolicyPakSolution Methods: Group Policy, MDM, UEM Tools, and PolicyPak Cloud compared"
+description: "Compare PolicyPak methods for Group Policy, MDM, UEM tools like SCCM, and PolicyPak Cloud, and learn which one fits your machines and editions."
 sidebar_position: 20
 ---
 

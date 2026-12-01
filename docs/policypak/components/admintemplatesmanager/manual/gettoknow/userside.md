@@ -1,6 +1,6 @@
 ---
 title: "Adding a Policy on the User Side"
-description: "Adding a Policy on the User Side"
+description: "Learn how to add a PolicyPak Admin Template policy setting on the User side, search Microsoft policy settings, and use Central Storage or local ADMX files."
 sidebar_position: 10
 ---
 

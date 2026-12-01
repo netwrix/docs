@@ -1,6 +1,6 @@
 ---
 title: "My PolicyPak Cloud Client or Client Side Extension isn't completing the installation; How do I fix it?"
-description: "My PolicyPak Cloud Client or Client Side Extension isn't completing the installation; How do I fix it?"
+description: "Fix a PolicyPak Cloud Client or Client Side Extension install or update that won't finish by deleting the corrupted MSI so it downloads again."
 sidebar_position: 220
 ---
 

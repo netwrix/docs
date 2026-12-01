@@ -1,6 +1,6 @@
 ---
 title: "Knowledge Base"
-description: "Knowledge Base"
+description: "Browse PolicyPak Java Enterprise Rules Manager Knowledge Base articles on Java prompts, wildcards with IP addresses, URL evaluation, and Java versions."
 sidebar_position: 10
 pagination_prev: null
 pagination_next: null

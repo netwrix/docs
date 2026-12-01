@@ -1,6 +1,6 @@
 ---
 title: "Overcome UAC prompts for Active X controls"
-description: "Overcome UAC prompts for Active X controls"
+description: "See how Netwrix PolicyPak installs ActiveX controls with rules for standard users who can't install them in IE, without UAC prompts."
 sidebar_position: 90
 ---
 # Overcome UAC prompts for Active X controls

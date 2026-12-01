@@ -1,6 +1,6 @@
 ---
 title: "How to create a DC for editing purposes"
-description: "How to create a DC for editing purposes"
+description: "Watch how to set up a DC to build GPOs, export them as XML, and upload them to Netwrix PolicyPak Cloud or your MDM provider."
 sidebar_position: 20
 ---
 # How to create a DC for editing purposes

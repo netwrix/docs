@@ -1,6 +1,6 @@
 ---
 title: "Browser Router now supports Chrome on Non-Domain Joined machines"
-description: "Browser Router now supports Chrome on Non-Domain Joined machines"
+description: "Learn how to enable Chrome to route to other browsers like Firefox on non-domain joined machines using Netwrix PolicyPak Cloud and Browser Router."
 sidebar_position: 20
 ---
 # Browser Router now supports Chrome on Non-Domain Joined machines

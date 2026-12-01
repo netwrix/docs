@@ -1,6 +1,6 @@
 ---
 title: "Knowledge Base"
-description: "Knowledge Base"
+description: "Browse PolicyPak Group Policy Knowledge Base articles on troubleshooting Item Level Targeting, finding a GPO name in a PP Log file, and tips and FAQs."
 sidebar_position: 10
 pagination_prev: null
 pagination_next: null

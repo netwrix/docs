@@ -1,6 +1,6 @@
 ---
 title: "Why doesn't Least Privilege Manager work Windows 7 + SHA256 signed.JS and .VBS files ?"
-description: "Why doesn't Least Privilege Manager work Windows 7 + SHA256 signed.JS and .VBS files ?"
+description: "Learn why PolicyPak Least Privilege Manager can't use a signature rule type with SHA256 signed .JS and .VBS files on Windows 7, and what works."
 sidebar_position: 30
 ---
 

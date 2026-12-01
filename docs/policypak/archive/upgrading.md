@@ -1,6 +1,6 @@
 ---
 title: "Upgrading the CSE using GPSI"
-description: "Upgrading the CSE using GPSI"
+description: "Upgrade Netwrix PolicyPak CSE on all client computers at the same time using the built-in Group Policy software distribution mechanism."
 sidebar_position: 40
 ---
 

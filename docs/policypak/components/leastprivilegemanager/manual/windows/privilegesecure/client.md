@@ -1,6 +1,6 @@
 ---
 title: "Getting Started: Client"
-description: "Getting Started: Client"
+description: "Choose which Netwrix PolicyPak CSE to install on an endpoint, from the Netwrix Privilege Secure or PolicyPak download, plus licensing."
 sidebar_position: 20
 ---
 

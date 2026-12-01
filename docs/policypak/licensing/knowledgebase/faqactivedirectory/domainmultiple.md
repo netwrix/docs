@@ -1,6 +1,6 @@
 ---
 title: "I have multiple domains. How is that licensed?"
-description: "I have multiple domains. How is that licensed?"
+description: "Learn how PolicyPak licensing works with multiple domains: run the Licensing Tool per domain, add the counts, and send a License Request Key for each."
 sidebar_position: 70
 ---
 

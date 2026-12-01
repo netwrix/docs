@@ -1,6 +1,6 @@
 ---
 title: "How can I use Group Policy Compliance Reporter with multiple domains?"
-description: "How can I use Group Policy Compliance Reporter with multiple domains?"
+description: "Set up Group Policy Compliance Reporter in your primary domain, then connect additional domains by copying the GPO and creating a matching AD group."
 sidebar_position: 10
 ---
 

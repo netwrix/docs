@@ -1,6 +1,6 @@
 ---
 title: "Configuration Data in Program Files"
-description: "Configuration Data in Program Files"
+description: "Learn why Netwrix PolicyPak DesignStudio warns about configuration data in Program Files and where standard users' data is stored."
 sidebar_position: 10
 ---
 

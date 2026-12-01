@@ -1,6 +1,6 @@
 ---
 title: "How has PolicyPak Evolved over the years?"
-description: "How has PolicyPak Evolved over the years?"
+description: "Browse a year-by-year list of Netwrix PolicyPak new components, features, and milestones, from before 2017 through 2024, to see how the product has evolved."
 sidebar_position: 30
 ---
 

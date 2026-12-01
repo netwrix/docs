@@ -1,6 +1,6 @@
 ---
 title: "How can I find the name of a GPO located within a PP Log file?"
-description: "How can I find the name of a GPO located within a PP Log file?"
+description: "Learn how to use PowerShell to convert a GPO GUID found in a PP Log file back to a GPO name with the Get-GPO command in PolicyPak."
 sidebar_position: 10
 ---
 

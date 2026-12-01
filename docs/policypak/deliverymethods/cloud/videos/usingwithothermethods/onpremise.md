@@ -1,6 +1,6 @@
 ---
 title: "PolicyPakCloud and PolicyPak OnPremise – Together using PPCloud Licenses"
-description: "PolicyPakCloud and PolicyPak OnPremise – Together using PPCloud Licenses"
+description: "Watch a demo of using Netwrix PolicyPak Cloud licenses on on-premise machines, with company groups for OnPrem Machines and Roaming Machines."
 sidebar_position: 20
 ---
 # PolicyPakCloud and PolicyPak OnPremise – Together using PPCloud Licenses

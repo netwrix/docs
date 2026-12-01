@@ -1,6 +1,6 @@
 ---
 title: "XML Data Files from PolicyPak Scripts Manager"
-description: "XML Data Files from PolicyPak Scripts Manager"
+description: "Learn how to export a single PolicyPak Scripts Manager entry or a whole collection as an XML data file by right-clicking in Computer Configuration."
 sidebar_position: 110
 ---
 

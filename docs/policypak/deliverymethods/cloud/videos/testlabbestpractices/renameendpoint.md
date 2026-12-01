@@ -1,6 +1,6 @@
 ---
 title: "Testing and Troubleshooting By Renaming an endpoint Computer"
-description: "Testing and Troubleshooting By Renaming an endpoint Computer"
+description: "PolicyPak: rename an endpoint with computer in its name to bypass licensing issues, test Cloud or MDM policies, or set up a home test lab."
 sidebar_position: 30
 ---
 # Testing and Troubleshooting By Renaming an endpoint Computer

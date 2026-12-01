@@ -1,6 +1,6 @@
 ---
 title: "Prevent a Remote Desktop Connection Drop During GP Update"
-description: "Prevent a Remote Desktop Connection Drop During GP Update"
+description: "Watch Jeremy Moskowitz of PolicyPak show how to prevent a disconnect during gpupdate /force with the fDenyTSConnections registry setting."
 sidebar_position: 50
 ---
 # Prevent a Remote Desktop Connection Drop During GP Update

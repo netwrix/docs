@@ -1,6 +1,6 @@
 ---
 title: "How to quickly disable Java, everywhere (in an emergency)"
-description: "How to quickly disable Java, everywhere (in an emergency)"
+description: "Watch how PolicyPak disables Java on all machines in your domain during an emergency, using Group Policy and a preconfigured Pak, with Java 1.6 and 1.7."
 sidebar_position: 10
 ---
 # How to quickly disable Java, everywhere (in an emergency)

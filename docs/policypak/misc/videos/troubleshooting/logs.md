@@ -1,6 +1,6 @@
 ---
 title: "Gathering and Uploading Logs"
-description: "Gathering and Uploading Logs"
+description: "Watch the video to gather logs for Netwrix PolicyPak issues so support can troubleshoot quickly, including steps for versions before PolicyPak v25.4."
 sidebar_position: 20
 ---
 

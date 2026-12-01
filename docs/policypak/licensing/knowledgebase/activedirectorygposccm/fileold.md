@@ -1,6 +1,6 @@
 ---
 title: "I just installed new license files / new GPOs. Should I keep or delete the old license files / GPOs?"
-description: "I just installed new license files / new GPOs. Should I keep or delete the old license files / GPOs?"
+description: "Learn whether to keep or delete old PolicyPak license GPOs after installing new ones, and choose between one GPO per component license or a single GPO."
 sidebar_position: 40
 ---
 

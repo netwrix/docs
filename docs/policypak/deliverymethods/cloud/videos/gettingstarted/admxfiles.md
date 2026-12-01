@@ -1,6 +1,6 @@
 ---
 title: "PolicyPakCloud: Upload and use your own ADMX files to PolicyPak Cloud"
-description: "PolicyPakCloud: Upload and use your own ADMX files to PolicyPak Cloud"
+description: "Zip your own ADMX and ADML files, upload them to the File Box in Netwrix PolicyPak Cloud, and use them in an Administrative Template Manager policy."
 sidebar_position: 70
 ---
 # PolicyPakCloud: Upload and use your own ADMX files to PolicyPak Cloud

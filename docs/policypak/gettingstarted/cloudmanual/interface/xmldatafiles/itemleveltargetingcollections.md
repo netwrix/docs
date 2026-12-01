@@ -1,6 +1,6 @@
 ---
 title: "Item-Level Targeting and Collections"
-description: "Item-Level Targeting and Collections"
+description: "Learn how to use Item-Level Targeting and collections in PolicyPak to control where policies apply, with the on-prem and in-cloud Targeting Editors."
 sidebar_position: 80
 ---
 

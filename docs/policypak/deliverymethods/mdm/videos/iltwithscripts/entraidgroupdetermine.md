@@ -1,6 +1,6 @@
 ---
 title: "Use PP MDM to determine the Azure AAD Group Membership for User or Computers"
-description: "Use PP MDM to determine the Azure AAD Group Membership for User or Computers"
+description: "Learn how to use Netwrix PolicyPak MDM scripts with Intune, Workspace ONE, or MobileIron to find Azure AD group membership for users and computers."
 sidebar_position: 30
 ---
 # Use PP MDM to determine the Azure AAD Group Membership for User or Computers

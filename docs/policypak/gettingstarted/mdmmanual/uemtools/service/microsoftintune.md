@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and Microsoft Intune MDM"
-description: "PolicyPak and Microsoft Intune MDM"
+description: "Learn how to deploy the PolicyPak CSE, license file, and settings MSI files to computers with Microsoft Intune, assign them to groups, and set Required Install."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Which PolicyPak items will not work when the computer is non-domain joined (or the computer is NEVER connected to the Internet)?"
-description: "Which PolicyPak items will not work when the computer is non-domain joined (or the computer is NEVER connected to the Internet)?"
+description: "Learn which Netwrix PolicyPak items, including Browser Router, File Associations manager, and Application Manager, have limits on non-domain joined computers."
 sidebar_position: 10
 ---
 

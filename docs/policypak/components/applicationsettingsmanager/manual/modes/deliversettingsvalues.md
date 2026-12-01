@@ -1,6 +1,6 @@
 ---
 title: "Delivering Settings and Values"
-description: "Delivering Settings and Values"
+description: "Learn how PolicyPak Application Settings Manager delivers checkbox settings, including unchecking a box, and how an underline shows which values will be set."
 sidebar_position: 10
 ---
 

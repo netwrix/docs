@@ -1,6 +1,6 @@
 ---
 title: "Why is Browser Router not showing up as the OS Default Browser since Feb24/March24 Monthly windows patches KB5035845?"
-description: "Why is Browser Router not showing up as the OS Default Browser since Feb24/March24 Monthly windows patches KB5035845?"
+description: "Learn why Edge replaces Browser Router as the default browser after Windows patch KB5035845 and how to fix it in Netwrix PolicyPak with two workarounds."
 sidebar_position: 300
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How do I get Azure AD SIDs and use them with Item Level Targeting?"
-description: "How do I get Azure AD SIDs and use them with Item Level Targeting?"
+description: "Find Azure AD SIDs with the registry, WHOAMI /User, or PowerShell, then use them in Netwrix PolicyPak Item Level Targeting by editing exported XML."
 sidebar_position: 120
 ---
 

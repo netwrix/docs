@@ -1,6 +1,6 @@
 ---
 title: "Where do scripts run? How are they protected from unauthorized access? How can I change the location of where scripts are stored?"
-description: "Where do scripts run? How are they protected from unauthorized access? How can I change the location of where scripts are stored?"
+description: "Learn where Netwrix PolicyPak Scripts Manager stores and runs scripts, who can read them, and how to change the temporary script location with ADMX settings."
 sidebar_position: 30
 ---
 

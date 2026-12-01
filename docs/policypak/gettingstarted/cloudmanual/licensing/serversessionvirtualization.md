@@ -1,6 +1,6 @@
 ---
 title: "Server (Session) Virtualization"
-description: "Server (Session) Virtualization"
+description: "Find out how PolicyPak Cloud licensing works with Server (Session) Virtualization for legacy, Enterprise, Professional, and SaaS customers."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Getting Around"
-description: "Getting Around"
+description: "Learn the Netwrix PolicyPak DesignStudio vocabulary and find your way around the tabs inside PolicyPak DesignStudio."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Mac and Jointoken"
-description: "Mac and Jointoken"
+description: "Learn how to create a Jointoken in PolicyPak, then use the Mac client to automatically place the endpoint in one or more groups."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Auto-updating the CSE"
-description: "Auto-updating the CSE"
+description: "Learn how to silently update the PolicyPak CSE from build 545 by copying files to the Central Store or a share, with update.config and ppupdate options."
 sidebar_position: 10
 ---
 # Auto-updating the CSE

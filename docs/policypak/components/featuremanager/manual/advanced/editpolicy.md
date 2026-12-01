@@ -1,6 +1,6 @@
 ---
 title: "Editing a Policy"
-description: "Editing a Policy"
+description: "Learn how to edit a PolicyPak policy by adding comments, switching the install type between Install and Uninstall, and changing its state."
 sidebar_position: 20
 ---
 

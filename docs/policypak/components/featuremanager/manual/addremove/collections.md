@@ -1,6 +1,6 @@
 ---
 title: "Getting Started with Collections"
-description: "Getting Started with Collections"
+description: "Learn how to create a collection for PolicyPak Feature Manager for Windows policies and set its Reboot Mode to Asks User to make settings easier to manage."
 sidebar_position: 10
 ---
 

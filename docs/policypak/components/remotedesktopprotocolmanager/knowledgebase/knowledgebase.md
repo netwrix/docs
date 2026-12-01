@@ -1,6 +1,6 @@
 ---
 title: "Knowledge Base"
-description: "Knowledge Base"
+description: "Browse Knowledge Base articles for Remote Desktop Protocol Manager in PolicyPak, including the RDP Manager Technical Notes."
 sidebar_position: 10
 pagination_prev: null
 pagination_next: null

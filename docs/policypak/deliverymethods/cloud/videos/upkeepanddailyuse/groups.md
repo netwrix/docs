@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud Groups CSE and Cloud Client Small-Scale Testing and Updates"
-description: "PolicyPak Cloud Groups CSE and Cloud Client Small-Scale Testing and Updates"
+description: "Learn how to use PolicyPak Cloud groups to set Client Side Extension and Cloud Client versions for small, medium, and full-scale testing before a roll-out."
 sidebar_position: 30
 ---
 # PolicyPak Cloud Groups CSE and Cloud Client Small-Scale Testing and Updates

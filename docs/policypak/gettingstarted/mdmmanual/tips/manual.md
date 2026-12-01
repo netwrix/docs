@@ -1,6 +1,6 @@
 ---
 title: "Manually Placing XML Data and Licensing Files on Target Computers"
-description: "Manually Placing XML Data and Licensing Files on Target Computers"
+description: "Learn where to manually place PolicyPak XML data and licensing files in the XMLdata directory on target computers, and how to look up SIDs for users and groups."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How do I make an Item Level Target for Server 2016 or Server 2019 (on-prem, MDM or PolicyPak Cloud) ?"
-description: "How do I make an Item Level Target for Server 2016 or Server 2019 (on-prem, MDM or PolicyPak Cloud) ?"
+description: "Learn how to build a Netwrix PolicyPak Item Level Target that tells Server 2016 from Server 2019 by matching the ReleaseId registry value or the build number."
 sidebar_position: 60
 ---
 

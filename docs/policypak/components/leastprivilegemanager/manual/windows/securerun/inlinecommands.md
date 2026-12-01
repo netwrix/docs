@@ -1,6 +1,6 @@
 ---
 title: "SecureRun and Inline Commands"
-description: "SecureRun and Inline Commands"
+description: "Learn why PolicyPak SecureRun blocks inline commands by default, such as cmd /c run from the Run dialog, and where to find guidance on handling it."
 sidebar_position: 10
 ---
 

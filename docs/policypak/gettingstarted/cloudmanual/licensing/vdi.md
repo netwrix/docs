@@ -1,6 +1,6 @@
 ---
 title: "vdi"
-description: "vdi"
+description: "Learn how PolicyPak Cloud licensing works with VDI machines for legacy, Enterprise, Professional, and SaaS customers, plus install tips for VMware Horizon."
 sidebar_position: 40
 ---
 

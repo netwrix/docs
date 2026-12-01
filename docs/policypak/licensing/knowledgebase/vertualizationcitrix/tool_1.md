@@ -1,6 +1,6 @@
 ---
 title: "Why must I run LT from a Windows Server if I want to properly count Citrix / Terminal Services / RDS connections?"
-description: "Why must I run LT from a Windows Server if I want to properly count Citrix / Terminal Services / RDS connections?"
+description: "Learn why Netwrix PolicyPak LT must run on a Windows Server to count Citrix, Terminal Services, and RDS connections, and what to do if the count is zero."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Use Group Policy to remove local admin rights (then PolicyPak to enable Least Privilege)"
-description: "Use Group Policy to remove local admin rights (then PolicyPak to enable Least Privilege)"
+description: "Watch how to remove local admin rights with Group Policy Preferences, then use Netwrix PolicyPak Least Privilege Manager to elevate standard users."
 sidebar_position: 20
 ---
 # Use Group Policy to remove local admin rights (then PolicyPak to enable Least Privilege)

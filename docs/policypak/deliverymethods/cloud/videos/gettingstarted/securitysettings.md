@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud and Security Settings (More examples)"
-description: "PolicyPak Cloud and Security Settings (More examples)"
+description: "Learn how to use Netwrix PolicyPak Cloud to set password policies and Security Options on domain-joined and non-domain joined Windows machines."
 sidebar_position: 90
 ---
 # PolicyPak Cloud and Security Settings (More examples)

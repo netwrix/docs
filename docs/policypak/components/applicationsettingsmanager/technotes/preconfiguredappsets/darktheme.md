@@ -1,6 +1,6 @@
 ---
 title: "Firefox: How can I fix Dark Theme / Firefox 56 when using PolicyPak?"
-description: "Firefox: How can I fix Dark Theme / Firefox 56 when using PolicyPak?"
+description: "Stop Firefox defaulting to the Dark theme after Netwrix PolicyPak removes all AddOns by forcing a theme or setting about:config values."
 sidebar_position: 250
 ---
 

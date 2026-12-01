@@ -1,6 +1,6 @@
 ---
 title: "Admin Console And CSE Installation"
-description: "Admin Console And CSE Installation"
+description: "Learn where to download and how to install the Admin Console MSI and client-side extension for PolicyPak Group Policy Edition."
 sidebar_position: 20
 ---
 # Admin Console And CSE Installation

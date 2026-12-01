@@ -1,6 +1,6 @@
 ---
 title: "Adding Space to Scrollable Panels"
-description: "Adding Space to Scrollable Panels"
+description: "Change a frame to a scrollable panel in Netwrix PolicyPak, then edit the Height and Width values to get more vertical or horizontal space."
 sidebar_position: 90
 ---
 

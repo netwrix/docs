@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud Client: Why are computers appearing in WAITING LIST and how can I fix it?"
-description: "PolicyPak Cloud Client: Why are computers appearing in WAITING LIST and how can I fix it?"
+description: "Learn why computers lose a license after being offline for 14 days, or when licenses are oversubscribed, in Netwrix PolicyPak Cloud."
 sidebar_position: 120
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How are DRIVE MAPS and UNC paths supported in Least Privilege Manager?"
-description: "How are DRIVE MAPS and UNC paths supported in Least Privilege Manager?"
+description: "Learn how Least Privilege Manager handles UNC paths, drive maps, and DFS paths, and how to write elevation rules for each so they apply to the right shares."
 sidebar_position: 60
 ---
 

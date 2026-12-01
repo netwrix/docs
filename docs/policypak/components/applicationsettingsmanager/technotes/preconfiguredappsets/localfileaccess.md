@@ -1,6 +1,6 @@
 ---
 title: "Chrome: How do I block Local File access to Google Chrome with PolicyPak?"
-description: "Chrome: How do I block Local File access to Google Chrome with PolicyPak?"
+description: "Learn how to block local file access in Google Chrome with the Netwrix PolicyPak Pak for Chrome by entering a file:/// URL to block in the Extras."
 sidebar_position: 60
 ---
 

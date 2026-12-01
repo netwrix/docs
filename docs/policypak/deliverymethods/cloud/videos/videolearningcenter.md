@@ -1,6 +1,6 @@
 ---
 title: "Video Learning Center"
-description: "Video Learning Center"
+description: "Watch PolicyPak Cloud videos on installation, test lab best practices, security, and upkeep, plus using it with MDM and Group Policy."
 sidebar_position: 20
 pagination_prev: null
 pagination_next: null

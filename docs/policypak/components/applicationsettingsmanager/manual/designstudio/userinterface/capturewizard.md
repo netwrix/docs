@@ -1,6 +1,6 @@
 ---
 title: "Using the Capture Wizard"
-description: "Using the Capture Wizard"
+description: "Learn how to use the Capture Wizard in PolicyPak DesignStudio to select the application and window, then capture options pages and additional tabs."
 sidebar_position: 10
 ---
 

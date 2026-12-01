@@ -1,6 +1,6 @@
 ---
 title: "Feature Manager for Windows"
-description: "Feature Manager for Windows"
+description: "Learn how PolicyPak Feature Manager for Windows adds or removes Windows features and optional features on Windows 10 and Windows Server using policies."
 sidebar_position: 20
 ---
 

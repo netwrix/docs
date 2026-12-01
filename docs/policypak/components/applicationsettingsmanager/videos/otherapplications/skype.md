@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak for Microsoft Skype for Business (formerly Lync)"
-description: "PolicyPak for Microsoft Skype for Business (formerly Lync)"
+description: "Learn how Netwrix PolicyPak lets you deliver Skype for Business and Lync client settings with Group Policy and lock users out of selected options."
 sidebar_position: 70
 ---
 # PolicyPak for Microsoft Skype for Business (formerly Lync)

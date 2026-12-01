@@ -1,6 +1,6 @@
 ---
 title: "Advanced AppSet Design and Manual Editing"
-description: "Advanced AppSet Design and Manual Editing"
+description: "Set label links, view Advanced properties, and add second and third actions to AppSet elements in PolicyPak by editing manually."
 sidebar_position: 70
 ---
 

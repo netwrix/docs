@@ -1,6 +1,6 @@
 ---
 title: "How do I uninstall PolicyPak?"
-description: "How do I uninstall PolicyPak?"
+description: "Learn how to uninstall Netwrix PolicyPak: delete GPOs, remove the CSE and GPMC add-on, clear the Central Store, and plan for settings revert."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Deploy PolicyPak Settings Using SCCM or Other Management System!"
-description: "Deploy PolicyPak Settings Using SCCM or Other Management System!"
+description: "Learn how to export Netwrix PolicyPak settings as XML, wrap them in an MSI with the PolicyPak Exporter Tool, and deploy with SCCM or KACE."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How to Rollback CSE version from newer to older using PowerShell"
-description: "How to Rollback CSE version from newer to older using PowerShell"
+description: "Use a PowerShell script to roll back the Netwrix PolicyPak CSE (Client-Side Extension) from a newer version to an older one on a target machine."
 sidebar_position: 20
 ---
 

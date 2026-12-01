@@ -1,6 +1,6 @@
 ---
 title: "Least Privilege Manager: Apply On Demand"
-description: "Least Privilege Manager: Apply On Demand"
+description: "Set up Apply on Demand in Netwrix PolicyPak Least Privilege Manager so apps run as a standard user and elevate to admin rights only when needed."
 sidebar_position: 120
 ---
 # Least Privilege Manager: Apply On Demand

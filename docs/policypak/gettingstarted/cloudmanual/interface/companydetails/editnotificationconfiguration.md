@@ -1,6 +1,6 @@
 ---
 title: "Edit Notification Configuration"
-description: "Edit Notification Configuration"
+description: "Use the Notifications Editor in PolicyPak Cloud to add email alert rules for admin actions and set inactive computer and license threshold notifications."
 sidebar_position: 60
 ---
 

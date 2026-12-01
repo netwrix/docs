@@ -1,6 +1,6 @@
 ---
 title: "How to make a GPO backup for us to use at PolicyPak"
-description: "How to make a GPO backup for us to use at PolicyPak"
+description: "Learn how to back up a Group Policy object for PolicyPak support, zip the backup folder correctly, and include the hidden manifest XML file."
 sidebar_position: 40
 ---
 

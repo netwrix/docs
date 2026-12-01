@@ -1,6 +1,6 @@
 ---
 title: "How do I turn on Item Level Targeting (ILT) logging if asked by PolicyPak Tech Support (when using Preferences ILT engine)?"
-description: "How do I turn on Item Level Targeting (ILT) logging if asked by PolicyPak Tech Support (when using Preferences ILT engine)?"
+description: "Troubleshoot Item Level Targeting in Netwrix PolicyPak with two Group Policy Preferences shortcuts, then turn on ILT logging if needed."
 sidebar_position: 40
 ---
 

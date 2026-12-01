@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and Symantec Workspace Streaming and Virtualization"
-description: "PolicyPak and Symantec Workspace Streaming and Virtualization"
+description: "Learn how Netwrix PolicyPak manages and locks down application settings in Symantec Workspace Streaming and Virtualization using Group Policy, Altiris, or SCCM."
 sidebar_position: 260
 ---
 

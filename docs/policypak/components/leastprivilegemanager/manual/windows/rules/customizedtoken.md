@@ -1,6 +1,6 @@
 ---
 title: "Run with Customized Token"
-description: "Run with Customized Token"
+description: "Learn how to use Run with customized token in a PolicyPak rule to change a process token's permissions, privileges, security, and Integrity level."
 sidebar_position: 90
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Auto-Create Policy from Global Audit event"
-description: "Auto-Create Policy from Global Audit event"
+description: "Learn how to copy an audit event from the endpoint Event Log and paste it into Netwrix PolicyPak Least Privilege Manager to create a policy automatically."
 sidebar_position: 50
 ---
 # Auto-Create Policy from Global Audit event

@@ -1,6 +1,6 @@
 ---
 title: "Licensing"
-description: "Licensing"
+description: "Learn how Netwrix PolicyPak licensing works per client computer, how to request a license with the LT tool, and how to find and disable unused computers."
 sidebar_position: 20
 ---
 

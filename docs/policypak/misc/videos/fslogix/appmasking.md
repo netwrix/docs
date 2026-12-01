@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak + FSLogix ... Managing your Browsers with App Masking."
-description: "PolicyPak + FSLogix ... Managing your Browsers with App Masking."
+description: "Learn how Netwrix PolicyPak sets the default browser based on which browsers are available to the user, while FSLogix masks the browsers."
 sidebar_position: 10
 ---
 

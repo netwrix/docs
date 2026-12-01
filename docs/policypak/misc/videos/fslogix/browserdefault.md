@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak + FSLogix: Set default browser based upon if the browser is masked or revealed"
-description: "PolicyPak + FSLogix: Set default browser based upon if the browser is masked or revealed"
+description: "Learn how Netwrix PolicyPak and FSLogix set the default browser to Chrome or Firefox, depending on which browser is masked or revealed for the user."
 sidebar_position: 40
 ---
 

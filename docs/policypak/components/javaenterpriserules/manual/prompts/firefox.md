@@ -1,6 +1,6 @@
 ---
 title: "Type 2: Java Messages for Firefox"
-description: "Type 2: Java Messages for Firefox"
+description: "Learn what end users see when Firefox meets a Java applet on a website: the Activate Java prompt and the Allow Now or Allow and Remember choices in PolicyPak."
 sidebar_position: 20
 ---
 

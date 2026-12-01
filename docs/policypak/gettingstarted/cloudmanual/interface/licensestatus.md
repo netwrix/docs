@@ -1,6 +1,6 @@
 ---
 title: "License Status"
-description: "License Status"
+description: "See how many PolicyPak Cloud licenses you have purchased and consumed, and learn why computers move from consumed to waiting on the waiting list."
 sidebar_position: 10
 ---
 

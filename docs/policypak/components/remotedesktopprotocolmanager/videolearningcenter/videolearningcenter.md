@@ -1,6 +1,6 @@
 ---
 title: "Video Learning Center"
-description: "Video Learning Center"
+description: "Watch PolicyPak RDP Manager videos on creating and updating .RDP files for Remote Work and VDI, with Cloud Edition and MDM Edition options."
 sidebar_position: 10
 pagination_prev: null
 pagination_next: null

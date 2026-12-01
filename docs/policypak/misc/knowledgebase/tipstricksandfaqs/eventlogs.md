@@ -1,6 +1,6 @@
 ---
 title: "Windows 10 (and Server) Event Logs to Azure Log Analytics Walkthru"
-description: "Windows 10 (and Server) Event Logs to Azure Log Analytics Walkthru"
+description: "Send Windows 10 and Server event logs to Azure Log Analytics: create a workspace, install the agent, add event logs, and query them, including PolicyPak."
 sidebar_position: 160
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "About Security"
-description: "About Security"
+description: "Learn what data Netwrix PolicyPak Cloud stores when a computer joins, and how clients communicate with it using HTTPS on port 443 or HTTP on port 80."
 sidebar_position: 10
 ---
 

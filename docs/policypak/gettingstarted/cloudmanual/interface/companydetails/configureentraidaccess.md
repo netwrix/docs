@@ -1,6 +1,6 @@
 ---
 title: "Configure Azure AD Access"
-description: "Configure Azure AD Access"
+description: "Link PolicyPak Cloud to one or more Azure AD tenants so you can enumerate user membership and run Item-Level Targeting evaluations on specific users."
 sidebar_position: 100
 ---
 

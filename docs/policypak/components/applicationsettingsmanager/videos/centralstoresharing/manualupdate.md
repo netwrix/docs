@@ -1,6 +1,6 @@
 ---
 title: "How to manually update Paks"
-description: "How to manually update Paks"
+description: "Learn how to manually update a Pak in PolicyPak by downloading the newer DLL from the customer portal and replacing the old one in the central store."
 sidebar_position: 10
 ---
 # How to manually update Paks

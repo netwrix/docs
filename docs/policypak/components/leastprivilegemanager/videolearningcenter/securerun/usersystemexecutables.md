@@ -1,6 +1,6 @@
 ---
 title: "SecureRun to block User AND System executables"
-description: "SecureRun to block User AND System executables"
+description: "Learn how to use SecureRun in PolicyPak Least Privilege Manager to block ransomware executables run by standard users, Admins, and System processes."
 sidebar_position: 40
 ---
 # SecureRun to block User AND System executables

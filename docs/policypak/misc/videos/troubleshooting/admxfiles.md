@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting with ADMX files"
-description: "Troubleshooting with ADMX files"
+description: "Learn how to implement the Netwrix PolicyPak ADMX troubleshooting files on this page."
 sidebar_position: 10
 ---
 

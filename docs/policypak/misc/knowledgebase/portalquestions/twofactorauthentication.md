@@ -1,6 +1,6 @@
 ---
 title: "Two-Factor Authentication in the PolicyPak Portal"
-description: "Two-Factor Authentication in the PolicyPak Portal"
+description: "Learn how to enable App 2FA in the Netwrix PolicyPak Portal, reset 2FA for Primary and Secondary users or globally, and disable 2FA on your account."
 sidebar_position: 20
 ---
 

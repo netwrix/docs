@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Preferences: Shortcuts (Consolidate GPOs and also deploy them via PP Cloud and your MDM service)"
-description: "PolicyPak Preferences: Shortcuts (Consolidate GPOs and also deploy them via PP Cloud and your MDM service)"
+description: "Learn how PolicyPak Preferences handles shortcuts, consolidates GPOs, and deploys them through PP Cloud and your MDM service."
 sidebar_position: 40
 ---
 # PolicyPak Preferences: Shortcuts (Consolidate GPOs and also deploy them via PP Cloud and your MDM service)

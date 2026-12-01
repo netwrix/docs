@@ -1,6 +1,6 @@
 ---
 title: "Conditions"
-description: "Conditions"
+description: "Learn how to match PolicyPak rules using Path, Hash, or Signature conditions, and how to set Deny Execution, Allow Execution, or Elevate actions."
 sidebar_position: 30
 ---
 

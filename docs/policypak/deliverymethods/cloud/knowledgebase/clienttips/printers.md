@@ -1,6 +1,6 @@
 ---
 title: "Printers won't come back once removed by user"
-description: "Printers won't come back once removed by user"
+description: "Learn why Netwrix PolicyPak Cloud won't reinstall a TCP/IP printer after a user removes it, and how editing the Pref Object restores the printer."
 sidebar_position: 80
 ---
 

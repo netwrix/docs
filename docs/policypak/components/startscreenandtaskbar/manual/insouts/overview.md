@@ -1,6 +1,6 @@
 ---
 title: "Ins and Outs"
-description: "Ins and Outs"
+description: "Learn how PolicyPak Start Screen & Taskbar Manager creates Windows 10 Start Menu groups with application icons and pins applications to the Taskbar."
 sidebar_position: 10
 ---
 

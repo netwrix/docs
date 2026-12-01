@@ -1,6 +1,6 @@
 ---
 title: "Understanding Processing Order and Precedence"
-description: "Understanding Processing Order and Precedence"
+description: "Learn how PolicyPak Start Screen & Taskbar Manager orders collections and policies, merges GPOs, handles conflicts, and applies precedence."
 sidebar_position: 30
 ---
 

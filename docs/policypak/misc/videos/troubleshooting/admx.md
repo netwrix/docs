@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak: Exclude Processes via ADMX"
-description: "PolicyPak: Exclude Processes via ADMX"
+description: "Learn how to use an ADMX setting to specify which processes Netwrix PolicyPak should exclude, beyond your AV and other system software."
 sidebar_position: 80
 ---
 

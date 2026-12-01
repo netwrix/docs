@@ -1,6 +1,6 @@
 ---
 title: "Taskbar Manager Settings"
-description: "Taskbar Manager Settings"
+description: "Edit a PolicyPak Taskbar Manager collection and set its name, comment, state, action (Merge or Replace), and custom advertisement tile."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Managing Favorites in IE"
-description: "Managing Favorites in IE"
+description: "Learn how Netwrix PolicyPak adds Internet Explorer favorites and folders, merges them with user favorites, and removes them with ONDELETE=REMOVE."
 sidebar_position: 100
 ---
 # Managing Favorites in IE

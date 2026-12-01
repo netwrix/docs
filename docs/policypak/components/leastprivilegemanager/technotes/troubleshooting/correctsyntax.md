@@ -1,6 +1,6 @@
 ---
 title: "I want all the files in a folder to be ALLOWED when SecureRun is used. What is the correct syntax?"
-description: "I want all the files in a folder to be ALLOWED when SecureRun is used. What is the correct syntax?"
+description: "Learn the correct PolicyPak SecureRun syntax for allowing all .exe files in an application folder, using a Folder type and a path with no wildcard."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "XML Data Files from PolicyPak Java Enterprise Rules Manager"
-description: "XML Data Files from PolicyPak Java Enterprise Rules Manager"
+description: "Learn how to export PolicyPak Java Enterprise Rules Manager settings as an XML file, including a single policy, a collection, or the whole node."
 sidebar_position: 40
 ---
 

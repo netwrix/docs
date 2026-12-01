@@ -1,6 +1,6 @@
 ---
 title: "I do not have access or ability to create the Central Store. What should the best practice to store AppSets be?"
-description: "I do not have access or ability to create the Central Store. What should the best practice to store AppSets be?"
+description: "Find out where to store AppSets in Netwrix PolicyPak Application Manager: use a Central Store if you're a Domain Admin, or a Share Based Store if you can't."
 sidebar_position: 190
 ---
 

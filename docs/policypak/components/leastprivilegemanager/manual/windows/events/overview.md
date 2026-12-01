@@ -1,6 +1,6 @@
 ---
 title: "Discovery, Auditing, and Events"
-description: "Discovery, Auditing, and Events"
+description: "Use PolicyPak Least Privilege Manager events in Event Viewer to audit activity and find which rules to create when moving from local admin rights to SecureRun."
 sidebar_position: 110
 ---
 

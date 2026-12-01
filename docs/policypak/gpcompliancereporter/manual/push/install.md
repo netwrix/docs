@@ -1,6 +1,6 @@
 ---
 title: "Installation and Uninstallation"
-description: "Installation and Uninstallation"
+description: "Install PolicyPak GP Compliance Reporter Server with the MSI wizard, choose the domain group and database type, and learn how to uninstall it."
 sidebar_position: 10
 ---
 

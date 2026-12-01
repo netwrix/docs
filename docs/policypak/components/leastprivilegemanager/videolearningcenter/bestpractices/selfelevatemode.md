@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Least Priv Manager: Self Elevate Mode"
-description: "PolicyPak Least Priv Manager: Self Elevate Mode"
+description: "Set up PolicyPak Least Privilege Manager Self-Elevate mode so users can get past UAC prompts without specific rules, with justification text and audit logging."
 sidebar_position: 110
 ---
 # PolicyPak Least Priv Manager: Self Elevate Mode

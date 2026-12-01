@@ -1,6 +1,6 @@
 ---
 title: "I want to use PolicyPakwith Citrix App Layering (aka Unidesk). At which layer should I implement the PolicyPak Client Side Extension?"
-description: "I want to use PolicyPakwith Citrix App Layering (aka Unidesk). At which layer should I implement the PolicyPak Client Side Extension?"
+description: "Learn which Citrix App Layering (Unidesk) layer to use for the Netwrix PolicyPak Client Side Extension: the OS layer, as it integrates with Group Policy."
 sidebar_position: 10
 ---
 

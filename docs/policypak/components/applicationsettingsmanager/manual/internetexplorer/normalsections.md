@@ -1,6 +1,6 @@
 ---
 title: "Normal Sections in the IE AppSet"
-description: "Normal Sections in the IE AppSet"
+description: "Learn how to select settings in the normal sections of the IE AppSet in Netwrix PolicyPak Application Settings Manager by clicking an item."
 sidebar_position: 10
 ---
 

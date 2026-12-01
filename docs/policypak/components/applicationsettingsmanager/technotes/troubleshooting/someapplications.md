@@ -1,6 +1,6 @@
 ---
 title: "AppLock (UI lockdown) doesn't seem to work on some applications. Why?"
-description: "AppLock (UI lockdown) doesn't seem to work on some applications. Why?"
+description: "Find out why Netwrix PolicyPak AppLock may not gray out or remove the UI in some Win32 applications, and what to check for OS, language, and DPI."
 sidebar_position: 110
 ---
 

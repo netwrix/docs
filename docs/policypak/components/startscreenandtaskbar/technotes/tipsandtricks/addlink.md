@@ -1,6 +1,6 @@
 ---
 title: "How can I add a link to the Control Panel to the Start Screen or Taskbar using PolicyPak Start Screen Manager?"
-description: "How can I add a link to the Control Panel to the Start Screen or Taskbar using PolicyPak Start Screen Manager?"
+description: "Learn how to add a Control Panel link to the Start Screen or Taskbar in PolicyPak Start Screen Manager by creating a custom application with a Shell32.DLL icon."
 sidebar_position: 60
 ---
 

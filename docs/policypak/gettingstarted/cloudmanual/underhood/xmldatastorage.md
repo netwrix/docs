@@ -1,6 +1,6 @@
 ---
 title: "XML Data Storage"
-description: "XML Data Storage"
+description: "Learn where the PolicyPak Cloud client stores downloaded XML data files and how PolicyPak applies Cloud, XML data file, and Group Policy settings by precedence."
 sidebar_position: 10
 ---
 

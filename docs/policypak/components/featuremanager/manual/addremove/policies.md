@@ -1,6 +1,6 @@
 ---
 title: "Creating Policies within Collections"
-description: "Creating Policies within Collections"
+description: "Use the PolicyPak Feature Manager for Windows wizard to create install, uninstall, and mixed rule policies for features within a collection."
 sidebar_position: 20
 ---
 

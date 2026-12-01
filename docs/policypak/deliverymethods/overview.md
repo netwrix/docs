@@ -1,6 +1,6 @@
 ---
 title: "Delivery Methods Overview"
-description: "Delivery Methods Overview"
+description: "Compare the Cloud, Group Policy, and MDM delivery methods in Netwrix PolicyPak and choose the right one for your infrastructure and device management needs."
 sidebar_position: 1
 ---
 

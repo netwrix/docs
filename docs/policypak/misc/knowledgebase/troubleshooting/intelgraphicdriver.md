@@ -1,6 +1,6 @@
 ---
 title: "Intel Driver and Support Assistant"
-description: "Intel Driver and Support Assistant"
+description: "Fix Intel DSA updates that show as canceled when PolicyPak CSE is installed by disabling the Least Privilege Manager Explicit Elevate option."
 sidebar_position: 200
 ---
 

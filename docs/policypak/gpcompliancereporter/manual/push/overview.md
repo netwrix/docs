@@ -1,6 +1,6 @@
 ---
 title: "Server with Push Mode"
-description: "Server with Push Mode"
+description: "Set up the Netwrix PolicyPak GPCR server in push mode to collect Group Policy (RSOP) data from endpoints and let multiple administrators share it."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Auditing Settings"
-description: "Auditing Settings"
+description: "Set up PolicyPak Global Settings Policy auditing to find which applications need elevation or rules for SecureRun™ and write the events to the event logs."
 sidebar_position: 20
 ---
 

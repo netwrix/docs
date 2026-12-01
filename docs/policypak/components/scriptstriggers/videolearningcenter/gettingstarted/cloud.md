@@ -1,6 +1,6 @@
 ---
 title: "Deploy any script via the Cloud to domain joined and non-domain joined machines"
-description: "Deploy any script via the Cloud to domain joined and non-domain joined machines"
+description: "Learn how to use Netwrix PolicyPak Scripts with PolicyPak Cloud to deliver user and system scripts to domain joined and non-domain joined machines."
 sidebar_position: 20
 ---
 # Deploy any script via the Cloud to domain joined and non-domain joined machines

@@ -1,6 +1,6 @@
 ---
 title: "Performance Questions Overview"
-description: "Performance Questions Overview"
+description: "Troubleshoot Netwrix PolicyPak performance, from ppWatcher service memory usage to checking whether the CSE causes high CPU or disk slowdowns."
 sidebar_position: 1
 ---
 

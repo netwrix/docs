@@ -1,6 +1,6 @@
 ---
 title: "Understanding Processing Order of XML Data Files"
-description: "Understanding Processing Order of XML Data Files"
+description: "Learn the order PolicyPak processes XML data files for groups, users, and computers, and how conflicts are resolved when settings overlap."
 sidebar_position: 50
 ---
 

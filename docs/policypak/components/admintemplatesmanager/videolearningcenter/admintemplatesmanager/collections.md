@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Admin Templates: Collections and Item Level Targeting"
-description: "PolicyPak Admin Templates: Collections and Item Level Targeting"
+description: "Learn how Netwrix PolicyPak Admin Templates Manager uses collections and item level targeting to deliver different settings to several OUs in one GPO."
 sidebar_position: 10
 ---
 # PolicyPak Admin Templates: Collections and Item Level Targeting

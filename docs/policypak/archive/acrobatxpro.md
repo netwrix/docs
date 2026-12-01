@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak: Manage Acrobat X Pro Using Group Policy"
-description: "PolicyPak: Manage Acrobat X Pro Using Group Policy"
+description: "Watch how PolicyPak uses Group Policy to turn on Acrobat X Pro Protected Mode, keep it on, and manage other Acrobat settings, including hiding controls."
 sidebar_position: 210
 ---
 

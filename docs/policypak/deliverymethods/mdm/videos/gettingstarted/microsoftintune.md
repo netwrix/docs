@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and Microsoft Intune"
-description: "PolicyPak and Microsoft Intune"
+description: "Watch a video on using Netwrix PolicyPak to deliver real Group Policy settings and PolicyPak's extra settings to Windows 10 machines joined to Intune."
 sidebar_position: 30
 ---
 # PolicyPak and Microsoft Intune

@@ -1,6 +1,6 @@
 ---
 title: "Connections Tab"
-description: "Connections Tab"
+description: "Learn how to manage Internet Explorer's Connections tab and LAN settings with PolicyPak Application Settings Manager, including the Address:Port format."
 sidebar_position: 50
 ---
 

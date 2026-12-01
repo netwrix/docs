@@ -1,6 +1,6 @@
 ---
 title: "If I want to totally stop using PolicyPakCloud on an endpoint, how would I remove the PolicyPak Cloud client pieces remotely?"
-description: "If I want to totally stop using PolicyPakCloud on an endpoint, how would I remove the PolicyPak Cloud client pieces remotely?"
+description: "Learn how to remotely remove the Cloud agent and Cloud CSE from an endpoint by using the Delete permanently command in Netwrix PolicyPak Cloud."
 sidebar_position: 40
 ---
 

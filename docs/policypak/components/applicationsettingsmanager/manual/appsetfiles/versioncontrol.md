@@ -1,6 +1,6 @@
 ---
 title: "Version Control of PolicyPak Extension DLLs"
-description: "Version Control of PolicyPak Extension DLLs"
+description: "Learn how PolicyPak Application Settings Manager version control works when you update an AppSet DLL, using Local Store or Central Storage."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Java Rules Manager... Import from Oracle's Deployment Rule Sets"
-description: "PolicyPak Java Rules Manager... Import from Oracle's Deployment Rule Sets"
+description: "Learn how PolicyPak Java Rules Manager imports an existing Oracle Deployment Rule Set XML file with a right-click, so you can move your Java rules over."
 sidebar_position: 50
 ---
 # PolicyPak Java Rules Manager... Import from Oracle's Deployment Rule Sets

@@ -1,6 +1,6 @@
 ---
 title: "Knowledge Base"
-description: "Knowledge Base"
+description: "Browse PolicyPak licensing FAQ and troubleshooting articles for Active Directory, PolicyPak Cloud, MDM, Citrix, and virtualization, plus installing licenses."
 sidebar_position: 10
 pagination_prev: null
 pagination_next: null

@@ -1,6 +1,6 @@
 ---
 title: "Video Learning Center"
-description: "Video Learning Center"
+description: "Watch PolicyPak videos on requesting licenses, installing universal licenses via GPO, SCCM, or MDM, upgrading, and troubleshooting or un-licensing."
 sidebar_position: 20
 pagination_prev: null
 pagination_next: null

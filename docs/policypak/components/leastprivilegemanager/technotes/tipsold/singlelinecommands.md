@@ -1,6 +1,6 @@
 ---
 title: "Least Privilege Manager: How do I elevate single line commands (second batch file method)?"
-description: "Least Privilege Manager: How do I elevate single line commands (second batch file method)?"
+description: "Learn how to elevate single line commands with Least Privilege Manager using the second batch file method, shown with an SCCM computer setup example."
 sidebar_position: 10
 ---
 

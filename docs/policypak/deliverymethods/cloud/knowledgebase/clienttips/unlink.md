@@ -1,6 +1,6 @@
 ---
 title: "How to remove (unlink) all Example policies at once from the All-Built-in Group"
-description: "How to remove (unlink) all Example policies at once from the All-Built-in Group"
+description: "Learn how to remove all Example policies at once from the All group in PolicyPak by using Link XML Here, selecting everything, and clicking Remove."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Understanding ADM-ADMX files Tattooing (and what to do about it)"
-description: "Understanding ADM-ADMX files Tattooing (and what to do about it)"
+description: "Learn what registry tattooing is, how ADM and ADMX files leave settings behind when they no longer apply, and how Netwrix PolicyPak can help."
 sidebar_position: 70
 ---
 

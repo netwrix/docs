@@ -1,6 +1,6 @@
 ---
 title: "IE AppSet Tabs"
-description: "IE AppSet Tabs"
+description: "Learn which tab in the PolicyPak IE AppSet controls each IE tab, with each tab covered in this section."
 sidebar_position: 30
 ---
 

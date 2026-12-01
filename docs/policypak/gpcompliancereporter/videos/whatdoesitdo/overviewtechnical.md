@@ -1,6 +1,6 @@
 ---
 title: "7 Minute Technical Overview for IT Pros"
-description: "7 Minute Technical Overview for IT Pros"
+description: "Watch a 7 minute video on Netwrix PolicyPak Group Policy Compliance Reporter to see which machines got your IT and security settings and which didn't."
 sidebar_position: 20
 ---
 # 7 Minute Technical Overview for IT Pros

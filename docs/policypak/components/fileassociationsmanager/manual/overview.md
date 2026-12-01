@@ -1,6 +1,6 @@
 ---
 title: "File Associations Manager"
-description: "File Associations Manager"
+description: "Learn how PolicyPak File Associations Manager sets file extension and protocol associations, such as .pdf or MAILTO:, for Windows 10 applications."
 sidebar_position: 10
 ---
 

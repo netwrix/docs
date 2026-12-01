@@ -1,6 +1,6 @@
 ---
 title: "Least Privilege Manager (Windows)"
-description: "Least Privilege Manager (Windows)"
+description: "Learn how Netwrix PolicyPak Least Privilege Manager removes local admin rights and elevates applications and scripts using Group Policy."
 sidebar_position: 10
 ---
 

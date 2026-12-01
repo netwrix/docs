@@ -1,6 +1,6 @@
 ---
 title: "How is PolicyPak Cloud usage counted and calculated toward my True-Up?"
-description: "How is PolicyPak Cloud usage counted and calculated toward my True-Up?"
+description: "Learn how PolicyPak Cloud usage is counted each month, how monthly highest computer counts are averaged over 12 months, and how that sets your True-Up."
 sidebar_position: 10
 ---
 

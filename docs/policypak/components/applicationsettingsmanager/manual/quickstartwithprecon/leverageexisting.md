@@ -1,6 +1,6 @@
 ---
 title: "Leveraging an Existing Preconfigured AppSet"
-description: "Leveraging an Existing Preconfigured AppSet"
+description: "Learn how to find the preconfigured pp-WinZip 14 to 17.dll in PolicyPak and copy it to the Extensions folder on your Group Policy management machine."
 sidebar_position: 10
 ---
 

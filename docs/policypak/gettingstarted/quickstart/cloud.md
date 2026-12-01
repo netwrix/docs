@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud Delivery Quick Start"
-description: "PolicyPak Cloud Delivery Quick Start"
+description: "Install the PolicyPak Cloud Client on Windows 10 or Windows 11 endpoints, set up the optional Admin Console, and start creating policies with PolicyPak Cloud."
 sidebar_position: 30
 ---
 

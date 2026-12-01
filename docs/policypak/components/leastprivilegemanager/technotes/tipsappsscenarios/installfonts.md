@@ -1,6 +1,6 @@
 ---
 title: "Install Windows Fonts for users or Elevate end-users to install fonts themselves"
-description: "Install Windows Fonts for users or Elevate end-users to install fonts themselves"
+description: "Elevate end-users to install fonts with Least Privilege Manager, or install fonts for them with Netwrix PolicyPak Scripts Manager."
 sidebar_position: 20
 ---
 

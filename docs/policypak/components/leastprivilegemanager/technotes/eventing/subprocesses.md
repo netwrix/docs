@@ -1,6 +1,6 @@
 ---
 title: "Does PolicyPak log sub-processes when launched from within CMD or Powershell?"
-description: "Does PolicyPak log sub-processes when launched from within CMD or Powershell?"
+description: "Find out whether PolicyPak logs sub-processes launched from CMD or Powershell, and which internal commands like DIR or SET aren't logged."
 sidebar_position: 30
 ---
 

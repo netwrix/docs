@@ -1,6 +1,6 @@
 ---
 title: "How to quickly troubleshoot PolicyPak Browser Router"
-description: "How to quickly troubleshoot PolicyPak Browser Router"
+description: "Troubleshoot PolicyPak Browser Router by checking licensing, GPOs, the default browser setting, and logs, then gather files to send to support."
 sidebar_position: 280
 ---
 

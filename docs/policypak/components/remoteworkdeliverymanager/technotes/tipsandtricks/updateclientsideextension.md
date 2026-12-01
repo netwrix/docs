@@ -1,6 +1,6 @@
 ---
 title: "How do I use PolicyPak Remote Work Delivery Manager to update the Client Side Extension?"
-description: "How do I use PolicyPak Remote Work Delivery Manager to update the Client Side Extension?"
+description: "Create a Group Policy with Remote Work Delivery Manager to copy the MSI file and update the Netwrix PolicyPak Client Side Extension on endpoints."
 sidebar_position: 30
 ---
 

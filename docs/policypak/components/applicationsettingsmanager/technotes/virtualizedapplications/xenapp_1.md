@@ -1,6 +1,6 @@
 ---
 title: "Can PolicyPak deliver settings for applications that are provided by XenAPP?"
-description: "Can PolicyPak deliver settings for applications that are provided by XenAPP?"
+description: "Learn how Netwrix PolicyPak Application Settings Manager delivers settings to installed applications and to applications on or streamed from a XenAPP server."
 sidebar_position: 60
 ---
 

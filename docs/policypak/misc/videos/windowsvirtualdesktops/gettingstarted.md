@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak & WVD (Windows Virtual Desktop) Getting Started"
-description: "PolicyPak & WVD (Windows Virtual Desktop) Getting Started"
+description: "Walk through the Netwrix PolicyPak test lab for Windows Virtual Desktop, including the Client-Side Extension install and the Remote Desktop app setup."
 sidebar_position: 10
 ---
 

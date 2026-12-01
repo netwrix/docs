@@ -1,6 +1,6 @@
 ---
 title: "Enabling Trial Mode"
-description: "Enabling Trial Mode"
+description: "Learn how to enable optional trial mode in PolicyPak GPCR by renaming a Windows 10 endpoint with \"computer\" in its name so it acts as fully licensed."
 sidebar_position: 10
 ---
 

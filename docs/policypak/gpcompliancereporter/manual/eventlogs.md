@@ -1,6 +1,6 @@
 ---
 title: "Event Logs"
-description: "Event Logs"
+description: "See how the PolicyPak GPCR client logs warnings and errors to the Windows Event Viewer application log and how to build a custom view of its events."
 sidebar_position: 60
 ---
 

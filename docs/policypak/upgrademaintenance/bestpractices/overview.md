@@ -1,6 +1,6 @@
 ---
 title: "Best Practices Overview"
-description: "Best Practices Overview"
+description: "Learn best practices for updating Netwrix PolicyPak, including rings for controlled rollouts, command line updates, version numbers, and update frequency."
 sidebar_position: 1
 ---
 

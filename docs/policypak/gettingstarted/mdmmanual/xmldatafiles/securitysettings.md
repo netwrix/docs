@@ -1,6 +1,6 @@
 ---
 title: "XML Data Files from PolicyPak Security Settings Manager"
-description: "XML Data Files from PolicyPak Security Settings Manager"
+description: "Learn how PolicyPak Security Settings Manager exports the computer-side security within a GPO as an XML file from the Security Manager menu."
 sidebar_position: 80
 ---
 

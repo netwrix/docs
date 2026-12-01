@@ -1,6 +1,6 @@
 ---
 title: "Import STIG files to make your applications more secure"
-description: "Import STIG files to make your applications more secure"
+description: "Learn how to import STIG settings into Netwrix PolicyPak and use Group Policy to deliver and lock down Mozilla Firefox, Java, and Internet Explorer."
 sidebar_position: 30
 ---
 # Import STIG files to make your applications more secure

@@ -1,6 +1,6 @@
 ---
 title: "I'm trying to find a particular font setting in one of your Word Paks but I can't find it. Is the setting not supported?"
-description: "I'm trying to find a particular font setting in one of your Word Paks but I can't find it. Is the setting not supported?"
+description: "Learn why a font setting may be missing from a Netwrix PolicyPak Word Pak and how to try configuring the setting yourself with the PolicyPak design studio."
 sidebar_position: 210
 ---
 

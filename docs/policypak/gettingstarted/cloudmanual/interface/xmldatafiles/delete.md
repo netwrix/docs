@@ -1,6 +1,6 @@
 ---
 title: "Delete"
-description: "Delete"
+description: "Learn how to delete any XML data file in PolicyPak by clicking the Delete icon, with a screenshot of the web interface and controls."
 sidebar_position: 40
 ---
 

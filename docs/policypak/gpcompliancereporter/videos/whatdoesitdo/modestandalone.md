@@ -1,6 +1,6 @@
 ---
 title: "Standalone Mode"
-description: "Standalone Mode"
+description: "Learn how Group Policy Compliance Reporter Standalone Edition creates snapshots of computers, defines compliance tests, and generates results."
 sidebar_position: 30
 ---
 # Standalone Mode

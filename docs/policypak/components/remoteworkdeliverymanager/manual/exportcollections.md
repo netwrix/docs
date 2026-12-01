@@ -1,6 +1,6 @@
 ---
 title: "Exporting Collections"
-description: "Exporting Collections"
+description: "Learn how to export PolicyPak Remote Work Delivery Manager policies from the User or Computer side for use with PolicyPak Cloud or an MDM service."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Exporting Collections"
-description: "Exporting Collections"
+description: "Learn how to export PolicyPak Start Screen & Taskbar Manager collections as XML for use with PolicyPak Exporter or PolicyPak Cloud, and how targeting is kept."
 sidebar_position: 50
 ---
 

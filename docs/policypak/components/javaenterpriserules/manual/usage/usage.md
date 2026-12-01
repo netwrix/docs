@@ -1,6 +1,6 @@
 ---
 title: "Using Java Rules Manager"
-description: "Using Java Rules Manager"
+description: "Learn how to create Java rules in Netwrix PolicyPak, modify them with Item-Level Targeting, understand processing order, and export rules for deployment."
 sidebar_position: 30
 ---
 

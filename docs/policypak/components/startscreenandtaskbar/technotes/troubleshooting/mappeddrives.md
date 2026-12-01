@@ -1,6 +1,6 @@
 ---
 title: "Does PolicyPak Start Screen Manager support pinning application icons in Windows Start Screen or Taskbar from a network location, i.e. Mapped Drives or UNC Paths?"
-description: "Does PolicyPak Start Screen Manager support pinning application icons in Windows Start Screen or Taskbar from a network location, i.e. Mapped Drives or UNC Paths?"
+description: "PolicyPak Start Screen Manager supports pinning applications from a network location when it is a UNC path, not a Mapped Drive, with an error to look for."
 sidebar_position: 140
 ---
 

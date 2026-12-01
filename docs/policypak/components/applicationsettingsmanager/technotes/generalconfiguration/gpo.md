@@ -1,6 +1,6 @@
 ---
 title: "What if I am having trouble getting the Licensing GPO installed?"
-description: "What if I am having trouble getting the Licensing GPO installed?"
+description: "Fix problems installing the PolicyPak Licensing GPO by running the LT as Domain Administrator, the most common fix, or by following the linked guide."
 sidebar_position: 10
 ---
 

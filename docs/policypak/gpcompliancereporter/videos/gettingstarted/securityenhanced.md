@@ -1,6 +1,6 @@
 ---
 title: "Enhanced Security for Server"
-description: "Enhanced Security for Server"
+description: "Learn how to upgrade PolicyPak Compliance Reporter Server and Admin Console client, and set an allowed group so only authorized users can connect."
 sidebar_position: 40
 ---
 # Enhanced Security for Server

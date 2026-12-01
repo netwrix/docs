@@ -1,6 +1,6 @@
 ---
 title: "What are the step by step instructions to install the MacOS Client for PolicyPak Cloud manually?"
-description: "What are the step by step instructions to install the MacOS Client for PolicyPak Cloud manually?"
+description: "Install the MacOS Client for Netwrix PolicyPak Cloud manually, register the Mac with a PFX certificate using sudo, and sync it to start making rules."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud with ARM Support (QuickStart)"
-description: "PolicyPak Cloud with ARM Support (QuickStart)"
+description: "Watch this video to get started with Netwrix PolicyPak Cloud on ARM machines and get off and running with the quick start."
 sidebar_position: 30
 ---
 

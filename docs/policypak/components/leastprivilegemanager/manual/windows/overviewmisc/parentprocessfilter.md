@@ -1,6 +1,6 @@
 ---
 title: "Understanding Parent Process Filter"
-description: "Understanding Parent Process Filter"
+description: "Learn how Parent Process Filter in PolicyPak controls which child processes can run, based on the parent process that launches them, such as iTunesSetup.exe."
 sidebar_position: 80
 ---
 

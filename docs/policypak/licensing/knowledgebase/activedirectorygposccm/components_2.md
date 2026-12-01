@@ -1,6 +1,6 @@
 ---
 title: "What happens to each component when PolicyPak gets unlicensed or the GPO or policy no longer applies?"
-description: "What happens to each component when PolicyPak gets unlicensed or the GPO or policy no longer applies?"
+description: "Learn what each PolicyPak component does when it becomes unlicensed or when the GPO or XML policy no longer applies, including which settings revert."
 sidebar_position: 10
 ---
 

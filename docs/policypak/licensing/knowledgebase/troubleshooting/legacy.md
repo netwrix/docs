@@ -1,6 +1,6 @@
 ---
 title: "Action Required for PolicyPak Customers using Legacy Licenses"
-description: "Action Required for PolicyPak Customers using Legacy Licenses"
+description: "Learn whether Netwrix PolicyPak Legacy licenses stop working on Feb 28, 2023, and how to switch to Universal licenses to keep the CSE working."
 sidebar_position: 60
 ---
 

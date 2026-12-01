@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak: Manage Xenapp applications using Group Policy"
-description: "PolicyPak: Manage Xenapp applications using Group Policy"
+description: "Watch how Netwrix PolicyPak delivers Group Policy settings to Xenapp applications and locks them down so users can't work around your settings."
 sidebar_position: 240
 ---
 

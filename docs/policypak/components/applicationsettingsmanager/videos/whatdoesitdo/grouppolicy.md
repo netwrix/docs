@@ -1,6 +1,6 @@
 ---
 title: "What is PolicyPak Application Manager (Group Policy Edition)"
-description: "What is PolicyPak Application Manager (Group Policy Edition)"
+description: "Watch a quick demonstration of Netwrix PolicyPak Application Manager managing Java settings using Group Policy and the PolicyPak Cloud."
 sidebar_position: 50
 ---
 # What is PolicyPak Application Manager (Group Policy Edition)

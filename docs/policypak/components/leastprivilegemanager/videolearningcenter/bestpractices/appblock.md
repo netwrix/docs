@@ -1,6 +1,6 @@
 ---
 title: "Elevate apps as standard user, BLOCK other Admins"
-description: "Elevate apps as standard user, BLOCK other Admins"
+description: "Learn how Netwrix PolicyPak Least Privilege Manager lets standard users run elevated installs while blocking local admins and domain admins from doing the same."
 sidebar_position: 100
 ---
 # Elevate apps as standard user, BLOCK other Admins

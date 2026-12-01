@@ -1,6 +1,6 @@
 ---
 title: "Why does the PolicyPak Licensing Tool (LT.EXE) require admin rights to query for Intune / Azure data?"
-description: "Why does the PolicyPak Licensing Tool (LT.EXE) require admin rights to query for Intune / Azure data?"
+description: "Find out why the Netwrix PolicyPak Licensing Tool needs admin consent to count devices from Intune and Azure through the Microsoft.Graph.Intune API."
 sidebar_position: 80
 ---
 

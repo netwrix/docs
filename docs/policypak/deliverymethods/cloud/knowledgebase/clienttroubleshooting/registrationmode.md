@@ -1,6 +1,6 @@
 ---
 title: "Why do I see duplicate computer entries in PolicyPak Cloud (Or, what is Loose, Strict and Advanced Registration)?"
-description: "Why do I see duplicate computer entries in PolicyPak Cloud (Or, what is Loose, Strict and Advanced Registration)?"
+description: "Learn how Strict, Loose, and Advanced registration modes in PolicyPak Cloud handle computer accounts and group memberships, and why duplicate entries appear."
 sidebar_position: 180
 ---
 

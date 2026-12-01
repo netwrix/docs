@@ -1,6 +1,6 @@
 ---
 title: "Using Rings to Test and Update the PolicyPak Client-Side Extension and/or Cloud Client (And How to Stay Supported)"
-description: "Using Rings to Test and Update the PolicyPak Client-Side Extension and/or Cloud Client (And How to Stay Supported)"
+description: "Learn how to use rings to pre-test a PolicyPak Client-Side Extension and Cloud Client rollout on a small group before deploying to all machines."
 sidebar_position: 10
 ---
 
