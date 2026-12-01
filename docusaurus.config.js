@@ -20,6 +20,7 @@ import { privilegeSecure2603Redirects } from './src/config/redirects/privilegese
 import { isIndexableSite } from './src/config/indexing.js';
 import { identityRecovery31Redirects } from './src/config/redirects/identityrecovery-3.1.js';
 import robotsTxtPlugin from './src/plugins/robotsTxt.js';
+import markdownSourcePlugin from './src/plugins/markdownSource.js';
 import llmsTxtPlugin from './src/plugins/llmsTxt.js';
 import { docVariablesPreprocessor } from './src/config/docVariables.js';
 
@@ -184,6 +185,11 @@ const config = {
         theme: {
           customCss: './src/css/custom.css',
         },
+        // The KB articles copied into each product version duplicate /docs/kb/...; list only the originals.
+        // /docs/<product>/kb/** is a single-version product, /docs/<product>/<version>/kb/** a versioned one.
+        sitemap: {
+          ignorePatterns: ['/docs/*/kb/**', '/docs/*/*/kb/**'],
+        },
       }),
     ],
   ],
@@ -204,6 +210,9 @@ const config = {
 
       // Writes build/robots.txt: crawlable on docs.netwrix.com only
       robotsTxtPlugin,
+
+      // Serves each doc's Markdown source at /md-source/ (dev server and build) for the Markdown toggle and AI tools
+      markdownSourcePlugin,
 
       // Writes build/llms.txt: an index of each product's latest version for AI tools (docs.netwrix.com only)
       llmsTxtPlugin,
