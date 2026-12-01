@@ -141,23 +141,7 @@ const stub = answers => {
   };
 };
 
-test('proposeDescription accepts a valid, grounded draft', async () => {
-  const client = stub([{ description: GOOD }, { grounded: true, unsupported: [] }]);
-  const r = await proposeDescription('docs/x/a.md', page('title: "Policy APIs"\ndescription: "Policy APIs"'), { client, product: 'Threat Prevention' });
-  assert.deepEqual(r, { ok: true, description: GOOD });
-  assert.match(client.seen[0].system, /Threat Prevention/);
-});
 
-test('proposeDescription retries a draft that copies the title, then gives up on an ungrounded one', async () => {
-  const client = stub([
-    { description: 'Policy APIs' },
-    { description: GOOD }, { grounded: false, unsupported: ['request examples'] },
-    { description: GOOD }, { grounded: false, unsupported: ['request examples'] },
-  ]);
-  const r = await proposeDescription('docs/x/a.md', page('title: "Policy APIs"\ndescription: "Policy APIs"'), { client });
-  assert.equal(r.ok, false);
-  assert.match(r.reason, /unsupported claims/);
-});
 
 // KB canonical URLs (scripts/lib/kb-canonical.mjs)
 import { kbCanonicalPath, withCanonicalUrl } from './lib/kb-canonical.mjs';
@@ -496,14 +480,6 @@ test('formatComment neutralizes markdown links, images, and issue references in 
   assert.ok(md.includes('&#91;click&#93;'));
 });
 
-test('proposeDescription writes a one-line description even if the model returns a newline', async () => {
-  const two = GOOD.replace(' with ', ' with\n');
-  const client = stub([{ description: two }, { grounded: true, unsupported: [] }]);
-  const r = await proposeDescription('docs/x/a.md', page('title: "Policy APIs"\ndescription: "Policy APIs"'), { client });
-  assert.equal(r.ok, true);
-  assert.ok(!r.description.includes('\n'));
-  assert.equal(r.description, GOOD);
-});
 
 test('validateProposal rejects a change to a number that mirrors code, and allows added numbers', () => {
   const g = GUIDE_MD.replace('Some prose.', 'Keep it between 70 and 160 characters, and titles to 60.');
@@ -783,4 +759,178 @@ test('every source the SEO guide lists is one the script will fetch, and vice ve
   const listed = guideSources(guide);
   assert.deepEqual(listed.filter(u => !allowedSource(u)), [], 'a guide source the script would refuse');
   assert.deepEqual(SOURCE_URLS.filter(u => !listed.includes(u)), [], 'a script URL the guide does not list');
+});
+
+// Backfill scope and usage reporting
+import { needsDescription, BACKFILL_RULES, usage } from './seo/describe.mjs';
+
+test('a backfill replaces a missing or title-copy description, but not an authored one that is only a little too long or short', () => {
+  const copy = page('title: "Policy APIs"\ndescription: "Policy APIs"');
+  const none = page('title: "Policy APIs"');
+  const longText = 'Install the agent without the MSI by preparing a database, extracting the files, creating an application pool, editing the settings file, and starting the service.';
+  assert.ok(longText.length > 160, `fixture must be over the limit, is ${longText.length}`);
+  const longButReal = page(`title: "Install the agent"\ndescription: "${longText}"`);
+  const shortButReal = page('title: "Upgrade the agent"\ndescription: "Upgrade the agent to a newer version."');
+  for (const md of [copy, none]) assert.equal(needsDescription('docs/x/a.md', md, BACKFILL_RULES), true);
+  for (const md of [longButReal, shortButReal]) {
+    assert.equal(needsDescription('docs/x/a.md', md, BACKFILL_RULES), false, 'authored text is left alone by the backfill');
+    assert.equal(needsDescription('docs/x/a.md', md), true, 'but a writer fixing one page still gets the length finding');
+  }
+});
+
+
+// Backfill retries and skips
+import { describePage } from './seo/describe.mjs';
+
+
+test('a page with no frontmatter is skipped without a model call', async () => {
+  const dir = mkdtempSync(join(tmpdir(), 'seo-nofm-'));
+  const file = join(dir, 'page.md');
+  writeFileSync(file, '# A page\n\nNo frontmatter here.\n');
+  const client = { messages: { create: async () => { throw new Error('the model must not be called'); } } };
+  const r = await describePage(file, { client });
+  assert.equal(r.status, 'skipped');
+  assert.match(r.reason, /no frontmatter/);
+});
+
+// Unreadable model replies, and the product name
+
+
+// Vale inside the drafting loop
+
+
+// Grounding: every claim must be on the page (replaces the yes/no verifier)
+import { readableText, pageText, present, checkableTerms, termsNotInPage, checkGrounding, auditDescription } from './seo/describe.mjs';
+
+const FACT_BODY = '# Policy APIs\n\nYou can create, update, and delete policies with the Policy REST API. Each call accepts request examples.\n';
+const FACT_PAGE = page('title: "Policy APIs"\ndescription: "Policy APIs"', FACT_BODY);
+const FACT_DESC = 'Create, update, and delete policies with the Policy REST API, including request examples.';
+const EV_OK = { claims: [
+  { claim: 'create, update, and delete policies', quote: 'You can create, update, and delete policies with the Policy REST API' },
+  { claim: 'request examples', quote: 'Each call accepts request examples.' },
+] };
+const textReply = t => ({ content: [{ type: 'text', text: JSON.stringify(t) }], usage: { input_tokens: 10, output_tokens: 5 } });
+const clientOf = replies => { const c = { seen: [], messages: { create: async p => { c.seen.push(p); return typeof replies[0] === 'string' ? { content: [{ type: 'text', text: replies.shift() }] } : textReply(replies.shift()); } } }; return c; };
+
+test('readableText and pageText drop markdown marks and compare case-insensitively', () => {
+  assert.equal(readableText('See **bold** and [a link](https://x.test/y) and `code`.\n\n# Heading'), 'See bold and a link and code . Heading');
+  assert.ok(pageText(FACT_PAGE).includes('policy apis you can create'));
+});
+
+test('present: numbers and short terms match whole words, longer terms match a stem', () => {
+  const t = 'configure the user id and 32-bit policies for valid users on 15 servers';
+  assert.equal(present('ID', t), true);
+  assert.equal(present('ID', 'a valid user'), false, '"id" inside "valid" is not the term');
+  assert.equal(present('15', t), true);
+  assert.equal(present('1', t), false);
+  assert.equal(present('Policy', t), true, 'policy / policies');
+  assert.equal(present('WMI', t), false);
+});
+
+test('checkableTerms picks numbers, acronyms, identifiers, mid-sentence names, and parts of hyphenated words', () => {
+  assert.deepEqual(checkableTerms('Use Get-SIPolicy with Azure AD to list 15 servers and set per-user, AI-powered rules.').sort(),
+    ['15', 'AD', 'AI', 'Azure', 'Get', 'SIPolicy', 'per', 'powered', 'user'].sort());
+  assert.deepEqual(checkableTerms('Learn how to find policies'), [], 'plain lowercase words and the first word are not checked');
+});
+
+test('termsNotInPage catches a protocol, an adjective, and a number the page never states', () => {
+  const page = pageText(page_('Ports', 'The agent uses LDAP, Kerberos, SMB, and DNS. It supports a Navigator for questions in 14 languages.'));
+  assert.deepEqual(termsNotInPage('Find the ports for LDAP, Kerberos, SMB, and DNS.', page), []);
+  assert.deepEqual(termsNotInPage('Find the ports for LDAP, Kerberos, SMB, WMI, and DNS.', page), ['WMI']);
+  assert.deepEqual(termsNotInPage('Ask the AI-powered Navigator questions.', page), ['AI', 'powered']);
+  assert.deepEqual(termsNotInPage('Answers in 15 languages.', page), ['15']);
+  assert.deepEqual(termsNotInPage('Set up Strongpoint for Salesforce.', page, 'Strongpoint for Salesforce'), [], "the product's own name is allowed");
+});
+function page_(title, body) { return `---\ntitle: "${title}"\ndescription: "${title}"\n---\n# ${title}\n\n${body}\n`; }
+
+test('checkGrounding passes only when each claim has a real quote that mentions its own terms', async () => {
+  const text = pageText(FACT_PAGE);
+  const args = { description: FACT_DESC, title: 'Policy APIs', readable: readableText(FACT_BODY), text, product: undefined };
+  assert.equal((await checkGrounding({ ...args, client: clientOf([EV_OK]) })).ok, true);
+
+  // A claim with no quote.
+  const none = await checkGrounding({ ...args, client: clientOf([{ claims: [{ claim: 'create policies', quote: null }] }]) });
+  assert.equal(none.ok, false); assert.match(none.reason, /no matching text on the page/);
+  // A quote the page does not contain (invented).
+  const invented = await checkGrounding({ ...args, client: clientOf([{ claims: [{ claim: 'delete policies', quote: 'Policies can be deleted in bulk by an administrator' }] }]) });
+  assert.equal(invented.ok, false); assert.match(invented.reason, /no matching text/);
+  // A real quote, but about something else: it lacks the claim's own term.
+  const wrongTopic = await checkGrounding({ ...args, description: 'Delete policies over the REST API in 15 languages.', client: clientOf([{ claims: [{ claim: 'in 15 languages', quote: 'Each call accepts request examples.' }] }]) });
+  assert.equal(wrongTopic.ok, false);
+  assert.match(wrongTopic.reason, /not on the page: 15|does not mention 15/);
+  // Too-short quotes and an empty claim list do not count.
+  assert.equal((await checkGrounding({ ...args, client: clientOf([{ claims: [{ claim: 'x', quote: 'api' }] }]) })).ok, false);
+  assert.equal((await checkGrounding({ ...args, client: clientOf([{ claims: [] }]) })).ok, false);
+});
+
+test('checkGrounding rejects a term that is not on the page before it spends a model call', async () => {
+  const client = clientOf([]);
+  const r = await checkGrounding({ description: 'Create policies with the SOAP API.', title: 'Policy APIs', readable: readableText(FACT_BODY), text: pageText(FACT_PAGE), client });
+  assert.equal(r.ok, false);
+  assert.match(r.reason, /these terms are not on the page: SOAP/);
+  assert.equal(client.seen.length, 0, 'no model call');
+});
+
+test('a quote may differ from the page only in markdown, case, and spacing', async () => {
+  const md = page_('Ports', 'The **Netwrix Cloud Agent** needs [LDAP](https://x.test) on port 389.');
+  const r = await checkGrounding({ description: 'Find the LDAP port the agent needs.', title: 'Ports', readable: readableText(md), text: pageText(md), client: clientOf([{ claims: [{ claim: 'LDAP port', quote: 'needs LDAP on port 389' }] }]) });
+  assert.equal(r.ok, true);
+});
+
+test('proposeDescription accepts a draft whose claims are all backed by quotes', async () => {
+  const client = clientOf([{ description: FACT_DESC }, EV_OK]);
+  const r = await proposeDescription('docs/x/a.md', FACT_PAGE, { client, valeFn: () => ({ status: 'missing', findings: [] }) });
+  assert.deepEqual(r, { ok: true, description: FACT_DESC });
+  assert.match(client.seen[1].system, /quote.*EXACTLY/s);
+  assert.match(client.seen[1].system, /null/);
+});
+
+test('proposeDescription sends a fabricated draft back with the reason, and gives up after three tries', async () => {
+  const fabricated = 'Create, update, and delete policies with the Policy REST API over SOAP and WMI.';
+  const client = clientOf([{ description: fabricated }, { description: fabricated }, { description: fabricated }]);
+  const r = await proposeDescription('docs/x/a.md', FACT_PAGE, { client, valeFn: () => ({ status: 'missing', findings: [] }) });
+  assert.equal(r.ok, false);
+  assert.match(r.reason, /these terms are not on the page: .*SOAP/);
+  assert.match(client.seen[1].messages[0].content, /rejected: these terms are not on the page/);
+  assert.match(client.seen[1].messages[0].content, /drops everything the page does not state/);
+  assert.equal(client.seen.length, 3, 'three drafts, no verifier call for any of them');
+});
+
+test('proposeDescription retries a draft that copies the title, then fixes an unsupported claim', async () => {
+  const unsupported = { claims: [{ claim: 'request examples', quote: null }] };
+  const client = clientOf([{ description: 'Policy APIs' }, { description: FACT_DESC }, unsupported, { description: FACT_DESC }, EV_OK]);
+  const r = await proposeDescription('docs/x/a.md', FACT_PAGE, { client, valeFn: () => ({ status: 'missing', findings: [] }) });
+  assert.deepEqual(r, { ok: true, description: FACT_DESC });
+  assert.match(client.seen[3].messages[0].content, /rejected: claims the page does not back up/);
+});
+
+test('proposeDescription writes one line, counts usage, and tolerates an empty or cut-off reply', async () => {
+  const before = { ...usage };
+  const client = clientOf(['', { description: FACT_DESC.replace(' with ', ' with\n') }, '{"claims": [{"cla', { description: FACT_DESC }, EV_OK]);
+  const r = await proposeDescription('docs/x/a.md', FACT_PAGE, { client, valeFn: () => ({ status: 'missing', findings: [] }) });
+  assert.deepEqual(r, { ok: true, description: FACT_DESC });
+  assert.match(client.seen[3].messages[0].content, /rejected: the verifier reply was empty or cut off/);
+  assert.ok(usage.calls - before.calls >= 4);
+  assert.ok(usage.input > before.input, 'tokens are counted when the client reports them');
+});
+
+test('a Vale finding sends the draft back before any grounding call; no Vale means no style gate', async () => {
+  const noOxford = 'Create, update and delete policies with the Policy REST API, including request examples.';
+  const asked = [];
+  const valeFn = (md, ranges) => { asked.push(ranges); return md.includes('update and delete') ? { status: 'ok', findings: [{ line: ranges[0][0], rule: 'vale:Netwrix.OxfordComma', message: "'update and' appears to be missing an Oxford comma." }] } : { status: 'ok', findings: [] }; };
+  const client = clientOf([{ description: noOxford }, { description: FACT_DESC }, EV_OK]);
+  const r = await proposeDescription('docs/x/a.md', FACT_PAGE, { client, valeFn });
+  assert.deepEqual(r, { ok: true, description: FACT_DESC });
+  assert.deepEqual(asked[0], [[3, 3]], 'Vale looks only at the description line');
+  assert.match(client.seen[1].messages[0].content, /rejected: style rule Netwrix\.OxfordComma/);
+  const client2 = clientOf([{ description: noOxford }, EV_OK]);
+  assert.equal((await proposeDescription('docs/x/a.md', FACT_PAGE, { client: client2, valeFn: () => ({ status: 'missing', findings: [] }) })).ok, true);
+});
+
+test('auditDescription checks an existing description against its page without writing anything', async () => {
+  const good = await auditDescription(FACT_PAGE, FACT_DESC, { client: clientOf([EV_OK]) });
+  assert.equal(good.ok, true);
+  const bad = await auditDescription(FACT_PAGE, 'Create policies with the Policy REST API and WMI filters.', { client: clientOf([]) });
+  assert.equal(bad.ok, false);
+  assert.match(bad.reason, /WMI/);
 });
