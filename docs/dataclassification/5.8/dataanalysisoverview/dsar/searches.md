@@ -1,6 +1,6 @@
 ---
 title: "Manage Search Requests"
-description: "Learn how to filter and sort DSAR search requests, cancel pending searches, and reuse earlier searches as templates in Netwrix Data Classification."
+description: "Learn how to filter DSAR search requests by status or owner, cancel a pending search, and reuse a previous search as a template in Data Classification."
 sidebar_position: 40
 ---
 

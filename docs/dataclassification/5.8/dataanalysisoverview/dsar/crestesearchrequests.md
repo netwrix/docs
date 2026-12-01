@@ -1,6 +1,6 @@
 ---
 title: "Create Search Requests"
-description: "Learn how to add a DSAR search request in Data Classification, with fields for Case ID, name, email address, reference, and an optional date range."
+description: "Learn how to create a DSAR search request in Data Classification, with Case ID, name, email address, reference, and date range fields."
 sidebar_position: 30
 ---
 

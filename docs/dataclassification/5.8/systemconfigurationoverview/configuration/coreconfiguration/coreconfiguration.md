@@ -1,6 +1,6 @@
 ---
 title: "Core Configuration"
-description: "Review Data Classification core Config settings and non-default values, start the product tour, run Cleaner, or reset the cache."
+description: "Review Config settings in Data Classification, see which values differ from the default, start the product tour, run the Cleaner tool, or reset the QS caches."
 sidebar_position: 10
 ---
 

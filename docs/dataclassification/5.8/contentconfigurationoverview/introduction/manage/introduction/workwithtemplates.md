@@ -1,6 +1,6 @@
 ---
 title: "Working with SharePoint templates"
-description: "Learn how to save a Netwrix Data Classification tagging configuration as a SharePoint site template and apply it to other site collections."
+description: "Learn how to save a tagging configuration as a template in Netwrix Data Classification and apply it to other sources, including site collections."
 sidebar_position: 80
 ---
 

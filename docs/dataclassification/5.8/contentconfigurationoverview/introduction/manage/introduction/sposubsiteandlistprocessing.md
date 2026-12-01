@@ -1,6 +1,6 @@
 ---
 title: "Configuring subsite and list processing"
-description: "Learn how to include or exclude SharePoint subsites and lists from crawling and edit their Content Fields and Special Field Mappings in Data Classification."
+description: "Include or exclude subsites and lists from crawling in Data Classification, and edit Special Field Mappings for each list or subsite."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Dynamic Source Groups — Exchange (EWS)"
-description: "Configure Exchange (EWS) dynamic source groups in Data Classification for Exchange and Exchange Online, including authentication, match rules, and crawl range."
+description: "Configure Exchange and Exchange Online dynamic source groups in Data Classification, including authentication type, crawl range, and match rules."
 sidebar_position: 10
 ---
 
