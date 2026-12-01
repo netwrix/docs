@@ -1,6 +1,6 @@
 ---
 title: "AAD_DisabledUsers Job"
-description: "Use the AAD_DisabledUsers Job to identify disabled user accounts in Microsoft Entra ID, so they can be reviewed and cleaned up to increase security."
+description: "Use the AAD_DisabledUsers Job to identify disabled user accounts in Microsoft Entra ID, so you can review and clean them up to increase security."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "1.Local > EX_DBInfo Job"
-description: "Learn how the Access Analyzer EX_DBInfo job uses Exchange PowerShell to gather 2010/2013 mailbox size information and how its query can be scoped."
+description: "Learn how the Access Analyzer EX_DBInfo job uses Exchange PowerShell to gather 2010/2013 mailbox size information and how to scope its query."
 sidebar_position: 10
 ---
 

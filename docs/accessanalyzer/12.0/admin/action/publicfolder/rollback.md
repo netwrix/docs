@@ -1,6 +1,6 @@
 ---
 title: "Public Folder: Rollback"
-description: "Use the Rollback page in the Access Analyzer Public Folder Action Module Wizard to enable rollback and add comments, so applied operations can be rolled back."
+description: "Use the Rollback page in the Access Analyzer Public Folder Action Module Wizard to enable rollback and add comments, so you can roll back applied operations."
 sidebar_position: 60
 ---
 
