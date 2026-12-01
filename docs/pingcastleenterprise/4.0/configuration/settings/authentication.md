@@ -1,4 +1,5 @@
 ---
+description: "Configure Local, Windows, OpenID Connect, Entra ID, Header, SAML2, and Client Certificate authentication for PingCastle Enterprise users."
 sidebar_position: 2
 sidebar_label: Authentication
 ---

@@ -1,4 +1,5 @@
 ---
+description: "Learn what happens when PingCastle Enterprise first runs, then schedule your first Active Directory scan or Entra scan."
 sidebar_position: 1
 sidebar_label: First run
 ---
