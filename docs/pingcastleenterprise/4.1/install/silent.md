@@ -8,7 +8,7 @@ sidebar_label: Silent installation
 `PingCastleEnterpriseInstaller.exe` supports a fully scripted, unattended installation. Use this for automated deployments, such as installing PingCastle Enterprise from a configuration management tool or a CI/CD pipeline.
 
 :::note
-The downloadable file is named `PingCastle-Enterprise-Installer-<version>.exe` on the Netwrix website. The two names refer to the same file — this page uses `PingCastleEnterpriseInstaller.exe` throughout.
+The downloadable file on the Netwrix website is `PingCastle-Enterprise-Installer-<version>.exe`. The two names refer to the same file — this page uses `PingCastleEnterpriseInstaller.exe` throughout.
 :::
 
 ## How It Works

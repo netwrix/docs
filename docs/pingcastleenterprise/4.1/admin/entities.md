@@ -5,7 +5,7 @@ sidebar_label: Entities
 ---
 # PingCastle Enterprise Entities
 
-The **Configuration** view lets you set up PingCastle Enterprise and adapt it to your organization.
+The **Configuration** view lets you create, organize, and configure PingCastle Enterprise entities.
 
 ## Entities
 
@@ -15,7 +15,7 @@ On the **Entities** page, you create and configure entities within your organiza
 
 Use entities to match your Active Directory configuration to your company's structure.
 
-PingCastle Enterprise creates a "Default" entity and assigns auto-created domains to it. Build a hierarchy by setting parent relationships.
+PingCastle Enterprise creates a "Default" entity that holds auto-created domains. Add entities and set parent relationships to build a hierarchy.
 
 Entities also restrict administrators to their defined perimeters.
 

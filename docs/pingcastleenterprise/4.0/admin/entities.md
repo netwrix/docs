@@ -5,7 +5,7 @@ sidebar_label: Entities
 ---
 # PingCastle Enterprise Entities
 
-The "Configuration" view of the PingCastle Enterprise application lets you set up the tool completely. In this view, you can also personalize settings so the tool better fits your company's needs.
+The **Configuration** view lets you create, organize, and configure PingCastle Enterprise entities.
 
 ## Entities
 

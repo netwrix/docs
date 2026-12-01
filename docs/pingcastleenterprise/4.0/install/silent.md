@@ -22,7 +22,7 @@ The wrapper forwards its arguments verbatim to `msiexec`, so every switch and pr
 
 ## Prerequisites
 
-The installer checks for IIS and the ASP.NET 10.0 Hosting Bundle before it begins. For a full list of requirements, see [Requirements](../requirements/index.md).
+The installer checks for IIS and the ASP.NET 10.0 Hosting Bundle before it begins. See [Requirements](../requirements/index.md) for the full list.
 
 In `/quiet` mode, the installer runs the prerequisite check but doesn't install missing prerequisites — it fails if any prerequisite is missing. Pass `SKIP_PREREQUISITE_CHECK=1` to bypass that check.
 
