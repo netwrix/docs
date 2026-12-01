@@ -1,6 +1,6 @@
 ---
 title: "XML Configuration Schema"
-description: "Browse the Identity Manager configuration schema family entity listing, from Access Control and Connectors to Provisioning, Reporting, and Workflows."
+description: "Browse the Identity Manager configuration schema family entity listing, including Access Control, Connectors, Provisioning, Reporting, and Workflows."
 sidebar_position: 80
 ---
 
