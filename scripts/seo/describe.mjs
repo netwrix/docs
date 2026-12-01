@@ -70,6 +70,10 @@ export function setDescription(markdown, description) {
   const eol = m[1];
   const lines = m[2].split(/\r?\n/);
   const start = lines.findIndex(l => /^description:/.test(l));
+  // A key spelled "Description" or "DESCRIPTION" is not `description` to Docusaurus, so the page counts as having none, but adding a
+  // lowercase key beside it leaves two (a reviewer found this on nine pages). Refuse: the keys have to be fixed first.
+  const odd = lines.find(l => /^description:/i.test(l) && !/^description:/.test(l));
+  if (start < 0 && odd) throw new Error(`The frontmatter has "${odd.split(':')[0]}" with different capitalization. Lowercase its keys (title, description, sidebar_position) first.`);
   const newLine = `description: ${yamlQuote(description)}`;
   let end = start;
   if (start >= 0) {
