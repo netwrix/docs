@@ -1,6 +1,6 @@
 ---
 title: "Organisational structure"
-description: "Organisational structure"
+description: "Learn how to define organisational structures in Netwrix Password Secure, add organisational units and roles, configure rights, and reset user passwords."
 sidebar_position: 40
 ---
 

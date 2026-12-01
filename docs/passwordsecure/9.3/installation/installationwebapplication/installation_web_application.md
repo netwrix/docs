@@ -1,6 +1,6 @@
 ---
 title: "Installation Web Application"
-description: "Installation Web Application"
+description: "Install the Netwrix Password Secure Web Application: set the destination, server IP, host address, and port, then configure CORS, custom branding, and access."
 sidebar_position: 40
 ---
 
