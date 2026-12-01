@@ -1,0 +1,9 @@
+.toggle {
+  margin-bottom: 1rem;
+}
+
+.source {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 0.85rem;
+}

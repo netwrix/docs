@@ -14,6 +14,9 @@ To create a ticket in EasyVista, some information need to be provided to the ext
 - [Easy Vista User Resource Type Mapping](./easyvistauserresourcetypemapping)
 
 Mapping to manipulate the users in EasyVista.
+- [Google Workspace Resource Type Mapping](./googleworkspaceresourcetypemapping)
+
+Defines how Netwrix Identity Manager provisions resources to Google Workspace through a Google Workspace connection. Each mapping must declare a key property: the property that uniquely identifies a resource in Google Workspace.
 - [Ldap Resource Type Mapping](./ldapresourcetypemapping)
 
  

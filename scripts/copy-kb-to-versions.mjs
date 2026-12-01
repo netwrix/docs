@@ -27,7 +27,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { PRODUCTS, getActiveVersions } from '../src/config/products.js';
+import { PRODUCTS, getActiveVersions, getKbFolderName } from '../src/config/products.js';
 import { kbCanonicalPath, withCanonicalUrl } from './lib/kb-canonical.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -76,10 +76,7 @@ function buildConfig() {
       .map(v => v.version);
 
     // Special handling: KB folder name mapping (for legacy naming)
-    const kbFolderName =
-      productId === 'recoveryforactivedirectory' ? 'recoveryad' :
-      productId === 'identityrecovery' ? 'recoveryad' :
-      productId;
+    const kbFolderName = getKbFolderName(productId);
 
     // Special handling: Unversioned products (version: 'current')
     // For these products, copy KB to root level instead of /current/ folder
