@@ -1,6 +1,6 @@
 ---
 title: "Prerequisites for Data Sources"
-description: "Check which platforms Netwrix 1Secure can monitor, including Active Directory, Microsoft Entra ID, Windows file servers, NAS devices, and Exchange Online."
+description: "See supported versions for the platforms Netwrix 1Secure can monitor, such as Active Directory, Microsoft Entra ID, and Exchange Online."
 sidebar_position: 10
 ---
 

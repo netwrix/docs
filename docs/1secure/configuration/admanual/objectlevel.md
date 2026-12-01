@@ -1,6 +1,6 @@
 ---
 title: "Configure Object-Level Auditing"
-description: "Set up object-level auditing for the Domain and Configuration partitions in Active Directory so 1Secure can collect user activity, using ADUC and ADSI Edit."
+description: "Learn how to configure object-level auditing for the Domain and Configuration partitions with Active Directory Users and Computers and ADSI Edit for 1Secure."
 sidebar_position: 60
 ---
 

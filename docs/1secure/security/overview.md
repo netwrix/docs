@@ -1,6 +1,6 @@
 ---
 title: "Security"
-description: "Learn how Netwrix 1Secure protects your data with Microsoft Entra infrastructure, an isolated Azure SQL database, firewall rules, and user-based API access."
+description: "Learn how Netwrix 1Secure protects your data with physical security on Microsoft Entra infrastructure and network security using firewall rules."
 sidebar_position: 70
 ---
 

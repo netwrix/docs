@@ -1,6 +1,6 @@
 ---
 title: "Updating Netwrix Cloud Agent"
-description: "Update the Netwrix Cloud Agent in Netwrix 1Secure with Self-update: update agents in bulk, edit the agent update schedule, and set per-organization defaults."
+description: "Learn how to update Netwrix Cloud Agent in Netwrix 1Secure with Self-update, bulk updates, and an agent update schedule while activity monitoring continues."
 sidebar_position: 100
 ---
 

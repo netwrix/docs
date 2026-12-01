@@ -1,6 +1,6 @@
 ---
 title: "Configure Local Audit Policies"
-description: "Set up local audit policies in the Local Security Policy snap-in so 1Secure can capture who changed monitored Windows Server components and when."
+description: "Learn how to configure local audit policies in 1Secure with the Local Security Policy snap-in to capture Who and When values for changes on target servers."
 sidebar_position: 40
 ---
 

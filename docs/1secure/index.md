@@ -1,6 +1,6 @@
 ---
 title: "Netwrix 1Secure Documentation"
-description: "Learn how Netwrix 1Secure collects data from on-premises and cloud environments, alerts you to changes, and helps MSPs report on incidents."
+description: "Learn how Netwrix 1Secure collects data across on-premises and cloud environments, notifies you of changes, and lets Managed Service Providers generate reports."
 sidebar_position: 1
 ---
 
