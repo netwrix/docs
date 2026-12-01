@@ -1,6 +1,6 @@
 ---
 title: "Administrator Auditing Dashboard"
-description: "Learn what each card on the Threat Prevention Administrator Auditing dashboard shows, from top client IPs to group changes, and how to set the time interval."
+description: "Learn what each card on the Threat Prevention Administrator Auditing dashboard shows, including top client IPs and group changes, and how to set the time interval."
 sidebar_position: 50
 ---
 
