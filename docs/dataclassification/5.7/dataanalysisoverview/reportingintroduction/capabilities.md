@@ -1,6 +1,6 @@
 ---
 title: "Reporting Capabilities"
-description: "Use Analysis > Reports in the management console to view the Dashboard graphs for document progress, index size, and classification coverage in the NDC index."
+description: "Use Analysis > Reports in the management console to view the Dashboard graphs for document progress, index size, and classification coverage in the index."
 sidebar_position: 20
 ---
 

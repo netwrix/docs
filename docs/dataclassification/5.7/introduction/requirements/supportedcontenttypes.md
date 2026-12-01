@@ -1,6 +1,6 @@
 ---
 title: "Supported Content Types"
-description: "See the file types NDC supports by default, with their default extensions, and where to find the full list of content types under Config."
+description: "See the file types Data Classification supports by default, with their default extensions, and where to find the full list of content types under Config."
 sidebar_position: 40
 ---
 
