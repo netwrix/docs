@@ -1,6 +1,6 @@
 ---
 title: "Tag system"
-description: "See which functions Password Secure offers for working with tags, so you know how to add, delete, and edit them in the tag system."
+description: "See which Password Secure tag system functions let you add, delete, and edit tags."
 sidebar_position: 20
 ---
 
