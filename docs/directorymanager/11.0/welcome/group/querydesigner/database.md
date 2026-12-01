@@ -1,6 +1,6 @@
 ---
 title: "Query Designer - Database tab"
-description: "Query Designer - Database tab"
+description: "Use the Database tab in Directory Manager Query Designer to map an external data source column to a directory attribute and determine a group's membership."
 sidebar_position: 70
 ---
 

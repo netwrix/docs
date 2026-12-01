@@ -1,6 +1,6 @@
 ---
 title: "Manage Search Attributes"
-description: "Manage Search Attributes"
+description: "Specify schema attributes the mobile app searches in Directory Manager and set a search operator: Equal, Contains, Starts with, or Ends with."
 sidebar_position: 10
 ---
 

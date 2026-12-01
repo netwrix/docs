@@ -1,6 +1,6 @@
 ---
 title: "Get Metadata of Data Sources"
-description: "Get Metadata of Data Sources"
+description: "Use the GroupID Data Service API with a GET request to retrieve metadata for the data sources defined so far in GroupID, including a sample response."
 sidebar_position: 120
 ---
 

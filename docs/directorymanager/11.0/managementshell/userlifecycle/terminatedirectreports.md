@@ -1,6 +1,6 @@
 ---
 title: "Terminate-DirectReports"
-description: "Terminate-DirectReports"
+description: "Use the Terminate-DirectReports command in Directory Manager to terminate users by specifying their manager, with syntax, required parameters, and an example."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configuration"
-description: "Configuration"
+description: "Use the Configuration Tool to set up a new GroupID server, including the license, Elasticsearch settings, encryption key, SQL Server database, and Admin Center."
 sidebar_position: 20
 ---
 

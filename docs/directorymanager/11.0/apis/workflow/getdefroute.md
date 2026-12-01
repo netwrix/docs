@@ -1,6 +1,6 @@
 ---
 title: "Get Default Routes"
-description: "Get Default Routes"
+description: "Use the GroupID API to retrieve default workflows that trigger when their associated events occur, with the endpoint, GET method, and sample response."
 sidebar_position: 110
 ---
 

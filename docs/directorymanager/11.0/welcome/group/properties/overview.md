@@ -1,6 +1,6 @@
 ---
 title: "Group Properties"
-description: "Group Properties"
+description: "View and edit group properties in GroupID, including joining or leaving a group, upgrading to a Smart Group or Dynasty, moving it, and sending email."
 sidebar_position: 90
 ---
 

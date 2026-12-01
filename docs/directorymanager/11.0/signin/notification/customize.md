@@ -1,6 +1,6 @@
 ---
 title: "Customize Notifications"
-description: "Customize Notifications"
+description: "Change the subject line, edit the message, and replace tags in GroupID notification templates using the Notification Editor."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Dynasty Options page"
-description: "Dynasty Options page"
+description: "Add attributes, change the child container, and set a filter and separator for Dynasties on the Dynasty Options page in Directory Manager."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "User Management"
-description: "User Management"
+description: "Learn how Directory Manager users create objects, manage direct reports, link accounts, reset passwords, and unlock accounts in the portal."
 sidebar_position: 50
 ---
 

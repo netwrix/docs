@@ -1,6 +1,6 @@
 ---
 title: "Get Filtered Data Sources by isSource"
-description: "Get Filtered Data Sources by isSource"
+description: "Use the Directory Manager API to get data sources filtered by your role policy when isSource is true, with the endpoint and sample response."
 sidebar_position: 90
 ---
 

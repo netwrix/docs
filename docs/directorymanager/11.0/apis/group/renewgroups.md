@@ -1,6 +1,6 @@
 ---
 title: "Renew Groups"
-description: "Renew Groups"
+description: "Renew multiple groups in Directory Manager with a POST request that lists group identities in the body, with sample request and response."
 sidebar_position: 150
 ---
 

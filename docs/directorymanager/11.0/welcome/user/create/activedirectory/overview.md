@@ -1,6 +1,6 @@
 ---
 title: "Create Active Directory User Objects"
-description: "Create Active Directory User Objects"
+description: "Learn how to create the types of objects available in an Active Directory identity store in Directory Manager: User, Mailbox, and Contact."
 sidebar_position: 10
 ---
 

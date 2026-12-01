@@ -1,6 +1,6 @@
 ---
 title: "Schedule Job and Notifications"
-description: "Schedule Job and Notifications"
+description: "Set the schedule for a Directory Manager Synchronize job, choose a Smart Group Update job to run with it, and configure email notifications for job run results."
 sidebar_position: 60
 ---
 

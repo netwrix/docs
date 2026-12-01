@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Review the hardware, Windows Server, Microsoft Exchange, and database requirements for running GroupID 11.0, plus what the Preparation Tool installs."
 sidebar_position: 20
 ---
 

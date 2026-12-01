@@ -1,6 +1,6 @@
 ---
 title: "Generate the Consumer URL and Metadata File"
-description: "Generate the Consumer URL and Metadata File"
+description: "Learn how to generate the consumer URL and download the metadata file in GroupID Authenticate to set up PingOne as an identity provider for a GroupID client."
 sidebar_position: 10
 ---
 

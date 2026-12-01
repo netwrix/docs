@@ -1,6 +1,6 @@
 ---
 title: "Expire Groups"
-description: "Expire Groups"
+description: "Use the Directory Manager POST API to expire multiple groups at once by sending their identities in the request body, with sample request and response."
 sidebar_position: 60
 ---
 

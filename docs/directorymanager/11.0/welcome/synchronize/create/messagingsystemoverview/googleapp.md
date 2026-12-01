@@ -1,6 +1,6 @@
 ---
 title: "Google Workspace Subscription"
-description: "Google Workspace Subscription"
+description: "Learn how to sync or deprovision Google Workspace subscriptions for mail enabled objects through a GroupID Synchronize job, using the Transform dialog box."
 sidebar_position: 20
 ---
 

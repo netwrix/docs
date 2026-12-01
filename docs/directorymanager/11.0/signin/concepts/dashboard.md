@@ -1,6 +1,6 @@
 ---
 title: "Dashboard"
-description: "Dashboard"
+description: "Use the GroupID Admin Center dashboard to view replication status, failed notifications, upcoming schedules, and activity summaries."
 sidebar_position: 10
 ---
 

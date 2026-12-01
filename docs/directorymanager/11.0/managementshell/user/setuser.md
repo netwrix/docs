@@ -1,6 +1,6 @@
 ---
 title: "Set-User"
-description: "Set-User"
+description: "Use the Set-User commandlet in Directory Manager to modify a user in Directory, including display name, title, address, and department, with a usage example."
 sidebar_position: 50
 ---
 

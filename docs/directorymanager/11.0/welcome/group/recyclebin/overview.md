@@ -1,6 +1,6 @@
 ---
 title: "Deleted Groups"
-description: "Deleted Groups"
+description: "Learn how GroupID Portal handles physically and logically deleted groups, and how to filter, restore, or permanently delete groups in the Recycle Bin."
 sidebar_position: 60
 ---
 

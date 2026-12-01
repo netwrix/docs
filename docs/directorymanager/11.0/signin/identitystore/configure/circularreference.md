@@ -1,6 +1,6 @@
 ---
 title: "Manage Circular Reference"
-description: "Manage Circular Reference"
+description: "Learn how GroupID blocks circular references in manager and group membership updates, and how to allow them in Identity Store settings."
 sidebar_position: 120
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "New Object Policy"
-description: "New Object Policy"
+description: "Learn how to set the New Object policy in GroupID so role members can create directory objects only in their own OU or in specific OUs per object type."
 sidebar_position: 30
 ---
 

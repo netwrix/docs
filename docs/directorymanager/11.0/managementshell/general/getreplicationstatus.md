@@ -1,6 +1,6 @@
 ---
 title: "Get-ReplicationStatus"
-description: "Get-ReplicationStatus"
+description: "See when objects in a Directory Manager identity store replicated to Elasticsearch and the time elapsed since the last replication."
 sidebar_position: 50
 ---
 

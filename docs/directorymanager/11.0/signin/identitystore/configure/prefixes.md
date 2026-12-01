@@ -1,6 +1,6 @@
 ---
 title: "Set Group Name Prefixes"
-description: "Set Group Name Prefixes"
+description: "Define group name prefixes in GroupID for an identity store or a security role, and enforce prefix selection when users create groups in the portal."
 sidebar_position: 80
 ---
 

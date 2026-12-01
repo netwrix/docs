@@ -1,6 +1,6 @@
 ---
 title: "Configure a new GroupID server with a new or an existing database"
-description: "Configure a new GroupID server with a new or an existing database"
+description: "Use the GroupID Configuration Tool to set up a new GroupID server with a new SQL Server database, plus Elasticsearch, services, and service accounts."
 sidebar_position: 20
 ---
 

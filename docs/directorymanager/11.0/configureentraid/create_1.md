@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID User"
-description: "Microsoft Entra ID User"
+description: "Create a user in the Microsoft Entra Admin Center to serve as the service account for a Microsoft Entra ID identity store in GroupID."
 sidebar_position: 30
 ---
 

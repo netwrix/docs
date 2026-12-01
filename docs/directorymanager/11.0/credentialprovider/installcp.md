@@ -1,6 +1,6 @@
 ---
 title: "Install GroupID Credential Provider"
-description: "Install GroupID Credential Provider"
+description: "Install GroupID Credential Provider manually or deploy it to client machines with a Group Policy Object (GPO) and Orca, and edit the CPSettings.xml options."
 sidebar_position: 10
 ---
 

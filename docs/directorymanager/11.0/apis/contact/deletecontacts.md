@@ -1,6 +1,6 @@
 ---
 title: "Delete Contacts"
-description: "Delete Contacts"
+description: "Use the Directory Manager DELETE API to remove multiple contacts from an identity store, with endpoint, sample request, and sample response shown."
 sidebar_position: 30
 ---
 

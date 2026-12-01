@@ -1,6 +1,6 @@
 ---
 title: "Manage a Job"
-description: "Manage a Job"
+description: "Learn how to filter, open, run, edit, schedule, duplicate, export, import, rename, and delete jobs on the All Jobs page in GroupID Synchronize."
 sidebar_position: 10
 ---
 

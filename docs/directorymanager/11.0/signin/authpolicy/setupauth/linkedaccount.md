@@ -1,6 +1,6 @@
 ---
 title: "Set up Authentication via Linked Account"
-description: "Set up Authentication via Linked Account"
+description: "Set up Linked Account authentication in GroupID so users can reset passwords and unlock accounts across identity stores for multifactor authentication."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Sample Container Scripts"
-description: "Sample Container Scripts"
+description: "See sample container scripts in Directory Manager that route new user objects by department code using a case statement, an XML file, or an Excel file."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Get File Server Metadata by Type"
-description: "Get File Server Metadata by Type"
+description: "Use the GroupID Data Service API to get file server metadata of data sources by server type, such as Excel sources with their files in the cloud."
 sidebar_position: 100
 ---
 

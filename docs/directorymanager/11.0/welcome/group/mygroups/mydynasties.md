@@ -1,6 +1,6 @@
 ---
 title: "My Dynasties"
-description: "My Dynasties"
+description: "View the Dynasties you own in Directory Manager, include groups where you are an additional owner, and filter the list with My Dynasties Grid Filters."
 sidebar_position: 60
 ---
 

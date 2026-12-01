@@ -1,6 +1,6 @@
 ---
 title: "Generate URLs"
-description: "Generate URLs"
+description: "Generate the consumer URL and audience URL for a GroupID client such as Admin Center or a portal, which you need to create the relying party trust in AD FS."
 sidebar_position: 10
 ---
 

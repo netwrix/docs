@@ -1,6 +1,6 @@
 ---
 title: "Create Teams"
-description: "Create Teams"
+description: "Learn how to create a Team in the identity store using the Create Group wizard in the GroupID portal, from choosing a group type to setting owners."
 sidebar_position: 80
 ---
 

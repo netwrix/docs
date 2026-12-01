@@ -1,6 +1,6 @@
 ---
 title: "Manage Property Validation"
-description: "Manage Property Validation"
+description: "Learn how to add, edit, and remove property validation fields for users and groups in the GroupID app using Admin Center and the Mobile Service settings."
 sidebar_position: 50
 ---
 

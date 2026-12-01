@@ -1,6 +1,6 @@
 ---
 title: "Authenticate Your Identity Store Account"
-description: "Authenticate Your Identity Store Account"
+description: "Learn how to authenticate your identity store account in Directory Manager with Security Questions, SMS, Email, an authenticator app, YubiKey, or Windows Hello."
 sidebar_position: 20
 ---
 

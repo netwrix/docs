@@ -1,6 +1,6 @@
 ---
 title: "Requests"
-description: "Requests"
+description: "Learn how GroupID workflow requests validate changes before they reach the directory, and how to view, approve, deny, or reroute requests in the portal."
 sidebar_position: 120
 ---
 

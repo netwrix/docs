@@ -1,6 +1,6 @@
 ---
 title: "Messaging System"
-description: "Messaging System"
+description: "Configure GroupID messaging systems in a Synchronize job to sync or deprovision Exchange, Google Workspace, and Office 365 subscriptions."
 sidebar_position: 70
 ---
 

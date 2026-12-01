@@ -1,6 +1,6 @@
 ---
 title: "Upgrade to GroupID 11"
-description: "Upgrade to GroupID 11"
+description: "Follow the Upgrade wizard steps to move from GroupID 9 or 10 to GroupID 11 in Directory Manager 11.0, including identity stores, Synchronize jobs, and reports."
 sidebar_position: 10
 ---
 

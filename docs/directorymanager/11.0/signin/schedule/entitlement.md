@@ -1,6 +1,6 @@
 ---
 title: "GroupID Entitlement Schedule"
-description: "GroupID Entitlement Schedule"
+description: "Learn how Directory Manager runs the Entitlement schedule weekly and how to edit its Scheduler service and triggers in Admin Center."
 sidebar_position: 40
 ---
 

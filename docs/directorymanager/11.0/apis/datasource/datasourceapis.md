@@ -1,6 +1,6 @@
 ---
 title: "Data Source APIs"
-description: "Data Source APIs"
+description: "Find GroupID APIs to create, update, delete, get, and validate data sources, including Text/CSV, MS Access, MS Excel, ODBC, Oracle, and SQL Server."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Manage Membership Life Cycle Policies"
-description: "Manage Membership Life Cycle Policies"
+description: "Define, edit, reapply, and delete add temporary and remove temporary policies for groups and OUs in Directory Manager."
 sidebar_position: 50
 ---
 

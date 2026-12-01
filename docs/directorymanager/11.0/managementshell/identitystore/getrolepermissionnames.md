@@ -1,6 +1,6 @@
 ---
 title: "Get-RolePermissionNames"
-description: "Get-RolePermissionNames"
+description: "Use the Get-RolePermissionNames commandlet in Directory Manager to list permission names that can be assigned to or revoked from a security role."
 sidebar_position: 90
 ---
 

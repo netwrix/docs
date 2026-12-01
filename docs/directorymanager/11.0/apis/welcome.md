@@ -1,6 +1,6 @@
 ---
 title: "GroupID APIs"
-description: "GroupID APIs"
+description: "Learn how GroupID APIs let developers integrate applications with GroupID to create groups and run lifecycle operations, with responses returned in JSON."
 sidebar_position: 90
 ---
 

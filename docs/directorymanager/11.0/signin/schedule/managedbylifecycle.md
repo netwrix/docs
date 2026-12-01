@@ -1,6 +1,6 @@
 ---
 title: "Managed By Life Cycle Schedule"
-description: "Managed By Life Cycle Schedule"
+description: "Learn how the Directory Manager Managed By Life Cycle schedule adds and removes temporary group owners and user managers, and how to create it."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Customize the Toolbars"
-description: "Customize the Toolbars"
+description: "Learn which GroupID portal toolbars you can customize, including user, group, search, My Groups, All Groups, and Members toolbars, and where each appears."
 sidebar_position: 50
 ---
 

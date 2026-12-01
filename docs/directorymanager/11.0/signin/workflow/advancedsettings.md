@@ -1,6 +1,6 @@
 ---
 title: "Manage Advanced Workflow Settings"
-description: "Manage Advanced Workflow Settings"
+description: "Set a default approver, apply approver acceleration, delete old workflow requests, and link Microsoft Power Automate flows in GroupID."
 sidebar_position: 20
 ---
 

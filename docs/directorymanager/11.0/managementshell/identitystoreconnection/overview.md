@@ -1,6 +1,6 @@
 ---
 title: "Identity Store Connection Commands"
-description: "Identity Store Connection Commands"
+description: "Use GroupID Management Shell cmdlets to connect to an identity store and get a token from the GroupID Security service."
 sidebar_position: 90
 ---
 

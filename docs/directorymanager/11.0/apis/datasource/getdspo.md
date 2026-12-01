@@ -1,6 +1,6 @@
 ---
 title: "Get Provider Options of a Data Source"
-description: "Get Provider Options of a Data Source"
+description: "Use the Directory Manager GET API to retrieve a data source's provider options, including provider type, capability mappings, and creatable objects."
 sidebar_position: 140
 ---
 

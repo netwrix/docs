@@ -1,6 +1,6 @@
 ---
 title: "Create a Microsoft Entra ID User"
-description: "Create a Microsoft Entra ID User"
+description: "Learn how to create a non mail-enabled user in a Microsoft Entra ID identity store using the Create User wizard in the GroupID portal."
 sidebar_position: 10
 ---
 

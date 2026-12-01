@@ -1,6 +1,6 @@
 ---
 title: "Set up Authentication via YubiKey"
-description: "Set up Authentication via YubiKey"
+description: "Learn how to enable YubiKey authentication for an identity store and enforce it for a security role in GroupID, including supported browsers."
 sidebar_position: 60
 ---
 

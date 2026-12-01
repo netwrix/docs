@@ -1,6 +1,6 @@
 ---
 title: "User properties - Directory Role tab"
-description: "User properties - Directory Role tab"
+description: "Use the Directory Role tab in Directory Manager user properties to view a user's Microsoft Entra ID role and change the role or its privileges."
 sidebar_position: 20
 ---
 

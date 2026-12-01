@@ -1,6 +1,6 @@
 ---
 title: "Query Designer - Include/Exclude tab"
-description: "Query Designer - Include/Exclude tab"
+description: "Use the Include and Exclude lists in GroupID Query Designer to add or remove objects from group membership, and see when changes apply immediately or at update."
 sidebar_position: 20
 ---
 

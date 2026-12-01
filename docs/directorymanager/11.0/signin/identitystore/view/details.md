@@ -1,6 +1,6 @@
 ---
 title: "History Item Details"
-description: "History Item Details"
+description: "Review History Details in GroupID, including old and new values or added and removed items, and learn how to add, edit, and remove notes on history items."
 sidebar_position: 20
 ---
 

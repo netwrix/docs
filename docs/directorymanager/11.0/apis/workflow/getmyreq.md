@@ -1,6 +1,6 @@
 ---
 title: "Get My Requests"
-description: "Get My Requests"
+description: "Use the Get My Requests API in Directory Manager to let a logged in user retrieve their workflow requests with a GET call, with a sample response."
 sidebar_position: 120
 ---
 

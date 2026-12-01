@@ -1,6 +1,6 @@
 ---
 title: "General Portal Features"
-description: "General Portal Features"
+description: "Learn about GroupID Portal features: directory search, the Find dialog box, portal settings, user account settings, and toolbars for working with objects."
 sidebar_position: 30
 ---
 

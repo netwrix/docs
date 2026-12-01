@@ -1,6 +1,6 @@
 ---
 title: "Get-SmartGroup"
-description: "Get-SmartGroup"
+description: "Use the Get-SmartGroup commandlet in Directory Manager to retrieve Smart Groups and Dynasties that match your criteria in one or more domain containers."
 sidebar_position: 20
 ---
 

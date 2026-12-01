@@ -1,6 +1,6 @@
 ---
 title: "Configure a Messaging Provider"
-description: "Configure a Messaging Provider"
+description: "Set a messaging provider in GroupID to create email addresses for mail-enabled groups, users, and contacts using Exchange, Office 365, or Google Workspace."
 sidebar_position: 100
 ---
 

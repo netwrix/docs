@@ -1,6 +1,6 @@
 ---
 title: "Manage Identity Store Links"
-description: "Manage Identity Store Links"
+description: "Link identity stores in GroupID, then view, edit, disable, enable, or delete the links so identical user and group objects stay synced across domains."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Create a Microsoft Entra ID Dynasty"
-description: "Create a Microsoft Entra ID Dynasty"
+description: "Create a Dynasty in GroupID using the Organizational, Geographical, Managerial, or Custom template, and see how child Dynasties are named."
 sidebar_position: 20
 ---
 

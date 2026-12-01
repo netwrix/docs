@@ -1,6 +1,6 @@
 ---
 title: "Script"
-description: "Script"
+description: "Learn how Directory Manager Synchronize scripts use Visual Basic .NET and DTM keywords to set transform and container results, plus script restrictions."
 sidebar_position: 70
 ---
 

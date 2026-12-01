@@ -1,6 +1,6 @@
 ---
 title: "SAML Configuration for GroupID using AD FS"
-description: "SAML Configuration for GroupID using AD FS"
+description: "Learn how to set up AD FS as a single sign-on solution for GroupID: generate URLs, configure relaying party trust and claim rules, and sign in."
 sidebar_position: 10
 ---
 

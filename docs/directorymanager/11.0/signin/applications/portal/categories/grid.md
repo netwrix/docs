@@ -1,6 +1,6 @@
 ---
 title: "Grid Display Type"
-description: "Grid Display Type"
+description: "Learn how to define a grid display type in Directory Manager to show multiple attributes of an object in a table, with columns, search, sorting, and editing."
 sidebar_position: 60
 ---
 

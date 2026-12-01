@@ -1,6 +1,6 @@
 ---
 title: "Get Job Collections"
-description: "Get Job Collections"
+description: "Use the Directory Manager GET API to retrieve job collections with filter criteria, and review the sample request and response syntax and endpoint."
 sidebar_position: 70
 ---
 

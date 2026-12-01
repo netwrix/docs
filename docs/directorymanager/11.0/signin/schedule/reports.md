@@ -1,6 +1,6 @@
 ---
 title: "Reports Schedule"
-description: "Reports Schedule"
+description: "Create a Reports schedule in GroupID that auto generates added reports for an identity store and emails them to the recipients you designate."
 sidebar_position: 100
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Create a Job Collection"
-description: "Create a Job Collection"
+description: "Learn how to create a job collection in Directory Manager Synchronize, add jobs, set a schedule and notifications, and run the collection in order."
 sidebar_position: 40
 ---
 

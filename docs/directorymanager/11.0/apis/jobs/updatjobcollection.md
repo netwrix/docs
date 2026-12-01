@@ -1,6 +1,6 @@
 ---
 title: "Update a Job Collection"
-description: "Update a Job Collection"
+description: "Use the PATCH method on the DataSyncJobs Collections endpoint to update a job collection, with a sample request showing the job and field mapping syntax."
 sidebar_position: 110
 ---
 

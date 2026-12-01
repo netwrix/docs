@@ -1,6 +1,6 @@
 ---
 title: "ISMSGateway Members"
-description: "ISMSGateway Members"
+description: "Review the ISmsGateway members, ShortMessage class, and SendSmsMessageResult class you must implement to define a custom SMS gateway in Directory Manager."
 sidebar_position: 30
 ---
 

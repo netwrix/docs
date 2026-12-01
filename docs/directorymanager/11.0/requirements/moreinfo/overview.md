@@ -1,6 +1,6 @@
 ---
 title: "Service Accounts"
-description: "Service Accounts"
+description: "Learn how Directory Manager connects an Active Directory identity store to a domain using a service account with elevated privileges or a gMSA."
 sidebar_position: 50
 ---
 

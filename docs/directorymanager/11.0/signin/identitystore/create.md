@@ -1,6 +1,6 @@
 ---
 title: "Create an Identity Store"
-description: "Create an Identity Store"
+description: "Create an identity store for Active Directory, Microsoft Entra ID, Generic LDAP, or Google Workspace by specifying its connection details."
 sidebar_position: 10
 ---
 

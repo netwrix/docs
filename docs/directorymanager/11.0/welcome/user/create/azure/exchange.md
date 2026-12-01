@@ -1,6 +1,6 @@
 ---
 title: "Exchange page (Create Mailbox wizard)"
-description: "Exchange page (Create Mailbox wizard)"
+description: "Choose the alias, usage location, mailbox store, directory roles, and subscriptions for a mailbox in Directory Manager."
 sidebar_position: 60
 ---
 

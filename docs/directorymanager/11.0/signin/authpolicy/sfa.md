@@ -1,6 +1,6 @@
 ---
 title: "Configure Second Factor Authentication"
-description: "Configure Second Factor Authentication"
+description: "Enable second factor authentication (SFA) for a user role in a GroupID identity store so members enroll and sign in with an authentication type."
 sidebar_position: 20
 ---
 

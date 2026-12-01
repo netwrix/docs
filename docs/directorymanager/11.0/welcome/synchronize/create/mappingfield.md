@@ -1,6 +1,6 @@
 ---
 title: "Map Fields"
-description: "Map Fields"
+description: "Review the mandatory attributes for User, Mail-enabled User, and Mailbox-enabled User objects by provider, and the transformations to apply when mapping."
 sidebar_position: 40
 ---
 

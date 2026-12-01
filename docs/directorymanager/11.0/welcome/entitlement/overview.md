@@ -1,6 +1,6 @@
 ---
 title: "Entitlement"
-description: "Entitlement"
+description: "Learn how GroupID Entitlement keeps you informed about the permissions assigned to objects on your Active Directory servers and SharePoint sites."
 sidebar_position: 80
 ---
 

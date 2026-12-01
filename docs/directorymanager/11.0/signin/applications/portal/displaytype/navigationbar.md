@@ -1,6 +1,6 @@
 ---
 title: "Customize the Navigation Bar"
-description: "Customize the Navigation Bar"
+description: "Customize the GroupID portal navigation bar by adding, updating, rearranging, and removing nodes, sub-nodes, and tabs from Admin Center design settings."
 sidebar_position: 60
 ---
 

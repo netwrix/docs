@@ -1,6 +1,6 @@
 ---
 title: "Manage Settings for a Remote IIS Deployment"
-description: "Manage Settings for a Remote IIS Deployment"
+description: "Learn how to start or stop a portal instance in Directory Manager, view its deployment settings, set file and Windows logging, or delete it."
 sidebar_position: 30
 ---
 

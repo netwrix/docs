@@ -1,6 +1,6 @@
 ---
 title: "Configure a new GroupID server to add it into an existing GroupID 11 cluster with an existing database"
-description: "Configure a new GroupID server to add it into an existing GroupID 11 cluster with an existing database"
+description: "Add a server to an existing GroupID 11 cluster using the Configuration Tool, with SQL Server, Elasticsearch, and service account settings."
 sidebar_position: 30
 ---
 

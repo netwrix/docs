@@ -1,6 +1,6 @@
 ---
 title: "Check the Roles of a User"
-description: "Check the Roles of a User"
+description: "Find out how to check the highest priority security role of a user in a GroupID client or identity store by using Check Security Roles in Admin Center."
 sidebar_position: 50
 ---
 

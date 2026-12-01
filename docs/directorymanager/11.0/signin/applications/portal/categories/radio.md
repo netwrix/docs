@@ -1,6 +1,6 @@
 ---
 title: "Radio Button Display Type"
-description: "Radio Button Display Type"
+description: "Learn how to define a radio display type in Directory Manager, add radio buttons to a set, and choose a default selection for portal users."
 sidebar_position: 70
 ---
 

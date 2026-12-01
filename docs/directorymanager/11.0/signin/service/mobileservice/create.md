@@ -1,6 +1,6 @@
 ---
 title: "Create a Mobile Service"
-description: "Create a Mobile Service"
+description: "Learn how to create a GroupID Mobile service in native IIS or remote IIS, deploy more instances, copy a service, and launch it from Admin Center."
 sidebar_position: 10
 ---
 

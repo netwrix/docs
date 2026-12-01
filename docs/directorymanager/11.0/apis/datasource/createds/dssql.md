@@ -1,6 +1,6 @@
 ---
 title: "Create a Data Source for SQL Server"
-description: "Create a Data Source for SQL Server"
+description: "Create a new SQL Server data source in Directory Manager with a POST request to the Create endpoint, with sample request and response syntax."
 sidebar_position: 60
 ---
 

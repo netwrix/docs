@@ -1,6 +1,6 @@
 ---
 title: "Delete a Service"
-description: "Delete a Service"
+description: "Delete a Mobile service or a single deployment instance in native IIS, remote IIS, or Docker from Admin Center in Directory Manager."
 sidebar_position: 20
 ---
 

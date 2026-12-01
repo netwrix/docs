@@ -1,6 +1,6 @@
 ---
 title: "Get-Token"
-description: "Get-Token"
+description: "Use the Get-Token commandlet in Management Shell to get a valid token for another identity store, or to renew a token that expired during a session."
 sidebar_position: 20
 ---
 

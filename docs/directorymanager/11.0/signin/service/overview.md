@@ -1,6 +1,6 @@
 ---
 title: "Services"
-description: "Services"
+description: "Learn what the GroupID Data, Security, Replication, Mobile, Email, and Scheduler services do, where they are hosted, and which accounts run them."
 sidebar_position: 110
 ---
 

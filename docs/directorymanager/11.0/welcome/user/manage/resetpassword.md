@@ -1,6 +1,6 @@
 ---
 title: "Reset your password"
-description: "Reset your password"
+description: "Reset your identity store password in Directory Manager, or another user's password if you have the rights, using Reset Password and Save."
 sidebar_position: 30
 ---
 

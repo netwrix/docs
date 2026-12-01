@@ -1,6 +1,6 @@
 ---
 title: "Server Settings"
-description: "Server Settings"
+description: "Change a Directory Manager portal's name, support information, and advanced settings, and start, stop, or delete portal instances."
 sidebar_position: 30
 ---
 

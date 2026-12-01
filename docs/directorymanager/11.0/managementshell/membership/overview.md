@@ -1,6 +1,6 @@
 ---
 title: "Membership Commands"
-description: "Membership Commands"
+description: "Use GroupID Management Shell cmdlets to add, retrieve, and remove group members, and to get or modify objects, for managed and unmanaged groups."
 sidebar_position: 120
 ---
 

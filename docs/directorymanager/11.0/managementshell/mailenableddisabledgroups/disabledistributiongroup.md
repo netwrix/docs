@@ -1,6 +1,6 @@
 ---
 title: "Disable-DistributionGroup"
-description: "Disable-DistributionGroup"
+description: "Use the Disable-DistributionGroup commandlet to disable mailing capabilities for a distribution group in Directory, with syntax, parameters, and an example."
 sidebar_position: 10
 ---
 

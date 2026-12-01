@@ -1,6 +1,6 @@
 ---
 title: "Exchange Subscription"
-description: "Exchange Subscription"
+description: "Learn how to sync Exchange subscriptions in a Directory Manager Synchronize job by selecting the messaging provider and setting server priority."
 sidebar_position: 10
 ---
 

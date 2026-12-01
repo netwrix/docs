@@ -1,6 +1,6 @@
 ---
 title: "Unlock your accounts"
-description: "Unlock your accounts"
+description: "Unlock your identity store account in the GroupID portal after wrong password attempts, for enrolled and unenrolled users."
 sidebar_position: 40
 ---
 

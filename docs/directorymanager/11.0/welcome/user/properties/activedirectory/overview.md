@@ -1,6 +1,6 @@
 ---
 title: "Overview"
-description: "Overview"
+description: "Learn which properties of users, mailboxes, and contacts you can view and manage in Active Directory in GroupID, organized by properties tab."
 sidebar_position: 10
 ---
 

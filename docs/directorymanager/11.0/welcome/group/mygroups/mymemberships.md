@@ -1,6 +1,6 @@
 ---
 title: "My Memberships"
-description: "My Memberships"
+description: "View the active groups you belong to in Directory Manager, and search your memberships or apply filters from the My Memberships tab on the My Groups page."
 sidebar_position: 10
 ---
 

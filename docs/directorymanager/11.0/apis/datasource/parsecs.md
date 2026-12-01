@@ -1,6 +1,6 @@
 ---
 title: "Parse a Connection String"
-description: "Parse a Connection String"
+description: "Use the Directory Manager ParseConnectionString API to parse a one-line connection string with a POST request, and review the sample request and response."
 sidebar_position: 150
 ---
 

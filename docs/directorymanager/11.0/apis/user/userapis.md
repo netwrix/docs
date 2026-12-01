@@ -1,6 +1,6 @@
 ---
 title: "User APIs"
-description: "User APIs"
+description: "Browse the GroupID user APIs to create, delete, and get users, and to get your groups, smart groups, dynasties, memberships, and expiring or expired groups."
 sidebar_position: 60
 ---
 

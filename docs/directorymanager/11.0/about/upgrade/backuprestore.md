@@ -1,6 +1,6 @@
 ---
 title: "Back Up and Restore GroupID Data"
-description: "Back Up and Restore GroupID Data"
+description: "Back up and restore GroupID 9 and 10 data for a Directory Manager 11.0 upgrade, including the SQL Server database, portals, Synchronize jobs, and reports."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Manage SMS Gateway Accounts"
-description: "Manage SMS Gateway Accounts"
+description: "Create, edit, test, set as default, link to an identity store, and delete SMS gateway accounts in GroupID, including proxy settings, from Admin Center."
 sidebar_position: 10
 ---
 

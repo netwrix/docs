@@ -1,6 +1,6 @@
 ---
 title: "All Commands"
-description: "All Commands"
+description: "Browse GroupID Management Shell cmdlets by category, such as Group, User, and Mailbox, or list them with Get-ImanamiCommand."
 sidebar_position: 10
 ---
 

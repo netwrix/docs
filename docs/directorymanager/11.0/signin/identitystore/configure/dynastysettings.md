@@ -1,6 +1,6 @@
 ---
 title: "Manage Dynasty Settings"
-description: "Manage Dynasty Settings"
+description: "Configure how GroupID handles Dynasties: auto update children, auto delete empty and orphan child groups, and choose attributes inherited from parent Dynasties."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Mobile Service"
-description: "Mobile Service"
+description: "Learn how the GroupID Mobile service connects the GroupID app to the server, so users can manage groups, approve workflow requests, and reset passwords."
 sidebar_position: 10
 ---
 

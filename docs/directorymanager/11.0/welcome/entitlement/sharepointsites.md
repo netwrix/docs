@@ -1,6 +1,6 @@
 ---
 title: "Explore SharePoint Sites"
-description: "Explore SharePoint Sites"
+description: "View permissions on document libraries, files, and folders in Directory Manager, search them with filters, and update user permissions."
 sidebar_position: 20
 ---
 

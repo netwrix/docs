@@ -1,6 +1,6 @@
 ---
 title: "Get All Data Sources"
-description: "Get All Data Sources"
+description: "Get information on all data sources defined so far in GroupID, with the endpoint, the GET HTTP method, and a sample response for the Directory Manager API."
 sidebar_position: 60
 ---
 

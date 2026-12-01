@@ -1,6 +1,6 @@
 ---
 title: "Switch Accounts"
-description: "Switch Accounts"
+description: "Learn how to switch accounts in Admin Center without signing out, sign in as a different user, or log out of all listed accounts in Directory Manager."
 sidebar_position: 60
 ---
 

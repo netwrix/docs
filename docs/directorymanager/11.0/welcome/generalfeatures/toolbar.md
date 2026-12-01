@@ -1,6 +1,6 @@
 ---
 title: "Toolbar"
-description: "Toolbar"
+description: "Learn what each Directory Manager portal toolbar button does, including expiring, joining, leaving, renewing, and deleting groups, and exporting object lists."
 sidebar_position: 10
 ---
 

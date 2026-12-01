@@ -1,6 +1,6 @@
 ---
 title: "SMS Authentication"
-description: "SMS Authentication"
+description: "Learn how to enable SMS authentication for an identity store, link an SMS gateway account, and enforce it for a security role in GroupID."
 sidebar_position: 140
 ---
 

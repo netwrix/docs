@@ -1,6 +1,6 @@
 ---
 title: "Replication Service"
-description: "Replication Service"
+description: "View Replication service details in Directory Manager, manage its settings, and enable Elastic Cluster Syncing between Elasticsearch clusters."
 sidebar_position: 50
 ---
 

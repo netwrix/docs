@@ -1,6 +1,6 @@
 ---
 title: "Preparation Tool"
-description: "Preparation Tool"
+description: "Learn how to run the GroupID Preparation Tool to install prerequisite software and Windows features on a fresh machine or an existing GroupID server."
 sidebar_position: 10
 ---
 

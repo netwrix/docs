@@ -1,6 +1,6 @@
 ---
 title: "Get All Data Sources by Type"
-description: "Get All Data Sources by Type"
+description: "Use the Directory Manager GET API to retrieve all data sources of a specific type, such as all SQL Server or MS Excel data sources, with a sample response."
 sidebar_position: 70
 ---
 

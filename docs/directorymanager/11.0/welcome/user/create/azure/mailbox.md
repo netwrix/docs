@@ -1,6 +1,6 @@
 ---
 title: "Create a Microsoft Entra ID Mailbox"
-description: "Create a Microsoft Entra ID Mailbox"
+description: "Use the GroupID Create Mailbox wizard to set up account details, password, alias, and Office 365 subscriptions for a Microsoft Entra ID mailbox."
 sidebar_position: 20
 ---
 

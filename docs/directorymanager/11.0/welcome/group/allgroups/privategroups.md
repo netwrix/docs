@@ -1,6 +1,6 @@
 ---
 title: "Private Groups"
-description: "Private Groups"
+description: "View private groups created using GroupID in the connected identity store, and apply Private Group Grid Filters to narrow the list in Directory Manager."
 sidebar_position: 10
 ---
 

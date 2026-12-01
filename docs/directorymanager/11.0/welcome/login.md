@@ -1,6 +1,6 @@
 ---
 title: "Access Portal"
-description: "Access Portal"
+description: "Learn how to sign in to the GroupID portal with an identity store account, a SAML provider, or a QR code, and how second factor authentication applies."
 sidebar_position: 10
 ---
 
