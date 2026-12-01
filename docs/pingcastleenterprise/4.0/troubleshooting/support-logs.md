@@ -49,6 +49,3 @@ PingCastleEnterpriseInstaller.exe /l*v "C:\Temp\PingCastleEnterprise_install.log
 
 If the installer never reaches `msiexec` — for example, you decline the UAC prompt, or the embedded MSI fails to extract — no log file appears at all. See [Common Errors and Solutions](index.md#common-errors-and-solutions) for those symptoms.
 
-:::warning
-The OIDC client secret is masked in verbose logs, but other secrets you pass as MSI properties — such as SQL passwords, SMTP credentials, or Graph API secrets — may appear in plain text. Review the log for sensitive values before sharing it outside your organization.
-:::

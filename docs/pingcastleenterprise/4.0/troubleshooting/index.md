@@ -211,10 +211,6 @@ Every custom action writes to the MSI session log, so search the log for these a
 - `InstallHostingBundleUI`
 - `ExtractHostingBundle`
 
-:::warning
-The OIDC client secret is masked in verbose logs, but other secrets you pass as MSI properties — such as SQL passwords, SMTP credentials, or Graph API secrets — may appear in plain text. Review the log for sensitive values before sharing it outside your organization.
-:::
-
 **General troubleshooting checklist:**
 
 1. Re-run the install with `/quiet /l*v "<path>"` (or `/passive /l*v "<path>"` if you want to see progress) to capture full detail.
