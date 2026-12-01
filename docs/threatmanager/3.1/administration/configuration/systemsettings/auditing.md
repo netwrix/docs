@@ -1,6 +1,6 @@
 ---
 title: "Auditing Page"
-description: "Auditing Page"
+description: "Use the Threat Manager Auditing page to review the Audit History table of application events, search records, set rows per page, and export CSV."
 sidebar_position: 10
 ---
 
