@@ -1,6 +1,6 @@
 ---
 title: "Tweak Options Tab"
-description: "Tweak Options Tab"
+description: "Configure extended events operations for SQL activity monitoring on a SQL Server host's properties window in Netwrix Activity Monitor."
 sidebar_position: 150
 ---
 

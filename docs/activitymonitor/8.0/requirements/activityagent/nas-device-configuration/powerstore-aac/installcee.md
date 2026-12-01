@@ -1,6 +1,6 @@
 ---
 title: "Install Dell CEE"
-description: "Install Dell CEE"
+description: "Install Dell CEE on a Windows or Linux server and set the registry key so events are forwarded to the Activity Monitor activity agent."
 sidebar_position: 10
 ---
 

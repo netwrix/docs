@@ -1,6 +1,6 @@
 ---
 title: "Nutanix Files Activity Auditing Configuration"
-description: "Nutanix Files Activity Auditing Configuration"
+description: "Create a REST API access user in Nutanix Prism so Netwrix Activity Monitor can monitor file activity on a Nutanix Files server, with steps to follow."
 sidebar_position: 100
 ---
 

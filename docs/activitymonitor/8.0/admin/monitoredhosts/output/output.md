@@ -1,6 +1,6 @@
 ---
 title: "Output for Monitored Hosts"
-description: "Output for Monitored Hosts"
+description: "Add File and Syslog outputs in Activity Monitor to send host events to TSV or JSON files, a SIEM server, or Netwrix Threat Manager."
 sidebar_position: 30
 ---
 

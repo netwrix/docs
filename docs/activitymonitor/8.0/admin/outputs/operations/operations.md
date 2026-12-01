@@ -1,6 +1,6 @@
 ---
 title: "Operations Tab"
-description: "Operations Tab"
+description: "Change which file, directory, and other operation events Activity Monitor scopes for an output, with settings for each host type on the Operations tab."
 sidebar_position: 60
 ---
 
