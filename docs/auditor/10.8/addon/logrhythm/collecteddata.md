@@ -1,6 +1,6 @@
 ---
 title: "Work with Collected Data"
-description: "Work with Collected Data"
+description: "Review events in the Netwrix Auditor Integration log in Event Viewer to augment the Windows event log with data collected by Auditor."
 sidebar_position: 50
 ---
 

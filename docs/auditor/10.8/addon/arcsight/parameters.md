@@ -1,6 +1,6 @@
 ---
 title: "Define Parameters"
-description: "Define Parameters"
+description: "Set the ArcSightHost, NetwrixAuditorHost, credentials, and TCP parameters before running or scheduling the Auditor add-on for ArcSight."
 sidebar_position: 10
 ---
 

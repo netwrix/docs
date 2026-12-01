@@ -1,6 +1,6 @@
 ---
 title: "Continuation Mark"
-description: "Continuation Mark"
+description: "Send a POST request with the checkpoint returned from an Auditor Audit Database export to retrieve the next Activity Records."
 sidebar_position: 10
 ---
 

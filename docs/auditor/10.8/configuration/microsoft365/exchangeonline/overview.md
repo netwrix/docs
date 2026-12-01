@@ -1,6 +1,6 @@
 ---
 title: "Exchange Online"
-description: "Exchange Online"
+description: "Configure native audit settings for Netwrix Auditor to audit Exchange Online, and see the monitored object types, attributes, and actions."
 sidebar_position: 20
 ---
 

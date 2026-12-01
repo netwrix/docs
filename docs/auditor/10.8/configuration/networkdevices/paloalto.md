@@ -1,6 +1,6 @@
 ---
 title: "Configure PaloAlto Devices"
-description: "Configure PaloAlto Devices"
+description: "Configure a syslog server profile and syslog forwarding on a Palo Alto device so Netwrix Auditor can collect audit data."
 sidebar_position: 90
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Exchange Registry Keys"
-description: "Exchange Registry Keys"
+description: "Review the registry keys you may need to configure for monitoring Exchange with Netwrix Auditor, including log backup retention, error display, and timeouts."
 sidebar_position: 40
 ---
 

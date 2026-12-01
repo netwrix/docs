@@ -1,6 +1,6 @@
 ---
 title: "Configure Basic Domain Audit Policies"
-description: "Configure Basic Domain Audit Policies"
+description: "Configure basic domain audit policies to track user account and group changes and identify originating workstations in Auditor."
 sidebar_position: 20
 ---
 

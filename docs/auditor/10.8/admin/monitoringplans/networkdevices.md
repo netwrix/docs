@@ -1,6 +1,6 @@
 ---
 title: "Network Devices"
-description: "Network Devices"
+description: "Configure Auditor monitoring plan options for Cisco Meraki Dashboard credentials and Syslog Device hosts, ports, and protocols."
 sidebar_position: 130
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Install Add-On"
-description: "Install Add-On"
+description: "Install the Netwrix Auditor add-on by copying the downloaded package to the Auditor Server computer and unpacking the ZIP archive to a folder."
 sidebar_position: 10
 ---
 

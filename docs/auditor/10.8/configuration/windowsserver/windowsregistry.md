@@ -1,6 +1,6 @@
 ---
 title: "Configure Windows Registry Audit Settings"
-description: "Configure Windows Registry Audit Settings"
+description: "Set Windows Registry audit permissions manually in Registry Editor so Auditor reports Who and When for changes, on pre-Windows Server 2012 and 2012 and above."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Cisco Meraki Dashboard"
-description: "Cisco Meraki Dashboard"
+description: "Configure a read-only account or API key so Netwrix Auditor can collect user, configuration, and logon changes from Cisco Meraki devices."
 sidebar_position: 40
 ---
 

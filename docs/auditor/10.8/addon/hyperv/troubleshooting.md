@@ -1,6 +1,6 @@
 ---
 title: "Maintenance and Troubleshooting"
-description: "Maintenance and Troubleshooting"
+description: "Troubleshoot missing data in the Auditor add-on for Microsoft SCVMM, monitor several SCVMM servers, change the task schedule, and fix WinRM errors."
 sidebar_position: 60
 ---
 
