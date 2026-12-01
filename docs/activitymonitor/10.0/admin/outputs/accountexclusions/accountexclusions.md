@@ -1,6 +1,6 @@
 ---
 title: "Account Exclusions Tab"
-description: "Account Exclusions Tab"
+description: "Edit which accounts Activity Monitor excludes from monitoring on an output's Account Exclusions tab, with settings for each host type and group filtering."
 sidebar_position: 10
 ---
 

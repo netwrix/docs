@@ -1,6 +1,6 @@
 ---
 title: "Dell PowerStore Activity Auditing Configuration"
-description: "Dell PowerStore Activity Auditing Configuration"
+description: "Configure Dell PowerStore SMB auditing with Dell CEE so Netwrix Activity Monitor can record access events as TSV files or syslog messages."
 sidebar_position: 40
 ---
 

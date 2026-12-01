@@ -1,6 +1,6 @@
 ---
 title: "Exchange Online Search Results"
-description: "Exchange Online Search Results"
+description: "Review Exchange Online search results in Activity Monitor, including event columns, search status, and options to filter, sort, and export events."
 sidebar_position: 10
 ---
 
