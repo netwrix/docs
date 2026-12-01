@@ -1,6 +1,6 @@
 ---
 title: "Approval Process"
-description: "Approval Process"
+description: "Learn how the Review Administrator in Auditor can accept, decline, or defer owner-recommended changes one by one or in a batch, then mark the review Completed."
 sidebar_position: 30
 ---
 

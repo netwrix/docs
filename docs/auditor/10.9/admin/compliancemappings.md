@@ -1,6 +1,6 @@
 ---
 title: "Compliance Mappings"
-description: "Compliance Mappings"
+description: "Find Netwrix Auditor guides on complying with popular standards, review a short description of each, and download an E book with detailed requirements."
 sidebar_position: 100
 ---
 

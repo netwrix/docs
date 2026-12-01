@@ -1,6 +1,6 @@
 ---
 title: "Configure Cisco IOS XE Devices"
-description: "Configure Cisco IOS XE Devices"
+description: "Configure native audit settings on a Cisco IOS XE device so Netwrix Auditor can collect syslog events, and review the object types it collects."
 sidebar_position: 35
 ---
 

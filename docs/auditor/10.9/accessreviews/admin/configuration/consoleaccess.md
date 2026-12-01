@@ -1,6 +1,6 @@
 ---
 title: "Console Access Page"
-description: "Console Access Page"
+description: "Add, modify, and delete console users in Auditor and assign the Administrator or Security Team role to domain users and groups."
 sidebar_position: 10
 ---
 

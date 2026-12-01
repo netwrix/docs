@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Oracle Database Auditing"
-description: "Permissions for Oracle Database Auditing"
+description: "Grant the CREATE SESSION and SELECT privileges, or the DBA role, to the account Auditor uses to collect audit data from Oracle Database."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Operational Settings"
-description: "Operational Settings"
+description: "Set ITSMSettings.xml parameters for the Netwrix Auditor ConnectWise Manage Integration Service, such as connection and ticket flood limit."
 sidebar_position: 50
 ---
 

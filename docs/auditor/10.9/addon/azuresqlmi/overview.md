@@ -1,6 +1,6 @@
 ---
 title: "Azure SQL Managed Instance"
-description: "Azure SQL Managed Instance"
+description: "Set up the Netwrix Auditor add-on to send Azure SQL Managed Instance server and database audit events from Azure Blob Storage to Netwrix Auditor."
 sidebar_position: 10
 ---
 

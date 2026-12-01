@@ -1,6 +1,6 @@
 ---
 title: "Entitlement Reviews Interface"
-description: "Entitlement Reviews Interface"
+description: "Learn how Auditor Review Administrators create, rename, stop, and run reviews, and process owner responses, on the Entitlement Reviews interface pages."
 sidebar_position: 10
 ---
 

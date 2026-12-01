@@ -1,6 +1,6 @@
 ---
 title: "Deploy the Add-On"
-description: "Deploy the Add-On"
+description: "Deploy the add-on for Auditor in three steps: prepare Auditor for data processing, configure FlashArray File Auditing and forwarding, then install the add-on."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Run the Add-On with PowerShell"
-description: "Run the Add-On with PowerShell"
+description: "Learn how to run the Netwrix Auditor Event Log Export add-on in Windows PowerShell by entering the script path and parameters, then check that it completed."
 sidebar_position: 30
 ---
 

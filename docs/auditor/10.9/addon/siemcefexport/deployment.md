@@ -1,6 +1,6 @@
 ---
 title: "deployment"
-description: "deployment"
+description: "Choose an execution scenario for the Netwrix Auditor Netwrix Risk Insights add-on, run it locally or against a remote server, and export Activity Records."
 sidebar_position: 20
 ---
 

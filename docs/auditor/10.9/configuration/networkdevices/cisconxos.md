@@ -1,6 +1,6 @@
 ---
 title: "Configure Cisco NX-OS (Nexus) Devices"
-description: "Configure Cisco NX-OS (Nexus) Devices"
+description: "Manually configure native audit settings on a Cisco Nexus device so Netwrix Auditor can collect audit data from native syslog events."
 sidebar_position: 35
 ---
 

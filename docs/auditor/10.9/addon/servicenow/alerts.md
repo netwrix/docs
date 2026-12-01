@@ -1,6 +1,6 @@
 ---
 title: "Integrate Alerts with Add-On"
-description: "Integrate Alerts with Add-On"
+description: "Learn how to integrate Auditor alerts with the ITSM add-on and your ServiceNow system by uploading the shipped alert set and enabling the response action."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "User Activity"
-description: "User Activity"
+description: "Configure a User Activity monitoring plan in Auditor: collect user session events, record video of user activity, and adjust video quality and duration."
 sidebar_position: 180
 ---
 

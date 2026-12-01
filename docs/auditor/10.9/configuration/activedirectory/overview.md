@@ -1,6 +1,6 @@
 ---
 title: "Active Directory"
-description: "Active Directory"
+description: "Configure Active Directory auditing for Netwrix Auditor, including domain audit policies, partition audit settings, and Security event log settings."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online"
-description: "SharePoint Online"
+description: "Configure SharePoint Online data source settings in Netwrix Auditor and add an Office 365 tenant using basic or modern authentication."
 sidebar_position: 160
 ---
 

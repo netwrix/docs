@@ -1,6 +1,6 @@
 ---
 title: "Run the Add-On with PowerShell"
-description: "Run the Add-On with PowerShell"
+description: "Run the Netwrix Auditor add-on for Intel Security with Windows PowerShell, set script parameters, and review the Integration event log and the ID mapping files."
 sidebar_position: 30
 ---
 

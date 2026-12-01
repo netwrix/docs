@@ -1,6 +1,6 @@
 ---
 title: "Run the Add-On with PowerShell"
-description: "Run the Add-On with PowerShell"
+description: "Learn how to run the Auditor add-on for HPE ArcSight in Windows PowerShell, add script parameters, and export Activity Records to ArcSight."
 sidebar_position: 30
 ---
 

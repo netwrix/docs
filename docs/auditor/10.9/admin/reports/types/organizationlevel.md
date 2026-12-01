@@ -1,6 +1,6 @@
 ---
 title: "Organization Level Reports"
-description: "Organization Level Reports"
+description: "Find Auditor Organization Level reports that aggregate changes and activity across all monitoring plans and data sources, plus the Self-Audit report."
 sidebar_position: 20
 ---
 

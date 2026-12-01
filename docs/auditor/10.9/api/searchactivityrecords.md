@@ -1,6 +1,6 @@
 ---
 title: "Search Activity Records"
-description: "Search Activity Records"
+description: "Search Activity Records in Netwrix Auditor by sending a POST request with search parameters, then use the Continuation mark to get more results."
 sidebar_position: 50
 ---
 

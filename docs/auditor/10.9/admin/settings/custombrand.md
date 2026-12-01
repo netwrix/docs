@@ -1,6 +1,6 @@
 ---
 title: "Customize Branding"
-description: "Customize Branding"
+description: "Replace the Netwrix logo with your company logo and title in Netwrix Auditor reports, search subscriptions, and exported search results."
 sidebar_position: 110
 ---
 

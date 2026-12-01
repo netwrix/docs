@@ -1,6 +1,6 @@
 ---
 title: "Review Instances"
-description: "Review Instances"
+description: "Run a completed review again from the Manage Reviews page in the Entitlement Reviews interface, creating a new instance identified by start and end timestamps."
 sidebar_position: 10
 ---
 

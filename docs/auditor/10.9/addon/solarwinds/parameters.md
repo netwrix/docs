@@ -1,6 +1,6 @@
 ---
 title: "Define Parameters"
-description: "Define Parameters"
+description: "Define Auditor Server host, user name, and password for the add-on, or rely on default values when you run or schedule it."
 sidebar_position: 10
 ---
 

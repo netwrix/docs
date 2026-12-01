@@ -1,6 +1,6 @@
 ---
 title: "General"
-description: "General"
+description: "Configure global Netwrix Auditor settings on the General tab, including self-audit, usage statistics, tags, accounts, passwords, and Access Reviews."
 sidebar_position: 10
 ---
 
