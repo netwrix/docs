@@ -1,6 +1,6 @@
 ---
 title: "Analysis Modules"
-description: "Create, configure, and run analysis tasks in Enterprise Auditor, and see what each analysis module does, from Notification to SQLscripting."
+description: "Create, configure, and run analysis tasks in Enterprise Auditor, and see what each analysis module does, such as Notification and SQLscripting."
 sidebar_position: 90
 ---
 
