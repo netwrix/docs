@@ -1,6 +1,6 @@
 ---
 title: "Toolbar"
-description: "Learn what each Directory Manager portal toolbar button does, from joining, leaving, and expiring groups to exporting lists and resetting user passwords."
+description: "Learn what each Directory Manager portal toolbar button does, such as joining, leaving, and expiring groups, exporting lists, and resetting user passwords."
 sidebar_position: 10
 ---
 

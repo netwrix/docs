@@ -1,6 +1,6 @@
 ---
 title: "Synchronize Providers"
-description: "Review the identity store and data source providers Directory Manager Synchronize supports as source and destination, from Active Directory to Oracle."
+description: "Review the identity store and data source providers Directory Manager Synchronize supports as source and destination, such as Active Directory and Oracle."
 sidebar_position: 20
 ---
 

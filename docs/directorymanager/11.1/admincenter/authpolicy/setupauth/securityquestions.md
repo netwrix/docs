@@ -1,6 +1,6 @@
 ---
 title: "Set up Authentication via Security Questions"
-description: "Learn how to set up security questions authentication in Directory Manager, from the global and local question pools to enabling and enforcing it for roles."
+description: "Set up security questions authentication in Directory Manager, including the global and local question pools and how to enable and enforce it for roles."
 sidebar_position: 10
 ---
 
