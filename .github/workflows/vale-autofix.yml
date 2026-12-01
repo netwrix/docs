@@ -121,7 +121,11 @@ jobs:
         id: changed-lines
         if: steps.changed-files.outputs.count > 0
         run: |
-          node scripts/vale-scope.mjs ranges --base origin/dev --files /tmp/changed-files.txt > /tmp/changed-ranges.json
+          # Run the helper from dev, not from the PR branch. A branch cut before the helper existed does not have it, and this job
+          # has a write token, so it should not run scripts that the PR itself supplies.
+          mkdir -p /tmp/vale-scope
+          git archive origin/dev scripts/vale-scope.mjs scripts/quality/lib/scope.mjs | tar -x -C /tmp/vale-scope
+          node /tmp/vale-scope/scripts/vale-scope.mjs ranges --base origin/dev --files /tmp/changed-files.txt > /tmp/changed-ranges.json
           echo "Found the changed lines of $(jq 'length' /tmp/changed-ranges.json) page(s)"
 
       # Same Vale version the local git hooks use (.config/mise.toml).
@@ -155,7 +159,7 @@ jobs:
           done < /tmp/changed-files.txt
 
           ALL=$(jq 'length' /tmp/violations.json)
-          node scripts/vale-scope.mjs filter /tmp/violations.json /tmp/changed-ranges.json > /tmp/violations-scoped.json
+          node /tmp/vale-scope/scripts/vale-scope.mjs filter /tmp/violations.json /tmp/changed-ranges.json > /tmp/violations-scoped.json
           mv /tmp/violations-scoped.json /tmp/violations.json
           TOTAL=$(jq 'length' /tmp/violations.json)
           echo "total=$TOTAL" >> "$GITHUB_OUTPUT"
@@ -192,8 +196,8 @@ jobs:
           done < /tmp/changed-files.txt
 
           # Phase 1 edited the working tree, so find the changed lines again before filtering.
-          node scripts/vale-scope.mjs ranges --base origin/dev --files /tmp/changed-files.txt > /tmp/changed-ranges-now.json
-          node scripts/vale-scope.mjs filter /tmp/remaining-violations.json /tmp/changed-ranges-now.json > /tmp/remaining-scoped.json
+          node /tmp/vale-scope/scripts/vale-scope.mjs ranges --base origin/dev --files /tmp/changed-files.txt > /tmp/changed-ranges-now.json
+          node /tmp/vale-scope/scripts/vale-scope.mjs filter /tmp/remaining-violations.json /tmp/changed-ranges-now.json > /tmp/remaining-scoped.json
           mv /tmp/remaining-scoped.json /tmp/remaining-violations.json
 
           REMAINING=$(jq 'length' /tmp/remaining-violations.json)
@@ -319,7 +323,7 @@ jobs:
         id: scope-guard
         if: steps.bot-check.outputs.skip != 'true' && steps.changed-files.outputs.count > 0
         run: |
-          node scripts/vale-scope.mjs guard /tmp/changed-ranges.json | tee /tmp/scope-guard.json
+          node /tmp/vale-scope/scripts/vale-scope.mjs guard /tmp/changed-ranges.json | tee /tmp/scope-guard.json
           echo "reverted=$(jq '.reverted | length' /tmp/scope-guard.json)" >> "$GITHUB_OUTPUT"
 
       - name: Commit all fixes
