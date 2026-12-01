@@ -1,6 +1,6 @@
 ---
 title: "Functional scope"
-description: "Functional scope"
+description: "Find the general functions of the Password Secure Web Application, including global settings, user settings, and global user rights."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "nginx"
-description: "nginx"
+description: "Set the document directory, SSL certificate path, and key path to install the Password Secure Web Application on an nginx server and add its configuration."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Version 8.16.3.29968"
-description: "Version 8.16.3.29968"
+description: "Release notes for Password Secure 8.16.3.29968: MFA setup token verification, Azure AD renamed to Entra ID, and fixes for sealing passwords and Kerberos login."
 sidebar_position: 120
 ---
 

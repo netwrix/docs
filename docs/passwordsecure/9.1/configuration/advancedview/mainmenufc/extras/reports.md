@@ -1,6 +1,6 @@
 ---
 title: "Reports"
-description: "Reports"
+description: "Learn how to create report request types in Netwrix Password Secure, generate reports manually, and send them automatically to recipients with system tasks."
 sidebar_position: 30
 ---
 

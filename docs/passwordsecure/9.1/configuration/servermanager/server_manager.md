@@ -1,6 +1,6 @@
 ---
 title: "Server Manager"
-description: "Server Manager"
+description: "Learn how the Netwrix Password Secure Server Manager handles database administration, backup profiles, the license server interface, and email profiles."
 sidebar_position: 10
 ---
 
