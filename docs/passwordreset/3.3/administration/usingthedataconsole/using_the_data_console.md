@@ -6,7 +6,7 @@ sidebar_position: 40
 
 # Using the Data Console
 
-Use the Data Console to view and export data collected by Password Reset. Click **Start** >
+The Data Console allows you to view and export data collected by Password Reset. Click **Start** >
 **Netwrix Password Reset** > **NPR Data Console** to open the console.
 
 The Data Console has three tabs. The **Recent Activity** tab shows a chart of recent requests. The
@@ -53,7 +53,7 @@ The **Users** tab has seven columns:
 - Last Change — Date and time of last successful password change
 
 :::note
-The Data Console doesn't automatically display new information as it is added to the
+The Data Console does not automatically display new information as it is added to the
 database. Press F5 to refresh the view.
 
 :::

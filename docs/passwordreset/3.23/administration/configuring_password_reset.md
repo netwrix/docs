@@ -29,7 +29,7 @@ Follow the steps below to add a domain to the list.
 
 **Step 1 –** Click **Add...**
 
-**Step 2 –** Enter a NetBIOS (NT Compatible) or DNS domain name.
+**Step 2 –** Type a NetBIOS (NT Compatible) or DNS domain name.
 
 **Step 3 –** Click **OK**, and then click **Apply**.
 
@@ -136,7 +136,7 @@ Follow the steps below to add a question to the list.
 
 **Step 2 –** Click **Add...**
 
-**Step 3 –** Enter the new question, including the question mark.
+**Step 3 –** Type the new question, including the question mark.
 
 **Step 4 –** Click **OK**, and then click **Apply**.
 
@@ -168,7 +168,7 @@ Password Reset's database. Select the **Users must enter an e-mail address to en
 users should enter an e-mail address during enrollment.
 
 The number of questions that users must answer to enroll is configurable, and is set to three by
-default. Select the number of questions from the **Users must answer...** dropdown list.
+default. Select the desired number of questions from the **Users must answer...** dropdown list.
 
 You can also set a minimum length for each answer. Only alphanumeric characters are counted because
 Password Reset only checks alphanumeric characters. Select the minimum number of alphanumeric
@@ -185,7 +185,7 @@ the e-mail templates.
 
 Password Reset can send e-mail alerts directly to an SMTP server, or save them to a pickup folder.
 Select the **Send e-mail to an SMTP server** option if Password Reset should send e-mails directly
-to an SMTP server. Enter the name or IP address of an SMTP server in the **Server** text box, and the
+to an SMTP server. Type the name or IP address of an SMTP server in the **Server** text box, and the
 SMTP port number in the **Port** text box.
 Select the **Save e-mail to a pickup folder** option if Password Reset should save e-mails to a folder for
 delivery by a mail server. Click **Browse...** to select a folder. The mail server must monitor this
@@ -206,7 +206,7 @@ Click the name of an enabled trigger to edit the trigger's e-mail template.
 
 ![configuring_apr_4](/images/passwordreset/3.23/administration/configuring_apr_4.webp)
 
-Enter the name and e-mail address you want to appear in the e-mail's From field in the **From** text
+Type the name and e-mail address you want to appear in the e-mail's From field in the **From** text
 box. The correct format is `"Display Name" <mailbox@domain.com>`
 Type the recipient's e-mail address in the **To** text box. The correct format is
 `"Display Name" <mailbox@domain.com>`. Separate multiple recipients with a semicolon. You can also
@@ -229,9 +229,9 @@ only sent to the invalid address.
 Type additional recipient e-mail addresses in the **Bcc** text box if you want to send any blind
 carbon copies. Separate multiple recipients with a semicolon.
 
-Enter the e-mail's subject in the **Subject** text box.
+Type the e-mail's subject in the **Subject** text box.
 
-Enter the e-mail's body in the large text box. The e-mail is sent as plain text unless the body
+Type the e-mail's body in the large text box. The e-mail is sent as plain text unless the body
 contains the `<html>` tag. Include the entire HTML document when sending e-mail as HTML. You can
 also use these macros.
 
@@ -322,7 +322,7 @@ information about the user.
 ![configuring_apr](/images/passwordreset/3.23/administration/configuring_apr.webp)
 
 Verification codes are of a specified length, and may contain both alpha and numeric characters.
-Select the options you want from the **Create verification codes with...** dropdown lists. Longer,
+Select the desired options from the **Create verification codes with...** dropdown lists. Longer,
 more complex (alphanumeric) verification codes are harder to guess, but also harder to enter.
 Verification codes don't need to be very long or complex if the verification code lockout and
 expiry features are enabled.
@@ -339,13 +339,13 @@ e-mail. You must configure the E-mail delivery options in the **E-mail** tab to 
 codes by e-mail. See the [E-mail Tab](#e-mail-tab) topic for additional information.
 
 Verification codes can be sent to the Active Directory e-mail address and/or the Password Reset
-e-mail address. Select the option you want from the **Send to** dropdown list.
+e-mail address. Select the desired option from the **Send to** dropdown list.
 
 Click **Edit...** to edit the e-mail template for verification codes. The [CODE] macro is replaced
 with the verification code, so include the [CODE] macro in the e-mail subject or body.
 
 The user's Active Directory e-mail address is read from the **mail** attribute by default. Click
-**AD Attribute** if you want to use an e-mail address from a different attribute. Enter the name of
+**AD Attribute** if you want to use an e-mail address from a different attribute. Type the name of
 the attribute, and then click **OK**.
 
 #### SMS
@@ -356,7 +356,7 @@ Any SMS provider with a Windows command-line interface (CLI) can be used.
 Click **Browse...** to select the executable that sends the SMS. The executable is supplied by your
 SMS provider.
 
-Enter the command-line parameters in the Parameters text box. Refer to your SMS provider's
+Type the command-line parameters in the Parameters text box. Refer to your SMS provider's
 documentation for the expected parameters. You can also use the macros in the table below. Use
 quotes around parameters and macros that may contain space characters.
 
@@ -369,7 +369,7 @@ quotes around parameters and macros that may contain space characters.
 | [LANG]     | Current Web Interface language code     |
 
 The user's Active Directory mobile phone number is read from the mobile attribute by default. Click
-**AD Attribute** if you want to use a phone number from a different attribute. Enter the name of the
+**AD Attribute** if you want to use a phone number from a different attribute. Type the name of the
 attribute, and then click **OK**.
 
 :::note

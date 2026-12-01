@@ -1,6 +1,6 @@
 ---
 title: "Editing the HTML Templates"
-description: "Customize the Password Reset user interface by editing its HTML templates: change the logo, instructions, error messages, fonts, colors, and icons."
+description: "Edit the Password Reset user interface templates to replace the logo, change error messages, and change font sizes and colors."
 sidebar_position: 80
 ---
 

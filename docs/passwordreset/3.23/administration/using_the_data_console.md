@@ -130,7 +130,7 @@ Custom filters can contain one or two conditions for each column. Select an oper
 condition from the dropdown list below the column name. Only relevant operators are shown for each
 column.
 
-Enter a value for the condition in the text box beside the operator. The text box may have a button
+Type a value for the condition in the text box beside the operator. The text box may have a button
 on the right. Click the button to shown an editor or selector that will help you enter a value.
 Values can include wildcard characters. Use a ? to match any single character, or a \* to match more
 than one character.
@@ -209,7 +209,7 @@ Follow the steps below to export the visible rows in the current tab.
 
 **Step 2 –** Click the **File** menu, and then click one of the export menu items.
 
-**Step 3 –** Enter a filename, and then click **Save**.
+**Step 3 –** Type a filename, and then click **Save**.
 
 :::note
 When exporting to Excel, you can choose the file type from the **Export to Excel** window.

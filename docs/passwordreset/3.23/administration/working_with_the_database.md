@@ -172,10 +172,10 @@ data. To configure Password Reset to connect to SQL Server:
 
 **Step 4 –** Select the **SQL Server** option.
 
-**Step 5 –** Enter the server name in the **Server** text box. Use `[server]\[instance]` to connect
+**Step 5 –** Type the server name in the **Server** text box. Use `[server]\[instance]` to connect
 to a named instance.
 
-**Step 6 –** Enter the database name in the **Database** text box.
+**Step 6 –** Type the database name in the **Database** text box.
 
 **Step 7 –** Select the **Encrypt connection** option to encrypt the connection to SQL Server. This
 option should be selected to protect user information.

@@ -1,6 +1,6 @@
 ---
 title: "Editing the HTML Templates"
-description: "Customize the Password Reset web interface by editing its HTML templates and CSS: change the logo, instructions, error messages, fonts, and icon colors."
+description: "Edit the Password Reset templates to replace the Netwrix logo, change page instructions and error messages, and change font sizes and colors."
 sidebar_position: 70
 ---
 

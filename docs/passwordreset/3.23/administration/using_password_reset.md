@@ -49,13 +49,13 @@ Follow the steps below to manually enroll into Password Reset.
 
 ![using_apr](/images/passwordreset/3.23/evaluation/using_apr_1_1.webp)
 
-**Step 2 –** Enter a **Username**, **Domain**, and **Password**.
+**Step 2 –** Type a **Username**, **Domain**, and **Password**.
 
-**Step 3 –** Enter an e-mail address if the **E-mail** text box is visible. See the
+**Step 3 –** Type an e-mail address if the **E-mail** text box is visible. See the
 [Options](/docs/passwordreset/3.23/administration/configuring_password_reset.md#options)
 topic for the e-mail enrollment setting.
 
-**Step 4 –** Select a question from each of the **Question** dropdown lists, and enter an answer to
+**Step 4 –** Select a question from each of the **Question** dropdown lists, and type an answer to
 each question in the **Answer** text boxes.
 
 **Step 5 –** Click **Next**, and then click **OK** to return to the menu.
@@ -78,21 +78,21 @@ Follow the steps below to reset an account password.
 
 ![using_apr_1](/images/passwordreset/3.23/administration/using_apr_1.webp)
 
-**Step 2 –** Enter a **Username** and **Domain**, and then click **Next**.
+**Step 2 –** Type a **Username** and **Domain**, and then click **Next**.
 
 ![using_apr_1](/images/passwordreset/3.23/administration/using_apr_1.webp)
 
-**Step 3 –** Enter the **Answer** to the first question, and then click **Next**. Repeat until all
+**Step 3 –** Type the **Answer** to the first question, and then click **Next**. Repeat until all
 questions are answered correctly.
 
 ![using_apr_2](/images/passwordreset/3.23/evaluation/introduction_1_1.webp)
 
 **Step 4 –** You may be asked to enter a verification code. The verification code is sent to your
-phone by e-mail or SMS. Enter the **Code**, and then click **Next**.
+phone by e-mail or SMS. Type the **Code**, and then click **Next**.
 
 ![using_apr_3](/images/passwordreset/3.23/administration/using_apr_3.webp)
 
-**Step 5 –** Enter the new **Password** into both text boxes, and then click **Next**.
+**Step 5 –** Type the new **Password** into both text boxes, and then click **Next**.
 
 ![using_apr_4](/images/passwordreset/3.23/administration/using_apr_4.webp)
 
@@ -109,17 +109,17 @@ Follow the steps below to unlock an account.
 
 ![using_apr_5](/images/passwordreset/3.23/administration/using_apr_5.webp)
 
-**Step 2 –** Enter a **Username** and **Domain**, and then click **Next**.
+**Step 2 –** Type a **Username** and **Domain**, and then click **Next**.
 
 ![using_apr_2](/images/passwordreset/3.23/administration/using_apr_2.webp)
 
-**Step 3 –** Enter the **Answer** to the first question, and then click **Next**. Repeat until all
+**Step 3 –** Type the **Answer** to the first question, and then click **Next**. Repeat until all
 questions are answered correctly.
 
 ![using_apr_6](/images/passwordreset/3.23/administration/using_apr_6.webp)
 
 **Step 4 –** You may be asked to enter a verification code. The verification code is sent to your
-phone by e-mail or SMS. Enter the **Code**, and then click **Next**.
+phone by e-mail or SMS. Type the **Code**, and then click **Next**.
 
 ![using_apr_7](/images/passwordreset/3.23/administration/using_apr_7.webp)
 
@@ -143,11 +143,11 @@ Follow the steps below to change an account password.
 
 ![using_apr_8](/images/passwordreset/3.23/administration/using_apr_8.webp)
 
-**Step 2 –** Enter a **Username** and **Domain**, and then click **Next**.
+**Step 2 –** Type a **Username** and **Domain**, and then click **Next**.
 
 ![using_apr_9](/images/passwordreset/3.23/administration/using_apr_9.webp)
 
-**Step 3 –** Enter the **Old Password**, **New Password**, and **Confirm Password**, and then click
+**Step 3 –** Type the **Old Password**, **New Password**, and **Confirm Password**, and then click
 **Next**.
 
 **Step 4 –** Click **OK** to return to the menu.

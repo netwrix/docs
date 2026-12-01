@@ -1,6 +1,6 @@
 ---
 title: "Using Password Reset"
-description: "Learn how users enroll, reset a forgotten password, unlock an account, and change a password in Password Reset's web interface, plus how errors appear."
+description: "Learn how to use the Password Reset web interface to enroll, reset a forgotten password, unlock an account, and change a password, plus fix error messages."
 sidebar_position: 20
 ---
 
@@ -45,12 +45,12 @@ Follow the steps below to manually enroll into Password Reset.
 
 ![using_npr_0](/images/passwordreset/3.3/evaluation/using_npr_1_1.webp)
 
-**Step 2 –** Enter a **Username**, **Domain**, and **Password**.
+**Step 2 –** Type a **Username**, **Domain**, and **Password**.
 
-**Step 3 –** Enter an e-mail address if the **E-mail** text box is visible. See the
+**Step 3 –** Type an e-mail address if the **E-mail** text box is visible. See the
 [Options](/docs/passwordreset/3.3/administration/configuringpasswordreset/enroll_tab.md#options) topic to configure whether an e-mail address is required for enrollment.
 
-**Step 4 –** Select a question from each of the **Question** dropdown lists, and enter an answer to
+**Step 4 –** Select a question from each of the **Question** dropdown lists, and type an answer to
 each question in the **Answer** text boxes.
 
 **Step 5 –** Click **Next**, and then click **OK** to return to the menu.
@@ -73,21 +73,21 @@ Follow the steps below to reset an account password.
 
 ![using_npr_1](/images/passwordreset/3.3/administration/using_npr_1.webp)
 
-**Step 2 –** Enter a **Username** and **Domain**, and then click **Next**.
+**Step 2 –** Type a **Username** and **Domain**, and then click **Next**.
 
 ![using_npr_2](/images/passwordreset/3.3/administration/using_npr_2.webp)
 
-**Step 3 –** Enter the **Answer** to the first question, and then click **Next**. Repeat until all
+**Step 3 –** Type the **Answer** to the first question, and then click **Next**. Repeat until all
 questions are answered correctly.
 
 ![using_npr_3](/images/passwordpolicyenforcer/11.0/passwordreset/administration/using_npr_3.webp)
 
 **Step 4 –** Password Reset may ask you to enter a verification code. The verification code is sent to your
-phone by e-mail or SMS. Enter the **Code**, and then click **Next**.
+phone by e-mail or SMS. Type the **Code**, and then click **Next**.
 
 ![using_npr_5](/images/passwordpolicyenforcer/11.0/passwordreset/administration/using_npr_5.webp)
 
-**Step 5 –** Enter the new **Password** into both text boxes, and then click **Next**.
+**Step 5 –** Type the new **Password** into both text boxes, and then click **Next**.
 
 ![using_npr_6](/images/passwordpolicyenforcer/11.0/passwordreset/administration/using_npr_6.webp)
 
@@ -104,17 +104,17 @@ Follow the steps below to unlock an account.
 
 ![using_npr_7](/images/passwordpolicyenforcer/11.0/passwordreset/administration/using_npr_7.webp)
 
-**Step 2 –** Enter a **Username** and **Domain**, and then click **Next**.
+**Step 2 –** Type a **Username** and **Domain**, and then click **Next**.
 
 ![using_npr_4](/images/passwordreset/3.3/administration/using_npr_4.webp)
 
-**Step 3 –** Enter the **Answer** to the first question, and then click **Next**. Repeat until all
+**Step 3 –** Type the **Answer** to the first question, and then click **Next**. Repeat until all
 questions are answered correctly.
 
 ![using_npr_8](/images/passwordpolicyenforcer/11.0/passwordreset/administration/using_npr_8.webp)
 
 **Step 4 –** Password Reset may ask you to enter a verification code. The verification code is sent to your
-phone by e-mail or SMS. Enter the **Code**, and then click **Next**.
+phone by e-mail or SMS. Type the **Code**, and then click **Next**.
 
 ![using_npr_9](/images/passwordpolicyenforcer/11.0/passwordreset/administration/using_npr_9.webp)
 
@@ -137,11 +137,11 @@ Follow the steps below to change an account password.
 
 ![using_npr_10](/images/passwordreset/3.3/administration/using_npr_10.webp)
 
-**Step 2 –** Enter a **Username** and **Domain**, and then click **Next**.
+**Step 2 –** Type a **Username** and **Domain**, and then click **Next**.
 
 ![using_npr_11](/images/passwordreset/3.3/administration/using_npr_11.webp)
 
-**Step 3 –** Enter the **Old Password**, **New Password**, and **Confirm Password**, and then click
+**Step 3 –** Type the **Old Password**, **New Password**, and **Confirm Password**, and then click
 **Next**.
 
 **Step 4 –** Click **OK** to return to the menu.

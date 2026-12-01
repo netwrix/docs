@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Learn how to install Password Reset V3.23 on a single server or across a DMZ, check system requirements, and upgrade from APR V3.x."
+description: "Learn how to install Netwrix Password Reset V3.23, from system requirements to single or multiple server setups with a DMZ, and upgrade from V3.x."
 sidebar_position: 20
 ---
 
@@ -164,7 +164,7 @@ continue.
 
 **Step 5 –** Select the Server **Only option**, and then click **Next**.
 
-**Step 6 –** Enter a **User Name**, **Domain**, and **Password** for the Password Reset service
+**Step 6 –** Type a **User Name**, **Domain**, and **Password** for the Password Reset service
 account. The account will be created and added to the Domain Admins group if it doesn't exist.
 
 :::note
