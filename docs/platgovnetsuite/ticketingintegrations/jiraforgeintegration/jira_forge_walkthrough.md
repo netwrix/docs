@@ -1,6 +1,6 @@
 ---
 title: "Jira Forge Walkthrough"
-description: "In Platform Governance, connect NetSuite from a Jira ticket, add customizations, run Impact Analysis, and push a change request."
+description: "In Strongpoint for NetSuite, connect NetSuite from a Jira ticket, add customizations, run Impact Analysis, and push a change request."
 sidebar_position: 3
 ---
 

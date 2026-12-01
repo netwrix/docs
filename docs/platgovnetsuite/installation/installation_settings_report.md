@@ -1,6 +1,6 @@
 ---
 title: "Installation Settings Report"
-description: "Check spider status, script monitoring, and change management settings, and edit global parameters in Platform Governance for NetSuite."
+description: "Check spider status, script monitoring, and change management settings, and edit global parameters in Strongpoint for NetSuite."
 sidebar_position: 100
 ---
 
