@@ -1,6 +1,6 @@
 ---
 title: "Documents"
-description: "Documents"
+description: "See the functions in the Password Secure Document module, including new document, open properties, update document, favourite, and history."
 sidebar_position: 90
 ---
 

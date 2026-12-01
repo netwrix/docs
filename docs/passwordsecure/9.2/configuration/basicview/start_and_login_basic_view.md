@@ -1,6 +1,6 @@
 ---
 title: "Start and Login"
-description: "Start and Login"
+description: "Learn how to start the Password Secure Web application, log in as a local or AD user, and switch to the Basic view web view from your profile name."
 sidebar_position: 30
 ---
 
