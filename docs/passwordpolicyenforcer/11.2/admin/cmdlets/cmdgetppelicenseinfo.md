@@ -1,6 +1,6 @@
 ---
 title: "Get-PPELicenseInfo"
-description: "Get-PPELicenseInfo"
+description: "Use the Get-PPELicenseInfo cmdlet to return Password Policy Enforcer license information, including license type, version, and user count, with an example."
 sidebar_position: 100
 ---
 
