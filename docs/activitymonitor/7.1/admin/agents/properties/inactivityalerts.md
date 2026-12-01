@@ -1,6 +1,6 @@
 ---
 title: "Inactivity Alerts Tab"
-description: "Set up Activity Monitor inactivity alerts that notify you when an agent stops receiving events, sent by Syslog or email, with message template macros."
+description: "Set up Activity Monitor inactivity alerts that notify you by Syslog or email when an agent stops receiving events, with message template macros."
 sidebar_position: 100
 ---
 
