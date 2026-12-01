@@ -1,6 +1,6 @@
 ---
 title: "Using Password Reset"
-description: "Using Password Reset"
+description: "Learn how to enroll in Password Reset, reset a forgotten password, unlock an account locked out by Windows, and change a password you already know."
 sidebar_position: 20
 ---
 

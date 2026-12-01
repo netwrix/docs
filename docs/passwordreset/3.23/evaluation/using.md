@@ -1,6 +1,6 @@
 ---
 title: "Using Password Reset with Password Policy Enforcer"
-description: "Using Password Reset with Password Policy Enforcer"
+description: "Learn how Password Reset integrates with Password Policy Enforcer to show the policy message and rejection message, and how to enable the integration checkbox."
 sidebar_position: 60
 ---
 

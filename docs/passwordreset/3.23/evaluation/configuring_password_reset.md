@@ -1,6 +1,6 @@
 ---
 title: "Configuring Password Reset"
-description: "Configuring Password Reset"
+description: "Learn how to open the APR Configuration Console and edit Password Reset settings, apply changes with Apply or OK, and get help with F1."
 sidebar_position: 30
 ---
 

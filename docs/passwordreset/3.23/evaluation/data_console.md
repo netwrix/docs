@@ -1,6 +1,6 @@
 ---
 title: "Data Console"
-description: "Data Console"
+description: "Open the APR Data Console in Password Reset to view recent activity, filter the Audit Log, and export Audit Log and Users data from the File menu."
 sidebar_position: 40
 ---
 

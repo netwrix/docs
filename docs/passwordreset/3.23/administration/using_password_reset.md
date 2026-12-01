@@ -1,6 +1,6 @@
 ---
 title: "Using Password Reset"
-description: "Using Password Reset"
+description: "Learn how to enroll, reset a forgotten password, unlock an account, and change a password in the Password Reset web interface."
 sidebar_position: 30
 ---
 

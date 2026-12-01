@@ -1,6 +1,6 @@
 ---
 title: "Using the Data Console"
-description: "Using the Data Console"
+description: "Use the Password Reset Data Console to view audit log and user data, filter records, export rows to Excel, HTML, text, and XML, and delete users."
 sidebar_position: 50
 ---
 

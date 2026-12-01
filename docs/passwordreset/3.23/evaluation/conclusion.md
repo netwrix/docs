@@ -1,6 +1,6 @@
 ---
 title: "Conclusion"
-description: "Conclusion"
+description: "Learn what to explore next in Netwrix Password Reset, including two-factor authentication, automatic enrollment, email alerts, DMZ installation, and SQL Server."
 sidebar_position: 70
 ---
 

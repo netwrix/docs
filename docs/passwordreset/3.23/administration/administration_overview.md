@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Learn how Netwrix Password Reset cuts password-related help desk calls, improves productivity and security, and keeps self-service available at any hour."
 sidebar_position: 20
 ---
 

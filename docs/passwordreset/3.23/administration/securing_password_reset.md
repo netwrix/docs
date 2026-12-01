@@ -1,6 +1,6 @@
 ---
 title: "Securing Password Reset"
-description: "Securing Password Reset"
+description: "Secure Password Reset by installing an SSL certificate for the Web Interface and delegating limited permissions to the service account with dsacls."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Learn how to install Netwrix Password Reset V3.23 on a single server or multiple servers, review system requirements, and upgrade from APR V3.x."
 sidebar_position: 20
 ---
 

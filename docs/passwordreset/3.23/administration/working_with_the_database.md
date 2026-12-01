@@ -1,6 +1,6 @@
 ---
 title: "Working with the Database"
-description: "Working with the Database"
+description: "Learn how to back up and restore the Password Reset database, and how to move from SQL Server Compact to SQL Server using the Data Copy wizard."
 sidebar_position: 60
 ---
 
