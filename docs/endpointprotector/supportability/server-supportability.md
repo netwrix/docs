@@ -171,7 +171,7 @@ You miss three monthly security patches tied to the August Fixes & Features rele
 
 ## End-to-End Compatibility
 
-When a new server version or Patch Release is released, any new server-side features requiring updated functionality will only be truly 100% compatible with the latest agent version. To achieve true end-to-end compatibility, security, and support, update both the server and agent to their latest versions.
+When a new server version or Patch Release is released, any new server-side features that require updated functionality are fully compatible only with the latest agent version. For end-to-end compatibility, security, and support, update both the server and agent to their latest versions.
 
 - Agent Compatibility: The latest server-side updates may introduce features or fixes that require the latest agent version. Using outdated agents could lead to functionality gaps or unsupported configurations. Older agents may continue to function but may not support new policy directives or features introduced in recent server updates.
 

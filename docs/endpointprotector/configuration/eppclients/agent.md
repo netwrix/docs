@@ -98,7 +98,7 @@ Linux support is planned.
 
 ### Example
 
-Two users, Alex and Sam, share a computer in a shared office. Alex logs on while the computer is online, and the Client caches Alex's rights and policies. Later, the computer loses its network connection. Sam logs on and has no cache yet, so Sam follows the default enforcement behavior. When the connection returns, the Client gets Sam's policies from the server and caches them. The next time the computer is offline, both Alex and Sam get their own latest cached configuration when they log on.
+Two users named Alex and Sam share a computer in a shared office. Alex logs on while the computer is online, and the Client caches Alex's rights and policies. Later, the computer loses its network connection. Sam logs on and has no cache yet, so Sam follows the default enforcement behavior. When the connection returns, the Client gets Sam's policies from the server and caches them. The next time the computer is offline, both Alex and Sam get their own latest cached configuration when they log on.
 
 For the policies that the cache holds, see [Device Control](/docs/endpointprotector/configuration/dc_module/dcmodule.md) and [Content Aware Protection policies](/docs/endpointprotector/configuration/cap_module/cappolicies.md).
 

@@ -322,7 +322,7 @@ systems, keep the Endpoint Protector Notifier window open.
 ## DPI Configuration
 
 :::note
-For more Deep Packet Inspection (DPI) description refer to dedicated chapter: [Deep Packet Inspection](/docs/endpointprotector/configuration/cap_module/deeppacket.md).
+For more information about Deep Packet Inspection (DPI), see [Deep Packet Inspection](/docs/endpointprotector/configuration/cap_module/deeppacket.md).
 :::
 
 In this section, you can manage the following settings:
@@ -473,7 +473,7 @@ In this section, you can manage the following settings:
 ### Intercept VPN Traffic
 
 :::note
-For more additional DPI Intercept VPN traffic, check: [Deep Packet Inspection Intercept VPN Traffic](/docs/endpointprotector/configuration/cap_module/deeppacket.md#deep-packet-inspection-diagrams).
+For more information about DPI Intercept VPN traffic, see [Deep Packet Inspection Intercept VPN Traffic](/docs/endpointprotector/configuration/cap_module/deeppacket.md#deep-packet-inspection-diagrams).
 :::
 
 If you enable this setting, the Endpoint Protector Client will intercept VPN traffic on macOS using
@@ -747,7 +747,7 @@ When printing from Excel Online, Endpoint Protector may not immediately inspect 
 
 Users printing from Google Chrome and Microsoft Edge can use content-aware detection by
 enforcing a Content Aware Policy that includes Printers from the Policy Exit Points section. The
-Endpoint Protector Browser Connection extension installs automatically the
+Endpoint Protector Browser Connection extension automatically installs the
 first time upon enabling the Block Print from Browsers setting. This extension enhances content
 scanning during web document printing on both server and client sides.
 

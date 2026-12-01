@@ -6,7 +6,7 @@ sidebar_position: 50
 
 # Custom Classes
 
-This section provides you with the option to create new classes of devices for easier management.
+In this section, you can create new classes of devices for easier management.
 Custom classes are especially useful for devices belonging to the same vendor and/or being the same
 product (same VID and/or PID).
 

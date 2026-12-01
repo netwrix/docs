@@ -6,7 +6,7 @@ sidebar_position: 10
 
 # Netwrix Endpoint Protector Agent Support Policy
 
-Netwrix is committed to providing high-performing solutions. To achieve this and to ensure the best customer experience, Netwrix supports and enhances only the current shipping version of the Netwrix Endpoint Protector (EPP) Client, also called the EPP agent.
+Netwrix supports and enhances only the current shipping version of the Netwrix Endpoint Protector (EPP) Client, also called the EPP agent.
 
 You can download the latest EPP agent for each OS (and the latest EasyLock client) **only** from the Netwrix portal. Note, some previous versions of EPP Server allowed you to acquire the agent directly from within the server. Netwrix has phased out that option in favor of this modern approach.
 

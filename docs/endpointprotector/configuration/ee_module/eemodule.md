@@ -45,7 +45,7 @@ The Enforced Encryption application is available for two platforms: Windows and 
 ## Enforced Encryption 140-3 FIPS Validated Engine
 
 :::note
-Starting with Netwrix Enforced Encryption version 3.0.0.2 (5.9.4.2 release), Netwrix introduced a new encryption engine, replacing the previous 256-bit AES CBC-mode encryption with FIPS 140-3 validated cryptography. This FIPS 140-3 validated encryption supports compliance with industry regulations. While the new encryption engine is fully backward compatible for existing users, so previously encrypted drives keep working after the upgrade, USB sticks encrypted with the FIPS 140-3 validated engine will not be compatible with older Enforced Encryption Clients. Therefore, Netwrix recommends updating EE Clients to ensure compatibility.
+Starting with Netwrix Enforced Encryption version 3.0.0.2 (5.9.4.2 release), Netwrix introduced a new encryption engine, replacing the previous 256-bit AES CBC-mode encryption with FIPS 140-3 validated cryptography. This FIPS 140-3 validated encryption supports compliance with industry regulations. The new encryption engine is fully backward compatible for existing users, so previously encrypted drives keep working after the upgrade. However, USB sticks encrypted with the FIPS 140-3 validated engine aren't compatible with older Enforced Encryption Clients. Therefore, Netwrix recommends updating EE Clients to ensure compatibility.
 :::
 
 To verify the version of the 140-3 FIPS validated engine and view certification details, check the "About" section in the Enforced Encryption application.
@@ -206,7 +206,7 @@ You'll find the **Update EasyLock** toggle in [Global Settings — Enforced Encr
 
 Netwrix Enforced Encryption Read-Only Mode for unmanaged computers maintains data security standards across non-corporate devices. It allows administrators to grant access to EE encrypted drives on personal computers, conference room setups, or exhibition areas in a Read-Only configuration. Users can read corporate data in different environments but can't modify it.
 
-To activate this mode, navigate to the "Global Settings" section related to Enforced Encryption, and switch on the "EE Read-Only mode" toggle. refer to [Global Settings - EE configuration](/docs/endpointprotector/configuration/dc_module/globalsettings#enforced-encryption-easylock-settings).
+To activate this mode, navigate to the "Global Settings" section related to Enforced Encryption, and switch on the "EE Read-Only mode" toggle. For details, see [Global Settings - EE configuration](/docs/endpointprotector/configuration/dc_module/globalsettings#enforced-encryption-easylock-settings).
 
 ![Enforced Encryption Read-Only Mode](eeromode.webp)
 
