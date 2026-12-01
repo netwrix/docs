@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Policy Templates"
-description: "Upgrade Policy Templates"
+description: "Learn how to import new and updated policy templates into Netwrix Threat Prevention after an upgrade, and how to handle duplicate templates and collections."
 sidebar_position: 10
 ---
 

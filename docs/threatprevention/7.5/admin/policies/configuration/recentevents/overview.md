@@ -1,6 +1,6 @@
 ---
 title: "Recent Events Tab"
-description: "Recent Events Tab"
+description: "View events a Threat Prevention policy recently monitored or blocked, set the time range, filter by Event Tracker status, and export data from the grid."
 sidebar_position: 40
 ---
 

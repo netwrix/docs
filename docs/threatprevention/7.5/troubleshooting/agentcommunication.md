@@ -1,6 +1,6 @@
 ---
 title: "Agent Not Communicating with the Enterprise Manager"
-description: "Agent Not Communicating with the Enterprise Manager"
+description: "Fix a Threat Prevention Agent not reaching the Enterprise Manager by checking firewall rules for port 3136 and the bindTo setting."
 sidebar_position: 10
 ---
 

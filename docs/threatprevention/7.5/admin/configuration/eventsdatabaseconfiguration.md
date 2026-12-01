@@ -1,6 +1,6 @@
 ---
 title: "Events Database Configuration Window"
-description: "Events Database Configuration Window"
+description: "Open the Events Database Configuration window in Threat Prevention to view Event database connection settings and find how to change credentials."
 sidebar_position: 40
 ---
 

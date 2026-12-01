@@ -1,6 +1,6 @@
 ---
 title: "Investigation Options"
-description: "Investigation Options"
+description: "Open a saved investigation in Threat Prevention and use its options to edit, export, copy the link, run a query, and set filters."
 sidebar_position: 10
 ---
 

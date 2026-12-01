@@ -1,6 +1,6 @@
 ---
 title: "Log Level Configuration Window"
-description: "Log Level Configuration Window"
+description: "Set log levels for Agents, the Enterprise Manager, and the Administration Console in Threat Prevention, and find where their log files are stored."
 sidebar_position: 40
 ---
 

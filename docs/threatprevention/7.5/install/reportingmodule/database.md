@@ -1,6 +1,6 @@
 ---
 title: "Install the PostgreSQL Database Application"
-description: "Install the PostgreSQL Database Application"
+description: "Run the Netwrix PostgreSQL Setup wizard for Threat Prevention, choose install and data folders, and install it before the application."
 sidebar_position: 10
 ---
 
