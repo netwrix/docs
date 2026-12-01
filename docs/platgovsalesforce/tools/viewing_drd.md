@@ -1,6 +1,6 @@
 ---
 title: "Dependency Relationship Diagram"
-description: "Use the Dependency Relationship Diagram in Strongpoint for Salesforce to view objects, customizations, scripts, reports, and workflows and their dependencies."
+description: "Use the Dependency Relationship Diagram in Strongpoint for Salesforce to view objects, customizations, Apex Code, reports, and workflows and their dependencies."
 sidebar_position: 10
 ---
 
