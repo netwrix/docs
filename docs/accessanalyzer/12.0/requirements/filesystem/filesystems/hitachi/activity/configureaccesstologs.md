@@ -1,6 +1,6 @@
 ---
 title: "Configure Access to HNAS Audit Logs on Activity Agent Server"
-description: "Configure Access to HNAS Audit Logs on Activity Agent Server"
+description: "Follow these steps in Computer Management to set up access to HNAS audit logs on the Windows server hosting the Activity Monitor activity agent."
 sidebar_position: 20
 ---
 

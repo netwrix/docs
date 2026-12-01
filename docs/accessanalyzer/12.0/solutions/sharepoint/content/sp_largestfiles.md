@@ -1,6 +1,6 @@
 ---
 title: "SP_LargestFiles Job"
-description: "SP_LargestFiles Job"
+description: "Use the Access Analyzer SP_LargestFiles Job to find the largest files across SharePoint farms and see file names, URLs, versions, owners, and editors."
 sidebar_position: 10
 ---
 

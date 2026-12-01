@@ -1,6 +1,6 @@
 ---
 title: "2.Group Stamping Job Group"
-description: "2.Group Stamping Job Group"
+description: "Learn how the Access Analyzer 2. Group Stamping Job Group updates the Notes attribute on security groups to show where each group is provisioned."
 sidebar_position: 20
 ---
 

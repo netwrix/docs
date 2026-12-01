@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "Learn how the 0.Collection job group in Access Analyzer collects all rights granted via sudoers in audited Unix and Linux environments."
 sidebar_position: 10
 ---
 

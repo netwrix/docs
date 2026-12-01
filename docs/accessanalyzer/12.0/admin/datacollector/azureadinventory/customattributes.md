@@ -1,6 +1,6 @@
 ---
 title: "AzureADInventory: Custom Attributes"
-description: "AzureADInventory: Custom Attributes"
+description: "Define custom attributes for the Microsoft Entra ID scan in Access Analyzer by adding, editing, removing, or importing them from a tenant."
 sidebar_position: 50
 ---
 

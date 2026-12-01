@@ -1,6 +1,6 @@
 ---
 title: "TextSearch Data Collector"
-description: "TextSearch Data Collector"
+description: "Learn how the Access Analyzer TextSearch Data Collector searches text based log files, plus its protocols, ports, permissions, and wizard pages."
 sidebar_position: 380
 ---
 

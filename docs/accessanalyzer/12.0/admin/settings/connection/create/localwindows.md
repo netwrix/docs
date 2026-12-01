@@ -1,6 +1,6 @@
 ---
 title: "Local Windows Account for User Credentials"
-description: "Local Windows Account for User Credentials"
+description: "Set up a Local Windows Account in Access Analyzer User Credentials, including user name, password, and Application or CyberArk password storage options."
 sidebar_position: 20
 ---
 

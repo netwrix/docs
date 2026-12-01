@@ -1,6 +1,6 @@
 ---
 title: "UX_LocalGroups Job"
-description: "UX_LocalGroups Job"
+description: "Use the Access Analyzer UX_LocalGroups job to review local groups in audited Unix and Linux environments and view its Local Groups report."
 sidebar_position: 50
 ---
 

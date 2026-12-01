@@ -1,6 +1,6 @@
 ---
 title: "PgSQL_TablePrivileges Job"
-description: "PgSQL_TablePrivileges Job"
+description: "Learn how the PgSQL_TablePrivileges job in Access Analyzer collects PostgreSQL table privileges from targeted servers using the SQL Data Collector."
 sidebar_position: 30
 ---
 

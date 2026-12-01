@@ -1,6 +1,6 @@
 ---
 title: "Use Access Token to Get Data from the Access Analyzer Endpoint"
-description: "Use Access Token to Get Data from the Access Analyzer Endpoint"
+description: "Learn how to call Access Analyzer REST API endpoints with an access token to retrieve rows from a table or view and run a stored procedure."
 sidebar_position: 40
 ---
 

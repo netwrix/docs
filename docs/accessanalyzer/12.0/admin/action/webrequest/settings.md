@@ -1,6 +1,6 @@
 ---
 title: "Web Request: Settings"
-description: "Web Request: Settings"
+description: "Configure Web Request action settings in Access Analyzer, including the input table rowkey, response output, and asynchronous requests with a request count."
 sidebar_position: 40
 ---
 

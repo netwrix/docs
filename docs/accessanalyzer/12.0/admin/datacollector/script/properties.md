@@ -1,6 +1,6 @@
 ---
 title: "Script Properties"
-description: "Script Properties"
+description: "Learn how to set the data collector source, edit the path, and configure property attributes such as Name, Column, DataType, Size, and Key in Access Analyzer."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PowerShell: Edit Query"
-description: "PowerShell: Edit Query"
+description: "Import or write a PowerShell script, manage parameters, and use an input table in the Access Analyzer PowerShell Data Collector Edit Query page."
 sidebar_position: 10
 ---
 

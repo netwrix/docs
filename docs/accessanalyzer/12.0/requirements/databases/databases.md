@@ -1,6 +1,6 @@
 ---
 title: "Databases Solution"
-description: "Databases Solution"
+description: "Review Netwrix Access Analyzer Databases Solution requirements for the Console server and SQL Server, including RAM, CPU, and disk sizing, plus target links."
 sidebar_position: 50
 ---
 

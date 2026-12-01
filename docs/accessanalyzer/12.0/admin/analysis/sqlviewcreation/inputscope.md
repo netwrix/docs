@@ -1,6 +1,6 @@
 ---
 title: "SQLViewCreation: Input Scope"
-description: "SQLViewCreation: Input Scope"
+description: "Choose Access Analyzer source data tables on the Input Selection page: current job tables, tables beginning with SA, or all database tables."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AWS_StaleRoles Job"
-description: "AWS_StaleRoles Job"
+description: "Find stale AWS roles with Access Analyzer, including roles not used in more than 60 days or never used, and change the number of days."
 sidebar_position: 20
 ---
 

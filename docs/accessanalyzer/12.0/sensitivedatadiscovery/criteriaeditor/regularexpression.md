@@ -1,6 +1,6 @@
 ---
 title: "Regular Expression (Pattern) Criteria"
-description: "Regular Expression (Pattern) Criteria"
+description: "Set up Regular Expression criteria in Access Analyzer to match text patterns like credit card numbers, with validation, match type, and file component options."
 sidebar_position: 20
 ---
 

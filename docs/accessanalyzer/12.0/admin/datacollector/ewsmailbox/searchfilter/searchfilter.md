@@ -1,6 +1,6 @@
 ---
 title: "EWSMailbox: Search Filter"
-description: "EWSMailbox: Search Filter"
+description: "Learn how the Access Analyzer EWSMailbox Search filter page applies a filter to search mailboxes, and how to open the Filter Wizard with Add Filter."
 sidebar_position: 80
 ---
 

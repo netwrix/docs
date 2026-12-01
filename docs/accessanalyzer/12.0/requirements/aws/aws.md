@@ -1,6 +1,6 @@
 ---
 title: "Amazon Web Services (AWS) Solution"
-description: "Amazon Web Services (AWS) Solution"
+description: "Find the RAM, CPU, and disk space requirements for the Netwrix Access Analyzer AWS Solution on the Access Analyzer Console, by environment size."
 sidebar_position: 30
 ---
 

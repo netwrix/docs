@@ -1,6 +1,6 @@
 ---
 title: "Adding False Positive Exclusion Filters"
-description: "Adding False Positive Exclusion Filters"
+description: "Learn how to add a false positive exclusion filter in Access Analyzer by entering a file path, choosing File System or SharePoint, and selecting criteria."
 sidebar_position: 10
 ---
 

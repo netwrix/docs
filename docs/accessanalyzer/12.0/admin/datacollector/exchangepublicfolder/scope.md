@@ -1,6 +1,6 @@
 ---
 title: "ExchangePublicFolder: Scope"
-description: "ExchangePublicFolder: Scope"
+description: "Choose default or system public folders in Access Analyzer, then scope the query to all folders, selected folders, or a selected table."
 sidebar_position: 20
 ---
 

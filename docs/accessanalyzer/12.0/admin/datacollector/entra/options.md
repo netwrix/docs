@@ -1,6 +1,6 @@
 ---
 title: "Entra: Scan options"
-description: "Entra: Scan options"
+description: "Choose the API region for your Microsoft Entra tenant when gathering Entra Roles information in Access Analyzer: Public, USGovL4, USGovL5, DEGov, or CNGov."
 sidebar_position: 10
 ---
 

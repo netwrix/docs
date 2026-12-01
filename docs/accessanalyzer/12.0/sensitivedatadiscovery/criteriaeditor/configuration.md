@@ -1,6 +1,6 @@
 ---
 title: "Configuration Pane"
-description: "Configuration Pane"
+description: "Use the Access Analyzer configuration pane to view System Criteria and to add, edit, and remove User Criteria sub-criteria."
 sidebar_position: 10
 ---
 

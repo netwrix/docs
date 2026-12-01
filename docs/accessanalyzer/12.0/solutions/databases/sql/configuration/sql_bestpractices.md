@@ -1,6 +1,6 @@
 ---
 title: "SQL_BestPractices Job"
-description: "SQL_BestPractices Job"
+description: "Access Analyzer analyzes SQL and Azure SQL server configuration settings and reports findings that deviate from Microsoft Best Practices."
 sidebar_position: 20
 ---
 

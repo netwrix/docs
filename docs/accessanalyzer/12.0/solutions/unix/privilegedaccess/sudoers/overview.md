@@ -1,6 +1,6 @@
 ---
 title: "Sudoers Job Group"
-description: "Sudoers Job Group"
+description: "Learn how the Access Analyzer Sudoers job group gives visibility into all rights granted via sudoers in audited Unix and Linux environments."
 sidebar_position: 10
 ---
 

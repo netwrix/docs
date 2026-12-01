@@ -1,6 +1,6 @@
 ---
 title: "ADPermissions: Results"
-description: "ADPermissions: Results"
+description: "Select the properties to gather in the Access Analyzer ADPermissions Data Collector wizard, and use the Select All and Clear All buttons."
 sidebar_position: 60
 ---
 

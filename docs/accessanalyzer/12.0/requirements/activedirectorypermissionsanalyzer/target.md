@@ -1,6 +1,6 @@
 ---
 title: "Domain Target Requirements, Permissions, and Ports"
-description: "Domain Target Requirements, Permissions, and Ports"
+description: "Review the Active Directory versions, domain controller requirements, permissions, and firewall ports needed to scan a domain with Access Analyzer."
 sidebar_position: 10
 ---
 

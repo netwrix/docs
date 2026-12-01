@@ -1,6 +1,6 @@
 ---
 title: "Dropbox Solution"
-description: "Dropbox Solution"
+description: "Use the Access Analyzer Dropbox Solution to report on effective access, sharing, group membership, and content, and find sensitive data in Dropbox."
 sidebar_position: 100
 ---
 

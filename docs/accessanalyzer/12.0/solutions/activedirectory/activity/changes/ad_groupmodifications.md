@@ -1,6 +1,6 @@
 ---
 title: "AD_GroupModifications Job"
-description: "AD_GroupModifications Job"
+description: "Use the Access Analyzer AD_GroupModifications Job to report changes to group objects and membership, and to spot out of band changes by top perpetrators."
 sidebar_position: 20
 ---
 

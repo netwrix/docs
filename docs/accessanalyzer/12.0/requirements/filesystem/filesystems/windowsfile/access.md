@@ -1,6 +1,6 @@
 ---
 title: "Windows File Server Access & Sensitive Data Auditing Configuration"
-description: "Windows File Server Access & Sensitive Data Auditing Configuration"
+description: "Set permissions Access Analyzer needs for Access Auditing and Sensitive Data Discovery Auditing scans on Windows file servers and clusters."
 sidebar_position: 10
 ---
 

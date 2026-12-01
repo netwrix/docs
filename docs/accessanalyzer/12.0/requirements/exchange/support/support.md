@@ -1,6 +1,6 @@
 ---
 title: "Exchange Support and Permissions Explained"
-description: "Exchange Support and Permissions Explained"
+description: "See which Access Analyzer data collectors and job groups support Exchange Online, 2019, 2016, 2013, and 2010, and find the permissions each one needs."
 sidebar_position: 10
 ---
 

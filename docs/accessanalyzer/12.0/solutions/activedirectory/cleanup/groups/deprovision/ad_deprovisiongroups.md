@@ -1,6 +1,6 @@
 ---
 title: "AD_DeprovisionGroups Job"
-description: "AD_DeprovisionGroups Job"
+description: "Access Analyzer moves stale groups to a staging OU, alerts the assigned manager by email, and deletes them after 365 days by default."
 sidebar_position: 10
 ---
 

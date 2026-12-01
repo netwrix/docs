@@ -1,6 +1,6 @@
 ---
 title: "3.OUs > AD_OUPermissions Job"
-description: "3.OUs > AD_OUPermissions Job"
+description: "Learn how the Access Analyzer AD_OUPermissions job reports Active Directory permissions and ownership on OU objects, including non-standard owners."
 sidebar_position: 50
 ---
 

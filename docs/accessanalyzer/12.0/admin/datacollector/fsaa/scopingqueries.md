@@ -1,6 +1,6 @@
 ---
 title: "FSAA: Scoping Queries"
-description: "FSAA: Scoping Queries"
+description: "Query the SQL database in Access Analyzer to return resources from a specified host to include in or exclude from a scan."
 sidebar_position: 100
 ---
 

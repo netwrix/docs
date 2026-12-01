@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "Collect summary, configuration, sensitive data, and table privilege information from targeted PostgreSQL servers with Access Analyzer."
 sidebar_position: 20
 ---
 

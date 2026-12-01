@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online Ports"
-description: "SharePoint Online Ports"
+description: "Find the TCP ports, 80 for HTTP and 443 for HTTPS, that must be open between the Access Analyzer Console server and SharePoint Online."
 sidebar_position: 40
 ---
 

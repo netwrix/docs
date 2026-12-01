@@ -1,6 +1,6 @@
 ---
 title: "EWSMailbox: Filter"
-description: "EWSMailbox: Filter"
+description: "Use the Access Analyzer EWSMailbox Filter page to include or exclude folders and attachments and to limit message and attachment size in a scan."
 sidebar_position: 70
 ---
 

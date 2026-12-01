@@ -1,6 +1,6 @@
 ---
 title: "SQL_SensitiveData Job"
-description: "SQL_SensitiveData Job"
+description: "Use the SQL_SensitiveData Job in Access Analyzer to find sensitive data in targeted SQL or Azure SQL servers and review its analysis tasks and reports."
 sidebar_position: 10
 ---
 

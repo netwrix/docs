@@ -1,6 +1,6 @@
 ---
 title: "AD_AdminAccounts Job"
-description: "AD_AdminAccounts Job"
+description: "Learn how the Access Analyzer AD_AdminAccounts Job shows all actions taken by domain administrators, and how to configure its analysis tasks and reports."
 sidebar_position: 10
 ---
 

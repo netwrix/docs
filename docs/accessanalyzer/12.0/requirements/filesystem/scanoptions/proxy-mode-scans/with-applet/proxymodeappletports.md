@@ -1,6 +1,6 @@
 ---
 title: "Proxy Mode with Applet Port Requirements"
-description: "Proxy Mode with Applet Port Requirements"
+description: "Review the firewall ports Access Analyzer needs for proxy mode with applet scans, including SMB, certificate exchange, and NetApp and Windows file server rules."
 sidebar_position: 20
 ---
 

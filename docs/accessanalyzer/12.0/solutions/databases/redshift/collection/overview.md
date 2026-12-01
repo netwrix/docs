@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "Collect summary data from targeted Redshift servers in Access Analyzer, including configuration settings, table privileges, and sensitive data scans."
 sidebar_position: 20
 ---
 

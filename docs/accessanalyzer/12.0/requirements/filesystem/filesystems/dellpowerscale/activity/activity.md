@@ -1,6 +1,6 @@
 ---
 title: "Dell Isilon/PowerScale Activity Auditing Configuration"
-description: "Dell Isilon/PowerScale Activity Auditing Configuration"
+description: "Set up Dell Isilon/PowerScale auditing for SMB and NFS events, install Dell CEE, and configure Activity Monitor to monitor the cluster in Access Analyzer."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SQL Authentication for User Credentials"
-description: "SQL Authentication for User Credentials"
+description: "Find the credentials Access Analyzer requires for SQL Authentication, used in Connection Profiles for the SQL, MySQL, and PostgreSQL Solutions."
 sidebar_position: 40
 ---
 

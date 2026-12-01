@@ -1,6 +1,6 @@
 ---
 title: "Dell Unity Access & Sensitive Data Auditing Configuration"
-description: "Dell Unity Access & Sensitive Data Auditing Configuration"
+description: "Learn how to assign group membership for Dell Unity devices in Computer Management by adding an account to Backup Operators and Power Users in Access Analyzer."
 sidebar_position: 10
 ---
 

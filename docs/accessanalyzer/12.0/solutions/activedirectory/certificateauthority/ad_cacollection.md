@@ -1,6 +1,6 @@
 ---
 title: "Collection > AD_CACollection Job"
-description: "Collection > AD_CACollection Job"
+description: "Learn how the Access Analyzer AD_CACollection job gathers Certificate Authority details, templates, and requests to check Active Directory Certificate Services."
 sidebar_position: 10
 ---
 

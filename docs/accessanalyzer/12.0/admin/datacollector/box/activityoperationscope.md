@@ -1,6 +1,6 @@
 ---
 title: "Box: Activity Operation Scope"
-description: "Box: Activity Operation Scope"
+description: "Select or unselect Box Enterprise event filters by group or individually for Access Analyzer Scan Box Activity scans on the Activity Operation Scope page."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Logons Job Group"
-description: "Logons Job Group"
+description: "Use the Access Analyzer Logons Job Group to collect Native Mailbox Access Auditing logs from Exchange and report on mailbox logon activity."
 sidebar_position: 30
 ---
 

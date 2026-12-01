@@ -1,6 +1,6 @@
 ---
 title: "Import Location"
-description: "Import Location"
+description: "Import physical location data for hosts into Access Analyzer from a CSV file or SQL Server database without creating a new host list."
 sidebar_position: 80
 ---
 

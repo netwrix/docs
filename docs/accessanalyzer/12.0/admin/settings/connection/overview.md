@@ -1,6 +1,6 @@
 ---
 title: "Connection"
-description: "Connection"
+description: "Learn how Access Analyzer uses Connection Profiles or local login credentials to authenticate to target hosts during host inventory and job execution."
 sidebar_position: 30
 ---
 

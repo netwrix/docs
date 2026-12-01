@@ -1,6 +1,6 @@
 ---
 title: "AD_PasswordPolicies Job"
-description: "AD_PasswordPolicies Job"
+description: "Use the Access Analyzer AD_PasswordPolicies Job to find fine-grained password policies in the Password Settings Container and review them in a report."
 sidebar_position: 50
 ---
 

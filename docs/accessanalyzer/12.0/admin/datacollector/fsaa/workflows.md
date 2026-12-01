@@ -1,6 +1,6 @@
 ---
 title: "Additional FSAA Workflows"
-description: "Additional FSAA Workflows"
+description: "Use the FSAA Data Collector in Access Analyzer to remove scan executables, update the proxy service, remove host data, and drop tables and views."
 sidebar_position: 150
 ---
 

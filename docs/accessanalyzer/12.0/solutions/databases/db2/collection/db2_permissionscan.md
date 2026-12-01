@@ -1,6 +1,6 @@
 ---
 title: "2-Db2_PermissionScan Job"
-description: "2-Db2_PermissionScan Job"
+description: "Find out how the Access Analyzer job collects Db2 database level permissions from targeted Db2 database servers using the SQL Data Collector."
 sidebar_position: 20
 ---
 

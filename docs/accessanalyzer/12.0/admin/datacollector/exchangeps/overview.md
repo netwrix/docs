@@ -1,6 +1,6 @@
 ---
 title: "ExchangePS Data Collector"
-description: "ExchangePS Data Collector"
+description: "Learn how the Access Analyzer ExchangePS Data Collector uses Exchange CMDlets and Remote PowerShell to return Exchange data, plus its ports and permissions."
 sidebar_position: 200
 ---
 

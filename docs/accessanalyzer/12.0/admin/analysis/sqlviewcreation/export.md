@@ -1,6 +1,6 @@
 ---
 title: "SQLViewCreation: Export"
-description: "SQLViewCreation: Export"
+description: "Choose the export file format, zip compression, and location for exported results data on the Export settings page in Access Analyzer."
 sidebar_position: 100
 ---
 

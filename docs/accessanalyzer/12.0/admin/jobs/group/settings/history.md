@@ -1,6 +1,6 @@
 ---
 title: "History Node"
-description: "History Node"
+description: "Set data retention and log retention periods for an Access Analyzer job group, or have it inherit the default setting and apply it to child jobs and sub-groups."
 sidebar_position: 20
 ---
 

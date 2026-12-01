@@ -1,6 +1,6 @@
 ---
 title: "Import From a Database"
-description: "Import From a Database"
+description: "Create a Host Discovery query in Access Analyzer that imports host names from a database table and column, and set options, inventory, and credentials."
 sidebar_position: 60
 ---
 

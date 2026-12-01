@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Connection Profile & Host List"
-description: "Microsoft Entra ID Connection Profile & Host List"
+description: "Create the Connection Profile and custom host list that the AzureADInventory Data Collector needs to scan Microsoft Entra ID tenants in Access Analyzer."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "3.Databases Job Group"
-description: "3.Databases Job Group"
+description: "Learn how the Access Analyzer 3. Databases Job Group collects and reports on Exchange database sizing, growth, and trends, plus its MAPI CDO requirements."
 sidebar_position: 40
 ---
 

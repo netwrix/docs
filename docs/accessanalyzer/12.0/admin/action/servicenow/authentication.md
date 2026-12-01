@@ -1,6 +1,6 @@
 ---
 title: "ServiceNow Action: Authentication"
-description: "ServiceNow Action: Authentication"
+description: "Sign in to a ServiceNow account in the Access Analyzer ServiceNow Action module, using global credentials or an instance domain, user name, and password."
 sidebar_position: 10
 ---
 

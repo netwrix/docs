@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Agent-Less Ports"
-description: "SharePoint Agent-Less Ports"
+description: "Find the TCP ports Access Analyzer needs open to reach SharePoint Online and on-premise SharePoint, including SQL Server, LDAP, and remote registry."
 sidebar_position: 20
 ---
 

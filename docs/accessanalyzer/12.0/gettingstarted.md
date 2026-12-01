@@ -1,6 +1,6 @@
 ---
 title: "Getting Started"
-description: "Getting Started"
+description: "Follow the Access Analyzer workflow after installation: configure global Settings, discover hosts, and run jobs to audit your IT infrastructure."
 sidebar_position: 2
 ---
 

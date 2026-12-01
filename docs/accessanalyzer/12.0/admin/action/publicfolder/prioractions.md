@@ -1,6 +1,6 @@
 ---
 title: "Public Folder: Prior Actions"
-description: "Public Folder: Prior Actions"
+description: "Select a previously executed action to roll back, or clear the rollback record, on the Access Analyzer Public Folder Action Module Wizard Prior Actions page."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "4.Content Job Group"
-description: "4.Content Job Group"
+description: "Use the Access Analyzer Content Job Group to find the largest files and files not modified in a year across SharePoint farms, with version and size details."
 sidebar_position: 60
 ---
 

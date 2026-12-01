@@ -1,6 +1,6 @@
 ---
 title: "2.Users Job Group"
-description: "2.Users Job Group"
+description: "Find weak passwords, stale users, orphaned users, duplicate accounts, and user token size issues with the Access Analyzer Users Job Group."
 sidebar_position: 20
 ---
 

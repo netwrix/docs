@@ -1,6 +1,6 @@
 ---
 title: "SharePoint required permissions for Access Analyzer"
-description: "SharePoint required permissions for Access Analyzer"
+description: "Learn which farm, web application, database server, and Application Server permissions the Access Analyzer service account needs for SharePoint scans."
 sidebar_position: 10
 ---
 

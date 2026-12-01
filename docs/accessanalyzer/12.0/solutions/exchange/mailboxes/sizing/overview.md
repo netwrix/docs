@@ -1,6 +1,6 @@
 ---
 title: "Sizing Job Group"
-description: "Sizing Job Group"
+description: "Learn how the Access Analyzer Sizing job group collects data and reports on mailbox sizes, growth, and trends, including stale mailboxes and database sizing."
 sidebar_position: 50
 ---
 

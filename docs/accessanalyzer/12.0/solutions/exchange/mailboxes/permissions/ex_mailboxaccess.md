@@ -1,6 +1,6 @@
 ---
 title: "EX_MailboxAccess Job"
-description: "EX_MailboxAccess Job"
+description: "Review who has access to each Exchange mailbox in Access Analyzer, covering Mailbox Rights, Active Directory Permissions, Delegation, and Folder Permissions."
 sidebar_position: 30
 ---
 

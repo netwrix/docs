@@ -1,6 +1,6 @@
 ---
 title: "Manually Configure Auditing in OneFS"
-description: "Manually Configure Auditing in OneFS"
+description: "Set up OneFS auditing for Activity Monitor: enable protocol access auditing, add audited zones, and configure event forwarding to CEE."
 sidebar_position: 20
 ---
 

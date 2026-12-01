@@ -1,6 +1,6 @@
 ---
 title: "Mailbox: Folder Identification"
-description: "Mailbox: Folder Identification"
+description: "Choose which folders the Delete Mailbox Contents operation targets in Access Analyzer, using a Folder Path and Name or Entry ID column from query results."
 sidebar_position: 50
 ---
 

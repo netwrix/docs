@@ -1,6 +1,6 @@
 ---
 title: "AD_ServiceAccounts Job"
-description: "AD_ServiceAccounts Job"
+description: "Use the Access Analyzer AD_ServiceAccounts job to find service accounts and check which are vulnerable to Kerberoasting based on RC4 encryption support."
 sidebar_position: 60
 ---
 

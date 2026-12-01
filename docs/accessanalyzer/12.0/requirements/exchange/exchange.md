@@ -1,6 +1,6 @@
 ---
 title: "Exchange Solution"
-description: "Exchange Solution"
+description: "Review RAM, CPU, and disk space requirements for Netwrix Access Analyzer Exchange scans on the Console and SQL Server."
 sidebar_position: 80
 ---
 

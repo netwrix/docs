@@ -1,6 +1,6 @@
 ---
 title: "Queries Node"
-description: "Queries Node"
+description: "Use the Queries node in Access Analyzer to add, create, and edit queries and native data tables, and to assign a host list for data collector scans."
 sidebar_position: 20
 ---
 

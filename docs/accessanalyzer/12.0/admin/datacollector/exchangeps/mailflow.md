@@ -1,6 +1,6 @@
 ---
 title: "ExchangePS: Mail Flow"
-description: "ExchangePS: Mail Flow"
+description: "Configure the ExchangePS Mail Flow wizard page in Access Analyzer to collect Office 365 Mail Flow Metrics for a date range of 7 days or less."
 sidebar_position: 90
 ---
 

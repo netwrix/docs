@@ -1,6 +1,6 @@
 ---
 title: "Set a Default Storage Profile"
-description: "Set a Default Storage Profile"
+description: "Learn how to set a default Storage Profile in Access Analyzer and choose how host management data is merged, overwritten, or left uncopied."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Validate Setup"
-description: "Validate Setup"
+description: "Validate Activity Monitor agent monitoring of a Dell device by checking Dell CEE registry key settings and services, and by enabling debug logs."
 sidebar_position: 20
 ---
 

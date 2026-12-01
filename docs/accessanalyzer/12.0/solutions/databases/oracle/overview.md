@@ -1,6 +1,6 @@
 ---
 title: "Oracle Solution"
-description: "Oracle Solution"
+description: "Learn how Access Analyzer for Oracle shows who has and who is accessing data, where sensitive data lives, and how Oracle databases are configured."
 sidebar_position: 40
 ---
 

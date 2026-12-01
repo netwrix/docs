@@ -1,6 +1,6 @@
 ---
 title: "Target MongoDB Requirements, Permissions, and Ports"
-description: "Target MongoDB Requirements, Permissions, and Ports"
+description: "Review the requirements, permissions, and ports needed for Access Analyzer to scan MongoDB 5.0, 6.0, and 7.0 targets, including default port 27017."
 sidebar_position: 20
 ---
 

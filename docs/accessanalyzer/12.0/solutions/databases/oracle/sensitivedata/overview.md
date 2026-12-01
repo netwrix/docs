@@ -1,6 +1,6 @@
 ---
 title: "5.Sensitive Data Job Group"
-description: "5.Sensitive Data Job Group"
+description: "Learn where sensitive data exists and who has access to it across all targeted Oracle database servers using the Access Analyzer Sensitive Data Job Group."
 sidebar_position: 70
 ---
 

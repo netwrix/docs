@@ -1,6 +1,6 @@
 ---
 title: "Target Dropbox Requirements, Permissions, and Ports"
-description: "Target Dropbox Requirements, Permissions, and Ports"
+description: "Review the Access Analyzer requirements for scanning Dropbox, including the Dropbox Team Administrator permission, access token setup, and TCP firewall ports."
 sidebar_position: 10
 ---
 

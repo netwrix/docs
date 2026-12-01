@@ -1,6 +1,6 @@
 ---
 title: "AWS_MFAStatus Job"
-description: "AWS_MFAStatus Job"
+description: "Learn how the Access Analyzer AWS_MFAStatus job shows each AWS user's MFA status, highlights users with it disabled, and review its analysis tasks and report."
 sidebar_position: 20
 ---
 

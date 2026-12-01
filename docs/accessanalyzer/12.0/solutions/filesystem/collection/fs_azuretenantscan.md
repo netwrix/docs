@@ -1,6 +1,6 @@
 ---
 title: "FS_AzureTenantScan Job"
-description: "FS_AzureTenantScan Job"
+description: "Set up the FS_AzureTenantScan job in Access Analyzer to collect Storage Account information from an Azure tenant for Azure Files scans."
 sidebar_position: 120
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "3-FSAA Exceptions Job"
-description: "3-FSAA Exceptions Job"
+description: "Learn how Access Analyzer analyzes Access Auditing collection data to find open resources, disabled users, and stale users."
 sidebar_position: 100
 ---
 

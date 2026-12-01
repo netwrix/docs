@@ -1,6 +1,6 @@
 ---
 title: "Standard Reference Tables & Views for the SPAA Data Collector"
-description: "Standard Reference Tables & Views for the SPAA Data Collector"
+description: "Look up the standard reference tables and views the SPAA Data Collector writes in Access Analyzer, including structure, trustee, permission, and content tables."
 sidebar_position: 10
 ---
 

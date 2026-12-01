@@ -1,6 +1,6 @@
 ---
 title: "WMICollector: Sample Host"
-description: "WMICollector: Sample Host"
+description: "Use the Sample Host page of the Access Analyzer WMICollector WMI Browser wizard to pick the local or a remote host that populates namespace and class options."
 sidebar_position: 10
 ---
 

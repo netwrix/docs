@@ -1,6 +1,6 @@
 ---
 title: "Query an Active Directory Server (Discover Exchange servers)"
-description: "Query an Active Directory Server (Discover Exchange servers)"
+description: "Create an Access Analyzer Host Discovery query that scans Active Directory for Exchange servers, with steps for credentials, options, and inventory."
 sidebar_position: 30
 ---
 

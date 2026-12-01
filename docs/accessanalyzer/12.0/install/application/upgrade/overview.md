@@ -1,6 +1,6 @@
 ---
 title: "Access Analyzer Console Upgrade"
-description: "Access Analyzer Console Upgrade"
+description: "Upgrade to Access Analyzer 12.0 with the Upgrade Wizard and review the NEAUsers group, SQL Server versions, and license keys."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SP_ExternalUsers Job"
-description: "SP_ExternalUsers Job"
+description: "Learn how the Access Analyzer SP_ExternalUsers Job identifies external user activity on monitored SharePoint servers, with its analysis tasks and reports."
 sidebar_position: 10
 ---
 

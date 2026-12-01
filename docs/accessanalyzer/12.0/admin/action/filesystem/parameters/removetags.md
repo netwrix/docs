@@ -1,6 +1,6 @@
 ---
 title: "Remove Tags"
-description: "Remove Tags"
+description: "Set the Access Analyzer File System action to remove specified tags or all tags, choosing Regular or Boldon James types and filling the Tag field."
 sidebar_position: 80
 ---
 

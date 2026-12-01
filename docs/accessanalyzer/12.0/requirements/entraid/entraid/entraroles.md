@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra Roles Auditing Configuration"
-description: "Microsoft Entra Roles Auditing Configuration"
+description: "Configure Access Analyzer to scan Microsoft Entra roles: register an app, grant Graph and Resource Manager permissions, and assign a custom role."
 sidebar_position: 20
 ---
 

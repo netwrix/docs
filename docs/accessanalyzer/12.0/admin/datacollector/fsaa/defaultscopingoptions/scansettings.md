@@ -1,6 +1,6 @@
 ---
 title: "Scan Settings Tab"
-description: "Scan Settings Tab"
+description: "Configure data collection settings in Access Analyzer, including subfolder depth, excluded shares, and Last Access Time preservation."
 sidebar_position: 10
 ---
 

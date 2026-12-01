@@ -1,6 +1,6 @@
 ---
 title: "3-AzureSQL_ActivityScan Job"
-description: "3-AzureSQL_ActivityScan Job"
+description: "See how Access Analyzer captures user activity from targeted Azure SQL instances and databases and imports it to the Access Information Center."
 sidebar_position: 40
 ---
 

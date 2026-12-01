@@ -1,6 +1,6 @@
 ---
 title: "SMARTLog: Summary"
-description: "SMARTLog: Summary"
+description: "Review the summary of a configured query in the Access Analyzer SMART Log DC Wizard, then click Finish to save changes or Cancel to close without saving."
 sidebar_position: 90
 ---
 

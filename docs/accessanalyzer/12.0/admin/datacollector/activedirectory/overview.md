@@ -1,6 +1,6 @@
 ---
 title: "ActiveDirectory Data Collector"
-description: "ActiveDirectory Data Collector"
+description: "Learn how the Access Analyzer ActiveDirectory Data Collector audits Active Directory objects, with its protocols, ports, permissions, and wizard pages."
 sidebar_position: 20
 ---
 

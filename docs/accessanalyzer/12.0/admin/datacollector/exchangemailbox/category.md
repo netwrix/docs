@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMailbox: Category"
-description: "ExchangeMailbox: Category"
+description: "Choose which Exchange Mailbox categories a query searches in Access Analyzer, including mailboxes, mailbox contents, permissions, and sensitive data discovery."
 sidebar_position: 10
 ---
 

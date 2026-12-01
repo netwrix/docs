@@ -1,6 +1,6 @@
 ---
 title: "General Tab"
-description: "General Tab"
+description: "Rename an Access Analyzer job, set its log level, export query tables to CSV files, set a timeout, and run a command when the job completes."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Schedule Wizard"
-description: "Schedule Wizard"
+description: "Configure scheduled tasks for jobs, job groups, Host Discovery queries, and Host Inventory queries in Access Analyzer, including host list and Run As account."
 sidebar_position: 10
 ---
 

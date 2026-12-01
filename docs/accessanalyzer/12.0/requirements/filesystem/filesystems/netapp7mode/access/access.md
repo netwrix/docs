@@ -1,6 +1,6 @@
 ---
 title: "NetApp Data ONTAP 7-Mode Access & Sensitive Data Auditing Configuration"
-description: "NetApp Data ONTAP 7-Mode Access & Sensitive Data Auditing Configuration"
+description: "Configure API calls and bypass NTFS security for NetApp Data ONTAP 7-Mode devices so Access Analyzer File System scans can enumerate shares."
 sidebar_position: 10
 ---
 

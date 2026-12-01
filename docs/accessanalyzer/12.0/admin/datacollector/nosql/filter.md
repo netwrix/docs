@@ -1,6 +1,6 @@
 ---
 title: "NoSQL: Filter"
-description: "NoSQL: Filter"
+description: "Scope an Access Analyzer query to specific databases or instances using the Retrieve button and Include, Exclude, and Build Pattern filters."
 sidebar_position: 50
 ---
 

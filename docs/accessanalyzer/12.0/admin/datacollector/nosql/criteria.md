@@ -1,6 +1,6 @@
 ---
 title: "NoSQL: Criteria"
-description: "NoSQL: Criteria"
+description: "Choose which sensitive data criteria Access Analyzer scans for, using global criteria selection or a table of system and user criteria."
 sidebar_position: 40
 ---
 

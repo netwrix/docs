@@ -1,6 +1,6 @@
 ---
 title: "Update Authentication Credentials in a Storage Profile"
-description: "Update Authentication Credentials in a Storage Profile"
+description: "Learn how to update the password in an Access Analyzer Storage Profile from the Settings Storage page by choosing a new password and clicking Apply."
 sidebar_position: 20
 ---
 

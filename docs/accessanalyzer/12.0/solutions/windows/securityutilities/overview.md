@@ -1,6 +1,6 @@
 ---
 title: "Security Utilities Job Group"
-description: "Security Utilities Job Group"
+description: "Use the Security Utilities job group in Access Analyzer to reveal open ports and their executables on target systems and find suspicious PowerShell commands."
 sidebar_position: 60
 ---
 

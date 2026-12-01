@@ -1,6 +1,6 @@
 ---
 title: "Reporting"
-description: "Reporting"
+description: "Learn how Access Analyzer reports on collected data as tables, views, graphs, and emails, and how to configure and view generated reports."
 sidebar_position: 110
 ---
 

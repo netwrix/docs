@@ -1,6 +1,6 @@
 ---
 title: "Exchange Remote Connections Permissions"
-description: "Exchange Remote Connections Permissions"
+description: "Find the permissions and user rights the Access Analyzer SMARTLog Data Collector needs to process IIS Logs on Exchange Client Access Service servers."
 sidebar_position: 20
 ---
 

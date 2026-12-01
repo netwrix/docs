@@ -1,6 +1,6 @@
 ---
 title: "Amazon Web Services for User Credentials"
-description: "Amazon Web Services for User Credentials"
+description: "Learn which Amazon Web Services credentials Access Analyzer needs and how to create a connection profile with an Access Key ID and Secret Key."
 sidebar_position: 100
 ---
 
