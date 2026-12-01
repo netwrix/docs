@@ -1,6 +1,6 @@
 ---
 title: "Managing Technical Debt"
-description: "Managing Technical Debt"
+description: "Strongpoint for Salesforce guidance on the root causes of tech debt and best practices for resolving it over time in your Salesforce org."
 sidebar_position: 120
 ---
 

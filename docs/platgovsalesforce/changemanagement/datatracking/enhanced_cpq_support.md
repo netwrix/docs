@@ -1,6 +1,6 @@
 ---
 title: "Data Tracking"
-description: "Data Tracking"
+description: "Learn how Strongpoint for Salesforce tracks CPQ configuration data, blocks changes to critical rules, and generates compliance logs for SOX audits."
 sidebar_position: 100
 ---
 

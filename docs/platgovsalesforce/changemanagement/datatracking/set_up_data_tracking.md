@@ -1,6 +1,6 @@
 ---
 title: "Set Up Data Tracking"
-description: "Set Up Data Tracking"
+description: "Set up Data Tracking in Strongpoint for Salesforce to choose objects and fields to track, add them to policies, and attach data records to Change Requests."
 sidebar_position: 1
 ---
 

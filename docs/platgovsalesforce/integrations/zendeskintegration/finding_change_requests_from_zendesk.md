@@ -1,5 +1,6 @@
 ---
 title: Finding Change Requests from Zendesk
+description: "Learn how to build a Salesforce report in Strongpoint for Salesforce that lists change requests created in Zendesk by filtering on Change Type."
 ---
 
 # To find your change requests that originated in Zendesk:

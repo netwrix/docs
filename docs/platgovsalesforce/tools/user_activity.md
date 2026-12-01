@@ -1,6 +1,6 @@
 ---
 title: "User Activity"
-description: "User Activity"
+description: "Review 60 days of user login activity in Strongpoint for Salesforce and check whether a user is safe to deactivate."
 sidebar_position: 100
 ---
 

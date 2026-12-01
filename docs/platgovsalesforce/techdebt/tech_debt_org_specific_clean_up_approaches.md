@@ -1,6 +1,6 @@
 ---
 title: "Specific Clean Up Approaches"
-description: "Specific Clean Up Approaches"
+description: "Learn how Strongpoint for Salesforce helps you clean up unused customizations, automation, and test classes, plus whole objects, layouts, and values."
 sidebar_position: 60
 ---
 

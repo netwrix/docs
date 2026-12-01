@@ -1,6 +1,6 @@
 ---
 title: "Integrations"
-description: "Integrations"
+description: "Learn how Strongpoint for Salesforce integrates with external ticketing systems like Jira to push change tickets into Change Requests and reconcile change logs."
 sidebar_position: 100
 ---
 
