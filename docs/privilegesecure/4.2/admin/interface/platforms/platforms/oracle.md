@@ -1,6 +1,6 @@
 ---
 title: "Oracle Platform Policy Configuration"
-description: "Oracle Platform Policy Configuration"
+description: "Set the built-in account, password complexity, and scan schedule options for Oracle platforms in Netwrix Privilege Secure."
 sidebar_position: 60
 ---
 

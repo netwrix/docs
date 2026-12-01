@@ -1,6 +1,6 @@
 ---
 title: "Services Page"
-description: "Services Page"
+description: "Use the Netwrix Privilege Secure Services page to set the NPS Rest URL, register services on the Web Service host, and fix services showing offline."
 sidebar_position: 70
 ---
 

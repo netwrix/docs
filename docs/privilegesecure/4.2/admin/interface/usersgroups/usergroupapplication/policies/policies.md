@@ -1,6 +1,6 @@
 ---
 title: "Policies Tab"
-description: "Policies Tab"
+description: "Use the Policies tab in Privilege Secure to view session policies for a user, group, or application, and to search, add, remove, and refresh them."
 sidebar_position: 40
 ---
 

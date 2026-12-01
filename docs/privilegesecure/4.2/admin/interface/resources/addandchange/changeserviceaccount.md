@@ -1,6 +1,6 @@
 ---
 title: "Change Service Account Window"
-description: "Change Service Account Window"
+description: "Learn how to change the service account for host resources in Privilege Secure by selecting resources on the Resources page and choosing a service account."
 sidebar_position: 90
 ---
 

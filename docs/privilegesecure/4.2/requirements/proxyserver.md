@@ -1,6 +1,6 @@
 ---
 title: "Remote Service Node"
-description: "Remote Service Node"
+description: "Find the RDP/SSH clients Privilege Secure supports and the directories to exclude from antivirus software for the Action, Proxy, and Scheduler services."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Access > My Activities Page"
-description: "Access > My Activities Page"
+description: "View the activities mapped to you in Privilege Secure as cards, sort them alphabetically or by Access Policy, and start an Activity Session."
 sidebar_position: 30
 ---
 

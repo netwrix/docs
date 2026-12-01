@@ -1,6 +1,6 @@
 ---
 title: "Resource Groups Page"
-description: "Resource Groups Page"
+description: "Use the Resource Groups page in Privilege Secure to create, copy, and delete resource groups, map them to an OU, and manage local Administrator accounts."
 sidebar_position: 70
 ---
 

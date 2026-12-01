@@ -1,6 +1,6 @@
 ---
 title: "Getting Started"
-description: "Getting Started"
+description: "Set up Privilege Secure after installation: configure MFA, update the license, add service accounts, domains, users, and resources, and create access policies."
 sidebar_position: 2
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Add Action Window"
-description: "Add Action Window"
+description: "Add pre-session, session, and post-session actions to an activity in Privilege Secure, and set the Action Type, Organizational Unit, and rights fields."
 sidebar_position: 20
 ---
 

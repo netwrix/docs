@@ -1,6 +1,6 @@
 ---
 title: "Audit & Reporting Interface"
-description: "Audit & Reporting Interface"
+description: "Use the Audit and Reporting interface in Privilege Secure to audit and remediate user access, view activity logs, the console event log, log files, and reports."
 sidebar_position: 70
 ---
 

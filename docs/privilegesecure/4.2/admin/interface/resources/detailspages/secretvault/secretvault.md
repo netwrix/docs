@@ -1,6 +1,6 @@
 ---
 title: "Secret Vault Details Page"
-description: "Secret Vault Details Page"
+description: "View a Secret Vault resource in Privilege Secure, edit its name, platform, and description, or remove it from management, and browse its related tabs."
 sidebar_position: 50
 ---
 

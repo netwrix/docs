@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Privilege Secure for Access Management v4.2 Documentation"
-description: "Netwrix Privilege Secure for Access Management v4.2 Documentation"
+description: "Learn how Netwrix Privilege Secure for Access Management delivers task-based administrative access just-in-time with just-enough privilege."
 sidebar_position: 1
 ---
 

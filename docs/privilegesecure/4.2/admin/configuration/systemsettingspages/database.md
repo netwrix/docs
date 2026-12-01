@@ -1,6 +1,6 @@
 ---
 title: "Database Page"
-description: "Database Page"
+description: "View PostgreSQL or SQL Server database settings in Privilege Secure, including host, port, database, and service status, under Configuration > System Settings."
 sidebar_position: 20
 ---
 

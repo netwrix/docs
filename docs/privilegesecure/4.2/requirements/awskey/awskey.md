@@ -1,6 +1,6 @@
 ---
 title: "AWS Key Management Service"
-description: "AWS Key Management Service"
+description: "Set up AWS KMS for Netwrix Privilege Secure key rotation by creating an AWS policy, a user, and a managed key, then limiting the policy."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Browser Extension App"
-description: "Browser Extension App"
+description: "Learn how the Privilege Secure browser extension lets users log in and launch web sessions from Chrome or Edge (version 116 or higher) and where to get it."
 sidebar_position: 50
 ---
 

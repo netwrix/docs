@@ -1,6 +1,6 @@
 ---
 title: "Add Credentials Window"
-description: "Add Credentials Window"
+description: "Learn how to use the Privilege Secure Add Credentials window to search, filter, and add onboarded credentials to a credential group or policy override."
 sidebar_position: 20
 ---
 

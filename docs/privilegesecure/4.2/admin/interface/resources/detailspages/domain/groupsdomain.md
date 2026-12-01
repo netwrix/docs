@@ -1,6 +1,6 @@
 ---
 title: "Groups Tab for Domain"
-description: "Groups Tab for Domain"
+description: "View domain groups on a selected resource in Privilege Secure, filter by Not Enrolled, Can Log In, or Admin, and add or remove the NPS user role."
 sidebar_position: 20
 ---
 

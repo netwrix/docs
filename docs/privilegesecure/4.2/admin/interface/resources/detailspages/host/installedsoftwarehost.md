@@ -1,6 +1,6 @@
 ---
 title: "Installed Software Tab for Host"
-description: "Installed Software Tab for Host"
+description: "Review the software installed on a selected host resource in Privilege Secure, with software name, version, and description columns, search, and refresh."
 sidebar_position: 90
 ---
 

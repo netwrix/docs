@@ -1,6 +1,6 @@
 ---
 title: "Create My Activity Session"
-description: "Create My Activity Session"
+description: "Create an activity session in Privilege Secure: select an Activity, choose resources, add notes or a ticket number, and start the session."
 sidebar_position: 10
 ---
 

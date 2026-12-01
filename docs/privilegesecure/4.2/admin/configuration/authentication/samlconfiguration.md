@@ -1,6 +1,6 @@
 ---
 title: "SAML Configuration Wizard"
-description: "SAML Configuration Wizard"
+description: "Use the Privilege Secure SAML Configuration wizard to configure the client, test login, map the user ID field, and test logout for a SAML connector."
 sidebar_position: 30
 ---
 

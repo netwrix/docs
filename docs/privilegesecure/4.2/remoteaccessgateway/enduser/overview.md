@@ -1,6 +1,6 @@
 ---
 title: "End User Overview"
-description: "End User Overview"
+description: "Learn what Remote Access Gateway Users do in Privilege Secure, including completing MFA registration before first login and checking requirements."
 sidebar_position: 20
 ---
 
