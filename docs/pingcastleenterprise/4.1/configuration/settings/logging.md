@@ -1,4 +1,5 @@
 ---
+description: "Configure PingCastle Enterprise log levels, file logging, retention, and size limits, and download today's or all log files as .zip archives."
 sidebar_position: 5
 ---
 # Logging

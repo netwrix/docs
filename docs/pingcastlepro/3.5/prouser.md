@@ -1,4 +1,5 @@
 ---
+description: "Learn how PingCastle Pro follows Active Directory security and how to import reports manually or automatically through the Agent mode."
 sidebar_position: 7
 ---
 # PingCastle Pro User Manual

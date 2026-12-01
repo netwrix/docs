@@ -1,4 +1,5 @@
 ---
+description: "Set PingCastle Enterprise antiforgery failure thresholds and password rate limiting, including backoff block, idle reset, and cache expiration."
 sidebar_position: 4
 ---
 # Security
