@@ -1,6 +1,6 @@
 ---
 title: "Manually Install the Activity Agent"
-description: "Manually Install the Activity Agent"
+description: "Install the Netwrix Activity Monitor agent manually with the setup wizard or msiexec command line options, then add the agent to the Activity Monitor Console."
 sidebar_position: 10
 ---
 

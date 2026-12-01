@@ -1,6 +1,6 @@
 ---
 title: "Ransomware Dashboard"
-description: "Ransomware Dashboard"
+description: "Use the Ransomware Dashboard for QRadar in Activity Monitor to review suspected ransomware offenses, file activity details, and a breakdown of file types."
 sidebar_position: 20
 ---
 

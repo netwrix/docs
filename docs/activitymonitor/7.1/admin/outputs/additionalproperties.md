@@ -1,6 +1,6 @@
 ---
 title: "Additional Properties Tab"
-description: "Additional Properties Tab"
+description: "Edit the Report hostname as and Comment settings on an output Properties window in Netwrix Activity Monitor to customize the hostname in activity log outputs."
 sidebar_position: 20
 ---
 
