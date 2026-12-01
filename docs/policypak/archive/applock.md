@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak 3.5 Applock Update Behavior Change"
-description: "Learn how Netwrix PolicyPak 3.5 lets you restore a hidden or disabled control by simply unchecking it in the Group Policy Object."
+description: "Learn how Netwrix PolicyPak 3.5 lets you restore a hidden or disabled control by unchecking it in the Group Policy Object."
 sidebar_position: 250
 ---
 
