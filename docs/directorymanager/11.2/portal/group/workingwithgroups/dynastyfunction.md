@@ -1,6 +1,6 @@
 ---
 title: "Dynasties Functions"
-description: "Dynasties Functions"
+description: "Learn how to manage Dynasty structure in the Directory Manager portal, including attributes, inheritance, and alias and display name templates."
 sidebar_position: 100
 ---
 

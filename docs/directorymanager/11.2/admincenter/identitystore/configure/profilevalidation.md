@@ -1,6 +1,6 @@
 ---
 title: "Configure User Profile Validation"
-description: "Configure User Profile Validation"
+description: "Set up profile validation in Directory Manager: pick a group, set life cycle and extension periods, and configure reminder notifications for users."
 sidebar_position: 110
 ---
 

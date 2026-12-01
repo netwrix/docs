@@ -1,6 +1,6 @@
 ---
 title: "Remove-Group"
-description: "Remove-Group"
+description: "Use the Remove-Group commandlet in Directory Manager to delete a managed or unmanaged group or Dynasty, with syntax, parameters, and examples."
 sidebar_position: 60
 ---
 

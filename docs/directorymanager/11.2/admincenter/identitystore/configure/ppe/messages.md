@@ -1,6 +1,6 @@
 ---
 title: "Set up messages for your users"
-description: "Set up messages for your users"
+description: "Set up Password Policy Enforcer message templates in Admin Center, including policy guidelines, live feedback, rejection reason, and generic rejection messages."
 sidebar_position: 50
 ---
 

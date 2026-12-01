@@ -1,6 +1,6 @@
 ---
 title: "Server Settings"
-description: "Server Settings"
+description: "Manage Directory Manager portal server settings, including the portal name, identity stores, support information, advanced settings, and instance logging."
 sidebar_position: 30
 ---
 

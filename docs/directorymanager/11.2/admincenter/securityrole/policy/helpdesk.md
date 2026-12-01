@@ -1,6 +1,6 @@
 ---
 title: "Helpdesk Policy"
-description: "Helpdesk Policy"
+description: "Choose restricted or unrestricted mode and set password reset options for helpdesk role members in Directory Manager."
 sidebar_position: 70
 ---
 

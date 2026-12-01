@@ -1,6 +1,6 @@
 ---
 title: "ISmsGateway.UserId"
-description: "ISmsGateway.UserId"
+description: "Get or set the user name of the account registered with the SMS gateway provider as a string in the Directory Manager public interfaces."
 sidebar_position: 140
 ---
 

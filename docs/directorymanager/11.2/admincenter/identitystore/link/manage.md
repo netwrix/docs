@@ -1,6 +1,6 @@
 ---
 title: "Manage Identity Store Links"
-description: "Manage Identity Store Links"
+description: "Link identity stores in Directory Manager, map user and group objects with filter expressions, and view, edit, disable, enable, or delete the links."
 sidebar_position: 10
 ---
 

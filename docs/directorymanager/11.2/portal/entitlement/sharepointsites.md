@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Sites"
-description: "Explore SharePoint Sites"
+description: "View SharePoint sites in Directory Manager Entitlement, explore document libraries, and review or update user and group permissions on files and folders."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Create an AD Mailbox"
-description: "Create an AD Mailbox"
+description: "Learn how to create a mailbox in Active Directory with the Directory Manager portal wizard, from account details and password to Exchange settings and summary."
 sidebar_position: 30
 ---
 

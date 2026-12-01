@@ -1,6 +1,6 @@
 ---
 title: "Objects, Fields, and Mapping"
-description: "Objects, Fields, and Mapping"
+description: "Choose the object type to create or update in Directory Manager Synchronize, then map source fields, set key fields, add scripts, and apply transforms."
 sidebar_position: 30
 ---
 

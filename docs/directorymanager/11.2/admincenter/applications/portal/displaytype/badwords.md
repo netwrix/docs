@@ -1,6 +1,6 @@
 ---
 title: "Manage the Bad Words List"
-description: "Manage the Bad Words List"
+description: "Learn how to add, update, and remove bad words in Directory Manager and turn the check on or off to stop portal users from saving offensive entries."
 sidebar_position: 70
 ---
 

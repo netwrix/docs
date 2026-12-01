@@ -1,6 +1,6 @@
 ---
 title: "Enable the use of an optional passphrase"
-description: "Enable the use of an optional passphrase"
+description: "Enable an optional passphrase in Password Policy Enforcer by setting the character length and choosing which rules to disable for a policy in Admin Center."
 sidebar_position: 30
 ---
 

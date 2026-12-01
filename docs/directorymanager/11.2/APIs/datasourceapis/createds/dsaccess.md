@@ -1,6 +1,6 @@
 ---
 title: "Create a Data Source for MS Access"
-description: "Create a Data Source for MS Access"
+description: "Create a Directory Manager data source for an Access file on a local server or OneDrive, with the endpoint and sample request and response."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ConvertTo-StaticGroup"
-description: "ConvertTo-StaticGroup"
+description: "Convert an existing Smart Group or a dynasty to a static group in Directory Manager by removing its attributes, with syntax and an example."
 sidebar_position: 10
 ---
 

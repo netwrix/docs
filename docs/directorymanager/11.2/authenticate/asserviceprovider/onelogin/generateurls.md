@@ -1,6 +1,6 @@
 ---
 title: "Generate URLs"
-description: "Generate URLs"
+description: "Learn how to generate the consumer URL and audience URL for OneLogin in Directory Manager using the AD FS topic with AD FS references replaced."
 sidebar_position: 10
 ---
 

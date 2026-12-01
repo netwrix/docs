@@ -1,6 +1,6 @@
 ---
 title: "Create a Data Source for a Text/CSV File"
-description: "Create a Data Source for a Text/CSV File"
+description: "Use the Directory Manager API to create a data source for a Text/CSV file, with the endpoint, POST method, delimiter setting, and sample request and response."
 sidebar_position: 10
 ---
 

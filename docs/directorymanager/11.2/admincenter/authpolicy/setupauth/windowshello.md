@@ -1,6 +1,6 @@
 ---
 title: "Set up Authentication via Windows Hello"
-description: "Set up Authentication via Windows Hello"
+description: "Set up Windows Hello in Directory Manager: enable it on Windows 10, turn it on for an identity store, and enforce it for a role's multifactor authentication."
 sidebar_position: 50
 ---
 

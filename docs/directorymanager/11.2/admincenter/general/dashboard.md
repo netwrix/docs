@@ -1,6 +1,6 @@
 ---
 title: "Dashboard"
-description: "Dashboard"
+description: "View Directory Manager identity store replication status, enrollment, authentication, and activity summaries on the Admin Center dashboard."
 sidebar_position: 30
 ---
 

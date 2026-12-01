@@ -1,6 +1,6 @@
 ---
 title: "Create a Microsoft Entra ID Dynasty"
-description: "Create a Microsoft Entra ID Dynasty"
+description: "Create a Microsoft Entra ID Dynasty in Directory Manager using the Organizational, Geographical, Managerial, or Custom template, with steps for each wizard."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Excel Data File Format"
-description: "Excel Data File Format"
+description: "Learn the Directory Manager rules for an Excel workbook used with the linked combo display type, including worksheet names and columns."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Get Metadata of Data Sources"
-description: "Get Metadata of Data Sources"
+description: "Use the Directory Manager GET API to retrieve metadata of the data sources defined so far, with the endpoint, HTTP method, and sample response syntax."
 sidebar_position: 120
 ---
 

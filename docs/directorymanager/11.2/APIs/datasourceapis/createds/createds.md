@@ -1,6 +1,6 @@
 ---
 title: "Create a Data Source"
-description: "Create a Data Source"
+description: "Use the Directory Manager API to create data sources for Text/CSV, MS Access, MS Excel, ODBC, Oracle, and SQL Server, used in Synchronize jobs and queries."
 sidebar_position: 10
 ---
 

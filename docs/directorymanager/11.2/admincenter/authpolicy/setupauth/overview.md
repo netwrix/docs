@@ -1,6 +1,6 @@
 ---
 title: "Set Up Authentication Types"
-description: "Set Up Authentication Types"
+description: "Set up authentication types for a Directory Manager identity store and enforce them for a security role, such as email, SMS, and YubiKey."
 sidebar_position: 30
 ---
 

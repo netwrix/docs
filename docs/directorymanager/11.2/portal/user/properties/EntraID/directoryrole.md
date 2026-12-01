@@ -1,6 +1,6 @@
 ---
 title: "Directory Role tab"
-description: "User properties - Directory Role tab"
+description: "View a user's Microsoft Entra ID role in Directory Manager and change it to Global Administrator, Limited Administrator, or User, along with its privileges."
 sidebar_position: 20
 ---
 

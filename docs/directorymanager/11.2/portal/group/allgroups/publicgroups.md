@@ -1,6 +1,6 @@
 ---
 title: "Public Groups"
-description: "Public Groups"
+description: "View public groups created using Directory Manager in the connected identity store, and search them or apply filters with Public Group Grid Filters."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Advanced tab"
-description: "Mailbox properties - Advanced tab"
+description: "Configure advanced settings for a user in Directory Manager, including home page, employee ID, hide from address book, alternate recipient, and admin notes."
 sidebar_position: 10
 ---
 

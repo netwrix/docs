@@ -1,6 +1,6 @@
 ---
 title: "Group Management"
-description: "Group Management"
+description: "Use Directory Manager portal to create static groups, Smart Groups, and Dynasties, manage ownership and membership, and set expiry policies for groups."
 sidebar_position: 70
 ---
 

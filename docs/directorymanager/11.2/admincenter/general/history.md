@@ -1,6 +1,6 @@
 ---
 title: "History in Directory Manager"
-description: "History in Directory Manager"
+description: "Learn what Directory Manager tracks in history, including Admin Center, Helpdesk, and identity store changes, and how to enable tracking and set retention."
 sidebar_position: 50
 ---
 

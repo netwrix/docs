@@ -1,6 +1,6 @@
 ---
 title: "Update a Data Source"
-description: "Update a Data Source"
+description: "Use the Directory Manager Update API to change an existing data source with a PUT request, with the endpoint, sample request, and sample response shown."
 sidebar_position: 160
 ---
 

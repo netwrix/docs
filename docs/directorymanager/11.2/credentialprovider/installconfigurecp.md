@@ -1,6 +1,6 @@
 ---
 title: "Installation and Configuration"
-description: "Installation and Configuration"
+description: "Install and configure Netwrix Directory Manager Credential Provider for password reset and account unlock from the Windows login screen."
 sidebar_position: 1
 ---
 

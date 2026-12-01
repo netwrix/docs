@@ -1,6 +1,6 @@
 ---
 title: "Dashboard"
-description: "Dashboard"
+description: "Learn how to navigate the Directory Manager portal dashboard, including Quick Search, the menu pane, top right options, and the dashboard cards."
 sidebar_position: 20
 ---
 

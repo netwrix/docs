@@ -1,6 +1,6 @@
 ---
 title: "Create an Entra ID Smart Group"
-description: "Create an Entra ID Smart Group"
+description: "Use the Directory Manager API to create a Smart Group or dynamic group of a chosen group type in a Microsoft Entra ID identity store."
 sidebar_position: 40
 ---
 

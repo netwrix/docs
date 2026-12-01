@@ -1,6 +1,6 @@
 ---
 title: "Specify Attributes for Organizational Hierarchy"
-description: "Specify Attributes for Organizational Hierarchy"
+description: "Learn how to replace one of the four user attributes shown on the organizational hierarchy chart in the GroupID Portal using Admin Center settings."
 sidebar_position: 120
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Set up Authentication via Authenticator"
-description: "Set up Authentication via Authenticator"
+description: "Learn how to enable and enforce Authenticator authentication in Directory Manager so users can enroll and sign in with an authenticator app on their phones."
 sidebar_position: 30
 ---
 

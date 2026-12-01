@@ -1,6 +1,6 @@
 ---
 title: "Get My Expiring Groups Count"
-description: "Get My Expiring Groups Count"
+description: "Get the count of expiring groups for the authenticated user with the Directory Manager API, including nested ownership groups."
 sidebar_position: 90
 ---
 

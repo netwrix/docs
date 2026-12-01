@@ -1,6 +1,6 @@
 ---
 title: "Mailbox Commands"
-description: "Mailbox Commands"
+description: "Find Directory Manager cmdlets for mailbox tasks: Get-Mailbox retrieves, New-Mailbox creates, Set-Mailbox modifies, and Remove-Mailbox deletes a mailbox."
 sidebar_position: 100
 ---
 

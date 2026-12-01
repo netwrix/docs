@@ -1,6 +1,6 @@
 ---
 title: "Member Of tab"
-description: "Contact properties - Member Of tab"
+description: "View the groups a contact belongs to in Directory Manager, and add or remove the contact from group memberships using the Member Of tab."
 sidebar_position: 20
 ---
 

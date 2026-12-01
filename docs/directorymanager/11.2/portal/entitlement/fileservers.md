@@ -1,6 +1,6 @@
 ---
 title: "File Servers"
-description: "File Servers"
+description: "View NTFS permissions on shared files and folders in Directory Manager Entitlement, and search by user or group, access type, and permission."
 sidebar_position: 10
 ---
 

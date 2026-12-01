@@ -1,6 +1,6 @@
 ---
 title: "Query Designer"
-description: "Query Designer"
+description: "Use the Query Designer in Directory Manager to build queries for Smart Groups, Dynasties, and directory object searches, and preview results before saving."
 sidebar_position: 70
 ---
 

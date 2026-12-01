@@ -1,6 +1,6 @@
 ---
 title: "Change your Password"
-description: "Change your Password"
+description: "Learn how to change your identity store account password in Directory Manager Admin Center and meet the password policy your administrator has enabled."
 sidebar_position: 70
 ---
 

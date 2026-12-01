@@ -1,6 +1,6 @@
 ---
 title: "Manage a Job"
-description: "Manage a Job"
+description: "Learn how to filter, edit, run, schedule, rename, duplicate, import, export, and delete jobs on the All Jobs page in Directory Manager Synchronize."
 sidebar_position: 10
 ---
 

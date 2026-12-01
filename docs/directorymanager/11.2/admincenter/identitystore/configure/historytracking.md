@@ -1,6 +1,6 @@
 ---
 title: "Configure History Tracking"
-description: "Configure History Tracking"
+description: "Enable history tracking for an identity store in Directory Manager, track all or selected actions, and set how long history data is retained."
 sidebar_position: 90
 ---
 

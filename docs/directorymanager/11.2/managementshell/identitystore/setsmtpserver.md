@@ -1,6 +1,6 @@
 ---
 title: "Set-SmtpServer"
-description: "Set-SmtpServer"
+description: "Use the Set-SmtpServer commandlet in Directory Manager to configure an SMTP server for an identity store, with syntax, required parameters, and two examples."
 sidebar_position: 200
 ---
 

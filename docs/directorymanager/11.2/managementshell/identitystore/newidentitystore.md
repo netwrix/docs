@@ -1,6 +1,6 @@
 ---
 title: "New-IdentityStore"
-description: "New-IdentityStore"
+description: "Create Active Directory, Microsoft Entra ID, or Google Workspace identity stores in Directory Manager with the New-IdentityStore commandlet."
 sidebar_position: 130
 ---
 

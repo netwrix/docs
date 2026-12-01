@@ -1,6 +1,6 @@
 ---
 title: "Authentication Policy for Security Roles"
-description: "Authentication Policy for Security Roles"
+description: "Learn how to enforce authentication types for multifactor authentication and enable second factor authentication for a security role in Directory Manager."
 sidebar_position: 50
 ---
 

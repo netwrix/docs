@@ -1,6 +1,6 @@
 ---
 title: "Identity tab"
-description: "User properties - Identity tab"
+description: "View or update a user's general information, such as display name, user type, alias, and usage location, in a Microsoft Entra ID identity store."
 sidebar_position: 30
 ---
 

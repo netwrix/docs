@@ -1,6 +1,6 @@
 ---
 title: "Attributes tab"
-description: "Object properties - Attributes tab"
+description: "Manage custom attributes for an object in Directory Manager and store additional information, such as the health insurance data of a user."
 sidebar_position: 60
 ---
 

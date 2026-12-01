@@ -1,6 +1,6 @@
 ---
 title: "Stop-Schedule"
-description: "Stop-Schedule"
+description: "Use the Stop-Schedule commandlet in Directory Manager to stop a running schedule by name, with syntax, parameters, and examples for GUS jobs."
 sidebar_position: 70
 ---
 

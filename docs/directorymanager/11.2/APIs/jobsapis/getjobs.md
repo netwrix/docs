@@ -1,6 +1,6 @@
 ---
 title: "Get Jobs"
-description: "Get Jobs"
+description: "Use the Get Jobs API in Directory Manager to get information about jobs based on the filters in your GET request, with sample request and response syntax."
 sidebar_position: 80
 ---
 

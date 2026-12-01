@@ -1,6 +1,6 @@
 ---
 title: "Search an Object By a Single Value Attribute"
-description: "Search an Object By a Single Value Attribute"
+description: "Use the Directory Manager API to search for a directory object in an identity store by a single attribute, such as the displayName of a group."
 sidebar_position: 10
 ---
 

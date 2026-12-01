@@ -1,6 +1,6 @@
 ---
 title: "Expired Groups"
-description: "Expired Groups"
+description: "See when a group expires in Directory Manager, and use Expired Group Grid Filters to search and filter expired groups, which are locked until renewed."
 sidebar_position: 40
 ---
 

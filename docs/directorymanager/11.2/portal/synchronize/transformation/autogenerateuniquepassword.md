@@ -1,6 +1,6 @@
 ---
 title: "Auto-Generate Unique, Complex Passwords"
-description: "Auto-Generate Unique, Complex Passwords"
+description: "Set password complexity rules in Directory Manager Synchronize to generate one static password or a unique password for each object."
 sidebar_position: 10
 ---
 

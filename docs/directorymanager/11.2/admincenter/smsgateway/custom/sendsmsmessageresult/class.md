@@ -1,6 +1,6 @@
 ---
 title: "ShortMessage class"
-description: "ShortMessage class"
+description: "Review the Directory Manager ShortMessage class, a DTO for text messages, with its access code, message, phone number, and reference ID members."
 sidebar_position: 150
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Sign In Using Okta"
-description: "Sign In Using Okta"
+description: "Learn how to sign in to the Directory Manager portal Wizard with Okta single sign-on, using either SP-initiated or IdP-initiated login from the Okta dashboard."
 sidebar_position: 40
 ---
 

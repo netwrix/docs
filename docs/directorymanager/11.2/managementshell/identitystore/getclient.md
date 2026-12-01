@@ -1,6 +1,6 @@
 ---
 title: "Get-Client"
-description: "Get-Client"
+description: "Use the Get-Client commandlet in Directory Manager to get the name, type, and enabled or disabled status of clients such as Admin center and portals."
 sidebar_position: 50
 ---
 

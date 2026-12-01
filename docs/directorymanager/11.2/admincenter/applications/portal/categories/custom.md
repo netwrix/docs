@@ -1,6 +1,6 @@
 ---
 title: "Define Custom Display Types"
-description: "Define Custom Display Types"
+description: "Learn how Directory Manager display types link to schema attributes in portal design settings, and how to delete a custom display type, including linked combos."
 sidebar_position: 10
 ---
 

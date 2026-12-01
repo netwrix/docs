@@ -1,6 +1,6 @@
 ---
 title: "Configure Directory Manager In PingOne"
-description: "Configure Directory Manager In PingOne"
+description: "Set up single sign-on for Directory Manager in PingOne: create a SAML app, download the metadata file, map attributes, and configure users."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Remove-GroupMember"
-description: "Remove-GroupMember"
+description: "Use the Remove-GroupMember commandlet in Directory Manager to remove one or more members from a group, with syntax, required parameters, and an example."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Sign In Using AD FS"
-description: "Sign In Using AD FS"
+description: "Learn how to sign in to the Directory Manager portal Wizard with AD FS single sign-on, using either SP-initiated or IdP-initiated sign-in."
 sidebar_position: 40
 ---
 

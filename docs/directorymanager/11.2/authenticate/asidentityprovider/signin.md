@@ -1,6 +1,6 @@
 ---
 title: "Sign In Using Directory Manager"
-description: "Sign In Using Directory Manager"
+description: "Learn how to sign in to service providers through Directory Manager using SP-initiated or IdP-initiated single sign-on, with steps for the IdP-initiated method."
 sidebar_position: 30
 ---
 

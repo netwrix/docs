@@ -1,6 +1,6 @@
 ---
 title: "Role Policies"
-description: "Security Role Policies"
+description: "Learn which policies you can define for security roles in Directory Manager, such as Search Policy and Helpdesk Policy, and how they apply to multiple roles."
 sidebar_position: 60
 ---
 

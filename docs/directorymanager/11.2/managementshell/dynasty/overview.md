@@ -1,6 +1,6 @@
 ---
 title: "Dynasty Commands"
-description: "Dynasty Commands"
+description: "Learn how the Directory Manager cmdlets New-Dynasty and Set-Dynasty create a new Dynasty and modify a Dynasty or its children."
 sidebar_position: 50
 ---
 

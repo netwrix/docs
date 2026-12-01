@@ -1,6 +1,6 @@
 ---
 title: "Expire-Group"
-description: "Expire-Group"
+description: "Use the Expire-Group commandlet in Directory Manager to temporarily expire a group and stop all notifications to it, with syntax and an example."
 sidebar_position: 20
 ---
 

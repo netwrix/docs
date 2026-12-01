@@ -1,6 +1,6 @@
 ---
 title: "Generate URLs"
-description: "Generate URLs"
+description: "Generate the consumer URL and audience URL for Directory Manager by using the linked Generate URLs topic and replacing references to AD FS with Okta."
 sidebar_position: 10
 ---
 

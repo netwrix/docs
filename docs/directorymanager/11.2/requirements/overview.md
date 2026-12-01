@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Find the hardware, Windows Server, Microsoft Exchange, and database requirements for Directory Manager 11.2, and what the Preparation Tool installs."
 sidebar_position: 20
 ---
 

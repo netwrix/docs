@@ -1,6 +1,6 @@
 ---
 title: "Members page"
-description: "Members page"
+description: "Add, remove, or import group members in Directory Manager, and set permanent or temporary membership with beginning and ending dates on the Members page."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Scheduled Updates Functions"
-description: "Scheduled Updates Functions"
+description: "Learn how Directory Manager updates Smart Groups and Dynasties, and how to modify queries, schedule membership updates, run manual updates, and view job status."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Linked Accounts"
-description: "Linked Accounts"
+description: "Link identity store accounts to a master account in Directory Manager so you can unlock or reset passwords for them, view linked accounts, and un-link them."
 sidebar_position: 40
 ---
 

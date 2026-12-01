@@ -1,6 +1,6 @@
 ---
 title: "Welcome to the SSPR Portal"
-description: "Welcome to the SSPR Portal"
+description: "Learn how Directory Manager users can enroll, change, reset, and unlock their directory account passwords and launch the SSPR portal to sign in."
 sidebar_position: 60
 ---
 

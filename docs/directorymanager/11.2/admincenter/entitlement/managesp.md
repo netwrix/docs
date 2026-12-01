@@ -1,6 +1,6 @@
 ---
 title: "Manage SharePoint Sites"
-description: "Manage SharePoint Sites"
+description: "Add SharePoint sites in Directory Manager, replicate permissions to Elasticsearch, exclude document libraries or sites, and change the service account."
 sidebar_position: 20
 ---
 

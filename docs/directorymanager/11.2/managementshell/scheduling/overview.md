@@ -1,6 +1,6 @@
 ---
 title: "Scheduling Commands"
-description: "Scheduling Commands"
+description: "Find Directory Manager cmdlets to retrieve, create, modify, run, stop, and remove scheduled jobs, including jobs that operate on a group or OU."
 sidebar_position: 130
 ---
 

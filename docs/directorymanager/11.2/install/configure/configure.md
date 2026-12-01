@@ -1,6 +1,6 @@
 ---
 title: "Configuration Tool"
-description: "Configuration Tool"
+description: "Run the Directory Manager Configuration Tool after installation to set up a new server, join an existing cluster, or configure a client."
 sidebar_position: 10
 ---
 

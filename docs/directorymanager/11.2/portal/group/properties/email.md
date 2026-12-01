@@ -1,6 +1,6 @@
 ---
 title: "Email tab"
-description: "Group properties - Email tab"
+description: "View a group's email addresses and add or remove Exchange additional owners, who receive GroupID expiry, deletion, and renewal notifications."
 sidebar_position: 70
 ---
 

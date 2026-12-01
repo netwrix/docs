@@ -1,6 +1,6 @@
 ---
 title: "Create a Static Group"
-description: "Create a Static Group"
+description: "Use the Directory Manager API to create a static group, also called an unmanaged group, in an identity store with a POST request."
 sidebar_position: 10
 ---
 

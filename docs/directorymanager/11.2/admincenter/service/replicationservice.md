@@ -1,6 +1,6 @@
 ---
 title: "Replication Service"
-description: "Replication Service"
+description: "Learn how the Directory Manager Replication service copies object attributes to Elasticsearch, and how to enable Elastic Cluster Syncing and set the interval."
 sidebar_position: 40
 ---
 

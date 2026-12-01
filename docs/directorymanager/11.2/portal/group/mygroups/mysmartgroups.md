@@ -1,6 +1,6 @@
 ---
 title: "My Smart Groups"
-description: "My Smart Groups"
+description: "See the Smart Groups you are primary owner of in Directory Manager, include groups where you are an additional owner, and search or filter them."
 sidebar_position: 50
 ---
 

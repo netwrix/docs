@@ -1,6 +1,6 @@
 ---
 title: "Supported Microsoft Exchange Servers"
-description: "Supported Microsoft Exchange Servers"
+description: "Find out which Microsoft Exchange Servers Directory Manager supports: Microsoft Exchange Server 2013, 2016, and 2019."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Dictionary Rule"
-description: "Dictionary Rule"
+description: "Configure the Password Policy Enforcer Dictionary rule to reject guessable passwords with a dictionary file, wildcard analysis, and tolerance."
 sidebar_position: 60
 ---
 

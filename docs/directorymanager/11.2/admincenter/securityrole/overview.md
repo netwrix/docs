@@ -1,6 +1,6 @@
 ---
 title: "Security Roles"
-description: "Security Roles"
+description: "Learn about the Administrator, Helpdesk, and User security roles in Directory Manager and how to assign different roles per client."
 sidebar_position: 40
 ---
 

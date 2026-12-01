@@ -1,6 +1,6 @@
 ---
 title: "Specify Default Metadata Values"
-description: "Specify Default Metadata Values"
+description: "Change the default Issuer URL and replace the default signing certificate with a custom PFX file in Directory Manager Authenticate settings."
 sidebar_position: 20
 ---
 

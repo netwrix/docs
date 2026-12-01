@@ -1,6 +1,6 @@
 ---
 title: "Create an AD User"
-description: "Create an AD User"
+description: "Use the Directory Manager portal Create User wizard to create mail-enabled and non mail-enabled users in Active Directory, step by step."
 sidebar_position: 10
 ---
 
