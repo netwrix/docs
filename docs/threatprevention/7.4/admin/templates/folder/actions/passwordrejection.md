@@ -1,6 +1,6 @@
 ---
 title: "Password Rejection Custom Script"
-description: "Use this Threat Prevention C# script to email the perpetrator when their Active Directory password is rejected by Password Rules Filter criteria."
+description: "Use this Threat Prevention C# script to email the perpetrator when Password Rules Filter criteria reject their Active Directory password."
 sidebar_position: 50
 ---
 
