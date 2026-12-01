@@ -1,6 +1,6 @@
 ---
 title: "Application server"
-description: "Check Netwrix Password Secure application server requirements, including OS, CPU, RAM, disk space, .NET Framework, service user settings, and required ports."
+description: "Application server"
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Password management"
-description: "Learn how to create passwords in Password Secure Basic view with or without an application, and how to change or delete them, including tags."
+description: "Password management"
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Linking the database"
-description: "Link a database to the Netwrix Password Secure app manually with the Web Application address or by scanning a QR code, so data syncs and works offline."
+description: "Linking the database"
 sidebar_position: 20
 ---
 

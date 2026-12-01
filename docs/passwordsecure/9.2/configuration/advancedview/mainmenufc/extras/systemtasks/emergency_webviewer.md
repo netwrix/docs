@@ -1,6 +1,6 @@
 ---
 title: "EmergencyWebViewer"
-description: "Set up an Emergency WebViewer Export system task in Netwrix Password Secure to back up passwords to an encrypted HTML file and open it with a private key."
+description: "EmergencyWebViewer"
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Multiple editing of permissions"
-description: "Learn how to edit permissions for multiple records at once in Password Secure, using list view selection or batch processing with a filter."
+description: "Multiple editing of permissions"
 sidebar_position: 20
 ---
 

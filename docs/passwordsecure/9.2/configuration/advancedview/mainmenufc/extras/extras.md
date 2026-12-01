@@ -1,6 +1,6 @@
 ---
 title: "Extras"
-description: "Explore work-saving supporting features in Netwrix Password Secure, such as password rules, the password generator, and seal templates."
+description: "Extras"
 sidebar_position: 10
 ---
 

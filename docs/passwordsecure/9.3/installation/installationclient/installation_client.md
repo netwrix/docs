@@ -1,6 +1,6 @@
 ---
 title: "Installation Client"
-description: "Install the Netwrix Password Secure Client with the setup wizard, then create a database profile and distribute database profiles through the registry."
+description: "Installation Client"
 sidebar_position: 30
 ---
 

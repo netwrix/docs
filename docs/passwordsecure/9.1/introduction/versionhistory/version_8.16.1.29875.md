@@ -1,6 +1,6 @@
 ---
 title: "Version 8.16.1.29875"
-description: "Password Secure 8.16.1.29875 release notes: new email notification for user password changes and fixes for certificate export and auto login."
+description: "Version 8.16.1.29875"
 sidebar_position: 130
 ---
 

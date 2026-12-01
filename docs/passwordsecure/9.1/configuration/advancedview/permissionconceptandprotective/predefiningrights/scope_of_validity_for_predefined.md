@@ -1,6 +1,6 @@
 ---
 title: "Scope of validity for predefined rights"
-description: "See how predefined rights in Password Secure apply to all underlying objects in an organisational structure, and how a form preset overrides them."
+description: "Scope of validity for predefined rights"
 sidebar_position: 30
 ---
 

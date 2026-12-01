@@ -1,6 +1,6 @@
 ---
 title: "First factor"
-description: "Use the Edit first factor user setting in Password Secure to set a factor other than the standard password, such as a smartcard or Fido2."
+description: "First factor"
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Temporary permissions"
-description: "Learn how to grant Password Secure permissions with a start and end date, such as for interns or trainees, and read the color codes for their status."
+description: "Temporary permissions"
 sidebar_position: 20
 ---
 

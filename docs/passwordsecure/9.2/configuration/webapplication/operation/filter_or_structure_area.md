@@ -1,6 +1,6 @@
 ---
 title: "Filter or structure area"
-description: "Learn how to switch between filter and structure in the Password Secure Web Application, and how to apply, clear, and configure the filter."
+description: "Filter or structure area"
 sidebar_position: 30
 ---
 

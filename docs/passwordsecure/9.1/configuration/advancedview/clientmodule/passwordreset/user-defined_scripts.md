@@ -1,6 +1,6 @@
 ---
 title: "User-defined scripts"
-description: "Create your own PowerShell scripts for password reset in Netwrix Password Secure, using the RunScript function, scriptblock, and invoke."
+description: "User-defined scripts"
 sidebar_position: 40
 ---
 

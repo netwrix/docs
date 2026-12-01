@@ -1,6 +1,6 @@
 ---
 title: "Example Applications"
-description: "Find example applications for Password Secure, including an SAP GUI logon SSO application, in this section of the documentation."
+description: "Example Applications"
 sidebar_position: 40
 ---
 

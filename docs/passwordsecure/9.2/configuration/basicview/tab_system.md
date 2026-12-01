@@ -1,6 +1,6 @@
 ---
 title: "Tab system"
-description: "Learn how the Password Secure tab system organizes passwords, with personal and public tabs that you can show, hide, and switch between with a click."
+description: "Tab system"
 sidebar_position: 50
 ---
 

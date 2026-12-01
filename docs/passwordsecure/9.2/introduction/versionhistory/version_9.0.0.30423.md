@@ -1,6 +1,6 @@
 ---
 title: "Version 9.0.0.30423"
-description: "See what changed in Password Secure: 64-bit Windows clients, stronger encryption against brute force attacks, and export fixes."
+description: "Version 9.0.0.30423"
 sidebar_position: 100
 ---
 

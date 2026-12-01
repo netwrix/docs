@@ -1,6 +1,6 @@
 ---
 title: "Webserver"
-description: "Review Password Secure webserver requirements, including supported IIS, Apache, and NGINX versions, required modules, and the ports and firewall rules to open."
+description: "Webserver"
 sidebar_position: 40
 ---
 

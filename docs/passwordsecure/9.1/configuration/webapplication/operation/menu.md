@@ -1,6 +1,6 @@
 ---
 title: "Menu"
-description: "Learn how the Password Secure Web Application menu works, from the menu bar with its most important functions to the advanced menu with all functions."
+description: "Menu"
 sidebar_position: 40
 ---
 

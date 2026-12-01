@@ -1,6 +1,6 @@
 ---
 title: "Password rules"
-description: "Set password length, categories, and forbidden characters in Netwrix Password Secure, then use the rules in the Password generator or as a form default."
+description: "Password rules"
 sidebar_position: 10
 ---
 

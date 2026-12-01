@@ -1,6 +1,6 @@
 ---
 title: "Rollback"
-description: "Learn when Password Secure starts a rollback after a script error, how the original password is restored, and how the logbook shows the result."
+description: "Rollback"
 sidebar_position: 60
 ---
 

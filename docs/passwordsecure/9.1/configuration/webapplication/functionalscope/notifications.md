@@ -1,6 +1,6 @@
 ---
 title: "Notifications"
-description: "Learn about the Password Secure notifications module, including the filter function, seal function, marking messages read or unread, and quick view."
+description: "Notifications"
 sidebar_position: 60
 ---
 

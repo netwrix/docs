@@ -1,6 +1,6 @@
 ---
 title: "Outlook: Advanced View"
-description: "Learn how Netwrix Password Secure lets you share passwords masked or for a limited time, check password quality, and monitor actions in your team."
+description: "Outlook: Advanced View"
 sidebar_position: 50
 ---
 

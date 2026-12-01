@@ -1,6 +1,6 @@
 ---
 title: "Database firewall"
-description: "Learn how the Password Secure database firewall controls database access and how to add rules by IP address, IP range, computer name, or Windows user."
+description: "Database firewall"
 sidebar_position: 30
 ---
 

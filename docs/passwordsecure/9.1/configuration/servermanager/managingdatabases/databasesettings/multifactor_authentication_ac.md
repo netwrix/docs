@@ -1,6 +1,6 @@
 ---
 title: "Multifactor Authentication"
-description: "Learn how to secure logon with an additional factor in Password Secure by choosing which second factors can be used in a database's settings."
+description: "Multifactor Authentication"
 sidebar_position: 10
 ---
 

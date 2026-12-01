@@ -1,6 +1,6 @@
 ---
 title: "Print"
-description: "Learn how to print records in Netwrix Password Secure, choosing a table or detailed view for the current selection or filter, and which rights you need."
+description: "Print"
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Version 9.0.1.30479"
-description: "Review the fixes in this Password Secure version, including RDP on Windows Server 2019, browser extension search, system tasks, and WebViewer export."
+description: "Version 9.0.1.30479"
 sidebar_position: 90
 ---
 

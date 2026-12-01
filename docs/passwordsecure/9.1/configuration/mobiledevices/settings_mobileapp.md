@@ -1,6 +1,6 @@
 ---
 title: "Settings"
-description: "Configure Netwrix Password Secure App settings for the personal tab, search, Touch ID / Face ID, automatic logout, synchronization, and logging."
+description: "Settings"
 sidebar_position: 70
 ---
 

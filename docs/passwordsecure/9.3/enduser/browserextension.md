@@ -1,6 +1,6 @@
 ---
 title: "Get the Browser Extension"
-description: "Learn how to check for, download, and install the Netwrix Password Secure browser extension and connect it to your profile to log in to websites with one click."
+description: "Get the Browser Extension"
 sidebar_position: 10
 ---
 

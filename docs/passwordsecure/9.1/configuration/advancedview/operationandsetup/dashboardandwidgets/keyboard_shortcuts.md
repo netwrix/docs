@@ -1,6 +1,6 @@
 ---
 title: "Keyboard shortcuts"
-description: "Learn the Password Secure keyboard shortcuts that transfer a user name or password from the selected record to the active window or field."
+description: "Keyboard shortcuts"
 sidebar_position: 10
 ---
 

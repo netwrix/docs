@@ -1,6 +1,6 @@
 ---
 title: "Biometric login"
-description: "Learn how to set up biometric login in the Password Secure app on iOS or Android using Touch ID, fingerprint, Face ID, or facial recognition."
+description: "Biometric login"
 sidebar_position: 30
 ---
 

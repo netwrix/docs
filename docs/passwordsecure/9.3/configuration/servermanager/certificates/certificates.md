@@ -1,6 +1,6 @@
 ---
 title: "Certificates"
-description: "Learn how to open the certificate manager in Netwrix Password Secure, check existing certificates, import them, export them, and back them up."
+description: "Certificates"
 sidebar_position: 20
 ---
 

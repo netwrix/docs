@@ -1,6 +1,6 @@
 ---
 title: "MSSQL Server"
-description: "Review MS SQL Server version, service user permissions, collation, and port 1433 requirements for a Netwrix Password Secure database setup."
+description: "MSSQL Server"
 sidebar_position: 20
 ---
 

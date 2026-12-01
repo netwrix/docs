@@ -1,6 +1,6 @@
 ---
 title: "Installation Server Manager"
-description: "Follow the step-by-step wizard to install the Password Secure Server Manager, accept the license terms, choose a location, and log in after setup."
+description: "Installation Server Manager"
 sidebar_position: 20
 ---
 

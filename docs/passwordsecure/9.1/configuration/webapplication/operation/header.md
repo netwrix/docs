@@ -1,6 +1,6 @@
 ---
 title: "Header"
-description: "Learn what the Password Secure header offers: the logo home button, filter display, modules, quick search, notifications, and account."
+description: "Header"
 sidebar_position: 10
 ---
 

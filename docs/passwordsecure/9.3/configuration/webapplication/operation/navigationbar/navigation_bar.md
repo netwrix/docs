@@ -1,6 +1,6 @@
 ---
 title: "Navigation bar"
-description: "Learn how the Password Secure Web Application navigation bar lets you switch from the filter to the structure and use tabs as secondary navigation."
+description: "Navigation bar"
 sidebar_position: 20
 ---
 

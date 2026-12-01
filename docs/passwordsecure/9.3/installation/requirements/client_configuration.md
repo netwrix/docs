@@ -1,6 +1,6 @@
 ---
 title: "Client configuration"
-description: "See Password Secure client system requirements, including OS, CPU, RAM, disk space, .NET Framework, and RDP version, plus required ports and MTU size."
+description: "Client configuration"
 sidebar_position: 30
 ---
 

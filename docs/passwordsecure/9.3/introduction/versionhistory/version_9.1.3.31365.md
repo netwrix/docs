@@ -1,6 +1,6 @@
 ---
 title: "Version 9.1.3.31365"
-description: "Review the Netwrix Password Secure release notes for the new Chrome browser extension, the Directory Service Type filter, a shorter session timeout, and fixes."
+description: "Version 9.1.3.31365"
 sidebar_position: 30
 ---
 

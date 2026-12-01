@@ -1,6 +1,6 @@
 ---
 title: "Database properties"
-description: "Open Password Secure database properties without logging in and edit General settings, Syslog, and Database firewall options."
+description: "Database properties"
 sidebar_position: 60
 ---
 

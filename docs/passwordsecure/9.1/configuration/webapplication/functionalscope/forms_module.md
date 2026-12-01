@@ -1,6 +1,6 @@
 ---
 title: "Forms module"
-description: "Learn which functions the Password Secure forms module has, including add, delete, notifications, duplicate, favourite, permissions, and export."
+description: "Forms module"
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Heartbeat"
-description: "Learn how the Netwrix Password Secure heartbeat checks that passwords match login data on target systems, and how to run it manually or automatically."
+description: "Heartbeat"
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "RDP and SSH Applications"
-description: "Learn how to create and start embedded RDP and SSH applications in Netwrix Password Secure, including login with SSH certificates stored as .ppk documents."
+description: "RDP and SSH Applications"
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Version 9.0.2.30602"
-description: "Review the Password Secure 9.0.2.30602 release notes, including Advanced view and Basic view changes, Web Application fixes, and Browser Extension fixes."
+description: "Version 9.0.2.30602"
 sidebar_position: 80
 ---
 

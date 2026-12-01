@@ -1,6 +1,6 @@
 ---
 title: "Settlement right key"
-description: "Check the Server Manager for passwords missing the right key and learn how to repair them in Password Secure after updating to version 8.4.0.14576."
+description: "Settlement right key"
 sidebar_position: 50
 ---
 

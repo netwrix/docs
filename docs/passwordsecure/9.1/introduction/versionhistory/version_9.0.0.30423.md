@@ -1,6 +1,6 @@
 ---
 title: "Version 9.0.0.30423"
-description: "See what is new and fixed in Password Secure, including encryption enhancements aligned with OWASP, 64-bit Windows clients, and export fixes."
+description: "Version 9.0.0.30423"
 sidebar_position: 80
 ---
 

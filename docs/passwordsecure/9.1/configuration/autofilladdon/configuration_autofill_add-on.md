@@ -1,6 +1,6 @@
 ---
 title: "Configuration"
-description: "Learn how to start the Autofill Add-on, log in to a database, and use the system tray context menu and Settings in Password Secure."
+description: "Configuration"
 sidebar_position: 10
 ---
 

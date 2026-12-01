@@ -1,6 +1,6 @@
 ---
 title: "General settings"
-description: "Configure the colour scheme and language, change the Server Manager login password, and determine the system hash for the offline license in Password Secure."
+description: "General settings"
 sidebar_position: 10
 ---
 

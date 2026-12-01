@@ -1,6 +1,6 @@
 ---
 title: "Relevant user rights"
-description: "Learn what the four user rights for predefining rights do in Password Secure, including switching default templates and managing rights templates."
+description: "Relevant user rights"
 sidebar_position: 20
 ---
 

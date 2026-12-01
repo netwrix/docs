@@ -1,6 +1,6 @@
 ---
 title: "Account"
-description: "Configure user-specific settings in Netwrix Password Secure: edit your profile and image, change your password, set up multifactor authentication and autologin."
+description: "Account"
 sidebar_position: 20
 ---
 

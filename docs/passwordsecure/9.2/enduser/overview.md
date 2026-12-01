@@ -1,6 +1,6 @@
 ---
 title: "Getting Started for End Users"
-description: "Learn how to log in to Netwrix Password Secure with the credentials your administrator emails you, plus the web application link and browser extension details."
+description: "Getting Started for End Users"
 sidebar_position: 70
 ---
 

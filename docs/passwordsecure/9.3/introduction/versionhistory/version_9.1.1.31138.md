@@ -1,6 +1,6 @@
 ---
 title: "Version 9.1.1.31138"
-description: "Review new features, improvements, and fixes for Password Secure Advanced view, Server, web app, and browser extension."
+description: "Version 9.1.1.31138"
 sidebar_position: 50
 ---
 

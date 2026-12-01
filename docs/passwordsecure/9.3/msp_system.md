@@ -1,6 +1,6 @@
 ---
 title: "MSP System"
-description: "Find Password Secure minimum CPU, RAM, and HDD requirements for Microsoft SQL Server and the Application Server to manage around 10 customers."
+description: "MSP System"
 sidebar_position: 30
 ---
 

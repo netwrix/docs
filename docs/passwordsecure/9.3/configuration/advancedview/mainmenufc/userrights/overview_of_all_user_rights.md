@@ -1,6 +1,6 @@
 ---
 title: "Overview of all user rights"
-description: "Browse the full list of Password Secure user rights, grouped by category such as General, Configuration, Security, and System tasks, with links to details."
+description: "Overview of all user rights"
 sidebar_position: 10
 ---
 

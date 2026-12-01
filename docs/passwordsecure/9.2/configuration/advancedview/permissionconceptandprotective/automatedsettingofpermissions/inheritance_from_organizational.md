@@ -1,6 +1,6 @@
 ---
 title: "Inheritance from organisational structures"
-description: "Learn how Password Secure records inherit permissions from organisational units, and how to configure the inheritance settings for new and existing passwords."
+description: "Inheritance from organisational structures"
 sidebar_position: 10
 ---
 

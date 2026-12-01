@@ -1,6 +1,6 @@
 ---
 title: "Database properties"
-description: "Open database properties in Password Secure by double-clicking, then edit General settings, Syslog, and Database firewall options."
+description: "Database properties"
 sidebar_position: 60
 ---
 

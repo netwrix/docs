@@ -1,6 +1,6 @@
 ---
 title: "Filter"
-description: "Use the Password Secure filter to narrow records in the list view by organization, form, content, and tags, and learn which rights and permissions apply."
+description: "Filter"
 sidebar_position: 20
 ---
 

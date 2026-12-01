@@ -1,6 +1,6 @@
 ---
 title: "Security"
-description: "Learn how the Netwrix Password Secure app protects data with AES 256, RSA 4096, PBKDF2, two-factor authentication, and offline access."
+description: "Security"
 sidebar_position: 10
 ---
 

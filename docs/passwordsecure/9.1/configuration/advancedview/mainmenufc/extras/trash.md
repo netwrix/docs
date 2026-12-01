@@ -1,6 +1,6 @@
 ---
 title: "Bin"
-description: "Manage the Password Secure bin: view deleted passwords you are entitled to, restore them, delete them permanently, or empty the entire bin."
+description: "Bin"
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Right templates"
-description: "Learn how to save configured permissions as a right template in Netwrix Password Secure and reuse them globally on other records instead of setting them again."
+description: "Right templates"
 sidebar_position: 10
 ---
 

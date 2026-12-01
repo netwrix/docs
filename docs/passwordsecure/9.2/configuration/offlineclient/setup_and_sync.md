@@ -1,6 +1,6 @@
 ---
 title: "Setup and sync"
-description: "Enable the Password Secure offline database in the Server Manager, grant the offline mode right, and run the first synchronization manually."
+description: "Setup and sync"
 sidebar_position: 10
 ---
 

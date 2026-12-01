@@ -1,6 +1,6 @@
 ---
 title: "Changes in the Server Manager"
-description: "See how the Netwrix Password Secure Server Manager differs in the MSP version: Customers and Cost Overview replace Databases and Backups."
+description: "Changes in the Server Manager"
 sidebar_position: 10
 ---
 

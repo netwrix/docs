@@ -1,6 +1,6 @@
 ---
 title: "Installation Browser Extension"
-description: "Choose the Password Secure browser extension to install for Google Chrome, Microsoft Edge, Mozilla Firefox, or Safari."
+description: "Installation Browser Extension"
 sidebar_position: 50
 ---
 

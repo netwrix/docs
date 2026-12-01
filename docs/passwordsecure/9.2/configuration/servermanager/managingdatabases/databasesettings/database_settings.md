@@ -1,6 +1,6 @@
 ---
 title: "Database settings"
-description: "Open database settings in Password Secure and configure authentication, multifactor authentication, session timeout, HSM connection, and SAML."
+description: "Database settings"
 sidebar_position: 10
 ---
 

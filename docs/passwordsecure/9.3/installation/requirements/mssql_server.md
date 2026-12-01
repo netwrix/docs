@@ -1,6 +1,6 @@
 ---
 title: "MSSQL Server"
-description: "See the MS SQL Server version, service user roles, Latin1_General_CI_AS collation, and port 1433 TCP settings that Netwrix Password Secure needs."
+description: "MSSQL Server"
 sidebar_position: 20
 ---
 

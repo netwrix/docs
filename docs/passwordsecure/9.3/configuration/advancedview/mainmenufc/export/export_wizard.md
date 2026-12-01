@@ -1,6 +1,6 @@
 ---
 title: "Export wizard"
-description: "Use the Password Secure export wizards to export passwords to standard .csv format, start the export from the main menu or ribbon, and preview the result."
+description: "Export wizard"
 sidebar_position: 20
 ---
 

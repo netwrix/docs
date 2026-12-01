@@ -1,6 +1,6 @@
 ---
 title: "Protective mechanisms"
-description: "Learn how Netwrix Password Secure protective mechanisms work with the authorization concept: visibility, temporary permissions, password masking, and seals."
+description: "Protective mechanisms"
 sidebar_position: 40
 ---
 

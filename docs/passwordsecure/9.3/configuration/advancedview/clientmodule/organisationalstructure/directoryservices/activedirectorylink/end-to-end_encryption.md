@@ -1,6 +1,6 @@
 ---
 title: "End-to-end encryption"
-description: "Import Active Directory users, organisational units, and roles into Netwrix Password Secure with end-to-end encryption, from profile setup to rights."
+description: "End-to-end encryption"
 sidebar_position: 10
 ---
 

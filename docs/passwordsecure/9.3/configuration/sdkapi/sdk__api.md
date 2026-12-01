@@ -1,6 +1,6 @@
 ---
 title: "SDK / API"
-description: "Learn how to use the Netwrix Password Secure SDK and API with C# and JavaScript, from creating a PsrApi object to logging in and reading data."
+description: "SDK / API"
 sidebar_position: 80
 ---
 

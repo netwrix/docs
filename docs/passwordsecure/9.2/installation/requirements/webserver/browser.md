@@ -1,6 +1,6 @@
 ---
 title: "Browser"
-description: "See which browser versions Password Secure supports, including minimum and recommended releases for Chrome, Edge, Firefox, and Safari browser extensions."
+description: "Browser"
 sidebar_position: 10
 ---
 

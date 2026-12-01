@@ -1,6 +1,6 @@
 ---
 title: "Session timeout"
-description: "Set when an inactive client connection to the application server is automatically terminated in Password Secure by choosing a time period and saving it."
+description: "Session timeout"
 sidebar_position: 20
 ---
 

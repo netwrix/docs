@@ -1,6 +1,6 @@
 ---
 title: "Multifactor authentication"
-description: "Set up multifactor authentication in Password Secure with Google Authenticator, RSA SecurID, PKI certificates, or Yubico One Time Password, and delete it later."
+description: "Multifactor authentication"
 sidebar_position: 50
 ---
 

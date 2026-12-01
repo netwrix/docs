@@ -1,6 +1,6 @@
 ---
 title: "Moving passwords"
-description: "Learn how to move records in Netwrix Password Secure using the ribbon or context menu, and how to retain, overwrite, or extend existing permissions."
+description: "Moving passwords"
 sidebar_position: 30
 ---
 

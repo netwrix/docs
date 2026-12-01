@@ -1,5 +1,4 @@
 ---
-description: "Learn how to add, remove, customize, and arrange dashboard widgets in Netwrix Password Secure to see notifications, password quality, and user activity."
 Title: "Dashboard and widgets"
 Description: "Dashboard and widgets"
 Sidebar_position: 80

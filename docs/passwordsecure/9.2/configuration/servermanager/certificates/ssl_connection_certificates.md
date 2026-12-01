@@ -1,6 +1,6 @@
 ---
 title: "SSL connection certificates"
-description: "Netwrix Password Secure secures client-server connections with an SSL certificate using TLS 1.2. See how to distribute it, import it manually, or use your own."
+description: "SSL connection certificates"
 sidebar_position: 10
 ---
 

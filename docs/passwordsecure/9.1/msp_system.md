@@ -1,6 +1,6 @@
 ---
 title: "MSP System"
-description: "Password Secure minimum requirements for Microsoft SQL Server and the application server: CPUs, RAM, and HDD for approximately 10 customers."
+description: "MSP System"
 sidebar_position: 30
 ---
 

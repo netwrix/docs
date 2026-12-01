@@ -1,6 +1,6 @@
 ---
 title: "User rights"
-description: "Learn how Netwrix Password Secure assigns user rights through personal, role, and global rights, sets the security level, and handles database administrators."
+description: "User rights"
 sidebar_position: 50
 ---
 

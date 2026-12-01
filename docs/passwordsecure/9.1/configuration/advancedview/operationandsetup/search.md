@@ -1,6 +1,6 @@
 ---
 title: "Search"
-description: "Learn how to use quick search and list search in Password Secure to find records, combine search terms, exclude words with a minus sign, and use Ctrl + Q."
+description: "Search"
 sidebar_position: 60
 ---
 

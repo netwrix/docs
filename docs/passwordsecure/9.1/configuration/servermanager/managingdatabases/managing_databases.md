@@ -1,6 +1,6 @@
 ---
 title: "Managing databases"
-description: "Manage databases in Password Secure: edit database settings, set up multifactor authentication, show connection locks and sessions, and view backups."
+description: "Managing databases"
 sidebar_position: 70
 ---
 

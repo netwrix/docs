@@ -1,6 +1,6 @@
 ---
 title: "Webserver"
-description: "Check Password Secure webserver requirements, including IIS, Apache, and NGINX versions, required modules, and mandatory ports."
+description: "Webserver"
 sidebar_position: 40
 ---
 

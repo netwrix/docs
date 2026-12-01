@@ -1,6 +1,6 @@
 ---
 title: "Operation and setup"
-description: "Learn how the Password Secure Server Manager works, including the Status, Databases, and Backups modules, the server log, and the first login password."
+description: "Operation and setup"
 sidebar_position: 80
 ---
 

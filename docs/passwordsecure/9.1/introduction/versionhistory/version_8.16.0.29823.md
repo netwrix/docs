@@ -1,6 +1,6 @@
 ---
 title: "Version 8.16.0.29823"
-description: "Review Password Secure version 8.16.0.29823 release notes: ECC migration, a new logbook event, a Non-migratable data report, improved PuTTY security, and fixes."
+description: "Version 8.16.0.29823"
 sidebar_position: 140
 ---
 

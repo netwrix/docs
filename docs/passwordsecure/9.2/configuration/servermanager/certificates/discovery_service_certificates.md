@@ -1,6 +1,6 @@
 ---
 title: "Discovery service certificates"
-description: "Learn how Password Secure creates a certificate with a discovery service, why your own certificate can't replace it, and why it must move with the database."
+description: "Discovery service certificates"
 sidebar_position: 40
 ---
 

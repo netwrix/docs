@@ -1,6 +1,6 @@
 ---
 title: "Roles module"
-description: "Learn how the Password Secure Web Application roles module relates to the client module of the same name and which functions it offers."
+description: "Roles module"
 sidebar_position: 40
 ---
 

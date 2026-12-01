@@ -1,6 +1,6 @@
 ---
 title: "Change form"
-description: "Learn how to change the form of a record in Password Secure, map form fields to a new form, and apply form changes to existing passwords."
+description: "Change form"
 sidebar_position: 10
 ---
 

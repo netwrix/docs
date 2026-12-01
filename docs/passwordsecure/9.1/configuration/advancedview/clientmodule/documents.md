@@ -1,6 +1,6 @@
 ---
 title: "Documents"
-description: "Learn how Netwrix Password Secure stores documents in the encrypted database or links files, and how versioning lets you restore historical versions."
+description: "Documents"
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "OTP (One-Time-Password)"
-description: "Set up one-time passwords in Netwrix Password Secure with an OTP form field and secret, and use them in the HTML WebViewer and Emergency WebViewer."
+description: "OTP (One-Time-Password)"
 sidebar_position: 20
 ---
 

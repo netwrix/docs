@@ -1,6 +1,6 @@
 ---
 title: "Browser Add-ons"
-description: "Use the Netwrix Password Secure browser add-on to search for passwords, copy them to the clipboard, or fill in website login masks automatically."
+description: "Browser Add-ons"
 sidebar_position: 50
 ---
 

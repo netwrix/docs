@@ -1,6 +1,6 @@
 ---
 title: "Main menu"
-description: "Learn how the Password Secure Backstage main menu gives access to settings not tied to a module, including Extras, Account, User rights, Import, and Export."
+description: "Main menu"
 sidebar_position: 30
 ---
 

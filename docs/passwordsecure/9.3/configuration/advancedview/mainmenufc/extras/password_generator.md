@@ -1,6 +1,6 @@
 ---
 title: "Password generator"
-description: "Set character groups and length, create phonetic passwords, apply password rules, and generate up to 200 passwords in Password Secure."
+description: "Password generator"
 sidebar_position: 20
 ---
 

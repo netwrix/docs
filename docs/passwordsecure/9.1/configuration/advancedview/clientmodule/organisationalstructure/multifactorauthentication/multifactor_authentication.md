@@ -1,6 +1,6 @@
 ---
 title: "Multifactor authentication"
-description: "Set up multifactor authentication in Password Secure with Google Authenticator, RSA SecurID Token, or public key infrastructure, and learn how to delete it."
+description: "Multifactor authentication"
 sidebar_position: 50
 ---
 

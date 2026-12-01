@@ -1,6 +1,6 @@
 ---
 title: "Create a New Entry"
-description: "Learn how to create a new entry in Netwrix Password Secure: choose a form, set the organization unit and permission template, and add a password and tags."
+description: "Create a New Entry"
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Converting entries"
-description: "Use the Conversion Wizard in Netwrix Password Secure to turn discovered entries into passwords and Password Resets, and set options and confirmations."
+description: "Converting entries"
 sidebar_position: 40
 ---
 

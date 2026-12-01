@@ -1,6 +1,6 @@
 ---
 title: "Visibility"
-description: "Learn how read permissions decide which records users see in Netwrix Password Secure and how to keep departments separate by setting visibility on objects."
+description: "Visibility"
 sidebar_position: 10
 ---
 

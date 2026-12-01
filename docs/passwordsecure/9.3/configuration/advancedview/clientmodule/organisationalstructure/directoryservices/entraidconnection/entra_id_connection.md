@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID connection"
-description: "Learn how to connect Microsoft Entra ID to Netwrix Password Secure, import users and roles through SCIM provisioning, and set up Azure login."
+description: "Microsoft Entra ID connection"
 sidebar_position: 20
 ---
 

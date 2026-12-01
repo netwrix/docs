@@ -1,6 +1,6 @@
 ---
 title: "Operation"
-description: "Learn how the Netwrix Password Secure Web Application differs from the client, including login, passing database and user name in the URL, and screen layout."
+description: "Operation"
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Operation"
-description: "Learn how to log in to the Netwrix Password Secure Web Application, pass the database and user name via the URL, and navigate its header, menu, and list view."
+description: "Operation"
 sidebar_position: 20
 ---
 

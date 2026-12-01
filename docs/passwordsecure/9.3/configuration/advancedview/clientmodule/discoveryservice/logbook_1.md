@@ -1,6 +1,6 @@
 ---
 title: "Logbook"
-description: "Use the Password Secure logbook to check Discovery Service Task progress and errors in the footer and the logbook module, including events and filters."
+description: "Logbook"
 sidebar_position: 70
 ---
 

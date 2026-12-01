@@ -1,6 +1,6 @@
 ---
 title: "SAML Application for Dropbox"
-description: "Learn how to configure a SAML application for Dropbox in Password Secure, from the Admin Console SSO settings to the login URL and XML file."
+description: "SAML Application for Dropbox"
 sidebar_position: 20
 ---
 

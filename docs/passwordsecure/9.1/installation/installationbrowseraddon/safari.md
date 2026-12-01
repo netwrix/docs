@@ -1,6 +1,6 @@
 ---
 title: "Safari"
-description: "Learn how to download and install the Netwrix Password Secure Safari Add-on by opening the downloaded file and dragging the logo onto the applications."
+description: "Safari"
 sidebar_position: 40
 ---
 

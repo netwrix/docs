@@ -1,6 +1,6 @@
 ---
 title: "Setup"
-description: "Learn the requirements for Netwrix Password Secure Mobile Apps and find setup steps for installing the app, linking the database, biometric login, and autofill."
+description: "Setup"
 sidebar_position: 20
 ---
 

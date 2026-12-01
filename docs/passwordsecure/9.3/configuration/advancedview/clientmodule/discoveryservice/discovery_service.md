@@ -1,6 +1,6 @@
 ---
 title: "Discovery Service"
-description: "Learn how Netwrix Password Secure Discovery Service scans the network for local and Active Directory user accounts and creates Password Resets for them."
+description: "Discovery Service"
 sidebar_position: 100
 ---
 

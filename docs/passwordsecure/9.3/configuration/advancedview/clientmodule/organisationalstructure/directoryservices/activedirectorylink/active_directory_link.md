@@ -1,6 +1,6 @@
 ---
 title: "Active Directory link"
-description: "Learn how Netwrix Password Secure connects to Active Directory with AD profiles and compare end-to-end encryption and Master Key import modes."
+description: "Active Directory link"
 sidebar_position: 10
 ---
 

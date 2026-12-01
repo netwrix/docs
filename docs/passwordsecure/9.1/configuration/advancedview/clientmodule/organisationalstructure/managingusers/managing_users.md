@@ -1,6 +1,6 @@
 ---
 title: "Managing users"
-description: "Learn how to add local users in Netwrix Password Secure, set restricted users, configure rights, and view data a user is authorized to access."
+description: "Managing users"
 sidebar_position: 10
 ---
 

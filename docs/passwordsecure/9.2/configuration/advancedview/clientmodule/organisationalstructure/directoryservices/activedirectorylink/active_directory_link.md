@@ -1,6 +1,6 @@
 ---
 title: "Active Directory link"
-description: "Learn how Netwrix Password Secure uses AD profiles to import users, organisational units, and roles, and compare end-to-end encryption with Master Key mode."
+description: "Active Directory link"
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Client configuration"
-description: "Review Password Secure client configuration: minimum and recommended OS, CPU, RAM, disk, .NET Framework, and RDP versions, plus required ports and MTU size."
+description: "Client configuration"
 sidebar_position: 30
 ---
 

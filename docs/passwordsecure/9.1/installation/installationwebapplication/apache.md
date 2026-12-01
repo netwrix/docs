@@ -1,6 +1,6 @@
 ---
 title: "Apache"
-description: "Enter the document directory, SSL certificate path, and key path, then create the Web Application and add its configuration to an Apache server."
+description: "Apache"
 sidebar_position: 10
 ---
 

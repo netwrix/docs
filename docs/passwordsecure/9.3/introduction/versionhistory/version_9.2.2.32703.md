@@ -1,6 +1,6 @@
 ---
 title: "Version 9.2.2.32703"
-description: "See what's new in this Password Secure release: Azure SQL support, a web app Tools page, unlocking locked users, and fixes for the server and web app."
+description: "Version 9.2.2.32703"
 sidebar_position: 9
 ---
 

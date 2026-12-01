@@ -1,6 +1,6 @@
 ---
 title: "Seal overview"
-description: "Check the current state of seals in Password Secure, see which users can access a sealed data record, and learn the four seal states."
+description: "Seal overview"
 sidebar_position: 10
 ---
 

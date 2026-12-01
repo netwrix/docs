@@ -1,6 +1,6 @@
 ---
 title: "Automatic backup cleanup"
-description: "Set up automatic deletion of old Password Secure backups by defining backup age, SQL instance, and paths, with sysadmin privileges on the SQL server."
+description: "Automatic backup cleanup"
 sidebar_position: 20
 ---
 

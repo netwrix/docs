@@ -1,6 +1,6 @@
 ---
 title: "Documents"
-description: "Learn how to add a new document in Password Secure by right click, navigation bar search, or drag and drop, and see the other Documents module functions."
+description: "Documents"
 sidebar_position: 90
 ---
 

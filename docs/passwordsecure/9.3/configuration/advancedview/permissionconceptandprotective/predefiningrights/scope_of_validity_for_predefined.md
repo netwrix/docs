@@ -1,6 +1,6 @@
 ---
 title: "Scope of validity for predefined rights"
-description: "Learn how Password Secure applies predefined rights to all underlying objects, and how a unique preset for a form is an exception."
+description: "Scope of validity for predefined rights"
 sidebar_position: 30
 ---
 

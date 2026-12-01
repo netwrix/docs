@@ -1,6 +1,6 @@
 ---
 title: "User management"
-description: "Learn how user management works in the Password Secure Web Application, including Active Directory and Master Key mode, and how to create local users."
+description: "User management"
 sidebar_position: 10
 ---
 

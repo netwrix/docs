@@ -1,6 +1,6 @@
 ---
 title: "High availability"
-description: "Learn the requirements for Netwrix Password Secure high availability, including MSSQL Enterprise replication, licensing per location, and load balancer options."
+description: "High availability"
 sidebar_position: 30
 ---
 

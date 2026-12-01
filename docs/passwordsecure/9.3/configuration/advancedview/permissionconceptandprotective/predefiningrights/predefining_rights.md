@@ -1,6 +1,6 @@
 ---
 title: "Predefining rights"
-description: "Learn how to predefine rights in Netwrix Password Secure using organisational structures, roles, template groups, and tags to automate record permissions."
+description: "Predefining rights"
 sidebar_position: 30
 ---
 

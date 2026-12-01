@@ -1,6 +1,6 @@
 ---
 title: "Database certificates"
-description: "Learn what the Password Secure psrDatabaseKey database certificate does, when it secures password transfer, and why it must move with the database."
+description: "Database certificates"
 sidebar_position: 20
 ---
 

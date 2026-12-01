@@ -1,6 +1,6 @@
 ---
 title: "Applications"
-description: "Learn how Password Secure enters login data on websites with or without an application, and how to create an application for sites it can't fill automatically."
+description: "Applications"
 sidebar_position: 10
 ---
 

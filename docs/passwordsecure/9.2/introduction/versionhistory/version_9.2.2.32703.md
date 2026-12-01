@@ -1,6 +1,6 @@
 ---
 title: "Version 9.2.2.32703"
-description: "Password Secure now supports Azure SQL, adds a web app Tools page and user unlocking, and no longer automatically reveals passwords in quick view."
+description: "Version 9.2.2.32703"
 sidebar_position: 9
 ---
 

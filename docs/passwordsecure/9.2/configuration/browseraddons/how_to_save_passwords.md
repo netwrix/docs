@@ -1,6 +1,6 @@
 ---
 title: "How to save passwords"
-description: "Learn how to save new access data and update changed passwords in Netwrix Password Secure through the browser add-on, which works only in server mode."
+description: "How to save passwords"
 sidebar_position: 20
 ---
 

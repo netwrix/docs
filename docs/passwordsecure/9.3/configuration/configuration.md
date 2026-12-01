@@ -1,6 +1,6 @@
 ---
 title: "Configuration"
-description: "Find in-depth information on how to configure the different Netwrix Password Secure components and features."
+description: "Configuration"
 sidebar_position: 40
 ---
 

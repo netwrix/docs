@@ -1,6 +1,6 @@
 ---
 title: "Password Reset"
-description: "Learn how Password Reset in Netwrix Password Secure changes passwords to new unknown values in both the product and the target system, using triggers."
+description: "Password Reset"
 sidebar_position: 90
 ---
 

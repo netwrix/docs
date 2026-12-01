@@ -1,6 +1,6 @@
 ---
 title: "Checklist of the Basic view"
-description: "Use this Password Secure checklist to set up the Basic view: choose a form, set password display, check organisational units, and define Basic view users."
+description: "Checklist of the Basic view"
 sidebar_position: 20
 ---
 

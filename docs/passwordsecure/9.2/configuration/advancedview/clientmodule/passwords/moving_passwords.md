@@ -1,6 +1,6 @@
 ---
 title: "Moving passwords"
-description: "Learn how to move records in Netwrix Password Secure and choose whether to retain, overwrite, or extend existing permissions when moving to a target OU."
+description: "Moving passwords"
 sidebar_position: 30
 ---
 

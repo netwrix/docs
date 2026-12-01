@@ -1,6 +1,6 @@
 ---
 title: "Release mechanism"
-description: "Learn how Netwrix Password Secure releases sealed passwords, from requesting a release and granting approvals to breaking the seal to view the password."
+description: "Release mechanism"
 sidebar_position: 20
 ---
 

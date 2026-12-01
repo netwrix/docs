@@ -1,6 +1,6 @@
 ---
 title: "Permissions for organisational structures"
-description: "Set Netwrix Password Secure permissions for organisational structures: define who can edit, delete, and add records, and how they limit visibility."
+description: "Permissions for organisational structures"
 sidebar_position: 20
 ---
 

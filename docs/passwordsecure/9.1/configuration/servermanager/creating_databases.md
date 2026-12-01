@@ -1,6 +1,6 @@
 ---
 title: "Creating databases"
-description: "Use the database wizard in Netwrix Password Secure to create a database by choosing the database server, the name, a template or migration, and the first user."
+description: "Creating databases"
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Version 9.2.6.33415"
-description: "Netwrix Password Secure removes the legacy web app, fixes report creation, and no longer requires a second factor for API key login."
+description: "Version 9.2.6.33415"
 sidebar_position: 5
 ---
 

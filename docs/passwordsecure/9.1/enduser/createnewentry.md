@@ -1,6 +1,6 @@
 ---
 title: "Create a New Entry from Scratch"
-description: "Learn how to create a new password entry manually in Netwrix Password Secure by choosing a form, organization unit, permission template, and tags."
+description: "Create a New Entry from Scratch"
 sidebar_position: 30
 ---
 

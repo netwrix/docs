@@ -1,6 +1,6 @@
 ---
 title: "Password masking"
-description: "Apply password masking in Password Secure to allow automatic sign-on without showing the password, via the ribbon or form field permissions."
+description: "Password masking"
 sidebar_position: 30
 ---
 

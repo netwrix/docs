@@ -1,6 +1,6 @@
 ---
 title: "Google Chrome"
-description: "Install the Netwrix Password Secure add-on for Google Chrome from the Google Store, either by direct link or through the Autofill Add-on context menu."
+description: "Google Chrome"
 sidebar_position: 10
 ---
 

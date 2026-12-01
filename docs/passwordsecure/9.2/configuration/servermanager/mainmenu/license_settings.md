@@ -1,6 +1,6 @@
 ---
 title: "License settings"
-description: "Manage Netwrix Password Secure licenses in the Server Manager: connect to the license server, enter customer name and password, or upload a license file."
+description: "License settings"
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Security"
-description: "Learn which encryption techniques and algorithms the Netwrix Password Secure app uses, including AES 256, RSA 4096, and PBKDF2."
+description: "Security"
 sidebar_position: 10
 ---
 

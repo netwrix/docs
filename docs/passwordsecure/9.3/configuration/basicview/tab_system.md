@@ -1,6 +1,6 @@
 ---
 title: "Tab system"
-description: "Learn how to structure passwords with personal and public tabs in Password Secure, and how to show and hide public tabs in Basic view."
+description: "Tab system"
 sidebar_position: 50
 ---
 

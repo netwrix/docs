@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Learn how to install Netwrix Password Secure components, plan the system landscape, and check the firewall rules and ports for each server and client."
+description: "Installation"
 sidebar_position: 20
 ---
 

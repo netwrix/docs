@@ -1,6 +1,6 @@
 ---
 title: "Security"
-description: "Learn how Netwrix Password Secure protects data with AES 256 and RSA 4096 encryption, PBKDF2, two-factor authentication, and end-to-end encrypted app clients."
+description: "Security"
 sidebar_position: 10
 ---
 

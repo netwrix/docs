@@ -1,6 +1,6 @@
 ---
 title: "Installation Server Manager"
-description: "Follow the step-by-step wizard to install the Netwrix Password Secure Server Manager, choose the SAML component, and log in after setup."
+description: "Installation Server Manager"
 sidebar_position: 20
 ---
 

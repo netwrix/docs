@@ -1,6 +1,6 @@
 ---
 title: "Seals"
-description: "Use the seal wizard in Password Secure to apply seals, so a password must be requested and released before it can be viewed."
+description: "Seals"
 sidebar_position: 40
 ---
 

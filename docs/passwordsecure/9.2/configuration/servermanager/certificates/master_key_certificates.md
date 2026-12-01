@@ -1,6 +1,6 @@
 ---
 title: "Master Key certificates"
-description: "Password Secure creates a Master Key certificate for Active Directory Masterkey mode. Learn why it can't be replaced and must move with the database."
+description: "Master Key certificates"
 sidebar_position: 30
 ---
 

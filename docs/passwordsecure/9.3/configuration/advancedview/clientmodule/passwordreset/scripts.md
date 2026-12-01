@@ -1,6 +1,6 @@
 ---
 title: "Scripts"
-description: "Learn how the supplied Password Secure scripts reset passwords for Active Directory, service accounts, Windows, Linux, and MSSQL users, and planned tasks."
+description: "Scripts"
 sidebar_position: 30
 ---
 

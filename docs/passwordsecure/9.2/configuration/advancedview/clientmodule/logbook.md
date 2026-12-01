@@ -1,6 +1,6 @@
 ---
 title: "Logbook"
-description: "Use the Netwrix Password Secure logbook to view user changes, filter entries by object type and event, group columns, and send the logbook to a Syslog server."
+description: "Logbook"
 sidebar_position: 70
 ---
 

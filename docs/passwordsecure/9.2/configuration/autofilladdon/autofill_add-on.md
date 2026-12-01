@@ -1,5 +1,4 @@
 ---
-description: "Learn how the Netwrix Password Secure Autofill Add-on enters login data in Windows applications and websites, which rights are required, and how it works."
 Title: "Autofill Add-on"
 Description: "Autofill Add-on"
 Sidebar_position: 60

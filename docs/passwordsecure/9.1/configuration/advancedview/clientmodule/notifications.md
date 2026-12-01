@@ -1,6 +1,6 @@
 ---
 title: "Notifications"
-description: "Configure Netwrix Password Secure notifications for chosen triggers, set event types, mark them as read or unread, and forward important ones to email."
+description: "Notifications"
 sidebar_position: 30
 ---
 

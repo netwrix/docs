@@ -1,6 +1,6 @@
 ---
 title: "Setting up autofill"
-description: "Learn how to set up autofill in the Netwrix Password Secure App on iOS and Android so access data is entered directly into login input masks."
+description: "Setting up autofill"
 sidebar_position: 40
 ---
 
