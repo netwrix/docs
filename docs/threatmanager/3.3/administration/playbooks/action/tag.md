@@ -1,6 +1,6 @@
 ---
 title: "Tag Threat Actions"
-description: "Configure Threat Manager playbook actions that tag or untag objects tied to a threat and add or remove users from a Threat Prevention blocking policy."
+description: "Configure Threat Manager actions that add tags to objects associated with a threat and add or remove a user from a blocking policy."
 sidebar_position: 40
 ---
 

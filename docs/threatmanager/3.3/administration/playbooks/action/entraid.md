@@ -1,6 +1,6 @@
 ---
 title: "Entra ID Target Actions"
-description: "Configure Threat Manager playbook actions that target Entra ID: change group membership, flag users as compromised, disable users, and reset passwords."
+description: "Use Threat Manager actions to change Entra ID group membership, flag users as confirmed compromised, disable users, and reset passwords."
 sidebar_position: 20
 ---
 

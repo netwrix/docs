@@ -1,6 +1,6 @@
 ---
 title: "Application Server Requirements"
-description: "Check Netwrix Threat Manager application server requirements: supported Windows Server versions, RAM, CPU cores, disk space, and software prerequisites."
+description: "Check Netwrix Threat Manager application server requirements, including Windows Server versions, RAM, cores, disk space, and software to install."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Predefined Investigations Page"
-description: "Browse Threat Manager's built-in investigations with preset filters for applications, computers, groups, roles, and users, then run, modify, or export them."
+description: "Browse the built-in Threat Manager investigations for Applications, Computers, Groups, iNetOrgPerson, Roles, and Users, and see their saved filters."
 sidebar_position: 60
 ---
 
