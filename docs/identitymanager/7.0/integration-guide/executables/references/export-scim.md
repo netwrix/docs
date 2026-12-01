@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Export-Scim"
-description: "Usercube-Export-Scim"
+description: "Learn how to use the Usercube-Export-Scim tool in Identity Manager to export entries from a SCIM API to CSV files, with examples and argument details."
 sidebar_position: 150
 ---
 

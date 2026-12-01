@@ -1,6 +1,6 @@
 ---
 title: "Use Case Stories"
-description: "Use Case Stories"
+description: "Follow a use case story of a new mechanical engineer to see how Identity Manager handles identity management, entitlement management, and governance."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Fulfill Microsoft Exchange via PowerShell"
-description: "Fulfill Microsoft Exchange via PowerShell"
+description: "Set up a PowerShell connector in Identity Manager to fulfill Microsoft Exchange mailboxes, from agent settings and connector declaration to entity types."
 sidebar_position: 100
 ---
 

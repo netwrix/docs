@@ -1,6 +1,6 @@
 ---
 title: "Agent"
-description: "Agent"
+description: "Learn the Identity Manager agent requirements, including software, hosting, service accounts, SSL certificate, SMTP access, and RSA-2048 encryption key pair."
 sidebar_position: 40
 ---
 

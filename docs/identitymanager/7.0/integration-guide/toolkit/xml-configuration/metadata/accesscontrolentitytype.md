@@ -1,6 +1,6 @@
 ---
 title: "AccessControlEntityType"
-description: ""
+description: "Learn how the Property child element in Identity Manager assigns an entity property to a visibility group that controls access."
 sidebar_position: 1
 ---
 

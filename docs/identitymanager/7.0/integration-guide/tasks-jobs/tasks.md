@@ -1,6 +1,6 @@
 ---
 title: "Tasks"
-description: "Tasks"
+description: "Learn how Identity Manager tasks work, including transactional and idempotent design, single responsibility, and the complete and incremental execution modes."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Governance"
-description: "Governance"
+description: "Learn how Identity Manager identifies non-conforming assignments for review, then removes them or keeps them as exceptions to enforce policy."
 sidebar_position: 30
 ---
 

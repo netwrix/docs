@@ -1,6 +1,6 @@
 ---
 title: "User Interface"
-description: "User Interface"
+description: "Find Identity Manager user interface pages for Displayentitytype, Displaytable, Indicator, Menuitem, and Searchbar."
 sidebar_position: 10
 ---
 

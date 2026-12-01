@@ -1,6 +1,6 @@
 ---
 title: "Configure a Parametrized Role"
-description: "Configure a Parametrized Role"
+description: "Learn how to reduce the number of roles in Identity Manager by configuring roles with parameters, using a dimension, navigation rules, and a context rule."
 sidebar_position: 80
 ---
 

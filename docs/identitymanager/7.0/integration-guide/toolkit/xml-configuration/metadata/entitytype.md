@@ -1,6 +1,6 @@
 ---
 title: "EntityType"
-description: ""
+description: "Learn how Identity Manager entity types model a business object, with properties such as Identifier, IsKey, and TargetColumnIndex."
 sidebar_position: 6
 ---
 

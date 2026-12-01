@@ -1,6 +1,6 @@
 ---
 title: "Generate Contexts"
-description: "Generate Contexts"
+description: "Learn how Identity Manager generates contexts from context rules and record sections to compute role assignments for an identity."
 sidebar_position: 50
 ---
 

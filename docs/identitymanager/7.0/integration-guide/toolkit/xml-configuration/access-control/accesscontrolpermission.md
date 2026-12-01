@@ -1,6 +1,6 @@
 ---
 title: "AccessControlPermission"
-description: ""
+description: "AccessControlPermission defines access permissions to an Identity Manager feature, with nested permissions, inheritance, and the BlockInheritance property."
 sidebar_position: 1
 ---
 

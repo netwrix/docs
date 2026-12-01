@@ -1,6 +1,6 @@
 ---
 title: "References: Connectors"
-description: "References: Connectors"
+description: "Browse reference pages for Identity Manager connectors that read and write data, including Active Directory, Microsoft Entra ID, SAP, ServiceNow, and Workday."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Scaffoldings"
-description: "Scaffoldings"
+description: "Learn how Identity Manager scaffoldings work as XML configuration shortcuts, and browse the access control rule scaffoldings and what each one generates."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure a User Profile"
-description: "Configure a User Profile"
+description: "Learn how to create a profile in Identity Manager, assign permissions with responsibility scopes, and save it so the profile can later be assigned to users."
 sidebar_position: 50
 ---
 

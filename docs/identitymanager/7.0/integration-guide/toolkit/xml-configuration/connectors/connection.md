@@ -1,6 +1,6 @@
 ---
 title: "Connection"
-description: ""
+description: "Configure an Identity Manager connection that links a connector to a connection package, with XML examples, properties, and transformations for Excel exports."
 sidebar_position: 2
 ---
 

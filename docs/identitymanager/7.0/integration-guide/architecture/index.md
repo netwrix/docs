@@ -1,6 +1,6 @@
 ---
 title: "Architecture"
-description: "Architecture"
+description: "Learn how Identity Manager's server and agent work together, including the isolation principle, one-way command flow, and authentication."
 sidebar_position: 220
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Customize Forms"
-description: "Customize Forms"
+description: "Learn how to customize forms in Identity Manager to define how input fields display in a workflow, and build entity views from forms, scaffoldings, and records."
 sidebar_position: 50
 ---
 

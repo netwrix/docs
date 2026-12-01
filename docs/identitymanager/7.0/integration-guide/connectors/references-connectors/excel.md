@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Excel"
-description: "Microsoft Excel"
+description: "Configure the Identity Manager Microsoft Excel connector to export each sheet of an XLSX file to CSV, and skip sheets, skip lines, or trim values."
 sidebar_position: 140
 ---
 

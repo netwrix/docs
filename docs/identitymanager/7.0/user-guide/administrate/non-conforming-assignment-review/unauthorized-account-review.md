@@ -1,6 +1,6 @@
 ---
 title: "Review an Unauthorized Account"
-description: "Review an Unauthorized Account"
+description: "Learn how to review unauthorized accounts in Identity Manager, from Resource Reconciliation to authorizing or deleting each account and provisioning the change."
 sidebar_position: 30
 ---
 

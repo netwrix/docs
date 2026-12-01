@@ -1,6 +1,6 @@
 ---
 title: "Identity Management"
-description: "Identity Management"
+description: "Learn how Identity Manager keeps identities in a central repository, models data as entities and resources, and uses connectors for synchronization."
 sidebar_position: 10
 ---
 

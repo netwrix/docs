@@ -1,6 +1,6 @@
 ---
 title: "References: Permissions"
-description: "References: Permissions"
+description: "Look up Identity Manager permissions required for user profiles, including create, delete, query, and update permissions by object type."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Request APIs via Postman"
-description: "Request APIs via Postman"
+description: "Configure Postman to request the Identity Manager API: get an access token, use it as a Bearer Token, and create a combined request with OAuth 2.0."
 sidebar_position: 40
 ---
 

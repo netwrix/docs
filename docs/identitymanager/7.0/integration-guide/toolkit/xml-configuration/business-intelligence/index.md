@@ -1,6 +1,6 @@
 ---
 title: "Business Intelligence"
-description: "Business Intelligence"
+description: "Browse the Business Intelligence section of Identity Manager documentation, which lists Universe."
 sidebar_position: 10
 ---
 

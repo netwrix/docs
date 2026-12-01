@@ -1,6 +1,6 @@
 ---
 title: "Set Up Incremental Synchronization"
-description: "Set Up Incremental Synchronization"
+description: "Learn how to build an incremental Synchronization job in Identity Manager, from Export and Prepare Synchronization tasks to provisioning and Fulfill tasks."
 sidebar_position: 80
 ---
 

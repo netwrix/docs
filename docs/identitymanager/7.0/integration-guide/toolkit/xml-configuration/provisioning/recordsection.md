@@ -1,6 +1,6 @@
 ---
 title: "RecordSection"
-description: ""
+description: "Learn how to configure record sections in Identity Manager to group entity type properties into sections such as personal data, contract, or position."
 sidebar_position: 10
 ---
 

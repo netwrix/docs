@@ -1,6 +1,6 @@
 ---
 title: "Role Mining"
-description: "Role Mining"
+description: "Learn how role mining in Identity Manager analyzes role assignments to suggest rules, and how to simulate results and handle memory limits."
 sidebar_position: 100
 ---
 
