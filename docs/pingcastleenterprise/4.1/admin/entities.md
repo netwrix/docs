@@ -27,7 +27,7 @@ You can also use entities to identify administrators for specific perimeters, me
 
 **Reorganize the tree view of entities**
 
-PingCastle Enterprise provides a tree view where you can drag and drop the entities that compose your company to reorganize them.
+The PingCastle Enterprise solution provides an ergonomic view to reorganize the various entities that may compose your company. This view works through drag and drop to improve the user experience.
 
 Example to show how to reorganize entities:
 
@@ -35,7 +35,7 @@ Example to show how to reorganize entities:
 
 **Details of an Entity**
 
-Each entity has a dedicated "Details" page that shows all the information of the entity, including the Owner permissions. Here you can also edit these rights to establish which key people are accountable for a specified entity.
+Each entity has a dedicated "Details" page that contains information. On this page, you can access all the information of the entity, including the Owner permissions. Here you can also edit these rights to establish which key people are accountable for a specified entity.
 
 For instance, the page for the PingCastle Enterprise entity:
 
@@ -73,7 +73,7 @@ Use this only for very specific reasons, such as when a rule doesn't apply in yo
 
 Contact Netwrix support if you have doubts or need extra assistance about exception management.
 
-If you define no start date and no end date, the exception applies to all reports. If you define a start date but no end date, the exception applies starting from the start date. The same holds for the opposite case. When you define both start and end dates, the exception applies only during a limited period.
+For clarity: if you define no start date and no end date, the exception applies to all reports. If you define a start date but no end date, the exception applies starting from the start date. The same holds for the opposite case. When you define both start and end dates, the exception applies only during a limited period.
 
 **Migration**
 

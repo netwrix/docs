@@ -49,7 +49,7 @@ To overcome this limit, use the local PingCastle client and export the list of a
 
 This export produces a CSV file with the user or computer name and many properties, such as the creation date or operating system as PingCastle sees them.
 
-Alternatively, change this limit on **Configuration** > **Settings** > **Data retention**, using the **Limit user list output** toggle. When you turn it on (the default), the cap is 100 users. When you turn it off, the cap raises to 10,000 users rather than becoming unlimited.
+The other alternative is to change this limit on **Configuration** > **Settings** > **Data retention**, using the **Limit user list output** toggle. When you turn it on (the default), the cap is 100 users. When you turn it off, the cap raises to 10,000 users rather than becoming unlimited.
 
 History tab:
 

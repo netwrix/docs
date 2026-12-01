@@ -1,5 +1,5 @@
 ---
-description: "Troubleshoot PingCastle Enterprise: find and download logs, edit appsettings.Production.json safely, fix common errors, and reset the administrator password."
+description: "Troubleshoot PingCastle Enterprise: view and download logs, edit appsettings.Production.json, fix common errors, and reset the administrator password."
 sidebar_position: 1
 sidebar_label: Troubleshooting
 ---
@@ -9,7 +9,7 @@ sidebar_label: Troubleshooting
 
 ### Viewing Application Logs and Errors
 
-To diagnose problems with PingCastle Enterprise, view its error messages and logs.
+When troubleshooting issues with PingCastle Enterprise, you need to view error messages and logs to diagnose problems.
 
 Configure logging from the web portal at **Configuration** > **Settings** > **Logging**:
 

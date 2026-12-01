@@ -1,5 +1,5 @@
 ---
-description: "Learn how PingCastle Enterprise components work together, including the IIS server, scheduler, CloudAPI, and agents, and how reports reach the server."
+description: "Learn how PingCastle Enterprise architecture works: the server, scheduler service, CloudAPI, and PingCastle.exe agents, plus how reports reach the server."
 sidebar_position: 2
 sidebar_label: Architecture
 ---

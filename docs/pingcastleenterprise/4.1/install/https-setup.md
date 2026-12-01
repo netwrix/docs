@@ -61,7 +61,7 @@ To find alternative configuration methods, search for "maxAllowedContentLength" 
 
 ## Manual Report Import Size Limit
 
-To import reports larger than 200MB manually, adjust the client-side file size limit:
+If you need to import reports larger than 200MB manually, you'll need to adjust the client-side file size limit:
 
 1. Open the JavaScript configuration file at:
    ```
@@ -74,7 +74,7 @@ To import reports larger than 200MB manually, adjust the client-side file size l
    ```
 
 :::warning
-This setting only affects the client-side validation. Ensure your IIS upload limit (see [IIS Maximum Upload Configuration](#iis-maximum-upload-configuration)) can handle files of this size.
+This setting only affects the client-side validation. Ensure your IIS upload limit (configured earlier) can handle files of this size.
 :::
 
 :::note

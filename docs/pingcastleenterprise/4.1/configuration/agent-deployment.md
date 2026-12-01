@@ -1,5 +1,5 @@
 ---
-description: "Deploy PingCastle Enterprise agents to scan isolated or air-gapped domains, schedule PingCastle.exe, and upload results over the API with an API key."
+description: "Deploy PingCastle.exe as an agent to scan isolated or firewalled domains and push results to PingCastle Enterprise with an API key."
 sidebar_position: 3
 sidebar_label: Agent deployment
 ---

@@ -116,8 +116,8 @@ you enabled logging).
 
 ## Connection tests
 
-To verify you configured the connection properly, sync a domain using
-the Sync button described in [How synchronization works](#how-synchronization-works).
+To verify you configured the connection properly, you can sync a domain using
+the button described earlier.
 
 If an error occurs, PingCastle Enterprise displays it as an exception.
 

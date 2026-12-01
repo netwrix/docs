@@ -15,7 +15,7 @@ From the "Configuration" tab, open "Import one or more reports". On that page, y
 
 After it's done, the application marks the file with either a success or a failure.
 
-If the upload fails, hover over the item to display the associated error message.
+In case of a failure, hovering over the item displays the associated error message to help you upload the file.
 
 Import page:
 
