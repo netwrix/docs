@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Review the recommended server requirements for installing Threat Manager in production, including the database, application, Action Service, and client."
 sidebar_position: 20
 ---
 
