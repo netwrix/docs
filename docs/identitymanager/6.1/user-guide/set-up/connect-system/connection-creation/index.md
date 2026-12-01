@@ -1,6 +1,6 @@
 ---
 title: "Create a Connection"
-description: "Create a Connection"
+description: "Learn how to set up a connection to a managed system in Usercube, select a package, refresh schemas, and verify the connection."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SharePoint"
-description: "SharePoint"
+description: "Learn about the Usercube SharePoint package, which exports sites, folders, SharePoint groups, and permissions and supports incremental mode."
 sidebar_position: 400
 ---
 

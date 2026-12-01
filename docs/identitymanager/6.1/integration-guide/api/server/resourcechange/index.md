@@ -1,6 +1,6 @@
 ---
 title: "ResourceChange"
-description: "ResourceChange"
+description: "Get resource changes for a job instance in Identity Manager, filtered by primary key or change operation type and paged by page size."
 sidebar_position: 110
 ---
 

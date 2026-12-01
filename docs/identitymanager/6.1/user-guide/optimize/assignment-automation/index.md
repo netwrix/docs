@@ -1,6 +1,6 @@
 ---
 title: "Automate Assignments"
-description: "Automate Assignments"
+description: "Learn how to automate entitlement assignment in Usercube with role naming rules, assignment rules, and Role Mining."
 sidebar_position: 60
 ---
 

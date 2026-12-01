@@ -1,6 +1,6 @@
 ---
 title: "Usercube-FillBankingDatabase"
-description: "Usercube-FillBankingDatabase"
+description: "Set the connection string, sources path, and banking SQL path to create BankingSystem tables and import sources in Identity Manager."
 sidebar_position: 160
 ---
 

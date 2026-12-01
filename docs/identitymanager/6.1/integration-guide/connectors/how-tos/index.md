@@ -1,6 +1,6 @@
 ---
 title: "How-Tos"
-description: "How-Tos"
+description: "Follow step-by-step Usercube guides to set up connectors, including PowerShell, Robot Framework, SCIM, and SharePoint connectors."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Create a Working Directory"
-description: "Create a Working Directory"
+description: "Create the Usercube working directory on the Server workstation, extract the Runtime archive, and add a Temp folder for synchronization files and job logs."
 sidebar_position: 10
 ---
 

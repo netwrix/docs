@@ -1,6 +1,6 @@
 ---
 title: "Create the Entity Type"
-description: "Create the Entity Type"
+description: "Create an entity type in Usercube by setting its identifier, name, and icon, then choosing a source for its properties on the connector page."
 sidebar_position: 10
 ---
 

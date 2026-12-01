@@ -1,6 +1,6 @@
 ---
 title: "PowerShellProv"
-description: "PowerShellProv"
+description: "Review the Usercube package that fulfills an external system with a custom PowerShell script, including its identifier and fulfill DLL."
 sidebar_position: 270
 ---
 

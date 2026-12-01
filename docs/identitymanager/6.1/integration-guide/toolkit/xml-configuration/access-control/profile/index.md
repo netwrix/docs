@@ -1,6 +1,6 @@
 ---
 title: "Profile"
-description: "Profile"
+description: "Define a user profile linked to permissions in Usercube, and learn its properties, such as Identifier, DisplayName_L1, and IsComponent."
 sidebar_position: 60
 ---
 

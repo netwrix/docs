@@ -1,6 +1,6 @@
 ---
 title: "Identity Repository"
-description: "Identity Repository"
+description: "Learn how to build the identity repository in Usercube from an Excel file, workflows, or HR files, and which data is useful."
 sidebar_position: 10
 ---
 

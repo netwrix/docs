@@ -1,6 +1,6 @@
 ---
 title: "Provision Salesforce Users' Profiles via SCIM"
-description: "Provision Salesforce Users' Profiles via SCIM"
+description: "Configure the SCIM connector in Usercube to provision a user's profile in Salesforce by adding a type property to the Entitlements entity type."
 sidebar_position: 140
 ---
 

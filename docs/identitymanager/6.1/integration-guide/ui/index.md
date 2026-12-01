@@ -1,6 +1,6 @@
 ---
 title: "User Interface"
-description: "User Interface"
+description: "See how to customize Usercube's User Interface, and learn how the User Interface in Usercube can be customized."
 sidebar_position: 160
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Identity Lifecycle: Joiners, Movers and Leavers"
-description: "Identity Lifecycle: Joiners, Movers and Leavers"
+description: "Learn how Usercube runs the Joiners, Movers and Leavers (JML) process through workflows or synchronization to the HR system."
 sidebar_position: 20
 ---
 

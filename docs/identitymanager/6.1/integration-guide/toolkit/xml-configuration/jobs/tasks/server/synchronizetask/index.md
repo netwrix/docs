@@ -1,6 +1,6 @@
 ---
 title: "SynchronizeTask"
-description: "SynchronizeTask"
+description: "Configure the SynchronizeTask in Identity Manager to retrieve files from prepare-synchronization and insert the data into the Usercube database."
 sidebar_position: 220
 ---
 

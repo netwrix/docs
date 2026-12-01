@@ -1,6 +1,6 @@
 ---
 title: "ServiceNowTicket"
-description: "ServiceNowTicket"
+description: "Use the Usercube connector to open ServiceNow incident and request tickets for manual provisioning, and review its prerequisites."
 sidebar_position: 270
 ---
 

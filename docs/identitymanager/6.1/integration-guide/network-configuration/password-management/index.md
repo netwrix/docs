@@ -1,6 +1,6 @@
 ---
 title: "Password Management"
-description: "Password Management"
+description: "Learn how Usercube password management handles password initialization, change, reset, and account unlocking for each managed system."
 sidebar_position: 50
 ---
 

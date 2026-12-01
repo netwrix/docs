@@ -1,6 +1,6 @@
 ---
 title: "Report"
-description: "Report"
+description: "Identity Manager Report API reference for the ReportQuery endpoints to list, get, create, update, and delete single roles, with query parameters and responses."
 sidebar_position: 90
 ---
 

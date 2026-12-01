@@ -1,6 +1,6 @@
 ---
 title: "Define Scalar Properties"
-description: "Define Scalar Properties"
+description: "Map source columns to an entity type's scalar properties in Usercube, set formats, and configure advanced settings such as History Precision."
 sidebar_position: 20
 ---
 

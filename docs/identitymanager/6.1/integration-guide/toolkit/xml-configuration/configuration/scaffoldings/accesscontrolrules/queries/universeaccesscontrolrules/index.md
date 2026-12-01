@@ -1,6 +1,6 @@
 ---
 title: "UniverseAccessControlRules"
-description: "UniverseAccessControlRules"
+description: "Generate an access control rule in Identity Manager that gives a profile permission to access the query page and run queries."
 sidebar_position: 40
 ---
 

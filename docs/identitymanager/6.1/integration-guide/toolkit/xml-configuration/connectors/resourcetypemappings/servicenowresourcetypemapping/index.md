@@ -1,6 +1,6 @@
 ---
 title: "ServiceNowResourceTypeMapping"
-description: "ServiceNowResourceTypeMapping"
+description: "Learn how to map Usercube resource type properties to ServiceNow properties for provisioning, including ticket category, impact, and urgency."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How-Tos"
-description: "How-Tos"
+description: "Follow step-by-step guides to restrict assignment, infer single roles with a composite role, and configure indirect permissions in Usercube."
 sidebar_position: 60
 ---
 

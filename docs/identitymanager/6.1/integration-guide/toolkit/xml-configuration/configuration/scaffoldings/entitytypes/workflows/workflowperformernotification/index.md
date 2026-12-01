@@ -1,6 +1,6 @@
 ---
 title: "WorkflowPerformerNotification"
-description: "WorkflowPerformerNotification"
+description: "See a Usercube example, the optional Workflow property for the workflow involved in the scaffolding, and the XML configuration it generates."
 sidebar_position: 100
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Review Provisioning"
-description: "Review Provisioning"
+description: "Approve or decline provisioning orders in Usercube before they are generated, including addition, association, update, and deletion orders."
 sidebar_position: 10
 ---
 

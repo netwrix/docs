@@ -1,6 +1,6 @@
 ---
 title: "Use Case Stories"
-description: "Use Case Stories"
+description: "Follow a use case story showing how Usercube handles identity management, entitlement management, and governance for a new employee, from workflow to roles."
 sidebar_position: 40
 ---
 

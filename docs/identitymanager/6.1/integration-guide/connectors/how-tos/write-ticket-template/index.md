@@ -1,6 +1,6 @@
 ---
 title: "Write a Template for a Ticket Connector"
-description: "Write a Template for a Ticket Connector"
+description: "Write a Usercube Ticket connector template that completes the ticket title and description from provisioning order data and literal strings."
 sidebar_position: 60
 ---
 

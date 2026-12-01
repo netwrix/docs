@@ -1,6 +1,6 @@
 ---
 title: "Manual Ticket and CUD Resources"
-description: "Manual Ticket and CUD Resources"
+description: "Learn how this Usercube package opens manual provisioning tickets, creates virtual resources, and which rights to add when configuring it in XML."
 sidebar_position: 180
 ---
 

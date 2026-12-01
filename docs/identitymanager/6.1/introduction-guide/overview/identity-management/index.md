@@ -1,6 +1,6 @@
 ---
 title: "Identity Management"
-description: "Identity Management"
+description: "Learn how Usercube builds a central repository of identities, models them with entities and resources, and updates them through connectors and workflows."
 sidebar_position: 10
 ---
 

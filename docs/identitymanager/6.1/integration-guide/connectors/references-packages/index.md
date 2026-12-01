@@ -1,6 +1,6 @@
 ---
 title: "References: Packages"
-description: "References: Packages"
+description: "Find Identity Manager connector packages for Active Directory, Microsoft Entra ID, SAP, and ServiceNow, and copy the package dll to the Runtime folder."
 sidebar_position: 40
 ---
 

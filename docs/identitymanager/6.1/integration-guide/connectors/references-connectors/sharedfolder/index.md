@@ -1,6 +1,6 @@
 ---
 title: "SharedFolders"
-description: "SharedFolders"
+description: "Set up the Usercube connector that exports users and permissions from Windows shared folders to CSV files, with settings and output details."
 sidebar_position: 290
 ---
 

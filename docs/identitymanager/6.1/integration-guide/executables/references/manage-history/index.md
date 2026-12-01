@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Manage-History"
-description: "Usercube-Manage-History"
+description: "Use the Identity Manager Manage-History tool to purge old history, optimize versions, and clean duplicates, reducing database size and improving performance."
 sidebar_position: 260
 ---
 
