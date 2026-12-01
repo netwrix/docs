@@ -19,8 +19,8 @@ Clean up involves some or all of the following steps:
 
 ## Clean Up Tools
 
-Strongpoint has a series of built in Clean Up Tools that help Administrators clean up their
-account in an organized, efficient way. There are many types of clean up, but they generally
+Strongpoint has a series of built in Clean Up Tools to enable Administrators to clean up their
+account in an organized and efficient manner. There are many types of clean up, but they generally
 follow the same steps:
 
 1. Select the approach
@@ -43,7 +43,7 @@ Strongpoint can help you clean up:
 - Unused Scripts
 - Unused Reports
 
-Customizations that don't follow best practices:
+Customizations that do not follow best practices:
 
 - Customizations with No Related Process
 - Customizations with No Description
@@ -60,17 +60,17 @@ selecting **Create New View**. Use the filters to generate your list.
 :::note
 Before moving on to other clean up activities, it is often a good idea to delete unused
 customizations that are highly likely safe to delete, such as fields that have not been used in
-years or that aren't used by any other customization.
+years or that are not used by any other customization.
 :::
 
 ### Analyze and Organize the Results
 
-After you have selected the customizations that you want to clean up and have created a New View, you
+Once you have selected the customizations that you want to clean up and have created a New View, you
 can analyze the results. The results can then be sorted and filtered and are required to group and
 manage the output for subsequent steps. You may chose to clean up based on Salesforce type and
 record type (among other options).
 
-Every Customization record has a Clean-Up Status field that tracks the status of the
+Every Customization record has a Clean-Up Status field that enables us to track the status of the
 clean-up process for that object.
 
 The statuses are:
@@ -89,5 +89,6 @@ The statuses are:
 
 ### Run the Scanner
 
-After you update the customization records, scan the account to update the documentation for the
-customization changes. You can re-scan just the specific record type that was changed.
+At the end of the process of updating the customization record(s), the account should be scanned to
+update the documentation for the customization changes. It can be re-scanned for just the specific
+record type that was changed.

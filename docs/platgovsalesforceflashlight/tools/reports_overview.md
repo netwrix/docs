@@ -1,6 +1,6 @@
 ---
 title: "Accessing Reports"
-description: "Find predefined reports and log files in Flashlight's Reports / List Views tab, including Customizations and Clean Up reports, and save your own custom reports."
+description: "Find predefined reports and log files in the Flashlight Reports / List Views tab, including Customizations and Clean Up reports, and save your own reports."
 sidebar_position: 80
 ---
 
@@ -14,14 +14,14 @@ You can define and save your own reports.
 - Customization objects have additional data to enable searching with complex queries. For example,
   search for _all objects with script dependencies that have not been used for six months_, _or all
   objects used by workflows_.
-- You can filter test scripts from regular scripts. You can query test scripts to review test
-  coverage and determine if they are being used.
+- You can filter test scripts from regular scripts. Test scripts can be queried to review test
+  coverage and determine if they being used.
 
 ## Customizations
 
 These reports are available from **Flashlight** > **Reports / List Views** > **Customizations**.
 
-- **All Customizations**: Use Salesforce functionality to filter searches quickly for specific customizations.
+- **All Customizations**: This enables you to use Salesforce functionality to filter searches quickly for specific customizations.
 - **Customization Impact**: This report shows your customizations and how they impact other objects.
 - **Permissions by Object**: This report displays **Permissions** grouped by **Object**.
 - **Object Permissions by Profile**: This report displays **Object Permissions** grouped by **Profile**.

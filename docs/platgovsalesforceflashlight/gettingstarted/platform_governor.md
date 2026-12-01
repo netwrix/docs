@@ -9,8 +9,8 @@ sidebar_position: 50
 This is a live status update of the Strongpoint Usage of SFDC Governor Limit. Access it from
 **Support** > **Platform Governor Status**
 
-When Strongpoint reaches the threshold, it reschedules executions for the next day so the
-organization limit isn't reached.
+When Strongpoint reaches the threshold, executions are reschedule for the next day so the
+organization limit is not reached.
 
 ![governor_800x271](/images/platgovsalesforceflashlight/getting_started/governor_800x271.webp)
 

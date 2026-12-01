@@ -6,7 +6,7 @@ sidebar_position: 40
 
 # Using Flashlight Overview
 
-The Flashlight **Home** page has links to **Key Tools**.
+There are links to access **Key Tools** on the Flashlight **Home** page.
 
 The Flashlight **Tools** tab accesses:
 

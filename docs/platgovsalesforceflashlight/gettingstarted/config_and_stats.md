@@ -30,8 +30,8 @@ scanner or to **Stop** a running Scanner.
 
 This section displays the current status of the documentation Strongpoint has created for your
 account. The statistics included the total number of customization, and the various **joins**
-Strongpoint has created to track the relationships between customizations. **Joins** contain
-relationship information that helps you determine if it is safe to delete or change something,
+Strongpoint has created to track the relationships between customizations. **Joins** represent
+critical relationship information to help you determine if it is safe to delete or change something,
 and how it affects other items.
 
 ![Configuration and Stats - Documentation Stats](/images/platgovsalesforceflashlight/getting_started/config_doc_stats_800x325.webp)

@@ -35,7 +35,7 @@ Use these processes to Clean up Individual Customization or Clean Up Multiple Cu
 ## Clean Up Multiple Customizations
 
 1. Go to the **Customizations** tab.
-2. Create a new list view for clean up by clicking **Create New View**.
+2. Create a new list view for clean up by clicking on **Create New View**.
 3. Enter a **View Name** and a **View Unique Name**.
 4. Specify the filter criteria:
 
@@ -57,7 +57,7 @@ Restrict Visibility. You can choose to have the list view:
 - Visible to certain groups of users.
 
 7. Click **Save**.
-8. After you create your list view, you can multi-select customizations for clean up by
+8. Once your list view has been created, you can multi-select customizations for clean up by
    checking the box beside Action.
 
    <!-- ![multi_select_cleanup_800x382](/img/product_docs/platgovsalesforceflashlight/clean_up/multi_select_cleanup_800x382.webp) -->

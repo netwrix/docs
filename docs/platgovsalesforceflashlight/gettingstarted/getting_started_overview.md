@@ -6,15 +6,15 @@ sidebar_position: 30
 
 # Getting Started Overview
 
-To start using Flashlight by Strongpoint for Salesforce:
+It is easy to be up and running with Flashlight by Strongpoint for Salesforce.
 
 1. [Install Flashlight by Strongpoint](/docs/platgovsalesforceflashlight/gettingstarted/installing_flashlight.md)
 2. Run the [Getting Started Wizard](/docs/platgovsalesforceflashlight/gettingstarted/using_getting_started_wizard.md) to begin your first scan and
-   document your customizations. After the scan starts, wait for the email notification that the scan is finished.
+   document your customizations. Once started, wait for the email notification the scan is finished.
 
 ## Getting to Know Flashlight
 
-These topics describe what Flashlight documents in your org:
+There are a variety of informational topics to help you see what Flashlight documents in your org:
 
 - [Using the Dashboard](/docs/platgovsalesforceflashlight/gettingstarted/dashboard.md) describes the items on the Flashlight Home page.
 - [Configuration and Status](/docs/platgovsalesforceflashlight/gettingstarted/config_and_stats.md) and the

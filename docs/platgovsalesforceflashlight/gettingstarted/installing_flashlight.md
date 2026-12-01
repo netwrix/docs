@@ -21,7 +21,7 @@ Strongpoint:
    ![Install Flashlight by Strongpoint](/images/platgovsalesforceflashlight/getting_started/install_flashlight1_800x399.webp)
 
 :::note
-Strongpoint installs in the background. You receive an email notification when the
+Strongpoint installs in the background. An email notification is sent to you when the
 installation is complete.
 :::
 

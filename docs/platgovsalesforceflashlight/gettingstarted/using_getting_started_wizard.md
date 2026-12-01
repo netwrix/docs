@@ -15,7 +15,7 @@ To use the Getting Started Wizard:
 
    <!-- ![Launch the Flashlight app](/img/product_docs/platgovsalesforceflashlight/getting_started/install_flashlight2.webp) -->
 
-2. Click the **Flashlight** tab to open the Flashlight homepage.
+2. Click on the **Flashlight** tab to open the Flashlight homepage.
 3. Open **Support** > **Getting Started Wizard**
 
    <!-- ![getting_started_wizard](/img/product_docs/platgovsalesforceflashlight/getting_started/getting_started_wizard.webp) -->

@@ -38,7 +38,7 @@ The results list all customizations of Record type **Objects & Fields**, startin
 
 ## Open Clean Up Status
 
-Use this report to find customizations that have been identified and noted for clean up.
+This report enables you to find customizations that have been identified and noted for clean up.
 
 ## Clean Up Waiting for Info
 
@@ -67,18 +67,18 @@ Ownership of customizations is important for clean up and accountability in the 
 The results list customizations with owners who are either:
 
 - Not active in Salesforce
-- Don't have access to Strongpoint
+- Do not have access to Strongpoint
 
 ## Custom Fields without Help Text
 
-Help and Descriptions help users use the system more efficiently. The results list
+Help and Descriptions enable users to more efficiently use the system. The results list
 customizations missing help.
 
 To fix, open the customization, click **Update Description and Help Text**.
 
 ## Custom Fields without Description
 
-Help and Descriptions help users use the system more efficiently. The results list
+Help and Descriptions enable users to more efficiently use the system. The results list
 customizations missing descriptions.
 
 To fix, open the customization, click **Update Description and Help Text**.
