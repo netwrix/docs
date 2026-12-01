@@ -6,7 +6,7 @@ sidebar_position: 20
 
 # Live Tracking
 
-Live Tracking captures all changes in real time. You can enable it when configuring a tracking
+Live Tracking captures all changes in real time. You can enable it when configuring a tracking This sentence is a test edit.
 policy. See the
 [Policy Templates: FIM File Integrity](/docs/changetracker/admin/settingstab/policytemplates/fimfiles.md) topic for additional
 information.
