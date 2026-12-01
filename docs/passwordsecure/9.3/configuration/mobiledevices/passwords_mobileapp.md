@@ -1,6 +1,6 @@
 ---
 title: "Password Management"
-description: "Password Management"
+description: "Learn how to create, edit, and tag global and personal passwords in the Password Secure Mobile App, including the user rights each password type requires."
 sidebar_position: 50
 ---
 

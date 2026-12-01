@@ -1,6 +1,6 @@
 ---
 title: "License settings"
-description: "License settings"
+description: "Activate Netwrix Password Secure licenses through the license server with a customer name and password, or with a license file."
 sidebar_position: 30
 ---
 

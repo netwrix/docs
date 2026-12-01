@@ -1,6 +1,6 @@
 ---
 title: "Seal templates"
-description: "Seal templates"
+description: "Save seals as templates in Password Secure, then edit or create them and reuse them on data records. Requires the Can manage seal templates right."
 sidebar_position: 50
 ---
 

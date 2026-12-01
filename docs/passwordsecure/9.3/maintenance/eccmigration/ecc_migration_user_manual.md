@@ -1,6 +1,6 @@
 ---
 title: "User Manual"
-description: "User Manual"
+description: "Synchronize the Offline Add-on and Mobile app before the Password Secure migration, then log in as an E2EE user to finish the migration."
 sidebar_position: 20
 ---
 

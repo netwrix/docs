@@ -1,6 +1,6 @@
 ---
 title: "Logbook entries under Password Reset"
-description: "Logbook entries under Password Reset"
+description: "Look up every logbook entry Password Secure writes for Password Reset, including login data checks, script execution, rollback errors, and blocked resets."
 sidebar_position: 70
 ---
 

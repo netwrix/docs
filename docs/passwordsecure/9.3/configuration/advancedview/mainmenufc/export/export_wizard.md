@@ -1,6 +1,6 @@
 ---
 title: "Export wizard"
-description: "Export wizard"
+description: "Export passwords from Password Secure to an unprotected .csv file with the export wizard, started from the main menu or the ribbon."
 sidebar_position: 20
 ---
 
