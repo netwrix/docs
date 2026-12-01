@@ -13,11 +13,11 @@ On the **Entities** page, you create and configure entities within your organiza
 
 ![](/images/pingcastleenterprise/4.1/user/image46.webp)
 
-Use entities to match your Active Directory configuration to your company's structure.
+Represent your organization's Active Directory structure with entities.
 
-PingCastle Enterprise creates a "Default" entity that holds auto-created domains. Add entities and set parent relationships to build a hierarchy.
+A "Default" entity holds auto-created domains. Add more entities and set parent relationships to build a hierarchy.
 
-Entities also restrict administrators to their defined perimeters.
+Entities restrict administrators to their defined perimeters.
 
 **Add new entity**
 

@@ -18,7 +18,7 @@ The downloadable file is named `PingCastle-Enterprise-Installer-<version>.exe` o
 1. Extracts the embedded MSI to `%ProgramData%\PingCastle\Installer\<version>\`.
 2. Runs `msiexec.exe /i` against the extracted MSI, forwarding every command-line argument you passed to the wrapper unchanged.
 
-The wrapper forwards its arguments verbatim to `msiexec`, so every switch and property you pass reaches the MSI installer unchanged. Quote any property value that contains spaces exactly as you would for `msiexec` directly.
+The wrapper forwards arguments verbatim: every switch and property you pass reaches the MSI installer as-is. Quote property values that contain spaces.
 
 ## Prerequisites
 
