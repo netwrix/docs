@@ -1,6 +1,6 @@
 ---
 title: "Target Environments"
-description: "See which target environments Netwrix Privilege Secure supports, from Active Directory to Linux, and the service account permissions required."
+description: "See which target environments Netwrix Privilege Secure supports, including Active Directory, Windows, and Linux, and the service account permissions required."
 sidebar_position: 40
 ---
 
