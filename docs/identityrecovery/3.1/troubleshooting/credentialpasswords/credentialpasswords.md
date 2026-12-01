@@ -1,6 +1,6 @@
 ---
 title: "Update Account Passwords"
-description: "Learn when account passwords need updating in Identity Recovery and how to change the SQL Server and Recovery service account passwords after a reset."
+description: "Learn how to update the SQL Server, Recovery, and Domain Controller Backup service account passwords in Identity Recovery when security policies require resets."
 sidebar_position: 10
 ---
 

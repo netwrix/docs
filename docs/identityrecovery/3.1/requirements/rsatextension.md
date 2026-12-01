@@ -1,6 +1,6 @@
 ---
 title: "RSAT Extension Requirements"
-description: "Learn the prerequisite for running the RSAT Extension in Identity Recovery: install Remote Server Administration Tools (RSAT) first."
+description: "Learn the prerequisite for running the RSAT Extension in Identity Recovery: Remote Server Administration Tools (RSAT) must be installed first."
 sidebar_position: 30
 ---
 
