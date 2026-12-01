@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Threats"
-description: "Active Directory Threats"
+description: "Learn which Active Directory threats Threat Manager monitors, including Kerberoasting, DCSync, Golden Ticket, Password Spraying, and Zerologon Exploitation."
 sidebar_position: 10
 ---
 

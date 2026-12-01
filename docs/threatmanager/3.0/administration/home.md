@@ -1,6 +1,6 @@
 ---
 title: "Home Page"
-description: "Home Page"
+description: "Use the Threat Manager Home page to review threats from the past 24 hours, including activity graphs, Threats by Severity, Notable Users, and Watchlist."
 sidebar_position: 10
 ---
 
