@@ -1,6 +1,6 @@
 ---
 title: "Evaluate Password Policy Enforcer"
-description: "Evaluate Password Policy Enforcer"
+description: "Follow this guide to quickly install, configure, and test an evaluation version of Netwrix Password Policy Enforcer, an advanced password filter for Windows."
 sidebar_position: 50
 ---
 
