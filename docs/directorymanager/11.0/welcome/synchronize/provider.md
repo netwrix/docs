@@ -1,6 +1,6 @@
 ---
 title: "Synchronize Providers"
-description: "Find which identity stores and data sources Directory Manager Synchronize supports as source and destination providers in jobs, from Active Directory to Oracle."
+description: "Find which identity stores and data sources Directory Manager Synchronize supports as source and destination providers in jobs, including Active Directory and Oracle."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Schedules"
-description: "Learn how GroupID schedules automate jobs for an identity store, from group life cycle and history retention to reports and Synchronize jobs."
+description: "Learn how GroupID schedules automate jobs for an identity store, including group life cycle, history retention, reports, and Synchronize jobs."
 sidebar_position: 60
 ---
 
