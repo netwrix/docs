@@ -1,6 +1,6 @@
 ---
 title: "Configuring Subsite and List Processing"
-description: "Configuring subsite and list processing"
+description: "Include or exclude subsites and lists from crawling in Data Classification, and edit Content Fields and Special Field mapping for each."
 sidebar_position: 30
 ---
 

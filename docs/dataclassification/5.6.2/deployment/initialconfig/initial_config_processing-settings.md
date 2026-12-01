@@ -1,6 +1,6 @@
 ---
 title: "Processing Settings"
-description: "Processing Settings"
+description: "Set Data Classification text extraction and classification options, including OCR on image files, default clues, boosted scoring, and regex case sensitivity."
 sidebar_position: 20
 ---
 

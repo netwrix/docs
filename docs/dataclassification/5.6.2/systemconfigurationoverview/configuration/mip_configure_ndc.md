@@ -1,6 +1,6 @@
 ---
 title: "MIP Labels Configuration"
-description: "MIP Labels Configuration"
+description: "Enable MIP labels as a Workflow action in Netwrix Data Classification for Files and Folders by completing the MIP Configuration wizard in the web console."
 sidebar_position: 70
 ---
 

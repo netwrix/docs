@@ -1,6 +1,6 @@
 ---
 title: "Box"
-description: "Box"
+description: "Exclude Box files and folders from crawling with wildcard patterns, and configure tagging to write classification attributes in Netwrix Data Classification."
 sidebar_position: 10
 ---
 

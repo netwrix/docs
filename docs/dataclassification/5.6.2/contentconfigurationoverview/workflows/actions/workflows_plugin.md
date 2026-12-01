@@ -1,6 +1,6 @@
 ---
 title: "Plugins for Additional Actions"
-description: "Plugins for Additional Actions"
+description: "Set up additional workflow actions in Data Classification using sample or custom plugins, including FTP Migration, Http Save Files, Twitter, and SQL Lookup."
 sidebar_position: 20
 ---
 

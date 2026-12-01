@@ -1,6 +1,6 @@
 ---
 title: "Labels"
-description: "Labels"
+description: "Learn how to configure SharePoint alternate term labels and assign Office 365 Classification labels to Term Set structures in Taxonomy Manager."
 sidebar_position: 20
 ---
 
