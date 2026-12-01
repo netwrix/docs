@@ -1,8 +1,7 @@
 ---
+title: "Autofill Add-on"
 description: "Learn how the Netwrix Password Secure Autofill Add-on enters login data in Windows applications and websites without revealing the password to users."
-Title: "Autofill Add-on"
-Description: "Autofill Add-on"
-Sidebar_position: 60
+sidebar_position: 60
 ---
 
 # Autofill Add-on

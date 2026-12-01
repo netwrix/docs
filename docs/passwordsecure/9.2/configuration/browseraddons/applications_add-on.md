@@ -1,8 +1,7 @@
 ---
+title: "Applications"
 description: "Learn how Password Secure applications map record fields to website login fields, and how to create an application when data entry without one doesn't work."
-Title: "Applications"
-Description: "Applications"
-Sidebar_position: 10
+sidebar_position: 10
 ---
 
 # Applications
