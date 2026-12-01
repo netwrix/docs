@@ -1,6 +1,6 @@
 ---
 title: "Main components"
-description: "Learn how Netwrix Endpoint Protector's server and client components, databases, and TLS and PQC encryption work together to enforce DLP policies."
+description: "Learn how Netwrix Endpoint Protector server and client components, MySQL, CrateDB, and TLS encryption work together to deliver Device Control and DLP."
 sidebar_position: 10
 ---
 

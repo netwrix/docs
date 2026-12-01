@@ -1,13 +1,13 @@
 ---
 title: "Custom Classes"
-description: "Create Custom Classes in Endpoint Protector to group devices by VID, PID, or serial number, and set access rights using five ways to add devices."
+description: "Create Custom Classes in Endpoint Protector to group devices by Vendor ID, Product ID, or Serial Number, set device rights, and learn rights priorities."
 sidebar_position: 50
 ---
 
 # Custom Classes
 
 This section provides you with the option to create new classes of devices for easier management. It
-is useful, especially for devices belonging to the same vendor and/or being the same
+is a powerful feature, especially for devices belonging to the same vendor and/or being the same
 product (same VID and/or PID).
 
 A new Custom Class can be created by clicking on the Create. An existing policy can be edited by

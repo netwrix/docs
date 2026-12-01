@@ -1,6 +1,6 @@
 ---
 title: "Jamf"
-description: "Learn how to use Jamf to deploy the Netwrix Endpoint Protector Client on multiple Macs running macOS 11.0 (Big Sur) or later."
+description: "Learn how to use Jamf to deploy Netwrix Endpoint Protector on multiple endpoints, including Macs using 11.0 operating systems or later."
 sidebar_position: 40
 ---
 

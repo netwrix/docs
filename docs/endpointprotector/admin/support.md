@@ -1,6 +1,6 @@
 ---
 title: "Support"
-description: "Find Endpoint Protector support options: the Netwrix Community Portal, the AI-powered Navigator for questions, and ticket submission to technical support."
+description: "Find Endpoint Protector support options: the Netwrix support website, Community Portal, Endpoint Protector Navigator AI assistant, and customer portal tickets."
 sidebar_position: 180
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Active Directory"
-description: "Learn how to deploy the Netwrix Endpoint Protector Client with Active Directory using 32-bit and 64-bit MSI installers, Group Policy objects, and WMI filters."
+description: "Learn how to deploy the Netwrix Endpoint Protector Client with Active Directory using 32-bit and 64-bit MSI installers and Group Policy objects."
 sidebar_position: 30
 ---
 

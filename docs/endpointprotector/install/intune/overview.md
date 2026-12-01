@@ -11,7 +11,7 @@ using the MSI application in Microsoft Intune. Microsoft Intune is a cloud-based
 mobile device management (MDM) and mobile application management (MAM).
 
 :::note
-This document is an optional reference for Microsoft Intune (known as
+This document serves as an optional reference for Microsoft Intune (known as
 Microsoft Endpoint Manager). Microsoft Intune changes frequently, so this document may not align with the current version
 of the product. refer to the official resources for the most up-to-date information.
 

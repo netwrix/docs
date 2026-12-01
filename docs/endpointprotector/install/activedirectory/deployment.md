@@ -1,6 +1,6 @@
 ---
 title: "Creating the Deployment GPO"
-description: "Learn how to create the Endpoint Protector 32-bit and 64-bit deployment GPOs in Group Policy Management and add the MSI package through Software Installation."
+description: "Learn how to create the Endpoint Protector 32 bit and 64-bit deployment GPOs in Group Policy Management using Software Installation and a shared msi file."
 sidebar_position: 20
 ---
 

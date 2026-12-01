@@ -1,6 +1,6 @@
 ---
 title: "File Shadow Repository"
-description: "Set up File Shadow Repositories in Endpoint Protector to send file copies to FTP, Samba, AWS S3 Bucket, or Azure Blob storage by department."
+description: "Set up File Shadow Repositories in Endpoint Protector to send file shadows to FTP, Samba, S3 Bucket, or Azure Blob storage by department."
 sidebar_position: 20
 ---
 
