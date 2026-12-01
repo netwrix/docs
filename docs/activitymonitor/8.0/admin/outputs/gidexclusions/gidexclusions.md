@@ -1,6 +1,6 @@
 ---
 title: "GID Exclusions Tab"
-description: "Change which groups are excluded from monitoring for a Linux host output by adding, editing, or removing GIDs in Activity Monitor."
+description: "Change which groups Activity Monitor excludes from monitoring for a Linux host output by adding, editing, or removing GIDs."
 sidebar_position: 30
 ---
 
