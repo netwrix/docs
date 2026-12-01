@@ -1,6 +1,6 @@
 ---
 title: "Member Of Report for Entra ID User"
-description: "Member Of Report for Entra ID User"
+description: "See every group an Entra ID user belongs to in Access Information Center, with direct or nested membership, group scope, and Membership Paths details."
 sidebar_position: 90
 ---
 

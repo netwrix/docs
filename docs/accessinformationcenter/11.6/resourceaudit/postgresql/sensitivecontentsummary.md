@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "Sensitive Content Summary Report"
+description: "See how the Access Information Center Sensitive Content Summary report counts PostgreSQL databases with criteria matches, and review the Details table for each."
 sidebar_position: 20
 ---
 

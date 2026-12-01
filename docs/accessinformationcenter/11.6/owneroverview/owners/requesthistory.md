@@ -1,6 +1,6 @@
 ---
 title: "Access Request History"
-description: "Access Request History"
+description: "View the request history for your resources, including requester, access level, decision, and reviewer, in Access Information Center."
 sidebar_position: 40
 ---
 

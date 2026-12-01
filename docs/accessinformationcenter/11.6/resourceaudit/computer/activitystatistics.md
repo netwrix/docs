@@ -1,6 +1,6 @@
 ---
 title: "Activity Statistics Report"
-description: "Activity Statistics Report"
+description: "Review Access Information Center activity statistics for an audited computer, including reads, writes, manages, and deletes, plus a Traffic Trend line graph."
 sidebar_position: 30
 ---
 

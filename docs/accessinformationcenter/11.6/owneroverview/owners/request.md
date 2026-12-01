@@ -1,6 +1,6 @@
 ---
 title: "User Access Request Email"
-description: "User Access Request Email"
+description: "Learn what a user access request email contains and how to accept or decline the request with the Yes and No buttons in Access Information Center."
 sidebar_position: 10
 ---
 

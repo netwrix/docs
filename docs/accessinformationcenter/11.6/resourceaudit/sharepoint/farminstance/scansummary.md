@@ -1,6 +1,6 @@
 ---
 title: "Scan Summary Report"
-description: "Scan Summary Report"
+description: "See a summary of all site collections on a selected farm or online instance in Access Information Center, with URL, resource count, and exception count."
 sidebar_position: 50
 ---
 

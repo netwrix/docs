@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "Permissions Report"
+description: "Use the Access Information Center Permissions report for a computer object to see every resource where it has direct or inherited permissions."
 sidebar_position: 80
 ---
 

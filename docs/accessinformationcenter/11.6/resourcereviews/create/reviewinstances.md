@@ -1,6 +1,6 @@
 ---
 title: "Review Instances"
-description: "Review Instances"
+description: "Run a completed review again in Access Information Center and view previous instances on the Review Details page."
 sidebar_position: 10
 ---
 

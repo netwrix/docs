@@ -1,6 +1,6 @@
 ---
 title: "MySQL Reports Quick Reference Guide"
-description: "MySQL Reports Quick Reference Guide"
+description: "Find which MySQL reports are available in the Access Information Center Resources pane at the node, instance, Databases, and database and table levels."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Activity Details Report"
-description: "Activity Details Report"
+description: "Review every activity event logged by an audited computer in Access Information Center, including operation, access, path, process name, and permission changes."
 sidebar_position: 20
 ---
 

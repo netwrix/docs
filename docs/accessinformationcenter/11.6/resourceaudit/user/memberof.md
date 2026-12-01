@@ -1,6 +1,6 @@
 ---
 title: "Member Of Report"
-description: "Member Of Report"
+description: "See which groups a user belongs to in Access Information Center, with direct or nested membership, group scope, and the Membership Paths table."
 sidebar_position: 80
 ---
 

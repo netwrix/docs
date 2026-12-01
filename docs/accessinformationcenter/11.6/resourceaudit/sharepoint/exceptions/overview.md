@@ -1,6 +1,6 @@
 ---
 title: "Exceptions Node Report"
-description: "Exceptions Node Report"
+description: "See which disabled users, open resources, stale users, and unresolved SIDs were identified as exceptions on a farm in Access Information Center."
 sidebar_position: 100
 ---
 
