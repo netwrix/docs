@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Tab"
-description: "SharePoint Tab"
+description: "Edit SharePoint host settings in Activity Monitor: enable auditing on site collections, scope monitoring to specific sites, and set the polling interval."
 sidebar_position: 140
 ---
 

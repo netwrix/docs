@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Activity Auditing Configuration"
-description: "Microsoft Entra ID Activity Auditing Configuration"
+description: "Register Activity Monitor as a Microsoft Entra ID web application, grant Graph permissions, and collect the Tenant ID, Client ID, and Client Secret."
 sidebar_position: 30
 ---
 

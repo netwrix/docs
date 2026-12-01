@@ -1,6 +1,6 @@
 ---
 title: "Agent Information"
-description: "Agent Information"
+description: "Learn where to deploy Activity Monitor agents, which event sources each deployment mode supports, and what you need to deploy them from the Console or manually."
 sidebar_position: 20
 ---
 

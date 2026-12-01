@@ -1,6 +1,6 @@
 ---
 title: "File Activity Monitor App for Splunk"
-description: "File Activity Monitor App for Splunk"
+description: "Install the Netwrix File Activity Monitor App for Splunk and set up a UDP data input so Activity Monitor or Threat Prevention can send file activity events."
 sidebar_position: 20
 ---
 
