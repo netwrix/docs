@@ -1,6 +1,6 @@
 ---
 title: "LDAP"
-description: "Learn how Threat Prevention for LDAP monitors Active Directory LDAP queries and bind events in real time without native logging, and view the event types."
+description: "Learn how Threat Prevention for LDAP monitors Active Directory LDAP queries in real time and which LDAP event types, including Bind, are available."
 sidebar_position: 50
 ---
 

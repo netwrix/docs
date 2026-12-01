@@ -1,6 +1,6 @@
 ---
 title: "Agent Service Fails to Start Due to Service Timeout"
-description: "Fix a Threat Prevention Agent service that fails to start from a timeout by raising the ServicesPipeTimeout registry value above the 30-second default."
+description: "Fix a Threat Prevention Agent service that fails to start due to a timeout by setting the NT Service timeout higher than the default 30 seconds."
 sidebar_position: 70
 ---
 

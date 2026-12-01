@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Threat Prevention v8.1 Documentation"
-description: "Learn how Netwrix Threat Prevention monitors and blocks risky activity in Active Directory, Exchange, and file systems, and sends alerts to SIEM tools."
+description: "Learn how Netwrix Threat Prevention monitors and blocks risky changes in Active Directory, Exchange, and file systems, with real-time alerts and audit trails."
 sidebar_position: 1
 ---
 

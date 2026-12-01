@@ -1,6 +1,6 @@
 ---
 title: "Database Maintenance Feature Requirements"
-description: "Find the SQL Server permissions Threat Prevention needs for Database Maintenance, including archive rights and a least privilege option."
+description: "Lists the database permissions, archive permissions, and sample grant script for the Threat Prevention Database Maintenance feature."
 sidebar_position: 10
 ---
 

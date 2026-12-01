@@ -1,6 +1,6 @@
 ---
 title: "Right-Click Menus"
-description: "Look up the right-click commands in the Netwrix Threat Prevention console for policies, templates, folders, tags, and data grid column headers."
+description: "Look up the right-click commands in Threat Prevention for the Policies, Templates, Tags, and Agents nodes, folders, policies, templates, and data grid headers."
 sidebar_position: 10
 ---
 

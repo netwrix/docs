@@ -1,6 +1,6 @@
 ---
 title: "About Dashboard"
-description: "Learn what the About dashboard in the Netwrix Threat Prevention QRadar app shows, including application details and a link to get trial licenses."
+description: "Learn what the About dashboard in Threat Prevention shows, including application information and a link to obtain trial licenses of Netwrix software."
 sidebar_position: 100
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "LDAP Dashboard"
-description: "Review LDAP events in the Netwrix Threat Prevention QRadar dashboard, including top users, top source hosts, and LDAP query details, over a time range."
+description: "See top users, top source hosts, and LDAP query details in the Threat Prevention LDAP dashboard, and search events in a custom time interval."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AD Replication Monitoring"
-description: "Set up Threat Prevention AD Replication Monitoring to capture replication requests from non-domain controllers by excluding known domain controllers in filters."
+description: "Configure Threat Prevention to monitor replication requests from non-domain controllers by excluding known domain controllers in the event filters."
 sidebar_position: 40
 ---
 

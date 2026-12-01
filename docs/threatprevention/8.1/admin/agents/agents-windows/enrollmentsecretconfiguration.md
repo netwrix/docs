@@ -1,6 +1,6 @@
 ---
 title: "Enrollment Secret Configuration Window"
-description: "Generate a one-hour enrollment secret and verify the Enterprise Manager certificate when you manually install the Threat Prevention Agent."
+description: "Generate a Threat Prevention enrollment secret, valid for 1 hour, and copy it into the Agent Setup wizard to manually deploy the Agent."
 sidebar_position: 30
 ---
 

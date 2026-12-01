@@ -1,6 +1,6 @@
 ---
 title: "License Manager Window"
-description: "View your licensed Threat Prevention modules and event types, check license expiration, and set alerts 14 days before an Enterprise license expires."
+description: "See which Threat Prevention modules and event types your license covers, and how to turn on license expiration alerts 14 days before expiry."
 sidebar_position: 30
 ---
 

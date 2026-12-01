@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Review the recommended server requirements for deploying Threat Prevention 8.1 in production, including application, SQL, Agent, and Reporting servers."
+description: "Review the recommended server requirements for a production Threat Prevention install, including the application server, Agents, and SQL Server."
 sidebar_position: 20
 ---
 
