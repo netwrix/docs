@@ -1,6 +1,6 @@
 ---
 title: "SharePoint required permissions for Access Analyzer"
-description: "SharePoint required permissions for Access Analyzer"
+description: "Set the SharePoint farm, web application, and database permissions Enterprise Auditor needs for Access Auditing scans."
 sidebar_position: 10
 ---
 

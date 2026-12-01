@@ -1,6 +1,6 @@
 ---
 title: "TextSearch: Results"
-description: "TextSearch: Results"
+description: "Select the properties Enterprise Auditor gathers, choose size units, and return results only for files with at least one match."
 sidebar_position: 40
 ---
 

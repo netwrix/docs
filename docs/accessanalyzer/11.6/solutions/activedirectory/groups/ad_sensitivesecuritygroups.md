@@ -1,6 +1,6 @@
 ---
 title: "AD_SensitiveSecurityGroups Job"
-description: "AD_SensitiveSecurityGroups Job"
+description: "Access Analyzer job that identifies users with administrative access in Active Directory through Domain Admins and other sensitive groups."
 sidebar_position: 100
 ---
 

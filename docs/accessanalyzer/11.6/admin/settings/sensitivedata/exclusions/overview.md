@@ -1,6 +1,6 @@
 ---
 title: "False Positives Tab"
-description: "False Positives Tab"
+description: "Add, edit, delete, import, and export False Positive exclusion filters in Enterprise Auditor to remove matches from Sensitive Data reports."
 sidebar_position: 20
 ---
 

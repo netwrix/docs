@@ -1,6 +1,6 @@
 ---
 title: "Job Groups"
-description: "Job Groups"
+description: "Learn how to create job groups in Enterprise Auditor, organize sub-job groups and jobs, and use the description page and inherited settings."
 sidebar_position: 10
 ---
 

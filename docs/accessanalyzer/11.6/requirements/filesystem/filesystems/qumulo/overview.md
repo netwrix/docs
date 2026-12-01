@@ -1,6 +1,6 @@
 ---
 title: "Qumulo Target Requirements"
-description: "Qumulo Target Requirements"
+description: "Review the permissions and firewall port requirements for Enterprise Auditor access, sensitive data, and activity auditing scans on Qumulo devices."
 sidebar_position: 100
 ---
 

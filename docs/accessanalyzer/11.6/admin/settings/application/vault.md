@@ -1,6 +1,6 @@
 ---
 title: "Vault"
-description: "Vault"
+description: "Meet the prerequisites to enable the Enterprise Auditor vault, which encrypts stored credentials, and learn how to disable it."
 sidebar_position: 10
 ---
 

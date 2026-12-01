@@ -1,6 +1,6 @@
 ---
 title: "AAD_NestedGroups Job"
-description: "AAD_NestedGroups Job"
+description: "Use the AAD_NestedGroups Job in Access Analyzer to find nested groups in Microsoft Entra ID, see their levels of nesting, and review the Nested Groups report."
 sidebar_position: 60
 ---
 

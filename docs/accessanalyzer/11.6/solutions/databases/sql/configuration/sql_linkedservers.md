@@ -1,6 +1,6 @@
 ---
 title: "SQL_LinkedServers Job"
-description: "SQL_LinkedServers Job"
+description: "Use the SQL_LinkedServers Job in Access Analyzer to find linked servers where SQL and Azure SQL servers can execute commands, and review its analysis tasks."
 sidebar_position: 50
 ---
 

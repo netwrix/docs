@@ -1,6 +1,6 @@
 ---
 title: "AD_OverlappingGPOs Job"
-description: "AD_OverlappingGPOs Job"
+description: "Learn how the Access Analyzer AD_OverlappingGPOs job finds conflicting and redundant GPO settings by link location, with its analysis tasks and reports."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "EWSPublicFolder: SDD Options"
-description: "EWSPublicFolder: SDD Options"
+description: "Configure Sensitive data scan options in Access Analyzer, including storing discovered sensitive data in the database and limiting stored matches per criteria."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AD_DuplicateGroups Job"
-description: "AD_DuplicateGroups Job"
+description: "Use the Access Analyzer AD_DuplicateGroups job to find Active Directory groups with identical membership that are candidates for cleanup, and review the report."
 sidebar_position: 40
 ---
 

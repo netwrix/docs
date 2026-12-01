@@ -1,6 +1,6 @@
 ---
 title: "Exchange2K Data Collector"
-description: "Exchange2K Data Collector"
+description: "Extract configuration details from Exchange 2003 and later in Enterprise Auditor, and review the protocols, ports, and permissions."
 sidebar_position: 160
 ---
 

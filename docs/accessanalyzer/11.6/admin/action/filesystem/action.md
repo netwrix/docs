@@ -1,6 +1,6 @@
 ---
 title: "File System Action: Action"
-description: "File System Action: Action"
+description: "Use the Action page in Enterprise Auditor to define a new action, roll back a previous action, or remove the applet service from a host."
 sidebar_position: 10
 ---
 

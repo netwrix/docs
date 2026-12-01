@@ -1,6 +1,6 @@
 ---
 title: "AD_DomainControllerTraffic Job"
-description: "AD_DomainControllerTraffic Job"
+description: "See Changes, Authentication, Replication, and LDAP Queries traffic per domain controller in Access Analyzer to spot load balancing issues."
 sidebar_position: 20
 ---
 

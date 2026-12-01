@@ -1,6 +1,6 @@
 ---
 title: "SPAA: Activity Date Scope"
-description: "SPAA: Activity Date Scope"
+description: "Configure the Activity Date Scope page in Access Analyzer to set a relative or absolute timespan and data retention for SharePoint activity scans."
 sidebar_position: 110
 ---
 

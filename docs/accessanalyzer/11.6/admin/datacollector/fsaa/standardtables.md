@@ -1,6 +1,6 @@
 ---
 title: "Standard Reference Tables & Views for the FSAA Data Collector"
-description: "Standard Reference Tables & Views for the FSAA Data Collector"
+description: "Look up the standard reference tables and views the FSAA Data Collector writes in Enterprise Auditor, from structure and trustee tables to permission views."
 sidebar_position: 10
 ---
 

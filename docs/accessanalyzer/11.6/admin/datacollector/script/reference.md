@@ -1,6 +1,6 @@
 ---
 title: "Script Reference"
-description: "Script Reference"
+description: "Learn how Enterprise Auditor extends Visual Basic Script with the Query and Working Query objects to access task data, change queries, and run compound queries."
 sidebar_position: 50
 ---
 

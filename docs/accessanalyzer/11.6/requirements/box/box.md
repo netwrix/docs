@@ -1,6 +1,6 @@
 ---
 title: "Box Solution"
-description: "Box Solution"
+description: "Review Enterprise Auditor Box Solution requirements for RAM, CPU, and disk space on the Console server and SQL Server, by environment size."
 sidebar_position: 40
 ---
 

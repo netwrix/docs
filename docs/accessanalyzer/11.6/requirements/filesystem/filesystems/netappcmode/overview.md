@@ -1,6 +1,6 @@
 ---
 title: "NetApp Data ONTAP Cluster-Mode Target Requirements"
-description: "NetApp Data ONTAP Cluster-Mode Target Requirements"
+description: "Review the permissions, FPolicy CLI commands, and firewall ports Netwrix Enterprise Auditor needs to scan and monitor NetApp Cluster-Mode devices."
 sidebar_position: 80
 ---
 

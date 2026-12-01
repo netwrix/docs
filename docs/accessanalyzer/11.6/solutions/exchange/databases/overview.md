@@ -1,6 +1,6 @@
 ---
 title: "3.Databases Job Group"
-description: "3.Databases Job Group"
+description: "Use Enterprise Auditor to analyze Exchange database sizing, growth, and trends, including mailbox and public folder trend projections."
 sidebar_position: 40
 ---
 

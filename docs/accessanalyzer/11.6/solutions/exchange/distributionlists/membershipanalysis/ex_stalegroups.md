@@ -1,6 +1,6 @@
 ---
 title: "EX_StaleGroups Job"
-description: "EX_StaleGroups Job"
+description: "Learn how the Access Analyzer EX_StaleGroups job finds potentially stale distribution groups from members' last domain logon, and review its analysis tasks."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "MAPI-Based Data Collector Permissions"
-description: "MAPI-Based Data Collector Permissions"
+description: "Learn the prerequisites and permissions the Exchange2K, ExchangeMailbox, and ExchangePublicFolder data collectors need in StealthAUDIT."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SystemInfo: Shares List"
-description: "SystemInfo: Shares List"
+description: "Exclude system, hidden, and nested shares, or add individual file shares as inclusions or exclusions, in Access Analyzer."
 sidebar_position: 30
 ---
 

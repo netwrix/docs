@@ -1,6 +1,6 @@
 ---
 title: "ServiceNow"
-description: "ServiceNow"
+description: "Configure Enterprise Auditor settings for ServiceNow integration, including instance, user name, and password, and update credentials."
 sidebar_position: 120
 ---
 

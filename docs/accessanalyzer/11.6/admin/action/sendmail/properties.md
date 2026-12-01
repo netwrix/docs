@@ -1,6 +1,6 @@
 ---
 title: "SendMail Action: Properties"
-description: "SendMail Action: Properties"
+description: "Set the recipient column, recipient type, and CC addresses for a SendMail action in Access Analyzer, and combine messages when all recipients are the same."
 sidebar_position: 10
 ---
 

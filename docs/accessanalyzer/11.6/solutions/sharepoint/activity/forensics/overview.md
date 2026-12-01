@@ -1,6 +1,6 @@
 ---
 title: "Forensics Job Group"
-description: "Forensics Job Group"
+description: "Use the Forensics Job Group in Access Analyzer to highlight deletions, group membership changes, permission changes, and activity around sensitive data."
 sidebar_position: 10
 ---
 

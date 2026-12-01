@@ -1,6 +1,6 @@
 ---
 title: "EX_PublicFolder_SDD Job"
-description: "EX_PublicFolder_SDD Job"
+description: "Learn how Enterprise Auditor scans Exchange public folders for sensitive data and how to set the query's criteria, filter, and results options."
 sidebar_position: 20
 ---
 

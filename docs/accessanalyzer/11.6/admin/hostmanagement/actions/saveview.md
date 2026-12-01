@@ -1,6 +1,6 @@
 ---
 title: "Save Current View"
-description: "Save Current View"
+description: "Create a dynamic host list in Enterprise Auditor by filtering the data grid and using Save Current View on the Host Management or a host list node."
 sidebar_position: 110
 ---
 

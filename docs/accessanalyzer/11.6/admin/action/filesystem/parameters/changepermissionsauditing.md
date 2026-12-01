@@ -1,6 +1,6 @@
 ---
 title: "Change Permissions and Auditing"
-description: "Change Permissions and Auditing"
+description: "Use Access Analyzer to choose the permissions and auditing settings that a File System action changes for user or group objects."
 sidebar_position: 20
 ---
 

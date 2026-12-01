@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "Learn how the Access Analyzer 0.Collection Job Group gathers Exchange mailbox size and public folder database information for sizing, growth, and trends."
 sidebar_position: 20
 ---
 

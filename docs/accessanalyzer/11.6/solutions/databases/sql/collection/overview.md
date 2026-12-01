@@ -1,6 +1,6 @@
 ---
 title: "0.Collection > SQL Job Group"
-description: "0.Collection > SQL Job Group"
+description: "Use the Access Analyzer 0.Collection Job Group to collect summary data from targeted Microsoft SQL Servers, including permissions, user activity, and logons."
 sidebar_position: 30
 ---
 

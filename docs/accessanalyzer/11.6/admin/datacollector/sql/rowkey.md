@@ -1,6 +1,6 @@
 ---
 title: "SQL: Rowkey"
-description: "SQL: Rowkey"
+description: "Use the Rowkey page of the Access Analyzer SQL Data Collector Wizard to choose which properties act as the Rowkey for a Custom Query."
 sidebar_position: 100
 ---
 

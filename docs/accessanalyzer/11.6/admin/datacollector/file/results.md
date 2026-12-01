@@ -1,6 +1,6 @@
 ---
 title: "File: Results"
-description: "File: Results"
+description: "Choose which file or folder properties the Access Analyzer File search job returns as result columns, and limit permissions to users or groups."
 sidebar_position: 30
 ---
 

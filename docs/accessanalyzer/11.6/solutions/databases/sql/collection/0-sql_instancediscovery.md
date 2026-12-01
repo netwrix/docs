@@ -1,6 +1,6 @@
 ---
 title: "0-SQL_InstanceDiscovery Job"
-description: "0-SQL_InstanceDiscovery Job"
+description: "Learn how the Access Analyzer 0-SQL_InstanceDiscovery job lists SQL Server Instances on targeted servers and stores their instance connection information."
 sidebar_position: 10
 ---
 

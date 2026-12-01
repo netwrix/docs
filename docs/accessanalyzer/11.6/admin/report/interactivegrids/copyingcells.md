@@ -1,6 +1,6 @@
 ---
 title: "Copying Cells"
-description: "Copying Cells"
+description: "Learn how to copy an individual cell from an interactive grid in a generated Access Analyzer report using Copy Cell Data, for searching in the AIC."
 sidebar_position: 40
 ---
 

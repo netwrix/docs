@@ -1,6 +1,6 @@
 ---
 title: "EWSMailbox FW: Folder Conditions"
-description: "EWSMailbox FW: Folder Conditions"
+description: "Use the Access Analyzer EWSMailbox Filter Wizard Folder Conditions page to filter a search by folder type or by search terms in the folder name."
 sidebar_position: 20
 ---
 

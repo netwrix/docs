@@ -1,6 +1,6 @@
 ---
 title: "Scan Settings Tab"
-description: "Scan Settings Tab"
+description: "Configure scan depth, share exclusions, and Last Access Time preservation for FSAA data collection in Access Analyzer."
 sidebar_position: 10
 ---
 

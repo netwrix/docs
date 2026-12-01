@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Auditing Configuration"
-description: "Active Directory Auditing Configuration"
+description: "Learn Enterprise Auditor requirements for Active Directory scans: data collectors, permissions, firewall ports, and the least privilege model."
 sidebar_position: 10
 ---
 

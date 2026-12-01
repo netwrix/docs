@@ -1,6 +1,6 @@
 ---
 title: "AD_GroupStamping Job"
-description: "AD_GroupStamping Job"
+description: "Learn how the AD_GroupStamping Job in Enterprise Auditor updates the Notes attribute of security groups, and review its analysis tasks, report, and action task."
 sidebar_position: 20
 ---
 

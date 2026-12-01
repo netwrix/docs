@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Domain Target Requirements"
-description: "Active Directory Domain Target Requirements"
+description: "Review the permissions and port requirements for scanning Active Directory domains and auditing activity with Netwrix Enterprise Auditor and Activity Monitor."
 sidebar_position: 10
 ---
 

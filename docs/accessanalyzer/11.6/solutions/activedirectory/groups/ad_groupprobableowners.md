@@ -1,6 +1,6 @@
 ---
 title: "AD_GroupProbableOwners Job"
-description: "AD_GroupProbableOwners Job"
+description: "Learn how the Access Analyzer AD_GroupProbableOwners Job finds potential owners for Active Directory groups to support membership reviews and self-service."
 sidebar_position: 60
 ---
 

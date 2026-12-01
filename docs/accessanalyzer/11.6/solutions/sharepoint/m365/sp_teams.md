@@ -1,6 +1,6 @@
 ---
 title: "SP_Teams"
-description: "SP_Teams"
+description: "Review the Access Analyzer SP_Teams job analysis tasks and reports covering SharePoint Teams activity, sensitive data, and a summary of collected data."
 sidebar_position: 50
 ---
 

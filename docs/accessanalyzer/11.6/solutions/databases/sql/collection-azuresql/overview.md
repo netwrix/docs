@@ -1,6 +1,6 @@
 ---
 title: "0.Collection > Azure SQL Job Group"
-description: "0.Collection > Azure SQL Job Group"
+description: "Learn how Access Analyzer collects Azure SQL instance information, including permissions, sensitive data, user activity, and configuration settings."
 sidebar_position: 20
 ---
 

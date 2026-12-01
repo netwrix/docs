@@ -1,6 +1,6 @@
 ---
 title: "AD_WeakPasswords Job"
-description: "AD_WeakPasswords Job"
+description: "Find Active Directory accounts with weak passwords in Access Analyzer by comparing password hashes to dictionaries, and configure the query."
 sidebar_position: 120
 ---
 

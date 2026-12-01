@@ -1,6 +1,6 @@
 ---
 title: "SQL_SecurityAssessment Job"
-description: "SQL_SecurityAssessment Job"
+description: "Learn how the Access Analyzer SQL_SecurityAssessment Job summarizes SQL security findings by HIGH, MEDIUM, LOW, and NO FINDINGS severity in a report."
 sidebar_position: 90
 ---
 

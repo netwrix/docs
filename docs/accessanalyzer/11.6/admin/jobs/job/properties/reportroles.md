@@ -1,6 +1,6 @@
 ---
 title: "Report Roles Tab"
-description: "Report Roles Tab"
+description: "Learn how the Report Roles tab in Enterprise Auditor shows which accounts can view job reports, and how to add or delete Report Viewer accounts."
 sidebar_position: 50
 ---
 

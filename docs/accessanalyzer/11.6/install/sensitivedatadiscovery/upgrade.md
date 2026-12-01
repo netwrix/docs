@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Sensitive Data Discovery Add-on"
-description: "Upgrade Sensitive Data Discovery Add-on"
+description: "Learn how to upgrade the Sensitive Data Discovery Add-On for Enterprise Auditor by uninstalling the previous version and installing the new one."
 sidebar_position: 20
 ---
 

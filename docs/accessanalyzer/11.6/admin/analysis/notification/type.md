@@ -1,6 +1,6 @@
 ---
 title: "Notification: Type"
-description: "Notification: Type"
+description: "Specify one or more notification types: Email, Command-line Executable, or Event Log, which creates an item on the Enterprise Auditor Event Log."
 sidebar_position: 60
 ---
 

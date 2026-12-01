@@ -1,6 +1,6 @@
 ---
 title: "Navigation Pane"
-description: "Navigation Pane"
+description: "Learn how to use the Enterprise Auditor Navigation Pane and its right-click menus for Host Management, Host Discovery, Schedules, and Jobs."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SP_UnresolvedSIDs Job"
-description: "SP_UnresolvedSIDs Job"
+description: "Use the Access Analyzer SP_UnresolvedSIDs job to find unresolved SIDs with permissions on SharePoint resources and review the analysis tasks and report."
 sidebar_position: 60
 ---
 

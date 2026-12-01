@@ -1,6 +1,6 @@
 ---
 title: "Survey: Template"
-description: "Survey: Template"
+description: "Access Analyzer survey templates require customization to meet the customer's business needs. Contact Netwrix Support for additional information."
 sidebar_position: 10
 ---
 

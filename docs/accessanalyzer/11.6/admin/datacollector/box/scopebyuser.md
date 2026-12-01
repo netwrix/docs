@@ -1,6 +1,6 @@
 ---
 title: "Box: Scope by User Page"
-description: "Box: Scope by User Page"
+description: "Limit an Access Analyzer Box permissions scan to specific users by choosing All Users or Limited Users and browsing to a CSV file of email addresses."
 sidebar_position: 40
 ---
 

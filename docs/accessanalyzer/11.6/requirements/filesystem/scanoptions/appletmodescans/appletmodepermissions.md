@@ -1,6 +1,6 @@
 ---
 title: "Applet Mode Permissions"
-description: "Applet Mode Permissions"
+description: "Learn the permissions Access Analyzer needs for File System scans in applet mode, including WRITE access to the FSAA folder and the accounts used."
 sidebar_position: 10
 ---
 
