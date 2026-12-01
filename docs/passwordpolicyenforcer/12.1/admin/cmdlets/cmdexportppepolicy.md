@@ -1,6 +1,6 @@
 ---
 title: "Export-PPEPolicy"
-description: "Learn how to use the Password Policy Enforcer (PPE) PowerShell cmdlet to export a policy by name to a file, with syntax, parameters, and an example."
+description: "Use the Export-PPEPolicy cmdlet to export a Password Policy Enforcer (PPE) policy to a file, with syntax, parameters, and an example."
 sidebar_position: 40
 ---
 

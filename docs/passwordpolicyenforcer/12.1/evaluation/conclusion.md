@@ -13,5 +13,5 @@ Client messages, and even synchronize passwords with other networks and applicat
 [Administration](/docs/passwordpolicyenforcer/12.1/admin/administration_overview.md) topic contains more information to
 help you use Password Policy Enforcer's full capabilities.
 
-The [Password Policy Enforcer Web](/docs/passwordpolicyenforcer/12.1/web-overview/web_overview.md) application lets users securely manage their passwords from a web browser. It checks that passwords comply with the password policy and
-helps users choose compliant passwords.
+The [Password Policy Enforcer Web](/docs/passwordpolicyenforcer/12.1/web-overview/web_overview.md) application lets users securely manage their passwords from a web browser, ensuring passwords comply with the password policy, and
+helping users choose compliant passwords.

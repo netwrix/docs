@@ -1,6 +1,6 @@
 ---
 title: "Policy Templates"
-description: "Browse the built-in policy templates in Password Policy Enforcer based on CIS, HIPAA, NIST, PCI DSS, NERC CIP, CMMC, and other regulatory frameworks."
+description: "Browse built-in policy templates in Password Policy Enforcer based on regulatory frameworks, including CIS, NIST, and PCI DSS."
 sidebar_position: 10
 ---
 
