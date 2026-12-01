@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "See which trustees have permissions on an Exchange mailbox or folder in Access Information Center, with direct or inherited type and allow and deny masks."
+description: "View a trustee's direct and inherited permissions on a mailbox or folder in Access Information Center, with Active Directory details."
 sidebar_position: 10
 ---
 

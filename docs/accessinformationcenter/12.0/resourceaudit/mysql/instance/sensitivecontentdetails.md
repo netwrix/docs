@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Details Report"
-description: "View details of tables with sensitive criteria matches on a MySQL instance in Access Information Center, including criteria, path, column, and match columns."
+description: "See which tables on an instance have criteria matches, with criteria name, type, path, and count, in Access Information Center."
 sidebar_position: 10
 ---
 

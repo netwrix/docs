@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "Review the count of files with sensitive criteria matches on an Exchange server instance in Access Information Center, plus a Details table of file paths."
+description: "Use the Access Information Center Sensitive Content Summary report to see a count of files with criteria matches on the selected instance, plus file details."
 sidebar_position: 20
 ---
 

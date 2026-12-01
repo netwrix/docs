@@ -1,6 +1,6 @@
 ---
 title: "Server Level Reports"
-description: "Find the server-level file system reports in Access Information Center, covering activity, exceptions, scan summary, sensitive content, and shares."
+description: "Browse the server level reports in Access Information Center, including Activity Details, Exceptions, Scan Summary, and Sensitive Content Summary reports."
 sidebar_position: 60
 ---
 

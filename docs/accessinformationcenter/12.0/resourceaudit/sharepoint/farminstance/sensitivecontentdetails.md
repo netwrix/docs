@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Details Report"
-description: "See which SharePoint farm or online files have sensitive data matches in Access Information Center, with criteria, path, and match text."
+description: "See which files in a site collection have criteria matches in Access Information Center, with path, count, and match details."
 sidebar_position: 60
 ---
 

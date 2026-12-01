@@ -1,6 +1,6 @@
 ---
 title: "Database & Table Level Reports"
-description: "See which reports Access Information Center offers for MySQL databases and tables, including the Permissions and Sensitive Content reports."
+description: "See which reports are available at the database and table levels in Access Information Center, including the Permissions and Sensitive Content reports."
 sidebar_position: 40
 ---
 

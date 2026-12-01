@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Reports Quick Reference Guide"
-description: "Find which Access Information Center SharePoint reports exist at each level, from farm and instance to site collection, list, and folder, with descriptions."
+description: "Find Access Information Center SharePoint reports for the Resources pane, organized by node, farm, instance, web application, and site levels."
 sidebar_position: 10
 ---
 

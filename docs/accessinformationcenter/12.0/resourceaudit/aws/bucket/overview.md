@@ -1,6 +1,6 @@
 ---
 title: "Bucket Level Reports"
-description: "Find Access Information Center reports available for AWS buckets: Permissions, Sensitive Content, and an Activity report that isn't populated."
+description: "Find out which Access Information Center reports are available at the Bucket level, including the Permissions Report and the Sensitive Content Report."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Server Level Reports"
-description: "See which Exchange reports Access Information Center offers at the server level, including the Sensitive Content Details and Sensitive Content Summary reports."
+description: "Find the reports available at the server level in Access Information Center, including the Sensitive Content Details and Summary reports."
 sidebar_position: 30
 ---
 

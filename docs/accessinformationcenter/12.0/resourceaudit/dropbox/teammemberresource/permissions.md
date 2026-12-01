@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "See which trustees have permissions on a selected Dropbox resource in Access Information Center, with account details, rights, and allow and deny masks."
+description: "See the permissions a trustee has on a selected resource in Access Information Center, including trustee details, rights, and allow and deny masks."
 sidebar_position: 10
 ---
 

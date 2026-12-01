@@ -1,6 +1,6 @@
 ---
 title: "Domain Level Reports"
-description: "Find the Active Directory reports available at the domain level in Access Information Center: Exceptions, Membership Changes, and Principal Attribute Changes."
+description: "Find the reports available at the Domain level in Access Information Center: Exceptions, Membership Changes, and Principal Attribute Changes."
 sidebar_position: 40
 ---
 

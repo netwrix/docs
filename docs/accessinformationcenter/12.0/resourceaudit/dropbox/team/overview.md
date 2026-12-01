@@ -1,6 +1,6 @@
 ---
 title: "Team Level Reports"
-description: "Find which Dropbox reports Access Information Center offers at the Team level, including the Sensitive Content Details and Sensitive Content Summary reports."
+description: "Find the reports available at the Team level in Access Information Center, including the Sensitive Content Details and Sensitive Content Summary reports."
 sidebar_position: 30
 ---
 

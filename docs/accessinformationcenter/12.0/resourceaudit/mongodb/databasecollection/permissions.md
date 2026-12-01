@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "See which trustees have permissions on a MongoDB database or collection in Access Information Center, with normalized rights and allow and deny masks."
+description: "See which permissions a trustee has on a selected database or collection in Access Information Center, including direct and inherited rights and masks."
 sidebar_position: 10
 ---
 

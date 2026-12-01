@@ -11,7 +11,7 @@ membership. This is required for the Access Requests and Owner ad hoc changes fe
 optional for the Change Modeling feature and the Resource Reviews workflow.
 
 The Active Directory service account identified on the Active Directory page of the Configuration
-interface must be a domain user and must have these minimal rights:
+interface must not only be a domain user but must also have these minimal rights:
 
 - Allow Read Members on the OUs housing the security and distribution groups to be managed through
   the Access Information Center

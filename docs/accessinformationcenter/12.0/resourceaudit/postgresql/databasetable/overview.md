@@ -1,6 +1,6 @@
 ---
 title: "Database & Table Level Reports"
-description: "See which PostgreSQL reports Access Information Center offers at the database and table levels, including the Permissions and Sensitive Content reports."
+description: "See which reports are available at the database and table levels in Access Information Center, including the Permissions and Sensitive Content reports."
 sidebar_position: 40
 ---
 

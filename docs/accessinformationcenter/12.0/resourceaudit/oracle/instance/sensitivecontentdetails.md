@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Details Report"
-description: "See which tables on an Oracle instance contain sensitive data matches in Access Information Center, including criteria names, types, paths, and match details."
+description: "See which tables on an instance have sensitive data matches in Access Information Center, including criteria name, type, path, and count."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "See which permissions each trustee has on a MySQL database or table in Access Information Center, including direct or inherited type and account status."
+description: "See which permissions a trustee has on a selected database or table in Access Information Center, including List, Read, Write, Delete, and Manage rights."
 sidebar_position: 10
 ---
 

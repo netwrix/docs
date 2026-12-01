@@ -1,6 +1,6 @@
 ---
 title: "Scan Summary Report"
-description: "View site collections on a SharePoint farm or online instance in the Access Information Center, with URL, resource, and exception counts."
+description: "See a summary of all site collections on a farm or instance in Access Information Center, including URL, resource count, and exception count."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Team Member, Resource & Subfolder Level Reports"
-description: "See which Dropbox reports Access Information Center offers at the Team Member, Resource, and Subfolder level, including Permissions and Sensitive Content."
+description: "See which reports Access Information Center offers at the Team Member, Resource, and Subfolder level: Activity, Permissions, and Sensitive Content reports."
 sidebar_position: 40
 ---
 

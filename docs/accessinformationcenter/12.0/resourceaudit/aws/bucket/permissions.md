@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "See which permissions a trustee has on an AWS bucket in Access Information Center, with trustee details, Active Directory attributes, and allow and deny masks."
+description: "See which permissions a trustee has on a selected resource at the Bucket level in Access Information Center, including rights, masks, and account status."
 sidebar_position: 10
 ---
 

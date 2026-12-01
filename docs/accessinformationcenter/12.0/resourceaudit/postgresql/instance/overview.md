@@ -1,6 +1,6 @@
 ---
 title: "Instance Level Reports"
-description: "See which reports Access Information Center offers for PostgreSQL instances, including the Sensitive Content Details and Sensitive Content Summary reports."
+description: "Find the instance level reports in Access Information Center, including the Sensitive Content Details and Sensitive Content Summary reports."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Instance Level Reports"
-description: "See which Oracle instance level reports Access Information Center offers, including Sensitive Content Details and Sensitive Content Summary."
+description: "Instance Level Reports"
 sidebar_position: 30
 ---
 

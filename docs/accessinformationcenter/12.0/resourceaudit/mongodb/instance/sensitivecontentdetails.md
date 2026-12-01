@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Details Report"
-description: "Review criteria matches found in collections on a MongoDB instance in Access Information Center, including match paths, counts, and sensitive data values."
+description: "Use the Sensitive Content Details report in Access Information Center to see collections with criteria matches on the selected instance."
 sidebar_position: 10
 ---
 

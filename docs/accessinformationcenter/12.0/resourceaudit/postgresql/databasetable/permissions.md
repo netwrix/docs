@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "See which trustees hold permissions on a PostgreSQL database or table in Access Information Center, including direct and inherited rights and account status."
+description: "See trustee permissions on a selected database or table in Access Information Center, including List, Read, Write, Delete, and Manage rights."
 sidebar_position: 10
 ---
 
