@@ -1,6 +1,6 @@
 ---
 title: "Authorization and protection mechanisms"
-description: "Authorization and protection mechanisms"
+description: "Learn how Password Secure Web Application protects records with password masking and seals, and how authorizations are managed compared with the client."
 sidebar_position: 30
 ---
 

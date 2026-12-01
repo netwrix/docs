@@ -1,6 +1,6 @@
 ---
 title: "Seal templates"
-description: "Seal templates"
+description: "Create, edit, and reuse seal templates in Password Secure to speed up recurring work. Requires the Can manage seal templates right."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Export wizard"
-description: "Export wizard"
+description: "Learn how the Password Secure export wizards export passwords, organisational structures, forms, and applications to .csv, and how to start the wizard."
 sidebar_position: 20
 ---
 

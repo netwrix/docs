@@ -1,6 +1,6 @@
 ---
 title: "Advanced filter settings"
-description: "Advanced filter settings"
+description: "Learn how to link filter criteria with the Or and And operators, save, edit, and delete filters, add filter groups, and negate criteria in Password Secure."
 sidebar_position: 20
 ---
 

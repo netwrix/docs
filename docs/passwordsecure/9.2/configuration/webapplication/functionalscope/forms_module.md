@@ -1,6 +1,6 @@
 ---
 title: "Forms module"
-description: "Forms module"
+description: "See the functions available in the Password Secure Web Application forms module and how it is based on the client module of the same name."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Working with predefined rights"
-description: "Working with predefined rights"
+description: "Apply predefined rights to new records in Password Secure and preview Read, Write, Delete, and Authorize permissions by color."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Installation with parameters"
-description: "Installation with parameters"
+description: "Install the Netwrix Password Secure client from the command line and use parameters to turn off the Autofill Add-on and Offline Add-on."
 sidebar_position: 10
 ---
 

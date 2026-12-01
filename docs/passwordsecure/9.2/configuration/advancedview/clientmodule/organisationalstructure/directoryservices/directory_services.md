@@ -1,6 +1,6 @@
 ---
 title: "Directory services"
-description: "Directory services"
+description: "Use existing user and group structures from external directories in Netwrix Password Secure with a Microsoft Entra ID or Active Directory integration."
 sidebar_position: 30
 ---
 

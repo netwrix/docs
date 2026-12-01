@@ -1,6 +1,6 @@
 ---
 title: "Main menu"
-description: "Main menu"
+description: "Learn how the Password Secure Main menu works and where to find general, backup, license, and advanced settings, whatever module is selected."
 sidebar_position: 90
 ---
 

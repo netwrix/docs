@@ -1,6 +1,6 @@
 ---
 title: "Settings"
-description: "Settings"
+description: "Learn how Password Secure settings let you switch between German and English, manage seals, tags, and images, add icons and logos, and change a password."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Setup wizard"
-description: "Setup wizard"
+description: "Configure Netwrix Password Secure by setting administrator password, license, database server, and SMTP server, then confirm security notes."
 sidebar_position: 30
 ---
 

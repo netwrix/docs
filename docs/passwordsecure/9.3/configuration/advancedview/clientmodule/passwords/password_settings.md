@@ -1,6 +1,6 @@
 ---
 title: "Password settings"
-description: "Password settings"
+description: "Set the default browser for each record in Password Secure and control SSO behavior for browser extensions, including exact domain checks and login masks."
 sidebar_position: 50
 ---
 

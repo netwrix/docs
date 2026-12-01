@@ -1,6 +1,6 @@
 ---
 title: "Account"
-description: "Account"
+description: "Edit your profile, change your password, set up multifactor authentication and autologin, and reset settings in your Netwrix Password Secure account."
 sidebar_position: 20
 ---
 

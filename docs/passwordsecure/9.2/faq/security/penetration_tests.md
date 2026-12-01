@@ -1,6 +1,6 @@
 ---
 title: "Penetration tests"
-description: "Penetration tests"
+description: "Learn how external, certified security auditors run penetration tests on Netwrix Password Secure to find weaknesses before release."
 sidebar_position: 20
 ---
 

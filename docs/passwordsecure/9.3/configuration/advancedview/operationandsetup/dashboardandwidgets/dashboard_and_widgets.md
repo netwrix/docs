@@ -1,6 +1,6 @@
 ---
 title: "Dashboard and widgets"
-description: "Dashboard and widgets"
+description: "Learn how to add, remove, customize, and arrange dashboard widgets in Netwrix Password Secure, and how the Widget Event option filters data live."
 sidebar_position: 80
 ---
 

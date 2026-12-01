@@ -1,6 +1,6 @@
 ---
 title: "Client Module"
-description: "Client Module"
+description: "Learn how Netwrix Password Secure modules work, how to set module visibility in user rights, and how to sort modules in the navigation options."
 sidebar_position: 20
 ---
 

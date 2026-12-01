@@ -1,6 +1,6 @@
 ---
 title: "Example Applications"
-description: "Example Applications"
+description: "Browse Password Secure application examples, including an SAP GUI logon SSO application and SAML applications for Dropbox and Postman."
 sidebar_position: 40
 ---
 

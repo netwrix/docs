@@ -1,6 +1,6 @@
 ---
 title: "Settlement right key"
-description: "Settlement right key"
+description: "Learn how Password Secure flags passwords that can't be decrypted because of a missing right key, and how to fix repairable and irreparable records."
 sidebar_position: 50
 ---
 

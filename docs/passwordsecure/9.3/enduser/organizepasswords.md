@@ -1,6 +1,6 @@
 ---
 title: "Organize Your Passwords"
-description: "Organize Your Passwords"
+description: "Learn how to add team tabs, search passwords with tags, and switch between list view and tile view in Netwrix Password Secure."
 sidebar_position: 40
 ---
 

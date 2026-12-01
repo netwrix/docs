@@ -1,6 +1,6 @@
 ---
 title: "Visibility"
-description: "Visibility"
+description: "Learn how Netwrix Password Secure ties record visibility to read permissions, and how permissions on forms and roles create independently working departments."
 sidebar_position: 10
 ---
 

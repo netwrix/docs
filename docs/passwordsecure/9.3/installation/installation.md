@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Plan a Netwrix Password Secure installation with the system landscape, recommended server setup, and firewall ports for each server."
 sidebar_position: 20
 ---
 

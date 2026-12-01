@@ -1,6 +1,6 @@
 ---
 title: "Operation and Setup"
-description: "Operation and Setup"
+description: "Learn how the Netwrix Password Secure client is structured, including the ribbon, filter, list view, reading pane, search, tabs, and footer."
 sidebar_position: 10
 ---
 

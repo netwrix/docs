@@ -1,6 +1,6 @@
 ---
 title: "System tasks"
-description: "System tasks"
+description: "Set up system tasks in Netwrix Password Secure to run HTML WebViewer exports, reports, network service scans, and Active Directory synchronization."
 sidebar_position: 40
 ---
 

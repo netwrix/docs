@@ -1,6 +1,6 @@
 ---
 title: "Tag system"
-description: "Tag system"
+description: "Review the functions the Password Secure tag system offers, which are add, delete, and edit."
 sidebar_position: 20
 ---
 

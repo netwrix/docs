@@ -1,6 +1,6 @@
 ---
 title: "First factor"
-description: "First factor"
+description: "Set a first factor other than the standard password in Password Secure, with Smartcard and Fido2 options, plus the requirements for each."
 sidebar_position: 40
 ---
 

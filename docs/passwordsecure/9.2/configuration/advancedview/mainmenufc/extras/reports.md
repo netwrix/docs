@@ -1,6 +1,6 @@
 ---
 title: "Reports"
-description: "Reports"
+description: "Create report requests in Netwrix Password Secure, pick a report type, run reports manually, or send them to recipients automatically with system tasks."
 sidebar_position: 30
 ---
 

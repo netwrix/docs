@@ -1,6 +1,6 @@
 ---
 title: "Rollback"
-description: "Rollback"
+description: "Password Secure restores the last password in the history after a script error rollback, and the logbook shows whether it succeeded."
 sidebar_position: 60
 ---
 

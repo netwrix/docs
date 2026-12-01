@@ -1,6 +1,6 @@
 ---
 title: "Version 9.2.3.32988"
-description: "Version 9.2.3.32988"
+description: "Learn what changed in Password Secure, including the Autofill add-on installing separately, the releases.netwrix.com domain, and fixes."
 sidebar_position: 8
 ---
 

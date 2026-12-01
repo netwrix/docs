@@ -1,6 +1,6 @@
 ---
 title: "Application server"
-description: "Application server"
+description: "Check Netwrix Password Secure application server system components, service user rights, and the ports and firewall rules."
 sidebar_position: 10
 ---
 

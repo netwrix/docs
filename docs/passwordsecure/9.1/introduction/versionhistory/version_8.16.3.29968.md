@@ -1,6 +1,6 @@
 ---
 title: "Version 8.16.3.29968"
-description: "Version 8.16.3.29968"
+description: "Password Secure 8.16.3.29968 release notes: MFA setup token verification, Entra ID rename, and fixes for sealing and Kerberos login."
 sidebar_position: 120
 ---
 

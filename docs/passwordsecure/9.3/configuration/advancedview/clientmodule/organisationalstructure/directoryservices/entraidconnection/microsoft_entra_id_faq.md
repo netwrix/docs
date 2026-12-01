@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Services FAQ"
-description: "Microsoft Entra ID Services FAQ"
+description: "Get answers about Microsoft Entra ID in Netwrix Password Secure: SCIM port 11015, nested group support, LDAP migration, and on-premises provisioning."
 sidebar_position: 10
 ---
 

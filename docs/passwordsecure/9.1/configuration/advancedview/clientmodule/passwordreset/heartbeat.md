@@ -1,6 +1,6 @@
 ---
 title: "Heartbeat"
-description: "Heartbeat"
+description: "Check whether passwords in Netwrix Password Secure match login data on target systems, with manual or cyclic heartbeat tests and result filters."
 sidebar_position: 50
 ---
 

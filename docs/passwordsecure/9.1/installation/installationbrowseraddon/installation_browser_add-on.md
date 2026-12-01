@@ -1,6 +1,6 @@
 ---
 title: "Installation Browser Extension"
-description: "Installation Browser Extension"
+description: "Find which Password Secure browser extensions can be installed: Google Chrome, Microsoft Edge, Mozilla Firefox, and Safari."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configuration"
-description: "Configuration"
+description: "Learn how to create and configure a Password Reset in Netwrix Password Secure, including General settings, Trigger options, Scripts, and Linked passwords."
 sidebar_position: 20
 ---
 

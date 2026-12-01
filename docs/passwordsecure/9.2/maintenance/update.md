@@ -1,4 +1,5 @@
 ---
+description: "Learn how to update Netwrix Password Secure, including the Server Manager, databases, client, and Web Application, and what to check and back up first."
 Title: "Update"
 Description: "Update"
 Sidebar_position: 10

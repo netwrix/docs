@@ -1,6 +1,6 @@
 ---
 title: "System tasks"
-description: "System tasks"
+description: "Automate repetitive tasks in Netwrix Password Secure at defined intervals, including reports and Active Directory synchronization."
 sidebar_position: 40
 ---
 

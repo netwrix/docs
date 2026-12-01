@@ -1,6 +1,6 @@
 ---
 title: "Permissions for organisational structures"
-description: "Permissions for organisational structures"
+description: "Learn how Netwrix Password Secure permissions for organisational structures control user and role rights, visibility, inheritance, and the add right."
 sidebar_position: 20
 ---
 

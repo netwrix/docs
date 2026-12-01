@@ -1,6 +1,6 @@
 ---
 title: "Database settings"
-description: "Database settings"
+description: "Open database settings in Password Secure and configure authentication, session timeout, HSM connection via PKCS # 11, and SAML configuration."
 sidebar_position: 10
 ---
 

@@ -1,4 +1,5 @@
 ---
+description: "Learn how Netwrix Password Secure assigns and changes user passwords, and how local users log in to the database with a user name and password."
 Title: "User passwords / logging in to client"
 Description: "User passwords / logging in to client"
 Sidebar_position: 10

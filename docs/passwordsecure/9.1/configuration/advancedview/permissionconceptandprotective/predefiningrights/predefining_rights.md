@@ -1,6 +1,6 @@
 ---
 title: "Predefining rights"
-description: "Predefining rights"
+description: "Set up predefined rights in Netwrix Password Secure using organisational structures, roles, template groups, and tags to automate permissions and reduce errors."
 sidebar_position: 30
 ---
 

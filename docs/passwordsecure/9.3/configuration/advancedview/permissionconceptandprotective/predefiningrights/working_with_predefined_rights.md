@@ -1,6 +1,6 @@
 ---
 title: "Working with predefined rights"
-description: "Working with predefined rights"
+description: "Use predefined rights when creating a password in Password Secure, and read the color table for Read, Write, Delete, and Authorize permissions."
 sidebar_position: 10
 ---
 

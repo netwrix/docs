@@ -1,6 +1,6 @@
 ---
 title: "Update"
-description: "Update"
+description: "Learn how to update Netwrix Password Secure, including the requirements, backups, and steps for the Server Manager, databases, client, and Web Application."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Certificates"
-description: "Certificates"
+description: "Open the certificate manager in Netwrix Password Secure to check, import, export, and delete certificates, and set the storage location."
 sidebar_position: 20
 ---
 

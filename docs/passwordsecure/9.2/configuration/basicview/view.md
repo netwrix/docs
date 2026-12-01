@@ -1,6 +1,6 @@
 ---
 title: "View"
-description: "View"
+description: "Learn how Password Secure displays records as tiles in the Basic view, with logos, drag-and-drop positioning, and mouseover options for each record."
 sidebar_position: 40
 ---
 

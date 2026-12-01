@@ -1,6 +1,6 @@
 ---
 title: "Overview of all settings"
-description: "Overview of all settings"
+description: "Browse all Netwrix Password Secure settings grouped by category, such as General, Display, Filter, Proxy, and Rights, with links to detailed sections."
 sidebar_position: 10
 ---
 

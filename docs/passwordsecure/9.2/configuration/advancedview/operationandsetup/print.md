@@ -1,6 +1,6 @@
 ---
 title: "Print"
-description: "Print"
+description: "Print records such as passwords in Netwrix Password Secure, choosing a table or detailed view for the current selection or current filter."
 sidebar_position: 70
 ---
 

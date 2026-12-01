@@ -1,6 +1,6 @@
 ---
 title: "Installation of the App / Requirements"
-description: "Installation of the App / Requirements"
+description: "Install the Netwrix Password Secure app from the Apple Store or Google Playstore and check requirements for iOS, Android, the Web Application, and port 443."
 sidebar_position: 10
 ---
 

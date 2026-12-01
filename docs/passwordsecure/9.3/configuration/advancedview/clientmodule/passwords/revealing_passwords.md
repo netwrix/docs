@@ -1,6 +1,6 @@
 ---
 title: "Revealing passwords"
-description: "Revealing passwords"
+description: "Learn how Netwrix Password Secure reveals a password in the client, from the encrypted request and permission checks to decryption with the user's private key."
 sidebar_position: 20
 ---
 

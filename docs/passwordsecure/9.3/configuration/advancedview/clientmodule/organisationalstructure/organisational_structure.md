@@ -1,6 +1,6 @@
 ---
 title: "Organisational structure"
-description: "Organisational structure"
+description: "Define organisational structures in Netwrix Password Secure, add organisational units, users, and roles, and configure permissions and Active Directory links."
 sidebar_position: 40
 ---
 

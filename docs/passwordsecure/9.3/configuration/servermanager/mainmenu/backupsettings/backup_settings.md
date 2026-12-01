@@ -1,6 +1,6 @@
 ---
 title: "Backup settings"
-description: "Backup settings"
+description: "Define the default values for running backups in Password Secure and customize the backup interval with the separate assistant in the backup settings."
 sidebar_position: 20
 ---
 

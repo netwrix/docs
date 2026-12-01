@@ -1,6 +1,6 @@
 ---
 title: "Version 9.1.3.31365"
-description: "Version 9.1.3.31365"
+description: "Read the Netwrix Password Secure 9.1.3.31365 release notes: new Chrome browser extension, Directory Service Type filter, and fixes for XSS and Server Manager."
 sidebar_position: 10
 ---
 

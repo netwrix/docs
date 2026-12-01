@@ -1,6 +1,6 @@
 ---
 title: "Seal templates"
-description: "Seal templates"
+description: "Learn how to save seals as templates in Password Secure, edit existing templates or create new ones from the ribbon, and reuse them for new seals."
 sidebar_position: 50
 ---
 

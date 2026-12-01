@@ -1,4 +1,5 @@
 ---
+description: "Learn how the Netwrix Password Secure Offline Add-on works without a server connection, which data is synchronized, and how its operation differs."
 Title: "Offline Add-on"
 Description: "Offline Add-on"
 Sidebar_position: 90

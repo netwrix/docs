@@ -1,6 +1,6 @@
 ---
 title: "List view"
-description: "List view"
+description: "Password Secure Web Application list view shows filtered elements like the client but has no individual configuration or context menus."
 sidebar_position: 50
 ---
 

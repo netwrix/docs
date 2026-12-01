@@ -1,6 +1,6 @@
 ---
 title: "Logbook"
-description: "Logbook"
+description: "See how the Netwrix Password Secure logbook records user changes, how to filter and group entries, and how to transfer them to a Syslog server."
 sidebar_position: 70
 ---
 

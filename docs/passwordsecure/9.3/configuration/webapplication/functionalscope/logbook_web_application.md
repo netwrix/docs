@@ -1,6 +1,6 @@
 ---
 title: "Logbook"
-description: "Logbook"
+description: "Password Secure Web Application logbook module offers a filter function and quick view, and lists the Client logbook options not yet available."
 sidebar_position: 70
 ---
 

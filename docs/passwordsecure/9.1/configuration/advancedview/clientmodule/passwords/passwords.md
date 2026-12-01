@@ -1,6 +1,6 @@
 ---
 title: "Passwords"
-description: "Passwords"
+description: "Learn how to use the Passwords module in Netwrix Password Secure v8 to add, reveal, move, duplicate, export, and set permissions on password records."
 sidebar_position: 10
 ---
 

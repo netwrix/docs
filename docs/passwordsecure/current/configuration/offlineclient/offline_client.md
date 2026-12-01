@@ -1,6 +1,6 @@
 ---
 title: "Offline Add-on"
-description: "Offline Add-on"
+description: "Work without a server connection in Netwrix Password Secure with the Offline Add-on, including limited functions and which records sync."
 sidebar_position: 90
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Working with predefined rights"
-description: "Working with predefined rights"
+description: "Learn how to use predefined rights when creating passwords in Password Secure, preview the permissions a color table shows, and set them automatically."
 sidebar_position: 10
 ---
 

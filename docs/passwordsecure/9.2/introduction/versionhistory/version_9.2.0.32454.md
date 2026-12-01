@@ -1,6 +1,6 @@
 ---
 title: "Version 9.2.0.32454"
-description: "Version 9.2.0.32454"
+description: "Release notes for Password Secure 9.2.0.32454: new web app design, API key login, Active Directory and Entra ID attribute limits, and fixes."
 sidebar_position: 20
 ---
 

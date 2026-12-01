@@ -1,6 +1,6 @@
 ---
 title: "Search"
-description: "Search"
+description: "Learn how to use quick search and list search in Password Secure to find records, combine search terms, and exclude words with negations."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Applications"
-description: "Applications"
+description: "Learn how Password Secure applications map record fields to website login fields, and how to create one when data entry without an application fails."
 sidebar_position: 10
 ---
 

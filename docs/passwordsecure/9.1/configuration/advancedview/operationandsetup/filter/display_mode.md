@@ -1,6 +1,6 @@
 ---
 title: "Display mode"
-description: "Display mode"
+description: "Learn how to switch between standard filter and structure view in Netwrix Password Secure and which user settings control the display mode."
 sidebar_position: 10
 ---
 

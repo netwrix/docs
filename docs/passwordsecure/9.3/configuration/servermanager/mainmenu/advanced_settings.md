@@ -1,6 +1,6 @@
 ---
 title: "Advanced settings"
-description: "Advanced settings"
+description: "Configure Password Secure global default values for the database server, SMTP server for emails, and log forwarding."
 sidebar_position: 40
 ---
 

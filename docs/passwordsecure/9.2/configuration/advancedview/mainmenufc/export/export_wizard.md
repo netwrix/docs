@@ -1,6 +1,6 @@
 ---
 title: "Export wizard"
-description: "Export wizard"
+description: "Use the Password Secure export wizards to export passwords, organisational structures, forms, or applications, and save passwords as a standard .csv file."
 sidebar_position: 20
 ---
 

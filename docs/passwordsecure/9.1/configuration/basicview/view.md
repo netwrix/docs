@@ -1,6 +1,6 @@
 ---
 title: "View"
-description: "View"
+description: "Learn how the Basic view in Password Secure shows records as tiles with logos, and use mouseover options to edit, move, copy, or delete a record."
 sidebar_position: 40
 ---
 

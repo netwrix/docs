@@ -1,6 +1,6 @@
 ---
 title: "Tag system"
-description: "Tag system"
+description: "Learn which functions the tag system in Password Secure offers, which are the Add, Delete, and Edit functions."
 sidebar_position: 20
 ---
 

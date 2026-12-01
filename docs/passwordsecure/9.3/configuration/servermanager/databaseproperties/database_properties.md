@@ -1,6 +1,6 @@
 ---
 title: "Database properties"
-description: "Database properties"
+description: "Double-click a database in Password Secure to edit general settings, Syslog, and database firewall without logging in to the database."
 sidebar_position: 60
 ---
 

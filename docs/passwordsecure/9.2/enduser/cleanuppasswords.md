@@ -1,6 +1,6 @@
 ---
 title: "Clean up Your Passwords"
-description: "Clean up Your Passwords"
+description: "Learn how to move browser-saved logins into Netwrix Password Secure, check for weak passwords, and create strong ones with the password generator."
 sidebar_position: 20
 ---
 

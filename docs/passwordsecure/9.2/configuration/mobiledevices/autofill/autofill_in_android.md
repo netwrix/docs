@@ -1,6 +1,6 @@
 ---
 title: "Autofill in Android"
-description: "Autofill in Android"
+description: "Use autofill in the Netwrix Password Secure app to send credentials to login screens on websites in the browser and in other apps, and see what to enable."
 sidebar_position: 20
 ---
 

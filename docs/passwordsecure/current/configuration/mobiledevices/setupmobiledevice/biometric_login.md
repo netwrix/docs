@@ -1,6 +1,6 @@
 ---
 title: "Biometric login"
-description: "Biometric login"
+description: "Learn how to log in to the Password Secure app on iOS or Android with Touch ID, fingerprint, Face ID, or facial recognition after the first login."
 sidebar_position: 30
 ---
 

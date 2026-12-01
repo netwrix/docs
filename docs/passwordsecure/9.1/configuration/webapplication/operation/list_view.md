@@ -1,6 +1,6 @@
 ---
 title: "List view"
-description: "List view"
+description: "Learn how list view in the Password Secure Web Application presents filtered elements and where it differs from the client, with no context menus."
 sidebar_position: 50
 ---
 

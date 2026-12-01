@@ -1,6 +1,6 @@
 ---
 title: "User Manual"
-description: "User Manual"
+description: "Prepare for the Password Secure migration: synchronize the Offline Add-on and Mobile app, then log in with the Web Application or NativeClient."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Version 9.2.5.33325"
-description: "Version 9.2.5.33325"
+description: "Learn what changed in Netwrix Password Secure: a new health check endpoint, a TOTP warning message, and a fix for a potential XSS vulnerability."
 sidebar_position: 6
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configuration of SAML"
-description: "Configuration of SAML"
+description: "Learn how to activate SAML in the Server Manager and create SAML applications in Password Secure, including prerequisites and user verification by e-mail."
 sidebar_position: 30
 ---
 

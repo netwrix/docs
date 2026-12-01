@@ -1,6 +1,6 @@
 ---
 title: "Print"
-description: "Print"
+description: "Learn how to print passwords, documents, roles, and forms in Netwrix Password Secure, choose table or detailed view, and see which rights are required."
 sidebar_position: 70
 ---
 

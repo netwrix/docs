@@ -1,6 +1,6 @@
 ---
 title: "Database server"
-description: "Database server"
+description: "Find the database servers Netwrix Password Secure supports (Microsoft SQL Server, Azure SQL, and PostgreSQL) and their requirements before you install."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Password module"
-description: "Password module"
+description: "See the functions of the Password Secure Password module, including create, delete, edit, quick search, password generator, favorites, filter, and export."
 sidebar_position: 10
 ---
 

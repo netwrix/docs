@@ -1,6 +1,6 @@
 ---
 title: "User management"
-description: "User management"
+description: "Learn how Password Secure user management works with or without Active Directory, and how to create local users as User (Basic View) or Advanced User (View)."
 sidebar_position: 10
 ---
 

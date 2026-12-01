@@ -1,6 +1,6 @@
 ---
 title: "Import"
-description: "Import"
+description: "Import data from another password management tool into Netwrix Password Secure using the import wizard, with support for .csv and Keepass (.xml) files."
 sidebar_position: 70
 ---
 

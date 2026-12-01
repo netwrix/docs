@@ -1,6 +1,6 @@
 ---
 title: "Version 8.16.6.30233"
-description: "Version 8.16.6.30233"
+description: "Password Secure relabels Public objects to Shared in FullClient and the Web Application, and fixes creating passwords in an organizational unit."
 sidebar_position: 90
 ---
 

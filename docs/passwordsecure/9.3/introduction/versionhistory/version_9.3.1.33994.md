@@ -1,6 +1,6 @@
 ---
 title: "Version 9.3.1.33994"
-description: "Version 9.3.1.33994"
+description: "Password Secure release notes covering API key retrieval in the JavaScript and .NET SDK, faster ECC migration, and fixes for the server, web app, and Windows."
 sidebar_position: 3
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Filter or structure area"
-description: "Filter or structure area"
+description: "Switch between filter and structure in the Password Secure Web Application, and use or configure the filter with filter groups and negation."
 sidebar_position: 30
 ---
 

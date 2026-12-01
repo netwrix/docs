@@ -1,6 +1,6 @@
 ---
 title: "Errorcodes of the Basic view"
-description: "Errorcodes of the Basic view"
+description: "Look up the 7 Password Secure error codes for the Basic view, such as NoDefaultForm, and find how administrators can solve each problem."
 sidebar_position: 10
 ---
 

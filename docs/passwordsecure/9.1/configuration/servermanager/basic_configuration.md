@@ -1,6 +1,6 @@
 ---
 title: "Basic configuration"
-description: "Basic configuration"
+description: "Set up the Password Secure Server Manager basic configuration: define the SQL server connection, service user, SQL instance, certificate, and caching."
 sidebar_position: 10
 ---
 

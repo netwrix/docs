@@ -1,6 +1,6 @@
 ---
 title: "Installation Server Manager"
-description: "Installation Server Manager"
+description: "Follow the step-by-step setup wizard to install the Netwrix Password Secure Server Manager, then log in and change the initial admin password."
 sidebar_position: 20
 ---
 

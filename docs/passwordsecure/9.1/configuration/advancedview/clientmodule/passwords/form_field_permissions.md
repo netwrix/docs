@@ -1,6 +1,6 @@
 ---
 title: "Form field permissions"
-description: "Form field permissions"
+description: "Set separate permissions for each form field of a record, such as the password field, in Netwrix Password Secure."
 sidebar_position: 40
 ---
 

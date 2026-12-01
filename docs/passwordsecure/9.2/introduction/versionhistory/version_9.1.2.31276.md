@@ -1,6 +1,6 @@
 ---
 title: "Version 9.1.2.31276"
-description: "Version 9.1.2.31276"
+description: "See what's new in Password Secure, including database aliases, read-only databases, OTP field filling in the browser extension, and fixes."
 sidebar_position: 40
 ---
 
