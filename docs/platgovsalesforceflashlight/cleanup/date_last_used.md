@@ -1,6 +1,6 @@
 ---
 title: "Date Last Used"
-description: "Date Last Used"
+description: "Learn how Platform Governance for Salesforce Flashlight tracks customization usage, reads DLU status for CustomFields, and sets DLU expiration."
 sidebar_position: 30
 ---
 
