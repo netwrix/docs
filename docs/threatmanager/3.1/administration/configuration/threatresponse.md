@@ -1,6 +1,6 @@
 ---
 title: "Threat Response Page"
-description: "Create Threat Manager playbooks with steps that run preconfigured actions in response to detected threats, from Active Directory to Slack and ServiceNow."
+description: "Create Threat Manager playbooks with steps that run preconfigured actions, such as Active Directory, Slack, and ServiceNow actions, in response to detected threats."
 sidebar_position: 20
 ---
 
