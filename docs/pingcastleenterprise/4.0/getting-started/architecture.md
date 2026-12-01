@@ -1,4 +1,5 @@
 ---
+description: "See how PingCastle Enterprise architecture fits together: the server, scheduler service, CloudAPI, and PingCastle.exe agents, and how reports get uploaded."
 sidebar_position: 2
 sidebar_label: Architecture
 ---

@@ -1,4 +1,5 @@
 ---
+description: "Install PingCastleEnterprise with PingCastleEnterpriseInstaller.exe: follow the production or test steps, and set up SQL Server, HTTPS, and email."
 sidebar_position: 1
 sidebar_label: Installation guide
 ---

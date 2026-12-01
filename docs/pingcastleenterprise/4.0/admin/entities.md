@@ -1,4 +1,5 @@
 ---
+description: "Create and reorganize entities, set owner permissions, and manage action plans, rule exceptions, migrations, and bulk actions in PingCastle Enterprise."
 sidebar_position: 4
 sidebar_label: Entities and action plans
 ---
