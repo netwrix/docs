@@ -1,6 +1,6 @@
 ---
 title: "Long-Term Archive"
-description: "Long-Term Archive"
+description: "Review and update Netwrix Auditor Long-Term Archive settings, including the storage path, retention in months, and session recordings."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Adjust Active Directory Tombstone Lifetime (optional)"
-description: "Adjust Active Directory Tombstone Lifetime (optional)"
+description: "Increase the Active Directory tombstone lifetime from the default 180 days in ADSI Edit to restore deleted objects longer with Netwrix Auditor."
 sidebar_position: 90
 ---
 

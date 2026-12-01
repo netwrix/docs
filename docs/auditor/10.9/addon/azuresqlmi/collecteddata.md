@@ -1,6 +1,6 @@
 ---
 title: "Work with Collected Data"
-description: "Work with Collected Data"
+description: "Search collected data in Auditor, subscribe to reports on search results, create alerts, and export filtered data to PDF or CSV."
 sidebar_position: 30
 ---
 

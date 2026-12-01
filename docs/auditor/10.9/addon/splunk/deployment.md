@@ -1,6 +1,6 @@
 ---
 title: "Deployment Procedure"
-description: "Deployment Procedure"
+description: "Install and configure Netwrix Auditor Add-on for Splunk, set up a data input and index, deploy with Splunk Cloud, or migrate from the legacy Event Log add-on."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Administrator Overview"
-description: "Administrator Overview"
+description: "Learn how Access Reviews administrators in Auditor use the Configuration interface, with topics on first launch, navigation, URL & login, and troubleshooting."
 sidebar_position: 20
 ---
 

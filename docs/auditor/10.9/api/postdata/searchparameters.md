@@ -1,6 +1,6 @@
 ---
 title: "Search Parameters"
-description: "Search Parameters"
+description: "Build Auditor search parameters in a POST request body, with filters, operators, and an optional Continuation Mark, in XML or JSON format."
 sidebar_position: 20
 ---
 

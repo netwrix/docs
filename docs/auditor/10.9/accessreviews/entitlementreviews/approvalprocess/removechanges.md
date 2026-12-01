@@ -1,6 +1,6 @@
 ---
 title: "Remove Changes Window"
-description: "Remove Changes Window"
+description: "Clear owner-recommended changes and notes for a resource on a Review Details page in Auditor; the owner must then complete the review again."
 sidebar_position: 10
 ---
 

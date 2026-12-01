@@ -1,6 +1,6 @@
 ---
 title: "Health Status Dashboard"
-description: "Health Status Dashboard"
+description: "Use the Auditor Health Status dashboard to check data collection, product health, and storage capacity through widgets, charts, and the health log."
 sidebar_position: 10
 ---
 

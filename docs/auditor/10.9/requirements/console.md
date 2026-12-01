@@ -1,6 +1,6 @@
 ---
 title: "Hardware Requirements"
-description: "Hardware Requirements"
+description: "Review Netwrix Auditor hardware requirements for CPUs, RAM, and disk space by environment size, plus sizing guidance for file servers and SharePoint Online."
 sidebar_position: 20
 ---
 

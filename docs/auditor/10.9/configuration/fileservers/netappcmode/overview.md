@@ -1,6 +1,6 @@
 ---
 title: "NetApp Data ONTAP"
-description: "NetApp Data ONTAP"
+description: "Configure native audit settings for Netwrix Auditor, including CIFS file shares and the Security log, to collect change and access audit data."
 sidebar_position: 10
 ---
 

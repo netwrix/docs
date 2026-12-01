@@ -1,6 +1,6 @@
 ---
 title: "IT Risk Assessment Dashboard"
-description: "IT Risk Assessment Dashboard"
+description: "Review IT risks by category in Netwrix Auditor, customize risk thresholds and indicators, and deliver assessment results by subscription or PDF export."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Maintenance and Troubleshooting"
-description: "Maintenance and Troubleshooting"
+description: "Troubleshoot Netwrix Auditor API data input in Splunk by searching the _internal index and checking for regular POST request, checkpoint, and metrics events."
 sidebar_position: 40
 ---
 

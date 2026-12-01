@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID State-In-Time Reports"
-description: "Microsoft Entra ID State-In-Time Reports"
+description: "Use the Netwrix Auditor Microsoft Entra ID state-in-time report to find user accounts whose attributes violate company policies or compliance standards."
 sidebar_position: 20
 ---
 

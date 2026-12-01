@@ -1,6 +1,6 @@
 ---
 title: "Deploy the Add-On"
-description: "Deploy the Add-On"
+description: "Deploy the Auditor add-on for Nutanix AHV: prepare Auditor, configure Syslog forwarding in Prism Element or Central, install the add-on, and set parameters."
 sidebar_position: 10
 ---
 

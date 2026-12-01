@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Page"
-description: "Active Directory Page"
+description: "Configure the Active Directory service account for Access Reviews, choose the account type, add domains, and update the service account password in Auditor."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Navigation"
-description: "Navigation"
+description: "Learn which Access Reviews Console interfaces in Auditor open from each tab and which roles can use them: Administrator, Security Team, and assigned owners."
 sidebar_position: 20
 ---
 

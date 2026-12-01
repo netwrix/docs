@@ -1,6 +1,6 @@
 ---
 title: "Configure AD Authentication"
-description: "Configure AD Authentication"
+description: "Create a login for the AD domain account that authenticates and collects data from NetApp, using an ONTAPI role, for Auditor."
 sidebar_position: 60
 ---
 

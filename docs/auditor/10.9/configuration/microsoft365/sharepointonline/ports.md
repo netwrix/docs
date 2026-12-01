@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online Ports"
-description: "SharePoint Online Ports"
+description: "Review the protocols and ports Netwrix Auditor for SharePoint Online needs, including outbound TCP 80 and 443 targets and tenant environment endpoints."
 sidebar_position: 10
 ---
 

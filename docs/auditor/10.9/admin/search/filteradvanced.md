@@ -1,6 +1,6 @@
 ---
 title: "Use Filters in Advanced Mode"
-description: "Use Filters in Advanced Mode"
+description: "Use advanced filters and match type operators in Netwrix Auditor to narrow searches by action, object type, data source, monitoring plan, and more."
 sidebar_position: 20
 ---
 

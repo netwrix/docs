@@ -1,6 +1,6 @@
 ---
 title: "Configure Advanced Audit Policies"
-description: "Configure Advanced Audit Policies"
+description: "Set security options and configure advanced audit policies for Auditor to collect Active Directory changes with more granularity."
 sidebar_position: 60
 ---
 

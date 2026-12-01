@@ -1,6 +1,6 @@
 ---
 title: "Reference for Creating Activity Records"
-description: "Reference for Creating Activity Records"
+description: "Look up Activity Record elements for Netwrix Auditor, including which are mandatory, their datatypes, and the recommended 50MB limit for input files."
 sidebar_position: 70
 ---
 

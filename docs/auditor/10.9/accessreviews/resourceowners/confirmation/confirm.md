@@ -1,6 +1,6 @@
 ---
 title: "Confirm Ownership Wizard"
-description: "Confirm Ownership Wizard"
+description: "Use the Confirm Ownership wizard in Auditor to select owners, remove those you don't need, and send ownership confirmation emails for one or more resources."
 sidebar_position: 10
 ---
 

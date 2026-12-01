@@ -1,6 +1,6 @@
 ---
 title: "SIEM Generic Integration for CEF Export"
-description: "SIEM Generic Integration for CEF Export"
+description: "Set up the Netwrix Auditor Add-on for SIEM to export audit data to a CEF SIEM solution using a PowerShell script, and review the prerequisites."
 sidebar_position: 220
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Auditor v10.9 Documentation"
-description: "Netwrix Auditor v10.9 Documentation"
+description: "Learn how Netwrix Auditor controls changes, configurations, and access in hybrid IT environments and detects user behavior anomalies before a data breach."
 sidebar_position: 1
 ---
 

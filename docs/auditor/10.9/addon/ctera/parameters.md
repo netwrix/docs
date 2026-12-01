@@ -1,6 +1,6 @@
 ---
 title: "Define Parameters"
-description: "Define Parameters"
+description: "Complete the configuration wizard fields for the Auditor add-on, including UDP port, Auditor Endpoint, credentials, and Accept List."
 sidebar_position: 20
 ---
 

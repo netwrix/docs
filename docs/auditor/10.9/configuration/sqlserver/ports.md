@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Ports"
-description: "SQL Server Ports"
+description: "Review the protocols and ports Netwrix Auditor Server needs to reach the default instance, SQL Server Browser Service, and named instances of SQL Server."
 sidebar_position: 10
 ---
 

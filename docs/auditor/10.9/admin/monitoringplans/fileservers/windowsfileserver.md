@@ -1,6 +1,6 @@
 ---
 title: "Windows File Server"
-description: "Windows File Server"
+description: "Set up a Windows file share in an Auditor monitoring plan: enter the UNC path, choose a data collecting account, and add exclusions to narrow scope."
 sidebar_position: 10
 ---
 

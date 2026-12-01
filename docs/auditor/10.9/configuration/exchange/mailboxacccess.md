@@ -1,6 +1,6 @@
 ---
 title: "Configure Exchange for Monitoring Mailbox Access"
-description: "Configure Exchange for Monitoring Mailbox Access"
+description: "Manually configure Exchange 2019, 2016, 2013, and 2010 to track non-owner mailbox access in Netwrix Auditor without automatic audit settings."
 sidebar_position: 30
 ---
 

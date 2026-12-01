@@ -1,6 +1,6 @@
 ---
 title: "Deploy the Add-On"
-description: "Deploy the Add-On"
+description: "Deploy the Netwrix Auditor Add-on for Microsoft SCVMM: prepare Auditor, download the add-on, configure settings.xml, and register a Windows scheduled task."
 sidebar_position: 30
 ---
 

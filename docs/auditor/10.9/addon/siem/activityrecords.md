@@ -1,6 +1,6 @@
 ---
 title: "Export Activity Records"
-description: "Export Activity Records"
+description: "Export Activity Records from Auditor to an event log, either only those that triggered an alert or in bulk with a PowerShell script and a scheduled task."
 sidebar_position: 30
 ---
 

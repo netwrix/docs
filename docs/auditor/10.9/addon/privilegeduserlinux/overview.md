@@ -1,6 +1,6 @@
 ---
 title: "Privileged User Monitoring on Linux and Unix Systems"
-description: "Privileged User Monitoring on Linux and Unix Systems"
+description: "Learn how the add-on sends privileged user activity from Linux and Unix to Auditor, including SUDO and openSSH monitoring, prerequisites, and rsyslog setup."
 sidebar_position: 170
 ---
 
