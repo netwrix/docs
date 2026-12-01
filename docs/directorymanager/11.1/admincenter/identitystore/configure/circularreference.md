@@ -1,6 +1,6 @@
 ---
 title: "Manage Circular Reference"
-description: "Manage Circular Reference"
+description: "Learn how Directory Manager blocks circular reference by default and how to allow it by clearing the Check for Circular Reference checkbox."
 sidebar_position: 120
 ---
 

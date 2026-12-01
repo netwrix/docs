@@ -1,6 +1,6 @@
 ---
 title: "Link Identity Stores"
-description: "Link Identity Stores"
+description: "Learn how to link identity stores in Directory Manager so identical user and group objects across domains are auto synced and viewable in one portal."
 sidebar_position: 60
 ---
 

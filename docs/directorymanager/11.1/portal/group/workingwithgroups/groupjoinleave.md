@@ -1,6 +1,6 @@
 ---
 title: "Join/Leave a Group"
-description: "Join/Leave a Group"
+description: "Join or leave semi-private and public groups in Directory Manager temporarily or permanently, including on behalf of a direct report or peer."
 sidebar_position: 110
 ---
 

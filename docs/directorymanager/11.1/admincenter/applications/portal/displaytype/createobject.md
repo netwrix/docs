@@ -1,6 +1,6 @@
 ---
 title: "Customize the Create Object Wizards"
-description: "Customize the Create Object Wizards"
+description: "Add, update, rearrange, and remove pages and fields in the Directory Manager portal's Create Object wizards for users, contacts, and groups."
 sidebar_position: 100
 ---
 

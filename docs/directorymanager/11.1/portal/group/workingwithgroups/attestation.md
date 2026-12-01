@@ -1,6 +1,6 @@
 ---
 title: "Attest an Expiring Group"
-description: "Attest an Expiring Group"
+description: "Learn how Directory Manager group owners attest an expiring group, review attributes and members, set members active or inactive, and renew the group."
 sidebar_position: 20
 ---
 

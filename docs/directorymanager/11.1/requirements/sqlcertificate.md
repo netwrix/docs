@@ -1,6 +1,6 @@
 ---
 title: "SQL Certificate for Windows Authentication"
-description: "SQL Certificate for Windows Authentication"
+description: "Generate a SQL certificate and install it on Directory Manager servers so they can reach the database using Windows Authentication."
 sidebar_position: 50
 ---
 

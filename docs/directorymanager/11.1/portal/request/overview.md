@@ -1,6 +1,6 @@
 ---
 title: "Requests"
-description: "Requests"
+description: "Learn how Directory Manager workflow requests work, view predefined workflows, and manage requests from the My Requests, Request Inbox, and All Requests tabs."
 sidebar_position: 120
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Get a Workflow Route"
-description: "Get a Workflow Route"
+description: "Use the Directory Manager API to get a workflow route by its ID with a GET request and view the sample response syntax."
 sidebar_position: 90
 ---
 

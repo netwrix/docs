@@ -1,6 +1,6 @@
 ---
 title: "Text Box Display Type"
-description: "Text Box Display Type"
+description: "Set up a Directory Manager text box display type with a default value, regular expression validation, and a unique value check for portal fields."
 sidebar_position: 20
 ---
 

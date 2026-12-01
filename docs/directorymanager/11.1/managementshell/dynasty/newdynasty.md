@@ -1,6 +1,6 @@
 ---
 title: "New-Dynasty"
-description: "New-Dynasty"
+description: "Create a Dynasty in Directory Manager, a Smart Group that divides results into child groups by group-by field values, with syntax and examples."
 sidebar_position: 10
 ---
 

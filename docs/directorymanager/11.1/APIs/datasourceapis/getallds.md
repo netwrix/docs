@@ -1,6 +1,6 @@
 ---
 title: "Get All Data Sources"
-description: "Get All Data Sources"
+description: "Use the GET method on the GroupIDDataService DataSource GetAll endpoint to retrieve all data sources defined in Directory Manager, with a sample response."
 sidebar_position: 60
 ---
 

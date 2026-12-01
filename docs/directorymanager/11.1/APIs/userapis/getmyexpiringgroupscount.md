@@ -1,6 +1,6 @@
 ---
 title: "Get My Expiring Groups Count"
-description: "Get My Expiring Groups Count"
+description: "Use this Directory Manager API with a GET request to retrieve the number of expiring groups for the authenticated user, with sample request and response syntax."
 sidebar_position: 90
 ---
 

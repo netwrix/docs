@@ -1,6 +1,6 @@
 ---
 title: "Identity Stores"
-description: "Identity Stores"
+description: "Create a Directory Manager identity store on Active Directory, Microsoft Entra ID, Generic LDAP, or Google Workspace to manage groups, users, and entitlements."
 sidebar_position: 30
 ---
 

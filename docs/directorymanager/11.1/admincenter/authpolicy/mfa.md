@@ -1,6 +1,6 @@
 ---
 title: "Configure Multifactor Authentication"
-description: "Configure Multifactor Authentication"
+description: "Set up a multifactor authentication (MFA) policy in Directory Manager so users enroll with authentication types before they reset passwords or unlock accounts."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Set-Mailbox"
-description: "Set-Mailbox"
+description: "Use the Set-Mailbox commandlet to modify a mailbox in Directory, with parameters for properties such as city, country, department, and company."
 sidebar_position: 40
 ---
 

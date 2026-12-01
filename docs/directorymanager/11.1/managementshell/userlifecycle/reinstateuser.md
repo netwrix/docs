@@ -1,6 +1,6 @@
 ---
 title: "Reinstate-User"
-description: "Reinstate-User"
+description: "Learn how the Directory Manager Reinstate-User command activates or disables a user, which roles can run it, and see its syntax, parameters, and an example."
 sidebar_position: 30
 ---
 

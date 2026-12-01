@@ -1,6 +1,6 @@
 ---
 title: "Replication Service Logs"
-description: "Replication Service Logs"
+description: "Use the Directory Manager API to download Replication Service logs with a GET request and save the encrypted response as a zip file."
 sidebar_position: 50
 ---
 

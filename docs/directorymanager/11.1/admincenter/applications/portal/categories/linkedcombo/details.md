@@ -1,6 +1,6 @@
 ---
 title: "Linked Combo Type - Details"
-description: "Linked Combo Type - Details"
+description: "Name a linked combo and choose its data source in Directory Manager, using an already uploaded file or a new XML or Microsoft Excel file."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Customize Properties Pages"
-description: "Customize Properties Pages"
+description: "Customize the properties pages in Directory Manager by adding, updating, and removing tabs and fields, and rearranging fields for users and groups."
 sidebar_position: 40
 ---
 

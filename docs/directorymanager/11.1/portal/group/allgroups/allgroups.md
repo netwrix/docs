@@ -1,6 +1,6 @@
 ---
 title: "All Groups"
-description: "All Groups"
+description: "Use the All Groups tab in Directory Manager to view active groups, update Smart Groups, set owners, security types, and expiration policies, and filter results."
 sidebar_position: 30
 ---
 

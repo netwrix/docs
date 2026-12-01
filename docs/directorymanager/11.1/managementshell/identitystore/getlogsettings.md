@@ -1,6 +1,6 @@
 ---
 title: "Get-LogSettings"
-description: "Get-LogSettings"
+description: "Use the Get-LogSettings commandlet in Directory Manager Management Shell to view the global log settings of the identity store you are connected to."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Member Of tab"
-description: "User properties - Member Of tab"
+description: "Use the Member Of tab in Directory Manager to view the groups a user belongs to, see temporary or permanent membership, and add or remove the user."
 sidebar_position: 60
 ---
 

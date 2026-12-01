@@ -1,6 +1,6 @@
 ---
 title: "Manage Group Membership Settings"
-description: "Manage Group Membership Settings"
+description: "Set maximum group members, choose to skip updates or nest into child groups, handle orphan nested groups, and set out-of-bounds thresholds in Directory Manager."
 sidebar_position: 70
 ---
 

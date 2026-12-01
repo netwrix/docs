@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID User"
-description: "Microsoft Entra ID User"
+description: "Learn how to create a user in the Microsoft Entra Admin Center to use as a service account for a Microsoft Entra ID identity store in Directory Manager."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Identity Store History"
-description: "Identity Store History"
+description: "View, filter, annotate, and export Directory Manager identity store history in Admin Center, including changes to configurations, workflows, and security roles."
 sidebar_position: 70
 ---
 

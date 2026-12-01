@@ -1,6 +1,6 @@
 ---
 title: "Group APIs"
-description: "Group APIs"
+description: "Find Directory Manager functions to create, update, delete, expire, renew, join, and leave groups, including static groups and smart groups."
 sidebar_position: 30
 ---
 

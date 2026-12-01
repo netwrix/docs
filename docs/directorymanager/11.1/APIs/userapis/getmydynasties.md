@@ -1,6 +1,6 @@
 ---
 title: "Get My Dynasties"
-description: "Get My Dynasties"
+description: "Use the Directory Manager GET API to retrieve the dynasties of the authenticated user, with the endpoint and sample request and response syntax."
 sidebar_position: 60
 ---
 

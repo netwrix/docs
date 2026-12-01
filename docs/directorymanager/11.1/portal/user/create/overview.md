@@ -1,6 +1,6 @@
 ---
 title: "Create User Objects"
-description: "Create User Objects"
+description: "Create User, Mailbox, and Contact objects in the Directory Manager portal for Active Directory, Microsoft Entra ID, Generic LDAP, and Google Workspace."
 sidebar_position: 10
 ---
 

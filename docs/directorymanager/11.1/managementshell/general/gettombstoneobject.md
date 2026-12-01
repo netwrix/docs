@@ -1,6 +1,6 @@
 ---
 title: "Get-TombStoneObject"
-description: "Get-TombStoneObject"
+description: "Use the Get-TombStoneObject commandlet in Directory to view information about deleted tombstone objects, with syntax and examples for filtering results."
 sidebar_position: 60
 ---
 

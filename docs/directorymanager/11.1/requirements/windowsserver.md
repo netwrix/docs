@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Windows Servers Requirements"
-description: "Microsoft Windows Servers Requirements"
+description: "See which Microsoft Windows Server versions Directory Manager supports, including the Standard and Datacenter editions of 2016, 2019, 2022, and 2025."
 sidebar_position: 20
 ---
 

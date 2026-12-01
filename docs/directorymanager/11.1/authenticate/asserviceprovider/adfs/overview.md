@@ -1,6 +1,6 @@
 ---
 title: "SAML Configuration for Directory Manager using AD FS"
-description: "SAML Configuration for Directory Manager using AD FS"
+description: "Set up AD FS as a single sign-on solution for Directory Manager: generate URLs, configure a relying party trust with claim rules, and sign in."
 sidebar_position: 10
 ---
 

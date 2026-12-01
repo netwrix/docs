@@ -1,6 +1,6 @@
 ---
 title: "Age (Max) Rule"
-description: "Age (Max) Rule"
+description: "Set password expiry days in Password Policy Enforcer, extend it for longer passwords, and choose Standard, Transitional, or Warning mode."
 sidebar_position: 10
 ---
 

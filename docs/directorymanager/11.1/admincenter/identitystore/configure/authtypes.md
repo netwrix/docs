@@ -1,6 +1,6 @@
 ---
 title: "Enable Authentication Types"
-description: "Enable Authentication Types"
+description: "Learn how to enable authentication types and enrollment for an identity store in Directory Manager so users can enroll and use second factor authentication."
 sidebar_position: 20
 ---
 

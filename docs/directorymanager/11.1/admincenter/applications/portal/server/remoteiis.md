@@ -1,6 +1,6 @@
 ---
 title: "Manage Settings for a Remote IIS Deployment"
-description: "Manage Settings for a Remote IIS Deployment"
+description: "View the API URL, access token, credentials, and site for a Directory Manager portal instance, and find how to start, stop, or delete it."
 sidebar_position: 30
 ---
 

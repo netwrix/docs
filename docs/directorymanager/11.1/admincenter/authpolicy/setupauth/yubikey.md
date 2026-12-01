@@ -1,6 +1,6 @@
 ---
 title: "Set up Authentication via YubiKey"
-description: "Set up Authentication via YubiKey"
+description: "Set up YubiKey in Directory Manager: check supported browsers, enable it for an identity store, and enforce it for a security role."
 sidebar_position: 60
 ---
 

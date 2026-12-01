@@ -1,6 +1,6 @@
 ---
 title: "Set up Authentication via Linked Account"
-description: "Set up Authentication via Linked Account"
+description: "Let Directory Manager users reset passwords and unlock accounts through a linked account, and enable and enforce it for multifactor authentication."
 sidebar_position: 40
 ---
 

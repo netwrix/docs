@@ -1,6 +1,6 @@
 ---
 title: "Role Policies"
-description: "Security Role Policies"
+description: "Learn which policies you can define for security roles in Directory Manager, and how they apply when a user has multiple roles with different priorities."
 sidebar_position: 60
 ---
 

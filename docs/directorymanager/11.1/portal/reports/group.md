@@ -1,6 +1,6 @@
 ---
 title: "Group Reports"
-description: "Group Reports"
+description: "Browse Directory Manager group reports, such as all groups in domain, expired groups, and groups and owners, and find out how to search and generate them."
 sidebar_position: 40
 ---
 

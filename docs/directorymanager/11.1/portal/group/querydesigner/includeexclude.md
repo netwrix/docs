@@ -1,6 +1,6 @@
 ---
 title: "Include/Exclude tab"
-description: "Query Designer - Include/Exclude tab"
+description: "Use the Include/Exclude tab in Directory Manager to add or remove objects from group membership regardless of query results, and learn when updates apply."
 sidebar_position: 20
 ---
 

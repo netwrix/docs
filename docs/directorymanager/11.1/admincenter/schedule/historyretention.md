@@ -1,6 +1,6 @@
 ---
 title: "History Retention Schedule"
-description: "History Retention Schedule"
+description: "Learn how the Directory Manager History Retention schedule moves expired history records to .csv files, and how to edit the schedule in Admin Center."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "New-Schedule"
-description: "New-Schedule"
+description: "Use the New-Schedule commandlet in Management Shell to create a schedule in the identity store, with syntax, required parameters, and examples."
 sidebar_position: 40
 ---
 

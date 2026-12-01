@@ -1,6 +1,6 @@
 ---
 title: "Get My Smart Groups"
-description: "Get My Smart Groups"
+description: "Use the Directory Manager GET API to retrieve the authenticated user's Smart Groups, with sample request and response syntax and the endpoint to call."
 sidebar_position: 140
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Set up Rules"
-description: "Set up Rules"
+description: "Set up Netwrix Password Policy Enforcer rules to accept or reject passwords, and learn how character substitution detection and tolerance work."
 sidebar_position: 10
 ---
 

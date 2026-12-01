@@ -1,6 +1,6 @@
 ---
 title: "Script"
-description: "Script"
+description: "Write Visual Basic .NET transform and container scripts for Directory Manager Synchronize, with DTM keywords, Context, and scripting restrictions."
 sidebar_position: 70
 ---
 

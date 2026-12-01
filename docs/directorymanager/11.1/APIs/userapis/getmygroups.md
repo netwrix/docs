@@ -1,6 +1,6 @@
 ---
 title: "Get My Groups"
-description: "Get My Groups"
+description: "Use the Get My Groups API in Directory Manager to retrieve the groups of the authenticated user, with the GET endpoint, sample request, and response."
 sidebar_position: 100
 ---
 

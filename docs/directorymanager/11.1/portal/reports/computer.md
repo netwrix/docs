@@ -1,6 +1,6 @@
 ---
 title: "Computer Reports"
-description: "Computer Reports"
+description: "Browse Directory Manager computer reports, such as disabled, enabled, managed, and inactive computers, and generate them from the report template list."
 sidebar_position: 50
 ---
 

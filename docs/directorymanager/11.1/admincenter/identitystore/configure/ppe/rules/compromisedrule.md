@@ -1,6 +1,6 @@
 ---
 title: "Compromised Rule"
-description: "Compromised Rule"
+description: "Learn how to enable the Compromised rule, which rejects passwords from prior breaches, and set the path to your compromised passwords base files."
 sidebar_position: 50
 ---
 

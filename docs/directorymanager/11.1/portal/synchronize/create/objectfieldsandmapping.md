@@ -1,6 +1,6 @@
 ---
 title: "Objects, Fields, and Mapping"
-description: "Objects, Fields, and Mapping"
+description: "Select the object type to create or update in Directory Manager Synchronize, then set the script language and map source fields to destination fields."
 sidebar_position: 30
 ---
 

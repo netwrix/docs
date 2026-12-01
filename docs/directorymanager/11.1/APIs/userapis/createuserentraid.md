@@ -1,6 +1,6 @@
 ---
 title: "Create an Entra ID User"
-description: "Create an Entra ID User"
+description: "Use the Directory Manager API to create a user in a Microsoft Entra ID based identity store with a POST request to the Users endpoint."
 sidebar_position: 20
 ---
 

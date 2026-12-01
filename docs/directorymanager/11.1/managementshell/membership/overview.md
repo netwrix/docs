@@ -1,6 +1,6 @@
 ---
 title: "Membership Commands"
-description: "Membership Commands"
+description: "Find Directory Manager cmdlets for managing the membership of managed and unmanaged groups, including adding, retrieving, and removing group members."
 sidebar_position: 120
 ---
 

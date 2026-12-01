@@ -1,6 +1,6 @@
 ---
 title: "Services"
-description: "Services"
+description: "Learn what the Directory Manager Data, Security, Replication, Email, and Scheduler services do, plus the third-party services and accounts they need."
 sidebar_position: 110
 ---
 

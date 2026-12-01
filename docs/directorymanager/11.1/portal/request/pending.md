@@ -1,6 +1,6 @@
 ---
 title: "Request Inbox"
-description: "Request Inbox"
+description: "Use the Directory Manager portal Request Inbox to view workflow requests waiting for approval, then approve or deny them, and filter the requests list."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Schedule a Job / Job Collection"
-description: "Schedule a Job / Job Collection"
+description: "Learn how to schedule a Synchronize job or job collection in Directory Manager by creating a Synchronize schedule and adding targets that run automatically."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Create Teams"
-description: "Create Teams"
+description: "Learn how to create a Team in the identity store using the Directory Manager portal and the Create Group wizard, from group type to owners and summary."
 sidebar_position: 80
 ---
 

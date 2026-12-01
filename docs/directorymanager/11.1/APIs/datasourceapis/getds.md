@@ -1,6 +1,6 @@
 ---
 title: "Get a Data Source"
-description: "Get a Data Source"
+description: "Use the Directory Manager API to retrieve information about a specific data source, with the endpoint, HTTP method, and sample syntax."
 sidebar_position: 30
 ---
 

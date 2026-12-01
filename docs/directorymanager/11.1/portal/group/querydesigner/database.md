@@ -1,6 +1,6 @@
 ---
 title: "Database tab"
-description: "Query Designer - Database tab"
+description: "Use the Database tab in Directory Manager to combine an external data provider with the directory and map attributes to determine a group's membership."
 sidebar_position: 70
 ---
 

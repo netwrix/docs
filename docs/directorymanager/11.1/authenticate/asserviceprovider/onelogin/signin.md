@@ -1,6 +1,6 @@
 ---
 title: "Sign In Using OneLogin"
-description: "Sign In Using OneLogin"
+description: "Learn how to sign in to the Directory Manager portal Wizard with OneLogin single sign-on, using either SP-initiated or IdP-initiated single sign-on."
 sidebar_position: 40
 ---
 

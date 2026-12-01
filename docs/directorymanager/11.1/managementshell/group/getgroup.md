@@ -1,6 +1,6 @@
 ---
 title: "Get-Group"
-description: "Get-Group"
+description: "Use the Get-Group commandlet in Directory Manager to retrieve managed and unmanaged groups from containers in the identity store that match your criteria."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Manage Group Lifecycle Settings"
-description: "Manage Group Lifecycle Settings"
+description: "Set a default expiry policy, exempt security groups, auto delete expired groups, and enable group usage and attestation in Directory Manager."
 sidebar_position: 30
 ---
 

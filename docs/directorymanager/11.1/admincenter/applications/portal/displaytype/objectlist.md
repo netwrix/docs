@@ -1,6 +1,6 @@
 ---
 title: "Specify Attributes for Object List View"
-description: "Specify Attributes for Object List View"
+description: "Learn how to change the attributes shown for similar groups in the object list of the GroupID Portal, such as mail and expiration policy, using Admin Center."
 sidebar_position: 140
 ---
 

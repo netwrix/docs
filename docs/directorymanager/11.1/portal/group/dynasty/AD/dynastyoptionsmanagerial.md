@@ -1,6 +1,6 @@
 ---
 title: "Dynasty Options page (Managerial Dynasty)"
-description: "Dynasty Options page (Managerial Dynasty)"
+description: "Choose a top manager and a Dynasty Type in Directory Manager to create Smart Groups for direct reports as a managerial list, flat list, or recursive flat list."
 sidebar_position: 10
 ---
 

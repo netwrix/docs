@@ -1,6 +1,6 @@
 ---
 title: "Image Display Type"
-description: "Image Display Type"
+description: "Define an image display type in Directory Manager by setting height, width, and maximum size for photo uploads in the portal."
 sidebar_position: 50
 ---
 

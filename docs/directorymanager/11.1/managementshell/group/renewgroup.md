@@ -1,6 +1,6 @@
 ---
 title: "Renew-Group"
-description: "Renew-Group"
+description: "Use the Renew-Group commandlet in Directory Manager to re-activate an expired group, with syntax, the required Identity parameter, and an example."
 sidebar_position: 70
 ---
 

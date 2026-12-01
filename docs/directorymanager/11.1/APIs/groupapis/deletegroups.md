@@ -1,6 +1,6 @@
 ---
 title: "Delete Groups"
-description: "Delete Groups"
+description: "Use the Delete Groups API to remove multiple groups from an identity store with a DELETE request, with the endpoint, sample request, and sample response."
 sidebar_position: 60
 ---
 

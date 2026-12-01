@@ -1,6 +1,6 @@
 ---
 title: "Manage SharePoint Sites"
-description: "Manage SharePoint Sites"
+description: "Add SharePoint sites to Directory Manager entitlement management, replicate permissions, exclude sites or document libraries, and change the service account."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Navigation"
-description: "Navigation"
+description: "Find your way around the Directory Manager SSPR portal, from the top right Help and Profile icons to the Enroll, Change Password, and Linked Accounts tiles."
 sidebar_position: 10
 ---
 

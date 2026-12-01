@@ -1,6 +1,6 @@
 ---
 title: "Limits tab"
-description: "Mailbox properties - Limits tab"
+description: "Set the storage quota for a mailbox in Directory Manager, including the issue warning, prohibit send, and prohibit send/receive limits in KB."
 sidebar_position: 30
 ---
 
