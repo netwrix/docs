@@ -15,9 +15,9 @@ On the "Entities" page, you can create and configure the entities within the com
 
 Use entities to represent your company organization, so that the Active Directory configuration matches the company configuration.
 
-PingCastle Enterprise configures a default entity named "Default" where it assigns auto-created domains. You can create additional entities and build a hierarchy by setting parent relationships.
+PingCastle Enterprise creates a "Default" entity and assigns auto-created domains to it. You can create additional entities and build a hierarchy by setting parent relationships.
 
-You can also use entities to identify administrators for specific perimeters, meaning these administrators operate on defined domains.
+You can also use entities to identify administrators for specific perimeters, which restricts those administrators to defined domains.
 
 **Add new entity**
 
@@ -27,7 +27,7 @@ You can also use entities to identify administrators for specific perimeters, me
 
 **Reorganize the tree view of entities**
 
-The PingCastle Enterprise solution provides an ergonomic view to reorganize the various entities that may compose your company. This view works through drag and drop to improve the user experience.
+PingCastle Enterprise provides a drag-and-drop view for reorganizing the entities that make up your company.
 
 Example to show how to reorganize entities:
 

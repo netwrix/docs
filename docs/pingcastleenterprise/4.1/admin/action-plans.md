@@ -58,7 +58,7 @@ Two wildcard characters are available:
 
 For example, `svc-*` matches every account name that starts with `svc-`.
 
-Wildcards can only match data that appears in the finding's own output. PingCastle formats this output as `Column: Data` pairs — a single-word column label followed by its value, running up to the next column label. For example, an output of `Account: jdoe SID: S-1-5-...` only gives you an account name and a SID to build a wildcard from. If the output only shows an `Account:` value, you can wildcard the account name, but you can't substitute a distinguished name pattern, since that data was never part of the output for that finding.
+Wildcards can only match data that appears in the finding's own output. PingCastle formats findings as `Column: Data` pairs, where each single-word column label is followed by its value, with values running up to the next column label. An output of `Account: jdoe SID: S-1-5-...`, for example, gives you only an account name and a SID to build a wildcard from. If the output shows just an `Account:` value, you can wildcard the account name, but you can't substitute a distinguished name pattern, since that data was never part of the output for that finding.
 
 :::note
 Some output values change from scan to scan even though the underlying risk stays the same — for example, `LastLogonDate` or a service principal name (SPN). These are good candidates for a wildcard exception. Contact Netwrix support to log a ticket for these cases, so the team can evaluate updating the rule to generate wildcards for this data automatically in the future.
