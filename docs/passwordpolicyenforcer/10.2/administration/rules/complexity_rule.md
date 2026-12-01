@@ -1,6 +1,6 @@
 ---
 title: "Complexity Rule"
-description: "Complexity Rule"
+description: "Learn how to configure the Password Policy Enforcer Complexity rule to reject passwords lacking characters from a required number of character sets."
 sidebar_position: 40
 ---
 

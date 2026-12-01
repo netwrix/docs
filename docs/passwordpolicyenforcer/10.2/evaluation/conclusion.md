@@ -1,6 +1,6 @@
 ---
 title: "Conclusion"
-description: "Conclusion"
+description: "Wrap up Netwrix Password Policy Enforcer setup and find next steps in the Administration topic, Password Reset, and PPE/Web."
 sidebar_position: 80
 ---
 
