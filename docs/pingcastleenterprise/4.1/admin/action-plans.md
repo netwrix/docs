@@ -66,7 +66,7 @@ Some output values change from scan to scan even though the underlying risk stay
 
 ### Migration
 
-In the same way you can set exceptions for a specific domain, you can inform the application when one of your domains is migrating. It automatically applies a set of exceptions during the migration timetable.
+As with exceptions, you can tell the application when one of your domains is migrating. It then applies a set of exceptions automatically during the migration timetable.
 
 ### Bulk actions
 
