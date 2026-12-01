@@ -1,6 +1,6 @@
 ---
 title: "Conclusion"
-description: "Learn what Netwrix Password Policy Enforcer can do after setup, from enforcing password policies to customizing Password Policy Client messages."
+description: "Learn what Netwrix Password Policy Enforcer can do after setup, such as enforcing password policies and customizing Password Policy Client messages."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "HIBP Updater"
-description: "Use the Password Policy Enforcer HIBP Updater to download the Have I Been Pwnd database from the Netwrix website, process it, and schedule updates."
+description: "Use the Password Policy Enforcer HIBP Updater to download the HIBP database from the Netwrix website, process it, and schedule updates."
 sidebar_position: 45
 ---
 
