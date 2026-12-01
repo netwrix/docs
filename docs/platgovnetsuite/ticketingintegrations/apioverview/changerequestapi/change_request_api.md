@@ -1,6 +1,6 @@
 ---
 title: "Change Request API"
-description: "Use the Strongpoint for NetSuite API commands to get, add, update, and delete change request customizations, get ERD links, and push tickets."
+description: "Use the Change Request API to get, add, update, and delete customizations, view ERD links and impact analysis, and push change requests in NetSuite."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Get Customizations"
-description: "Use the Strongpoint for NetSuite Customizations API to retrieve customizations filtered by name, script ID, type, bundle, modifier, or date range."
+description: "Send a POST request to the Strongpoint Customizations API to return a list of customizations using user-defined filters, and review the JSON response."
 sidebar_position: 10
 ---
 

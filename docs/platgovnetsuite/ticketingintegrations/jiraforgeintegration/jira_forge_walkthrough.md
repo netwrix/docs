@@ -1,6 +1,6 @@
 ---
 title: "Jira Forge Walkthrough"
-description: "Walk through connecting Jira to NetSuite in Platform Governance, adding customizations, running impact analysis, and pushing change requests."
+description: "In Platform Governance, connect NetSuite from a Jira ticket, add customizations, run Impact Analysis, and push a change request."
 sidebar_position: 3
 ---
 

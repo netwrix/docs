@@ -12,7 +12,7 @@ associated with transactional and master data as well as system critical setting
 - Filling gaps left by Segregation of Duties (SoD) by monitoring and documenting situations such as:
     - Positional authority conflicts: having the power to override controls.
     - Admin / Full access user: having permissions to perform any action in the system.
-- Turning basic saved searches into scheduled monitoring controls by automatically checking on them
+- Turning basic saved searches into powerful monitoring controls by automatically checking on them
   on an hourly, daily, weekly, monthly, or quarterly basis.
 - Capturing the results of saved searches into an immutable Change Log.
 - Automatically sending an email alert in real-time to control owners, process owners, assignees,

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 50
 title: UAR History
-description: "Find out how UAR history works in Strongpoint for NetSuite, with administrator-focused details drawn from the UAR admin overview."
+description: "Read the UAR history content in the UAR admin overview section of the Strongpoint for NetSuite documentation."
 hide_title: true
 ---
 

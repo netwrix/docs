@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Strongpoint for Netsuite 7.0 Release Notes"
-description: "Find Strongpoint for NetSuite 7.0 changes, including French spidering, No HTML report fields, and Jira integration enhancements."
+description: "Release notes for Netwrix Strongpoint for Netsuite 7.0: French support, No HTML report fields, Mass Update change requests, and Jira updates."
 sidebar_position: 40
 ---
 

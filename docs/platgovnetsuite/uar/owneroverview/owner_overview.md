@@ -1,6 +1,6 @@
 ---
 title: "UAR Owner"
-description: "Learn how a UAR Owner in Strongpoint for NetSuite completes role permission and membership reviews and uses the owner dashboard controls."
+description: "Learn how UAR owners log in from NetSuite, use the owner dashboard, and complete Role Permission Reviews and Membership Reviews assigned to them."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Clean Up Customizations with Inactive Owner"
-description: "Find customizations owned by inactive users in Strongpoint for NetSuite and assign a new owner so each customization has an accountable owner for cleanup."
+description: "Find customizations owned by inactive users in Strongpoint for NetSuite and assign a new owner so cleanup and accountability stay on track."
 sidebar_position: 20
 ---
 

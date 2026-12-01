@@ -1,6 +1,6 @@
 ---
 title: "Add/Update Customizations in a Change Request"
-description: "Use the Strongpoint for NetSuite Change Request API to add or update customizations and proposed customizations, with request, response, and error details."
+description: "Send a POST request to the Strongpoint Change Request API to add or update customizations and proposed customizations in a change request."
 sidebar_position: 20
 ---
 

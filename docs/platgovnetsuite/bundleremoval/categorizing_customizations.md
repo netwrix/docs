@@ -1,6 +1,6 @@
 ---
 title: "Categorizing Customizations"
-description: "Categorize customizations for bundle removal in Strongpoint for NetSuite using two saved searches, then update records with CSV exports and imports."
+description: "Categorize customizations for bundle removal in Strongpoint for NetSuite by building saved searches and using CSV exports and imports."
 sidebar_position: 30
 ---
 
@@ -19,7 +19,7 @@ Bundle components that don't have relationships outside the bundle, or customiza
 | | Filter | Description |
 | --- | --- | --- |
 | Filter 1 | Inactive | Is false |
-| Filter 2 | Clean-Up Status | Isn't To Be Cleaned Up |
+| Filter 2 | Clean-Up Status | Is Not To Be Cleaned Up |
 
 4. On the **Criteria** tab, click **Summary** and add the following:
 
@@ -87,7 +87,7 @@ Bundle components that don't have relationships outside the bundle, or customiza
 | --- | --- | --- |
 | Filter 1 | Inactive | Is false |
 | Filter 2 | Clean-Up Status
-   | Isn't To Be Cleaned Up |
+   | Is Not To Be Cleaned Up |
 
 4. On the **Criteria** tab, click **Summary** and add the following:
 

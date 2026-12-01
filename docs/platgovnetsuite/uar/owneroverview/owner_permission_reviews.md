@@ -1,7 +1,7 @@
 ---
 sidebar_position: 30
 title: Permission Reviews
-description: "Learn how owners review permissions in Strongpoint for NetSuite as part of the user access review process, with an admin overview."
+description: "Find information on permission reviews in Strongpoint for NetSuite documentation."
 hide_title: true
 ---
 

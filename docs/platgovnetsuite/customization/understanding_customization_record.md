@@ -1,6 +1,6 @@
 ---
 title: "Understanding the Customization Record"
-description: "Learn how Strongpoint customization records document NetSuite customizations, including fields, buttons, tabs, and Bundle/SuiteApp details."
+description: "Learn what Strongpoint customization records show about each NetSuite customization, including fields, buttons, and tabs."
 sidebar_position: 10
 ---
 

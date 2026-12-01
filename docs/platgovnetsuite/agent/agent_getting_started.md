@@ -1,6 +1,6 @@
 ---
 title: "Getting Started with Agent"
-description: "Choose the roles and control types you need before setting up Agent controls in Strongpoint for NetSuite, including record and transaction controls."
+description: "Choose the roles and control types you need before setting up Agent controls in Strongpoint for NetSuite, from record to transaction controls."
 sidebar_position: 10
 ---
 

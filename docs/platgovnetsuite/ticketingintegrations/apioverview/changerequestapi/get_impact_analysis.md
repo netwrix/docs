@@ -1,6 +1,6 @@
 ---
 title: "Get Impact Analysis"
-description: "Use the Strongpoint for NetSuite Change Request API to retrieve impact analysis for attached customizations, sorted as safe, not safe, or inactive."
+description: "Return impact analysis for customizations attached to a Strongpoint change request, categorized as Safe to modify, Not safe to modify, and Inactive."
 sidebar_position: 50
 ---
 

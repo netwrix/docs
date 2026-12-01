@@ -1,6 +1,6 @@
 ---
 title: "UAR Admin"
-description: "Use the Strongpoint for NetSuite UAR admin dashboard to assign role owners, create reviews, view reviews, and track open change requests."
+description: "Use the Strongpoint for NetSuite dashboard to assign owners to a role, create reviews, view reviews, and track open change requests."
 sidebar_position: 30
 ---
 
