@@ -1,6 +1,6 @@
 ---
 title: "Policy Templates: Process/Command Output"
-description: "Configure Netwrix Change Tracker to run commands on endpoints with Agent-based or Agentless monitoring and filter the output with RegEx."
+description: "Run commands on endpoint devices with Netwrix Change Tracker using Agent-based or Agentless monitoring, and apply a regular expression to the output."
 sidebar_position: 110
 ---
 

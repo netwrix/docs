@@ -6,7 +6,7 @@ sidebar_position: 20
 
 # Events Tab
 
-Investigate and review any events for devices using filter controls. You can acknowledge
+Investigate and review any events for devices using powerful filter controls. You can acknowledge
 events, then use them to create new Planned Change rules.
 
 **Step 1 –** Select a Device Group or All Devices, then check any Devices to view events.

@@ -18,11 +18,11 @@ The ServiceNow integration has additional features due to it's popularity.
 
 Instead of maintaining a list of all your servers, desktops, and switches in ServiceNow and Change
 Tracker, you can synchronize configuration items from ServiceNow to Change Tracker as
-devices. This gives you a single place to maintain that list (ServiceNow) and speeds up initial
-setup of Change Tracker.
+devices. Not only does this give you a single place to maintain that list (ServiceNow), it also
+speeds up initial setup of Change Tracker.
 
 When Change Tracker creates devices via Device Discovery from ServiceNow, it matches the
-configuration items from Requests for Change (RFCs) to devices in Change Tracker by their ServiceNow ID.
+configuration items from Requests for Change (RFCs) to devices in Change Tracker by their ServiceNow ID, ensuring a perfect match.
 
 Agentless monitoring (via a proxy agent or Splunk) has always required you to manually create
 devices to link change events to. Device discovery removes this manual step.

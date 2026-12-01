@@ -1,6 +1,6 @@
 ---
 title: "Advanced Configuration"
-description: "Use RegEx to define advanced prompts in Change Tracker logon scripts so simple prompts such as > or $ don't end the tracking operation early."
+description: "Learn how to define Change Tracker Prompts with Regular Expression (RegEx) syntax, using wildcards and a new line prefix to avoid early termination of tracking."
 sidebar_position: 20
 ---
 

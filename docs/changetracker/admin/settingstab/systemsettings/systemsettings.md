@@ -1,6 +1,6 @@
 ---
 title: "System Settings"
-description: "Configure SMTP, Active Directory, and Syslog settings in Change Tracker, test email and message delivery, and set a password policy for non-AD environments."
+description: "Edit SMTP, Active Directory, and Syslog server settings in Change Tracker, test email and messages, enforce a password policy, and reset the UI."
 sidebar_position: 50
 ---
 

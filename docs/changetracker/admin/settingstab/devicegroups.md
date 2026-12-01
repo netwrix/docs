@@ -1,6 +1,6 @@
 ---
 title: "Device Groups"
-description: "Edit a Device Group's tracking template, Compliance Reports, members, and schedule in Netwrix Change Tracker, and learn how agents register into groups."
+description: "Edit the Device Tracking template, Compliance Report, and reporting schedule of a Device Group in Netwrix Change Tracker, and see how Agents register."
 sidebar_position: 30
 ---
 

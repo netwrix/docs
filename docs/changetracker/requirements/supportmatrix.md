@@ -1,6 +1,6 @@
 ---
 title: "Support Matrix"
-description: "Check which Windows, Linux, Unix, and macOS platforms, network devices, and Hub component versions Netwrix has verified with Change Tracker."
+description: "Check which Windows, Linux, and other platforms, network devices, and Hub component versions Netwrix has verified with Change Tracker."
 sidebar_position: 10
 ---
 

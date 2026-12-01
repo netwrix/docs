@@ -1,6 +1,6 @@
 ---
 title: "MongoDB Configuration"
-description: "Find Change Tracker MongoDB configuration guidance, including how to set a custom database path on Linux and Windows."
+description: "Review additional MongoDB configuration information for Change Tracker, with links to separate pages for Linux and Windows."
 sidebar_position: 20
 ---
 

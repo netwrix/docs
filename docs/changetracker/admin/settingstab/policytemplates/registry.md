@@ -11,7 +11,7 @@ This template applies to Windows OS only.
 :::
 
 
-The Windows Registry is the core repository for configuration settings. Monitoring Registry
+The Windows Registry serves as the core repository for configuration settings. Monitoring Registry
 Keys and Values is another way to fingerprint an application or device configuration state.
 
 :::note

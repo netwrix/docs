@@ -1,6 +1,6 @@
 ---
 title: "Scripted/Command Line Use of Gen 7 Agent EXE Installer"
-description: "Install the Change Tracker Gen 7 Agent silently from the command line, using a HubDetails.xml file or individual switches for hub URL, credentials, and proxy."
+description: "Install the Gen 7 Agent silently from the command line in Change Tracker, using a HubDetails.xml file or individual arguments such as HUBURL and HUBUSER."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Security and Change Control Using Baseline Policies"
-description: "Learn how Netwrix Baseline Configuration management supports change control and hardened build standards required by NIST 800-53, CIS, PCI DSS, and NERC CIP."
+description: "Learn how Netwrix Baseline Configuration management follows the NERC CIP 010 cycle and supports change control under NIST 800-53, CIS, PCI DSS, and NERC CIP."
 sidebar_position: 30
 ---
 
