@@ -21,7 +21,7 @@ You can edit an action plan directly in the domain details, where the rules appe
 
 ![Domain details view with action plan fields next to each rule.](/images/pingcastleenterprise/4.1/user/image52.webp)
 
-The following chart shows how the number of rules per maturity level changes over time. A vertical line marks today; everything to the right is the projected maturity level based on your action items.
+The chart shows how the number of rules per maturity level changes over time. A vertical line marks today; everything to the right is the projected maturity level based on your action items.
 
 ![A chart showing rules per maturity level over time, with a vertical line marking the present and a projected maturity trajectory to the right.](/images/pingcastleenterprise/4.1/user/image53.webp)
 

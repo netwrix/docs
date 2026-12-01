@@ -9,15 +9,15 @@ The **Configuration** view lets you set up PingCastle Enterprise and adapt it to
 
 ## Entities
 
-On the "Entities" page, you can create and configure the entities within the company.
+On the **Entities** page, you create and configure entities within your organization.
 
 ![](/images/pingcastleenterprise/4.1/user/image46.webp)
 
-Use entities to represent your company organization, so that the Active Directory configuration matches the company configuration.
+Use entities to match your Active Directory configuration to your company's structure.
 
-PingCastle Enterprise creates a "Default" entity and assigns auto-created domains to it. You can create additional entities and build a hierarchy by setting parent relationships.
+PingCastle Enterprise creates a "Default" entity and assigns auto-created domains to it. Build a hierarchy by setting parent relationships.
 
-You can also use entities to identify administrators for specific perimeters, which restricts those administrators to defined domains.
+Entities also restrict administrators to their defined perimeters.
 
 **Add new entity**
 
@@ -27,7 +27,7 @@ You can also use entities to identify administrators for specific perimeters, wh
 
 **Reorganize the tree view of entities**
 
-PingCastle Enterprise provides a drag-and-drop view for reorganizing the entities that make up your company.
+Drag and drop entities in this view to reorganize your company's structure.
 
 Example to show how to reorganize entities:
 
@@ -35,7 +35,7 @@ Example to show how to reorganize entities:
 
 **Details of an Entity**
 
-Each entity has a dedicated "Details" page that contains information. On this page, you can access all the information of the entity, including the Owner permissions. Here you can also edit these rights to establish which key people are accountable for a specified entity.
+Each entity has a "Details" page with all its information, including Owner permissions. Edit these rights to set which people are accountable for the entity.
 
 For instance, the page for the PingCastle Enterprise entity:
 
