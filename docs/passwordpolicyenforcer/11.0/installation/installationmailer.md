@@ -1,6 +1,6 @@
 ---
 title: "Install Mailer Service"
-description: "Install Mailer Service"
+description: "Install the Netwrix Password Policy Enforcer Mailer Service on one server per domain to send users email reminders before their passwords expire."
 sidebar_position: 60
 ---
 

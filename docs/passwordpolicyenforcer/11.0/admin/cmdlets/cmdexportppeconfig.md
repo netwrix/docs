@@ -1,6 +1,6 @@
 ---
 title: "Export-PPEConfig"
-description: "Export-PPEConfig"
+description: "Use the Export-PPEConfig cmdlet to export the Password Policy Enforcer configuration to a file, with syntax, the -File parameter, and an example."
 sidebar_position: 30
 ---
 

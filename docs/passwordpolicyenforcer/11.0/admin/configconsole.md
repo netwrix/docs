@@ -1,6 +1,6 @@
 ---
 title: "Configuration Console"
-description: "Configuration Console"
+description: "Use the Netwrix Password Policy Enforcer Configuration Console to enable or disable the product, choose domain or local configuration, and manage settings."
 sidebar_position: 10
 ---
 

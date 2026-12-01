@@ -1,6 +1,6 @@
 ---
 title: "Set-PPEPolicyEnabled"
-description: "Set-PPEPolicyEnabled"
+description: "Use the Set-PPEPolicyEnabled cmdlet to enable or disable a Password Policy Enforcer policy by name, with syntax, parameters, and examples."
 sidebar_position: 210
 ---
 

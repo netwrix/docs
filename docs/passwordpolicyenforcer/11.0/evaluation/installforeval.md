@@ -1,6 +1,6 @@
 ---
 title: "Install Password Policy Enforcer for Evaluation"
-description: "Install Password Policy Enforcer for Evaluation"
+description: "Install Password Policy Enforcer for evaluation on servers, domain controllers, and workstations, using manual steps or Group Policy Management."
 sidebar_position: 20
 ---
 

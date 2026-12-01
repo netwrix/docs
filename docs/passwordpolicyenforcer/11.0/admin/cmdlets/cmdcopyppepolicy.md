@@ -1,6 +1,6 @@
 ---
 title: "Copy-PPEPolicy"
-description: "Copy-PPEPolicy"
+description: "Learn the syntax, parameters, and an example for the Copy-PPEPolicy cmdlet, which makes a copy of a PPE policy in Password Policy Enforcer."
 sidebar_position: 20
 ---
 
