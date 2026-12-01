@@ -1,6 +1,6 @@
 ---
 title: "Executables"
-description: "This Identity Manager documentation page isn't available yet and will be completed in the near future; see the Executables topic for additional information."
+description: "This Identity Manager documentation page isn't available yet and will be completed soon; see the Executables topic for additional information."
 sidebar_position: 180
 ---
 

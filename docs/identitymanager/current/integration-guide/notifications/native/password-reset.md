@@ -1,6 +1,6 @@
 ---
 title: "Password Reset"
-description: "Identity Manager documentation for this page isn't available yet and will be completed in the near future."
+description: "Identity Manager documentation for this page isn't available yet and will be completed soon."
 sidebar_position: 10
 ---
 
