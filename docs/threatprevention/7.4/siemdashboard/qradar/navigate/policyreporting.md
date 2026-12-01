@@ -1,6 +1,6 @@
 ---
 title: "Policy Reporting Dashboard"
-description: "Policy Reporting Dashboard"
+description: "View Threat Prevention events from enabled policies sending data to QRadar, with cards for activity, top perpetrators, events by domain, and latest events."
 sidebar_position: 70
 ---
 

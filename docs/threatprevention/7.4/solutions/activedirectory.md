@@ -1,6 +1,6 @@
 ---
 title: "Active Directory"
-description: "Active Directory"
+description: "Learn how Threat Prevention for Active Directory monitors changes in real time, blocks undesired changes, and detects authentication-based attacks."
 sidebar_position: 10
 ---
 

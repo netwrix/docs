@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Requirements"
-description: "SQL Server Requirements"
+description: "Find supported SQL Server versions, RAM, CPU, disk space, recovery model, and database permissions for Threat Prevention."
 sidebar_position: 20
 ---
 

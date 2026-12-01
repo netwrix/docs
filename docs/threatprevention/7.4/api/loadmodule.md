@@ -1,6 +1,6 @@
 ---
 title: "Load the PowerShell Module"
-description: "Load the PowerShell Module"
+description: "Load the Threat Prevention PowerShell module with Import-Module, then connect to the Enterprise Manager using Connect-SIEnterpriseManager and its parameters."
 sidebar_position: 10
 ---
 

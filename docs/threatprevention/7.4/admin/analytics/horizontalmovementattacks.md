@@ -1,6 +1,6 @@
 ---
 title: "Horizontal Movement Attacks Analytic Type"
-description: "Horizontal Movement Attacks Analytic Type"
+description: "Configure the Threat Prevention Horizontal Movement Attacks analytic to flag accounts that authenticate across too many hosts within a set interval."
 sidebar_position: 90
 ---
 

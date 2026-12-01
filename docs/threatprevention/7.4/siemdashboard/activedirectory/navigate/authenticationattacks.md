@@ -1,6 +1,6 @@
 ---
 title: "Authentication Attacks Dashboard"
-description: "Authentication Attacks Dashboard"
+description: "View a timeline and table of authentication attack offenses recorded in Splunk over the last 24 hours with this Threat Prevention dashboard."
 sidebar_position: 20
 ---
 

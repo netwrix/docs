@@ -1,6 +1,6 @@
 ---
 title: "DNS Folder Templates"
-description: "DNS Folder Templates"
+description: "Find the DNS Record Changes template in the Templates > Microsoft > DNS folder of Threat Prevention, which needs no customizations."
 sidebar_position: 45
 ---
 
