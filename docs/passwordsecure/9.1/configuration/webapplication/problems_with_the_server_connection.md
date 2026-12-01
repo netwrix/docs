@@ -1,6 +1,6 @@
 ---
 title: "Problems with the server connection"
-description: "Problems with the server connection"
+description: "Troubleshoot Netwrix Password Secure Web Application connection problems by checking the server, the service, port 11016 TCP, and CORS configuration."
 sidebar_position: 40
 ---
 

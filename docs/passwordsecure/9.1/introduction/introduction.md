@@ -1,6 +1,6 @@
 ---
 title: "Introduction"
-description: "Introduction"
+description: "Find the official Netwrix Password Secure documentation and learn that product announcements have moved to the Netwrix Community."
 sidebar_position: 2
 ---
 

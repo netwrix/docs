@@ -1,6 +1,6 @@
 ---
 title: "Seals"
-description: "Seals"
+description: "Learn how to protect Password Secure records with seals, using the seal wizard to set the multi-eye principle, required releases, and advanced settings."
 sidebar_position: 40
 ---
 

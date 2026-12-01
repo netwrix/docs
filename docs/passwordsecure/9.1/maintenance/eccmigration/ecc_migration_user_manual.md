@@ -1,6 +1,6 @@
 ---
 title: "User Manual"
-description: "User Manual"
+description: "Learn how to prepare for and complete the Password Secure migration as an E2EE user, including syncing the Offline Add-on and Mobile app first."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Use the Password Secure Administration menu to view sessions of connected users, check locked users and login attempts, and set default password rules."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Export wizard"
-description: "Export wizard"
+description: "Learn how to use the Password Secure export wizards to export passwords to standard .csv format, and how to start the wizard from the main menu or ribbon."
 sidebar_position: 20
 ---
 
