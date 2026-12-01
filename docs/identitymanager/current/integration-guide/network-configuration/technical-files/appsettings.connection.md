@@ -1,6 +1,6 @@
 ---
 title: "appsettings.connection"
-description: "appsettings.connection"
+description: "Find out where Identity Manager stores Agent Configuration set on screens such as the connector screen, in appsettings.connection.json, and its priority."
 sidebar_position: 10
 ---
 

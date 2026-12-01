@@ -1,6 +1,6 @@
 ---
 title: "Configure Okta"
-description: "Configure Okta"
+description: "Set up an Okta native app for OIDC authentication to Identity Manager, including redirect URLs, client credentials, application settings, and appsettings.json."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ConnectionTable"
-description: ""
+description: "Look up the ConnectionTable properties and its child Column element, including key type, value type, and path, for an Identity Manager Export output."
 sidebar_position: 3
 ---
 

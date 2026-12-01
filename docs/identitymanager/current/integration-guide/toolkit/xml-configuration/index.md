@@ -1,6 +1,6 @@
 ---
 title: "Xml Configuration"
-description: "Xml Configuration"
+description: "Browse Identity Manager XML configuration topics, including Access Certification, Connectors, Provisioning, Workflows, Notifications, and User Interface."
 sidebar_position: 10
 ---
 

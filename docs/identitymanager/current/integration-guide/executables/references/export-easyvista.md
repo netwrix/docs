@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Export-EasyVista"
-description: "Usercube-Export-EasyVista"
+description: "Export entities from an EasyVista instance to CSV files with Identity Manager, with examples and the list of arguments the tool accepts."
 sidebar_position: 130
 ---
 

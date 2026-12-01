@@ -1,6 +1,6 @@
 ---
 title: "Password Management"
-description: "Password Management"
+description: "Find which password initialization, change, reset, and unlock operations Identity Manager supports for each managed system."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "RACF"
-description: "RACF"
+description: "Learn how to configure the Identity Manager RACF connector to export users, groups, and general resources from a RACF file into CSV files."
 sidebar_position: 220
 ---
 

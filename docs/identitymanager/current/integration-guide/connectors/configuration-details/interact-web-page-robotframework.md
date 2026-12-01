@@ -1,6 +1,6 @@
 ---
 title: "Interact with a Web Page via Robot Framework"
-description: "Interact with a Web Page via Robot Framework"
+description: "Write a Robot Framework script with the Selenium library to interact with a web page and locate elements for Identity Manager fulfillment."
 sidebar_position: 140
 ---
 

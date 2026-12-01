@@ -1,6 +1,6 @@
 ---
 title: "Maintain"
-description: "Maintain"
+description: "Learn how to update identity data for one, several, or many identities, and how to troubleshoot Identity Manager when technical issues arise."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Architecture"
-description: "Architecture"
+description: "Learn how Identity Manager works with a server, at least one agent, and a database, and how it can be installed as SaaS or on-premises."
 sidebar_position: 20
 ---
 

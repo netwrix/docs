@@ -1,6 +1,6 @@
 ---
 title: "On-Premises Environment"
-description: "On-Premises Environment"
+description: "Review the recommended Identity Manager architecture for an on-premises environment, including the server, agents, and database mirror and backup setup."
 sidebar_position: 20
 ---
 

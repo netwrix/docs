@@ -1,6 +1,6 @@
 ---
 title: "Server Configuration"
-description: "Server Configuration"
+description: "Configure Identity Manager Server appsettings for database connection, end-user authentication, and general-purpose settings."
 sidebar_position: 10
 ---
 

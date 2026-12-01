@@ -1,6 +1,6 @@
 ---
 title: "ResourceType"
-description: ""
+description: "Learn how to configure a resource type in Identity Manager, including the DependsOn and DiscardManualAssignments options, with XML examples and properties."
 sidebar_position: 13
 ---
 

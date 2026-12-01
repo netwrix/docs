@@ -1,6 +1,6 @@
 ---
 title: "TSS"
-description: "TSS"
+description: "Learn how the Identity Manager TSS package, Mainframe/Top Secret, exports Top Secret users and profiles, with its identifier and export library details."
 sidebar_position: 430
 ---
 

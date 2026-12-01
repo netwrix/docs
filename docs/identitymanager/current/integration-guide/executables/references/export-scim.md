@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Export-Scim"
-description: "Usercube-Export-Scim"
+description: "Use the Usercube-Export-Scim tool to export entries from a SCIM API to CSV files, with examples for attribute filters, configuration entities, and tokens."
 sidebar_position: 150
 ---
 

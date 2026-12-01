@@ -1,6 +1,6 @@
 ---
 title: "Tasks & Jobs"
-description: "Tasks & Jobs"
+description: "Learn how Netwrix Identity Manager uses tasks to orchestrate executable files that perform IGA actions, and jobs to organize and schedule those tasks."
 sidebar_position: 190
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Create a Working Directory"
-description: "Create a Working Directory"
+description: "Create the Identity Manager working directory, extract the Runtime archive into it, and add a Temp folder for synchronization files and job logs."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Create a Bundle"
-description: "Create a Bundle"
+description: "Learn how to create a bundle in Identity Manager, a set of single roles usually assigned together, by filling in role fields and creating a single role rule."
 sidebar_position: 70
 ---
 

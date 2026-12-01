@@ -1,6 +1,6 @@
 ---
 title: "AccessControlPermission"
-description: ""
+description: "Learn how access permissions to a specific Identity Manager feature are structured, inherited, and blocked with BlockInheritance."
 sidebar_position: 1
 ---
 

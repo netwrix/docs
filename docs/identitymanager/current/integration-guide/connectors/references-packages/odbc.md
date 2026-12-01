@@ -1,6 +1,6 @@
 ---
 title: "ODBC"
-description: "ODBC"
+description: "Learn how the Identity Manager ODBC package exports data from a generic ODBC compatible database, with its identifier, export DLL, and provider class details."
 sidebar_position: 210
 ---
 

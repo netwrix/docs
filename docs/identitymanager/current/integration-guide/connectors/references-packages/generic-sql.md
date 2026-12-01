@@ -1,6 +1,6 @@
 ---
 title: "Generic SQL"
-description: "Generic SQL"
+description: "Learn how to export data from a SQL database in Identity Manager by filling in the ProviderDllName and ProviderClassFullName properties of the Sql connector."
 sidebar_position: 120
 ---
 

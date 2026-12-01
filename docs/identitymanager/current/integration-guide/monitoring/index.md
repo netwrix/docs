@@ -1,6 +1,6 @@
 ---
 title: "Monitoring"
-description: "Monitoring"
+description: "Configure Serilog log levels, namespaces, filters, and sinks in Identity Manager, with QRadar and Application Insights setup."
 sidebar_position: 150
 ---
 

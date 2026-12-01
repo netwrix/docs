@@ -1,6 +1,6 @@
 ---
 title: "Recommendations"
-description: "Recommendations"
+description: "Learn the recommended Visual Studio Code extensions, XML auto-completion setup, version control, and file hierarchy for configuring Netwrix Identity Manager."
 sidebar_position: 10
 ---
 

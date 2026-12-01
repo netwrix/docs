@@ -1,6 +1,6 @@
 ---
 title: "Automate Role Assignments"
-description: "Automate Role Assignments"
+description: "Learn how to create single role rules and bundle rules in Identity Manager to automatically assign roles to identities, and how to verify the rule once created."
 sidebar_position: 10
 ---
 

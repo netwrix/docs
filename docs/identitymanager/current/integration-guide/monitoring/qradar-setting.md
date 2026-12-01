@@ -1,6 +1,6 @@
 ---
 title: "Export Logs to a Log Management System"
-description: "Export Logs to a Log Management System"
+description: "Configure Serilog in Identity Manager to send logs to QRadar, Splunk, or DataDog, with steps for sinks, minimum level, WriteTo, and sub-logger filters."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Credential Protection"
-description: "Credential Protection"
+description: "Learn how Identity Manager can protect the credentials of any managed system using RSA Encryption, CyberArk's AAM Credential Providers, or Azure Key Vault."
 sidebar_position: 20
 ---
 

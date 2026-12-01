@@ -1,6 +1,6 @@
 ---
 title: "User Interface"
-description: "User Interface"
+description: "Browse Identity Manager user interface topics, including Displayentitytype, Displaytable, Form, Indicator, Menuitem, Searchbar, and Tile."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Connection"
-description: ""
+description: "Define a connection between a connector and a package in Identity Manager, and set optional transformations to filter rows, edit dates, and merge columns."
 sidebar_position: 2
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Update Multiple Identities"
-description: "Update Multiple Identities"
+description: "Learn how to use the Multiple Updates workflow in Identity Manager to change the same data for several identities at once, then verify the update."
 sidebar_position: 20
 ---
 

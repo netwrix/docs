@@ -1,6 +1,6 @@
 ---
 title: "RoleMapping"
-description: ""
+description: "Define a naming rule in Identity Manager that creates a single role in a specific category based on a property, with an example and properties."
 sidebar_position: 15
 ---
 

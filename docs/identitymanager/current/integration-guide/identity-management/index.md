@@ -1,6 +1,6 @@
 ---
 title: "Identity Management"
-description: "Identity Management"
+description: "Learn how Identity Manager stores identities and entitlements in a repository, keeps them current with JML changes, and provisions them."
 sidebar_position: 10
 ---
 

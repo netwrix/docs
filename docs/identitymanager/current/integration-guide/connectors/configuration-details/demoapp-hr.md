@@ -1,6 +1,6 @@
 ---
 title: "Run the HR Demo Application"
-description: "Run the HR Demo Application"
+description: "Learn how to download the Identity Manager SDK, set the CSVPath, and run the HR demo application, then open its employee list at localhost:5000."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Agent Configuration"
-description: "Agent Configuration"
+description: "Configure Identity Manager Agent connections to managed systems and the Server, and protect credentials with RSA encryption, CyberArk Vault, or Azure Key Vault."
 sidebar_position: 20
 ---
 

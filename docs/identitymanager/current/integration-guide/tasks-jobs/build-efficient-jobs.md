@@ -1,6 +1,6 @@
 ---
 title: "Build Efficient Jobs"
-description: "Build Efficient Jobs"
+description: "Learn how to build efficient Identity Manager jobs by using scaffoldings, computing only what is necessary, and waiting for recurring tasks to finish the cycle."
 sidebar_position: 30
 ---
 

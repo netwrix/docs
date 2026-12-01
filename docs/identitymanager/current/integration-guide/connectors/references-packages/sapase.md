@@ -1,6 +1,6 @@
 ---
 title: "SAP ASE"
-description: "SAP ASE"
+description: "Identity Manager package that exports data from a SAP ASE database, with package identifier, export DLL, provider class, and incremental mode details."
 sidebar_position: 320
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Reconcile a Property"
-description: "Reconcile a Property"
+description: "Approve, decline, or postpone proposed values for unreconciled properties in Identity Manager on the Resource Reconciliation page."
 sidebar_position: 20
 ---
 

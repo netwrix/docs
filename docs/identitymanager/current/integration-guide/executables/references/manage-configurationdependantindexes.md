@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Manage-Configuration Dependent Indexes"
-description: "Usercube-Manage-Configuration Dependent Indexes"
+description: "Use the Usercube-Manage-Configuration tool to create SQL indexes, indexed views, and workflow reverse-join indexes that speed up queries in Identity Manager."
 sidebar_position: 250
 ---
 

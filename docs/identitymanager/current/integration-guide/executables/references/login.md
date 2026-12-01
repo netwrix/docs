@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Login"
-description: "Usercube-Login"
+description: "Get an authentication token from an Identity Provider for Identity Manager, using the --authority, --client-id, and --port arguments."
 sidebar_position: 240
 ---
 

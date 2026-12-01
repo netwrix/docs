@@ -1,6 +1,6 @@
 ---
 title: "SharedFolders"
-description: "SharedFolders"
+description: "Learn how to configure the Identity Manager connector that exports users and permissions from Windows shared folders to CSV files."
 sidebar_position: 290
 ---
 

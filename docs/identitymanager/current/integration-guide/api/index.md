@@ -1,6 +1,6 @@
 ---
 title: "API"
-description: "API"
+description: "Learn how to use the Identity Manager REST API exposed by the agent and server, and explore and test it on the Swagger UI page from OpenAPI definition files."
 sidebar_position: 170
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure Indirect Permissions"
-description: "Configure Indirect Permissions"
+description: "Learn how to configure Indirect Permissions in Identity Manager with Indirect Resource Rules for Active Directory, Microsoft Entra ID, and SharePoint."
 sidebar_position: 80
 ---
 

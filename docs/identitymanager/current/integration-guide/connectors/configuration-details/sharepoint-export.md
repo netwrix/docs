@@ -1,6 +1,6 @@
 ---
 title: "Set up SharePoint's Export and Synchronization"
-description: "Set up SharePoint's Export and Synchronization"
+description: "Set up the SharePoint connector in Identity Manager to export data to CSV files and build a job for regularly scheduled synchronization."
 sidebar_position: 180
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Network Configuration"
-description: "Network Configuration"
+description: "Learn how to write Identity Manager network settings in configuration files or environment variables and manage several environments with overrides."
 sidebar_position: 230
 ---
 

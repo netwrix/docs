@@ -1,6 +1,6 @@
 ---
 title: "Sql"
-description: "Sql"
+description: "Configure the Identity Manager SQL connector to run a query and export a database table to a CSV file from SQL Server, MySQL, Oracle Database, or ODBC."
 sidebar_position: 310
 ---
 

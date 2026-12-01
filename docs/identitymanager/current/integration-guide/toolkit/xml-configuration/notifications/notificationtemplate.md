@@ -1,6 +1,6 @@
 ---
 title: "NotificationTemplate"
-description: ""
+description: "Use a notification template in Identity Manager to overwrite the subject and body of a native notification with personalized templates."
 sidebar_position: 2
 ---
 

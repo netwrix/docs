@@ -1,6 +1,6 @@
 ---
 title: "Language"
-description: ""
+description: "Learn how to declare a Language in Identity Manager to build a multilingual application, with its XML example, default translations, and properties."
 sidebar_position: 7
 ---
 

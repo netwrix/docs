@@ -1,6 +1,6 @@
 ---
 title: "Install the Development Environment"
-description: "Install the Development Environment"
+description: "Learn how to connect to the Identity Manager SaaS environment to set up a development environment, using the bootstrap version for on-premise installs."
 sidebar_position: 10
 ---
 

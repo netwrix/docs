@@ -1,6 +1,6 @@
 ---
 title: "ProfileRuleContext"
-description: ""
+description: "Learn how Identity Manager defines the context in which a rule is evaluated, with XML examples, properties, and the ProfileRule child element."
 sidebar_position: 8
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Update Identities in Bulk"
-description: "Update Identities in Bulk"
+description: "Learn how to update identities in bulk in Identity Manager by uploading a modified Excel file in complete or incremental mode, then verify the changes."
 sidebar_position: 30
 ---
 

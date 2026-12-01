@@ -1,6 +1,6 @@
 ---
 title: "Configuration"
-description: "Configuration"
+description: "Configure Netwrix Identity Manager through the UI or XML files, and set up the server and agents with JSON files."
 sidebar_position: 30
 ---
 

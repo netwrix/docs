@@ -1,6 +1,6 @@
 ---
 title: "ContextRule"
-description: ""
+description: "Configure a context rule in Identity Manager to generate contexts for an entity type, with examples for exclusions, risk scores, role mining, and certification."
 sidebar_position: 6
 ---
 

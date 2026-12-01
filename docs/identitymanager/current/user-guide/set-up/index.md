@@ -1,6 +1,6 @@
 ---
 title: "Set Up"
-description: "Set Up"
+description: "Learn how to load identities, connect a managed system, synchronize data, and create provisioning rules and roles in Identity Manager."
 sidebar_position: 20
 ---
 

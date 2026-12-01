@@ -1,6 +1,6 @@
 ---
 title: "Configure Secured Options"
-description: "Configure Secured Options"
+description: "Set secured options in a connection's parameters in Identity Manager, as a simple field or multiple key-value fields, hidden once saved."
 sidebar_position: 30
 ---
 

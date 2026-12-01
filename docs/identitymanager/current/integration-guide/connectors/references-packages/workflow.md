@@ -1,6 +1,6 @@
 ---
 title: "Workflow"
-description: "Workflow"
+description: "Learn how the Workflow package triggers workflows in Identity Manager for each provisioning order, with its identifier and fulfill DLL."
 sidebar_position: 480
 ---
 

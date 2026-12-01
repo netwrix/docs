@@ -1,5 +1,6 @@
 ---
 title: "AccessControl"
+description: "Identity Manager API reference for AccessControl: list, create, update, and delete access control entries, filters, and rules, and query permissions."
 sidebar_position: 2
 ---
 

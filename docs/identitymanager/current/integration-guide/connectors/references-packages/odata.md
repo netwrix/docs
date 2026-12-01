@@ -1,6 +1,6 @@
 ---
 title: "OData"
-description: "OData"
+description: "Learn how the OData package in Identity Manager manages OData entities, with its display name, identifier, export file, and incremental mode setting."
 sidebar_position: 220
 ---
 

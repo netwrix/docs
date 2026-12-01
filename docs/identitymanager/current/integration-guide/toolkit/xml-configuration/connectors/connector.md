@@ -1,6 +1,6 @@
 ---
 title: "Connector"
-description: ""
+description: "Learn how an Identity Manager connector maps managed system data to the entity model, with an HR example and properties for job usage and line thresholds."
 sidebar_position: 4
 ---
 

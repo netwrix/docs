@@ -1,6 +1,6 @@
 ---
 title: "Red Hat Directory Server"
-description: "Red Hat Directory Server"
+description: "Identity Manager package that manages entries in a Red Hat Directory Server, with its identifier, export, and fulfill details."
 sidebar_position: 300
 ---
 
