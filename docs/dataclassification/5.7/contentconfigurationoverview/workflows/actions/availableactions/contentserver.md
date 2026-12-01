@@ -1,6 +1,6 @@
 ---
 title: "Advanced Actions for Content Server"
-description: "Advanced Actions for Content Server"
+description: "Configure the Update Field action in Data Classification to set document property field (metadata) values for documents stored on your Content Server."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Dropbox"
-description: "Dropbox"
+description: "Configure Dropbox collection exclusions in Data Classification using file URLs, wildcards, and metadata conditions to skip files and folders when indexing."
 sidebar_position: 30
 ---
 

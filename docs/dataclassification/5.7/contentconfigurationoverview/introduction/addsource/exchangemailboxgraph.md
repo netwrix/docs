@@ -1,6 +1,6 @@
 ---
 title: "Exchange Mailbox (Graph)"
-description: "Exchange Mailbox (Graph)"
+description: "Set up authentication and crawl settings to classify an Exchange Online mailbox via the Microsoft Graph API in Netwrix Data Classification."
 sidebar_position: 35
 ---
 

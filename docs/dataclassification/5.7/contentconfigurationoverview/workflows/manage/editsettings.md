@@ -1,6 +1,6 @@
 ---
 title: "Edit Workflow settings"
-description: "Edit Workflow settings"
+description: "Learn how to open an existing workflow from the Workflows tab in Data Classification and modify its workflow conditions, rule conditions, and actions."
 sidebar_position: 20
 ---
 

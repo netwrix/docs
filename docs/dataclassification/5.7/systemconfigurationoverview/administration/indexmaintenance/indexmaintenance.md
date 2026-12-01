@@ -1,6 +1,6 @@
 ---
 title: "Index Maintenance"
-description: "Index Maintenance"
+description: "Learn how to run the Index Cleaner tool from the NDC Management Web Console to maintain the index and keep data consistent after content deletion or DQS setup."
 sidebar_position: 10
 ---
 

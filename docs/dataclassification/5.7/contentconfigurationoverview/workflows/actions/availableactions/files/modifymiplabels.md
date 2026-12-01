@@ -1,6 +1,6 @@
 ---
 title: "Modify MIP Label"
-description: "Modify MIP Label"
+description: "Use the Modify MIP Label action in Data Classification to apply or remove a Microsoft Information Protection label on classified files."
 sidebar_position: 20
 ---
 
