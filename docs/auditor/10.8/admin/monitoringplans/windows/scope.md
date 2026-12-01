@@ -1,6 +1,6 @@
 ---
 title: "Windows Server Monitoring Scope"
-description: "Windows Server Monitoring Scope"
+description: "Exclude objects, errors, and properties from the Windows Server monitoring scope in Netwrix Auditor by editing the txt files in the installation folder."
 sidebar_position: 10
 ---
 

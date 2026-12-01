@@ -1,6 +1,6 @@
 ---
 title: "Splunk"
-description: "Splunk"
+description: "Learn how the Netwrix Auditor add-on for Splunk pulls activity records into Splunk, maps them to CIM data models, and what prerequisites apply."
 sidebar_position: 250
 ---
 

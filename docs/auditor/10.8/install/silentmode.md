@@ -1,6 +1,6 @@
 ---
 title: "Install in Silent Mode"
-description: "Install in Silent Mode"
+description: "Deploy Netwrix Auditor without a UI by extracting the msi file and running msiexec with the /i and /qn options, including the install_all setting."
 sidebar_position: 20
 ---
 

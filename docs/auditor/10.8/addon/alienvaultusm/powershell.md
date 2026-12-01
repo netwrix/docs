@@ -1,6 +1,6 @@
 ---
 title: "Run the Add-On with PowerShell"
-description: "Run the Add-On with PowerShell"
+description: "Start the Auditor add-on in Windows PowerShell with script parameters, and learn how the event log and filters apply to Activity Records."
 sidebar_position: 40
 ---
 

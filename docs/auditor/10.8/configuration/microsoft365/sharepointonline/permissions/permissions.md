@@ -1,6 +1,6 @@
 ---
 title: "Permissions for SharePoint Online Auditing"
-description: "Permissions for SharePoint Online Auditing"
+description: "Learn which Microsoft Entra ID app and administrative role Netwrix Auditor needs to audit SharePoint Online, with modern or basic authentication."
 sidebar_position: 20
 ---
 

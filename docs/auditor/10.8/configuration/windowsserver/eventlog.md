@@ -1,6 +1,6 @@
 ---
 title: "Adjusting Event Log Size and Retention Settings"
-description: "Adjusting Event Log Size and Retention Settings"
+description: "Learn how to increase event log size and set retention to Overwrite events as needed in Auditor, either manually in Event Viewer or through Group Policy."
 sidebar_position: 60
 ---
 

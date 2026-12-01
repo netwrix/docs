@@ -1,6 +1,6 @@
 ---
 title: "CIM Data Model Mapping"
-description: "CIM Data Model Mapping"
+description: "See how Netwrix Auditor add-on for Splunk maps Activity Records to CIM data models, including authentication, account changes, email, and filesystem events."
 sidebar_position: 30
 ---
 

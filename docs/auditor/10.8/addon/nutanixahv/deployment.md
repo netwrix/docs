@@ -1,6 +1,6 @@
 ---
 title: "Deployment Scenarios"
-description: "Deployment Scenarios"
+description: "Choose whether the Add-On runs on the Auditor Server or a remote machine, and see the configuration parameters each scenario needs."
 sidebar_position: 20
 ---
 

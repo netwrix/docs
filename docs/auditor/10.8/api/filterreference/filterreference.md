@@ -1,6 +1,6 @@
 ---
 title: "Reference for Creating Search Parameters File"
-description: "Reference for Creating Search Parameters File"
+description: "Learn how to apply operators to Activity Record filters in XML and JSON to build a search parameters file, with examples of matching Activity Records."
 sidebar_position: 80
 ---
 

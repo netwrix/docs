@@ -1,6 +1,6 @@
 ---
 title: "Active Directory: Manual Configuration"
-description: "Active Directory: Manual Configuration"
+description: "Manually configure your domain for monitoring in Netwrix Auditor: set audit policies, object-level auditing, and event log size, and enable Secondary Logon."
 sidebar_position: 30
 ---
 

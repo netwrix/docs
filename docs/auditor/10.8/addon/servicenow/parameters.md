@@ -1,6 +1,6 @@
 ---
 title: "Define Parameters"
-description: "Define Parameters"
+description: "Edit ITSMSettings.xml to set connection, ticket flood, and closed-ticket reopening parameters for the Netwrix Auditor add-on."
 sidebar_position: 20
 ---
 

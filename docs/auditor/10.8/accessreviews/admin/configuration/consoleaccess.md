@@ -1,6 +1,6 @@
 ---
 title: "Console Access Page"
-description: "Console Access Page"
+description: "Add, modify, and remove Access Reviews Console users in Auditor, assign Administrator or Security Team roles, and manage the Builtin Administrator."
 sidebar_position: 10
 ---
 

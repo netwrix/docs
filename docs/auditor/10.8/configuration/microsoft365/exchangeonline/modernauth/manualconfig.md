@@ -1,6 +1,6 @@
 ---
 title: "Configure Exchange Online State-in-Time Modern Authentication Manually"
-description: "Configure Exchange Online State-in-Time Modern Authentication Manually"
+description: "Check requirements and manually install the ExchangeOnlineManagement PowerShell module for Auditor Exchange Online State-in-Time Modern Authentication."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Windows File Servers"
-description: "Windows File Servers"
+description: "Configure native audit settings for Windows File Servers in Netwrix Auditor, automatically with a monitoring plan or manually, for change and access auditing."
 sidebar_position: 70
 ---
 
