@@ -127,3 +127,14 @@ test('ranges and filter (CLI) work end to end', () => {
   const f = spawnSync(process.execPath, [SCRIPT, 'filter', join(dir, 'v.json'), join(dir, 'r.json')], { cwd: dir, encoding: 'utf8' });
   assert.deepEqual(JSON.parse(f.stdout).map(v => v.line), [3]);
 });
+
+test('vale-autofix.yml runs the helper from dev, never from the PR branch', () => {
+  const wf = readFileSync(fileURLToPath(new URL('../.github/workflows/vale-autofix.yml', import.meta.url)), 'utf8');
+  // A PR branch cut before the helper existed lacks it, and the job has a write token: it must not run PR-supplied scripts.
+  assert.equal(/node scripts\/vale-scope\.mjs/.test(wf), false, 'a call would run the PR branch\'s copy');
+  assert.match(wf, /git archive origin\/dev scripts\/vale-scope\.mjs scripts\/quality\/lib\/scope\.mjs \| tar -x -C \/tmp\/vale-scope/);
+  const calls = wf.match(/node \/tmp\/vale-scope\/scripts\/vale-scope\.mjs (ranges|filter|guard)/g) ?? [];
+  assert.ok(calls.length >= 4, `expected ranges, two filters, and a guard, found ${calls.length}`);
+  // The extraction has to come before the first use.
+  assert.ok(wf.indexOf('git archive origin/dev') < wf.indexOf('node /tmp/vale-scope/scripts/vale-scope.mjs'));
+});
