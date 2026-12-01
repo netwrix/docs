@@ -1,6 +1,6 @@
 ---
 title: "Account Lockout Examiner"
-description: "Account Lockout Examiner"
+description: "Use Netwrix Account Lockout Examiner to find why an Active Directory account keeps locking out, from workstation applications to Windows Services."
 sidebar_position: 90
 ---
 

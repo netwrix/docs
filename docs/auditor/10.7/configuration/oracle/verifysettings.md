@@ -1,6 +1,6 @@
 ---
 title: "Verify Your Oracle Database Audit Settings"
-description: "Verify Your Oracle Database Audit Settings"
+description: "Manually verify Oracle Database audit settings in Netwrix Auditor with commands for Unified Auditing, Fine Grained Auditing, and Standard Auditing on 11g."
 sidebar_position: 60
 ---
 

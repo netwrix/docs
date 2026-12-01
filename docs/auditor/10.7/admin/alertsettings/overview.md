@@ -1,6 +1,6 @@
 ---
 title: "Alerts"
-description: "Alerts"
+description: "Configure Auditor alerts to be notified about suspicious activity, edit predefined alerts, create custom alerts, and use tags to organize related alerts."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Create a Notification Policy"
-description: "Create a Notification Policy"
+description: "Use API requests to audit file and folder operations on Nutanix File Server for all shares or specific folders, with Auditor."
 sidebar_position: 40
 ---
 

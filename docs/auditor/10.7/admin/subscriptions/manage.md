@@ -1,6 +1,6 @@
 ---
 title: "Review and Manage Subscriptions"
-description: "Review and Manage Subscriptions"
+description: "Search, turn on or off, edit, and delete subscriptions from the Subscriptions page in Netwrix Auditor, using the steps in the table."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Software Requirements"
-description: "Software Requirements"
+description: "Review Auditor software requirements for full and client-only installations, including Windows versions, .NET Framework 4.8, and Windows Installer 3.1."
 sidebar_position: 30
 ---
 

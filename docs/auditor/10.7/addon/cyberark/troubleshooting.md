@@ -1,6 +1,6 @@
 ---
 title: "Maintenance and Troubleshooting"
-description: "Maintenance and Troubleshooting"
+description: "Find the SyslogService.txt log, set LogLevel in Settings.xml, and check the Integration API when Auditor shows no collected data."
 sidebar_position: 50
 ---
 

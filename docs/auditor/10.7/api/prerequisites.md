@@ -1,6 +1,6 @@
 ---
 title: "Prerequisites"
-description: "Prerequisites"
+description: "Set up Netwrix Auditor Integration API by enabling it, specifying a port number, and configuring Audit Database settings, which the API requires."
 sidebar_position: 10
 ---
 

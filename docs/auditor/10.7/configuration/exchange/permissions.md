@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Exchange Auditing"
-description: "Permissions for Exchange Auditing"
+description: "Learn which account permissions Auditor needs for Exchange auditing, including Domain Admins membership, management roles, and registry key access."
 sidebar_position: 60
 ---
 

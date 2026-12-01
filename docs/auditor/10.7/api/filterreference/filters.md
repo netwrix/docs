@@ -1,6 +1,6 @@
 ---
 title: "Filters"
-description: "Filters"
+description: "Look up the search filters that map to Activity Record fields in Netwrix Auditor, with each filter's description and the operators it supports."
 sidebar_position: 10
 ---
 

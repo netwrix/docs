@@ -1,6 +1,6 @@
 ---
 title: "Import Virtual Machine from Image to VMware"
-description: "Import Virtual Machine from Image to VMware"
+description: "Learn how to import the Auditor virtual appliance into VMware by deploying an OVF template, then power on the VM or deploy it to VMware Cloud on AWS."
 sidebar_position: 10
 ---
 

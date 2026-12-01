@@ -1,6 +1,6 @@
 ---
 title: "Install for User Activity Core Service"
-description: "Install for User Activity Core Service"
+description: "Install the Netwrix Auditor User Activity Core Service manually with the setup wizard or silently from the command prompt on audited computers."
 sidebar_position: 60
 ---
 
