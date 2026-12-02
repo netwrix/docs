@@ -1,6 +1,6 @@
 ---
 title: "Creating a Change Request"
-description: "Creating a Change Request"
+description: "Create a change request in Strongpoint for Salesforce, add customizations, run impact analysis, view the DRD, and submit it for approval."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Change and Approval Policy"
-description: "Change and Approval Policy"
+description: "Learn how Strongpoint for Salesforce Change and Approval Policies set the change level and approval, flag non-compliant changes, and enforce one Default Policy."
 sidebar_position: 20
 ---
 

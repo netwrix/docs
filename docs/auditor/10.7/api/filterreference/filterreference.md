@@ -1,6 +1,6 @@
 ---
 title: "Reference for Creating Search Parameters File"
-description: "Reference for Creating Search Parameters File"
+description: "Apply operators to Activity Record filters in Auditor to create a unique search, combine filters, and specify several values for one filter."
 sidebar_position: 80
 ---
 

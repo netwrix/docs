@@ -1,6 +1,6 @@
 ---
 title: "Install Strongpoint for Salesforce"
-description: "Install Strongpoint for Salesforce"
+description: "Install Strongpoint for Salesforce from a package URL, set up Named Credential or Session ID authentication, assign permission sets, and open Netwrix Lightning."
 sidebar_position: 10
 ---
 

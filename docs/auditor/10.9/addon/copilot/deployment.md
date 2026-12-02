@@ -1,6 +1,6 @@
 ---
 title: "Deployment Procedure"
-description: "Deployment Procedure"
+description: "Install the Microsoft Copilot add-on for Auditor, register an Azure App with the needed permissions, and enter credentials to start data collection."
 sidebar_position: 10
 ---
 

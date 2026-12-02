@@ -1,6 +1,6 @@
 ---
 title: "Active Directory: Manual Configuration"
-description: "Active Directory: Manual Configuration"
+description: "Configure your domain for Active Directory monitoring in Auditor: set audit policies, object-level auditing, security log size, and Secondary Logon Service."
 sidebar_position: 30
 ---
 

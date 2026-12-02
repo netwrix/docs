@@ -1,6 +1,6 @@
 ---
 title: "Add-On Parameters"
-description: "Add-On Parameters"
+description: "Edit settings.xml to set Auditor Server endpoint, credentials, monitoring plan, SCVMM data collection server, and short-term folder for the add-on."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Owners & Access Reviews"
-description: "Owners & Access Reviews"
+description: "Learn how resource owners in Netwrix Auditor Access Reviews log in, view pending and historical reviews on My Reviews, and attest to user access."
 sidebar_position: 50
 ---
 

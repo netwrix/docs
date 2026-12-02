@@ -1,6 +1,6 @@
 ---
 title: "Active Directory: Manual Configuration"
-description: "Active Directory: Manual Configuration"
+description: "Configure Active Directory auditing manually for Netwrix Auditor: audit policies, object-level auditing, event log settings, and ports."
 sidebar_position: 30
 ---
 

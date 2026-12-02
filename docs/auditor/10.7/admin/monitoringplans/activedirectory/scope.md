@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Monitoring Scope"
-description: "Active Directory Monitoring Scope"
+description: "Exclude object types, AD paths, properties, and users from Netwrix Auditor Active Directory monitoring by editing the .txt files."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Cisco Meraki Dashboard"
-description: "Cisco Meraki Dashboard"
+description: "Learn how to generate a Meraki Dashboard API key and set up the data collecting account that Auditor uses to audit Cisco Meraki user and configuration changes."
 sidebar_position: 40
 ---
 

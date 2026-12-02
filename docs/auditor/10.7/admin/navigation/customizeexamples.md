@@ -1,6 +1,6 @@
 ---
 title: "Customization Examples"
-description: "Customization Examples"
+description: "See examples of customizing the Netwrix Auditor main page: add reports to favorites, create alerts from searches, and pin risks to the home screen."
 sidebar_position: 40
 ---
 

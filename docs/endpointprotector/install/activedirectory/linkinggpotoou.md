@@ -1,6 +1,6 @@
 ---
 title: "Linking the GPO to OU"
-description: "Learn how to link the Endpoint Protector 32 bit and 64-bit GPOs to an Organization Unit (OU) and when the new policies apply to target computers."
+description: "Learn how to link the Endpoint Protector 32-bit and 64-bit GPOs to an organizational unit (OU) and when the new policies apply to target computers."
 sidebar_position: 40
 ---
 

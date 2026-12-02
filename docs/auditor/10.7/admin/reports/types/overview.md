@@ -1,6 +1,6 @@
 ---
 title: "Predefined Reports"
-description: "Predefined Reports"
+description: "Browse the 250+ ready-to-use reports in Netwrix Auditor and learn which report type fits your needs, such as Enterprise Overview or state-in-time reports."
 sidebar_position: 40
 ---
 

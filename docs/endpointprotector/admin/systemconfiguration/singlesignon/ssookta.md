@@ -1,5 +1,5 @@
 ---
-title: "Single Sign On (SSO) Conﬁguration with Okta"
+title: "Single Sign On (SSO) Configuration with Okta"
 description: "Set up SSO for Endpoint Protector with Okta: create a SAML 2.0 app integration, copy values between Okta and the server, assign users, and test."
 sidebar_position: 20
 ---

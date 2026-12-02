@@ -1,6 +1,6 @@
 ---
 title: "Create Review Wizard"
-description: "Create Review Wizard"
+description: "Use the Create Review wizard in Auditor to name a review, choose Membership or Access, select scanned resources, and send notifications to owners."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Run the Add-On with PowerShell"
-description: "Run the Add-On with PowerShell"
+description: "Run the Netwrix Auditor add-on for Solarwinds Log and Event Manager in Windows PowerShell with script parameters, and learn how filters and timestamps work."
 sidebar_position: 30
 ---
 

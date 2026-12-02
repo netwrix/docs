@@ -1,6 +1,6 @@
 ---
 title: "Edit Notes Window"
-description: "Edit Notes Window"
+description: "Add or edit a note on a selected item in Auditor, and see how the user name and date timestamp appear at the beginning of each note."
 sidebar_position: 20
 ---
 

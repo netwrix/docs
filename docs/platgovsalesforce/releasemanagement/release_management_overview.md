@@ -1,6 +1,6 @@
 ---
 title: "Release Management Overview"
-description: "Release Management Overview"
+description: "Learn how Strongpoint for Salesforce release management helps you plan, schedule, and control deployments from development and testing to production."
 sidebar_position: 110
 ---
 

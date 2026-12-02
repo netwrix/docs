@@ -1,6 +1,6 @@
 ---
 title: "DLU Configuration"
-description: "DLU Configuration User Guide"
+description: "Choose which metadata types and fields the Date Last Use scanner processes in Strongpoint for Salesforce, and enable the DLU Scanner scheduler to run it."
 sidebar_position: 110
 ---
 

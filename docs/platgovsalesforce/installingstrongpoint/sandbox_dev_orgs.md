@@ -1,6 +1,6 @@
 ---
 title: "Sandbox Accounts"
-description: "Sandbox Accounts"
+description: "Learn how Strongpoint for Salesforce limits data storage in sandbox accounts and how to enable or disable change log, junction, and report creation."
 sidebar_position: 100
 ---
 

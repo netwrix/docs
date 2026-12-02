@@ -1,6 +1,6 @@
 ---
 title: "Troubleshoot Issues"
-description: "Troubleshoot Issues"
+description: "Fix Auditor PowerShell errors when collecting events from a RADIUS server, including unauthorized operation and RPC server unavailable."
 sidebar_position: 70
 ---
 

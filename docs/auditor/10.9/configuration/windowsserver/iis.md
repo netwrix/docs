@@ -1,6 +1,6 @@
 ---
 title: "Internet Information Services (IIS)"
-description: "Internet Information Services (IIS)"
+description: "Learn how to enable the Remote Registry service and set the IIS-Configuration Operational log size and retention method so Auditor can process IIS events."
 sidebar_position: 100
 ---
 

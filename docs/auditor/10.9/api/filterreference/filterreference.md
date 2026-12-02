@@ -1,6 +1,6 @@
 ---
 title: "Reference for Creating Search Parameters File"
-description: "Reference for Creating Search Parameters File"
+description: "Learn how operators and Activity Record filters create a unique search in Netwrix Auditor, including how to specify several values for the same filter."
 sidebar_position: 80
 ---
 

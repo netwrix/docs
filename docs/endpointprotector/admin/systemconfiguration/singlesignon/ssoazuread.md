@@ -1,6 +1,6 @@
 ---
-title: "Single Sign On (SSO) Conﬁguration with Azure AD"
-description: "Set up Single Sign On for Endpoint Protector with Azure AD: create an enterprise application, configure SAML settings, exchange certificates, and assign users."
+title: "Single Sign On (SSO) Configuration with Azure AD"
+description: "Set up Single Sign On for Endpoint Protector with Microsoft Entra ID (Azure AD): create an enterprise application, configure SAML, and assign users."
 sidebar_position: 10
 ---
 

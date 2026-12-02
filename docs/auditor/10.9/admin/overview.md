@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Learn how to use data collected by Netwrix Auditor: search it, use reports, get alerts, assess risks, view behavior anomalies, and create subscriptions."
 sidebar_position: 50
 ---
 

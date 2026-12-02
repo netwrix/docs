@@ -1,6 +1,6 @@
 ---
 title: "Post Data"
-description: "Post Data"
+description: "Format the request body in XML or JSON, including special characters, to post a Continuation mark, Search parameters, or Activity Records in Netwrix Auditor."
 sidebar_position: 90
 ---
 

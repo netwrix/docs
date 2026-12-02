@@ -1,6 +1,6 @@
 ---
 title: "Windows Server"
-description: "Windows Server"
+description: "Configure native audit settings for Windows Server in Netwrix Auditor, including audit policies, event logs, and firewall rules."
 sidebar_position: 140
 ---
 

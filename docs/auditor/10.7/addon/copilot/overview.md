@@ -1,6 +1,6 @@
 ---
 title: "Copilot"
-description: "Copilot"
+description: "Learn how the Auditor add-on for Microsoft Copilot collects activity logs, its prerequisites, and how it sends Activity Records to Auditor."
 sidebar_position: 70
 ---
 

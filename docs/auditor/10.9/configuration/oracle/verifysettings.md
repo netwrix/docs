@@ -1,6 +1,6 @@
 ---
 title: "Verify Your Oracle Database Audit Settings"
-description: "Verify Your Oracle Database Audit Settings"
+description: "Verify Oracle Database audit settings manually for Auditor with the command that matches your database version and edition."
 sidebar_position: 60
 ---
 

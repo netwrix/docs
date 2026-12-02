@@ -1,6 +1,6 @@
 ---
 title: "How Risk Levels Are Estimated"
-description: "How Risk Levels Are Estimated"
+description: "Learn how Netwrix Auditor assigns Low, Medium, and High risk levels, with the formulas and default thresholds used for each risk category."
 sidebar_position: 20
 ---
 

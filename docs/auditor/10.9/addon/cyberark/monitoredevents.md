@@ -1,6 +1,6 @@
 ---
 title: "Monitored Events"
-description: "Monitored Events"
+description: "See which CyberArk PAS syslog events the Auditor Add-On monitors, such as Central Policy Manager password changes and session starts."
 sidebar_position: 40
 ---
 

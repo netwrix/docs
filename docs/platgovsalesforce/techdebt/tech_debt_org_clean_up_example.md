@@ -1,6 +1,6 @@
 ---
 title: "Org Clean Up Example"
-description: "Org Clean Up Example"
+description: "Walk through cleaning up unused custom fields on the Account object in Strongpoint for Salesforce, from filtering and risk review to approval and validation."
 sidebar_position: 50
 ---
 

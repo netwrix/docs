@@ -1,6 +1,6 @@
 ---
 title: "Perform a Membership Review"
-description: "Perform a Membership Review"
+description: "In Auditor, evaluate group membership by recommending trustee removals, adding notes, and submitting recommendations to the Review Administrator."
 sidebar_position: 20
 ---
 

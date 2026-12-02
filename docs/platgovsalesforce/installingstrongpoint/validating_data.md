@@ -1,6 +1,6 @@
 ---
 title: "Validate the Data"
-description: "Validate the Data"
+description: "Check that Strongpoint for Salesforce documents your customizations correctly by downloading the status report or using the Dependency Relationship Diagram."
 sidebar_position: 50
 ---
 

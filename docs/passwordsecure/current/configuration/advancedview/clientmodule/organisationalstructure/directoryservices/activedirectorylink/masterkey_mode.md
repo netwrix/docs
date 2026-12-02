@@ -1,6 +1,6 @@
 ---
 title: "Masterkey mode"
-description: "Masterkey mode"
+description: "Set up Netwrix Password Secure Masterkey mode to import Active Directory users, organisational units, and roles, and keep them synchronized."
 sidebar_position: 20
 ---
 

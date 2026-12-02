@@ -1,6 +1,6 @@
 ---
 title: "Self-Audit"
-description: "Self-Audit"
+description: "Learn how Netwrix Auditor self-audit tracks changes to monitoring plans, data sources, and audit scope, and how to find results in Search and reports."
 sidebar_position: 20
 ---
 

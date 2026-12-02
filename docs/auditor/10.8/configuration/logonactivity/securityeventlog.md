@@ -1,6 +1,6 @@
 ---
 title: "Configure Security Event Log Size and Retention Settings"
-description: "Configure Security Event Log Size and Retention Settings"
+description: "Set the maximum security log size to 4194240 kilobytes (4GB) and Overwrite events as needed in Group Policy Management on a domain controller for Auditor."
 sidebar_position: 40
 ---
 

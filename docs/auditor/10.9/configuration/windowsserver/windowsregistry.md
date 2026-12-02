@@ -1,6 +1,6 @@
 ---
 title: "Configure Windows Registry Audit Settings"
-description: "Configure Windows Registry Audit Settings"
+description: "Set Windows Registry audit permissions manually on each Windows server so Netwrix Auditor reports the Who and When values correctly for each change."
 sidebar_position: 30
 ---
 

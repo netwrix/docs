@@ -1,6 +1,6 @@
 ---
 title: "Monitored Computers"
-description: "Monitored Computers"
+description: "Use the Monitored Computers tab in a Netwrix Auditor User Activity monitoring plan to check each host's status, search, filter, and export the list."
 sidebar_position: 20
 ---
 

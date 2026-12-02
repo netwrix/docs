@@ -1,6 +1,6 @@
 ---
 title: "MS Teams"
-description: "MS Teams"
+description: "Learn how to configure a Microsoft 365 tenant as a monitored item in Netwrix Auditor and collect audit data using modern or basic authentication."
 sidebar_position: 120
 ---
 

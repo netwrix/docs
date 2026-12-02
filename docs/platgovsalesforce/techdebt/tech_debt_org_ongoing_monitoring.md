@@ -1,6 +1,6 @@
 ---
 title: "Ongoing Monitoring"
-description: "Ongoing Monitoring"
+description: "Learn how to use Salesforce reports, controls, and dashboards in Strongpoint for Salesforce to monitor Customizations and review control violation logs."
 sidebar_position: 70
 ---
 

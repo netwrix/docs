@@ -1,6 +1,6 @@
 ---
 title: "Exchange Online"
-description: "Exchange Online"
+description: "Learn how to add an Exchange Online monitoring plan in Netwrix Auditor, set the tenant name, choose basic or modern authentication, and add the item."
 sidebar_position: 80
 ---
 

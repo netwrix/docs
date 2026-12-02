@@ -1,6 +1,6 @@
 ---
 title: "Export Profiles and Permission Sets"
-description: "Export Profiles and Permission Sets"
+description: "Export profiles and permission sets in Platform Governance for Salesforce Flashlight to review user permissions in one downloadable file."
 sidebar_position: 50
 ---
 

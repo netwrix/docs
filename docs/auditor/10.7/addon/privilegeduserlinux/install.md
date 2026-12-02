@@ -1,6 +1,6 @@
 ---
 title: "Install the Add-On"
-description: "Install the Add-On"
+description: "Install an Auditor Add-On by unzipping the package, running the installer, accepting the license agreement, and choosing the destination folder."
 sidebar_position: 10
 ---
 

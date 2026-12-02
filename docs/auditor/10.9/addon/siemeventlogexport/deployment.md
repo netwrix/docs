@@ -1,6 +1,6 @@
 ---
 title: "Choose Appropriate Execution Scenario"
-description: "Choose Appropriate Execution Scenario"
+description: "Compare scenarios for running the Auditor add-on on the Auditor Server or a remote server and exporting Activity Records to a local event log."
 sidebar_position: 20
 ---
 

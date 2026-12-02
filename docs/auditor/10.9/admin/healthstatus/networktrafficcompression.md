@@ -1,6 +1,6 @@
 ---
 title: "Network Traffic Compression"
-description: "Network Traffic Compression"
+description: "Learn how Auditor network traffic compression reduces bandwidth use in multi-site networks, speeds up data collection, and which data sources support it."
 sidebar_position: 40
 ---
 

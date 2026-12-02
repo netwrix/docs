@@ -1,6 +1,6 @@
 ---
 title: "Password masking"
-description: "Password masking"
+description: "Apply password masking in Netwrix Password Secure to hide a password while still allowing automatic sign-on, and see the rights and permissions required."
 sidebar_position: 30
 ---
 

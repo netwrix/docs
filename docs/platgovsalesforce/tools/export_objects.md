@@ -1,6 +1,6 @@
 ---
 title: "Export Objects"
-description: "Export Objects"
+description: "Export objects and their child objects from Strongpoint for Salesforce into one XLS file, with optional profiles and permission sets, for review."
 sidebar_position: 30
 ---
 

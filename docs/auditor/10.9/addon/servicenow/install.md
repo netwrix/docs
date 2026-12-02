@@ -1,6 +1,6 @@
 ---
 title: "Install Add-On"
-description: "Install Add-On"
+description: "Copy the add-on package to the Auditor Server, unpack the ZIP archive, and learn how the Netwrix Auditor ITSM Integration Service runs on port 9699."
 sidebar_position: 10
 ---
 

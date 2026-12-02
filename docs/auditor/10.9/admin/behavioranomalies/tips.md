@@ -1,6 +1,6 @@
 ---
 title: "Behavior Anomalies Assessment Tips and Tricks"
-description: "Behavior Anomalies Assessment Tips and Tricks"
+description: "Get tips for configuring scoring settings and reviewing behavior anomalies in Auditor, including what to do about high user scores and repeated alerts."
 sidebar_position: 30
 ---
 

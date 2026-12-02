@@ -1,6 +1,6 @@
 ---
 title: "Settlement right key"
-description: "Settlement right key"
+description: "Find out how Password Secure flags passwords missing a right key in the Server Manager and how to repair them automatically or manually after updating."
 sidebar_position: 50
 ---
 

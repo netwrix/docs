@@ -1,6 +1,6 @@
 ---
 title: "Navigation"
-description: "Navigation"
+description: "Learn what each Netwrix Auditor home screen tile does, such as monitoring plans, reports, alerts, and health status, and how to customize the screen."
 sidebar_position: 10
 ---
 

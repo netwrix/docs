@@ -1,6 +1,6 @@
 ---
 title: "Create Custom Report"
-description: "Create Custom Report"
+description: "Create the RADIUS server logons since yesterday custom report by copying the script to the Auditor Server and running it."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID"
-description: "Microsoft Entra ID"
+description: "Add a Microsoft Entra ID monitoring plan in Netwrix Auditor, set data source options, and add a tenant item using basic or modern authentication."
 sidebar_position: 60
 ---
 

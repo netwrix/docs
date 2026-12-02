@@ -1,6 +1,6 @@
 ---
 title: "Define Parameters"
-description: "Define Parameters"
+description: "Define connection parameters for the Auditor add-on for ArcSight, including ArcSightHost, the Auditor Server host, user credentials, and the TCP switch."
 sidebar_position: 10
 ---
 

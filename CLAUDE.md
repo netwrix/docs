@@ -74,7 +74,7 @@ PRs target `dev`. Never commit directly to `dev` or `main`. The `sync-dev-to-mai
 | Workflow | Trigger | Purpose |
 |---|---|---|
 | `build-and-deploy.yml` | Push to main/dev, PRs to dev, manual | Build the site. Pushes deploy to Azure (`dev` to development, `main` to production); PRs build only. Runs a non-blocking check of the KB canonical links, sitemap, and `robots.txt` (`scripts/seo/check-canonicals.mjs`) |
-| `script-tests.yml` | PRs that change `scripts/` or `package.json` | Runs the repo's script tests. Docs are linted before the PR (pre-commit: Vale, Dale, AI-isms); `vale-autofix.yml` still lints on the PR as a backstop |
+| `script-tests.yml` | PRs that change `scripts/` or `package.json` | Runs the repo's script tests. Docs are linted before the PR (pre-commit: Vale, Dale, AI-isms); `vale-autofix.yml` still lints on the PR as a backstop, but only the lines the PR added or edited |
 | `md-extension-autofix.yml` | PRs to dev | Adds missing `.md` extensions and frontmatter, and commits the fix |
 | `claude-code-review.yml` | PRs to dev that change non-doc files | Code review comment |
 | `claude-code-followup.yml` | `@claude` comment on a code PR (owners, members, collaborators) | Answers or applies a fix |

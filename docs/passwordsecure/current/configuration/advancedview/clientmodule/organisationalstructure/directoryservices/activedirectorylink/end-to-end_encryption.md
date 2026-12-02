@@ -1,6 +1,6 @@
 ---
 title: "End-to-end encryption"
-description: "End-to-end encryption"
+description: "Learn how to link Active Directory to Netwrix Password Secure with end-to-end encryption, create a profile, and import users and organisational units."
 sidebar_position: 10
 ---
 

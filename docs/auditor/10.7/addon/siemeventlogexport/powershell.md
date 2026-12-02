@@ -1,6 +1,6 @@
 ---
 title: "Run the Add-On with PowerShell"
-description: "Run the Add-On with PowerShell"
+description: "Learn how to run a Netwrix Auditor add-on in Windows PowerShell by entering the script path and parameters, then confirm the Integration event log is created."
 sidebar_position: 30
 ---
 

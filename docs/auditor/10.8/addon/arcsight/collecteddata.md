@@ -1,6 +1,6 @@
 ---
 title: "Work with Collected Data"
-description: "Work with Collected Data"
+description: "Review Activity Records imported from Netwrix Auditor by using the Event Summary by Receiver diagram and the Analyze page."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Password Expiration Notifier"
-description: "Password Expiration Notifier"
+description: "Configure Netwrix Auditor Password Expiration Notifier to find expiring domain account passwords, notify users, and send reports to administrators and managers."
 sidebar_position: 50
 ---
 

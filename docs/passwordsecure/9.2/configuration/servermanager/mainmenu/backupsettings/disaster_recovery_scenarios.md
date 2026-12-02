@@ -1,6 +1,6 @@
 ---
 title: "Disaster recovery scenarios"
-description: "Disaster recovery scenarios"
+description: "Prepare a recovery plan for Netwrix Password Secure and follow recovery steps for a corrupt database, faulty servers, or an unavailable Active Directory."
 sidebar_position: 30
 ---
 

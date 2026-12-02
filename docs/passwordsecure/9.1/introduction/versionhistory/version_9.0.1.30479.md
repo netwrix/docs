@@ -1,6 +1,6 @@
 ---
 title: "Version 9.0.1.30479"
-description: "Version 9.0.1.30479"
+description: "Password Secure version 9.0.1.30479 release notes: fixes for RDP on Windows Server 2019, browser extension search, quick view scrolling, and system tasks."
 sidebar_position: 70
 ---
 

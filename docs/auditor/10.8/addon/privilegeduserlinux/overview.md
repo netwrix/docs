@@ -1,6 +1,6 @@
 ---
 title: "Privileged User Monitoring on Linux and Unix Systems"
-description: "Privileged User Monitoring on Linux and Unix Systems"
+description: "Learn how the Auditor add-on captures Syslog messages to monitor privileged user activity, including SUDO and openSSH, on Linux and Unix systems."
 sidebar_position: 170
 ---
 

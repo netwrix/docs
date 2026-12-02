@@ -1,6 +1,6 @@
 ---
 title: "Mozilla Firefox"
-description: "Mozilla Firefox"
+description: "Learn how to install the Password Secure Firefox add-on from the official Store, add it to the browser, and find its icon in the menu bar."
 sidebar_position: 30
 ---
 

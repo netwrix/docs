@@ -1,6 +1,6 @@
 ---
 title: "Compliance Mode"
-description: "Compliance Mode"
+description: "Configure a Dell Isilon/PowerScale cluster in compliance mode for monitoring with Netwrix Auditor, using the configure_ifs.sh shell script or manual steps."
 sidebar_position: 30
 ---
 

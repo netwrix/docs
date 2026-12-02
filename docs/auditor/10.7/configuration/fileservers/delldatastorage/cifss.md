@@ -1,6 +1,6 @@
 ---
 title: "Configure Audit Settings for CIFS File Shares on Dell Data Storage"
-description: "Configure Audit Settings for CIFS File Shares on Dell Data Storage"
+description: "Learn how to configure audit settings for CIFS file shares on Dell Data Storage so Auditor tracks successful and failed changes and read access."
 sidebar_position: 40
 ---
 

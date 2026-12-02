@@ -1,6 +1,6 @@
 ---
 title: "Using Basic Authentication with MS Teams"
-description: "Using Basic Authentication with MS Teams"
+description: "Learn which roles Auditor needs to collect MS Teams data with basic authentication and how to assign and later revoke a privileged role."
 sidebar_position: 10
 ---
 

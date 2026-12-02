@@ -1,6 +1,6 @@
 ---
 title: "Exchange Online"
-description: "Exchange Online"
+description: "Add an Exchange Online monitoring plan in Netwrix Auditor to collect audit data from a Microsoft 365 tenant using modern or basic authentication."
 sidebar_position: 80
 ---
 

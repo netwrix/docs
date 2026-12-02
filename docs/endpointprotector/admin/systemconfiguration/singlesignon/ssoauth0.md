@@ -1,5 +1,5 @@
 ---
-title: "Single Sign On (SSO) Conﬁguration with Auth0"
+title: "Single Sign On (SSO) Configuration with Auth0"
 description: "Set up SAML single sign-on between Endpoint Protector and Auth0: create the application, enable the SAML2 Web App add-on, copy SAML values, and test."
 sidebar_position: 30
 ---

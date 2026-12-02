@@ -1,6 +1,6 @@
 ---
 title: "Nasuni"
-description: "Nasuni"
+description: "Learn how the Nasuni add-on sends Syslog activity from Nasuni-based devices to Netwrix Auditor, including prerequisites, Nasuni logging setup, and limitations."
 sidebar_position: 140
 ---
 

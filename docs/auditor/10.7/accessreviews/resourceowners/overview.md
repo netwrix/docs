@@ -1,6 +1,6 @@
 ---
 title: "Resource Owners Overview"
-description: "Resource Owners Overview"
+description: "Learn how Ownership Administrators assign resource owners in the Access Reviews Console, what owners can do, and how to notify them in Netwrix Auditor."
 sidebar_position: 30
 ---
 

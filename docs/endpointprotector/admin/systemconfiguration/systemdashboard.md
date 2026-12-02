@@ -1,6 +1,6 @@
 ---
 title: "Server Functionality"
-description: "Log in to the Endpoint Protector server, set up basic settings with the Configuration Wizard, check system status, apply updates, and view effective rights."
+description: "Log in to the Endpoint Protector server, run the Configuration Wizard, check system status, apply software and security updates, and view effective rights."
 sidebar_position: 20
 ---
 

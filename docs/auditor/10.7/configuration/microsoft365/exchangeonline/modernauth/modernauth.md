@@ -1,6 +1,6 @@
 ---
 title: "Access Exchange Online Using Modern Authentication"
-description: "Access Exchange Online Using Modern Authentication"
+description: "Register a Microsoft Entra ID app, grant permissions and roles, and add a client secret so Netwrix Auditor can audit Exchange Online with modern authentication."
 sidebar_position: 30
 ---
 

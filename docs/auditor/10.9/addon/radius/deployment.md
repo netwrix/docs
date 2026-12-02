@@ -1,6 +1,6 @@
 ---
 title: "Choose Appropriate Execution Scenario"
-description: "Choose Appropriate Execution Scenario"
+description: "Choose where to run Auditor Add-on for RADIUS Server, such as on the Auditor Server or a remote computer, with example script commands for each scenario."
 sidebar_position: 20
 ---
 

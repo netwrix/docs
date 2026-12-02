@@ -1,6 +1,6 @@
 ---
 title: "Object Permissions in SQL Server"
-description: "Object Permissions in SQL Server"
+description: "Review who has access to SQL Server objects with this Netwrix Auditor report on effective permissions, account types, and means granted."
 sidebar_position: 20
 ---
 

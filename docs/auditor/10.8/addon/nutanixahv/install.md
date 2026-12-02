@@ -1,6 +1,6 @@
 ---
 title: "Deploy the Add-On"
-description: "Deploy the Add-On"
+description: "Deploy the Nutanix Prism add-on for Auditor: prepare the Integration API, set up Syslog message forwarding, configure settings.xml, and register the add-on."
 sidebar_position: 10
 ---
 

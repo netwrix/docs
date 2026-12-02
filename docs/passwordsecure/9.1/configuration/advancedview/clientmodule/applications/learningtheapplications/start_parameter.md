@@ -1,6 +1,6 @@
 ---
 title: "Start Parameter"
-description: "Start Parameter"
+description: "Set start parameters for SSO applications in Password Secure and use field placeholders such as {Text} and {Password} to pass field values at launch."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Use Filters in Advanced Mode"
-description: "Use Filters in Advanced Mode"
+description: "Switch to Advanced mode in Netwrix Auditor to add filters like Action, Data source, and Monitoring plan and set search conditions with operators."
 sidebar_position: 20
 ---
 

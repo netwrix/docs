@@ -1,6 +1,6 @@
 ---
 title: "SharePoint"
-description: "SharePoint"
+description: "Configure a SharePoint data source in an Auditor monitoring plan, set audit and state-in-time options, and troubleshoot the Timeout Expired agent error."
 sidebar_position: 150
 ---
 

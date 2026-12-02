@@ -1,6 +1,6 @@
 ---
 title: "Tools Overview"
-description: "Tools Overview"
+description: "Find the tools in Strongpoint for Salesforce, including DRD, Finder, Export Objects, Environment Comparison, and User Activity."
 sidebar_position: 50
 ---
 

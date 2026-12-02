@@ -1,6 +1,6 @@
 ---
 title: "Completing and Validating a Change Request"
-description: "Completing and Validating a Change Request"
+description: "Learn how to rescan, validate, and mark a change as Completed in Strongpoint for Salesforce using environment comparison and change reports."
 sidebar_position: 60
 ---
 

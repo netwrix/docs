@@ -1,6 +1,6 @@
 ---
 title: "Work with Collected Data"
-description: "Work with Collected Data"
+description: "Search data collected by the add-on in Auditor, filter to the Netwrix API data source, subscribe to reports, create alerts, and export data to PDF or CSV."
 sidebar_position: 30
 ---
 
