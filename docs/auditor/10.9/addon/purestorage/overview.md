@@ -1,6 +1,6 @@
 ---
 title: "Pure Storage"
-description: "Pure Storage"
+description: "Learn how the Netwrix Auditor Add-on for Pure Storage feeds FlashArray File Auditing events into Netwrix Auditor, plus its prerequisites."
 sidebar_position: 175
 ---
 

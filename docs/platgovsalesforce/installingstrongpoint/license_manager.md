@@ -1,6 +1,6 @@
 ---
 title: "Upgrade / Downgrade License"
-description: "Upgrade / Downgrade License"
+description: "Upgrade or downgrade your Strongpoint for Salesforce license by requesting a token from support, entering the key, and running scanners."
 sidebar_position: 70
 ---
 

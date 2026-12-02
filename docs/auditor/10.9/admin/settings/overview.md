@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Auditor Settings"
-description: "Netwrix Auditor Settings"
+description: "Set the default SQL Server instance for Audit Database, the Long-Term Archive location and retention period, and review product version and licenses."
 sidebar_position: 20
 ---
 

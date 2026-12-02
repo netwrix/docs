@@ -1,6 +1,6 @@
 ---
 title: "Additional Configuration Options"
-description: "Additional Configuration Options"
+description: "Auditor administrators can configure email templates and the timeout parameter in addition to the settings on the Configuration interface."
 sidebar_position: 40
 ---
 

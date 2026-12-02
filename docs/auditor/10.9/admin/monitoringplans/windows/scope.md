@@ -1,6 +1,6 @@
 ---
 title: "Windows Server Monitoring Scope"
-description: "Windows Server Monitoring Scope"
+description: "Exclude data from the Windows Server monitoring scope in Netwrix Auditor by editing the omit .txt files, with syntax, wildcard rules, and examples."
 sidebar_position: 10
 ---
 

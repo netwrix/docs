@@ -1,6 +1,6 @@
 ---
 title: "Using Modern Authentication with MS Teams"
-description: "Using Modern Authentication with MS Teams"
+description: "Set up modern authentication for MS Teams in Auditor: register a Microsoft Entra ID app, grant permissions, and configure a client secret."
 sidebar_position: 20
 ---
 

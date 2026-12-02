@@ -1,6 +1,6 @@
 ---
 title: "Group Policy Ports"
-description: "Group Policy Ports"
+description: "Review the protocols and ports Netwrix Auditor Server needs open to domain controllers and DNS servers to monitor Active Directory, Exchange, and Group Policy."
 sidebar_position: 10
 ---
 

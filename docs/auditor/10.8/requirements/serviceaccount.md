@@ -1,6 +1,6 @@
 ---
 title: "Configure Netwrix Auditor Service Accounts"
-description: "Configure Netwrix Auditor Service Accounts"
+description: "Learn which Netwrix Auditor service accounts handle data collection, the Audit Database, SSRS, and the Long-Term Archive, and how each one is used."
 sidebar_position: 90
 ---
 

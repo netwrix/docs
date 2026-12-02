@@ -1,6 +1,6 @@
 ---
 title: "Reports"
-description: "Reports"
+description: "Browse predefined Strongpoint for Salesforce reports in the Netwrix Dashboard for access, security, data classification, clean up, and change tracking."
 sidebar_position: 60
 ---
 

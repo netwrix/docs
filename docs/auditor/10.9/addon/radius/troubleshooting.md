@@ -1,6 +1,6 @@
 ---
 title: "Troubleshoot Issues"
-description: "Troubleshoot Issues"
+description: "Troubleshoot PowerShell errors when collecting events from a RADIUS server, including unauthorized operation and RPC server unavailable, with fixes for each."
 sidebar_position: 70
 ---
 

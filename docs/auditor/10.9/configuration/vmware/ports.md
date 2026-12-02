@@ -1,6 +1,6 @@
 ---
 title: "VMware Ports"
-description: "VMware Ports"
+description: "Review the protocols and ports Netwrix Auditor for VMware needs, including TCP 443 for HTTPS to VMware vSphere via SDK, and how to allow connections."
 sidebar_position: 10
 ---
 

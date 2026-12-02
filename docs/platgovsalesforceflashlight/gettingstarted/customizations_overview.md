@@ -1,6 +1,6 @@
 ---
 title: "Customizations Overview and Reports"
-description: "Customizations Overview and Reports"
+description: "Learn how Platform Governance for Salesforce Flashlight customization records show usage and joins, and which customization reports you can run."
 sidebar_position: 70
 ---
 

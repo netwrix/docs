@@ -1,6 +1,6 @@
 ---
 title: "Tabs"
-description: "Tabs"
+description: "Learn how to use the action menu and manage tabs, including adding organizational unit tabs, in the Password Secure mobile app after you log in."
 sidebar_position: 30
 ---
 

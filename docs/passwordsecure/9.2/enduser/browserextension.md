@@ -1,6 +1,6 @@
 ---
 title: "Get the Browser Extension"
-description: "Get the Browser Extension"
+description: "Learn how to check for, download, and add the browser extension for Netwrix Password Secure so you can log in to websites without typing passwords manually."
 sidebar_position: 10
 ---
 

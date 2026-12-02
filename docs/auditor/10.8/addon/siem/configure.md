@@ -1,6 +1,6 @@
 ---
 title: "Configuration"
-description: "Configuration"
+description: "Set Auditor Server host, credentials, and in-script EventID parameters for the Activity Records to Event Log add-on, plus the CSV path for Alerts."
 sidebar_position: 10
 ---
 

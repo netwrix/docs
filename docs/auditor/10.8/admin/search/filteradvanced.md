@@ -1,6 +1,6 @@
 ---
 title: "Use Filters in Advanced Mode"
-description: "Use Filters in Advanced Mode"
+description: "Use Netwrix Auditor advanced filters and operators such as Contains, Starts with, and Ends with to refine your searches with greater precision."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure Cisco Meraki Devices"
-description: "Configure Cisco Meraki Devices"
+description: "Configure the Syslog server for each of your networks and review the object types Netwrix Auditor can collect on Cisco Meraki network devices."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Data Grid Features"
-description: "Data Grid Features"
+description: "Search, filter, sort, resize, and hide columns in Auditor tables, then export the table data to CSV or Excel files."
 sidebar_position: 10
 ---
 

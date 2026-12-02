@@ -1,6 +1,6 @@
 ---
 title: "Recommendations"
-description: "Recommendations"
+description: "Review Netwrix Auditor recommendations such as creating a monitoring plan, enabling alerts, and subscribing to the Health Summary email, and manage them."
 sidebar_position: 10
 ---
 

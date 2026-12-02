@@ -1,6 +1,6 @@
 ---
 title: "Define Parameters"
-description: "Define Parameters"
+description: "Define the UDP port, Netwrix Auditor endpoint, credentials, monitoring plan, and accepted IP addresses in the configuration wizard."
 sidebar_position: 20
 ---
 

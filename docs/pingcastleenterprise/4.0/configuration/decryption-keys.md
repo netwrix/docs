@@ -1,4 +1,5 @@
 ---
+description: "Add the private key in PingCastle Enterprise under Configuration > Decryption so it can decrypt reports that agents encrypt with --encrypt."
 sidebar_position: 4
 sidebar_label: Decryption keys
 ---

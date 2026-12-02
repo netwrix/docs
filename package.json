@@ -26,7 +26,7 @@
     "quality:readability": "node scripts/quality/readability.mjs",
     "quality:fix": "node scripts/quality/fix-loop.mjs",
     "slack:sync": "node scripts/sync-team-slack-map.mjs",
-    "test:scripts": "bash scripts/test-slugify.sh && bash scripts/test-heading-skip.sh && bash scripts/test-md-extension-autofix.sh && node --test scripts/test-set-blob-metadata.mjs && node scripts/test-set-blob-metadata-integration.mjs && node --test scripts/claude/test-log-summary.mjs && node --test scripts/test-vale-local.mjs && node --test scripts/test-resolve-path-labels.mjs && node --test scripts/test-sync-team-slack-map.mjs && node --test scripts/test-preserve-content.mjs && node --test scripts/management-shell-help/help.test.mjs && node --test src/plugins/robotsTxt.test.mjs && node --test src/plugins/llmsTxt.test.mjs && node --test src/config/docVariables.test.mjs && node --test src/config/products.test.mjs && node scripts/quality/gen-lint-digest.mjs --check",
+    "test:scripts": "bash scripts/test-slugify.sh && bash scripts/test-heading-skip.sh && bash scripts/test-md-extension-autofix.sh && node --test scripts/test-set-blob-metadata.mjs && node scripts/test-set-blob-metadata-integration.mjs && node --test scripts/claude/test-log-summary.mjs && node --test scripts/test-vale-local.mjs && node --test scripts/test-resolve-path-labels.mjs && node --test scripts/test-sync-team-slack-map.mjs && node --test scripts/test-preserve-content.mjs && node --test scripts/test-seo.mjs && node --test scripts/test-vale-scope.mjs && node --test src/plugins/robotsTxt.test.mjs && node --test src/plugins/llmsTxt.test.mjs && node --test src/utils/markdownSource.test.mjs && node --test src/utils/renderMarkdownSource.test.mjs && node --test src/utils/aiProviders.test.mjs && node --test src/config/docVariables.test.mjs && node --test src/config/products.test.mjs && node scripts/quality/gen-lint-digest.mjs --check",
     "prepare": "node scripts/hooks/install.mjs"
   },
   "dependencies": {
@@ -51,13 +51,13 @@
     "serve": "^14.2.8"
   },
   "devDependencies": {
-    "@anthropic-ai/sdk": "^1.10.0",
+    "@anthropic-ai/sdk": "^1.14.0",
     "@docusaurus/module-type-aliases": "^3.10.0",
     "@docusaurus/types": "^3.10.0",
     "@mdx-js/mdx": "^3.1.1",
     "js-yaml": "^5.5.0",
     "ora": "^10.0.0",
-    "table": "^6.10.1",
+    "table": "^6.10.2",
     "to-vfile": "^8.0.0",
     "vfile-reporter": "^8.1.1",
     "watchman": "^1.0.0"

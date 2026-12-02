@@ -1,6 +1,6 @@
 ---
 title: "MSP Usage Example"
-description: "MSP Usage Example"
+description: "See how an MSP uses Auditor and the add-on to create a ticket automatically after a password reset for a user, computer, or inetOrgPerson account."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Change Enablement"
-description: "Change Enablement"
+description: "Strongpoint for Salesforce automates change steps: review policies, train your team, document a faster process, and roll it out."
 sidebar_position: 80
 ---
 

@@ -1,4 +1,5 @@
 ---
+description: "Learn how to deploy PingCastle.exe as an agent for PingCastle Enterprise, schedule scans, and upload results to the API for isolated or firewalled domains."
 sidebar_position: 3
 sidebar_label: Agent deployment
 ---

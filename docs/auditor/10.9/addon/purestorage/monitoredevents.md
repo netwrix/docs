@@ -1,6 +1,6 @@
 ---
 title: "Monitoring Scope"
-description: "Monitoring Scope"
+description: "See which file and folder activities the add-on monitors on Pure Storage FlashArray, including failed attempts, and which properties apply to SMB and NFS."
 sidebar_position: 40
 ---
 

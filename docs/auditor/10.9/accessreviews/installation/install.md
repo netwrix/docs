@@ -1,6 +1,6 @@
 ---
 title: "Install"
-description: "Install"
+description: "Install the Netwrix Auditor Access Reviews application with the setup wizard, including the destination folder, SQL Server connection, and web server port."
 sidebar_position: 10
 ---
 

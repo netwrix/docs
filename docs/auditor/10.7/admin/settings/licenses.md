@@ -1,6 +1,6 @@
 ---
 title: "Licenses"
-description: "Licenses"
+description: "Review the status of your current Netwrix Auditor licenses, update them, and add new licenses by loading a license file or entering them manually."
 sidebar_position: 90
 ---
 

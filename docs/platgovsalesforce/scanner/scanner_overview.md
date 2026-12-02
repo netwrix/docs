@@ -1,6 +1,6 @@
 ---
 title: "Scanner Overview"
-description: "Scanner Overview"
+description: "Use the Scanner menu in Strongpoint for Salesforce to schedule scans, run manual scanners, configure daily scans, and view field security."
 sidebar_position: 40
 ---
 

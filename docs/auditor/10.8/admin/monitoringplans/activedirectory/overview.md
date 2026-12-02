@@ -1,6 +1,6 @@
 ---
 title: "Active Directory"
-description: "Active Directory"
+description: "Configure the Active Directory data source in an Auditor monitoring plan: choose partitions to audit, set audit settings, and collect state-in-time data."
 sidebar_position: 40
 ---
 

@@ -15,7 +15,7 @@ This tool exports entries from a SCIM 2.0 API (RFC 7644) to CSV files.
 Export data by pointing to the Identity Manager server, which automatically fetches entity type mapping property names for the specified connection:
 
 ```text
---server "https://scim-server.com/scim/v2" --connection-identifier "ConnectionSCIMv2" --output-path "C:/SCIMv2Export" --cookie-path "C:/SCIMv2Export" --log-level Verbose --api-url "http://localhost:5000" --api-client-id Job --api-secret secret
+--server "https://scim-server.com/scim/v2" --connection-identifier "ConnectionSCIMv2" --output-path "C:/SCIMv2Export" --cookie-path "C:/SCIMv2Export" --log-level Verbose --api-url "http://localhost:5000" --api-client-id Job --api-secret OPENID_CLIENT_SECRET
 ```
 
 ### Exporting with OAuth2 client credentials

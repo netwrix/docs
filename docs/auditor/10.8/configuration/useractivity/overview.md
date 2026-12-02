@@ -1,6 +1,6 @@
 ---
 title: "User Activity"
-description: "User Activity"
+description: "Configure audit settings for Netwrix Auditor User Activity monitoring, including prerequisites and ports, and review user session actions and Run As monitoring."
 sidebar_position: 120
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure WatchGuard Firebox Devices"
-description: "Configure WatchGuard Firebox Devices"
+description: "Configure native syslog settings on a WatchGuard Firebox device in Fireware Web UI so Netwrix Auditor can collect audit data, and review the event IDs."
 sidebar_position: 115
 ---
 

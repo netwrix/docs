@@ -1,6 +1,6 @@
 ---
 title: "Password masking"
-description: "Password masking"
+description: "Learn how to apply password masking in Password Secure to hide a password while still allowing automatic sign-on, and which rights and permissions you need."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Choose Appropriate Execution Scenario"
-description: "Choose Appropriate Execution Scenario"
+description: "Compare execution scenarios for the Netwrix Auditor Add-on for SIEM, including running on the Auditor Server or remotely, with current or explicit credentials."
 sidebar_position: 20
 ---
 

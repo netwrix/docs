@@ -1,6 +1,6 @@
 ---
 title: "Inheriting permissions"
-description: "Inheriting permissions"
+description: "Learn how Password Secure lets you inherit or overwrite permissions on underlying organisational structures, and which user rights the two options require."
 sidebar_position: 10
 ---
 

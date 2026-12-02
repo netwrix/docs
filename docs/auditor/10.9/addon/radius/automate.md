@@ -1,6 +1,6 @@
 ---
 title: "Automate Add-On Execution"
-description: "Automate Add-On Execution"
+description: "Create a scheduled task in Task Scheduler to run the add-on daily with Powershell.exe, so your SIEM solution always receives the most recent audit data."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Solarwinds Log and Event Manager"
-description: "Solarwinds Log and Event Manager"
+description: "Learn how the Netwrix Auditor Add-on for SIEM sends audit data to Solarwinds Log & Event Manager, and review the prerequisites for running the script."
 sidebar_position: 240
 ---
 

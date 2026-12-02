@@ -1,6 +1,6 @@
 ---
 title: "Data Collecting Account"
-description: "Data Collecting Account"
+description: "Learn which account types Auditor can use to collect audit data, including gMSA and Netwrix Privilege Secure, and the permissions each data source requires."
 sidebar_position: 30
 ---
 

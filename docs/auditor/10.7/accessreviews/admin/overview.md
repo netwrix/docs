@@ -1,6 +1,6 @@
 ---
 title: "Administrator Overview"
-description: "Administrator Overview"
+description: "Find where Access Reviews administrators manage application settings in the Configuration interface, plus first launch, navigation, login, and troubleshooting."
 sidebar_position: 20
 ---
 

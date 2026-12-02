@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Network Devices Auditing"
-description: "Permissions for Network Devices Auditing"
+description: "Plan the data collection account for auditing network devices in Netwrix Auditor and learn what to provide in the monitoring plan wizard."
 sidebar_position: 120
 ---
 

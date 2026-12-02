@@ -15,7 +15,7 @@ This tool is made to export entries from a SCIM API to CSV files.
 Export data by specifying the attribute names to fetch for each exported table:
 
 ```text
---server "https://scim-server.com" --connection-identifier "ConnectionSCIM" --output-path "C:/SCIMExport" --cookie-path "C:/SCIMExport" --log-level Verbose --login "usercube" --password "usercube2021" --filter-entities "Users|username eq \"john\";username name:givenName|familyName"
+--server "https://scim-server.com" --connection-identifier "ConnectionSCIM" --output-path "C:/SCIMExport" --cookie-path "C:/SCIMExport" --log-level Verbose --login "usercube" --password "YOUR_PASSWORD" --filter-entities "Users|username eq \"john\";username name:givenName|familyName"
 ```
 
 ### Exporting entities using entities defined in configuration
@@ -23,7 +23,7 @@ Export data by specifying the attribute names to fetch for each exported table:
 It is also possible to export data by specifying the Identity Manager's server URL, so the export tool automatically fetches the entity type mapping property names linked to the specified connection:
 
 ```text
---server "https://scim-server.com" --login "usercube" --password "usercube2021" --connection-identifier "ConnectionSCIM" --output-path "C:/SCIMExport" --cookie-path "C:/SCIMExport" --log-level Verbose --api-url "http://localhost:5000" --api-client-id Job  --api-secret secret
+--server "https://scim-server.com" --login "usercube" --password "YOUR_PASSWORD" --connection-identifier "ConnectionSCIM" --output-path "C:/SCIMExport" --cookie-path "C:/SCIMExport" --log-level Verbose --api-url "http://localhost:5000" --api-client-id Job  --api-secret secret
 ```
 
 The server has to be running.

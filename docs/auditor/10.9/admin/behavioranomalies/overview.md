@@ -1,6 +1,6 @@
 ---
 title: "Behavior Anomalies"
-description: "Behavior Anomalies"
+description: "Use Netwrix Auditor to detect behavior anomalies, assign risk scores to alerts, and review the dashboard and user profiles to investigate user activity."
 sidebar_position: 80
 ---
 

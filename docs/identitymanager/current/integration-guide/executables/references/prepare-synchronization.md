@@ -16,7 +16,7 @@ The task reads files from the source directory, usually the temp folder > Export
 
 The following actions are performed on the _CSV source files_:
 
-1. Remove columns that are not used in
+1. Remove columns that aren't used in
 [Entity Type Mapping](../../../integration-guide/toolkit/xml-configuration/connectors/entitytypemapping) or [Entity Association Mapping](../../../integration-guide/toolkit/xml-configuration/connectors/entityassociationmapping).
 2. Remove entries that have a null primary key.
 3. Remove duplicates.
@@ -25,7 +25,7 @@ The following actions are performed on the _CSV source files_:
 The result of the _Prepare-Synchronization_ is stored in the [Application Settings](../../../integration-guide/network-configuration/server-configuration/general-purpose) as three files:
 
 - For every entity type of the relevant _Connector_ involved in an
-[Entity Type Mapping](../../../integration-guide/toolkit/xml-configuration/connectors/entitytypemapping) or an [Entity Association Mapping](../../../integration-guide/toolkit/xml-configuration/connectors/entityassociationmapping), a `.sorted.csv` file is generated, containing the final, cleansed and sorted result.
+[Entity Type Mapping](../../../integration-guide/toolkit/xml-configuration/connectors/entitytypemapping) or an [Entity Association Mapping](../../../integration-guide/toolkit/xml-configuration/connectors/entityassociationmapping), a `.sorted.csv` file is generated, containing the final, cleansed, and sorted result.
 - Duplicates are kept in a separate `.duplicates.csv` file.
 - Null primary key entries are kept in a separate `.nullpk.csv` file.
 
@@ -87,19 +87,19 @@ The figure models the complete _Prepare-Synchronization_ steps applied to an Act
 
 ## Arguments
 
- | Name | Details | 
- | --- | --- | 
- | --agent required | **Type** [Agent](../../../integration-guide/toolkit/xml-configuration/connectors/agent) **Description** Identifier of the agent where the task runs. | 
- | --connector required | **Type** [Connector](../../../integration-guide/toolkit/xml-configuration/connectors/connector) **Description** Identifier of the linked connector. The task is linked to a connector whose entity types are synchronized. | 
- | --synchronization-mode required | **Type** [Upward Data Synchronization](../../../integration-guide/synchronization/upward-data-sync)Mode **Description** Synchronization mode for this task can be one of the following: - Initial - Complete - Incremental This must be the same as the associated Export and Synchronize tasks. Use _initial_ if this is the first time the target managed system is synchronized. Use _complete_ to load the data from the managed system as a whole. Use _incremental_ to consider only incremental changes from the last synchronization. In _incremental_ mode, the Prepare-Synchronization task computes changes in the source managed system since the last _Prepare-Synchronization_. | 
- | --sources-directory default value: ExportOutput | **Type** String **Description** Directory path, relative to temp folder, from which export files to cleanse are read. See the [Application Settings](../../../integration-guide/network-configuration/server-configuration/general-purpose) topic for additional information | 
- | --working-directory default value: Collect | **Type** String **Description** The directory path, relative to work folder, to which intermediary and cleansed files are stored. See the [Application Settings](../../../integration-guide/network-configuration/server-configuration/general-purpose) topic for additional information | 
- | --- | --- | 
- | --- | --- | 
- | --api-client-id required | **Type** String **Description** Login used to authenticate to the server. Every request from agent to server needs to be authenticated with an OpenID Connect ClientId/Secret pair, linked to a profile with the relevant permissions. See the [OpenIdClient](../../../integration-guide/toolkit/xml-configuration/access-control/openidclient) topic for additional information. | 
- | --api-secret required | **Type** String **Description** Password used to authenticate to the server. Every request from agent to server needs to be authenticated with an OpenID Connect ClientId/Secret pair, linked to a profile with the relevant permissions. See the [OpenIdClient](../../../integration-guide/toolkit/xml-configuration/access-control/openidclient) topic for additional information. | 
- | --api-url required | **Type** String **Description** URL of Identity Manager server. | 
- | --- | --- | 
- | --- | --- | 
- | --log-level optional | **Type** LogLevel **Description** Level of log information among: `Verbose`; `Debug`; `Information`; `Warning`; `Error`; `Fatal`. | 
+ | Name | Details |
+ | --- | --- |
+ | --agent required | **Type** [Agent](../../../integration-guide/toolkit/xml-configuration/connectors/agent) **Description** Identifier of the agent where the task runs. |
+ | --connector required | **Type** [Connector](../../../integration-guide/toolkit/xml-configuration/connectors/connector) **Description** Identifier of the linked connector. The task is linked to a connector whose entity types are synchronized. |
+ | --synchronization-mode required | **Type** [Upward Data Synchronization](../../../integration-guide/synchronization/upward-data-sync)Mode **Description** Synchronization mode for this task can be one of the following: - Initial - Complete - Incremental This must be the same as the associated Export and Synchronize tasks. Use _initial_ if this is the first time the target managed system is synchronized. Use _complete_ to load the data from the managed system as a whole. Use _incremental_ to consider only incremental changes from the last synchronization. In _incremental_ mode, the Prepare-Synchronization task computes changes in the source managed system since the last _Prepare-Synchronization_. |
+ | --sources-directory default value: ExportOutput | **Type** String **Description** Directory path, relative to temp folder, from which export files to cleanse are read. See the [Application Settings](../../../integration-guide/network-configuration/server-configuration/general-purpose) topic for additional information |
+ | --working-directory default value: Collect | **Type** String **Description** The directory path, relative to work folder, to which intermediary and cleansed files are stored. See the [Application Settings](../../../integration-guide/network-configuration/server-configuration/general-purpose) topic for additional information |
+ | --- | --- |
+ | --- | --- |
+ | --api-client-id required | **Type** String **Description** Login used to authenticate to the server. Every request from agent to server needs to be authenticated with an OpenID Connect ClientId/Secret pair, linked to a profile with the relevant permissions. See the [OpenIdClient](../../../integration-guide/toolkit/xml-configuration/access-control/openidclient) topic for additional information. |
+ | --api-secret required | **Type** String **Description** Password used to authenticate to the server. Every request from agent to server needs to be authenticated with an OpenID Connect ClientId/Secret pair, linked to a profile with the relevant permissions. See the [OpenIdClient](../../../integration-guide/toolkit/xml-configuration/access-control/openidclient) topic for additional information. |
+ | --api-url required | **Type** String **Description** URL of Identity Manager server. |
+ | --- | --- |
+ | --- | --- |
+ | --log-level optional | **Type** LogLevel **Description** Level of log information among: `Verbose`; `Debug`; `Information`; `Warning`; `Error`; `Fatal`. |
 

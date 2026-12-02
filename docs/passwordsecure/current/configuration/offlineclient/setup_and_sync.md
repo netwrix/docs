@@ -1,6 +1,6 @@
 ---
 title: "Setup and sync"
-description: "Setup and sync"
+description: "Set up the Offline Add-on in Password Secure: enable offline databases, assign the offline mode right, run the first manual sync, and set sync intervals."
 sidebar_position: 10
 ---
 

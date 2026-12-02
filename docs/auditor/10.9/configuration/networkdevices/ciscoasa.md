@@ -1,6 +1,6 @@
 ---
 title: "Configure Cisco ASA Devices"
-description: "Configure Cisco ASA Devices"
+description: "Configure native audit settings on a Cisco ASA device for Netwrix Auditor, including logging enable, logging host, logging timestamp, and logging trap."
 sidebar_position: 20
 ---
 

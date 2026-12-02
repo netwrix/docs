@@ -1,6 +1,6 @@
 ---
 title: "Managing users"
-description: "Managing users"
+description: "Learn how to manage users in Netwrix Password Secure, including directory sync, Master Key Mode or End-to-End Encryption, local users, and licenses."
 sidebar_position: 10
 ---
 

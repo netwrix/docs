@@ -1,6 +1,6 @@
 ---
 title: "VMware"
-description: "VMware"
+description: "Set up the VMware data source in an Auditor monitoring plan, choose logon and user monitoring options, and import historical snapshots for reports."
 sidebar_position: 190
 ---
 

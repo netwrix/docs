@@ -1,6 +1,6 @@
 ---
 title: "Change Enablement Reports"
-description: "Change Enablement Reports"
+description: "Use Strongpoint for Salesforce change reports to review compliant, unresolved non-compliant, and approval override changes, and see what changed."
 sidebar_position: 10
 ---
 

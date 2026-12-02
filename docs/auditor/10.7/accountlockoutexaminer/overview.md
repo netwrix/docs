@@ -1,6 +1,6 @@
 ---
 title: "Account Lockout Examiner"
-description: "Account Lockout Examiner"
+description: "Use Netwrix Account Lockout Examiner to trace an Active Directory account lockout to its cause, such as a workstation application or a Windows service."
 sidebar_position: 90
 ---
 

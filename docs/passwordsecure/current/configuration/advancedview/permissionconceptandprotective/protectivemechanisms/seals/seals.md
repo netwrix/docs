@@ -1,6 +1,6 @@
 ---
 title: "Seals"
-description: "Seals"
+description: "Use seals in Password Secure to require a release before a password can be viewed, and configure the multi-eye principle in the four-step seal wizard."
 sidebar_position: 40
 ---
 

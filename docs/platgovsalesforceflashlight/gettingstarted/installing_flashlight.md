@@ -1,6 +1,6 @@
 ---
 title: "Installing Flashlight by Strongpoint"
-description: "Installing Flashlight by Strongpoint"
+description: "Install the Flashlight by Strongpoint package from the Salesforce AppExchange into a production or sandbox org, and learn how the background install works."
 sidebar_position: 10
 ---
 

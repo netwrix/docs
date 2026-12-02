@@ -1,6 +1,6 @@
 ---
 title: "SIEM"
-description: "SIEM"
+description: "Learn how the Netwrix Auditor Add-on for SIEM sends Activity Records to a Windows event log for AlienVault USM, and review its prerequisites."
 sidebar_position: 210
 ---
 

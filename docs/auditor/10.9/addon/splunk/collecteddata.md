@@ -1,6 +1,6 @@
 ---
 title: "Work with Collected Data"
-description: "Work with Collected Data"
+description: "Learn how to search data collected by Auditor in Splunk by index or CIM data model, with example searches for user account creation and deletion events."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "VMware"
-description: "VMware"
+description: "Configure the VMware data source in a Netwrix Auditor monitoring plan, set logon and state-in-time options, and learn how data is collected from VMware servers."
 sidebar_position: 190
 ---
 

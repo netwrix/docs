@@ -1,4 +1,5 @@
 ---
+description: "Set up HTTPS for PingCastle Enterprise in IIS, including DNS, certificate, and binding steps, and raise the upload limit for large report files."
 sidebar_position: 2
 sidebar_label: HTTPS and IIS configuration
 ---

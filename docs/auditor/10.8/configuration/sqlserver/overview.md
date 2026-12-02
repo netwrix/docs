@@ -1,6 +1,6 @@
 ---
 title: "SQL Server"
-description: "SQL Server"
+description: "Review the audit configuration notes, primary key requirement, and monitored object types Netwrix Auditor reports on SQL Server, including logon attempts."
 sidebar_position: 110
 ---
 

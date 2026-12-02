@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Nutanix Files Auditing"
-description: "Permissions for Nutanix Files Auditing"
+description: "Learn which accounts, permissions, and roles Netwrix Auditor needs to audit Nutanix Files, and how to assign them in Nutanix Prism."
 sidebar_position: 50
 ---
 

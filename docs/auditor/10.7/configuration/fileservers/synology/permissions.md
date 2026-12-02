@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Synology Auditing"
-description: "Permissions for Synology Auditing"
+description: "Learn which Read share and Read NTFS permissions the data collecting account needs on target servers before you audit Synology file servers with Auditor."
 sidebar_position: 30
 ---
 

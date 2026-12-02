@@ -1,6 +1,6 @@
 ---
 title: "Assigning Application Permissions Using Manifest"
-description: "Assigning Application Permissions Using Manifest"
+description: "Assign Exchange Online application permissions to an app registration for Netwrix Auditor by editing the requiredResourceAccess property in the manifest."
 sidebar_position: 20
 ---
 

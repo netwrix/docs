@@ -1,6 +1,6 @@
 ---
 title: "Define Parameters"
-description: "Define Parameters"
+description: "Define script parameters for the Auditor add-on, including Auditor Server host, user name, password, and the output folder for CEF log files."
 sidebar_position: 10
 ---
 

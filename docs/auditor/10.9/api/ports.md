@@ -1,6 +1,6 @@
 ---
 title: "Integration API Ports"
-description: "Integration API Ports"
+description: "Review the protocols and ports to allow for Netwrix Auditor Integration API add-ons and queries, including default TCP port 9699 and DNS client ports."
 sidebar_position: 20
 ---
 

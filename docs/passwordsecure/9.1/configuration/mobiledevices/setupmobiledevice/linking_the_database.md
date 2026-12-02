@@ -1,6 +1,6 @@
 ---
 title: "Linking the database"
-description: "Linking the database"
+description: "Learn how to link a database to the Netwrix Password Secure app manually or by scanning a QR code, so data is available even without a network connection."
 sidebar_position: 20
 ---
 

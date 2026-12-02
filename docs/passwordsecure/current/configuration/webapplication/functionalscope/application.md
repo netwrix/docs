@@ -1,6 +1,6 @@
 ---
 title: "Application"
-description: "Application"
+description: "See the Password Secure Application module functions: create, manage, and delete web and SAML applications, plus duplicate, move, favorite, and quick view."
 sidebar_position: 80
 ---
 

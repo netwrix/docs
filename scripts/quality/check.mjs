@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /**
- * check.mjs - the pre-PR check for documentation a change adds or edits: AI-isms, Vale, and Dale.
+ * check.mjs - the pre-PR check for documentation a change adds or edits: AI-isms, SEO (frontmatter, titles, opening
+ * paragraph; see .claude/references/seo-guide.md), Vale, and Dale.
  *
  *   node scripts/quality/check.mjs [--staged | --base origin/dev] [--files list.txt] [--progress]
  *                                  [--file <path> ...] [--no-model | --require-model]
@@ -21,11 +22,12 @@ import { daleCheck } from './lib/dale.mjs';
 import { runVale, VALE_INSTALL } from './lib/vale.mjs';
 import { hasApiKey } from './lib/llm.mjs';
 import { mapPool } from './lib/pool.mjs';
+import { guideAge, SEO_DEFAULTS } from './lib/seo.mjs';
 
 const config = JSON.parse(fs.readFileSync(new URL('./config.json', import.meta.url), 'utf8'));
 
-export async function checkPage(file, { ranges = null, model = true, requireModel = false, daleFn, lint = false, valeOptional = false, markdown = fs.readFileSync(file, 'utf8') } = {}) {
-  const det = checkDeterministic(file, config, markdown, ranges);
+export async function checkPage(file, { ranges = null, model = true, requireModel = false, daleFn, lint = false, valeOptional = false, seo = true, markdown = fs.readFileSync(file, 'utf8') } = {}) {
+  const det = checkDeterministic(file, config, markdown, ranges, { seo });
   const result = {
     path: file,
     deterministic: det,
@@ -74,6 +76,17 @@ function stagedText(file) {
   return execFileSync('git', ['show', `:${file}`], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
 }
 
+/** The SEO guide is reviewed on a schedule; remind the writer when it has lapsed. Never blocks, and says nothing if the guide isn't in this checkout. */
+function warnIfGuideStale() {
+  // A person at a terminal can act on this; the Stop hook captures stderr and hands it to Claude as findings to fix.
+  if (!process.stderr.isTTY) return;
+  const guide = new URL('../../.claude/references/seo-guide.md', import.meta.url);
+  if (!fs.existsSync(guide)) return;
+  const max = config.seo?.guideMaxAgeDays ?? SEO_DEFAULTS.guideMaxAgeDays;
+  const { days, stale } = guideAge(fs.readFileSync(guide, 'utf8'), new Date(), max);
+  if (stale) console.error(`note: .claude/references/seo-guide.md ${days === null ? 'has no last_reviewed date' : `was last reviewed ${days} days ago`}. Run \`node scripts/seo/refresh-guide.mjs\` to check it against its sources.`);
+}
+
 async function main() {
   const args = process.argv.slice(2);
   const flag = n => args.includes(n);
@@ -108,10 +121,13 @@ async function main() {
   if (flag('--table')) {
     for (const r of results) {
       console.log(`${r.pass ? 'PASS' : 'FAIL'}  ${r.path}  (vale: ${r.vale.status}, dale: ${r.dale.status})`);
-      for (const f of [...r.deterministic.findings, ...r.vale.findings, ...r.dale.findings].slice(0, 20))
-        console.log(`   ${f.line || '-'}  ${f.rule}  ${f.message}`);
+      // Blocking findings first, so a page with many advisory warnings can't push the reason it failed off the end.
+      const rank = f => (f.severity === 'warn' ? 1 : 0);
+      for (const f of [...r.deterministic.findings, ...r.vale.findings, ...r.dale.findings].sort((a, b) => rank(a) - rank(b)).slice(0, 20))
+        console.log(`   ${f.line || '-'}  ${f.severity === 'warn' ? 'warn  ' : ''}${f.rule}  ${f.message}`);
     }
     if (results.length === 0) console.log('No documentation changes to check.');
+    else warnIfGuideStale();
   } else {
     console.log(JSON.stringify(out, null, 2));
   }

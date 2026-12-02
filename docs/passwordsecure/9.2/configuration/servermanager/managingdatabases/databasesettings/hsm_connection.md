@@ -1,6 +1,6 @@
 ---
 title: "HSM connection via PKCS # 11"
-description: "HSM connection via PKCS # 11"
+description: "Connect an HSM to Netwrix Password Secure via PKCS # 11, with requirements, hardware compatibility, and installation steps in Server Manager database settings."
 sidebar_position: 30
 ---
 

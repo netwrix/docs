@@ -1,6 +1,6 @@
 ---
 title: "Version 8.16.5.30226"
-description: "Version 8.16.5.30226"
+description: "Release notes for Password Secure 8.16.5.30226: Change password at next login is now on by default, Entra ID role sync is improved, and many fixes."
 sidebar_position: 100
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ServiceNow Incident Management"
-description: "ServiceNow Incident Management"
+description: "Learn how the Netwrix Auditor add-on creates and updates ServiceNow incident tickets from alerts, plus the Auditor and ServiceNow prerequisites to meet first."
 sidebar_position: 200
 ---
 

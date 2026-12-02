@@ -1,6 +1,6 @@
 ---
 title: "Exchange"
-description: "Exchange"
+description: "Configure the Exchange data source in an Auditor monitoring plan: collect activity data, set audit settings, and monitor non-owner access to mailboxes."
 sidebar_position: 70
 ---
 

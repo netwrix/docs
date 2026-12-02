@@ -1,6 +1,6 @@
 ---
 title: "Confirm Removal Window"
-description: "Confirm Removal Window"
+description: "Learn how to remove a resource from the Resource Owners interface in Auditor, which disassociates the owners and cancels pending actions."
 sidebar_position: 40
 ---
 

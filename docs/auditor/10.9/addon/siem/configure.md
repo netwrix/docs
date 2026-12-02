@@ -1,6 +1,6 @@
 ---
 title: "Configuration"
-description: "Configuration"
+description: "Set the Auditor Server host, user credentials, and EventID generation parameters for the Activity Records to Event Log add-on."
 sidebar_position: 10
 ---
 

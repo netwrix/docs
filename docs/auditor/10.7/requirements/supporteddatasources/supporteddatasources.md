@@ -1,6 +1,6 @@
 ---
 title: "Supported Data Sources"
-description: "Supported Data Sources"
+description: "Find which platforms and versions Netwrix Auditor can monitor, such as Active Directory, Exchange, SQL Server, Oracle, and VMware."
 sidebar_position: 10
 ---
 

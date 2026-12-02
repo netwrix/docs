@@ -1,6 +1,6 @@
 ---
 title: "Deploy the Add-On"
-description: "Deploy the Add-On"
+description: "Download, unpack, and run NetwrixOktaAddon.exe to deploy the Netwrix Auditor Add-on for Okta, entering Okta and Auditor connection settings."
 sidebar_position: 10
 ---
 

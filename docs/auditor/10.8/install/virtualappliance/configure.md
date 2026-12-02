@@ -1,6 +1,6 @@
 ---
 title: "Configure Virtual Appliance"
-description: "Configure Virtual Appliance"
+description: "Configure the Auditor virtual appliance by accepting the license, renaming the machine, setting up the network, and joining a domain or workgroup."
 sidebar_position: 30
 ---
 

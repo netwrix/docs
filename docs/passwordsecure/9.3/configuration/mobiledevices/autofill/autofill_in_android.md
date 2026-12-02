@@ -1,6 +1,6 @@
 ---
 title: "Autofill in Android"
-description: "Autofill in Android"
+description: "Learn how Netwrix Password Secure autofill on Android enters credentials on login screens in websites and other apps, and how password selection works."
 sidebar_position: 20
 ---
 

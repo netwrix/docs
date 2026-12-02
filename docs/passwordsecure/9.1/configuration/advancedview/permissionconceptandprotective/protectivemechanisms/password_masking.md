@@ -1,6 +1,6 @@
 ---
 title: "Password masking"
-description: "Password masking"
+description: "Learn how Password Secure password masking hides a record's password while still allowing automatic sign-on, plus the rights and permissions needed to apply it."
 sidebar_position: 30
 ---
 

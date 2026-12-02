@@ -1,6 +1,6 @@
 ---
 title: "Create Custom Report"
-description: "Create Custom Report"
+description: "Run the Netwrix Auditor script on the Auditor Server to create a custom search-based report of RADIUS server logons since yesterday under Reports > Custom."
 sidebar_position: 60
 ---
 

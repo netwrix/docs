@@ -1,6 +1,6 @@
 ---
 title: "Rollback Logs"
-description: "Rollback Logs"
+description: "Run the built-in Rollback Logs report in Strongpoint for Salesforce to review deployment logs, set a time frame, and export, save, or subscribe to results."
 sidebar_position: 50
 ---
 

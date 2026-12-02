@@ -1,6 +1,6 @@
 ---
 title: "Reviews Overview"
-description: "Reviews Overview"
+description: "Learn how Review Administrators and Owners use Entitlement Reviews in Access Reviews to attest to access and group membership, and how the review workflow runs."
 sidebar_position: 40
 ---
 

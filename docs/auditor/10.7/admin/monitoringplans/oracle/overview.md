@@ -1,6 +1,6 @@
 ---
 title: "Oracle Database"
-description: "Oracle Database"
+description: "Configure Netwrix Auditor to monitor Oracle Database logon activity, users, and database objects, using an instance name or Oracle Wallet."
 sidebar_position: 140
 ---
 

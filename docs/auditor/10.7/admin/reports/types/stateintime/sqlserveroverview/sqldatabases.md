@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Databases"
-description: "SQL Server Databases"
+description: "Use the Netwrix Auditor report to list SQL Server databases and snapshots with state, size, backup date, and file paths."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Reports with Video"
-description: "Reports with Video"
+description: "Learn how to view Netwrix Auditor User Activity reports with video, play recorded user activity from the When column, and fix file:// links in SSRS."
 sidebar_position: 30
 ---
 

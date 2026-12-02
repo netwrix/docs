@@ -1,6 +1,6 @@
 ---
 title: "Deployments"
-description: "Deployments"
+description: "Learn how to deploy changes from test to production in Strongpoint for Salesforce: create a change request, create a deployment record, deploy, and complete."
 sidebar_position: 10
 ---
 

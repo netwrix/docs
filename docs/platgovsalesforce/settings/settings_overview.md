@@ -1,6 +1,6 @@
 ---
 title: "Settings Overview"
-description: "Settings Overview"
+description: "Find the Settings tab in Strongpoint for Salesforce: setup wizard, configuration stats, governor limit status, credentials, and license changes."
 sidebar_position: 30
 ---
 

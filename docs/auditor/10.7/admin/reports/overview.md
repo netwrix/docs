@@ -1,6 +1,6 @@
 ---
 title: "Reports"
-description: "Reports"
+description: "Learn how Netwrix Auditor reports track IT infrastructure changes and validate compliance, and choose predefined, compliance, or custom reports."
 sidebar_position: 50
 ---
 

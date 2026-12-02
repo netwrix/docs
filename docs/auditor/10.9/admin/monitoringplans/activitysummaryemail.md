@@ -1,6 +1,6 @@
 ---
 title: "Activity Summary Email"
-description: "Activity Summary Email"
+description: "Learn what the Netwrix Auditor Activity Summary email lists, when it is delivered, how to send one on demand, and how to disable it."
 sidebar_position: 220
 ---
 

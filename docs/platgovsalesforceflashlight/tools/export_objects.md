@@ -1,6 +1,6 @@
 ---
 title: "Export Objects"
-description: "Export Objects"
+description: "Export objects, child objects, and optional profiles and permission sets to an XLS file in Platform Governance for Salesforce Flashlight."
 sidebar_position: 40
 ---
 

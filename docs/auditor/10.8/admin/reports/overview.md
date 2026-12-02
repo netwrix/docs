@@ -1,6 +1,6 @@
 ---
 title: "Reports"
-description: "Reports"
+description: "Review Netwrix Auditor reports for each data source to track IT infrastructure changes, validate compliance, and create custom reports from Interactive Search."
 sidebar_position: 50
 ---
 

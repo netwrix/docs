@@ -1,6 +1,6 @@
 ---
 title: "Deployments with Failures"
-description: "Deployments with Failures"
+description: "Run the Deployments with Failures report in Strongpoint for Salesforce to review failed deployments, test errors, and retrieve or deploy error messages."
 sidebar_position: 20
 ---
 
