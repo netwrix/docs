@@ -1,6 +1,7 @@
 ---
-title: "Server Statement"
-description: "Netwrix Endpoint Protector Server-Side Support Policy"
+title: "Netwrix Endpoint Protector Server-Side Support Policy"
+sidebar_label: "Server Statement"
+description: "Learn which Endpoint Protector Server versions Netwrix supports, how F&F patches and CSPs work, and what triggers a new major N server version."
 sidebar_position: 20
 ---
 
@@ -65,11 +66,11 @@ A product or product version that is **discontinued** isn't maintained by Netwri
 
 ## Endpoint Protector Specific Definitions
 
-The table below defines the key lifecycle stages for each Endpoint Protector Server version and what level of support each stage offers. These milestones reflect how versions are managed over time, how updates are delivered, and what patching behavior is expected.
+The following table defines the key lifecycle stages for each Endpoint Protector Server version and what level of support each stage offers. These milestones reflect how versions are managed over time, how updates are delivered, and what patching behavior is expected.
 
 To remain fully supported, customers must stay within the actively supported “N” or “N-1” version tracks and have the latest Fixes & Features (F&F) and Critical Security Patch (CSP) updates applied.
 
-The table below defines how long different versions remain eligible for support based on their patch state.
+The following table defines how long different versions remain eligible for support based on their patch state.
 
 | **Definition** | **Description** | **Support Details** |
 | --- | --- | --- |
@@ -93,7 +94,7 @@ If you fall behind on F&F or CSPs, applying the latest F&F patch will bring you 
 
 # Patch Composition and Strategy for Endpoint Protector Server
 
-Netwrix Endpoint Protector Server uses a structured patching model that separates planned product improvements from urgent security updates, while ensuring systems remain secure, supportable, and consistent.
+Netwrix Endpoint Protector Server uses a structured patching model that separates planned product improvements from urgent security updates.
 
 ## Patch Types
 
@@ -102,7 +103,7 @@ There are exactly two patch types:
 - Fixes & Features
 - Critical Security Patches
 
-The two patch types are described below.
+The following sections describe the two patch types.
 
 ### Fixes & Features (F&F) Patches
 
@@ -171,7 +172,7 @@ You miss three monthly security patches tied to the August Fixes & Features rele
 
 ## End-to-End Compatibility
 
-When a new server version or Patch Release is released, any new server-side features requiring updated functionality will only be truly 100% compatible with the latest agent version. This means that to achieve true end-to-end compatibility, security, and support, both the server and agent must be updated to their latest versions.
+When a new server version or Patch Release is released, any new server-side features that require updated functionality are fully compatible only with the latest agent version. For end-to-end compatibility, security, and support, update both the server and agent to their latest versions.
 
 - Agent Compatibility: The latest server-side updates may introduce features or fixes that require the latest agent version. Using outdated agents could lead to functionality gaps or unsupported configurations. Older agents may continue to function but may not support new policy directives or features introduced in recent server updates.
 
@@ -251,7 +252,7 @@ As such you might want to maintain a small scale test lab to test your concern i
 
 By having a small test lab, you can do all your pre-flight testing of upgrading to latest Offline Patch, perform pre-flight transitions to latest major versions, and test the latest agent before a mass agent rollout.
 
-TIP: For information about a mass agent rollout using the “Ring Philosophy” (wherein a small amount of computers gets latest agents in a controlled manner), see the “Netwrix Endpoint Protector Agent Support Policy” companion document.
+TIP: For information about a mass agent rollout using the “Ring Philosophy” (wherein a small amount of computers gets latest agents in a controlled manner), see [Test and Roll Out EPP Client Updates](/docs/endpointprotector/install/eppclient/eppclientrollout.md) and the [Netwrix Endpoint Protector Agent Support Policy](/docs/endpointprotector/supportability/client-supportability.md).
 
 As long as you’re able to replicate a concern with a supported server (with latest patch) and latest client (in production or a test environment), Netwrix will then endeavor to fix the concern.
 
@@ -307,5 +308,5 @@ When a new major N release ships in the future, the following occurs:
 
 # Final Thoughts
 
-Staying current with both server and agent versions ensures optimal performance, full feature compatibility, and robust security. Netwrix is committed to supporting your transition to newer versions and helping you ensure your Endpoint Protector environment stays secure, up-to-date, and fully supported.
+Keep both the server and agent on current versions to stay fully supported and receive the latest security fixes.
 <br/>If you have questions about updates or need assistance with your upgrade process, contact the Netwrix support team.

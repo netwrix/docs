@@ -1,6 +1,6 @@
 ---
 title: "Creating the Disk"
-description: "Creating the Disk"
+description: "Create a managed disk in Azure from the Netwrix-provided blob URL, then build the Endpoint Protector virtual machine and connect to it by its public IP."
 sidebar_position: 20
 ---
 

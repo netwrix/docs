@@ -1,6 +1,6 @@
 ---
 title: "Single Sign On"
-description: "Single Sign On"
+description: "Set up Single Sign On for the Endpoint Protector Server with Azure AD or Okta, and configure the failover login URL, Service Provider, and Identity Provider."
 sidebar_position: 50
 ---
 

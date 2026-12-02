@@ -1,6 +1,6 @@
 ---
 title: "Launching the EC2 Image"
-description: "Launching the EC2 Image"
+description: "Launch the shared Endpoint Protector image on Amazon EC2 from a private AMI, then set the instance type, key pair, VPC, subnet, and security group rules."
 sidebar_position: 10
 ---
 
