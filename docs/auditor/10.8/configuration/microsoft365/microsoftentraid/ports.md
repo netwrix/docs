@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Ports"
-description: "Microsoft Entra ID Ports"
+description: "Review the protocols and ports Netwrix Auditor for Microsoft Entra ID needs, including outbound TCP/UDP ports 80 and 443 from the Netwrix Auditor Server."
 sidebar_position: 10
 ---
 

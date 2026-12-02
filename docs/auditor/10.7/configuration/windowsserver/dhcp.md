@@ -1,6 +1,6 @@
 ---
 title: "Adjust DHCP Server Operational Log Settings"
-description: "Adjust DHCP Server Operational Log Settings"
+description: "Learn how to adjust the DHCP Server Operational log size and retention method in Event Viewer so Auditor can monitor DHCP changes on your DHCP server."
 sidebar_position: 70
 ---
 

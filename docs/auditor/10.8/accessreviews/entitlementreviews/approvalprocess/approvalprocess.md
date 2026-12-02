@@ -1,6 +1,6 @@
 ---
 title: "Approval Process"
-description: "Approval Process"
+description: "Learn how to approve, decline, or defer owner-recommended changes in Auditor Entitlement Reviews with granular review or batch processing."
 sidebar_position: 30
 ---
 

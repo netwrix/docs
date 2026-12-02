@@ -1,6 +1,6 @@
 ---
 title: "Working Folder"
-description: "Working Folder"
+description: "Learn what the Netwrix Auditor working folder stores, its default location, how large it can grow, and how to track its capacity or move it to a new location."
 sidebar_position: 70
 ---
 

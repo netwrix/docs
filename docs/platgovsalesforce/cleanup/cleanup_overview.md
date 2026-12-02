@@ -1,6 +1,6 @@
 ---
 title: "Clean Up Overview"
-description: "Clean Up Overview"
+description: "Learn how Strongpoint for Salesforce clean up tools help Administrators find unused customizations, fix missing help text and owners, and track clean up status."
 sidebar_position: 90
 ---
 

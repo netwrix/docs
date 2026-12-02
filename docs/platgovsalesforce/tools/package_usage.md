@@ -1,6 +1,6 @@
 ---
 title: "Package Usage"
-description: "Package Usage"
+description: "Use the Strongpoint for Salesforce Package Usage tool to review package license allocation and usage, filter by package, usage, or user, and export to Excel."
 sidebar_position: 130
 ---
 

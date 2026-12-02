@@ -1,6 +1,6 @@
 ---
 title: "Qumulo Ports"
-description: "Qumulo Ports"
+description: "Review the protocols and ports required for Netwrix Auditor for Qumulo, including port 514 over UDP or TCP for getting events from monitored file servers."
 sidebar_position: 10
 ---
 

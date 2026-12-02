@@ -1,6 +1,6 @@
 ---
 title: "Customize Home Screen"
-description: "Customize Home Screen"
+description: "Customize the Netwrix Auditor Home Screen by adding, removing, and resizing tiles, or restore the default view without affecting your data."
 sidebar_position: 20
 ---
 

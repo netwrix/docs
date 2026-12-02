@@ -1,6 +1,6 @@
 ---
 title: "VMware"
-description: "VMware"
+description: "See the object types and attributes Netwrix Auditor collects on a VMware server, standalone host or vCenter server, and how monitoring plans set up auditing."
 sidebar_position: 130
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SQL Server"
-description: "SQL Server"
+description: "Configure the SQL Server data source in Auditor, including General, Users, Data, and Audit SELECT settings, logon monitoring, and state-in-time snapshots."
 sidebar_position: 170
 ---
 

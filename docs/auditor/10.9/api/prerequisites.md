@@ -1,6 +1,6 @@
 ---
 title: "Prerequisites"
-description: "Prerequisites"
+description: "Configure Netwrix Auditor Integration API port and minimum TLS version settings, and confirm the Audit Database settings the API requires."
 sidebar_position: 10
 ---
 

@@ -1,7 +1,7 @@
 ---
-Title: "Update"
-Description: "Update"
-Sidebar_position: 10
+title: "Update"
+description: "Update Netwrix Password Secure: check requirements, create a backup, then update Server Manager, databases, client, and Web Application."
+sidebar_position: 10
 ---
 
 # Update

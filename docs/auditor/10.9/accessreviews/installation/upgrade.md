@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Procedure"
-description: "Upgrade Procedure"
+description: "Upgrade the Netwrix Auditor Access Reviews application by running AccessReviews.msi over the existing version, and learn how settings are preserved."
 sidebar_position: 40
 ---
 

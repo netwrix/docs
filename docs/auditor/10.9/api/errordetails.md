@@ -1,6 +1,6 @@
 ---
 title: "Error Details"
-description: "Error Details"
+description: "See how Netwrix Auditor API error details are formatted in XML and JSON, with Category, Description, and Location blocks and invalid request examples."
 sidebar_position: 110
 ---
 

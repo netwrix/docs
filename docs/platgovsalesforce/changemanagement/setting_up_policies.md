@@ -1,6 +1,6 @@
 ---
 title: "Set Up Policies"
-description: "Set Up Policies"
+description: "Create or edit change and approval policies in Strongpoint for Salesforce, set change levels, assign approvers, and add customizations to a policy."
 sidebar_position: 30
 ---
 

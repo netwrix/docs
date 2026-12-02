@@ -1,6 +1,6 @@
 ---
 title: "Review Behavior Anomalies Dashboard"
-description: "Review Behavior Anomalies Dashboard"
+description: "Learn how to open the Behavior Anomalies dashboard in Auditor, review the risk score timeline and top five users chart, and find users who triggered alerts."
 sidebar_position: 10
 ---
 

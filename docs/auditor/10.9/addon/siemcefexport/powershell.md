@@ -1,6 +1,6 @@
 ---
 title: "Run the Add-On with PowerShell"
-description: "Run the Add-On with PowerShell"
+description: "Learn how to run the Auditor add-on in Windows PowerShell by entering the script path and parameters, then pressing Enter to create the CEF log file."
 sidebar_position: 30
 ---
 

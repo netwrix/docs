@@ -1,6 +1,6 @@
 ---
 title: "Azure Files"
-description: "Azure Files"
+description: "Learn how the Netwrix Auditor Add-On for Azure Files collects SMB changes such as document reads, modifications, and deletions, and what prerequisites it needs."
 sidebar_position: 40
 ---
 

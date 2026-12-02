@@ -1,6 +1,6 @@
 ---
 title: "Investigations"
-description: "Investigations"
+description: "Import past audit data from the Long-Term Archive into an investigation database with the Archive Data Investigation wizard in Netwrix Auditor."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Pending Reviews"
-description: "Pending Reviews"
+description: "Learn how to open your pending reviews in the Access Reviews Console, begin a review, and recommend changes to resource access or group membership in Auditor."
 sidebar_position: 20
 ---
 

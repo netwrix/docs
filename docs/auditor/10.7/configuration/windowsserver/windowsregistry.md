@@ -1,6 +1,6 @@
 ---
 title: "Configure Windows Registry Audit Settings"
-description: "Configure Windows Registry Audit Settings"
+description: "Set the Successful audit permissions on the HKEY_LOCAL_MACHINE SOFTWARE and SYSTEM keys so Auditor reports the correct Who and When values for changes."
 sidebar_position: 30
 ---
 

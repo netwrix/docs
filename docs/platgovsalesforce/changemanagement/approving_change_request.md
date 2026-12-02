@@ -1,6 +1,6 @@
 ---
 title: "Approving a Change Request"
-description: "Approving a Change Request"
+description: "Approve or reject a Change Request in Strongpoint for Salesforce, and grant the approval override Permission Set to other users."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure Event Log Size and Retention Settings"
-description: "Configure Event Log Size and Retention Settings"
+description: "Learn how to set the maximum security log size and retention method in Event Viewer on each target server, and check that Group Policy doesn't overwrite them."
 sidebar_position: 50
 ---
 

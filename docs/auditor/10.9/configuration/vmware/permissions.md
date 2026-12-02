@@ -1,6 +1,6 @@
 ---
 title: "Permissions for VMware Server Auditing"
-description: "Permissions for VMware Server Auditing"
+description: "Find the account permissions Auditor needs to audit VMware hosts, including the SSO Administrators group and the Read-only role."
 sidebar_position: 20
 ---
 

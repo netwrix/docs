@@ -1,6 +1,6 @@
 ---
 title: "Maintenance and Troubleshooting"
-description: "Maintenance and Troubleshooting"
+description: "Fix missing collected data in Auditor with the Add-on for Nutanix AHV by checking service account rights, port 9699, and add-on logs."
 sidebar_position: 50
 ---
 

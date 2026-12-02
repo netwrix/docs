@@ -1,6 +1,6 @@
 ---
 title: "SQL Server State-In-Time Reports"
-description: "SQL Server State-In-Time Reports"
+description: "Browse Netwrix Auditor state-in-time reports for SQL Server roles, permissions, and databases, and learn how to enable data collection in a monitoring plan."
 sidebar_position: 40
 ---
 

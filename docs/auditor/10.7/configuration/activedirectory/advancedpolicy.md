@@ -1,6 +1,6 @@
 ---
 title: "Configure Advanced Audit Policies"
-description: "Configure Advanced Audit Policies"
+description: "Set the Force audit policy subcategory setting and configure advanced audit policies to track Active Directory account and group changes in Auditor."
 sidebar_position: 60
 ---
 

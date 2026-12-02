@@ -1,6 +1,6 @@
 ---
 title: "Continuation Mark"
-description: "Continuation Mark"
+description: "Use the Continuation mark from an Audit Database export to retrieve the next Activity Records with POST requests to the enum and search endpoints in Auditor."
 sidebar_position: 10
 ---
 

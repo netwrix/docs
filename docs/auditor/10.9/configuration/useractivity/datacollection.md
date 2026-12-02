@@ -1,6 +1,6 @@
 ---
 title: "Configure Data Collection Settings"
-description: "Configure Data Collection Settings"
+description: "Set up Netwrix Auditor user activity tracking by checking Windows services, allowing features through Windows Firewall, and opening TCP ports 9003 and 9004."
 sidebar_position: 20
 ---
 

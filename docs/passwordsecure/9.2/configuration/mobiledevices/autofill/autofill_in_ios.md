@@ -1,6 +1,6 @@
 ---
 title: "Autofill in iOS"
-description: "Autofill in iOS"
+description: "Learn how Netwrix Password Secure autofill transfers credentials to login screens on websites and in other apps, and what it requires."
 sidebar_position: 10
 ---
 

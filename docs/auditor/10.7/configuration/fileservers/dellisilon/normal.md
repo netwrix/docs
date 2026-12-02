@@ -1,6 +1,6 @@
 ---
 title: "Normal and Enterprise Modes for Clusters"
-description: "Normal and Enterprise Modes for Clusters"
+description: "Configure a Dell Isilon/PowerScale cluster for monitoring in Normal or Enterprise mode with Netwrix Auditor, using the configure_ifs.sh script or manual steps."
 sidebar_position: 20
 ---
 

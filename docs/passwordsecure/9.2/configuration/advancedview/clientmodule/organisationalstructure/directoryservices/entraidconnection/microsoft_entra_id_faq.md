@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Services FAQ"
-description: "Microsoft Entra ID Services FAQ"
+description: "Find answers about Microsoft Entra ID in Netwrix Password Secure, including LDAP migration, nested groups, and servers only available internally."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Password management"
-description: "Password management"
+description: "Learn how to create passwords in Password Secure with or without an application, and how to change or delete them from a record's tile."
 sidebar_position: 60
 ---
 

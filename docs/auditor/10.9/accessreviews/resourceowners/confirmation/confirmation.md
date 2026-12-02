@@ -1,6 +1,6 @@
 ---
 title: "Ownership Confirmation"
-description: "Ownership Confirmation"
+description: "Learn how Auditor ownership confirmation works in Access Reviews, including the Status column icons for No Status, Waiting, Confirmed, and Declined owners."
 sidebar_position: 20
 ---
 

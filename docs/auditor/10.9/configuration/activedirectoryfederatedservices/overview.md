@@ -1,6 +1,6 @@
 ---
 title: "AD FS"
-description: "AD FS"
+description: "Configure native audit settings for an AD FS farm in Netwrix Auditor, automatically through a monitoring plan or manually with PowerShell cmdlets and auditpol."
 sidebar_position: 20
 ---
 

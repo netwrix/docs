@@ -1,6 +1,6 @@
 ---
 title: "Launch Strongpoint for Salesforce"
-description: "Launch Strongpoint for Salesforce"
+description: "Open Strongpoint for Salesforce from the Salesforce App Launcher, then use the Netwrix Dashboard to check scanner status, run scans, and generate DRDs."
 sidebar_position: 7
 ---
 

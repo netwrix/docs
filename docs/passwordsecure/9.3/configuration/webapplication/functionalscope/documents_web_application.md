@@ -1,6 +1,6 @@
 ---
 title: "Documents"
-description: "Documents"
+description: "See which functions are available in the Password Secure Document module, including how to add a new document by search or drag and drop."
 sidebar_position: 90
 ---
 

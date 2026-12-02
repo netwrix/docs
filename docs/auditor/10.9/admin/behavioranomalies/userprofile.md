@@ -1,6 +1,6 @@
 ---
 title: "Review User Profiles and Process Anomalies"
-description: "Review User Profiles and Process Anomalies"
+description: "Use the Netwrix Auditor user profile to investigate user behavior, review anomalies, change anomaly statuses, and customize the anomalies list."
 sidebar_position: 20
 ---
 

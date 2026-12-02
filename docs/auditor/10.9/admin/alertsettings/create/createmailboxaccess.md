@@ -1,6 +1,6 @@
 ---
 title: "Create Alerts for Non-Owner Mailbox Access Events"
-description: "Create Alerts for Non-Owner Mailbox Access Events"
+description: "Create an Event Log Manager monitoring plan in Netwrix Auditor that sends email alerts on non-owner mailbox access events, with event IDs and strings."
 sidebar_position: 20
 ---
 

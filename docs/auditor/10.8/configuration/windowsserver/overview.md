@@ -1,6 +1,6 @@
 ---
 title: "Windows Server"
-description: "Windows Server"
+description: "Configure Windows Server for auditing in Netwrix Auditor, including audit policies, event logs, firewall rules, and services, and see which objects it monitors."
 sidebar_position: 140
 ---
 

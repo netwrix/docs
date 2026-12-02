@@ -1,6 +1,6 @@
 ---
 title: "Reviews Overview"
-description: "Reviews Overview"
+description: "Learn how Review Administrators and Owners create, perform, and approve access and membership reviews in Netwrix Auditor."
 sidebar_position: 40
 ---
 

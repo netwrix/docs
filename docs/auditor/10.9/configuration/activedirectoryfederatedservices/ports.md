@@ -1,6 +1,6 @@
 ---
 title: "AD FS Ports"
-description: "AD FS Ports"
+description: "Review the protocols and ports Netwrix Auditor Server needs open to domain controllers, DNS servers, and AD FS servers to monitor AD FS logon activities."
 sidebar_position: 10
 ---
 

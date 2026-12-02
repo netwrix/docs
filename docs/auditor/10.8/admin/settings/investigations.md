@@ -1,6 +1,6 @@
 ---
 title: "Investigations"
-description: "Investigations"
+description: "Import data from the Long-Term Archive into an investigation database in Netwrix Auditor, then run searches and generate reports on historical data."
 sidebar_position: 40
 ---
 

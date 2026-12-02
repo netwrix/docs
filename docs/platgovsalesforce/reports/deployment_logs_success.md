@@ -1,6 +1,6 @@
 ---
 title: "Success Deployments"
-description: "Success Deployments"
+description: "Review deployment logs, statuses, and component counts in the Strongpoint for Salesforce report, and export, schedule, or subscribe to it."
 sidebar_position: 10
 ---
 

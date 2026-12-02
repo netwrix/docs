@@ -1,6 +1,6 @@
 ---
 title: "Active Directory"
-description: "Active Directory"
+description: "Configure Auditor to monitor Active Directory partitions, collect state-in-time snapshots, set audit settings, and exclude user accounts from data collection."
 sidebar_position: 40
 ---
 

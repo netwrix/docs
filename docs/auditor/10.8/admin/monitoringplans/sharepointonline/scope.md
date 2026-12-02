@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online Monitoring Scope"
-description: "SharePoint Online Monitoring Scope"
+description: "Exclude data from the Netwrix Auditor SharePoint Online monitoring scope by editing omit list files for URLs, event IDs, read access, and user accounts."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Windows Server Auditing"
-description: "Permissions for Windows Server Auditing"
+description: "Set up the data collection account for auditing Windows servers in Auditor: local Administrators membership, audit policy, and registry key read access."
 sidebar_position: 120
 ---
 

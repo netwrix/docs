@@ -1,6 +1,6 @@
 ---
 title: "Notifications Page"
-description: "Notifications Page"
+description: "Configure SMTP server settings, notification options, and weekly reminders for resource owners in Access Reviews."
 sidebar_position: 30
 ---
 

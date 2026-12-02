@@ -1,6 +1,6 @@
 ---
 title: "MS Teams"
-description: "MS Teams"
+description: "Learn how to configure native audit settings, the unified audit log, and a Data Collecting Account for Teams auditing in Netwrix Auditor."
 sidebar_position: 40
 ---
 

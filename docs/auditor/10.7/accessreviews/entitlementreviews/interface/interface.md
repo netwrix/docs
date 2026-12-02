@@ -1,6 +1,6 @@
 ---
 title: "Entitlement Reviews Interface"
-description: "Entitlement Reviews Interface"
+description: "Use the Entitlement Reviews interface in Auditor to create, rename, stop, and run reviews again, and to view and process owner responses for each instance."
 sidebar_position: 10
 ---
 

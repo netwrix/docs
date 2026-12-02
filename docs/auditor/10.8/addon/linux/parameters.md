@@ -1,6 +1,6 @@
 ---
 title: "Define Parameters"
-description: "Define Parameters"
+description: "Set the UDP port, Netwrix Auditor endpoint, Active Directory credentials, monitoring plan, and accept list in the add-on configuration wizard."
 sidebar_position: 20
 ---
 

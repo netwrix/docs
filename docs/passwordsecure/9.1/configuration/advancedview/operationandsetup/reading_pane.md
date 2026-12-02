@@ -1,6 +1,6 @@
 ---
 title: "Reading pane"
-description: "Reading pane"
+description: "Learn how the Password Secure reading pane shows record details, how to place it right or below the list view, and how to use its footer tabs."
 sidebar_position: 40
 ---
 

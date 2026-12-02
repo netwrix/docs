@@ -1,6 +1,6 @@
 ---
 title: "MS Teams"
-description: "MS Teams"
+description: "Learn how to add an Office 365 item to a monitoring plan in Auditor, using modern or basic authentication to collect audit data from your Microsoft 365 tenant."
 sidebar_position: 120
 ---
 

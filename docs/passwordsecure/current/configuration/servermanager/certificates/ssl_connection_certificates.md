@@ -1,6 +1,6 @@
 ---
 title: "SSL connection certificates"
-description: "SSL connection certificates"
+description: "Learn how Netwrix Password Secure secures client and server connections with an SSL certificate using TLS 1.2, and how to trust the certificate on clients."
 sidebar_position: 10
 ---
 

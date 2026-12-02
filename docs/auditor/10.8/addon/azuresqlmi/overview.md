@@ -1,6 +1,6 @@
 ---
 title: "Azure SQL Managed Instance"
-description: "Azure SQL Managed Instance"
+description: "Learn how the Netwrix Auditor add-on collects Azure SQL Managed Instance server and database audit events through Azure Blob Storage and Microsoft Entra ID."
 sidebar_position: 10
 ---
 

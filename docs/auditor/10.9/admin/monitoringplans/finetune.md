@@ -1,6 +1,6 @@
 ---
 title: "Fine-Tune Your Plan and Edit Settings"
-description: "Fine-Tune Your Plan and Edit Settings"
+description: "Learn how to edit Auditor plan settings, including the data collection account, Audit Database connection, Activity Summary schedule, and recipients."
 sidebar_position: 210
 ---
 

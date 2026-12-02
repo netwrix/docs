@@ -1,6 +1,6 @@
 ---
 title: "Integrations"
-description: "Integrations"
+description: "Learn how the Netwrix Auditor Integration API uses REST API endpoints to bring data in and out, and how to adjust port settings under Settings → Integrations."
 sidebar_position: 60
 ---
 

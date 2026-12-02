@@ -1,6 +1,6 @@
 ---
 title: "Continuation Mark"
-description: "Continuation Mark"
+description: "Use a Continuation mark to retrieve the next Activity Records from the Audit Database by sending a POST request in Netwrix Auditor, in XML or JSON."
 sidebar_position: 10
 ---
 

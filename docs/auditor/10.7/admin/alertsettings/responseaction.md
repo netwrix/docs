@@ -1,6 +1,6 @@
 ---
 title: "Configure a Response Action for Alert"
-description: "Configure a Response Action for Alert"
+description: "Set up a response action in Auditor that runs a command or script when an alert triggers, with parameters, a CSV file, custom credentials, and a test run."
 sidebar_position: 40
 ---
 

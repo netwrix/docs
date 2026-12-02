@@ -1,6 +1,6 @@
 ---
 title: "MS Teams"
-description: "MS Teams"
+description: "Add a Microsoft 365 tenant as a monitored item in Netwrix Auditor to collect MS Teams audit data using modern or basic authentication."
 sidebar_position: 120
 ---
 

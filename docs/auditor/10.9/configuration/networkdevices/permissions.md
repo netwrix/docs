@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Network Devices Auditing"
-description: "Permissions for Network Devices Auditing"
+description: "Learn which account to use for data collection when auditing network devices such as Cisco, Fortinet, Juniper, and Palo Alto with Netwrix Auditor."
 sidebar_position: 120
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "File-Based Repository for Long-Term Archive"
-description: "File-Based Repository for Long-Term Archive"
+description: "Learn how to change the Long-Term Archive location, set the retention period, check capacity, and configure the account and permissions in Netwrix Auditor."
 sidebar_position: 60
 ---
 

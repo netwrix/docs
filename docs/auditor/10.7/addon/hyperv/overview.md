@@ -1,6 +1,6 @@
 ---
 title: "Hyper-V SCVMM"
-description: "Hyper-V SCVMM"
+description: "Learn how the Netwrix Auditor add-on collects SCVMM activity data through the Integration API, plus its prerequisites, required accounts, and limitations."
 sidebar_position: 90
 ---
 

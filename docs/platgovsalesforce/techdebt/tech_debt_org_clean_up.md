@@ -1,6 +1,6 @@
 ---
 title: "Org Clean Up"
-description: "Org Clean Up"
+description: "Learn the steps to clean up Salesforce orgs with Strongpoint for Salesforce, including Date Last Used, report clean up, and finding users and owners."
 sidebar_position: 40
 ---
 

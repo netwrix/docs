@@ -1,6 +1,6 @@
 ---
 title: "SAML application for Postman"
-description: "SAML application for Postman"
+description: "Learn how to configure a SAML 2.0 application for Postman in Netwrix Password Secure, including identity provider and service provider details."
 sidebar_position: 30
 ---
 

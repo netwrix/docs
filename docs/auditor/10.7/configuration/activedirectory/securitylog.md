@@ -1,6 +1,6 @@
 ---
 title: "Adjust Security Event Log Size and Retention"
-description: "Adjust Security Event Log Size and Retention"
+description: "Increase the maximum Security event log size and set retention to Overwrite events as needed in Group Policy to avoid losing audit data."
 sidebar_position: 80
 ---
 

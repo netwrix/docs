@@ -1,6 +1,6 @@
 ---
 title: "Welcome"
-description: "Welcome"
+description: "Learn how Flashlight automatically documents your Salesforce org, helps you assess change impact, and lets you report a bug through Netwrix Support."
 sidebar_label: "Netwrix Platform Governance Flashlight for Salesforce"
 sidebar_position: 1
 ---

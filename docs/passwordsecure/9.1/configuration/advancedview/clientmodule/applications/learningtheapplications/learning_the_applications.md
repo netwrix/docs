@@ -1,6 +1,6 @@
 ---
 title: "Learning the applications"
-description: "Learning the applications"
+description: "Learn how to create an SSO application in Netwrix Password Secure by mapping login fields, then link it to a record and start it from the ribbon."
 sidebar_position: 10
 ---
 

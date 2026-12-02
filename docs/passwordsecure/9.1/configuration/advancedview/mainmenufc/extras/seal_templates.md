@@ -1,6 +1,6 @@
 ---
 title: "Seal templates"
-description: "Seal templates"
+description: "Learn how Password Secure seal templates save time on recurring seal configuration, and how to create, edit, and reuse them when creating new seals."
 sidebar_position: 50
 ---
 

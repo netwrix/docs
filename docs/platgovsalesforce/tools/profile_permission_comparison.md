@@ -1,6 +1,6 @@
 ---
 title: "Profile Permission Comparison"
-description: "Profile Permission Comparison"
+description: "Compare up to three profiles or permission sets in Strongpoint for Salesforce to find excess access and export the results to Excel."
 sidebar_position: 80
 ---
 

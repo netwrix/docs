@@ -1,6 +1,6 @@
 ---
 title: "Configuration and Stats"
-description: "Configuration and Stats"
+description: "Check scanner status and logs, set inactivity alerts, and configure Jira credentials and status mapping in Strongpoint for Salesforce."
 sidebar_position: 110
 ---
 

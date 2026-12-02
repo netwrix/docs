@@ -1,6 +1,6 @@
 ---
 title: "Applications"
-description: "Applications"
+description: "Configure Netwrix Password Secure applications for RDP, SSH, SSO, and web, and link records to log in to target systems with 1 click."
 sidebar_position: 80
 ---
 

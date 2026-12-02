@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "See the user rights and target system requirements for creating a Password Reset in Netwrix Password Secure, including network access and admin passwords."
 sidebar_position: 10
 ---
 

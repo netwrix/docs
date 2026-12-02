@@ -1,6 +1,6 @@
 ---
 title: "Manage Data Sources"
-description: "Manage Data Sources"
+description: "Edit data source settings, add a data source to an existing monitoring plan, and add items for monitoring in Netwrix Auditor, including required roles."
 sidebar_position: 20
 ---
 

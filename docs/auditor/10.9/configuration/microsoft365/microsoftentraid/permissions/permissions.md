@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Microsoft Entra ID Auditing"
-description: "Permissions for Microsoft Entra ID Auditing"
+description: "Learn which permissions Netwrix Auditor needs to audit Microsoft Entra ID, including app registration, admin consent, client secret, and tenant name steps."
 sidebar_position: 20
 ---
 

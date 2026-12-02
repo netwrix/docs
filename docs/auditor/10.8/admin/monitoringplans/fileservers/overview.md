@@ -1,6 +1,6 @@
 ---
 title: "File Servers"
-description: "File Servers"
+description: "Set up a file server data source in Auditor to track changes and read access, configure audit settings, and collect state-in-time data."
 sidebar_position: 90
 ---
 

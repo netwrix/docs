@@ -1,6 +1,6 @@
 ---
 title: "Resource Owners Interface"
-description: "Resource Owners Interface"
+description: "Use the Resource Owners interface in Auditor to view owner names, status, and notes, and to add, update, or remove resources and request ownership confirmation."
 sidebar_position: 10
 ---
 
