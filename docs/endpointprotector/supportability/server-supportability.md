@@ -1,6 +1,7 @@
 ---
-title: "Server Statement"
-description: "Netwrix Endpoint Protector Server-Side Support Policy"
+title: "Netwrix Endpoint Protector Server-Side Support Policy"
+sidebar_label: "Server Statement"
+description: "Learn which Endpoint Protector Server versions Netwrix supports, how F&F patches and CSPs work, and what triggers a new major N server version."
 sidebar_position: 20
 ---
 

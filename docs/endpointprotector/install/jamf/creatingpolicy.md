@@ -1,6 +1,6 @@
 ---
 title: "Creating the Policy"
-description: "Creating the Policy"
+description: "Learn how to create a Jamf policy that deploys the Endpoint Protector Client by adding the script and package, setting the scope, and verifying the deployment."
 sidebar_position: 30
 ---
 

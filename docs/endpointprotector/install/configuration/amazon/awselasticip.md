@@ -1,6 +1,6 @@
 ---
 title: "Requesting an Elastic IP"
-description: "Requesting an Elastic IP"
+description: "Request an Elastic IP in the AWS Management Console and associate it with your Endpoint Protector instance so clients keep the same address after a restart."
 sidebar_position: 20
 ---
 

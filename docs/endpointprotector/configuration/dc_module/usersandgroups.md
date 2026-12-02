@@ -1,6 +1,6 @@
 ---
 title: "Users and Groups"
-description: "Users and Groups"
+description: "Manage Endpoint Protector users and groups, including user rights, settings, and history, plus regular, smart, and default groups and group rights."
 sidebar_position: 20
 ---
 

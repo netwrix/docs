@@ -1,6 +1,6 @@
 ---
 title: "Content Aware Protection for AI interactions"
-description: "Endpoint Protector DLP for AI: data loss prevention for AI chatbots and LLMs. Inspect prompts and attachments at the endpoint, and support AI governance with content-aware policies."
+description: "Inspect AI prompts and attachments at the endpoint to prevent data loss to AI chatbots and LLMs, with content-aware policies for AI governance."
 sidebar_position: 60
 ---
 

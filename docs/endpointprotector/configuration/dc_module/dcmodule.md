@@ -1,6 +1,6 @@
 ---
 title: "Device Control"
-description: "Device Control"
+description: "Manage entities, their rights, and settings in Endpoint Protector Device Control, including client and Deep Packet Inspection settings and the Dashboard."
 sidebar_position: 30
 ---
 

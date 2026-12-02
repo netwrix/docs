@@ -1,6 +1,6 @@
 ---
 title: "Client"
-description: "Client"
+description: "Learn how the Netwrix Endpoint Protector Client runs on Windows, macOS, and Linux, its resource usage, and the security exclusions to configure."
 sidebar_position: 20
 ---
 

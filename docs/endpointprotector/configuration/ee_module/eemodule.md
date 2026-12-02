@@ -1,6 +1,6 @@
 ---
 title: "Enforced Encryption"
-description: "Enforced Encryption"
+description: "Protect USB data with FIPS 140-3 validated Enforced Encryption in Endpoint Protector and configure the Master Password and file tracing."
 sidebar_position: 70
 ---
 

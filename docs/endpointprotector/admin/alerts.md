@@ -1,6 +1,6 @@
 ---
 title: "Alerts"
-description: "Alerts"
+description: "Set up Endpoint Protector email alerts for system, Device Control, Content Aware, Enforced Encryption, and log events, and review each alert history."
 sidebar_position: 100
 ---
 

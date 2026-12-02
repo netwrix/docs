@@ -1,6 +1,7 @@
 ---
-title: "SCIM 2.0 API"
-description: "SCIM 2.0 API Configuration"
+title: "SCIM 2.0 API Configuration"
+sidebar_label: "SCIM 2.0 API"
+description: "Configure the SCIM 2.0 API in Endpoint Protector to automate user and group provisioning from Entra ID or Okta, with endpoints, bearer tokens, and schemas."
 sidebar_position: 115
 ---
 

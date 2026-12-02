@@ -1,6 +1,6 @@
 ---
 title: "Setup Wizard"
-description: "Setup Wizard"
+description: "Configure the Endpoint Protector Appliance network in the setup wizard: accept the license, set the IP address and default gateway, and open port 443."
 sidebar_position: 20
 ---
 

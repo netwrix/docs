@@ -1,6 +1,6 @@
 ---
 title: "EPP Clients Migration"
-description: "EPP Clients Migration"
+description: "Set the new EPP Server FQDN or IP and port, then migrate EPP Clients from the computers page in Netwrix Endpoint Protector, with failover and logging."
 sidebar_position: 30
 ---
 

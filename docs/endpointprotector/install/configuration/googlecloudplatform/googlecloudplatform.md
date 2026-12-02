@@ -1,6 +1,6 @@
 ---
 title: "Google Cloud Platform"
-description: "Google Cloud Platform"
+description: "Learn how to deploy Endpoint Protector on Google Cloud Platform by uploading a custom image, importing it, and creating a virtual machine instance."
 sidebar_position: 20
 ---
 

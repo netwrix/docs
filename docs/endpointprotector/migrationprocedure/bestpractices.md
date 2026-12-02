@@ -1,10 +1,10 @@
 ---
 title: "Migration Best Practices"
-description: "Netwrix Endpoint Protector — EPP Appliance migration guide: Best Practices"
+description: "Follow Endpoint Protector migration best practices for planning, backup and recovery, infrastructure, network and security, and client management."
 sidebar_position: 40
 ---
 
-# Best Practices Summary
+# Migration Best Practices
 
 The following best practices come from the complete migration workflow and apply to any EPP Server upgrade or migration to 2611.
 

@@ -1,6 +1,6 @@
 ---
 title: "Offline Temporary Password"
-description: "Offline Temporary Password"
+description: "Generate Offline Temporary Passwords for Endpoint Protector devices and file transfers, grant temporary access, and review manual and automatic OTP requests."
 sidebar_position: 80
 ---
 

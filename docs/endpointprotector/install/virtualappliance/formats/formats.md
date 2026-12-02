@@ -1,6 +1,6 @@
 ---
 title: "Virtual Appliance Formats"
-description: "Virtual Appliance Formats"
+description: "Learn which Endpoint Protector image format to use: OVF for VMware and VirtualBox, or VHD for Microsoft Hyper-V."
 sidebar_position: 10
 ---
 
