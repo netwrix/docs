@@ -1,6 +1,6 @@
 ---
 title: "Choose Appropriate Execution Scenario"
-description: "Choose Appropriate Execution Scenario"
+description: "Choose an execution scenario for the Auditor add-on for ArcSight, such as running on the Auditor Server or a remote computer over UDP or TCP protocol."
 sidebar_position: 20
 ---
 

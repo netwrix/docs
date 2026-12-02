@@ -1,6 +1,6 @@
 ---
 title: "Application Service Account"
-description: "Application Service Account"
+description: "Learn how to change the Windows account that runs the Netwrix Auditor Access Reviews service using Service Control Manager, and which permissions it needs."
 sidebar_position: 20
 ---
 

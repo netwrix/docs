@@ -1,6 +1,6 @@
 ---
 title: "Secure Console Access"
-description: "Secure Console Access"
+description: "Enable SSL for secure, remote connections to the Access Reviews Console in Auditor by creating an SSL binding and editing the BindingUrl in the config file."
 sidebar_position: 30
 ---
 

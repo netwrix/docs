@@ -1,6 +1,6 @@
 ---
 title: "Okta"
-description: "Okta"
+description: "Learn how the Netwrix Auditor add-on for Okta captures Syslog messages and sends them as Activity Records, plus the prerequisites and limitations."
 sidebar_position: 160
 ---
 

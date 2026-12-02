@@ -1,6 +1,6 @@
 ---
 title: "Run the Getting Started Wizard"
-description: "Run the Getting Started Wizard"
+description: "Use the Getting Started Wizard in Strongpoint for Salesforce to enter your license key, add credentials, set up remote sites, and test the connection."
 sidebar_position: 20
 ---
 

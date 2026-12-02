@@ -1,4 +1,5 @@
 ---
+description: "Use the PingCastle Enterprise audit log to see who changed what and when, including changes to domains, agents, credential profiles, and scheduled scans."
 sidebar_position: 7
 ---
 # Audit Log

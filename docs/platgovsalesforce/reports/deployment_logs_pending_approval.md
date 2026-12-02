@@ -1,6 +1,6 @@
 ---
 title: "Deployments Pending Approval Report"
-description: "Deployments Pending Approval Report"
+description: "Review deployments awaiting approval in Strongpoint for Salesforce, then summarize, customize, export, or schedule the report."
 sidebar_position: 30
 ---
 

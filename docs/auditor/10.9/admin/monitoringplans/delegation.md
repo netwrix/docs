@@ -1,6 +1,6 @@
 ---
 title: "Role-Based Access and Delegation"
-description: "Role-Based Access and Delegation"
+description: "Learn how Auditor role-based access and delegation limit who can modify monitoring plans or view audit data, and compare the roles and their permissions."
 sidebar_position: 230
 ---
 

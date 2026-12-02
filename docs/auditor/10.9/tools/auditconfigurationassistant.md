@@ -1,6 +1,6 @@
 ---
 title: "Audit Configuration Assistant"
-description: "Audit Configuration Assistant"
+description: "Use the Netwrix Auditor Audit Configuration Assistant to assess audit settings for Active Directory and Logon Activity, then apply the required settings."
 sidebar_position: 10
 ---
 

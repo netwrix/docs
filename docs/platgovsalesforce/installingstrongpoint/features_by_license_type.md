@@ -1,6 +1,6 @@
 ---
 title: "Features by License Type"
-description: "Features by License Type"
+description: "See which Strongpoint for Salesforce features come with the Automated Documentation, Intelligent Change Enablement, and Enterprise Compliance licenses."
 sidebar_position: 80
 ---
 

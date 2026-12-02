@@ -1,6 +1,6 @@
 ---
 title: "Run the Add-On with PowerShell"
-description: "Run the Add-On with PowerShell"
+description: "Run the Auditor add-on from Windows PowerShell, add script parameters, and export Activity Records from the Audit Database to ArcSight."
 sidebar_position: 30
 ---
 

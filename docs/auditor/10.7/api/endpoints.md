@@ -1,6 +1,6 @@
 ---
 title: "API Endpoints"
-description: "API Endpoints"
+description: "Find Netwrix Auditor API endpoints for retrieving, searching, and writing Activity Records, plus authentication methods and roles."
 sidebar_position: 30
 ---
 

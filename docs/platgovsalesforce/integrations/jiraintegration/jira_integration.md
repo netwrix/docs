@@ -1,6 +1,6 @@
 ---
 title: "Set Up the Jira Integration"
-description: "Set Up the Jira Integration"
+description: "Connect Jira to Strongpoint for Salesforce by installing the app, entering Jira Cloud credentials, and mapping statuses to Change Request statuses."
 sidebar_position: 10
 ---
 

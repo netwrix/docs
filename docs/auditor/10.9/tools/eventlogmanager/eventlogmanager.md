@@ -1,6 +1,6 @@
 ---
 title: "Event Log Manager"
-description: "Event Log Manager"
+description: "Use Netwrix Auditor Event Log Manager to consolidate and archive event logs, create monitoring plans, and set up alerts on critical events."
 sidebar_position: 20
 ---
 

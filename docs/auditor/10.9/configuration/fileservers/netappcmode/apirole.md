@@ -1,6 +1,6 @@
 ---
 title: "Create NetApp API role"
-description: "Create NetApp API role"
+description: "Learn the permissions Netwrix Auditor needs for NetApp auditing and how to create the ONTAPI and REST API roles on an SVM in ONTAP 8 or ONTAP 9."
 sidebar_position: 40
 ---
 

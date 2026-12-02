@@ -1,6 +1,6 @@
 ---
 title: "Hyper-V SCVMM"
-description: "Hyper-V SCVMM"
+description: "Set up the Netwrix Auditor add-on for Microsoft System Center Virtual Machine Manager, including prerequisites, accounts, and rights."
 sidebar_position: 90
 ---
 

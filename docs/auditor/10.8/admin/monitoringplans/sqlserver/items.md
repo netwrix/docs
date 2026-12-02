@@ -1,6 +1,6 @@
 ---
 title: "Add Item to the SQL Server"
-description: "Add Item to the SQL Server"
+description: "Learn how to add a SQL Server Instance or SQL Server Availability Group item to a SQL Server monitoring plan in Auditor, including the data collecting account."
 sidebar_position: 10
 ---
 

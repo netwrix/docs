@@ -70,7 +70,7 @@ sidebar_position: <integer>
 ---
 ```
 
-`title` and `description` are always identical. Index/overview pages that use `DocCardList` to auto-list children don't need body content beyond a brief intro.
+`title` is the page name. Write `description` as one sentence of 70 to 160 characters that says what the reader can do or learn on the page, never a copy of the title (the pre-commit check blocks a new page whose description repeats it; see `.claude/references/seo-guide.md`). The `description: "Title here"` line above is a placeholder to replace. Index/overview pages that use `DocCardList` to auto-list children don't need body content beyond a brief intro.
 
 ## Content Patterns
 

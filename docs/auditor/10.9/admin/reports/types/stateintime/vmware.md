@@ -1,6 +1,6 @@
 ---
 title: "VMware State-In-Time Reports"
-description: "VMware State-In-Time Reports"
+description: "Use Netwrix Auditor VMware state-in-time reports to review account permissions, detailed account privileges, and object permissions in vCenter."
 sidebar_position: 50
 ---
 

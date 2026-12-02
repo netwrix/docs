@@ -1,6 +1,6 @@
 ---
 title: "Version 9.1.3.31365"
-description: "Version 9.1.3.31365"
+description: "Release notes for Netwrix Password Secure 9.1.3.31365: new Chrome browser extension on Manifest V3, a directory service filter, and security and bug fixes."
 sidebar_position: 30
 ---
 

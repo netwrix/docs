@@ -1,6 +1,6 @@
 ---
 title: "Cleaning Up Change Logs"
-description: "Cleaning Up Change Logs"
+description: "Schedule automatic cleanup of old Change Logs in Strongpoint for Salesforce by setting the frequency, day, time, and months to retain."
 sidebar_position: 120
 ---
 

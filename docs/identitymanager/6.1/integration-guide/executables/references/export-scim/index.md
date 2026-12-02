@@ -12,11 +12,11 @@ This tool is made to export entries from a SCIM API to CSV files.
 
 ### Exporting entities by specifying attributes
 
-It is possible to export data by specifying the attribute names to fetch, for each exported table:
+Export data by specifying the attribute names to fetch, for each exported table:
 
 ```
 
---server "https://scim-server.com" --connection-identifier "ConnectionSCIM" --output-path "C:/SCIMExport" --cookie-path "C:/SCIMExport" --log-level Verbose --login "usercube" --password "usercube2021" --filter-entities "Users|username eq \"john\";username name:givenName|familyName"
+--server "https://scim-server.com" --connection-identifier "ConnectionSCIM" --output-path "C:/SCIMExport" --cookie-path "C:/SCIMExport" --log-level Verbose --login "usercube" --password "YOUR_PASSWORD" --filter-entities "Users|username eq \"john\";username name:givenName|familyName"
 
 ```
 
@@ -27,7 +27,7 @@ automatically fetches the entity type mapping property names linked to the speci
 
 ```
 
---server "https://scim-server.com" --login "usercube" --password "usercube2021" --connection-identifier "ConnectionSCIM" --output-path "C:/SCIMExport" --cookie-path "C:/SCIMExport" --log-level Verbose --api-url "http://localhost:5000" --api-client-id Job  --api-secret secret
+--server "https://scim-server.com" --login "usercube" --password "YOUR_PASSWORD" --connection-identifier "ConnectionSCIM" --output-path "C:/SCIMExport" --cookie-path "C:/SCIMExport" --log-level Verbose --api-url "http://localhost:5000" --api-client-id Job  --api-secret secret
 
 ```
 
@@ -35,7 +35,7 @@ The server has to be running.
 
 ### Exporting entities with a token authentication
 
-It is possible to export data by specifying the attribute names to fetch, for each exported table:
+Export data by specifying the attribute names to fetch, for each exported table:
 
 ```
 
@@ -50,7 +50,7 @@ It is possible to export data by specifying the attribute names to fetch, for ea
 | --cookie-path required           | **Type** String **Description** Path of the cookie file for incremental export.                                                                                                                         |
 | --filter-entities optional       | **Type** String **Description** List of the non group entities and corresponding attributes to export. Syntax: EntityNameInSCIM1                                                                        |
 | --filter-entities-group optional | **Type** String **Description** Works as �filter-entities but for entities with members. Syntax: EntityNameInSCIM1                                                                                      |
-| --attributes-in-filter optional  | **Type** No Value **Description** Specifies true if the server is not available and the entities and their attributes to export are given in the �filter-entities and �filter-entities-group arguments. |
+| --attributes-in-filter optional  | **Type** No Value **Description** Specifies true if the server isn't available and the entities and their attributes to export are given in the �filter-entities and �filter-entities-group arguments. |
 |                                  |                                                                                                                                                                                                         |
 | ---                              | ---                                                                                                                                                                                                     |
 | --connection-identifier optional | **Type** String **Description** Connector's connection identifier. The output file will have this identifier as name.                                                                                   |

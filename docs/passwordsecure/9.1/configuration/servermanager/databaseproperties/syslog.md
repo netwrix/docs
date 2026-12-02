@@ -1,6 +1,6 @@
 ---
 title: "Syslog"
-description: "Syslog"
+description: "Configure a Syslog server in Password Secure database settings to send the server logs and the entire Logbook to it."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Tags"
-description: "Tags"
+description: "Learn how to add tags to records in Netwrix Password Secure, create new tags, and change a tag's colour and description from the ribbon."
 sidebar_position: 50
 ---
 

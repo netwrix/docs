@@ -1,6 +1,6 @@
 ---
 title: "Work with Collected Data"
-description: "Work with Collected Data"
+description: "Search data collected by the add-on in Auditor, then subscribe to reports, create alerts, or export filtered results to PDF or CSV from the Tools menu."
 sidebar_position: 30
 ---
 

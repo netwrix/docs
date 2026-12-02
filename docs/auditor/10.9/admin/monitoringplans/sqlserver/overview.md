@@ -1,6 +1,6 @@
 ---
 title: "SQL Server"
-description: "SQL Server"
+description: "Configure SQL Server data source settings in Auditor: logon monitoring, user filters, data change rules, and auditing of successful SELECT statements."
 sidebar_position: 170
 ---
 

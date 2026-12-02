@@ -1,6 +1,6 @@
 ---
 title: "Microsoft IIS"
-description: "Microsoft IIS"
+description: "Install the Netwrix Password Secure Web Application on Microsoft IIS, run config.bat, and set the SSL certificate on the https binding."
 sidebar_position: 20
 ---
 

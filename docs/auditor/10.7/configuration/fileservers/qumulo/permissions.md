@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Qumulo Auditing"
-description: "Permissions for Qumulo Auditing"
+description: "Learn which Read share, Read NTFS, and Qumulo Cluster permissions the Auditor data collection account needs, and how to assign them through a role."
 sidebar_position: 30
 ---
 

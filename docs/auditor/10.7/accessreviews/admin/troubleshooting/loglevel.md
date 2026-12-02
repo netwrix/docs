@@ -1,6 +1,6 @@
 ---
 title: "Change Log Level"
-description: "Change Log Level"
+description: "Change the Access Reviews log level by editing the LogLevel value in AccessInformationCenter.Service.exe.Config, from Error and Warning to Info and Debug."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Reports"
-description: "Reports"
+description: "Review Netwrix Auditor predefined, compliance, and custom reports to track IT infrastructure changes and validate compliance with FISMA, HIPAA, PCI, and SOX."
 sidebar_position: 50
 ---
 

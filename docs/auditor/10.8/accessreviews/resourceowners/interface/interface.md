@@ -1,6 +1,6 @@
 ---
 title: "Resource Owners Interface"
-description: "Resource Owners Interface"
+description: "Learn how Ownership Administrators use the Resource Owners interface in Auditor to view owners, status, and notes, and to add, update, or remove resources."
 sidebar_position: 10
 ---
 

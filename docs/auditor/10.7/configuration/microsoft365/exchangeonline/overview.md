@@ -1,6 +1,6 @@
 ---
 title: "Exchange Online"
-description: "Exchange Online"
+description: "Configure audit settings, the data collecting account, and ports for Netwrix Auditor to monitor Exchange Online mailboxes, users, groups, folders, and actions."
 sidebar_position: 20
 ---
 

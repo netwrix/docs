@@ -1,6 +1,6 @@
 ---
 title: "Configure Juniper Devices"
-description: "Configure Juniper Devices"
+description: "Configure native syslog audit settings on Juniper devices using Junos OS CLI commands so Netwrix Auditor can collect logon, configuration, and rule events."
 sidebar_position: 80
 ---
 

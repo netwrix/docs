@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Ports"
-description: "SharePoint Ports"
+description: "Review the protocols and ports Netwrix Auditor for SharePoint requires, including UDP and TCP ports for the FrontEnd Server."
 sidebar_position: 10
 ---
 

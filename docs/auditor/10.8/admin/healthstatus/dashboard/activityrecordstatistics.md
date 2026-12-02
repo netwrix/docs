@@ -1,6 +1,6 @@
 ---
 title: "Activity Records Statistics"
-description: "Activity Records Statistics"
+description: "View Netwrix Auditor activity record statistics by monitoring plan and timeframe to assess how many records your data sources produce and the product load."
 sidebar_position: 10
 ---
 

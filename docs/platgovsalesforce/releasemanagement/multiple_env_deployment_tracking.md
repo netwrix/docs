@@ -1,6 +1,6 @@
 ---
 title: "Multiple Environment Deployment Tracking"
-description: "Multiple Environment Deployment Tracking"
+description: "Track Strongpoint for Salesforce deployments across multiple environments: sync change requests, create deployment records, deploy changes, and verify results."
 sidebar_position: 50
 ---
 

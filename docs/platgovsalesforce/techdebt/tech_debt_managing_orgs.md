@@ -1,6 +1,6 @@
 ---
 title: "Managing Orgs in the Real World"
-description: "Managing Orgs in the Real World"
+description: "Learn how Strongpoint for Salesforce helps you manage technical debt in real-world orgs with automated documentation, change monitoring, and cleanup."
 sidebar_position: 10
 ---
 

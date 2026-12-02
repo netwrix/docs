@@ -1,6 +1,6 @@
 ---
 title: "Assign Application Permissions Using Manifest"
-description: "Assign Application Permissions Using Manifest"
+description: "Edit the requiredResourceAccess property in the app manifest to add required and optional Microsoft Graph and Office 365 Management APIs permissions."
 sidebar_position: 10
 ---
 

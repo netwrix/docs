@@ -1,4 +1,5 @@
 ---
+description: "Configure antiforgery (CSRF) protection and password rate limiting in PingCastle Enterprise, including failure thresholds, block periods, and reset intervals."
 sidebar_position: 4
 ---
 # Security

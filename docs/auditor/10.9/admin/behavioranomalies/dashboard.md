@@ -1,6 +1,6 @@
 ---
 title: "Review Behavior Anomalies Dashboard"
-description: "Review Behavior Anomalies Dashboard"
+description: "Review the Behavior Anomalies dashboard in Auditor to see risk score trends, the top five users by risk score, and users who provoked alerts."
 sidebar_position: 10
 ---
 

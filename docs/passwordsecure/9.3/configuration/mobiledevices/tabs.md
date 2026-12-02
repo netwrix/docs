@@ -1,6 +1,6 @@
 ---
 title: "Tabs"
-description: "Tabs"
+description: "Use the Password Secure mobile app action menu to open settings, close a tab, or log out, and add organizational unit tabs with the plus sign."
 sidebar_position: 30
 ---
 

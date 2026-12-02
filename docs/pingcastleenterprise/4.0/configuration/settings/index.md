@@ -1,4 +1,5 @@
 ---
+description: "Find PingCastle Enterprise settings on Configuration > Settings, including authentication, licensing, logging, and version 4.0 migration."
 sidebar_position: 1
 sidebar_label: Settings overview
 ---

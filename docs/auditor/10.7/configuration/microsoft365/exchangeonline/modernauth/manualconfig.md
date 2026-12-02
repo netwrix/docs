@@ -1,6 +1,6 @@
 ---
 title: "Configure Exchange Online State-in-Time Modern Authentication Manually"
-description: "Configure Exchange Online State-in-Time Modern Authentication Manually"
+description: "Install the ExchangeOnlineManagement PowerShell module and set up the Exchange Online Modern Authentication certificate manually in Netwrix Auditor."
 sidebar_position: 10
 ---
 

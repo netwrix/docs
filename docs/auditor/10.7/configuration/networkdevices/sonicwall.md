@@ -1,6 +1,6 @@
 ---
 title: "Configure SonicWall Devices"
-description: "Configure SonicWall Devices"
+description: "Configure syslog and log settings on SonicWall Web Application Firewall, SMA, and NS series devices so Netwrix Auditor can collect audit data."
 sidebar_position: 110
 ---
 

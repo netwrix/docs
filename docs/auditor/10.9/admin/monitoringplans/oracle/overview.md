@@ -1,6 +1,6 @@
 ---
 title: "Oracle Database"
-description: "Oracle Database"
+description: "Configure Oracle Database data source settings in a Netwrix Auditor monitoring plan, including logon activity, users, database objects, and instance connection."
 sidebar_position: 140
 ---
 

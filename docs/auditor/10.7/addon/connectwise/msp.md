@@ -1,6 +1,6 @@
 ---
 title: "MSP Usage Example"
-description: "MSP Usage Example"
+description: "See how Auditor and the ConnectWise add-on create a ticket automatically when a user, computer, or inetOrgPerson account password is reset."
 sidebar_position: 30
 ---
 

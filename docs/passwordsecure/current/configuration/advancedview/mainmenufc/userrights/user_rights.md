@@ -1,6 +1,6 @@
 ---
 title: "User rights"
-description: "User rights"
+description: "Learn how Netwrix Password Secure user rights control access to functions, and how personal, role, and global rights are assigned and searched."
 sidebar_position: 50
 ---
 

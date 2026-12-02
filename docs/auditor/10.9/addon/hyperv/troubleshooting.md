@@ -1,6 +1,6 @@
 ---
 title: "Maintenance and Troubleshooting"
-description: "Maintenance and Troubleshooting"
+description: "Troubleshoot collected data you can't see in Netwrix Auditor, monitor more than one SCVMM, and modify the add-on task schedule."
 sidebar_position: 60
 ---
 

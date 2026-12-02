@@ -1,6 +1,6 @@
 ---
 title: "Define Parameters"
-description: "Define Parameters"
+description: "Set connection, ticket flood limit, consolidation, and reopening options in ITSMSettings.xml for the Netwrix Auditor add-on."
 sidebar_position: 20
 ---
 

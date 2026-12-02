@@ -1,6 +1,6 @@
 ---
 title: "View"
-description: "View"
+description: "Learn how the Password Secure Basic view shows records as tiles with logos, and use the mouseover button to edit, move, copy a username or password, or refresh."
 sidebar_position: 40
 ---
 

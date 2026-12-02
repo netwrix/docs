@@ -1,6 +1,6 @@
 ---
 title: "Linux Generic Syslog"
-description: "Linux Generic Syslog"
+description: "Set up the Linux Generic Syslog add-on to send Linux activity to Netwrix Auditor, with prerequisites and rsyslog redirection steps for RHEL and Ubuntu."
 sidebar_position: 120
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "CyberArk Privileged Access Security"
-description: "CyberArk Privileged Access Security"
+description: "Learn how the Netwrix Auditor add-on collects CyberArk Privileged Access Security activity through syslog and sends it to Auditor via the Integration API."
 sidebar_position: 80
 ---
 

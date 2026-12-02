@@ -1,6 +1,6 @@
 ---
 title: "Security"
-description: "Security"
+description: "Learn how Netwrix Auditor API uses HTTPS and how to use APIAdminTool.exe to switch HTTP and HTTPS, assign an SSL certificate, and set the TLS version."
 sidebar_position: 120
 ---
 

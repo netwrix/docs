@@ -1,6 +1,6 @@
 ---
 title: "Dell Data Storage"
-description: "Dell Data Storage"
+description: "Configure native audit settings for Dell VNX, VNXe, Celerra, and Unity NAS devices so Netwrix Auditor can collect change and access audit data."
 sidebar_position: 10
 ---
 

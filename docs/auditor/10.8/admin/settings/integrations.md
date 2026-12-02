@@ -1,6 +1,6 @@
 ---
 title: "Integrations"
-description: "Integrations"
+description: "Learn how the Netwrix Auditor Integration API sends audit data in and out through REST API endpoints on port 9699, and where to adjust its port settings."
 sidebar_position: 60
 ---
 

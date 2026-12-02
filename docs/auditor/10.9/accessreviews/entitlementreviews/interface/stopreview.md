@@ -1,6 +1,6 @@
 ---
 title: "Stop Review Window"
-description: "Stop Review Window"
+description: "Learn how the Stop Review window in Auditor Entitlement Reviews confirms stopping active reviews, and what happens to owners' Pending Reviews lists."
 sidebar_position: 50
 ---
 

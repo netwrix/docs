@@ -1,6 +1,6 @@
 ---
 title: "Update Resource Wizard"
-description: "Update Resource Wizard"
+description: "Use the Update resource wizard in Auditor to add or remove resource owners, change owner priority order, edit the resource description, and review the summary."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Account"
-description: "Account"
+description: "Manage your Netwrix Password Secure account: edit your profile and image, change your password, set up autologin, and start offline synchronization."
 sidebar_position: 20
 ---
 

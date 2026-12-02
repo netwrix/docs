@@ -1,6 +1,6 @@
 ---
 title: "Database Page"
-description: "Database Page"
+description: "Change the SQL Server name, database, and service account settings for Access Reviews on the Database page, and update the SQL Authentication password."
 sidebar_position: 40
 ---
 

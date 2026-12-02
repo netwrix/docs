@@ -1,6 +1,6 @@
 ---
 title: "SharePoint"
-description: "SharePoint"
+description: "Set up SharePoint data source options in an Auditor monitoring plan, including audit settings and state-in-time reports, and troubleshoot SharePoint auditing."
 sidebar_position: 150
 ---
 

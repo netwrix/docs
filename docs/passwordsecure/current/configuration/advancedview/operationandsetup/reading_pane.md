@@ -1,6 +1,6 @@
 ---
 title: "Reading pane"
-description: "Reading pane"
+description: "Learn how the Password Secure reading pane shows record details, tags, and footer tabs for the logbook, history, and notifications, and how to place or hide it."
 sidebar_position: 40
 ---
 

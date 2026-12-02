@@ -1,6 +1,6 @@
 ---
 title: "Group Policy Monitoring Scope"
-description: "Group Policy Monitoring Scope"
+description: "Exclude GPOs, settings, and users from Netwrix Auditor Group Policy monitoring by editing the omitobjlist_gp, omitproplist_gp, and omituserlist_gp files."
 sidebar_position: 10
 ---
 

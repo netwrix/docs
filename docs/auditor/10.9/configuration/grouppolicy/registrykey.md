@@ -1,6 +1,6 @@
 ---
 title: "Group Policy Registry Keys"
-description: "Group Policy Registry Keys"
+description: "Review the registry keys you can configure for monitoring Group Policy with Netwrix Auditor, including GPO backup, log retention, and database timeout settings."
 sidebar_position: 20
 ---
 

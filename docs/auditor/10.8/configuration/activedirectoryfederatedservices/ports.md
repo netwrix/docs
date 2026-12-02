@@ -1,6 +1,6 @@
 ---
 title: "AD FS Ports"
-description: "AD FS Ports"
+description: "Review the protocols and ports Netwrix Auditor Server needs open to monitor logon activities performed using Active Directory Federation Services (AD FS)."
 sidebar_position: 10
 ---
 

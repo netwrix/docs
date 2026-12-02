@@ -1,6 +1,6 @@
 ---
 title: "Group Policy"
-description: "Group Policy"
+description: "Learn how to configure native audit settings for Netwrix Auditor, either automatically through a monitoring plan or manually."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How to save passwords"
-description: "How to save passwords"
+description: "Learn how to save new passwords and update known access data with the Netwrix Password Secure add-on when you log in to a website in server mode."
 sidebar_position: 20
 ---
 

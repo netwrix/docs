@@ -1,6 +1,6 @@
 ---
 title: "Synology"
-description: "Synology"
+description: "Learn how to configure audit settings for Synology NAS in Netwrix Auditor and review which actions on files, folders, and shares the product monitors."
 sidebar_position: 60
 ---
 

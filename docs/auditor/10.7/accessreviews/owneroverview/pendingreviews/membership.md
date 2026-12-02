@@ -1,6 +1,6 @@
 ---
 title: "Perform a Membership Review"
-description: "Perform a Membership Review"
+description: "Learn how to review group membership in Auditor: recommend removing trustees, add notes for the Review Administrator, and submit your recommendations."
 sidebar_position: 20
 ---
 

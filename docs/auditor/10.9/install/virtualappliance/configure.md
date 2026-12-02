@@ -1,6 +1,6 @@
 ---
 title: "Configure Virtual Appliance"
-description: "Configure Virtual Appliance"
+description: "Set up your Netwrix Auditor virtual appliance: accept the license, rename the machine, configure the network, and join a domain or workgroup."
 sidebar_position: 30
 ---
 

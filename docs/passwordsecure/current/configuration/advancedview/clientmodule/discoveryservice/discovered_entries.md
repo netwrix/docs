@@ -1,6 +1,6 @@
 ---
 title: "Discovered entries"
-description: "Discovered entries"
+description: "Learn how a Discovery Service Task collects entries in Password Secure, how to filter discovered data, and how to assign passwords in the Conversion Wizard."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Environment Comparison"
-description: "Environment Comparison"
+description: "Compare source and target environments in Strongpoint for Salesforce, filter the items, and download an Excel report of the results."
 sidebar_position: 70
 ---
 

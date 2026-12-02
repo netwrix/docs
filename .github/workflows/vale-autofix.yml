@@ -115,10 +115,23 @@ jobs:
             echo "$CHANGED_MD_FILES" > /tmp/changed-files.txt
           fi
 
+      # Vale, Dale, and the fixes act only on lines this PR added or edited (a new page counts whole), as the local
+      # pre-commit check does. Before, a one-line edit could rewrite prose the author never touched.
+      - name: Find the lines this PR changed
+        id: changed-lines
+        if: steps.changed-files.outputs.count > 0
+        run: |
+          # Run the helper from dev, not from the PR branch. A branch cut before the helper existed does not have it, and this job
+          # has a write token, so it should not run scripts that the PR itself supplies.
+          mkdir -p /tmp/vale-scope
+          git archive origin/dev scripts/vale-scope.mjs scripts/quality/lib/scope.mjs | tar -x -C /tmp/vale-scope
+          node /tmp/vale-scope/scripts/vale-scope.mjs ranges --base origin/dev --files /tmp/changed-files.txt > /tmp/changed-ranges.json
+          echo "Found the changed lines of $(jq 'length' /tmp/changed-ranges.json) page(s)"
+
       # Same Vale version the local git hooks use (.config/mise.toml).
       - name: Install Vale
         if: steps.changed-files.outputs.count > 0
-        uses: jdx/mise-action@d5574b52816a478f9d4e6529a3f6ff17a8a36785 # v5.2.8
+        uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
         with:
           install_args: vale
 
@@ -145,9 +158,12 @@ jobs:
             fi
           done < /tmp/changed-files.txt
 
+          ALL=$(jq 'length' /tmp/violations.json)
+          node /tmp/vale-scope/scripts/vale-scope.mjs filter /tmp/violations.json /tmp/changed-ranges.json > /tmp/violations-scoped.json
+          mv /tmp/violations-scoped.json /tmp/violations.json
           TOTAL=$(jq 'length' /tmp/violations.json)
           echo "total=$TOTAL" >> "$GITHUB_OUTPUT"
-          echo "Vale found $TOTAL issue(s)"
+          echo "Vale found $ALL issue(s) in the changed pages, $TOTAL on lines this PR changed"
 
       - name: Phase 1 — Script fixes
         id: phase1
@@ -179,6 +195,11 @@ jobs:
             fi
           done < /tmp/changed-files.txt
 
+          # Phase 1 edited the working tree, so find the changed lines again before filtering.
+          node /tmp/vale-scope/scripts/vale-scope.mjs ranges --base origin/dev --files /tmp/changed-files.txt > /tmp/changed-ranges-now.json
+          node /tmp/vale-scope/scripts/vale-scope.mjs filter /tmp/remaining-violations.json /tmp/changed-ranges-now.json > /tmp/remaining-scoped.json
+          mv /tmp/remaining-scoped.json /tmp/remaining-violations.json
+
           REMAINING=$(jq 'length' /tmp/remaining-violations.json)
           echo "remaining=$REMAINING" >> "$GITHUB_OUTPUT"
           echo "$REMAINING remaining violation(s) for Phase 2"
@@ -187,7 +208,7 @@ jobs:
         id: phase2
         if: steps.vale-remaining.outputs.remaining > 0
         continue-on-error: true
-        uses: anthropics/claude-code-action@4d75e5f390ee76b2e09c1980ecc99ff3a2e088c8 # v1
+        uses: anthropics/claude-code-action@eb56b6666facdbd501035f4a0269d8caee2e7a8b # v1
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
@@ -204,6 +225,8 @@ jobs:
             ```json
             $(cat /tmp/remaining-violations.json)
             ```
+
+            Every violation is on a line this PR added or edited. Change only the flagged lines. Leave every other line of the file exactly as it is, even if you think it could be better.
 
             For each violation:
             1. Read the file and understand the context around the flagged line
@@ -233,7 +256,7 @@ jobs:
         id: phase3
         if: steps.bot-check.outputs.skip != 'true' && steps.changed-files.outputs.count > 0
         continue-on-error: true
-        uses: anthropics/claude-code-action@4d75e5f390ee76b2e09c1980ecc99ff3a2e088c8 # v1
+        uses: anthropics/claude-code-action@eb56b6666facdbd501035f4a0269d8caee2e7a8b # v1
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
@@ -249,11 +272,11 @@ jobs:
 
             Step 1: Read every .yml rule file in .claude/skills/dale/rules/
 
-            Step 2: Read the list of changed files from /tmp/changed-files.txt (one file path per line).
+            Step 2: Read the list of changed files from /tmp/changed-files.txt (one file path per line). Then read /tmp/changed-ranges.json. It maps each file to the lines this PR added or edited: a list of [start, end] line ranges (1-based, inclusive), or null for a new page, which you check in full.
 
-            Step 3: Read each changed file. For each file, check every line against each rule's "reason" field.
+            Step 3: Read each changed file. For each file, check only the lines inside its ranges (every line when the value is null) against each rule's "reason" field. Never report or edit a line outside those ranges, even if it breaks a rule: the author did not write it in this PR.
 
-            Step 4: Fix each violation in-place, preserving the author's meaning. If you are NOT confident in a fix (ambiguous context, multiple valid interpretations, fix would change meaning), SKIP it.
+            Step 4: Fix each violation in-place, editing only lines inside the ranges, and preserving the author's meaning. If you are NOT confident in a fix (ambiguous context, multiple valid interpretations, fix would change meaning), SKIP it.
 
             Never edit heading text (a line starting with `#` through `######`, outside any fenced code block). Other files link to headings by anchor, and a heading rename breaks those links. If a violation is on a heading line, SKIP it with reason "heading text — not modified to avoid breaking anchor links".
 
@@ -294,6 +317,14 @@ jobs:
             cat /tmp/anchor-check-output.txt
           fi
           echo "broken=$BROKEN" >> "$GITHUB_OUTPUT"
+
+      # Phases 1 to 3 should only touch lines this PR changed. If a fix reached outside them, put that file back as the PR had it.
+      - name: Keep fixes to the lines this PR changed
+        id: scope-guard
+        if: steps.bot-check.outputs.skip != 'true' && steps.changed-files.outputs.count > 0
+        run: |
+          node /tmp/vale-scope/scripts/vale-scope.mjs guard /tmp/changed-ranges.json | tee /tmp/scope-guard.json
+          echo "reverted=$(jq '.reverted | length' /tmp/scope-guard.json)" >> "$GITHUB_OUTPUT"
 
       - name: Commit all fixes
         if: steps.bot-check.outputs.skip != 'true' && steps.changed-files.outputs.count > 0
@@ -404,6 +435,14 @@ jobs:
             ANCHOR_BODY=$(cat /tmp/anchor-errors.txt 2>/dev/null || true)
           fi
 
+          # Files put back because a fix would have changed lines this PR did not touch
+          GUARD_REVERTED=0
+          GUARD_FILES=""
+          if [ -f /tmp/scope-guard.json ]; then
+            GUARD_REVERTED=$(jq '.reverted | length' /tmp/scope-guard.json)
+            GUARD_FILES=$(jq -r '.reverted[] | "- `\(.)`"' /tmp/scope-guard.json)
+          fi
+
           # Build the summary comment
           {
             if [ "$BROKEN_ANCHORS" -gt 0 ]; then
@@ -421,6 +460,15 @@ jobs:
             echo ""
             echo "**${TOTAL_FIXED} issues fixed, ${TOTAL_SKIPPED} skipped across ${FILE_COUNT} files**"
             echo ""
+            echo "Only lines this PR added or edited are checked and fixed."
+            echo ""
+
+            if [ "$GUARD_REVERTED" -gt 0 ]; then
+              echo "${GUARD_REVERTED} file(s) were left as you wrote them, because an automatic fix would have changed lines this PR did not touch:"
+              echo ""
+              echo "$GUARD_FILES"
+              echo ""
+            fi
 
             if [ "$TOTAL_FIXED" -gt 0 ]; then
               echo "| Category | Fixes |"

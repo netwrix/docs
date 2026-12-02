@@ -1,6 +1,6 @@
 ---
 title: "Configure Object-Level Access Auditing"
-description: "Configure Object-Level Access Auditing"
+description: "Configure object-level access auditing in Netwrix Auditor to track successful and failed changes and read access, with steps for Windows Server 2012 and above."
 sidebar_position: 20
 ---
 

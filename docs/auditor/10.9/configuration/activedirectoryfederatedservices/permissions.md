@@ -1,6 +1,6 @@
 ---
 title: "Permissions for AD FS Auditing"
-description: "Permissions for AD FS Auditing"
+description: "Learn which account permissions Auditor needs for AD FS auditing, including the Administrators, Domain Admins, or Local Administrators group membership."
 sidebar_position: 20
 ---
 
