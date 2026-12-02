@@ -481,4 +481,4 @@ other systems and applications to your audit trails.
 
 Add-ons are also available to export the data that Auditor collects to other systems (e.g., ArcSight and ServiceNow).
 
-See the [Integration API](/docs/auditor/10.9/api/overview.md) topic for additional information.
+See the [Integration API](/docs/auditor/10.9/integrations/api/overview.md) topic for additional information.

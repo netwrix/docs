@@ -53,7 +53,7 @@ This report has the following filters:
   the report includes data obtained during the latest data collection session (_Current Session_).
   To report on other snapshots, ensure they are available through import. For details, see
   **Manage historical snapshots** option description in
-  [SQL Server](/docs/auditor/10.9/admin/monitoringplans/sqlserver/overview.md)
+  [SQL Server](/docs/auditor/10.9/configuration/monitoring-plans/sqlserver/overview.md)
 - **Item**— name of the SQL Server instance monitored with selected monitoring plan.
 - **Object path** — path to the monitored object, as formatted by Netwrix Auditor in the activity
   records (see '_What_' field in the reports, search results and activity summaries). Wildcard (\*)

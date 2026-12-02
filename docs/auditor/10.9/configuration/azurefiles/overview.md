@@ -261,4 +261,4 @@ After completing the Azure Files configuration:
 2. **Create Monitoring Plan**: Configure Azure Files monitoring in Netwrix Auditor
 3. **Validate Data Collection**: Confirm that Netwrix Auditor collects audit events
 
-For detailed instructions on creating the monitoring plan, see the [Azure Files Monitoring Plan](/docs/auditor/10.9/admin/monitoringplans/azurefiles.md) documentation
+For detailed instructions on creating the monitoring plan, see the [Azure Files Monitoring Plan](/docs/auditor/10.9/configuration/monitoring-plans/azurefiles.md) documentation
