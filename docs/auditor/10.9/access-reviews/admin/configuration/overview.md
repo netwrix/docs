@@ -6,7 +6,7 @@ sidebar_position: 30
 
 # Configuration Interface Overview
 
-The Configuration interface is available only to users with the Administrator role. It is opened by
+The Configuration interface is available only to users with the Administrator role. Open it from
 the **Configuration** tab.
 
 ![Configuration interface showing the Console Access page](/images/auditor/10.7/access/reviews/admin/configuration/consoleaccess.webp)
