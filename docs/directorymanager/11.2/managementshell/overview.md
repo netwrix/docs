@@ -3,8 +3,8 @@ title: "Directory Manager Management Shell Overview and Access"
 description: "Learn what Directory Manager Management Shell does, then connect to an identity store and set up remote access to run its PowerShell cmdlets."
 keywords:
   - Directory Manager Management Shell
-  - PowerShell Core
-  - enable-psremoting
+  - PowerShell 7
+  - Enable-PSRemoting
   - remote access
   - identity store connection
 sidebar_position: 110
@@ -12,13 +12,13 @@ sidebar_position: 110
 
 # Directory Manager Management Shell Overview and Access
 
-Directory Manager Management Shell is a command-line interface for managing objects like users, contacts, mailboxes, groups, smart groups, and dynasties. It also performs other administrative tasks in Active Directory and Microsoft Entra ID-based identity stores.
+Directory Manager Management Shell is a set of PowerShell cmdlets for managing users, contacts, mailboxes, groups, Smart Groups, and Dynasties, and for performing other administrative tasks in Active Directory and Microsoft Entra ID-based identity stores. It's built on PowerShell 7.
 
-Built with PowerShell Core technology, it lets you perform many of the tasks you can perform with Directory Manager, and tasks that the console doesn't support.
+To use the Management Shell, you need to know PowerShell. These pages help you write commands and scripts:
 
-This documentation is a reference for the Directory Manager PowerShell cmdlets. It details their function, syntax, and parameters. It also gives ready-to-use examples that you can modify and test in your own environment.
-
-The documentation is for advanced users who know the Windows Command prompt and PowerShell Core.
+- [Before you script with the Management Shell](/docs/directorymanager/11.2/managementshell/beforeyouscript.md): sign-in, credentials, and how to check the results of your commands.
+- [Directory Manager Management Shell Cmdlets](/docs/directorymanager/11.2/managementshell/commands.md): the cmdlets by category, with a short summary of each.
+- [Directory Manager Management Shell Parameters](/docs/directorymanager/11.2/managementshell/parameters.md): conventions that apply to many cmdlets.
 
 ## Identity store-based model
 
@@ -39,11 +39,9 @@ Before using Directory Manager Management Shell, you must connect it to an ident
 
 To access Management Shell:
 
-1. On the Windows Start menu, search for **Directory Manager Management Shell 11.2**. Click it to launch Directory Manager Management Shell 11.2.
+1. On the Windows Start menu, search for **Directory Manager Management Shell**, and then select it.
 
-2. On the Netwrix Directory Manager Authenticate page, select an identity store to connect to.
-
-   ![Directory Manager Authenticate page with the identity store selection list](/images/directorymanager/11.2/managementshell/login.webp)
+2. If the sign-in window asks you to select an identity store, select the one to connect to.
 
    :::note
    If your required identity store isn't listed, contact the Directory Manager administrator.
@@ -54,86 +52,122 @@ To access Management Shell:
    ![Authenticate page with the Username and Password boxes and the Sign In button](/images/directorymanager/11.2/managementshell/login-2.webp)
 
    :::note
-   Click the **Edit** icon if you want to select another identity store to connect to.
+   If more than one identity store is available, click the **Edit** icon to select another one.
    :::
 
-The Management Shell window appears and displays information about the connected identity store.
+The Management Shell window displays the details of the connected identity store, including its ID, as in this example:
 
-![Directory Manager Management Shell 11.2 window showing the connected identity store](/images/directorymanager/11.2/managementshell/shell.webp)
+```text
+ID                ::  2
+Name              ::  AdStore9
+Connection        ::  example.com
+Type              ::  Active Directory
+User              ::  John Smith
+```
 
 You can now run Directory Manager Management Shell cmdlets.
 
+Before you write a script, see [Before you script with the Management Shell](/docs/directorymanager/11.2/managementshell/beforeyouscript.md).
+
 ## Connect Directory Manager Management Shell remotely
 
-To enable remoting on a Directory Manager machine, the remote machine must have one of the following operating systems:
+This section is optional. If you run the Management Shell on the Directory Manager server, skip it. Set up PowerShell remoting only to run Management Shell cmdlets from another computer: you enter the commands on that computer, and they run on the Directory Manager server. In Windows, PowerShell remoting uses the Windows Remote Management (WinRM) service.
 
-- Windows Server 2019, 2022, or 2025
-- Windows Server Nano (1809 or higher)
-- Windows 11
-- Windows 10 1607+
+Before you start, ensure the following:
 
-The Windows network location of that machine must be Domain or Private ("Home" or "Work"). If the network location is Public, Directory Manager Management Shell can't create the required firewall exception for WS-Management Communication.
+- The Directory Manager server runs a [supported version of Windows Server](/docs/directorymanager/11.2/requirements/windowsserver.md).
+- PowerShell 7.6.3 or a later 7.6 release is installed on the Directory Manager server.
+- The computer that you connect from runs Windows and has PowerShell 7.
+- The account that you use to connect to the server is a member of the **Administrators** or **Remote Management Users** group on that server.
 
-The WS-Management protocol and the Windows Remote Management (WinRM) service support the Windows Management Shell remoting features. WinRM implements WS-Management in Windows.
+### Enable remoting on the Directory Manager server
 
-Also ensure the following is available at the remote machine:
+1. On the Windows Start menu, search for **PowerShell 7**, right-click it, and select **Run as administrator**.
 
-- PowerShell 7.6.3
-- Windows Remote Management 2.0
+2. Run this command:
 
-To enable remoting on a Directory Manager machine:
-
-1. Click **Start**, right-click **PowerShell 7**, and select **Run as administrator**.
-
-2. At the command prompt, enter:
-
-   ```
-   enable-psremoting
+   ```powershell
+   Enable-PSRemoting
    ```
 
-   ![PowerShell window running the enable-psremoting command](/images/directorymanager/11.2/managementshell/powershellwindow.webp)
+Run the command in PowerShell 7, not in Windows PowerShell. It creates remoting endpoints for the PowerShell version that you run it in, including the `PowerShell.7` endpoint that the steps on this page use. You need to run it only on computers that receive commands, not on computers that only send them. Because it lets the computer accept remote commands, run it only where you need it.
 
-Run this command only once on each computer that receives commands. You don't have to run it on computers that only send commands. Because the configuration starts listeners, run it only where it's needed.
+`Enable-PSRemoting` also creates firewall rules. On Windows Server, the rule for public networks allows connections only from computers on the same local subnet. For details, see [Enable-PSRemoting](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/enable-psremoting) in the Microsoft documentation.
 
-To verify that remoting is configured correctly, run a test command:
+To test the connection, run these commands in PowerShell 7 on the computer that you connect from. Replace `<server-name>` with the name of the Directory Manager server. The output shows a version that starts with 7.
 
+```powershell
+$credential = Get-Credential
+$session = New-PSSession -ComputerName "<server-name>" -Credential $credential -ConfigurationName "PowerShell.7"
+Invoke-Command -Session $session -ScriptBlock { $PSVersionTable.PSVersion.ToString() }
+Remove-PSSession -Session $session
 ```
-new-PSSession -ComputerName <computer name>
+
+Always include `-ConfigurationName "PowerShell.7"`. By default, `New-PSSession` uses the `Microsoft.PowerShell` endpoint, which can be Windows PowerShell 5.1. The Management Shell module can't load in Windows PowerShell 5.1.
+
+### Get the identity store ID for a remote connection
+
+The remote connection needs the ID of the identity store. On the Directory Manager server, open the Management Shell and sign in. The ID line shows the ID of the connected identity store. To list the ID and name of each identity store, run this command:
+
+```powershell
+Get-IdentityStore -All | Select-Object -Property Id, Name
 ```
 
-This command creates a remote session on the local computer and returns an object that represents the session. The output looks like the following image.
+You can't run `Get-IdentityStore` while you're connected to an identity store of the Directory Manager (GroupID) provider type.
 
-![Output of the new-PSSession command showing the remote session object](/images/directorymanager/11.2/managementshell/pssessioncommand.webp)
+For more information, see [Get the identity store ID](/docs/directorymanager/11.2/managementshell/beforeyouscript.md#get-the-identity-store-id).
 
 ### Access Directory Manager Management Shell remotely
 
-Sign in to the machine through which you want to remotely access the Directory Manager Management Shell, then follow these steps:
+1. On the computer that you connect from, open PowerShell 7.
 
-1. Right-click **Start > PowerShell 7.6.3** using the **Run as Administrator** command to open it with Administrator privileges.
+2. Run the following script. Replace `<server-name>` with the name of the Directory Manager server, and `<identity-store-id>` with the ID of the identity store. The script prompts you twice: first for the account that connects to the server, and then for the account that signs in to the identity store. If one account does both, enter it both times.
 
-2. At the prompt, enter the following script. It displays the new session created for the remote machine.
+   ```powershell
+   $serverCredential = Get-Credential -Message "Account for the Directory Manager server"
+   $storeCredential = Get-Credential -Message "Account for the identity store"
+   $session = New-PSSession -ComputerName "<server-name>" -Credential $serverCredential -ConfigurationName "PowerShell.7"
 
+   # Load the Management Shell module in the remote session.
+   Invoke-Command -Session $session -ScriptBlock {
+       $srcu = [reflection.assembly]::LoadFrom('C:\Program Files\PowerShell\7\System.Windows.Forms.dll')
+       $OnAssemblyResolve = [System.ResolveEventHandler] {
+           param($sender, $e)
+           if ($e.Name -like "System.Windows.Forms, Version=*") { return $srcu }
+           return $null
+       }
+       [System.AppDomain]::CurrentDomain.add_AssemblyResolve($OnAssemblyResolve)
+
+       $reg = Get-ItemProperty -Path HKLM:SOFTWARE\Microsoft\PowerShell\1\PowerShellSnapIns\Imanami.Groups.Management.PowerShell.Admin11
+       $appbase = $reg.ApplicationBase
+       Import-Module -Name $appbase\GroupIDManagementShell\bin\Imanami.GroupID.Management.dll
+       Set-ModulePath -ModulePath $appbase\GroupIDManagementShell\bin
+   }
+
+   # Make the remote cmdlets available in your session, and then connect.
+   Import-PSSession -Session $session -Module Imanami.GroupID.Management -AllowClobber
+   Connect-IdentityStore -AuthenticationMode "Credential" -IdentityStoreId "<identity-store-id>" -Credential $storeCredential
    ```
-   $username = "domain\username"
-   $pass = ConvertTo-SecureString "user password" -AsPlainText -Force
-   $Cred = New-Object System.Management.Automation.PSCredential ($username, $pass)
-   $s = New-PSSession -ComputerName "machine name" -Credential $Cred -ConfigurationName PowerShell.7
-   Invoke-Command -Session $s -ScriptBlock {$srcu = [reflection.assembly]::LoadFrom('C:\Program Files\PowerShell\7\System.Windows.Forms.dll'); $OnAssemblyResolve = [System.ResolveEventHandler] { param($sender, $e) if ($e.Name -like "System.Windows.Forms, Version=*") { return $srcu }return $null;};[System.AppDomain]::CurrentDomain.add_AssemblyResolve($OnAssemblyResolve);$reg=Get-ItemProperty -Path HKLM:SOFTWARE\Microsoft\PowerShell\1\PowerShellSnapIns\Imanami.Groups.Management.PowerShell.Admin11; $appbase=$reg.ApplicationBase;Import-Module -Name $appbase\GroupIDManagementShell\bin\Imanami.GroupID.Management.dll;Set-ModulePath -ModulePath $appbase\GroupIDManagementShell\bin}
-   Import-PSSession -Session $s -Type cmdlet -AllowClobber
-   Connect-IdentityStore -mode "2" -IdentityStoreID "identity store id" -Credential $Cred
+
+3. To confirm the connection, run this command:
+
+   ```powershell
+   Get-ConnectedIdentityStore | Select-Object -Property IdentityStoreId, IdentityStoreName
    ```
 
-This line of the preceding script connects the current user to the identity store that has ID 1.
+You can now run Directory Manager cmdlets from your computer without signing in to the Directory Manager server. In a remote session, use `Credential` for AuthenticationMode, because commands that open a window don't work through PowerShell remoting.
 
+To use the properties of results from commands such as `Get-Group` and `Get-User`, run the command on the server in the same session with `Invoke-Command`, and select the properties there. This example gets the name and distinguished name of groups in a container, and then filters the results on your computer:
+
+```powershell
+$groups = Invoke-Command -Session $session -ScriptBlock {
+    Get-Group -SearchContainer "OU=Recruiting,DC=example,DC=com" | Select-Object -Property Name, DistinguishedName
+}
+$groups | Where-Object { $_.Name -like "S*" }
 ```
-Connect-IdentityStore -mode "2" -IdentityStoreID "1" -Credential $Cred
+
+When you finish, close the session:
+
+```powershell
+Remove-PSSession -Session $session
 ```
-
-To get the identity store ID from the Directory Manager SQL database that holds the identity store you want:
-
-1. Sign in to the SQL Server that has the Directory Manager database with an account that has read permissions.
-2. View the top 100 rows of the table "Svc.Identitystore".
-
-   ![Svc.Identitystore table rows in the Directory Manager SQL database](/images/directorymanager/11.2/managementshell/directorymanagerdatabase.webp)
-
-After the script runs, it creates a remote session. You can now run all Directory Manager cmdlets through PowerShell 7.6.3 without signing in to the Directory Manager server.

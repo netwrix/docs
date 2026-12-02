@@ -14,6 +14,7 @@ import { threatManager33Redirects } from './src/config/redirects/threatmanager-3
 import { privilegeSecureDiscoveryLegacyPaths, privilegeSecureDiscoveryRedirects } from './src/config/redirects/privilegesecurediscovery.js';
 import { threatPrevention81Redirects } from './src/config/redirects/threatprevention-8.1.js';
 import { directoryManager110Redirects } from './src/config/redirects/directorymanager-11.0.js';
+import { directoryManager112Redirects } from './src/config/redirects/directorymanager-11.2.js';
 import { privilegeSecure42Redirects } from './src/config/redirects/privilegesecure-4.2.js';
 import { platgovsalesforceRestructureRedirects } from './src/config/redirects/platgovsalesforce-restructure.js';
 import { privilegeSecure2603Redirects } from './src/config/redirects/privilegesecure-26.03.js';
@@ -240,6 +241,8 @@ const config = {
           ...(activeProductIds.includes('privilegesecurediscovery') ? privilegeSecureDiscoveryRedirects : []),
           ...(activeProductIds.includes('threatprevention') ? threatPrevention81Redirects : []),
           ...(activeProductIds.includes('directorymanager') ? directoryManager110Redirects : []),
+          // The 11.2 pages exist only when the build includes that version.
+          ...(activeProductIds.includes('directorymanager') && activeVersionsByProduct.directorymanager.map(versionToUrl).includes('11_2') ? directoryManager112Redirects : []),
           ...(activeProductIds.includes('privilegesecure') ? privilegeSecure42Redirects : []),
           ...(activeProductIds.includes('platgovsalesforce') ? platgovsalesforceRestructureRedirects : []),
           ...(activeProductIds.includes('privilegesecure') ? privilegeSecure2603Redirects : []),

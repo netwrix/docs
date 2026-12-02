@@ -1,6 +1,13 @@
 ---
-title: "Set-IdentityStore"
-description: "Use the Set-IdentityStore cmdlet to change an identity store's settings, roles, group lifecycle, history, logging, password rules and authentication."
+document type: cmdlet
+external help file: Imanami.GroupID.Management.dll-Help.xml
+HelpUri: https://docs.netwrix.com/docs/directorymanager/11_2/managementshell/identitystore/setidentitystore
+Locale: en-US
+Module Name: Imanami.GroupID.Management
+ms.date: 11/27/2026
+PlatyPS schema version: 2024-05-01
+title: Set-IdentityStore
+description: "Changes the settings of an identity store, such as roles, group lifecycle, history, password options, and authentication."
 keywords:
   - Set-IdentityStore
   - modify identity store
@@ -13,397 +20,2323 @@ sidebar_position: 160
 
 # Set-IdentityStore
 
-Use the Set-IdentityStore cmdlet to modify the settings and configuration of an identity store.
+## SYNOPSIS
 
-:::note
-Many parameters of this cmdlet require you to specify schema attribute names. You can use
-the Get-SchemaAttributes cmdlet to retrieve a list of attributes available for an identity store.
-:::
+Changes the settings of an identity store.
 
-## Syntax
+## SYNTAX
 
-```
-Set-IdentityStore
--IdentityStoreName <string>
-{-Credential <pscredential> | -UserName <string> [-Password <string>]}
-[-Domain <string>]
-[-AppId <string>]
-[-AdminUsername <string>]
-[-P12CertificatePath <string>]
-[-NewName <string>]
-[-StoreDescription <string>]
-[-StoreEnabled <bool>]
-[-RoleOperation {add | remove | remove all}]
-[-RoleName <string>]
-[-RoleDescription <string>]
-[-RolePriority <string>]
-[-RoleCriteriaScope {Group | Container}]
-[-RoleCriteriaDN <string>]
-[-RoleCriteriaOperator {Or | And}]
-[-RoleCriteriaFilters <string[][]>]
-[-RolePermissions <string[]>]
-[-RoleNameToCopy <string>]
-[-DefaultAllowRolePermissions]
-[-RoleReadonly]
-[-RoleSystemOnly]
-[-RoleDisabled]
-[-GroupExpiryQuantity <string>]
-[-GroupExpiryUnit {Never | Days | Weeks | Months | Years | Indefinite}]
-[-GlmContainersPolicy {Exclude | Include}]
-[-GlmContainers <string[]>]
-[-GlmContainersOperation {add | remove | remove all}]
-[-EnableSecurityGroupsExpiry]
-[-DisableSecurityGroupsExpiry]
-[-EnableExpiredGroupDeletion]
-[-ExpiredGroupsDeletionInterval <string>]
-[-DisableExpiredGroupDeletion]
-[-EnableGUSLifecycle]
-[-GroupExtensionPolicy {Extend | Reduce}]
-[-GroupLifeDays <string>]
-[-DisableGUSLifecycle]
-[-EnableGroupAttestation]
-[-DisableGroupAttestation]
-[-DefaultApprover <string>]
-[-GlmNotifyOwnersXDaysBeforeOperation {add | remove | remove all}]
-[-GlmNotifyOwnersXDaysBefore <string[]>]
-[-GlmEnableNotificationOfTodaysExpiry]
-[-GlmDisableNotificationOfTodaysExpiry]
-[-PrefixOperation {add | remove | remove all}]
-[-Prefixes <string[]>]
-[-HistoryTrackingOption {Nothing | All_Actions | Selected_Actions}]
-[-HistoryActionsOperation {add | remove | remove all}]
-[-HistorySelectedActions {OwnershipChange | AdditionalOwnerChange | ExpirationPolicyChange | GroupExpireRenew | QueryChange | SecurityTypeChange | ObjectCreated | ObjectDeleted | IdentityStoreHistory | SecurityRolesHistory | WorkflowsHistory}]
-[-HistoryRetention {All | Last_30_Days | Last_60_Days | Last_90_Days | Last_120_Days | Last_6_Months | Last_1_Year | Last_2_Years | Last_5_Years}]
-[-FileLoggingEvent {All | Debug | Info | Warn | Error | Off}]
-[-WindowsLoggingEvent {FailureAudit | SuccessAudit | Info | Warn | Error}]
-[-MaximumMembersPerGroup <string>]
-[-WhenGroupMembershipThresholdReach {PreventUpdation | NestIntoChildGroups}]
-[-EnableOrphanGroupsDeletion]
-[-DisableOrphanGroupsDeletion]
-[-EnableOutOfBoundsAlerts]
-[-DisableOutOfBoundsAlerts]
-[-MembershipCountThreshold <string>]
-[-MembershipPercentageThreshold <string>]
-[-ProfileValidationGroupDN <string>]
-[-RegularProfileValidationLifecycle <string>]
-[-EnableNewProfileValidationLifecycle]
-[-DisableNewProfileValidationLifecycle]
-[-NewProfileValidationLifecycle <string>]
-[-ProfileValidationReminderOperation {add | remove}]
-[-ProfileValidationReminders <string[][]>]
-[-ProfileValidationExtensionPeriod <string>]
-[-EnableAttributeUpdation]
-[-DisableAttributeUpdation]
-[-ProfileValidationAttributeName <string>]
-[-ProfileValidationAttributeValue <string>]
-[-EnableValidationDateRemoval]
-[-DisableValidationDateRemoval]
-[-ValidationDateRemovalInterval <string>]
-[-EnrollmentEnabled <bool>]
-[-AuthenticationTypeOperation {enable | disbale}]
-[-AuthenticationType <string[]>]
-[-QuestionOperation {add | remove | remove all}]
-[-SecurityQuestions <string[]>]
-[-PasswordExceptionOperation {add | remove | remove all}]
-[-PasswordExceptions <string[][]>]
-[-PasswordRuleOperation {add | remove | remove all}]
-[-PasswordRules <string[]>]
-[-DisallowingPasswordExceptionFilePath <string>]
-[-EnableSWAuthenticationViaSecurityQuestions]
-[-DisableSWAuthenticationViaSecurityQuestions]
-[-SWAQuestionsOperation {add | remove}]
-[-SWAQuestions <string[][]>]
-[-EnableSWAuthenticationViaMobile]
-[-DisableSWAuthenticationViaMobile]
-[-SWAMobileAttribute <string>]
-[-EnableSWAuthetnicationViaEmail]
-[-DisableSWAuthenticationViaEmail]
-[-SWEmailAttribute <string>]
-[-SWAuthenticationFactor <string>]
-[<CommonParameters>]
-```
-
-:::note
-You can use the **Set-IdentityStore** cmdlet in a secure way by using the _Credential_
-parameter. Specifying the credentials through the _Username_ and _Password_ parameters in plain
-text isn't secure.
-:::
-
-## Required Parameters
-
-- IdentityStoreName
-- Credential, or UserName and Password
-- The parameters for the type of the identity store:
-  - Active Directory: Domain
-  - Microsoft Entra ID: Domain and AppId
-  - Google Workspace: AdminUsername and P12CertificatePath
-
-The cmdlet validates the credentials on each run and saves them as the identity store's service account, replacing the existing one.
-
-The values of the RoleOperation parameter (`add`, `remove`, and `remove all`) are case-sensitive. Enter them in lowercase.
-
-## Examples
-
-### Example 1
-
-This command changes the name of the AdStore9 identity store to AdStore9_renamed.
+### Secure credential
 
 ```
-Set-IdentityStore -IdentityStoreName AdStore9 -NewName 'AdStore9_renamed' -Credential $creds -Domain example.com
+Set-IdentityStore -IdentityStoreName <string> -Credential <pscredential> [-NewName <string>]
+ [-StoreDescription <string>] [-StoreEnabled <bool>] [-RoleOperation <string>] [-RoleName <string>]
+ [-RoleDescription <string>] [-RolePriority <string>] [-RoleCriteriaScope <CriteriaScope>]
+ [-RoleCriteriaDN <string>] [-RoleCriteriaOperator <JoiningOperator>]
+ [-RoleCriteriaFilters <string[][]>] [-RolePermissions <string[]>] [-RoleNameToCopy <string>]
+ [-DefaultAllowRolePermissions] [-RoleReadonly] [-RoleSystemOnly] [-RoleDisabled]
+ [-GroupExpiryQuantity <string>] [-GroupExpiryUnit <ExpirationPolicyUnit>]
+ [-GlmContainersPolicy <GLContainersPolicy>] [-GlmContainers <string[]>]
+ [-GlmContainersOperation <string>] [-EnableSecurityGroupsExpiry] [-DisableSecurityGroupsExpiry]
+ [-EnableExpiredGroupDeletion] [-ExpiredGroupsDeletionInterval <string>]
+ [-DisableExpiredGroupDeletion] [-EnableGUSLifecycle]
+ [-GroupExtensionPolicy <GUSGroupExtensionPolicy>] [-GroupLifeDays <string>] [-DisableGUSLifecycle]
+ [-EnableGroupAttestation] [-DisableGroupAttestation] [-DefaultApprover <string>]
+ [-GlmNotifyOwnersXDaysBeforeOperation <string>] [-GlmNotifyOwnersXDaysBefore <string[]>]
+ [-GlmEnableNotificationOfTodaysExpiry] [-GlmDisableNotificationOfTodaysExpiry]
+ [-PrefixOperation <string>] [-Prefixes <string[]>] [-HistoryTrackingOption <TrackHistory>]
+ [-HistoryActionsOperation <string>] [-HistorySelectedActions <HistoryAction[]>]
+ [-HistoryRetention <KeepHistory>] [-FileLoggingEvent <string>] [-WindowsLoggingEvent <string>]
+ [-MaximumMembersPerGroup <string>]
+ [-WhenGroupMembershipThresholdReach <OutOfBoundsThresholdReachedAction>]
+ [-EnableOrphanGroupsDeletion] [-DisableOrphanGroupsDeletion] [-EnableOutOfBoundsAlerts]
+ [-DisableOutOfBoundsAlerts] [-MembershipCountThreshold <string>]
+ [-MembershipPercentageThreshold <string>] [-ProfileValidationGroupDN <string>]
+ [-RegularProfileValidationLifecycle <string>] [-EnableNewProfileValidationLifecycle]
+ [-DisableNewProfileValidationLifecycle] [-NewProfileValidationLifecycle <string>]
+ [-ProfileValidationReminderOperation <string>] [-ProfileValidationReminders <string[][]>]
+ [-ProfileValidationExtensionPeriod <string>] [-EnableAttributeUpdation] [-DisableAttributeUpdation]
+ [-ProfileValidationAttributeName <string>] [-ProfileValidationAttributeValue <string>]
+ [-EnableValidationDateRemoval] [-DisableValidationDateRemoval]
+ [-ValidationDateRemovalInterval <string>] [-EnrollmentEnabled <bool>]
+ [-AuthenticationTypeOperation <string>] [-AuthenticationType <string[]>]
+ [-QuestionOperation <string>] [-SecurityQuestions <string[]>]
+ [-PasswordExceptionOperation <string>] [-PasswordExceptions <string[][]>]
+ [-PasswordRuleOperation <string>] [-PasswordRules <string[]>]
+ [-DisallowingPasswordExceptionFilePath <string>] [-EnableSWAuthenticationViaSecurityQuestions]
+ [-DisableSWAuthenticationViaSecurityQuestions] [-SWAQuestionsOperation <string>]
+ [-SWAQuestions <string[][]>] [-EnableSWAuthenticationViaMobile] [-DisableSWAuthenticationViaMobile]
+ [-SWAMobileAttribute <string>] [-EnableSWAuthetnicationViaEmail] [-DisableSWAuthenticationViaEmail]
+ [-SWEmailAttribute <string>] [-SWAuthenticationFactor <string>]
 ```
 
-### Example 2
-
-This command enables the Email Verification authentication type for the AdStore9 identity store.
-
-:::note
-Before you enable Email Verification, configure an SMTP server for the identity store with the [Set-SmtpServer](/docs/directorymanager/11.2/managementshell/identitystore/setsmtpserver.md) cmdlet. Otherwise, the cmdlet displays a warning and skips the operation.
-:::
+### Plain text
 
 ```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -AuthenticationTypeOperation enable -AuthenticationType 'Email Verification'
+Set-IdentityStore -IdentityStoreName <string> -UserName <string> [-NewName <string>]
+ [-StoreDescription <string>] [-Password <string>] [-StoreEnabled <bool>] [-RoleOperation <string>]
+ [-RoleName <string>] [-RoleDescription <string>] [-RolePriority <string>]
+ [-RoleCriteriaScope <CriteriaScope>] [-RoleCriteriaDN <string>]
+ [-RoleCriteriaOperator <JoiningOperator>] [-RoleCriteriaFilters <string[][]>]
+ [-RolePermissions <string[]>] [-RoleNameToCopy <string>] [-DefaultAllowRolePermissions]
+ [-RoleReadonly] [-RoleSystemOnly] [-RoleDisabled] [-GroupExpiryQuantity <string>]
+ [-GroupExpiryUnit <ExpirationPolicyUnit>] [-GlmContainersPolicy <GLContainersPolicy>]
+ [-GlmContainers <string[]>] [-GlmContainersOperation <string>] [-EnableSecurityGroupsExpiry]
+ [-DisableSecurityGroupsExpiry] [-EnableExpiredGroupDeletion]
+ [-ExpiredGroupsDeletionInterval <string>] [-DisableExpiredGroupDeletion] [-EnableGUSLifecycle]
+ [-GroupExtensionPolicy <GUSGroupExtensionPolicy>] [-GroupLifeDays <string>] [-DisableGUSLifecycle]
+ [-EnableGroupAttestation] [-DisableGroupAttestation] [-DefaultApprover <string>]
+ [-GlmNotifyOwnersXDaysBeforeOperation <string>] [-GlmNotifyOwnersXDaysBefore <string[]>]
+ [-GlmEnableNotificationOfTodaysExpiry] [-GlmDisableNotificationOfTodaysExpiry]
+ [-PrefixOperation <string>] [-Prefixes <string[]>] [-HistoryTrackingOption <TrackHistory>]
+ [-HistoryActionsOperation <string>] [-HistorySelectedActions <HistoryAction[]>]
+ [-HistoryRetention <KeepHistory>] [-FileLoggingEvent <string>] [-WindowsLoggingEvent <string>]
+ [-MaximumMembersPerGroup <string>]
+ [-WhenGroupMembershipThresholdReach <OutOfBoundsThresholdReachedAction>]
+ [-EnableOrphanGroupsDeletion] [-DisableOrphanGroupsDeletion] [-EnableOutOfBoundsAlerts]
+ [-DisableOutOfBoundsAlerts] [-MembershipCountThreshold <string>]
+ [-MembershipPercentageThreshold <string>] [-ProfileValidationGroupDN <string>]
+ [-RegularProfileValidationLifecycle <string>] [-EnableNewProfileValidationLifecycle]
+ [-DisableNewProfileValidationLifecycle] [-NewProfileValidationLifecycle <string>]
+ [-ProfileValidationReminderOperation <string>] [-ProfileValidationReminders <string[][]>]
+ [-ProfileValidationExtensionPeriod <string>] [-EnableAttributeUpdation] [-DisableAttributeUpdation]
+ [-ProfileValidationAttributeName <string>] [-ProfileValidationAttributeValue <string>]
+ [-EnableValidationDateRemoval] [-DisableValidationDateRemoval]
+ [-ValidationDateRemovalInterval <string>] [-EnrollmentEnabled <bool>]
+ [-AuthenticationTypeOperation <string>] [-AuthenticationType <string[]>]
+ [-QuestionOperation <string>] [-SecurityQuestions <string[]>]
+ [-PasswordExceptionOperation <string>] [-PasswordExceptions <string[][]>]
+ [-PasswordRuleOperation <string>] [-PasswordRules <string[]>]
+ [-DisallowingPasswordExceptionFilePath <string>] [-EnableSWAuthenticationViaSecurityQuestions]
+ [-DisableSWAuthenticationViaSecurityQuestions] [-SWAQuestionsOperation <string>]
+ [-SWAQuestions <string[][]>] [-EnableSWAuthenticationViaMobile] [-DisableSWAuthenticationViaMobile]
+ [-SWAMobileAttribute <string>] [-EnableSWAuthetnicationViaEmail] [-DisableSWAuthenticationViaEmail]
+ [-SWEmailAttribute <string>] [-SWAuthenticationFactor <string>]
 ```
 
-### Example 3
+## ALIASES
 
-This command disables enrollment for the AdStore9 identity store.
+None.
 
-```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -EnrollmentEnabled $false
-```
+## DESCRIPTION
 
-### Example 4
+Set-IdentityStore overwrites settings of an identity store, including its saved service account, and it can delete security roles, list entries, and questions. You can change the name, description, and state of the store, and its security roles, group lifecycle, group name prefixes, history, logging, group membership limits, profile validation, authentication, security questions, and password options.
 
-This command modifies the group lifecycle expiry policy of the AdStore9 identity store to 21 days.
+Every time you run the command, you must supply the service account with Credential, or with UserName and Password. The command tests the connection with these values. If the test fails, it doesn't update the store. Otherwise, it saves the credential and replaces the stored connection settings with the values from the credential and the parameters for the store type.
 
-```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -GroupExpiryQuantity 21
-```
+The parameters for the store type are dynamic. They depend on the type of the store that IdentityStoreName identifies:
 
-### Example 5
+- Active Directory: Domain.
+- Microsoft Entra ID: Domain and AppId.
+- Google Workspace: AdminUsername and P12CertificatePath.
 
-This command modifies the group lifecycle expiration policy of the AdStore9 identity store to 10 months.
+To get schema attribute names for parameters that need them, use Get-SchemaAttributes.
 
-```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -GroupExpiryQuantity 10 -GroupExpiryUnit Months
-```
+## EXAMPLES
 
-### Example 6
+### Example 1: Rename an identity store and change its description
 
-This command sets the group lifecycle expiration policy of the AdStore9 identity store to ‘never’ by
-setting the value of the GroupExpiryUnit parameter to Indefinite, regardless of the value of the
-GroupExpiryQuantity parameter.
+This example renames the AdStore9 Active Directory identity store, which requires Domain, sets its description, and then reads back the store by its new name.
 
-```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -GroupExpiryQuantity 10 -GroupExpiryUnit Indefinite
+```powershell
+$credential = Get-Credential
+Set-IdentityStore -IdentityStoreName AdStore9 -Credential $credential -Domain example.com -NewName AdStore9_renamed -StoreDescription 'Primary store'
+Get-IdentityStore -IdentityStoreName AdStore9_renamed | Select-Object -Property Name,Description
 ```
 
-### Example 7
+### Example 2: Track selected history actions
 
-This command configures the containers policy and adds containers.
+This example sets the tracking option of AdStore9 to Selected_Actions, adds additional owner changes, expiration policy changes, and group expiry and renewal to the list of tracked actions, keeps history for the last 120 days, and then reads back the history settings.
 
-```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -GlmContainersPolicy Include -GlmContainersOperation add -GlmContainers 'OU=WorkingOU,DC=example,DC=com','OU=SampleOU,OU=WorkingOU,DC=example,DC=com'
-```
-
-### Example 8
-
-This command enables expiry of security groups and deletion of expired groups, and sets the
-interval of group deletion to 45 days.
-
-```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -EnableSecurityGroupsExpiry -EnableExpiredGroupDeletion -ExpiredGroupsDeletionInterval 45
+```powershell
+$credential = Get-Credential
+Set-IdentityStore -IdentityStoreName AdStore9 -Credential $credential -Domain example.com -HistoryTrackingOption Selected_Actions -HistoryActionsOperation add -HistorySelectedActions AdditionalOwnerChange,ExpirationPolicyChange,GroupExpireRenew -HistoryRetention Last_120_Days
+(Get-IdentityStore -IdentityStoreName AdStore9).HistoryConfiguration
 ```
 
-### Example 9
+### Example 3: Set the group expiration policy
 
-This command enables the GUS lifecycle and reduces a group’s life if it isn’t used within 25 days.
+This example sets the default group expiration policy of AdStore9 to 10 months, and then reads back the group lifecycle settings.
 
-```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -EnableGUSLifecycle -GroupExtensionPolicy Reduce -GroupLifeDays 25
-```
-
-### Example 10
-
-This command enables the group attestation feature and sets the Testing Account user as the
-default approver for the AdStore9 identity store.
-
-```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -EnableGroupAttestation -DefaultApprover 'CN=Testing Account,CN=Users,DC=example,DC=com'
+```powershell
+$credential = Get-Credential
+Set-IdentityStore -IdentityStoreName AdStore9 -Credential $credential -Domain example.com -GroupExpiryQuantity 10 -GroupExpiryUnit Months
+(Get-IdentityStore -IdentityStoreName AdStore9).GroupLifecycleConfigurations
 ```
 
-### Example 11
+## PARAMETERS
 
-This command sets the notifications (in number of days) before group expiry. It also enables today’s
-expiry reports and group attestation. Valid values for the GlmNotifyOwnersXDaysBefore parameter are 1,
-7, and 30.
+### -AdminUsername
 
-```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -EnableGroupAttestation -GlmNotifyOwnersXDaysBeforeOperation add -GlmNotifyOwnersXDaysBefore 1,7,30 -GlmEnableNotificationOfTodaysExpiry
-```
+Specifies the user name of the Google Workspace administrator. This dynamic parameter is available, and required, only for Google Workspace identity stores.
 
-### Example 12
-
-This command creates a new role, DemoRole1, for the AdStore9 identity store by specifying the
-minimum possible parameters.
-
-:::note
-By default, this cmdlet denies all permissions to the role it creates.
-Moreover, it adds no criteria filters to the role, and no group or container as the role criteria.
-:::
-
-```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -RoleOperation add -RoleName DemoRole1 -RolePriority 50 -RoleCriteriaScope Container
-```
-
-### Example 13
-
-This command creates a new security role, DemoRole1, in the AdStore9 identity store and sets a container
-as its role criteria.
-
-:::note
-By default, this cmdlet denies all permissions to the role it creates.
-:::
-
-```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -RoleOperation add -RoleName DemoRole1 -RolePriority 50 -RoleCriteriaScope Container -RoleCriteriaDN 'ou=workingou,dc=example,dc=com'
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: true
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
 ```
 
-### Example 14
+### -AppId
 
-This command creates a new security role by specifying the container and criteria filters.
+Specifies the application ID of the Directory Manager application in Microsoft Entra ID. This dynamic parameter is available, and required, only for Microsoft Entra ID identity stores.
 
-The value for the RoleCriteriaFilters parameter is specified as arrays of three items. At the first
-index, specify the filter name, which can be either ‘name’ or ‘type’. The second index holds the
-operator, which is either `is exactly` or `is not`. The third index holds the client name or client
-type, depending on whether ‘name’ or ‘type’ is specified at the first index.
-
-```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -RoleOperation add -RoleName DemoRole4 -RolePriority 53 -RoleCriteriaScope Container -RoleCriteriaDN 'ou=workingou,dc=example,dc=com' -RoleCriteriaOperator Or -RoleCriteriaFilters @('name', 'is exactly', 'automation account'), @('type', 'is not', 'managementshell')
-```
-
-### Example 15
-
-This command creates a new security role by specifying the container, criteria filters and
-permissions. In this example, only Manage My Groups and Create User permissions are granted to the
-created role.
-
-:::note
-By default, this cmdlet denies all permissions to the role it creates, except those specified in the
-RolePermissions parameter.  
-You can retrieve the role permission names with the **Get-RolePermissionNames** cmdlet.
-:::
-
-```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -RoleOperation add -RoleName DemoRole6 -RolePriority 55 -RoleCriteriaScope Container -RoleCriteriaDN 'ou=workingou,dc=example,dc=com' -RoleCriteriaOperator Or -RoleCriteriaFilters @('name', 'is exactly', 'automation account'), @('type', 'is not', 'managementshell') -RolePermissions 'manage my groups', 'create user'
-
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: true
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
 ```
 
-### Example 16
+### -AuthenticationType
 
-This command creates a new security role by specifying a role criterion as container, criteria
-filters and permissions.
+Specifies one or more authentication types: Security Questions, SMS Verification, Email Verification, Authenticator, Link Account, PhoneID, YubiKey, or WindowHello. Use it with AuthenticationTypeOperation. SMS Verification requires an SMS configuration, and Email Verification requires an SMTP server. The command also enables or disables the type for each security role of the store that has the type. Disabling a type also turns off its enforcement for those roles, and the command can lower the minimum number of authentication factors of a role to fit the types that remain. You can pipe values to the cmdlet.
 
-By default, all the permissions except those specified in the RolePermissions parameter are granted.
-This is due to the presence of DefaultAllowRolePermissions. In this example, only the Manage My Groups and
-Create User permissions are denied (and the remaining ones are granted) to the created role.
-
-```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -RoleOperation add -RoleName DemoRole5 -RolePriority 54 -RoleCriteriaScope Container -RoleCriteriaDN 'ou=workingou,dc=example,dc=com' -RoleCriteriaOperator Or -RoleCriteriaFilters @('name', 'is exactly', 'automation account'), @('type', 'is not', 'managementshell') -RolePermissions 'manage my groups', 'create user' -DefaultAllowRolePermissions
-
-```
-
-### Example 17
-
-This command creates two group prefixes (dev and ment) at the identity store level.
-
-```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -PrefixOperation add -Prefixes 'dev', 'ment'
-```
-
-### Example 18
-
-This command tracks the history of the selected actions for the AdStore9 identity store. The selected
-actions are additional owner change, expiration policy change and group renewal. The history
-retention period is also set to the last 120 days.
-
-```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -HistoryTrackingOption Selected_Actions -HistoryActionsOperation add -HistorySelectedActions AdditionalOwnerChange, ExpirationPolicyChange, GroupExpireRenew -HistoryRetention Last_120_Days
+```yaml
+Type: System.String[]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: true
+  ValueFromPipelineByPropertyName: true
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
 ```
 
-### Example 19
+### -AuthenticationTypeOperation
 
-This command configures file and Windows logging settings for the AdStore9 identity store. File
-logging is set to Debug level and Windows logging to FailureAudit.
+Specifies whether to enable or disable the types in AuthenticationType. The accepted values are enable and disbale. To disable a type, enter disbale, spelled this way.
 
-```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -FileLoggingEvent Debug -WindowsLoggingEvent FailureAudit
-```
-
-### Example 20
-
-This command configures out-of-bounds settings for the AdStore9 identity store.
-
-Each group allows a maximum of 500 members, and when the threshold is reached, the members are
-nested into child groups. The orphan groups are deleted. Don't update the membership, and send an
-alert, if the change in membership exceeds 65% and either the current or new membership
-exceeds 200 members.
-
-```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -MaximumMembersPerGroup 500 -WhenGroupMembershipThresholdReach NestIntoChildGroups -EnableOrphanGroupsDeletion -EnableOutOfBoundsAlerts -MembershipCountThreshold 200 -MembershipPercentageThreshold 65
-```
-
-### Example 21
-
-This command configures profile validation settings. It applies profile validation policies to the
-group specified by the distinguished name
-‘CN=ProfileValidation1,OU=SampleOU,OU=WorkingOU,DC=example,DC=com’. Regular profiles must be
-validated within 60 days. New profiles must be validated within 15 days. The validation extension
-period is 7 days.
-
-```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -ProfileValidationGroupDN 'CN=ProfileValidation1,OU=SampleOU,OU=WorkingOU,DC=example,DC=com' -RegularProfileValidationLifecycle 60 -EnableNewProfileValidationLifecycle -NewProfileValidationLifecycle 15 -ProfileValidationExtensionPeriod 7
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- enable
+- disbale
+HelpMessage: ''
 ```
 
-### Example 22
+### -Credential
 
-This command configures profile validation settings. It adds two profile validation reminders. It
-also updates an attribute named ‘info’ with the value ‘Validation expired’ when the profile
-validation expires. It also removes the validation date after 5 days (after which the policies for
-new users apply to the users).
+Specifies the service account of the identity store as a PSCredential object. The command tests the credential and saves it as the service account of the store. To create the value, use Get-Credential.
 
-```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -ProfileValidationReminderOperation add -ProfileValidationReminders @('fourth', 45), @('fifth', 60) -EnableAttributeUpdation -ProfileValidationAttributeName info -ProfileValidationAttributeValue 'Validation expired' -EnableValidationDateRemoval -ValidationDateRemovalInterval 5
-```
-
-### Example 23
-
-This command adds two security questions in the AdStore9 identity store.
-
-```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -QuestionOperation add -SecurityQuestions 'When was the first time you felt that it was raining even though it was not raining?', 'What would happen if there were no GroupID?'
-```
-
-### Example 24
-
-This command configures password options.
-
-This command enforces the following password policy: Don't allow passwords starting with
-‘password123R’ or containing ‘123R’, and allow only passwords matching
-'^(?=.\*[a-z])(?=.\*[A-Z])(?=.\*\d)(?=.\*[^\da-zA-Z]).{8,15}$' regular expression pattern.
-
-The ‘PasswordExceptions’ parameter accepts arrays of two items: the operator at the first index and
-the string at the second index. Allowed operators are ‘equals’, ‘startswith’, ‘endswith’,
-‘contains’ and ‘regexp’.
-
-```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -PasswordExceptionOperation add -PasswordExceptions @('startswith', 'password123R'), @('contains', '123R') -PasswordRuleOperation add -PasswordRules '^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^\da-zA-Z]).{8,15}$'
+```yaml
+Type: System.Management.Automation.PSCredential
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: Secure credential
+  Position: Named
+  IsRequired: true
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
 ```
 
-### Example 25
+### -DefaultAllowRolePermissions
 
-This command configures second-way authentication via security questions.
+Grants the new role all permissions except those in RolePermissions. Without this switch, the role is denied all permissions except those in RolePermissions.
 
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
 ```
-Set-IdentityStore -IdentityStoreName AdStore9 -Credential $creds -Domain example.com -EnableSWAuthenticationViaSecurityQuestions -SWAQuestionsOperation add -SWAQuestions @('when was the first time you felt that it is raining even though it was not raining?', 'info')
+
+### -DefaultApprover
+
+Specifies the distinguished name of the user or group that's the default approver. If the value isn't recognized, the command displays a warning and doesn't change the approver. An empty string clears the value.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
 ```
+
+### -DisableAttributeUpdation
+
+Turns off the attribute update and clears the saved attribute name and value. Don't use it with EnableAttributeUpdation.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -DisableExpiredGroupDeletion
+
+Turns off deletion of expired groups. Don't use it with EnableExpiredGroupDeletion.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -DisableGroupAttestation
+
+Turns off group attestation. Don't use it with EnableGroupAttestation.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -DisableGUSLifecycle
+
+Turns off the group usage lifecycle. Don't use it with EnableGUSLifecycle.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -DisableNewProfileValidationLifecycle
+
+Turns off the lifecycle for new profile validation. Don't use it with EnableNewProfileValidationLifecycle or NewProfileValidationLifecycle.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -DisableOrphanGroupsDeletion
+
+Turns off deletion of nested orphan groups. Don't use it with EnableOrphanGroupsDeletion.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -DisableOutOfBoundsAlerts
+
+Turns off out-of-bounds alerts. The membership thresholds don't take effect while alerts are off. Don't use it with EnableOutOfBoundsAlerts.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -DisableSecurityGroupsExpiry
+
+Turns off expiry of security groups. Don't use it with EnableSecurityGroupsExpiry.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -DisableSWAuthenticationViaEmail
+
+Turns off second-way authentication through email. Don't use it with EnableSWAuthetnicationViaEmail.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -DisableSWAuthenticationViaMobile
+
+Turns off second-way authentication through a mobile number. Don't use it with EnableSWAuthenticationViaMobile.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -DisableSWAuthenticationViaSecurityQuestions
+
+Turns off second-way authentication through security questions. Don't use it with EnableSWAuthenticationViaSecurityQuestions.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -DisableValidationDateRemoval
+
+Turns off removal of the validation date. Don't use it with EnableValidationDateRemoval.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -DisallowingPasswordExceptionFilePath
+
+Specifies the path of a password exception list file. The file must exist. The command turns on the list and saves the path. An empty string turns off the list and clears the path.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -Domain
+
+Specifies the domain of the identity store. This dynamic parameter is available, and required, for Active Directory and Microsoft Entra ID identity stores. It accepts pipeline input by property name only for Active Directory. For Active Directory, a domain in the DOMAIN\user or user@domain form of the user name is used instead of this value.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: true
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: true
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -EnableAttributeUpdation
+
+Turns on the update of an attribute for profile validation. Specify ProfileValidationAttributeName and ProfileValidationAttributeValue. Don't use it with DisableAttributeUpdation.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -EnableExpiredGroupDeletion
+
+Turns on deletion of expired groups. A deletion interval is required. Don't use it with DisableExpiredGroupDeletion.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -EnableGroupAttestation
+
+Turns on group attestation. Don't use it with DisableGroupAttestation.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -EnableGUSLifecycle
+
+Turns on the group usage lifecycle. An extension policy and a number of days are required. Don't use it with DisableGUSLifecycle.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -EnableNewProfileValidationLifecycle
+
+Turns on the lifecycle for new profile validation. Specify NewProfileValidationLifecycle unless the store already has a value. Don't use it with DisableNewProfileValidationLifecycle.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -EnableOrphanGroupsDeletion
+
+Turns on deletion of nested orphan groups. Don't use it with DisableOrphanGroupsDeletion.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -EnableOutOfBoundsAlerts
+
+Turns on out-of-bounds alerts. Alerts require a configured SMTP server. Don't use it with DisableOutOfBoundsAlerts.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -EnableSecurityGroupsExpiry
+
+Turns on expiry of security groups. Don't use it with DisableSecurityGroupsExpiry.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -EnableSWAuthenticationViaMobile
+
+Turns on second-way authentication through a mobile number. A mobile attribute must be saved already or specified with SWAMobileAttribute. Don't use it with DisableSWAuthenticationViaMobile.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -EnableSWAuthenticationViaSecurityQuestions
+
+Turns on second-way authentication through security questions. The store must have schema-based questions, or you must add them in the same command with SWAQuestionsOperation. Don't use it with DisableSWAuthenticationViaSecurityQuestions.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -EnableSWAuthetnicationViaEmail
+
+Turns on second-way authentication through email. The parameter name is spelled this way. An email attribute must be saved already or specified with SWEmailAttribute. Don't use it with DisableSWAuthenticationViaEmail.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -EnableValidationDateRemoval
+
+Turns on removal of the validation date. When the removal is off, you must also specify ValidationDateRemovalInterval. Don't use it with DisableValidationDateRemoval.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -EnrollmentEnabled
+
+Specifies whether enrollment is enabled: $true or $false.
+
+```yaml
+Type: System.Nullable`1[System.Boolean]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -ExpiredGroupsDeletionInterval
+
+Specifies the interval, in days, for deletion of expired groups. The command ignores it with DisableExpiredGroupDeletion.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -FileLoggingEvent
+
+Specifies the file logging level: All, Debug, Info, Warn, Error, or Off. The command writes logging levels to configuration files in the Management Shell installation folder.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- All
+- Debug
+- Info
+- Warn
+- Error
+- Off
+HelpMessage: ''
+```
+
+### -GlmContainers
+
+Specifies containers for GlmContainersOperation. For add, specify distinguished names of containers in the identity store. The command skips, with a warning, values that aren't recognized or are already in the list.
+
+```yaml
+Type: System.String[]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -GlmContainersOperation
+
+Specifies how to change the group lifecycle container list: add, remove, or remove all. Required when you specify GlmContainers. Put quotation marks around remove all.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- add
+- remove
+- remove all
+HelpMessage: ''
+```
+
+### -GlmContainersPolicy
+
+Specifies the group lifecycle containers policy: Exclude or Include.
+
+```yaml
+Type: System.Nullable`1[Imanami.Groups.Management.Commands.NewCommands.Common.Enums.GLContainersPolicy]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- Exclude
+- Include
+HelpMessage: ''
+```
+
+### -GlmDisableNotificationOfTodaysExpiry
+
+Turns off the notification for groups that expire today. Don't use it with GlmEnableNotificationOfTodaysExpiry.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -GlmEnableNotificationOfTodaysExpiry
+
+Turns on the notification for groups that expire today. Don't use it with GlmDisableNotificationOfTodaysExpiry.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -GlmNotifyOwnersXDaysBefore
+
+Specifies one or more numbers of days before expiry: 1, 7, or 30. Use it with GlmNotifyOwnersXDaysBeforeOperation.
+
+```yaml
+Type: System.String[]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- '1'
+- '7'
+- '30'
+HelpMessage: ''
+```
+
+### -GlmNotifyOwnersXDaysBeforeOperation
+
+Specifies how to change the days on which owners are notified before groups expire: add, remove, or remove all. With add or remove, also specify GlmNotifyOwnersXDaysBefore. Put quotation marks around remove all.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- add
+- remove
+- remove all
+HelpMessage: ''
+```
+
+### -GroupExpiryQuantity
+
+Specifies the quantity for the default group expiration policy, as a whole number. With GroupExpiryUnit, the quantity must be from 1 to 998. Without GroupExpiryUnit, the value is a number of days, which the command converts to the largest whole unit (years, months, weeks, or days); the converted quantity must be from 1 to 998.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -GroupExpiryUnit
+
+Specifies the unit for the default group expiration policy: Never, Days, Weeks, Months, Years, or Indefinite. Use it with GroupExpiryQuantity. To set groups to never expire, specify Never without a quantity. Indefinite with GroupExpiryQuantity also sets groups to never expire. A month counts as 30 days, and a year as 365 days.
+
+```yaml
+Type: System.Nullable`1[Imanami.Groups.Management.Commands.NewCommands.Common.Enums.ExpirationPolicyUnit]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- Never
+- Days
+- Weeks
+- Months
+- Years
+- Indefinite
+HelpMessage: ''
+```
+
+### -GroupExtensionPolicy
+
+Specifies the group usage lifecycle policy: Extend or Reduce the life of a group. The command ignores it with DisableGUSLifecycle.
+
+```yaml
+Type: System.Nullable`1[Imanami.Groups.Management.Commands.NewCommands.Common.Enums.GUSGroupExtensionPolicy]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- Extend
+- Reduce
+HelpMessage: ''
+```
+
+### -GroupLifeDays
+
+Specifies the number of days for the group usage lifecycle. The command saves the value for both used and unused groups. The command ignores it with DisableGUSLifecycle.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -HistoryActionsOperation
+
+Specifies how to change the list of tracked actions: add, remove, or remove all. Use it with HistorySelectedActions, and with HistoryTrackingOption set to Selected_Actions. Put quotation marks around remove all.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- add
+- remove
+- remove all
+HelpMessage: ''
+```
+
+### -HistoryRetention
+
+Specifies how long history is kept: All, Last_30_Days, Last_60_Days, Last_90_Days, Last_120_Days, Last_6_Months, Last_1_Year, Last_2_Years, or Last_5_Years.
+
+```yaml
+Type: System.Nullable`1[Imanami.GroupID.DataTransferObjects.Enums.KeepHistory]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- All
+- Last_30_Days
+- Last_60_Days
+- Last_90_Days
+- Last_120_Days
+- Last_6_Months
+- Last_1_Year
+- Last_2_Years
+- Last_5_Years
+HelpMessage: ''
+```
+
+### -HistorySelectedActions
+
+Specifies the actions to add or remove: OwnershipChange, AdditionalOwnerChange, ExpirationPolicyChange, GroupExpireRenew, QueryChange, SecurityTypeChange, ObjectCreated, ObjectDeleted, IdentityStoreHistory, SecurityRolesHistory, or WorkflowsHistory. Use it with HistoryActionsOperation.
+
+```yaml
+Type: Imanami.Groups.Management.Commands.NewCommands.Common.Enums.HistoryAction[]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- OwnershipChange
+- AdditionalOwnerChange
+- ExpirationPolicyChange
+- GroupExpireRenew
+- QueryChange
+- SecurityTypeChange
+- ObjectCreated
+- ObjectDeleted
+- IdentityStoreHistory
+- SecurityRolesHistory
+- WorkflowsHistory
+HelpMessage: ''
+```
+
+### -HistoryTrackingOption
+
+Specifies what history tracks: Nothing, All_Actions, or Selected_Actions.
+
+```yaml
+Type: System.Nullable`1[Imanami.GroupID.DataTransferObjects.Enums.TrackHistory]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- Nothing
+- All_Actions
+- Selected_Actions
+HelpMessage: ''
+```
+
+### -IdentityStoreName
+
+Specifies the name of the identity store to change. The name isn't case-sensitive.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: true
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -MaximumMembersPerGroup
+
+Specifies the default maximum number of members in a group, as a whole number.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -MembershipCountThreshold
+
+Specifies the minimum membership count for out-of-bounds alerts, as a whole number.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -MembershipPercentageThreshold
+
+Specifies the percentage of membership change for out-of-bounds alerts, from 1 to 100.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -NewName
+
+Specifies a new name for the identity store. The name must not belong to another identity store.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -NewProfileValidationLifecycle
+
+Specifies the validation lifecycle for new profiles in days, from 1 to 100.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -P12CertificatePath
+
+Specifies the path of the .p12 certificate file. This dynamic parameter is available, and required, only for Google Workspace identity stores.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: true
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -Password
+
+Specifies the service account password in plain text. Required when you use UserName. To avoid plain text, use Credential.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: Plain text
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -PasswordExceptionOperation
+
+Specifies how to change the password exceptions: add, remove, or remove all. Use it with PasswordExceptions. Put quotation marks around remove all.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- add
+- remove
+- remove all
+HelpMessage: ''
+```
+
+### -PasswordExceptions
+
+Specifies password exceptions as arrays of two strings: a type and a value. The types are equals, startswith, endswith, contains, and regexp. Enter the type in lowercase. For example: @('contains','123R'). For remove, you can specify only a type to remove all exceptions of that type. Use it with PasswordExceptionOperation.
+
+```yaml
+Type: System.String[][]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -PasswordRuleOperation
+
+Specifies how to change the password rules: add, remove, or remove all. Use it with PasswordRules. Put quotation marks around remove all.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- add
+- remove
+- remove all
+HelpMessage: ''
+```
+
+### -PasswordRules
+
+Specifies regular expressions that are the password rules to add or remove. Use it with PasswordRuleOperation.
+
+```yaml
+Type: System.String[]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -Prefixes
+
+Specifies the prefixes to add or remove. Required when PrefixOperation is add or remove. Use it with PrefixOperation.
+
+```yaml
+Type: System.String[]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -PrefixOperation
+
+Specifies how to change the group name prefixes: add, remove, or remove all. Use it with Prefixes. Put quotation marks around remove all.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- add
+- remove
+- remove all
+HelpMessage: ''
+```
+
+### -ProfileValidationAttributeName
+
+Specifies the attribute to update. It must be a single-valued text attribute in the identity store schema. The attributes cn and userAccountControl, and names that start with IMG, IMSG, or X, aren't allowed. Specify it together with ProfileValidationAttributeValue, because the command replaces both saved values.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -ProfileValidationAttributeValue
+
+Specifies the value to write to the attribute. Specify it together with ProfileValidationAttributeName.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -ProfileValidationExtensionPeriod
+
+Specifies the profile validation extension period in days, from 1 to 7.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -ProfileValidationGroupDN
+
+Specifies the distinguished name of the group that profile validation applies to. The value must identify a group. An empty string clears the group.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -ProfileValidationReminderOperation
+
+Specifies how to change the profile validation reminders: add or remove. Use it with ProfileValidationReminders.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- add
+- remove
+HelpMessage: ''
+```
+
+### -ProfileValidationReminders
+
+Specifies reminders as arrays of two values: a name and a number of days from 0 to 100. For example: @('fourth',45). For add, each name and number of days must be unique. For remove, the command removes reminders that match either a name or a number of days.
+
+```yaml
+Type: System.String[][]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -QuestionOperation
+
+Specifies how to change the security questions: add, remove, or remove all. Use it with SecurityQuestions. Put quotation marks around remove all.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- add
+- remove
+- remove all
+HelpMessage: ''
+```
+
+### -RegularProfileValidationLifecycle
+
+Specifies the regular profile validation lifecycle in days, from 1 to 100.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -RoleCriteriaDN
+
+Specifies the distinguished name of the group or container that's the criteria of the new role. Use it with RoleCriteriaScope.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -RoleCriteriaFilters
+
+Specifies client filters for the new role. Each filter is an array of three strings: the filter basis (name or type), the operator ("is exactly" or "is not"), and a client name or client type that's available for the identity store. For example: `@('type','is not','managementshell')`.
+
+```yaml
+Type: System.String[][]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -RoleCriteriaOperator
+
+Specifies how the criteria filters of the new role are combined: And or Or.
+
+```yaml
+Type: System.Nullable`1[Imanami.Groups.Management.Commands.NewCommands.Common.Enums.JoiningOperator]
+DefaultValue: And
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- Or
+- And
+HelpMessage: ''
+```
+
+### -RoleCriteriaScope
+
+Specifies the type of object that's the criteria of the new role: Group or Container. Required when RoleOperation is add and you don't specify RoleNameToCopy.
+
+```yaml
+Type: System.Nullable`1[Imanami.GroupID.DataTransferObjects.Enums.CriteriaScope]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- Group
+- Container
+HelpMessage: ''
+```
+
+### -RoleDescription
+
+Specifies a description for the new role.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -RoleDisabled
+
+Creates the new role as disabled.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -RoleName
+
+Specifies the name of the security role. Required with RoleOperation. For add, the name must be unique in the identity store.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -RoleNameToCopy
+
+Specifies an existing role to copy. The new role takes the name from RoleName and the priority from RolePriority, and copies its other settings from this role.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -RoleOperation
+
+Specifies the security role operation: add, remove, or remove all. Enter the value in lowercase. add creates a role, remove deletes the role that RoleName names, and remove all deletes all roles of the store. You must specify RoleName with every value. Put quotation marks around remove all.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- add
+- remove
+- remove all
+HelpMessage: ''
+```
+
+### -RolePermissions
+
+Specifies role permission names. Without DefaultAllowRolePermissions, the new role is granted only these permissions. With DefaultAllowRolePermissions, the new role is granted all permissions except these. To get the names, use Get-RolePermissionNames.
+
+```yaml
+Type: System.String[]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -RolePriority
+
+Specifies the priority of the new role, from 1 to 99. Required when RoleOperation is add. The priority must be unique in the identity store.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -RoleReadonly
+
+Marks the new role as read-only.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -RoleSystemOnly
+
+Marks the new role as system only.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -SecurityQuestions
+
+Specifies the text of the security questions to add or remove. Use it with QuestionOperation.
+
+```yaml
+Type: System.String[]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -StoreDescription
+
+Specifies a new description for the identity store.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -StoreEnabled
+
+Specifies whether the identity store is enabled: $true or $false.
+
+```yaml
+Type: System.Nullable`1[System.Boolean]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -SWAMobileAttribute
+
+Specifies the schema attribute for second-way authentication through a mobile number. The attribute must exist in the schema.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -SWAQuestions
+
+Specifies schema-based questions. For add, specify arrays of two strings: the question and a schema attribute. For example: @('Question text','info'). The command skips, with a warning, a question whose attribute doesn't exist or that duplicates a question or attribute. For remove, you can also specify only the question text or the attribute. Use it with SWAQuestionsOperation.
+
+```yaml
+Type: System.String[][]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -SWAQuestionsOperation
+
+Specifies how to change the schema-based security questions: add or remove. Use it with SWAQuestions.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- add
+- remove
+HelpMessage: ''
+```
+
+### -SWAuthenticationFactor
+
+Specifies the minimum number of second-way authentication factors. The value must be at least 1 and can't exceed the number of enabled second-way methods. If no method is enabled, the maximum is 1.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -SWEmailAttribute
+
+Specifies the schema attribute for second-way authentication through email. The attribute must exist in the schema.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -UserName
+
+Specifies the service account user name. The command saves it as the service account of the store. Use it with Password.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: Plain text
+  Position: Named
+  IsRequired: true
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -ValidationDateRemovalInterval
+
+Specifies the number of days after which the validation date is removed, as a whole number. Specifying the interval turns the removal on.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -WhenGroupMembershipThresholdReach
+
+Specifies the action when a group reaches the maximum number of members: PreventUpdation (prevent the membership update) or NestIntoChildGroups.
+
+```yaml
+Type: System.Nullable`1[Imanami.Groups.Management.Commands.NewCommands.Common.Enums.OutOfBoundsThresholdReachedAction]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- PreventUpdation
+- NestIntoChildGroups
+HelpMessage: ''
+```
+
+### -WindowsLoggingEvent
+
+Specifies the Windows logging level: FailureAudit, SuccessAudit, Info, Warn, or Error.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues:
+- FailureAudit
+- SuccessAudit
+- Info
+- Warn
+- Error
+HelpMessage: ''
+```
+
+### CommonParameters
+
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable,
+-InformationAction, -InformationVariable, -OutBuffer, -OutVariable, -PipelineVariable,
+-ProgressAction, -Verbose, -WarningAction, and -WarningVariable. For more information, see
+[about_CommonParameters](https://go.microsoft.com/fwlink/?LinkID=113216).
+
+## INPUTS
+
+### System.String[]
+
+You can pipe authentication type names to the AuthenticationType parameter. An object can also supply them through an AuthenticationType property. For an Active Directory store, an object can supply Domain through a Domain property.
+
+## OUTPUTS
+
+### System.String
+
+Returns a message that states that the identity store has been updated. Some conditions also produce warnings. If the command fails while it runs, it writes the error message to the output as text.
+
+## NOTES
+
+You can't run this cmdlet while you're connected to an identity store of the Directory Manager (GroupID) provider type.
+
+## RELATED LINKS
+
+- [Get-IdentityStore](/docs/directorymanager/11.2/managementshell/identitystore/getidentitystore.md)
+- [New-IdentityStore](/docs/directorymanager/11.2/managementshell/identitystore/newidentitystore.md)
+- [Set-History](/docs/directorymanager/11.2/managementshell/identitystore/sethistory.md)
+- [Set-GroupNamePrefixes](/docs/directorymanager/11.2/managementshell/identitystore/setgroupnameprefixes.md)
+- [Get-IdentityStoreAuthenticationTypes](/docs/directorymanager/11.2/managementshell/identitystore/getidentitystoreauthenticationtypes.md)
+- [Get-RolePermissionNames](/docs/directorymanager/11.2/managementshell/identitystore/getrolepermissionnames.md)
+- [Get-SchemaAttributes](/docs/directorymanager/11.2/managementshell/identitystore/getschemaattributes.md)
+- [Set-SmtpServer](/docs/directorymanager/11.2/managementshell/identitystore/setsmtpserver.md)
