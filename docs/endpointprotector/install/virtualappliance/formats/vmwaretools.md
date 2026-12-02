@@ -1,6 +1,6 @@
 ---
 title: "VMware"
-description: "VMware"
+description: "Deploy the Endpoint Protector Virtual Appliance on VMware vSphere, Workstation, Server, or Player using the OVF or VMX format."
 sidebar_position: 10
 ---
 

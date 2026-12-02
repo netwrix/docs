@@ -1,6 +1,6 @@
 ---
 title: "Logging in to the Server"
-description: "Logging in to the Server"
+description: "Log in to the Endpoint Protector web interface using the server FQDN and your credentials, then open the General Dashboard to manage module policies."
 sidebar_position: 10
 ---
 

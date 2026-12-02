@@ -1,6 +1,6 @@
 ---
 title: "Content Aware Protection"
-description: "Content Aware Protection"
+description: "Use Content Aware Protection to enforce content-aware DLP policies that control transfers of sensitive data, such as PII, payment card data, and source code."
 sidebar_position: 40
 ---
 

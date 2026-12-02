@@ -1,6 +1,6 @@
 ---
 title: "Install and Update"
-description: "Install and update Netwrix Endpoint Protector: virtual appliances, cloud platforms, client deployment with Active Directory, Intune, and Jamf, and server updates."
+description: "Install and update Endpoint Protector: virtual appliances, cloud platforms, client deployment with Active Directory, Intune, and Jamf, and server updates."
 sidebar_position: 30
 ---
 

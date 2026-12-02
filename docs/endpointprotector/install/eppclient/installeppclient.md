@@ -1,6 +1,6 @@
 ---
 title: "Install the EPP Client"
-description: "Install the Netwrix Endpoint Protector Client on Windows, macOS, and Linux endpoints, including install parameters, proxy settings, and certificate-based communication."
+description: "Install the Endpoint Protector Client on Windows, macOS, and Linux, including install parameters, proxy settings, and Increased Communication Security."
 sidebar_position: 10
 ---
 

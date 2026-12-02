@@ -1,6 +1,6 @@
 ---
 title: "Backup and Recovery Solutions"
-description: "Backup and Recovery Solutions"
+description: "Create system backups, schedule recurring backups, and import and restore them to migrate to a newer Endpoint Protector Server, with a preflight checklist."
 sidebar_position: 10
 ---
 

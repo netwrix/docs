@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Endpoint Protector"
-description: "Netwrix Endpoint Protector"
+description: "Learn how Netwrix Endpoint Protector prevents data loss with Device Control, Content Aware Protection, eDiscovery, and Enforced Encryption, plus support status."
 sidebar_position: 1
 ---
 

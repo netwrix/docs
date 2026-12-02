@@ -1,6 +1,6 @@
 ---
 title: "Getting Started"
-description: "Get started with Netwrix Endpoint Protector: what the data loss prevention (DLP) platform does, how the Server and Client fit together, and the path from requirements to protected endpoints."
+description: "Get started with Netwrix Endpoint Protector: how the Server and Client work together, the four modules, and the path from requirements to protected endpoints."
 sidebar_position: 1
 ---
 

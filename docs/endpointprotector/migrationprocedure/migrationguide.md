@@ -1,6 +1,6 @@
 ---
 title: "EPP Appliance migration guide"
-description: "Netwrix Endpoint Protector — EPP Appliance migration guide"
+description: "Plan the migration of a self-hosted Endpoint Protector Server from 5.x to the new base image: which article applies, the architecture, and the procedures."
 sidebar_position: 10
 ---
 

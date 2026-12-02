@@ -1,6 +1,6 @@
 ---
 title: "Creating WMI Filters"
-description: "Creating WMI Filters"
+description: "Add 32-bit and 64-bit WMI filters in Group Policy Management for Endpoint Protector, with queries for operating systems and computer types."
 sidebar_position: 10
 ---
 

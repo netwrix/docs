@@ -1,6 +1,6 @@
 ---
 title: "eDiscovery"
-description: "eDiscovery module overview, activation, and licensing"
+description: "Create eDiscovery policies that scan data at rest on Windows, macOS, and Linux computers for PII, credit card numbers, and confidential files."
 sidebar_position: 50
 ---
 

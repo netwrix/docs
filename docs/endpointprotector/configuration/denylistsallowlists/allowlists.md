@@ -1,6 +1,6 @@
 ---
 title: "Allowlists"
-description: "Allowlists"
+description: "Set up Endpoint Protector allowlists that exclude MIME types, files, file locations, network shares, and e-mail domains from scanning."
 sidebar_position: 20
 ---
 

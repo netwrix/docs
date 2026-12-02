@@ -1,6 +1,7 @@
 ---
-title: "Client Statement"
-description: "Netwrix Endpoint Protector Agent Support Policy"
+title: "Netwrix Endpoint Protector Agent Support Policy"
+sidebar_label: "Client Statement"
+description: "Learn which EPP Client (agent) versions and client operating systems Netwrix supports, how to roll out updates in phases, and how to stay supported."
 sidebar_position: 10
 ---
 

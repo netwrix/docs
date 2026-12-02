@@ -1,6 +1,6 @@
 ---
 title: "Appliance"
-description: "Appliance"
+description: "View Endpoint Protector server status and disk space, set the time zone and NTP, configure IP and DNS, manage certificates and SSH, and add SIEM integrations."
 sidebar_position: 120
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Content Aware Protection for New Outlook"
-description: "Content Aware Protection for New Outlook"
+description: "Learn how to deploy the Endpoint Protector add-in so Content Aware Protection works in New Outlook, including requirements, manifest setup, and hosted files."
 sidebar_position: 50
 ---
 

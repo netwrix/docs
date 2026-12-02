@@ -1,10 +1,10 @@
 ---
 title: "Migration Troubleshooting"
-description: "Netwrix Endpoint Protector — EPP Appliance migration guide: Troubleshooting"
+description: "Troubleshoot common Endpoint Protector migration issues on the EPP Server and EPP Client, with the symptom, root cause, and resolution for each."
 sidebar_position: 20
 ---
 
-# Troubleshooting Common Issues
+# Migration Troubleshooting
 
 ## EPP Server
 

@@ -1,10 +1,10 @@
 ---
 title: "Migration FAQ"
-description: "Netwrix Endpoint Protector — EPP Appliance migration guide: Frequently Asked Questions"
+description: "Answers to common Endpoint Protector migration questions, including migrating directly from 5.9.4.2 to 2611, log data handling, and client bridge versions."
 sidebar_position: 30
 ---
 
-# Frequently Asked Questions
+# Migration FAQ
 
 This page covers the most common questions and issues you may encounter during EPP server migrations.
 

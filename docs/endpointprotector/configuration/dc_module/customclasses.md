@@ -1,6 +1,6 @@
 ---
 title: "Custom Classes"
-description: "Custom Classes"
+description: "Create Custom Classes in Endpoint Protector to group devices by Vendor ID, Product ID, or Serial Number, set device rights, and learn rights priorities."
 sidebar_position: 50
 ---
 
