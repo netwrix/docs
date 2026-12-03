@@ -1,6 +1,6 @@
 ---
 title: "API"
-description: "API"
+description: "Activate the optional Swagger page to explore and test the Usercube REST API, and find each version's definition file in JSON format."
 sidebar_position: 170
 ---
 

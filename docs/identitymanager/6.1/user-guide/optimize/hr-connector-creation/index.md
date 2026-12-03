@@ -1,6 +1,6 @@
 ---
 title: "Create an HR Connector"
-description: "Create an HR Connector"
+description: "Learn how to create an HR connector in Usercube: model it, declare it, add an Export CSV connection, create entity types, synchronize, and verify."
 sidebar_position: 20
 ---
 

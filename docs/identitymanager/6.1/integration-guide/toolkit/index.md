@@ -1,6 +1,6 @@
 ---
 title: "Toolkit for XML Configuration"
-description: "Toolkit for XML Configuration"
+description: "Learn how a Usercube configuration of XML files edited to the Usercube schema is stored in the database, imported with Deploy, and exported in Identity Manager."
 sidebar_position: 210
 ---
 

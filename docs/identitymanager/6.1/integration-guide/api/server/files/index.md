@@ -1,6 +1,6 @@
 ---
 title: "Files"
-description: "Files"
+description: "Get a report from a query or report query ID, and return a resource file by type, property, and ID in Identity Manager."
 sidebar_position: 40
 ---
 

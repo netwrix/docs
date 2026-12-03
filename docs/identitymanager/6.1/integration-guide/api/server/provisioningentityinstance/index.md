@@ -1,6 +1,6 @@
 ---
 title: "ProvisioningEntityInstance"
-description: "ProvisioningEntityInstance"
+description: "Identity Manager API reference for returning all policies by query or a single policy by identifier, with parameters and responses."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Write a PowerShell Script for Provisioning"
-description: "Write a PowerShell Script for Provisioning"
+description: "Write a PowerShell script for the PowerShellProv connector in Identity Manager that adds a CSV line for each provisioning order, with a full script."
 sidebar_position: 80
 ---
 

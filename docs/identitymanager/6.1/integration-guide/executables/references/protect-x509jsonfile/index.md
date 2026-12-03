@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Protect-X509JsonFile"
-description: "Usercube-Protect-X509JsonFile"
+description: "Use the Usercube-Protect-X509JsonFile tool in Identity Manager to encrypt a whole JSON file with RSA encryption, with examples and required arguments."
 sidebar_position: 310
 ---
 

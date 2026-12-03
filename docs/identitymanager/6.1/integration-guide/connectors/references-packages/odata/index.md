@@ -1,6 +1,6 @@
 ---
 title: "OData"
-description: "OData"
+description: "Review the OData package for Identity Manager, which manages OData entities, with its display name, identifier, export, and publisher."
 sidebar_position: 220
 ---
 

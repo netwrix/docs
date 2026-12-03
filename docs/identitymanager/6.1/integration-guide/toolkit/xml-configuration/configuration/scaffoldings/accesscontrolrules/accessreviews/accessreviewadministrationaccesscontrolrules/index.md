@@ -1,6 +1,6 @@
 ---
 title: "AccessReviewAdministrationAccessControlRules"
-description: "AccessReviewAdministrationAccessControlRules"
+description: "Generate the rights to administrate campaign creation in Identity Manager with scaffolding that takes a profile and adds a dashboard shortcut."
 sidebar_position: 10
 ---
 

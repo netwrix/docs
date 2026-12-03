@@ -1,6 +1,6 @@
 ---
 title: "AccessControlRules"
-description: "AccessControlRules"
+description: "Learn how Identity Manager access control scaffoldings grant permissions by allowing API calls, with links to rules for jobs, profiles, queries, and workflows."
 sidebar_position: 10
 ---
 

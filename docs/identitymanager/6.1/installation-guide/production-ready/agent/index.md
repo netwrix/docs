@@ -1,6 +1,6 @@
 ---
 title: "Install the Agents"
-description: "Install the Agents"
+description: "Install Usercube's agent as an IIS website, select an agent identity, set permissions, and name the agent to connect it to managed systems."
 sidebar_position: 40
 ---
 

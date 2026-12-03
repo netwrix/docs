@@ -1,6 +1,6 @@
 ---
 title: "Create a Category"
-description: "Create a Category"
+description: "Learn how to create a category in Identity Manager to organize roles, from the Access Roles page, with identifier, name, and parent category fields."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Workflow Uses"
-description: "Workflow Uses"
+description: "See the four key areas of a Usercube identity management workflow: onboarding, user modifications, IT resource modifications, and offboarding."
 sidebar_position: 30
 ---
 

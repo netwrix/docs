@@ -1,6 +1,6 @@
 ---
 title: "RunJobAdministrationAccessControlRules"
-description: "RunJobAdministrationAccessControlRules"
+description: "Generate the access control rights that let a given profile launch blocked jobs from the UI after a Provisioning or synchronization in Identity Manager."
 sidebar_position: 80
 ---
 

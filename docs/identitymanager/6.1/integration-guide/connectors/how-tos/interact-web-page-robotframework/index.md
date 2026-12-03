@@ -1,6 +1,6 @@
 ---
 title: "Interact with a Web Page via Robot Framework"
-description: "Interact with a Web Page via Robot Framework"
+description: "Learn how to write a Robot Framework script in Usercube that uses the Selenium library to interact with a web-based external system with no API."
 sidebar_position: 110
 ---
 

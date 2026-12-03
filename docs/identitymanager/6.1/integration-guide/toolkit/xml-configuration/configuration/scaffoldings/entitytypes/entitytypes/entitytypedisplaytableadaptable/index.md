@@ -1,6 +1,6 @@
 ---
 title: "EntityTypeDisplayTableAdaptable"
-description: "EntityTypeDisplayTableAdaptable"
+description: "Display all resources of an entity type in an adaptable table in Identity Manager, with an example and the generated XML configuration."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ResourceChangesViewAccessControlRules"
-description: "ResourceChangesViewAccessControlRules"
+description: "Generate access control rules in Identity Manager that let a profile call the ResourceChange, ResourceFileChange, and ResourceLinkChange APIs."
 sidebar_position: 60
 ---
 

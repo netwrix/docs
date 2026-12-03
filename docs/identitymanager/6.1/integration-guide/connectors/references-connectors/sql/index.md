@@ -1,6 +1,6 @@
 ---
 title: "Sql"
-description: "Sql"
+description: "Learn how to configure the Identity Manager SQL connector to export a database table to a CSV file from Microsoft SQL Server, MySQL, Oracle, and PostgreSQL."
 sidebar_position: 300
 ---
 

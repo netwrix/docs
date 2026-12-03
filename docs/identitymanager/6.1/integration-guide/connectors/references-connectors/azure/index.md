@@ -1,6 +1,6 @@
 ---
 title: "Azure"
-description: "Azure"
+description: "Configure the Usercube Azure connector to export resources, role definitions, and role assignments to CSV files, including connection settings."
 sidebar_position: 20
 ---
 

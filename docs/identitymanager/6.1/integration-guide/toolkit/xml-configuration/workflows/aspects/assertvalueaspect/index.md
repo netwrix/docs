@@ -1,6 +1,6 @@
 ---
 title: "AssertValueAspect"
-description: "AssertValueAspect"
+description: "Check whether a property value satisfies a condition in Identity Manager, with examples, a properties table, and the PointCut child element."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Usercube-CSV-Transform"
-description: "Usercube-CSV-Transform"
+description: "Learn how to use Usercube arguments to define a primary key, rename headers, and handle multi-valued columns when transforming a CSV file."
 sidebar_position: 30
 ---
 

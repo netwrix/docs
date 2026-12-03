@@ -1,6 +1,6 @@
 ---
 title: "NotificationTemplate"
-description: "NotificationTemplate"
+description: "Overwrite the subject or body of a native Usercube notification with personalized cshtml templates using the identifier and path properties."
 sidebar_position: 30
 ---
 

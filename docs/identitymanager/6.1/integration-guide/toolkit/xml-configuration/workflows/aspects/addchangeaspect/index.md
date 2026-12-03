@@ -1,6 +1,6 @@
 ---
 title: "AddChangeAspect"
-description: "AddChangeAspect"
+description: "Modify a property value in Identity Manager with an aspect, and set pointcuts that define when the value change must happen, with examples."
 sidebar_position: 10
 ---
 

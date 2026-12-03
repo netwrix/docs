@@ -1,6 +1,6 @@
 ---
 title: "Metadata"
-description: "Metadata"
+description: "Identity Manager lets you return, create, update, and delete bindings and dimensions, and return binding items and entity associations."
 sidebar_position: 60
 ---
 

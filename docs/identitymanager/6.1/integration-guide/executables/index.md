@@ -1,6 +1,6 @@
 ---
 title: "Executables"
-description: "Executables"
+description: "Documentation for Identity Manager executables isn't available yet, but this page links to the list of available executables."
 sidebar_position: 180
 ---
 

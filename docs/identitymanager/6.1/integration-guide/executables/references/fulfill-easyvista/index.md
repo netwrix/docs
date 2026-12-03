@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Fulfill-EasyVista"
-description: "Usercube-Fulfill-EasyVista"
+description: "Learn how the Usercube executable creates, updates, and archives employees in an EasyVista instance, and which arguments it takes."
 sidebar_position: 170
 ---
 

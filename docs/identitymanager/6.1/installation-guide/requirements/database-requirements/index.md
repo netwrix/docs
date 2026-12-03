@@ -1,6 +1,6 @@
 ---
 title: "Database"
-description: "Database"
+description: "Review Usercube database requirements, including SQL Server version, disk storage, authentication, required roles, and MAXDOP setting."
 sidebar_position: 20
 ---
 

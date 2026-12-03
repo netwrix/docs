@@ -1,6 +1,6 @@
 ---
 title: "ViewTemplate"
-description: "ViewTemplate"
+description: "Create the view for an entity and the rights for a profile in Identity Manager, including a display table and permissions to view resources."
 sidebar_position: 110
 ---
 

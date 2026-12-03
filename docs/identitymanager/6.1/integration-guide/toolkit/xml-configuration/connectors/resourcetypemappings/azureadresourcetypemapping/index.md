@@ -1,6 +1,6 @@
 ---
 title: "AzureADResourceTypeMapping"
-description: "AzureADResourceTypeMapping"
+description: "Set up a resource type mapping in Identity Manager, including the connection, default object class, invitation mode, and password reset setting."
 sidebar_position: 10
 ---
 

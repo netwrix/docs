@@ -1,6 +1,6 @@
 ---
 title: "Context"
-description: "Context"
+description: "Learn how a context in Identity Manager combines identity-related entities like personal data, contracts, and positions, and review its properties."
 sidebar_position: 50
 ---
 

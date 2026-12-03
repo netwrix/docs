@@ -1,6 +1,6 @@
 ---
 title: "Application Settings"
-description: "Application Settings"
+description: "Learn which settings the Usercube agent's appsettings.json file accepts, including ApplicationUri, EncryptionCertificate, and IdentityServer."
 sidebar_position: 10
 ---
 

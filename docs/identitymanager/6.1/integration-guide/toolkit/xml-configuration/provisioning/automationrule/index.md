@@ -1,6 +1,6 @@
 ---
 title: "Automation Rule"
-description: "Automation Rule"
+description: "Learn how Identity Manager automation rules approve or decline assignments still awaiting review after a waiting period, with typed syntax and examples."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "User Guide"
-description: "User Guide"
+description: "Follow step-by-step procedures to set up, administrate, optimize, deploy, and maintain an IGA solution with Usercube."
 sidebar_position: 20
 ---
 

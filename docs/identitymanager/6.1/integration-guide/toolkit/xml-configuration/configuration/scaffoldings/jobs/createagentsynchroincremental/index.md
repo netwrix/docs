@@ -1,6 +1,6 @@
 ---
 title: "CreateAgentSynchroIncremental"
-description: "CreateAgentSynchroIncremental"
+description: "Use the CreateAgentSynchroIncremental scaffolding in Identity Manager to generate an incremental synchronization job for connectors that support it."
 sidebar_position: 40
 ---
 
