@@ -1,6 +1,6 @@
 ---
 title: "Invoke-Replication"
-description: "Invoke-Replication"
+description: "Start replication for all identity stores or one store in Directory Manager, replicate deleted objects, or restore replication."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SendSmsMessageResult class"
-description: "SendSmsMessageResult class"
+description: "See how Directory Manager returns the delivery status and any exceptions that occur while sending a text message to target mobile phone numbers."
 sidebar_position: 160
 ---
 

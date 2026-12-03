@@ -1,6 +1,6 @@
 ---
 title: "General tab"
-description: "Object properties - General tab"
+description: "View or update general details for a user, mailbox, or contact in Directory Manager, such as name, alias, address, company, Exchange assistant, and photo."
 sidebar_position: 50
 ---
 

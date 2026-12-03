@@ -1,6 +1,6 @@
 ---
 title: "My Groups"
-description: "My Groups"
+description: "Use the My Groups page in Directory Manager to view the groups you own, filter them, update membership, set owners and expiration, and export results."
 sidebar_position: 50
 ---
 

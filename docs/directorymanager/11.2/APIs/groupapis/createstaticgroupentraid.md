@@ -1,6 +1,6 @@
 ---
 title: "Create an Entra ID Static Group"
-description: "Create an Entra ID Static Group"
+description: "Use the Directory Manager API to add a Security, Distribution, Microsoft Office, or Teams static group to a Microsoft Entra ID identity store."
 sidebar_position: 20
 ---
 

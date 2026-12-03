@@ -1,6 +1,6 @@
 ---
 title: "Get Pending Requests"
-description: "Get Pending Requests"
+description: "Use the Directory Manager API to retrieve all requests with pending status, with the endpoint, GET method, and sample request and response syntax."
 sidebar_position: 130
 ---
 

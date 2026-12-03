@@ -1,6 +1,6 @@
 ---
 title: "Set-Contact"
-description: "Set-Contact"
+description: "Learn how to modify contact properties such as city, title, and department in Directory Manager with the Set-Contact cmdlet and its parameters."
 sidebar_position: 40
 ---
 

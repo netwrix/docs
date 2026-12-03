@@ -1,6 +1,6 @@
 ---
 title: "Add Support for a Portal"
-description: "Add Support for a Portal"
+description: "Update the support email address behind the Contact link and change the Help URL for a Directory Manager portal, and view the portal's client ID."
 sidebar_position: 60
 ---
 

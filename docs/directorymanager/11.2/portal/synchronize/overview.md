@@ -1,6 +1,6 @@
 ---
 title: "Synchronize"
-description: "Synchronize"
+description: "Learn how Directory Manager Synchronize moves data between directory servers, databases, and files, and what to set up before creating jobs."
 sidebar_position: 90
 ---
 

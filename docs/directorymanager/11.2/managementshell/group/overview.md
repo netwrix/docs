@@ -1,6 +1,6 @@
 ---
 title: "Group Commands"
-description: "Group Commands"
+description: "Find Directory Manager cmdlets to convert, expire, renew, move, create, retrieve, modify, and delete managed and unmanaged groups, including Smart Groups."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Dynasty Options page (Managerial Dynasty)"
-description: "Dynasty Options page (Managerial Dynasty)"
+description: "Choose a top manager and a Dynasty Type, set owner and container options, and pick attributes to build a managerial Dynasty in Directory Manager."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SendSmsMessageResult.ExceptionMessage"
-description: "SendSmsMessageResult.ExceptionMessage"
+description: "Use the Directory Manager SendSmsMessageResult.ExceptionMessage property to get the exception message returned when an error occurs while sending an SMS."
 sidebar_position: 10
 ---
 

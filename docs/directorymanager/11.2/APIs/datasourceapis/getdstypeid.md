@@ -1,6 +1,6 @@
 ---
 title: "Get a Data Source by Enter and with ID"
-description: "Get a Data Source by Enter and with ID"
+description: "Use the Directory Manager GET API to retrieve data source information by its type and ID, such as an SQL data source with a specific ID."
 sidebar_position: 50
 ---
 

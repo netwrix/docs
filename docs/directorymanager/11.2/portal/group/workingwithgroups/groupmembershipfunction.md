@@ -1,6 +1,6 @@
 ---
 title: "Group Membership functions"
-description: "Group Membership functions"
+description: "Learn how to add, remove, import, and export group members in Directory Manager, set temporary membership, nest groups, and invite guest users."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "History tab"
-description: "Object properties - History tab"
+description: "View an object's change history in Directory Manager, switch to the administrative view, export to Excel, CSV, or XML, and add, edit, or remove notes."
 sidebar_position: 140
 ---
 

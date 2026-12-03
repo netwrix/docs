@@ -1,6 +1,6 @@
 ---
 title: "Manage Property Validation Attributes"
-description: "Manage Property Validation Attributes"
+description: "Learn how to add, update, and remove property validation fields in Directory Manager for user profile validation and group attestation in the portal."
 sidebar_position: 110
 ---
 

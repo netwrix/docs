@@ -1,6 +1,6 @@
 ---
 title: "Manage a Job Collection"
-description: "Manage a Job Collection"
+description: "Duplicate, run, filter, rename, export, import, and delete job collections in Directory Manager Synchronize, and set job order and failure actions."
 sidebar_position: 20
 ---
 

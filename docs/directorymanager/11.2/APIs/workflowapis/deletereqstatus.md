@@ -1,6 +1,6 @@
 ---
 title: "Delete Request Status"
-description: "Delete Request Status"
+description: "Use the Directory Manager API to delete requests that have a specified status and are older than a set number of days, such as approved requests 60 days old."
 sidebar_position: 70
 ---
 

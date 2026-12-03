@@ -1,6 +1,6 @@
 ---
 title: "SMS Gateway"
-description: "SMS Gateway"
+description: "Learn when Directory Manager needs an SMS gateway account, which gateways it supports (Bulletin.net, Nexmo, and RedOxygen), and how to use a custom gateway."
 sidebar_position: 140
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Invoke-Schedule"
-description: "Invoke-Schedule"
+description: "Execute a specified schedule job in Directory Manager with the Invoke-Schedule commandlet, with syntax and examples that use the GUS job type."
 sidebar_position: 30
 ---
 

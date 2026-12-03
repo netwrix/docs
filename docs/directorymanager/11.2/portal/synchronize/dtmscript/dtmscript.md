@@ -1,6 +1,6 @@
 ---
 title: "Script"
-description: "Script"
+description: "Learn how Directory Manager Synchronize scripts in Visual Basic .NET use DTM keywords and the Context, and which restrictions, references, and namespaces apply."
 sidebar_position: 70
 ---
 

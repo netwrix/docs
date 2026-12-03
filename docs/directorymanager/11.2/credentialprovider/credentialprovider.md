@@ -1,6 +1,6 @@
 ---
 title: "Credential Provider"
-description: "Credential Provider"
+description: "Learn how the Netwrix Directory Manager Credential Provider adds password reset and account unlock links to the Windows logon screen on client workstations."
 sidebar_position: 70
 ---
 

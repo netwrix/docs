@@ -1,6 +1,6 @@
 ---
 title: "Register in Microsoft Entra ID"
-description: "Register in Microsoft Entra ID"
+description: "Register Directory Manager in Microsoft Entra ID to access its groups and users, with Microsoft Graph API and Exchange API permissions and a directory role."
 sidebar_position: 10
 ---
 

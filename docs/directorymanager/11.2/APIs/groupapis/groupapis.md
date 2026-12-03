@@ -1,6 +1,6 @@
 ---
 title: "Group APIs"
-description: "Group APIs"
+description: "Directory Manager provides group-specific functions to create, delete, expire, get, join, leave, renew, and update groups, including Smart Groups."
 sidebar_position: 30
 ---
 

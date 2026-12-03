@@ -1,6 +1,6 @@
 ---
 title: "User Management"
-description: "User Management"
+description: "Use Directory Manager to automate user provisioning, delegate user management to end users, and link accounts across directory services."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "New-Dynasty"
-description: "New-Dynasty"
+description: "Use the New-Dynasty cmdlet in Directory Manager to create a Dynasty, a Smart Group that divides results into child groups by group-by field values."
 sidebar_position: 10
 ---
 

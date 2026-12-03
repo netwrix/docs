@@ -1,6 +1,6 @@
 ---
 title: "My Direct Reports' History"
-description: "My Direct Reports' History"
+description: "View, filter, and export the history of changes made to your direct reports in Directory Manager, and add notes to history items."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Get My Membership"
-description: "Get My Membership"
+description: "Use the Directory Manager Get My Membership API to retrieve membership information of the authenticated user, with a sample GET request and response."
 sidebar_position: 120
 ---
 

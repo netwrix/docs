@@ -1,6 +1,6 @@
 ---
 title: "Query Based Advanced Search"
-description: "Query Based Advanced Search"
+description: "Create, save, preview, run, edit, and delete queries in the Directory Manager portal to search users, mailboxes, contacts, and groups with Query Designer."
 sidebar_position: 40
 ---
 

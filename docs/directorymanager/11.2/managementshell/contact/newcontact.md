@@ -1,6 +1,6 @@
 ---
 title: "New-Contact"
-description: "New-Contact"
+description: "Use the New-Contact cmdlet in Directory Manager to create a contact in the directory, with required parameters, optional properties, and an example command."
 sidebar_position: 20
 ---
 

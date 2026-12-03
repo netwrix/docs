@@ -1,6 +1,6 @@
 ---
 title: "Channels"
-description: "Teams Properties - Channels"
+description: "Use the Channels tab in Directory Manager to view, add, and remove channels in a Teams group, and set the display name, privacy, description, and members."
 sidebar_position: 170
 ---
 

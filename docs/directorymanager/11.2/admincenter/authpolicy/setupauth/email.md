@@ -1,6 +1,6 @@
 ---
 title: "Set up Authentication via Email"
-description: "Set up Authentication via Email"
+description: "Enable Email authentication for an identity store, edit the AccessCodeEmail notification template, and enforce it for a role in Directory Manager."
 sidebar_position: 20
 ---
 

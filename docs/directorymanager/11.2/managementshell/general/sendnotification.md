@@ -1,6 +1,6 @@
 ---
 title: "Send-Notification"
-description: "Send-Notification"
+description: "Use the Send-Notification commandlet in Directory Manager to send e-mail notifications to a group or user from a template file, with syntax and examples."
 sidebar_position: 110
 ---
 

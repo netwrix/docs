@@ -1,6 +1,6 @@
 ---
 title: "Job Collection Template"
-description: "Job Collection Template"
+description: "Create, import, export, rename, and delete job collection templates in Directory Manager Synchronize, and use them to create new job collections."
 sidebar_position: 30
 ---
 

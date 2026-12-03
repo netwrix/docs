@@ -1,6 +1,6 @@
 ---
 title: "Manage Advanced Workflow Settings"
-description: "Manage Advanced Workflow Settings"
+description: "Set a default approver for workflow requests, apply approver acceleration, and delete old pending, approved, or denied requests in Directory Manager."
 sidebar_position: 20
 ---
 

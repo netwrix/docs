@@ -1,6 +1,6 @@
 ---
 title: "Add-GroupMember"
-description: "Add-GroupMember"
+description: "Use the Add-GroupMember commandlet in Directory Manager to add one or more objects to a group in Directory as perpetual or temporary members."
 sidebar_position: 10
 ---
 

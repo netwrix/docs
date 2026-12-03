@@ -1,6 +1,6 @@
 ---
 title: "Get My Smart Groups"
-description: "Get My Smart Groups"
+description: "Retrieve the authenticated user's Smart Groups in Directory Manager with a GET request, and see the endpoint plus sample request and response syntax."
 sidebar_position: 140
 ---
 

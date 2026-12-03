@@ -1,6 +1,6 @@
 ---
 title: "Second Factor Authentication"
-description: "Second Factor Authentication"
+description: "Learn how Directory Manager second factor authentication works, including seven authentication types users can enroll in and sign in with."
 sidebar_position: 40
 ---
 

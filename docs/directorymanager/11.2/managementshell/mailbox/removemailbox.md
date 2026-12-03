@@ -1,6 +1,6 @@
 ---
 title: "Remove-Mailbox"
-description: "Remove-Mailbox"
+description: "Use the Remove-Mailbox commandlet in Directory Manager to delete a mailbox from the connected identity store, with syntax and an example."
 sidebar_position: 30
 ---
 

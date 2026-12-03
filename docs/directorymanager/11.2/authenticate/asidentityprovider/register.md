@@ -1,6 +1,6 @@
 ---
 title: "Register an Application (Service Provider) in Directory Manager"
-description: "Register an Application (Service Provider) in Directory Manager"
+description: "Learn how to create a SAML application for a service provider in Directory Manager and copy the metadata, including the issuer URL and signing certificate."
 sidebar_position: 10
 ---
 

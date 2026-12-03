@@ -1,6 +1,6 @@
 ---
 title: "Access your Applications"
-description: "Access your Applications"
+description: "Launch Directory Manager applications from My Applications in Admin Center, and add third-party apps as service providers for single sign-on (SSO)."
 sidebar_position: 90
 ---
 

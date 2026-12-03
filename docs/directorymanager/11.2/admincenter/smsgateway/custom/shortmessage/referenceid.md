@@ -1,6 +1,6 @@
 ---
 title: "ShortMessage.ReferenceId"
-description: "ShortMessage.ReferenceId"
+description: "Get or set the reference ID for a text message in Directory Manager, with the property's namespace, assembly, syntax, and System.String return type."
 sidebar_position: 50
 ---
 

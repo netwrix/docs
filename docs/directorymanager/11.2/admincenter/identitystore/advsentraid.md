@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID vs. Active Directory Identity Stores"
-description: "Microsoft Entra ID vs. Active Directory Identity Stores"
+description: "Learn how a Microsoft Entra ID identity store differs from Active Directory in Directory Manager, including groups, users, MFA, and role permissions."
 sidebar_position: 40
 ---
 

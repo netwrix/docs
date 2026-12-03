@@ -1,6 +1,6 @@
 ---
 title: "Identity Store History"
-description: "Identity Store History"
+description: "View Directory Manager identity store history in Admin Center, filter records, add notes to history items, and export them to Excel, CSV, and XML."
 sidebar_position: 70
 ---
 

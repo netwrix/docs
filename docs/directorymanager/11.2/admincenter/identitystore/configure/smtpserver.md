@@ -1,6 +1,6 @@
 ---
 title: "Configure an SMTP Server"
-description: "Configure an SMTP Server"
+description: "Set up an SMTP server for Directory Manager identity store email notifications with basic or OAuth authentication, test the connection, and choose recipients."
 sidebar_position: 10
 ---
 

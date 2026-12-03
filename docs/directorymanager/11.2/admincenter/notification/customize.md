@@ -1,6 +1,6 @@
 ---
 title: "Customize Notifications"
-description: "Customize Notifications"
+description: "Customize Directory Manager notification templates in Admin Center by editing the subject line, message content and format, and tags in each supported language."
 sidebar_position: 20
 ---
 

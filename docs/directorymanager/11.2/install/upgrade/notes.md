@@ -1,6 +1,6 @@
 ---
 title: "Notes on Upgrade"
-description: "Notes on Upgrade"
+description: "Notes for upgrading to Directory Manager 11 from GroupID 10 SR2, including portals, SAML configurations, and reports that aren't upgraded."
 sidebar_position: 20
 ---
 

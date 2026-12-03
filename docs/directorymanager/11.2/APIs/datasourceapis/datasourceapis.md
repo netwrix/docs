@@ -1,6 +1,6 @@
 ---
 title: "Data Source APIs"
-description: "Data Source APIs"
+description: "Learn how Directory Manager lets you create, update, delete, and get data sources, parse a connection string, and validate data connectivity."
 sidebar_position: 20
 ---
 

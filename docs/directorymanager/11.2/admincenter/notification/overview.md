@@ -1,6 +1,6 @@
 ---
 title: "Notifications"
-description: "Notifications"
+description: "Learn how Directory Manager sends email notifications to administrators and object owners, uses an SMTP server per identity store, and customizes templates."
 sidebar_position: 90
 ---
 

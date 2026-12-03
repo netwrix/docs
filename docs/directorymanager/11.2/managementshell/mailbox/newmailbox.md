@@ -1,6 +1,6 @@
 ---
 title: "New-Mailbox"
-description: "New-Mailbox"
+description: "Use the New-Mailbox commandlet in Directory Manager to create a mailbox, with syntax, required parameters, and an example that sets the logon name and password."
 sidebar_position: 20
 ---
 

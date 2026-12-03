@@ -1,6 +1,6 @@
 ---
 title: "Synchronize Providers"
-description: "Synchronize Providers"
+description: "Find the identity stores and data sources Directory Manager Synchronize supports as source and destination, such as Active Directory, Oracle, and Excel."
 sidebar_position: 20
 ---
 

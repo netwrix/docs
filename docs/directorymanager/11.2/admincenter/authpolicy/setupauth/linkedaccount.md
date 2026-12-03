@@ -1,6 +1,6 @@
 ---
 title: "Set up Authentication via Linked Account"
-description: "Set up Authentication via Linked Account"
+description: "Learn how Directory Manager users can unlock accounts and reset passwords through a linked account, and how to enable and enforce this authentication type."
 sidebar_position: 40
 ---
 

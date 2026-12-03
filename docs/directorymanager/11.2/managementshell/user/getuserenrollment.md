@@ -1,6 +1,6 @@
 ---
 title: "Get-UserEnrollment"
-description: "Get-UserEnrollment"
+description: "Retrieve a user's enrollment information in Directory Manager, check specific enrollment types, and pass multiple users through the pipeline."
 sidebar_position: 20
 ---
 

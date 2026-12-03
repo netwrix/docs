@@ -1,6 +1,6 @@
 ---
 title: "Create a Security Role"
-description: "Create a Security Role"
+description: "Create a security role in Directory Manager Admin Center manually or by copying an existing role, setting its criteria, priority, and permissions."
 sidebar_position: 10
 ---
 

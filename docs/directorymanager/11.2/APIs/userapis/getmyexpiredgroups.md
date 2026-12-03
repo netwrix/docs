@@ -1,6 +1,6 @@
 ---
 title: "Get My Expired Groups"
-description: "Get My Expired Groups"
+description: "Use the Directory Manager GET method to retrieve the expired groups of the authenticated user, with sample request and response syntax."
 sidebar_position: 70
 ---
 

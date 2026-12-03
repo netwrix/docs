@@ -1,6 +1,6 @@
 ---
 title: "ISmsGateway.TestProxy"
-description: "ISmsGateway.TestProxy"
+description: "Use the TestProxy method in the Imanami.PublicInterfaces namespace to test proxy settings in Directory Manager; it returns True if they are valid."
 sidebar_position: 120
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure Multifactor Authentication"
-description: "Configure Multifactor Authentication"
+description: "Set up a multifactor authentication policy in Directory Manager so users enroll identity store accounts and authenticate to reset passwords or unlock accounts."
 sidebar_position: 10
 ---
 

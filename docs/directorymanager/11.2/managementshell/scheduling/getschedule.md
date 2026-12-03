@@ -1,6 +1,6 @@
 ---
 title: "Get-Schedule"
-description: "Get-Schedule"
+description: "Use the Get-Schedule cmdlet in Directory Manager to retrieve scheduled jobs and filter them by JobType, TriggerType, or HavingNotifications."
 sidebar_position: 10
 ---
 

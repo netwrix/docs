@@ -1,6 +1,6 @@
 ---
 title: "Switch Accounts"
-description: "Switch Accounts"
+description: "Switch accounts in Directory Manager Admin Center or a portal without signing out, sign in as a different user, or log out of all accounts."
 sidebar_position: 80
 ---
 

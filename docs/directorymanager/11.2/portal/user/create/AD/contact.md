@@ -1,6 +1,6 @@
 ---
 title: "Create an AD Contact"
-description: "Create an AD Contact"
+description: "Learn how to create a contact in an Active Directory identity store using the Create Contact wizard in the Directory Manager portal."
 sidebar_position: 20
 ---
 

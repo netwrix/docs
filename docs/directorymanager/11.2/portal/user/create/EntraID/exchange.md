@@ -1,6 +1,6 @@
 ---
 title: "Exchange page (Create Mailbox wizard)"
-description: "Exchange page (Create Mailbox wizard)"
+description: "Set the alias, usage location, mailbox store, directory roles, and Office 365 subscriptions for a Microsoft Entra ID mailbox in Directory Manager."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Source and Destination"
-description: "Select Your Source and Destination"
+description: "Choose the source and destination identity stores or data sources for a job in Directory Manager, and set the container, table, or sheet for each provider."
 sidebar_position: 10
 ---
 

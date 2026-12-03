@@ -1,6 +1,6 @@
 ---
 title: "Advanced tab"
-description: "Group properties - Advanced tab"
+description: "Use the Advanced tab in Directory Manager to hide group membership in the address book, set out-of-office replies, and choose who gets non-delivery reports."
 sidebar_position: 80
 ---
 

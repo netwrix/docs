@@ -1,6 +1,6 @@
 ---
 title: "Get Logs"
-description: "Get Logs"
+description: "Collect Directory Manager logs for services, portals, tools, Management Shell, and Windows Event Viewer in Admin Center and download them as a zipped file."
 sidebar_position: 120
 ---
 

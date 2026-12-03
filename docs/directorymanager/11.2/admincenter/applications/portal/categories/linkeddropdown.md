@@ -1,6 +1,6 @@
 ---
 title: "Linked Field Dropdown List Display Type"
-description: "Linked Field Dropdown List Display Type"
+description: "Learn how to define a linked field dropdown list display type in GroupID Portal so selecting a key value auto populates its linked fields."
 sidebar_position: 40
 ---
 

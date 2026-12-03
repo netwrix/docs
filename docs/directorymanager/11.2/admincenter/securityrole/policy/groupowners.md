@@ -1,6 +1,6 @@
 ---
 title: "Group Owners Policy"
-description: "Group Owners Policy"
+description: "Learn how to set the Group Owners policy in Directory Manager to require a primary owner and limit additional owners on static groups and Smart Groups."
 sidebar_position: 10
 ---
 

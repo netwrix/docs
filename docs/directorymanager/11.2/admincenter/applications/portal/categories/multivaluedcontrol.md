@@ -1,6 +1,6 @@
 ---
 title: "Multi-Valued Control Display Type"
-description: "Multi-Valued Control Display Type"
+description: "Define a multi-valued control display type in the GroupID Portal, set its values, visibility, and accessibility, and link it to a schema attribute."
 sidebar_position: 90
 ---
 

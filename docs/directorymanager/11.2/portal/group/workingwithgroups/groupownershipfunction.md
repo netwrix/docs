@@ -1,6 +1,6 @@
 ---
 title: "Group Ownership Functions"
-description: "Group Ownership Functions"
+description: "Learn how to change a group's primary owner, set additional owners, and import or export them in the Directory Manager portal, including temporary ownership."
 sidebar_position: 50
 ---
 

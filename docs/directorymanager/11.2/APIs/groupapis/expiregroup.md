@@ -1,6 +1,6 @@
 ---
 title: "Expire a Group"
-description: "Expire a Group"
+description: "Directory Manager API that expires a group using the POST method and the group identity in the endpoint URL, with sample response syntax."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ShortMessage.PhoneNumbers"
-description: "ShortMessage.PhoneNumbers"
+description: "Find out how to get or set the list of mobile phone numbers to send a message to, with the syntax, namespace, and return value for Directory Manager."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Set the $Credentials Environment Variable"
-description: "Set the $Credentials Environment Variable"
+description: "Learn how to set the $Credentials environment variable in the Directory Manager Management Shell to run commandlets under a different user account."
 sidebar_position: 30
 ---
 

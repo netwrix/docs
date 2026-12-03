@@ -1,6 +1,6 @@
 ---
 title: "Unenroll a User"
-description: "Unenroll a User"
+description: "Learn how to unenroll a user account from one or more authentication types, such as YubiKey, using the Helpdesk page in Directory Manager Admin Center."
 sidebar_position: 60
 ---
 

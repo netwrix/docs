@@ -1,6 +1,6 @@
 ---
 title: "General Commands"
-description: "General Commands"
+description: "Use Management Shell cmdlets in Directory Manager to check replication status, create organizational units, and restore tombstone objects."
 sidebar_position: 60
 ---
 

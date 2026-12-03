@@ -1,6 +1,6 @@
 ---
 title: "The ‘Send on Behalf’ and ‘Send As’ Permissions"
-description: "The ‘Send on Behalf’ and ‘Send As’ Permissions"
+description: "Set up Send As and Send on Behalf permissions in the Directory Manager portal so users can send email for mailboxes or groups."
 sidebar_position: 150
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Customize Properties Pages"
-description: "Customize Properties Pages"
+description: "Add, update, and remove tabs and fields, and rearrange fields, on object properties pages in the Directory Manager portal."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Get a Job Details"
-description: "Get a Job Details"
+description: "Use the Directory Manager API to get the details of a job specified in the endpoint URL, with a GET request and a sample response."
 sidebar_position: 90
 ---
 

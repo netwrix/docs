@@ -1,6 +1,6 @@
 ---
 title: "Upgrade to Directory Manager 11"
-description: "Upgrade to Directory Manager 11"
+description: "Upgrade to Directory Manager 11.2 from GroupID 10 SR2 with the Upgrade wizard, including certificate checks, module selection, and identity store steps."
 sidebar_position: 10
 ---
 

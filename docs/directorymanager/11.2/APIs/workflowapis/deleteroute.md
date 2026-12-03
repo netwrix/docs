@@ -1,6 +1,6 @@
 ---
 title: "Delete a Route"
-description: "Delete a Route"
+description: "Use the Directory Manager API with the DELETE method to remove a user-defined workflow route, with the endpoint and sample response syntax shown."
 sidebar_position: 50
 ---
 

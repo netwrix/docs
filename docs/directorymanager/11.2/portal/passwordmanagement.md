@@ -1,6 +1,6 @@
 ---
 title: "Password Management"
-description: "Password Management"
+description: "Learn how Directory Manager lets helpdesk reset passwords and unlock accounts, and how users reset passwords through the portal or Credential Provider."
 sidebar_position: 60
 ---
 

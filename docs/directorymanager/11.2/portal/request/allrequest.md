@@ -1,6 +1,6 @@
 ---
 title: "All Requests"
-description: "All Requests"
+description: "Use the All Requests node in Directory Manager to view pending workflow requests, then approve, deny, reroute, or filter them by requester, approver, and date."
 sidebar_position: 20
 ---
 

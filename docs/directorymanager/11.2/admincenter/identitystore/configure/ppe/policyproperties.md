@@ -1,6 +1,6 @@
 ---
 title: "Set up policy properties"
-description: "Set up policy properties"
+description: "Set up policy properties in Directory Manager Admin Center, including the policy name, notes, default character set, and required rule compliance level."
 sidebar_position: 40
 ---
 

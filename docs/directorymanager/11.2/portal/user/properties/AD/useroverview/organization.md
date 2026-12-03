@@ -1,6 +1,6 @@
 ---
 title: "Organization tab"
-description: "Object properties - Organization tab"
+description: "Set or change a user's or contact's primary manager, add additional managers, and add, transfer, or terminate direct reports in Directory Manager."
 sidebar_position: 70
 ---
 

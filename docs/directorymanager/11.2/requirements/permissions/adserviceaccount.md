@@ -1,6 +1,6 @@
 ---
 title: "Service Account for Active Directory and Exchange"
-description: "Service Account for Active Directory and Exchange"
+description: "Create or reuse a service account for Directory Manager, and delegate the Active Directory and Exchange permissions it needs to connect an identity store."
 sidebar_position: 10
 ---
 
