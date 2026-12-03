@@ -1,6 +1,6 @@
 ---
 title: "Windows File System Target Actions"
-description: "Windows File System Target Actions"
+description: "Learn how the Threat Manager Windows File System target actions delete a file, revert a permission change, and save a file hash, and how to set credentials."
 sidebar_position: 60
 ---
 

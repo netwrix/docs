@@ -1,6 +1,6 @@
 ---
 title: "Save a Playbook Step to My Steps"
-description: "Save a Playbook Step to My Steps"
+description: "Learn how to save a playbook step to the My Steps list in Threat Manager so you can add it to other playbooks without recreating the step."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Client Requirements"
-description: "Client Requirements"
+description: "Supported browsers for accessing Threat Manager locally or remotely: Google Chrome, Apple Safari, Microsoft Edge, and Mozilla Firefox."
 sidebar_position: 30
 ---
 
