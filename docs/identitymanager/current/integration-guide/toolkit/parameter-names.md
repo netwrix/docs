@@ -1,6 +1,6 @@
 ---
 title: "Base32 Parameter Names"
-description: "Base32 Parameter Names"
+description: "Look up the base32hex to decimal conversion table that Identity Manager uses for attribute names, such as dimension parameters running from B0 to B3V."
 sidebar_position: 70
 ---
 

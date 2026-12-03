@@ -1,5 +1,6 @@
 ---
 title: "Robots.Txt"
+description: "Use the Identity Manager /robots.txt GET endpoint to retrieve the robots exclusion file that tells all crawlers not to index the application."
 sidebar_position: 14
 ---
 

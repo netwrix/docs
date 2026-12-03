@@ -1,6 +1,6 @@
 ---
 title: "Google Workspace"
-description: "Google Workspace"
+description: "Export users, groups, and group memberships from Google Workspace and fulfill users, passwords, and memberships with the Identity Manager connector."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Microsoft EntraID Resource Type Mapping"
-description: "Microsoft EntraID Resource Type Mapping"
+description: "Set up a Microsoft Entra ID resource type mapping in Identity Manager with connection, invitation mode, and password reset setting."
 sidebar_position: 10
 ---
 

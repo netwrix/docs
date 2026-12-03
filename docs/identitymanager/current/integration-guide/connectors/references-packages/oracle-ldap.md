@@ -1,6 +1,6 @@
 ---
 title: "Oracle LDAP"
-description: "Oracle LDAP"
+description: "Learn how the Oracle LDAP package in Identity Manager manages entries in Oracle Internet Directory, with its identifier, export, and fulfill files."
 sidebar_position: 250
 ---
 

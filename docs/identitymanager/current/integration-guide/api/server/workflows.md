@@ -1,5 +1,6 @@
 ---
 title: "Workflows"
+description: "Query activities, activity instances, templates, and workflows in Identity Manager, and create, update, or delete activities."
 sidebar_position: 16
 ---
 

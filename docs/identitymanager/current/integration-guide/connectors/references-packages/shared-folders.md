@@ -1,6 +1,6 @@
 ---
 title: "Shared Folders"
-description: "Shared Folders"
+description: "Learn how the Identity Manager Shared Folders package manages users and permissions in Shared Folders, with its identifier, export DLL, and fulfill settings."
 sidebar_position: 410
 ---
 

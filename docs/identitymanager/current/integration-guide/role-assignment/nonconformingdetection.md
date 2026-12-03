@@ -1,6 +1,6 @@
 ---
 title: "Non-Conforming Assignments"
-description: "Non-Conforming Assignments"
+description: "Learn how Identity Manager compares conforming and existing assignment lists to find non-conforming and missing resources, then sends them to review."
 sidebar_position: 110
 ---
 

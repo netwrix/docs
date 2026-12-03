@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Invoke-ServerJob"
-description: "Usercube-Invoke-ServerJob"
+description: "Launch a Usercube job on the server side only, with arguments to set the begin step, set the end step, or run a single task."
 sidebar_position: 230
 ---
 

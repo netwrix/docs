@@ -1,6 +1,6 @@
 ---
 title: "Jobs"
-description: "Jobs"
+description: "Find Identity Manager access control rules that grant a profile permissions to launch jobs, read job logs, and run provisioning and synchronization tasks."
 sidebar_position: 10
 ---
 

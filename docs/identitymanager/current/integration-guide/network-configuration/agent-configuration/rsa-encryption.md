@@ -1,6 +1,6 @@
 ---
 title: "RSA Encryption"
-description: "RSA Encryption"
+description: "Encrypt sensitive values or whole files with Identity Manager tools and add the values to the encrypted appsettings files."
 sidebar_position: 30
 ---
 

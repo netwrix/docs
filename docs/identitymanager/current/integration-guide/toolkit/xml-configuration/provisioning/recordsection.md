@@ -1,6 +1,6 @@
 ---
 title: "RecordSection"
-description: ""
+description: "Group entity type properties into record sections in Identity Manager, and set instance keys, default boundaries, and context extension."
 sidebar_position: 10
 ---
 

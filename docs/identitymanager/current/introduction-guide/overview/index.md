@@ -1,6 +1,6 @@
 ---
 title: "IGA and Netwrix Identity Manager"
-description: "IGA and Netwrix Identity Manager"
+description: "Learn how Identity Manager automates IGA by managing identities, building a role model, provisioning entitlements, and checking compliance."
 sidebar_position: 10
 ---
 

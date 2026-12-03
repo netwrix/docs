@@ -1,6 +1,6 @@
 ---
 title: "Customize Display Tables"
-description: "Customize Display Tables"
+description: "Learn how to customize display tables in Identity Manager, with examples for a table, a resource table that adds an owner column, and a list that uses tiles."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Provision Manually"
-description: "Provision Manually"
+description: "Handle manual provisioning orders in Identity Manager, use Bulk Provision, and verify the change in the managed system."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How to Start"
-description: "How to Start"
+description: "Choose a starting path for Identity Manager: use the workforce directory or connect an external system, and optionally build a role model."
 sidebar_position: 10
 ---
 

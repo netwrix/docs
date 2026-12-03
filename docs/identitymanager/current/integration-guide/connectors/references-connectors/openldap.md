@@ -1,6 +1,6 @@
 ---
 title: "OpenLDAP"
-description: "OpenLDAP"
+description: "Configure the Identity Manager OpenLDAP connector to export entries to CSV files and fulfill LDAP entry creation, update, and deletion."
 sidebar_position: 190
 ---
 

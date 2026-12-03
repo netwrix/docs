@@ -1,6 +1,6 @@
 ---
 title: "EasyVista Ticket"
-description: "EasyVista Ticket"
+description: "Learn how the EasyVista Ticket connector in Identity Manager creates incident and request tickets in EasyVista for manual provisioning of resources."
 sidebar_position: 60
 ---
 

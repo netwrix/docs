@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Fulfill-ToEasyVistaTicket"
-description: "Usercube-Fulfill-ToEasyVistaTicket"
+description: "Learn how to run Usercube-Fulfill-ToEasyVistaTicket to create tickets in an EasyVista instance, with example commands and a list of arguments."
 sidebar_position: 190
 ---
 

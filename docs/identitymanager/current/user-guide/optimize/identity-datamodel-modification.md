@@ -1,6 +1,6 @@
 ---
 title: "Modify the Identity Data Model"
-description: "Modify the Identity Data Model"
+description: "Learn how to add, modify, or delete properties in the Identity Manager identity data model with a data model scan, and how to verify the changes."
 sidebar_position: 10
 ---
 

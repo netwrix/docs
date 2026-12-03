@@ -1,6 +1,6 @@
 ---
 title: "For Resource Update (Mono Record)"
-description: "For Resource Update (Mono Record)"
+description: "Create an Identity Manager workflow that replaces the unique record of an existing resource, with steps for forms, permissions, and menu items."
 sidebar_position: 40
 ---
 

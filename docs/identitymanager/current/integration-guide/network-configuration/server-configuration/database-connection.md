@@ -1,6 +1,6 @@
 ---
 title: "Connection to the Database"
-description: "Connection to the Database"
+description: "Configure how the Identity Manager server connects to its SQL Server database using ConnectionString and AzureCredentials, with a client secret or certificate."
 sidebar_position: 40
 ---
 

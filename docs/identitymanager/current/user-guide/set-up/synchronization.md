@@ -1,6 +1,6 @@
 ---
 title: "**synchronize** Data"
-description: "**synchronize** Data"
+description: "Launch data synchronization in Identity Manager from a connector's Jobs page, then check results in logs, handle exceeded thresholds, and troubleshoot export."
 sidebar_position: 70
 ---
 

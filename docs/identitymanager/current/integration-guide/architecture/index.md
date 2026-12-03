@@ -1,6 +1,6 @@
 ---
 title: "Architecture"
-description: "Architecture"
+description: "Learn how Identity Manager's two-tier architecture works, including the server and agent roles, isolation principle, one-way command flow, and authentication."
 sidebar_position: 220
 ---
 

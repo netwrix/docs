@@ -1,6 +1,6 @@
 ---
 title: "Troubleshoot"
-description: "Troubleshoot"
+description: "Troubleshoot Identity Manager synchronization, provisioning, and entitlement issues, including errored exports and blocked provisioning orders."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "NIM Profile"
-description: "NIM Profile"
+description: "Manage Profile assignments in Identity Manager instances through the Role Model engine using local self-management or remote peer management."
 sidebar_position: 210
 ---
 

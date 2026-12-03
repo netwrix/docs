@@ -1,6 +1,6 @@
 ---
 title: "Set Up Incremental Synchronization"
-description: "Set Up Incremental Synchronization"
+description: "Configure an incremental synchronization job via XML in Netwrix Identity Manager, including agent permissions, scheduling, and validation."
 sidebar_position: 80
 ---
 

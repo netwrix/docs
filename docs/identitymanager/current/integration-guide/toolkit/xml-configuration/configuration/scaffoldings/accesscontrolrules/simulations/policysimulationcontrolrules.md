@@ -1,6 +1,6 @@
 ---
 title: "PolicySimulationControlRules"
-description: " "
+description: "Learn the required Profile property that identifies the profile involved in the scaffolding, with an example and the generated XML in Identity Manager."
 sidebar_position: 1
 ---
 

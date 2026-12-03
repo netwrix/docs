@@ -1,6 +1,6 @@
 ---
 title: "EasyVista Ticket"
-description: "EasyVista Ticket"
+description: "Identity Manager package that creates tickets inside an EasyVista instance, with its identifier, fulfill files, and no incremental mode."
 sidebar_position: 80
 ---
 

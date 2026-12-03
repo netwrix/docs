@@ -1,6 +1,6 @@
 ---
 title: "References: Format for the EntityPropertyMapping"
-description: "References: Format for the EntityPropertyMapping"
+description: "Look up the Format values for an EntityPropertyMapping in Identity Manager for Active Directory, LDAP, OpenLDAP, and ServiceNow exports."
 sidebar_position: 40
 ---
 

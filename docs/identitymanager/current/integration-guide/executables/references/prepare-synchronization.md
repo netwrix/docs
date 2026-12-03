@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Prepare-Synchronization"
-description: "Usercube-Prepare-Synchronization"
+description: "Learn how the Identity Manager Prepare-Synchronization task cleanses exported CSV files, computes changes, and sends them to the server."
 sidebar_position: 290
 ---
 

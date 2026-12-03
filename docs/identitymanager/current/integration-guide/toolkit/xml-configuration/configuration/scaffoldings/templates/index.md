@@ -1,6 +1,6 @@
 ---
 title: "Templates"
-description: "Templates"
+description: "Browse Identity Manager templates that create administrator profiles, access control rules, workflows, views, and reports for an entity type and profile."
 sidebar_position: 10
 ---
 

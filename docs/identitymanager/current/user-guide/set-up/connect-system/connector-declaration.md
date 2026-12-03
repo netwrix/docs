@@ -1,6 +1,6 @@
 ---
 title: "Create the Connector"
-description: "Create the Connector"
+description: "Learn how to create a connector in Identity Manager: set the identifier, name, agent, and jobs, then verify it appears in the connectors list."
 sidebar_position: 20
 ---
 

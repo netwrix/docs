@@ -1,6 +1,6 @@
 ---
 title: "Authentication"
-description: "Authentication"
+description: "Learn how Identity Manager API authentication is based on the OpenIdConnect protocol, how to define an OpenIdClient, and which scope gives access to the API."
 sidebar_position: 10
 ---
 

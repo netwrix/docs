@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Entitlements"
-description: "SQL Server Entitlements"
+description: "Reference for the Identity Manager SQL Server Entitlements package, with its display name, identifier, and export file. It has no fulfill support."
 sidebar_position: 360
 ---
 

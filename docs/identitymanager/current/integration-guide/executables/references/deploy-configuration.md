@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Deploy Configuration"
-description: "Usercube-Deploy Configuration"
+description: "Deploy XML configuration files to Netwrix Identity Manager locally or remotely, and look up command arguments and 503 retry messages."
 sidebar_position: 80
 ---
 

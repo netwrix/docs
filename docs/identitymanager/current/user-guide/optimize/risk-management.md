@@ -1,6 +1,6 @@
 ---
 title: "Manage Risks"
-description: "Manage Risks"
+description: "Create risks and risk rules in Identity Manager to flag segregation of duties and high privilege entitlement assignments, then monitor identified risks."
 sidebar_position: 30
 ---
 

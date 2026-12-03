@@ -1,6 +1,6 @@
 ---
 title: "Risk"
-description: ""
+description: "Learn how Identity Manager defines a risk as a security threat triggered by entitlements assigned to an identity, with risk rules and rule items."
 sidebar_position: 14
 ---
 

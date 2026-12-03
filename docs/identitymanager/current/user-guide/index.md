@@ -1,6 +1,6 @@
 ---
 title: "User Guide"
-description: "User Guide"
+description: "Follow step-by-step procedures in the Netwrix Identity Manager User Guide to build an IGA solution, from set up and administration to deployment."
 sidebar_position: 20
 ---
 

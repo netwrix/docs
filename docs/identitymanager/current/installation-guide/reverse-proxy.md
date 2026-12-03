@@ -1,6 +1,6 @@
 ---
 title: "Reverse Proxy"
-description: "Reverse Proxy"
+description: "Set up Identity Manager behind an nginx reverse proxy, with basic configuration, static file serving, and load balancing across multiple server instances."
 sidebar_position: 50
 ---
 

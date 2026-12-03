@@ -1,6 +1,6 @@
 ---
 title: "MailSetting"
-description: " "
+description: "Choose the property Usercube uses for email notifications and turn them on or off for access certification, provisioning review, and role review."
 sidebar_position: 6
 ---
 

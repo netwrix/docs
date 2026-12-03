@@ -1,6 +1,6 @@
 ---
 title: "Run the Banking Demo Application"
-description: "Run the Banking Demo Application"
+description: "Set up and run the Banking demo application from the Netwrix Identity Manager SDK, from creating the BankingSystem database to opening localhost:5000."
 sidebar_position: 40
 ---
 

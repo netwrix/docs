@@ -1,6 +1,6 @@
 ---
 title: "Execute a Certification Campaign"
-description: "Execute a Certification Campaign"
+description: "Approve or refuse entitlement assignments in an Identity Manager certification campaign, confirm decisions, and deprovision access."
 sidebar_position: 20
 ---
 

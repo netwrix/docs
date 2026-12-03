@@ -1,6 +1,6 @@
 ---
 title: "Pagination"
-description: "Pagination"
+description: "Learn how Identity Manager pagination works with the PageSize and ContinuationToken parameters, plus how DefaultPageSize and MaxPageSize limit returned items."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "MiningRule"
-description: ""
+description: "Configure Identity Manager mining rules for role mining, including precision, priority, and rule type properties for single role rules."
 sidebar_position: 8
 ---
 

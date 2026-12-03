@@ -1,6 +1,6 @@
 ---
 title: "Robot Framework"
-description: "Robot Framework"
+description: "Learn how to configure the Identity Manager Robot Framework connector to create, update, and delete entities in a managed system through a .robot script."
 sidebar_position: 230
 ---
 

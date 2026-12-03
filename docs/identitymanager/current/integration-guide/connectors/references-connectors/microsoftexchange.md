@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Exchange"
-description: "Microsoft Exchange"
+description: "Configure the Identity Manager Microsoft Exchange connector to export mailboxes and mailbox databases to CSV files using PowerShell and Kerberos authentication."
 sidebar_position: 150
 ---
 

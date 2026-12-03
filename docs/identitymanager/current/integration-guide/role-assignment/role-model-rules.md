@@ -1,6 +1,6 @@
 ---
 title: "Assignment Policy"
-description: "Assignment Policy"
+description: "Learn how Identity Manager uses the role model, dimensions, and contexts to automate role assignments to identities."
 sidebar_position: 30
 ---
 

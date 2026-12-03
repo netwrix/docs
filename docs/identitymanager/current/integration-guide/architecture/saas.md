@@ -1,6 +1,6 @@
 ---
 title: "SaaS Environment"
-description: "SaaS Environment"
+description: "Review the architecture Identity Manager recommends for a SaaS environment, including when additional agents are needed on a sensitive network."
 sidebar_position: 10
 ---
 

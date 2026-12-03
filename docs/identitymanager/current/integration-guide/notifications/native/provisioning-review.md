@@ -1,6 +1,6 @@
 ---
 title: "Provisioning Review"
-description: "Provisioning Review"
+description: "Documentation for this Identity Manager page isn't available yet and will be completed soon."
 sidebar_position: 40
 ---
 

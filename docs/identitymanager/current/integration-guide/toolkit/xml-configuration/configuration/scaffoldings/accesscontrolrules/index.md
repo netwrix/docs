@@ -1,6 +1,6 @@
 ---
 title: "Access Control Rules"
-description: "Access Control Rules"
+description: "Browse Identity Manager pages on access reviews, connectors, jobs, monitoring, profiles, role models, and workflows."
 sidebar_position: 10
 ---
 

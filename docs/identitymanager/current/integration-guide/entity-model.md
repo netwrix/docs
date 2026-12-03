@@ -1,6 +1,6 @@
 ---
 title: "Entity Model"
-description: "Entity Model"
+description: "Learn how the Identity Manager entity model describes resources with metadata and mapping, including entity types, properties, associations, and SQL views."
 sidebar_position: 30
 ---
 

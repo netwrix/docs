@@ -1,6 +1,6 @@
 ---
 title: "Connectors"
-description: "Connectors"
+description: "Learn how Identity Manager connectors link to managed systems to export CSV source files and fulfill provisioning, and see which systems are supported."
 sidebar_position: 40
 ---
 
