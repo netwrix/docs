@@ -1,6 +1,6 @@
 ---
 title: "RSAT Extension Requirements"
-description: "RSAT Extension Requirements"
+description: "Learn the prerequisite for the RSAT Extension in Recovery for Active Directory: Remote Server Administration Tools (RSAT) must be installed."
 sidebar_position: 30
 ---
 

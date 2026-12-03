@@ -1,6 +1,6 @@
 ---
 title: "Update Account Passwords"
-description: "Update Account Passwords"
+description: "Update the SQL Server, Recovery, and Domain Controller Backup service account passwords in Recovery for Active Directory."
 sidebar_position: 10
 ---
 
