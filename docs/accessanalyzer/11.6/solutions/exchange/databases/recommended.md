@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the 3. Databases Job Group"
-description: "Recommended Configurations for the 3. Databases Job Group"
+description: "Review dependencies, host lists, Connection Profile, daily schedule, history retention, and query settings for the Access Analyzer 3. Databases Job Group."
 sidebar_position: 10
 ---
 

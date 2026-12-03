@@ -1,6 +1,6 @@
 ---
 title: "Azure Information Protection Target Requirements"
-description: "Azure Information Protection Target Requirements"
+description: "Learn the prerequisites for Access Analyzer to scan Azure Information Protection labels, including the service principal, Super User, and FSAA settings."
 sidebar_position: 10
 ---
 

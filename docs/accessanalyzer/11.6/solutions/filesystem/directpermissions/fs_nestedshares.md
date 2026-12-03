@@ -1,6 +1,6 @@
 ---
 title: "FS_NestedShares Job"
-description: "FS_NestedShares Job"
+description: "Use the Access Analyzer FS_NestedShares job to report on nested shares with direct permissions, review its analysis tasks, and view the Nested Shares report."
 sidebar_position: 50
 ---
 

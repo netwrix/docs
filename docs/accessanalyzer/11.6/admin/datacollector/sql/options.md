@@ -1,6 +1,6 @@
 ---
 title: "SQL: Options"
-description: "SQL: Options"
+description: "Configure Server Audits collection and Sensitive Data scan options in the Enterprise Auditor SQL Data Collector Wizard Options page."
 sidebar_position: 30
 ---
 

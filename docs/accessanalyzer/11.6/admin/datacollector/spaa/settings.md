@@ -1,6 +1,6 @@
 ---
 title: "SPAA: SharePoint Data Collection Settings"
-description: "SPAA: SharePoint Data Collection Settings"
+description: "Configure SharePoint data collection settings in Enterprise Auditor, including probable owners, personal sites, document tags, and preferred zone."
 sidebar_position: 40
 ---
 

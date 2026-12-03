@@ -1,6 +1,6 @@
 ---
 title: "Features > EX_Features Job"
-description: "Features > EX_Features Job"
+description: "Use Access Analyzer to collect user mailbox settings and report which features, such as ActiveSync, IMAP, and POP, are enabled or disabled."
 sidebar_position: 20
 ---
 

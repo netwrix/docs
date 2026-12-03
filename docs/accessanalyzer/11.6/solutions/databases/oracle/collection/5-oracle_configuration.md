@@ -1,6 +1,6 @@
 ---
 title: "5-Oracle_Configuration Job"
-description: "5-Oracle_Configuration Job"
+description: "Learn how the Access Analyzer 5-Oracle_Configuration Job returns database sizing and database link details from Oracle servers using the SQL Data Collector."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Disable/Enable Computers"
-description: "Disable/Enable Computers"
+description: "Configure the Access Analyzer Active Directory action to enable or disable users' operation options on target computers with the Disable/Enable Computers page."
 sidebar_position: 30
 ---
 

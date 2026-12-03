@@ -1,6 +1,6 @@
 ---
 title: "Box: Exclusions Page"
-description: "Box: Exclusions Page"
+description: "Use the Box Exclusions page in Access Analyzer to include or exclude folders within the Box Enterprise from a scan by entering folder paths."
 sidebar_position: 30
 ---
 

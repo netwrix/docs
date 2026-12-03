@@ -1,6 +1,6 @@
 ---
 title: "Collection > PF_FolderOwnership Job"
-description: "Collection > PF_FolderOwnership Job"
+description: "Learn how Access Analyzer collects each public folder's owner, identifies the Most Probable Owner, and how to scope the job's queries."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Amazon Web Services for User Credentials"
-description: "Amazon Web Services for User Credentials"
+description: "Set up an Amazon Web Services connection profile in Access Analyzer with an Access Key ID, Secret Key, and Scan Roles for the AWS Solution."
 sidebar_position: 100
 ---
 

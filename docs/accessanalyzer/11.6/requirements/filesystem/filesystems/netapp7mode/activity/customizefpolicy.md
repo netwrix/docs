@@ -1,6 +1,6 @@
 ---
 title: "Customize FPolicy Policy Name"
-description: "Customize FPolicy Policy Name"
+description: "Rename the FPolicy that the Activity Monitor agent looks for on a NetApp device by adding FPOLICY_POLICY_NAME to the sbtfilemon.ini file."
 sidebar_position: 40
 ---
 

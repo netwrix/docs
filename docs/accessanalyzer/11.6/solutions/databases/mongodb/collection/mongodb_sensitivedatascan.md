@@ -1,6 +1,6 @@
 ---
 title: "MongoDB_SensitiveDataScan Job"
-description: "MongoDB_SensitiveDataScan Job"
+description: "Learn how the Access Analyzer MongoDB_SensitiveDataScan Job finds sensitive data in MongoDB databases and how to configure its query, connections, and filters."
 sidebar_position: 20
 ---
 

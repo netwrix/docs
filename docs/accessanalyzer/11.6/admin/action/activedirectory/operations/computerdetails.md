@@ -1,6 +1,6 @@
 ---
 title: "Computer Details"
-description: "Computer Details"
+description: "Select computer attributes to change and add, edit, or import custom attributes in the Enterprise Auditor Active Directory Action Module Wizard."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the Windows Solution"
-description: "Recommended Configurations for the Windows Solution"
+description: "Find recommended Access Analyzer settings for the Windows Solution, covering dependencies, Connection Profile privileges, and history retention."
 sidebar_position: 10
 ---
 

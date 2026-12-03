@@ -1,6 +1,6 @@
 ---
 title: "SMARTLog: Event Log Options"
-description: "SMARTLog: Event Log Options"
+description: "Configure the SMARTLog Event Log Options wizard page in Access Analyzer to look up user names from SIDs and resolve GUIDs to friendly display names."
 sidebar_position: 80
 ---
 

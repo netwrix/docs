@@ -1,6 +1,6 @@
 ---
 title: "Edit Query"
-description: "Edit Query"
+description: "Modify a host list created by a Host Discovery query in Access Analyzer by using Edit Query, which opens the Host Discovery Wizard to the Query page."
 sidebar_position: 60
 ---
 

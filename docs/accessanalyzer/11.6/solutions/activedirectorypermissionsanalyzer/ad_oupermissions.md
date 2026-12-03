@@ -1,6 +1,6 @@
 ---
 title: "3.OUs > AD_OUPermissions Job"
-description: "3.OUs > AD_OUPermissions Job"
+description: "See how Access Analyzer reports Active Directory permissions on organizational units, with its analysis tasks and OU Permissions report."
 sidebar_position: 50
 ---
 

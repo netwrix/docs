@@ -1,6 +1,6 @@
 ---
 title: "1-AAD_Scan Job"
-description: "1-AAD_Scan Job"
+description: "Learn how the Access Analyzer 1-AAD_Scan job collects Microsoft Entra ID data and how to configure its query, scan options, and custom attributes."
 sidebar_position: 20
 ---
 

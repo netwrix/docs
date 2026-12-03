@@ -1,6 +1,6 @@
 ---
 title: "Configure the Target OU"
-description: "Configure the Target OU"
+description: "Set the target staging OU for an action task in Access Analyzer by using the Active Directory Action Module Wizard and its Move Objects page."
 sidebar_position: 60
 ---
 

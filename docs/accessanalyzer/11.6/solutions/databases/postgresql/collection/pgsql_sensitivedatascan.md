@@ -1,6 +1,6 @@
 ---
 title: "PgSQL_SensitiveDataScan Job"
-description: "PgSQL_SensitiveDataScan Job"
+description: "Configure the Access Analyzer PgSQL_SensitiveDataScan Job to scan PostgreSQL databases for sensitive data, set scan criteria, and add connections."
 sidebar_position: 20
 ---
 

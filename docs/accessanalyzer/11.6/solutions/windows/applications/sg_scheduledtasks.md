@@ -1,6 +1,6 @@
 ---
 title: "SG_ScheduledTasks Job"
-description: "SG_ScheduledTasks Job"
+description: "Learn how the Access Analyzer SG_ScheduledTasks job lists scheduled task details on targeted hosts, with its query, analysis tasks, and Scheduled Tasks report."
 sidebar_position: 40
 ---
 

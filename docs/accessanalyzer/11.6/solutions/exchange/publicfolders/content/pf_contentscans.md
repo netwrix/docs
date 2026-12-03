@@ -1,6 +1,6 @@
 ---
 title: "Collection > PF_ContentScans Job"
-description: "Collection > PF_ContentScans Job"
+description: "Learn how the Access Analyzer PF_ContentScans job uses the ExchangePS Data Collector to collect public folder content aging information, and how to scope it."
 sidebar_position: 10
 ---
 

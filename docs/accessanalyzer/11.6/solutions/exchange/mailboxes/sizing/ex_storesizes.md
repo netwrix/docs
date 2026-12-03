@@ -1,6 +1,6 @@
 ---
 title: "EX_StoreSizes Job"
-description: "EX_StoreSizes Job"
+description: "Use the Access Analyzer EX_StoreSizes job to analyze database sizing from mailbox sizes, rank mail stores, track 30 day growth, and run store reports."
 sidebar_position: 40
 ---
 

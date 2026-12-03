@@ -1,6 +1,6 @@
 ---
 title: "Exchange PowerShell Permissions"
-description: "Exchange PowerShell Permissions"
+description: "Set up the permissions, role groups, and scoping options the ExchangePS Data Collector needs in Access Analyzer, including Remote PowerShell setup."
 sidebar_position: 30
 ---
 

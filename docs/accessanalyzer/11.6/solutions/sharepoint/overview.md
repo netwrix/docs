@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Solution"
-description: "SharePoint Solution"
+description: "Use the Access Analyzer SharePoint Solution to audit SharePoint on-premises and SharePoint Online permissions, sensitive data, content, and activity."
 sidebar_position: 140
 ---
 

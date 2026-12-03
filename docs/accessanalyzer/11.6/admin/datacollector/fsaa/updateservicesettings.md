@@ -1,6 +1,6 @@
 ---
 title: "FSAA: FSAA Update Service Setting"
-description: "FSAA: FSAA Update Service Setting"
+description: "Use the FSAA Update Service Setting page in Access Analyzer to update the File System Proxy Service on hosts and set the port number and timeouts."
 sidebar_position: 140
 ---
 

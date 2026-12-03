@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "Learn how the Access Analyzer 0.Collection job group scans IAM and S3 buckets in an AWS organization, including users, groups, policies, and roles."
 sidebar_position: 20
 ---
 

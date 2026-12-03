@@ -1,6 +1,6 @@
 ---
 title: "Notification Analysis Module"
-description: "Notification Analysis Module"
+description: "Configure the Notification analysis module in Access Analyzer to send email or command-line notifications to selected targets based on table values."
 sidebar_position: 40
 ---
 

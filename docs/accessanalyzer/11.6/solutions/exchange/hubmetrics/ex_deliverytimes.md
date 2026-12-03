@@ -1,6 +1,6 @@
 ---
 title: "EX_DeliveryTimes Job"
-description: "EX_DeliveryTimes Job"
+description: "See how the Access Analyzer EX_DeliveryTimes Job reports organizational and server-level delivery times, with its analysis tasks and report."
 sidebar_position: 30
 ---
 

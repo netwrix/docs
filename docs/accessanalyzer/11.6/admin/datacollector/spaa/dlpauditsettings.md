@@ -1,6 +1,6 @@
 ---
 title: "SPAA: DLP Audit Settings"
-description: "SPAA: DLP Audit Settings"
+description: "Configure Enterprise Auditor sensitive data discovery, including file size limit, scan processes, file types, OCR, and stored match hits."
 sidebar_position: 90
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "DropboxAccess: Scoping"
-description: "DropboxAccess: Scoping"
+description: "Configure the Access Analyzer Scoping page to scan all users in the Dropbox environment or limit the scan to users listed by email address in a CSV file."
 sidebar_position: 50
 ---
 

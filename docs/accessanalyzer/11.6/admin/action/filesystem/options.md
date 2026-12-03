@@ -1,6 +1,6 @@
 ---
 title: "File System Action: Options"
-description: "File System Action: Options"
+description: "Configure File System Action options in Access Analyzer, including overwriting files, preserving file access, retrying failed rows, and enabling batching."
 sidebar_position: 90
 ---
 

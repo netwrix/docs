@@ -1,6 +1,6 @@
 ---
 title: "Target PostgreSQL Requirements, Permissions, and Ports"
-description: "Target PostgreSQL Requirements, Permissions, and Ports"
+description: "Find the requirements, permissions, and firewall ports Enterprise Auditor needs to scan PostgreSQL database environments."
 sidebar_position: 50
 ---
 

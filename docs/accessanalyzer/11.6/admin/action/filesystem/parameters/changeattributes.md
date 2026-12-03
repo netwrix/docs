@@ -1,6 +1,6 @@
 ---
 title: "Change Attributes"
-description: "Change Attributes"
+description: "Set, clear, or leave intact file and folder attributes such as Read-only, Hidden, and Compress in Access Analyzer."
 sidebar_position: 10
 ---
 

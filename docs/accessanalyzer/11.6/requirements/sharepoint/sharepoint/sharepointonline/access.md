@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online Access & Sensitive Data Auditing Configuration"
-description: "SharePoint Online Access & Sensitive Data Auditing Configuration"
+description: "Set up Modern Authentication for Netwrix Enterprise Auditor SharePoint Online scans by registering a Microsoft Entra ID application."
 sidebar_position: 10
 ---
 

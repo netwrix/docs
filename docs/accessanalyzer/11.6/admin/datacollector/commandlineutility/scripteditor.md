@@ -1,6 +1,6 @@
 ---
 title: "CLU: Script Editor"
-description: "CLU: Script Editor"
+description: "Create or edit a Visual Basic script that parses the data collector output file using the Script Editor page in Enterprise Auditor."
 sidebar_position: 50
 ---
 

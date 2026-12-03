@@ -1,6 +1,6 @@
 ---
 title: "Tags"
-description: "Tags"
+description: "Learn how to find and use tags on Access Analyzer reports in the Web Console, and see which default reports carry tags such as Open Access and Stale Data."
 sidebar_position: 50
 ---
 

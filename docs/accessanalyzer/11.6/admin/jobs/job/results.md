@@ -1,6 +1,6 @@
 ---
 title: "Results Node"
-description: "Results Node"
+description: "Learn how the Results node in Access Analyzer shows a job's native data tables, materialized tables and views, and generated reports after it runs."
 sidebar_position: 20
 ---
 

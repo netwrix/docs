@@ -1,6 +1,6 @@
 ---
 title: "SPAA: Activity Log Locations"
-description: "SPAA: Activity Log Locations"
+description: "Manually set activity log locations in Enterprise Auditor by adding hosts and UNC paths, avoiding remote registry access to find log files."
 sidebar_position: 120
 ---
 

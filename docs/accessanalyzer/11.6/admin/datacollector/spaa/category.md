@@ -1,6 +1,6 @@
 ---
 title: "SPAA: Category"
-description: "SPAA: Category"
+description: "Choose SharePoint access, sensitive content, or activity audit scans, or import their scan results into the Enterprise Auditor database."
 sidebar_position: 30
 ---
 

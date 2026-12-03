@@ -1,6 +1,6 @@
 ---
 title: "Edit List"
-description: "Edit List"
+description: "Use Edit List in Access Analyzer to change a host list's name, refresh inventory setting, and credentials, or add and remove hosts in custom static lists."
 sidebar_position: 50
 ---
 

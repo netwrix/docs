@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMetrics: Message Activity Filter"
-description: "ExchangeMetrics: Message Activity Filter"
+description: "Set up the ExchangeMetrics Message Activity Filter in Access Analyzer to limit mail flow by sender and recipient using Contains, Begins with, and Ends with."
 sidebar_position: 80
 ---
 

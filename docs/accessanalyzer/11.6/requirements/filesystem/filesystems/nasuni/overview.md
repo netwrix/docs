@@ -1,6 +1,6 @@
 ---
 title: "Nasuni Target Requirements"
-description: "Nasuni Target Requirements"
+description: "Review permissions and firewall ports needed for Netwrix Enterprise Auditor scans and activity monitoring on Nasuni Edge Appliances."
 sidebar_position: 60
 ---
 

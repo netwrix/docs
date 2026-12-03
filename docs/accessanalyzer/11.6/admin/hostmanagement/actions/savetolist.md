@@ -1,6 +1,6 @@
 ---
 title: "Save Selected To List"
-description: "Save Selected To List"
+description: "Create a static host list in Access Analyzer by selecting hosts in the Host Management data grid and using Save Selected To List to open the Host List Wizard."
 sidebar_position: 120
 ---
 

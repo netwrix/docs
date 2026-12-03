@@ -1,6 +1,6 @@
 ---
 title: "Upgrade SharePoint Agent"
-description: "Upgrade SharePoint Agent"
+description: "Upgrade the SharePoint Agent in Access Analyzer by uninstalling the old version, installing the new one, and updating the Sensitive Data Discovery Add-on."
 sidebar_position: 20
 ---
 

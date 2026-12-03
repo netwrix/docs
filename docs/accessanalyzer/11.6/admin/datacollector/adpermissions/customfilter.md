@@ -1,6 +1,6 @@
 ---
 title: "ADPermissions: Custom Filter"
-description: "ADPermissions: Custom Filter"
+description: "Configure the Access Analyzer ADPermissions Custom Filter page to set a root path, LDAP filter, and scope for object permission collection."
 sidebar_position: 40
 ---
 

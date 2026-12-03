@@ -1,6 +1,6 @@
 ---
 title: "Securing the Web Console"
-description: "Securing the Web Console"
+description: "Secure the Enterprise Auditor Web Console by enabling SSL, multiple domain access, and single sign-on, and by using a self-signed certificate."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Tags Job Group"
-description: "Tags Job Group"
+description: "Use the Access Analyzer Tags job group to report on content classification, including Azure Information Protection labels and file tags, on file servers."
 sidebar_position: 40
 ---
 

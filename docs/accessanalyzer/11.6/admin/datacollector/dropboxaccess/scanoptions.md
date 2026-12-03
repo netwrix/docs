@@ -1,6 +1,6 @@
 ---
 title: "DropboxAccess: Scan Options"
-description: "DropboxAccess: Scan Options"
+description: "Authorize Enterprise Auditor to generate a Dropbox Access Token on the DropboxAccess Scan Options page, then use it as the Connection Profile credential."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AD_DeprovisionComputers Job"
-description: "AD_DeprovisionComputers Job"
+description: "Learn how Access Analyzer deprovisions stale computers: move to a staging OU, email the assigned manager, disable accounts, and delete them."
 sidebar_position: 10
 ---
 

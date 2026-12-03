@@ -1,6 +1,6 @@
 ---
 title: "Survey Action Module"
-description: "Survey Action Module"
+description: "Use the Survey Action Module in Enterprise Auditor to build web-based surveys and email a link to targeted recipients through the wizard."
 sidebar_position: 100
 ---
 

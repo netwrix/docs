@@ -1,6 +1,6 @@
 ---
 title: "Delete List"
-description: "Delete List"
+description: "Learn how to delete a host list in Enterprise Auditor, confirm the deletion, and choose whether to remove its hosts from the master host table."
 sidebar_position: 40
 ---
 

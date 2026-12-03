@@ -1,6 +1,6 @@
 ---
 title: "Change Owner"
-description: "Change Owner"
+description: "Select a trustee as the new owner on the Change Owner Parameters page of the Access Analyzer File System Action Module wizard, including child objects."
 sidebar_position: 90
 ---
 

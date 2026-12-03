@@ -1,6 +1,6 @@
 ---
 title: "SystemInfo: Probable Owner"
-description: "SystemInfo: Probable Owner"
+description: "Select options in Access Analyzer to determine the owner using weighted calculations, exclude users from the list, and set output options."
 sidebar_position: 40
 ---
 

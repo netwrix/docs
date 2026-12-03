@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations"
-description: "Recommended Configurations"
+description: "Set up the SQL and Azure SQL 0.Collection Job Groups in Enterprise Auditor with dependencies, host lists, Connection Profiles, and run order."
 sidebar_position: 10
 ---
 

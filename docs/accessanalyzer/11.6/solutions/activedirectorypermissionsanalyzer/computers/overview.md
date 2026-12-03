@@ -1,6 +1,6 @@
 ---
 title: "4.Computers Job Group"
-description: "4.Computers Job Group"
+description: "Learn how the Access Analyzer 4.Computers Job Group reports on Active Directory permissions applied to computer objects and access to LAPS attributes."
 sidebar_position: 60
 ---
 

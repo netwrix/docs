@@ -1,6 +1,6 @@
 ---
 title: "FSAA: Applet Settings"
-description: "FSAA: Applet Settings"
+description: "Set how the FSAA applet launches in Enterprise Auditor, including port, log level, proxy affinity, timeouts, and certificate exchange."
 sidebar_position: 30
 ---
 

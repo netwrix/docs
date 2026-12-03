@@ -1,6 +1,6 @@
 ---
 title: "Configuring Roles"
-description: "Configuring Roles"
+description: "Set up least-privilege access in Enterprise Auditor with the installation account, SQL Server database roles, and console role assignments."
 sidebar_position: 40
 ---
 
