@@ -1,6 +1,6 @@
 ---
 title: "AD Monitoring Configuration Window"
-description: "AD Monitoring Configuration Window"
+description: "Open the AD Monitoring Configuration window in Activity Monitor to edit how AD events are monitored after the AD Agent is deployed to a domain controller."
 sidebar_position: 10
 ---
 

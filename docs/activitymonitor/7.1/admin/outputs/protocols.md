@@ -1,6 +1,6 @@
 ---
 title: "Protocols Tab"
-description: "Protocols Tab"
+description: "Change which protocols an output monitors in Activity Monitor by choosing All, CIFS only, or NFS only on the output Properties window."
 sidebar_position: 90
 ---
 

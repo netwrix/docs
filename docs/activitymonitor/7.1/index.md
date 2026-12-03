@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Activity Monitor v7.1 Documentation"
-description: "Netwrix Activity Monitor v7.1 Documentation"
+description: "Learn how Netwrix Activity Monitor deploys agents for real-time monitoring of activity and provides event data to other Netwrix products."
 sidebar_position: 1
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Netwrix File Activity Monitor App for QRadar"
-description: "Netwrix File Activity Monitor App for QRadar"
+description: "Learn how to install the Netwrix File Activity Monitor App for QRadar and set up a log source so QRadar can display file activity data from Netwrix products."
 sidebar_position: 10
 ---
 

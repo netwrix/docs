@@ -1,6 +1,6 @@
 ---
 title: "FPolicy Tab"
-description: "FPolicy Tab"
+description: "Configure FPolicy settings for NetApp devices in Activity Monitor, including privileged access, cluster node connections, and the FPolicy heartbeat interval."
 sidebar_position: 40
 ---
 

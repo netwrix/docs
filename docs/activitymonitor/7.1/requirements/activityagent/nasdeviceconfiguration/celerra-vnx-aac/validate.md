@@ -1,6 +1,6 @@
 ---
 title: "Validate Setup"
-description: "Validate Setup"
+description: "Check the Dell CEE registry key settings and confirm the Dell CAVA and Dell CEE Monitor services are running when Activity Monitor isn't registering events."
 sidebar_position: 20
 ---
 

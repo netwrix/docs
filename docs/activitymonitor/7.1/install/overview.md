@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Learn how to install the Activity Monitor console and deploy agents, check version compatibility with other Netwrix products, and download software."
 sidebar_position: 30
 ---
 

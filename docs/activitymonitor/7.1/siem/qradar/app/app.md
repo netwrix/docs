@@ -1,6 +1,6 @@
 ---
 title: "File Activity Monitor App for QRadar"
-description: "File Activity Monitor App for QRadar"
+description: "Use the Stealthbits File Activity Monitor App for QRadar dashboards to review ransomware, permission changes, and deletions, and to search by user or host."
 sidebar_position: 10
 ---
 
