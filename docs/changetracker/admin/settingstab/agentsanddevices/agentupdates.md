@@ -1,6 +1,6 @@
 ---
 title: "Agent Updates"
-description: "Agent Updates"
+description: "Upload a downloaded Change Tracker agent update to the Hub, deploy it to all or selected devices instantly or on a schedule, and confirm it succeeded."
 sidebar_position: 10
 ---
 

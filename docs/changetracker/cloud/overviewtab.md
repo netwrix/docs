@@ -1,6 +1,6 @@
 ---
 title: "Cloud Overview Tab"
-description: "Cloud Overview Tab"
+description: "Learn how to use the Netwrix Change Tracker Cloud Overview tab to create Cloud Tracker reports, review risk by group, apply filters, and check policy scores."
 sidebar_position: 10
 ---
 

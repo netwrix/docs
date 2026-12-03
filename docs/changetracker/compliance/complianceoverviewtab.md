@@ -1,6 +1,6 @@
 ---
 title: "Overview Tab"
-description: "Overview Tab"
+description: "Track compliance with your hardened build standard in Netwrix Change Tracker, and manage CIS Benchmark templates and report layout templates."
 sidebar_position: 20
 ---
 

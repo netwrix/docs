@@ -1,6 +1,6 @@
 ---
 title: "Installing Express Agent for AIX"
-description: "Installing Express Agent for AIX"
+description: "Install the Change Tracker Express Agent for AIX from an rpm package, set up AIX Event Infrastructure for WMTC data, and register the agent with the hub."
 sidebar_position: 50
 ---
 
