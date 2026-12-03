@@ -1,6 +1,6 @@
 ---
 title: "Notification"
-description: ""
+description: "Configure a notification in Identity Manager that managers receive through SendNotificationsTask, with an example and a property reference."
 sidebar_position: 1
 ---
 

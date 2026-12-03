@@ -1,6 +1,6 @@
 ---
 title: "Predefined functions"
-description: "Predefined functions"
+description: "Look up the Identity Manager predefined functions for entity property expressions and scalar rules, with examples, parameters, and return types."
 sidebar_position: 20
 ---
 

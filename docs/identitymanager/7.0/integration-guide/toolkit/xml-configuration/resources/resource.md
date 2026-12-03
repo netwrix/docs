@@ -1,6 +1,6 @@
 ---
 title: "Resource"
-description: ""
+description: "Define a resource entity in the Identity Manager configuration with the Resource element, using its Type, a unique Id, and column names as attributes."
 sidebar_position: 1
 ---
 

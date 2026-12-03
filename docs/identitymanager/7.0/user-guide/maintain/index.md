@@ -1,6 +1,6 @@
 ---
 title: "Maintain"
-description: "Maintain"
+description: "Learn how to update identity data in Identity Manager for onboarding, offboarding, and position changes, and how to troubleshoot technical issues."
 sidebar_position: 60
 ---
 

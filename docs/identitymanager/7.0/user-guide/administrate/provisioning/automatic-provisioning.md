@@ -1,6 +1,6 @@
 ---
 title: "Provision Automatically"
-description: "Provision Automatically"
+description: "Learn how Identity Manager automatically writes to managed systems, including provisioning states, how to implement it, and how to verify it."
 sidebar_position: 30
 ---
 

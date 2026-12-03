@@ -1,6 +1,6 @@
 ---
 title: "References: Logs"
-description: "References: Logs"
+description: "Look up Identity Manager log descriptions meant for SIEMs like QRadar, including event IDs, log levels, and arguments for workflow and entity read events."
 sidebar_position: 20
 ---
 

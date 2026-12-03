@@ -1,6 +1,6 @@
 ---
 title: "Integration Guide"
-description: "Integration Guide"
+description: "Learn what integrators need to configure Identity Manager, including IAM and IGA knowledge and skills in IIS, SQL Server, and XML."
 sidebar_position: 30
 ---
 

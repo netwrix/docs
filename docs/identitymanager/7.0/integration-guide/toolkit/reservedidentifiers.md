@@ -1,6 +1,6 @@
 ---
 title: "Reserved identifiers"
-description: "Reserved identifiers"
+description: "Find the reserved words that can't be used as Entity Type identifiers in Identity Manager, in any casing, such as Id, if, for, and class."
 sidebar_position: 60
 ---
 

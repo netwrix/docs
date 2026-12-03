@@ -1,6 +1,6 @@
 ---
 title: "SAP ERP 6.0"
-description: "SAP ERP 6.0"
+description: "Learn how the SAP ERP 6.0 package in Identity Manager manages users and roles, including its identifier, export, and fulfill files, with no incremental mode."
 sidebar_position: 330
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "EntityPropertyExpression"
-description: ""
+description: "Define an entity property computed from a binding, C#, or literal expression in Identity Manager, with an XML example and properties."
 sidebar_position: 5
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Various XML Settings"
-description: "Various XML Settings"
+description: "Configure Identity Manager settings for application display, custom links, delegation, CleanDataBase scheduling, and password generation."
 sidebar_position: 60
 ---
 

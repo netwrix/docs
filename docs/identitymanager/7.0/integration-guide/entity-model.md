@@ -1,6 +1,6 @@
 ---
 title: "Entity Model"
-description: "Entity Model"
+description: "Learn how the Identity Manager entity model describes resources with entity types, properties, and associations, and maps them to external data."
 sidebar_position: 30
 ---
 

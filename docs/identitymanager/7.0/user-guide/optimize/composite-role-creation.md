@@ -1,6 +1,6 @@
 ---
 title: "Create a Composite Role"
-description: "Create a Composite Role"
+description: "Learn how to create a composite role in Identity Manager, fill in its fields, add a single role rule, and verify the role in the role catalog."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Proxy Server"
-description: "Proxy Server"
+description: "Configure an Identity Manager server or agent to use a proxy server with the HTTPS_PROXY and NO_PROXY environment variables, and test the setup."
 sidebar_position: 30
 ---
 

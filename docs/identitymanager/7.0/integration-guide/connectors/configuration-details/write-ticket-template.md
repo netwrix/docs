@@ -1,6 +1,6 @@
 ---
 title: "Write a Template for a Ticket Connector"
-description: "Write a Template for a Ticket Connector"
+description: "Write a Mustache template for an Identity Manager Ticket connector to fill in the ticket title and description from provisioning order attributes."
 sidebar_position: 90
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Form"
-description: ""
+description: "Configure a form in Identity Manager: set its properties, display settings, and Control child elements that collect user input in structured fields."
 sidebar_position: 5
 ---
 

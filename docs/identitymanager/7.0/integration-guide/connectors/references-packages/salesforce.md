@@ -1,6 +1,6 @@
 ---
 title: "Salesforce"
-description: "Salesforce"
+description: "Learn how the Identity Manager Salesforce package manages Salesforce entities, including its export and fulfill components and incremental mode support."
 sidebar_position: 370
 ---
 

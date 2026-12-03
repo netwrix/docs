@@ -1,6 +1,6 @@
 ---
 title: "SingleRoleRule"
-description: ""
+description: "Learn how a single role rule in Identity Manager assigns a single role to users who match given criteria, with examples and a list of properties."
 sidebar_position: 17
 ---
 

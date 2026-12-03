@@ -1,6 +1,6 @@
 ---
 title: "Conforming Assignments"
-description: "Conforming Assignments"
+description: "Learn how Identity Manager uses roles, dimensions, assignment rules, and provisioning rules to give an identity the appropriate assignments."
 sidebar_position: 90
 ---
 

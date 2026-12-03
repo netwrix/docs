@@ -1,6 +1,6 @@
 ---
 title: "Customize Search Bars"
-description: "Customize Search Bars"
+description: "Define a SearchBar tag for an entity in Identity Manager and add default filters with the DefaultValue and Operator properties."
 sidebar_position: 40
 ---
 

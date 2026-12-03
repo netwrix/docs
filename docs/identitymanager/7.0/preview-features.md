@@ -1,6 +1,6 @@
 ---
 title: "Preview Features"
-description: "Preview Features"
+description: "Activate preview features in Netwrix Identity Manager, including multi-certifier campaigns and right-to-left support, in preproduction."
 sidebar_position: 40
 ---
 

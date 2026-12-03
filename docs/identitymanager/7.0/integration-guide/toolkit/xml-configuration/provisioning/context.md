@@ -1,6 +1,6 @@
 ---
 title: "Context"
-description: ""
+description: "Learn how a context combines identity-related entities in Identity Manager to define scopes of responsibility and review its properties."
 sidebar_position: 5
 ---
 

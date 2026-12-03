@@ -1,6 +1,6 @@
 ---
 title: "Protect Agent/Server Communication"
-description: "Protect Agent/Server Communication"
+description: "Learn how to protect Identity Manager agent/server communication with OpenID Connect, encryption certificates, and an OpenIdClient with a hashed secret."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Identity Manager 7.0"
-description: "Netwrix Identity Manager 7.0"
+description: "Explore Netwrix Identity Manager (formerly Usercube) guides to get started, configure in the UI or XML, install in production, and upgrade."
 sidebar_position: 10
 ---
 

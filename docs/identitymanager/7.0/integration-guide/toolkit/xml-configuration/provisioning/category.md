@@ -1,6 +1,6 @@
 ---
 title: "Category"
-description: ""
+description: "Declare a Category in Identity Manager XML to group Composite Roles, Single Roles, and Resource Types, with an example and property reference."
 sidebar_position: 2
 ---
 

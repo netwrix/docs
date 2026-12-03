@@ -1,5 +1,6 @@
 ---
 title: "ResourceLinkChange"
+description: "Get all resource link changes for a job instance id in Identity Manager, and filter the results by change operation type."
 sidebar_position: 13
 ---
 
