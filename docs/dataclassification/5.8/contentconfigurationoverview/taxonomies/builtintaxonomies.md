@@ -1,6 +1,6 @@
 ---
 title: "Built-in Taxonomies Overview"
-description: "Built-in Taxonomies Overview"
+description: "Review the eight built-in taxonomies in Netwrix Data Classification, from PII and PCI DSS to GDPR and HIPAA, and mark custom ones as sensitive."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Initial Product Configuration"
-description: "Initial Product Configuration"
+description: "Use the Product Configuration Wizard to set up Netwrix Data Classification, open it at http://hostname/NDC, and name your instance on the first step."
 sidebar_position: 80
 ---
 

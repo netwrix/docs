@@ -1,6 +1,6 @@
 ---
 title: "Configure destinations for Migration action"
-description: "Configure destinations for Migration action"
+description: "Set up migration sources and destinations in Netwrix Data Classification so workflows can use Migration, and add, edit, or delete configs."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Step 1. Select Content Type"
-description: "Step 1. Select Content Type"
+description: "Choose the content your Data Classification workflow processes (Exchange, File, Google Drive, or SQL) and which content sources to include."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Supported Content Types"
-description: "Supported Content Types"
+description: "Check which file types Netwrix Data Classification supports by default, with their extensions, and find where to view the full list of content types."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Report Subscriptions"
-description: "Report Subscriptions"
+description: "Create and manage report subscriptions in Netwrix Data Classification to email reports to groups as CSV or XLSX on a schedule of days, weeks, or months."
 sidebar_position: 90
 ---
 

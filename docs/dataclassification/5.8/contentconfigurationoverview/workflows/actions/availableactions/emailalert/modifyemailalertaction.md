@@ -1,6 +1,6 @@
 ---
 title: "Modify Email Alert action settings"
-description: "Modify Email Alert action settings"
+description: "Configure Email Alert action settings in the Data Classification web console, including recipients, SMTP server, subject, and email body template."
 sidebar_position: 10
 ---
 

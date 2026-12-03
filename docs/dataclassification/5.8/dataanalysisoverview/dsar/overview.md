@@ -1,6 +1,6 @@
 ---
 title: "Data Subject Access Requests"
-description: "Data Subject Access Requests"
+description: "Netwrix Data Classification lets appointed team members run DSAR searches on indexed content sources without elevated access or data exposure."
 sidebar_position: 20
 ---
 

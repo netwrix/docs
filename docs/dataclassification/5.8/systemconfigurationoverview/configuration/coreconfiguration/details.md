@@ -1,6 +1,6 @@
 ---
 title: "Details"
-description: "Details"
+description: "View the full list of Config settings in Data Classification, spot values that differ from defaults, and use search and column sorting to find a property."
 sidebar_position: 40
 ---
 

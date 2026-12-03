@@ -1,6 +1,6 @@
 ---
 title: "Select Processing Mode"
-description: "Select Processing Mode"
+description: "Choose a processing (indexing) mode in the Data Classification setup wizard: No Index, Keyword, or Compound Term, and compare disk space and search support."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Browse"
-description: "Browse"
+description: "Use the Browse tab in Data Classification to view documents classified for a term, find near misses and low scorers, and preview score movements."
 sidebar_position: 50
 ---
 

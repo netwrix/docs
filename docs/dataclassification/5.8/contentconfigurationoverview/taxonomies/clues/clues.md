@@ -1,6 +1,6 @@
 ---
 title: "Classification Rules (Clues)"
-description: "Classification Rules (Clues)"
+description: "Learn how Netwrix Data Classification clues define taxonomy terms, which predefined rules ship with it, and how to add clues and use suggested clues."
 sidebar_position: 5
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Managing list of exclusions"
-description: "Managing list of exclusions"
+description: "Specify file locations that Data Classification ignores during indexing, using wildcards in exclusion patterns and optional metadata conditions."
 sidebar_position: 60
 ---
 

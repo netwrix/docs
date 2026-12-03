@@ -1,6 +1,6 @@
 ---
 title: "Box"
-description: "Box"
+description: "Exclude Box files and folders from crawling and set up Netwrix Data Classification to write classification tags and metadata back to Box."
 sidebar_position: 10
 ---
 

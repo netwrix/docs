@@ -1,6 +1,6 @@
 ---
 title: "Export Search Results"
-description: "Export Search Results"
+description: "Learn how to export Search and Browse results in Data Classification with Quick Export or a queued background report that can email a group when done."
 sidebar_position: 60
 ---
 

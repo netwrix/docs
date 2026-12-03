@@ -1,6 +1,6 @@
 ---
 title: "Advanced Actions for File System"
-description: "Advanced Actions for File System"
+description: "Configure Update Permissions, Apply MIP Label, and Remove MIP Label actions for the File system content source in Data Classification workflows."
 sidebar_position: 70
 ---
 

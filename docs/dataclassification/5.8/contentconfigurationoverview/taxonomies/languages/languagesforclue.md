@@ -1,6 +1,6 @@
 ---
 title: "Languages for Clue"
-description: "Languages for Clue"
+description: "Learn how to restrict a clue in Data Classification to documents in selected languages, so words that mean different things across languages don't misclassify."
 sidebar_position: 10
 ---
 
