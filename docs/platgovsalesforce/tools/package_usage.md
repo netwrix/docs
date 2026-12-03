@@ -12,7 +12,7 @@ cost savings. Used in conjunction with the existing [User Activity](/docs/platgo
 provides a comprehensive overview of who is accessing the environment and for what purpose.
 
 The Package Usage tool is available with the Intelligent Change Enablement and Enterprise Compliance
-[licenses](/docs/platgovsalesforce/installingstrongpoint/features_by_license_type.md).
+[licenses](/docs/platgovsalesforce/requirements/features_by_license_type.md).
 
 :::note
 Run the scanners first to ensure you have the latest data.

@@ -60,7 +60,7 @@ changed and that compliance requires a Full Software Development Lifecycle, it l
 approved Deployment Record. If it doesn't find one, it flags the change as non-compliant. Strongpoint
 sends an alert to the Object owners notifying them of the non-compliant change.
 
-1. **Detect the Change**: you must enable the [Automated Scanner](/docs/platgovsalesforce/installingstrongpoint/setting_up_initial_scan.md)
+1. **Detect the Change**: you must enable the [Automated Scanner](/docs/platgovsalesforce/install/setting_up_initial_scan.md)
    for Strongpoint to detect a change.
 2. **Log the Change**: creates a Change Log.
 3. **Locate the Relevant Policy**: locates the correct policy for the object.

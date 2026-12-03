@@ -1,7 +1,7 @@
 ---
 title: "What is Documented"
 description: "See which Salesforce metadata types Strongpoint for Salesforce documents across eight categories, including Code, Data Model, Automation, and Analytics."
-sidebar_position: 5
+sidebar_position: 1
 ---
 
 # What is Documented

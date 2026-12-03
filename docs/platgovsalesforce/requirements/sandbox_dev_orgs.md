@@ -1,7 +1,7 @@
 ---
 title: "Sandbox Accounts"
 description: "Learn how Strongpoint for Salesforce limits data storage in sandbox accounts and how to enable or disable change log, junction, and report creation."
-sidebar_position: 100
+sidebar_position: 3
 ---
 
 # Sandbox Accounts
@@ -34,5 +34,5 @@ From the Netwrix Dashboard: click **Configuration and Stats** in the **Resources
 
 ![Enabling/Disabling Change Log Creation for Sandboxes](/images/platgovsalesforce/installing_strongpoint/config_stats_enable_change_log.webp)
 
-The initial setting is selected on the [Scanner](/docs/platgovsalesforce/installingstrongpoint/setting_up_initial_scan.md) page of the **Install
+The initial setting is selected on the [Scanner](/docs/platgovsalesforce/install/setting_up_initial_scan.md) page of the **Install
 Wizard** when installing the sandbox.

@@ -1,10 +1,10 @@
 {
-  "label": "Reports",
-  "position": 60,
+  "label": "Configuration",
+  "position": 50,
   "collapsed": true,
   "collapsible": true,
   "link": {
     "type": "doc",
-    "id": "reports_overview"
+    "id": "settings_overview"
   }
 }

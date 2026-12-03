@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Get answers about Strongpoint for Salesforce: SOC1 report availability, sandbox installation, data privacy, setup effort, and license requirements."
-sidebar_position: 130
+sidebar_position: 3
 ---
 
 # FAQ

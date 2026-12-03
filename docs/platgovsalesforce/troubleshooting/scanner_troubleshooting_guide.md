@@ -1,7 +1,15 @@
+---
+title: "Scanner Troubleshooting Guide"
+description: "Diagnose and resolve scanner problems in Strongpoint for Salesforce, including verification methods, limits, and duration estimates."
+sidebar_position: 1
+---
+
 # Scanner Troubleshooting Guide
 
+Use this guide to diagnose and resolve scanner problems in Strongpoint for Salesforce.
+
 ## Overview
-This guide helps you troubleshoot the scanner system in your Salesforce org. It covers verification methods, scanner limits, duration estimates, and best practices for running initial scans—especially useful for large organizations.
+This guide covers verification methods, scanner limits, duration estimates, and best practices for running initial scans, especially for large organizations.
 
 ---
 
@@ -56,11 +64,11 @@ The scanner operates within standard Salesforce governor limits:
 
 **Scanner-Specific Limits:**
 
-Due to Salesforce governor limit constraints, the scanner processes metadata in batches with configurable size limits. Each batch run has a processing limit that typically ranges between 1,000 and 7,000 records per batch, depending on the metadata type and complexity. These limits ensure the scanner operates within Salesforce API call limits and governor thresholds while optimizing performance.
+The scanner processes metadata in batches to stay within Salesforce governor limits. A batch processes 1,000 to 7,000 records, depending on the metadata type and complexity. These limits keep the scanner within Salesforce API call limits and governor thresholds.
 
 ### 1.3 Verifying Complete Metadata Documentation
 
-To confirm that all metadata has been successfully documented, verify the scanner completion status in the [Scanner Status](/docs/platgovsalesforce/installingstrongpoint/config_and_stats.md#scanner-status) section of **Configuration and Stats**:
+Check the [Scanner Status](/docs/platgovsalesforce/configuration/config_and_stats.md#scanner-status) section of **Configuration and Stats** to confirm all metadata is documented:
 
 1. Navigate to **Netwrix Dashboard** > **Settings** > **Configuration and Stats**
 2. Open the **Scanner Status** tab
@@ -71,37 +79,37 @@ For each Salesforce Type listed, verify the following:
 - **Retrieved Stage**: Must show **Verified** for all metadata types
 - **Total Customization**: Must match the **Scanner Count** value exactly
 
-When the **Retrieved Stage** shows **Verified** and both count values match, it confirms that the scanner has successfully processed all metadata for that type. If any type shows a different status or mismatched counts, the scan is still in progress.
+The **Retrieved Stage** shows **Verified** and both counts match when the scanner has processed all metadata for a type. A different status or mismatched counts mean the scan is still in progress.
 
 ---
 
 ## 2. Scanner Status
 
-Monitor the scanner execution status in real time through the Platform Governance UI. For instructions on viewing scanner progress, checking the status of running batches, and interpreting the Scanner Status page, see the [Scanner Status documentation](../navigate_strongpoint#scanner-status).
+Monitor scanner execution in real time through the Platform Governance UI. To view scanner progress, check the status of running batches, and interpret the Scanner Status page, see the [Scanner Status documentation](/docs/platgovsalesforce/getting-started/navigate_strongpoint.md#scanner-status).
 
-You can also create your own Salesforce view to monitor scanner jobs directly in Salesforce. For instructions on creating a custom view for the scanners, see the [Running Scanner documentation](/docs/platgovsalesforce/installingstrongpoint/running_scanner.md#creating-a-custom-view-for-scanners).
+You can also create your own Salesforce view to monitor scanner jobs directly in Salesforce. For instructions on creating a custom view for the scanners, see the [Running Scanner documentation](/docs/platgovsalesforce/scanner/running_scanner.md#creating-a-custom-view-for-scanners).
 
 ## 3. Initial Scan Recommendations
 
 ### 3.1 Running the Full Scan
 
-Before setting up incremental or scheduled scans, you must complete an initial full scan of your Salesforce org. This full scan documents all existing metadata and establishes the baseline for future change detection.
+Run an initial full scan of your Salesforce org before you set up incremental or scheduled scans. The full scan documents all existing metadata as the baseline that later scans measure changes against.
 
 **To configure and run the full scan:**
 
 1. Navigate to the Scanner configuration.
-2. Configure the automated scan settings following the [Scanner Scheduler documentation](./scheduler).
-3. Start the full scan and monitor its progress using the [Scanner Status page](../navigate_strongpoint#scanner-status).
+2. Configure the automated scan settings following the [Scanner Scheduler documentation](/docs/platgovsalesforce/scanner/scheduler.md).
+3. Start the full scan and monitor its progress using the [Scanner Status page](/docs/platgovsalesforce/getting-started/navigate_strongpoint.md#scanner-status).
 
-**Important:** Wait for the full scan to complete before configuring incremental scans. Verify completion using the steps in [section 1.3](#13-verifying-complete-metadata-documentation).
+**Important:** Wait for the full scan to complete before configuring incremental scans. Verify completion with the steps in [section 1.3](#13-verifying-complete-metadata-documentation).
 
 ### 3.2 Configuring Metadata Types to Document
 
-Configure which Salesforce metadata types to document based on your organization's needs. Selecting specific types lets you focus on the most relevant components and optimize scan performance.
+Configure which Salesforce metadata types to document based on your organization's needs. Selecting specific types focuses the scan on the most relevant components and improves scan performance.
 
 **To select specific metadata types:**
 
-Follow the instructions in the [Daily Scan Configuration documentation](./daily_scan) to:
+Follow the instructions in the [Daily Scan Configuration documentation](/docs/platgovsalesforce/scanner/daily_scan.md) to:
 - Choose which metadata types to include in your scans
 - Configure scan frequency for different metadata types
 - Optimize scan performance based on your org size

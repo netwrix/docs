@@ -11,7 +11,7 @@ can be run for all users or a selected user. Use the data to ensure continuity o
 before deactivating a user.
 
 The User Login Activity feature is available with the Intelligent Change Enablement and Enterprise
-Compliance [licenses](/docs/platgovsalesforce/installingstrongpoint/features_by_license_type.md).
+Compliance [licenses](/docs/platgovsalesforce/requirements/features_by_license_type.md).
 
 :::note
 Run the scanners before you perform comparisons to ensure you have the latest data.

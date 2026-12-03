@@ -196,4 +196,4 @@ If you encounter authentication issues:
 
 After completing the credentials setup, proceed to:
 
-- [Run the Getting Started Wizard](using_getting_started_wizard.md)
+- [Run the Getting Started Wizard](/docs/platgovsalesforce/install/using_getting_started_wizard.md)

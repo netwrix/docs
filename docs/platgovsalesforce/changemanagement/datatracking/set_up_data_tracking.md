@@ -86,7 +86,7 @@ For Salesforce objects that don't support triggers, see the [**Non-Triggerable O
 :::important
 Some **Salesforce standard objects** can cause issues when enabling **Data Tracking**.
 
-If you experience problems while attempting to track certain objects, see [**Troubleshooting**](data_tracking_troubleshooting.md) for known limitations and possible solutions.
+If you experience problems while attempting to track certain objects, see [**Troubleshooting**](/docs/platgovsalesforce/troubleshooting/data_tracking_troubleshooting.md) for known limitations and possible solutions.
 :::
 
 :::tip

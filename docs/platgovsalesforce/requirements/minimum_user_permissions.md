@@ -1,7 +1,7 @@
 ---
 title: "Minimum User Permissions"
 description: "See which Salesforce system permissions Strongpoint for Salesforce needs beyond the Minimum Access profile to run scanners, configure Data Tracking, or both."
-sidebar_position: 5
+sidebar_position: 1
 ---
 
 # Minimum User Permissions
@@ -10,7 +10,7 @@ Strongpoint requires the following system permissions in addition to the **Minim
 Salesforce** standard profile. The table lists each permission and whether Strongpoint needs it to
 run the scanners, to configure the Data Tracking tool, or both.
 
-Assign these permissions before you [set access and permissions](/docs/platgovsalesforce/installingstrongpoint/setting_access_permission.md)
+Assign these permissions before you [set access and permissions](/docs/platgovsalesforce/configuration/setting_access_permission.md)
 for a user.
 
 | System Permission                              | Required for Scanner | Required for Data Tracking |

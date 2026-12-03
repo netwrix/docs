@@ -16,7 +16,7 @@ Before running the Getting Started Wizard, ensure you have completed:
 - ✅ [Installed the Platform Governance package](installing_strongpoint.md)
 - ✅ [Assigned the Netwrix Grant Permissions permission set](installing_strongpoint.md#assign-permission-set-to-users) to users
 - ✅ Configured authentication using **one** of these methods:
-  - **Recommended:** [Named Credentials](named_credential.md) (for MFA-enabled orgs)
+  - **Recommended:** [Named Credentials](/docs/platgovsalesforce/configuration/named_credential.md) (for MFA-enabled orgs)
   - **Legacy:** Session ID authentication (username/password/token)
 
 ## Access the Wizard
@@ -42,7 +42,7 @@ scanners to fail. Use **Netwrix Dashboard** > **Settings**> **SP Credentials** t
 credentials.
 
 :::warning High Assurance Users
-If your organization has High Assurance enabled, you **can't** use this credential method. You must use [Named Credentials](named_credential.md) instead.
+If your organization has High Assurance enabled, you **can't** use this credential method. You must use [Named Credentials](/docs/platgovsalesforce/configuration/named_credential.md) instead.
 :::
 
 ![getting_started_wizard3](/images/platgovsalesforce/installing_strongpoint/getting_started_wizard3.webp)

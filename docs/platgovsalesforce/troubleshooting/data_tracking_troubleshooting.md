@@ -34,7 +34,7 @@ This applies to:
 
 If the Customization is missing, you need to run the scanner for the specific Salesforce types.
 
-See [**Running the Scanner**](/docs/platgovsalesforce/installingstrongpoint/running_scanner.md) for instructions on how to run the scanner for specific Salesforce types.
+See [**Running the Scanner**](/docs/platgovsalesforce/scanner/running_scanner.md) for instructions on how to run the scanner for specific Salesforce types.
 
 ---
 

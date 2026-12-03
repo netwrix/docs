@@ -9,7 +9,7 @@ sidebar_position: 70
 Administrators use this tool to compare environments and generate an Excel report file with the
 results. Use this report to troubleshoot processes or data causing errors in a particular
 account, compare preferences between accounts, or determine if data needs to migrate between
-accounts. The tool generates an [Environment Compare Log](/docs/platgovsalesforce/reports/deployment_logs_environment_compare.md). The comparison can handle up to 10,000 items. You receive an email with a link to the
+accounts. The tool generates an [Environment Compare Log](/docs/platgovsalesforce/releasemanagement/deployment_logs_environment_compare.md). The comparison can handle up to 10,000 items. You receive an email with a link to the
 [Export Object Attachment](/docs/platgovsalesforce/tools/export_object_attachment_records.md) record, where you can download your file. The basic process is:
 
 Open **Netwrix Dashboard** > **Tools** > **Environment Comparison**

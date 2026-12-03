@@ -33,7 +33,7 @@ Named Credentials provide:
 - **Enhanced security** - Limited OAuth scopes instead of full user permissions
 
 :::tip Recommended Setup
-For detailed step-by-step instructions on configuring Named Credentials with External Client App and OAuth, see [Named Credential Setup](named_credential.md).
+For detailed step-by-step instructions on configuring Named Credentials with External Client App and OAuth, see [Named Credential Setup](/docs/platgovsalesforce/configuration/named_credential.md).
 :::
 
 ### Legacy: Session ID Authentication
@@ -120,7 +120,7 @@ You can now use Strongpoint for Salesforce.
 After completing the installation and authentication setup:
 
 1. **Configure Authentication:**
-   - **Recommended:** [Named Credential Setup](named_credential.md) - Required for High Assurance profiles, recommended for all organizations
+   - **Recommended:** [Named Credential Setup](/docs/platgovsalesforce/configuration/named_credential.md) - Required for High Assurance profiles, recommended for all organizations
    - **Legacy:** Session ID setup - Only for organizations without High Assurance
 
 2. **Initial Configuration:**

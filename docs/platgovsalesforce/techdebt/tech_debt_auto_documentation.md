@@ -9,7 +9,7 @@ sidebar_position: 20
 Strongpoint for Salesforce continuously maintains automated digital documentation of each Salesforce org and provides diagrams and clean-up tools. Install the managed package in a sandbox or production org and start the scanners. You can print or export results for offline reference.
 
 :::tip
-**Learning About the Scanners**: Review the [Running the Scanner](/docs/platgovsalesforce/installingstrongpoint/running_scanner.md) topic or reach out to the Customer Success team. Setup takes about half an hour.
+**Learning About the Scanners**: Review the [Running the Scanner](/docs/platgovsalesforce/scanner/running_scanner.md) topic or reach out to the Customer Success team. Setup takes about half an hour.
 
 The scanning process is a function of size: smaller orgs index in only a few hours, while large orgs can take up to 5 days.
 

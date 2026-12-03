@@ -9,7 +9,7 @@ sidebar_position: 90
 The Access Review Assistant creates a comprehensive display of permissions and profiles for a
 selected **Object**, **User**, or **Profile / PermissionSet**. You can export the results to Excel.
 The Access Review Assistant feature is available with the Intelligent Change Enablement and
-Enterprise Compliance [licenses](/docs/platgovsalesforce/installingstrongpoint/features_by_license_type.md).
+Enterprise Compliance [licenses](/docs/platgovsalesforce/requirements/features_by_license_type.md).
 
 :::note
 Run the scanners before you perform comparisons to ensure you have the latest data.

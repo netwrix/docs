@@ -16,7 +16,7 @@ If you are installing in a sandbox, there is an option for **Change Log Creation
 the sandbox creates change logs. Due to Salesforce space limits on different
 [sandbox accounts](https://help.salesforce.com/articleView?id=data_sandbox_environments.htmandtype=5),
 consider disabling change logs to save space. This option is also available on the
-[Configuration and Stats](/docs/platgovsalesforce/installingstrongpoint/config_and_stats.md) page for the sandbox.
+[Configuration and Stats](/docs/platgovsalesforce/configuration/config_and_stats.md) page for the sandbox.
 
 Here are the options for a Sandbox installation. Be sure to **Save** each setting you change. Scroll
 down to find the Scanner options.
@@ -69,4 +69,4 @@ Open the Home page and verify that the **Scanner Status** shows **In Progress**.
 
 ![Scanner status on home page](/images/platgovsalesforce/installing_strongpoint/getting_started_wizard11.webp)
 
-**Next Step:** [Run the Scanner](/docs/platgovsalesforce/installingstrongpoint/running_scanner.md)
+**Next Step:** [Run the Scanner](/docs/platgovsalesforce/scanner/running_scanner.md)

@@ -198,10 +198,10 @@ PermissionSet, PermissionSetGroup, and Profiles.
 
 These reports are available from **Netwrix Dashboard**  **Reports**  **Release and Deployment**.
 
--  [Success Deployments](/docs/platgovsalesforce/reports/deployment_logs_success.md)
--  [Deployments with Failures](/docs/platgovsalesforce/reports/deployment_logs_failures.md)
--  [Deployments Pending Approval](/docs/platgovsalesforce/reports/deployment_logs_pending_approval.md)
--  [Rollback Logs](/docs/platgovsalesforce/reports/deployment_logs_rollback.md)
+-  [Success Deployments](/docs/platgovsalesforce/releasemanagement/deployment_logs_success.md)
+-  [Deployments with Failures](/docs/platgovsalesforce/releasemanagement/deployment_logs_failures.md)
+-  [Deployments Pending Approval](/docs/platgovsalesforce/releasemanagement/deployment_logs_pending_approval.md)
+-  [Rollback Logs](/docs/platgovsalesforce/releasemanagement/deployment_logs_rollback.md)
 
 ## Audit Reports
 

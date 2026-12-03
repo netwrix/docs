@@ -157,7 +157,7 @@ Create a List View or Report against one or both:
 - Change Logs filtered by the **Changed By** field showing the Customization, the date of the
   change, the person making the change, the resolution explanation and status (requires _Intelligent
   Change Enablement_ or _Enterprise Compliance_
-  [license](/docs/platgovsalesforce/installingstrongpoint/features_by_license_type.md)). Either approach can also be
+  [license](/docs/platgovsalesforce/requirements/features_by_license_type.md)). Either approach can also be
   very useful to monitor new hires.
 
 You can filter the Unresolved Non-Compliant Changes List View by the Changed By field. This has the
