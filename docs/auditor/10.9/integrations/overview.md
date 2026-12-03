@@ -20,9 +20,8 @@ REST API. Two kinds of connection are available:
 The Netwrix Auditor Add-on Store contains free add-ons developed by Netwrix and your peers in the
 community. The add-ons connect your on-premises or cloud applications to Netwrix Auditor.
 
-The list of available add-ons keeps growing: with the RESTful API, the integration capabilities of
-Netwrix Auditor are unlimited. Netwrix encourages users to develop add-ons, upload them to the
-Netwrix website, and share them with the community.
+Netwrix encourages users to develop add-ons with the RESTful API, upload them to the Netwrix
+website, and share them with the community.
 
 Benefits:
 
@@ -39,28 +38,27 @@ The add-ons are grouped by the kind of system they connect to: **SIEM**, **ITSM*
 
 Each add-on has a quick-start guide on the
 [Netwrix Documentation page](https://www.netwrix.com/documentation.html#netwrix-documentation-page)
-with its deployment steps, prerequisites, and configuration settings. The steps below describe the
+with its deployment steps, prerequisites, and configuration settings. The following steps describe the
 process they share.
 
 To use the add-on:
 
-**Step 1 –** Check prerequisites. Since the add-ons work only in combination with Netwrix Auditor,
+**Step 1 –** Check prerequisites. Since the add-ons work only with Netwrix Auditor,
 ensure that Netwrix Auditor and its Audit Database are configured, and roles are assigned
 properly.
 
-**Step 2 –** Specify parameters required for add-on operation. Before running or scheduling the
-add-on, you should define configuration details like Netwrix Auditor Server host, user credentials,
-etc.
+**Step 2 –** Specify parameters required for add-on operation. Before you run or schedule the
+add-on, define configuration details such as the Netwrix Auditor Server host and user credentials.
 
 **Step 3 –** Choose appropriate deployment scenario, then install and start the add-on. For example,
-if the add-on is implemented as a service, you will need to run the installation file that will
-deploy and start that service automatically.
+if the add-on is implemented as a service, run the installation file that deploys and starts that
+service automatically.
 
 **Step 4 –** If you are using a PowerShell-based add-on, run it from a command line: start Windows
 PowerShell and provide parameters. First, provide a path to your add-on followed by script
 parameters with their values. Each parameter is preceded with a dash; a space separates a parameter
 name from its value. You can skip some parameters—the script uses a default value unless a parameter
-is explicitly defined. If necessary, modify the parameters as required.
+is explicitly defined. Modify the parameters as needed.
 
 **Step 5 –** Review the add-on operation results. For example, if you are using the add-on that
 imports data to Netwrix Auditor, you can search Activity Records in the Netwrix Auditor client.
