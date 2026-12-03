@@ -1,6 +1,6 @@
 ---
 title: "Collection Manager Window"
-description: "Collection Manager Window"
+description: "Manage Microsoft Collections, reusable lists of policy filter settings, in Threat Prevention and review their categories."
 sidebar_position: 10
 ---
 

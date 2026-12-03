@@ -1,6 +1,6 @@
 ---
 title: "File System Folder Templates"
-description: "File System Folder Templates"
+description: "Browse the Threat Prevention File System templates for monitoring file and folder access, creates, deletes, renames, writes, and property changes."
 sidebar_position: 60
 ---
 

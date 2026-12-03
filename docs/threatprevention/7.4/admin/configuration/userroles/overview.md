@@ -1,6 +1,6 @@
 ---
 title: "Users and Roles Window"
-description: "Users and Roles Window"
+description: "Grant role based access to Threat Prevention users, compare Administrator and Console Operator rights, and limit Administrator features."
 sidebar_position: 90
 ---
 

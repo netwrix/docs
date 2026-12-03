@@ -1,6 +1,6 @@
 ---
 title: "Summary Folders"
-description: "Summary Folders"
+description: "View consolidated recent EPE and LDAP event activity across all policies in Threat Prevention, and refresh, configure, or export reports."
 sidebar_position: 20
 ---
 

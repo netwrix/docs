@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Folder Templates"
-description: "Active Directory Folder Templates"
+description: "Browse the Threat Prevention Active Directory folder templates for authentication, groups, lockdown, password enforcement, and replication."
 sidebar_position: 40
 ---
 

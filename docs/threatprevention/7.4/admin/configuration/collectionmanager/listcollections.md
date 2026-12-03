@@ -1,6 +1,6 @@
 ---
 title: "List of Collections Window"
-description: "List of Collections Window"
+description: "Add, edit, remove, and export collections, and check their dependencies, using the Threat Prevention List of Collections window."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Event Filtering Configuration Window"
-description: "Event Filtering Configuration Window"
+description: "Exclude Active Directory and Authentication events from monitoring in Threat Prevention and set a latency threshold to send alerts for AD events."
 sidebar_position: 50
 ---
 

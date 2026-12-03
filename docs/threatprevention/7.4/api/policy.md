@@ -1,6 +1,6 @@
 ---
 title: "Policy APIs"
-description: "Policy APIs"
+description: "Get, enable, disable, delete, export, and import Threat Prevention policies with PowerShell commands such as Get-SIPolicy and Import-SIPolicy."
 sidebar_position: 20
 ---
 

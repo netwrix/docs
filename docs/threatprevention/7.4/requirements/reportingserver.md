@@ -1,6 +1,6 @@
 ---
 title: "Reporting Module Server Requirements"
-description: "Reporting Module Server Requirements"
+description: "Review Netwrix Threat Manager Reporting Module server requirements, including supported Windows Server versions, hardware, software, permissions, and browsers."
 sidebar_position: 50
 ---
 
