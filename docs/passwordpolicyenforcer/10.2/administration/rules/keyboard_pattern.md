@@ -1,6 +1,6 @@
 ---
 title: "Keyboard Pattern Rule"
-description: "Keyboard Pattern Rule"
+description: "Configure the Keyboard Pattern rule in Password Policy Enforcer to reject passwords with keyboard patterns and set the tolerance."
 sidebar_position: 130
 ---
 

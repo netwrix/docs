@@ -1,6 +1,6 @@
 ---
 title: "Installing Password Policy Client"
-description: "Installing Password Policy Client"
+description: "Install the Password Policy Client with Group Policy, check system requirements, test the setup, and create firewall rules for Password Policy Enforcer."
 sidebar_position: 10
 ---
 

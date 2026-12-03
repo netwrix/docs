@@ -1,6 +1,6 @@
 ---
 title: "PPS Properties Page"
-description: "PPS Properties Page"
+description: "Configure global Password Policy Server settings in Password Policy Enforcer, including logging events, the default policy, and the server port."
 sidebar_position: 80
 ---
 

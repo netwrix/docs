@@ -1,6 +1,6 @@
 ---
 title: "Configuring Policy Rules"
-description: "Configuring Policy Rules"
+description: "Configure Password Policy Enforcer policy rules for length, lowercase characters, uppercase characters, user logon name, and dictionary checks."
 sidebar_position: 40
 ---
 

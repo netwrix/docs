@@ -1,6 +1,6 @@
 ---
 title: "Multilingual Messages"
-description: "Multilingual Messages"
+description: "Configure Password Policy Client in Password Policy Enforcer to display messages in 30 other languages by setting up message templates and rule inserts."
 sidebar_position: 50
 ---
 
