@@ -1,6 +1,6 @@
 ---
 title: "Configuration Console"
-description: "Configuration Console"
+description: "Learn how to open the Netwrix Password Policy Enforcer Configuration Console and use its dashboard, Connected To, Help, and Settings controls."
 sidebar_position: 10
 ---
 
