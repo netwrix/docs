@@ -1,6 +1,6 @@
 ---
 title: "Attribute List Window"
-description: "Attribute List Window"
+description: "Use the Threat Prevention Attribute List window to pick Active Directory attributes to include or exclude, and add them to a filter."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Test Passwords Window"
-description: "Test Passwords Window"
+description: "Test a pending password against the Password Rules filter complexity requirements in Threat Prevention without changing a user's password, and see if it passes."
 sidebar_position: 140
 ---
 

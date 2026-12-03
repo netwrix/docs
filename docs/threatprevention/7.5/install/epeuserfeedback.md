@@ -1,6 +1,6 @@
 ---
 title: "EPE User Feedback Module"
-description: "EPE User Feedback Module"
+description: "Install the optional EPE User Feedback module in Threat Prevention to show users why a password was rejected and edit the login screen text."
 sidebar_position: 60
 ---
 

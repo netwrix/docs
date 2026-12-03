@@ -1,6 +1,6 @@
 ---
 title: ".NET Script Actions"
-description: ".NET Script Actions"
+description: "Add a .NET Script action to a Threat Prevention policy, choose Visual Basic or C#, write the script in the Script Editor, and test it with Run."
 sidebar_position: 20
 ---
 

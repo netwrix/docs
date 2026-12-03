@@ -1,6 +1,6 @@
 ---
 title: "Select Domains and Servers Window"
-description: "Select Domains and Servers Window"
+description: "Learn how to use the Threat Prevention Select Domains And Servers window to include or remove domains and servers in the Domains/Servers filter."
 sidebar_position: 110
 ---
 

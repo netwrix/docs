@@ -1,6 +1,6 @@
 ---
 title: "User Behavior Analytics Dashboard"
-description: "User Behavior Analytics Dashboard"
+description: "See how the Threat Prevention User Behavior Analytics dashboard uses the Machine Learning Toolkit app to analyze authentication behavior and find anomalies."
 sidebar_position: 70
 ---
 
