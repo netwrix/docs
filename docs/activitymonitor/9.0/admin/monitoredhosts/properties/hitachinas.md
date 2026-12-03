@@ -1,6 +1,6 @@
 ---
 title: "Hitachi NAS Tab"
-description: "Hitachi NAS Tab"
+description: "Use the Hitachi NAS tab in a host's Properties window to change Hitachi host settings in Activity Monitor and configure the Path pooling interval."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Import License Key"
-description: "Import License Key"
+description: "Import a new or Access Analyzer license key into the Activity Monitor Console by loading a .lic file in the License Information window and applying it."
 sidebar_position: 40
 ---
 

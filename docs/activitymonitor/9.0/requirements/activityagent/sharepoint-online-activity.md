@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online Activity Auditing Configuration"
-description: "SharePoint Online Activity Auditing Configuration"
+description: "Register a Microsoft Entra ID app for Netwrix Activity Monitor, grant permissions, and copy the Tenant ID, Client ID, and Client Secret."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Network Proxy Tab"
-description: "Network Proxy Tab"
+description: "Configure the Activity Monitor agent's HTTP proxy server, credentials, and bypass list for connecting to Microsoft Entra ID and Office 365 monitoring."
 sidebar_position: 140
 ---
 

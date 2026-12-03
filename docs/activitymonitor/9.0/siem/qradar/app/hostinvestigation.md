@@ -1,6 +1,6 @@
 ---
 title: "Host Investigation Dashboard"
-description: "Host Investigation Dashboard"
+description: "Search a host IP address in Netwrix Activity Monitor App for QRadar to review its file activity, users, resources, and offenses."
 sidebar_position: 60
 ---
 

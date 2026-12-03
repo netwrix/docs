@@ -1,6 +1,6 @@
 ---
 title: "Host"
-description: "Host"
+description: "Look up the Host object attributes in Activity Monitor, including host type, auditing settings, inactivity alerts, and NFS UID translation options."
 sidebar_position: 30
 ---
 
