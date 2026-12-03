@@ -1,6 +1,6 @@
 ---
 title: "Editing the HTML Templates"
-description: "Editing the HTML Templates"
+description: "Edit the Password Reset templates to replace the Netwrix logo, change page instructions and error messages, and change font sizes and colors."
 sidebar_position: 70
 ---
 

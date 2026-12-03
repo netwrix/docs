@@ -1,6 +1,6 @@
 ---
 title: "Working with the Database"
-description: "Working with the Database"
+description: "Learn how Password Reset stores data in SQL Server Compact, back up and restore the database files, and when to move to a full SQL Server."
 sidebar_position: 50
 ---
 

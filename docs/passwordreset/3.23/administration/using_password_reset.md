@@ -1,6 +1,6 @@
 ---
 title: "Using Password Reset"
-description: "Using Password Reset"
+description: "Learn how users enroll, reset a forgotten password, unlock an account, and change a password in Password Reset, plus how to read its error messages."
 sidebar_position: 30
 ---
 

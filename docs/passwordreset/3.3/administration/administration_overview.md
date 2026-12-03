@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Learn how Password Reset lets users change passwords and unlock accounts themselves, cutting help desk calls while improving security and availability."
 sidebar_position: 20
 ---
 

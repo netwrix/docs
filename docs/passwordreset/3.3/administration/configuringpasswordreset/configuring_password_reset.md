@@ -1,6 +1,6 @@
 ---
 title: "Configuring Password Reset"
-description: "Configuring Password Reset"
+description: "Open the NPR Configuration Console on the Password Reset server to edit settings, and find links to help for each tab, from General to Permissions."
 sidebar_position: 30
 ---
 

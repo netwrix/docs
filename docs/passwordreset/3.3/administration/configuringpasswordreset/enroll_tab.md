@@ -1,6 +1,6 @@
 ---
 title: "Enroll Tab"
-description: "Enroll Tab"
+description: "Add or remove enrollment questions, set how many questions users answer, and require e-mail addresses and minimum answer length in Password Reset."
 sidebar_position: 20
 ---
 

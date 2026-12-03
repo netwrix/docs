@@ -1,6 +1,6 @@
 ---
 title: "Password Reset Client"
-description: "Password Reset Client"
+description: "Learn how to install and configure the Password Reset client manually, then use it to reset passwords or unlock accounts from the Windows logon screen."
 sidebar_position: 50
 ---
 
