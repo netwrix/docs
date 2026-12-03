@@ -1,6 +1,6 @@
 ---
 title: "Database & Collection Level Reports"
-description: "Database & Collection Level Reports"
+description: "Find which reports are available at the database and collection levels in Access Information Center, including Permissions and Sensitive Content."
 sidebar_position: 40
 ---
 

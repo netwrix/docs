@@ -1,6 +1,6 @@
 ---
 title: "Add New Resource Wizard"
-description: "Add New Resource Wizard"
+description: "Use the Add new resource wizard in Access Information Center to select a resource, assign owners, add a description, and set access groups."
 sidebar_position: 10
 ---
 

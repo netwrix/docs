@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Reports Quick Reference Guide"
-description: "SQL Server Reports Quick Reference Guide"
+description: "Find which Access Information Center SQL Server reports are available at the node, instance, databases, table, permissions, and roles levels."
 sidebar_position: 10
 ---
 

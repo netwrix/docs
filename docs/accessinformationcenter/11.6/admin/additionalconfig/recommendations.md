@@ -1,6 +1,6 @@
 ---
 title: "Activity Days Sample for Recommendations"
-description: "Activity Days Sample for Recommendations"
+description: "Change the ActivityDays value in the config file to set how many days of activity Access Information Center uses for Resource Review recommendations."
 sidebar_position: 10
 ---
 

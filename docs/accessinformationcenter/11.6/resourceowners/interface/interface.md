@@ -1,6 +1,6 @@
 ---
 title: "Resource Owners Interface"
-description: "Resource Owners Interface"
+description: "Use the Resource Owners interface in Access Information Center to add, import, update, and remove resources, request ownership confirmation, and edit notes."
 sidebar_position: 10
 ---
 

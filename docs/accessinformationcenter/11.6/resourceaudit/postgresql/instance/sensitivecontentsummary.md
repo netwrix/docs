@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "Sensitive Content Summary Report"
+description: "Use the instance-level Sensitive Content Summary report in Access Information Center to see a count of PostgreSQL tables with criteria matches on an instance."
 sidebar_position: 20
 ---
 

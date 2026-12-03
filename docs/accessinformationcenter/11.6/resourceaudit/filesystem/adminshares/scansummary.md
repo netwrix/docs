@@ -1,6 +1,6 @@
 ---
 title: "Scan Summary Report"
-description: "Scan Summary Report"
+description: "View the Scan Summary report at the Admin Shares node in Access Information Center, with share name, type, path, subfolder count, and exception count."
 sidebar_position: 10
 ---
 

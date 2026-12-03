@@ -1,6 +1,6 @@
 ---
 title: "Computer Reports Quick Reference Guide"
-description: "Computer Reports Quick Reference Guide"
+description: "Quick reference for Access Information Center Computer Audit reports, including Activity Details, Effective Access, Member Of, and Permissions."
 sidebar_position: 10
 ---
 

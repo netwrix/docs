@@ -1,6 +1,6 @@
 ---
 title: "Exceptions by Type Report"
-description: "Exceptions by Type Report"
+description: "Review exceptions for a selected exception type in Access Information Center, including the Permission Source table for a trustee's rights to a resource."
 sidebar_position: 10
 ---
 

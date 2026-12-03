@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "Sensitive Content Summary Report"
+description: "Use the Sensitive Content Summary report in Access Information Center to see the count of MongoDB collections with criteria matches and review Details by path."
 sidebar_position: 20
 ---
 

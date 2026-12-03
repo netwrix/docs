@@ -1,6 +1,6 @@
 ---
 title: "Exceptions Node Reports"
-description: "Exceptions Node Reports"
+description: "Learn which exception type reports appear under the Exceptions node for a domain in Access Information Center, such as Empty Group and Stale Users."
 sidebar_position: 60
 ---
 

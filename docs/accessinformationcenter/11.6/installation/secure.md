@@ -1,6 +1,6 @@
 ---
 title: "Securing the Access Information Center"
-description: "Securing the Access Information Center"
+description: "Learn how to secure the Access Information Center by enabling SSL for its website, creating an SSL binding, and configuring single sign-on."
 sidebar_position: 20
 ---
 

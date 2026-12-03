@@ -1,6 +1,6 @@
 ---
 title: "Decline Access Window"
-description: "Decline Access Window"
+description: "Learn how to decline an access request in the Access Information Center Owner portal and add an optional reason that is sent to the requester."
 sidebar_position: 10
 ---
 

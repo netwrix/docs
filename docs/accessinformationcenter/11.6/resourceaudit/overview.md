@@ -1,6 +1,6 @@
 ---
 title: "Resource Audit Overview"
-description: "Resource Audit Overview"
+description: "Learn how Netwrix Access Information Center Resource Audit reports show permissions, effective access, membership, user activity, and changes for resources."
 sidebar_position: 40
 ---
 
