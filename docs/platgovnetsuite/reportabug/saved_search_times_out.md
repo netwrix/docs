@@ -1,6 +1,6 @@
 ---
 title: "Saved Search Times Out"
-description: "Saved Search Times Out"
+description: "Fix a Saved Search that times out in NetSuite by scheduling it, emailing the results as a CSV to a recipient, or using the Persist (CSV) link."
 sidebar_position: 40
 ---
 

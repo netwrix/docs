@@ -1,6 +1,6 @@
 ---
 title: "Go Live Frequently Asked Questions"
-description: "Go Live Frequently Asked Questions"
+description: "Find answers after go live in Strongpoint for NetSuite: change requests for role assignments, approval overrides, prototype customizations, and Spider issues."
 sidebar_position: 110
 ---
 

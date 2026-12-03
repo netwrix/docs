@@ -1,6 +1,6 @@
 ---
 title: "Managing Users"
-description: "Managing Users"
+description: "Learn how to add, edit, and inactivate licensed users in the Strongpoint for NetSuite License Manager, including choosing a license type."
 sidebar_position: 40
 ---
 

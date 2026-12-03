@@ -1,6 +1,6 @@
 ---
 title: "Example: Search Changes Related to an Approved Workflow Change"
-description: "Example: Search Changes Related to an Approved Workflow Change"
+description: "See how Strongpoint for NetSuite attaches a search change to the approved Change Request of a related workflow, keeping the change compliant."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Analyzing Script Performance"
-description: "Analyzing Script Performance"
+description: "Learn how to add FLOStart and FLOEnd audit tags in Strongpoint for NetSuite so Script Monitoring can measure script run time, then validate the tags."
 sidebar_position: 10
 ---
 

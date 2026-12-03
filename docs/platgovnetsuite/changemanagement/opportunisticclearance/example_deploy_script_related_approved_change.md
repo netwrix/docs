@@ -1,6 +1,6 @@
 ---
 title: "Example: Deployment or Library Script Changes related to an Approved Script Change"
-description: "Example: Deployment or Library Script Changes related to an Approved Script Change"
+description: "See how Strongpoint for NetSuite attaches change logs for a Suitelet, its library script, and its deployment to the approved Change Request."
 sidebar_position: 10
 ---
 

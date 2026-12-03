@@ -1,6 +1,6 @@
 ---
 title: "Administrator UAR List"
-description: "Administrator UAR List"
+description: "Filter, export, and cancel user access reviews, send reminders, and create global or single reviews in Strongpoint for NetSuite."
 sidebar_position: 30
 ---
 

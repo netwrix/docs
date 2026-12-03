@@ -1,6 +1,6 @@
 ---
 title: "Accessing User Access Review"
-description: "Accessing User Access Review"
+description: "Learn how to open User Access Review from the NetSuite menu bar, choose your role to log in, and use the role-specific dashboard in User Access Review."
 sidebar_position: 20
 ---
 

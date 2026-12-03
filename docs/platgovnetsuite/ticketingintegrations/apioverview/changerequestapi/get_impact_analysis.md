@@ -1,6 +1,6 @@
 ---
 title: "Get Impact Analysis"
-description: "Get Impact Analysis"
+description: "Return impact analysis for customizations attached to a Strongpoint change request, categorized as Safe to modify, Not safe to modify, and Inactive."
 sidebar_position: 50
 ---
 

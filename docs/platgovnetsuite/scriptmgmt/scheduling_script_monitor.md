@@ -1,6 +1,6 @@
 ---
 title: "Scheduling the Script Monitor"
-description: "Scheduling the Script Monitor"
+description: "Schedule the Strongpoint Script Monitor ResultData SS script in NetSuite to capture script data such as daily executions, usage, and average run time."
 sidebar_position: 20
 ---
 

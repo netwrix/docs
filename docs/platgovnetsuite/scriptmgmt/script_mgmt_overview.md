@@ -1,6 +1,6 @@
 ---
 title: "Script Management"
-description: "Script Management"
+description: "Learn how Strongpoint for NetSuite archives script versions, logs errors, and tracks script run frequency, users, and average runtime with audit tags."
 sidebar_position: 70
 ---
 

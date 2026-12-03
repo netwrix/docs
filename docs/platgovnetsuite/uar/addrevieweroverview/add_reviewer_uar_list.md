@@ -1,6 +1,6 @@
 ---
 title: "User Access Reviews List"
-description: "User Access Reviews List"
+description: "Use filters in Strongpoint for NetSuite to find global or single reviews, check their statuses, and open each review's details."
 sidebar_position: 10
 ---
 

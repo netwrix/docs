@@ -1,6 +1,6 @@
 ---
 title: "Automated Search Clean Up Considerations"
-description: "Automated Search Clean Up Considerations"
+description: "See which searches Strongpoint for NetSuite can't delete or fully restore, and which settings are lost when archived searches are restored."
 sidebar_position: 10
 ---
 

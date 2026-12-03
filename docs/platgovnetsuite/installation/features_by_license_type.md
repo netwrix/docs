@@ -1,6 +1,6 @@
 ---
 title: "Features by License Type"
-description: "Features by License Type"
+description: "See which Strongpoint menus and menu items come with the Documentation and Optimization, Intelligent Change Management, and Enterprise license types."
 sidebar_position: 80
 ---
 

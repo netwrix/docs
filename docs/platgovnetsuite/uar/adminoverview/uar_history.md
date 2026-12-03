@@ -1,6 +1,6 @@
 ---
 title: "UAR History"
-description: "UAR History"
+description: "Browse completed reviews in Strongpoint for NetSuite, filter the list, and open one to see the roles or permissions reviewed and review notes."
 sidebar_position: 60
 ---
 

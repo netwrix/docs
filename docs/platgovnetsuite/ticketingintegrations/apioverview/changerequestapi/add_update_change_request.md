@@ -1,6 +1,6 @@
 ---
 title: "Add/Update Customizations in a Change Request"
-description: "Add/Update Customizations in a Change Request"
+description: "Send a POST request to the Strongpoint Change Request API to add or update customizations and proposed customizations in a change request."
 sidebar_position: 20
 ---
 

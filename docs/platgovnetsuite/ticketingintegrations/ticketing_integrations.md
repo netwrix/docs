@@ -1,6 +1,6 @@
 ---
 title: "Ticketing System Integrations"
-description: "Ticketing System Integrations"
+description: "Connect Strongpoint for NetSuite to Jira, ServiceNow, Zendesk, or the Integration API to add impact analysis to your ticketing workflows."
 sidebar_position: 120
 ---
 

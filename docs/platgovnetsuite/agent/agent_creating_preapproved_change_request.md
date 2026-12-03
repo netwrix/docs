@@ -1,6 +1,6 @@
 ---
 title: "Creating an Agent Preapproved Change Request"
-description: "Creating an Agent Preapproved Change Request"
+description: "Learn how to create an Agent Preapproved Change Request for a control in Strongpoint, set filters, add approvers, and move it through each status."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Using Enhanced User Provisioning"
-description: "Using Enhanced User Provisioning"
+description: "Learn how to enable Enhanced User Provisioning in Strongpoint and use User Access Change Requests to onboard, offboard, and grant or remove role access."
 sidebar_position: 110
 ---
 

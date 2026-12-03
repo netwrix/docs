@@ -1,6 +1,6 @@
 ---
 title: "User Management"
-description: "User Management"
+description: "Use Strongpoint for NetSuite user management reports to find unused logins, unused roles, multiple roles, global permissions, and permission changes."
 sidebar_position: 150
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Setting Role Permissions"
-description: "Setting Role Permissions"
+description: "Add Strongpoint for NetSuite custom record types and permission levels to custom roles, with the permissions needed for ITGC, SoD, UAR, and audit roles."
 sidebar_position: 60
 ---
 

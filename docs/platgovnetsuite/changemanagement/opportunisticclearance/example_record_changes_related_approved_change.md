@@ -1,6 +1,6 @@
 ---
 title: "Example: Record Changes Related to an Approved Record Change"
-description: "Example: Record Changes Related to an Approved Record Change"
+description: "See how Strongpoint for NetSuite attaches a custom field's parent record to its approved Change Request and marks the change compliant."
 sidebar_position: 30
 ---
 

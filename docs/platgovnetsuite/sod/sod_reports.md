@@ -1,6 +1,6 @@
 ---
 title: "SoD Reports"
-description: "SoD Reports"
+description: "Browse the Strongpoint for NetSuite SoD reports for role management, incidents, change requests, risk analysis, and audit review, with what each one lists."
 sidebar_position: 90
 ---
 

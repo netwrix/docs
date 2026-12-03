@@ -1,6 +1,6 @@
 ---
 title: "Update Field Description and Help"
-description: "Update Field Description and Help"
+description: "Add or edit field descriptions and help text in Strongpoint for NetSuite, filter the Field List, and submit your changes with Update."
 sidebar_position: 40
 ---
 
