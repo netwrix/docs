@@ -1,6 +1,6 @@
 ---
 title: "Launch Password Policy Enforcer Web"
-description: "Launch Password Policy Enforcer Web"
+description: "Find the default URL for Password Policy Enforcer Web, skip the Welcome page, prefill username and domain, change a password, and read error messages."
 sidebar_position: 30
 ---
 

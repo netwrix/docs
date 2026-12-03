@@ -1,6 +1,6 @@
 ---
 title: "Copy-PPEPolicy"
-description: "Copy-PPEPolicy"
+description: "Use the Copy-PPEPolicy cmdlet to copy a Password Policy Enforcer policy to a new policy, with syntax, parameters, and an example."
 sidebar_position: 20
 ---
 

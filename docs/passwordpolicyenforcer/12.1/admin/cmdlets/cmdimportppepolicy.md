@@ -1,6 +1,6 @@
 ---
 title: "Import-PPEPolicy"
-description: "Import-PPEPolicy"
+description: "Learn how to use the Import-PPEPolicy cmdlet to import a Password Policy Enforcer policy from a file, with syntax, the -File parameter, and an example."
 sidebar_position: 170
 ---
 
