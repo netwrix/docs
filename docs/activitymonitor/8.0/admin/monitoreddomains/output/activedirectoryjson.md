@@ -1,6 +1,6 @@
 ---
 title: "Active Directory JSON Log File"
-description: "Active Directory JSON Log File"
+description: "Look up the attributes Active Directory Activity Monitor generates into a JSON log file, with descriptions and possible values."
 sidebar_position: 10
 ---
 

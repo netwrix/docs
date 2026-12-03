@@ -1,6 +1,6 @@
 ---
 title: "Deletions Dashboard"
-description: "Deletions Dashboard"
+description: "Review deletion events in the Activity Monitor App for QRadar: see the Activity timeline, Top Users, and Latest Events cards, and set the search time interval."
 sidebar_position: 40
 ---
 

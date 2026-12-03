@@ -1,6 +1,6 @@
 ---
 title: "Disk Quota Tab"
-description: "Disk Quota Tab"
+description: "Set up disk quota monitoring for an agent in Activity Monitor and limit the maximum disk space used for log files, with a 5 GB default."
 sidebar_position: 80
 ---
 

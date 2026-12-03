@@ -1,6 +1,6 @@
 ---
 title: "Hitachi Activity Auditing Configuration"
-description: "Hitachi Activity Auditing Configuration"
+description: "Learn how to enable auditing on a Hitachi HNAS server and configure Activity Monitor to monitor activity from its audit logs, using a UNC logs path."
 sidebar_position: 60
 ---
 

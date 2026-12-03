@@ -1,6 +1,6 @@
 ---
 title: "Dell CEE Options Tab"
-description: "Dell CEE Options Tab"
+description: "Configure Dell CEE settings in Activity Monitor, including event delivery mode, MS-RPC or HTTP protocol, and manual setup for Windows and Linux CEE."
 sidebar_position: 70
 ---
 

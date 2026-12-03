@@ -1,6 +1,6 @@
 ---
 title: "Specify Account Window"
-description: "Specify Account Window"
+description: "Learn how to specify a SharePoint account in Activity Monitor by choosing system accounts or entering custom accounts, such as SIDs or local user names."
 sidebar_position: 10
 ---
 
