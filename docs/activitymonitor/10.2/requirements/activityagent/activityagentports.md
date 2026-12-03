@@ -1,6 +1,6 @@
 ---
 title: "Activity Agent Ports"
-description: "Activity Agent Ports"
+description: "Find the firewall ports Netwrix Activity Monitor needs between the Activity Agent server and its Console, plus extra rules for each target device."
 sidebar_position: 10
 ---
 

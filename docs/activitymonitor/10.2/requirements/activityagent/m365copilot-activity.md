@@ -1,6 +1,6 @@
 ---
 title: "Microsoft 365 Copilot Activity Auditing Configuration"
-description: "Microsoft 365 Copilot Activity Auditing Configuration"
+description: "Register Netwrix Activity Monitor in Microsoft Entra ID to monitor Microsoft 365 Copilot activity, with API permissions, client secret, and certificate steps."
 sidebar_position: 55
 ---
 

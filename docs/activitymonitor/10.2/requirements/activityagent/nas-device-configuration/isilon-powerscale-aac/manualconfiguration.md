@@ -1,6 +1,6 @@
 ---
 title: "Manually Configure Auditing in OneFS"
-description: "Manually Configure Auditing in OneFS"
+description: "Learn how to manually configure auditing in OneFS for Activity Monitor, including audited zones, event forwarding to CEE, and the Storage Cluster Name."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Cohesity Tab"
-description: "Cohesity Tab"
+description: "Edit the settings of a configured Cohesity SmartFiles host in Activity Monitor, including cluster name, API key, protocol, credentials, and audit logging."
 sidebar_position: 25
 ---
 

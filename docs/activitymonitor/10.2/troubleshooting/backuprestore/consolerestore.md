@@ -1,6 +1,6 @@
 ---
 title: "Console Restoration"
-description: "Console Restoration"
+description: "Restore the agent list in the Activity Monitor Console by recovering Agents.ini and FileMonitor.lic, then update passwords on a new workstation."
 sidebar_position: 40
 ---
 

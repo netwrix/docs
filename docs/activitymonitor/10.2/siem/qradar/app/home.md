@@ -1,6 +1,6 @@
 ---
 title: "Home Dashboard"
-description: "Home Dashboard"
+description: "Learn what the File System Activity Home dashboard in Netwrix Activity Monitor App for QRadar shows and how to change the time interval of its cards."
 sidebar_position: 10
 ---
 

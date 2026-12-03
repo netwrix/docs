@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Activity Monitor v10.2 Documentation"
-description: "Netwrix Activity Monitor v10.2 Documentation"
+description: "Learn how Netwrix Activity Monitor deploys agents for real-time monitoring and sends event data to other Netwrix products for reporting and alerting."
 sidebar_position: 1
 ---
 

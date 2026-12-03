@@ -1,6 +1,6 @@
 ---
 title: "Path Filtering Tab"
-description: "Path Filtering Tab"
+description: "Include or exclude paths from monitoring in Activity Monitor, reorder filters, and test a path on Windows, Linux, and NAS hosts."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Replication Tab"
-description: "Replication Tab"
+description: "Configure Netwrix Activity Monitor replication monitoring for a domain, and filter events by host, server, and user to track domain controller syncing."
 sidebar_position: 40
 ---
 

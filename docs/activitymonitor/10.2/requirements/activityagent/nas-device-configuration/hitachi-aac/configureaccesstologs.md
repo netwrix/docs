@@ -1,6 +1,6 @@
 ---
 title: "Configure Access to HNAS Audit Logs on Activity Agent Server"
-description: "Configure Access to HNAS Audit Logs on Activity Agent Server"
+description: "Set up HNAS audit log access on the Windows server running the Activity Monitor activity agent by connecting to the EVS and adding audit entries."
 sidebar_position: 20
 ---
 

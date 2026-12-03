@@ -1,6 +1,6 @@
 ---
 title: "Message Template Window"
-description: "Message Template Window"
+description: "Choose a preconfigured Syslog message template or build a custom one with macro variables for Netwrix Activity Monitor outputs on monitored domains and hosts."
 sidebar_position: 10
 ---
 

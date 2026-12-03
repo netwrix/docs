@@ -1,6 +1,6 @@
 ---
 title: "Trace Logs"
-description: "Trace Logs"
+description: "Set the trace log level in Activity Monitor, from Trace to Fatal, and collect logs from activity agents into a zip file for troubleshooting."
 sidebar_position: 20
 ---
 

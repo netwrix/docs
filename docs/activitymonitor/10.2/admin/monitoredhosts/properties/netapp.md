@@ -1,6 +1,6 @@
 ---
 title: "NetApp Tab"
-description: "NetApp Tab"
+description: "Change the NetApp device, protocol, and HTTPS certificate options for a monitored host in Activity Monitor, and validate the Data ONTAP API connection."
 sidebar_position: 100
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Account Exclusions Tab"
-description: "Account Exclusions Tab"
+description: "Add or remove excluded accounts and set group membership filtering on the output Properties window in Netwrix Activity Monitor, for each host type."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure Network"
-description: "Configure Network"
+description: "Set up the network for ONTAP monitoring in Activity Monitor: enable ONTAP API access, configure firewall policies, and add the data-fpolicy-client service."
 sidebar_position: 20
 ---
 

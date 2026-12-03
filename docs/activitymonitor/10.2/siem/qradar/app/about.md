@@ -1,6 +1,6 @@
 ---
 title: "About Dashboard"
-description: "About Dashboard"
+description: "Find application information and learn how to obtain a license for Netwrix software on the About dashboard in Netwrix Activity Monitor App for QRadar."
 sidebar_position: 70
 ---
 

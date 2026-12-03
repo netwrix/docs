@@ -1,6 +1,6 @@
 ---
 title: "FPolicy Tab"
-description: "FPolicy Tab"
+description: "Configure FPolicy for NetApp devices in Activity Monitor, including protocols to monitor, privileged access, and cluster node connections."
 sidebar_position: 40
 ---
 

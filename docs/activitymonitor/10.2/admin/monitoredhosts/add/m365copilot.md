@@ -1,6 +1,6 @@
 ---
 title: "Microsoft 365 Copilot"
-description: "Microsoft 365 Copilot"
+description: "Learn how to add a Microsoft 365 Copilot host to Activity Monitor, connect it with Microsoft Entra ID, and edit its properties to track Copilot interactions."
 sidebar_position: 65
 ---
 

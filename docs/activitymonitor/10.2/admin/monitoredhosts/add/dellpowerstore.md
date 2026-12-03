@@ -1,6 +1,6 @@
 ---
 title: "Dell PowerStore"
-description: "Dell PowerStore"
+description: "Learn how to add a Dell PowerStore host to Netwrix Activity Monitor, choose protocols and operations to monitor, and send activity to log files or Syslog."
 sidebar_position: 30
 ---
 
