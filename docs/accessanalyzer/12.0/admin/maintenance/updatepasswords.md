@@ -1,6 +1,6 @@
 ---
 title: "Updating Passwords"
-description: "Updating Passwords"
+description: "Find where to update expired or changed credential passwords in Access Analyzer, from Storage and Connection Profiles to schedule accounts and services."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "UX_Sudoers Job"
-description: "UX_Sudoers Job"
+description: "Review the UX_Sudoers job in Access Analyzer to see all rights granted via sudoers in audited Unix and Linux environments, plus its analysis tasks and report."
 sidebar_position: 20
 ---
 

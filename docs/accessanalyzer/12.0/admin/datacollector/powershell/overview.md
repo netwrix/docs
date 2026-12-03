@@ -1,6 +1,6 @@
 ---
 title: "PowerShell Data Collector"
-description: "PowerShell Data Collector"
+description: "Learn how the Access Analyzer PowerShell Data Collector runs PowerShell scripts, and how to configure a PowerShell query with its wizard pages."
 sidebar_position: 300
 ---
 

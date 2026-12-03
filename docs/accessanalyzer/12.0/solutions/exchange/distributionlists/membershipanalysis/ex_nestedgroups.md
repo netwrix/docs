@@ -1,6 +1,6 @@
 ---
 title: "EX_NestedGroups Job"
-description: "EX_NestedGroups Job"
+description: "Learn how the Access Analyzer EX_NestedGroups job finds nesting within Exchange distribution groups and which preconfigured analysis tasks it runs."
 sidebar_position: 40
 ---
 

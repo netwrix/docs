@@ -1,6 +1,6 @@
 ---
 title: "WebRequest Action Module"
-description: "WebRequest Action Module"
+description: "Use the Web Request action module in Access Analyzer to apply bulk changes to REST endpoints by defining requests in the Web Request Action Module Wizard."
 sidebar_position: 110
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Exchange"
-description: "Exchange"
+description: "Configure Access Analyzer Exchange connection settings for MAPI and Remote PowerShell, then test the connection to a Microsoft Exchange Server."
 sidebar_position: 40
 ---
 

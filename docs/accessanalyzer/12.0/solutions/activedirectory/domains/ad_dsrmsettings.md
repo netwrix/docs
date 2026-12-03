@@ -1,6 +1,6 @@
 ---
 title: "AD_DSRMSettings Job"
-description: "AD_DSRMSettings Job"
+description: "Use Access Analyzer to review domain controller registry settings for the DSRMAdminLogonBehavior key, where 1 or 2 is a potential vulnerability."
 sidebar_position: 50
 ---
 

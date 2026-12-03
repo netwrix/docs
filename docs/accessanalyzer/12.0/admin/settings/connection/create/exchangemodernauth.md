@@ -1,6 +1,6 @@
 ---
 title: "Exchange Modern Authentication for User Credentials"
-description: "Exchange Modern Authentication for User Credentials"
+description: "Find the Organization, Email Address, AppID, and Certificate Thumbprint values for Exchange Modern Authentication in Access Analyzer."
 sidebar_position: 110
 ---
 

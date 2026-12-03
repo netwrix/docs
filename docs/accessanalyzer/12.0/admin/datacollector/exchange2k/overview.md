@@ -1,6 +1,6 @@
 ---
 title: "Exchange2K Data Collector"
-description: "Exchange2K Data Collector"
+description: "Learn how the Access Analyzer Exchange2K Data Collector extracts configuration details from Exchange 2003 and later, with its protocols, ports, and permissions."
 sidebar_position: 170
 ---
 

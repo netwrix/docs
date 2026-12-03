@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the Open Access Job Group"
-description: "Recommended Configurations for the Open Access Job Group"
+description: "Learn the recommended Access Analyzer settings for the Open Access job group, including connection profile, host assignment, daily schedule, and workflow steps."
 sidebar_position: 10
 ---
 

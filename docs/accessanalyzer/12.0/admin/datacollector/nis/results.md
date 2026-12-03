@@ -1,6 +1,6 @@
 ---
 title: "NIS: Results"
-description: "NIS: Results"
+description: "Select which Unix properties Access Analyzer gathers using checkboxes, Select All, Clear All, and Reset to defaults on the Results wizard page."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SMARTLog: Results"
-description: "SMARTLog: Results"
+description: "Use the Access Analyzer SMARTLog Results wizard page to select the events a query returns and choose description strings within log records."
 sidebar_position: 40
 ---
 

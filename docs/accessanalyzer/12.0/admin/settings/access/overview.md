@@ -1,6 +1,6 @@
 ---
 title: "Access"
-description: "Access"
+description: "Use the Access node in Access Analyzer to grant role-based access to users and groups and to let applications reach data remotely through the REST API."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "EX_StoreSizes Job"
-description: "EX_StoreSizes Job"
+description: "Review the Access Analyzer EX_StoreSizes job to rank mail stores and users by store, track 30 day growth, and run Store Sizes and Growth reports."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Box_Access Job"
-description: "Box_Access Job"
+description: "See how Access Analyzer reports effective access rights, file-level permissions, and inactive access rights for users and groups in Box."
 sidebar_position: 50
 ---
 

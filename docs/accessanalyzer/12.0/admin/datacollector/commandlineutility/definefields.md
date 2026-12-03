@@ -1,6 +1,6 @@
 ---
 title: "CLU: Define Fields"
-description: "CLU: Define Fields"
+description: "Learn how the Define Fields page in the Access Analyzer Command Line Utility wizard sets up fields for output in Edit Profile and Create a New Profile."
 sidebar_position: 40
 ---
 

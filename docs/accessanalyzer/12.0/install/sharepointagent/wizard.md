@@ -1,6 +1,6 @@
 ---
 title: "Installing the SharePoint Agent"
-description: "Installing the SharePoint Agent"
+description: "Install the SharePoint Agent for Netwrix Access Analyzer on the Central Administration application server, using the setup wizard and a service account."
 sidebar_position: 10
 ---
 

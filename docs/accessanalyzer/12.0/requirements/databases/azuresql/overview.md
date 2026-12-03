@@ -1,6 +1,6 @@
 ---
 title: "Target Azure SQL Requirements, Permissions, and Ports"
-description: "Target Azure SQL Requirements, Permissions, and Ports"
+description: "Review the Access Analyzer requirements, permissions, and firewall ports (default 1433) for scanning Azure SQL environments with the SQL Data Collector."
 sidebar_position: 75
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Publish Security Page"
-description: "Publish Security Page"
+description: "Add or remove Report Viewer accounts and manage inherited report viewing permissions in the Access Analyzer Report Configuration wizard."
 sidebar_position: 30
 ---
 

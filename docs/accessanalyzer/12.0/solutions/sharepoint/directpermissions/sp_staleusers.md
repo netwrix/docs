@@ -1,6 +1,6 @@
 ---
 title: "SP_StaleUsers Job"
-description: "SP_StaleUsers Job"
+description: "Find stale users with direct permissions on SharePoint resources and rank them using the Access Analyzer SP_StaleUsers job."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Layout Page"
-description: "Layout Page"
+description: "Choose a report layout in Access Analyzer by selecting 1, 2, or 3 rows and a layout tile, and learn how the Element Downgrade Editor removes widgets."
 sidebar_position: 40
 ---
 

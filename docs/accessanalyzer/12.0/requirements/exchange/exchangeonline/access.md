@@ -1,6 +1,6 @@
 ---
 title: "Exchange Online Auditing Configuration"
-description: "Exchange Online Auditing Configuration"
+description: "Register Access Analyzer in Microsoft Entra ID, create a self-signed certificate, grant Exchange Online permissions, and get the Client ID and tenant name."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ExchangePublicFolder Data Collector"
-description: "ExchangePublicFolder Data Collector"
+description: "Use the Access Analyzer ExchangePublicFolder Data Collector to audit Exchange Public Folder contents, permissions, ownership, and replicas with MAPI."
 sidebar_position: 210
 ---
 

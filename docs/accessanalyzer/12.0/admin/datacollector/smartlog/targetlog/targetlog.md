@@ -1,6 +1,6 @@
 ---
 title: "SMARTLog: Target Log"
-description: "SMARTLog: Target Log"
+description: "Select Windows Event Log (Archived) or Internet Information Server Log files to collect in Access Analyzer SMARTLog using a path, file mask, and time range."
 sidebar_position: 30
 ---
 

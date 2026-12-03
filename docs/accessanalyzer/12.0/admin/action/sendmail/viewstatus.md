@@ -1,6 +1,6 @@
 ---
 title: "Viewing the Status of SendMail Actions"
-description: "Viewing the Status of SendMail Actions"
+description: "Check the status of an executed SendMail action in Access Analyzer by building a SQLViewCreation analysis that joins the source table to its ActionStatus table."
 sidebar_position: 40
 ---
 

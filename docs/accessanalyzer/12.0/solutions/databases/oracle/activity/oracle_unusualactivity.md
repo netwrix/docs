@@ -1,6 +1,6 @@
 ---
 title: "Oracle_UnusualActivity Job"
-description: "Oracle_UnusualActivity Job"
+description: "See how Access Analyzer analyzes user activity based on audited actions and identifies outliers using a modified z-score of 3.5 or over."
 sidebar_position: 70
 ---
 

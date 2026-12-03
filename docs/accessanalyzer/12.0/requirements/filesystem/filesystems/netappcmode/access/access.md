@@ -1,6 +1,6 @@
 ---
 title: "NetApp Data ONTAP Cluster-Mode Access & Sensitive Data Auditing Configuration"
-description: "NetApp Data ONTAP Cluster-Mode Access & Sensitive Data Auditing Configuration"
+description: "Configure NetApp Data ONTAP Cluster-Mode devices for Access Analyzer, with credential steps for CIFS Method 1, CIFS Method 2, and NFSv3 scans."
 sidebar_position: 10
 ---
 

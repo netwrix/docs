@@ -1,6 +1,6 @@
 ---
 title: "PowerShell: Options"
-description: "PowerShell: Options"
+description: "Choose whether Access Analyzer executes the script remotely on the target host or from the Console server, with the option to use job credentials."
 sidebar_position: 20
 ---
 

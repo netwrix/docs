@@ -1,6 +1,6 @@
 ---
 title: "ExchangePS: Summary"
-description: "ExchangePS: Summary"
+description: "Review the configuration settings on the ExchangePS Data Collector Wizard Summary page in Access Analyzer, then click Finish to save or Cancel to close."
 sidebar_position: 130
 ---
 

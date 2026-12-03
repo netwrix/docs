@@ -1,6 +1,6 @@
 ---
 title: "Box_UnusualUserActivity Job"
-description: "Box_UnusualUserActivity Job"
+description: "Use the Access Analyzer Box_UnusualUserActivity Job to find unusual download activity for a user on a given day, which may signal a compromised account."
 sidebar_position: 40
 ---
 

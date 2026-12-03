@@ -1,6 +1,6 @@
 ---
 title: "E-mail Page"
-description: "E-mail Page"
+description: "Set up emailing for a report in Access Analyzer: choose the format, subject, and Send-To, Send-Cc, and Send-Bcc recipients, or keep the default."
 sidebar_position: 20
 ---
 

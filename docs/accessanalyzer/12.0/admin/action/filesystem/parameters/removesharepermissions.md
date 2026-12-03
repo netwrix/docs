@@ -1,6 +1,6 @@
 ---
 title: "Remove Share Permissions"
-description: "Remove Share Permissions"
+description: "Use the Remove Share Permissions Parameters page in Access Analyzer to choose whose share permissions the action removes by selecting fields, users, or groups."
 sidebar_position: 60
 ---
 

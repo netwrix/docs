@@ -1,6 +1,6 @@
 ---
 title: "Grouping Data"
-description: "Grouping Data"
+description: "Use the Group by dropdown in Access Analyzer to group report data by category. Grouping and filtering can't be enabled at the same time."
 sidebar_position: 10
 ---
 

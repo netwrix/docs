@@ -1,6 +1,6 @@
 ---
 title: "6-SPAC_BulkImport Job"
-description: "6-SPAC_BulkImport Job"
+description: "Learn how this Access Analyzer job imports SPAC Tier 2 database information to the SQL database and how to configure its Bulk Import query."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "FS_DEFEND_SDD Job"
-description: "FS_DEFEND_SDD Job"
+description: "Use the Access Analyzer FS_DEFEND_SDD job to send sensitive data matches to Threat Manager, with host list and Web Services (JWT) profile steps."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PF_Overview Job"
-description: "PF_Overview Job"
+description: "Learn how Access Analyzer summarizes each parent public folder and uses message tracking logs to find when a folder last received mail."
 sidebar_position: 60
 ---
 

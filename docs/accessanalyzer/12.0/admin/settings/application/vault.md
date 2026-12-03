@@ -1,6 +1,6 @@
 ---
 title: "Vault"
-description: "Vault"
+description: "Learn the prerequisites for enabling the Access Analyzer vault, which encrypts stored credentials, and how to disable it."
 sidebar_position: 10
 ---
 

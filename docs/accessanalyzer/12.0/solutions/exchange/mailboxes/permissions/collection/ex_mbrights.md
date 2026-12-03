@@ -1,6 +1,6 @@
 ---
 title: "EX_MBRights Job"
-description: "EX_MBRights Job"
+description: "Learn how the Access Analyzer EX_MBRights job uses the ExchangePS Data Collector to collect Active Directory data on mailbox rights applied to mailboxes."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "9.Sites Job Group"
-description: "9.Sites Job Group"
+description: "Use the Access Analyzer 9.Sites Job Group to report on Active Directory permissions on site objects and find users able to perform a DCShadow attack."
 sidebar_position: 110
 ---
 

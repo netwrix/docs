@@ -1,6 +1,6 @@
 ---
 title: "Credential & Data Security Assessment Overview"
-description: "Credential & Data Security Assessment Overview"
+description: "Learn how the Access Analyzer CDSA job assesses structured and unstructured data, Active Directory, and Windows, and which solutions must run first."
 sidebar_position: 70
 ---
 

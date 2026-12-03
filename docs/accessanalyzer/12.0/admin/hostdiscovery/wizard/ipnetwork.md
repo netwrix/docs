@@ -1,6 +1,6 @@
 ---
 title: "Scan IP Network"
-description: "Scan IP Network"
+description: "Create a Host Discovery query in Access Analyzer that scans an IP address range for active hosts, resolves names using DNS, and runs a host inventory."
 sidebar_position: 10
 ---
 

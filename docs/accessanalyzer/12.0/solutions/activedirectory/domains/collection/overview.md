@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "See how the Access Analyzer 0.Collection Job Group collects domain controller, DSRMAdminLogonBehavior, and TimeSync data on domains, sites, and trusts."
 sidebar_position: 20
 ---
 

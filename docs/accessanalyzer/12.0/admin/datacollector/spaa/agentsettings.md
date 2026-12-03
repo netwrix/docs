@@ -1,6 +1,6 @@
 ---
 title: "SPAA: Agent Settings"
-description: "SPAA: Agent Settings"
+description: "Configure the SharePoint Agent Service in Access Analyzer by enabling agent service scans, entering a Network Port, and choosing the Agent Service Identity."
 sidebar_position: 70
 ---
 

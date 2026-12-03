@@ -1,6 +1,6 @@
 ---
 title: "SQL: Results"
-description: "SQL: Results"
+description: "Select which properties Access Analyzer gathers on the Results page of the SQL Data Collector Wizard, using Select All, Clear All, or individual choices."
 sidebar_position: 90
 ---
 

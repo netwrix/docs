@@ -1,6 +1,6 @@
 ---
 title: "CommandLineUtility Data Collector"
-description: "CommandLineUtility Data Collector"
+description: "Use the Access Analyzer CommandLineUtility Data Collector to remotely run a command line utility and capture its output as data, with protocols and permissions."
 sidebar_position: 90
 ---
 

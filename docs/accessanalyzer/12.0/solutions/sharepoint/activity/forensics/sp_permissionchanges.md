@@ -1,6 +1,6 @@
 ---
 title: "SP_PermissionChanges Job"
-description: "SP_PermissionChanges Job"
+description: "Use Access Analyzer to identify permission changes performed on all monitored SharePoint sites over the past 30 days and review the Permission Changes report."
 sidebar_position: 20
 ---
 

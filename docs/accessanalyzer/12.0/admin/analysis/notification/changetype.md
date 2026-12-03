@@ -1,6 +1,6 @@
 ---
 title: "Notification: Change Type"
-description: "Notification: Change Type"
+description: "Choose which changes trigger a notification in Access Analyzer: property changes, new items detected, or items removed, using a Change Detection Table."
 sidebar_position: 30
 ---
 

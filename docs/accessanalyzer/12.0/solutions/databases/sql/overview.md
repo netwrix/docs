@@ -1,6 +1,6 @@
 ---
 title: "Microsoft SQL Server Solution"
-description: "Microsoft SQL Server Solution"
+description: "Use Access Analyzer audit jobs and reports to review Microsoft SQL Server users and roles, activity, permissions, configuration, and sensitive data."
 sidebar_position: 70
 ---
 

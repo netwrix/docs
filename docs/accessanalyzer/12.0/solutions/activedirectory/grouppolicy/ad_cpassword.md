@@ -1,6 +1,6 @@
 ---
 title: "AD_CPassword Job"
-description: "AD_CPassword Job"
+description: "Use the Access Analyzer AD_CPassword Job to find passwords stored in Group Policy Preferences XML files on SYSVOL and see which domain controllers are affected."
 sidebar_position: 20
 ---
 

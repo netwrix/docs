@@ -1,6 +1,6 @@
 ---
 title: "Dell Celerra & Dell VNX Access & Sensitive Data Auditing Configuration"
-description: "Dell Celerra & Dell VNX Access & Sensitive Data Auditing Configuration"
+description: "Assign group membership for Dell Celerra and Dell VNX devices in Computer Management by adding the account to the Backup Operators and Power Users groups."
 sidebar_position: 10
 ---
 

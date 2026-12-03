@@ -1,6 +1,6 @@
 ---
 title: "Configure Audit Logs on HNAS"
-description: "Configure Audit Logs on HNAS"
+description: "Configure HNAS audit logs on the Hitachi device in Storage Navigator for Access Analyzer, including file system security mode, audit policy, and log size."
 sidebar_position: 10
 ---
 

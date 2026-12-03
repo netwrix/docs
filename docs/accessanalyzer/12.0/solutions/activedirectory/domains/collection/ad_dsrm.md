@@ -1,6 +1,6 @@
 ---
 title: "AD_DSRM Job"
-description: "AD_DSRM Job"
+description: "Learn how the Access Analyzer AD_DSRM job collects the DSRMAdminLogonBehavior registry key from domain controllers to flag a DSRM Admin Account risk."
 sidebar_position: 20
 ---
 

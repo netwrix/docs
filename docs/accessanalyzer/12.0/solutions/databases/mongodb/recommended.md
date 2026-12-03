@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configuration for the MongoDB Solution"
-description: "Recommended Configuration for the MongoDB Solution"
+description: "Set the host list and Connection Profile for the 0.Collection Job Group in Access Analyzer, then schedule it to run daily or as desired."
 sidebar_position: 10
 ---
 

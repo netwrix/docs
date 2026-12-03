@@ -1,6 +1,6 @@
 ---
 title: "AAD_DuplicateGroups Job"
-description: "AAD_DuplicateGroups Job"
+description: "Learn how the Access Analyzer AAD_DuplicateGroups Job finds duplicate groups in Microsoft Entra ID with the same membership, for cleanup."
 sidebar_position: 20
 ---
 

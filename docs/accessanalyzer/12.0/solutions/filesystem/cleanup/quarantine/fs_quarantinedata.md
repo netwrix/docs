@@ -1,6 +1,6 @@
 ---
 title: "FS_QuarantineData Job"
-description: "FS_QuarantineData Job"
+description: "Learn how the Access Analyzer FS_QuarantineData job quarantines files due for cleanup and how to view its action tasks, which are deselected by default."
 sidebar_position: 10
 ---
 

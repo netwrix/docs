@@ -1,6 +1,6 @@
 ---
 title: "History"
-description: "History"
+description: "Configure global history retention for job data, job logs, messages, and job statistics in Access Analyzer, and learn how retention affects database size."
 sidebar_position: 50
 ---
 

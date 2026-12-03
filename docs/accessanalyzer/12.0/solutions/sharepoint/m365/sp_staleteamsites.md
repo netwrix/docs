@@ -1,6 +1,6 @@
 ---
 title: "SP_StaleTeamSites Job"
-description: "SP_StaleTeamSites Job"
+description: "Use the SP_StaleTeamSites Job in Access Analyzer to find Teams with no activity for a set number of days (30 by default) and review the Stale Teams report."
 sidebar_position: 40
 ---
 

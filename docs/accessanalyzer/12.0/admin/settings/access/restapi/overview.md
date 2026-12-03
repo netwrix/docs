@@ -1,6 +1,6 @@
 ---
 title: "Web Service REST API for Applications Accessing Data Remotely"
-description: "Web Service REST API for Applications Accessing Data Remotely"
+description: "Learn how Access Analyzer uses an OAuth 2.0 client credentials grant, a Read-Only role, and a Bearer token in the HTTP header."
 sidebar_position: 20
 ---
 

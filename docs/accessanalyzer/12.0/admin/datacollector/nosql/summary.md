@@ -1,6 +1,6 @@
 ---
 title: "NoSQL: Summary"
-description: "NoSQL: Summary"
+description: "Review the configuration settings in the Access Analyzer NoSQL Data Collector Wizard Summary page, then click Finish to save changes or Cancel to close."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMetrics: Time Frames"
-description: "ExchangeMetrics: Time Frames"
+description: "Set message delivery time frames in Access Analyzer with start and end limits in seconds, minutes, or hours to return summary metrics by server."
 sidebar_position: 50
 ---
 

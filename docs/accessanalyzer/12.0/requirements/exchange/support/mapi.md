@@ -1,6 +1,6 @@
 ---
 title: "MAPI-Based Data Collector Permissions"
-description: "MAPI-Based Data Collector Permissions"
+description: "Review the permissions and prerequisites for the Access Analyzer Exchange2K, ExchangeMailbox, and ExchangePublicFolder MAPI-based data collectors."
 sidebar_position: 50
 ---
 

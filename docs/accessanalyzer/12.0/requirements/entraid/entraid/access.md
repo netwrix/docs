@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Auditing Configuration"
-description: "Microsoft Entra ID Auditing Configuration"
+description: "Learn how to register an app in Microsoft Entra ID for Access Analyzer, grant API permissions, and collect the Client ID, Client Secret, and Tenant name."
 sidebar_position: 10
 ---
 

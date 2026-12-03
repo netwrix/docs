@@ -1,6 +1,6 @@
 ---
 title: "SMARTLog: Log State"
-description: "SMARTLog: Log State"
+description: "Use the SMARTLog Log State page in Access Analyzer to search a log from where the last search left off by selecting the Persist log state checkbox."
 sidebar_position: 70
 ---
 

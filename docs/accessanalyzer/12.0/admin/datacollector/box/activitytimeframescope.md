@@ -1,6 +1,6 @@
 ---
 title: "Box: Activity Timeframe Scope"
-description: "Box: Activity Timeframe Scope"
+description: "Configure the Access Analyzer Box activity timeframe by choosing a relative or absolute timespan and setting data retention for collected Box activity data."
 sidebar_position: 60
 ---
 

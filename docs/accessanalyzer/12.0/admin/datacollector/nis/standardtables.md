@@ -1,6 +1,6 @@
 ---
 title: "Standard Reference Tables & Views for the NIS Data Collector"
-description: "Standard Reference Tables & Views for the NIS Data Collector"
+description: "Learn which standard reference tables and views the Access Analyzer NIS Data Collector writes, including SA_NIS_Users, SA_NIS_Groups, and SA_NIS_GroupMembers."
 sidebar_position: 10
 ---
 

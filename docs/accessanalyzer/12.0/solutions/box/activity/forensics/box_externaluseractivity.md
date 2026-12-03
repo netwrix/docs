@@ -1,6 +1,6 @@
 ---
 title: "Box_ExternalUserActivity Job"
-description: "Box_ExternalUserActivity Job"
+description: "Learn how the Access Analyzer Box_ExternalUserActivity Job analyzes external user activity over the last 30 days and reports the top 5 most active users."
 sidebar_position: 30
 ---
 

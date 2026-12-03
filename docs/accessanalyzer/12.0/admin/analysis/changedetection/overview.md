@@ -1,6 +1,6 @@
 ---
 title: "Change Detection Analysis Module"
-description: "Change Detection Analysis Module"
+description: "Track additional, changed, or missing data items in an Access Analyzer view or table by comparing the latest collection to previous ones."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SQL_DirectPermissions Job"
-description: "SQL_DirectPermissions Job"
+description: "See how the Access Analyzer SQL_DirectPermissions Job reports SQL permissions granted to users at the schema, database, and server level."
 sidebar_position: 20
 ---
 

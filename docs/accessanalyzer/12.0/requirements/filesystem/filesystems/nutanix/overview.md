@@ -1,6 +1,6 @@
 ---
 title: "Nutanix Target Requirements"
-description: "Nutanix Target Requirements"
+description: "Find the Backup Admin role, firewall ports, and Activity Monitor requirements for running Netwrix Access Analyzer scans on Nutanix appliances."
 sidebar_position: 100
 ---
 

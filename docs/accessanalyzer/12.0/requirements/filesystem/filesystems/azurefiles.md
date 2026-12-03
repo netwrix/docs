@@ -1,6 +1,6 @@
 ---
 title: "Azure Files Target Requirements"
-description: "Azure Files Target Requirements"
+description: "Learn the Access Analyzer prerequisites for scanning Azure Files: create a host list, configure connection profile credentials, and set job and query options."
 sidebar_position: 10
 ---
 

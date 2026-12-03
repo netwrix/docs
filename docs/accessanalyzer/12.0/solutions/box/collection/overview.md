@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "Learn how the Access Analyzer 0.Collection Job Group collects Box access rights, policies, configurations, activities, and content, then imports the data."
 sidebar_position: 20
 ---
 

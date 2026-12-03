@@ -1,6 +1,6 @@
 ---
 title: "Unix Data Collector"
-description: "Unix Data Collector"
+description: "Learn how the Access Analyzer Unix Data Collector gathers host, software, and logical volume inventory from UNIX and Linux systems over SSH."
 sidebar_position: 390
 ---
 

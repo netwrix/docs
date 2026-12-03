@@ -1,6 +1,6 @@
 ---
 title: "Clear ADInventory Tables"
-description: "Clear ADInventory Tables"
+description: "Learn how to clear ADInventory standard reference tables in Access Analyzer by creating a job with the Remove Tables category task while troubleshooting."
 sidebar_position: 90
 ---
 

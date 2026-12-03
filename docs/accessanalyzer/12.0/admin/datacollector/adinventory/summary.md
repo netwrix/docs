@@ -1,6 +1,6 @@
 ---
 title: "ADInventory: Summary"
-description: "ADInventory: Summary"
+description: "Review the configuration settings in the Access Analyzer Active Directory Inventory DC Wizard, then click Finish to save changes or Cancel to close."
 sidebar_position: 80
 ---
 

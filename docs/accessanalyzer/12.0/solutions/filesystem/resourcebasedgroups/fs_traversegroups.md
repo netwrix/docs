@@ -1,6 +1,6 @@
 ---
 title: "FS_TraverseGroups Job"
-description: "FS_TraverseGroups Job"
+description: "Use the FS_TraverseGroups job in Access Analyzer to create traverse groups and apply permissions so users can still navigate nested folders."
 sidebar_position: 30
 ---
 

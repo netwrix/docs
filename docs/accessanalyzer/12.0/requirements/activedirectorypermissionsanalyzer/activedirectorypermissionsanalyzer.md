@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Permissions Analyzer Solution"
-description: "Active Directory Permissions Analyzer Solution"
+description: "Find RAM, CPU, and disk space requirements for Netwrix Access Analyzer Console and SQL Server by target environment size."
 sidebar_position: 20
 ---
 

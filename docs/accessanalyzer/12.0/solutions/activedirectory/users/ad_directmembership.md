@@ -1,6 +1,6 @@
 ---
 title: "AD_DirectMembership Job"
-description: "AD_DirectMembership Job"
+description: "Use the Access Analyzer AD_DirectMembership job to find users with no group membership, review analysis tasks, and run the No Group Membership report."
 sidebar_position: 20
 ---
 

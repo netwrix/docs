@@ -1,6 +1,6 @@
 ---
 title: "2.Direct Permissions Job Group"
-description: "2.Direct Permissions Job Group"
+description: "Report on direct permissions from file servers in Access Analyzer, including domain users, high risk principals, and nested shares."
 sidebar_position: 40
 ---
 

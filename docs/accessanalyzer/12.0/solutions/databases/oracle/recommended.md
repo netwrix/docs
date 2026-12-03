@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configuration"
-description: "Recommended Configuration"
+description: "Configure the Access Analyzer Oracle Solution: assign host lists and a Connection Profile, set the schedule and run order, and adjust query settings."
 sidebar_position: 10
 ---
 

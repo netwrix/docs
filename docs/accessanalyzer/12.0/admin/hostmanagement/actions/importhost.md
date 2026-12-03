@@ -1,6 +1,6 @@
 ---
 title: "Import Hosts Option"
-description: "Import Hosts Option"
+description: "Learn how to import hosts into a host list from a CSV file or a database using the Import option in the Access Analyzer Host List Wizard."
 sidebar_position: 20
 ---
 

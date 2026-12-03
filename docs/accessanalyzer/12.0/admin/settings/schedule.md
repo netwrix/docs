@@ -1,6 +1,6 @@
 ---
 title: "Schedule"
-description: "Schedule"
+description: "Create, edit, and delete Schedule Service Accounts in Access Analyzer to run scheduled tasks, and review account types, permissions, and password storage."
 sidebar_position: 100
 ---
 

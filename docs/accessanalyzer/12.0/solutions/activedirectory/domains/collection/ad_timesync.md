@@ -1,6 +1,6 @@
 ---
 title: "AD_TimeSync Job"
-description: "AD_TimeSync Job"
+description: "Learn how the Access Analyzer AD_TimeSync job collects TimeSync information from the registry for each domain controller using the Registry Data Collector."
 sidebar_position: 30
 ---
 

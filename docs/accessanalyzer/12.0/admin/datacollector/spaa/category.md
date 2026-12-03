@@ -1,6 +1,6 @@
 ---
 title: "SPAA: Category"
-description: "SPAA: Category"
+description: "Choose a query category on the Access Analyzer Category page: SharePoint Access Audits, Sensitive Content, or SharePoint Activity Audits scans and bulk imports."
 sidebar_position: 30
 ---
 

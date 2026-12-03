@@ -1,6 +1,6 @@
 ---
 title: "Db2 Solution"
-description: "Db2 Solution"
+description: "Use the Access Analyzer Db2 Solution to run preconfigured audit jobs and reports on Db2 data collection, configuration, permissions, and sensitive data."
 sidebar_position: 10
 ---
 

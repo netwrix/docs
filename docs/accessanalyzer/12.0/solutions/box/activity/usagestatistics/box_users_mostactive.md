@@ -1,6 +1,6 @@
 ---
 title: "Box_Users_MostActive Job"
-description: "Box_Users_MostActive Job"
+description: "Use the Access Analyzer Box_Users_MostActive Job to find the most active and stale Box users from the last 30 days, and view its analysis task and report."
 sidebar_position: 30
 ---
 

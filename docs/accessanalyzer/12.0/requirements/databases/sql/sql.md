@@ -1,6 +1,6 @@
 ---
 title: "Target Microsoft SQL Server Requirements, Permissions, and Ports"
-description: "Target Microsoft SQL Server Requirements, Permissions, and Ports"
+description: "Review the Access Analyzer requirements, permissions, and firewall ports for scanning target SQL Server 2016 through 2025 with the Databases Solution."
 sidebar_position: 70
 ---
 

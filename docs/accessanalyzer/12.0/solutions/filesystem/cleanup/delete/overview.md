@@ -1,6 +1,6 @@
 ---
 title: "4. Delete Job Group"
-description: "4. Delete Job Group"
+description: "Learn how the Access Analyzer 4. Delete job group deletes quarantined resources from targeted file servers, reports on the deletions, and how to schedule it."
 sidebar_position: 40
 ---
 

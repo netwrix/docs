@@ -1,6 +1,6 @@
 ---
 title: "Connection Tab"
-description: "Connection Tab"
+description: "Configure the Connection Profile for a job in Access Analyzer by using the default settings, the system default, or another Connection Profile."
 sidebar_position: 70
 ---
 

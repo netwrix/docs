@@ -1,6 +1,6 @@
 ---
 title: "Custom Dropbox Connection Profile & Host List"
-description: "Custom Dropbox Connection Profile & Host List"
+description: "Create a custom Dropbox Connection Profile with an access token for the DropboxAccess Data Collector in Access Analyzer, and set the host list to Local host."
 sidebar_position: 20
 ---
 

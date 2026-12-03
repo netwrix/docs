@@ -1,6 +1,6 @@
 ---
 title: "AD_DuplicateUsers Job"
-description: "AD_DuplicateUsers Job"
+description: "Use the Access Analyzer AD_DuplicateUsers Job to find multiple user accounts that may belong to one employee, including accounts across domains."
 sidebar_position: 30
 ---
 

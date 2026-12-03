@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Data Discovery"
-description: "Sensitive Data Discovery"
+description: "Learn how Access Analyzer scans file content for matches to sensitive data criteria and which solutions support it."
 sidebar_position: 50
 ---
 

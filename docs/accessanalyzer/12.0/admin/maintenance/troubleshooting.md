@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting"
-description: "Troubleshooting"
+description: "Find where Access Analyzer stores its Application, job, and PowerShell logs and how to set the log level to Debug before sending logs to Netwrix Support."
 sidebar_position: 40
 ---
 
