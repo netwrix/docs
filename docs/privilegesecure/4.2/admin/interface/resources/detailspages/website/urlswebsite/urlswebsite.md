@@ -1,6 +1,6 @@
 ---
 title: "URLs Tab for Website"
-description: "URLs Tab for Website"
+description: "View the URLs associated to a Website resource in Privilege Secure, check each match type, and search, add, edit, remove, or refresh them."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Activity Log Page"
-description: "Activity Log Page"
+description: "Search and filter Privilege Secure activity logs by change type and date range, review session summaries for users and resources, and export to CSV."
 sidebar_position: 20
 ---
 

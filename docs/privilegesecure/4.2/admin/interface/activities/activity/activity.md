@@ -1,6 +1,6 @@
 ---
 title: "Add Activity"
-description: "Add Activity"
+description: "Learn how to add an activity in Privilege Secure, set its name, platform, login account, and activity type, and configure its session actions."
 sidebar_position: 10
 ---
 

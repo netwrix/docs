@@ -1,6 +1,6 @@
 ---
 title: "Add Resources Window for Protected Policy"
-description: "Add Resources Window for Protected Policy"
+description: "Learn how to add onboarded resources to a protection policy in Netwrix Privilege Secure by searching, selecting, and moving them to the Resources to Add table."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Activities Tab for Resource Based Access Policies"
-description: "Activities Tab for Resource Based Access Policies"
+description: "Use the Activities tab in Privilege Secure to view, search, filter, add, and remove the activities and activity groups tied to a resource based access policy."
 sidebar_position: 20
 ---
 

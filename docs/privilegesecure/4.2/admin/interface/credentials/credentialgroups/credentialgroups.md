@@ -1,6 +1,6 @@
 ---
 title: "Credential Groups Page"
-description: "Credential Groups Page"
+description: "Use the Credential Groups page in Privilege Secure to view credential groups, add credentials, and check account rotation method, managed type, and status."
 sidebar_position: 60
 ---
 

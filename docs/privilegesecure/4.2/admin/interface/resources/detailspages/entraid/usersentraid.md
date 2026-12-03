@@ -1,6 +1,6 @@
 ---
 title: "Users Tab for Microsoft Entra ID"
-description: "Users Tab for Microsoft Entra ID"
+description: "Use the Users tab for Microsoft Entra ID in Privilege Secure to manage accounts, schedule rotation, verify credentials, and view password history."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Add Resources Window for Resource Group"
-description: "Add Resources Window for Resource Group"
+description: "Learn how to add resources to a resource group in Privilege Secure by searching, selecting from Available Resources, and moving them to Resources to Add."
 sidebar_position: 20
 ---
 

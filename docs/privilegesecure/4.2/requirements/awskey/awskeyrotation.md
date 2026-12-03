@@ -1,6 +1,6 @@
 ---
 title: "AWS KMS Key Rotation"
-description: "AWS KMS Key Rotation"
+description: "Learn how to rotate an AWS KMS key in Netwrix Privilege Secure using the Rotate AWS Key tool by entering the access key, secret key, KMS key ARN, and region."
 sidebar_position: 10
 ---
 

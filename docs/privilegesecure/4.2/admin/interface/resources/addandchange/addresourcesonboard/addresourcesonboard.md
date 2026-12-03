@@ -1,6 +1,6 @@
 ---
 title: "Add Resources Window"
-description: "Add Resources Window"
+description: "Onboard resources in Privilege Secure by importing from a CSV file or adding them manually, then assign a service account to the new resources."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Access Policies Tab for Microsoft Entra ID"
-description: "Access Policies Tab for Microsoft Entra ID"
+description: "Use the Access Policies tab in Privilege Secure to view policies for the selected resource, search the table, refresh it, and sort columns."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Manage Internal Service Accounts"
-description: "Manage Internal Service Accounts"
+description: "Learn how Privilege Secure manages an internal service account automatically or manually, and how to fix a \"No matching user found\" message."
 sidebar_position: 20
 ---
 

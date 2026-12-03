@@ -1,6 +1,6 @@
 ---
 title: "Test Resource Connectivity Window"
-description: "Test Resource Connectivity Window"
+description: "Learn how to test host resource connectivity in Privilege Secure by selecting resources on the Resources page and reviewing the test status and messages."
 sidebar_position: 20
 ---
 

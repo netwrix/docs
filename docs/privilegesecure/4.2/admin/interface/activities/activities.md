@@ -1,6 +1,6 @@
 ---
 title: "Activities Page"
-description: "Activities Page"
+description: "Configure Privilege Secure activities by setting the platform, login account, and activity type, and review session actions."
 sidebar_position: 70
 ---
 

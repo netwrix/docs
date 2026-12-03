@@ -1,6 +1,6 @@
 ---
 title: "Add Authentication Connector"
-description: "Add Authentication Connector"
+description: "Learn how to add an authentication connector to the Privilege Secure console, including OpenID Connect and SAML setup, and save it to the Connectors list."
 sidebar_position: 10
 ---
 
