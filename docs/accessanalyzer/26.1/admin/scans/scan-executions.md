@@ -30,7 +30,7 @@ Some executions run follow-up steps after the main collection. Those rows have a
 
 ![Scan executions status filter options](/images/accessanalyzer/26.1/scans/executions-status-filter.webp)
 
-Click **View details** in an execution's **Actions** menu to open its detail page, with the **Logs**, **Performance**, and, for a Classification scan, **Files** tabs. See [Files tab](#files-tab).
+Click **View details** in an execution's **Actions** menu to open its detail page, with the **Logs** and **Performance** tabs and, for a Classification scan, the **Files** and **MIP labels** tabs. See [Files tab](#files-tab) and [MIP labels tab](#mip-labels-tab).
 
 ### What Counts as an Object
 
@@ -181,7 +181,7 @@ When a run's file list is removed, its totals stay, and the **Files** tab report
 
 ## MIP labels tab
 
-The **MIP labels** tab of a Classification scan's execution lists the files that a classifier chose a Microsoft Information Protection (MIP) sensitivity label for, and what happened to each one. Admins and Viewers can open it. [MIP labels](../../configuration/mip-labels/index.md) explains how a file gets a label.
+The **MIP labels** tab of a Classification scan's execution lists the files that a classifier chose a Microsoft Information Protection (MIP) sensitivity label for, and what happened to each one. To open it, go to **Configuration > Scans**, open the scan's executions, click **View details** in an execution's **Actions** menu, and then click **MIP labels**. Admins and Viewers can open it. [MIP labels](../../configuration/mip-labels/index.md) explains how a file gets a label.
 
 A sentence before the table summarizes the run, such as **42 files would be encrypted with Highly Confidential. This was a dry run: no file was encrypted.** The counts in it are links that filter the table. While Access Analyzer is still labeling, the tab reads **`<N>` files are still being evaluated** and refreshes on its own.
 
@@ -214,12 +214,14 @@ The tab opens on **Would be encrypted**, so a run that applied only labels that 
 | **Kept a label this app does not know** | The file has a label that isn't among the synced labels. |
 | **Kept, the label would remove protection** | The file has a label that encrypts, and the chosen label doesn't. |
 | **Not an Office file** | The file isn't a Word, Excel, or PowerPoint file, so no label was applied. |
-| **Left as saved, it changed while being labeled** | Someone saved the file while Access Analyzer was labeling it. The next scan labels it. |
+| **Left as saved, it changed while being labeled** | On a File Server source, someone saved the file while Access Analyzer was labeling it. The next scan labels it. On SharePoint Online, Access Analyzer tries again instead. |
 | **Not checked: Rights Management not ready** | The label encrypts, and encryption isn't ready. See [Check that encryption is ready](../../configuration/mip-labels/labels-that-encrypt.md#check-that-encryption-is-ready). |
-| **Access denied** | Access Analyzer couldn't open or write the file. For a file that's already encrypted, the app registration isn't a super user. |
+| **Access denied** | Azure Rights Management refused the app registration. For a file that's already encrypted, the app registration isn't a super user. |
+| **The file server refused access** | The source's service account can't open or write the file on the file server. |
+| **Too large to label** | The file is larger than the labeling worker has memory for. See [Supported sources and file types](../../configuration/mip-labels/index.md#supported-sources-and-file-types). |
 | **File not found** | The file was moved or deleted after the scan classified it. |
 | **Label no longer synced** | The chosen label isn't among the synced labels anymore. Sync the labels, or choose another label in the classifier. |
-| **Could not be read** | Labeling failed for another reason, such as a file larger than 256 MiB (about 268 MB) or an Office file that a password encrypts. |
+| **Could not be read** | Labeling failed for another reason, such as an Office file that a password encrypts. |
 
 [Files that already have a label](../../configuration/mip-labels/apply-labels-with-classifiers.md#files-that-already-have-a-label) explains when a label is kept and how to change that.
 

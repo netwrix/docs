@@ -42,7 +42,7 @@ Access Analyzer serves the web application only over HTTPS, and the installer ne
 
 1. You can't edit or delete [built-in classifiers](../configuration/classifiers/index.md#built-in-and-custom-classifiers) or built-in lists. To change a built-in classifier, make your copy, which runs in its place; to change a built-in list, bind your own list to the same pattern.
 2. Only [published classifiers](../configuration/classifiers/index.md#published-and-unpublished-classifiers) run. Unpublishing a classifier removes it from every scan's next run.
-3. [Classification scans](../configuration/classifiers/index.md#what-a-scan-classifies) extract text from Excel, Word, Portable Document Format (PDF), plain text, and image files. They don't open encrypted documents.
+3. [Classification scans](../configuration/classifiers/index.md#what-a-scan-classifies) extract text from Excel, Word, Portable Document Format (PDF), plain text, and image files. They don't open documents that a password encrypts. They open documents that a sensitivity label encrypted only when MIP labeling is set up for it; see [Protected files in Classification scans](../configuration/mip-labels/labels-that-encrypt.md#protected-files-in-classification-scans).
 
 ## MIP Labels
 
