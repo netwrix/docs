@@ -22,7 +22,9 @@ In addition to the Microsoft Graph permissions in [Connect to Microsoft Purview]
 | The Web device platform allowed to use Rights Management | Run `Enable-AipServiceDevicePlatform -Web`. |
 | The app registration added as a super user | Run `Enable-AipServiceSuperUserFeature`, and then `Add-AipServiceSuperUser -ServicePrincipalId <client-id>`. |
 
-A tenant administrator runs these commands in PowerShell on Windows, with the `AIPService` module installed, after signing in with `Connect-AipService`. The module can't connect from PowerShell on Linux. After you authenticate the Purview account, the **Requirements** list shows the `Add-AipServiceSuperUser` command with your app registration's client ID filled in.
+A tenant administrator runs these commands in PowerShell on Windows, with the `AIPService` module installed, after signing in with `Connect-AipService`. The module can't connect from PowerShell on Linux.
+
+The section also states the size limits that apply to labels that encrypt. See [Supported sources and file types](index.md#supported-sources-and-file-types). After you authenticate the Purview account, the **Requirements** list shows the `Add-AipServiceSuperUser` command with your app registration's client ID filled in.
 
 :::warning
 A super user can open every file that Azure Rights Management protects for your tenant. Protect the app registration's certificate accordingly.
@@ -49,7 +51,8 @@ The warning shows one of these reasons:
 | "Rights Management is not active for the tenant" | Activate Rights Management with `Enable-AipService`. |
 | "the app has no Azure Rights Management permission (Content.Writer/Content.SuperUser)" | Grant both permissions to the app registration, and grant admin consent. |
 | "Azure Rights Management refused the app: `<message>`" | Read Microsoft's message. Check the super user steps in [Requirements](#requirements). |
-| Another message from Microsoft's service, such as one that names `DevicePlatformDisabledException` | Azure Rights Management refused the app for a reason Access Analyzer doesn't put in its own words. `DevicePlatformDisabledException` means the Web device platform is off for the tenant: run `Enable-AipServiceDevicePlatform -Web`, and then click **Check now**. |
+| "Rights Management refused the app because the Web device platform is turned off for the tenant. Turn it on with Enable-AipServiceDevicePlatform -Web (Connect-AipService first), then check again." | Run `Enable-AipServiceDevicePlatform -Web`, and then click **Check now**. |
+| Another message from Microsoft's service | Azure Rights Management refused the app for a reason Access Analyzer doesn't put in its own words. Read Microsoft's message, and check each item in [Requirements](#requirements). |
 | "the Rights Management endpoint is not an https address of Microsoft's service; change it or clear it" | Clear **Rights Management endpoint**, or correct it. See [Rights Management endpoint](#rights-management-endpoint). |
 | "the Rights Management endpoint asked for a token for another service, so none was sent; check the endpoint" | Clear **Rights Management endpoint**, or correct it. |
 
@@ -77,7 +80,7 @@ A change between **Dry run** and **Apply** applies to files that scans classify 
 
 ## Preview encryption with a dry run
 
-A dry run runs every check and lists the files a scan would encrypt, without changing them. Purview calls this simulation mode.
+A dry run runs every check, including whether the label's protection template is ready in Azure Rights Management, and lists the files a scan would encrypt, without changing them. Purview calls this simulation mode.
 
 1. Select **Dry run**, and then click **Save**.
 2. Choose a label that encrypts for a severity in a classifier. See [Choose a label for a severity](apply-labels-with-classifiers.md#choose-a-label-for-a-severity).

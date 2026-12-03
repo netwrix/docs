@@ -215,10 +215,14 @@ The tab opens on **Would be encrypted**, so a run that applied only labels that 
 | **Kept, the label would remove protection** | The file has a label that encrypts, and the chosen label doesn't. |
 | **Not an Office file** | The file isn't a Word, Excel, or PowerPoint file, so no label was applied. |
 | **Left as saved, it changed while being labeled** | On a File Server source, someone saved the file while Access Analyzer was labeling it. The next scan labels it. On SharePoint Online, Access Analyzer tries again instead. |
+| **Left as it is, someone has it checked out or open** | On SharePoint Online, the file is checked out to someone, or open with a lock, so SharePoint refused the new version. Their draft isn't changed. A later scan that classifies the file labels it. |
 | **Not checked: Rights Management not ready** | The label encrypts, and encryption isn't ready. See [Check that encryption is ready](../../configuration/mip-labels/labels-that-encrypt.md#check-that-encryption-is-ready). |
 | **Access denied** | Azure Rights Management refused the app registration. For a file that's already encrypted, the app registration isn't a super user. |
 | **The file server refused access** | The source's service account can't open or write the file on the file server. |
 | **Too large to label** | The file is larger than the labeling worker has memory for. See [Supported sources and file types](../../configuration/mip-labels/index.md#supported-sources-and-file-types). |
+| **Not written, no safety copy could be kept** | On a File Server source, Access Analyzer keeps a copy of the file on its own storage while it writes the label, and puts the original back if the write is cut short. It couldn't keep the copy, so it left the file alone. |
+| **Label not ready in Microsoft yet** | The label encrypts, and its protection template hasn't reached Azure Rights Management. Microsoft can take up to 24 hours after you create or change the label in Purview. Run the scan again after that. |
+| **Not applied, the label lets users choose permissions** | The label has people choose who can open the file when they apply it. An app can't make that choice, so choose another label in the classifier. |
 | **File not found** | The file was moved or deleted after the scan classified it. |
 | **Label no longer synced** | The chosen label isn't among the synced labels anymore. Sync the labels, or choose another label in the classifier. |
 | **Could not be read** | Labeling failed for another reason, such as an Office file that a password encrypts. |
