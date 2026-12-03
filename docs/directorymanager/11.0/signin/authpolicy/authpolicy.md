@@ -1,6 +1,6 @@
 ---
 title: "Authentication Policy"
-description: "Authentication Policy"
+description: "Compare GroupID second factor, multifactor, and second way authentication by configuration, when each applies, and supported authentication types."
 sidebar_position: 20
 ---
 

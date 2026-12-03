@@ -1,6 +1,6 @@
 ---
 title: "Mail-Enable/Disable Groups Commands"
-description: "Mail-Enable/Disable Groups Commands"
+description: "Use the Disable-DistributionGroup and Enable-DistributionGroup cmdlets in Directory Manager to disable or enable a group's email capability."
 sidebar_position: 110
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Orphan Group Update Schedule"
-description: "Orphan Group Update Schedule"
+description: "Learn how a Directory Manager Orphan Group Update schedule promotes an additional owner to primary owner of orphan groups, and how to create the schedule."
 sidebar_position: 90
 ---
 

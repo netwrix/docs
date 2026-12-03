@@ -1,6 +1,6 @@
 ---
 title: "Manage Group Access"
-description: "Manage Group Access"
+description: "Change the security type of one group or several groups in GroupID Portal by choosing Private, Semi-Private, or Public, which controls how non-members join."
 sidebar_position: 40
 ---
 

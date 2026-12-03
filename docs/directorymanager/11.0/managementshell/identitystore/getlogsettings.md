@@ -1,6 +1,6 @@
 ---
 title: "Get-LogSettings"
-description: "Get-LogSettings"
+description: "Use the Get-LogSettings commandlet in GroupID Management Shell to view the global log settings of the identity store connected to your instance."
 sidebar_position: 80
 ---
 

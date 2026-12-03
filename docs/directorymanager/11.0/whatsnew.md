@@ -1,6 +1,6 @@
 ---
 title: "What's New"
-description: "What's New"
+description: "Learn what's new in Netwrix GroupID 11, including the web-based Admin Center and GroupID portal, Synchronize, Entitlement, and Elasticsearch support."
 sidebar_position: 2
 ---
 

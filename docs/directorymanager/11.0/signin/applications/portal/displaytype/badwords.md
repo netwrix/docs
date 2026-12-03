@@ -1,6 +1,6 @@
 ---
 title: "Manage the Bad Words List"
-description: "Manage the Bad Words List"
+description: "Add, update, or remove words on the GroupID portal Bad Words List and enable or disable the check that stops users from saving offensive entries."
 sidebar_position: 70
 ---
 

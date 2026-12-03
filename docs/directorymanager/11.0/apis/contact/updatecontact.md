@@ -1,6 +1,6 @@
 ---
 title: "Update a Contact"
-description: "Update a Contact"
+description: "Use the Directory Manager PATCH API to update a contact's attributes and values in a specified identity store, except in Microsoft Entra ID."
 sidebar_position: 60
 ---
 

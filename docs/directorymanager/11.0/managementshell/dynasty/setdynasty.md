@@ -1,6 +1,6 @@
 ---
 title: "Set-Dynasty"
-description: "Set-Dynasty"
+description: "Use the Set-Dynasty commandlet in Directory Manager to modify a Dynasty or its children, with syntax, parameters, and six command examples."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "GroupID as a Service Provider"
-description: "GroupID as a Service Provider"
+description: "Learn how to configure GroupID as a service provider with AD FS, Microsoft Entra ID SSO, Okta, PingOne, and OneLogin as identity providers."
 sidebar_position: 20
 ---
 

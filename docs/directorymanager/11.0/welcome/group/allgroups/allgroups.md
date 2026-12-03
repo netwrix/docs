@@ -1,6 +1,6 @@
 ---
 title: "All Groups"
-description: "All Groups"
+description: "View all groups in the identity store in Directory Manager, then update, renew, expire, delete, move, or export groups, set owners, and filter results."
 sidebar_position: 30
 ---
 

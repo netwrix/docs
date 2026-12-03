@@ -1,6 +1,6 @@
 ---
 title: "Schema Replication Schedule"
-description: "Schema Replication Schedule"
+description: "Learn how the GroupID Schema Replication schedule copies identity provider schema to the database for all identity stores, and how to update its triggers."
 sidebar_position: 110
 ---
 

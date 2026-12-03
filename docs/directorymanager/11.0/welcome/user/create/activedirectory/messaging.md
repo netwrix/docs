@@ -1,6 +1,6 @@
 ---
 title: "Exchange page"
-description: "Exchange page"
+description: "Set the alias, email type, and email address to create a mail-enabled user in GroupID, which uses the address for email notifications."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Schedule a Job / Job Collection"
-description: "Schedule a Job / Job Collection"
+description: "Learn how GroupID scheduling lets you run a Synchronize job or job collection automatically by creating a Synchronize schedule and adding targets."
 sidebar_position: 50
 ---
 

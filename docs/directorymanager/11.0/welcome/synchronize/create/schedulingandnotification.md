@@ -1,6 +1,6 @@
 ---
 title: "Scheduling and Notifications"
-description: "Scheduling and Notifications"
+description: "Set a schedule for a job collection in Directory Manager and configure email notifications for run results, including when to send them and who receives them."
 sidebar_position: 20
 ---
 

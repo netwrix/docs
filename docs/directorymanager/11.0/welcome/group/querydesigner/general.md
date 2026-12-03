@@ -1,6 +1,6 @@
 ---
 title: "Query Designer - General tab"
-description: "Query Designer - General tab"
+description: "Choose which object sub-types to include in a Directory Manager query on the Query Designer General tab, such as users, contacts, groups, and computers."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Smart Group Commands"
-description: "Smart Group Commands"
+description: "Use GroupID Management Shell cmdlets to create, modify, retrieve, and update Smart Groups, convert them to static groups, or upgrade groups."
 sidebar_position: 140
 ---
 

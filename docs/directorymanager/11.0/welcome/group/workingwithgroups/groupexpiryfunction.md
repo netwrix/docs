@@ -1,6 +1,6 @@
 ---
 title: "Group Expiry Functions"
-description: "Group Expiry Functions"
+description: "Learn how to expire a group manually, change its expiry policy, attest an expiring group, and renew an expired group in the GroupID portal."
 sidebar_position: 120
 ---
 

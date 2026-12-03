@@ -1,6 +1,6 @@
 ---
 title: "General - Microsoft Entra ID"
-description: "General - Microsoft Entra ID"
+description: "Set the container, group name prefix, security type, group type, and description when creating a group in Microsoft Entra ID with Directory Manager."
 sidebar_position: 10
 ---
 

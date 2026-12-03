@@ -1,6 +1,6 @@
 ---
 title: "Connect-IdentityStore"
-description: "Connect-IdentityStore"
+description: "Use the Connect-IdentityStore commandlet in Directory Manager to connect to an identity store, with its syntax, parameters, and an example."
 sidebar_position: 10
 ---
 

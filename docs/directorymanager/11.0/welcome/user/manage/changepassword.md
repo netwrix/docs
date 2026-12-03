@@ -1,6 +1,6 @@
 ---
 title: "Change your password"
-description: "Change your password"
+description: "Learn how to change your identity store account password in GroupID Portal, including the password policy requirements and the Microsoft Entra ID limitation."
 sidebar_position: 50
 ---
 

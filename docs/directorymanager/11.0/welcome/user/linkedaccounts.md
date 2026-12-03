@@ -1,6 +1,6 @@
 ---
 title: "Linked Accounts"
-description: "Linked Accounts"
+description: "Learn how to link, view, and un-link accounts in the GroupID portal so you can reset passwords and unlock linked accounts through one master account."
 sidebar_position: 40
 ---
 

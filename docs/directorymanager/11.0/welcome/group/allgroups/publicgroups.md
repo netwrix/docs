@@ -1,6 +1,6 @@
 ---
 title: "Public Groups"
-description: "Public Groups"
+description: "See the public groups created using GroupID in the connected identity store, and apply Public Group Grid Filters to the list."
 sidebar_position: 30
 ---
 

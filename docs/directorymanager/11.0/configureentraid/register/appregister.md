@@ -1,6 +1,6 @@
 ---
 title: "Registration and Permissions Assignment"
-description: "Registration and Permissions Assignment"
+description: "Register GroupID in Microsoft Entra ID, assign directory roles to the app, and add Microsoft Graph, Exchange Online, and SharePoint API permissions."
 sidebar_position: 10
 ---
 

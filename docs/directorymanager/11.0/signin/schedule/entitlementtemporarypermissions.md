@@ -1,6 +1,6 @@
 ---
 title: "Entitlement Temporary Permissions Schedule"
-description: "Entitlement Temporary Permissions Schedule"
+description: "Learn how the Directory Manager Entitlement schedule grants and revokes temporary permissions on file servers and SharePoint sites, and how to edit it."
 sidebar_position: 60
 ---
 

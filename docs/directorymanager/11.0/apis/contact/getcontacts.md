@@ -1,6 +1,6 @@
 ---
 title: "Get Contacts"
-description: "Get Contacts"
+description: "Use the Directory Manager Get Contacts API to retrieve information on multiple contacts from an identity store, with endpoint, request, and response samples."
 sidebar_position: 50
 ---
 

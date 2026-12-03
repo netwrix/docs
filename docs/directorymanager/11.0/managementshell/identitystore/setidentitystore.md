@@ -1,6 +1,6 @@
 ---
 title: "Set-IdentityStore"
-description: "Set-IdentityStore"
+description: "Use the Set-IdentityStore commandlet in Directory Manager to modify identity store settings, such as group expiry, security roles, and prefixes."
 sidebar_position: 160
 ---
 

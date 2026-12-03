@@ -1,6 +1,6 @@
 ---
 title: "Enable-DistributionGroup"
-description: "Enable-DistributionGroup"
+description: "Learn how to mail-enable a distribution group in directory with this GroupID commandlet, including its syntax, required parameter, and example."
 sidebar_position: 20
 ---
 

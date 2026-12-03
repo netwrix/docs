@@ -1,6 +1,6 @@
 ---
 title: "Expiring Groups"
-description: "Expiring Groups"
+description: "View Directory Manager groups set to expire within 30 days, see how expiry dates are calculated, and filter the expiring groups or expire a group manually."
 sidebar_position: 50
 ---
 

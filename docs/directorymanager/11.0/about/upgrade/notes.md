@@ -1,6 +1,6 @@
 ---
 title: "Notes on Upgrade"
-description: "Notes on Upgrade"
+description: "Learn what isn't upgraded from GroupID 9 and 10 to GroupID 11 in Directory Manager, including portals, SAML configurations, and notifications."
 sidebar_position: 20
 ---
 

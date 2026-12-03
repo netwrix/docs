@@ -1,6 +1,6 @@
 ---
 title: "Image Display Type"
-description: "Image Display Type"
+description: "Define a custom image display type in Directory Manager by setting the height, width, and maximum upload size for user photo attributes such as jpegPhoto."
 sidebar_position: 50
 ---
 

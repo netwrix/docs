@@ -1,6 +1,6 @@
 ---
 title: "Configure Password Options"
-description: "Configure Password Options"
+description: "Set GroupID password options for an identity store: restrict passwords, define regular expressions for allowed ones, and import a .csv or .txt file."
 sidebar_position: 160
 ---
 

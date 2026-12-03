@@ -1,6 +1,6 @@
 ---
 title: "User Commands"
-description: "User Commands"
+description: "Find Directory Manager Management Shell cmdlets to get, create, modify, and remove users, and to check the status of user enrollment."
 sidebar_position: 150
 ---
 

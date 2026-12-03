@@ -1,6 +1,6 @@
 ---
 title: "Owners page"
-description: "Owners page"
+description: "Learn how to change or remove the primary owner of a group and add, import, or remove additional owners in Directory Manager."
 sidebar_position: 30
 ---
 

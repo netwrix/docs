@@ -1,6 +1,6 @@
 ---
 title: "Configuration Tool"
-description: "Configuration Tool"
+description: "Learn how to run the GroupID Configuration Tool after installation or later, and choose to configure a new GroupID server or add one to an existing cluster."
 sidebar_position: 10
 ---
 

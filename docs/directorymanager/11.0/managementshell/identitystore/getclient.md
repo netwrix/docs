@@ -1,6 +1,6 @@
 ---
 title: "Get-Client"
-description: "Get-Client"
+description: "Use the Get-Client commandlet in Directory Manager to view GroupID client names, types, and enabled or disabled status, with syntax and examples."
 sidebar_position: 50
 ---
 

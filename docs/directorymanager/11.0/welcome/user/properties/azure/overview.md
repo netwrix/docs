@@ -1,6 +1,6 @@
 ---
 title: "Overview"
-description: "Overview"
+description: "View and manage the properties of users and mailbox users in a Microsoft Entra ID identity store in GroupID, including the Identity, Job Info, and Email tabs."
 sidebar_position: 20
 ---
 

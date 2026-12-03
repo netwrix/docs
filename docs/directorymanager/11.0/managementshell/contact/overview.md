@@ -1,6 +1,6 @@
 ---
 title: "Contact Commands"
-description: "Contact Commands"
+description: "Find the GroupID cmdlets for contacts: Get-Contact, New-Contact, Remove-Contact, and Set-Contact retrieve, create, remove, and modify contacts in the directory."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Group Type page"
-description: "Group Type page"
+description: "Choose the group type to create in Directory Manager: static, smart, password expiry, Dynasty with a template, or Teams for Microsoft Entra ID only."
 sidebar_position: 10
 ---
 

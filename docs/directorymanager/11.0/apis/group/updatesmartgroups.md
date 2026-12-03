@@ -1,6 +1,6 @@
 ---
 title: "Update Smart Groups"
-description: "Update Smart Groups"
+description: "Use the Directory Manager POST method to update multiple Smart Groups whose identities are provided in the request body, with a sample request and response."
 sidebar_position: 190
 ---
 

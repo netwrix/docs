@@ -1,6 +1,6 @@
 ---
 title: "Set-MessagingServer"
-description: "Set-MessagingServer"
+description: "Configure the messaging system of an identity store in Directory Manager, choosing a provider such as o365, gsuite, or Exchange."
 sidebar_position: 180
 ---
 

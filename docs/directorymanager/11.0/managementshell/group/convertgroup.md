@@ -1,6 +1,6 @@
 ---
 title: "Convert-Group"
-description: "Convert-Group"
+description: "Use the Convert-Group commandlet in GroupID Management Shell to convert an unmanaged group to a Smart Group, with syntax, parameters, and an example."
 sidebar_position: 10
 ---
 

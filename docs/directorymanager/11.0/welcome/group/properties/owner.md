@@ -1,6 +1,6 @@
 ---
 title: "Group properties - Owner tab"
-description: "Group properties - Owner tab"
+description: "Change or remove the primary owner of a group, add additional owners, and review suggested owners on the Owner tab of Directory Manager group properties."
 sidebar_position: 20
 ---
 

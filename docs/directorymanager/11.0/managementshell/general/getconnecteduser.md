@@ -1,6 +1,6 @@
 ---
 title: "Get-ConnectedUser"
-description: "Get-ConnectedUser"
+description: "Use the Get-ConnectedUser commandlet in Directory Manager Management Shell to retrieve general information about the user connected to the current instance."
 sidebar_position: 30
 ---
 

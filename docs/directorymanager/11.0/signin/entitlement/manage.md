@@ -1,6 +1,6 @@
 ---
 title: "Manage File Servers"
-description: "Manage File Servers"
+description: "Specify file servers for GroupID entitlement management, view shared folders, exclude folders, and change the service account."
 sidebar_position: 10
 ---
 

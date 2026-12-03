@@ -1,6 +1,6 @@
 ---
 title: "Create a Data Service"
-description: "Create a Data Service"
+description: "Create a Data service in native IIS or remote IIS from Admin Center, and bind an Elasticsearch service, Replication service, and Scheduler service to it."
 sidebar_position: 10
 ---
 

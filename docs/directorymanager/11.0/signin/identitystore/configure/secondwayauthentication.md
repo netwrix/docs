@@ -1,6 +1,6 @@
 ---
 title: "Second Way Authentication - SWA"
-description: "Second Way Authentication - SWA"
+description: "Configure second way authentication in GroupID so unenrolled users can unlock accounts or reset passwords through security questions, mobile, or email."
 sidebar_position: 150
 ---
 

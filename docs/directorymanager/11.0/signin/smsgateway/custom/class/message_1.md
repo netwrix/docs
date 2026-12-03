@@ -1,6 +1,6 @@
 ---
 title: "SendSmsMessageResult.Message"
-description: "SendSmsMessageResult.Message"
+description: "Find the ShortMessage object that the ISmsGateway.SendShortMessage method processed, with its syntax, namespace, and return value in Directory Manager."
 sidebar_position: 20
 ---
 

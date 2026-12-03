@@ -1,6 +1,6 @@
 ---
 title: "ISmsGateway.UserId"
-description: "ISmsGateway.UserId"
+description: "Learn how the ISmsGateway.UserId property gets or sets the user name of the account registered with the SMS gateway provider in Directory Manager."
 sidebar_position: 140
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure History Tracking"
-description: "Configure History Tracking"
+description: "Enable GroupID history tracking for an identity store, track all or specific actions, and set how long history data is retained before export to CSV files."
 sidebar_position: 90
 ---
 

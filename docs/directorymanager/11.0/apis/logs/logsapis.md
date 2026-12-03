@@ -1,6 +1,6 @@
 ---
 title: "Logs APIs"
-description: "Logs APIs"
+description: "Use GroupID Logs APIs to collect and dump logs for services, clients, and Windows events, including Admin Center, Data Service, and Portal logs."
 sidebar_position: 40
 ---
 

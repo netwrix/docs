@@ -1,6 +1,6 @@
 ---
 title: "Set the $Credentials Environment Variable"
-description: "Set the $Credentials Environment Variable"
+description: "Set the $Credentials variable so Directory Manager Management Shell commandlets run under a different user account in the same forest."
 sidebar_position: 30
 ---
 

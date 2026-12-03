@@ -1,6 +1,6 @@
 ---
 title: "Objects, Fields and Mapping"
-description: "Objects, Fields and Mapping"
+description: "Select an object type, choose a messaging provider and script language, and edit, compile, import, or export the global script in Directory Manager Synchronize."
 sidebar_position: 30
 ---
 

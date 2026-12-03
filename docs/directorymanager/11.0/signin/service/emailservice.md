@@ -1,6 +1,6 @@
 ---
 title: "Email Service"
-description: "Email Service"
+description: "Learn how the GroupID Email service queues identity store notifications and sends them through SMTP, and how to view its details and manage its settings."
 sidebar_position: 40
 ---
 

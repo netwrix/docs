@@ -1,6 +1,6 @@
 ---
 title: "Enroll with Authentication Types"
-description: "Enroll with Authentication Types"
+description: "Learn how to enroll your identity store account in GroupID using Security Questions, Mobile, Email, Authenticator, YubiKey, or Windows Hello."
 sidebar_position: 30
 ---
 

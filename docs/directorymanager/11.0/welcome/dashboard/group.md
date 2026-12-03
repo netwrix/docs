@@ -1,6 +1,6 @@
 ---
 title: "Group Reports"
-description: "Group Reports"
+description: "Browse Directory Manager Group Reports for distribution and security groups by scope, members, owners, expiry, and more, then generate any report."
 sidebar_position: 40
 ---
 

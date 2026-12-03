@@ -1,6 +1,6 @@
 ---
 title: "Customize Search Results"
-description: "Customize Search Results"
+description: "Add, edit, remove, and rearrange fields on existing search result pages in a Directory Manager portal, such as Groups and Find dialog pages."
 sidebar_position: 20
 ---
 

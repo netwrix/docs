@@ -1,6 +1,6 @@
 ---
 title: "Selected Fields for object types"
-description: "Selected Fields for object types"
+description: "Choose Create, Update, Skip, or Delete actions for each object type in a Directory Manager Synchronize job and select the fields to sync."
 sidebar_position: 50
 ---
 

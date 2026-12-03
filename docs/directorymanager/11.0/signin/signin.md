@@ -1,6 +1,6 @@
 ---
 title: "Access Admin Center"
-description: "Access Admin Center"
+description: "Learn how to sign in to GroupID Admin Center with an identity store account, SAML provider, or QR code, and how to sign out or view the version."
 sidebar_position: 40
 ---
 

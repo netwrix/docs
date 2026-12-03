@@ -1,6 +1,6 @@
 ---
 title: "Manage the Local Question Pool"
-description: "Manage the Local Question Pool"
+description: "Add questions from the global pool, add your own, or remove questions from an identity store's local security question pool in Directory Manager."
 sidebar_position: 130
 ---
 

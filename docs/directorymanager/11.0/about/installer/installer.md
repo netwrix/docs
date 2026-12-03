@@ -1,6 +1,6 @@
 ---
 title: "Installer"
-description: "Installer"
+description: "Learn how to install GroupID by running the Preparation, Installation, and Configuration tools in order, who can install it, and the four installation cases."
 sidebar_position: 10
 ---
 

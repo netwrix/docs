@@ -1,6 +1,6 @@
 ---
 title: "User Properties"
-description: "User Properties"
+description: "View and edit properties of users, mailboxes, and contacts in Directory Manager, including Active Directory and Microsoft Entra ID tabs, and reset passwords."
 sidebar_position: 30
 ---
 

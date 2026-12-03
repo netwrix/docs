@@ -1,6 +1,6 @@
 ---
 title: "Group properties - Smart Group/Query Designer tab"
-description: "Group properties - Smart Group/Query Designer tab"
+description: "View and modify the query for a Smart Group or Dynasty in Directory Manager, preview members, and associate a Smart Group Update scheduled job."
 sidebar_position: 90
 ---
 

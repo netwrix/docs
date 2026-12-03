@@ -1,6 +1,6 @@
 ---
 title: "Get-ImanamiCommand"
-description: "Get-ImanamiCommand"
+description: "Use the Get-ImanamiCommand cmdlet in GroupID Management Shell to get basic information about commandlets and command elements, with examples."
 sidebar_position: 40
 ---
 

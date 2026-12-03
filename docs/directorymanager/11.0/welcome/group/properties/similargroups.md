@@ -1,6 +1,6 @@
 ---
 title: "Group properties - Similar Groups tab"
-description: "Group properties - Similar Groups tab"
+description: "Learn how GroupID compares groups by group type and membership on the Similar Groups tab, and view common type and members in Similarity Details."
 sidebar_position: 130
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Sign In Using OneLogin"
-description: "Sign In Using OneLogin"
+description: "Learn how to sign in to the GroupID portal Wizard with OneLogin single sign-on, using either SP-initiated or IdP-initiated sign-in."
 sidebar_position: 30
 ---
 

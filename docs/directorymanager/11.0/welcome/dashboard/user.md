@@ -1,6 +1,6 @@
 ---
 title: "User Reports"
-description: "User Reports"
+description: "Browse Directory Manager User Reports, including disabled users, inactive users, and Exchange mailbox users, and generate them from a template."
 sidebar_position: 30
 ---
 

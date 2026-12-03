@@ -1,6 +1,6 @@
 ---
 title: "Invoke-Replication"
-description: "Invoke-Replication"
+description: "Use the Invoke-Replication commandlet in Directory Manager to start replication for all identity stores or one, replicate deleted objects, or restore it."
 sidebar_position: 70
 ---
 

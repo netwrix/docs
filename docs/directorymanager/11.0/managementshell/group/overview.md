@@ -1,6 +1,6 @@
 ---
 title: "Group Commands"
-description: "Group Commands"
+description: "Find Directory Manager Management Shell cmdlets to convert, expire, renew, move, create, retrieve, modify, and remove managed and unmanaged groups."
 sidebar_position: 70
 ---
 

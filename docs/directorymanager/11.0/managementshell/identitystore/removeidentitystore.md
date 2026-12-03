@@ -1,6 +1,6 @@
 ---
 title: "Remove-IdentityStore"
-description: "Remove-IdentityStore"
+description: "Use the Remove-IdentityStore commandlet to remove an identity store from GroupID, with syntax, the required IdentityStoreName parameter, and pipeline examples."
 sidebar_position: 140
 ---
 

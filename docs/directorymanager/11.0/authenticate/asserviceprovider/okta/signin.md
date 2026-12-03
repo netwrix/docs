@@ -1,6 +1,6 @@
 ---
 title: "Sign In Using Okta"
-description: "Sign In Using Okta"
+description: "Learn how to sign in to the GroupID portal Wizard with Okta single sign-on, using either SP-initiated or IdP-initiated sign-in from the Okta dashboard."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "What does the Preparation Tool Install"
-description: "What does the Preparation Tool Install"
+description: "Lists the software and Windows features the Directory Manager Preparation Tool installs, including IIS role services and PowerShell Core 7.3.6."
 sidebar_position: 20
 ---
 

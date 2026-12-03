@@ -1,6 +1,6 @@
 ---
 title: "Get a Job Details"
-description: "Get a Job Details"
+description: "Use the Directory Manager GET DataSyncJobs endpoint to retrieve a job's details, including field mappings, object options, sync queries, and settings."
 sidebar_position: 90
 ---
 

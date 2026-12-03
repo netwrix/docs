@@ -1,6 +1,6 @@
 ---
 title: "History"
-description: "History"
+description: "Learn how the GroupID portal tracks created, modified, and deleted objects and where to view history in My History and My Groups' History."
 sidebar_position: 100
 ---
 

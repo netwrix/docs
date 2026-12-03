@@ -1,6 +1,6 @@
 ---
 title: "My Expired Groups"
-description: "My Expired Groups"
+description: "Learn how to view your expired groups in Directory Manager and what happens to group names, membership, and email when a group expires."
 sidebar_position: 20
 ---
 

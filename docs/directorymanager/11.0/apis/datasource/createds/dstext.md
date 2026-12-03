@@ -1,6 +1,6 @@
 ---
 title: "Create a Data Source for a Text/CSV File"
-description: "Create a Data Source for a Text/CSV File"
+description: "Create a GroupID data source for a .csv or .txt file using the POST method, with the endpoint and sample request and response syntax."
 sidebar_position: 10
 ---
 

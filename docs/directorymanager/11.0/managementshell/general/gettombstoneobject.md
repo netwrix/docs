@@ -1,6 +1,6 @@
 ---
 title: "Get-TombStoneObject"
-description: "Get-TombStoneObject"
+description: "Use the Directory Manager commandlet to view tombstone objects, deleted objects that Directory moves to a special container."
 sidebar_position: 60
 ---
 

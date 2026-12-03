@@ -1,6 +1,6 @@
 ---
 title: "Group Usage Service Schedule"
-description: "Group Usage Service Schedule"
+description: "Create a Group Usage Service schedule in Directory Manager that reads Exchange expansion logs to timestamp distribution lists, with triggers and targets."
 sidebar_position: 10
 ---
 

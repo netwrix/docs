@@ -1,6 +1,6 @@
 ---
 title: "Data Service"
-description: "Data Service"
+description: "Learn how GroupID uses Data services for core operations, how the default Data service is created, and why to create multiple services for load balancing."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "User properties - Identity tab"
-description: "User properties - Identity tab"
+description: "View or update a user's general information on the Identity tab in Directory Manager, including display name, user type, email, usage location, and photo."
 sidebar_position: 30
 ---
 

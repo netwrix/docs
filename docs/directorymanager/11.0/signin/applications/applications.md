@@ -1,6 +1,6 @@
 ---
 title: "GroupID Applications"
-description: "GroupID Applications"
+description: "Use Admin Center to create and manage GroupID Portal, Data Service, Security Service, and Mobile Service, and adjust deployment and log settings for others."
 sidebar_position: 120
 ---
 

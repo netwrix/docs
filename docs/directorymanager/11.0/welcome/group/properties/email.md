@@ -1,6 +1,6 @@
 ---
 title: "Group properties - Email tab"
-description: "Group properties - Email tab"
+description: "Use the Email tab in Directory Manager group properties to view a group's email addresses and add or remove Exchange additional owners."
 sidebar_position: 70
 ---
 

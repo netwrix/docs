@@ -1,6 +1,6 @@
 ---
 title: "Transform"
-description: "Transform"
+description: "Apply Static, Resolve, Join, Left, Substring, or Script transformations in Directory Manager Synchronize jobs to change source data before it is saved."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Select Your Source and Destination"
-description: "Select Your Source and Destination"
+description: "Specify the source and destination providers for a Directory Manager Synchronize job, including containers, tables, and sheets."
 sidebar_position: 10
 ---
 

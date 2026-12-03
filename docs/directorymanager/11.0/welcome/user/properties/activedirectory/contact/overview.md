@@ -1,6 +1,6 @@
 ---
 title: "Overview"
-description: "Overview"
+description: "View the properties of contacts in Active Directory, including the General, Organization, and Member Of tabs in Directory Manager."
 sidebar_position: 10
 ---
 

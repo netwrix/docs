@@ -1,6 +1,6 @@
 ---
 title: "Group Properties - Entitlement tab"
-description: "Group Properties - Entitlement tab"
+description: "View the effective NTFS permissions a group has on files and folders residing on a server in an Active Directory identity store, in Directory Manager."
 sidebar_position: 120
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Office 365 Subscription"
-description: "Office 365 Subscription"
+description: "Learn how GroupID Synchronize jobs sync or deprovision Office 365 subscriptions by adding a messaging provider and transforming fields."
 sidebar_position: 30
 ---
 

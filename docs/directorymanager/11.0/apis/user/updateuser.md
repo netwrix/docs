@@ -1,6 +1,6 @@
 ---
 title: "Update a User"
-description: "Update a User"
+description: "Use the PATCH method of this Directory Manager API to update a user's attributes in a specified identity store, with sample request and response syntax."
 sidebar_position: 160
 ---
 

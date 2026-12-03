@@ -1,6 +1,6 @@
 ---
 title: "Parameters"
-description: "Parameters"
+description: "Look up GroupID Management Shell commandlet parameters in alphabetical order, with a description of each parameter and a list of unsupported parameters."
 sidebar_position: 20
 ---
 

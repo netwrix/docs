@@ -1,6 +1,6 @@
 ---
 title: "Workflow Acceleration Schedule"
-description: "Workflow Acceleration Schedule"
+description: "Update the Workflow Acceleration schedule in Directory Manager, which runs daily to accelerate workflow requests to approvers and sends notifications."
 sidebar_position: 150
 ---
 

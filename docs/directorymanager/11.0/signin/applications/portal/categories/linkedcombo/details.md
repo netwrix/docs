@@ -1,6 +1,6 @@
 ---
 title: "Linked Combo Type - Details"
-description: "Linked Combo Type - Details"
+description: "Name a linked combo and pick its data source in GroupID, using a previously uploaded file or a new XML or Microsoft Excel file."
 sidebar_position: 10
 ---
 

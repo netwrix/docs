@@ -1,6 +1,6 @@
 ---
 title: "Object properties - Advanced tab"
-description: "Object properties - Advanced tab"
+description: "Set advanced options for a user or mailbox in Directory Manager, including home page, Emp Type, Emp #, address book visibility, and mailbox recipient."
 sidebar_position: 20
 ---
 

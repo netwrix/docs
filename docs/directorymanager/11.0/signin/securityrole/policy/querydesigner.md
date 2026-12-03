@@ -1,6 +1,6 @@
 ---
 title: "Query Designer Policy"
-description: "Query Designer Policy"
+description: "Define a GroupID security role policy that restricts Query Designer containers, object types, tabs, attributes, and operators for role members."
 sidebar_position: 90
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Reset Passwords"
-description: "Reset Passwords"
+description: "Learn how enrolled and unenrolled users reset a forgotten identity store account password in the GroupID portal using multifactor authentication types."
 sidebar_position: 30
 ---
 

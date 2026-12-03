@@ -1,6 +1,6 @@
 ---
 title: "Directory Search"
-description: "Directory Search"
+description: "Use Quick Search, Advanced Search, or Query Based Advanced Search in the GroupID portal to find users, groups, contacts, and mailboxes."
 sidebar_position: 30
 ---
 

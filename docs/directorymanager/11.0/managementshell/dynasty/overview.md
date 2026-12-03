@@ -1,6 +1,6 @@
 ---
 title: "Dynasty Commands"
-description: "Dynasty Commands"
+description: "Learn how the GroupID Management Shell cmdlets New-Dynasty and Set-Dynasty create a new Dynasty or modify a Dynasty or its children."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Export Users' List to a File"
-description: "Export Users' List to a File"
+description: "Learn how to export users from the Helpdesk page in Directory Manager Admin Center to an Excel, XML, or CSV file, for all users or a filtered list."
 sidebar_position: 40
 ---
 

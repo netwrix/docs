@@ -1,6 +1,6 @@
 ---
 title: "Upgrade"
-description: "Upgrade"
+description: "Review the prerequisites for upgrading from GroupID 10.0 or 9.0 to GroupID 11 in Directory Manager 11.0, and find the upgrade log file names and paths."
 sidebar_position: 30
 ---
 

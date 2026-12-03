@@ -1,6 +1,6 @@
 ---
 title: "Authentication Modes"
-description: "Authentication Modes"
+description: "Learn how to choose between SQL Server Authentication and Windows Authentication for connecting GroupID to the SQL Server that hosts its database."
 sidebar_position: 40
 ---
 

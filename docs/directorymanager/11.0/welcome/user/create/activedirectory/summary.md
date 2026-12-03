@@ -1,6 +1,6 @@
 ---
 title: "Summary Page"
-description: "Summary Page"
+description: "Review your selections in Directory Manager before creating the object, click Previous to change settings, or click Finish to create the new object."
 sidebar_position: 70
 ---
 

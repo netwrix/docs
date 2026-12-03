@@ -1,6 +1,6 @@
 ---
 title: "The ‘Send on Behalf’ and ‘Send As’ Permissions"
-description: "The ‘Send on Behalf’ and ‘Send As’ Permissions"
+description: "Learn the prerequisites and steps to set up Send As and Send on Behalf permissions for mailboxes and groups in the GroupID portal."
 sidebar_position: 150
 ---
 

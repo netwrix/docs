@@ -1,6 +1,6 @@
 ---
 title: "Security Role – Criteria"
-description: "Security Role – Criteria"
+description: "Add group or container criteria to a Directory Manager security role to choose its members, and limit role members to specific GroupID clients or client types."
 sidebar_position: 30
 ---
 

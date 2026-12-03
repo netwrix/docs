@@ -1,6 +1,6 @@
 ---
 title: "Manage your profile"
-description: "Manage your profile"
+description: "View and update your profile in the directory with Directory Manager, and check your validation status, such as Verified User or Verification Pending."
 sidebar_position: 60
 ---
 

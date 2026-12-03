@@ -1,6 +1,6 @@
 ---
 title: "Customize Properties Pages"
-description: "Customize Properties Pages"
+description: "Customize GroupID portal properties pages by adding, updating, and removing tabs and fields, and set visibility and access levels for each directory object."
 sidebar_position: 40
 ---
 

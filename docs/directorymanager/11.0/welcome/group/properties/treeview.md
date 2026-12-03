@@ -1,6 +1,6 @@
 ---
 title: "Group properties - Tree View"
-description: "Group properties - Tree View"
+description: "Use the GroupID portal to view a group's hierarchy as a tree in Directory Manager, see how member groups relate, and export the graph as a png file."
 sidebar_position: 110
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Link Identity Stores"
-description: "Link Identity Stores"
+description: "Learn how to link identity stores in GroupID so identical user and group objects across domains stay synced, including linking two stores or chaining several."
 sidebar_position: 60
 ---
 

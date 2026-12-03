@@ -1,6 +1,6 @@
 ---
 title: "Expired Groups"
-description: "Expired Groups"
+description: "Learn how Directory Manager lists expired groups, why a group expires, and how to search and filter them using Expired Group Grid Filters."
 sidebar_position: 40
 ---
 

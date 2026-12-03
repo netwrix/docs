@@ -1,6 +1,6 @@
 ---
 title: "Workflow Approver Acceleration"
-description: "Workflow Approver Acceleration"
+description: "Set up approver acceleration in GroupID so workflow requests move to the next approver after a set number of days, and review the rules."
 sidebar_position: 30
 ---
 
