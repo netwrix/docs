@@ -1,6 +1,6 @@
 ---
 title: "Inactivity Alerts Tab"
-description: "Inactivity Alerts Tab"
+description: "Configure Activity Monitor inactivity alerts for a monitored host, including length of inactivity and repeat interval, plus Syslog and Email alert settings."
 sidebar_position: 60
 ---
 

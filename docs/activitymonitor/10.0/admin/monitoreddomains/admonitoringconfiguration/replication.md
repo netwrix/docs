@@ -1,6 +1,6 @@
 ---
 title: "Replication Tab"
-description: "Replication Tab"
+description: "Configure the Replication tab in Activity Monitor to monitor domain controller syncing and replication, and filter events by host, server, and user."
 sidebar_position: 40
 ---
 

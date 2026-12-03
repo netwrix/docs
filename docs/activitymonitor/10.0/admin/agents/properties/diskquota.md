@@ -1,6 +1,6 @@
 ---
 title: "Disk Quota Tab"
-description: "Disk Quota Tab"
+description: "Use the Disk Quota tab in Activity Monitor agent properties to limit log size, save disk space, and set the maximum disk space the agent can use."
 sidebar_position: 7
 ---
 

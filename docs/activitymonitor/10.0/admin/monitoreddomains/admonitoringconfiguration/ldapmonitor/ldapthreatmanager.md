@@ -1,6 +1,6 @@
 ---
 title: "Configure LDAP Monitoring for Netwrix Threat Manager"
-description: "Configure LDAP Monitoring for Netwrix Threat Manager"
+description: "Learn how to configure LDAP monitoring for Netwrix Threat Manager in Activity Monitor by editing a domain on the Monitored Domains tab."
 sidebar_position: 10
 ---
 
