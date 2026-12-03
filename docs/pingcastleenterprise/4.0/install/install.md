@@ -10,6 +10,9 @@ import TabItem from '@theme/TabItem';
 
 ## Installation
 
+:::tip Scripted or Unattended Installs
+For automated deployments, see [Silent Installation of PingCastle Enterprise](./silent.md).
+:::
 
 <Tabs>
   <TabItem value="production" label="Production Installation" default>
@@ -37,6 +40,10 @@ For SQL Express, visit [SQL Server Express Downloads](https://learn.microsoft.co
 #### Step 2 - Run PingCastleEnterpriseInstaller.exe (production)
 
 The installer wizard walks you through prerequisite checks, licensing, and configuration screens in the following order.
+
+:::note
+Having trouble installing? See [Installer Logs](../troubleshooting/support-logs.md#installer-logs) for how to capture a verbose install log.
+:::
 
 1. **Prerequisite check**: the installer checks the server for IIS and the ASP.NET 10.0 Hosting Bundle. If either is missing, it offers to install them for you.
 
@@ -126,6 +133,10 @@ choco install sql-server-express
 ```
 
 #### Step 2 - Run PingCastleEnterpriseInstaller.exe (test/POC)
+
+:::note
+Having trouble installing? See [Installer Logs](../troubleshooting/support-logs.md#installer-logs) for how to capture a verbose install log.
+:::
 
 1. Run PingCastleEnterpriseInstaller.exe. The installer checks for IIS and the ASP.NET 10.0 Hosting Bundle and offers to install them if they're missing.
 
