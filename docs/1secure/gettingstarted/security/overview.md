@@ -1,7 +1,7 @@
 ---
 title: "Security"
 description: "Security"
-sidebar_position: 70
+sidebar_position: 10
 ---
 
 # Overview

@@ -77,6 +77,6 @@ Directory accounts by default:
 You can also exclude service accounts from your billable accounts. To do this, add these accounts to
 an Azure Group or Active Directory Organizational Unit respectively and specify it in the source
 settings. See the
-[Add a Source and Connectors for Microsoft Entra ID](/docs/1secure/admin/organizations/sourcesandconnectors/entraid.md) or
-[Add a Source and Connectors for Active Directory](/docs/1secure/admin/organizations/sourcesandconnectors/activedirectory.md) topics
+[Add a Source and Connectors for Microsoft Entra ID](/docs/1secure/configuration/sourcesandconnectors/entraid.md) or
+[Add a Source and Connectors for Active Directory](/docs/1secure/configuration/sourcesandconnectors/activedirectory.md) topics
 for additional information.

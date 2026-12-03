@@ -35,5 +35,5 @@ See the following topics for additional information:
 
 - [Add Organizations](/docs/1secure/admin/organizations/addorganizations.md)
 - [Add Users](/docs/1secure/admin/organizations/addingusers/addingusers.md)
-- [Sources and Connectors](/docs/1secure/admin/organizations/sourcesandconnectors/overview.md)
+- [Sources and Connectors](/docs/1secure/configuration/sourcesandconnectors/overview.md)
 - [ Manage Credentials ](/docs/1secure/admin/organizations/managingcredentials.md)

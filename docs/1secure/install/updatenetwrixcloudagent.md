@@ -1,7 +1,7 @@
 ---
 title: "Updating Netwrix Cloud Agent"
 description: "Updating Netwrix Cloud Agent"
-sidebar_position: 100
+sidebar_position: 20
 ---
 
 # Updating Netwrix Cloud Agent

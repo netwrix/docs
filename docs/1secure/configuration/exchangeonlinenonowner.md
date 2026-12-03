@@ -13,7 +13,7 @@ These settings configure the All Exchange Online Non-Owner Mailbox Access Events
 :::note
 To start auditing the data for the report, you need to select the **Collect non-owner
 mailbox audit data** checkbox when adding the Exchange Online source. See the
-[Add a Source and Connectors for Exchange Online](/docs/1secure/admin/organizations/sourcesandconnectors/exchangeonline.md)topic
+[Add a Source and Connectors for Exchange Online](/docs/1secure/configuration/sourcesandconnectors/exchangeonline.md)topic
 for additional information.
 :::
 

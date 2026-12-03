@@ -28,8 +28,8 @@ for the agent updates.
 :::note
 You can add sites only for on-prem sources - Active Directory and Computer. These sources
 require an installation of the agent. See the
-[Add a Source and Connectors for Active Directory](/docs/1secure/admin/organizations/sourcesandconnectors/activedirectory.md) or
-[Add a Source and Connectors for Computer](/docs/1secure/admin/organizations/sourcesandconnectors/computer.md)topic for additional
+[Add a Source and Connectors for Active Directory](/docs/1secure/configuration/sourcesandconnectors/activedirectory.md) or
+[Add a Source and Connectors for Computer](/docs/1secure/configuration/sourcesandconnectors/computer.md)topic for additional
 information.
 :::
 
@@ -47,8 +47,8 @@ multiple sites and each site can be associated with multiple sources.
 
 
 **Step 3 –** Finish adding a source for your organization. See the
-[Add a Source and Connectors for Active Directory](/docs/1secure/admin/organizations/sourcesandconnectors/activedirectory.md) or
-[Add a Source and Connectors for Computer](/docs/1secure/admin/organizations/sourcesandconnectors/computer.md) topic for additional
+[Add a Source and Connectors for Active Directory](/docs/1secure/configuration/sourcesandconnectors/activedirectory.md) or
+[Add a Source and Connectors for Computer](/docs/1secure/configuration/sourcesandconnectors/computer.md) topic for additional
 information.
 
 The site is now added.
@@ -63,8 +63,8 @@ a new site. Click **Next**.
 ![sitesdropdown](/images/1secure/admin/organizations/sitesdropdown.webp)
 
 **Step 3 –** Finish adding the source. Screens vary depending on the source. See the
-[Add a Source and Connectors for Active Directory](/docs/1secure/admin/organizations/sourcesandconnectors/activedirectory.md) or
-[Add a Source and Connectors for Computer](/docs/1secure/admin/organizations/sourcesandconnectors/computer.md)topic for additional
+[Add a Source and Connectors for Active Directory](/docs/1secure/configuration/sourcesandconnectors/activedirectory.md) or
+[Add a Source and Connectors for Computer](/docs/1secure/configuration/sourcesandconnectors/computer.md)topic for additional
 information.
 
 ## View Sites and Agent Status

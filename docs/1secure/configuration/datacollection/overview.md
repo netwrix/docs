@@ -12,17 +12,17 @@ service account for that purpose. Depending on the data source and connector, th
 the corresponding requirements (see the following table).
 
 You can use group Managed Service Account (gMSA) as data collecting account. See the
-[Using Group Managed Service Account (gMSA)](/docs/1secure/admin/datacollection/gmsa.md) topic for additional information.
+[Using Group Managed Service Account (gMSA)](/docs/1secure/configuration/datacollection/gmsa.md) topic for additional information.
 
 The following data sources are supported:
 
 | Data source       | Provided connectors                               | Required rights and permissions:                                                                                                    |
 | ----------------- | ------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Active Directory  | Active Directory Activity Active Directory Logons | [Active Directory Auditing](/docs/1secure/admin/datacollection/activedirectoryauditing/activedirectoryauditing.md) [Logon Activity Auditing](/docs/1secure/admin/datacollection/logonactivity/overview.md) |
-| Azure AD          | Azure AD Activity Azure AD Logons                 | [Microsoft Entra ID Auditing](/docs/1secure/admin/datacollection/entraid.md)                                                                                        |
-| Computer          | File Server Activity                              | [Computer Auditing](/docs/1secure/admin/datacollection/computer/overview.md)                                                                                        |
-| SharePoint Online | SharePoint Online Activity                        | [SharePoint Online Auditing](/docs/1secure/admin/datacollection/sharepointonline.md)                                                                                |
-| Exchange Online   | Exchange Online Activity                          | [Exchange Online Auditing](/docs/1secure/admin/datacollection/exchangeonline.md)                                                                                    |
+| Active Directory  | Active Directory Activity Active Directory Logons | [Active Directory Auditing](/docs/1secure/configuration/datacollection/activedirectoryauditing/activedirectoryauditing.md) [Logon Activity Auditing](/docs/1secure/configuration/datacollection/logonactivity/overview.md) |
+| Azure AD          | Azure AD Activity Azure AD Logons                 | [Microsoft Entra ID Auditing](/docs/1secure/configuration/datacollection/entraid.md)                                                                                        |
+| Computer          | File Server Activity                              | [Computer Auditing](/docs/1secure/configuration/datacollection/computer/overview.md)                                                                                        |
+| SharePoint Online | SharePoint Online Activity                        | [SharePoint Online Auditing](/docs/1secure/configuration/datacollection/sharepointonline.md)                                                                                |
+| Exchange Online   | Exchange Online Activity                          | [Exchange Online Auditing](/docs/1secure/configuration/datacollection/exchangeonline.md)                                                                                    |
 
 ## Data Collection Workflow
 The Netwrix 1Secure data collection workflow is as follows:

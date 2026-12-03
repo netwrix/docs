@@ -24,15 +24,15 @@ the respective platforms:
 
 - Active Directory State (AD State)
   See Step 8 in the
-  [Add a Source and Connectors for Active Directory](/docs/1secure/admin/organizations/sourcesandconnectors/activedirectory.md)
+  [Add a Source and Connectors for Active Directory](/docs/1secure/configuration/sourcesandconnectors/activedirectory.md)
   topic
 - Azure AD State
   See Step 6 in the
-  [Add a Source and Connectors for Microsoft Entra ID](/docs/1secure/admin/organizations/sourcesandconnectors/entraid.md)
+  [Add a Source and Connectors for Microsoft Entra ID](/docs/1secure/configuration/sourcesandconnectors/entraid.md)
   topic
 - SharePoint Online State
   See Step 6 in the
-  [Add a Source and Connectors for SharePoint Online](/docs/1secure/admin/organizations/sourcesandconnectors/sharepointonline.md)
+  [Add a Source and Connectors for SharePoint Online](/docs/1secure/configuration/sourcesandconnectors/sharepointonline.md)
   topic
 
 ## Review a Report
@@ -142,7 +142,7 @@ This table provides a list of filters and descriptions.
 | Member through    | Specify whether a group is a member of a group explicitly or inherited from another group. For example, Group A > Admin Group (Group A is explicitly a member of Admin Group) Group B > Group C > Admin Group (Group C is explicitly a member of Admin Group while Group B is an inherited member of Admin Group). <br /> If you don't specify the value, the results include both. If your Value is Inherited, the results show Group B only, and if your Value is Explicit, the results show Group A and Group C |
 | Status  | Filters the report based on any of the following user account statuses:<br /><ul><li>Enabled</li><li>Disabled</li></ul>  |
 | Source Type  | Filters the report based on any of the following source types: <br /><ul><li>AD Group</li><li>Entra ID Group</li><li>Windows Local Group</li><li>SharePoint Online Group</li></ul>  |
-| Source            | Filters the report based on the name of a data source. The data source name corresponds to the value specified in the Source Group field when adding a data source. See the [Sources and Connectors](/docs/1secure/admin/organizations/sourcesandconnectors/overview.md) topic for additional information.                                                                                                                                                                                                      |
+| Source            | Filters the report based on the name of a data source. The data source name corresponds to the value specified in the Source Group field when adding a data source. See the [Sources and Connectors](/docs/1secure/configuration/sourcesandconnectors/overview.md) topic for additional information.                                                                                                                                                                                                      |
 | Name              | Filters the report based on the name of a user or computer account.                                                                                                                                                                                                                                                                                                                                                                                                                            |
 | Location          | Filters the report based on the location of an account in the directory. For example, Guest is an account name and its location is SSA-D4.local/Users/Guest.                                                                                                                                                                                                                                                                                                                                   |
 | Role              | Filters the report based on a role, such as Global Administrator.                                                                                                                                                                                                                                                                                                                                                                                                                              |

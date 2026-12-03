@@ -344,7 +344,7 @@ You can configure your IT Infrastructure for monitoring in one of the following
                         <p>Network Attached Storage Activity (NAM)</p>
                     </td>
                     <td>
-                        <p>Configure monitoring of the storage devices in the Netwrix Activity Monitor Console, and connect Activity Monitor to the Netwrix Cloud Agent. See <a href="/docs/1secure/admin/datacollection/networkattachedstorage">Network Attached Storage</a> for related settings and procedures.</p>
+                        <p>Configure monitoring of the storage devices in the Netwrix Activity Monitor Console, and connect Activity Monitor to the Netwrix Cloud Agent. See <a href="/docs/1secure/configuration/datacollection/networkattachedstorage">Network Attached Storage</a> for related settings and procedures.</p>
                     </td>
                 </tr>
                 <tr>
