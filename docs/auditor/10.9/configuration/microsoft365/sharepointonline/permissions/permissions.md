@@ -32,7 +32,7 @@ account with an administrative role:
       section for additional information.
     - You will need to provide the Microsoft Entra ID app settings in the monitored item (Office 365
       tenant) properties. See the
-      [Microsoft Entra ID](/docs/auditor/10.9/admin/monitoringplans/microsoftentraid/overview.md) topic for
+      [Microsoft Entra ID](/docs/auditor/10.9/configuration/microsoft365/microsoftentraid/monitoringplan.md) topic for
       additional information.
 
 See the [Using Modern Authentication with SharePoint Online](/docs/auditor/10.9/configuration/microsoft365/sharepointonline/permissions/modernauth/modernauth.md) topic for additional
@@ -46,7 +46,7 @@ information.
       administrative role in Microsoft Entra ID — to create an app and perform initial data
       collection.
     - Provide this user name and password in the monitored item properties. See the
-      [Microsoft Entra ID](/docs/auditor/10.9/admin/monitoringplans/microsoftentraid/overview.md) topic for
+      [Microsoft Entra ID](/docs/auditor/10.9/configuration/microsoft365/microsoftentraid/monitoringplan.md) topic for
       additional information.
     - Permissions for ongoing data collection will depend on data you plan to collect:
 

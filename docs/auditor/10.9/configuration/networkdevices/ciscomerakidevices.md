@@ -29,7 +29,7 @@ To configure the Syslog server:
 | Option    | Description                                                                                                                                                                                         |
 | --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Server IP | Provide the IP address of the computer that hosts your Netwrix Auditor Server.                                                                                                                      |
-| Port      | Provide the port configured in your monitoring plan for Network Devices (514 by default). See the[Network Devices](/docs/auditor/10.9/admin/monitoringplans/networkdevices.md) topic for additional information. |
+| Port      | Provide the port configured in your monitoring plan for Network Devices (514 by default). See the[Network Devices](/docs/auditor/10.9/configuration/networkdevices/monitoringplan.md) topic for additional information. |
 | Roles     | Select the following roles: - Appliance event log - Switch event log - Wireless event log                                                                                                           |
 
 ### Cisco Meraki Devices Configuration

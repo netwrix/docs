@@ -14,12 +14,12 @@ are possible:
 - Automatic configuration: you can use a special shell script for configuring an audited Dell
   Isilon/PowerScale cluster and granting necessary privileges to the account used to collect audit
   data. See the following topics for additional information:
-    - [Configure Dell Isilon/PowerScale Cluster in Normal or Enterprise Mode via Shell Script](normal.md#configure-dell-isilonpowerscale-cluster-in-normal-or-enterprise-mode-via-shell-script)
-    - [Configure Dell Isilon/PowerScale Cluster in Compliance Mode Via Shell Script](compliance.md#configure-dell-isilonpowerscale-cluster-in-compliance-mode-via-shell-script)
+    - [Configure Dell Isilon/PowerScale Cluster in Normal or Enterprise Mode via Shell Script](./normal.md#configure-dell-isilonpowerscale-cluster-in-normal-or-enterprise-mode-via-shell-script)
+    - [Configure Dell Isilon/PowerScale Cluster in Compliance Mode Via Shell Script](./compliance.md#configure-dell-isilonpowerscale-cluster-in-compliance-mode-via-shell-script)
 - Manual configuration: you can grant all the necessary permissions to data collecting account
   manually. See the following topics for additional information:
-    - [Configure Dell Isilon/PowerScale Cluster in Normal or Enterprise Mode Manually](normal.md#configure-dell-isilonpowerscale-cluster-in-normal-or-enterprise-mode-manually)
-    - [Configure Dell Isilon/PowerScale Cluster in Compliance Mode Manually](compliance.md#configure-dell-isilonpowerscale-cluster-in-compliance-mode-manually)
+    - [Configure Dell Isilon/PowerScale Cluster in Normal or Enterprise Mode Manually](./normal.md#configure-dell-isilonpowerscale-cluster-in-normal-or-enterprise-mode-manually)
+    - [Configure Dell Isilon/PowerScale Cluster in Compliance Mode Manually](./compliance.md#configure-dell-isilonpowerscale-cluster-in-compliance-mode-manually)
 
 For manual configuration, ensure the account meets the requirements listed below.
 

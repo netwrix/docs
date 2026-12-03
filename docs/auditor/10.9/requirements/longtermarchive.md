@@ -189,5 +189,5 @@ Archive capacity. The widget displays the current size and daily increase of the
 and the remaining free space on the target drive.
 
 To open the Long-Term Archive settings, click the corresponding link. Then you can adjust the
-settings as necessary. See the [Long-Term Archive](/docs/auditor/10.9/admin/settings/longtermarchive.md)
+settings as necessary. See the [Long-Term Archive](/docs/auditor/10.9/configuration/longtermarchive.md)
 topic for additional information.

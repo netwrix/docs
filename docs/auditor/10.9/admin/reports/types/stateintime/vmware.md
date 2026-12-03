@@ -15,7 +15,7 @@ permissions:
 
 To instruct Netwrix Auditor to collect data needed for these reports, ensure that **Collect data
 for state-in-time reports** option is selected in the corresponding monitoring plan properties. See
-the [Settings for Data Collection](/docs/auditor/10.9/admin/monitoringplans/create.md#settings-for-data-collection)
+the [Settings for Data Collection](/docs/auditor/10.9/configuration/monitoring-plans/create.md#settings-for-data-collection)
 topic for more information.
 
 ## Account Permissions in vCenter
@@ -29,7 +29,7 @@ Supported object types and attributes are listed in the
 
 For this report to function properly, you must enable the **Collect data for state-in-time reports**
 option for the data source in the monitoring plan settings. See the
-[Settings for Data Collection](/docs/auditor/10.9/admin/monitoringplans/create.md#settings-for-data-collection)
+[Settings for Data Collection](/docs/auditor/10.9/configuration/monitoring-plans/create.md#settings-for-data-collection)
 topic for more information.
 
 ### Filters
@@ -43,7 +43,7 @@ filters and values:
   the report includes data obtained during the latest data collection session (_Current Session_).
   To report on other snapshots, ensure they are available through import. For details, see
   **Manage historical snapshots** option description in
-  [VMware](/docs/auditor/10.9/admin/monitoringplans/vmware/overview.md).
+  [VMware](/docs/auditor/10.9/configuration/vmware/monitoringplan.md).
 - Item — name of the item within your monitoring plan.
 - Inherited — select whether to show inherited permissions or not.
 - Role — select the name of the VMware role you want to see in the report.
@@ -65,7 +65,7 @@ Supported object types and attributes are listed in the
 
 For this report to function properly, you must enable the **Collect data for state-in-time reports**
 option for the data source in the monitoring plan settings. See the
-[Settings for Data Collection](/docs/auditor/10.9/admin/monitoringplans/create.md#settings-for-data-collection)
+[Settings for Data Collection](/docs/auditor/10.9/configuration/monitoring-plans/create.md#settings-for-data-collection)
 topic for more information.
 
 ### Filters
@@ -79,7 +79,7 @@ filters and values:
   the report includes data obtained during the latest data collection session (_Current Session_).
   To report on other snapshots, ensure they are available through import. For details, see
   **Manage historical snapshots** option description in
-  [VMware](/docs/auditor/10.9/admin/monitoringplans/vmware/overview.md).
+  [VMware](/docs/auditor/10.9/configuration/vmware/monitoringplan.md).
 - Item — name of the item within your monitoring plan.
 - Role — select the name of the VMware role you want to see in the report.
 - Object path — path to the monitored object, as formatted by Netwrix Auditor in the activity
@@ -98,7 +98,7 @@ Supported object types and attributes are listed in the
 
 For this report to function properly, you must enable the **Collect data for state-in-time reports**
 option for the data source in the monitoring plan settings. See the
-[Settings for Data Collection](/docs/auditor/10.9/admin/monitoringplans/create.md#settings-for-data-collection)
+[Settings for Data Collection](/docs/auditor/10.9/configuration/monitoring-plans/create.md#settings-for-data-collection)
 topic for more information.
 
 ### Filters
@@ -112,7 +112,7 @@ filters and values:
   the report includes data obtained during the latest data collection session (_Current Session_).
   To report on other snapshots, ensure they are available through import. For details, see
   **Manage historical snapshots** option description in
-  [VMware](/docs/auditor/10.9/admin/monitoringplans/vmware/overview.md).
+  [VMware](/docs/auditor/10.9/configuration/vmware/monitoringplan.md).
 - Item — name of the item within your monitoring plan.
 - Role — select the name of the VMware role you want to see in the report.
 - Object path — path to the monitored object, as formatted by Netwrix Auditor in the activity

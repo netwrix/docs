@@ -11,13 +11,13 @@ Audit Database, the Long-Term Archive location and retention period, etc. You ca
 information about the product version and your licenses. See the following sections:
 
 - [General](/docs/auditor/10.9/admin/settings/general.md)
-- [Audit Database](/docs/auditor/10.9/admin/settings/auditdatabase.md)
-- [Long-Term Archive](/docs/auditor/10.9/admin/settings/longtermarchive.md)
+- [Audit Database](/docs/auditor/10.9/configuration/auditdatabase.md)
+- [Long-Term Archive](/docs/auditor/10.9/configuration/longtermarchive.md)
 - [Investigations](/docs/auditor/10.9/admin/settings/investigations.md)
 - [Notifications](/docs/auditor/10.9/admin/settings/notifications.md)
 - [Integrations](/docs/auditor/10.9/admin/settings/integrations.md)
-- [Licenses](/docs/auditor/10.9/admin/settings/licenses.md)
+- [Licenses](/docs/auditor/10.9/install/licenses.md)
 - [About Netwrix Auditor](/docs/auditor/10.9/admin/settings/about.md)
 
 To modify Netwrix Auditor settings, you must have the _Global administrator_ role. See
-[Role-Based Access and Delegation](/docs/auditor/10.9/admin/monitoringplans/delegation.md) for more information.
+[Role-Based Access and Delegation](/docs/auditor/10.9/configuration/monitoring-plans/delegation.md) for more information.

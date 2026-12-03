@@ -48,10 +48,10 @@ sidebar_position: 100
 15. Save your changes.
 16. Start Netwrix Auditor.
 17. Navigate to your monitoring plan for Network Devices. See
-    [Monitoring Plans](/docs/auditor/10.9/admin/monitoringplans/overview.md)
+    [Monitoring Plans](/docs/auditor/10.9/configuration/monitoring-plans/overview.md)
 18. Provide the IP address of the interface you specified on the step 14 as the Computer item for
     your monitoring plan. See
-    [Active Directory](/docs/auditor/10.9/admin/monitoringplans/activedirectory/overview.md)
+    [Active Directory](/docs/auditor/10.9/configuration/activedirectory/monitoringplan.md)
 
 ## Pulse Secure Devices
 

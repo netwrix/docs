@@ -29,7 +29,7 @@ gMSA is supported:
     - User Activity (including User Activity Video Recording)
     - Windows Server
 
-    See the [Data Collecting Account](/docs/auditor/10.9/admin/monitoringplans/dataaccounts.md) topic for additional
+    See the [Data Collecting Account](/docs/auditor/10.9/configuration/monitoring-plans/dataaccounts.md) topic for additional
     information about supported data sources.
 
     **NOTE:** If you are using a gMSA account for Active Directory collection consider that the
@@ -212,7 +212,7 @@ This topic contains instructions on how to apply a gMSA as one of the Auditor Se
 
 To process the corresponding monitored items using gMSA, you can specify this account in the
 monitored plan properties. See the
-[Create a New Monitoring Plan](/docs/auditor/10.9/admin/monitoringplans/create.md) topic for additional information.
+[Create a New Monitoring Plan](/docs/auditor/10.9/configuration/monitoring-plans/create.md) topic for additional information.
 
 To set a custom account in the monitored item properties:
 
@@ -224,14 +224,14 @@ option.
 ![Monitored Item Properties page](/images/auditor/10.9/requirements/gmsa.webp)
 
 See the
-[Add Items for Monitoring](/docs/auditor/10.9/admin/monitoringplans/datasources.md#add-items-for-monitoring) topic
+[Add Items for Monitoring](/docs/auditor/10.9/configuration/monitoring-plans/datasources.md#add-items-for-monitoring) topic
 for additional information.
 
 ### Apply gMSA to Access Long-Term Archive
 
 To write data to the Long-Term Archive and upload report subscriptions to shared folders, you can
 specify this account as a custom account in the Long-Term Archive settings. See the
-[Long-Term Archive](/docs/auditor/10.9/admin/settings/longtermarchive.md) topic for additional information.
+[Long-Term Archive](/docs/auditor/10.9/configuration/longtermarchive.md) topic for additional information.
 
 **NOTE:** For a custom account or a gMSA one, consider that you can use the account for the
 Long-Term Archive based on a file share
@@ -240,5 +240,5 @@ Long-Term Archive based on a file share
 
 To access Audit Database, generate reports and run interactive search queries, you can specify this
 account under the 'Specify custom connection parameters in your common database plan settings. See
-the [Fine-Tune Your Plan and Edit Settings](/docs/auditor/10.9/admin/monitoringplans/finetune.md) topic for
+the [Fine-Tune Your Plan and Edit Settings](/docs/auditor/10.9/configuration/monitoring-plans/finetune.md) topic for
 additional information.

@@ -20,6 +20,7 @@ import { privilegeSecure2603Redirects } from './src/config/redirects/privilegese
 import { isIndexableSite } from './src/config/indexing.js';
 import { identityRecovery31Redirects } from './src/config/redirects/identityrecovery-3.1.js';
 import { endpointProtectorRestructureRedirects } from './src/config/redirects/endpointprotector-restructure.js';
+import { auditor109Redirects } from './src/config/redirects/auditor-10.9.js';
 import robotsTxtPlugin from './src/plugins/robotsTxt.js';
 import markdownSourcePlugin from './src/plugins/markdownSource.js';
 import llmsTxtPlugin from './src/plugins/llmsTxt.js';
@@ -245,6 +246,7 @@ const config = {
           ...(activeProductIds.includes('privilegesecure') ? privilegeSecure2603Redirects : []),
           ...(activeProductIds.includes('identityrecovery') ? identityRecovery31Redirects : []),
           ...(activeProductIds.includes('endpointprotector') ? endpointProtectorRestructureRedirects : []),
+          ...(activeProductIds.includes('auditor') ? auditor109Redirects : []),
           ...(activeProductIds.includes('changetracker')
             ? [{ from: '/docs/changetracker/componentreleases', to: '/docs/changetracker' }]
             : []),
