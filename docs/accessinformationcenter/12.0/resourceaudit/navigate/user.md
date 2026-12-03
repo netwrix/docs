@@ -1,6 +1,6 @@
 ---
 title: "User Audit Interface"
-description: "User Audit Interface"
+description: "Learn how the Access Information Center User Audit interface opens from a search for an Active Directory or Entra ID user, and what its three panes show."
 sidebar_position: 40
 ---
 

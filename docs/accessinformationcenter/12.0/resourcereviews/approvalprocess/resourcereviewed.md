@@ -1,6 +1,6 @@
 ---
 title: "Resource Reviewed Email"
-description: "Resource Reviewed Email"
+description: "Learn when Access Information Center emails a review creator after a resource owner responds, and how to turn on the notification option for a review."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Members Report for Entra ID Group"
-description: "Members Report for Entra ID Group"
+description: "See which trustees, users, and groups belong to an audited Entra ID group in Access Information Center, including direct and nested membership paths."
 sidebar_position: 100
 ---
 

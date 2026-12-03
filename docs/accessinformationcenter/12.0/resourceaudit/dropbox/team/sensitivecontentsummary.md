@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "Sensitive Content Summary Report"
+description: "View the Access Information Center Team-level report that counts files with sensitive criteria matches, with columns and a Details table showing file paths."
 sidebar_position: 20
 ---
 

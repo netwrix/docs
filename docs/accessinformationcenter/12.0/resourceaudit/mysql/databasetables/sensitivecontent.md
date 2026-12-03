@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Report"
-description: "Sensitive Content Report"
+description: "See which database tables contain sensitive data in Access Information Center, with hit counts, paths, column names, and criteria matches per table."
 sidebar_position: 20
 ---
 

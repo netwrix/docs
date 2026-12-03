@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "Permissions Report"
+description: "See which trustees hold permissions on SQL instance roles in Access Information Center, including account status, permission type, and rights."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "Permissions Report"
+description: "See which permissions a trustee has on a selected database or table in Access Information Center, including List, Read, Write, Delete, and Manage rights."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "MongoDB Reports"
-description: "MongoDB Reports"
+description: "Open MongoDB reports in the Access Information Center Resource Audit interface to view Permissions and Sensitive Data Content reports by instance."
 sidebar_position: 80
 ---
 

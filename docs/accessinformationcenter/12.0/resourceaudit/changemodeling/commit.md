@@ -1,6 +1,6 @@
 ---
 title: "Commit Modeled Changes"
-description: "Commit Modeled Changes"
+description: "Commit modeled changes to Active Directory in Access Information Center by exporting them to CSV or Excel for IT, or by using the Commit button."
 sidebar_position: 30
 ---
 

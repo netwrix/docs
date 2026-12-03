@@ -1,6 +1,6 @@
 ---
 title: "Group Reports Quick Reference Guide"
-description: "Group Reports Quick Reference Guide"
+description: "Compare Access Information Center group reports for Active Directory and Entra ID groups, including membership, effective access, and permissions."
 sidebar_position: 10
 ---
 

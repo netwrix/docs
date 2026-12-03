@@ -1,6 +1,6 @@
 ---
 title: "Group Reports"
-description: "Group Reports"
+description: "Search for a group in Access Information Center to see where it has access, its members, membership changes, and Active Directory or Entra ID permissions."
 sidebar_position: 140
 ---
 

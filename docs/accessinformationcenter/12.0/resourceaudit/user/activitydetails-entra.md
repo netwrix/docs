@@ -1,6 +1,6 @@
 ---
 title: "Activity Details Report for Entra ID User"
-description: "Activity Details Report for Entra ID User"
+description: "Review activity events logged by an audited Azure Active Directory user in Access Information Center, including operation, access time, and path."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Commit Active Directory Changes"
-description: "Commit Active Directory Changes"
+description: "Set up the Access Information Center to commit Active Directory group membership changes, including the service account rights and least-privilege steps."
 sidebar_position: 30
 ---
 

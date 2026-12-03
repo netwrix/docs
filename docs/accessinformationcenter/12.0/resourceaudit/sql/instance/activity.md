@@ -1,6 +1,6 @@
 ---
 title: "Activity Report"
-description: "Activity Report"
+description: "Review SQL Server instance activity in Access Information Center for a selected date range, including trustee, operation, and path details."
 sidebar_position: 10
 ---
 

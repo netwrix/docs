@@ -1,6 +1,6 @@
 ---
 title: "Ownership Confirmation"
-description: "Ownership Confirmation"
+description: "Learn what the Access Information Center Status icons mean for resource ownership: No Status, Waiting, Confirmed, and Declined."
 sidebar_position: 30
 ---
 

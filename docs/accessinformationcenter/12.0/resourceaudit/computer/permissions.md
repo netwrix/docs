@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "Permissions Report"
+description: "Find resources where a computer has direct or inherited permissions in Access Information Center, including server, path, and masks."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Report"
-description: "Sensitive Content Report"
+description: "Use the Access Information Center Sensitive Content report at the Bucket level to see files and hit counts per file where criteria matches were found."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Report"
-description: "Sensitive Content Report"
+description: "See which files contain sensitive data matches and how many hits each has at the share and subfolder levels in Access Information Center."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "On-Premise Farm & Online Instance Levels Reports"
-description: "On-Premise Farm & Online Instance Levels Reports"
+description: "Find Access Information Center reports for on-premise farms and online instances, including Activity Details, Exceptions, and Scan Summary."
 sidebar_position: 50
 ---
 

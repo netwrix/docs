@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Details Report"
-description: "Sensitive Content Details Report"
+description: "Use the Sensitive Content Details report in Access Information Center to see collections with criteria matches on the selected instance."
 sidebar_position: 10
 ---
 

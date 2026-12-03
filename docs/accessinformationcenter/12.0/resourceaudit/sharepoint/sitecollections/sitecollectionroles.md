@@ -1,6 +1,6 @@
 ---
 title: "Site Collection Roles Report"
-description: "Site Collection Roles Report"
+description: "View all roles and permission levels for a SharePoint site collection in Access Information Center, including custom roles and the rights each grants."
 sidebar_position: 60
 ---
 

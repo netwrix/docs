@@ -1,6 +1,6 @@
 ---
 title: "Additional Configuration Options"
-description: "Additional Configuration Options"
+description: "Learn how Access Information Center administrators can configure email templates, timeout, alias server host name, gMSA, and Microsoft Entra ID single sign-on."
 sidebar_position: 50
 ---
 

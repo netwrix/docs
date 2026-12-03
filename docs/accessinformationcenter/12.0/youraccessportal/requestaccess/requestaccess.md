@@ -1,6 +1,6 @@
 ---
 title: "Request Access Wizard"
-description: "Request Access Wizard"
+description: "Use the Request Access wizard in the Access Information Center to select resources, add a note for the owner, and set optional temporary access."
 sidebar_position: 10
 ---
 

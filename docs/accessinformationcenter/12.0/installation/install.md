@@ -1,6 +1,6 @@
 ---
 title: "Install the Access Information Center"
-description: "Install the Access Information Center"
+description: "Run the Netwrix Access Information Center Setup wizard to set the install folder, connect to SQL Server, configure the web server, and enable SSL."
 sidebar_position: 10
 ---
 

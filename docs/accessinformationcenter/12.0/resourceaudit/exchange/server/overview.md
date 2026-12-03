@@ -1,6 +1,6 @@
 ---
 title: "Server Level Reports"
-description: "Server Level Reports"
+description: "Find the reports available at the server level in Access Information Center, including the Sensitive Content Details and Summary reports."
 sidebar_position: 30
 ---
 

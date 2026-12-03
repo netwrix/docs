@@ -1,6 +1,6 @@
 ---
 title: "Activity Report"
-description: "Activity Report"
+description: "View the Activity report in Access Information Center to see trustee, operation, access result, and path details for imported data in a date range."
 sidebar_position: 20
 ---
 

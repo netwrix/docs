@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Details Report"
-description: "Sensitive Content Details Report"
+description: "Review files with sensitive criteria matches on the selected instance in Access Information Center, including criteria name, path, count, and the Matches table."
 sidebar_position: 10
 ---
 

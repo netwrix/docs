@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Report"
-description: "Sensitive Content Report"
+description: "Use the Access Information Center Sensitive Content report to see hit counts per table and criteria matches found on a selected resource."
 sidebar_position: 20
 ---
 

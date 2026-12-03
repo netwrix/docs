@@ -1,6 +1,6 @@
 ---
 title: "Admin Shares Node Report"
-description: "Admin Shares Node Report"
+description: "Find the Scan Summary report available at the Admin Shares node in Access Information Center, and see where to learn about share and subfolder reports."
 sidebar_position: 90
 ---
 

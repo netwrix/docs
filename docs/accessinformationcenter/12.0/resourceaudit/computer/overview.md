@@ -1,6 +1,6 @@
 ---
 title: "Computer Reports"
-description: "Computer Reports"
+description: "Use Computer reports in Access Information Center to see where a computer has access, how it uses that access, and which Active Directory permissions apply."
 sidebar_position: 150
 ---
 

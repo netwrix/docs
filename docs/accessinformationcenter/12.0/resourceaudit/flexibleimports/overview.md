@@ -1,6 +1,6 @@
 ---
 title: "Flexible Imports Feature"
-description: "Flexible Imports Feature"
+description: "Learn how Access Information Center flexible imports let you report on permissions, activity, and sensitive content from other systems in Resource Audit."
 sidebar_position: 170
 ---
 
