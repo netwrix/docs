@@ -1,6 +1,6 @@
 ---
 title: "Content Configuration Overview"
-description: "Content Configuration Overview"
+description: "Learn how the Content Configuration section in Netwrix Data Classification lets you manage sources to index, work with taxonomies, and set up workflows."
 sidebar_position: 100
 ---
 

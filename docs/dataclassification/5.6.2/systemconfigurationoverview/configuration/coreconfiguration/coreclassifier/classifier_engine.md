@@ -1,6 +1,6 @@
 ---
 title: "Engine Options"
-description: "Engine Options"
+description: "View and configure Data Classification engine options, including Boosted Regex Scoring, Redis Caching, and Store Trimmed Classification."
 sidebar_position: 40
 ---
 

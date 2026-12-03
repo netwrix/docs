@@ -1,6 +1,6 @@
 ---
 title: "Dynamic Source Groups — File Servers"
-description: "Dynamic Source Groups — File Servers"
+description: "Configure File Servers dynamic source groups in Data Classification, including server path, match rules, Classification Template, and periods."
 sidebar_position: 20
 ---
 
