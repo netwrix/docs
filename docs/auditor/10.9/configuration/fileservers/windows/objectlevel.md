@@ -19,7 +19,7 @@ the options you want to track:
 Actions reported by Netwrix Auditor vary depending on the file server type and the audited object
 (file, folder, or share). The changes include creation, modification, deletion, moving, renaming,
 and copying. To track the copy action, enable successful read access and change auditing. See the
-[File Servers](/docs/auditor/10.9/configuration/fileservers/overview.md) topic for additional information.
+[File Servers](/docs/auditor/10_9/configuration/fileservers/overview) topic for additional information.
 
 Perform one of the following procedures depending on the OS version you are using:
 

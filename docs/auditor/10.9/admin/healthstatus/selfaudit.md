@@ -31,10 +31,10 @@ To search for self-audit results:
 ![selfaudit_search_thumb_0_0](/images/auditor/10.9/admin/healthstatus/selfaudit_search_thumb_0_0.webp)
 
 **NOTE:** After reviewing your search results, apply filters to narrow your data. See the
-[View Reports](/docs/auditor/10.9/admin/reports/view.md) topic for additional information.
+[View Reports](/docs/auditor/10_9/admin/reports/view) topic for additional information.
 
 **Step 4 –** After browsing your data, navigate to Tools to use the search results as intended. See
-the [View and Search Collected Data](/docs/auditor/10.9/admin/search/overview.md) topic for additional information.
+the [View and Search Collected Data](/docs/auditor/10_9/admin/search/overview) topic for additional information.
 
 ### Review Auditor Self-Audit Report
 

@@ -59,7 +59,7 @@ In the **Custom rule** field insert the following rule:
 ```
 
 Where `netwrix_rest_role` is the REST API role name created in `Step 4` of
-[Configure ONTAP](/docs/auditor/10.9/configuration/fileservers/netappcmode/oauth2/ontap.md).
+[Configure ONTAP](/docs/auditor/10_9/configuration/fileservers/netappcmode/oauth2/ontap).
 For details, refer to [Overview and options for ONTAP client authorization](https://docs.netapp.com/us-en/ontap/authentication/oauth2-authorization.html).
 
 **Step 7 –** Under **Application Permissions**, select the Web API scope you need — typically
@@ -96,6 +96,6 @@ this is the historical WS-Trust identifier that AD FS places in `iss` even for O
 ## Related Topics
 
 - [Overview and options for ONTAP client authorization](https://docs.netapp.com/us-en/ontap/authentication/oauth2-authorization.html)
-- [OAuth 2.0 Authentication Overview](/docs/auditor/10.9/configuration/fileservers/netappcmode/oauth2/overview.md)
-- [Configure ONTAP](/docs/auditor/10.9/configuration/fileservers/netappcmode/oauth2/ontap.md)
+- [OAuth 2.0 Authentication Overview](/docs/auditor/10_9/configuration/fileservers/netappcmode/oauth2/overview)
+- [Configure ONTAP](/docs/auditor/10_9/configuration/fileservers/netappcmode/oauth2/ontap)
 - [AD FS Deployment Guide](https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/deployment/active-directory-federation-services-deployment-guide)

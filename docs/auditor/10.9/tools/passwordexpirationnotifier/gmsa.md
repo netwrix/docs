@@ -8,7 +8,7 @@ sidebar_position: 5
 
 Password Expiration Notifier supports a group Managed Service Account (gMSA) as the data collecting account. With a gMSA, Active Directory generates and rotates the password automatically, so you don't maintain a password for the account or rotate it on a schedule.
 
-See the [Use Group Managed Service Account (gMSA)](/docs/auditor/10.9/requirements/gmsa.md) topic for the general prerequisites that apply to every Auditor data source: create the Key Distribution Services (KDS) root key, create the gMSA with the `New-ADServiceAccount` cmdlet, install it on the Auditor Server with `Install-ADServiceAccount`, and add it to the local **Administrators** group on the Auditor Server.
+See the [Use Group Managed Service Account (gMSA)](/docs/auditor/10_9/requirements/gmsa) topic for the general prerequisites that apply to every Auditor data source: create the Key Distribution Services (KDS) root key, create the gMSA with the `New-ADServiceAccount` cmdlet, install it on the Auditor Server with `Install-ADServiceAccount`, and add it to the local **Administrators** group on the Auditor Server.
 
 After you complete those prerequisites, specify the gMSA in the Password Expiration Notifier monitoring plan.
 
@@ -28,7 +28,7 @@ In a default Active Directory configuration, the built-in **Authenticated Users*
 
 To use the gMSA in a Password Expiration Notifier monitoring plan:
 
-**Step 1 –** On the Auditor Server, launch Password Expiration Notifier and open an existing monitoring plan for editing, or create a new one. See the [Configure Password Expiration Alerting](/docs/auditor/10.9/tools/passwordexpirationnotifier/overview.md#configure-password-expiration-alerting) section for the full monitoring plan procedure.
+**Step 1 –** On the Auditor Server, launch Password Expiration Notifier and open an existing monitoring plan for editing, or create a new one. See the [Configure Password Expiration Alerting](/docs/auditor/10_9/tools/passwordexpirationnotifier/overview#configure-password-expiration-alerting) section for the full monitoring plan procedure.
 
 **Step 2 –** On the **General** tab, in the **User name** field, enter the gMSA account name in one of the supported formats:
 

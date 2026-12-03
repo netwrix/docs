@@ -40,7 +40,7 @@ You can configure your IT Infrastructure for monitoring in one of the following
         - Remote **TCP Port 9004** must be opened for outbound connections.
         - The **User Activity Core Service** must be installed on the monitored computers.
           It is deployed automatically by Netwrix Auditor, provided that all required prerequisites are met. If necessary, you can install it manually.
-          For manual installation instructions, see the [Install for User Activity Core Service](/docs/auditor/10.9/install/useractivitycoreservice.md) topic.
+          For manual installation instructions, see the [Install for User Activity Core Service](/docs/auditor/10_9/install/useractivitycoreservice) topic.
         - **.NET Framework 4.8** must be installed.
 
     - On the Netwrix Auditor host system/server:
@@ -54,9 +54,9 @@ You can configure your IT Infrastructure for monitoring in one of the following
 
 See the following topics for additional information:
 
-- [Configure Data Collection Settings](/docs/auditor/10.9/configuration/useractivity/datacollection.md)
-- [Configure Video Recordings Playback Settings](/docs/auditor/10.9/configuration/useractivity/videorecordings.md)
-- [Install for User Activity Core Service](/docs/auditor/10.9/install/useractivitycoreservice.md)
+- [Configure Data Collection Settings](/docs/auditor/10_9/configuration/useractivity/datacollection)
+- [Configure Video Recordings Playback Settings](/docs/auditor/10_9/configuration/useractivity/videorecordings)
+- [Install for User Activity Core Service](/docs/auditor/10_9/install/useractivitycoreservice)
 
 ## User Sessions
 

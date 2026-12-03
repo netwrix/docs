@@ -147,4 +147,4 @@ Do the following:
 See also:
 
 - For information about using Oracle Wallet with monitoring plans, see the
-  [Oracle monitoring plan documentation](/docs/auditor/10.9/admin/monitoringplans/oracle/overview.md).
+  [Oracle monitoring plan documentation](/docs/auditor/10_9/configuration/monitoring-plans/oracle/overview).

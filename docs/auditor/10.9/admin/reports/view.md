@@ -16,14 +16,14 @@ To view reports, users need the following:
   reports.
 
 2. The Browser role on the SSRS Report Server. See the
-   [SQL Server Reporting Services](/docs/auditor/10.9/requirements/sqlserverreportingservice.md) topic for
+   [SQL Server Reporting Services](/docs/auditor/10_9/requirements/sqlserverreportingservice) topic for
    additional information.
 
 To view a report:
 
 You can add any elements (a dashboard, report, alert, risk, etc.) to the Auditor Home screen to
-access them instantly. See the [Navigation](/docs/auditor/10.9/admin/navigation/overview.md) and
-[Customize Home Screen](/docs/auditor/10.9/admin/navigation/customizehome.md) topics for additional information.
+access them instantly. See the [Navigation](/docs/auditor/10_9/admin/navigation/overview) and
+[Customize Home Screen](/docs/auditor/10_9/admin/navigation/customizehome) topics for additional information.
 
 1. In Netwrix Auditor Home screen, click
    ![reports_tile](/images/auditor/10.9/admin/reports/reports_tile.webp)on
@@ -35,7 +35,7 @@ To speed up the process, you can use the **Search** field, entering the keyword 
 
 2. Click View button in the right pane.
 
-To learn how to subscribe to a report, see [Create Subscriptions](/docs/auditor/10.9/admin/subscriptions/create.md).
+To learn how to subscribe to a report, see [Create Subscriptions](/docs/auditor/10_9/admin/subscriptions/create).
 
 ## Troubleshooting
 
@@ -43,13 +43,13 @@ If no data is displayed in the report, you may need to do the following:
 
 1. Ensure that the Audit Database settings are configured properly in the monitoring plan, and
    that data is written to databases that reside on the default SQL Server instance. See the
-   [Audit Database](/docs/auditor/10.9/admin/settings/auditdatabase.md) topic for additional information.
+   [Audit Database](/docs/auditor/10_9/configuration/audit-database) topic for additional information.
 2. For SSRS-based reports - verify that SSRS (SQL Server Reporting Services) settings are configured
-   properly. See the [Audit Database](/docs/auditor/10.9/admin/settings/auditdatabase.md) topic for additional
+   properly. See the [Audit Database](/docs/auditor/10_9/configuration/audit-database) topic for additional
    information.
 3. For state-in-time reports - verify that the monitoring plan that provides data for the report has
    the corresponding option selected. See the
-   [Create a New Monitoring Plan](/docs/auditor/10.9/admin/monitoringplans/create.md) topic for additional information.
+   [Create a New Monitoring Plan](/docs/auditor/10_9/configuration/monitoring-plans/create) topic for additional information.
 
 ## Customize Report with Filters
 

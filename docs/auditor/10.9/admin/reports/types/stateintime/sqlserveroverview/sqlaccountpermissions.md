@@ -35,7 +35,7 @@ The detailed information under summary includes:
   reporting on the database hosted on selected SQL Server, the path will be as follows:
   _Databases\database_name_.
 - **Object type** — monitored object type; for the full list of supported object types, refer to
-  [SQL Server](/docs/auditor/10.9/configuration/sqlserver/overview.md) topic.
+  [SQL Server](/docs/auditor/10_9/configuration/sqlserver/overview) topic.
 - **Means granted** —how this account received access permissions, e.g., _Direct permissions_
   or _Server role permissions_.
 - **Effective grant** —the effective set of permissions granted to this account on the selected
@@ -53,7 +53,7 @@ This report has the following filters:
   the report includes data obtained during the latest data collection session (_Current Session_).
   To report on other snapshots, ensure they are available through import. For details, see
   **Manage historical snapshots** option description in
-  [SQL Server](/docs/auditor/10.9/admin/monitoringplans/sqlserver/overview.md)
+  [SQL Server](/docs/auditor/10_9/configuration/monitoring-plans/sqlserver/overview)
 - **Item**— name of the SQL Server instance monitored with selected monitoring plan.
 - **Object path** — path to the monitored object, as formatted by Netwrix Auditor in the activity
   records (see '_What_' field in the reports, search results and activity summaries). Wildcard (\*)
@@ -84,8 +84,8 @@ This report has the following filters:
 ## Related reports
 
 - Clicking a Object permissions link opens the
-  [Object Permissions in SQL Server](/docs/auditor/10.9/admin/reports/types/stateintime/sqlserveroverview/sqlobjectpermissions.md) report.
-- Clicking a Means granted link opens the **[SQL Server Means Granted](/docs/auditor/10.9/admin/reports/types/stateintime/sqlserveroverview/sqlmeansgranted.md)** report.
+  [Object Permissions in SQL Server](/docs/auditor/10_9/admin/reports/types/stateintime/sqlserveroverview/sqlobjectpermissions) report.
+- Clicking a Means granted link opens the **[SQL Server Means Granted](/docs/auditor/10_9/admin/reports/types/stateintime/sqlserveroverview/sqlmeansgranted)** report.
 
 ## Usage example
 

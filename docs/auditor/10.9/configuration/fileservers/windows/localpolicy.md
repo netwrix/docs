@@ -7,7 +7,7 @@ sidebar_position: 30
 # Configure Local Audit Policies
 
 You can choose to configure local audit policies or advanced audit policies. See the
-[Configure Advanced Audit Policies](/docs/auditor/10.9/configuration/fileservers/windows/advancedpolicy.md) topic for more information.
+[Configure Advanced Audit Policies](/docs/auditor/10_9/configuration/fileservers/windows/advancedpolicy) topic for more information.
 
 **Step 1 –** On the audited server, open the Local Security Policy snap-in: navigate to Start >
 Windows Administrative Tools > Local Security Policy.

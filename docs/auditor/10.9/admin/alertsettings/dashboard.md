@@ -19,7 +19,7 @@ The dashboard includes the following widgets:
   by default).
 - Risk score by top 5 users – Shows potentially harmful users for the selected time period (7 days
   by default). Clicking the tile opens the Behavior Anomalies dashboard. See the
-  [Behavior Anomalies](/docs/auditor/10.9/admin/behavioranomalies/overview.md) topic for additional information.
+  [Behavior Anomalies](/docs/auditor/10_9/admin/behavioranomalies/overview) topic for additional information.
 - Alerts timeline – Shows the number of alerts triggered on a specific day.
 - Recent alerts – Shows all the triggered alerts in chronological order.
 
@@ -32,7 +32,7 @@ actionable charts and timelines.
 ![alerts_history_thumb_0_0](/images/auditor/10.9/admin/alertsettings/alerts_history_thumb_0_0.webp)
 
 Review detailed information about the triggered alerts and change anomaly status. See the
-[Review User Profiles and Process Anomalies](/docs/auditor/10.9/admin/behavioranomalies/userprofile.md) topic for
+[Review User Profiles and Process Anomalies](/docs/auditor/10_9/admin/behavioranomalies/userprofile) topic for
 additional information.
 
 On the Details pane, you can review alert details and manage your alerts:
@@ -42,12 +42,12 @@ On the Details pane, you can review alert details and manage your alerts:
 - Mark all as reviewed – Click to mark all alerts in the list as reviewed. Netwrix recommends doing
   this only if you are completely sure that there are no critical alerts in your infrastructure.
 - Edit alerts settings – Click to modify settings of the selected alert. See the
-  [Create Alerts](/docs/auditor/10.9/admin/alertsettings/create/create.md) topic for additional information.
+  [Create Alerts](/docs/auditor/10_9/admin/alertsettings/create/overview) topic for additional information.
 - Show activity record in new window – Click to view more information about the activity record that
   triggered an alert. See the
-  [Activity Records Statistics](/docs/auditor/10.9/admin/healthstatus/dashboard/activityrecordstatistics.md) topic for
+  [Activity Records Statistics](/docs/auditor/10_9/admin/healthstatus/dashboard/activityrecordstatistics) topic for
   additional information.
 
 You can also refresh the alerts information by clicking the Refresh button at the bottom, or go to
-the general alert settings page by clicking Alert settings. See the [Manage Alerts](/docs/auditor/10.9/admin/alertsettings/manage.md)
+the general alert settings page by clicking Alert settings. See the [Manage Alerts](/docs/auditor/10_9/admin/alertsettings/manage)
 topic for additional information.

@@ -41,9 +41,9 @@ You can configure your IT Infrastructure for monitoring in one of the following
 To configure your Nutanix File Server for monitoring SMB shares, you will need to do the following:
 
 **Step 1 –** Create a user account to access the Nutanix REST API. See the
-[Create User Account to Access Nutanix REST API](/docs/auditor/10.9/configuration/fileservers/nutanix/useraccount.md) topic for additional information.
+[Create User Account to Access Nutanix REST API](/docs/auditor/10_9/configuration/fileservers/nutanix/useraccount) topic for additional information.
 
-**Step 2 –** Open a port for inbound connections. See the [Nutanix Ports](/docs/auditor/10.9/configuration/fileservers/nutanix/ports.md) topic for
+**Step 2 –** Open a port for inbound connections. See the [Nutanix Ports](/docs/auditor/10_9/configuration/fileservers/nutanix/ports) topic for
 additional information.
 
 In addition, configure the Auditor console server as a partner server for Nutanix Files, and create
@@ -52,11 +52,11 @@ operations in any of the following ways:
 
 - Automatically when creating a monitoring plan. For that, you should select the **Adjust audit
   settings automatically** option in the monitoring plan wizard. See the
-  [Settings for Data Collection](/docs/auditor/10.9/admin/monitoringplans/create.md#settings-for-data-collection)
+  [Settings for Data Collection](/docs/auditor/10_9/configuration/monitoring-plans/create#settings-for-data-collection)
   topic for additional information.
 - Manually, as described in the corresponding topics:
-    - [Configure Partner Server](/docs/auditor/10.9/configuration/fileservers/nutanix/partnerserver.md)
-    - [Create a Notification Policy](/docs/auditor/10.9/configuration/fileservers/nutanix/notificationpolicy.md)
+    - [Configure Partner Server](/docs/auditor/10_9/configuration/fileservers/nutanix/partnerserver)
+    - [Create a Notification Policy](/docs/auditor/10_9/configuration/fileservers/nutanix/notificationpolicy)
 
 Remember that in both cases (automatic or manual configuration), you must complete the steps
 described earlier in this topic to ensure you've created the user account for accessing REST API and

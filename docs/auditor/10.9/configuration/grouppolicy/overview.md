@@ -27,18 +27,18 @@ You can configure your IT Infrastructure for monitoring in one of the following
   configure them manually:
 
     - Configure the domain for auditing. See the
-      [Audit Configuration Assistant](/docs/auditor/10.9/tools/auditconfigurationassistant.md) topic for
+      [Audit Configuration Assistant](/docs/auditor/10_9/tools/auditconfigurationassistant) topic for
       information on configuring the domain.
     - On the Auditor console computer:
 
         - If you have enabled automatic log backup for the Security log of your domain controller,
           you can instruct Auditor to clear the old backups automatically. For that, use the
           **CleanAutoBackupLogs** registry key, as described in the
-          [Active Directory Registry Key Configuration](/docs/auditor/10.9/configuration/activedirectory/registrykey.md) topic.
+          [Active Directory Registry Key Configuration](/docs/auditor/10_9/configuration/activedirectory/registrykey) topic.
 
             **_RECOMMENDED:_** Adjust retention period for the backup files accordingly (default is
             **50** hours). See the
-            [Adjust Security Event Log Size and Retention](/docs/auditor/10.9/configuration/activedirectory/securitylog.md) topic.
+            [Adjust Security Event Log Size and Retention](/docs/auditor/10_9/configuration/activedirectory/securitylog) topic.
 
         - To provide for event data collection, the Secondary Logon service must be running.
           Open **Administrative Tools** > **Services**, right-click the **Secondary Logon** service

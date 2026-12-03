@@ -20,7 +20,7 @@ The account used for data collection must meet the following requirements:
 - If you plan to process the Active Directory Deleted Objects container, Read permission on this
   container is required. See the [Grant Permissions for the Deleted Objects Container](#grant-permissions-for-the-deleted-objects-container) topic for
   additional information.
-- [Assign Permission To Read the Registry Key](/docs/auditor/10.9/configuration/windowsserver/permissions.md).
+- [Assign Permission To Read the Registry Key](/docs/auditor/10_9/configuration/windowsserver/permissions).
 
     OR
 
@@ -31,7 +31,7 @@ The account used for data collection must meet the following requirements:
 
 If you use a group Managed Service Account (gMSA) for data collection, the account must also be a
 local admin on the Netwrix Auditor server. See the
-[Use Group Managed Service Account (gMSA)](/docs/auditor/10.9/requirements/gmsa.md) topic for
+[Use Group Managed Service Account (gMSA)](/docs/auditor/10_9/requirements/gmsa) topic for
 additional information.
 
 ## Additional Configuration to Review Changes Made via Exchange Server
@@ -44,11 +44,11 @@ following:
 - Membership in the **Organization Management** or **Records Management** group.
 
 - The **Audit Logs** management role (see the
-  [Assigning Management Roles](/docs/auditor/10.9/configuration/exchange/permissions.md#assign-management-roles) topic for
+  [Assigning Management Roles](/docs/auditor/10_9/configuration/exchange/permissions#assign-management-roles) topic for
   additional information).
 
 You will also need to configure Exchange Administrator Audit Logging (AAL) settings. See the
-[Exchange Administrator Audit Logging Settings](/docs/auditor/10.9/configuration/exchange/auditlog.md) topic for additional
+[Exchange Administrator Audit Logging Settings](/docs/auditor/10_9/configuration/exchange/auditlog) topic for additional
 information.
 
 ## Additional Configuration for Domain Controller's Event Logs Auto-backup
@@ -57,7 +57,7 @@ The following is required if auto-backup is enabled for the domain controller ev
 
 - Permissions to access the HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\EventLog\Security
   registry key on the domain controllers in the target domain. See the
-  [Assign Permission To Read the Registry Key](/docs/auditor/10.9/configuration/windowsserver/permissions.md) topic for additional
+  [Assign Permission To Read the Registry Key](/docs/auditor/10_9/configuration/windowsserver/permissions) topic for additional
   information.
 - Membership in one of the following groups: **Administrators**, **Print Operators**, **Server
   Operators**.

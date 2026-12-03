@@ -51,4 +51,4 @@ node on the left and navigate to **Policies → Windows Settings → Security Se
 
 You can configure advanced audit policy to narrow the range of events Auditor tracks and
 records. This prevents your AuditArchive and the Security event log from overfilling. See the
-[Configure Security Event Log](/docs/auditor/10.9/configuration/fileservers/delldatastorage/securityeventlog.md) topic for additional information.
+[Configure Security Event Log](/docs/auditor/10_9/configuration/fileservers/delldatastorage/securityeventlog) topic for additional information.

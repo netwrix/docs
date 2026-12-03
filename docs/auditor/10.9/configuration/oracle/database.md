@@ -150,8 +150,8 @@ Netwrix Auditor, Netwrix Auditor lists these conflicts in the System Health even
 Also, remember to do the following:
 
 - Configure Data Collecting Account as described in
-  [Permissions for Oracle Database Auditing](/docs/auditor/10.9/configuration/oracle/permissions.md) topic.
-- Configure ports as described in [Oracle Database Ports](/docs/auditor/10.9/configuration/oracle/ports.md) topic.
+  [Permissions for Oracle Database Auditing](/docs/auditor/10_9/configuration/oracle/permissions) topic.
+- Configure ports as described in [Oracle Database Ports](/docs/auditor/10_9/configuration/oracle/ports) topic.
 
 **NOTE:** Traditional auditing is deprecated in Oracle Database 21c. Oracle recommends using Unified
 Auditing, which enables selective and more effective auditing within Oracle Database. See the

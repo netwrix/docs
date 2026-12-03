@@ -28,8 +28,8 @@ You can configure your IT Infrastructure for monitoring in one of the following
 
     - The Remote Registry and the Windows Management Instrumentation (WMI) service must be started.
       See the
-      [Enable Remote Registry and Windows Management Instrumentation Services](/docs/auditor/10.9/configuration/windowsserver/remoteregistry.md)
-      topic and the [Configure Windows Registry Audit Settings](/docs/auditor/10.9/configuration/windowsserver/windowsregistry.md) topic for
+      [Enable Remote Registry and Windows Management Instrumentation Services](/docs/auditor/10_9/configuration/windowsserver/remoteregistry)
+      topic and the [Configure Windows Registry Audit Settings](/docs/auditor/10_9/configuration/windowsserver/windowsregistry) topic for
       additional information.
     - The following advanced audit policy settings must be configured:
 
@@ -37,25 +37,25 @@ You can configure your IT Infrastructure for monitoring in one of the following
         - Audit Security Group Management, Audit User Account Management, Audit Handle
           Manipulation, Audit Other Object Access Events, Audit Registry, Audit File Share, Audit Policy Change and Audit Logoff advanced audit policies must be set to _"Success"_.
         - The Audit: Audit Logon advanced audit policy must be set to _"Success"_ and _"Failure"_.
-        - See the [Configure Local Audit Policies](/docs/auditor/10.9/configuration/windowsserver/localpolicy.md) topic and the
-          [Configure Advanced Audit Policies](/docs/auditor/10.9/configuration/windowsserver/advancedpolicy.md) topic for additional information.
+        - See the [Configure Local Audit Policies](/docs/auditor/10_9/configuration/windowsserver/localpolicy) topic and the
+          [Configure Advanced Audit Policies](/docs/auditor/10_9/configuration/windowsserver/advancedpolicy) topic for additional information.
 
     - The following legacy audit policies can be configured instead of advanced: Audit object
       access, Audit policy change, and **Audit account management** must be set to _"Success"_.
     - The Enable Persistent Time Stamp local group policy must be enabled. This policy should be
       configured manually since Auditor doesn't enable it automatically. See the
-      [Configure Enable Persistent Time Stamp Policy](/docs/auditor/10.9/configuration/windowsserver/persistenttimestamp.md) topic for additional
+      [Configure Enable Persistent Time Stamp Policy](/docs/auditor/10_9/configuration/windowsserver/persistenttimestamp) topic for additional
       information.
     - The Application, Security, and System event log maximum size must be set to 4 GB. The
       retention method must be set to _“Overwrite events as needed”_. See the
-      [Adjusting Event Log Size and Retention Settings](/docs/auditor/10.9/configuration/windowsserver/eventlog.md) topic for additional
+      [Adjusting Event Log Size and Retention Settings](/docs/auditor/10_9/configuration/windowsserver/eventlog) topic for additional
       information.
     - For auditing scheduled tasks, the Microsoft-Windows-TaskScheduler/Operational event log must
       be enabled and its maximum size must be set to 4 GB. The retention method of the log must be
       set to _“Overwrite events as needed”_.
     - For auditing DHCP, the Microsoft-Windows-Dhcp-Server/Operational event log must be enabled and
       its maximum size must be set to 4 GB. The retention method of the log must be set to
-      _“Overwrite events as needed”_. See the [Adjust DHCP Server Operational Log Settings](/docs/auditor/10.9/configuration/windowsserver/dhcp.md)
+      _“Overwrite events as needed”_. See the [Adjust DHCP Server Operational Log Settings](/docs/auditor/10_9/configuration/windowsserver/dhcp)
       topic for additional information.
     - For auditing DNS, the Microsoft-Windows-DNS-Server/Audit event log must be enabled and its
       maximum size must be set to 4 GB. The retention method of the log must be set to _“Overwrite
@@ -78,9 +78,9 @@ You can configure your IT Infrastructure for monitoring in one of the following
 
     - If the audited servers are behind the Firewall, review the list of protocols and ports
       required for Netwrix Auditor and ensure that these ports are opened. See the
-      [Windows Server Ports](/docs/auditor/10.9/configuration/windowsserver/ports.md) topic for additional information.
+      [Windows Server Ports](/docs/auditor/10_9/configuration/windowsserver/ports) topic for additional information.
     - For auditing removable storage media, two Event Trace Session objects must be created. See the
-      [Configure Removable Storage Media for Monitoring](/docs/auditor/10.9/configuration/windowsserver/removablestorage.md) topic for additional
+      [Configure Removable Storage Media for Monitoring](/docs/auditor/10_9/configuration/windowsserver/removablestorage) topic for additional
       information.
     - If you want to use Network traffic compression, ensure that the Auditor console computer is
       accessible by its FQDN name.
@@ -96,15 +96,15 @@ Whatever method you choose to configure Windows Server for auditing (manual or a
 remember to do the following:
 
 1. Configure Data Collecting Account, as described in the
-   [Data Collecting Account](/docs/auditor/10.9/admin/monitoringplans/dataaccounts.md) topic.
-2. Configure required protocols and ports, as described in the [Windows Server Ports](/docs/auditor/10.9/configuration/windowsserver/ports.md)
+   [Data Collecting Account](/docs/auditor/10_9/configuration/monitoring-plans/dataaccounts) topic.
+2. Configure required protocols and ports, as described in the [Windows Server Ports](/docs/auditor/10_9/configuration/windowsserver/ports)
    topic.
 
 ## Windows Server Monitoring Scope
 
 You can fine-tune Netwrix Auditor by specifying data that you want to exclude from the Windows
 Server monitoring scope. See the
-[Windows Server Monitoring Scope](/docs/auditor/10.9/admin/monitoringplans/windows/scope.md) topic for
+[Windows Server Monitoring Scope](/docs/auditor/10_9/configuration/monitoring-plans/windows/scope) topic for
 additional information.
 
 ## Monitored Objects
@@ -259,7 +259,7 @@ reports, alerts, or search results, as it is only used as one of the sources for
 formation.
 
 - You can configure these settings automatically using Netwrix Auditor, as described in the
-  [Settings for Data Collection](/docs/auditor/10.9/admin/monitoringplans/create.md#settings-for-data-collection)
+  [Settings for Data Collection](/docs/auditor/10_9/configuration/monitoring-plans/create#settings-for-data-collection)
   topic. Corresponding audit settings will be also applied automatically after you select a checkbox
   under **Monitor changes to system components** on the **General** tab in the Windows Server data
   source properties.
@@ -273,7 +273,7 @@ will adjust the audit settings for the following subkeys:
 - HKEY_LOCAL_MACHINE\SYSTEM\ControlSet002\Services(|\\.\*)
 
 - To configure the audit settings manually, refer to the
-  [Configure Windows Registry Audit Settings](/docs/auditor/10.9/configuration/windowsserver/windowsregistry.md) topic for additional information.
+  [Configure Windows Registry Audit Settings](/docs/auditor/10_9/configuration/windowsserver/windowsregistry) topic for additional information.
 
 #### Monitoring Custom Registry Keys
 
@@ -306,17 +306,17 @@ there is no necessary event in the Security log with this path.
 
 ## Local logon activity
 
-In addition to changes to system components, Netwrix Auditor can collect logon activity of local users on the audited Windows Server: failed logons (Windows event 4625), successful logons (event 4624), and logoffs (event 4647). See the [Windows Server](/docs/auditor/10.9/admin/monitoringplans/windows/overview.md) monitoring plan topic for information on enabling collection.
+In addition to changes to system components, Netwrix Auditor can collect logon activity of local users on the audited Windows Server: failed logons (Windows event 4625), successful logons (event 4624), and logoffs (event 4647). See the [Windows Server](/docs/auditor/10_9/configuration/monitoring-plans/windows/overview) monitoring plan topic for information on enabling collection.
 
 Consider the following:
 
-- Netwrix Auditor collects only logons, logoffs, and logon attempts of local accounts of the audited server. It doesn't collect activity of domain accounts, including all activity on domain controllers. To audit this activity, use Active Directory [Logon Activity](/docs/auditor/10.9/admin/monitoringplans/logonactivity/overview.md).
+- Netwrix Auditor collects only logons, logoffs, and logon attempts of local accounts of the audited server. It doesn't collect activity of domain accounts, including all activity on domain controllers. To audit this activity, use Active Directory [Logon Activity](/docs/auditor/10_9/configuration/monitoring-plans/logonactivity/overview).
 - Netwrix Auditor collects console (type 2), unlock (type 7), and Remote Desktop (type 10) logons. It collects failed network logons (type 3) only for Remote Desktop with Network Level Authentication (NLA). Each record has a logon type tag: Interactive, Unlock, or RemoteInteractive.
 - Netwrix Auditor doesn't collect service and system accounts, such as `NT AUTHORITY\SYSTEM`, `UMFD-*` (User-Mode Font Driver), and `DWM-*` (Desktop Window Manager).
 - If a user logs on with a User Account Control (UAC) elevated token, Windows records two logon events. Netwrix Auditor shows them as one record. It also collapses repeated identical logon events into one record.
 - Netwrix Auditor records a logoff only when the user signs out. A disconnected Remote Desktop session that the user doesn't sign out, or a session that ends in another way, doesn't produce a logoff record.
 
-Netwrix Auditor includes two predefined alerts for failed local logons: **Failed Local Logon to a Specific Windows Server** and **Failed Local Logons on Windows Server**. For more information about alerts, see the [Alerts](/docs/auditor/10.9/admin/alertsettings/overview.md) topic.
+Netwrix Auditor includes two predefined alerts for failed local logons: **Failed Local Logon to a Specific Windows Server** and **Failed Local Logons on Windows Server**. For more information about alerts, see the [Alerts](/docs/auditor/10_9/admin/alertsettings/overview) topic.
 
 ## VM Template Cloning
 

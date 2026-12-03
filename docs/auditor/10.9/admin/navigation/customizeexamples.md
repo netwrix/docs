@@ -34,7 +34,7 @@ To run a search and create an alert based on the search filters:
 **Step 1 –** On the main Auditor page, click the Search Activity Records tile.
 
 **Step 2 –** Specify search filters to narrow your search results. See the
-[Use Filters in Simple Mode](/docs/auditor/10.9/admin/search/filtersimple.md) topic for additional information.
+[Use Filters in Simple Mode](/docs/auditor/10_9/admin/search/filtersimple) topic for additional information.
 
 **Step 3 –** Click Search.
 
@@ -44,7 +44,7 @@ To run a search and create an alert based on the search filters:
 suspicious activity that matches your current search criteria.
 
 **Step 6 –** Specify a name for the new alert. See the
-[Create Alerts](/docs/auditor/10.9/admin/alertsettings/create/create.md)topic for additional information.
+[Create Alerts](/docs/auditor/10_9/admin/alertsettings/create/overview)topic for additional information.
 
 Now, whenever there is activity that matches your search criteria, the appropriate people will
 receive a notification. You can also review the list of triggered alerts by clicking the Alerts tile
@@ -58,7 +58,7 @@ To review risks and pin important ones to the Home Screen:
 
 **Step 2 –** Review the Risk Assessment Overview dashboard and select the risk you are interested in,
 such as "_User Accounts with administrative permissions_". See the
-[IT Risk Assessment Overview ](/docs/auditor/10.9/admin/riskassessment/overview.md) topic for additional information.
+[IT Risk Assessment Overview ](/docs/auditor/10_9/admin/riskassessment/overview) topic for additional information.
 
 **Step 3 –** To access this risk quickly, pin it to the home page, as follows:
 
@@ -77,4 +77,4 @@ Netwrix Auditor adds the selected risks group to the home screen.
 
 Personalize the home page of the product depending on your business needs. Review the customization
 settings and collect only required tiles for quick access on the Auditor home page. See the
-[Customize Home Screen](/docs/auditor/10.9/admin/navigation/customizehome.md) topic for additional information.
+[Customize Home Screen](/docs/auditor/10_9/admin/navigation/customizehome) topic for additional information.

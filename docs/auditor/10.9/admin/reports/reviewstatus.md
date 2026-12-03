@@ -39,6 +39,6 @@ In the report filters, select a monitoring plan you want to generate a report fo
 sources and items included in each plan, navigate to the Monitoring Plans section.
 
 Each report has a set of filters which help organize audit data in the most convenient way. See the
-[View Reports](/docs/auditor/10.9/admin/reports/view.md) topic for additional information. You can also create a subscription to any
-report you want to receive on a regular basis. See the [Subscriptions](/docs/auditor/10.9/admin/subscriptions/overview.md)
+[View Reports](/docs/auditor/10_9/admin/reports/view) topic for additional information. You can also create a subscription to any
+report you want to receive on a regular basis. See the [Subscriptions](/docs/auditor/10_9/admin/subscriptions/overview)
 topic for additional information.

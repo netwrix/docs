@@ -11,7 +11,7 @@ and how the account received those permissions (directly, through role membershi
 report to investigate how permissions are granted.
 
 Supported object types and attributes are listed in the
-[SQL Server](/docs/auditor/10.9/configuration/sqlserver/overview.md) section.
+[SQL Server](/docs/auditor/10_9/configuration/sqlserver/overview) section.
 
 To instruct Netwrix Auditor to collect data needed for this report, select the **Collect data
 for state-in-time reports** option in the monitoring plan properties.
@@ -38,7 +38,7 @@ The summary section shows:
   when reporting on the database hosted on selected SQL Server, the path will be as follows:
   _Databases\database_name_.
 - **Object type** — monitored object type; for the full list of supported object types, refer to
-  [SQL Server](/docs/auditor/10.9/configuration/sqlserver/overview.md).
+  [SQL Server](/docs/auditor/10_9/configuration/sqlserver/overview).
 
 The detailed information under summary includes:
 

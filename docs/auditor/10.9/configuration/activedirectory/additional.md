@@ -16,11 +16,11 @@ requirements:
 OR
 
 - The Audit Logs management role (see the
-  [Assign Management Roles](/docs/auditor/10.9/configuration/exchange/permissions.md#assign-management-roles) topic for additional
+  [Assign Management Roles](/docs/auditor/10_9/configuration/exchange/permissions#assign-management-roles) topic for additional
   information)
 
 You will also need to configure Exchange Administrator Audit Logging (AAL) settings. See the
-[Exchange Administrator Audit Logging Settings](/docs/auditor/10.9/configuration/exchange/auditlog.md) topic for additional
+[Exchange Administrator Audit Logging Settings](/docs/auditor/10_9/configuration/exchange/auditlog) topic for additional
 information.
 
 ## Additional Configuration for Domain Controller's Event Logs Auto-backup
@@ -170,7 +170,7 @@ Domain Admins group.
 Assign this permission on each domain controller in the audited domain. If your domain contains
 multiple domain controllers, Netwrix recommends assigning permissions through Group Policy, or
 automatically using
-[Audit Configuration Assistant](/docs/auditor/10.9/tools/auditconfigurationassistant.md).
+[Audit Configuration Assistant](/docs/auditor/10_9/tools/auditconfigurationassistant).
 
 To assign permissions manually, use the Registry Editor snap-in or the Group Policy Management
 console.

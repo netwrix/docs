@@ -61,7 +61,7 @@ versions should be 2012 R2 or later).
 - Netwrix Auditor prompts you to configure the default SQL Server instance when you create the first
   monitoring plan; also, you can specify it in Netwrix Auditor settings.
 - You can configure Netwrix Auditor to use an existing instance of SQL Server, or deploy a new
-  instance, as described in the [Create a New Monitoring Plan](/docs/auditor/10.9/admin/monitoringplans/create.md)
+  instance, as described in the [Create a New Monitoring Plan](/docs/auditor/10_9/configuration/monitoring-plans/create)
   topic.
 
 For evaluation and PoC projects you can deploy Microsoft SQL Server 2016 SP2 Express Edition with
@@ -77,7 +77,7 @@ audit successful logons to these devices, your data sources produce a large numb
 
 Netwrix Auditor supports automated size calculation for all its databases in total, displaying the
 result, in particular, in the
-[Database Statistics](/docs/auditor/10.9/admin/healthstatus/dashboard/databasestatistics.md) of the Health Status
+[Database Statistics](/docs/auditor/10_9/admin/healthstatus/dashboard/databasestatistics) of the Health Status
 dashboard. This feature, however, works only with SQL Server 2012 SP3 and later.
 
 ### Databases
@@ -95,7 +95,7 @@ These databases store various data, as listed in the following table.
 | `Netwrix_AlertsDB`              | Stores alerts.                                                                                                                                                                            |
 | `Netwrix_Auditor_API`           | Stores activity records collected using Integration API.                                                                                                                                  |
 | `Netwrix_Auditor_EventLog`      | Stores internal event records.                                                                                                                                                            |
-| **`Netwrix_CategoriesDB`**      | Intended for integration with Netwrix Data Classification. Netwrix Auditor always creates this database, but it participates in the workflow only when you enable the Data Discovery and Classification (DDC) Provider. See [Sensitive Data Discovery](/docs/auditor/10.9//admin/settings/sensitivedatadiscovery.md) for instructions on enabling the DDC Provider. |
+| **`Netwrix_CategoriesDB`**      | Intended for integration with Netwrix Data Classification. Netwrix Auditor always creates this database, but it participates in the workflow only when you enable the Data Discovery and Classification (DDC) Provider. See [Sensitive Data Discovery](/docs/auditor/10_9/admin/settings/sensitivedatadiscovery) for instructions on enabling the DDC Provider. |
 | `Netwrix_CommonDB`              | Stores views to provide cross-database reporting.                                                                                                                                         |
 | `Netwrix_ImportDB`              | Stores data imported from Long-Term Archive.                                                                                                                                              |
 | **`Netwrix_OverviewReportsDB`** | Stores data required for overview reports.                                                                                                                                                |
@@ -124,7 +124,7 @@ Consider the following:
 
 For example, this section provides instructions on how to:
 
-- [SQL Server Reporting Services](/docs/auditor/10.9/requirements/sqlserverreportingservice.md)
+- [SQL Server Reporting Services](/docs/auditor/10_9/requirements/sqlserverreportingservice)
 
 For detailed information on installing other versions/editions, refer to Microsoft website.
 
@@ -153,7 +153,7 @@ When planning for SQL Server that will host Auditor databases, consider the foll
 **CAUTION:** Don't install Netwrix Auditor databases to a production SQL Server instance. Such instances may run many maintenance plans or scripts that can affect the data
 the product uploads. The product databases are designed for reporting and searching and don't
 require maintenance or backup. For the long-term data storage, Netwrix Auditor uses Long-Term
-Archive. See [File-Based Repository for Long-Term Archive](/docs/auditor/10.9/requirements/longtermarchive.md) for additional
+Archive. See [File-Based Repository for Long-Term Archive](/docs/auditor/10_9/requirements/longtermarchive) for additional
 information.
 
 If you choose to set up a new SQL Server instance, Netwrix Auditor assigns the _sysadmin_ server role to the current user account (which must be a member of the local Administrators group).
@@ -169,7 +169,7 @@ Specify the data drive for storing the SQL Server databases (the default is the 
     2. dbcreator server-level role
 
     You can specify this account when you configure the
-    [Audit Database](/docs/auditor/10.9/admin/settings/auditdatabase.md) settings.
+    [Audit Database](/docs/auditor/10_9/configuration/audit-database) settings.
 
 ## Database Sizing
 
@@ -183,13 +183,13 @@ For database sizing, estimate the following:
 To estimate the number of activity records that your data sources produce and that Auditor collects
 and saves during the week, use the Activity records by date widget of the Health Status
 dashboard. See the
-[Activity Records Statistics](/docs/auditor/10.9/admin/healthstatus/dashboard/activityrecordstatistics.md) topic for
+[Activity Records Statistics](/docs/auditor/10_9/admin/healthstatus/dashboard/activityrecordstatistics) topic for
 additional information.
 
 Auditor supports automated size calculation for all its databases in total, displaying the result,
 in particular, in the Database Statistics widget of the Health Status dashboard. To estimate current
 capacity and daily growth for each database, you can click View details and examine information in
-the table. See the [Database Statistics](/docs/auditor/10.9/admin/healthstatus/dashboard/databasestatistics.md)
+the table. See the [Database Statistics](/docs/auditor/10_9/admin/healthstatus/dashboard/databasestatistics)
 topic for additional information.
 
 This feature works only with SQL Server 2012 SP3 and later.

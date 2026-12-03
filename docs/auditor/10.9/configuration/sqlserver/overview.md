@@ -19,10 +19,10 @@ knowledge base article for additional information.
 To prepare SQL Server for monitoring:
 
 - Prepare a Data Collecting Account as described in the
-  [Permissions for SQL Server Auditing](/docs/auditor/10.9/configuration/sqlserver/permissions.md)
+  [Permissions for SQL Server Auditing](/docs/auditor/10_9/configuration/sqlserver/permissions)
   topic.
 - Configure required protocols and ports, as described in the
-  [SQL Server Ports](/docs/auditor/10.9/configuration/sqlserver/ports.md) topic.
+  [SQL Server Ports](/docs/auditor/10_9/configuration/sqlserver/ports) topic.
 
 Auditor configures the following automatically:
 
@@ -36,10 +36,10 @@ If you need to change the default behavior:
 
 - To prevent Auditor from creating traces on specific instances, or to store trace files in a
   different folder, see the
-  [Configuring Trace Logging](/docs/auditor/10.9/configuration/sqlserver/configuringtracelogging.md)
+  [Configuring Trace Logging](/docs/auditor/10_9/configuration/sqlserver/configuringtracelogging)
   topic.
 - To exclude objects, logons, or other data from monitoring, see the
-  [SQL Server Monitoring Scope](/docs/auditor/10.9/configuration/sqlserver/scope.md) topic.
+  [SQL Server Monitoring Scope](/docs/auditor/10_9/configuration/sqlserver/scope) topic.
 
 ## Before and after values for data changes
 

@@ -20,7 +20,7 @@ you want to track:
 
 Actions reported by Auditor vary depending on the file server type and the audited object (file,
 folder, or share). The changes include creation, modification, deletion, moving, renaming, and
-copying. See the [Dell Data Storage](/docs/auditor/10.9/configuration/fileservers/delldatastorage/overview.md) topic for additional information.
+copying. See the [Dell Data Storage](/docs/auditor/10_9/configuration/fileservers/delldatastorage/overview) topic for additional information.
 
 ## Configure Audit Settings for the CIFS File Shares Pre-Windows Server 2012
 

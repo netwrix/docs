@@ -34,4 +34,4 @@ in your environment.
 
 See next:
 
-- [Navigation](/docs/auditor/10.9/admin/navigation/overview.md)
+- [Navigation](/docs/auditor/10_9/admin/navigation/overview)

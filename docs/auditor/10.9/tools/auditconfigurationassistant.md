@@ -76,10 +76,10 @@ takes you to the **Welcome** step.
 
 Alternatively, you can launch this utility by clicking the corresponding link:
 
-- From [Create a New Monitoring Plan](/docs/auditor/10.9/admin/monitoringplans/create.md) for Active Directory data
+- From [Create a New Monitoring Plan](/docs/auditor/10_9/configuration/monitoring-plans/create) for Active Directory data
   source.
-- From the [Active Directory](/docs/auditor/10.9/admin/monitoringplans/activedirectory/overview.md) within the plan.
-- From the [Logon Activity](/docs/auditor/10.9/admin/monitoringplans/logonactivity/overview.md) source properties.
+- From the [Active Directory](/docs/auditor/10_9/configuration/monitoring-plans/activedirectory/overview) within the plan.
+- From the [Logon Activity](/docs/auditor/10_9/configuration/monitoring-plans/logonactivity/overview) source properties.
 
 ## Start Assessment
 

@@ -9,8 +9,8 @@ sidebar_position: 30
 Auditor Health Summary email includes all statistics on the product operations and health for the
 last 24 hours; it also notifies you about license status. By default, Auditor generates this email
 daily at 7:00 AM and delivers it to the recipient specified in the
-[Notifications](/docs/auditor/10.9/admin/settings/notifications.md) settings. Email content is very similar to data
-presented in the [Health Status Dashboard](/docs/auditor/10.9/admin/healthstatus/dashboard/overview.md).
+[Notifications](/docs/auditor/10_9/admin/settings/notifications) settings. Email content is very similar to data
+presented in the [Health Status Dashboard](/docs/auditor/10_9/admin/healthstatus/dashboard/overview).
 
 For greater usability, to depict overall product health state, the email includes a color indicator
 in the topmost section: green means Auditor had no issues while auditing your IT infrastructure, and

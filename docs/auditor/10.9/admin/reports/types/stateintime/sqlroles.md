@@ -58,7 +58,7 @@ This report has the following filters:
 ## Related reports
 
 - Clicking a role member (account) link opens the
-  [Account Permissions in SQL Server](/docs/auditor/10.9/admin/reports/types/stateintime/sqlserveroverview/sqlaccountpermissions.md) report.
+  [Account Permissions in SQL Server](/docs/auditor/10_9/admin/reports/types/stateintime/sqlserveroverview/sqlaccountpermissions) report.
 
 ## Usage example
 

@@ -8,7 +8,7 @@ sidebar_position: 60
 
 Subscriptions let you schedule automated delivery of Netwrix Auditor reports, search results, and dashboard data — by email or to a file share. Use subscriptions to stay informed about activity in your environment without logging into the product regularly. For example, an IT manager can automatically provide auditors with weekly compliance reports. Subscription emails may vary slightly depending on the file delivery method and subscription type.
 
-You can add any elements (a dashboard, report, alert, risk, and more) to the Auditor Home screen for quick access. For details, see [Navigation](/docs/auditor/10.9/admin/navigation/overview.md) and [Customize Home Screen](/docs/auditor/10.9/admin/navigation/customizehome.md).
+You can add any elements (a dashboard, report, alert, risk, and more) to the Auditor Home screen for quick access. For details, see [Navigation](/docs/auditor/10_9/admin/navigation/overview) and [Customize Home Screen](/docs/auditor/10_9/admin/navigation/customizehome).
 
 ## Subscription to Overview Reports
 
@@ -54,5 +54,5 @@ This subscription type has the following key features:
 
 ## See Also
 
-- [Create Subscriptions](/docs/auditor/10.9/admin/subscriptions/create.md)
-- [Review and Manage Subscriptions](/docs/auditor/10.9/admin/subscriptions/manage.md)
+- [Create Subscriptions](/docs/auditor/10_9/admin/subscriptions/create)
+- [Review and Manage Subscriptions](/docs/auditor/10_9/admin/subscriptions/manage)

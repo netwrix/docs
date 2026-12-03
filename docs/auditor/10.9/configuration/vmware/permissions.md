@@ -27,5 +27,5 @@ configuring a corresponding monitored item.
 
 See also:
 
-- [Create a New Monitoring Plan](/docs/auditor/10.9/admin/monitoringplans/create.md) step of the monitoring plan
+- [Create a New Monitoring Plan](/docs/auditor/10_9/configuration/monitoring-plans/create) step of the monitoring plan
   wizard

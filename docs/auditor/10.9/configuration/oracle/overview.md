@@ -23,11 +23,11 @@ collection. Configure your IT Infrastructure as follows:
 - On the Oracle server, configure the required settings described below.
 - On the Auditor console computer, verify that Oracle Data Provider for .NET and Oracle Instant
   Client are installed and properly configured. See
-  [Permissions for Oracle Database Auditing](/docs/auditor/10.9/configuration/oracle/permissions.md)
+  [Permissions for Oracle Database Auditing](/docs/auditor/10_9/configuration/oracle/permissions)
   for the account privileges and object permissions required.
 
 Ensure that you have met all software requirements on the Oracle Database side. See
-[Software Requirements](/docs/auditor/10.9/requirements/software.md) for the full list of
+[Software Requirements](/docs/auditor/10_9/requirements/software) for the full list of
 supported Oracle versions and required components.
 
 Before you start monitoring your Oracle Database with Netwrix Auditor, you should configure it to
@@ -36,24 +36,24 @@ different auditing types:
 
 | Auditing type                           | Oracle version                                                                          | Details                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 | --------------------------------------- | --------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Unified Auditing                        | Oracle Database 12c, 18c, 19c, 21c, 23c                                                 | Consolidates all auditing into a single repository and view. This provides a two-fold simplification: you can find all audit data in a single location, in a single format. See [Configure Oracle Database for Auditing](/docs/auditor/10.9/configuration/oracle/database.md) topic for more information.                                                                                                                                                                                                                                                                                                                           |
-| Fine Grained Auditing                   | Oracle Database 12c, 18c, 19c, 21c, 23c. Available for **Enterprise Edition** only. Used in addition to Unified Auditing, not as a replacement. | Supports auditing of actions associated with columns in application tables — along with the conditions needed to generate an audit record. Helps to focus on security-relevant columns and rows, ignoring areas that are less important. See [Configure Fine Grained Auditing](/docs/auditor/10.9/configuration/oracle/finegained.md) topic for more information.                                                                                                                                                                                                                                                                                 |
+| Unified Auditing                        | Oracle Database 12c, 18c, 19c, 21c, 23c                                                 | Consolidates all auditing into a single repository and view. This provides a two-fold simplification: you can find all audit data in a single location, in a single format. See [Configure Oracle Database for Auditing](/docs/auditor/10_9/configuration/oracle/database) topic for more information.                                                                                                                                                                                                                                                                                                                           |
+| Fine Grained Auditing                   | Oracle Database 12c, 18c, 19c, 21c, 23c. Available for **Enterprise Edition** only. Used in addition to Unified Auditing, not as a replacement. | Supports auditing of actions associated with columns in application tables — along with the conditions needed to generate an audit record. Helps to focus on security-relevant columns and rows, ignoring areas that are less important. See [Configure Fine Grained Auditing](/docs/auditor/10_9/configuration/oracle/finegained) topic for more information.                                                                                                                                                                                                                                                                                 |
 
-See [Software Requirements](/docs/auditor/10.9/requirements/software.md) for the full list of
+See [Software Requirements](/docs/auditor/10_9/requirements/software) for the full list of
 supported Oracle versions and required components.
 
 ## Configuration
 
 If you are using Oracle Wallet to connect to your database, see the
-[Create and Configure Oracle Wallet](/docs/auditor/10.9/configuration/oracle/wallet.md) topic for configuration details.
+[Create and Configure Oracle Wallet](/docs/auditor/10_9/configuration/oracle/wallet) topic for configuration details.
 
-If you are unsure of your audit settings, refer to the [Verify Your Oracle Database Audit Settings](/docs/auditor/10.9/configuration/oracle/verifysettings.md) topic. Then follow the steps for proper configuration.
+If you are unsure of your audit settings, refer to the [Verify Your Oracle Database Audit Settings](/docs/auditor/10_9/configuration/oracle/verifysettings) topic. Then follow the steps for proper configuration.
 
 **Step 1 –** Configure Data Collecting Account, as described in the
-[Permissions for Oracle Database Auditing](/docs/auditor/10.9/configuration/oracle/permissions.md) topic.
+[Permissions for Oracle Database Auditing](/docs/auditor/10_9/configuration/oracle/permissions) topic.
 
 **Step 2 –** Configure required protocols and ports, as described in the
-[Oracle Database Ports](/docs/auditor/10.9/configuration/oracle/ports.md) topic.
+[Oracle Database Ports](/docs/auditor/10_9/configuration/oracle/ports) topic.
 
 ## Oracle Database objects
 

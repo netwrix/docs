@@ -13,7 +13,7 @@ Two risk metrics in the **Users and computers** category track inactive user acc
 
 For both metrics, Netwrix Auditor counts a hybrid account (an AD account synchronized to Entra ID via Microsoft Entra Connect) as inactive only when there has been no sign-in activity in **either** directory for the length of the inactivity threshold or longer. The default threshold is 35 days. This prevents false positives for users who log in through one directory but not the other.
 
-To change the threshold, use the **Customize risk indicators** command. For the metrics that support this command, see [Customizing Metrics for Your Organization](/docs/auditor/10.9/admin/riskassessment/dashboard.md#customizing-metrics-for-your-organization).
+To change the threshold, use the **Customize risk indicators** command. For the metrics that support this command, see [Customizing Metrics for Your Organization](/docs/auditor/10_9/admin/riskassessment/dashboard#customizing-metrics-for-your-organization).
 
 ## What You Need to Configure
 
@@ -22,7 +22,7 @@ To get full hybrid data for either metric, you need two monitoring plans:
 - **An Active Directory monitoring plan** with at least one AD domain item added.
 - **A Microsoft Entra ID monitoring plan** with at least one tenant item added.
 
-Both plans must have **Collect data for state-in-time reports** switched on. For instructions on verifying this setting, see [IT Risk Assessment Overview](/docs/auditor/10.9/admin/riskassessment/overview.md).
+Both plans must have **Collect data for state-in-time reports** switched on. For instructions on verifying this setting, see [IT Risk Assessment Overview](/docs/auditor/10_9/admin/riskassessment/overview).
 
 If only one plan is configured:
 

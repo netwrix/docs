@@ -14,7 +14,7 @@ Starting with version 9.96, you can use group Managed Service Accounts (gMSA) as
 accounts.
 
 For more information on gMSA, see
-[Use Group Managed Service Account (gMSA)](/docs/auditor/10.9/requirements/gmsa.md) and this
+[Use Group Managed Service Account (gMSA)](/docs/auditor/10_9/requirements/gmsa) and this
 [Microsoft documentation](https://docs.microsoft.com/en-us/windows-server/security/group-managed-service-accounts/group-managed-service-accounts-overview).
 
 These group Managed Service Accounts should meet the related requirements.
@@ -24,7 +24,7 @@ These group Managed Service Accounts should meet the related requirements.
 1. On the SharePoint server where you deploy the Netwrix Auditor Core Service, the account must be a
    member of the local Administrators group.  
    For more information about Netwrix Auditor Core Services, see the
-   [Installation](/docs/auditor/10.9/install/overview.md) topic.
+   [Installation](/docs/auditor/10_9/install/overview) topic.
 2. On the SQL Server hosting SharePoint database: the SharePoint_Shell_Access role.  
    See the Assigning 'SharePoint_Shell_Access' Role topic for additional information.
 3. If you plan to collect state-in-time data from a SharePoint farm, the account should also meet

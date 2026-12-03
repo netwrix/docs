@@ -19,7 +19,7 @@ Logging (AAL) settings are configured as follows:
 | ExcludedCmdlets       | \*-InboxRule, \*-MailboxAutoReplyConfiguration, Set-MailboxAuditBypassAssociation, Set-MailboxAutoReplyConfiguration, Set-MailboxCalendarConfiguration, Set-MailboxCalendarFolder, Set-MailboxFolderPermission, Set-MailboxJunkEmailConfiguration, Set-MailboxMessageConfiguration, Set-MailboxRegionalConfiguration, Set-MailboxSpellingConfiguration | This list of exclusions is set up as explained in step 3 of the following procedure. |
 
 You can configure these settings automatically using Netwrix Auditor, as described in the
-[Active Directory: Automatic Configuration](/docs/auditor/10.9/configuration/activedirectory/automatic.md) topic.
+[Active Directory: Automatic Configuration](/docs/auditor/10_9/configuration/activedirectory/automatic) topic.
 
 To configure them manually, see the following procedure.
 

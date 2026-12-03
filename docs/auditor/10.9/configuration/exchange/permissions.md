@@ -17,11 +17,11 @@ monitoring plan wizard, or in the monitored item settings.
 The account used for data collection must meet the following requirements:
 
 - The Manage auditing and security log policy must be defined for this account. See the
-  [Permissions for Active Directory Auditing](/docs/auditor/10.9/configuration/activedirectory/permissions.md) topic for
+  [Permissions for Active Directory Auditing](/docs/auditor/10_9/configuration/activedirectory/permissions) topic for
   additional information.
 - If you plan to process the Active Directory Deleted Objects container, Read permission on this
   container is required. See the
-  [Permissions for Active Directory Auditing](/docs/auditor/10.9/configuration/activedirectory/permissions.md) topic for
+  [Permissions for Active Directory Auditing](/docs/auditor/10_9/configuration/activedirectory/permissions) topic for
   additional information.
 - Additional configuration if auto-backup is _enabled_ for the domain controller event logs. See
   the [Additional Configuration for Domain Controller's Event Logs Auto-backup](#additional-configuration-for-domain-controllers-event-logs-auto-backup)
@@ -103,7 +103,7 @@ Domain Admins group.
 
 Assign this permission on each domain controller in the audited domain. If your domain contains
 multiple domain controllers, assign permissions through Group Policy, or use the
-[Audit Configuration Assistant](/docs/auditor/10.9/tools/auditconfigurationassistant.md) to assign
+[Audit Configuration Assistant](/docs/auditor/10_9/tools/auditconfigurationassistant) to assign
 them automatically.
 
 To assign permissions manually, use the Registry Editor snap-in or the Group Policy Management

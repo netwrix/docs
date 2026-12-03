@@ -14,13 +14,13 @@ you to take corrective measures in the required area to keep IT risks within acc
 
 To access the Risk Assessment dashboard, click the Risk assessment tile in the main window of
 Netwrix Auditor. For details about using the dashboard, see
-[IT Risk Assessment Dashboard](/docs/auditor/10.9/admin/riskassessment/dashboard.md).
+[IT Risk Assessment Dashboard](/docs/auditor/10_9/admin/riskassessment/dashboard).
 
-For details about metrics calculation, see [How Risk Levels Are Estimated](/docs/auditor/10.9/admin/riskassessment/levels.md).
+For details about metrics calculation, see [How Risk Levels Are Estimated](/docs/auditor/10_9/admin/riskassessment/levels).
 
-For details about how hybrid account data is collected and merged across Active Directory and Entra ID for inactive user risk metrics, see [Hybrid Account Data for Inactive User Risks](/docs/auditor/10.9/admin/riskassessment/hybrid-accounts.md).
+For details about how hybrid account data is collected and merged across Active Directory and Entra ID for inactive user risk metrics, see [Hybrid Account Data for Inactive User Risks](/docs/auditor/10_9/admin/riskassessment/hybrid-accounts).
 
-For details about the Entra ID risk for privileged role assignments, see [Users with Privileged Role Assignments Risk](/docs/auditor/10.9/admin/riskassessment/privileged-role-assignments.md).
+For details about the Entra ID risk for privileged role assignments, see [Users with Privileged Role Assignments Risk](/docs/auditor/10_9/admin/riskassessment/privileged-role-assignments).
 
 ## Providing Data for Risk Assessment
 
@@ -65,7 +65,7 @@ include at least one item. See the following table for the certain reports:
 
 **NOTE:** Risks marked with (\*) require both pre-configured NDC SQL database connection and NDC API
 connection. To check configuration status, go to Settings > Sensitive Data Discovery. See
-[Sensitive Data Discovery ](/docs/auditor/10.9/admin/settings/sensitivedatadiscovery.md)for more information.
+[Sensitive Data Discovery ](/docs/auditor/10_9/admin/settings/sensitivedatadiscovery)for more information.
 
 **NOTE:** Right after you set up the integration, the detailed reports might be empty, while the
 risk indicator is already completed. Wait until Netwrix Auditor gets all the information it needs
@@ -78,7 +78,7 @@ data to the audit database.
 
 Also, all risk metrics and related reports require you to collect state-in-time data.
 You can select the relevant option when creating a new monitoring plan, as described in the
-[Create a New Monitoring Plan](/docs/auditor/10.9/admin/monitoringplans/create.md) section. For the existing plan, see
+[Create a New Monitoring Plan](/docs/auditor/10_9/configuration/monitoring-plans/create) section. For the existing plan, see
 the following procedure.
 
 To verify the necessary settings of the existing plan

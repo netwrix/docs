@@ -28,7 +28,7 @@ This functionality is available for the following data sources:
 
 To provide data for state-in-time reports, remember to select the **Collect data for state-in-time
 reports** option when you configure a monitoring plan for the selected data source. See the
-[Settings for Data Collection](/docs/auditor/10.9/admin/monitoringplans/create.md#settings-for-data-collection)
+[Settings for Data Collection](/docs/auditor/10_9/configuration/monitoring-plans/create#settings-for-data-collection)
 topic for additional information.
 
 The state-in-time reports are available under the Reports node. Depending on the data source,
@@ -41,9 +41,9 @@ sources and items included in each plan, navigate to the Monitoring Plans sectio
 ![fileshareswindowsservers](/images/auditor/10.9/admin/reports/types/stateintime/fileshareswindowsservers.webp)
 
 Each report has a set of filters which help organize audit data in the most convenient way. See the
-[View Reports](/docs/auditor/10.9/admin/reports/view.md) topic for additional information. You can also create a subscription
+[View Reports](/docs/auditor/10_9/admin/reports/view) topic for additional information. You can also create a subscription
 to any report you want to receive on a regular basis. See the
-[Subscriptions](/docs/auditor/10.9/admin/subscriptions/overview.md) topic for additional information.
+[Subscriptions](/docs/auditor/10_9/admin/subscriptions/overview) topic for additional information.
 
 By default, state-in-time reports reflect the current state of the data source. If you want to
 generate a report to assess your system at a particular moment in the past, you can select the

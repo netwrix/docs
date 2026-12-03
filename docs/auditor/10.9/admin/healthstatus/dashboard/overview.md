@@ -19,28 +19,28 @@ The dashboard includes the following widgets:
 
 - The Activity records by date chart—Shows the number of activity records your data sources
   produced and Netwrix Auditor collected and saved during the last 7 days. See the
-  [Activity Records Statistics](/docs/auditor/10.9/admin/healthstatus/dashboard/activityrecordstatistics.md) topic for additional information.
+  [Activity Records Statistics](/docs/auditor/10_9/admin/healthstatus/dashboard/activityrecordstatistics) topic for additional information.
 - The Monitoring overview widget—Shows aggregated statistics on the statuses of all monitoring plans
-  configured in Netwrix Auditor at the moment. See the [Monitoring Overview](/docs/auditor/10.9/admin/healthstatus/dashboard/monitoringoverview.md)
+  configured in Netwrix Auditor at the moment. See the [Monitoring Overview](/docs/auditor/10_9/admin/healthstatus/dashboard/monitoringoverview)
   topic for additional information.
 - The Health log chart—Shows the statistics on the events written in the Netwrix Auditor health log
   in the last 24 hours. Click the link in this widget to view the log. See the
-  [Netwrix Auditor Health Log](/docs/auditor/10.9/admin/healthstatus/dashboard/healthlog.md) topic for additional information.
+  [Netwrix Auditor Health Log](/docs/auditor/10_9/admin/healthstatus/dashboard/healthlog) topic for additional information.
 - The Database statistics widget—Helps you to estimate database capacity on the default SQL Server
-  instance that hosts the product databases. See the [Database Statistics](/docs/auditor/10.9/admin/healthstatus/dashboard/databasestatistics.md)
+  instance that hosts the product databases. See the [Database Statistics](/docs/auditor/10_9/admin/healthstatus/dashboard/databasestatistics)
   topic for additional information.
 - The Long-Term Archive widget—Helps you to estimate the capacity of the Long-Term Archive
   file-based storage. To modify its settings, including location and retention, click the link in
-  this widget. See the [System Health](/docs/auditor/10.9/requirements/longtermarchive.md#system-health) topic
+  this widget. See the [System Health](/docs/auditor/10_9/requirements/longtermarchive#system-health) topic
   for additional information.
 - The Working Folder widget—Helps you to estimate the capacity of the Auditor working folder used to
   keep operational information (configuration files of the product components, log files, and other
   data) on the Auditor Server. See the
-  [System Health](/docs/auditor/10.9/requirements/longtermarchive.md#system-health) topic for additional
+  [System Health](/docs/auditor/10_9/requirements/longtermarchive#system-health) topic for additional
   information.
 
 ![healthstatusdashboard_thumb_0_0](/images/auditor/10.9/admin/healthstatus/dashboard/healthstatusdashboard_thumb_0_0.webp)
 
 You can also instruct Netwrix Auditor to forward similar statistics as a health summary email to
 personnel in charge. For that, click Notification settings, then follow the steps described in the
-[Notifications](/docs/auditor/10.9/admin/settings/notifications.md) topic.
+[Notifications](/docs/auditor/10_9/admin/settings/notifications) topic.

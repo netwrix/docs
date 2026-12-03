@@ -24,31 +24,31 @@ To configure your domain for monitoring manually, you will need:
 ## Configure Your Domain for Monitoring
 
 **Step 1 –** Configure effective domain controllers policy (by default, Default Domain Controllers
-Policy). See the [Configure Basic Domain Audit Policies](/docs/auditor/10.9/configuration/activedirectory/basicpolicy.md) or
-[Configure Advanced Audit Policies](/docs/auditor/10.9/configuration/activedirectory/advancedpolicy.md) topics for additional information.
+Policy). See the [Configure Basic Domain Audit Policies](/docs/auditor/10_9/configuration/activedirectory/basicpolicy) or
+[Configure Advanced Audit Policies](/docs/auditor/10_9/configuration/activedirectory/advancedpolicy) topics for additional information.
 
 **Step 2 –** Configure object-level auditing. See the
-[Configure Object-Level Auditing](/docs/auditor/10.9/configuration/activedirectory/objectlevel.md) topic for additional information.
+[Configure Object-Level Auditing](/docs/auditor/10_9/configuration/activedirectory/objectlevel) topic for additional information.
 
 **Step 3 –** Adjust the security event log size and retention settings. See the
-[Adjust Security Event Log Size and Retention](/docs/auditor/10.9/configuration/activedirectory/securitylog.md) topic for additional information.
+[Adjust Security Event Log Size and Retention](/docs/auditor/10_9/configuration/activedirectory/securitylog) topic for additional information.
 
 **Step 4 –** If you have an on-premises Exchange server in your Active Directory domain, consider
 that administrators can make some changes to AD via that Exchange server. To be able to audit and
 report who made those changes, perform configuration steps as described in the
-[Exchange Administrator Audit Logging Settings](/docs/auditor/10.9/configuration/exchange/auditlog.md) topic.
+[Exchange Administrator Audit Logging Settings](/docs/auditor/10_9/configuration/exchange/auditlog) topic.
 
 Optionally, you can adjust the Active Directory Tombstone Lifetime. See the
-[Adjust Active Directory Tombstone Lifetime (optional)](/docs/auditor/10.9/configuration/activedirectory/tombstone.md) topic for additional
+[Adjust Active Directory Tombstone Lifetime (optional)](/docs/auditor/10_9/configuration/activedirectory/tombstone) topic for additional
 information.
 
 Also, remember to perform the following steps for AD auditing:
 
 **Step 1 –** Configure Data Collecting Account, as described in the
-[Additional Configuration to Review Changes Made via Exchange Server](/docs/auditor/10.9/configuration/activedirectory/additional.md) topic.
+[Additional Configuration to Review Changes Made via Exchange Server](/docs/auditor/10_9/configuration/activedirectory/additional) topic.
 
 **Step 2 –** Configure required protocols and ports, as described in the
-[Active Directory Ports](/docs/auditor/10.9/configuration/activedirectory/ports.md) topic.
+[Active Directory Ports](/docs/auditor/10_9/configuration/activedirectory/ports) topic.
 
 **Step 3 –** Enable Secondary Logon Service on the computer where Netwrix Auditor Server resides.
 

@@ -14,12 +14,12 @@ Compression Services:
 
 It also includes advanced scenarios such as:
 
-- [Install Client via Group Policy](/docs/auditor/10.9/install/viagrouppolicy.md)
-- [Install in Silent Mode](/docs/auditor/10.9/install/silentmode.md)
+- [Install Client via Group Policy](/docs/auditor/10_9/install/viagrouppolicy)
+- [Install in Silent Mode](/docs/auditor/10_9/install/silentmode)
 
 ## Install Netwrix Auditor
 
-For instructions on upgrade procedures, refer to [Upgrade to the Latest Version](/docs/auditor/10.9/install/upgrade.md).
+For instructions on upgrade procedures, refer to [Upgrade to the Latest Version](/docs/auditor/10_9/install/upgrade).
 
 **CAUTION:** To keep your systems safe, Netwrix Auditor shouldn't be exposed to inbound access from
 the internet.
@@ -31,7 +31,7 @@ To install Netwrix Auditor:
 
 :::note
 Before installing Netwrix Auditor, ensure that the Windows Firewall service is started. If
-you use a third-party firewall, see [Protocols and Ports Required](/docs/auditor/10.9/requirements/ports.md). Also,
+you use a third-party firewall, see [Protocols and Ports Required](/docs/auditor/10_9/requirements/ports). Also,
 you must be a member of the local Administrators group to run the Netwrix Auditor installation.
 :::
 
@@ -61,12 +61,12 @@ collects statistical information on how the Licensee uses the product in accorda
 law. Select Skip if you don't want to participate in the program.
 
 You can always opt-out of the Netwrix Customer Experience Program later. See the
-[About Netwrix Auditor](/docs/auditor/10.9/admin/settings/about.md) topic for additional information.
+[About Netwrix Auditor](/docs/auditor/10_9/admin/settings/about) topic for additional information.
 
 **Step 7 –** Click Install.
 
 After a successful installation, Netwrix Auditor adds a shortcut to the **Start** menu and screen,
-and the product starts. See the [First Launch](/docs/auditor/10.9/install/firstlaunch.md) topic for additional information on
+and the product starts. See the [First Launch](/docs/auditor/10_9/install/firstlaunch) topic for additional information on
 the product navigation.
 
 ![welcome_screen](/images/auditor/10.9/install/welcome_screen.webp)
@@ -85,5 +85,5 @@ either automatically when setting up auditing in Netwrix Auditor, or manually.
 
 For manual installation instructions, see:
 
-- [Install for SharePoint Core Service](/docs/auditor/10.9/install/sharepointcoreservice.md)
-- [Install for User Activity Core Service](/docs/auditor/10.9/install/useractivitycoreservice.md)
+- [Install for SharePoint Core Service](/docs/auditor/10_9/install/sharepointcoreservice)
+- [Install for User Activity Core Service](/docs/auditor/10_9/install/useractivitycoreservice)

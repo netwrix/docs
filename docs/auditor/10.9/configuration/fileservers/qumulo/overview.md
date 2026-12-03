@@ -27,7 +27,7 @@ You can configure your IT Infrastructure for monitoring in one of the following
   them manually:
 
     - Configure the Remote Syslog Address and port number as described in the
-      [Configure Core Audit for Qumulo File Servers](/docs/auditor/10.9/configuration/fileservers/qumulo/configure.md) topic.
+      [Configure Core Audit for Qumulo File Servers](/docs/auditor/10_9/configuration/fileservers/qumulo/configure) topic.
 
 Review a full list of object types Netwrix Auditor can collect on Qumulo network devices.
 

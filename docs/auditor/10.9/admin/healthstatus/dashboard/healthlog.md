@@ -54,7 +54,7 @@ If you want to monitor Auditor health status in more depth, you can do the follo
 - Create a monitoring plan for this log using Event Log Manager to collect activity data. See the
   Health Status overview for additional information.
 - Configure alerts triggered by specific events in the product's health log.
-  [Create Alerts on Health Status](/docs/auditor/10.9/admin/alertsettings/create/createhealthstatus.md)
+  [Create Alerts on Health Status](/docs/auditor/10_9/admin/alertsettings/create/createhealthstatus)
 
 ## Inspect Events in Health Log
 

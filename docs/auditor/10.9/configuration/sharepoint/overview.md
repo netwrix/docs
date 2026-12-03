@@ -83,14 +83,14 @@ properties for read access auditing.
 
 If you are using SharePoint 2019 or SharePoint Subscription Edition, adjust audit settings
 automatically with Auditor to enable this option. See the
-[Create a New Monitoring Plan](/docs/auditor/10.9/admin/monitoringplans/create.md) topic for additional
+[Create a New Monitoring Plan](/docs/auditor/10_9/configuration/monitoring-plans/create) topic for additional
 information.
 
 ## Enable SharePoint Administration Service
 
 You must start this service to ensure the Netwrix Auditor for SharePoint Core Service installs
 successfully. Perform the following procedure before installing the Core Service. See the
-[Install for SharePoint Core Service](/docs/auditor/10.9/install/sharepointcoreservice.md) topic for additional
+[Install for SharePoint Core Service](/docs/auditor/10_9/install/sharepointcoreservice) topic for additional
 information.
 
 **Step 1 –** On the computer where SharePoint Central Administration is installed and where you

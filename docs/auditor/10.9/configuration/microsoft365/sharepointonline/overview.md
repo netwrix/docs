@@ -20,14 +20,14 @@ To prepare SharePoint Online for monitoring:
   [Turn auditing on or off](https://docs.microsoft.com/en-us/microsoft-365/compliance/turn-audit-log-search-on-or-off?view=o365-worldwide)
   article for additional information.
 - Prepare a Data Collecting Account as described in the
-  [Permissions for SharePoint Online Auditing](/docs/auditor/10.9/configuration/microsoft365/sharepointonline/permissions/permissions.md)
+  [Permissions for SharePoint Online Auditing](/docs/auditor/10_9/configuration/microsoft365/sharepointonline/permissions/overview)
   topic.
 - Configure required protocols and ports, as described in the
-  [SharePoint Online Ports](/docs/auditor/10.9/configuration/microsoft365/sharepointonline/ports.md)
+  [SharePoint Online Ports](/docs/auditor/10_9/configuration/microsoft365/sharepointonline/ports)
   topic.
 
 If you need to exclude sites, lists, users, or other data from monitoring, see the
-[SharePoint Online Monitoring Scope](/docs/auditor/10.9/configuration/microsoft365/sharepointonline/scope.md)
+[SharePoint Online Monitoring Scope](/docs/auditor/10_9/configuration/microsoft365/sharepointonline/scope)
 topic.
 
 ## SharePoint Online Objects
@@ -52,5 +52,5 @@ Auditor reports OneDrive for Business changes as SharePoint Online.
 Starting with the version 10, Netwrix Auditor can report about sensitive data in your IT
 infrastructure. Review the "_Data categories_" column in search and reports (for the
 "_Document_" object types only). See the
-[Sensitive Data Discovery](/docs/auditor/10.9/admin/settings/sensitivedatadiscovery.md) topic for additional
+[Sensitive Data Discovery](/docs/auditor/10_9/admin/settings/sensitivedatadiscovery) topic for additional
 information on how to enable monitoring of sensitive data in Netwrix Auditor.

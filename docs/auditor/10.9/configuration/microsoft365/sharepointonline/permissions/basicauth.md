@@ -24,7 +24,7 @@ Further permission assignment will depend on the data you plan to collect:
 
 | To...                                   | Requirement | Comment |
 | --------------------------------------- | ----------- | ------- |
-| Collect activity and state-in-time data | Any of the following role combinations:<br/>- Application Administrator & Privileged Role Administrator<br/>- Cloud Application Administrator & Privileged Role Administrator<br/>- _Global Admin_ (_Company Administrator_ in Microsoft Entra ID PowerShell terms) | Prepare a **Cloud-only** user account and specify it in the monitored item properties. See the [SharePoint Online](/docs/auditor/10.9/configuration/microsoft365/sharepointonline/overview.md) topic for additional information. |
+| Collect activity and state-in-time data | Any of the following role combinations:<br/>- Application Administrator & Privileged Role Administrator<br/>- Cloud Application Administrator & Privileged Role Administrator<br/>- _Global Admin_ (_Company Administrator_ in Microsoft Entra ID PowerShell terms) | Prepare a **Cloud-only** user account and specify it in the monitored item properties. See the [SharePoint Online](/docs/auditor/10_9/configuration/microsoft365/sharepointonline/overview) topic for additional information. |
 | Collect activity data only              | 1. For initial connection to SharePoint Online, initial data collection, and Netwrix Auditor upgrade from previous version — any of the role combinations required to collect activity and state-in-time data.<br/>2. After the initial data collection, the privileged roles can be revoked from this account. | |
 
 ## Assigning a Privileged Role for SharePoint and Office 365

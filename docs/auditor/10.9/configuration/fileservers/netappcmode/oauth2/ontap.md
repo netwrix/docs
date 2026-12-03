@@ -44,7 +44,7 @@ where `<admin-svm>` is vserver name obtained on 'Step 2'
 
 
 **Step 5 –** Create the ONTAP Rest API role using vserver name obtained on 'Step 2'
-To create a role, refer to [Configure Role](/docs/auditor/10.9/configuration/fileservers/netappcmode/apirole.md).
+To create a role, refer to [Configure Role](/docs/auditor/10_9/configuration/fileservers/netappcmode/apirole).
 
 
 **Step 6 –** Verify the configuration:
@@ -64,8 +64,8 @@ security certificate show -type server-ca -vserver <admin-svm>
 
 ## Related Topics
 
-- [Configure AD FS](/docs/auditor/10.9/configuration/fileservers/netappcmode/oauth2/adfs.md)
-- [Configure Okta](/docs/auditor/10.9/configuration/fileservers/netappcmode/oauth2/okta.md)
-- [Configure Role](/docs/auditor/10.9/configuration/fileservers/netappcmode/apirole.md)
+- [Configure AD FS](/docs/auditor/10_9/configuration/fileservers/netappcmode/oauth2/adfs)
+- [Configure Okta](/docs/auditor/10_9/configuration/fileservers/netappcmode/oauth2/okta)
+- [Configure Role](/docs/auditor/10_9/configuration/fileservers/netappcmode/apirole)
 - [security oauth2 client create — CLI reference](https://docs.netapp.com/us-en/ontap-cli/security-oauth2-client-create.html)
 - [OAuth 2.0 deployment scenarios](https://docs.netapp.com/us-en/ontap/authentication/oauth2-deployment-scenarios.html#summary-of-the-configuration-parameters)

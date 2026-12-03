@@ -21,7 +21,7 @@ it to your application.
 Do one of the following:
 
 - For the clear installation of Netwrix Auditor, add roles as described in the
-  [Using Modern Authentication with SharePoint Online](/docs/auditor/10.9/configuration/microsoft365/sharepointonline/permissions/modernauth/modernauth.md) topic.
+  [Using Modern Authentication with SharePoint Online](/docs/auditor/10_9/configuration/microsoft365/sharepointonline/permissions/modernauth/overview) topic.
 
 - If you upgraded Netwrix Auditor from the version 10.0, replace all existing content under the
   **requiredResourceAccess** property.

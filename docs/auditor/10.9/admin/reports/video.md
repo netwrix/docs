@@ -18,8 +18,8 @@ sources and items included in each plan, navigate to the Monitoring Plans sectio
 ![ReportsWithVideo](/images/auditor/10.9/admin/reports/alluseractivityvideo_thumb_0_0.webp)
 
 Each report has a set of filters which help organize audit data in the most convenient way. See the
-[View Reports](/docs/auditor/10.9/admin/reports/view.md) topic for additional information. You can also create a subscription to any
-report you want to receive regularly. See the [Subscriptions](/docs/auditor/10.9/admin/subscriptions/overview.md)
+[View Reports](/docs/auditor/10_9/admin/reports/view) topic for additional information. You can also create a subscription to any
+report you want to receive regularly. See the [Subscriptions](/docs/auditor/10_9/admin/subscriptions/overview)
 topic for additional information.
 
 **To play a video:**

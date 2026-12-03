@@ -43,7 +43,7 @@ Administrators group.
 
 For more information on gMSA, see the following:
 
-- [Use Group Managed Service Account (gMSA)](/docs/auditor/10.9/requirements/gmsa.md)
+- [Use Group Managed Service Account (gMSA)](/docs/auditor/10_9/requirements/gmsa)
 
 - Microsoft article:
   [Group Managed Service Accounts Overview](https://docs.microsoft.com/en-us/windows-server/security/group-managed-service-accounts/group-managed-service-accounts-overview)

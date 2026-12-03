@@ -29,17 +29,17 @@ gMSA is supported:
     - User Activity (including User Activity Video Recording)
     - Windows Server
 
-    See the [Data Collecting Account](/docs/auditor/10.9/admin/monitoringplans/dataaccounts.md) topic for additional
+    See the [Data Collecting Account](/docs/auditor/10_9/configuration/monitoring-plans/dataaccounts) topic for additional
     information about supported data sources.
 
     **NOTE:** If you are using a gMSA account for Active Directory collection consider that the
     Active Directory Object Restore tool will not work.
 
 - As an account for accessing Long-Term archive. See the
-  [File-Based Repository for Long-Term Archive](/docs/auditor/10.9/requirements/longtermarchive.md) topic for additional
+  [File-Based Repository for Long-Term Archive](/docs/auditor/10_9/requirements/longtermarchive) topic for additional
   information.
 - As an account for accessing Audit Databases. See
-  [Requirements for SQL Server to Store Audit Data](/docs/auditor/10.9/requirements/sqlserver.md) topic for additional information.
+  [Requirements for SQL Server to Store Audit Data](/docs/auditor/10_9/requirements/sqlserver) topic for additional information.
 
     **NOTE:** If you use a Group Managed Service Account (gMSA) to access the SQL Server instance that hosts the Netwrix Auditor database, you can't generate SSRS-based reports.  
     This limitation occurs because SQL Server Reporting Services doesn't support using gMSA for the Unattended Execution Account.
@@ -167,36 +167,36 @@ what purpose the gMSA account will be used for.
   Local Admins group on the Auditor Server and assign the following rights and permissions,
   depending on the data source you want to collect data from:
 
-    - [Permissions for Active Directory Auditing](/docs/auditor/10.9/configuration/activedirectory/permissions.md)
-    - [Permissions for Group Policy Auditing ](/docs/auditor/10.9/configuration/grouppolicy/permissions.md)
-    - [Permissions for Logon Activity Auditing ](/docs/auditor/10.9/configuration/logonactivity/permissions/permissions.md)
-    - [Permissions for Windows File Server Auditing](/docs/auditor/10.9/configuration/fileservers/windows/permissions.md)
-    - [Permissions for SharePoint Auditing](/docs/auditor/10.9/configuration/sharepoint/permissions.md)
-    - [Permissions for SQL Server Auditing ](/docs/auditor/10.9/configuration/sqlserver/permissions.md)
-    - [Permissions for Windows Server Auditing ](/docs/auditor/10.9/configuration/windowsserver/permissions.md)
+    - [Permissions for Active Directory Auditing](/docs/auditor/10_9/configuration/activedirectory/permissions)
+    - [Permissions for Group Policy Auditing ](/docs/auditor/10_9/configuration/grouppolicy/permissions)
+    - [Permissions for Logon Activity Auditing ](/docs/auditor/10_9/configuration/logonactivity/permissions/overview)
+    - [Permissions for Windows File Server Auditing](/docs/auditor/10_9/configuration/fileservers/windows/permissions)
+    - [Permissions for SharePoint Auditing](/docs/auditor/10_9/configuration/sharepoint/permissions)
+    - [Permissions for SQL Server Auditing ](/docs/auditor/10_9/configuration/sqlserver/permissions)
+    - [Permissions for Windows Server Auditing ](/docs/auditor/10_9/configuration/windowsserver/permissions)
 
         _Remember,_
-        [Permissions for Windows Server Auditing ](/docs/auditor/10.9/configuration/windowsserver/permissions.md)
+        [Permissions for Windows Server Auditing ](/docs/auditor/10_9/configuration/windowsserver/permissions)
 
 - If you are going to use a gMSA to access Long-Term archive, assign the roles and permissions
   required for a custom account:
 
-    - [File-Based Repository for Long-Term Archive](/docs/auditor/10.9/requirements/longtermarchive.md)
+    - [File-Based Repository for Long-Term Archive](/docs/auditor/10_9/requirements/longtermarchive)
 
         _Remember,_ that you can use custom (gMSA) account only if your Long-Term archive stored on
         a file share.
 
 - If you are going to use a gMSA to access Audit Database, assign the required roles:
 
-    - [Requirements for SQL Server to Store Audit Data](/docs/auditor/10.9/requirements/sqlserver.md)
+    - [Requirements for SQL Server to Store Audit Data](/docs/auditor/10_9/requirements/sqlserver)
 
         _Remember,_ that a gMSA account can't access SSRS due to Microsoft restrictions.
 
 - If you are going to use a gMSA as a data collection account for User Activity or User Activity
   Video Recording, see the following topics:
 
-    - [User Activity](/docs/auditor/10.9/configuration/useractivity/overview.md)
-    - [Configure Video Recordings Playback Settings](/docs/auditor/10.9/configuration/useractivity/videorecordings.md)
+    - [User Activity](/docs/auditor/10_9/configuration/useractivity/overview)
+    - [Configure Video Recordings Playback Settings](/docs/auditor/10_9/configuration/useractivity/videorecordings)
 
 Now you can use a gMSA account as one of the Auditor Service Account.
 
@@ -212,7 +212,7 @@ This topic contains instructions on how to apply a gMSA as one of the Auditor Se
 
 To process the corresponding monitored items using gMSA, you can specify this account in the
 monitored plan properties. See the
-[Create a New Monitoring Plan](/docs/auditor/10.9/admin/monitoringplans/create.md) topic for additional information.
+[Create a New Monitoring Plan](/docs/auditor/10_9/configuration/monitoring-plans/create) topic for additional information.
 
 To set a custom account in the monitored item properties:
 
@@ -224,14 +224,14 @@ option.
 ![Monitored Item Properties page](/images/auditor/10.9/requirements/gmsa.webp)
 
 See the
-[Add Items for Monitoring](/docs/auditor/10.9/admin/monitoringplans/datasources.md#add-items-for-monitoring) topic
+[Add Items for Monitoring](/docs/auditor/10_9/configuration/monitoring-plans/datasources#add-items-for-monitoring) topic
 for additional information.
 
 ### Apply gMSA to Access Long-Term Archive
 
 To write data to the Long-Term Archive and upload report subscriptions to shared folders, you can
 specify this account as a custom account in the Long-Term Archive settings. See the
-[Long-Term Archive](/docs/auditor/10.9/admin/settings/longtermarchive.md) topic for additional information.
+[Long-Term Archive](/docs/auditor/10_9/configuration/long-term-archive) topic for additional information.
 
 **NOTE:** For a custom account or a gMSA one, consider that you can use the account for the
 Long-Term Archive based on a file share
@@ -240,5 +240,5 @@ Long-Term Archive based on a file share
 
 To access Audit Database, generate reports and run interactive search queries, you can specify this
 account under the 'Specify custom connection parameters in your common database plan settings. See
-the [Fine-Tune Your Plan and Edit Settings](/docs/auditor/10.9/admin/monitoringplans/finetune.md) topic for
+the [Fine-Tune Your Plan and Edit Settings](/docs/auditor/10_9/configuration/monitoring-plans/finetune) topic for
 additional information.

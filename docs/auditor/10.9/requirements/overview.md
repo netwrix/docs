@@ -8,10 +8,10 @@ sidebar_position: 20
 This topic provides the requirements for the server where Netwrix Auditor will be installed. See the
 following topics for additional information:
 
-- [Supported Data Sources](/docs/auditor/10.9/requirements/supporteddatasources/supporteddatasources.md)
-- [Hardware Requirements](/docs/auditor/10.9/requirements/console.md)
-- [Software Requirements](/docs/auditor/10.9/requirements/software.md)
-- [Requirements for SQL Server to Store Audit Data](/docs/auditor/10.9/requirements/sqlserver.md)
+- [Supported Data Sources](/docs/auditor/10_9/requirements/supporteddatasources/overview)
+- [Hardware Requirements](/docs/auditor/10_9/requirements/console)
+- [Software Requirements](/docs/auditor/10_9/requirements/software)
+- [Requirements for SQL Server to Store Audit Data](/docs/auditor/10_9/requirements/sqlserver)
 
 ## Architecture Overview
 
@@ -61,7 +61,7 @@ The general workflow stages are as follows:
     consolidate data from multiple independent sources (event logs, configuration snapshots,
     change history records, etc.). Netwrix Auditor Server and Integration API implement this
     capability.
-  - See the [Integration API](/docs/auditor/10.9/api/overview.md) topic for additional information on custom data
+  - See the [Integration API](/docs/auditor/10_9/integrations/api/overview) topic for additional information on custom data
     source processing workflow.
 - Netwrix Auditor stores audit data in the Audit databases and the repository (Long-Term Archive)
   and preserves it there according to the corresponding retention settings.

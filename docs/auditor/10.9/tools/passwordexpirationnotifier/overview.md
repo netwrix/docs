@@ -23,9 +23,9 @@ Review the following for additional information:
 
 - Configure Password Expiration Alerting
 - Registry Key Configuration
-- [Password Expiration Notifier Ports](/docs/auditor/10.9/tools/passwordexpirationnotifier/ports.md)
-- [Password Expiration Monitoring Scope](/docs/auditor/10.9/tools/passwordexpirationnotifier/monitoringscope.md)
-- [Use a Group Managed Service Account (gMSA)](/docs/auditor/10.9/tools/passwordexpirationnotifier/gmsa.md)
+- [Password Expiration Notifier Ports](/docs/auditor/10_9/tools/passwordexpirationnotifier/ports)
+- [Password Expiration Monitoring Scope](/docs/auditor/10_9/tools/passwordexpirationnotifier/monitoringscope)
+- [Use a Group Managed Service Account (gMSA)](/docs/auditor/10_9/tools/passwordexpirationnotifier/gmsa)
 
 ## Configure Password Expiration Alerting
 
@@ -48,7 +48,7 @@ Click Add to add a new monitoring plan.
 
 | Option                                                                     | Description                                                                                                                                                                                                                                                                                                                                            |
 | -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Specify account which will be used to collect data: - User name - Password | Enter the account that Password Expiration Notifier will use for data collection. For a full list of the rights and permissions of this account, and instructions on how to configure them, refer to [Monitoring Plans](/docs/auditor/10.9/admin/monitoringplans/overview.md). To use a group Managed Service Account (gMSA) instead of a user account, see the [Use a Group Managed Service Account (gMSA)](/docs/auditor/10.9/tools/passwordexpirationnotifier/gmsa.md) topic. |
+| Specify account which will be used to collect data: - User name - Password | Enter the account that Password Expiration Notifier will use for data collection. For a full list of the rights and permissions of this account, and instructions on how to configure them, refer to [Monitoring Plans](/docs/auditor/10_9/configuration/monitoring-plans/overview). To use a group Managed Service Account (gMSA) instead of a user account, see the [Use a Group Managed Service Account (gMSA)](/docs/auditor/10_9/tools/passwordexpirationnotifier/gmsa) topic. |
 | Filter users by organizational unit                                        | To check for expiring accounts/passwords only among users who belong to certain organizational units within your Active Directory domain, select this option and click Select OUs. In the dialog that opens, specify the OUs that you want to audit. Password Expiration Notifier notifies only the users belonging to these OUs and includes only those users in the administrators and managers reports. |
 | Filter users by group                                                      | To check for expiring accounts/passwords only among users who belong to certain groups within your Active Directory domain, select this option and click Select Groups. In the dialog that opens, specify the groups that you want to audit. Password Expiration Notifier notifies only the users belonging to these groups and includes only those users in the administrators and managers reports.      |
 | Filter by account name                                                     | Specify one or several user account names (e.g., \*John\*). Use semicolon to separate several names. Password Expiration Notifier notifies only the user accounts that contain the selected name and includes only those accounts in the administrators and managers reports.                                                                                                                           |

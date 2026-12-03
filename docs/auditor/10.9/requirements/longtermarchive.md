@@ -65,7 +65,7 @@ Health Status dashboard.
 ![healthstatusdashboard_thumb_0_0](/images/auditor/10.9/admin/healthstatus/dashboard/healthstatusdashboard_thumb_0_0.webp)
 
 To estimate the amount of activity records collected and stored to the repository day by day, use
-the [Activity Records Statistics](/docs/auditor/10.9/admin/healthstatus/dashboard/activityrecordstatistics.md)
+the [Activity Records Statistics](/docs/auditor/10_9/admin/healthstatus/dashboard/activityrecordstatistics)
 widget. Click **View details** to see how many activity records each data source produced, and how
 many records Auditor collected and saved to the Long-Term Archive and the database.
 
@@ -106,7 +106,7 @@ Grant the custom account the following rights and permissions:
     - Create files / write data folder permission
 
     Auditor uploads subscriptions created in the Auditor client to file servers under the Long-Term
-    Archive service account as well. See the [Subscriptions](/docs/auditor/10.9/admin/subscriptions/overview.md)
+    Archive service account as well. See the [Subscriptions](/docs/auditor/10_9/admin/subscriptions/overview)
     topic for additional information.
 
 ### Assign Permissions on the Long-Term Archive Folder
@@ -189,5 +189,5 @@ Archive capacity. The widget displays the current size and daily increase of the
 and the remaining free space on the target drive.
 
 To open the Long-Term Archive settings, click the corresponding link. Then you can adjust the
-settings as necessary. See the [Long-Term Archive](/docs/auditor/10.9/admin/settings/longtermarchive.md)
+settings as necessary. See the [Long-Term Archive](/docs/auditor/10_9/configuration/long-term-archive)
 topic for additional information.

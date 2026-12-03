@@ -8,12 +8,12 @@ sidebar_position: 10
 
 To review the Behavior Anomalies dashboard, process, and filter anomalies in user profiles, you must
 be assigned the Global administrator or Global reviewer role in the product. See the
-[Role-Based Access and Delegation](/docs/auditor/10.9/admin/monitoringplans/delegation.md) topic for additional
+[Role-Based Access and Delegation](/docs/auditor/10_9/configuration/monitoring-plans/delegation) topic for additional
 information.
 
 You can add any elements (a dashboard, report, alert, risk, etc.) to the Auditor Home screen to
-access them instantly. See the [Navigation](/docs/auditor/10.9/admin/navigation/overview.md) and
-[Customize Home Screen](/docs/auditor/10.9/admin/navigation/customizehome.md) topics for additional information.
+access them instantly. See the [Navigation](/docs/auditor/10_9/admin/navigation/overview) and
+[Customize Home Screen](/docs/auditor/10_9/admin/navigation/customizehome) topics for additional information.
 
 To review the Behavior Anomalies dashboard:
 
@@ -33,6 +33,6 @@ The dashboard includes the following sections:
 After you review the general anomaly trend and identify users that merit your special attention,
 review their profiles and process anomalies. Click View Profile next to a user name to examine
 user activity and investigate each action in detail.
-[Review User Profiles and Process Anomalies](/docs/auditor/10.9/admin/behavioranomalies/userprofile.md)
+[Review User Profiles and Process Anomalies](/docs/auditor/10_9/admin/behavioranomalies/userprofile)
 
-[Review User Profiles and Process Anomalies](/docs/auditor/10.9/admin/behavioranomalies/userprofile.md)
+[Review User Profiles and Process Anomalies](/docs/auditor/10_9/admin/behavioranomalies/userprofile)

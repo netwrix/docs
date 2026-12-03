@@ -31,7 +31,7 @@ Server, in the monitored environment, or in both locations.
 ## Using SSRS-based Reports
 
 SQL Server Reporting Services are needed for these types of reports. See the
-[Requirements for SQL Server to Store Audit Data](/docs/auditor/10.9/requirements/sqlserver.md) topic for additional information.
+[Requirements for SQL Server to Store Audit Data](/docs/auditor/10_9/requirements/sqlserver) topic for additional information.
 
 **NOTE:** It isn't recommended to install SQL Server (including Express edition), SQL Server Reporting Services (SSRS), or Netwrix Auditor on a domain controller.
 
@@ -57,7 +57,7 @@ You can deploy Netwrix Auditor on the VM running on any of the following hypervi
 - Microsoft Hyper-V
 - Nutanix AHV (Acropolis Hypervisor Virtualization) 20180425.199
 
-See the [Virtual Deployment Overview](/docs/auditor/10.9/install/virtualappliance/overview.md) topic for additional
+See the [Virtual Deployment Overview](/docs/auditor/10_9/install/virtualappliance/overview) topic for additional
 information.
 
 ### Domains and Trusts
@@ -108,7 +108,7 @@ product setup.
 
 **Step 2 –** Then install as many clients as you need, running the setup on the remote machines and
 selecting Client installation during the setup. Alternatively, you can install Auditor client using
-Group Policy. See the [Install Client via Group Policy](/docs/auditor/10.9/install/viagrouppolicy.md) topic for
+Group Policy. See the [Install Client via Group Policy](/docs/auditor/10_9/install/viagrouppolicy) topic for
 additional information.
 
 The default local client is always installed together with Auditor in all scenarios.

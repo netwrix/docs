@@ -15,7 +15,7 @@ need to create a monitoring plan for auditing event logs.
 
 The following procedure describes the basic steps for creating a monitoring plan that collects data
 on non-owner mailbox access events. See
-[Event Log Manager](/docs/auditor/10.9/tools/eventlogmanager/eventlogmanager.md) topic for additional information.
+[Event Log Manager](/docs/auditor/10_9/tools/eventlogmanager/overview) topic for additional information.
 
 To create an alert for non-owner mailbox access events:
 

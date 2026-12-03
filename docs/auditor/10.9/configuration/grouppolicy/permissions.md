@@ -12,7 +12,7 @@ you will provide this account in the monitoring plan wizard (or in the monitored
 
 You can use group Managed Service Accounts (gMSA) as data collecting accounts.
 
-See the [Use Group Managed Service Account (gMSA)](/docs/auditor/10.9/requirements/gmsa.md) topic and the
+See the [Use Group Managed Service Account (gMSA)](/docs/auditor/10_9/requirements/gmsa) topic and the
 following Microsoft article:
 [Group Managed Service Accounts Overview](https://docs.microsoft.com/en-us/windows-server/security/group-managed-service-accounts/group-managed-service-accounts-overview)
 for additional information about gMSA.
@@ -22,11 +22,11 @@ for additional information about gMSA.
 The account used for data collection must meet the following requirements:
 
 - **Manage auditing and security log** policy must be defined for this account.
-  See the [Permissions for Active Directory Auditing](/docs/auditor/10.9/configuration/activedirectory/permissions.md) topic
+  See the [Permissions for Active Directory Auditing](/docs/auditor/10_9/configuration/activedirectory/permissions) topic
   for additional information.
 - If you plan to process Active Directory **Deleted Objects** container, **Read** permission on
   this container is required. See the
-  [Permissions for Active Directory Auditing](/docs/auditor/10.9/configuration/activedirectory/permissions.md) topic for
+  [Permissions for Active Directory Auditing](/docs/auditor/10_9/configuration/activedirectory/permissions) topic for
   additional information.
 
     OR
@@ -38,7 +38,7 @@ The account used for data collection must meet the following requirements:
 
 If you use a group Managed Service Account (gMSA) for data collection, the account must also be a
 member of the local Administrators group on the target server. See the
-[Use Group Managed Service Account (gMSA)](/docs/auditor/10.9/requirements/gmsa.md) topic for
+[Use Group Managed Service Account (gMSA)](/docs/auditor/10_9/requirements/gmsa) topic for
 additional information.
 
 ## Additional Configuration for Domain Controller's Event Logs Auto-backup
@@ -60,7 +60,7 @@ Domain Admins group.
 Assign this permission on each domain controller in the audited domain. If your domain contains
 multiple domain controllers, Netwrix recommends assigning permissions through Group Policy, or
 automatically using
-[Audit Configuration Assistant](/docs/auditor/10.9/tools/auditconfigurationassistant.md).
+[Audit Configuration Assistant](/docs/auditor/10_9/tools/auditconfigurationassistant).
 
 To assign permissions manually, use the Registry Editor snap-in or the Group Policy Management
 console.
@@ -126,7 +126,7 @@ domain controllers.
 
 Starting with version 10.7, you can use Netwrix Privilege Secure to manage the account for
 collecting data, after configuring the integration. See the
-[Netwrix Privilege Secure](/docs/auditor/10.9/admin/settings/privilegesecure.md) topic for additional information
+[Netwrix Privilege Secure](/docs/auditor/10_9/admin/settings/privilegesecure) topic for additional information
 about integration and supported data sources. In this case, Netwrix Auditor doesn't store the
 credentials. Instead, Netwrix Privilege Secure manages them and provides them on demand, ensuring
 password rotation or using temporary accounts for data collection.

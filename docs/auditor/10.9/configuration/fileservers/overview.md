@@ -20,13 +20,13 @@ knowledge base article for additional information.
 The following topics list the operations with files and folders that can be monitored and reported
 by Auditor on these supported storage systems.:
 
-- [Dell Data Storage](/docs/auditor/10.9/configuration/fileservers/delldatastorage/overview.md)
-- [Dell Isilon/PowerScale](/docs/auditor/10.9/configuration/fileservers/dellisilon/overview.md)
-- [NetApp Data ONTAP](/docs/auditor/10.9/configuration/fileservers/netappcmode/overview.md)
-- [Nutanix](/docs/auditor/10.9/configuration/fileservers/nutanix/overview.md)
-- [Qumulo](/docs/auditor/10.9/configuration/fileservers/qumulo/overview.md)
-- [Synology](/docs/auditor/10.9/configuration/fileservers/synology/overview.md)
-- [Windows File Servers](/docs/auditor/10.9/configuration/fileservers/windows/overview.md)
+- [Dell Data Storage](/docs/auditor/10_9/configuration/fileservers/delldatastorage/overview)
+- [Dell Isilon/PowerScale](/docs/auditor/10_9/configuration/fileservers/dellisilon/overview)
+- [NetApp Data ONTAP](/docs/auditor/10_9/configuration/fileservers/netappcmode/overview)
+- [Nutanix](/docs/auditor/10_9/configuration/fileservers/nutanix/overview)
+- [Qumulo](/docs/auditor/10_9/configuration/fileservers/qumulo/overview)
+- [Synology](/docs/auditor/10_9/configuration/fileservers/synology/overview)
+- [Windows File Servers](/docs/auditor/10_9/configuration/fileservers/windows/overview)
 
 ## State-in-Time Data
 
@@ -39,7 +39,7 @@ corresponding option in the data source settings within the monitoring plan.
 Starting with the version 10, the product can report about sensitive data in your IT
 infrastructure. Pay attention to the "_Data categories_" column in search and reports (for the
 "_File_" object types only). See the
-[Sensitive Data Discovery ](/docs/auditor/10.9/admin/settings/sensitivedatadiscovery.md) topic for additional
+[Sensitive Data Discovery ](/docs/auditor/10_9/admin/settings/sensitivedatadiscovery) topic for additional
 information on how to enable monitoring of sensitive data in Auditor.
 
 ## Monitored Object Attributes

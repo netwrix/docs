@@ -26,7 +26,7 @@ If you launch the RestAPI Explorer from the Prism menu, the **RestAPI Explorer f
 server opens.
 
 2. In the **username** and **password** fields, enter the credentials of the
-   [Create User Account to Access Nutanix REST API](/docs/auditor/10.9/configuration/fileservers/nutanix/useraccount.md) you have created.
+   [Create User Account to Access Nutanix REST API](/docs/auditor/10_9/configuration/fileservers/nutanix/useraccount) you have created.
 3. Click **Explore**.
 4. Locate the POST request for **partner_servers** endpoint:
 

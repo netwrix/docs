@@ -99,5 +99,5 @@ is in line with security policies.
 In addition to reviewing reports, you can customize them with filters and create report
 subscriptions. Review the following for additional information:
 
-- [View Reports](/docs/auditor/10.9/admin/reports/view.md)
-- [Create Subscriptions](/docs/auditor/10.9/admin/subscriptions/create.md)
+- [View Reports](/docs/auditor/10_9/admin/reports/view)
+- [Create Subscriptions](/docs/auditor/10_9/admin/subscriptions/create)

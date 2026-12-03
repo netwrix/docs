@@ -22,7 +22,7 @@ Enabled users with at least one privileged role assignment / Enabled Entra ID us
 | Medium | 2%–3% |
 | High | 3%–100% |
 
-To change the thresholds, see [IT Risk Assessment Dashboard](/docs/auditor/10.9/admin/riskassessment/dashboard.md).
+To change the thresholds, see [IT Risk Assessment Dashboard](/docs/auditor/10_9/admin/riskassessment/dashboard).
 
 ### Privileged roles
 
@@ -54,8 +54,8 @@ Eligible assignments are available only in tenants with a Microsoft Entra ID Pre
 
 ## Requirements
 
-- A Microsoft Entra ID monitoring plan with at least one item and the **Collect data for state-in-time reports** option turned on. See [IT Risk Assessment Overview](/docs/auditor/10.9/admin/riskassessment/overview.md) for instructions.
-- Application permissions for the Microsoft Entra ID app. A tenant without a P2 license needs no extra permission. A tenant with a P2 license needs two additional permissions. See [Permissions for Microsoft Entra ID Auditing](/docs/auditor/10.9/configuration/microsoft365/microsoftentraid/permissions/permissions.md).
+- A Microsoft Entra ID monitoring plan with at least one item and the **Collect data for state-in-time reports** option turned on. See [IT Risk Assessment Overview](/docs/auditor/10_9/admin/riskassessment/overview) for instructions.
+- Application permissions for the Microsoft Entra ID app. A tenant without a P2 license needs no extra permission. A tenant with a P2 license needs two additional permissions. See [Permissions for Microsoft Entra ID Auditing](/docs/auditor/10_9/configuration/microsoft365/microsoftentraid/permissions/overview).
 
 National clouds, such as "US Government" and China, are supported.
 

@@ -20,7 +20,7 @@ the changes to the following monitored system components:
 - Removable media
 
 You can also configure advanced audit policies for same purpose. See the
-[Configure Advanced Audit Policies](/docs/auditor/10.9/configuration/windowsserver/advancedpolicy.md) topic for more information.
+[Configure Advanced Audit Policies](/docs/auditor/10_9/configuration/windowsserver/advancedpolicy) topic for more information.
 
 ## Manual Configuration
 

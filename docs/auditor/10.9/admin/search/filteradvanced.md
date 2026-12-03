@@ -20,7 +20,7 @@ Review the following for additional information:
 ## Apply Additional Filters
 
 Expand the Filter list to find additional filters or filter values.
-[Use Filters in Simple Mode](/docs/auditor/10.9/admin/search/filtersimple.md) describes the most
+[Use Filters in Simple Mode](/docs/auditor/10_9/admin/search/filtersimple) describes the most
 commonly used filters. Review the following for additional information:
 
 | Filter           | Description                                                                                                                                                                                                                                                                                                                     | Example                                                                                                                                                                                                                                                                                                                                                                                  |

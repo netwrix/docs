@@ -15,7 +15,7 @@ _what_, and _when_ and _where_ each change was made.
 To review collected data, you must have the **Global administrator** or **Global reviewer**
 Netwrix Auditor role. Users with the **Reviewer** role on a certain plan or folder have limited
 access to data—only within their delegated scope. See the
-[Role-Based Access and Delegation](/docs/auditor/10.9/admin/monitoringplans/delegation.md) topic for additional
+[Role-Based Access and Delegation](/docs/auditor/10_9/configuration/monitoring-plans/delegation) topic for additional
 information.
 
 This functionality is available for the following data sources:
@@ -39,12 +39,12 @@ This functionality is available for the following data sources:
   Integration API
 - Netwrix Auditor Self-Audit
 - Netwrix Data Classification. See
-  [Sensitive Data Discovery ](/docs/auditor/10.9/admin/settings/sensitivedatadiscovery.md) for more information.
+  [Sensitive Data Discovery ](/docs/auditor/10_9/admin/settings/sensitivedatadiscovery) for more information.
 
 Netwrix Auditor executes interactive search queries against data stored in the audit databases, that
 is, on data collected in the last 180 days (default retention period). If you want to investigate
 incidents that occurred more than 180 days ago, then you should import that data from the Long-Term
-Archive. See [Investigations](/docs/auditor/10.9/admin/settings/investigations.md) topic for additional information.
+Archive. See [Investigations](/docs/auditor/10_9/admin/settings/investigations) topic for additional information.
 
 ## Browsing Your Audit Data
 
@@ -53,8 +53,8 @@ On the main Netwrix Auditor page, click
 on the left.
 
 You can add any elements (a dashboard, report, alert, risk, etc.) to the Auditor Home screen to
-access them instantly. See the [Navigation](/docs/auditor/10.9/admin/navigation/overview.md) and
-[Customize Home Screen](/docs/auditor/10.9/admin/navigation/customizehome.md) topics for additional information.
+access them instantly. See the [Navigation](/docs/auditor/10_9/admin/navigation/overview) and
+[Customize Home Screen](/docs/auditor/10_9/admin/navigation/customizehome) topics for additional information.
 
 There you can use the UI controls to run a variety of search queries that will fetch you exactly
 the data you need.
@@ -70,10 +70,10 @@ the data you need.
 
 - To pre-configure your search query before you click Search, you can add filters. Then the search
   query will return only data matching your filtering criteria. See
-  [Use Filters in Simple Mode](/docs/auditor/10.9/admin/search/filtersimple.md) for details.
+  [Use Filters in Simple Mode](/docs/auditor/10_9/admin/search/filtersimple) for details.
 
     You can also use advanced filtering capabilities based on regular expressions (they involve
-    filter fields and conditions). See [Use Filters in Advanced Mode](/docs/auditor/10.9/admin/search/filteradvanced.md) for
+    filter fields and conditions). See [Use Filters in Advanced Mode](/docs/auditor/10_9/admin/search/filteradvanced) for
     details.
 
     ![search_filter](/images/auditor/10.9/admin/search/search_filter.webp)
@@ -170,4 +170,4 @@ If you don't see the expected information in search results, try the following:
 
 See next:
 
-- [Use Filters in Advanced Mode](/docs/auditor/10.9/admin/search/filteradvanced.md)
+- [Use Filters in Advanced Mode](/docs/auditor/10_9/admin/search/filteradvanced)

@@ -23,7 +23,7 @@ At a high level, your behavior anomalies assessment workflow works like this:
 1. You create alerts on threat patterns specific to your company. You include these alerts in
    Behavior Anomalies assessment and associate a risk score with each alert. The score, which is
    between 1 and 100 points, reflects how critical the action is for your organization. See the
-   [Risk Score](/docs/auditor/10.9/admin/alertsettings/create/create.md) topic for information on
+   [Risk Score](/docs/auditor/10_9/admin/alertsettings/create/overview) topic for information on
    how to set a risk score for an alert.
 
     Although Netwrix industry experts suggest risk scores for predefined alerts, you can tailor
@@ -37,11 +37,11 @@ At a high level, your behavior anomalies assessment workflow works like this:
 3. Periodically review the Behavior Anomalies dashboard—the risk score timeline with anomaly
    surges, and the most active users. In general, the more risk score points a user has, the more
    attention that user merits. See the
-   [Review Behavior Anomalies Dashboard](/docs/auditor/10.9/admin/behavioranomalies/dashboard.md)
+   [Review Behavior Anomalies Dashboard](/docs/auditor/10_9/admin/behavioranomalies/dashboard)
    topic for more information.
 4. To investigate user activity further, open a user profile to review all alerts provoked by this
    user. As you review anomalies and mitigate risks, the user's total score decreases. See the
-   [Review User Profiles and Process Anomalies](/docs/auditor/10.9/admin/behavioranomalies/userprofile.md)
+   [Review User Profiles and Process Anomalies](/docs/auditor/10_9/admin/behavioranomalies/userprofile)
    topic for more information.
 
 The purpose of the dashboard is to keep risks low and help you spot and address issues as they

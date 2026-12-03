@@ -63,7 +63,7 @@ First, decide on the objects and actions you want to track. Consider the followi
   folder, or share).
 - Monitoring and reporting of the Dell Data Storage systems may not provide the results you expect,
   because Dell's native auditing doesn't record every action Auditor can report on. See the
-  [File Servers](/docs/auditor/10.9/configuration/fileservers/overview.md) topic for additional
+  [File Servers](/docs/auditor/10_9/configuration/fileservers/overview) topic for additional
   information.
 
 For example, the _change_ operation (in Auditor terminology) includes creation, modification, and
@@ -79,15 +79,15 @@ default location for the security.evt log is **C:\security.evt**, which correspo
 partition of the Data Mover. To increase the security log size, you must move it from the Data
 Mover root folder.
 
-**Step 1 –** [Configure Security Event Log](/docs/auditor/10.9/configuration/fileservers/delldatastorage/securityeventlog.md) to set the log path, maximum size, and retention so that the log holds enough events between data collections. Auditor
+**Step 1 –** [Configure Security Event Log](/docs/auditor/10_9/configuration/fileservers/delldatastorage/securityeventlog) to set the log path, maximum size, and retention so that the log holds enough events between data collections. Auditor
 doesn't clean Dell Unity logs automatically, so the log starts overwriting when it exceeds the
 limit. See the
 [Unity Family Security Configuration Guide](https://support.emc.com/docu69321_Unity-Family-Security-Configuration-Guide.pdf?language=en_US) for
 additional information about configuring log rollover manually.
 
-**Step 2 –** [Configure Audit Object Access Policy](/docs/auditor/10.9/configuration/fileservers/delldatastorage/objectaccess.md). Set the Audit object access
+**Step 2 –** [Configure Audit Object Access Policy](/docs/auditor/10_9/configuration/fileservers/delldatastorage/objectaccess). Set the Audit object access
 policy to "Success" and "Failure" in the Group Policy of the OU that contains your Dell
 VNX/VNXe/Unity/Celerra appliance. For more information on VNX/VNXe/Unity/Celerra GPO support, refer
 to the documentation Dell provides.
 
-**Step 3 –** [Configure Audit Settings for CIFS File Shares on Dell Data Storage](/docs/auditor/10.9/configuration/fileservers/delldatastorage/cifss.md)
+**Step 3 –** [Configure Audit Settings for CIFS File Shares on Dell Data Storage](/docs/auditor/10_9/configuration/fileservers/delldatastorage/cifss)

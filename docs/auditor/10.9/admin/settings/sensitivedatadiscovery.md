@@ -160,7 +160,7 @@ Netwrix suggests the following integration scenarios:
 For NDC SQL Database Provider:
 
 Review your sensitive data in Data Discovery and Classification reports. See the
-[Data Discovery and Classification Reports](/docs/auditor/10.9/admin/reports/types/datadiscoveryclassification.md)
+[Data Discovery and Classification Reports](/docs/auditor/10_9/admin/reports/types/datadiscoveryclassification)
 Netwrix Auditor Help Center article for more information.
 
 For NDC Endpoint Provider:
@@ -183,12 +183,12 @@ For NDC Endpoint Provider:
 - Click the **Select** column in the Tools menu and review data categories (taxonomies) of your
   sensitive documents.
 - Use filtering capabilities to narrow your search results. See the
-  [Use Filters in Advanced Mode](/docs/auditor/10.9/admin/search/filteradvanced.md) topic for additional information.
+  [Use Filters in Advanced Mode](/docs/auditor/10_9/admin/search/filteradvanced) topic for additional information.
 - Create an alert triggered by specific actions with your sensitive data.
 
 :::tip
 Netwrix recommends enabling a threshold to trigger the new alert. In this case, a
 single alert will be sent instead of many alerts. This can be helpful when Netwrix Auditor detects
 many activity records matching the filters you specified. See the
-[Alerts](/docs/auditor/10.9/admin/alertsettings/overview.md) topic for additional information.
+[Alerts](/docs/auditor/10_9/admin/alertsettings/overview) topic for additional information.
 :::

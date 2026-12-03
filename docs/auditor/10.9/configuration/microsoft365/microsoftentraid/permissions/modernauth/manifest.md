@@ -38,7 +38,7 @@ The following Application permissions will be added:
     - RoleEligibilitySchedule.Read.Directory
 
 :::note
-The **RoleAssignmentSchedule.Read.Directory** and **RoleEligibilitySchedule.Read.Directory** permissions are needed only to collect role assignments for the [Users with Privileged Role Assignments Risk](/docs/auditor/10.9/admin/riskassessment/privileged-role-assignments.md) in a tenant with a Microsoft Entra ID Premium P2 license.
+The **RoleAssignmentSchedule.Read.Directory** and **RoleEligibilitySchedule.Read.Directory** permissions are needed only to collect role assignments for the [Users with Privileged Role Assignments Risk](/docs/auditor/10_9/admin/riskassessment/privileged-role-assignments) in a tenant with a Microsoft Entra ID Premium P2 license.
 :::
 
 ## Required Permissions Only

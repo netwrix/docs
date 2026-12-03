@@ -28,7 +28,7 @@ becomes the **primary** server. Other federation servers you add to the farm wil
 **secondary** servers.
 
 Ensure you have Windows Remote Management properly configured on your Auditor console computer.
-See the [Software Requirements](/docs/auditor/10.9/requirements/software.md) topic for additional information.
+See the [Software Requirements](/docs/auditor/10_9/requirements/software) topic for additional information.
 
 You can configure your IT Infrastructure for monitoring in one of the following ways:
 
@@ -65,7 +65,7 @@ You can configure your IT Infrastructure for monitoring in one of the following
 
     - Adjust log size and retention settings for **Security** log and for **AD FS Admin** log (under
       **Applications and Service logs**). See
-      [Adjusting Event Log Size and Retention Settings](/docs/auditor/10.9/configuration/windowsserver/eventlog.md) for details.
+      [Adjusting Event Log Size and Retention Settings](/docs/auditor/10_9/configuration/windowsserver/eventlog) for details.
     - If AD FS Admin logging is disabled, you should enable it.
     - See the Configure AD FS farm manually topic for additional information.
 
@@ -117,7 +117,7 @@ server versions
 
 **Step 3 –** Adjust log size and retention settings for **Security** log and for **AD FS Admin** log
 (under **Applications and Service logs**). See the
-[Adjusting Event Log Size and Retention Settings](/docs/auditor/10.9/configuration/windowsserver/eventlog.md) topic for additional
+[Adjusting Event Log Size and Retention Settings](/docs/auditor/10_9/configuration/windowsserver/eventlog) topic for additional
 information.
 
 If AD FS Admin logging is disabled, you should enable it.
@@ -125,8 +125,8 @@ If AD FS Admin logging is disabled, you should enable it.
 _Remember,_ do the following:
 
 - Configure Data Collecting Account as described in the
-  [Permissions for AD FS Auditing](/docs/auditor/10.9/configuration/activedirectoryfederatedservices/permissions.md) topic.
-- Configure ports as described in the [AD FS Ports](/docs/auditor/10.9/configuration/activedirectoryfederatedservices/ports.md) topic.
+  [Permissions for AD FS Auditing](/docs/auditor/10_9/configuration/activedirectoryfederatedservices/permissions) topic.
+- Configure ports as described in the [AD FS Ports](/docs/auditor/10_9/configuration/activedirectoryfederatedservices/ports) topic.
 
 ## AD FS Servers Data Collection
 
