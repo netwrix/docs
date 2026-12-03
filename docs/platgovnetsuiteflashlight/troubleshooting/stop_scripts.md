@@ -1,6 +1,6 @@
 ---
 title: "Stop Scripts"
-description: "Stop Scripts"
+description: "Learn how to stop the Spider scripts at any point during the spider process in Strongpoint for NetSuite Flashlight from the Support menu."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Report a Bug"
-description: "Report a Bug"
+description: "Submit a support ticket from the Support menu in Flashlight or on the Netwrix Support site to flag problems or suggest improvements."
 sidebar_position: 70
 ---
 
