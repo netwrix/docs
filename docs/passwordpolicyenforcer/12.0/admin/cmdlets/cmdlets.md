@@ -1,6 +1,6 @@
 ---
 title: "PPE cmdlets"
-description: "PPE cmdlets"
+description: "Learn how to manage Password Policy Enforcer from Windows PowerShell: import the PPE cmdlets module, connect to your domain, and find cmdlet details."
 sidebar_position: 60
 ---
 
