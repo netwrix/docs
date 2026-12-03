@@ -1,6 +1,6 @@
 ---
 title: "What are the OS requirements for PolicyPak Cloud?"
-description: "What are the OS requirements for PolicyPak Cloud?"
+description: "Find out which operating systems PolicyPak Cloud supports: all PolicyPak products run only on existing supported versions of Microsoft Windows."
 sidebar_position: 30
 ---
 

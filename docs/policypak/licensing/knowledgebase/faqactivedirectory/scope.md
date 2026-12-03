@@ -1,6 +1,6 @@
 ---
 title: "Why does License Tool ask Who am I and Where do I want to use PolicyPak?"
-description: "Why does License Tool ask Who am I and Where do I want to use PolicyPak?"
+description: "Learn why License Tool asks who you are and where to use PolicyPak, and how Scope and Scope of Management (SOM_Name) work in a license request."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak + WVD: Elevate the installation of the Remote Deskop app"
-description: "PolicyPak + WVD: Elevate the installation of the Remote Deskop app"
+description: "Learn how Netwrix PolicyPak Least Privilege Manager lets standard users update the WVD Remote Desktop app themselves, with no UAC prompt."
 sidebar_position: 20
 ---
 

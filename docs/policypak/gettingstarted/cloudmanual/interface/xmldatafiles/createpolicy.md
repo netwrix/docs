@@ -1,6 +1,6 @@
 ---
 title: "Create Policy"
-description: "Create Policy"
+description: "Learn how to create policies with the PolicyPak Cloud in-cloud editors, including the Microsoft Admin Templates editor, and when to upload an XML data file."
 sidebar_position: 70
 ---
 

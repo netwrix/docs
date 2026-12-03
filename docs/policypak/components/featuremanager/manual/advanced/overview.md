@@ -1,6 +1,6 @@
 ---
 title: "Advanced Manipulations of Policies and Collections"
-description: "Advanced Manipulations of Policies and Collections"
+description: "Learn how to delete policies, edit policies, and edit collections without the wizard in PolicyPak, plus how Mixed Rule and wizard collections work."
 sidebar_position: 30
 ---
 

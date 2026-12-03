@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Start Screen Manager: Own the Win10 Start Menu"
-description: "PolicyPak Start Screen Manager: Own the Win10 Start Menu"
+description: "Watch how PolicyPak Start Screen Manager lets you control the Windows 10 Start Menu, with Partial (Preserve) and Full (Replace) modes for groups and tiles."
 sidebar_position: 20
 ---
 # PolicyPak Start Screen Manager: Own the Win10 Start Menu

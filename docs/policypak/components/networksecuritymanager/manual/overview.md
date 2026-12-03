@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Network Security Manager"
-description: "PolicyPak Network Security Manager"
+description: "Learn how PolicyPak Network Security Manager restricts applications to specific IP addresses or DNS addresses, and how to create policies and audit events."
 sidebar_position: 30
 ---
 

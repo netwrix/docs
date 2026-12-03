@@ -1,6 +1,6 @@
 ---
 title: "How does PolicyPak support (and not support) Windows 7?"
-description: "How does PolicyPak support (and not support) Windows 7?"
+description: "See how Netwrix PolicyPak treats unsupported operating systems as best effort and which features are expected to be non-functional."
 sidebar_position: 50
 ---
 

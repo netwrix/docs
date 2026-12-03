@@ -1,6 +1,6 @@
 ---
 title: "How to Elevate applications with a .application extension using Least Privilege Manager"
-description: "How to Elevate applications with a .application extension using Least Privilege Manager"
+description: "Elevate .application files with Netwrix PolicyPak Least Privilege Manager by elevating the underlying EXE or RUNDLL32.exe with command-line arguments."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Scripts and YOUR MDM service: Un-real power"
-description: "PolicyPak Scripts and YOUR MDM service: Un-real power"
+description: "Watch how Netwrix PolicyPak Scripts Manager works with your MDM service to deliver ON and OFF scripts in VB, JS, BAT, and PowerShell."
 sidebar_position: 10
 ---
 # PolicyPak Scripts and YOUR MDM service: Un-real power

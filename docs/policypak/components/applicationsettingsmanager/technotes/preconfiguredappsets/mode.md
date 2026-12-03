@@ -1,6 +1,6 @@
 ---
 title: "Internet Explorer: When should I use Compatibility mode vs. Enterprise Mode for IE 11?"
-description: "Internet Explorer: When should I use Compatibility mode vs. Enterprise Mode for IE 11?"
+description: "Learn that Compatibility mode and Enterprise Mode are additive, not exclusive, and how Netwrix PolicyPak populates those lists dynamically."
 sidebar_position: 350
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Understanding Log Files on the Client"
-description: "Understanding Log Files on the Client"
+description: "Find the PolicyPak log files on the client in /Library/Application Support/PolicyPak/Logs, and learn which logs to zip up for Support."
 sidebar_position: 10
 ---
 

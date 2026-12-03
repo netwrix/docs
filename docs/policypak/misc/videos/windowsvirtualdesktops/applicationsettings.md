@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak + WVD: Manage Applications Settings"
-description: "PolicyPak + WVD: Manage Applications Settings"
+description: "Watch how Netwrix PolicyPak Applications Settings Manager sets and locks Firefox home page, update, and password options on Windows Virtual Desktop apps."
 sidebar_position: 50
 ---
 

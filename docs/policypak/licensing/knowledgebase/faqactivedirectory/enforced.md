@@ -1,6 +1,6 @@
 ---
 title: "Licence Tool recommends I enforce the links on the licensing GPOs. Should I do this, and why is this recommended?"
-description: "Licence Tool recommends I enforce the links on the licensing GPOs. Should I do this, and why is this recommended?"
+description: "Find out why Netwrix PolicyPak On-Prem licensing GPOs should have enforced links, so license data reaches target machines despite Block Inheritance."
 sidebar_position: 120
 ---
 

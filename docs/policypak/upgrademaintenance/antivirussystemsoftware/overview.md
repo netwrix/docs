@@ -1,6 +1,6 @@
 ---
 title: "AntiVirus and System Software Overview"
-description: "AntiVirus and System Software Overview"
+description: "Configure third-party antivirus and system software to work with Netwrix PolicyPak and troubleshoot driver prompts and service start errors."
 sidebar_position: 1
 ---
 

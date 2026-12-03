@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Privilege Secure and LICENSING"
-description: "Netwrix Privilege Secure and LICENSING"
+description: "Learn how to run Netwrix PolicyPak Client with NPS without a license and how licensing works for free with Netwrix Privilege Secure."
 sidebar_position: 40
 ---
 # Netwrix Privilege Secure and LICENSING

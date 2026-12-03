@@ -1,6 +1,6 @@
 ---
 title: "CSE Autoupdate Update.Config file Usage and Parameters (before CSE 2725)"
-description: "CSE Autoupdate Update.Config file Usage and Parameters (before CSE 2725)"
+description: "Learn how to create the update.config file for Netwrix PolicyPak CSE auto-update, set its parameters, configure reports, and troubleshoot updates."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting"
-description: "Troubleshooting"
+description: "Troubleshoot PolicyPak with an MDM service by checking the three items it needs: the PolicyPak CSE, the license file, and the settings MSI files."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "I get a \"Namespace already defined\" error when making new PolicyPak Admin Templates Manager policies. What is this?"
-description: "I get a \"Namespace already defined\" error when making new PolicyPak Admin Templates Manager policies. What is this?"
+description: "Learn why PolicyPak Admin Templates Manager shows a \"Namespace already defined\" error when overlapping ADMX items exist, and find two articles to fix it."
 sidebar_position: 50
 ---
 

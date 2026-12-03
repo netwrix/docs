@@ -1,6 +1,6 @@
 ---
 title: "Exporting Directives as XML Data Files"
-description: "Exporting Directives as XML Data Files"
+description: "Learn how to export PolicyPak directives as XML data files, then use PolicyPak Exporter to wrap them into an MSI and choose which users receive them."
 sidebar_position: 20
 ---
 

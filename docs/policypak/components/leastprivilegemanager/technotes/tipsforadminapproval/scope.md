@@ -1,6 +1,6 @@
 ---
 title: "How do I use the Filter section in Least Privilege Manager ?"
-description: "How do I use the Filter section in Least Privilege Manager ?"
+description: "Use the Scope Filter in Netwrix PolicyPak Least Privilege Manager rules to block untrusted executables, block PowerShell, and elevate service accounts."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How does PolicyPak perform Folder Redirection or OneDrive Known Folder Move (KFM) with PolicyPak Group Policy, PolicyPakMDM or PolicyPak Cloud?"
-description: "How does PolicyPak perform Folder Redirection or OneDrive Known Folder Move (KFM) with PolicyPak Group Policy, PolicyPakMDM or PolicyPak Cloud?"
+description: "Learn why Netwrix PolicyPak doesn't perform Folder Redirection or OneDrive Known Folder Move, and how it delivers the Group Policy or registry settings."
 sidebar_position: 90
 ---
 

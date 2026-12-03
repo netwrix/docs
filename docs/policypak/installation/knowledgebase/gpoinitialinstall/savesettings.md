@@ -1,6 +1,6 @@
 ---
 title: "When I edit the GPO, the settings don't seem to \"stick\""
-description: "When I edit the GPO, the settings don't seem to \"stick\""
+description: "Learn why Netwrix PolicyPak GPO edits don't stick on DCs that hold files open, and which Microsoft KB to apply to all your DCs before retrying."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Automatic Reapplication of Changes"
-description: "Automatic Reapplication of Changes"
+description: "See how PolicyPak Application Settings Manager automatically reapplies WinZip settings a user changed, whether the client is online or offline."
 sidebar_position: 40
 ---
 

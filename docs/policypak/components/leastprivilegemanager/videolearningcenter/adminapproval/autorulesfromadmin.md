@@ -1,6 +1,6 @@
 ---
 title: "Least Privilege Manager Automatic Rules Creation from Admin Approval Requests"
-description: "Least Privilege Manager Automatic Rules Creation from Admin Approval Requests"
+description: "Learn how to convert inbound Admin Approval requests into automatic rules in Least Privilege Manager once Admin Approval is set up."
 sidebar_position: 40
 ---
 

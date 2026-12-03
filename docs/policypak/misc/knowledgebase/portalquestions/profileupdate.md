@@ -1,6 +1,6 @@
 ---
 title: "Changing a portal users information"
-description: "Changing a portal users information"
+description: "Learn how portal users update their profile from the Your Profile tab and how the Primary changes contact email addresses in the PolicyPak portal."
 sidebar_position: 60
 ---
 

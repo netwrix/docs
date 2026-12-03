@@ -1,6 +1,6 @@
 ---
 title: "How to find which PPCloud Client version & CSE version a registered computer is running from within the PolicyPak Cloud portal"
-description: "How to find which PPCloud Client version & CSE version a registered computer is running from within the PolicyPak Cloud portal"
+description: "Learn how to check the PPC Client Version and PPC CSE version on a registered computer using the Computer list report in the Netwrix PolicyPak Cloud portal."
 sidebar_position: 160
 ---
 

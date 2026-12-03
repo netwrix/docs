@@ -1,6 +1,6 @@
 ---
 title: "How do I turn on MMC Snap in Logs (for troubleshooting MMC Editing or Licensing Import)?"
-description: "How do I turn on MMC Snap in Logs (for troubleshooting MMC Editing or Licensing Import)?"
+description: "Learn how to turn on MMC Snap In logs with Netwrix PolicyPak ADMX settings to troubleshoot editing or licensing problems and find the logs to send to support."
 sidebar_position: 40
 ---
 

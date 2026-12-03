@@ -1,6 +1,6 @@
 ---
 title: "Mozilla-Based Applications"
-description: "Mozilla-Based Applications"
+description: "Learn how PolicyPak DesignStudio and Application Settings Manager deliver Firefox and Thunderbird settings by pointing to profiles.ini and writing user.js."
 sidebar_position: 30
 ---
 

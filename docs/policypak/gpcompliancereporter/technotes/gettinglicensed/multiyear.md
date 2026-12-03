@@ -1,6 +1,6 @@
 ---
 title: "What if I pay for multiple years of PolicyPak Group Policy Compliance Reporter in advance?"
-description: "What if I pay for multiple years of PolicyPak Group Policy Compliance Reporter in advance?"
+description: "Learn how paying multiple years in advance for Netwrix PolicyPak Suite (On-Prem Edition) locks in your per-computer license cost for the term."
 sidebar_position: 120
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Concepts, Logons, and Downloads"
-description: "Concepts, Logons, and Downloads"
+description: "Learn the basic concepts of Netwrix PolicyPak Cloud, how to log on, download on-prem software from the Portal, and set up an on-prem test lab."
 sidebar_position: 30
 ---
 

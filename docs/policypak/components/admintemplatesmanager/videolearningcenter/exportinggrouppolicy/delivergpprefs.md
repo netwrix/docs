@@ -1,6 +1,6 @@
 ---
 title: "Deliver GPPrefs items without using loopback mode"
-description: "Deliver GPPrefs items without using loopback mode"
+description: "Learn how PolicyPak delivers user-side GPPrefs items like Printers, Drive Maps, and Internet settings to an OU of computers without loopback."
 sidebar_position: 10
 ---
 # Deliver GPPrefs items without using loopback mode

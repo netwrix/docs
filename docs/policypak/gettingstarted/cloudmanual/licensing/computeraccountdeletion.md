@@ -1,6 +1,6 @@
 ---
 title: "Computer Account Deletion"
-description: "Computer Account Deletion"
+description: "Learn how to delete a computer account in PolicyPak Cloud, return its license to the pool, then undelete it or delete it permanently from the Deleted group."
 sidebar_position: 60
 ---
 

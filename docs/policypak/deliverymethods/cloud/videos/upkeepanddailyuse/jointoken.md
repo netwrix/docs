@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud: Automatically Join Groups with JOINTOKEN"
-description: "PolicyPak Cloud: Automatically Join Groups with JOINTOKEN"
+description: "Learn how to use the JOINTOKEN flag with Netwrix PolicyPak Cloud to join client machines to specific groups at install, including silent MDM deployment."
 sidebar_position: 40
 ---
 # PolicyPak Cloud: Automatically Join Groups with JOINTOKEN

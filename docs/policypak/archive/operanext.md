@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak: Manage Opera Next using Group Policy, SCCM or your own management utility"
-description: "PolicyPak: Manage Opera Next using Group Policy, SCCM or your own management utility"
+description: "Watch Netwrix PolicyPak deliver Opera Next checkboxes and JavaScript settings through Group Policy, then redeliver them if a user changes them."
 sidebar_position: 90
 ---
 

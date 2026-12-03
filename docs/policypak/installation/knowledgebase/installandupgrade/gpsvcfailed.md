@@ -1,6 +1,6 @@
 ---
 title: "I am getting an error about \"GPSVC failed at sign-in\". This error occurs exactly one time. What does this mean?"
-description: "I am getting an error about \"GPSVC failed at sign-in\". This error occurs exactly one time. What does this mean?"
+description: "Understand the Group Policy Service failed at sign-in error in PolicyPak, which a non-Microsoft CSE causes and users see only once per PC."
 sidebar_position: 50
 ---
 

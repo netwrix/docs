@@ -1,6 +1,6 @@
 ---
 title: "Rings with PolicyPak and Active Directory"
-description: "Rings with PolicyPak and Active Directory"
+description: "Set up rings to roll out PolicyPak CSE updates to Active Directory machines using PDQ Deploy, SCCM, KACE, or the CSE Auto-Updater."
 sidebar_position: 30
 ---
 

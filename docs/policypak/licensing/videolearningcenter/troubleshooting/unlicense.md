@@ -1,6 +1,6 @@
 ---
 title: "How to Un-License any PolicyPakComponent via ADMX or PolicyPak Cloud"
-description: "How to Un-License any PolicyPakComponent via ADMX or PolicyPak Cloud"
+description: "Watch how to unlicense a single PolicyPak component, such as Browser Router or Java Rules Manager, using License Management, ADMX settings, or PolicyPak Cloud."
 sidebar_position: 20
 ---
 

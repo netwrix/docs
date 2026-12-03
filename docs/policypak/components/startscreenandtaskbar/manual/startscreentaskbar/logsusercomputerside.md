@@ -1,6 +1,6 @@
 ---
 title: "User-Side and Computer-Side Logs"
-description: "User-Side and Computer-Side Logs"
+description: "See how PolicyPak Start Screen & Taskbar Manager combines Computer-side and User-side settings, and where it stores switched.xml, user.xml, and ssmResults.xml."
 sidebar_position: 10
 ---
 

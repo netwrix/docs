@@ -1,6 +1,6 @@
 ---
 title: "When and why would I license PolicyPak on servers?"
-description: "When and why would I license PolicyPak on servers?"
+description: "Find out when a server counts as one PolicyPak license or several, and why to license servers for Admin Templates Manager and Least Privilege Manager."
 sidebar_position: 10
 ---
 

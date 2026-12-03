@@ -1,6 +1,6 @@
 ---
 title: "Does PolicyPak have an Installation Quick Start Guide?"
-description: "Does PolicyPak have an Installation Quick Start Guide?"
+description: "Yes, Netwrix PolicyPak has an Installation Quick Start topic. See it for information on how to install Netwrix PolicyPak."
 sidebar_position: 20
 ---
 

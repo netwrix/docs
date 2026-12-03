@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Support and Resources"
-description: "PolicyPak Support and Resources"
+description: "Find Netwrix PolicyPak support resources: watch the webinar, verify Portal and Cloud logins, use the quick start topics, and open a ticket with Netwrix Support."
 sidebar_position: 3
 ---
 

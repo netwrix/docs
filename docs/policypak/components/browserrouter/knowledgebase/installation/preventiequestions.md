@@ -1,6 +1,6 @@
 ---
 title: "I'm using SCCM to deploy the PP CSE. I want to ensure that Internet Explorer is closed during the installation of PPBR to prevent IE questions of users if they are logged in. What should I do?"
-description: "I'm using SCCM to deploy the PP CSE. I want to ensure that Internet Explorer is closed during the installation of PPBR to prevent IE questions of users if they are logged in. What should I do?"
+description: "Use a code snippet in SCCM to test whether Internet Explorer is closed and then install the PolicyPak Client-Side Extension only if it is."
 sidebar_position: 20
 ---
 

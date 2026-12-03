@@ -1,6 +1,6 @@
 ---
 title: "Creating an PolicyPak Cloud On-Prem Test Lab"
-description: "Creating an PolicyPak Cloud On-Prem Test Lab"
+description: "Build a small on-prem test lab for PolicyPak Cloud with a domain controller, a domain-joined PC, and a cloud machine to edit and test directives."
 sidebar_position: 30
 ---
 

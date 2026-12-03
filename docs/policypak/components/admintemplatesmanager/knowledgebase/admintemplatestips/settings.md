@@ -1,6 +1,6 @@
 ---
 title: "Which settings can be managed with the Admin Templates Manager component?"
-description: "Which settings can be managed with the Admin Templates Manager component?"
+description: "See which Group Policy Admin Template settings on the User side or Computer side Netwrix PolicyPak Admin Templates Manager delivers."
 sidebar_position: 10
 ---
 

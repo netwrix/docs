@@ -1,6 +1,6 @@
 ---
 title: "How do I transition from PolicyPakCloud to PolicyPak Group Policy Edition?"
-description: "How do I transition from PolicyPakCloud to PolicyPak Group Policy Edition?"
+description: "Move from PolicyPak Cloud to PolicyPak Group Policy Edition: uninstall the Cloud Client, download your policies, and import the XML into GPOs."
 sidebar_position: 40
 ---
 

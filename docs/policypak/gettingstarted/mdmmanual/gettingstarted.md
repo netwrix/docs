@@ -1,6 +1,6 @@
 ---
 title: "MDM and UEM Tools Quick Start"
-description: "MDM and UEM Tools Quick Start"
+description: "Learn how to deploy PolicyPak directives with UEM and MDM tools like MEMCM, Microsoft Intune, and PDQ Deploy by wrapping XML files into an MSI."
 sidebar_position: 10
 ---
 

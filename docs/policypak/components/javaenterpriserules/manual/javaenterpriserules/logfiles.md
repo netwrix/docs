@@ -1,6 +1,6 @@
 ---
 title: "Checking the Log Files"
-description: "Checking the Log Files"
+description: "Find PolicyPak Java Rules Manager log files, learn which log applies when Group Policy runs, and collect logs with PPLOGS.EXE to send to support."
 sidebar_position: 70
 ---
 

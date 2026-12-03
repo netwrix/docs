@@ -1,6 +1,6 @@
 ---
 title: "Ensuring MDM Enrollment"
-description: "Ensuring MDM Enrollment"
+description: "Verify that a machine is actually MDM enrolled and not workplace joined, since a machine that isn't MDM enrolled can't participate in PolicyPak."
 sidebar_position: 20
 ---
 

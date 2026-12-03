@@ -1,6 +1,6 @@
 ---
 title: "Understanding SecureCopy"
-description: "Understanding SecureCopy"
+description: "Learn how PolicyPak Least Privilege Manager SecureCopy lets users copy items from your store to a target folder and then run them with automatic elevation."
 sidebar_position: 40
 ---
 

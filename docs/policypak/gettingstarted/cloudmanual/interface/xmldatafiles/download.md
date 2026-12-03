@@ -1,6 +1,6 @@
 ---
 title: "Download"
-description: "Download"
+description: "Learn how to download an XML data file from PolicyPak and import it into the on-prem MMC editor to edit it, using the WinZip 14 and Later example."
 sidebar_position: 30
 ---
 

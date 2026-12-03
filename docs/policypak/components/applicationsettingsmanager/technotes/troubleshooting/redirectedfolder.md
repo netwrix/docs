@@ -1,6 +1,6 @@
 ---
 title: "I'm using redirected folders and get un-expected results."
-description: "I'm using redirected folders and get un-expected results."
+description: "Fix unexpected results with redirected folders in Netwrix PolicyPak by changing the Pak properties to run as USER instead of SYSTEM, which lacks WRITE rights."
 sidebar_position: 100
 ---
 

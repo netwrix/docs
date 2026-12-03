@@ -1,6 +1,6 @@
 ---
 title: "How to use Scripts Manager Event Log Triggers to Map Network Drives when a VPN is Connected"
-description: "How to use Scripts Manager Event Log Triggers to Map Network Drives when a VPN is Connected"
+description: "Learn how to use Netwrix PolicyPak Scripts & Triggers with an Event log trigger to map network drives with a PowerShell script when a VPN connects."
 sidebar_position: 150
 ---
 

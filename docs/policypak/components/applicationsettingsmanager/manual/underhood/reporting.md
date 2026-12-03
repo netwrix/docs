@@ -1,6 +1,6 @@
 ---
 title: "Reporting"
-description: "Reporting"
+description: "Learn how PolicyPak Application Settings Manager shows AppSet settings in GPMC reports, including Group Policy Results and Group Policy Modeling reports."
 sidebar_position: 20
 ---
 

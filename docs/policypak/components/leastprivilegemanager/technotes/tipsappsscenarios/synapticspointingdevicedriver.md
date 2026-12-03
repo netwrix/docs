@@ -1,6 +1,6 @@
 ---
 title: "How to create an LPM Policy for (SynTPEnh.exe) Synaptics Pointing Device Driver"
-description: "How to create an LPM Policy for (SynTPEnh.exe) Synaptics Pointing Device Driver"
+description: "Learn how to create a Least Privilege Manager rule for SynTPEnh.exe, the Synaptics Pointing Device Driver, using Allow and log so it passes through SecureRun."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak File Associations: Don't ask questions (even when you did it right)"
-description: "PolicyPak File Associations: Don't ask questions (even when you did it right)"
+description: "Stop Windows 10 from asking to open PDFs even after you use PolicyPak File Associations Manager, with a File Explorer policy setting in a GPO."
 sidebar_position: 80
 ---
 # PolicyPak File Associations: Don't ask questions (even when you did it right)

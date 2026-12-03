@@ -1,6 +1,6 @@
 ---
 title: "How do I add the SCCM Software Center to the Start Screen or Taskbar?"
-description: "How do I add the SCCM Software Center to the Start Screen or Taskbar?"
+description: "Learn how to add the SCCM Software Center to the Start Screen or Taskbar with Netwrix PolicyPak Start Screen & Taskbar Manager using a Custom application link."
 sidebar_position: 20
 ---
 

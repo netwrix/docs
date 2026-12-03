@@ -1,6 +1,6 @@
 ---
 title: "How can I see if an PolicyPak Cloud joined computer is syncing in the background, even if PPCLOUD /Sync appears to fail?"
-description: "How can I see if an PolicyPak Cloud joined computer is syncing in the background, even if PPCLOUD /Sync appears to fail?"
+description: "Check event logs to confirm PolicyPak Cloud background sync is occurring, and use PPCLOUD /status to see policies on the machine."
 sidebar_position: 30
 ---
 

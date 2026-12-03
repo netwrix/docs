@@ -1,6 +1,6 @@
 ---
 title: "Special Notes about the FireFox AppSet, Thunderbird AppSet, Java AppSet, and Internet Explorer AppSet"
-description: "Special Notes about the FireFox AppSet, Thunderbird AppSet, Java AppSet, and Internet Explorer AppSet"
+description: "Learn how PolicyPak UI lockout works for the Firefox, Thunderbird, and Java AppSets, and why the GPO must be linked to computers, not users."
 sidebar_position: 70
 ---
 

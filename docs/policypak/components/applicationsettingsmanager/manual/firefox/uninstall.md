@@ -1,6 +1,6 @@
 ---
 title: "UnInstalling the PolicyPak Application Settings Manager Firefox Functionality"
-description: "UnInstalling the PolicyPak Application Settings Manager Firefox Functionality"
+description: "Learn how to uninstall the Netwrix PolicyPak Firefox add-on by removing the client-side extension (CSE) from Add-Remove Programs."
 sidebar_position: 90
 ---
 

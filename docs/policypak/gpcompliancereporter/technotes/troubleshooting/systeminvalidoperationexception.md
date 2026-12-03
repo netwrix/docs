@@ -1,6 +1,6 @@
 ---
 title: "GPCR Snapshot fails with error \"System.InvalidOperationException\" when using a remote SQL server and one is a clone of the other"
-description: "GPCR Snapshot fails with error \"System.InvalidOperationException\" when using a remote SQL server and one is a clone of the other"
+description: "Re-install MS DTC on one computer to resolve snapshot errors in Netwrix PolicyPak Group Policy Compliance Reporter when using a remote SQL server."
 sidebar_position: 40
 ---
 

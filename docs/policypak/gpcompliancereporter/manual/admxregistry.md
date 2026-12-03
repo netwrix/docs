@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting with ADMX or Registry Entries"
-description: "Troubleshooting with ADMX or Registry Entries"
+description: "Turn on extended logging for PolicyPak GPCR using downloadable REG files, ADMX/ADML files, or registry entries for the endpoint, client, and server."
 sidebar_position: 70
 ---
 

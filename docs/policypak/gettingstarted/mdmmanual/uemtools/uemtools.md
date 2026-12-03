@@ -1,6 +1,6 @@
 ---
 title: "Using PolicyPak with MDM and UEM Tools"
-description: "Using PolicyPak with MDM and UEM Tools"
+description: "Learn how to use Netwrix PolicyPak with your MDM service or UEM tool by deploying the client-side extension MSI, license MSI, and exported directives MSI."
 sidebar_position: 30
 ---
 

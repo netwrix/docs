@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak for Adobe Flash Player"
-description: "PolicyPak for Adobe Flash Player"
+description: "Use Netwrix PolicyPak and Group Policy to control Adobe Flash Player updates, supercookies, and camera access on corporate Windows machines."
 sidebar_position: 40
 ---
 # PolicyPak for Adobe Flash Player

@@ -1,6 +1,6 @@
 ---
 title: "Testing Admin Approval"
-description: "Testing Admin Approval"
+description: "Test PolicyPak Least Privilege Manager Admin Approval by turning a user's Request Code into a Response Code with set uses, expiry, and action."
 sidebar_position: 20
 ---
 

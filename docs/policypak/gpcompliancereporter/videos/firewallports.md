@@ -1,6 +1,6 @@
 ---
 title: "Open required firewall ports"
-description: "Open required firewall ports"
+description: "Learn how to open ports 135 and 445 in client firewalls with Group Policy so PolicyPak Group Policy Compliance Reporter can pull data from endpoints."
 sidebar_position: 10
 ---
 # Open required firewall ports

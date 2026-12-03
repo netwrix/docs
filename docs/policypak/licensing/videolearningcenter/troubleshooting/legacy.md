@@ -1,6 +1,6 @@
 ---
 title: "Legacy License Retirement Guidance (for Feb 28, 2023)"
-description: "Legacy License Retirement Guidance (for Feb 28, 2023)"
+description: "Find PolicyPak guidance on the retirement of legacy licenses for Feb 28, 2023."
 sidebar_position: 10
 ---
 

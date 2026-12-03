@@ -1,6 +1,6 @@
 ---
 title: "Managed By PolicyPak"
-description: "Managed By PolicyPak"
+description: "Learn how to add 'Managed by PolicyPak' to Windows under management so users see that IT controls application settings, and check it in GPMC reports."
 sidebar_position: 50
 ---
 

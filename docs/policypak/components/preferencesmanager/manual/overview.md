@@ -1,6 +1,6 @@
 ---
 title: "Preferences Manager"
-description: "Preferences Manager"
+description: "Learn how PolicyPak Preferences Manager keeps Group Policy Preference items compliant offline and delivers them without Group Policy."
 sidebar_position: 20
 ---
 

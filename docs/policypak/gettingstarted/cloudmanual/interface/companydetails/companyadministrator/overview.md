@@ -1,6 +1,6 @@
 ---
 title: "Company Administrators"
-description: "Company Administrators"
+description: "Manage PolicyPak Cloud company administrators, including each admin's general information, two-factor options, and role management, using the Edit button."
 sidebar_position: 20
 ---
 

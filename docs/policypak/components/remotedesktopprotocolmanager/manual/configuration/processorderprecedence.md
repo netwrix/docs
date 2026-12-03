@@ -1,6 +1,6 @@
 ---
 title: "Understanding Processing Order and Precedence"
-description: "Understanding Processing Order and Precedence"
+description: "Learn how PolicyPak processes collections and policies within a GPO, in numerical order from lowest to highest, on the Computer or User side."
 sidebar_position: 10
 ---
 

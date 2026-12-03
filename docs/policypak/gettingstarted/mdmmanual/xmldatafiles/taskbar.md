@@ -1,6 +1,6 @@
 ---
 title: "XML Data Files from PolicyPak Taskbar Manager"
-description: "XML Data Files from PolicyPak Taskbar Manager"
+description: "Learn how to export PolicyPak Taskbar Manager settings as an XML file, whether a single policy, a collection, or the whole node, for Windows 10."
 sidebar_position: 100
 ---
 

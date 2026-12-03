@@ -1,6 +1,6 @@
 ---
 title: "Block PowerShell in General, Open up for specific items"
-description: "Block PowerShell in General, Open up for specific items"
+description: "Watch how Netwrix PolicyPak Least Privilege Manager blocks PowerShell in general, then allows specific PS1 scripts to run when you need them."
 sidebar_position: 80
 ---
 # Block PowerShell in General, Open up for specific items

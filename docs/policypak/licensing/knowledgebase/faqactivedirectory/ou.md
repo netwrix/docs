@@ -1,6 +1,6 @@
 ---
 title: "What if we license one OU, say, Sales Computers OU, then during the year we also want to license a peer OU, like Marketing Computers OU?"
-description: "What if we license one OU, say, Sales Computers OU, then during the year we also want to license a peer OU, like Marketing Computers OU?"
+description: "Learn what happens when you license Sales Computers OU and later add Marketing Computers OU: re-run your licensing tool and do a mid-year True Up."
 sidebar_position: 20
 ---
 

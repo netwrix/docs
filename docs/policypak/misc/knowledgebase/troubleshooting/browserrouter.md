@@ -1,6 +1,6 @@
 ---
 title: "Why do I get \">PolicyPakBrowser Router couldn't connect to PolicyPak extension service. Please contact support\"?"
-description: "Why do I get \">PolicyPakBrowser Router couldn't connect to PolicyPak extension service. Please contact support\"?"
+description: "Learn why PolicyPak Browser Router can't connect to the PolicyPak extension service, how the Helper Service stopping causes it, and how to fix it."
 sidebar_position: 50
 ---
 

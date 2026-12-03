@@ -1,6 +1,6 @@
 ---
 title: "Special Mouse Shortcuts for Quick Enforcement of Modes"
-description: "Special Mouse Shortcuts for Quick Enforcement of Modes"
+description: "Use PolicyPak Application Settings Manager right-click shortcuts to quickly disable or force-display a tab, reapply settings, and hide or disable controls."
 sidebar_position: 60
 ---
 

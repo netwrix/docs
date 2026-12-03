@@ -1,6 +1,6 @@
 ---
 title: "Wipe Privdog (and other evil certificates) off your network using Group Policy and PolicyPak."
-description: "Wipe Privdog (and other evil certificates) off your network using Group Policy and PolicyPak."
+description: "Learn how to remove the PrivDog and Superfish certificates from Mozilla Firefox and Microsoft Internet Explorer using a SHA1 fingerprint in PolicyPak."
 sidebar_position: 20
 ---
 # Wipe Privdog (and other evil certificates) off your network using Group Policy and PolicyPak.

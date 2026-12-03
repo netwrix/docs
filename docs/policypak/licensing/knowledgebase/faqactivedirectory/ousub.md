@@ -1,6 +1,6 @@
 ---
 title: "We purchased our PolicyPak license for a parent OU in our Active Directory structure. What happens if we need to add additional sub-OUs inside of the parent one? How will this affect our licensing?"
-description: "We purchased our PolicyPak license for a parent OU in our Active Directory structure. What happens if we need to add additional sub-OUs inside of the parent one? How will this affect our licensing?"
+description: "Learn how Netwrix PolicyPak licensing for a domain or single OU automatically covers computer accounts in child OUs, so you can add or delete sub-OUs."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and Netwrix Auditor - Demo"
-description: "PolicyPak and Netwrix Auditor - Demo"
+description: "Watch a demo of how the integration works so you can see what changed in GPO and Netwrix PolicyPak using Netwrix Auditor."
 sidebar_position: 10
 ---
 

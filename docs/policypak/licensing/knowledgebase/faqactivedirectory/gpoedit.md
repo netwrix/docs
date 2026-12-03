@@ -1,6 +1,6 @@
 ---
 title: "I can only EDIT GPOs and not create them. Can I still use PolicyPak?"
-description: "I can only EDIT GPOs and not create them. Can I still use PolicyPak?"
+description: "Learn how to use Netwrix PolicyPak when you can only edit GPOs, including importing license files and using Application Manager and Admin Templates Manager."
 sidebar_position: 50
 ---
 

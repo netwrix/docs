@@ -1,6 +1,6 @@
 ---
 title: "Why does PolicyPak PPExtensionService.exe make a call out to DNS?"
-description: "Why does PolicyPak PPExtensionService.exe make a call out to DNS?"
+description: "Find why PPExtensionService.exe queries a decommissioned host and how to fix the Item-level Targeting filter in Netwrix PolicyPak Browser Router."
 sidebar_position: 240
 ---
 

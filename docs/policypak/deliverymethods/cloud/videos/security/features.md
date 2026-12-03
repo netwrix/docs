@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud: Security Features"
-description: "PolicyPak Cloud: Security Features"
+description: "Watch this PolicyPak Cloud video on two-factor authentication, notification admins, automatic logoff on idle, and IP address whitelisting and blacklisting."
 sidebar_position: 10
 ---
 # PolicyPak Cloud: Security Features

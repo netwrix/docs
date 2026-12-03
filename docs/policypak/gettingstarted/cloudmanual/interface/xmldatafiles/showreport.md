@@ -1,6 +1,6 @@
 ---
 title: "Show Report"
-description: "Show Report"
+description: "Generate a human readable report about the settings within a PolicyPak XML data file, including collections of settings."
 sidebar_position: 20
 ---
 

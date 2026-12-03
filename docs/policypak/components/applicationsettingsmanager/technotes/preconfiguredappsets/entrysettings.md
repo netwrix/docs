@@ -1,6 +1,6 @@
 ---
 title: "HowTo: One of my AppSet entry's settings is not getting delivered on target machines. What should be the first thing to look into?"
-description: "HowTo: One of my AppSet entry's settings is not getting delivered on target machines. What should be the first thing to look into?"
+description: "Learn why an AppSet entry's setting isn't applied on target machines, and how Internal Item Level Targeting that doesn't evaluate to TRUE can be the cause."
 sidebar_position: 290
 ---
 

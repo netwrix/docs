@@ -1,6 +1,6 @@
 ---
 title: "Netwrix PolicyPak Quick Start"
-description: "Netwrix PolicyPak Quick Start"
+description: "Get started with Netwrix PolicyPak: download the software from the portal and learn how to deliver settings via Group Policy, MDM, or PolicyPak Cloud."
 sidebar_position: 20
 ---
 

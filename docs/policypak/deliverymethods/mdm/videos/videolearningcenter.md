@@ -1,6 +1,6 @@
 ---
 title: "Video Learning Center"
-description: "Video Learning Center"
+description: "Watch PolicyPak MDM videos on getting started, exporting GPOs, troubleshooting, and Azure AAD group membership with Microsoft Intune and Workspace One."
 sidebar_position: 20
 pagination_prev: null
 pagination_next: null

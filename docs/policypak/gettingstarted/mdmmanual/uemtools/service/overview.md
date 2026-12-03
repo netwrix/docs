@@ -1,6 +1,6 @@
 ---
 title: "Using PolicyPak with any MDM Service"
-description: "Using PolicyPak with any MDM Service"
+description: "Learn how to deploy the PolicyPak MSI client, MDM license MSI, and example MSIs with any MDM service, including Intune, MobileIron, and VMware Workspace ONE."
 sidebar_position: 10
 ---
 

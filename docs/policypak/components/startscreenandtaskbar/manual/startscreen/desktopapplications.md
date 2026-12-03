@@ -1,6 +1,6 @@
 ---
 title: "Adding Desktop Applications"
-description: "Adding Desktop Applications"
+description: "Add a desktop application tile in PolicyPak Start Screen Manager by choosing a registered or custom application, then setting the tile position and size."
 sidebar_position: 30
 ---
 

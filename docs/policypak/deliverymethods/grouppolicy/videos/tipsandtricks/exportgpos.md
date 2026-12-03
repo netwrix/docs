@@ -1,6 +1,6 @@
 ---
 title: "Reduce GPOs (and/or export them for use with PolicyPak Cloud or with MDM)"
-description: "Reduce GPOs (and/or export them for use with PolicyPak Cloud or with MDM)"
+description: "Use the Netwrix PolicyPak Group Policy Merge Tool to reduce your Group Policy Objects and export collections as XML for PolicyPak Cloud or MDM."
 sidebar_position: 20
 ---
 # Reduce GPOs (and/or export them for use with PolicyPak Cloud or with MDM)

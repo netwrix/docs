@@ -1,6 +1,6 @@
 ---
 title: "Expand Modular View of PolicyPak Components in the GPMC back to the Flat Legacy View"
-description: "Expand Modular View of PolicyPak Components in the GPMC back to the Flat Legacy View"
+description: "Learn how to put PolicyPak components in the GPMC back to the legacy view in one level instead of folders by using Group Snap-Ins."
 sidebar_position: 30
 ---
 # Expand Modular View of PolicyPak Components in the GPMC back to the Flat Legacy View

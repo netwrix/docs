@@ -1,6 +1,6 @@
 ---
 title: "Set Up Task Delivery"
-description: "Set Up Task Delivery"
+description: "In PolicyPak, create a GPO with a Group Policy Preference scheduled task for PPGPCR.Auditor.exe and link it to licensed audited computers."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How do I turn off \"Reapply on Launch\" for all applications if asked by tech support?"
-description: "How do I turn off \"Reapply on Launch\" for all applications if asked by tech support?"
+description: "Learn how to disable Reapply on Launch for all applications in Netwrix PolicyPak with a Computer side Group Policy setting, after installing the ADMX files."
 sidebar_position: 170
 ---
 

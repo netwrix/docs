@@ -1,6 +1,6 @@
 ---
 title: "Microsoft WDAC recommended block rules Guidance"
-description: "Microsoft WDAC recommended block rules Guidance"
+description: "Learn about recommended blocking rules, get the XML for your infrastructure, and implement it with Netwrix PolicyPak Least Privilege Manager."
 sidebar_position: 30
 ---
 # Microsoft WDAC recommended block rules Guidance

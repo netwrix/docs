@@ -1,6 +1,6 @@
 ---
 title: "What scenarios is PPGPCR not well suited for today?"
-description: "What scenarios is PPGPCR not well suited for today?"
+description: "Find out why PPGPCR isn't well suited to networks with many endpoints, since GPRESULT /X sends about 10MB per endpoint in PUSH mode with PPGPCR Auditor."
 sidebar_position: 10
 ---
 

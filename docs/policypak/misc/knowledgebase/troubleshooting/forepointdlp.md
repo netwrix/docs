@@ -1,6 +1,6 @@
 ---
 title: "Why do I get crashes and blue screens when using PolicyPak with Forcepoint DLP?"
-description: "Why do I get crashes and blue screens when using PolicyPak with Forcepoint DLP?"
+description: "Learn how to stop crashes and blue screens when using PolicyPak with Forcepoint DLP by upgrading the Forcepoint DLP client to version 23.10.5661 or later."
 sidebar_position: 190
 ---
 

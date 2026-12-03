@@ -1,6 +1,6 @@
 ---
 title: "Video Learning Center"
-description: "Video Learning Center"
+description: "Watch PolicyPak Software Package Manager videos on AppX policies, WinGet policies, the Extras Tool, and using it with an MDM service."
 sidebar_position: 20
 pagination_prev: null
 pagination_next: null

@@ -1,6 +1,6 @@
 ---
 title: "Step 2: Prepare an endpoint machine to receive PolicyPak policies"
-description: "Step 2: Prepare an endpoint machine to receive PolicyPak policies"
+description: "Prepare a PolicyPak trial endpoint by renaming it with COMPUTER in the name, installing the Client Side Extension, and checking the license with ppupdate."
 sidebar_position: 20
 ---
 

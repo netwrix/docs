@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud: Two minute introduction"
-description: "PolicyPak Cloud: Two minute introduction"
+description: "Watch a short video on how PolicyPak Cloud delivers Netwrix PolicyPak and Microsoft Group Policy settings to domain joined and non-domain joined computers."
 sidebar_position: 10
 ---
 

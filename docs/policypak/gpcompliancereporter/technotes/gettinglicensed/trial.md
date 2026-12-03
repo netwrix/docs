@@ -1,6 +1,6 @@
 ---
 title: "How does Trial mode for PolicyPak Group Policy Compliance Reporter work?"
-description: "How does Trial mode for PolicyPak Group Policy Compliance Reporter work?"
+description: "Learn how Trial mode works for PolicyPak Group Policy Compliance Reporter and find the fastest way to start a PolicyPak trial without the License Request Tool."
 sidebar_position: 70
 ---
 

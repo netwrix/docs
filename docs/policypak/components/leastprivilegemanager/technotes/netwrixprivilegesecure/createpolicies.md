@@ -1,6 +1,6 @@
 ---
 title: "How can I create PolicyPakLeast Privilege Manager policies with Netwrix Privilege Secure (even when the PolicyPak Client Side Extension is unlicensed?)"
-description: "How can I create PolicyPakLeast Privilege Manager policies with Netwrix Privilege Secure (even when the PolicyPak Client Side Extension is unlicensed?)"
+description: "Create PolicyPak Least Privilege Manager policies with Netwrix Privilege Secure, even when the PolicyPak Client Side Extension is unlicensed."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud: Immutable Log"
-description: "PolicyPak Cloud: Immutable Log"
+description: "Use the PolicyPak Cloud immutable log to see what other admins are doing and which policies have changed, been linked, or been uploaded."
 sidebar_position: 20
 ---
 # PolicyPak Cloud: Immutable Log

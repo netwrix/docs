@@ -1,6 +1,6 @@
 ---
 title: "I get a \"Policy Duplicates\" error when adding new policies using PolicyPak Admin Templates Manager. What should I do?"
-description: "I get a \"Policy Duplicates\" error when adding new policies using PolicyPak Admin Templates Manager. What should I do?"
+description: "Learn why Netwrix PolicyPak Admin Templates Manager shows a policy duplicates error on ADD NEW POLICY and how to ignore it or fix the ADMX conflict."
 sidebar_position: 40
 ---
 

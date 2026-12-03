@@ -1,6 +1,6 @@
 ---
 title: "Understanding Processing Order and Precedence"
-description: "Understanding Processing Order and Precedence"
+description: "Learn how PolicyPak Java Rules Manager orders collections and policies, and which delivery method wins when settings conflict or policies overlap."
 sidebar_position: 30
 ---
 

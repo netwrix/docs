@@ -1,6 +1,6 @@
 ---
 title: "Ins and Outs"
-description: "Ins and Outs"
+description: "PolicyPak Scripts & Triggers Manager: see the limits of deploying scripts with Group Policy and MDM services such as Intune."
 sidebar_position: 10
 ---
 

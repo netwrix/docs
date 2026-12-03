@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and SDM CHANGE MANAGER"
-description: "PolicyPak and SDM CHANGE MANAGER"
+description: "Watch this video to find out if SDM Change Manager is compatible with Netwrix PolicyPak, and see the answer for yourself."
 sidebar_position: 60
 ---
 

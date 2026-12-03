@@ -1,6 +1,6 @@
 ---
 title: "Control Panel Items"
-description: "Control Panel Items"
+description: "Learn why PolicyPak DesignStudio must run on a 32-bit machine to capture Control Panel items, then lock them down with PolicyPak AppLock."
 sidebar_position: 20
 ---
 

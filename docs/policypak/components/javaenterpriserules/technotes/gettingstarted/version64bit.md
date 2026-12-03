@@ -1,6 +1,6 @@
 ---
 title: "Does PolicyPak Java Rules Manager work with 64-bit versions of Java?"
-description: "Does PolicyPak Java Rules Manager work with 64-bit versions of Java?"
+description: "Learn how PolicyPak Java Rules Manager works with 64-bit Java: 32-bit Javas map only to 32-bit browsers, and 64-bit Javas to 64-bit browsers."
 sidebar_position: 50
 ---
 

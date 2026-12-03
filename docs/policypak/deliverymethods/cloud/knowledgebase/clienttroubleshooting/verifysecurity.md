@@ -1,6 +1,6 @@
 ---
 title: "I'm getting an error when installing the cloud client which says \"An error occured when verifying security for the message\""
-description: "I'm getting an error when installing the cloud client which says \"An error occured when verifying security for the message\""
+description: "Fix the cloud client install error about message security by setting the timezone to UTC before joining Netwrix PolicyPak Cloud."
 sidebar_position: 90
 ---
 

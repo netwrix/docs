@@ -1,6 +1,6 @@
 ---
 title: "What CSEs are contained within PolicyPak, what are their CSE GUIDs, and in what release did they appear?"
-description: "What CSEs are contained within PolicyPak, what are their CSE GUIDs, and in what release did they appear?"
+description: "Look up the CSEs in PolicyPak, including Application Manager and Browser Router, with each CSE extension GUID and the build number it was released in."
 sidebar_position: 110
 ---
 

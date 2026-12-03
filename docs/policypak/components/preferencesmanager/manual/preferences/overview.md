@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting"
-description: "Troubleshooting"
+description: "Troubleshoot Netwrix PolicyPak Preferences Manager and learn what to send technical support, including Group Policy Preferences XML files and client log files."
 sidebar_position: 40
 ---
 

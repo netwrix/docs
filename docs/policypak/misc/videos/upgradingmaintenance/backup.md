@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Application Settings Manager: Backup, Restore, Export, Import"
-description: "PolicyPak Application Settings Manager: Backup, Restore, Export, Import"
+description: "Learn how to back up and restore Netwrix PolicyPak GPOs with Group Policy tools, and export and import PolicyPak data to share settings between GPOs."
 sidebar_position: 20
 ---
 

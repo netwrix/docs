@@ -1,6 +1,6 @@
 ---
 title: "How can I tell how a machine is licensed (by GPO, MDM, or XML file), and also know for what components it is licensed?"
-description: "How can I tell how a machine is licensed (by GPO, MDM, or XML file), and also know for what components it is licensed?"
+description: "Use the ppupdate command line tool to see whether a PolicyPak machine is licensed by Group Policy, MDM, or XML file, and which components are licensed."
 sidebar_position: 10
 ---
 

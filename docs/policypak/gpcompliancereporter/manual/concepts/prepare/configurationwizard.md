@@ -1,6 +1,6 @@
 ---
 title: "Configuration Wizard"
-description: "Configuration Wizard"
+description: "Use the PolicyPak GPCR Configuration Wizard to choose Standalone mode or Server mode and set the storage location for PolicyPak GPCR data."
 sidebar_position: 40
 ---
 

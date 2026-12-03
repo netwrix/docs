@@ -1,6 +1,6 @@
 ---
 title: "Which PolicyPak emails can / can't I opt out of ?"
-description: "Which PolicyPak emails can / can't I opt out of ?"
+description: "Find out which Netwrix PolicyPak emails you can opt out of, such as weekly demos and portal updates, and which you can't, like security and renewal emails."
 sidebar_position: 30
 ---
 

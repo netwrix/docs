@@ -1,6 +1,6 @@
 ---
 title: "How does PolicyPak Java Rules Manager work with Virtualized Browsers and/or Java?"
-description: "How does PolicyPak Java Rules Manager work with Virtualized Browsers and/or Java?"
+description: "Learn how PolicyPak Java Rules Manager works with virtualized browsers and Java in App-V, including which setups honor the RuleSet and which are unsupported."
 sidebar_position: 30
 ---
 

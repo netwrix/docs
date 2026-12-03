@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting"
-description: "Troubleshooting"
+description: "Find Netwrix PolicyPak Remote Desktop Protocol Manager log file folders and learn which ppUser log files to check when Group Policy applies."
 sidebar_position: 30
 ---
 

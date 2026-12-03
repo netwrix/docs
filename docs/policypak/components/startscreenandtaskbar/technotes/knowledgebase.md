@@ -1,6 +1,6 @@
 ---
 title: "Knowledge Base"
-description: "Knowledge Base"
+description: "Browse PolicyPak Start Screen & Taskbar Manager Knowledge Base articles for troubleshooting Windows 10 and Server issues, plus tips and tricks."
 sidebar_position: 10
 pagination_prev: null
 pagination_next: null

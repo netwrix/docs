@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak: Manage Java 7u45 using Group Policy"
-description: "PolicyPak: Manage Java 7u45 using Group Policy"
+description: "Watch how Netwrix PolicyPak manages Java 7u45 using Group Policy, including turning off updates, setting certificate checks, and locking settings."
 sidebar_position: 140
 ---
 

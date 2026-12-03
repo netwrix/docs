@@ -1,6 +1,6 @@
 ---
 title: "Using the Helper Utility"
-description: "Using the Helper Utility"
+description: "Learn how to use the PolicyPak File Associations Manager Helper to export an application's file associations to XML and import them into a GPO."
 sidebar_position: 90
 ---
 

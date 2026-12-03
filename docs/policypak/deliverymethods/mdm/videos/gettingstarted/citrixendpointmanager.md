@@ -1,6 +1,6 @@
 ---
 title: "PolicyPakand Citrix Endpoint Manager: Deploy real Group Policy and PolicyPak settings via CEM"
-description: "PolicyPakand Citrix Endpoint Manager: Deploy real Group Policy and PolicyPak settings via CEM"
+description: "Learn how to upload the PolicyPak license, Client-Side Extension, and directives to Citrix Endpoint Management (CEM) to deliver Group Policy settings."
 sidebar_position: 60
 ---
 # PolicyPakand Citrix Endpoint Manager: Deploy real Group Policy and PolicyPak settings via CEM

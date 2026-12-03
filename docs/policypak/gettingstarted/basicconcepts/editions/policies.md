@@ -1,6 +1,6 @@
 ---
 title: "Policies"
-description: "Policies"
+description: "Learn what each PolicyPak policy does on the endpoint, from Application Settings Manager to Browser Router and Least Privilege Manager, and how to deploy it."
 sidebar_position: 30
 ---
 

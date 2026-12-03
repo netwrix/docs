@@ -1,6 +1,6 @@
 ---
 title: "Why do I see \"Extra Registry Settings\" in PolicyPak Application Settings Manager items in the GPMC?"
-description: "Why do I see \"Extra Registry Settings\" in PolicyPak Application Settings Manager items in the GPMC?"
+description: "Learn why items that control other settings appear as Extra Registry Settings in Netwrix PolicyPak Application Settings Manager."
 sidebar_position: 210
 ---
 

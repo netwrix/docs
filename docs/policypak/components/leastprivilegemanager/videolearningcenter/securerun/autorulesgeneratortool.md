@@ -1,6 +1,6 @@
 ---
 title: "Auto Rules Generator Tool (with SecureRun)"
-description: "Auto Rules Generator Tool (with SecureRun)"
+description: "Learn how to automatically create ALLOW, ELEVATE, and BLOCK rules for applications with a free Netwrix PolicyPak tool when SecureRun is on."
 sidebar_position: 30
 ---
 # Auto Rules Generator Tool (with SecureRun)

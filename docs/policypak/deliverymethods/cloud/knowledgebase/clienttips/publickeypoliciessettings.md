@@ -1,6 +1,6 @@
 ---
 title: "How do I configure Security Settings | Public Key Policies using PolicyPak Cloud?"
-description: "How do I configure Security Settings | Public Key Policies using PolicyPak Cloud?"
+description: "Export Security Settings | Public Key Policies to XML, upload it to PolicyPak Cloud, and make a cert a Trusted Root CA on target machines."
 sidebar_position: 70
 ---
 

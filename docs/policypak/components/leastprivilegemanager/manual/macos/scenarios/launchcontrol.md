@@ -1,6 +1,6 @@
 ---
 title: "Application Launch Approval (aka Launch Control)"
-description: "Application Launch Approval (aka Launch Control)"
+description: "Use PolicyPak to block an application like Firefox by SigningID, or allow it with Confirmation, Reason, Challenge, or Credentials options."
 sidebar_position: 50
 ---
 

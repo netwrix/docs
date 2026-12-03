@@ -1,6 +1,6 @@
 ---
 title: "How do I enable a STANDARD USER to see the COMPUTER SIDE RsOP ?"
-description: "How do I enable a STANDARD USER to see the COMPUTER SIDE RsOP ?"
+description: "PolicyPak guidance for letting a standard user see the computer side RSOP in GPRESULT by delegating Read Group Policy Results Data in GPMC."
 sidebar_position: 40
 ---
 

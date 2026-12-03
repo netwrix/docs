@@ -1,6 +1,6 @@
 ---
 title: "PolicyPakScripts .. Deploy Software via VPN or with PolicyPak Cloud"
-description: "PolicyPakScripts .. Deploy Software via VPN or with PolicyPak Cloud"
+description: "Learn how Netwrix PolicyPak Scripts deploys software such as Chrome and Firefox to remote workers on domain-joined VPN machines or with PolicyPak Cloud."
 sidebar_position: 20
 ---
 # PolicyPakScripts .. Deploy Software via VPN or with PolicyPak Cloud

@@ -1,6 +1,6 @@
 ---
 title: "Can I embed the PolicyPakClient Side Extension and/or PolicyPak Cloud client into a master image for VDI, MDT, Ghost, Citrix, etc?"
-description: "Can I embed the PolicyPakClient Side Extension and/or PolicyPak Cloud client into a master image for VDI, MDT, Ghost, Citrix, etc?"
+description: "Learn whether you can embed the PolicyPak Client Side Extension or Cloud client in a master image for VDI or Citrix, by Group Policy, Cloud, or MDM edition."
 sidebar_position: 100
 ---
 

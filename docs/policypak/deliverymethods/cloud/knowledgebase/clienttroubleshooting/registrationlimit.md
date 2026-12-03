@@ -1,6 +1,6 @@
 ---
 title: "Understanding and working within PolicyPak Clouds Computer registration limit."
-description: "Understanding and working within PolicyPak Clouds Computer registration limit."
+description: "Netwrix PolicyPak Cloud allows 200 computer registrations per hour by default. Check your status in the portal and see what to do when you reach the limit."
 sidebar_position: 210
 ---
 

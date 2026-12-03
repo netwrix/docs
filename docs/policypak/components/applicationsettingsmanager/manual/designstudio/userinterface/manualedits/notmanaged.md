@@ -1,6 +1,6 @@
 ---
 title: "Items That Cannot Be Managed"
-description: "Items That Cannot Be Managed"
+description: "Learn your three options for UI elements PolicyPak Application Settings Manager can't control: delete them, uncheck Enabled, or leave them and use AppLock."
 sidebar_position: 40
 ---
 

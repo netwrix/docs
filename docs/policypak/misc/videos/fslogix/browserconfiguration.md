@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak + FSLogix: Setting browser configuration based upon which browser you actually have."
-description: "PolicyPak + FSLogix: Setting browser configuration based upon which browser you actually have."
+description: "See how Netwrix PolicyPak and FSLogix work together to set browser homepage and security settings inside Firefox and Chrome and keep them enforced."
 sidebar_position: 60
 ---
 

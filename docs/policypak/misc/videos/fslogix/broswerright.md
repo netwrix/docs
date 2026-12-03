@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak + FSLogix: The Right Browser for the Right Website"
-description: "PolicyPak + FSLogix: The Right Browser for the Right Website"
+description: "Route websites to the right browser by URL or pattern, using FSLogix to mask browsers and Netwrix PolicyPak to do the routing."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Video Learning Center"
-description: "Video Learning Center"
+description: "Watch PolicyPak Start Screen and Taskbar Manager videos on getting started, troubleshooting, and methods such as MDM, Citrix, PDQ Deploy, and Cloud."
 sidebar_position: 20
 pagination_prev: null
 pagination_next: null

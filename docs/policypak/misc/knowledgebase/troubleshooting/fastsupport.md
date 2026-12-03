@@ -1,6 +1,6 @@
 ---
 title: "What must I send to PolicyPak support in order to get the FASTEST support?"
-description: "What must I send to PolicyPak support in order to get the FASTEST support?"
+description: "Learn what to send PolicyPak support for the fastest help: reproduce the issue on the latest CSE, open a ticket, and include a problem statement and logs."
 sidebar_position: 10
 ---
 

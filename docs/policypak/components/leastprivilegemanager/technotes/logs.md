@@ -1,6 +1,6 @@
 ---
 title: "Logging guide for Least Privilege Manager for Mac Clients"
-description: "Logging guide for Least Privilege Manager for Mac Clients"
+description: "Learn how to read local Mac logs, send them to Netwrix PolicyPak Cloud with Event Collection, and report on collected events for Least Privilege Manager."
 sidebar_position: 10
 ---
 

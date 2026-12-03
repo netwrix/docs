@@ -1,6 +1,6 @@
 ---
 title: "How many people can use PolicyPak Group Policy Compliance Reporter?"
-description: "How many people can use PolicyPak Group Policy Compliance Reporter?"
+description: "Learn how many administrators can use the Netwrix PolicyPak Group Policy Compliance Reporter console and what you pay for: only endpoints that report data."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Getting Ready"
-description: "Getting Ready"
+description: "Get ready to use the PolicyPak GPCR client (admin console) in pull mode in this Quickstart, with a pointer to GPCR Server with Push Mode."
 sidebar_position: 30
 ---
 

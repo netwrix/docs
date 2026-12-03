@@ -1,6 +1,6 @@
 ---
 title: "Device Manager Policies"
-description: "Device Manager Policies"
+description: "Create PolicyPak Device Manager USB Storage and Phone/WPD policies to allow specific users to use USB, CD-ROM, DVD, and phone devices."
 sidebar_position: 20
 ---
 

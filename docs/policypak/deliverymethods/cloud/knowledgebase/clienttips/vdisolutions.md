@@ -1,6 +1,6 @@
 ---
 title: "How to install and configure the PPC Client for a Non-Persistent VDI Image in VMware Horizon"
-description: "How to install and configure the PPC Client for a Non-Persistent VDI Image in VMware Horizon"
+description: "Learn how to install the Netwrix PolicyPak Cloud Client on a Gold image and unregister it at logoff so non-persistent VDIs in VMware Horizon register cleanly."
 sidebar_position: 110
 ---
 

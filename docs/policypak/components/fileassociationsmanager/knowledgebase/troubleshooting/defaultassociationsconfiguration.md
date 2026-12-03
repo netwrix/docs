@@ -1,6 +1,6 @@
 ---
 title: "Why is Browser Router's \"Default Browser\" or File Associations Manager's configuration not working when I also have a Default Associations Configuration file?"
-description: "Why is Browser Router's \"Default Browser\" or File Associations Manager's configuration not working when I also have a Default Associations Configuration file?"
+description: "Learn why Netwrix PolicyPak Browser Router and File Associations Manager settings fail when a Group Policy or MDM default associations file is also in use."
 sidebar_position: 40
 ---
 

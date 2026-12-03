@@ -1,6 +1,6 @@
 ---
 title: "HowTo: Which \"side\" of GPO should I deploy AppSets to: User or Computer side?"
-description: "HowTo: Which \"side\" of GPO should I deploy AppSets to: User or Computer side?"
+description: "Learn whether to deploy PolicyPak AppSets on the User or Computer side of a GPO, and which apps (Firefox, Java, and Thunderbird) work best on the Computer side."
 sidebar_position: 300
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Billing"
-description: "Billing"
+description: "Use the Billing tab to pay for PolicyPak Cloud monthly by credit card, and learn why to keep two valid credit cards on file for uninterrupted service."
 sidebar_position: 80
 ---
 

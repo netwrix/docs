@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Configure PARCC Testing Configuration Stations using PolicyPak to prevent pop-ups"
-description: "PolicyPak Configure PARCC Testing Configuration Stations using PolicyPak to prevent pop-ups"
+description: "Learn how to use PolicyPak to import preconfigured PARCC settings for Mozilla Firefox and Oracle Java and stop Java pop-up prompts on a testing website."
 sidebar_position: 110
 ---
 

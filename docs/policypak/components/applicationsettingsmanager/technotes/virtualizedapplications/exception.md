@@ -1,6 +1,6 @@
 ---
 title: "A ThinApp throws an \"Exception Error\". What can I do to fix it?"
-description: "A ThinApp throws an \"Exception Error\". What can I do to fix it?"
+description: "Work around an Exception Error on launch in a packaged application by adding an ATTRIBUTES.INI file that excludes the PolicyPak CSE files."
 sidebar_position: 20
 ---
 

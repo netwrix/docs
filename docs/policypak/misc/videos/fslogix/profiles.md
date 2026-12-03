@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and FSLogix Profiles: Better Together"
-description: "PolicyPak and FSLogix Profiles: Better Together"
+description: "Watch a demo of Netwrix PolicyPak with FSLogix Profiles, covering logon times, Least Privilege Manager rules, and Start Screen management through Group Policy."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Why do I see a group named \">PolicyPakStart Screen manager\" on the left side in PolicyPak Start Screen & Taskbar Manager ?"
-description: "Why do I see a group named \">PolicyPakStart Screen manager\" on the left side in PolicyPak Start Screen & Taskbar Manager ?"
+description: "Learn why Netwrix PolicyPak Start Screen & Taskbar Manager creates a group on the left side when icons on the right have no left side shortcut."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting"
-description: "Troubleshooting"
+description: "Troubleshoot PolicyPak Device Manager by checking the Event Log on the endpoint first, then reviewing the text based logs, including ppComputer_Operational.log."
 sidebar_position: 50
 ---
 

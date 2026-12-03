@@ -1,6 +1,6 @@
 ---
 title: "Why won't the PolicyPak services start, with an error like (or similar to) \"Verify that you have sufficient privileges to start system services.\"?"
-description: "Why won't the PolicyPak services start, with an error like (or similar to) \"Verify that you have sufficient privileges to start system services.\"?"
+description: "Fix Netwrix PolicyPak services that fail to start with Error 1920; antivirus such as Carbon Black can prevent PolicyPak unless exempted."
 sidebar_position: 40
 ---
 
