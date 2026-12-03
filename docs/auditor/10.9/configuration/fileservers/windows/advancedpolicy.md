@@ -8,7 +8,7 @@ sidebar_position: 40
 
 Configure advanced audit policies to limit the range of events tracked and recorded by the product,
 thus preventing your AuditArchive and the Security event log from overfilling. Perform procedures
-below instead of the [Configure Local Audit Policies](/docs/auditor/10_9/configuration/fileservers/windows/localpolicy).
+in the following sections instead of the [Configure Local Audit Policies](/docs/auditor/10_9/configuration/fileservers/windows/localpolicy).
 
 ## Configure Security Options
 
