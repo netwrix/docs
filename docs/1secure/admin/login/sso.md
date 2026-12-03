@@ -53,7 +53,7 @@ following authentication services:
 :::note
 When you first log in to 1Secure, SSO isn't enabled, and 1Secure Authentication is
 applied by default. This method requires Multi-factor authentication (MFA) to verify your identity
-for secure access. See the [Log In](/docs/1secure/admin/overview.md) topic for additional information on
+for secure access. See the [Log In](/docs/1secure/gettingstarted/overview.md) topic for additional information on
 Multi-factor authentication.
 :::
 

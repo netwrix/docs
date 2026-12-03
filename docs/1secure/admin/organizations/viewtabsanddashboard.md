@@ -16,10 +16,10 @@ The Managed organizations page has the following tabs:
 ![tabsview](/images/1secure/admin/organizations/tabsview.webp)
 
 - Sources – Add, edit, or delete sources for your organization, review its statuses, and so on. See
-  the [Sources and Connectors](/docs/1secure/admin/organizations/sourcesandconnectors/overview.md) topic for additional information.
+  the [Sources and Connectors](/docs/1secure/configuration/sourcesandconnectors/overview.md) topic for additional information.
 - Sites – View the sites and status of your Netwrix Cloud Agent. See the
   [Add Sites to an Organization](/docs/1secure/admin/organizations/addsites.md) and
-  [Update Netwrix Cloud Agent](/docs/1secure/admin/updatenetwrixcloudagent.md) topic for additional information.
+  [Update Netwrix Cloud Agent](/docs/1secure/install/updatenetwrixcloudagent.md) topic for additional information.
 - Credentials – Review and edit the credentials of your organization. See
   the[ Manage Credentials ](/docs/1secure/admin/organizations/managingcredentials.md)topic for additional information.
 - Users – Review or add Business Viewers or Co-managing Administrators to the audited organization.

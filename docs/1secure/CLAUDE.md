@@ -28,35 +28,40 @@ Always write "Netwrix 1Secure" on first mention; "1Secure" is acceptable thereaf
 
 ```
 docs/1secure/
-├── index.md                    # Product landing page
-├── admin/                      # Core product features and UI reference
-│   ├── dashboard/              # Dashboard and alerts timeline
-│   ├── organizations/          # Org management, users, roles, sources & connectors
-│   │   ├── addingusers/
-│   │   └── sourcesandconnectors/   # Per-source connector setup steps
-│   ├── datacollection/         # Data collection configuration (per source type)
+├── index.md                    # Product landing page (kept at the root so /docs/1secure/ resolves)
+├── freetrial.md                # Position 5: recorded exception, see below
+├── gettingstarted/             # Position 10: overview, how it works, security
+│   └── security/               # How Netwrix protects tenant data
+├── requirements/               # Position 20: system requirements and data source prerequisites
+├── install/                    # Position 30: agent installation and update
+├── configuration/              # Position 40: one-time setup
+│   ├── sourcesandconnectors/   # UI steps to add sources and connectors (automatic path)
+│   ├── datacollection/         # Permissions and audit settings per source type
 │   │   ├── activedirectoryauditing/
 │   │   ├── computer/
 │   │   └── logonactivity/
-│   ├── riskprofiles/           # Risk profiles, metrics, dashboard
-│   ├── searchandreports/       # Reports, filters, subscriptions, compliance
-│   ├── alerts/
-│   └── login/
-├── configuration/              # Manual IT infrastructure configuration
 │   ├── admanual/               # Manual AD audit configuration
+│   ├── gpmanual/               # Group Policy config
 │   ├── computer/               # Computer source config
-│   ├── windowsserver/          # Windows Server config
 │   ├── logonactivity/          # Logon Activity config
 │   ├── sqlserver/              # SQL Server config
-│   ├── gpmanual/               # Group Policy config
+│   ├── windowsserver/          # Windows Server config
 │   └── registerconfig/         # Classifier setup (registerconfig)
-├── install/                    # Agent installation
-├── integration/                # Third-party integrations (ConnectWise, ServiceNow, SharePoint)
-├── requirements/               # System requirements and data source prerequisites
-├── security/                   # Security, compliance, and data privacy topics
-├── setup-and-configuration/    # Combined entry point linking setup topics
+├── admin/                      # Position 50: day-to-day operation
+│   ├── dashboard/              # Dashboard and alerts timeline
+│   ├── organizations/          # Org management, users, roles
+│   │   └── addingusers/
+│   ├── searchandreports/       # Reports, filters, subscriptions, compliance
+│   ├── riskprofiles/           # Risk profiles, metrics, dashboard
+│   ├── alerts/
+│   └── login/
+├── integration/                # Position 60: ConnectWise, ServiceNow, SharePoint
 └── kb/                         # Knowledge base / troubleshooting articles
 ```
+
+The zones follow `.claude/references/documentation-section-guide.md`. Release Notes, Migration, User Guide, and a standalone Troubleshooting zone don't apply to 1Secure today. Don't add a second configuration zone or move setup content back under `admin/`.
+
+**Recorded exception:** `freetrial.md` is a standalone commercial page, which the Getting Started zone excludes. It stays at the root, just ahead of Getting Started, because the self-serve trial is the front door for this SaaS product. That is a smaller deviation than putting it inside the zone.
 
 ## Frontmatter Pattern
 
@@ -76,6 +81,6 @@ sidebar_position: <integer>
 
 - **Index pages** (`overview.md`, `index.md`): Brief intro + `<DocCardList />` to render child links. Import: `` `import DocCardList from '@theme/DocCardList';` `` inside a `` `mdx-code-block` `` fence.
 - **Configuration sections** often have two paths: automatic (recommended, done through the UI when adding a source) and manual (step-by-step for environments requiring it). Always present both and lead with the automatic method.
-- **`admin/datacollection/`** covers permissions and audit settings the agent needs on the monitored systems — distinct from **`configuration/`**, which covers manual OS/policy configuration steps the admin performs on the target environment.
-- **`admin/organizations/sourcesandconnectors/`** covers UI steps to add sources and connectors in the 1Secure console — distinct from `configuration/`, which is infrastructure-side.
+- **`configuration/datacollection/`** covers permissions and audit settings the agent needs on the monitored systems. The sibling manual folders (`admanual/`, `computer/`, and so on) cover OS and policy steps the admin performs on the target environment.
+- **`configuration/sourcesandconnectors/`** covers UI steps to add sources and connectors in the 1Secure console. Lead with this automatic path, then the manual folders.
 - Risk metric content lives in `admin/riskprofiles/metrics_list.md`; do not duplicate metric descriptions elsewhere.

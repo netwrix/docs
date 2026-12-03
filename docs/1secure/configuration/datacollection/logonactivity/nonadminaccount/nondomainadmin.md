@@ -16,10 +16,10 @@ Before creating an account, grant the _Read_ permission on the SECURITY registry
 **Step 1 –** Create a domain user with the following privileges:
 
 - Back up files and directories.
-  [Configure the Back up Files and Directories Policy](/docs/1secure/admin/datacollection/computer/backupfilesdirectories.md)
-- Access this computer from the network$. See the. [Configure Access this computer from the network Policy](/docs/1secure/admin/datacollection/logonactivity/nonadminaccount/networkaccess/networkaccess.md)
+  [Configure the Back up Files and Directories Policy](/docs/1secure/configuration/datacollection/computer/backupfilesdirectories.md)
+- Access this computer from the network$. See the. [Configure Access this computer from the network Policy](/docs/1secure/configuration/datacollection/logonactivity/nonadminaccount/networkaccess/networkaccess.md)
 - Manage auditing and security log.
-  [Configure the Manage Auditing and Security Log Policy](/docs/1secure/admin/datacollection/activedirectoryauditing/manageauditingsecuritylog.md)
+  [Configure the Manage Auditing and Security Log Policy](/docs/1secure/configuration/datacollection/activedirectoryauditing/manageauditingsecuritylog.md)
 
 **Step 2 –** Grant the _Read_ permission on the following registry keys to this user:
 
@@ -27,4 +27,4 @@ Before creating an account, grant the _Read_ permission on the SECURITY registry
 - `HKEY_LOCAL_MACHINE`\SYSTEM\CurrentControlSet\Control\SecurePipeServers\winreg
 - `HKEY_LOCAL_MACHINE`\SYSTEM\CurrentControlSet\Services\EventLog\Security
 
-See [Assigning Permission To Read the Registry Key](/docs/1secure/admin/datacollection/activedirectoryauditing/permissionsregistrykeys.md) for instructions on using Registry Editor.
+See [Assigning Permission To Read the Registry Key](/docs/1secure/configuration/datacollection/activedirectoryauditing/permissionsregistrykeys.md) for instructions on using Registry Editor.

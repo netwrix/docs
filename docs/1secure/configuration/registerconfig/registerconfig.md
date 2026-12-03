@@ -65,7 +65,7 @@ Register an application page is displayed.
 
 The Overview page for the newly registered application opens. The following settings of the
 registered application are required while adding a data source in Netwrix 1Secure. See the
-[Sources and Connectors](/docs/1secure/admin/organizations/sourcesandconnectors/overview.md) topic for
+[Sources and Connectors](/docs/1secure/configuration/sourcesandconnectors/overview.md) topic for
 additional information on adding a data source. Copy these settings and store them securely.
 
 - Application (client) ID – A client ID for the registered application
@@ -184,7 +184,7 @@ displayed.
 displayed in the Value column.
 
 The client secret value is required while adding a data source in Netwrix 1Secure. See the
-[Sources and Connectors](/docs/1secure/admin/organizations/sourcesandconnectors/overview.md) topic for
+[Sources and Connectors](/docs/1secure/configuration/sourcesandconnectors/overview.md) topic for
 additional information on adding a data source.
 
 :::warning
@@ -195,7 +195,7 @@ If you leave this page before copying the key, it isn't retrievable, and you nee
 ## Upload a Certificate
 
 Certain connectors require a certificate rather than a client secret for authentication. 1Secure downloads this certificate while you configure a data source. Once downloaded, upload the certificate to the registered application in Microsoft Entra ID. See the
-[Add a Source and Connectors for SharePoint Online](/docs/1secure/admin/organizations/sourcesandconnectors/sharepointonline.md)topic
+[Add a Source and Connectors for SharePoint Online](/docs/1secure/configuration/sourcesandconnectors/sharepointonline.md)topic
 for additional information on downloading a certificate.
 
 **To upload a certificate to the registered application:**

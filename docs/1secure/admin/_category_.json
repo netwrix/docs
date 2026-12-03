@@ -1,10 +1,10 @@
 {
-  "label": "Admin",
+  "label": "Administration",
   "position": 50,
   "collapsed": true,
   "collapsible": true,
   "link": {
     "type": "doc",
-    "id": "overview"
+    "id": "index"
   }
 }

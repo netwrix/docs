@@ -83,7 +83,7 @@ You can apply the required audit settings to your Windows file servers in one of
 
 - Automatically - 1Secure applies the current audit settings automatically, periodically checking
   and adjusting them if necessary.
-  See [Data Collecting Account](/docs/1secure/admin/datacollection/overview.md) for
+  See [Data Collecting Account](/docs/1secure/configuration/datacollection/overview.md) for
   additional information.
 
 - Manually - Perform the following action to manually apply audit settings to Windows File Servers:
@@ -93,7 +93,7 @@ You can apply the required audit settings to your Windows file servers in one of
 ## Configure Data Collecting Account
 
 Follow the instructions in the
-[Data Collecting Account](/docs/1secure/admin/datacollection/overview.md) section.
+[Data Collecting Account](/docs/1secure/configuration/datacollection/overview.md) section.
 
 ## Configure required protocols and ports
 

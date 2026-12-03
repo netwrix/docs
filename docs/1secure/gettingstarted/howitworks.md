@@ -1,7 +1,7 @@
 ---
 title: "How It Works"
 description: "How It Works"
-sidebar_position: 110
+sidebar_position: 20
 ---
 
 # How It Works

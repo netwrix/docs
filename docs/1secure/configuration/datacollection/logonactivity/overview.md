@@ -15,5 +15,5 @@ The requirements depend on the network traffic compression setting:
 - If network traffic compression is enabled, the account must belong to the Domain Admins group.
 - If network traffic compression is disabled, you can use either a Domain Admins account or a
   non-administrative account. See
-  [Configure Non-Administrative Account to Collect Logon Activity](/docs/1secure/admin/datacollection/logonactivity/nonadminaccount/nondomainadmin.md)
+  [Configure Non-Administrative Account to Collect Logon Activity](/docs/1secure/configuration/datacollection/logonactivity/nonadminaccount/nondomainadmin.md)
   for steps to configure a non-administrative account.

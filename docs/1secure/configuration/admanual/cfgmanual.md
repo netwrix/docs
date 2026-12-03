@@ -34,12 +34,12 @@ Policy). See [Configure Basic Domain Audit Policies](/docs/1secure/configuration
 **Step 4 –** If you have an on-premises Exchange server in your Active Directory domain, note
 that some changes to AD can be made via that Exchange server. To audit and report who made those
 changes,
-[Configure Exchange Administrator Audit Logging Settings](/docs/1secure/admin/datacollection/activedirectoryauditing/auditlogging.md)
+[Configure Exchange Administrator Audit Logging Settings](/docs/1secure/configuration/datacollection/activedirectoryauditing/auditlogging.md)
 
 Also complete the following steps for AD auditing:
 
 **Step 1 –** Configure Data Collecting Account, as described in
-[Active Directory Auditing](/docs/1secure/admin/datacollection/activedirectoryauditing/activedirectoryauditing.md)
+[Active Directory Auditing](/docs/1secure/configuration/datacollection/activedirectoryauditing/activedirectoryauditing.md)
 
 **Step 2 –** Configure required protocols and ports, as described in
 [Protocols and Ports Required for Monitoring Active Directory, Exchange, and Group Policy](/docs/1secure/configuration/admanual/protocolsandports.md)

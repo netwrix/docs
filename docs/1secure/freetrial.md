@@ -1,7 +1,7 @@
 ---
 title: "Free Trial"
 description: "Free Trial"
-sidebar_position: 10
+sidebar_position: 5
 ---
 
 # Free Trial

@@ -1,7 +1,7 @@
 ---
 title: "Network Traffic Compression"
 description: "Network Traffic Compression"
-sidebar_position: 80
+sidebar_position: 120
 ---
 
 # Network Traffic Compression
