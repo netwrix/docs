@@ -1,6 +1,6 @@
 ---
 title: "Rules"
-description: "Rules"
+description: "Learn how to view and configure the rules Netwrix Password Policy Enforcer uses to accept or reject passwords, including character substitution and tolerance."
 sidebar_position: 10
 ---
 

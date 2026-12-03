@@ -1,6 +1,6 @@
 ---
 title: "Get-PPEPolicies"
-description: "Get-PPEPolicies"
+description: "Use the Get-PPEPolicies cmdlet to return the Password Policy Enforcer policies. See the syntax, supported common parameters, and an example."
 sidebar_position: 120
 ---
 

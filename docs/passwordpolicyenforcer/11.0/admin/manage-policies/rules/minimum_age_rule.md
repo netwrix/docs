@@ -1,6 +1,6 @@
 ---
 title: "Age (Min) Rule"
-description: "Age (Min) Rule"
+description: "Set the Minimum Age rule in Password Policy Enforcer to require days before users can change passwords and stop them evading History and Similarity rules."
 sidebar_position: 20
 ---
 

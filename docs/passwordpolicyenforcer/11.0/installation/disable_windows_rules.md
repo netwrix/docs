@@ -1,6 +1,6 @@
 ---
 title: "Disable Windows Rules"
-description: "Disable Windows Rules"
+description: "Disable the Windows password policy rules for history, age, length, and complexity in Group Policy so Password Policy Enforcer rules can apply on their own."
 sidebar_position: 80
 ---
 
