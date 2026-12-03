@@ -1,6 +1,6 @@
 ---
 title: "System Settings Interface"
-description: "System Settings Interface"
+description: "Open the System Settings interface in Threat Manager to reach auditing, user access, licensing, system jobs, and product information pages from the console."
 sidebar_position: 60
 ---
 

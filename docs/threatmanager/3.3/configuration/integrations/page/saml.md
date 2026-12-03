@@ -1,6 +1,6 @@
 ---
 title: "SAML Authentication Provider"
-description: "SAML Authentication Provider"
+description: "Set up a SAML authentication provider in Threat Manager, including login and logout URIs and certificate settings, and view assigned users and groups."
 sidebar_position: 30
 ---
 
