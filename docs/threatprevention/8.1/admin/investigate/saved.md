@@ -1,6 +1,6 @@
 ---
 title: "Saved Investigations"
-description: "Saved Investigations"
+description: "Learn how to save a filtered view of event data in the Threat Prevention Investigate interface and reopen it later from the Navigation pane."
 sidebar_position: 10
 ---
 

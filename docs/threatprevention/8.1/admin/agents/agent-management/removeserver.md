@@ -1,6 +1,6 @@
 ---
 title: "Remove Server from List"
-description: "Remove Server from List"
+description: "Learn how to remove a server from the list on the Threat Prevention Agents interface, and why a server with a deployed Agent reappears in the list."
 sidebar_position: 70
 ---
 

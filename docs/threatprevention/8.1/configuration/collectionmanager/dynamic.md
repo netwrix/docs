@@ -1,6 +1,6 @@
 ---
 title: "Dynamic Collections"
-description: "Dynamic Collections"
+description: "Learn how to set up dynamic collections in Netwrix Threat Prevention from database tables, including the required table location, naming prefix, and schema."
 sidebar_position: 20
 ---
 

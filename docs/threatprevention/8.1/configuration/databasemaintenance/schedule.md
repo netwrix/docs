@@ -1,6 +1,6 @@
 ---
 title: "Schedule Database Maintenance"
-description: "Schedule Database Maintenance"
+description: "Learn how to schedule the Threat Prevention database maintenance job to run once now, once later, daily, weekly, or monthly, and view it in SQL Server."
 sidebar_position: 30
 ---
 

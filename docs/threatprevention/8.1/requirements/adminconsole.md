@@ -1,6 +1,6 @@
 ---
 title: "Remote Administration Console Requirements"
-description: "Remote Administration Console Requirements"
+description: "Check Threat Prevention requirements for a remote Administration Console machine: Windows versions, RAM, CPU, disk space, .NET, and permissions."
 sidebar_position: 40
 ---
 

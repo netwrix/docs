@@ -1,6 +1,6 @@
 ---
 title: "User Behavior Analytics Dashboard"
-description: "User Behavior Analytics Dashboard"
+description: "Learn how the Threat Prevention User Behavior Analytics dashboard uses machine learning to flag anomalous authentication behavior, and what each card shows."
 sidebar_position: 70
 ---
 

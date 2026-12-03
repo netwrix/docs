@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Learn how Threat Prevention components work together: the Enterprise Manager, Administration Console, Agents, policies, templates, analytics, and databases."
 sidebar_position: 40
 ---
 

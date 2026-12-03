@@ -1,6 +1,6 @@
 ---
 title: "Investigation Options"
-description: "Investigation Options"
+description: "Learn how to edit, duplicate, delete, share, subscribe to, export, filter, and run a saved investigation in Netwrix Threat Prevention."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Deploy Agents"
-description: "Deploy Agents"
+description: "Learn how to deploy the Threat Prevention Agent with the Administration Console wizard or manually, and how to update settings for a deployed Agent."
 sidebar_position: 20
 ---
 

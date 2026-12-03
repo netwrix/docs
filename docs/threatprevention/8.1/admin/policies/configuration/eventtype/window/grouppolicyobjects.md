@@ -1,6 +1,6 @@
 ---
 title: "Select Active Directory Group Policy Objects Window"
-description: "Select Active Directory Group Policy Objects Window"
+description: "Learn how to pick Group Policy Objects in Netwrix Threat Prevention by selecting an agent, browsing the domain tree, and adding GPOs to a filter."
 sidebar_position: 50
 ---
 
