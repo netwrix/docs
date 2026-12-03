@@ -1,6 +1,6 @@
 ---
 title: "RADIUS Authentication Provider"
-description: "RADIUS Authentication Provider"
+description: "Configure a RADIUS authentication provider in Threat Manager, including server, port, Auth Type, shared secret, MFA dialog customization, and user access."
 sidebar_position: 10
 ---
 

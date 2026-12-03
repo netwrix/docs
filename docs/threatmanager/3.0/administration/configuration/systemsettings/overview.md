@@ -1,6 +1,6 @@
 ---
 title: "System Settings Interface"
-description: "System Settings Interface"
+description: "Open the Threat Manager System Settings from the gear icon in the console to reach system logs, user access controls, licensing, and system jobs."
 sidebar_position: 60
 ---
 

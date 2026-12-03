@@ -1,6 +1,6 @@
 ---
 title: "Host Details Page"
-description: "Host Details Page"
+description: "View all threats on a host in Threat Manager, including the host profile, threat charts, activity heat map, and direct and indirect group membership."
 sidebar_position: 30
 ---
 
