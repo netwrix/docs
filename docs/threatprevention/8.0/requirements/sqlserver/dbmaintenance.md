@@ -1,6 +1,6 @@
 ---
 title: "Database Maintenance Feature Requirements"
-description: "Database Maintenance Feature Requirements"
+description: "Find the database permissions Threat Prevention Database Maintenance requires, the less privilege model, and a sample script to grant rights."
 sidebar_position: 10
 ---
 

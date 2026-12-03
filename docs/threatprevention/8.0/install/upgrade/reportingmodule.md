@@ -1,6 +1,6 @@
 ---
 title: "Upgrade the Reporting Module"
-description: "Upgrade the Reporting Module"
+description: "Learn how to upgrade the Netwrix Threat Manager Reporting Module from v2.8 to 3.0, including the PostgreSQL upgrade from v14.8.x to v14.13.x."
 sidebar_position: 40
 ---
 

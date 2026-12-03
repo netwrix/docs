@@ -1,6 +1,6 @@
 ---
 title: "Collection APIs"
-description: "Collection APIs"
+description: "Use Threat Prevention commands to get, remove, add, modify, export, and import collections of policy filter settings."
 sidebar_position: 30
 ---
 

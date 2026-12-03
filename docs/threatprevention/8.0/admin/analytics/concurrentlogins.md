@@ -1,6 +1,6 @@
 ---
 title: "Concurrent Logins"
-description: "Concurrent Logins Analytic Type"
+description: "Configure the Concurrent Logins analytic in Threat Prevention to detect same-account logins from multiple hosts within a set interval, and review incident data."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Credential Profile"
-description: "Credential Profile Page"
+description: "Add, edit, and delete stored credentials for SQL and Windows accounts in Netwrix Threat Manager, including platform, user name, and password."
 sidebar_position: 30
 ---
 

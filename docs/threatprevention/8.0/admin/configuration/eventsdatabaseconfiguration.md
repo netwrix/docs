@@ -1,6 +1,6 @@
 ---
 title: "Events Database Configuration Window"
-description: "Events Database Configuration Window"
+description: "Use the Events Database Configuration window in Threat Prevention to view connection settings for the NVMonitorData database, also known as the Events database."
 sidebar_position: 40
 ---
 
