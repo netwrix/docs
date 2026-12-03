@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Threat Manager from 3.0 to 3.1"
-description: "Upgrade Threat Manager from 3.0 to 3.1"
+description: "Learn how to upgrade Netwrix Threat Manager from 3.0 to 3.1 by upgrading PostgreSQL from 14.13.x to 14.20.x and then installing Threat Manager 3.1."
 sidebar_position: 30
 ---
 

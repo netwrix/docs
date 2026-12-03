@@ -1,6 +1,6 @@
 ---
 title: "System Jobs Page"
-description: "System Jobs Page"
+description: "Configure Threat Manager system jobs, including how long Report Maintenance and Database Maintenance retain reports, events, threats, and audit logs."
 sidebar_position: 40
 ---
 
