@@ -168,9 +168,9 @@ Troubleshooting content for Netwrix Endpoint Protector lives in two places:
 - [Resolve HSTS Web Browser Errors When Accessing Websites](/docs/kb/endpointprotector/content-aware-protection-and-dpi/resolve_hsts_web_browser_errors_when_accessing_websites)
 - [Set Up a "Report Only" Content Aware Protection Policy](/docs/kb/endpointprotector/content-aware-protection-and-dpi/set_up_a_report_only_content_aware_protection_policy)
 - [Set Up URL Allowlists and Denylists](/docs/kb/endpointprotector/content-aware-protection-and-dpi/set-up-url-allowlists-and-denylists)
-- [Utilize the Monitor Webmail Setting for Subject and Body Scanning](/docs/kb/endpointprotector/content-aware-protection-and-dpi/utilize-the-monitor-webmail-setting-for-subject-and-body-scanning)
+- [use the Monitor Webmail Setting for Subject and Body Scanning](/docs/kb/endpointprotector/content-aware-protection-and-dpi/use-the-monitor-webmail-setting-for-subject-and-body-scanning)
 - [Whitelisting Authentication Servers for Deep Packet Inspection](/docs/kb/endpointprotector/content-aware-protection-and-dpi/whitelisting-authentication-servers-for-deep-packet-inspection)
-- [Why DPI Does Not Inspect Content When VPN Add-ons Are Installed on Browsers](/docs/kb/endpointprotector/content-aware-protection-and-dpi/why_dpi_does_not_inspect_content_when_vpn_add-ons_are_installed_on_browsers)
+- [Why DPI Doesn't Inspect Content When VPN Add-ons Are Installed on Browsers](/docs/kb/endpointprotector/content-aware-protection-and-dpi/why_dpi_does_not_inspect_content_when_vpn_add-ons_are_installed_on_browsers)
 - [Will Content Aware Protection Block Sensitive Content in Files from the Allowed File Allowlist?](/docs/kb/endpointprotector/content-aware-protection-and-dpi/will-content-aware-protection-block-sensitive-content-in-files-from-the-allowed-file-allowlist)
 
 ### Enforced Encryption (EasyLock)
