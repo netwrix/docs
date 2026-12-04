@@ -6,7 +6,7 @@ sidebar_position: 50
 
 # Administration
 
-The Activity Monitor Console is used to manage activity agents and search events within activity log
+Use the Activity Monitor Console to manage activity agents and search events within activity log
 files. To set up monitored domains, hosts, and outputs, see [Configuration](/docs/activitymonitor/10.2/configuration/overview.md).
 
 ![Activity Monitor with Navigation tabs identified](/images/activitymonitor/9.0/admin/activitymonitormain.webp)

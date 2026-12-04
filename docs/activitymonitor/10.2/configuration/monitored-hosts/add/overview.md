@@ -6,12 +6,12 @@ sidebar_position: 10
 
 # Add New Host Window
 
-Once an agent has been deployed, you can configure a host to be monitored by clicking the Add Host
-button on the Monitored Hosts & Services tab.
+After you deploy an agent, configure a host for monitoring by clicking the Add Host button on the
+Monitored Hosts & Services tab.
 
 ![Add New Host window](/images/activitymonitor/9.0/admin/monitoredhosts/add/addnewhost.webp)
 
-The window opens for all types of hosts that can be monitored with an Activity Agent. See the
+The window opens for all types of hosts that an Activity Agent can monitor. See the
 following topics for additional information:
 
 - [Azure Files](/docs/activitymonitor/10.2/configuration/monitored-hosts/add/azurefiles.md)

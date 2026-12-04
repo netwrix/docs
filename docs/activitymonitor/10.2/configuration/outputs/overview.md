@@ -18,7 +18,7 @@ are five types of outputs:
   Use this output type to integrate with Access Analyzer 12 and below.
 
 - **Syslog** – Sends activity events to the configured SIEM server.
-  For file servers, this option is also used to send activity events to Netwrix Threat Manager.
+  For file servers, also use this option to send activity events to Netwrix Threat Manager.
   
 - **Netwrix Threat Manager** – Sends Active Directory activity events to Netwrix Threat Manager
 
