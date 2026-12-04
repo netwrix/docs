@@ -35,10 +35,10 @@ Only modify host lists in the 0. Collection Job Group.
 **Connection Profile**
 
 A Connection Profile must be set directly on the EX_MetricsCollection Job and the EX_MetricsDetails
-Job. See the [Exchange Mail-Flow Permissions](/docs/accessanalyzer/12.0/requirements/exchange/support/mailflow.md)
+Job. See the [Exchange Mail-Flow Permissions](/docs/accessanalyzer/12.0/solutions/exchange/requirements/support/mailflow.md)
 topic for required permissions.
 
-See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional
+See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional
 information.
 
 **Schedule Frequency**

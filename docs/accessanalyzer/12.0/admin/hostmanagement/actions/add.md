@@ -49,7 +49,7 @@ refreshed for hosts in the list and set the credentials to use to conduct the ho
     - Credentials in this connection profile – Use the dropdown list to select a Connection Profile
       from those preconfigured at the global level (**Settings** > **Connection**)
 
-    See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional information on
+    See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional information on
     Connection Profiles.
 
 **Step 5 –** Click **Finish** to save the host list and close the Host Lost Wizard.

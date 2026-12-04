@@ -26,7 +26,7 @@ The Status node tables are:
     :::note
     The Job Statistics Retention settings in the **Settings** > **Application** node
     control how long the job statistics history is kept in the database and displayed Job Stats and
-    Task Stats tables. See the [Application](/docs/accessanalyzer/12.0/admin/settings/application/overview.md) topic for
+    Task Stats tables. See the [Application](/docs/accessanalyzer/12.0/configuration/application/overview.md) topic for
     additional information.
     :::
 
