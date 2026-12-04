@@ -13,7 +13,7 @@ following actions are available for the **Exchange** content source type:
 - **Move email**
 
 To configure these actions, use the Advanced UI dialog window. See
-[Configure a Workflow using Advanced dialog](/docs/dataclassification/5.8/configuration/workflows/actions/availableactions/createworkflow.md) for details on how to invoke it.
+[Configure a Workflow using Advanced dialog](/docs/dataclassification/5.8/configuration/workflows/actions/createworkflow.md) for details on how to invoke it.
 
 ## Delete Email
 

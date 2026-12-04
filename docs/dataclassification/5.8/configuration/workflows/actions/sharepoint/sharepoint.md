@@ -9,7 +9,7 @@ sidebar_position: 80
 In addition to the **Email Alert**, **Migrate Document** and additional classification, the
 following actions are available for the **SharePoint** content source type:
 
-- [Migrate Document](/docs/dataclassification/5.8/configuration/workflows/actions/availableactions/migratedocument/migratedocument.md) including copy and move operations
+- [Migrate Document](/docs/dataclassification/5.8/configuration/workflows/actions/migratedocument/migratedocument.md) including copy and move operations
 - Document property field (metadata) update, including:
 
     - **Send fixed value**, **send crawled value** — these actions apply a new metadata value that

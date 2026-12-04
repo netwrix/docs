@@ -36,4 +36,4 @@ When finished, click **Save** to close the dialog and return to email action set
 
 To modify action settings for a specific workflow, select the workflow and use the Advanced UI
 window, as described in the
-[Modify Email Alert action settings](/docs/dataclassification/5.8/configuration/workflows/actions/availableactions/emailalert/modifyemailalertaction.md) section.
+[Modify Email Alert action settings](/docs/dataclassification/5.8/configuration/workflows/actions/emailalert/modifyemailalertaction.md) section.

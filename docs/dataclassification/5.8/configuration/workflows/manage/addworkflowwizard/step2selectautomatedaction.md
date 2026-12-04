@@ -10,7 +10,7 @@ After you select the required type of content source, the system displays the au
 available for that content type, such as sending an email alert or updating document metadata.
 
 Click the action you need and configure the necessary settings. For details, see
-[Available Actions](/docs/dataclassification/5.8/configuration/workflows/actions/availableactions/availableactions.md).
+[Available Actions](/docs/dataclassification/5.8/configuration/workflows/actions/actions.md).
 
 ![workflow_step2_action_thumb_0_0](/images/dataclassification/5.8/admin/workflows/workflow_step2_action_thumb_0_0.webp)
 

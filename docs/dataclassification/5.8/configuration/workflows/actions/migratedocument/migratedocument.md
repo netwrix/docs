@@ -21,7 +21,7 @@ properties specific to different content source types.
 
 **IMPORTANT!** Before you add the **Migration** action to your workflow, you should configure
 migration destinations. See
-[Configure destinations for Migration action](/docs/dataclassification/5.8/configuration/workflows/actions/availableactions/migratedocument/migrationdestinations.md).
+[Configure destinations for Migration action](/docs/dataclassification/5.8/configuration/workflows/actions/migratedocument/migrationdestinations.md).
 
 When you run the Workflow wizard and select **Migration** as an action, the wizard prompts you
 to configure related settings.
@@ -81,4 +81,4 @@ If redaction fails for files such as PDFs that had OCR with images and that the 
 recognize, the product quarantines these files, leaving a stub file instead of a redacted file.
 
 To modify action settings for the certain workflow, select the workflow and use the Advanced UI
-window. See [Modify Migration action settings](/docs/dataclassification/5.8/configuration/workflows/actions/availableactions/migratedocument/migration.md) for more information.
+window. See [Modify Migration action settings](/docs/dataclassification/5.8/configuration/workflows/actions/migratedocument/migration.md) for more information.

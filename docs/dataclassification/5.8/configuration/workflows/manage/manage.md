@@ -34,7 +34,7 @@ or **Advanced** dialogs.
 See next:
 
 - [Create a Workflow using Add Workflow Wizard](/docs/dataclassification/5.8/configuration/workflows/manage/addworkflowwizard/addworkflowwizard.md)
-- [Configure a Workflow using Advanced dialog](/docs/dataclassification/5.8/configuration/workflows/actions/availableactions/createworkflow.md)
+- [Configure a Workflow using Advanced dialog](/docs/dataclassification/5.8/configuration/workflows/actions/createworkflow.md)
 
 ## Modifying or Deleting a Workflow
 

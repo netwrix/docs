@@ -31,4 +31,4 @@ After you create the workflow, you can modify it using the **Advanced** dialog.
 
 
 Alternatively, take steps 1-3 from the preceding procedure, then in the **Add Workflow** dialog click
-**Advanced**. See [Configure a Workflow using Advanced dialog](/docs/dataclassification/5.8/configuration/workflows/actions/availableactions/createworkflow.md)
+**Advanced**. See [Configure a Workflow using Advanced dialog](/docs/dataclassification/5.8/configuration/workflows/actions/createworkflow.md)

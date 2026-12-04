@@ -28,4 +28,4 @@ Specify the following:
 When finished, click **Next** to proceed with the wizard.
 
 To configure advanced actions or modify action settings, select the workflow and use the Advanced UI
-window. See [Advanced Actions for SharePoint](/docs/dataclassification/5.8/configuration/workflows/actions/availableactions/sharepoint/sharepoint.md).
+window. See [Advanced Actions for SharePoint](/docs/dataclassification/5.8/configuration/workflows/actions/sharepoint/sharepoint.md).
