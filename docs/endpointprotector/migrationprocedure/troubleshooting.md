@@ -30,7 +30,7 @@ A CPU spike following a mass reconnect event is expected behavior. It doesn't in
 
 **Symptom:** The import wizard rejects the backup file or shows an error.
 
-**Root cause:** The backup originates from a server version that 2611 doesn't accept directly. 2611 accepts backups only from **5.9.4.2** (legacy path) or from **2509, 2510, 2601, 2602, 2604, 2608, 2611** (current-image path).
+**Root cause:** The backup originates from a server version that 2611 doesn't accept directly. 2611 accepts backups only from **5.9.4.2** (legacy path) or from **2509, 2510, 2601, 2602, 2604, 2608, 2611** (2509–2604 image path).
 
 **Resolution:**
 1. Verify the source server version (Appliance → Server Information) against the accepted versions named in the root cause.
@@ -185,7 +185,7 @@ This is a recurring, ongoing issue distinct from the one-time 500 error that can
 ### Verifying the php_els License Entitlement (2509–2604 Only) {#verifying-the-php_els-license-entitlement-2509-2604-only}
 
 :::note
-This applies only to the **2509–2604** image line. **2608 no longer uses the `php_els` entitlement** — if your license still contains that field, 2608 ignores it, and this section doesn't apply.
+This applies only to the **2509–2604** image line. **2611 no longer uses the `php_els` entitlement** — if your license still contains that field, 2611 ignores it, and this section doesn't apply.
 :::
 
 **Symptom:** On a 2509–2604 server, the underlying OS components don't receive updates, or **ELS for PHP** doesn't show as **Active** in **Appliance → Server Information**.
@@ -224,6 +224,17 @@ If errors appear instead:
 **Resolution:** If ELS for PHP isn't Active after import, contact Netwrix Support or your account team for a refreshed license — the server can't receive OS and patch updates without it.
 
 ---
+
+### Content Aware Protection or eDiscovery Can't Be Activated on 2608
+
+**Symptom:** A server on 2608 can't activate Content Aware Protection or eDiscovery, or can't activate the trial license that it needs before it can apply the 2611 offline patch. This happens mostly in air-gapped or restricted-network environments.
+
+**Root cause:** On 2608, license and module activation requires a connection to the Netwrix activation service. Since 2611, activation no longer needs that online connection.
+
+**Resolution:** Use one of these options:
+
+- **Redeploy from the 2611 base image.** Deploy a new server from the 2611 Appliance Base Installer and restore your backup, as described in [Migrating from a 2509–2604 Server to 2611](/docs/endpointprotector/migrationprocedure/migration-2509-2604-image) or [Migrating from a Legacy 5.x Server to 2611](/docs/endpointprotector/migrationprocedure/migration-legacy-5x). Activation works out of the box on the new server.
+- **Request the Offline Activation Patch.** Contact Netwrix Support for the Offline Activation Patch file for 2608. It removes the online dependency, so you can activate the server offline, and then apply the 2611 offline patch in **System Configuration** → **Server Update** → **Software Update**.
 
 ## EPP Client
 

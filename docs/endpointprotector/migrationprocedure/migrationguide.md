@@ -4,7 +4,7 @@ description: "Plan the migration of a self-hosted Endpoint Protector Server from
 sidebar_position: 10
 ---
 
-<small><em>Document version: 3.3</em></small>
+<small><em>Document version: 3.4</em></small>
 
 ---
 
@@ -26,18 +26,18 @@ This guide covers **on-premises (Self-Hosted)** deployments only. The Netwrix te
 
 ## Overview
 
-Endpoint Protector's server platform requires a full image migration rather than a simple in-place patch whenever the underlying base image changes. Netwrix introduced a new base image, **2608**, that refreshes the entire server stack: Ubuntu 26.04 LTS, PHP 8.5, and updated MySQL and OpenSSL components. The 2608 image also introduces **CrateDB**, a new database component dedicated to storing log data going forward, alongside MySQL, which continues to own server configuration and EPP objects (Computers, Users, and Groups).
+Endpoint Protector's server platform requires a full image migration rather than a simple in-place patch whenever the underlying base image changes. Netwrix introduced a new base image that refreshes the entire server stack: Ubuntu 26.04 LTS, PHP 8.5, and updated MySQL and OpenSSL components. Netwrix first released it as 2608 and now provides it as the **2611 Appliance Base Installer**. The image also introduces **CrateDB**, a new database component dedicated to storing log data going forward, alongside MySQL, which continues to own server configuration and EPP objects (Computers, Users, and Groups).
 
-Every on-premises EPP Server — whether it's still on a legacy 5.x release or already on the current image-based platform (2509–2604) — needs to complete this migration to reach 2611. You deploy the 2608 base image, apply the 2611 offline patch, and then restore your backup.
+Every on-premises EPP Server — whether it's still on a legacy 5.x release or on the 2509–2604 image-based platform — needs to complete this migration to reach 2611. You deploy the 2611 base image directly and then restore your backup. There's no intermediate 2608 step.
 
 A server that already runs 2608 doesn't need a migration. Apply the 2611 offline patch in **System Configuration** → **Server Update** → **Software Update**.
 
-:::warning The 2608 Base Image Requires a Full Migration
-You can't apply 2608 as a cumulative or offline patch on top of an existing 2509–2604 server, the way you move between patches within that platform (for example, 2509 → 2510 → 2604). 2608 is a new base image, so reaching it always requires the full migration procedure described in this guide: deploy a new 2608 VM, apply the 2611 offline patch, then restore your configuration backup onto it. There's no in-place upgrade path from 2509–2604 to 2608 or 2611.
+:::warning The 2611 Base Image Requires a Full Migration
+You can't apply 2611 as a cumulative or offline patch on top of an existing 2509–2604 server, the way you move between patches within that platform (for example, 2509 → 2510 → 2604). The 2611 platform is a new base image, so reaching it always requires the full migration procedure described in this guide: deploy a new 2611 VM from the base installer, then restore your configuration backup onto it. There's no in-place upgrade path from 2509–2604 to 2611.
 :::
 
 :::note
-CrateDB ships empty on a freshly deployed 2608 server. The migration doesn't move any historical log data into it — this matches today's behavior, where System Configuration Backup carries over policies, users, groups, and device rules, but never log data or file shadows. If you need historical logs for compliance or forensics, export them separately (see [Audit Log Backup](/docs/endpointprotector/admin/systemmaintenance/overview#audit-log-backup)) or retain your old server VM, exactly as described in each migration article's prerequisites.
+CrateDB ships empty on a freshly deployed 2611 server. The migration doesn't move any historical log data into it — this matches today's behavior, where System Configuration Backup carries over policies, users, groups, and device rules, but never log data or file shadows. If you need historical logs for compliance or forensics, export them separately (see [Audit Log Backup](/docs/endpointprotector/admin/systemmaintenance/overview#audit-log-backup)) or retain your old server VM, exactly as described in each migration article's prerequisites.
 :::
 
 :::warning Use an FQDN Instead of an IP Address
@@ -45,7 +45,11 @@ Always address the EPP Server by a fully qualified domain name (FQDN), and confi
 :::
 
 :::tip Offline Activation Patch
-Servers that stay on 2608 still need the Offline Activation Patch to activate Content Aware Protection or eDiscovery. Servers on 2611.0.1.x and later don't: activation no longer requires a connection to the Netwrix activation service, so you activate the modules directly. Because this guide has you apply the 2611 offline patch before you import your backup, the migrated server activates the modules without the Offline Activation Patch.
+Servers that stay on 2608 still need the Offline Activation Patch to activate Content Aware Protection or eDiscovery. Servers on 2611 and later don't: activation no longer requires a connection to the Netwrix activation service, so you activate the modules directly. A server you deploy from the 2611 base image doesn't need the Offline Activation Patch. You still activate it, but activation works out of the box and no longer requires a connection to the Netwrix activation service, so you don't need to activate a trial license first. If a server is stuck on 2608 because it can't reach the activation service, see [Content Aware Protection or eDiscovery Can't Be Activated on 2608](/docs/endpointprotector/migrationprocedure/troubleshooting#content-aware-protection-or-ediscovery-cant-be-activated-on-2608).
+:::
+
+:::tip Keep a Routine for Backend Security Updates
+For on-premises servers, it's important to apply backend security updates (Ubuntu operating system patches and system components) as a routine, both before and after a migration. The new server doesn't update itself. See [Security Updates](/docs/endpointprotector/admin/systemconfiguration/overview#security-updates). Netwrix maintains SaaS-hosted servers, so this applies to self-hosted deployments only.
 :::
 
 The migration path depends on where you're starting from:
@@ -62,12 +66,10 @@ flowchart TD
     Q -->|"Already on 2608"| PatchOnly["Apply the 2611 offline patch<br/>→ no migration needed"]
     PatchOnly --> Done
 
-    Backup1 --> Deploy["Phase 2: Deploy the 2608 base image<br/>→ fresh VM, same or new IP/FQDN"]
+    Backup1 --> Deploy["Phase 2: Deploy the 2611 base image<br/>→ fresh VM, same or new IP/FQDN"]
     Backup2 --> Deploy
 
-    Deploy --> Trial["Activate trial license<br/>→ required before the server can apply patches"]
-    Trial --> Patch2611["Apply the 2611 offline patch<br/>→ before the backup import"]
-    Patch2611 --> Restore["Restore backup onto 2611<br/>Upload client packages<br/>→ imports your configuration backup"]
+    Deploy --> Restore["Restore backup onto 2611<br/>Upload client packages<br/>→ imports your configuration backup"]
     Restore --> License["Import license on the restored server<br/>→ verify it imported successfully"]
     License --> Verify["Post-Migration Verification"]
     Verify --> ClientUpgrade["Client Upgrade to 2611, then<br/>restore client connectivity"]
@@ -89,7 +91,7 @@ Check your current server version under **Appliance → Server Information**, th
 | Your Current Version | Article to Follow |
 |---|---|
 | Any version from **5.7.0.0 to 5.9.4.2** (5700, 5710, 5800, 5810, 5820, 5900, 5910, 5920, 5930, 5940, 5941, 5942) | [Migrating from a Legacy 5.x Server to 2611](/docs/endpointprotector/migrationprocedure/migration-legacy-5x) |
-| Any version from **2509 to 2604** (2509, 2510, 2601, 2602, 2604) | [Migrating from the Current Image Platform to 2611](/docs/endpointprotector/migrationprocedure/migration-current-image) |
+| Any version from **2509 to 2604** (2509, 2510, 2601, 2602, 2604) | [Migrating from a 2509–2604 Server to 2611](/docs/endpointprotector/migrationprocedure/migration-2509-2604-image) |
 | **2608** (2608.0.1.0) | No migration needed. Apply the 2611 offline patch in **System Configuration** → **Server Update** → **Software Update**. |
 
 Both articles converge on the same two final phases, common to every migration regardless of your starting version:
@@ -101,15 +103,15 @@ Both articles converge on the same two final phases, common to every migration r
 
 ### Why an Intermediate Version Is Required for Legacy 5.x Servers
 
-The 2608 base image, and the 2611 server you reach from it, accept configuration backups only from a fixed set of source versions. If you're on any version older than 5.9.4.2, you must reach 5.9.4.2 first. This is because:
+The 2611 base image accepts configuration backups only from a fixed set of source versions. If you're on any version older than 5.9.4.2, you must reach 5.9.4.2 first. This is because:
 
 - The internal database schema at 5.9.4.2 is the last known-compatible schema for import into the new image platform.
 - The migration process validates the backup format and version checksum before restoring.
 
-After you reach exactly 5.9.4.2, you deploy the 2608 image, apply the 2611 patch, and restore your backup there — you don't need to migrate to the older 2510/2604 platform first.
+After you reach exactly 5.9.4.2, you deploy the 2611 base image and restore your backup there — you don't need to migrate to the older 2510/2604 platform first.
 
 :::note
-If you're already on the current image-based platform (2509–2604), a different rule applies — see [Migrating from the Current Image Platform to 2611](/docs/endpointprotector/migrationprocedure/migration-current-image#backup-compatibility).
+If you're already on the 2509–2604 image-based platform, a different rule applies — see [Migrating from a 2509–2604 Server to 2611](/docs/endpointprotector/migrationprocedure/migration-2509-2604-image#backup-compatibility).
 :::
 
 **Version compatibility matrix:**
@@ -122,7 +124,7 @@ If you're already on the current image-based platform (2509–2604), a different
 | **2509, 2510, 2601, 2602, 2604, 2608, or 2611** | ✅ **Yes — direct to 2611** |
 
 :::tip
-2611 accepts a direct backup restore from any of 2509, 2510, 2601, 2602, 2604, 2608, or 2611. It's still good practice to upgrade to 2604 before migrating, since Netwrix labs validated the 2604 → 2608 path most thoroughly.
+2611 accepts a direct backup restore from any of 2509, 2510, 2601, 2602, 2604, 2608, or 2611, so you don't need an intermediate version.
 :::
 
 ### New EPP Client and Server Versioning

@@ -12,19 +12,19 @@ This page covers the most common questions and issues you may encounter during E
 
 ## 1. Migrating Directly from 5.9.4.2 to 2611 {#can-i-migrate-directly-from-5942-to-2608}
 
-**Yes.** Once your server is on exactly 5.9.4.2, you can deploy the 2608 base image, apply the 2611 offline patch, and restore your backup onto it — you don't need to migrate to the older 2510/2604 platform first. See [Migrating from a Legacy 5.x Server to 2608](/docs/endpointprotector/migrationprocedure/migration-legacy-5x).
+**Yes.** Once your server is on exactly 5.9.4.2, you can deploy the 2611 base image and restore your backup onto it — you don't need to migrate to the older 2510/2604 platform first. See [Migrating from a Legacy 5.x Server to 2611](/docs/endpointprotector/migrationprocedure/migration-legacy-5x).
 
-If you're on any version older than 5.9.4.2 (5.7.0.0, 5.7.1.0, 5.8.0.0, 5.8.1.0, 5.8.2.0, 5.9.0.0, 5.9.1.0, 5.9.2.0, 5.9.3.0, 5.9.4.0, or 5.9.4.1), you must first apply the cumulative patch to reach 5.9.4.2, create the backup there, and then deploy 2608. Attempting to restore a backup from 5.7.x, 5.8.x, 5.9.x, or 5.9.4.1 directly onto 2608 will fail at the import step.
+If you're on any version older than 5.9.4.2 (5.7.0.0, 5.7.1.0, 5.8.0.0, 5.8.1.0, 5.8.2.0, 5.9.0.0, 5.9.1.0, 5.9.2.0, 5.9.3.0, 5.9.4.0, or 5.9.4.1), you must first apply the cumulative patch to reach 5.9.4.2, create the backup there, and then deploy the 2611 base image. Attempting to restore a backup from 5.7.x, 5.8.x, 5.9.x, or 5.9.4.1 directly onto 2611 will fail at the import step.
 
 :::tip
-**Consider a fresh deployment instead:** If the source server is on a very old or long-obsolete EPP version, consider a clean deployment of the 2608 image rather than the full migration path. Reconfiguring EPP on a fresh base installation can sometimes be faster and less risky than upgrading through multiple intermediate versions — especially in smaller environments or where you don't need historical log data. Discuss this option with your Netwrix account team or Support before committing to the upgrade path.
+**Consider a fresh deployment instead:** If the source server is on a very old or long-obsolete EPP version, consider a clean deployment of the 2611 image rather than the full migration path. Reconfiguring EPP on a fresh base installation can sometimes be faster and less risky than upgrading through multiple intermediate versions — especially in smaller environments or where you don't need historical log data. Discuss this option with your Netwrix account team or Support before committing to the upgrade path.
 :::
 
 ---
 
 ## 2. Reaching 2604 Before Migrating to 2611 {#do-i-need-to-reach-2604-before-migrating-to-2608}
 
-No. 2611 accepts a direct backup restore from any of 2509, 2510, 2601, 2602, 2604, 2608, or 2611 — no intermediate version is required. It's still good practice to upgrade to 2604 before migrating, since Netwrix labs validated the 2604 → 2608 path most thoroughly. See [Migrating from the Current Image Platform to 2608](/docs/endpointprotector/migrationprocedure/migration-current-image#backup-compatibility).
+No. 2611 accepts a direct backup restore from any of 2509, 2510, 2601, 2602, 2604, 2608, or 2611 — no intermediate version is required. See [Migrating from a 2509–2604 Server to 2611](/docs/endpointprotector/migrationprocedure/migration-2509-2604-image#backup-compatibility).
 
 ---
 
@@ -145,9 +145,9 @@ See also [Endpoints Not Checking In After Migration](/docs/endpointprotector/mig
 **Checklist:**
 1. Confirm the new server's IP/FQDN is reachable from endpoints (firewall, DNS).
 2. Confirm you've reversed whatever mechanism you used to block client connectivity to the new server (firewall rule, routing block, disconnected network cable, and so on).
-3. Confirm you uploaded the client packages to the server — 2611 (the target version), plus 5.9.4.3 Hotfix 1 only if any endpoints are still below that bridge version.
+3. Confirm you uploaded the client packages to the server — 2611 Hotfix 1 (the target version), plus 5.9.4.3 Hotfix 1 only if any endpoints are still below that bridge version.
 4. Check the **Device Control → Computers** page and sort by **Last Seen**.
-5. If clients were on 5.9.4.1 or older and you didn't deploy 5.9.4.3 Hotfix 1 first, they can't receive the 2611 client package directly — deploy 5.9.4.3 Hotfix 1 first via your software distribution tool before upgrading to 2608. See [Client Upgrade Management](/docs/endpointprotector/migrationprocedure/clientupgrade) for the full client upgrade path.
+5. If clients were on 5.9.4.1 or older and you didn't deploy 5.9.4.3 Hotfix 1 first, they can't receive the 2611 client package directly — deploy 5.9.4.3 Hotfix 1 first via your software distribution tool before upgrading to 2611. See [Client Upgrade Management](/docs/endpointprotector/migrationprocedure/clientupgrade) for the full client upgrade path.
 6. Verify that firewall rules allow HTTPS connections on the configured EPP communication port.
 7. Consider reinstalling the EPP Client if it appears corrupted.
 
@@ -217,13 +217,14 @@ This is a known product defect on 2601.
 
 ## 19. Activating Content Aware Protection and eDiscovery in an Air-Gapped or Offline Environment {#activating-2608-in-an-air-gapped-or-offline-environment}
 
-Servers that stay on 2608 still require an **Offline Activation Patch** for 2608 to activate Content Aware Protection or eDiscovery offline. Request it from Netwrix Support in advance. Servers on 2611.0.1.x and later don't need it, because activation no longer requires a connection to the Netwrix activation service. After the server is on 2611, you activate the modules directly.
+Servers that stay on 2608 still require an **Offline Activation Patch** to activate Content Aware Protection or eDiscovery offline. Request it from Netwrix Support. Servers on 2611 and later don't need it, because activation no longer requires a connection to the Netwrix activation service. After the server is on 2611, you activate the modules directly.
 
-**Steps:**
-1. Download the 2611 offline patch from the My Products portal before the migration maintenance window.
-2. Deploy the 2608 base image and activate the trial license.
-3. Apply the 2611 offline patch in **System Configuration** → **Server Update** → **Software Update**.
-4. Restore your backup and import your license. Then activate the licensed modules.
+If a server is stuck on 2608 because it can't reach the activation service, redeploy from the 2611 base image or request the Offline Activation Patch. See [Content Aware Protection or eDiscovery Can't Be Activated on 2608](/docs/endpointprotector/migrationprocedure/troubleshooting#content-aware-protection-or-ediscovery-cant-be-activated-on-2608).
+
+**Steps for a migration to 2611:**
+1. Download the 2611 Appliance Base Installer from the My Products portal before the migration maintenance window.
+2. Deploy the 2611 base image. You don't need to apply a patch, and activation works out of the box, so you don't need to activate a trial license first.
+3. Restore your backup and import your license. Then activate the licensed modules.
 
 ---
 
@@ -239,29 +240,27 @@ This can occur in some migration paths onto 2509–2604 when EPP doesn't correct
 
 ## 21. The Effective Rights Report Is Empty After Migration {#the-effective-rights-report-is-empty-after-migration}
 
-This is a known reporting layer issue that doesn't affect actual policies or enforcement. Netwrix fixed it in **2608** — migrate to 2608 to resolve it. If you're not yet ready to migrate, contact Netwrix Support for interim guidance.
+This is a known reporting layer issue that doesn't affect actual policies or enforcement. Netwrix fixed it in **2608** — migrate to 2611 to resolve it. If you're not yet ready to migrate, contact Netwrix Support for interim guidance.
 
 ---
 
 ## 22. Complete Migration Process Duration {#complete-migration-process-duration}
 
-Approximate time estimates based on real migration experience. The legacy 5.x path includes the 5.9.4.2 cumulative patch step; the current-image path (2509–2604) skips it.
+Approximate time estimates based on real migration experience. The legacy 5.x path includes the 5.9.4.2 cumulative patch step; the 2509–2604 path skips it.
 
 | Activity | Estimated Duration | Applies To |
 |---|---|---|
 | 5.9.4.2 cumulative patch installation | 15–60 minutes | Legacy 5.x path only |
 | Background DB tasks post-patch | Up to 24 hours (scheduled at 9 PM nightly) | Legacy 5.x path only |
 | System backup creation | 5–30 minutes depending on config size | Both paths |
-| New 2608 base image VM deployment and network config | 30–60 minutes | Both paths |
-| Trial license activation on 2608 | 5 minutes | Both paths |
-| Apply the 2611 offline patch to the 2608 image | 15–30 minutes | Both paths |
+| New 2611 base image VM deployment and network config | 30–60 minutes | Both paths |
 | Backup restore on 2611 | 15–45 minutes | Both paths |
 | License re-import and verification | 5–10 minutes | Both paths |
 | Client package uploads | 10–20 minutes | Both paths |
 | Integration reconfiguration and testing | 30–90 minutes | Both paths |
 | Endpoint check-in verification | 30–60 minutes after re-enabling communications | Both paths |
 | **Total end-to-end** | **~4–8 hours active work + 24h stabilization window** | Legacy 5.x path |
-| **Total end-to-end** | **~3–6 hours active work + 24h stabilization window** | Current-image path |
+| **Total end-to-end** | **~3–6 hours active work + 24h stabilization window** | 2509–2604 path |
 
 :::tip
 Plan for a full business day of active migration work, plus a 24-hour monitoring period before you consider the environment fully stable, regardless of which path you take.
