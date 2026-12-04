@@ -41,7 +41,7 @@ See next:
 To modify a workflow, follow the steps described in the [Edit Workflow settings](/docs/dataclassification/5.8/configuration/workflows/manage/editsettings.md)
 section.
 
-To delete a workflow, follow the steps described in the [Delete Workflow](/docs/dataclassification/5.8/configuration/workflows/manage/delete.md)section.
+To delete a workflow, see [Delete Workflow](/docs/dataclassification/5.8/configuration/workflows/manage/delete.md).
 
 ## Cloning, Enabling, or Renaming a Workflow
 

@@ -42,7 +42,7 @@ following meanings:
 - Deleted Manually—Items removed manually by an end-user via the administration console
 
 :::note
-The product retains deleted documents as a safeguard against accidental deletion. Click the Expunge option located on the Deleted Automatically and Deleted Manually rows to fully remove those documents from the system. You can enable automatic expunging via the [Administration configuration settings](/docs/dataclassification/5.8/configuration/system-configuration/coreconfiguration/administration.md). The Expunge option appears only if there are documents to expunge.
+The product retains deleted documents as a safeguard against accidental deletion. Click the Expunge option on the Deleted Automatically and Deleted Manually rows to fully remove those documents from the system. You can enable automatic expunging via the [Administration configuration settings](/docs/dataclassification/5.8/configuration/system-configuration/coreconfiguration/administration.md). The Expunge option appears only if there are documents to expunge.
 :::
 
     ![dashboard_thumb_0_0](/images/dataclassification/5.8/admin/reporting/dashboard_thumb_0_0.webp)
