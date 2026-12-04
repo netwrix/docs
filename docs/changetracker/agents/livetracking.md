@@ -8,7 +8,7 @@ sidebar_position: 20
 
 Live Tracking captures all changes in real time. You can enable it when configuring a tracking
 policy. See the
-[Policy Templates: FIM File Integrity](/docs/changetracker/admin/settingstab/policytemplates/fimfiles.md) topic for additional
+[Policy Templates: FIM File Integrity](/docs/changetracker/configuration/policytemplates/fimfiles.md) topic for additional
 information.
 
 ## Windows

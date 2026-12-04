@@ -19,6 +19,6 @@ select a user, then configure **Notification Types** for the selected Device Gro
 :::note
 You must also define core system settings, such as the Syslog Server and SMTP details,
 via **Settings** -> **System Settings** in Change Tracker. See the
-[System Settings](/docs/changetracker/admin/settingstab/systemsettings/systemsettings.md) topic for additional information.
+[System Settings](/docs/changetracker/configuration/systemsettings/systemsettings.md) topic for additional information.
 
 :::
