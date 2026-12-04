@@ -60,7 +60,7 @@ choices. By default, the Sensitive Data Scan job is set to **Use Global Criteria
 :::note
 For more information on adding or deleting criteria, navigate to the
 [SQL: Criteria](/docs/accessanalyzer/12.0/admin/datacollector/sql/criteria.md) page or See the
-[Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitivedatadiscovery/criteriaeditor/overview.md)
+[Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitive-data-discovery/criteriaeditor/overview.md)
 topic for additional information.
 :::
 

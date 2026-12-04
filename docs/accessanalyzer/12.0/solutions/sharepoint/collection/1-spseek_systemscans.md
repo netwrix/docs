@@ -90,7 +90,7 @@ The typical documents for this setting are files with the following extensions: 
 [SPAA: Select DLP Criteria](/docs/accessanalyzer/12.0/admin/datacollector/spaa/selectdlpcriteria.md) page, add or
 remove criteria as desired by either manually selecting criteria or using the **Select All** and
 **Clear All** buttons. Click **Next**. _(Optional)_ To create custom criteria, see the
-[Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitivedatadiscovery/criteriaeditor/overview.md) topic
+[Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitive-data-discovery/criteriaeditor/overview.md) topic
 for additional information.
 
 :::warning

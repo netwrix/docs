@@ -12,7 +12,7 @@ job group. You create all Connection Profiles at the global level (**Settings** 
 ![Job Group Connection Settings](/images/accessanalyzer/12.0/admin/jobs/group/connection.webp)
 
 By default, Access Analyzer sets all job groups to inherit the **Use Default Profile** option from
-the global level or a parent job group. See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for
+the global level or a parent job group. See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for
 additional information.
 
 If you don't prefer the Default Setting, select one of the following custom connection settings:

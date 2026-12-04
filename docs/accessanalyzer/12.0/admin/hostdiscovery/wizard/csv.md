@@ -43,7 +43,7 @@ The source in this case is the Access Analyzer Console server.
     - Credentials in this connection profile – Use the dropdown list to select a Connection Profile
       from those preconfigured at the global level (**Settings** > **Connection**)
 
-    See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional information on
+    See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional information on
     Connection Profiles.
 
 Click **Next** to continue.
@@ -106,7 +106,7 @@ the discovery query.
     - Credentials in this connection profile – Use the dropdown list to select a Connection Profile
       from those preconfigured at the global level (**Settings** > **Connection**)
 
-    See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional information on
+    See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional information on
     Connection Profiles.
 
 Click **Next** to continue.
@@ -141,4 +141,4 @@ only reads the file and populates the host list.
 If **Refresh inventory every time the host discovery query completes** is enabled on the Inventory
 page, Access Analyzer also queries each imported host for inventory data, which requires local administrator
 rights (or explicitly delegated Remote Registry and WMI access) on that host. See the
-[Host Inventory](/docs/accessanalyzer/12.0/admin/settings/hostinventory.md) topic for details.
+[Host Inventory](/docs/accessanalyzer/12.0/configuration/host-inventory.md) topic for details.
