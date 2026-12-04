@@ -1,7 +1,7 @@
 ---
 title: "Host Discovery Node"
 description: "Use the Host Discovery node in Access Analyzer to create queries that discover hosts to audit, review configured queries, and view the Discovery Log."
-sidebar_position: 40
+sidebar_position: 30
 ---
 
 # Host Discovery Node
@@ -14,7 +14,7 @@ The Host Discovery queries view displays a list of previously configured queries
 Discovery Wizard to create new queries, and lets you automate the host inventory process. The
 **Host Discovery** node houses the Discovery Log. The **Settings** > **Host Discovery** node
 contains the global settings that affect discovery queries. See the
-[Host Discovery](/docs/accessanalyzer/12.0/admin/settings/hostdiscovery.md) topic for additional information.
+[Host Discovery](/docs/accessanalyzer/12.0/configuration/host-discovery.md) topic for additional information.
 
 The Discovery node has four main panes:
 

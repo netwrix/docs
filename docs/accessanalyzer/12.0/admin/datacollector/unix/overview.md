@@ -25,7 +25,7 @@ the [Unix Solution](/docs/accessanalyzer/12.0/solutions/unix/overview.md) topic 
 - Root permissions in Unix/Linux
 
 If the Root permission is unavailable, you can use a least privileged model. See the
-[Least Privilege Model](/docs/accessanalyzer/12.0/requirements/unix/target.md#least-privilege-model) topic additional
+[Least Privilege Model](/docs/accessanalyzer/12.0/solutions/unix/requirements/target.md#least-privilege-model) topic additional
 information.
 
 ## Unix Query Configuration

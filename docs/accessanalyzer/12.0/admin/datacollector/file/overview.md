@@ -20,7 +20,7 @@ For enhanced file system data collections, use the
 **Supported Platforms**
 
 This data collector can target the same servers supported for the FileSystemAccess Data Collector.
-See the [File System Supported Platforms](/docs/accessanalyzer/12.0/requirements/filesystem/filesystems/filesystems.md) topic for a
+See the [File System Supported Platforms](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/filesystems/filesystems.md) topic for a
 full list of supported platforms.
 
 **Protocols**

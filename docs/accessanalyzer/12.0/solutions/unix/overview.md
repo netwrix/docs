@@ -22,7 +22,7 @@ configurations.
 
 **Requirements, Permissions, and Ports**
 
-See the [Target Unix Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/requirements/unix/target.md) topic
+See the [Target Unix Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/solutions/unix/requirements/target.md) topic
 for additional information.
 
 **Location**

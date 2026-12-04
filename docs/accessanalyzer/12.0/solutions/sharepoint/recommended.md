@@ -38,8 +38,8 @@ See the [Add Hosts](/docs/accessanalyzer/12.0/admin/hostmanagement/actions/add.m
 **Connection Profile**
 
 The SPAA Data Collector requires a specific set of permissions. See the
-[SharePoint Scan Options](/docs/accessanalyzer/12.0/requirements/sharepoint/scanoptions/scanoptions.md) and
-[SharePoint Support](/docs/accessanalyzer/12.0/requirements/sharepoint/sharepoint/sharepoint.md) topics for the necessary permissions
+[SharePoint Scan Options](/docs/accessanalyzer/12.0/solutions/sharepoint/requirements/scanoptions/scanoptions.md) and
+[SharePoint Support](/docs/accessanalyzer/12.0/solutions/sharepoint/requirements/sharepoint/sharepoint.md) topics for the necessary permissions
 for both on-premises and online target environments. Then create a custom Connection Profile
 containing the appropriate credentials for the targeted environment. If a single Connection Profile
 contains both on-premises and online credentials, the online credentials must be listed
@@ -57,7 +57,7 @@ rights on the Access Analyzer Console server to access the CSV file saved in the
 The Connection Profile can be set at either the **Effective Access Audits** > **Settings** >
 **Connection** node (applies to both jobs) or in the job’s Properties window on the Connection tab.
 
-See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional information.
+See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional information.
 
 **Schedule Frequency**
 
