@@ -8,6 +8,7 @@ import { readFileSync, existsSync } from 'fs';
 import { resolve } from 'path';
 import { themes as prismThemes } from 'prism-react-renderer';
 import { generateDocusaurusPlugins, generateNavbarDropdowns, PRODUCTS, versionToUrl, getDefaultVersion, getLatestVersionUrlMap, getActiveProducts, getActiveVersions, generateRouteBasePath } from './src/config/products.js';
+import { auditor109Redirects } from './src/config/redirects/auditor-10.9.js';
 import { accessAnalyzer261Redirects } from './src/config/redirects/accessanalyzer-26.1.js';
 import { accessAnalyzer120Redirects } from './src/config/redirects/accessanalyzer-12.0.js';
 import { pingcastleSplitRedirects } from './src/config/redirects/pingcastle-split.js';
@@ -236,6 +237,7 @@ const config = {
           ...(activeProductIds.includes('accessanalyzer')
             && activeVersionsByProduct.accessanalyzer.map(versionToUrl).includes('12_0')
             ? accessAnalyzer120Redirects : []),
+          ...(activeProductIds.includes('auditor') ? auditor109Redirects : []),
           ...pingcastleSplitRedirects
             .filter(({ productId, version }) => activeProductIds.includes(productId)
               && (version === null || activeVersionsByProduct[productId].map(versionToUrl).includes(version)))
