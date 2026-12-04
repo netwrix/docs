@@ -53,7 +53,7 @@ topic for additional information.
 By default, the Applet will run as the connection profile account unless an additional credential is added to the connection profile using either **Task (Local)** or **Task (Domain)**.
 :::
 
-The account used in the connection profile associated with the File System scan jobs, should have the appropriate permissions required to access the target host. See the [File System Supported Platforms](https://docs.netwrix.com/docs/accessanalyzer/12_0/solutions/filesystem/requirements/filesystems/) page for specific requirements per target file system.
+The account in the connection profile for the File System scan jobs needs permissions to access the target host. See the [File System Supported Platforms](https://docs.netwrix.com/docs/accessanalyzer/12_0/solutions/filesystem/requirements/filesystems/) page for specific requirements per target file system.
 
 ## Verify Proxy Mode with Applet scanning
 

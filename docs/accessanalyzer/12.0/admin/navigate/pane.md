@@ -168,7 +168,7 @@ Menu items include:
   and/or the job log and SA_Debug log.
     - Save the ZIP file to a desired location, and optionally attach it to an email to
       [Netwrix Support](https://www.netwrix.com/support.html).
-    - Email option requires [Notification](/docs/accessanalyzer/12.0/configuration/notification.md) settings to be configured.
+    - To use the Email option, configure the [Notification](/docs/accessanalyzer/12.0/configuration/notification.md) settings.
 - Create Job (Ctrl+Alt+A) – Creates a new job at the same location as the selected job group or job.
   See the [Create a New Job](/docs/accessanalyzer/12.0/admin/jobs/job/create.md) topic for additional information.
 - Add Instant Job – Opens the [Instant Job Wizard](/docs/accessanalyzer/12.0/admin/jobs/instantjobs/overview.md).

@@ -67,7 +67,7 @@ at the global level, click **Save** and then **OK** to confirm the changes. Othe
 click **Cancel** if you didn't intend to make changes.
 
 The Access Analyzer vault provides enhanced security through enhanced encryption to various
-credentials stored by the Access Analyzer application. See the [Vault](/docs/accessanalyzer/12.0/configuration/application/vault.md) topic
+credentials the Access Analyzer application stores. See the [Vault](/docs/accessanalyzer/12.0/configuration/application/vault.md) topic
 for additional information.
 
 ## Schedule Service Account Types

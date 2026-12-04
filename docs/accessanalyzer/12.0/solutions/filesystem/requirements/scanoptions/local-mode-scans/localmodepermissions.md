@@ -30,7 +30,7 @@ See the [Local Mode Port Requirements](/docs/accessanalyzer/12.0/solutions/files
 - **Job Execution:** Scheduled Task Account or Console User (launches the job)
 - **Target Access:** Connection Profile Account (always used for scanning)
 
-The account used in the connection profile associated with the File System scan jobs, should have the appropriate permissions required to access the target host. See the [File System Supported Platforms](https://docs.netwrix.com/docs/accessanalyzer/12_0/solutions/filesystem/requirements/filesystems/) page for specific requirements per target file system.
+The account in the connection profile for the File System scan jobs needs permissions to access the target host. See the [File System Supported Platforms](https://docs.netwrix.com/docs/accessanalyzer/12_0/solutions/filesystem/requirements/filesystems/) page for specific requirements per target file system.
 
 ## Determine whether you're using Local Mode scanning
 
