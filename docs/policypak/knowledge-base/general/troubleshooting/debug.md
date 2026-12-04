@@ -28,6 +28,6 @@ correctly.
 ![385_2_image003](/images/policypak/troubleshooting/log/385_2_image003.webp)
 
 **Step 4 –** After that, reproduce the problem, and run` PPLOGS` as seen in Step 3
-[What must I send to PolicyPak support in order to get the FASTEST support?](/docs/policypak/knowledge-base/general/troubleshooting/fastsupport.md)
+[What must I send to PolicyPak support to get the FASTEST support?](/docs/policypak/knowledge-base/general/troubleshooting/fastsupport.md)
 and attach to your support case.
 

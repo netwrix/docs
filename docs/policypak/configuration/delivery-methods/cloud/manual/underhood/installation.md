@@ -28,7 +28,7 @@ Cloud.
 :::note
 If you always use a proxy, and the PolicyPak Cloud client cannot seem to
 contact the PolicyPak services, please read this PolicyPak KB article:
-[I always use a proxy and the cloud client cannot seem to make contact with the services (see FAQ Item #3 above first.) What else can I try?](/docs/policypak/configuration/delivery-methods/cloud/knowledgebase/clienttroubleshooting/proxyservices.md).
+[I always use a proxy and the cloud client can't seem to make contact with the services (see FAQ Item #3 above first.) What else can I try?](/docs/policypak/configuration/delivery-methods/cloud/knowledgebase/clienttroubleshooting/proxyservices.md).
 :::
 
 

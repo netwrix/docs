@@ -48,7 +48,7 @@ licensing.
 - [How are Terminal Services and/or Citrix connections licensed?](/docs/policypak/install/licensing/knowledgebase/vertualizationcitrix/terminalservices.md)
 - [How do I license my Citrix, RDS, WVD, VDI or other multi-session Windows version with PolicyPak Cloud ?](/docs/policypak/install/licensing/knowledgebase/vertualizationcitrix/multisession.md)
 - [Why must I run LT from a Windows Server if I want to properly count Citrix / Terminal Services / RDS connections?](/docs/policypak/install/licensing/knowledgebase/vertualizationcitrix/tool_1.md)
-- [What must I show to prove my current RDS and/or Citrix, or other Multi-Session windows concurrent license count for PolicyPak Cloud (or if on-prem LT cannot auto-discover them)?](/docs/policypak/install/licensing/knowledgebase/vertualizationcitrix/count.md)
+- [What must I show to prove my current RDS and/or Citrix, or other Multi-Session windows concurrent license count for PolicyPak Cloud (or if on-prem LT can't auto-discover them)?](/docs/policypak/install/licensing/knowledgebase/vertualizationcitrix/count.md)
 - [Are there any special PolicyPak licensing issues for virtual desktops?](/docs/policypak/install/licensing/knowledgebase/vertualizationcitrix/desktops.md)
 
 ## Licensing: Requesting Licenses: MDM

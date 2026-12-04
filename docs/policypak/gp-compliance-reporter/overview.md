@@ -1,12 +1,12 @@
 ---
 title: "GP Compliance Reporter Overview"
-description: "GP Compliance Reporter provides comprehensive Group Policy reporting and compliance monitoring"
+description: "GP Compliance Reporter provides Group Policy reporting and compliance monitoring"
 sidebar_position: 1
 ---
 
 # GP Compliance Reporter
 
-GP Compliance Reporter is a powerful component of PolicyPak that provides comprehensive Group Policy reporting, compliance monitoring, and audit capabilities for your organization.
+GP Compliance Reporter is a component of PolicyPak that provides Group Policy reporting, compliance monitoring, and audit capabilities for your organization.
 
 ## Quick Links
 
@@ -14,7 +14,7 @@ GP Compliance Reporter is a powerful component of PolicyPak that provides compre
 Complete documentation for using GP Compliance Reporter:
 - [**Installation and Setup**](/docs/policypak/gp-compliance-reporter/technotes/gettingstarted/install.md) - Get started with GP Compliance Reporter
 - [**Configuration**](/docs/policypak/gp-compliance-reporter/manual/concepts/overview.md) - Configure reporting and compliance settings
-- [**Advanced Features**](/docs/policypak/gp-compliance-reporter/manual/tuning/overview.md) - Leverage advanced reporting capabilities
+- [**Advanced Features**](/docs/policypak/gp-compliance-reporter/manual/tuning/overview.md) - Use advanced reporting capabilities
 
 ### Videos
 Video tutorials and demonstrations:
@@ -30,7 +30,7 @@ Technical information and troubleshooting:
 
 ## Key Features
 
-- Comprehensive Group Policy compliance reporting
+- Group Policy compliance reporting
 - Real-time monitoring and alerting
 - Audit trail and change tracking
 - Custom reporting and dashboards

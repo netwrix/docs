@@ -53,7 +53,7 @@ Additional Considerations
 
 - If the connection fails, that could mean there is some kind of proxy. To configure the proxy for
   the system, see the
-  [I always use a proxy and the cloud client cannot seem to make contact with the services (see FAQ Item #3 above first.) What else can I try?](/docs/policypak/configuration/delivery-methods/cloud/knowledgebase/clienttroubleshooting/proxyservices.md) topic
+  [I always use a proxy and the cloud client can't seem to make contact with the services (see FAQ Item #3 above first.) What else can I try?](/docs/policypak/configuration/delivery-methods/cloud/knowledgebase/clienttroubleshooting/proxyservices.md) topic
   for additional information.
 - If the connection passes, that could mean the Date and Time are wrong on the machine. First
   manually try to correct the date and time. Then run `PPCLOUD /SYNC` command and see if it

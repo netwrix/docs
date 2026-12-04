@@ -74,7 +74,7 @@ containing the target computers.
 :::note
 To see a demonstration of this section, please watch these two tutorial videos:
 "Mass Deploy the PolicyPak CSE using GPSI" and
-"Upgrading the CSE using GPSI". In this example, we've created a GPO named
+"Upgrading the CSE using GPSI". In this example, an administrator created a GPO named
 Deploy PP Client and linked it to East Sales Desktops.
 :::
 

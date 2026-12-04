@@ -8,7 +8,7 @@ pagination_next: null
 
 # Knowledge Base
 
-The following topics can help you getting started with PolicyPak (Misc).
+Use the following topics to get started with PolicyPak (Misc).
 
 ## Getting Started
 
@@ -24,7 +24,7 @@ The following topics can help you getting started with PolicyPak (Misc).
 
 ## Tips, Tricks, and FAQs
 
-- [How can use Item Level Targeting to apply a Group Policy Preferences or PolicyPak item when the user is not a member of Domain Admins and also is not a member of the local Admin group?](/docs/policypak/knowledge-base/general/tipstricksandfaqs/applypreferences.md)
+- [How can use Item Level Targeting to apply a Group Policy Preferences or PolicyPak item when the user isn't a member of Domain Admins and also isn't a member of the local Admin group?](/docs/policypak/knowledge-base/general/tipstricksandfaqs/applypreferences.md)
 - [Is the Security Group Item Level Targeting (ILT) option recursive or not?](/docs/policypak/knowledge-base/general/tipstricksandfaqs/securitygroup.md)
 - [Which PolicyPak emails can / can't I opt out of ?](/docs/policypak/knowledge-base/general/tipstricksandfaqs/emailoptout.md)
 - [How can I use Item Level Targeting to specify a specific Windows 10 build and/or LTSC/LTSB?](/docs/policypak/knowledge-base/general/tipstricksandfaqs/windows11.md)
@@ -38,7 +38,7 @@ The following topics can help you getting started with PolicyPak (Misc).
 - [How do I get Azure AD SIDs and use them with Item Level Targeting?](/docs/policypak/knowledge-base/general/tipstricksandfaqs/entraidsids.md)
 - [How does PolicyPak handle STIGs and/or CIS Benchmarks and/or other 3rd party Advice?](/docs/policypak/knowledge-base/general/tipstricksandfaqs/thirdpartyadvice.md)
 - [Are the services installed with PolicyPak required? Can I disable them if I'm only using a single component?](/docs/policypak/knowledge-base/general/tipstricksandfaqs/services.md)
-- [Which Windows Client and Server are currently supported by PolicyPak?](/docs/policypak/knowledge-base/general/tipstricksandfaqs/windows.md)
+- [Which Windows Client and Server are supported by PolicyPak?](/docs/policypak/knowledge-base/general/tipstricksandfaqs/windows.md)
 - [Windows 10 (and Server) Event Logs to Azure Log Analytics Walkthru](/docs/policypak/knowledge-base/general/tipstricksandfaqs/eventlogs.md)
 - [How can I use Item Level Targeting to specify Windows Virtual Desktops (WVD) Multi-session Windows?](/docs/policypak/knowledge-base/general/tipstricksandfaqs/virtualdesktops.md)
 - [List of PolicyPak Event Categories and IDs](/docs/policypak/knowledge-base/general/tipstricksandfaqs/eventcategories.md)
@@ -55,13 +55,13 @@ The following topics can help you getting started with PolicyPak (Misc).
 
 ## Troubleshooting (General)
 
-- [What must I send to PolicyPak support in order to get the FASTEST support?](/docs/policypak/knowledge-base/general/troubleshooting/fastsupport.md)
+- [What must I send to PolicyPak support to get the FASTEST support?](/docs/policypak/knowledge-base/general/troubleshooting/fastsupport.md)
 - [Why does my mail anti-virus service claim that the PolicyPak download ISO or ZIP has a virus?](/docs/policypak/knowledge-base/general/troubleshooting/antivirus.md)
 - [During CSE installation on a VM the following message is displayed indicating a reboot will be needed](/docs/policypak/knowledge-base/general/troubleshooting/clientsideextension.md)
 - [What is the processing order of all policies and how are conflicts resolved (and how can I see the final RsOP) of those policies (between GPO, Cloud, XML, etc)?](/docs/policypak/knowledge-base/general/troubleshooting/conflictresolved.md)
 - [Why do I get ">PolicyPakBrowser Router couldn't connect to PolicyPak extension service. Please contact support"?](/docs/policypak/knowledge-base/general/troubleshooting/browserrouter.md)
 - [How do I submit a process dump (PROCDUMP) and Process Monitor (PROCMON) capture of a hanging process?](/docs/policypak/knowledge-base/general/troubleshooting/hangingprocess.md)
-- [How do I manually collect logs if PPLOGS as User or Admin does not launch?](/docs/policypak/knowledge-base/general/troubleshooting/manual.md)
+- [How do I manually collect logs if PPLOGS as User or Admin doesn't launch?](/docs/policypak/knowledge-base/general/troubleshooting/manual.md)
 - [How do I ensure that settings will revert when the policy no longer applies (by Group Policy, File, or PolicyPak Cloud)?](/docs/policypak/knowledge-base/general/troubleshooting/settingsrevert.md)
 - [What are the services installed by PolicyPak?](/docs/policypak/knowledge-base/general/troubleshooting/services.md)
 - [I see many instances of the PolicyPak Watcher service running on my clients, is that normal?](/docs/policypak/knowledge-base/general/troubleshooting/watcherservice.md)

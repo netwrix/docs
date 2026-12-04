@@ -11,7 +11,7 @@ not supported with Netwrix PolicyPak installed.
 
 PolicyPak only supports versions of the operating system which are actively supported
 by Microsoft. This is covered in this
-FAQ:[Which Windows Client and Server are currently supported by PolicyPak?](/docs/policypak/knowledge-base/general/tipstricksandfaqs/windows.md)
+FAQ:[Which Windows Client and Server are supported by PolicyPak?](/docs/policypak/knowledge-base/general/tipstricksandfaqs/windows.md)
 
 That being said, PolicyPak and unsupported operating systems are BEST EFFORT.
 

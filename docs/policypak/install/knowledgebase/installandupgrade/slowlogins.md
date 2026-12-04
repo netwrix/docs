@@ -116,7 +116,7 @@ Do not "image" a machine. Bring it up, totally fresh on new hardware / new VM.
 - If YES, then the problem is likely something in Group Policy; some security setting which is
   preventing PolicyPak from performing it's function. Provide us with PPLOGS and
   GPRESULT reports from
-  [How to import GPOs to PolicyPak Cloud](/docs/policypak/configuration/delivery-methods/cloud/videos/upkeepanddailyuse/import.md). Do not miss any
+  [How to import GPOs to PolicyPak Cloud](/docs/policypak/configuration/delivery-methods/cloud/videos/upkeepanddailyuse/import.md). Don't miss any
   steps
 - If NO.. then you need to BUILD UP the machine until you find the cause.
 - Remember: If this was a problem / bug affecting all customers, we would know it immediately. So
@@ -146,7 +146,7 @@ extensions).
 result?
 
 **Step 5 –** Here is how to get us log files and results reports (perform EVERY step):
-[What must I send to PolicyPak support in order to get the FASTEST support?](/docs/policypak/knowledge-base/general/troubleshooting/fastsupport.md)
+[What must I send to PolicyPak support to get the FASTEST support?](/docs/policypak/knowledge-base/general/troubleshooting/fastsupport.md)
 
 ## Troubleshooting Scenario 3 (also less good): Bring up a "deployed" machine and install old PolicyPak CSEs to reveal the problem
 
@@ -165,5 +165,5 @@ anymore we can look to see what changed on OUR side and then build a new Client 
 version for you to test.
 
 **Step 4 –** Here is how to get us log files and results reports (perform EVERY
-step):[What must I send to PolicyPak support in order to get the FASTEST support?](/docs/policypak/knowledge-base/general/troubleshooting/fastsupport.md)
+step):[What must I send to PolicyPak support to get the FASTEST support?](/docs/policypak/knowledge-base/general/troubleshooting/fastsupport.md)
 

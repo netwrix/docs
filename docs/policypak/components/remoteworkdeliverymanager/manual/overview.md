@@ -7,7 +7,7 @@ sidebar_position: 10
 # Remote Work Delivery Manager
 
 :::note
-Before reading this section, please ensure you have read the [Installation Quick Start](/docs/policypak/install/overviewinstall.md), which will help you
+Before reading this section, ensure you have read the [Installation Quick Start](/docs/policypak/install/overviewinstall.md), which will help you
 learn to do the following:
 :::
 

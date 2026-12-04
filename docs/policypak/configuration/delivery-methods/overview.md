@@ -13,14 +13,14 @@ Netwrix PolicyPak supports multiple delivery methods to suit different organizat
 ### Cloud Delivery
 Modern cloud-based deployment for organizations wanting to minimize on-premises infrastructure:
 
-- [**Cloud Manual**](/docs/policypak/configuration/delivery-methods/cloud/knowledgebase/knowledgebase.md) - Comprehensive cloud deployment guidance
+- [**Cloud Manual**](/docs/policypak/configuration/delivery-methods/cloud/knowledgebase/knowledgebase.md) - Cloud deployment guidance
 - **Key Benefits**: No server infrastructure required, automatic updates, simplified management
 - **Best For**: Organizations with cloud-first strategies, remote workforces, simplified IT environments
 
 ### Group Policy Delivery
 Traditional Active Directory Group Policy deployment for domain-joined environments:
 
-- [**Group Policy**](/docs/policypak/configuration/delivery-methods/grouppolicy/knowledgebase/knowledgebase.md) - Complete Group Policy implementation guide
+- [**Group Policy**](/docs/policypak/configuration/delivery-methods/grouppolicy/knowledgebase/knowledgebase.md) - Group Policy implementation guide
 - **Key Benefits**: Leverages existing AD infrastructure, familiar to Windows administrators, centralized policy management
 - **Best For**: Domain-joined environments, organizations with established AD infrastructure
 

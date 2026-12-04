@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # Upgrade & Maintenance Overview
 
-This section contains comprehensive guidance for upgrading and maintaining your Netwrix PolicyPak deployment.
+This section contains guidance for upgrading and maintaining your Netwrix PolicyPak deployment.
 
 ## Upgrade Guidance
 

@@ -7,7 +7,7 @@ sidebar_position: 180
 # How can I use Powershell to automatically say yes to the PPLOGS prompt?
 
 Remember that two different logs are required to get on a computer in order to get Netwrix PolicyPak Support. Please review
-[What must I send to PolicyPak support in order to get the FASTEST support?](/docs/policypak/knowledge-base/general/troubleshooting/fastsupport.md).
+[What must I send to PolicyPak support to get the FASTEST support?](/docs/policypak/knowledge-base/general/troubleshooting/fastsupport.md).
 
 Then, when you're ready to automatically grab the logs from the machine please use the following
 commands (and see a sample result below.)

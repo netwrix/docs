@@ -42,8 +42,8 @@ See the following Video topics for getting started with PolicyPak (Misc).
 ## Methods: SCCM (and Other On-prem Tools) - Deploying Real Microsoft GPO and PolicyPak Settings
 
 - [Deploying PolicyPakdirectives without Group Policy (PolicyPak Exporter Utility)](/docs/policypak/configuration/videos/exporterutility.md)
-- [Deploy Real Group Policy using SCCM or Other Management System!](/docs/policypak/configuration/videos/sccmgrouppolicy.md)
-- Deploy PolicyPak Settings Using SCCM or Other Management System!
+- [Deploy Real Group Policy using SCCM or Other Management System](/docs/policypak/configuration/videos/sccmgrouppolicy.md)
+- Deploy PolicyPak Settings Using SCCM or Other Management System
 
 ## PolicyPak and Windows Virtual Desktops (WVD)
 

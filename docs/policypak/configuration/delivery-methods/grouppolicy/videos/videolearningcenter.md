@@ -17,7 +17,7 @@ See the following Video topics for getting started with Group Policy.
 - [Admin Console And CSE Installation](/docs/policypak/configuration/delivery-methods/grouppolicy/videos/gettingstarted/install.md)
 - [PolicyPak with Group Policy Method: Getting Started](/docs/policypak/configuration/delivery-methods/grouppolicy/videos/gettingstarted/gettingstartedv.md)
 - [Testing and Troubleshooting By Renaming an endpoint Computer](/docs/policypak/configuration/delivery-methods/grouppolicy/videos/gettingstarted/renameendpoint.md)
-- [Integration with Group Policy (Basics: Installation, Backup, Restore and Reporting !)](/docs/policypak/configuration/delivery-methods/grouppolicy/videos/gettingstarted/integration.md)
+- [Integration with Group Policy (Basics: Installation, Backup, Restore and Reporting)](/docs/policypak/configuration/delivery-methods/grouppolicy/videos/gettingstarted/integration.md)
 
 ## Tips and Tricks
 

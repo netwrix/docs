@@ -19,7 +19,7 @@ improvements and fixes.
 
 - If you are using VDI, you will have to keep the master image updated from time to time.
 - If you're using standard machines you will have to use SCCM, PDQ Deploy, or Netwrix PolicyPak's own auto-updater mechanism. You can see this in action in
-  this video ([Auto-updating the CSE](/docs/policypak/install/videos/autoupdate.md)) and read more about it in
+  this video ([Auto-updating the CSE](/docs/policypak/install/videos/autoupdate.md)) and find more details in
   Appendix Book A in the PolicyPak Manuals.
 
 ## For PolicyPak Cloud Edition:

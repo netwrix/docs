@@ -35,7 +35,7 @@ See the following Knowledge Base articles for all things installation and upkeep
 ## Performance Related Questions
 
 - [I see many instances of the PolicyPak Watcher (ppWatcher) service running on my clients, is that normal? And how can I check memory usage?](/docs/policypak/troubleshooting/performance-questions/watcherservicememoryusage.md)
-- [How would I verify if PolicyPak Client Side Extension is / is not causing high or CPU disk slowdowns?](/docs/policypak/troubleshooting/performance-questions/cpuslowdown.md)
+- [How would I verify if PolicyPak Client Side Extension is / isn't causing high or CPU disk slowdowns?](/docs/policypak/troubleshooting/performance-questions/cpuslowdown.md)
 
 ## Install and Upgrade Troubleshooting
 

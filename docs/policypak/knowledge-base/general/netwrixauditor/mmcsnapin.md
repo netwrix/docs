@@ -64,7 +64,7 @@ wish to mass-configure this value, you may do so via the PolicyPak `ADMX `Files.
 
 Always use the latest PolicyPak ` ADMX` files, are available in the PolicyPak download.
 
-Please see [Troubleshooting with ADMX files](/docs/policypak/troubleshooting/videos/admxfiles.md) to begin
+see [Troubleshooting with ADMX files](/docs/policypak/troubleshooting/videos/admxfiles.md) to begin
 using, or update the PolicyPak ADMX settings
 
 **Step 2 –** After the ` ADMX` files are in place, create a Group Policy Object and target it for
