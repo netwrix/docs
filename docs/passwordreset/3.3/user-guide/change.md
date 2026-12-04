@@ -8,7 +8,7 @@ sidebar_position: 40
 
 Users should use the Change feature if they know their password and would like to change it.
 
-Follow these steps to change an account password.
+To change an account password, complete these steps:
 
 **Step 1 –** Click the **Change** item in the menu.
 

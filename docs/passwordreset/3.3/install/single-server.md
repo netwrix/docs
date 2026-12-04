@@ -6,7 +6,7 @@ sidebar_position: 20
 
 # Single Server Installation
 
-Follow these steps to install the Web Interface and Password Reset Server on a single server.
+To install the Web Interface and Password Reset Server on a single server, complete these steps:
 
 **Step 1 –** Start the Password Reset Setup wizard (APR330.exe).
 

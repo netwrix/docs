@@ -8,8 +8,8 @@ sidebar_position: 40
 
 ## Upgrading From NPR V3.x
 
-Plan your upgrade from Netwrix Password Reset (NPR) V3.x before you start. A trial run on a lab network is
-recommended if you have not installed NPR before.
+Plan your upgrade from Netwrix Password Reset (NPR) V3.x before you start. If you haven't installed NPR before,
+do a trial run on a lab network.
 
 ### Before You Begin
 
@@ -23,12 +23,12 @@ Interface files before upgrading**. The Web Interface files are installed in the
 `\Inetpub\wwwroot\pwreset\` folder by default.
 
 :::note
-A full backup of the NPR servers is recommended. Rolling back to the previous version
-is possible if the upgrade can't be completed.
+Create a full backup of the NPR servers. You can roll back to the previous version
+if the upgrade can't be completed.
 You may need to restart Windows after upgrading.
 :::
 
-If Password Reset was originally installed by someone else and you don't have their installation
+If someone else installed Password Reset and you don't have their installation
 notes, then read the Installation topic before you begin. Also ensure you know the password for
 the Password Reset Server service account as you will need it during the upgrade.
 
@@ -53,8 +53,8 @@ after upgrading all instances of the Data Console. See the
 
 ## Upgrading From NPR V2.x
 
-This is a major upgrade with many changes, so plan it before you start. A
-trial run on a lab network is recommended, especially if you are customizing the user interface. See
+This is a major upgrade with many changes, so plan it before you start. Do a
+trial run on a lab network, especially if you are customizing the user interface. See
 the [Editing the HTML Templates](/docs/passwordreset/3.3/configuration/html-templates.md) topic for additional information.
 
 :::warning
@@ -98,8 +98,8 @@ installation folder for NPR V2.x was below the Program Files (x86) folder, but i
 below the Program Files folder. The database files aren't moved automatically during an upgrade, so
 you should move them to the new installation folder (or a different folder) after upgrading.
 
-Follow these steps to move the database files to the `\Program Files\Netwrix Password Reset\`
-folder.
+To move the database files to the `\Program Files\Netwrix Password Reset\`
+folder, complete these steps:
 
 **Step 1 –** Close the Data Console if it is open.
 
@@ -132,7 +132,7 @@ This mode can't display the new HTML templates correctly. You can upgrade the Pa
 to the latest version, or configure existing installations to use IE 11 mode. This only works on
 Windows Vista and later with IE 9 or later.
 
-Follow these steps to configure the Password Reset Client to use IE 11 mode.
+To configure the Password Reset Client to use IE 11 mode, complete these steps:
 
 **Step 1 –** Start the Registry Editor (regedit.exe).
 

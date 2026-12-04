@@ -30,7 +30,7 @@ The Password Reset Server responds with a datagram that has the following proper
 
 **Install Password Reset Server on an Internal Network**
 
-Follow these steps to install the Password Reset Server on a server in the internal network.
+To install the Password Reset Server on a server in the internal network, complete these steps:
 
 **Step 1 –** Start the Password Reset Setup wizard (APR330.exe).
 
@@ -69,7 +69,7 @@ SERVERDIR="D:\Programs\NPR\"
 
 **Install Web Interface Server in DMZ**
 
-Follow these steps to install the Web Interface on a server in the DMZ.
+To install the Web Interface on a server in the DMZ, complete these steps:
 
 **Step 1 –** Start the Password Reset Setup wizard (APR330.exe).
 
@@ -107,8 +107,8 @@ files to another directory and publish several Web Interfaces from one server. E
 present a different user interface. The Web Interfaces all communicate with the
 same Password Reset Server because there is only one ServerIP value.
 
-Follow these steps to configure the Web Interfaces to communicate with different Password Reset
-Servers.
+To configure the Web Interfaces to communicate with different Password Reset
+Servers, complete these steps:
 
 **Step 1 –** Start the Registry Editor (regedit.exe).
 
@@ -117,7 +117,7 @@ and **3.0** registry keys.
 
 **Step 3 –** Clear the data in the **ServerIP** registry value.
 
-**Step 4 –** Create a REG_SZ value for each Web Interface called ServerIP_VDIR where VDIR is the
+**Step 4 –** For each Web Interface, create a REG_SZ value called ServerIP_VDIR, where VDIR is the
 name of the virtual directory.
 
 For example, if the virtual directory is called Finance, then name the registry value

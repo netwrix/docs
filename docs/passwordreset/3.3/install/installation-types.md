@@ -6,13 +6,13 @@ sidebar_position: 10
 
 # Install Password Reset
 
-A single server installation is recommended where users will only access Password Reset from a
+Use a single server installation if users only access Password Reset from a
 trusted network, including a VPN. In this installation type, the Web Interface and Password Reset
 Server are both installed on the same server. The server must have access to a domain controller in
 each managed domain.
 
 If Password Reset will be accessible from the Internet without a VPN, you'll likely want to run
-the Web Interface in a DMZ. A multiple server installation is recommended for this
+the Web Interface in a DMZ. Use a multiple server installation for this
 scenario. In this installation type, the Web Interface is installed on an server in the DMZ and the
 Password Reset Server is installed on another server in the internal network. A firewall rule allows
 the two servers to communicate.
@@ -26,6 +26,6 @@ option if you already have redundant web servers. Most organizations only need o
 :::
 
 Password Reset can share server resources with other applications. You don't normally need to
-dedicate a server exclusively to Password Reset. The Web Interface can be installed on an existing
+dedicate a server exclusively to Password Reset. You can install the Web Interface on an existing
 web server as long as it is well secured and not overloaded. The Password Reset Server can run on an
 existing member server or domain controller.

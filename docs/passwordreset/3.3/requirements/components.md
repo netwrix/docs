@@ -12,7 +12,7 @@ one server, or on separate servers if your web server is in a DMZ.
 ## The Web Interface
 
 Users interact with the Web Interface. It accepts user requests, encrypts
-them, and sends them to the Password Reset Server. The Web Interface must be installed on a server
+them, and sends them to the Password Reset Server. Install the Web Interface on a server
 running IIS 7 or later.
 
 ## The Netwrix Password Reset Server

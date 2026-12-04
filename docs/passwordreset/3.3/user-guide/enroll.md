@@ -13,7 +13,7 @@ out of Password Reset, or if they want to change their questions or answers. See
 [Verification Codes](/docs/passwordreset/3.3/configuration/verification_tab.md#verification-codes) and
 [Verification Tab](/docs/passwordreset/3.3/configuration/verification_tab.md) topics to configure verification code settings and automatic enrollment.
 
-Follow these steps to manually enroll into Password Reset.
+To manually enroll into Password Reset, complete these steps:
 
 **Step 1 –** Click the **Enroll** item in the menu.
 

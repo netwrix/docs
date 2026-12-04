@@ -9,7 +9,7 @@ sidebar_position: 20
 Users should use the Reset feature if they have forgotten their password. Resetting a password also
 unlocks the account if it is locked.
 
-Follow these steps to reset an account password.
+To reset an account password, complete these steps:
 
 **Step 1 –** Click the **Reset** item in the menu.
 

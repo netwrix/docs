@@ -9,7 +9,7 @@ sidebar_position: 30
 Users should use the Unlock feature if they know their password, but have entered it incorrectly too
 many times and locked out their account.
 
-Follow these steps to unlock an account.
+To unlock an account, complete these steps:
 
 **Step 1 –** Click the **Unlock** item in the menu.
 
