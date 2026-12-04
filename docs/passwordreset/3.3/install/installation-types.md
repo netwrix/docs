@@ -11,7 +11,7 @@ trusted network, including a VPN. In this installation type, the Web Interface a
 Server are both installed on the same server. The server must have access to a domain controller in
 each managed domain.
 
-If Password Reset will be accessible from the Internet without a VPN, you'll likely want to run
+If Password Reset will be accessible from the Internet without a VPN, consider running
 the Web Interface in a DMZ. Use a multiple server installation for this
 scenario. In this installation type, the Web Interface is installed on an server in the DMZ and the
 Password Reset Server is installed on another server in the internal network. A firewall rule allows

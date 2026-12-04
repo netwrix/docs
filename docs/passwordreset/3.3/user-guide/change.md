@@ -6,7 +6,7 @@ sidebar_position: 40
 
 # Change Your Password
 
-Users should use the Change feature if they know their password and would like to change it.
+Users should use the Change feature if they know their password and want to change it.
 
 To change an account password, complete these steps:
 

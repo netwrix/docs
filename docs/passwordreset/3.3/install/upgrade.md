@@ -61,8 +61,8 @@ the [Editing the HTML Templates](/docs/passwordreset/3.3/configuration/html-temp
 Due to a protocol upgrade, Netwrix Password Reset v3.3 isn't compatible with Netwrix
 Password Policy Enforcer v8.x and earlier versions. If you are using Netwrix Password Reset with any
 of those older Netwrix Password Policy Enforcer versions, consider upgrading Netwrix Password
-Policy Enforcer first to a current version, and only then upgrade Netwrix Password Reset to v3.3 (or
-later).
+Policy Enforcer to a current version first, and then upgrade Netwrix Password Reset to v3.3 or
+later.
 :::
 
 ### Before You Begin
