@@ -1,6 +1,6 @@
 ---
 title: "Workflow Approver Acceleration"
-description: "Workflow Approver Acceleration"
+description: "Configure approver acceleration in Directory Manager so workflow requests move to the next approver after a set number of days, up to a maximum level."
 sidebar_position: 30
 ---
 

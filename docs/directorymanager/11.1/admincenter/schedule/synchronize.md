@@ -1,6 +1,6 @@
 ---
 title: "Synchronize Schedule"
-description: "Synchronize Schedule"
+description: "Create a Synchronize schedule in Directory Manager Admin Center, add Synchronize jobs and job collections as targets, and set triggers and authentication."
 sidebar_position: 130
 ---
 

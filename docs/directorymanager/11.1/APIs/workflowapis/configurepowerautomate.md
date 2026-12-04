@@ -1,6 +1,6 @@
 ---
 title: "Configure Power Automate"
-description: "Configure Power Automate"
+description: "Use the Directory Manager API to link an identity store to Power Automate and trigger a flow, with the endpoint, POST method, and sample request and response."
 sidebar_position: 30
 ---
 

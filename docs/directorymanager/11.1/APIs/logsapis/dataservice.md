@@ -1,6 +1,6 @@
 ---
 title: "Data Service Logs"
-description: "Data Service Logs"
+description: "Use the Directory Manager Data Service Logs API to download Data Service logs with a GET request and save the encrypted response as a zip file."
 sidebar_position: 20
 ---
 

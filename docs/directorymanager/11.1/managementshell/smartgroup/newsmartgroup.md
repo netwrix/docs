@@ -1,6 +1,6 @@
 ---
 title: "New-SmartGroup"
-description: "New-SmartGroup"
+description: "Create a Smart Group in Directory Manager, a distribution or security group that dynamically maintains its membership using an LDAP query."
 sidebar_position: 30
 ---
 

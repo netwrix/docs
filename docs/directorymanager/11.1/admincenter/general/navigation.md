@@ -1,6 +1,6 @@
 ---
 title: "Navigation"
-description: "Navigation"
+description: "Learn how to find your way around Directory Manager Admin Center using Quick Search, the top right options, and the menu pane on the left."
 sidebar_position: 40
 ---
 

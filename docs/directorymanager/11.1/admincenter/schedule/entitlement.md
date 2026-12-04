@@ -1,6 +1,6 @@
 ---
 title: "GroupID Entitlement Schedule"
-description: "GroupID Entitlement Schedule"
+description: "Learn how the Directory Manager Entitlement schedule computes permissions weekly by default and replicates them to Elasticsearch, and how to edit it."
 sidebar_position: 40
 ---
 

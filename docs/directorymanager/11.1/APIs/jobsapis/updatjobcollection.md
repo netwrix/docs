@@ -1,6 +1,6 @@
 ---
 title: "Update a Job Collection"
-description: "Update a Job Collection"
+description: "Use the Directory Manager API to update a job collection with a PATCH request, with the endpoint and a sample request showing jobs, field maps, and settings."
 sidebar_position: 110
 ---
 

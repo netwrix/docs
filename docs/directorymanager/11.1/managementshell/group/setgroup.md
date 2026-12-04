@@ -1,6 +1,6 @@
 ---
 title: "Set-Group"
-description: "Set-Group"
+description: "Use the Set-Group commandlet in Directory Manager to modify an unmanaged group, including its expiration policy, owners, and managers, with syntax and examples."
 sidebar_position: 80
 ---
 

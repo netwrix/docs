@@ -1,6 +1,6 @@
 ---
 title: "Overview"
-description: "Overview"
+description: "View and manage contact properties in Active Directory with Directory Manager, including the General, Organization, Member Of, and Email tabs."
 sidebar_position: 10
 ---
 

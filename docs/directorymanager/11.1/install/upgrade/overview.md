@@ -1,6 +1,6 @@
 ---
 title: "Upgrade"
-description: "Upgrade"
+description: "Learn how Directory Manager 11 upgrades from GroupID 10 SR2, the prerequisites to complete before the Upgrade wizard, and where the upgrade logs are saved."
 sidebar_position: 30
 ---
 

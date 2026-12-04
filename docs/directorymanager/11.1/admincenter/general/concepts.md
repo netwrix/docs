@@ -1,6 +1,6 @@
 ---
 title: "Group Management Concepts"
-description: "Group Management Concepts"
+description: "Learn how Directory Manager classifies groups as unmanaged groups, Smart Groups, and Dynasties, plus group types, scope, and security types."
 sidebar_position: 10
 ---
 

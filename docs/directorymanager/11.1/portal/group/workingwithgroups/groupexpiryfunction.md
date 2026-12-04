@@ -1,6 +1,6 @@
 ---
 title: "Group Expiry Functions"
-description: "Group Expiry Functions"
+description: "Learn how to expire, renew, or delete a group, change its expiration policy, and attest an expiring group using the Directory Manager portal."
 sidebar_position: 120
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Choose your Job Template"
-description: "Choose your Job Template"
+description: "Learn how to create a job collection in Directory Manager Synchronize by entering details and choosing a job group template or a new job group."
 sidebar_position: 10
 ---
 

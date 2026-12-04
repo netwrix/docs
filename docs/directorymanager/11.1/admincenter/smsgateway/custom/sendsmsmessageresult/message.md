@@ -1,6 +1,6 @@
 ---
 title: "SendSmsMessageResult.Message"
-description: "SendSmsMessageResult.Message"
+description: "Find the namespace, assembly, syntax, and return value for the field that returns the ShortMessage object processed by the ISmsGateway.SendShortMessage method."
 sidebar_position: 20
 ---
 

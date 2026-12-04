@@ -1,6 +1,6 @@
 ---
 title: "Dashboard"
-description: "Dashboard"
+description: "Learn how to use the Directory Manager Synchronize dashboard to search jobs and job templates, check background job status, and view job cards."
 sidebar_position: 10
 ---
 

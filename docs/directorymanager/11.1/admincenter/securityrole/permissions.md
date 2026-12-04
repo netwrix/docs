@@ -1,6 +1,6 @@
 ---
 title: "Security Role – Permissions"
-description: "Security Role – Permissions"
+description: "Allow or deny Directory Manager permissions for a security role across the Users, Groups, Admin Center, Synchronize, and Password Management tabs."
 sidebar_position: 40
 ---
 

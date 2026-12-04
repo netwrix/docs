@@ -1,6 +1,6 @@
 ---
 title: "Get-Token"
-description: "Get-Token"
+description: "Use the Get-Token commandlet in Directory Manager Management Shell to get a valid token for another identity store or after a token expires in a session."
 sidebar_position: 20
 ---
 

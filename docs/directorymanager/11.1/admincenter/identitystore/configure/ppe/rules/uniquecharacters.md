@@ -1,6 +1,6 @@
 ---
 title: "Unique Characters Rule"
-description: "Unique Characters Rule"
+description: "Learn how the Directory Manager Unique Characters rule rejects passwords with too few unique characters and how to set the minimum number."
 sidebar_position: 120
 ---
 

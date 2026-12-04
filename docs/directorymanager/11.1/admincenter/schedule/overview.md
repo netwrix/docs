@@ -1,6 +1,6 @@
 ---
 title: "Schedules"
-description: "Schedules"
+description: "Create scheduled jobs in Directory Manager that run at a set day, time, and frequency, such as group life cycle, reports, and synchronize schedules."
 sidebar_position: 60
 ---
 

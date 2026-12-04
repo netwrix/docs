@@ -1,6 +1,6 @@
 ---
 title: "Smart Group/Query Designer tab"
-description: "Group properties - Smart Group/Query Designer tab"
+description: "Use the Smart Group/Query Designer tab in Directory Manager to modify a group's query, preview members, and associate a Smart Group Update job."
 sidebar_position: 90
 ---
 

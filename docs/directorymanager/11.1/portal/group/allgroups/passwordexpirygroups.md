@@ -1,6 +1,6 @@
 ---
 title: "Password Expiry Groups"
-description: "Password Expiry Groups"
+description: "Learn how Directory Manager password expiry groups, a type of Smart Group, notify users by email to reset passwords before they expire and how to filter them."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ShortMessage.Message"
-description: "ShortMessage.Message"
+description: "Get or set the supporting message text sent to registered mobile phone users with the confirmation code in Directory Manager."
 sidebar_position: 30
 ---
 

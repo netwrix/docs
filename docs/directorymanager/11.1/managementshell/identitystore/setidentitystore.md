@@ -1,6 +1,6 @@
 ---
 title: "Set-IdentityStore"
-description: "Set-IdentityStore"
+description: "Modify Directory Manager identity store settings, such as roles, group expiry, prefixes, and history tracking, using the commandlet and examples."
 sidebar_position: 160
 ---
 

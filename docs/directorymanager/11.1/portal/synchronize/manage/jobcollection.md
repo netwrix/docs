@@ -1,6 +1,6 @@
 ---
 title: "Manage a Job Collection"
-description: "Manage a Job Collection"
+description: "Learn how to duplicate, run, filter, rename, export, import, and delete a job collection in Directory Manager Synchronize, and set job order and notifications."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Map Fields"
-description: "Map Fields"
+description: "Find mandatory attributes and transformations for User, Contact, and Group objects by provider when mapping fields in Directory Manager."
 sidebar_position: 40
 ---
 

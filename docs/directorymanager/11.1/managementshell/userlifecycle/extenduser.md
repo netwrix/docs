@@ -1,6 +1,6 @@
 ---
 title: "Extend-User"
-description: "Extend-User"
+description: "Extend the user lifecycle of an expired user in Directory Manager for a specified period of days, with syntax and an example."
 sidebar_position: 10
 ---
 

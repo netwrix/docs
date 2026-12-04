@@ -1,6 +1,6 @@
 ---
 title: "Configure an Identity Store"
-description: "Configure an Identity Store"
+description: "Edit an identity store in Directory Manager Admin Center to set security roles, replication, history, workflows, entitlements, and schedules."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ISmsGateway.TestProxy"
-description: "ISmsGateway.TestProxy"
+description: "Use the TestProxy method of ISmsGateway in Directory Manager to test proxy settings and get a Boolean that is true when the settings are valid."
 sidebar_position: 120
 ---
 

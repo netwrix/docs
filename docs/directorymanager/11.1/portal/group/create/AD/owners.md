@@ -1,6 +1,6 @@
 ---
 title: "Owners page"
-description: "Owners page"
+description: "Manage the primary and additional owners of a group in Directory Manager, including temporary ownership periods, import, and the Don't notify option."
 sidebar_position: 30
 ---
 

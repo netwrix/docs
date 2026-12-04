@@ -1,6 +1,6 @@
 ---
 title: "Create a User"
-description: "Create a User"
+description: "Use the POST API to create a user in an identity store, supplying the container, given name, display name, and other attributes in the request."
 sidebar_position: 10
 ---
 

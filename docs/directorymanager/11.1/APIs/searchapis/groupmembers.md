@@ -1,6 +1,6 @@
 ---
 title: "Search Group Members"
-description: "Search Group Members"
+description: "Use the Directory Manager Search Group Members API to search the members of a group by the member attribute, with a sample POST request and response."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Data Service"
-description: "Data Service"
+description: "Learn what the Directory Manager Data service does, how the default service is created in IIS, and how to create multiple Data services for load balancing."
 sidebar_position: 10
 ---
 

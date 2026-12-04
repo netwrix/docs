@@ -1,6 +1,6 @@
 ---
 title: "User Management"
-description: "User Management"
+description: "Learn how Directory Manager automates user provisioning, delegates user management, and links accounts in Active Directory and Microsoft Entra ID."
 sidebar_position: 50
 ---
 

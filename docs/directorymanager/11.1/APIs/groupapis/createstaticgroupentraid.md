@@ -1,6 +1,6 @@
 ---
 title: "Create an Entra ID Static Group"
-description: "Create an Entra ID Static Group"
+description: "Use the Directory Manager API to create a Static Group in a Microsoft Entra ID identity store, with the POST method and a group type value."
 sidebar_position: 20
 ---
 

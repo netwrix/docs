@@ -1,6 +1,6 @@
 ---
 title: "Get-SmsGateways"
-description: "Get-SmsGateways"
+description: "Use the Get-SmsGateways commandlet in Directory Manager to list the SMS gateways configured, with its syntax, required parameters, and an example."
 sidebar_position: 110
 ---
 

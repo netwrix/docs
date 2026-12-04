@@ -1,6 +1,6 @@
 ---
 title: "My Teams"
-description: "My Teams"
+description: "View all the Microsoft Teams groups you own in Directory Manager, and use My Teams Grid Filters to modify the search directory and filter results."
 sidebar_position: 70
 ---
 

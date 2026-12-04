@@ -1,6 +1,6 @@
 ---
 title: "Clear-MessagingServer"
-description: "Clear-MessagingServer"
+description: "Use the Directory Manager Clear-MessagingServer cmdlet to remove the messaging server from an identity store and clear its SMTP and notification settings."
 sidebar_position: 10
 ---
 

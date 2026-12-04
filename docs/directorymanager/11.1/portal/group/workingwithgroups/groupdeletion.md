@@ -1,6 +1,6 @@
 ---
 title: "Group Deletion"
-description: "Group Deletion"
+description: "Learn how Directory Manager deletes groups, including physical deletion with the Delete button and logical deletion by the Group Life Cycle job."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Hardware Requirements"
-description: "Hardware Requirements"
+description: "Find the minimum hardware requirements for Directory Manager, including processor, RAM for managed and self-managed Elasticsearch, and disk space."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Owner tab"
-description: "Group properties - Owner tab"
+description: "Change or remove the primary owner of a group, manage additional owners, set temporary ownership, and import or export owners in Directory Manager."
 sidebar_position: 20
 ---
 

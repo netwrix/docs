@@ -1,6 +1,6 @@
 ---
 title: "Get Workflow Requests"
-description: "Get Workflow Requests"
+description: "Use the Directory Manager GET API to retrieve information about workflow requests by the request IDs in the endpoint URL, with a sample response."
 sidebar_position: 150
 ---
 

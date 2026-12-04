@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Sites"
-description: "Explore SharePoint Sites"
+description: "View users and groups with permissions on document libraries, files, and folders in Directory Manager Entitlement, and search them with filters."
 sidebar_position: 20
 ---
 

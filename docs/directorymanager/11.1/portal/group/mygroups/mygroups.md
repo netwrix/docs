@@ -1,6 +1,6 @@
 ---
 title: "My Groups"
-description: "My Groups"
+description: "View and manage the groups you own in Directory Manager: expire, renew, move, delete, set owner, filter your group list, and export results to Excel."
 sidebar_position: 50
 ---
 

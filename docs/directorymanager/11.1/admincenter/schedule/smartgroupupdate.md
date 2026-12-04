@@ -1,6 +1,6 @@
 ---
 title: "Smart Group Update Schedule"
-description: "Smart Group Update Schedule"
+description: "Create a Smart Group Update schedule in Directory Manager to update group membership for Smart Groups and Dynasties, and set up notifications for recipients."
 sidebar_position: 120
 ---
 

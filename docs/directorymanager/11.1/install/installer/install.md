@@ -1,6 +1,6 @@
 ---
 title: "Installation Tool"
-description: "Installation Tool"
+description: "Install Directory Manager with the Installation Tool: accept the license agreement, choose an installation folder, and run the Configuration Tool."
 sidebar_position: 30
 ---
 

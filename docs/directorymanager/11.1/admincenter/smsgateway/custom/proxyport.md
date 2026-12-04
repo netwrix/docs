@@ -1,6 +1,6 @@
 ---
 title: "ISmsGateway.ProxyPort"
-description: "ISmsGateway.ProxyPort"
+description: "Get or set the port number a proxy server uses for communication with the SMS gateway with the ISmsGateway.ProxyPort string property in Directory Manager."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Group Owners Policy"
-description: "Group Owners Policy"
+description: "Learn how to use the Group Owners policy in Directory Manager to require a primary owner and set a range of additional owners for groups."
 sidebar_position: 10
 ---
 

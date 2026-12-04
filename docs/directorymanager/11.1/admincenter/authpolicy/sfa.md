@@ -1,6 +1,6 @@
 ---
 title: "Configure Second Factor Authentication"
-description: "Configure Second Factor Authentication"
+description: "Enable second factor authentication for a user role in a Directory Manager identity store so members enroll and sign in with an authentication type."
 sidebar_position: 20
 ---
 

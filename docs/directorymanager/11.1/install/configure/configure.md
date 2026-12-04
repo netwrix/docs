@@ -1,6 +1,6 @@
 ---
 title: "Configuration Tool"
-description: "Configuration Tool"
+description: "After installing Directory Manager, configure a new server with a new or existing database, or add a server to an existing cluster."
 sidebar_position: 10
 ---
 

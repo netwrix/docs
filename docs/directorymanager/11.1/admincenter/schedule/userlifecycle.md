@@ -1,6 +1,6 @@
 ---
 title: "User Life Cycle Schedule"
-description: "User Life Cycle Schedule"
+description: "Learn how to create a User Life Cycle schedule in Directory Manager that monitors profile validation dates, sends reminder emails, and disables users."
 sidebar_position: 140
 ---
 

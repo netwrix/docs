@@ -1,6 +1,6 @@
 ---
 title: "Get Parameters of a Data Source"
-description: "Get Parameters of a Data Source"
+description: "Use the Directory Manager API to retrieve the parameters of a data source with a GET request to the GetDataSourceParameter endpoint."
 sidebar_position: 130
 ---
 

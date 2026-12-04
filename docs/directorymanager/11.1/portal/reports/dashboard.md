@@ -1,6 +1,6 @@
 ---
 title: "Reports"
-description: "Reports"
+description: "Generate user, group, computer, and contact reports for an identity store in Directory Manager, then view, edit, delete, or download them in Excel and PDF."
 sidebar_position: 110
 ---
 

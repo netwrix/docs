@@ -1,6 +1,6 @@
 ---
 title: "Manage your profile"
-description: "Manage your profile"
+description: "Learn how to view and update your profile in the Directory Manager portal and how to validate it during each profile validation cycle."
 sidebar_position: 60
 ---
 

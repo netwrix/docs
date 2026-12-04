@@ -1,6 +1,6 @@
 ---
 title: "Group Membership functions"
-description: "Group Membership functions"
+description: "Learn how Directory Manager lets you add, remove, import, and export group members, set temporary membership, nest groups, and limit Smart Group size."
 sidebar_position: 80
 ---
 

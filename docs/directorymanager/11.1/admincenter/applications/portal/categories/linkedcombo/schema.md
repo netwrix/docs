@@ -1,6 +1,6 @@
 ---
 title: "Linked Combo Type - Schema"
-description: "Linked Combo Type - Schema"
+description: "Map linked fields to binding expressions from an Excel workbook and set parent fields in the Directory Manager Linked Combo Display Type wizard."
 sidebar_position: 20
 ---
 

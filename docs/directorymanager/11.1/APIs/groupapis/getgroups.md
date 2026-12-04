@@ -1,6 +1,6 @@
 ---
 title: "Get Groups"
-description: "Get Groups"
+description: "Use the Directory Manager Get Groups API to fetch multiple groups from an identity store with a GET request, with sample request and response syntax."
 sidebar_position: 100
 ---
 

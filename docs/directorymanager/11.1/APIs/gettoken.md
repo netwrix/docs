@@ -1,6 +1,6 @@
 ---
 title: "Get Token"
-description: "Get Token"
+description: "Generate a token for a user to access the Directory Manager APIs, or get a valid token if it expires in a session, using a POST request."
 sidebar_position: 90
 ---
 

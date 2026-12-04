@@ -1,6 +1,6 @@
 ---
 title: "Security Role – Criteria"
-description: "Security Role – Criteria"
+description: "Set criteria for a Directory Manager security role by selecting a group or container, previewing members, and restricting role members to specific clients."
 sidebar_position: 30
 ---
 

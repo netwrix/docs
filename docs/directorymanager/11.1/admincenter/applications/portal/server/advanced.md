@@ -1,6 +1,6 @@
 ---
 title: "Manage Advanced Settings"
-description: "Manage Advanced Settings"
+description: "Customize a Directory Manager portal with advanced settings for the logo, default startup page, search behavior, page sizes, and My Groups listings."
 sidebar_position: 70
 ---
 

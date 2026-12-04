@@ -1,6 +1,6 @@
 ---
 title: "Identity tab"
-description: "User properties - Identity tab"
+description: "View or update a user's display name, username, user type, alias, email, usage location, and photo, and enable or disable the account in Directory Manager."
 sidebar_position: 30
 ---
 

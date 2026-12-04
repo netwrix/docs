@@ -1,6 +1,6 @@
 ---
 title: "Get a User"
-description: "Get a User"
+description: "Use the Directory Manager API with a GET request to get information about a single user in an identity store, including a sample response."
 sidebar_position: 150
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Scheduled Updates Functions"
-description: "Scheduled Updates Functions"
+description: "Update Smart Groups and Dynasties in Directory Manager portal manually or on a schedule, modify group queries, and check Smart Group Update job status."
 sidebar_position: 70
 ---
 

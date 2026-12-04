@@ -1,6 +1,6 @@
 ---
 title: "Implement and Deploy a Custom SMS Gateway"
-description: "Implement and Deploy a Custom SMS Gateway"
+description: "Learn how to implement the ISMSGateway interface for a custom SMS gateway and register it with Directory Manager so it appears in the Gateway Type list."
 sidebar_position: 20
 ---
 

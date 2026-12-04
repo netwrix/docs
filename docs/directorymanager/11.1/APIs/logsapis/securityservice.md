@@ -1,6 +1,6 @@
 ---
 title: "Security Service Logs"
-description: "Security Service Logs"
+description: "Use the Directory Manager API to download Security service logs with a GET request, and save the encrypted response as a zip file."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Entitlement Scope Schedule"
-description: "Entitlement Scope Schedule"
+description: "Learn how the Directory Manager Entitlement Scope schedule replicates permissions to Elasticsearch and how to edit its triggers in Admin Center."
 sidebar_position: 50
 ---
 

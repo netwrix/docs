@@ -1,6 +1,6 @@
 ---
 title: "Smart Groups"
-description: "Smart Groups"
+description: "View Smart Groups created using Directory Manager in the connected identity store, search them, and apply filters with the Smart Group Grid Filter."
 sidebar_position: 60
 ---
 

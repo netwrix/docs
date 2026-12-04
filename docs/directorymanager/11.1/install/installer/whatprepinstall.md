@@ -1,6 +1,6 @@
 ---
 title: "What does the Preparation Tool Install"
-description: "What does the Preparation Tool Install"
+description: "See which Windows features and software the Directory Manager Preparation Tool installs, such as IIS, .NET runtimes, and Elasticsearch."
 sidebar_position: 20
 ---
 

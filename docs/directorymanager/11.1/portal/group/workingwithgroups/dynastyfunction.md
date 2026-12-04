@@ -1,6 +1,6 @@
 ---
 title: "Dynasties Functions"
-description: "Dynasties Functions"
+description: "Update Dynasty attributes, Managerial Dynasty structure, inheritance, and alias and display name templates in the Directory Manager portal."
 sidebar_position: 100
 ---
 

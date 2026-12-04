@@ -1,6 +1,6 @@
 ---
 title: "SMS Authentication"
-description: "SMS Authentication"
+description: "Learn how to link an SMS gateway account to an identity store in Directory Manager so users can enroll and authenticate with SMS confirmation codes."
 sidebar_position: 140
 ---
 

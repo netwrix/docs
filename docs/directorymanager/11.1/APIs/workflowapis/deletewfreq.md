@@ -1,6 +1,6 @@
 ---
 title: "Delete a Workflow Request"
-description: "Delete a Workflow Request"
+description: "Use the Directory Manager DELETE endpoint to remove a workflow request from the identity store specified by identity store ID in the URL."
 sidebar_position: 60
 ---
 

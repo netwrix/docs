@@ -1,6 +1,6 @@
 ---
 title: "Signing Key Utility"
-description: "Signing Key Utility"
+description: "Use the Netwrix Directory Manager Signing Key Utility to generate a new signing key, update schedules, and export or import the key across instances."
 sidebar_position: 30
 ---
 

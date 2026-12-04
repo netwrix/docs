@@ -1,6 +1,6 @@
 ---
 title: "Update Groups"
-description: "Update Groups"
+description: "Use the Directory Manager API to update multiple groups, with the endpoint, the PATCH HTTP method, and sample request and response syntax."
 sidebar_position: 190
 ---
 

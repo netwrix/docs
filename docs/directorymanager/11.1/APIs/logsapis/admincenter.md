@@ -1,6 +1,6 @@
 ---
 title: "Admin Center Logs"
-description: "Admin Center Logs"
+description: "Use the Directory Manager Admin Center Logs API to send a GET request to the Logs/Download endpoint and save the encrypted response as a zip file."
 sidebar_position: 10
 ---
 

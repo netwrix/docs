@@ -1,6 +1,6 @@
 ---
 title: "Grid Display Type"
-description: "Grid Display Type"
+description: "Learn how to define a grid display type in Directory Manager to show object attributes as columns in the portal, with search, sorting, and editing options."
 sidebar_position: 60
 ---
 

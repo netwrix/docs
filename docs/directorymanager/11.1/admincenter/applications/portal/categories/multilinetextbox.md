@@ -1,6 +1,6 @@
 ---
 title: "Multiline Textbox Display Type"
-description: "Multiline Textbox Display Type"
+description: "Learn how to define a multiline textbox display type for a GroupID portal by naming it and setting the number of rows shown on screen."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "History"
-description: "History"
+description: "Learn how the Directory Manager portal tracks history for created, modified, and deleted objects, and where to view history actions, such as My History."
 sidebar_position: 100
 ---
 

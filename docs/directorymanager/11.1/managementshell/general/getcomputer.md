@@ -1,6 +1,6 @@
 ---
 title: "Get-Computer"
-description: "Get-Computer"
+description: "Retrieve computer object information, such as a domain controller or exchange server, from the connected identity store in Directory Manager."
 sidebar_position: 10
 ---
 

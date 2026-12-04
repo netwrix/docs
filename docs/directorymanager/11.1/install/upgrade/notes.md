@@ -1,6 +1,6 @@
 ---
 title: "Notes on Upgrade"
-description: "Notes on Upgrade"
+description: "Learn what Directory Manager 11 doesn't upgrade from GroupID 10 SR2, such as portals, G Suite identity stores, and SAML configurations."
 sidebar_position: 20
 ---
 

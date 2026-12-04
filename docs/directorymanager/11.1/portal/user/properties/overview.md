@@ -1,6 +1,6 @@
 ---
 title: "User Properties"
-description: "User Properties"
+description: "View and edit properties of users, mailboxes, and contacts in Directory Manager, including tabs for Active Directory and Microsoft Entra ID identity stores."
 sidebar_position: 30
 ---
 

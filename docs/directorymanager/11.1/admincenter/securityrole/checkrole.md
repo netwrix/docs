@@ -1,6 +1,6 @@
 ---
 title: "Check the Roles of a User"
-description: "Check the Roles of a User"
+description: "Learn how to view the highest priority security role of a user in a Directory Manager client from Admin Center, using the Check Security Roles dialog box."
 sidebar_position: 50
 ---
 

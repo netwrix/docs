@@ -1,6 +1,6 @@
 ---
 title: "Get-SchemaAttributes"
-description: "Get-SchemaAttributes"
+description: "Use the Get-SchemaAttributes cmdlet in Directory Manager to list the schema attributes available for an identity store, with syntax and an example."
 sidebar_position: 100
 ---
 

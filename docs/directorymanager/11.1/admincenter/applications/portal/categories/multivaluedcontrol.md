@@ -1,6 +1,6 @@
 ---
 title: "Multi-Valued Control Display Type"
-description: "Multi-Valued Control Display Type"
+description: "Create a multi-valued control display type in Directory Manager and set its values, visibility, accessibility, and default selection."
 sidebar_position: 90
 ---
 

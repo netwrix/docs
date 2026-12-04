@@ -1,6 +1,6 @@
 ---
 title: "ShortMessage.ReferenceId"
-description: "ShortMessage.ReferenceId"
+description: "Get or set the reference ID for a text message with the Directory Manager ShortMessage.ReferenceId property, a string in the SMS data contracts namespace."
 sidebar_position: 50
 ---
 

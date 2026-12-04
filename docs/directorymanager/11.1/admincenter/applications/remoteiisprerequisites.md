@@ -1,6 +1,6 @@
 ---
 title: "Prerequisites for Deployments in Remote IIS"
-description: "Prerequisites for Deployments in Remote IIS"
+description: "Install the required software, create a site, assign permissions, and generate an access key to deploy Directory Manager portals in remote IIS."
 sidebar_position: 30
 ---
 

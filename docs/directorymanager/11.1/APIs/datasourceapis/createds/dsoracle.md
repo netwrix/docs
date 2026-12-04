@@ -1,6 +1,6 @@
 ---
 title: "Create a Data Source for Oracle"
-description: "Create a Data Source for Oracle"
+description: "Create an Oracle data source in Directory Manager for an Oracle server or a specific database, with sample request and response syntax."
 sidebar_position: 50
 ---
 

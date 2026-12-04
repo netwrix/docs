@@ -1,6 +1,6 @@
 ---
 title: "Member Of tab"
-description: "properties - Member Of tab"
+description: "View the groups this group belongs to in Directory Manager, add it to other groups, remove it from them, and filter the list by display name."
 sidebar_position: 40
 ---
 

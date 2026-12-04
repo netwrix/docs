@@ -1,6 +1,6 @@
 ---
 title: "Account page"
-description: "Account page"
+description: "Use the Account page of the Create User and Create Mailbox wizards in Directory Manager to set the container, name, logon name, and UPN suffix."
 sidebar_position: 40
 ---
 

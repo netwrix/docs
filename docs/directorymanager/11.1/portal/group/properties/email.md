@@ -1,6 +1,6 @@
 ---
 title: "Email tab"
-description: "Group properties - Email tab"
+description: "View the email addresses assigned to a group and add or remove Exchange additional owners, who have the same privileges as the primary owner."
 sidebar_position: 70
 ---
 

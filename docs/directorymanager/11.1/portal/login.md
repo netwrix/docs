@@ -1,6 +1,6 @@
 ---
 title: "Access the Portal"
-description: "Access the Portal"
+description: "Open the Directory Manager portal, log in with an identity store account or a SAML provider, and complete second factor authentication if required."
 sidebar_position: 10
 ---
 

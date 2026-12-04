@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Permissions"
-description: "Microsoft Entra ID Permissions"
+description: "Review the role assignments and Graph API, Office 365 Exchange Online, and SharePoint permissions Directory Manager needs for a Microsoft Entra ID provider."
 sidebar_position: 20
 ---
 

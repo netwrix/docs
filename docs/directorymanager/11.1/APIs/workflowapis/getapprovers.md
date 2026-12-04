@@ -1,6 +1,6 @@
 ---
 title: "Get Approvers"
-description: "Get Approvers"
+description: "Use the Get Approvers API in Directory Manager to retrieve the approvers of a workflow request with a GET call, with sample request and response syntax."
 sidebar_position: 100
 ---
 
