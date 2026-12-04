@@ -84,7 +84,7 @@ You can configure your IT Infrastructure for monitoring in one of the following
 _Remember,_ for Exchange auditing, do the following:
 
 1. Configure Data Collecting Account, as described in the
-   [Data Collecting Account](/docs/auditor/10.9/admin/monitoringplans/dataaccounts.md) topic.
+   [Data Collecting Account](/docs/auditor/10.9/configuration/monitoring-plans/dataaccounts.md) topic.
 2. Configure required protocols and ports, as described in the [Exchange Ports](/docs/auditor/10.9/configuration/exchange/ports.md) topic.
 
 ## Monitored Object Types, Actions, and Attributes

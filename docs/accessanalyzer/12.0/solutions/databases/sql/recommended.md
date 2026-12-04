@@ -66,7 +66,7 @@ this may not be the Connection Profile with the necessary permissions for the as
 the Select one of the following user defined profiles option, then choose the appropriate profile
 from the Connection Profile dropdown menu.
 
-See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional
+See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional
 information.
 
 **Schedule Frequency**

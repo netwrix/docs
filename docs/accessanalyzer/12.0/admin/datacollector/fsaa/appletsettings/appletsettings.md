@@ -14,7 +14,7 @@ The Applet Settings page configures how the File System Access Audit (FSAA) appl
 
 :::note
 This wizard page identifies options associated with the scan mode. See the
-[File System Scan Options](/docs/accessanalyzer/12.0/requirements/filesystem/scanoptions/scanoptions.md) topic for
+[File System Scan Options](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/scanoptions/scanoptions.md) topic for
 additional information.
 :::
 
@@ -28,7 +28,7 @@ In the Applet Launch Mechanism section, choose one of three radio buttons:
     - The Applet service runs as a Connection Profile credential unless you select the Local System
       checkbox in the Applet Settings options. Then it runs the service in Local mode.
 - Require applet to be running as a service on target (doesn't deploy or launch applet)
-    - See the [File System Proxy Service Installation](/docs/accessanalyzer/12.0/install/filesystemproxy/wizard.md)
+    - See the [File System Proxy Service Installation](/docs/accessanalyzer/12.0/solutions/filesystem/filesystemproxy/wizard.md)
       topic for additional information.
     - It requires the `FSAAAppletServer.exe` to run as a service on the proxy host to run a
       successful scan. When you select this radio button, Access Analyzer doesn't deploy an applet
@@ -45,7 +45,7 @@ In the Applet Settings section, configure the following options:
 
 - Port number – Default port number is 8766
     - See
-      [Custom Parameters for File System Proxy Service](/docs/accessanalyzer/12.0/install/filesystemproxy/wizard.md#custom-parameters-for-file-system-proxy-service)
+      [Custom Parameters for File System Proxy Service](/docs/accessanalyzer/12.0/solutions/filesystem/filesystemproxy/wizard.md#custom-parameters-for-file-system-proxy-service)
       topic for additional information.
 - Applet Log level – The type of log created on the target host. Checking the box to Enable Logging
   enables the Applet log level dropdown menu. The **Set To Default** button resets the log level to

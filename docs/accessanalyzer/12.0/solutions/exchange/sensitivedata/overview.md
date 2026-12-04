@@ -27,5 +27,5 @@ These jobs are compatible with the Office 365 environment.
 The 7. Sensitive Data job group is comprised of jobs that use the EWSMailbox and EWSPublicFolder
 Data Collectors to locate sensitive data found in mailboxes and public folders in the Exchange
 environment. It also contains analysis and reporting jobs to order and analyze the data returned by
-the queries. See the [Exchange](/docs/accessanalyzer/12.0/admin/settings/exchange.md) topic for additional
+the queries. See the [Exchange](/docs/accessanalyzer/12.0/configuration/exchange.md) topic for additional
 information.

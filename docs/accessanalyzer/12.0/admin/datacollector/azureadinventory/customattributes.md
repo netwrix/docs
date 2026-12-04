@@ -87,7 +87,7 @@ profile displays in the dropdown menu.
 :::
 
 
-See the [Microsoft Entra ID Auditing Configuration](/docs/accessanalyzer/12.0/requirements/entraid/entraid/access.md) or the
+See the [Microsoft Entra ID Auditing Configuration](/docs/accessanalyzer/12.0/solutions/entraid/requirements/entraid/access.md) or the
 [Microsoft Entra ID Connection Profile & Host List](/docs/accessanalyzer/12.0/admin/datacollector/azureadinventory/configurejob.md) topics for additional
 information.
 

@@ -36,7 +36,7 @@ practices that keep MongoDB Server safe and operational.
 **Requirements, Permissions, and Ports**
 
 See the
-[Target MongoDB Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/requirements/databases/mongodb.md)
+[Target MongoDB Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/solutions/databases/requirements/mongodb.md)
 topic for additional information.
 
 **Sensitive Data Discovery Considerations**

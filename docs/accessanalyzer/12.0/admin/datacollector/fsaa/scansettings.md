@@ -28,7 +28,7 @@ In the middle section, select the checkboxes you want for additional settings:
   to this wizard to scan for sensitivity labels and to scan encrypted files for sensitive data
 
     - See the
-      [Microsoft Information Protection Target Requirements](/docs/accessanalyzer/12.0/requirements/filesystem/filesystems/microsoftinformationprotection.md)
+      [Microsoft Information Protection Target Requirements](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/filesystems/microsoftinformationprotection.md)
       for additional information.
 
 - Use SQL query to manually specify shares – For advanced SQL users. This option provides a least
