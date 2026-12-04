@@ -334,7 +334,7 @@ The `Binding` attribute complies with the [binding expression syntax](../../bind
 :::info
 Consider a system that we want to connect to Identity Manager (let's call it `SYST`) using a `title` property. Consider also that `SYST` needs to be provisioned with the value of `title`, but doesn't allow any other system to retrieve said value.
 
-In this case, we set `IsMapped` to false so that Identity Manager sends the adequate provisioning order when needed, and then is able to change the [provisioning state](../../../../admin/provisioning/index.md#provisioning-states) to `Verified` without [synchronization](../../../../configuration/set-up/synchronization.md).
+In this case, we set `IsMapped` to false so that Identity Manager sends the adequate provisioning order when needed, and then can change the [provisioning state](../../../../admin/provisioning/index.md#provisioning-states) to `Verified` without [synchronization](../../../../configuration/set-up/synchronization.md).
 :::
 
 The following example computes users' title in a given managed system, based on Identity Manager's `PersonalTitle` property without ever retrieving the value:

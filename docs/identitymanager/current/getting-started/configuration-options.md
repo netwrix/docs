@@ -6,7 +6,7 @@ sidebar_position: 60
 
 # Configuration Options
 
-There are several options for configuring Identity Manager.
+You can configure Identity Manager in several ways.
 
 ## Application Configuration
 

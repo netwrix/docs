@@ -22,7 +22,7 @@ Netwrix Identity Manager (formerly Usercube) strongly recommends starting from [
 
 ## Overview
 
-These pages are made of step-by-step procedures that take the reader through setting up Identity Manager from an empty configuration and creating IGA value as quickly as possible.
+These pages contain step-by-step procedures that take the reader through setting up Identity Manager from an empty configuration and creating IGA value as quickly as possible.
 
 The procedures are meant to guide the reader through a **standard setup**, based on Identity Manager's IGA Core Solution, and with Netwrix Identity Manager (formerly Usercube) suggestions and recommendations. Any advanced configuration can be performed later using the content of the [Toolkit for XML Configuration](../../integrations/toolkit/index.md).
 

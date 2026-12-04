@@ -8,7 +8,7 @@ sidebar_position: 40
 
 This guide shows how to define the permissions for creating and using jobs with scaffoldings.
 
-There are two important jobs in Identity Manager: the Complete Job and the Incremental Synchronization. These two jobs synchronize and fill connectors. See the [Set up Complete Synchronization](./jobdaily.md) and [Set Up Incremental Synchronization](./jobfast.md) topics for additional information.
+Identity Manager has two important jobs: the Complete Job and the Incremental Synchronization. These two jobs synchronize and fill connectors. See the [Set up Complete Synchronization](./jobdaily.md) and [Set Up Incremental Synchronization](./jobfast.md) topics for additional information.
 
 ## Job Scaffoldings
 

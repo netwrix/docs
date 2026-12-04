@@ -162,7 +162,7 @@ If the field in the external system isn't forced to a specific value type, but i
 
 #### Primary key
 
-When writing an [Entity Type Mapping](../integrations/toolkit/xml-configuration/connectors/entitytypemapping.md), one of the _scalar properties_ should be chosen as primary key. This property will be used by Identity Manager to [uniquely identify a resource](https://en.wikipedia.org/wiki/Primary_key). It is hence crucial to choose carefully as many of Identity Manager's processes and optimizations depend on this choice.
+When writing an [Entity Type Mapping](../integrations/toolkit/xml-configuration/connectors/entitytypemapping.md), choose one of the _scalar properties_ as primary key. Identity Manager uses this property to [uniquely identify a resource](https://en.wikipedia.org/wiki/Primary_key). It is hence crucial to choose carefully as many of Identity Manager's processes and optimizations depend on this choice.
 
 ### SQL views
 
