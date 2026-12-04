@@ -19,7 +19,7 @@ The agent runtime content should be extracted from the runtime archive following
 
 In the **separate** agent setup, the agent is usually installed on a different workstation from the server.
 
-The agent is configured thanks to the *appsettings.agent.json* file. See the [appsettings.agent](../../configuration/network-configuration/agent-configuration/appsettings-agent.md) topic for additional information.
+You configure the agent in the *appsettings.agent.json* file. See the [appsettings.agent](../../configuration/network-configuration/agent-configuration/appsettings-agent.md) topic for additional information.
 
 ## Create an IIS Website
 

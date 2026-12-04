@@ -10,7 +10,7 @@ The step-by-step procedures lead the reader through all the necessary steps to a
 
 ## Target Audience
 
-These procedures are intended to be read by Identity Manager **administrators**, i.e. power users who configure Identity Manager to match their company's needs.
+These procedures are intended for Identity Manager **administrators**, i.e. power users who configure Identity Manager to match their company's needs.
 
 ## Prior Knowledge
 
@@ -61,19 +61,19 @@ Learn how to deploy the solution to a production environment, from [installing t
 
 ### Maintain
 
-Learn how to [update identity data](../../admin/identity-data-modification/index.md) and [troubleshoot](../../troubleshooting/index.md) the solution, which you maintain the solution, because the project is iterative. Learn how to keep the data model up to date according to the company's changes, or how to add new systems to the loop, while Identity Manager is already running in production.
+Learn how to [update identity data](../../admin/identity-data-modification/index.md) and [troubleshoot](../../troubleshooting/index.md) the solution to maintain it, because the project is iterative. Learn how to keep the data model up to date according to the company's changes, or how to add new systems to the loop, while Identity Manager is already running in production.
 
 ## How to Use These Procedures
 
 Start by studying the [Global Process](./index.md) that details every activity in their respective sections and how they relate to one another. You will get a good view of the steps to take from start to finish.
 
-Follow the path, stop at each activity, and go check out the details on the matching page, in the corresponding section. There you will find recommendations and practical steps to complete the activity and test it. Then you can resume following the path.
+Follow the path, stop at each activity, and read the details on the matching page, in the corresponding section. There you will find recommendations and practical steps to complete the activity and test it. Then you can resume following the path.
 
 At any step along the way, when you feel comfortable, you can decide to take another direction than the recommended process, as long as you take into account the input artifacts specified in each activity page, which represent actual technical dependencies. You can start an activity only if all the previous technical dependencies are met.
 
 Completing sections one by one is the quickest way to deliver value. Nevertheless, they aren't rigorously dependent on each other. You don't have to complete one entirely to go to the next. But they aren't rigorously independent either. There are some activities in the first one that are required for activities in the second. Read the input artifacts to choose the correct order.
 
-> For example, if you are looking forward to fixing non authorized account (from the
+> For example, if you plan to fix non authorized accounts (from the
 > **Administrate** section) you don't have to complete the **Set Up** section entirely. You only
 > have to complete the **Categorize Resources** activity, and all the activities connected to it
 > upstream . You don't have to complete other activities such as the **Create Roles in the Role

@@ -28,7 +28,7 @@ When no filter is defined for the homonym entity link, the search for homonyms i
 
 ### With customized filters
 
-[Homonym Entity Link](../../../integrations/toolkit/xml-configuration/workflows/homonymentitylink.md)filters allow to define customized filters for a homonym search.
+[Homonym Entity Link](../../../integrations/toolkit/xml-configuration/workflows/homonymentitylink.md)filters define customized filters for a homonym search.
 
 #### Simple filter
 

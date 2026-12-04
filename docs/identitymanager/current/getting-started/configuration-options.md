@@ -16,7 +16,7 @@ Netwrix Identity Manager (formerly Usercube) strongly recommends that Identity M
 
 ### XML files
 
-For advanced users, if the UI is not enough, Identity Manager can also be configured via XML files. These XML files should be placed in a `Conf` folder directly inside the working directory.
+For advanced users, if the UI isn't enough, you can also configure Identity Manager via XML files. Place these XML files in a `Conf` folder directly inside the working directory.
 
 ### Database
 
@@ -24,7 +24,7 @@ Identity Manager's application configuration, whether it is made from the UI or 
 
 ## Network Configuration
 
-Identity Manager's server and agent(s) are configured via JSON files, mainly `appsettings.json` and `appsettings.agent.json`.
+Identity Manager's server and agents are configured via JSON files, mainly `appsettings.json` and `appsettings.agent.json`.
 
 ## Next Steps
 

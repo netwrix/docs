@@ -6,7 +6,7 @@ sidebar_position: 60
 
 # Provisioning
 
-See how to anticipate changes due to provisioning thanks to [Thresholds](./prov-thresholds.md).
+See how to anticipate changes due to provisioning with [Thresholds](./prov-thresholds.md).
 
 See how to implement and perform [Provision](../../admin/provisioning/index.md).
 

@@ -12,7 +12,7 @@ How to create an [Entity Type](../../../../integrations/toolkit/xml-configuratio
 
 An entity type is a model of a managed system's data. It defines the shape of the associated resources (instances of said model) and not the intent (that would be a resource type). See the [Create a Resource Type](../../categorization/resource-type-creation.md) topic for additional information. It defines a set of properties describing said resources and linking them together.
 
-In other words, an entity type is supposed to model the representation of a certain group of resources inside Identity Manager. It is a relational model, made of properties ([Define Scalar Properties](./scalar-property-definition.md)) and links between entity types ([Define Navigation Properties](./navigation-property-definition.md)), both described later.
+An entity type models the representation of a certain group of resources inside Identity Manager. It is a relational model, made of properties ([Define Scalar Properties](./scalar-property-definition.md)) and links between entity types ([Define Navigation Properties](./navigation-property-definition.md)), both described later.
 
 ![Entity Type - Schema](/images/identitymanager/entitytypecreation_schema.webp)
 
@@ -32,7 +32,7 @@ See the [Create a Connection](../connection-creation.md) and [Model the Data](..
 
 ## Create an Entity Type
 
-Create an entity type by proceeding as follows:
+To create an entity type:
 
 1. [Create the Entity Type](./entity-type-declaration.md).
 2. [Define Scalar Properties](./scalar-property-definition.md)to be used in the entity type.
@@ -51,5 +51,5 @@ For some connectors, Identity Manager provides a template to automatically creat
 
 ## Verify the Entity Type
 
-Changes will take effect after you have launched synchronization. Therefore, to verify the process, follow the verification procedure indicated to [Synchronize Data](../../synchronization.md).
+Changes take effect after you launch synchronization. To verify the process, follow the verification procedure indicated to [Synchronize Data](../../synchronization.md).
 

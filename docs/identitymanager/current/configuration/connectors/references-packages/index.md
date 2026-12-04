@@ -6,7 +6,7 @@ sidebar_position: 30
 
 # References: Packages
 
-If you are looking for the dll of a given package, be aware that you can often find it in the [nuget catalog](https://www.nuget.org/packages). Then you can follow the procedure:
+If you are looking for the dll of a given package, you can often find it in the [nuget catalog](https://www.nuget.org/packages). Then follow this procedure:
 
 1. Download and extract the package.
 

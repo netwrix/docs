@@ -61,7 +61,7 @@ return ((resource.<b>LastLogonTimeStamp</b> == null) ||
   " EntityType="AD_Entry" Property="<b>isUnused</b>" />
 ```
 
-After this "**unused**" property is created, a list of all **unused** accounts can be displayed thanks to the filters in the query module, based on said property. See the [Generate Reports](./reporting.md) topic for additional information.
+After this "**unused**" property is created, you can display a list of all **unused** accounts with the query module filters, based on this property. See the [Generate Reports](./reporting.md) topic for additional information.
 
 The previous example about the AD's **<b>isUnused</b>** property can be complemented in the query module by displaying this property alongside users' **EmployeeId**.
 
