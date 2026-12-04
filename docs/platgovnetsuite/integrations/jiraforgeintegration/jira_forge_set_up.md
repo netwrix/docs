@@ -23,7 +23,7 @@ The steps below show detailed instructions and prerequisites on how to set up Pl
 
 Netwrix Platform Governance(Strongpoint) bundle is a key prerequisite for Jira Forge to work. It is required that your NetSuite account is installed with the latest version or at least **7.7.5** or above. 
 
-For installation details you may refer to the installation guide found in [Installing Strongpoint for NetSuite](/docs/platgovnetsuite/install/installing_strongpoint).
+For installation details, see [Installing Strongpoint for NetSuite](/docs/platgovnetsuite/install/installing_strongpoint).
 
 :::note
 If the latest version of the bundle is already installed, you may skip this part.

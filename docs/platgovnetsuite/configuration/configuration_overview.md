@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # Configuration Overview
 
-After you install the bundle and run the first Spider, follow the steps in these topics to configure Strongpoint for NetSuite. There is a **Next Step** link at the end of each topic.
+After you install the bundle and run the first Spider, follow the steps in these topics to configure Strongpoint for NetSuite. Each topic ends with a **Next Step** link.
 
 1. [Setting Up AutoSpider and Alerts](/docs/platgovnetsuite/configuration/setting_up_auto_spider_alerts.md)
 2. [Managing Users](/docs/platgovnetsuite/configuration/managing_users.md)

@@ -7,7 +7,7 @@ sidebar_label: "User Guide Overview"
 
 # User Guide
 
-These guides are for business users who take part in a User Access Review, not for NetSuite administrators. To set up and manage reviews, see [User Access Review](/docs/platgovnetsuite/uar/uar_overview.md).
+These guides are for business users who take part in a User Access Review (UAR), not for NetSuite administrators. To set up and manage reviews, see [User Access Review](/docs/platgovnetsuite/uar/uar_overview.md).
 
 - [UAR Owner](/docs/platgovnetsuite/user-guide/uar-owner/owner_overview.md) completes Role Permission and Role Membership reviews for the roles you own.
 - [UAR Additional Reviewer](/docs/platgovnetsuite/user-guide/uar-reviewer/add_reviewer_overview.md) completes the membership reviews that a UAR Owner assigns to you.

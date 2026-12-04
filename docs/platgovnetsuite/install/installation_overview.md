@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # Installation Overview
 
-Follow the steps in these topics to install the bundle and run the first Spider. There is a **Next Step** link at the end of each installation topic.
+Follow the steps in these topics to install the bundle and run the first Spider. Each installation topic ends with a **Next Step** link.
 
 The bundle is installed using processor architecture for scheduled scripts. All deployments are set
 to low priority.
