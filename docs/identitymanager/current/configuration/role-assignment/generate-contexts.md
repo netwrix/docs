@@ -27,7 +27,7 @@ When using only a context rule without a record section, the context generation 
 
 As described in the [Identity Management](../identity-management/index.md), identities are complex to model. Records were introduced to tackle this complexity by allowing multiple positions for the same identity.
 
-[Record Section](../../integrations/toolkit/xml-configuration/provisioning/recordsection.md) go further by modeling the relationship between positions. Indeed with record sections, it is possible to define:
+[Record Section](../../integrations/toolkit/xml-configuration/provisioning/recordsection.md) go further by modeling the relationship between positions. Indeed, with record sections, you can define:
 
 - what are the shared properties between all positions?
 - what are the properties unique to each position?

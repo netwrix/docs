@@ -14,7 +14,7 @@ When starting with Identity Manager, several process paths can be taken accordin
 
 The **option 1** leads quickly to identity management, i.e. users' on-boarding/movement/off-boarding without needing a periodic synchronization. See the [Update Identity Data](../../admin/identity-data-modification/index.md) topic for additional information.
 
-The **option 2A** takes more time as it requires the installation of an agent on your network in order to connect Identity Manager to the system and use the AD's data, but it leads to more gain as you can also [Review Orphaned and Unused Accounts](../../admin/orphan-unused-account-review.md), [Provision](../../admin/provisioning/index.md) the AD, [Reconcile a Property](../../admin/non-conforming-assignment-review/property-reconciliation.md)properties, and [Generate Reports](../../admin/reporting.md), for example the list of profiles assigned to users.
+The **option 2A** takes more time as it requires the installation of an agent on your network to connect Identity Manager to the system and use the AD's data, but it leads to more gain as you can also [Review Orphaned and Unused Accounts](../../admin/orphan-unused-account-review.md), [Provision](../../admin/provisioning/index.md) the AD, [Reconcile a Property](../../admin/non-conforming-assignment-review/property-reconciliation.md)properties, and [Generate Reports](../../admin/reporting.md), for example the list of profiles assigned to users.
 
 The **option 2B** takes even more time as it goes through the creation of the role model based on the system's entitlements, but it leads to even more gain as you can also [Reconcile a Role](../../admin/non-conforming-assignment-review/role-reconciliation.md), [Perform Access Certification](../../admin/access-certification/index.md) and [Request Entitlement Assignment](../../admin/manual-assignment-request.md), and also [Generate Reports](../../admin/reporting.md), for example the list of assigned single roles.
 
@@ -51,7 +51,7 @@ Manager.
 
 Based on this, you can [Generate Reports](../../admin/reporting.md), for example the list of resources in the system. A few predefined reports are available from the start, you can generate any report from this list as soon as it makes sense according to the integration progress.
 
-5. [Categorize Resources](../../configuration/set-up/categorization/index.md) in order to classify them
+5. [Categorize Resources](../../configuration/set-up/categorization/index.md) to classify them
 according to their intent, and correlate these resources with their owners.
 6. [Create a Provisioning Rule](../../configuration/set-up/provisioning-rule-creation/index.md) to write to the
 system in order to update the resources' properties directly in the system.

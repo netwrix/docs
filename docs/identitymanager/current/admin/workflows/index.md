@@ -6,7 +6,7 @@ sidebar_position: 110
 
 # Workflows
 
-In software business, a [Workflow](../../integrations/toolkit/xml-configuration/workflows/workflow.md) is a series of specific actions taken by specific people to accomplish specific tasks. For Identity Manager, workflows are models of business workflows, processes or procedures.
+In software business, a [Workflow](../../integrations/toolkit/xml-configuration/workflows/workflow.md) is a series of specific actions taken by specific people to accomplish specific tasks. For Identity Manager, workflows are models of business workflows, processes, or procedures.
 
 ## Overview
 
@@ -88,9 +88,9 @@ computed properties, after the workflow's execution.
 
 For each workflow, some permissions must be assigned to specific [Profile](../../integrations/toolkit/xml-configuration/access-control/profile.md) so that said profiles are entitled to realize the workflow's actions.
 
-While assigning the specific permissions of a workflow, it is necessary to assign the involved profiles a few essential rights via the [Workflow Access Control Rules](../../integrations/toolkit/xml-configuration/configuration/scaffoldings/accesscontrolrules/workflows/workflowaccesscontrolrules.md) scaffolding.
+While assigning the specific permissions of a workflow, assign the involved profiles a few essential rights via the [Workflow Access Control Rules](../../integrations/toolkit/xml-configuration/configuration/scaffoldings/accesscontrolrules/workflows/workflowaccesscontrolrules.md) scaffolding.
 
-A workflow needs a permission for each of all its activity states involving user interaction. This means that, for example, the activities following the templates `Persist` and `Persist Only Resources` do not require any permission. This also means that, in the example of the `Action` template, a workflow would need permissions for the states `ActionPending`, `Aborted` and `Purged` (because deletion requires an authorization), but not for the state `Executed` that does not involve user interaction or special authorization. See the [Activity Templates](./activity-templates.md) topic for additional information.
+A workflow needs a permission for each of all its activity states involving user interaction. This means that, for example, the activities following the templates `Persist` and `Persist Only Resources` don't require any permission. This also means that, in the example of the `Action` template, a workflow would need permissions for the states `ActionPending`, `Aborted` and `Purged` (because deletion requires an authorization), but not for the state `Executed` that doesn't involve user interaction or special authorization. See the [Activity Templates](./activity-templates.md) topic for additional information.
 
 All these permissions can be shared and distributed among several profiles, according to the purpose of the workflow.
 

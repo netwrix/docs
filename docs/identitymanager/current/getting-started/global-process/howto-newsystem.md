@@ -30,9 +30,9 @@ connector with its connections and entity types.
 
 Based on this, you can [Generate Reports](../../admin/reporting.md), for example the list of resources in the system. A few predefined reports are available from the start, you can generate any report from this list as soon as it makes sense according to the integration progress.
 
-3. [Categorize Resources](../../configuration/set-up/categorization/index.md) in order to classify them
+3. [Categorize Resources](../../configuration/set-up/categorization/index.md) to classify them
 according to their intent, and correlate these resources with their owners.
-4. [Create a Provisioning Rule](../../configuration/set-up/provisioning-rule-creation/index.md) to write to the system in order to update the resources' properties directly in the system.
+4. [Create a Provisioning Rule](../../configuration/set-up/provisioning-rule-creation/index.md) to write to the system to update the resources' properties directly in the system.
 5. Adjust the rules by [Reconcile a Property](../../admin/non-conforming-assignment-review/property-reconciliation.md) resources, i.e. analyze the differences spotted between the reality of resources' properties and those computed by the previously established rules. Especially, verify that accounts are
 correlated to the right owners and that their properties have the right values.
 

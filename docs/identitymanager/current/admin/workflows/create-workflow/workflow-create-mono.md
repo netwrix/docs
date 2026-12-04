@@ -29,7 +29,7 @@ The example below creates a workflow to create a new worker.
 
 ## Create Forms
 
-The XML configuration below represents the creation of a [Form](../../../integrations/toolkit/xml-configuration/user-interface/form.md) that defines the elements to display in the workflow.
+The following XML configuration represents the creation of a [Form](../../../integrations/toolkit/xml-configuration/user-interface/form.md) that defines the elements to display in the workflow.
 
 Here we create two structured forms: the preliminary one is called inside the main one, and the main one is to be called in our final workflow form.
 
@@ -71,7 +71,7 @@ A `WorkflowCreateRecordEntityForm` requires the following child elements:
 </WorkflowCreateRecordEntityForm>
 ```
 
-The `MainControl` attribute is here an empty container because we configure all personal data, contracts and positions as records to be able to anticipate changes for example. The line with the empty `MainControl` is not mandatory. See the [Position Change via Records](../../../configuration/identity-management/joiners-movers-leavers/position-change.md)topic for additional information.
+The `MainControl` attribute is here an empty container because all personal data, contracts, and positions are configured as records to be able to anticipate changes for example. The line with the empty `MainControl` isn't mandatory. See the [Position Change via Records](../../../configuration/identity-management/joiners-movers-leavers/position-change.md)topic for additional information.
 
 - `RecordControl` that defines record data, and calls the form created previously. See the For
 Resource Creation (Mono Record) topic for additional information.

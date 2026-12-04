@@ -95,5 +95,5 @@ End-users will be able to access Identity Manager after authentication. Several
 
 Identity Manager sends notifications to users by email. An email server will have to be set up for the Agent and the Server. See the [Send Notifications](./production-ready/email-server.md) topic for additional information.
 
-Before you check out the installation steps, make sure that all the [Requirements](../requirements/index.md) are met.
+Before you check out the installation steps, ensure that all the [Requirements](../requirements/index.md) are met.
 

@@ -48,7 +48,7 @@ Even without allowing simultaneous positions, contracts or personal data sets, t
 
 ### Contexts
 
-The model is supposed to facilitate the [Provisioning](../../provisioning/index.md) provisioning of user data and entitlements, yet this first model does not meet all expectations. In case of multiple personal data sets for a single user over time, or multiple contracts, or multiple positions, which values should be used to apply the rules of the role model? How to combine all start and end dates to make sure that all rules are applied based on the right input? These issues imply complex C# expressions in provisioning rules.
+The model is supposed to facilitate the [Provisioning](../../provisioning/index.md) provisioning of user data and entitlements, yet this first model doesn't meet all expectations. In case of multiple personal data sets for a single user over time, or multiple contracts, or multiple positions, which values should be used to apply the rules of the role model? How to combine all start and end dates to ensure that all rules are applied based on the right input? These issues imply complex C# expressions in provisioning rules.
 
 > For example, let's write a C# expression to compute users' **display names** based only on their first
 > and last names. To make sure that **display names** are computed using valid input, we write the

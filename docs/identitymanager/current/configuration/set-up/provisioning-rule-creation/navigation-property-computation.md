@@ -12,7 +12,7 @@ How to define **navigation** rules and/**or** query rules to compute and provisi
 
 Sources are usually identities, and targets are usually accounts from the managed systems.
 
-Here, we are going to compute the values of **navigation** properties for the target resources used in entitlement management, based on source resources. See the[Define **navigation** Properties](../connect-system/entity-type-creation/navigation-property-definition.md) topic for additional information. We are going to provision these properties, i.e. write them to the managed system. See the [Provision](../../../admin/provisioning/index.md) topic for additional information.
+Here, you compute the values of **navigation** properties for the target resources used in entitlement management, based on source resources. See the[Define **navigation** Properties](../connect-system/entity-type-creation/navigation-property-definition.md) topic for additional information. You then provision these properties, i.e. write them to the managed system. See the [Provision](../../../admin/provisioning/index.md) topic for additional information.
 
 The right tools for the job are **navigation** and query rules.
 
@@ -52,7 +52,7 @@ according to a query via a C# expression with conditions, based on the attribute
 
 The application of a **navigation** rule can depend on the assignment of a single role, and/**or** user dimensions. See the[Create Roles in the Role Catalog](../single-roles-catalog-creation/index.md) topic for additional information on the assignment of a single role and [Conforming Assignments](../../role-assignment/conformingassignmentcomputation.md) topic for additional information on dimensions.
 
-A **query rule** does not use criteria as it is designed to compute a given **navigation** property for all existing resources in a given resource type. However, in case of several query rules on a same property, the application of a **query rule** depends on its confidence rate and the corresponding priority it receives compared to other query rules. See the [Classify Resources](../categorization/classification.md) topic for additional information.
+A **query rule** doesn't use criteria as it is designed to compute a given **navigation** property for all existing resources in a given resource type. However, in case of several query rules on a same property, the application of a **query rule** depends on its confidence rate and the corresponding priority it receives compared to other query rules. See the [Classify Resources](../categorization/classification.md) topic for additional information.
 
 While both **navigation** and query rules compute **navigation** properties, the value of one **navigation** property should be computed by **either** **navigation** **or** query rules, not both.
 
@@ -127,7 +127,7 @@ For complete XML configuration reference, see [ResourceType - NavigationRule](..
 
 ## Participants and Artifacts
 
-For a given managed system, integrators may need the help of the **application owner** who knows the application users, entitlements and data model. See the [Categorize Resources](../categorization/index.md) topic for additional information.
+For a given managed system, integrators may need the help of the **application owner** who knows the application users, entitlements, and data model. See the [Categorize Resources](../categorization/index.md) topic for additional information.
 
  | Input | Output | 
  | --- | --- | 
@@ -226,7 +226,7 @@ This task applies the rules and computes new properties. Therefore, if a given r
 
 A modification in a provisioning rule can trigger the removal of a resource **only on the Identity Manager side**. There are several barriers to cross before said resource is removed from the managed system.
 
-Simulations are available in order to anticipate the changes induced by a creation/modification/deletion in **navigation** and query rules. See the [Perform a Simulation](../../../admin/simulation/perform-a-simulation.md) topic for additional information.
+Simulations are available to anticipate the changes induced by a creation/modification/deletion in **navigation** and query rules. See the [Perform a Simulation](../../../admin/simulation/perform-a-simulation.md) topic for additional information.
 
 ## Verify Rule Creation
 

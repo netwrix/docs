@@ -12,7 +12,7 @@ How to define **scalar** rules to compute and provision the values of **scalar**
 
 Sources are usually identities, and targets are usually accounts from the managed systems.
 
-Here, we are going to compute the values of **scalar** properties for the target resources used in entitlement management, based on source resources. See the [Create an Entity Type](../connect-system/entity-type-creation/index.md) topic for additional information. We are going to provision these properties, i.e. write them to the managed system. See the [Provision](../../../admin/provisioning/index.md)topic for additional information.
+Here, you compute the values of **scalar** properties for the target resources used in entitlement management, based on source resources. See the [Create an Entity Type](../connect-system/entity-type-creation/index.md) topic for additional information. You then provision these properties, i.e. write them to the managed system. See the [Provision](../../../admin/provisioning/index.md)topic for additional information.
 
 The right tools for the job are **scalar** rules.
 
@@ -133,7 +133,7 @@ This task applies the rules and computes new properties. Therefore, if a given r
 
 A modification in a provisioning rule can trigger the removal of a resource **only on the Identity Manager side**. There are several barriers to cross before said resource is removed from the managed system.
 
-Simulations are available in order to anticipate the changes induced by a creation/modification/deletion in **scalar** rules. See the [Perform a Simulation](../../../admin/simulation/perform-a-simulation.md) topic for additional information.
+Simulations are available to anticipate the changes induced by a creation/modification/deletion in **scalar** rules. See the [Perform a Simulation](../../../admin/simulation/perform-a-simulation.md) topic for additional information.
 
 ## Verify Rule Creation
 

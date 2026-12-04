@@ -97,11 +97,11 @@ Learn more on Identity Management.
 
 See how to [Create the Workforce Repository](../../configuration/set-up/initial-identities-loading/index.md).
 
-Learn more on [**connectors**](../../configuration/connectors/index.md).
+See [**connectors**](../../configuration/connectors/index.md) for additional information.
 
 See how to create a [Connect to a Managed System](../../configuration/set-up/connect-system/index.md).
 
-Learn more on [**synchronization**](../../configuration/synchronization/index.md).
+See [**synchronization**](../../configuration/synchronization/index.md) for additional information.
 
-Learn more on [**workflows**](../../admin/workflows/index.md).
+See [**workflows**](../../admin/workflows/index.md) for additional information.
 

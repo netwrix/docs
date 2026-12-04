@@ -8,7 +8,7 @@ sidebar_position: 50
 
 The documentation is not yet available for this page and will be completed in the near future.
 
-See more information about [Upward Data Synchronization](./upward-data-sync.md).
+See the [Upward Data Synchronization](./upward-data-sync.md) topic for additional information.
 
 See how to [Synchronize Data](../set-up/synchronization.md)for a given managed system.
 

@@ -283,7 +283,7 @@ An OpenID Connect provider is identified by its Authority, according to the [Ope
 
 **NameClaimType**
 
-To authorize an end-user, Identity Manager Server retrieves a specific claim (a key-value pair, transmitted through the OIDC-issued JWT token) returned by the provider and looks for a resource that matches this claim's value. The comparison is carried out according to the resource and property set as the end-user's identity in the applicative configuration. See the [Select User by Identity Query Handler Setting](../../../integrations/toolkit/xml-configuration/metadata/settings/selectuserbyidentityqueryhandlersetting.md)
+To authorize an end-user, Identity Manager Server retrieves a specific claim (a key-value pair, transmitted through the OIDC-issued JWT token) returned by the provider and looks for a resource that matches this claim's value. The comparison is performed according to the resource and property set as the end-user's identity in the applicative configuration. See the [Select User by Identity Query Handler Setting](../../../integrations/toolkit/xml-configuration/metadata/settings/selectuserbyidentityqueryhandlersetting.md)
 
 The name of the claim that is retrieved for this purpose defaults to `sub` which is one of the standard [Claim names for the OpenID Connect protocol](https://openid.net/specs/openid-connect-core-1_0.html#claim-names-for-the-openid-connect-protocol). However, some providers might not fill the `sub` value with meaningful data, or use non-standard Claim names.
 
@@ -686,7 +686,7 @@ The Windows certificate is set using these attributes:
 
 ##### Using Azure Key Vault
 
-If the certificate is saved in Azure Key Vault, we must define the certificate identifier and the Vault connection. See the [Azure Key Vault](../agent-configuration/azure-key-vault.md) topic for additional information.
+If the certificate is saved in Azure Key Vault, you must define the certificate identifier and the Vault connection. See the [Azure Key Vault](../agent-configuration/azure-key-vault.md) topic for additional information.
 
 :::tip
  Remember, the AzureKeyVault section is mandatory when using CertificateAzureKeyVault. Identity Manager server loads the encryption certificate from Azure Key Vault only if the AzureKeyVault and EncryptionCertificate are defined at the same level in the configuration file.
@@ -716,7 +716,7 @@ Code attributes enclosed with `<>` need to be replaced with a custom value befor
 
 ## Set Up Internal Methods
 
-When Internal Methods is enabled, the end-user is prompted via a form to input a login and a password. The login to be used is defined within the applicative configuration's Select User By Identity Query Handler Setting element. See the [Various XML Settings](../settings.md) topic for additional information.
+When Internal Methods is enabled, the end-user is prompted via a form to input a login and a password. The log in to be used is defined within the applicative configuration's Select User By Identity Query Handler Setting element. See the [Various XML Settings](../settings.md) topic for additional information.
 
 First, the AllowLocalLogin parameter needs to be set to true in the **authentication** section.
 

@@ -162,5 +162,5 @@ the `appsettings.encrypted.agent.json` file;
  | ConnectionString | `Connections--<identifier>--ConnectionString` | 
  | Timeout | `Connections--<identifier>--Timeout` | 
 
-[Connection](../../../integrations/toolkit/xml-configuration/connectors/connection.md) is not available for this connector.
+[Connection](../../../integrations/toolkit/xml-configuration/connectors/connection.md) isn't available for this connector.
 

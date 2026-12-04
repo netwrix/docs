@@ -10,7 +10,7 @@ This guide shows how to use filters on dimensions and/or roles to restrict the a
 
 ## Create a Dimension
 
-The restriction of resource allocations is done from a filter. To do this, it is necessary to create a [Dimension](../../integrations/toolkit/xml-configuration/metadata/dimension.md) to define which EntityTypes the filters will apply to.
+The restriction of resource allocations is done from a filter. To do this, create a [Dimension](../../integrations/toolkit/xml-configuration/metadata/dimension.md) to define which EntityTypes the filters will apply to.
 
 For the different examples of restrictions, the filters will be based on the EntityType "Organization" and "Title".
 
@@ -20,7 +20,7 @@ For the different examples of restrictions, the filters will be based on the Ent
 
 ## Create a Single Role
 
-To be able to filter with the dimensions previously created, it is necessary to first create [Single Role](../../integrations/toolkit/xml-configuration/provisioning/singlerole.md) which will serve as a restriction to the assignment of ResourceTypes for a given source.
+To be able to filter with the dimensions previously created, first create [Single Role](../../integrations/toolkit/xml-configuration/provisioning/singlerole.md) which will serve as a restriction to the assignment of ResourceTypes for a given source.
 
 The example below creates a SingleRole for the EntityType Directory_User (source of the ResourceTypes you want to restrict).
 
@@ -30,7 +30,7 @@ The example below creates a SingleRole for the EntityType Directory_User (source
 
 ## Assign the Role Based on the Dimension
 
-We will define a [Single Role Rule](../../integrations/toolkit/xml-configuration/provisioning/singlerolerule.md) on the "Title"; dimension with a given value to restrict the allocation of a resource in only one case.
+Define a [Single Role Rule](../../integrations/toolkit/xml-configuration/provisioning/singlerolerule.md) on the "Title"; dimension with a given value to restrict the allocation of a resource in only one case.
 
 ```
 **<SingleRoleRule Role="DL-INTERNET-Restricted" D1="FCT0402" Policy="Default" />**
@@ -57,7 +57,7 @@ This part will link a SingleRole to a ResourceType. This implies that the alloca
 
 ### Use a navigation rule instead of a type rule
 
-A [Resource Type](../../integrations/toolkit/xml-configuration/provisioning/resourcetype.md) in addition to filling a multi-valued association, also serves as an allocation context for a ResourceType.
+A [Resource Type](../../integrations/toolkit/xml-configuration/provisioning/resourcetype.md) in addition to filling a multi-valued association, is also an allocation context for a ResourceType.
 
 There are 3 ways to restrict the allocation of the ResourceType with a NavigationRule:
 

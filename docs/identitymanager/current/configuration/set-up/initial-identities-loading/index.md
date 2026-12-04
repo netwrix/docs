@@ -80,7 +80,7 @@ Integrators may need the help of the **HR department** and its **assistants** wh
 
 Create the workforce repository by proceeding as follows:
 
-1. [Configure Unique Property Generation](./generate-unique-properties.md) for **all users**, pre-existing and new, who do not have them yet.
+1. [Configure Unique Property Generation](./generate-unique-properties.md) for **all users**, pre-existing and new, who don't have them yet.
 2. [Load Identities to Identity Manager](./load-identities.md) to Identity Manager based on the recommended attributes from the provided organizational model
 [Template Description](./template-description.md).
 3. [Adjust the Workforce Data Model](./adjust-datamodel.md) following Identity Manager's suggestions.
@@ -88,7 +88,7 @@ Create the workforce repository by proceeding as follows:
 
 ## Next Steps
 
-Once the initial identities are loaded, integrators can start the User Profile configuration. See the [Configure a User Profile](../user-profile-configuration.md) topic for additional information.
+After the initial identities are loaded, integrators can start the User Profile configuration. See the [Configure a User Profile](../user-profile-configuration.md) topic for additional information.
 
 From there you will be able to keep your repository up to date:
 

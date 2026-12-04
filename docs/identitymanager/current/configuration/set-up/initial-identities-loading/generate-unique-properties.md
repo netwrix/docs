@@ -19,7 +19,7 @@ owners;
 
 For each unique property, Identity Manager provides a set of generation rules. You are free to choose the most adequate method regarding your actual approach.
 
-An identifier/email/login suffix can be specified later according to users' contract types, when loading identities through an Excel template. See the [Load Identities to Identity Manager](./load-identities.md) topic for additional information. For example, contractors can get `-ext` added automatically to their email addresses. The unicity checks performed for identifiers/emails/logins do not consider prefixes nor suffixes.
+An identifier/email/login suffix can be specified later according to users' contract types, when loading identities through an Excel template. See the [Load Identities to Identity Manager](./load-identities.md) topic for additional information. For example, contractors can get `-ext` added automatically to their email addresses. The unicity checks performed for identifiers/emails/logins don't consider prefixes nor suffixes.
 
 For example, `john.doe@acme.com` and `john.doe-ext@acme.com` cannot exist simultaneously.
 

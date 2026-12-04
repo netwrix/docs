@@ -10,7 +10,7 @@ Record sections impact the generation of identities' contexts which contain user
 
 Thanks to this data organization in sections, the identities of a given entity type can be modeled by more than one context over time, even simultaneously. This means that users can have more than one contract, or position, at a time, and that data changes can be anticipated.
 
-[See more details about identity modeling](../../../../configuration/identity-management/joiners-movers-leavers/position-change.md#a-model-for-identity-changes).
+See [identity modeling](../../../../configuration/identity-management/joiners-movers-leavers/position-change.md#a-model-for-identity-changes).
 
 :::info
 **Configuration recommendations:**
@@ -88,7 +88,7 @@ For example, an instance key is required for the position section when users can
 
 ### IsDefaultBoundariesSection
 
-The following example uses the contract start/end dates as default boundaries in users' [validity period](../../../../configuration/identity-management/joiners-movers-leavers/on-offboarding.md#period-of-validity), instead of those from the default section. It may be because, for example, HR services don't enter an end date for the personal data of users on permanent contracts. So we prefer to use the start and end dates of their contracts.
+The following example uses the contract start/end dates as default boundaries in users' [validity period](../../../../configuration/identity-management/joiners-movers-leavers/on-offboarding.md#period-of-validity), instead of those from the default section. It may be because, for example, HR services don't enter an end date for the personal data of users on permanent contracts. So the start and end dates of their contracts are preferred.
 
 ```xml
 Contract section:
@@ -139,10 +139,10 @@ When not specifying any sort key nor extended sort key, Identity Manager will se
 | ExtendedSortKey optional | **Type:** String **Description:** Value used as a threshold for `SortKeyExpression` values to determine whether the [property](./recordsection.md#child-element-property) values of a given record section can be extended from a context where the values are defined to another context where no properties from the section are defined. This extension is enabled only when the value of `SortKeyExpression` of the section is higher (with an ordinal comparison) than `ExtendedSortKey`. |
 | ExtensionKind <span class="optionalAttribute">default value: 0</span> | **Type:** RecordExtensionKind **Description:** Defines whether the section's property values can be extended (copied) from a context where the properties are defined to another context where no properties from the section are defined. `0` - Default: the section's property values can be extended. `4` - None: the section's property values can't be extended. |
 | Identifier required | **Type:** String **Description:** Unique identifier of the section. |
-| InstanceKeyExpression optional | **Type:** String **Description:** Expression returning a key to uniquely identify a context, i.e. distinguish between job positions for example when users can have several concurrent positions, or between contracts. [See more details on C# expressions](../../expressions/index.md#c-expressions). |
+| InstanceKeyExpression optional | **Type:** String **Description:** Expression returning a key to uniquely identify a context, i.e. distinguish between job positions for example when users can have several concurrent positions, or between contracts. See [C# expressions](../../expressions/index.md#c-expressions). |
 | IsDefaultBoundariesSection <span class="optionalAttribute">default value: false</span> | **Type:** Boolean **Description:** `true` to use the start/end dates of this section as the default boundaries, i.e. the start/end dates of users' [validity period](../../../../configuration/identity-management/joiners-movers-leavers/on-offboarding.md#period-of-validity). When no section has `IsDefaultBoundaries` set to `true`, the default section (the one without properties) is automatically selected. |
 | ResourceEntityType required | **Type:** Int64 **Description:** Identifier of the entity type of the multiple records to be created. |
-| SortKeyExpression optional | **Type:** String **Description:** C# expression used to compute a value for each record, to be used as a priority, following an ordinal comparison. [See more details on C# expressions](../../expressions/index.md#c-expressions). When a record section has `ExtensionKind` set to `Default` and a priority value higher than `ExtendedSortKey`, then the record property values can be extended from a context where the values are defined to another context where no properties from the section are defined. |
+| SortKeyExpression optional | **Type:** String **Description:** C# expression used to compute a value for each record, to be used as a priority, following an ordinal comparison. See [C# expressions](../../expressions/index.md#c-expressions). When a record section has `ExtensionKind` set to `Default` and a priority value higher than `ExtendedSortKey`, then the record property values can be extended from a context where the values are defined to another context where no properties from the section are defined. |
 | SourceEntityType required | **Type:** Int64 **Description:** Identifier of the entity type of the parent resource. |
 | StartProperty optional | **Type:** Int64 **Description:** Date property among those from the `ResourceEntityType` which specifies the beginning of validity for all [properties](./recordsection.md#child-element-property) of the section. It can't be a property computed by an `EntityPropertyExpression`. |
 

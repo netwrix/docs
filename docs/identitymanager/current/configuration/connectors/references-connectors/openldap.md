@@ -146,7 +146,7 @@ The CSV files are stored in the [Application Settings](../../network-configurati
 
 This connector fulfills via the LDAP connector's fulfill process.
 
-The LDAP connector fulfills the creation, deletion and update of LDAP entries, initiated through the Identity Manager UI or by [Evaluate Policy](../../role-assignment/evaluate-policy.md) enforcement.
+The LDAP connector fulfills the creation, deletion, and update of LDAP entries, initiated through the Identity Manager UI or by [Evaluate Policy](../../role-assignment/evaluate-policy.md) enforcement.
 
 ### Configuration
 

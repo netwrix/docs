@@ -50,5 +50,5 @@ While there can be dependencies between the review of **Non-conforming roles** a
 - Review [Reconcile a Property](./property-reconciliation.md).
 - [Review an Unauthorized Account](./unauthorized-account-review.md).
 
-[Manage Risks](../../configuration/optimize/risk-management.md) can be defined to highlight the most sensitive accounts/permissions, in order to establish a priority order in the review of non-conforming assignments.
+[Manage Risks](../../configuration/optimize/risk-management.md) can be defined to highlight the most sensitive accounts/permissions, to establish a priority order in the review of non-conforming assignments.
 

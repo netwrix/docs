@@ -10,7 +10,7 @@ Assigning entitlements means giving users specific permissions, or access rights
 
 ## Overview
 
-As Identity Manager relies on a [**role**-based](https://en.wikipedia.org/wiki/**role**-based_access_control) assignment policy, entitlement assignment is simply **role** assignment. See the [**role** Model](../role-model/index.md)topic for additional information.
+As Identity Manager relies on a [**role**-based](https://en.wikipedia.org/wiki/**role**-based_access_control) assignment policy, entitlement assignment is **role** assignment. See the [**role** Model](../role-model/index.md)topic for additional information.
 
 So once a user is assigned a **role**, Identity Manager must make the right changes in the managed system(s) to actually enable the corresponding permission. The values to be changed in the managed systems are specified in **provisioning orders**.
 

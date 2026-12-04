@@ -27,7 +27,7 @@ This part is about integrating these changes in the existing data model.
 
 ### **dimensions**
 
-Identity Manager calls **dimensions** the attributes that assignment rules rely on. They are essential criteria that differentiate users in order to give them the appropriate roles. See the [Conforming Assignments](../role-assignment/conformingassignmentcomputation.md) topic for additional information.
+Identity Manager calls **dimensions** the attributes that assignment rules rely on. They are essential criteria that differentiate users to give them the appropriate roles. See the [Conforming Assignments](../role-assignment/conformingassignmentcomputation.md) topic for additional information.
 
 ### Personal data security
 

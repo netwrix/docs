@@ -10,7 +10,7 @@ Role mining aims to reduce the cost of entitlement management by automating enti
 
 ## Overview
 
-After the role catalog is established, the [Compute Role Model Task](../integrations/toolkit/xml-configuration/jobs/tasks/server/computerolemodeltask.md) is able to assign single roles to users according to their attributes which are used as assignment criteria.
+After the role catalog is established, the [Compute Role Model Task](../integrations/toolkit/xml-configuration/jobs/tasks/server/computerolemodeltask.md) can assign single roles to users according to their attributes which are used as assignment criteria.
 
 > For example, in the AD, entitlements are given through group membership. Integrators create a
 > navigation rule to assign each group to the users who have the corresponding single role. Then,
@@ -24,7 +24,7 @@ Now that users received their roles, the role mining tool can analyze these assi
 
 ![Schema - Role Mining](/images/identitymanager/rolemining_schema.webp)
 
-Role mining is a Machine Learning process. It is a statistic tool used to emphasize the dimensions that constitute the key criteria for existing role assignments. See the [Conforming Assignments](./role-assignment/conformingassignmentcomputation.md)topic for additional information. It detects the most probable links between identities dimensions and their roles in order to suggest the appropriate entitlement assignment rules.
+Role mining is a Machine Learning process. It is a statistic tool used to emphasize the dimensions that constitute the key criteria for existing role assignments. See the [Conforming Assignments](./role-assignment/conformingassignmentcomputation.md)topic for additional information. It detects the most probable links between identities dimensions and their roles to suggest the appropriate entitlement assignment rules.
 
 > For example, suppose that 80% of Netwrix Identity Manager (formerly Usercube) workers in
 > Marseilles have access to an application "App". Then, role mining is most likely to recognize the
@@ -119,7 +119,7 @@ If the estimated memory requirement exceeds these limits, the operation fails wi
 
 **Resolution options:**
 
-- **Exclude non-relevant dimensions**: Set `IsExcludedFromRoleMining="true"` on entity type dimensions that are not relevant for role assignment analysis. This reduces the dimensionality of the analysis and memory requirements. See the [Dimension](../integrations/toolkit/xml-configuration/metadata/dimension.md) documentation for details on this attribute.
+- **Exclude non-relevant dimensions**: Set `IsExcludedFromRoleMining="true"` on entity type dimensions that aren't relevant for role assignment analysis. This reduces the dimensionality of the analysis and memory requirements. See the [Dimension](../integrations/toolkit/xml-configuration/metadata/dimension.md) documentation for details on this attribute.
 - **Process entity types separately**: Instead of using `AllEntities="true"` in your mining rule, create separate mining rules for specific entity types to reduce the scope of each analysis.
 - **Adjust memory limits (on-premises only)**: Configure the `MaxRamPercentageRoleMining` setting to control what percentage of available RAM role mining operations can use. See the [Application Settings](./network-configuration/server-configuration/general-purpose.md) topic for configuration details.
 

@@ -6,7 +6,7 @@ sidebar_position: 60
 
 # Reserved identifiers
 
-Identifiers of [Entity Type](./xml-configuration/metadata/entitytype.md) and [Entity Type](./xml-configuration/metadata/entitytype.md)cannot be one of the following words:
+Identifiers of [Entity Type](./xml-configuration/metadata/entitytype.md) and [Entity Type](./xml-configuration/metadata/entitytype.md)can't be one of the following words:
 
 These words can't be written in any case, example: id, Id, iD and ID are forbidden.
 

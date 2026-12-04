@@ -14,7 +14,7 @@ This page is about [ServiceNow Ticket](../references-packages/servicenow-ticket.
 
 ## Overview
 
-ServiceNow is a cloud-based company that provides software as a service (SaaS) for technical management support. The company specializes in IT service management (ITSM), IT operations management (ITOM) and IT business management (ITBM), allowing users to manage projects, teams and customer interactions via a variety of apps and plugins. This section focuses on ServiceNow ticket creation for the fulfillment of resources that can't or shouldn't be performed with an existing fulfill. To learn about how to manage entities, see [ServiceNow](./servicenowentitymanagement.md)Entity Management.
+ServiceNow is a cloud-based company that provides software as a service (SaaS) for technical management support. The company specializes in IT service management (ITSM), IT operations management (ITOM), and IT business management (ITBM), allowing users to manage projects, teams, and customer interactions via a variety of apps and plugins. This section focuses on ServiceNow ticket creation for the fulfillment of resources that can't or shouldn't be performed with an existing fulfill. To learn about how to manage entities, see [ServiceNow](./servicenowentitymanagement.md)Entity Management.
 
 ## Prerequisites
 
@@ -29,7 +29,7 @@ permissions on the target ServiceNow instance;
 
 ## Export
 
-This connector exports some of ServiceNow entities, see the export capabilities of the [ServiceNow](./servicenowentitymanagement.md)connector. Some entities cannot be exported.
+This connector exports some of ServiceNow entities, see the export capabilities of the [ServiceNow](./servicenowentitymanagement.md)connector. Some entities can't be exported.
 
 ## Fulfill
 
@@ -62,7 +62,7 @@ See the fulfill capabilities of the [ServiceNow](./servicenowentitymanagement.md
 
 ### Password reset
 
-See the [appsettings.agent](../../network-configuration/agent-configuration/appsettings-agent.md) topic to learn more on how to configure password reset settings.
+See the [appsettings.agent](../../network-configuration/agent-configuration/appsettings-agent.md) topic for information on how to configure password reset settings.
 
 When setting a password for a ServiceNow user, the password attribute is set to the chosen value and the user's **password_needs_reset** attribute is set to `true`.
 

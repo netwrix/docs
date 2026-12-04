@@ -180,7 +180,7 @@ This connector does not reset passwords.
 
 ### Credential protection
 
-This connector has no credential attributes, and therefore does not use [Connection](../../../integrations/toolkit/xml-configuration/connectors/connection.md), nor a [Connection](../../../integrations/toolkit/xml-configuration/connectors/connection.md).
+This connector has no credential attributes, and therefore doesn't use [Connection](../../../integrations/toolkit/xml-configuration/connectors/connection.md), nor a [Connection](../../../integrations/toolkit/xml-configuration/connectors/connection.md).
 
 Still, data protection can be ensured through an [Connection](../../../integrations/toolkit/xml-configuration/connectors/connection.md) safe.
 

@@ -215,7 +215,7 @@ id, created, lastUpdated, status, name, label
 
 ### Fulfill
 
-The Okta connector writes to Okta to create, update and delete entries, initiated manually through the UI or automatically by enforcing the policy. See the [Evaluate Policy](../../role-assignment/evaluate-policy.md) topic for additional information.
+The Okta connector writes to Okta to create, update, and delete entries, initiated manually through the UI or automatically by enforcing the policy. See the [Evaluate Policy](../../role-assignment/evaluate-policy.md) topic for additional information.
 
 ### Configuration
 

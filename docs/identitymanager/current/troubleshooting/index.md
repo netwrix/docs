@@ -55,7 +55,7 @@ Netwrix Identity Manager (formerly Usercube) recommends scheduling an incrementa
 
 If a synchronization threshold is exceeded, then check whether the threshold is legitimate. If not, it means that the warning comes from a change in the managed system, so you should fix the data directly in the managed system.
 
-See more details on [Synchronize Data](../configuration/set-up/synchronization.md) thresholds.
+See the [Synchronize Data](../configuration/set-up/synchronization.md) topic for details on thresholds.
 
 ## Troubleshoot Provisioning Issues
 

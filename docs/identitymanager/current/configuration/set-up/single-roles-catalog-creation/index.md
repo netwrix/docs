@@ -79,7 +79,7 @@ When roles are well-defined, one entitlement request must lead to the direct fun
 
 Functionally speaking, the main benefit of roles is to give entitlements user-friendly names, easily understandable by managers. And to be understandable, roles must be structured.
 
-The strategy for role creation and structuring varies according to the [Model the Data](../connect-system/connector-modeling.md) established for a given system. Here, we will take as example the common use-case that organizes and categorizes roles by application. Then, the strategy varies whether the system hosts a single application (like SAB or SAP) or several (like the AD or LDAP).
+The strategy for role creation and structuring varies according to the [Model the Data](../connect-system/connector-modeling.md) established for a given system. Here, the example used is the common use-case that organizes and categorizes roles by application. Then, the strategy varies whether the system hosts a single application (like SAB or SAP) or several (like the AD or LDAP).
 
 In any case, role creation and maintenance are made easier by entitlements' naming conventions. Thus, no matter the kind of system that you are working with, if the system uses no naming conventions, then you should start by creating some. They will be the basis for role structure in Identity Manager, and will really simplify role creation.
 
@@ -129,7 +129,7 @@ In some cases, integrators aren't allowed to create/modify fields in the externa
 
 ### Automation of role creation
 
-The UI provides tools to create single roles manually, working top-down from abstraction (role name) to the technical aspects (navigation rule and technical entitlement). Most projects use thousands of single roles, which makes role creation a long, tedious and repetitive process. See the [Create a Role Manually](./role-manual-creation.md) topic for additional information.
+The UI provides tools to create single roles manually, working top-down from abstraction (role name) to the technical aspects (navigation rule and technical entitlement). Most projects use thousands of single roles, which makes role creation a long, tedious, and repetitive process. See the [Create a Role Manually](./role-manual-creation.md) topic for additional information.
 
 ![Schema - Role Creation Top-Down](/images/identitymanager/singlerolescatalog_schematopdown.webp)
 

@@ -14,7 +14,7 @@ This page is about [ServiceNow](../references-packages/servicenow.md).
 
 ## Overview
 
-ServiceNow is a cloud-based company that provides software as a service (SaaS) for technical management support. The company specializes in IT service management (ITSM), IT operations management (ITOM) and IT business management (ITBM), allowing users to manage projects, teams and customer interactions via a variety of apps and plugins. This section focuses on ServiceNow Entity Management. To learn about how to use this connector to **create** tickets for other resources, see [ServiceNow Ticket](../references-packages/servicenow-ticket.md).
+ServiceNow is a cloud-based company that provides software as a service (SaaS) for technical management support. The company specializes in IT service management (ITSM), IT operations management (ITOM), and IT business management (ITBM), allowing users to manage projects, teams, and customer interactions via a variety of apps and plugins. This section focuses on ServiceNow Entity Management. To learn about how to use this connector to **create** tickets for other resources, see [ServiceNow Ticket](../references-packages/servicenow-ticket.md).
 
 ## Prerequisites
 
@@ -212,7 +212,7 @@ Same as for export, fulfill is configured through connections.
 
 ### Password reset
 
-See the [appsettings.agent](../../network-configuration/agent-configuration/appsettings-agent.md) topic to learn more on how to configure password reset settings.
+See the [appsettings.agent](../../network-configuration/agent-configuration/appsettings-agent.md) topic for information on how to configure password reset settings.
 
 When setting a password for an ServiceNow user, the password attribute is defined by the password specified in the corresponding [Resource Type Mappings](../../../integrations/toolkit/xml-configuration/connectors/resourcetypemappings/index.md).
 

@@ -6,13 +6,13 @@ sidebar_position: 20
 
 # Perform Role Mining
 
-How to use role mining to suggest role assignment rules based on existing assignments, in order to push the [Automate Assignments](./index.md) wall further.
+How to use role mining to suggest role assignment rules based on existing assignments, to push the [Automate Assignments](./index.md) wall further.
 
 ## Overview
 
 After the role catalog is established, the Compute Role Model Task task is able to assign single roles to users according to their attributes which are used as assignment criteria.
 
-> For example, in the AD, entitlements are given through group membership. Integrators create a > navigation rule to assign each group to the users who have the corresponding single role. Then, the  [Compute Role Model Task](../../../integrations/toolkit/xml-configuration/jobs/tasks/server/computerolemodeltask.md) is able to assign single roles to users according to their existing group membership.
+> For example, in the AD, entitlements are given through group membership. Integrators create a > navigation rule to assign each group to the users who have the corresponding single role. Then, the  [Compute Role Model Task](../../../integrations/toolkit/xml-configuration/jobs/tasks/server/computerolemodeltask.md) can assign single roles to users according to their existing group membership.
 >
 > In addition to group membership, the assignment of an entitlement to users could also depend on
 > users' attributes like their location, position title, etc.
@@ -21,7 +21,7 @@ Now that users received their roles, the role mining tool can analyze these assi
 
 ![Schema - Role Mining](/images/identitymanager/rolemining_schema.webp)
 
-Role mining is a Machine Learning process. It is a statistic tool used to emphasize the [Single Role Rule](../../../integrations/toolkit/xml-configuration/provisioning/singlerolerule.md) that constitute the key criteria for existing role assignments. It detects the most probable links between identities dimensions and their roles in order to suggest the appropriate entitlement assignment rules.
+Role mining is a Machine Learning process. It is a statistic tool used to emphasize the [Single Role Rule](../../../integrations/toolkit/xml-configuration/provisioning/singlerolerule.md) that constitute the key criteria for existing role assignments. It detects the most probable links between identities dimensions and their roles to suggest the appropriate entitlement assignment rules.
 
 > For example, suppose that 80% of NETWRIX workers in Marseilles have access to an application "App". Then, role mining is most likely to recognize the working site as a relevant dimension, and suggest to create a rule that gives the "App" access to users whose site is Marseilles.
 
@@ -110,7 +110,7 @@ assignments, i.e. roles that are assigned to users who should not have them.
 
 Automation reduces the error rate by avoiding human mistakes. Errors can still occur such as "[false positives](https://en.wikipedia.org/wiki/Binary_classification)", i.e. users receiving inappropriate entitlements, and thus creating security issues. However, experience shows that a slight **error tolerance in role mining can highly benefit automation**.
 1. Click on **Create** and see a line added on the rules page.
-2. Click on **Simulate** to perfom role mining in a simulation. See the[Perform a Simulation](../../../admin/simulation/perform-a-simulation.md) topic for additional information.
+2. Click **Simulate** to perfom role mining in a simulation. See the[Perform a Simulation](../../../admin/simulation/perform-a-simulation.md) topic for additional information.
 
     ![Role Mining Jobs](/images/identitymanager/rolemining_launchjob_v602.webp)
 

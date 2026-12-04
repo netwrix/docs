@@ -40,7 +40,7 @@ Build the **universe model** by proceeding as follows:
 **Step 1 –** Define the appropriate universes using scaffoldings. See the [Queries](../../../../integrations/toolkit/xml-configuration/configuration/scaffoldings/queries/index.md) topic for additional information.
 
 :::tip
- Remember, in order to understand business intelligence, with its universes, entity instances and association instances. See the [Universe](../../../../integrations/toolkit/xml-configuration/business-intelligence/universe.md) topic for additional information. Also note that XML objects that automatically generate XML snippets that would be complex and/or tedious to write manually. See the[Scaffoldings](../../../../integrations/toolkit/xml-configuration/configuration/scaffoldings/index.md) topic for additional information. 
+ Remember, to understand business intelligence, with its universes, entity instances and association instances. See the [Universe](../../../../integrations/toolkit/xml-configuration/business-intelligence/universe.md) topic for additional information. Scaffoldings are XML objects that automatically generate XML snippets that would be complex and/or tedious to write manually. See the[Scaffoldings](../../../../integrations/toolkit/xml-configuration/configuration/scaffoldings/index.md) topic for additional information. 
 :::
 Netwrix recommends creating no more than one universe to generate one report, to prevent issues about name uniqueness.
 

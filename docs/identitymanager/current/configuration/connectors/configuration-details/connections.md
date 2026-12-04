@@ -20,9 +20,9 @@ See the [References: Connectors](../references-connectors/index.md) topic for ad
 
 ## Connection Tables
 
-A [Connection Table](../../../integrations/toolkit/xml-configuration/connectors/connectiontable.md) represents the potential output of the connection's [Export Task](../../../integrations/toolkit/xml-configuration/jobs/tasks/agent/exporttask.md), when the connection's package allows export. The export process generates CSV files (our connection tables) whose names start with the connection's identifier. The files' suffixes depend on the connector. See the [References: Connectors](../references-connectors/index.md) topic for additional information.
+A [Connection Table](../../../integrations/toolkit/xml-configuration/connectors/connectiontable.md) represents the potential output of the connection's [Export Task](../../../integrations/toolkit/xml-configuration/jobs/tasks/agent/exporttask.md), when the connection's package allows export. The export process generates CSV files (the connection tables) whose names start with the connection's identifier. The files' suffixes depend on the connector. See the [References: Connectors](../references-connectors/index.md) topic for additional information.
 
-The name of these files are used to specify the connection tables of the [Entity Type Mapping](../../../integrations/toolkit/xml-configuration/connectors/entitytypemapping.md) and [Entity Association Mapping](../../../integrations/toolkit/xml-configuration/connectors/entityassociationmapping.md) in order to link the connectors' properties to the source files and columns from the managed systems.
+The name of these files are used to specify the connection tables of the [Entity Type Mapping](../../../integrations/toolkit/xml-configuration/connectors/entitytypemapping.md) and [Entity Association Mapping](../../../integrations/toolkit/xml-configuration/connectors/entityassociationmapping.md) to link the connectors' properties to the source files and columns from the managed systems.
 
 A connection table is used in the definition of an entity type as `Source`, while the available columns of the selected table are used for the mapping as `Source Columns`.
 

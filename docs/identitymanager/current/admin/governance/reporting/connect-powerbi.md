@@ -41,7 +41,7 @@ click on **Connect**.
     ![Client Id / Client Secret](/images/identitymanager/powerbi_clientid.webp)
 
 6. You can now access in the left panel the
-[Universe](../../../integrations/toolkit/xml-configuration/business-intelligence/universe.md)from Identity Manager configuration. You can click on the desired universe to expand it, and view and pick the desired tables.
+[Universe](../../../integrations/toolkit/xml-configuration/business-intelligence/universe.md)from Identity Manager configuration. You can click a universe to expand it, and view and pick the tables you want.
 
     ![Universe Panel](/images/identitymanager/powerbi_universes.webp)
 

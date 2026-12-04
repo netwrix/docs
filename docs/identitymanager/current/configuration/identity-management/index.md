@@ -10,7 +10,7 @@ Identity management is about creating a repository of identities (all kinds of i
 
 "Identities' lifecycles" mean any Joiners, Movers and Leavers (JML) process, i.e. staff changes, i.e. any user's onboarding, position modification and offboarding.
 
-See the [Identity Repository](./identity-repository.md) topic for additional information. See the [Identity Lifecycle: Joiners, Movers and Leavers](./joiners-movers-leavers/index.md) topic for additional information on how Identity Manager handles the Joiners, Movers and Leavers (JML) process.
+See the [Identity Repository](./identity-repository.md) topic for additional information. See the [Identity Lifecycle: Joiners, Movers, and Leavers](./joiners-movers-leavers/index.md) topic for additional information on how Identity Manager handles the Joiners, Movers, and Leavers (JML) process.
 
 Identities in Identity Manager are mostly humans, both internal and external workers, but can also be applications, bots, service accounts, or anything.
 

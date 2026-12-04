@@ -6,7 +6,7 @@ sidebar_position: 10
 
 # Usercube-Agent
 
-This tool runs the Agent on a separate server instance. The Agent is able to communicate with the [Usercube-Server ](./server.md).
+This tool runs the Agent on a separate server instance. The Agent can communicate with the [Usercube-Server ](./server.md).
 
 ## Examples
 

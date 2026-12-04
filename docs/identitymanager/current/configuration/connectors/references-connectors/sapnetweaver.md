@@ -127,7 +127,7 @@ Same as for export, fulfill is configured through connections.
 
 ### Password reset
 
-See the [appsettings.agent](../../network-configuration/agent-configuration/appsettings-agent.md) topic to learn more on how to configure password reset settings.
+See the [appsettings.agent](../../network-configuration/agent-configuration/appsettings-agent.md) topic for information on how to configure password reset settings.
 
 When setting a password for an SAP user, the password attribute is defined by the password specified in the corresponding [Resource Type Mappings](../../../integrations/toolkit/xml-configuration/connectors/resourcetypemappings/index.md).
 

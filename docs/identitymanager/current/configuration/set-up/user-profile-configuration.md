@@ -45,7 +45,7 @@ contractors;
 
 A user can have up to 10 assigned profiles.
 
-The goal here is to create profiles and link specific permissions to the profiles, in order to build a set of typical profiles that will later be assigned to users. See the [Assign Users a Profile](./user-profile-assignment.md) topic for additional information. Instead of assigning permissions one by one to users, you will assign them sets of permissions (i.e. profiles).
+The goal here is to create profiles and link specific permissions to the profiles, to build a set of typical profiles that will later be assigned to users. See the [Assign Users a Profile](./user-profile-assignment.md) topic for additional information. Instead of assigning permissions one by one to users, you will assign them sets of permissions (i.e. profiles).
 
 ### Responsibility scopes
 

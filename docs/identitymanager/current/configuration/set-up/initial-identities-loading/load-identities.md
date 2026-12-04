@@ -67,7 +67,7 @@ Load identities for the first time by proceeding as follows:
 
 If you don't know where to start, identities most often include **long-term employees, temporary employees** (such as interns and temps) **and external contractors**. The template contains a `UserType` tab that lists all the types of workers that you want to include, i.e. the usual identities listed just before, but also partners, clients, even applications.
 
-Workforce should include obviously all current workers, but also incoming workers, and those who left the organization in the past XXX (time period defined by the rules of the security officer). It is interesting to have past workers in order to understand the process and ensure that they are supposed to be orphaned. See the [Review Orphaned and Unused Accounts](../../../admin/orphan-unused-account-review.md) topic for additional information.
+Workforce should include obviously all current workers, but also incoming workers, and those who left the organization in the past XXX (time period defined by the rules of the security officer). It is interesting to have past workers to understand the process and ensure that they are supposed to be orphaned. See the [Review Orphaned and Unused Accounts](../../../admin/orphan-unused-account-review.md) topic for additional information.
 
 **Employees**
 
@@ -86,7 +86,7 @@ specific part, for example on the employee identifier.
 
 4. Fill said template with the data you collected.
 
-The Excel file contains several tabs which organize data, but not all tabs and columns are mandatory. You can find **more details about the [Template Description](./template-description.md)**. Below are the minimum recommended attributes (mandatory in orange):
+The Excel file contains several tabs which organize data, but not all tabs and columns are mandatory. You can find **more details about the [Template Description](./template-description.md)**. The following are the minimum recommended attributes (mandatory in orange):
 
     ![Template Recommendations](/images/identitymanager/initialload_templatereco_v600.webp)
 

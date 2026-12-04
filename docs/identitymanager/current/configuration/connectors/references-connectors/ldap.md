@@ -171,7 +171,7 @@ Any property can be exported in a specific format when specified. See the [Refer
 
 ## Fulfill
 
-The LDAP connector fulfills the creation, deletion and update of LDAP entries, initiated through the Identity Manager UI or by assignment policy enforcement. See the [Evaluate Policy](../../role-assignment/evaluate-policy.md) topic for additional information.
+The LDAP connector fulfills the creation, deletion, and update of LDAP entries, initiated through the Identity Manager UI or by assignment policy enforcement. See the [Evaluate Policy](../../role-assignment/evaluate-policy.md) topic for additional information.
 
 ### Configuration
 

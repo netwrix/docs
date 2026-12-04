@@ -32,11 +32,11 @@ Let's read some [Use Case Stories](./use-cases.md).
 
 ## Learn More
 
-Learn more on [Governance](../../admin/governance/index.md).
+See the [Governance](../../admin/governance/index.md) topic for additional information.
 
-Learn more on how to [Generate Reports](../../admin/reporting.md).
+See the [Generate Reports](../../admin/reporting.md) topic for additional information.
 
-Learn more on [Perform Access Certification](../../admin/access-certification/index.md).
+See the [Perform Access Certification](../../admin/access-certification/index.md) topic for additional information.
 
-Learn more on how to [Manage Risks](../../configuration/optimize/risk-management.md).
+See the [Manage Risks](../../configuration/optimize/risk-management.md) topic for additional information.
 

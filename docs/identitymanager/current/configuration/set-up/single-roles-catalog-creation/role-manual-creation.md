@@ -67,7 +67,7 @@ bound and therefore locked, but a manual date can be entered.
     - Always: The assignment's end date is always locked according to the applicable context rule.
 
 - Approve Role Implicitly: Needs at least the simple approval workflow. **Implicit** mode bypasses
-the approval step(s) if the person who makes the role request is also the role officer. **Explicit** refuses said bypass. **Inherited** follows the policy decision to approve **roles** implicitly or not. See the [Create a Policy](../../optimize/policy-creation.md) topic for additional information.
+the approval steps if the person who makes the role request is also the role officer. **Explicit** refuses said bypass. **Inherited** follows the policy decision to approve **roles** implicitly or not. See the [Create a Policy](../../optimize/policy-creation.md) topic for additional information.
 - Prolongation without a new approval workflow
 - Hide in Simplified View: Hides the role from the users' **Simplified View** in **View Permissions** dialog. This setting does not apply to **roles** which are either inferred or have workflow states which require manual action.
 - Maximum Duration: Duration (in minutes) after which the role will be automatically revoked, if no earlier end date is specified.

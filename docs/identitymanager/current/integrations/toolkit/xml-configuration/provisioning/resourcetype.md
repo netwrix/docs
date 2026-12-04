@@ -142,7 +142,7 @@ A *ResourceBinaryRule* allows to specify the file that must be set to an assigne
 
 #### TimeOffset
 
-[See more information about time offsets](./resourcetype.md#timeoffset-3).
+See [time offsets](./resourcetype.md#timeoffset-3).
 
 
 ### Properties
@@ -166,7 +166,7 @@ A navigation rule is defined by the child element `<NavigationRule>` of the `<Re
 Both navigation and query rules compute navigation properties. The value of one navigation property should be computed by either navigation or query rules, not both.
 :::
 
-[See more information about navigation rules' configuration guidelines](../../../../configuration/set-up/provisioning-rule-creation/navigation-property-computation.md#guidelines).
+See [navigation rules' configuration guidelines](../../../../configuration/set-up/provisioning-rule-creation/navigation-property-computation.md#guidelines).
 
 
 ### Examples
@@ -215,7 +215,7 @@ The `ResourceFromDimension` rule above behaves as if you had created individual 
 
 #### TimeOffset
 
-[See more information about time offsets](./resourcetype.md#timeoffset-3).
+See [time offsets](./resourcetype.md#timeoffset-3).
 
 #### Parameterized roles
 
@@ -246,7 +246,7 @@ A query rule is defined by the child element `<QueryRule>` of the `<ResourceType
 Both navigation and query rules compute navigation properties. The value of one navigation property should be computed by either navigation or query rules, not both.
 :::
 
-[See more information about query rules' configuration guidelines](../../../../configuration/set-up/provisioning-rule-creation/navigation-property-computation.md#guidelines).
+See [query rules' configuration guidelines](../../../../configuration/set-up/provisioning-rule-creation/navigation-property-computation.md#guidelines).
 
 
 ### Examples
@@ -263,7 +263,7 @@ The following example declares a new rule to compute the parent distinguished na
 
 #### TimeOffset
 
-[See more information about time offsets](./resourcetype.md#timeoffset-3).
+See [time offsets](./resourcetype.md#timeoffset-3).
 
 
 ### Properties
@@ -273,9 +273,9 @@ The following example declares a new rule to compute the parent distinguished na
 | Policy required | **Type:** Int64 **Description:** Identifier of the policy that the rule is part of. |
 | Property required | **Type:** Int64 **Description:** Identifier of the navigation property to be computed. |
 | SourceBinding optional | **Type:** Int64 **Description:** Binding of the property from the source entity type to be compared with the target binding/expression, to find a matching resource to be the value of `Property`. |
-| SourceExpression optional | **Type:** String **Description:** C# expression to compare with the target binding/expression in order to compute the value of `Property` with the matching resource. [See more details on C# expressions](../../expressions/index.md#c-expressions). |
+| SourceExpression optional | **Type:** String **Description:** C# expression to compare with the target binding/expression to compute the value of `Property` with the matching resource. See [C# expressions](../../expressions/index.md#c-expressions). |
 | TargetBinding optional | **Type:** Int64 **Description:** Binding of the property from the entity type pointed by `Property`, which will be the value of `Property` if it matches the source binding/expression. |
-| TargetExpression optional | **Type:** String **Description:** C# expression to compare with the source binding/expression in order to compute the value of `Property` with the matching resource. [See more details on C# expressions](../../expressions/index.md#c-expressions). **Warning**: it must contain at least one target property, it can't be a literal expression. |
+| TargetExpression optional | **Type:** String **Description:** C# expression to compare with the source binding/expression to compute the value of `Property` with the matching resource. See [C# expressions](../../expressions/index.md#c-expressions). **Warning**: it must contain at least one target property, it can't be a literal expression. |
 | TargetMatchedConfidenceLevel <span class="optionalAttribute">default value: 0</span> | **Type:** Int32 **Description:** Percentage rate expressing the confidence in the rule according to data quality and sensitivity. Identity Manager considers the rules in descending order of confidence rate, the first matching rule is applied. `0` to `99`: imposes that a resource manager reviews the property computation on the **Resource Reconciliation** page. `100` to `150`: computes the property automatically. |
 | TimeOffsetAfterReference <span class="optionalAttribute">default value: 0</span> | **Type:** Int32 **Description:** Time period (in minutes) after the reference end date, which shifts the end of the rule's application. A negative value for the time offset means that the time period is before the reference date. |
 | TimeOffsetBeforeReference <span class="optionalAttribute">default value: 0</span> | **Type:** Int32 **Description:** Time period (in minutes) after the reference start date, which shifts the start of the rule's application. A negative value for the time offset means that the time period is before the reference date. |
@@ -286,7 +286,7 @@ A scalar rule computes the value of a given scalar property for target resources
 
 A scalar rule is defined by the child element `<ScalarRule>` of the `<ResourceType>` element.
 
-[See more information about scalar rules' configuration guidelines](../../../../configuration/set-up/provisioning-rule-creation/scalar-property-computation.md#guidelines).
+See [scalar rules' configuration guidelines](../../../../configuration/set-up/provisioning-rule-creation/scalar-property-computation.md#guidelines).
 
 ### Examples
 #### Computation based on other properties
@@ -384,7 +384,7 @@ Note that the rules are applied in a specific order according to their offset re
 |---|---|
 | Binding optional | **Type:** Int64 **Description:** Defines the binding expression. |
 | ComparisonType <span class="optionalAttribute">default value: 0</span> | **Type:** ComparisonType **Description:** Defines the comparison type for the computed value, when Identity Manager retrieves it from the managed system during synchronization, and compares it to the value stored in Identity Manager's database. `0` - **CaseSensitive**: compares words exactly as they are. `1` - **IgnoreCase**: ignores the difference between upper and lower case. `2` - **IgnoreDiacritics**: considers all letters with diacritics (é, à, ç...) to be equivalent to their base letters (e, a, c...). `3` - **Simplified**: ignores diacritics, case and characters which are not letters. `4` - **Approximate**: does the same as `Simplified` but also ignores some spelling mistakes. Some letters are considered equivalent (Z and S, Y and I, W and V, K and C, SS and C). All H can be missing. A T, D or S can be missing at the very end. Finally, it ignores all duplicate letters (other than SS). `5` - **Trim**: does the same as `CaseSensitive` but ignores all leading and trailing white-space characters. There is no comparison for unmapped properties (`IsMapped` set to `false`). |
-| Expression optional | **Type:** String **Description:** Expression used to compute the target property specified in `Property`. [See more details on C# expressions](../../expressions/index.md#c-expressions). **Note:** for C# expressions, Identity Manager provides an implicit variable called "assignment" that contains basic information about the linked assigned resource type, i.e. StartDate, EndDate and ParametersValues. |
+| Expression optional | **Type:** String **Description:** Expression used to compute the target property specified in `Property`. [See more details on C# expressions](../../expressions/index.md#c-expressions). **Note:** for C# expressions, Identity Manager provides an implicit variable called "assignment" that contains basic information about the linked assigned resource type, i.e. StartDate, EndDate, and ParametersValues. |
 | IsMapped <span class="optionalAttribute">default value: true</span> | **Type:** Boolean **Description:** `true` to use the scalar rule's computation to both provision the managed system and synchronize the property back to Identity Manager, thus both create and update. Otherwise, the scalar rule's computation is used only to provision the managed system and the property will be ignored during synchronization, thus create only. This way the property can never be displayed as non-conforming. `IsMapped` is usually set to false to adapt the configuration to the constraints of the managed system, when Identity Manager doesn't retrieve and/or update the property value. |
 | Policy required | **Type:** Int64 **Description:** Identifier of the policy that the rule is part of. |
 | Property required | **Type:** Int64 **Description:** Identifier of the scalar property to be computed. |
@@ -443,7 +443,7 @@ The following example declares a new rule to give the resource type "AD_Entry_No
 
 ##### TimeOffset
 
-[See more information about time offsets](./resourcetype.md#timeoffset-3).
+See [time offsets](./resourcetype.md#timeoffset-3).
 
 
 ### Properties

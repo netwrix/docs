@@ -12,7 +12,7 @@ Thresholds are by default activated to warn users when synchronization or provis
 
 Thresholds can be deactivated via the value `0`, though **they should not all be**. Each action must be "guarded" by at least one threshold.
 
-Once the changes have been reviewed, the blocked job can be resumed (or not). See the [Synchronize Data](../set-up/synchronization.md) topic for additional information.
+After the changes have been reviewed, the blocked job can be resumed (or not). See the [Synchronize Data](../set-up/synchronization.md) topic for additional information.
 
 ## Thresholds for Provisioning
 

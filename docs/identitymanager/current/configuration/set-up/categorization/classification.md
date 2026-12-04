@@ -6,7 +6,7 @@ sidebar_position: 30
 
 # Classify Resources
 
-How to define [Resource Classification Rule](../../../integrations/toolkit/xml-configuration/provisioning/resourceclassificationrule.md) in order to classify remaining uncorrelated resources, assigning them resource types. See the [Create a Resource Type](./resource-type-creation.md) topic for additional information.
+How to define [Resource Classification Rule](../../../integrations/toolkit/xml-configuration/provisioning/resourceclassificationrule.md) to classify remaining uncorrelated resources, assigning them resource types. See the [Create a Resource Type](./resource-type-creation.md) topic for additional information.
 
 ## Overview
 
@@ -119,7 +119,7 @@ Even without selecting an owner, reviewing unauthorized accounts on the **Resour
 
 This also means that only non-conforming resources (displayed on the **Resource Reconciliation** screen) can have their classification questioned and re-computed.
 
-Simulations are available in order to anticipate the changes induced by a creation/modification/deletion in classification rules. See the [Perform a Simulation](../../../admin/simulation/perform-a-simulation.md) topic for additional information.
+Simulations are available to anticipate the changes induced by a creation/modification/deletion in classification rules. See the [Perform a Simulation](../../../admin/simulation/perform-a-simulation.md) topic for additional information.
 
 Any modification in classification rules is taken into account via the classification job: on the connector dashboard and in the **Resource Types** frame, click on **Jobs** > **Classify Resource Types**.
 

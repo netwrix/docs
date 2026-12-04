@@ -30,7 +30,7 @@ Identity Manager's server and agent(s) are configured via JSON files, mainly `ap
 
 You can now go further with:
 
-- The [Set Up](../configuration/set-up/index.md) procedures to configure Identity Manager from scratch via the UI,
+- The [Set Up](../configuration/set-up/index.md) procedures to configure Identity Manager from an empty configuration via the UI,
 following the step-by-step procedures;
 - The [Toolkit for XML Configuration](../integrations/toolkit/index.md) to complete Identity Manager's
 configuration in XML according to your needs;
@@ -39,15 +39,15 @@ production environment.
 
 ## Learn More
 
-Learn more on how to [Create a Working Directory](../install/production-ready/working-directory.md).
+See the [Create a Working Directory](../install/production-ready/working-directory.md) topic for additional information.
 
-See the [Set Up](../configuration/set-up/index.md) topic to learn how to configure Identity Manager from scratch via the UI.
+See the [Set Up](../configuration/set-up/index.md) topic to learn how to configure Identity Manager from an empty configuration via the UI.
 
 See how to [Export the Configuration](../integrations/toolkit/export-configuration.md) to XML files.
 
 See how to [Deploy the Configuration](../integrations/toolkit/deploy-configuration.md).
 
-Learn more about the [XML Configuration Schema](../integrations/toolkit/xml-configuration/index.md).
+See the [XML Configuration Schema](../integrations/toolkit/xml-configuration/index.md) topic for additional information.
 
-Learn more about the [Network Configuration](../configuration/network-configuration/index.md).
+See the [Network Configuration](../configuration/network-configuration/index.md) topic for additional information.
 

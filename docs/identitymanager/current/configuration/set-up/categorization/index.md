@@ -36,7 +36,7 @@ Technically, Identity Manager uses the notion of resource types to categorize re
 
 Thus, a resource type is a name that informs users about the intent of a resource. As stated above, it serves to implement our two elements of categorization. This happens with two distinct sets of rules, one for correlation, and the other for classification.
 
-**Classification** is a process that simply aims to assign a resource type to specific resources. A specific resource can only be assigned a single resource type. See the [Entitlement Management](../../../getting-started/overview/entitlement-management.md) topic for additional information.
+**Classification** is a process that assigns a resource type to specific resources. A specific resource can only be assigned a single resource type. See the [Entitlement Management](../../../getting-started/overview/entitlement-management.md) topic for additional information.
 
 ![Classification Schema](/images/identitymanager/categorization_classifschema.webp)
 
@@ -94,7 +94,7 @@ In the same way, Identity Manager will apply correlation rules before classifica
 
 Now that you have created resource types and their correlation/classification rules, you have created the first elements for your role model. See the [Entitlement Management](../../../getting-started/overview/entitlement-management.md) topic for additional information. The role model contains all the roles and rules which drive the entitlement assignment logic inside Identity Manager.
 
-A role model is made up of [Policy](../../../integrations/toolkit/xml-configuration/provisioning/policy.md) which contain roles, rules and resource types. Most often the default policy is enough. However, in more complex situations, additional policies can be created to separate groups of roles, rules and resource types. See the [Create a Policy](../../optimize/policy-creation.md) topic for additional information.
+A role model is made up of [Policy](../../../integrations/toolkit/xml-configuration/provisioning/policy.md) which contain roles, rules, and resource types. Most often the default policy is enough. However, in more complex situations, additional policies can be created to separate groups of roles, rules, and resource types. See the [Create a Policy](../../optimize/policy-creation.md) topic for additional information.
 
 ## Participants and Artifacts
 
@@ -110,9 +110,9 @@ Categorize resources by proceeding as follows:
 
 1. Create at least one [Create a Resource Type](./resource-type-creation.md);
 2. Create the appropriate [Correlate Resources](./correlation.md);
-3. Create the appropriate [Classify Resources](./classification.md) for accounts that do not have an owner.
+3. Create the appropriate [Classify Resources](./classification.md) for accounts that don't have an owner.
 
-Netwrix Identity Manager (formerly Usercube) recommends creating/modifying/deleting correlation and classification rules using [Perform a Simulation](../../../admin/simulation/perform-a-simulation.md) in order to previsualize changes.
+Netwrix Identity Manager (formerly Usercube) recommends creating/modifying/deleting correlation and classification rules using [Perform a Simulation](../../../admin/simulation/perform-a-simulation.md) to previsualize changes.
 
 ## Next Steps
 

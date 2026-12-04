@@ -4,7 +4,7 @@ description: "Learn how to declare a category in Identity Manager to group Bundl
 sidebar_position: 2
 ---
 
-A category is a classification of Bundles, [Single Roles or/and [Resource Types](./resourcetype.md). It can be used to group multiple roles of the same context.
+A category is a classification of Bundles, [Single Roles or/and [Resource Types](./resourcetype.md). Use it to group multiple roles of the same context.
 
 
 ## Examples

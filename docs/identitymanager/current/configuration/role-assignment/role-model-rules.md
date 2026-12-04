@@ -120,7 +120,7 @@ In practice, Contoso Corporation authorizes or block a user Internet access by s
 
 A security officer, to grant Internet access to an employee, would in practice assign a `Internet Access` group membership to their Active Directory account. That is a fine-grained entitlement entailed by the assignment of the `Internet Access` single role. That means that, to be able to grant or restrict Internet access, the link between an identity and their Active Directory account, used to log in to work, must be known.
 
-To modelize that need within the role model, every identity with `Internet Access` single role is associated with an Active Directory account. We can find the Active Directory for an identity by comparing the identity email with the Active Directory entry e-mail. That's an example of [Resource Correlation Rule](../../integrations/toolkit/xml-configuration/provisioning/resourcecorrelationrule.md) that define the ownership of an Active Directory entry resource by an identity resource.
+To modelize that need within the role model, every identity with `Internet Access` single role is associated with an Active Directory account. The Active Directory for an identity can be found by comparing the identity email with the Active Directory entry e-mail. That's an example of [Resource Correlation Rule](../../integrations/toolkit/xml-configuration/provisioning/resourcecorrelationrule.md) that define the ownership of an Active Directory entry resource by an identity resource.
 
 ### 3. Write assignment rules
 

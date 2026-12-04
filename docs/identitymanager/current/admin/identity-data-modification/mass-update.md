@@ -124,5 +124,5 @@ at least your own sheet and the sheets for your hierarchy.
 If the system contains many organizations, then it is also possible to list them with their managers through the Query module.
 
 - Create reports with indicators on the workers number per type or per organization for example
-(through Identity Manager' predefined reports, the Query module or Power BI), in order to ensure that Identity Manager's content sticks to reality. See the [Generate Reports](../reporting.md) topic for additional information.
+(through Identity Manager' predefined reports, the Query module or Power BI), to ensure that Identity Manager's content sticks to reality. See the [Generate Reports](../reporting.md) topic for additional information.
 

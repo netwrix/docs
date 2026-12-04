@@ -48,7 +48,7 @@ For provisioning, Identity Manager generates provisioning orders and the connect
 > [Create the Workforce Repository](../set-up/initial-identities-loading/index.md)
 > topic for additional information.
 
-Identity Manager can also benefit from inbound connectors, that will write data to Identity Manager's central identity repository. While both inbound and outbound connectors allow data to flow both ways, they do not work in the same manner. See the [Create an HR Connector](../optimize/hr-connector-creation.md) topic for additional information.
+Identity Manager can also benefit from inbound connectors, that will write data to Identity Manager's central identity repository. While both inbound and outbound connectors allow data to flow both ways, they don't work in the same manner. See the [Create an HR Connector](../optimize/hr-connector-creation.md) topic for additional information.
 
 ### Technical principles
 
@@ -132,8 +132,8 @@ Netwrix Identity Manager (formerly Usercube)recommends creating and configuring 
  | SCIM | Exports and fulfills data from/to a SCIM-compliant web application. See the [SCIM](./references-connectors/scim.md), [Export CyberArk Data via SCIM ](./configuration-details/scim-cyberark-export.md) and [ Provision Salesforce Users' Profiles via SCIM](./configuration-details/scim-salesforce-provisioning-entitlements.md) topics for additional information. | √ | √ | 
  | ServiceNow Entity Management | Manages ServiceNow entities. See the [ServiceNow](./references-connectors/servicenowentitymanagement.md) topic for additional information. | √ | √ | 
  | ServiceNow Ticket | Creates tickets in ServiceNow. See the [ServiceNowTicket](./references-connectors/servicenowticket.md) topic for additional information. | X | √ | 
- | SharedFolder | Scans a Windows file directory and exports a list of folders, files, users and their associated permissions. See the [SharedFolders](./references-connectors/sharedfolder.md) topic for additional information. | √ | X | 
- | SharePoint | Exports a SharePoint's list of objects, users, groups, roles and their relationships. See the [SharePoint](./references-connectors/sharepoint.md) and [Set up SharePoint's Export and Synchronization](./configuration-details/sharepoint-export.md) topics for additional information. | √ | √ | 
+ | SharedFolder | Scans a Windows file directory and exports a list of folders, files, users, and their associated permissions. See the [SharedFolders](./references-connectors/sharedfolder.md) topic for additional information. | √ | X | 
+ | SharePoint | Exports a SharePoint's list of objects, users, groups, roles, and their relationships. See the [SharePoint](./references-connectors/sharepoint.md) and [Set up SharePoint's Export and Synchronization](./configuration-details/sharepoint-export.md) topics for additional information. | √ | √ | 
  | SQL | Exports data from various Database Management Systems. See the [Sql](./references-connectors/sql.md) topic for additional information. | √ | X | 
  | SQL Server Entitlements | Exports server and database principals from Microsoft SQL Server. See the [Sql Server Entitlements](./references-connectors/sqlserverentitlements.md) topic for additional information. | √ | X | 
  | Top Secret | Exports the Top Secret (TSS) users and profiles. See the [Top Secret](./references-connectors/topsecret.md) topic for additional information. | √ | X | 

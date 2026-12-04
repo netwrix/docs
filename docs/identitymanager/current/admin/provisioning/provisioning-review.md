@@ -10,7 +10,7 @@ How to review provisioning orders before generation.
 
 ## Overview
 
-For security purposes, provisioning orders sometimes need to be reviewed before being computed and actually generated. Then, a user with the right permissions accesses the **Provisioning Review** page. They can either approve provisioning orders that will then be computed, generated and finally ready for actual provisioning, or they can decline orders that will subsequently be ignored. See the [Configure a User Profile](../../configuration/set-up/user-profile-configuration.md) topic for additional information.
+For security purposes, provisioning orders sometimes need to be reviewed before being computed and actually generated. Then, a user with the right permissions accesses the **Provisioning Review** page. They can either approve provisioning orders that will then be computed, generated, and finally ready for actual provisioning, or they can decline orders that will subsequently be ignored. See the [Configure a User Profile](../../configuration/set-up/user-profile-configuration.md) topic for additional information.
 
 ### Provisioning states
 

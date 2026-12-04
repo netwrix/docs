@@ -12,7 +12,7 @@ How to define [Resource Type](../../../integrations/toolkit/xml-configuration/pr
 
 Sources are usually identities, and targets are usually accounts from the managed systems.
 
-Here, we are going to create target resources and assign them to given users. We are going to [Provision](../../../admin/provisioning/index.md) these resources, i.e. write them to the managed system.
+Here, you create target resources and assign them to given users. You then [Provision](../../../admin/provisioning/index.md) these resources, i.e. write them to the managed system.
 
 The right tools for the job are resource type rules.
 

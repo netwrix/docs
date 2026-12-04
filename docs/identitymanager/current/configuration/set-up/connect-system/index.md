@@ -75,7 +75,7 @@ describes the technology used that enables data to flow back and forth between I
 
 You can find standard connections dedicated to one application (AD, Microsoft Entra ID, etc.), and generic connections to communicate with any application (CSV, Powershell, RobotFramework, SQL, etc.).
 
-- the shape of the extracted managed system's data is modeled by [Entity Type](../../../integrations/toolkit/xml-configuration/metadata/entitytype.md) (we will use the term resource to refer to an entity type that has been instantiated);
+- the shape of the extracted managed system's data is modeled by [Entity Type](../../../integrations/toolkit/xml-configuration/metadata/entitytype.md) (the term resource refers to an entity type that has been instantiated);
 
     > We create a single entity type `AD - Entry` which contains all the attributes that will
     > describe its resources, i.e. AD groups and users. The attributes include the department, the
@@ -124,5 +124,5 @@ You can activate the connector again at any time using the same button.
 
 ## Next Steps
 
-Once the connector has been created, you can start to [Synchronize Data](../synchronization.md).
+After the connector has been created, you can start to [Synchronize Data](../synchronization.md).
 

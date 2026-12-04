@@ -72,7 +72,7 @@ When facing frequent reporting requirements outside the scope of predefined repo
 
 When facing a one-time need for producing specific reports, Identity Manager's Query module helps display attributes chosen from the data which is already synchronized and classified. See the [Synchronize Data](../configuration/set-up/synchronization.md) and [Classify Resources](../configuration/set-up/categorization/classification.md) topics for additional information. This module offers the possibility to customize reports and download them.
 
-The Query module is based on predefined [Universe](../integrations/toolkit/xml-configuration/business-intelligence/universe.md) that can be adjusted later on in XML configuration, just like the list of available query models.
+The Query module is based on predefined [Universe](../integrations/toolkit/xml-configuration/business-intelligence/universe.md) that can be adjusted later on in XML configuration, like the list of available query models.
 
 Create a custom report by proceeding as follows:
 
@@ -84,11 +84,11 @@ Create a custom report by proceeding as follows:
 
 2. Choose a query model from among the list.
 3. Click on **Fields to Display** and select the appropriate fields from among the database
-[Universe](../integrations/toolkit/xml-configuration/business-intelligence/universe.md) and click on **Confirm**.
+[Universe](../integrations/toolkit/xml-configuration/business-intelligence/universe.md) and click **Confirm**.
 
     ![Fields to Display](/images/identitymanager/reporting_fieldstodisplay_v522.webp)
 
-In cases where Identity Manager doesn't display correctly the information you need, you must try to understand the entity instances and association instances that constitute the [Universe](../integrations/toolkit/xml-configuration/business-intelligence/universe.md) that you are working with. Perhaps the fields that you chose cannot be properly correlated.
+In cases where Identity Manager doesn't display correctly the information you need, you must try to understand the entity instances and association instances that constitute the [Universe](../integrations/toolkit/xml-configuration/business-intelligence/universe.md) that you are working with. Perhaps the fields that you chose can't be properly correlated.
 
 4. Click on **Filters**, write the appropriate condition and click on **Confirm**.
 

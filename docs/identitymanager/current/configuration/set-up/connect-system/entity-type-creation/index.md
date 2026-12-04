@@ -41,7 +41,7 @@ Create an entity type by proceeding as follows:
 5. Customize the [Set Resources' Display Names](./display-name-setting.md) for the entity type's resources.
 6. Organize the [Organize Resources' Datasheets](./datasheet-organization.md) for the entity type's resources in Identity Manager.
 
-For some connectors, Identity Manager provides a template to automatically create a basic configuration. See below this note.
+For some connectors, Identity Manager provides a template to automatically create a basic configuration. See the following example.
 
 > For example, the Active Directory template automatically creates an AD entity type and two
 > resource types for a standard AD connector. The template is available for a connector with an AD
@@ -51,5 +51,5 @@ For some connectors, Identity Manager provides a template to automatically creat
 
 ## Verify the Entity Type
 
-Changes will take effect once you have launched synchronization. Therefore, in order to verify the process, follow the verification procedure indicated to [Synchronize Data](../../synchronization.md).
+Changes will take effect after you have launched synchronization. Therefore, to verify the process, follow the verification procedure indicated to [Synchronize Data](../../synchronization.md).
 

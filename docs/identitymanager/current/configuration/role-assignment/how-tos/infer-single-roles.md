@@ -2,11 +2,11 @@
 
 This guide shows how to assign several single roles via the assignment of one bundle.
 
-It is possible to infer SingleRoles with [Bundle](../../../integrations/toolkit/xml-configuration/provisioning/compositerole.md). The SingleRole can only be inferred by the CompositeRole if both the CompositeRole and SingleRole rules are verified.
+You can infer SingleRoles with [Bundle](../../../integrations/toolkit/xml-configuration/provisioning/compositerole.md). The SingleRole can only be inferred by the CompositeRole if both the CompositeRole and SingleRole rules are verified.
 
 ## Create a Dimension
 
-The restriction of resource allocations is done from a filter. To do this, it is necessary to create [Dimension](../../../integrations/toolkit/xml-configuration/metadata/dimension.md) to define which EntityTypes the filters will apply to.
+The restriction of resource allocations is done from a filter. To do this, create [Dimension](../../../integrations/toolkit/xml-configuration/metadata/dimension.md) to define which EntityTypes the filters will apply to.
 
 For the different examples of restrictions, the filters will be based on the EntityType "Organization" and "Title".
 

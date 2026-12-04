@@ -147,7 +147,7 @@ For more details, see Microsoft's documentation on [columns and attributes synch
 
 ## Fulfill
 
-This connector writes to the Microsoft Entra ID, to create, update and delete Microsoft Entra ID objects, initiated manually through the UI or automatically by enforcing the policy. See the [Evaluate Policy](../../role-assignment/evaluate-policy.md) topic for additional information.
+This connector writes to the Microsoft Entra ID, to create, update, and delete Microsoft Entra ID objects, initiated manually through the UI or automatically by enforcing the policy. See the [Evaluate Policy](../../role-assignment/evaluate-policy.md) topic for additional information.
 
 ### Configuration
 

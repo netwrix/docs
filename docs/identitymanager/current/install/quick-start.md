@@ -77,5 +77,5 @@ From there, you can start setting up Identity Manager via the **Settings** page
 
 ![Home Page - Settings](/images/identitymanager/home_settings_v523.webp)
 
-Then, Netwrix recommends following the step-by-step procedures to start the configuration of your IGA project from scratch. See the [Set Up](../configuration/set-up/index.md) topic for additional information.
+Then, Netwrix recommends following the step-by-step procedures to start the configuration of your IGA project from an empty configuration. See the [Set Up](../configuration/set-up/index.md) topic for additional information.
 

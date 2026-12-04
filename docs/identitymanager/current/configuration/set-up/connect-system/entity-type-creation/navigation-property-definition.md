@@ -10,7 +10,7 @@ How to define the properties which describe the [Entity Type](../../../../integr
 
 ## Overview
 
-Here you will learn to define **navigation properties**, which contain scalar values just like scalar properties, but which are also linked to and point to other properties:from the same entity type or to another entity type. See the [Define Scalar Properties](./scalar-property-definition.md) topic for additional information.
+Here you will learn to define **navigation properties**, which contain scalar values like scalar properties, but which are also linked to and point to other properties:from the same entity type or to another entity type. See the [Define Scalar Properties](./scalar-property-definition.md) topic for additional information.
 
 > For example, `memberOf` can contain a list of groups, thus linking a user to groups, and a group
 > to other groups. In the UI, `memberOf` is displayed just like scalar properties, but you can click
@@ -151,5 +151,5 @@ The **Reload** button ensures updates appear in the menu links on the UI home pa
 
 ## Next Steps
 
-Once the entity type is defined:with scalar properties, keys, and navigation properties:you can [Set Resources' Display Names](./display-name-setting.md).
+After the entity type is defined:with scalar properties, keys, and navigation properties:you can [Set Resources' Display Names](./display-name-setting.md).
 

@@ -61,7 +61,7 @@ return ((resource.<b>LastLogonTimeStamp</b> == null) ||
   " EntityType="AD_Entry" Property="<b>isUnused</b>" />
 ```
 
-Once this "**unused**" property is created, a list of all **unused** accounts can be displayed thanks to the filters in the query module, based on said property. See the [Generate Reports](./reporting.md) topic for additional information.
+After this "**unused**" property is created, a list of all **unused** accounts can be displayed thanks to the filters in the query module, based on said property. See the [Generate Reports](./reporting.md) topic for additional information.
 
 The previous example about the AD's **<b>isUnused</b>** property can be complemented in the query module by displaying this property alongside users' **EmployeeId**.
 
@@ -119,7 +119,7 @@ deactivated.
 there a rule to change?
 
 :::note
- We said that useful service accounts must be connected to their owners due to the fact that an orphaned account cannot be certified. See the [Perform Access Certification](./access-certification/index.md) topic for additional information. But a service account must not be linked to a person, for the departure of said person from the company may trigger the loss of the service account. This is why we create identities with **Application** as their **UserType**, each application-identity linked to a person supposed to manage it. Thus,**service accounts must be connected to application identities, themselves owned by people**. That way, if the owner of the application leaves, the application-identity is not deleted, and the service accounts it owns are not deprovisioned. 
+ Useful service accounts must be connected to their owners due to the fact that an orphaned account can't be certified. See the [Perform Access Certification](./access-certification/index.md) topic for additional information. But a service account must not be linked to a person, for the departure of said person from the company may trigger the loss of the service account. This is why identities are created with **Application** as their **UserType**, each application-identity linked to a person supposed to manage it. Thus,**service accounts must be connected to application identities, themselves owned by people**. That way, if the owner of the application leaves, the application-identity isn't deleted, and the service accounts it owns aren't deprovisioned. 
 :::
 See the schema below this note.
 

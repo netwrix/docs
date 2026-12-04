@@ -37,7 +37,7 @@ The joining and leaving of an identity are materialized by the identity's **peri
 
 These start and end dates can be configured to be different from the actual start and end dates of the user's contract in the company.
 
-These dates should then be part of entity types' properties (for example as `StartDate` and `EndDate`), in order to be used in [Record Section](../../../integrations/toolkit/xml-configuration/provisioning/recordsection.md) and [Context Rule](../../../integrations/toolkit/xml-configuration/provisioning/contextrule.md).
+These dates should then be part of entity types' properties (for example as `StartDate` and `EndDate`), to be used in [Record Section](../../../integrations/toolkit/xml-configuration/provisioning/recordsection.md) and [Context Rule](../../../integrations/toolkit/xml-configuration/provisioning/contextrule.md).
 
 ![Identities - Validity Period](/images/identitymanager/validityperiod.webp)
 

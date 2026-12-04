@@ -6,7 +6,7 @@ sidebar_position: 30
 
 # Select Primary Keys
 
-How to choose its keys and an [Entity Type Mapping](../../../../integrations/toolkit/xml-configuration/connectors/entitytypemapping.md) key in order to uniquely identify the [Entity Type](../../../../integrations/toolkit/xml-configuration/metadata/entitytype.md)'s resources at different points in a resource's lifecycle.
+How to choose its keys and an [Entity Type Mapping](../../../../integrations/toolkit/xml-configuration/connectors/entitytypemapping.md) key to uniquely identify the [Entity Type](../../../../integrations/toolkit/xml-configuration/metadata/entitytype.md)'s resources at different points in a resource's lifecycle.
 
 ## Overview
 

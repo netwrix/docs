@@ -14,7 +14,7 @@ How to define scalar rules, navigation rules and/or query rules to compute and p
 
 Sources are usually identities, and targets are usually accounts from the managed systems.
 
-Here, we are going to compute the values of scalar and navigation properties for the target resources used in entitlement management, based on source resources. We are going to [Provision](../../../admin/provisioning/index.md) these properties, i.e. write them to the managed system.
+Here, you compute the values of scalar and navigation properties for the target resources used in entitlement management, based on source resources. You then [Provision](../../../admin/provisioning/index.md) these properties, i.e. write them to the managed system.
 
 The right tools for the job are provisioning rules: scalar rules, navigation rules, query rules.
 
@@ -44,7 +44,7 @@ See the [Categorize Resources](../categorization/index.md) topic for additional 
 - [Compute a Scalar Property](./scalar-property-computation.md) to compute scalar properties;
 - Create navigation and/or query rules to compute navigation properties.
 
-Netwrix Identity Manager (formerly Usercube) recommends creating/modifying/deleting provisioning rules using simulations in order to anticipate changes. See the [Perform a Simulation](../../../admin/simulation/perform-a-simulation.md) topic for additional information.
+Netwrix Identity Manager (formerly Usercube) recommends creating/modifying/deleting provisioning rules using simulations to anticipate changes. See the [Perform a Simulation](../../../admin/simulation/perform-a-simulation.md) topic for additional information.
 
 ## Next Steps
 

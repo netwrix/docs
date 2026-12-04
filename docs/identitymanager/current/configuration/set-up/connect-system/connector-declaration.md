@@ -12,7 +12,7 @@ How to declare the technical container of a [Connector](../../../integrations/to
 
 Here, you will learn how to create a connector: the shell that harbors entity types and connections related to a single managed system.
 
-Keep in mind that a Identity Manager installation can have more than one agent. Connectors should be created with a specific agent in mind since the agent needs to physically connect to the managed system's data. Fortunately, you don't need to worry about that right now, since you are starting with the agent provided with Identity Manager's SaaS environment. See the [Architecture](../../../getting-started/architecture/overview.md) topic for additional information.
+An Identity Manager installation can have more than one agent. Connectors should be created with a specific agent in mind since the agent needs to physically connect to the managed system's data. Fortunately, you don't need to worry about that right now, since you are starting with the agent provided with Identity Manager's SaaS environment. See the [Architecture](../../../getting-started/architecture/overview.md) topic for additional information.
 
 ## Participants and Artifacts
 

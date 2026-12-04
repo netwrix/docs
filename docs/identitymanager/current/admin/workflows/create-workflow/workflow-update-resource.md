@@ -25,7 +25,7 @@ The example below creates a workflow to update only the user's `IsDraft` attribu
 
 ## Create Forms
 
-The XML configuration below represents the creation of a [Form](../../../integrations/toolkit/xml-configuration/user-interface/form.md) that defines the elements to display in the workflow.
+The following XML configuration represents the creation of a [Form](../../../integrations/toolkit/xml-configuration/user-interface/form.md) that defines the elements to display in the workflow.
 
 Here we just have one field called `IsDraft` to update the corresponding boolean attribute for a given user:
 

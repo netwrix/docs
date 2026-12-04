@@ -164,7 +164,7 @@ The Windows certificate is set using these attributes:
 
 **Using Azure Key Vault**
 
-If the certificate is saved in Azure Key Vault, we must define the certificate identifier and the Vault connection. See the [Azure Key Vault](./azure-key-vault.md) topic for additional information.
+If the certificate is saved in Azure Key Vault, you must define the certificate identifier and the Vault connection. See the [Azure Key Vault](./azure-key-vault.md) topic for additional information.
 
 Code attributes enclosed with `<>` need to be replaced with a custom value before entering the script in the command line.
 

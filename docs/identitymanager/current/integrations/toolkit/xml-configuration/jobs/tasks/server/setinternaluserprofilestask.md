@@ -7,7 +7,7 @@ sidebar_position: 20
 Will execute the profile rules of the different resource types given in parameters to create, modify or delete profiles in automatic mode.
 
 :::warning
-It is necessary to set up [ProfileRuleContext](../../../access-control/profilecontext.md) as well as [profileRules](../../../access-control/profilerulecontext.md) to be able to use this job.
+You must set up [ProfileRuleContext](../../../access-control/profilecontext.md) as well as [profileRules](../../../access-control/profilerulecontext.md) to be able to use this job.
 :::
 
 

@@ -60,7 +60,7 @@ A package is chosen according to the following constraints:
 
 Incremental synchronizations, usually launched approximately every two hours, are to be performed for real-time needs, while complete synchronizations, scheduled no more than once a day, will recover any changes that may have slipped through the cracks of the incremental synchronizations. See the [Upward Data Synchronization](../../synchronization/upward-data-sync.md) topic for additional information.
 
-- Do we need [Provision](../../../admin/provisioning/index.md)? If so, should provisioning be
+- Do you need [Provision](../../../admin/provisioning/index.md)? If so, should provisioning be
 performed manually or automatically by Identity Manager?
 
 NETWRIX recommends starting by creating a connector that only does synchronization, and do not worry yet about provisioning. It allows Identity Manager to read data from your managed system, without writing to the system.
@@ -73,7 +73,7 @@ One connector can contain **several connections, and each connection contains on
 > `Ticket/identitymanager` could be added to request manual provisioning of administration accounts that
 > need more security.
 
-Each type of package needs its own settings, and secured options can be used to store sensitive connection information. See the [Connections](../../connectors/configuration-details/connections.md) topic for additional information.
+Each type of package needs its own settings, and you can use secured options to store sensitive connection information. See the [Connections](../../connectors/configuration-details/connections.md) topic for additional information.
 
 ## Refresh Schemas
 

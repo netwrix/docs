@@ -136,7 +136,7 @@ Thus only non-conforming resources (unauthorized accounts on the **Resource Reco
 
 Even without selecting an **owner**, reviewing unauthorized accounts on the **Resource Reconciliation** screen "blocks" correlation and classification "as is". Neither will be re-computed.
 
-Simulations are available in order to anticipate the changes induced by a creation/modification/deletion in correlation rules. See the [Perform a Simulation](../../../admin/simulation/perform-a-simulation.md) topic for additional information.
+Simulations are available to anticipate the changes induced by a creation/modification/deletion in correlation rules. See the [Perform a Simulation](../../../admin/simulation/perform-a-simulation.md) topic for additional information.
 
 Any modification in correlation rules is taken into account via the following jobs: on the connector dashboard and in the **Resource Types** frame, click on **Jobs** > **Prepare Correlation Keys**, and then on **Jobs** > **Compute Role Model**.
 
@@ -144,7 +144,7 @@ Any modification in correlation rules is taken into account via the following jo
 
 ## Verify Correlation
 
-In order to verify the process, check the list of [Review Orphaned and Unused Accounts](../../../admin/orphan-unused-account-review.md) and analyze them to look for patterns revealing correlation issues. To do so, click on the **target** entity type(s) affected by your rule(s) in the left menu of the home page.
+to verify the process, check the list of [Review Orphaned and Unused Accounts](../../../admin/orphan-unused-account-review.md) and analyze them to look for patterns revealing correlation issues. To do so, click the **target** entity types affected by your rules in the left menu of the home page.
 
 ![Test Entity Type](/images/identitymanager/entitytypecreation_test_v602.webp)
 

@@ -89,7 +89,7 @@ The Fulfill-PowerShell needs a script whose path is defined by the attribute **P
 
 To define and apply additional settings when authenticating to an external system, you can set the attribute Options and add required parameters for authentication.
 
-In the example above, the `Basic` AuthType was chosen to show how to fill the credentials, but it isn't mandatory to use this. See the [Microsoft Exchange](../references-connectors/microsoftexchange.md) topic for additional information.
+In the previous example, the `Basic` AuthType was chosen to show how to fill the credentials, but it isn't mandatory to use this. See the [Microsoft Exchange](../references-connectors/microsoftexchange.md) topic for additional information.
 
 For pedagogical reasons, this guide focuses on the simplest way to set up the fulfillment, but it's not the most secure. Hence, it is strongly recommended to use Kerberos AuthType or credentials protection via Azure Key Vault or CyberArk in a production environment. See the [PowerShellProv](../references-connectors/powershellprov.md) topic for additional information. Netwrix Identity Manager (formerly Usercube) recommends completing this guide once, testing the configuration, and only then, switching to a more secure way of storing credentials.
 

@@ -6,7 +6,7 @@ sidebar_position: 110
 
 # Non-Conforming Assignments
 
-The [Compute Role Model Task](../../integrations/toolkit/xml-configuration/jobs/tasks/server/computerolemodeltask.md) is able to detect from synchronized data a list of non-conforming or missing resources/entitlements for every identity. That is one of Identity Manager's most powerful governance features, provided you have a full role model configured.
+The [Compute Role Model Task](../../integrations/toolkit/xml-configuration/jobs/tasks/server/computerolemodeltask.md) can detect from synchronized data a list of non-conforming or missing resources/entitlements for every identity. That is a core Identity Manager governance feature, provided you have a full role model configured.
 
 ## Build the conforming assignment list
 

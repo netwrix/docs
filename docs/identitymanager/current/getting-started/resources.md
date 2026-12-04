@@ -27,7 +27,7 @@ tools in a very specific way that is called _internal_ provisioning. This is oft
 5. Insert data directly in the `UR_Resource` table from SQL queries. This is not very safe and
 requires a great deal of expertise.
 
-When using methods 1. and 5., make sure to choose, for new resources, an `Id` that is not yet used for another resource in the database. Only use positive integer `Id`s for resource-identity (that is, the resource to which you plan on assigning roles). See the [Entitlement Assignment](../configuration/role-assignment/assignments-of-entitlements.md) topic for additional information.
+When using methods 1. and 5., ensure to choose, for new resources, an `Id` that isn't yet used for another resource in the database. Only use positive integer `Id`s for resource-identity (that is, the resource to which you plan on assigning roles). See the [Entitlement Assignment](../configuration/role-assignment/assignments-of-entitlements.md) topic for additional information.
 
 Resources need a model: the entity model.
 

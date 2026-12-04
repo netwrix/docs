@@ -28,7 +28,7 @@ systems' resources. Some of them act as link between Identity Manager's **roles*
 
 ![Role Model](/images/identitymanager/entitlements_rolemodel.webp)
 
-The role model is a subset of a **policy** that also includes [Governance](./governance.md) data such as risk definition. So, at a higher level, distinct policies can be used to implement distinct behaviors.
+The role model is a subset of a **policy** that also includes [Governance](./governance.md) data such as risk definition. So, at a higher level, you can use distinct policies to implement distinct behaviors.
 
 ## A Role Catalog
 
@@ -48,7 +48,7 @@ Each individual entitlement should usually be modeled by a **single role**, and 
 
 ### Provisioning **rules**
 
-Just like identities, accounts are represented in Identity Manager by an [Identity Management](./identity-management.md) entity-relationship model. So Identity Manager manages entitlements as resources' attribute values.
+Like identities, accounts are represented in Identity Manager by an [Identity Management](./identity-management.md) entity-relationship model. So Identity Manager manages entitlements as resources' attribute values.
 
 > For example, giving specific Active Directory permissions to a new user means not only creating a
 > new AD account, but also setting values for certain account properties like `cn`,
@@ -142,17 +142,17 @@ See the [Governance](./governance.md) topic for additional information.
 
 ## Learn More
 
-Learn more on the [Role Model](../../configuration/role-model/index.md).
+See the [Role Model](../../configuration/role-model/index.md) topic for additional information.
 
 Learn how to [Create **roles** in the Role Catalog](../../configuration/set-up/single-roles-catalog-creation/index.md).
 
-Learn more on how to [Create a Bundle](../../configuration/optimize/bundle-creation.md).
+See the [Create a Bundle](../../configuration/optimize/bundle-creation.md) topic for additional information.
 
-Learn more on [Role Assignment](../../configuration/role-assignment/index.md).
+See the [Role Assignment](../../configuration/role-assignment/index.md) topic for additional information.
 
-Learn more on [Create a Provisioning Rule](../../configuration/set-up/provisioning-rule-creation/index.md).
+See the [Create a Provisioning Rule](../../configuration/set-up/provisioning-rule-creation/index.md) topic for additional information.
 
-Learn more on [Automate Role Assignments](../../configuration/optimize/assignment-automation/automate-role-assignment.md) **rules**.
+See the [Automate Role Assignments](../../configuration/optimize/assignment-automation/automate-role-assignment.md) topic for additional information on **rules**.
 
-Learn more on the **rules** of [Categorize Resource ](../../configuration/set-up/categorization/index.md).
+See the [Categorize Resource ](../../configuration/set-up/categorization/index.md) topic for additional information on **rules**.
 

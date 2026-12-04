@@ -79,7 +79,7 @@ identifier is already used, then neither the role nor the rule is created. Can b
 a property path and/or an [Expressions](../../../integrations/toolkit/expressions/index.md).
 
     - **Category**: the
-[Category](../../../integrations/toolkit/xml-configuration/provisioning/category.md) for the future role(s).
+[Category](../../../integrations/toolkit/xml-configuration/provisioning/category.md) for the future roles.
 
         - `Identifier`: either matches an existing category and selects it, or doesn't match and
 therefore a new category is created. Can be defined by a property path and/or an expression.

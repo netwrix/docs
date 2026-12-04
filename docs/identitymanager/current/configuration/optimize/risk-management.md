@@ -72,7 +72,7 @@ policy message.
     - `Rules`: a risk is based on the union of rules, themselves based on the intersection of rule
 items. A rule item specifies the risk-triggering resource(s). A high-privilege risk must contain at least one rule with one rule item. A segregation-of-duties risk must contain at least two rule items in the same rule.
 
-When risks are based on the exemption policy called **Approval required**, the corresponding role requests appear on the **Role Review** screen with a specific workflow state. See below this note. See the [Reconcile a Role](../../admin/non-conforming-assignment-review/role-reconciliation.md) topic for additional information.
+When risks are based on the exemption policy called **Approval required**, the corresponding role requests appear on the **Role Review** screen with a specific workflow state. See the following image. See the [Reconcile a Role](../../admin/non-conforming-assignment-review/role-reconciliation.md) topic for additional information.
 
     ![Risk Icon](/images/identitymanager/riskmanagement_workflowstate_v523.webp)
 
@@ -134,7 +134,7 @@ For a given identity in the list, user information can be viewed and accessed by
 
 **After a modification:** while risk scores are computed for all identities and assignments (pre-existing and newly created), a modified exemption policy is applied only to future entitlement assignments. For example, changing the exemption policy of a risk from warning to blocking won't remove entitlements from the identities who already have them. But future assignments are going to be blocked.
 
-The **deletion** of a risk simply triggers the computation of risk scores during the next `Compute Risk Scores` task, and removes any exemption policy steps in an assignment request. See the [**Risk management**](../../admin/governance/risks.md) topic for additional information.
+The **deletion** of a risk triggers the computation of risk scores during the next `Compute Risk Scores` task, and removes any exemption policy steps in an assignment request. See the [**Risk management**](../../admin/governance/risks.md) topic for additional information.
 
 ## Verify **Risk management**
 

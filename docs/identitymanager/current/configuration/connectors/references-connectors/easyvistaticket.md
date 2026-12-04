@@ -28,7 +28,7 @@ Implementing this connector requires:
 
 ## Export
 
-This connector exports some of EasyVista entities, see the export capabilities of the [EasyVista](../references-packages/easyvista.md) connector. Some entities cannot be exported.
+This connector exports some of EasyVista entities, see the export capabilities of the [EasyVista](../references-packages/easyvista.md) connector. Some entities can't be exported.
 
 ## Fulfill
 

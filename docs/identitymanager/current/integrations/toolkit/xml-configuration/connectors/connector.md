@@ -4,7 +4,7 @@ description: "Learn how an Identity Manager connector maps managed system data t
 sidebar_position: 4
 ---
 
-Connectors provide the means by which Identity Manager communicates with managed platforms, applications and systems. They describe how the data from these systems are mapped to the [entity model](../../../../getting-started/entity-model.md).
+Connectors provide the means by which Identity Manager communicates with managed platforms, applications, and systems. They describe how the data from these systems are mapped to the [entity model](../../../../getting-started/entity-model.md).
 
 A connector in most case represents an application model. It is composed of entities and associations.
 
@@ -19,7 +19,7 @@ A connector is used to synchronize each of its entities and associations in Iden
 ## Examples
 The following example creates a `HR` connector on the agent called `Local` previously declared by [an `<Agent>` element](./agent.md).
 
-We create the right [connections](./connection.md) to use the connector as a [CSV connector](../../../../configuration/connectors/references-connectors/csv.md) aiming to export HR CSV files into new CSV files in Identity Manager's format.
+This example creates the right [connections](./connection.md) to use the connector as a [CSV connector](../../../../configuration/connectors/references-connectors/csv.md) aiming to export HR CSV files into new CSV files in Identity Manager's format.
 
 The [entity types](../metadata/entitytype.md) model the resources as `HR_Person` or `HR_Organization`, defining properties.
 

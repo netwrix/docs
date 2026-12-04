@@ -22,7 +22,7 @@ Typically, a Serilog configuration includes three parts: **MinimumLevel**, **Usi
 
 Identity Manager's Device Support Module is a plug-in that allows your QRadar system to parse Identity Manager's logs, when producing a JSON output.
 
-Logs can be sent into QRadar without using Identity Manager's DSM in QRadar, but the logs just won't be parsed. Not all Identity Manager's logs can be sent to QRadar. See the [References: Logs](./references.md) topic for additional information.
+Logs can be sent into QRadar without using Identity Manager's DSM in QRadar, but the logs won't be parsed. Not all Identity Manager's logs can be sent to QRadar. See the [References: Logs](./references.md) topic for additional information.
 
 In order to get Identity Manager's DSM, import from QRadar the `Usercube_1.0.0.zip` file, accessible in the `Runtime` folder. Identity Manager's DSM is set to automatically detect the source. This means that, once Serilog is configured to send logs to QRadar, performing a few actions in Identity Manager should make the detection possible.
 
@@ -31,7 +31,7 @@ In order to get Identity Manager's DSM, import from QRadar the `Usercube_1.0.0.z
 Export logs to a log management system by proceeding as follows:
 
 1. In
-[Application Settings](../../configuration/network-configuration/agent-configuration/appsettings.md), make sure to have a **Serilog** section:
+[Application Settings](../../configuration/network-configuration/agent-configuration/appsettings.md), ensure to have a **Serilog** section:
 
 ```json
 { ... "Serilog": { ... } ... }

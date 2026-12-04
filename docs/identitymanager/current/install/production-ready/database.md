@@ -8,7 +8,7 @@ sidebar_position: 20
 
 The Identity Manager Database can be installed on the Server workstation or on a separate machine.
 
-Please make sure that the [Database](../../requirements/database-requirements.md) requirements are met before going further.
+ensure that the [Database](../../requirements/database-requirements.md) requirements are met before going further.
 
 ## Steps
 

@@ -131,7 +131,7 @@ Then automation rules are enforced on assigned single roles.
 
 **Expected provisioning assignments**
 
-Fulfillment is just the **consequence** of the **role** assignment process. See the [Entitlement Management](../../getting-started/overview/entitlement-management.md) topic for additional information.
+Fulfillment is the **consequence** of the **role** assignment process. See the [Entitlement Management](../../getting-started/overview/entitlement-management.md) topic for additional information.
 
 Provisioning-orders-to-be are the output of resource type rules, navigation rules and scalar rules. The **outcome** of those rules, as assigned resource types, assigned resource navigation, and assigned resource scalar is conditioned by the input resource assigned roles, issued during the first expected **role** assignments computation or even earlier. They are the exact image of technical provisioning orders that are to be executed by the agent, after being validated by a knowledgeable user. See the [Resource Type](../../integrations/toolkit/xml-configuration/provisioning/resourcetype.md) topic for additional information.
 

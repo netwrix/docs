@@ -28,7 +28,7 @@ For now, our workflow works with an immediate validation and an immediate effect
 
 ## Create Forms
 
-The XML configuration below represents the creation of a [Form](../../../integrations/toolkit/xml-configuration/user-interface/form.md) that defines the elements to display in the workflow.
+The following XML configuration represents the creation of a [Form](../../../integrations/toolkit/xml-configuration/user-interface/form.md) that defines the elements to display in the workflow.
 
 Here we just have the full name field to update the corresponding attributes for a given user:
 

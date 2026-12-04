@@ -14,7 +14,7 @@ Data synchronization is a data flow from the managed systems into Identity Manag
 
 ### Process
 
-A connector's main purpose is to read and **export** the data previously mapped with [Create an Entity Type](./connect-system/entity-type-creation/index.md) in order to **synchronize** it with Identity Manager. Connectors provide tools to perform a basic extraction of the system's data in the form of CSV/XLSX files. These files are cleansed and loaded into Identity Manager. Synchronization is a three-step ETL process going through **export**, synchronization preparation and the synchronization itself.
+A connector's main purpose is to read and **export** the data previously mapped with [Create an Entity Type](./connect-system/entity-type-creation/index.md) to **synchronize** it with Identity Manager. Connectors provide tools to perform a basic extraction of the system's data in the form of CSV/XLSX files. These files are cleansed and loaded into Identity Manager. Synchronization is a three-step ETL process going through **export**, synchronization preparation and the synchronization itself.
 
 ![Synchronization Schema](/images/identitymanager/synchro_schema.webp)
 
@@ -40,7 +40,7 @@ See the [Upward Data Synchronization](../synchronization/upward-data-sync.md) to
 
 #### Extracted data must have keys
 
-Every extracted resource must have an attribute that serves as a primary key so that Identity Manager can uniquely identify the resource to be added/updated/deleted during synchronization. You must have defined keys during Entity Type creation. See the [Create an Entity Type](./connect-system/entity-type-creation/index.md) topic for additional information.
+Every extracted resource must have an attribute that is used as a primary key so that Identity Manager can uniquely identify the resource to be added/updated/deleted during synchronization. You must have defined keys during Entity Type creation. See the [Create an Entity Type](./connect-system/entity-type-creation/index.md) topic for additional information.
 
 ****extractions** must not be modified before synchronization**
 
@@ -123,7 +123,7 @@ All jobs are accessible on the **Job Execution** page in the **Administration** 
 
 ## Verify an Entity Type's Synchronization
 
-In order to verify both the synchronization configuration and [Create an Entity Type](./connect-system/entity-type-creation/index.md):
+to verify both the synchronization configuration and [Create an Entity Type](./connect-system/entity-type-creation/index.md):
 
 1. Launch synchronization.
 2. Access the connector's logs (from **Job Results** on the connector's dashboard) to ensure that synchronization completed successfully.

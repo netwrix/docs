@@ -34,7 +34,7 @@ associated to the notification that need to be overridden.
 
 3. Customize the template(s) previously copied to the configuration folder.
 4. Configure an XML element
-[Notification Template](../../../integrations/toolkit/xml-configuration/notifications/notificationtemplate.md) with the identifier collected at step 1, and the relative path(s) to the customized template(s).
+[Notification Template](../../../integrations/toolkit/xml-configuration/notifications/notificationtemplate.md) with the identifier collected at step 1, and the relative paths to the customized templates.
 
     > For example:
 >

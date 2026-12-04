@@ -58,7 +58,7 @@ Example :
 <SynchronizeTask Type="ActiveDirectory" Identifier="AD_Synchronization" DisplayName_L1="AD - Synchronization" DisplayName_L2="AD - Synchronisation" Connector="AD">  <TaskDependsOnTask ParentTask="AD_Export_Complete"/></SynchronizeTask>
 ```
 
-The Synchronization Validation Task is not needed , since it is managed by the [Jobs](./jobs.md) state machine.
+The Synchronization Validation Task isn't needed , since it is managed by the [Jobs](./jobs.md) state machine.
 
 For more information on Synchronization task configuration : [Synchronize Task](../../integrations/toolkit/xml-configuration/jobs/tasks/server/synchronizetask.md)
 

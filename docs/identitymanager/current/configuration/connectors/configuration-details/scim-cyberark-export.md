@@ -370,7 +370,7 @@ Let's take the example of a new ```CyberArk_User``` which has never been synchro
 
 The [Entity Association Mapping](../../../integrations/toolkit/xml-configuration/connectors/entityassociationmapping.md) element maps navigation properties, used in [Entity Association](../../../integrations/toolkit/xml-configuration/metadata/entityassociation.md).
 
-An [Entity Association Mapping](../../../integrations/toolkit/xml-configuration/connectors/entityassociationmapping.md) element refers to an [Entity Association](../../../integrations/toolkit/xml-configuration/metadata/entityassociation.md) written to the __Identifier__ xml attribute. Then, just as the [Entity Type Mapping](../../../integrations/toolkit/xml-configuration/connectors/entitytypemapping.md) element, it maps columns values from a CSV source file to an EntityType property.
+An [Entity Association Mapping](../../../integrations/toolkit/xml-configuration/connectors/entityassociationmapping.md) element refers to an [Entity Association](../../../integrations/toolkit/xml-configuration/metadata/entityassociation.md) written to the __Identifier__ xml attribute. Then, like the [Entity Type Mapping](../../../integrations/toolkit/xml-configuration/connectors/entitytypemapping.md) element, it maps columns values from a CSV source file to an EntityType property.
 
 ##### Example
 

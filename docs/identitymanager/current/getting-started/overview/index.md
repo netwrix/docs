@@ -35,7 +35,7 @@ Access management requires reading/writing data to/from varied systems and appli
 
 ![Connectors](/images/identitymanager/overview_connectors.webp)
 
-See more details on [Identity Management](./identity-management.md) and connection between systems.
+See the [Identity Management](./identity-management.md) topic for details on identity management and connection between systems.
 
 **Then, we need to manage entitlements, in other words access rights, or permissions.**
 

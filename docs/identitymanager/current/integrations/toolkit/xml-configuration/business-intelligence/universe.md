@@ -25,7 +25,7 @@ The following example builds a universe called `Universe1`:
 
 ![Universe - Basic Example](/images/identitymanager/bi_universeexampledisplaynames.webp)
 
-When [getting Identity Manager data in Power BI](../../../../admin/governance/reporting/how-tos/connect-powerbi.md), we see the following:
+When [getting Identity Manager data in Power BI](../../../../admin/governance/reporting/how-tos/connect-powerbi.md), the following appears:
 ![Universe (Display Names)](/images/identitymanager/universe_columnnamedisplayname.webp)
 
 ##### Basic universe with identifiers instead of display names
@@ -45,7 +45,7 @@ The following example builds a universe called `Universe1` with identifiers as l
 
 ![Universe - Basic Example](/images/identitymanager/bi_universeexample.webp)
 
-When [getting Identity Manager data in Power BI](../../../../admin/governance/reporting/how-tos/connect-powerbi.md), we see the following:
+When [getting Identity Manager data in Power BI](../../../../admin/governance/reporting/how-tos/connect-powerbi.md), the following appears:
 ![Universe (Identifiers)](/images/identitymanager/universe_columnnameidentifier.webp)
 
 

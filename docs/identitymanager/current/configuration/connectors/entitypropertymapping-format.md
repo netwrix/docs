@@ -109,7 +109,7 @@ Netwrix Identity Manager (formerly Usercube)  recommends, in the scalar rule's 
 
 In this example, we will export and fulfill the start date of an employee in a ServiceNow instance.
 
-We define an [Entity Model](../../getting-started/entity-model.md) called `u_startdate` with the **Type**`DateTime` to display it as a date in the UI.
+This example defines an [Entity Model](../../getting-started/entity-model.md) called `u_startdate` with the **Type**`DateTime` to display it as a date in the UI.
 
 ```xml
 ServiceNow Connector.xml

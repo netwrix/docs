@@ -26,7 +26,7 @@ This section leads the reader through the steps to install Identity Manager for
 - Identity Manager Server running with IIS
 - Identity Manager Database connection with Windows authentication
 
-This guide will allow you to **extrapolate** less common configurations and will provide links to the relevant [Network Configuration](../../configuration/network-configuration/index.md) sections.
+This guide helps you **extrapolate** less common configurations and provides links to the relevant [Network Configuration](../../configuration/network-configuration/index.md) sections.
 
 Our examples use the fabled [Contoso Corporation](https://docs.microsoft.com/en-us/microsoft-365/enterprise/contoso-overview?view=o365-worldwide) as target organization.
 

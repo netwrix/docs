@@ -94,7 +94,7 @@ There are no fulfill capabilities for this connector.
 
 ### Credential protection
 
-This connector has no credential attributes, and therefore does not use [Connection](../../../integrations/toolkit/xml-configuration/connectors/connection.md), nor a [Connection](../../../integrations/toolkit/xml-configuration/connectors/connection.md)Vault.
+This connector has no credential attributes, and therefore doesn't use [Connection](../../../integrations/toolkit/xml-configuration/connectors/connection.md), nor a [Connection](../../../integrations/toolkit/xml-configuration/connectors/connection.md)Vault.
 
 Still, data protection can be ensured through an [Connection](../../../integrations/toolkit/xml-configuration/connectors/connection.md) safe.
 

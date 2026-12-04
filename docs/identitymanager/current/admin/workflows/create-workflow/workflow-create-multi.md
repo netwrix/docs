@@ -29,7 +29,7 @@ The example below creates a workflow to create a new helpdesk worker, with the p
 
 ## Create Forms
 
-The XML configuration below represents the creation of a [Form](../../../integrations/toolkit/xml-configuration/user-interface/form.md) that defines the elements to display in the workflow.
+The following XML configuration represents the creation of a [Form](../../../integrations/toolkit/xml-configuration/user-interface/form.md) that defines the elements to display in the workflow.
 
 Here we create three structured forms, all to be called in our final workflow form.
 
@@ -80,7 +80,7 @@ created previously;
 
 In a situation where users can have several positions but also several contracts, then contract data would be part of the form called by `RecordUniqueItemControl` instead of `RecordControl`.
 
-In a situation where positions, contracts and personal data are all configured as records because we want to be able to anticipate changes for example, then there would not be any data shared by all records. Then `RecordControl` would be empty. See the [Position Change via Records](../../../configuration/identity-management/joiners-movers-leavers/position-change.md) topic for additional information.
+In a situation where positions, contracts, and personal data are all configured as records to be able to anticipate changes for example, then there wouldn't be any data shared by all records. Then `RecordControl` would be empty. See the [Position Change via Records](../../../configuration/identity-management/joiners-movers-leavers/position-change.md) topic for additional information.
 
 > ```
 >

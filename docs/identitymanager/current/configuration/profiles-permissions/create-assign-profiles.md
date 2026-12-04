@@ -20,7 +20,7 @@ Code attributes enclosed with `<>` need to be replaced with a custom value befor
 
 ## Automatically Assign Profiles
 
-To automatically assign profiles it is necessary to manipulate the ProfileRuleContext and ProfileRule. See the [Access Control Rule](../../integrations/toolkit/xml-configuration/access-control/accesscontrolrule.md) and [Profile Rule Context](../../integrations/toolkit/xml-configuration/access-control/profilerulecontext.md) topics for additional information.
+To automatically assign profiles, you must configure the ProfileRuleContext and ProfileRule. See the [Access Control Rule](../../integrations/toolkit/xml-configuration/access-control/accesscontrolrule.md) and [Profile Rule Context](../../integrations/toolkit/xml-configuration/access-control/profilerulecontext.md) topics for additional information.
 
 Code attributes enclosed with `<>` need to be replaced with a custom value before entering the script in the command line.
 

@@ -51,7 +51,7 @@ string? BuildUsernameWithInitials(string? firstName, string? lastName, string? s
 
 The `maxLength` argument limits the length of the username.
 
-The iteration argument is usually used with the help of [Build Unique Value Aspect](../xml-configuration/workflows/aspects/builduniquevalueaspect.md). If it is greater than 0, we use several letters of the first name avoiding as much as possible to insert a number in the built username.
+The iteration argument is usually used with the help of [Build Unique Value Aspect](../xml-configuration/workflows/aspects/builduniquevalueaspect.md). If it is greater than 0, the function uses several letters of the first name avoiding as much as possible to insert a number in the built username.
 
 ### Example of use in a BuildUniqueValue aspect:
 

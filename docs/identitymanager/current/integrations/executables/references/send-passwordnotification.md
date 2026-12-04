@@ -12,7 +12,7 @@ sidebar_position: 340
 
 Consider a user who needs an account in an external system. Consider that this account requires a password.
 
-As an example, we will consider that the id of the [Resource Type Mappings](../../toolkit/xml-configuration/connectors/resourcetypemappings/index.md) associated with the external system is 10, and the id of the assigned resource type associated with the user is 1000.
+As an example, consider that the id of the [Resource Type Mappings](../../toolkit/xml-configuration/connectors/resourcetypemappings/index.md) associated with the external system is 10, and the id of the assigned resource type associated with the user is 1000.
 
 Once the password is set, we need to communicate this password to the user. We send a mail notification to inform the user.
 

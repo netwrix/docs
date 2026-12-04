@@ -24,7 +24,7 @@ Arguments:
 - argument2 (string): description2 (string)
 - argument3 (string): description3 (string)
 
-The EventId id must be unique so we could use it to filter the logs we send. See the [Monitoring](./index.md) topic for additional information.
+The EventId id must be unique so you can use it to filter the sent logs. See the [Monitoring](./index.md) topic for additional information.
 
 #### 500
 

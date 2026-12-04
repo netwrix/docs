@@ -65,7 +65,7 @@ Relevant files for the Agent can be found in its working directory:
 - `appsettings.encrypted.agent.json`
 - `appsettings.cyberArk.agent.json`
 
-Each setting file is organized into several sections as shown in the Sets, Sections and values diagram. See the [Architecture](../../getting-started/architecture/index.md) topic for additional information.
+Each setting file is organized into several sections as shown in the Sets, Sections, and values diagram. See the [Architecture](../../getting-started/architecture/index.md) topic for additional information.
 
 Each section's name matches a top level attribute of the file's `json` object.
 

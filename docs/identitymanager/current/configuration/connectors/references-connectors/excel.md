@@ -204,7 +204,7 @@ This connector does not reset passwords.
 
 ### Credential protection
 
-This connector has no credential attributes, and therefore does not use [RSA Encryption](../../network-configuration/agent-configuration/rsa-encryption.md), nor a [CyberArk's AAM Credential Providers ](../../network-configuration/agent-configuration/cyberark-application-access-manager-credential-providers.md)Vault.
+This connector has no credential attributes, and therefore doesn't use [RSA Encryption](../../network-configuration/agent-configuration/rsa-encryption.md), nor a [CyberArk's AAM Credential Providers ](../../network-configuration/agent-configuration/cyberark-application-access-manager-credential-providers.md)Vault.
 
 Still, data protection can be ensured through an [Azure Key Vault](../../network-configuration/agent-configuration/azure-key-vault.md) safe.
 

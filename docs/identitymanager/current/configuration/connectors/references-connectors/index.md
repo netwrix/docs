@@ -126,7 +126,7 @@ Exports users and permissions from Windows shared folders.
 
 - [SharePoint](./sharepoint.md)
 
-Exports sites, folders, groups and permissions from a SharePoint instance.
+Exports sites, folders, groups, and permissions from a SharePoint instance.
 
 - [Sql](./sql.md)
 

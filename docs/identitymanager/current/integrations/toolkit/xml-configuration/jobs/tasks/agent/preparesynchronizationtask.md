@@ -19,7 +19,7 @@ The following actions are performed on the *CSV source files*:
 
 The result of the *Prepare-Synchronization* is stored in the [*export directory*](../../../../../../configuration/network-configuration/agent-configuration/appsettings.md) as three files:
 
-- For every entity type of the relevant *Connector* involved in an [`<EntityTypeMapping>`](../../../connectors/entitytypemapping.md) or an [`<EntityAssociationMapping>`](../../../connectors/entityassociationmapping.md) , a `.sorted.csv` file is generated, containing the final, cleansed and sorted result.
+- For every entity type of the relevant *Connector* involved in an [`<EntityTypeMapping>`](../../../connectors/entitytypemapping.md) or an [`<EntityAssociationMapping>`](../../../connectors/entityassociationmapping.md) , a `.sorted.csv` file is generated, containing the final, cleansed, and sorted result.
 
 - Duplicates are kept in a separate `.duplicates.csv` file.
 

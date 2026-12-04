@@ -60,7 +60,7 @@ Example :
 <SynchronizeTask Identifier="Synchronization_AD_Incremental" Type="ActiveDirectory" Identifier="AD_Synchronization" DisplayName_L1="AD - Synchronization" DisplayName_L2="AD - Synchronisation" Connector="AD">  <TaskDependsOnTask ParentTask="AD_Export_Complete"/>  <TaskDependsOnTask ParentTask="PrepareSynchronization_AD_Delta"/></SynchronizeTask>
 ```
 
-The Synchronization Validation Task is not needed , since it is managed by the [Jobs](./jobs.md).
+The Synchronization Validation Task isn't needed , since it is managed by the [Jobs](./jobs.md).
 
 For more information on Synchronization task configuration : [Synchronize Task](../../integrations/toolkit/xml-configuration/jobs/tasks/server/synchronizetask.md)
 
