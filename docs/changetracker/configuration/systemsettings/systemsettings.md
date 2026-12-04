@@ -23,5 +23,5 @@ binaries to use with any Agentless FIM.
 ## Single Sign-On (OIDC)
 
 Change Tracker supports single sign-on through any OpenID Connect (OIDC) identity provider. See
-[Single Sign-On (OIDC)](/docs/changetracker/admin/settingstab/systemsettings/oidcsso.md) for
+[Single Sign-On (OIDC)](/docs/changetracker/configuration/systemsettings/oidcsso.md) for
 configuration details.

@@ -1,10 +1,10 @@
 {
-  "label": "Policy Templates",
-  "position": 10,
+  "label": "What's New",
+  "position": 2,
   "collapsed": true,
   "collapsible": true,
   "link": {
     "type": "doc",
-    "id": "overview"
+    "id": "whats-new"
   }
 }
