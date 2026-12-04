@@ -22,7 +22,7 @@ Additionally, the credential must have `WRITE` access to the `…\StealthAUDIT\F
 If running Sensitive Data Discovery (SDD) scans, it will be necessary to increase the minimum amount of RAM. Each thread requires a minimum of 2 additional GB of RAM per host. By default, SDD scans are configured to run two concurrent threads. For example, if the job is configured to scan 8 hosts at a time with two concurrent SDD threads, then an extra 32 GB of RAM are required (8x2x2=32).
 
 
-Firewall rules must be configured to allow for communication between the applicable servers. See the [Local Mode Port Requirements](https://docs.netwrix.com/docs/accessanalyzer/12_0/solutions/filesystem/requirements/scanoptions/local-mode-scans/localmodeports) topic for firewall rule information.
+Configure firewall rules to allow communication between the applicable servers. See the [Local Mode Port Requirements](https://docs.netwrix.com/docs/accessanalyzer/12_0/solutions/filesystem/requirements/scanoptions/local-mode-scans/localmodeports) topic for firewall rule information.
 
 See the [Local Mode Port Requirements](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/scanoptions/local-mode-scans/localmodeports.md) topic for firewall rule information.
 
