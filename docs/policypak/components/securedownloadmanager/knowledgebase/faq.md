@@ -79,7 +79,7 @@ about the process and the blocked network activity.
 
 Yes, when policies are delivered through PolicyPak Cloud or an MDM service such as Microsoft
 Intune. Group Policy delivery requires domain membership. See the
-[MDM & UEM Tools](/docs/policypak/gettingstarted/mdmmanual/overview.md) topics for details.
+[MDM & UEM Tools](/docs/policypak/configuration/delivery-methods/mdm/manual/overview.md) topics for details.
 
 ## Secure Download Manager in the ADM report
 

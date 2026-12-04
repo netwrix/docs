@@ -28,6 +28,7 @@ import { endpointProtectorRestructureRedirects } from './src/config/redirects/en
 import { identityManagerCurrentRedirects } from './src/config/redirects/identitymanager-current.js';
 import { accessInformationCenter120Redirects } from './src/config/redirects/accessinformationcenter-12.0.js';
 import { changeTrackerRestructureRedirects } from './src/config/redirects/changetracker-restructure.js';
+import { policyPakRestructureRedirects } from './src/config/redirects/policypak-restructure.js';
 import { passwordPolicyEnforcer121Redirects } from './src/config/redirects/passwordpolicyenforcer-12.1.js';
 import robotsTxtPlugin from './src/plugins/robotsTxt.js';
 import markdownSourcePlugin from './src/plugins/markdownSource.js';
@@ -264,6 +265,7 @@ const config = {
           ...(activeProductIds.includes('identitymanager') ? identityManagerCurrentRedirects : []),
           ...(activeProductIds.includes('accessinformationcenter') ? accessInformationCenter120Redirects : []),
           ...(activeProductIds.includes('passwordpolicyenforcer') ? passwordPolicyEnforcer121Redirects : []),
+          ...(activeProductIds.includes('policypak') ? policyPakRestructureRedirects : []),
           ...(activeProductIds.includes('changetracker')
             ? [{ from: '/docs/changetracker/componentreleases', to: '/docs/changetracker/release-notes/whats-new' }, ...changeTrackerRestructureRedirects]
             : []),

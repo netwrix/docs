@@ -20,7 +20,7 @@ This is a self-imposed limitation by Microsoft on this Windows 10 feature.
 
 :::note
 Before reading this section, please ensure you have read
-[Installation Quick Start](/docs/policypak/gettingstarted/overviewinstall/overviewinstall.md), which will help you
+[Installation Quick Start](/docs/policypak/install/overviewinstall.md), which will help you
 learn to do the following:
 :::
 

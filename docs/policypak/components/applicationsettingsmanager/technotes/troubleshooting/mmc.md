@@ -22,7 +22,7 @@ the installation process. Although there were no explicit indications of such du
 Resolution:
 
 Perform and confirm the steps as outlined in the following KB:
-[How must I configure my Anti-virus or system-level software to work with PolicyPak CSE?](/docs/policypak/upgrademaintenance/antivirussystemsoftware/antivirus.md)
+[How must I configure my Anti-virus or system-level software to work with PolicyPak CSE?](/docs/policypak/upgrade-maintenance/antivirus-and-system-software/antivirus.md)
 
 If the issue persists, proceed with the following troubleshooting steps.
 

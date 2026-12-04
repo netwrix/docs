@@ -20,6 +20,6 @@ licensed.
 
 To that end, here is the documentation to un-license a single component, like PolicyPak Preferences: If you're an on-Prem cloud or MDM customer.
 
-[What if I want to unlicense specific components via ADMX or PolicyPak Cloud?](/docs/policypak/licensing/knowledgebase/activedirectorygposccm/componentscloud.md)
+[What if I want to unlicense specific components via ADMX or PolicyPak Cloud?](/docs/policypak/install/licensing/knowledgebase/activedirectorygposccm/componentscloud.md)
 
 
