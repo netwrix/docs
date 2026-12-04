@@ -6,7 +6,7 @@ sidebar_position: 1
 
 # Configuration
 
-Configuration is the one-time setup you complete after installing Netwrix Change Tracker so that it can collect and report on your devices. Day-to-day operation is covered in [Administration](/docs/changetracker/admin/overview.md).
+Configuration is the one-time setup you complete after installing Netwrix Change Tracker so that it can collect and report on your devices. [Administration](/docs/changetracker/admin/overview.md) covers day-to-day operation.
 
 - [System Settings](/docs/changetracker/configuration/systemsettings/systemsettings.md) – Configure SMTP, single sign-on, backups, and other product-wide settings.
 - [Credentials](/docs/changetracker/configuration/credentials.md) – Define the credentials that agentless monitoring and reporting use.
