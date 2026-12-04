@@ -16,7 +16,7 @@ the [Requirements](/docs/accessanalyzer/12.0/requirements/overview.md) topic for
 
 ## Binaries
 
-There are a variety of Access Analyzer binaries based on the organizational auditing objectives.
+Access Analyzer has several binaries, based on the organizational auditing objectives.
 Your Netwrix Representative will provide the appropriate binaries.
 
 - Access Analyzer binary – Core installation package
@@ -75,11 +75,11 @@ Your Netwrix Representative will provide the appropriate binaries.
 
 ## License Key
 
-Your Netwrix Representative will provide the necessary license key. The Access Analyzer license key
-(`StealthAUDIT.lic`) is needed for the Access Analyzer Core Installation. See the
+Your Netwrix Representative will provide the necessary license key. The Access Analyzer Core Installation
+requires the Access Analyzer license key (`StealthAUDIT.lic`). See the
 [Access Analyzer Core Installation](/docs/accessanalyzer/12.0/install/wizard.md) topic for additional information.
 
 To grant access to additional Solution sets or enable Sensitive Data Discovery in an existing Access
-Analyzer installation, a new license key is required. To update the Access Analyzer license key
+Analyzer installation, you need a new license key. To update the Access Analyzer license key
 without installing a new version of the Access Analyzer Console, see the
 [Update License Key](/docs/accessanalyzer/12.0/install/updatelicense.md) topic for instructions.
