@@ -19,7 +19,7 @@ Quickstart.
 Endpoint Manager (SCCM and Intune), or a similar program, did you first manually test the
 installation of the MSI?
 
-**Step 4 –** Is your computer licensed? All computers must be licensed in order for PolicyPak Preferences Manager to work properly (see the [Introduction and Basic Concepts](/docs/policypak/gettingstarted/basicconcepts/basicconcepts.md) for more information). Alternatively, try
+**Step 4 –** Is your computer licensed? All computers must be licensed in order for PolicyPak Preferences Manager to work properly (see the [Introduction and Basic Concepts](/docs/policypak/getting-started/basic-concepts/basicconcepts.md) for more information). Alternatively, try
 renaming the computer to "Computer1" (or a similar name) such that "computer" is in the name. When
 you do this, the PolicyPak Preferences Manager CSE will act as if it's fully licensed.
 If PolicyPak Preferences Manager starts to work, you have a licensing issue.

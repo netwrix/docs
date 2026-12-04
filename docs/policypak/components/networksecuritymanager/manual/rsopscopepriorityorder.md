@@ -48,7 +48,7 @@ Configure RSoP Scope Priority Order
 You must install the PolicyPak ADMX files in your central store or local
 `PolicyDefinitions` folder before this setting is available in the Group Policy editor. For
 instructions, see
-[Troubleshooting with ADMX files](/docs/policypak/misc/videos/troubleshooting/admxfiles.md).
+[Troubleshooting with ADMX files](/docs/policypak/troubleshooting/videos/admxfiles.md).
 :::
 
 ## Configuration

@@ -7,7 +7,7 @@ sidebar_position: 30
 # Java Enterprise Rules Manager
 
 :::note
-Before reading this section, please ensure you have read the [Installation Quick Start](/docs/policypak/gettingstarted/overviewinstall/overviewinstall.md), which will help you
+Before reading this section, please ensure you have read the [Installation Quick Start](/docs/policypak/install/overviewinstall.md), which will help you
 learn to do the following:
 :::
 
@@ -18,7 +18,7 @@ learn to do the following:
 - Set up a common OU structure
 
 Optionally, if you don't want to use Group Policy, read the section in Appendix A:
-[Using PolicyPak with MDM and UEM Tools](/docs/policypak/gettingstarted/mdmmanual/uemtools/uemtools.md) to deploy your
+[Using PolicyPak with MDM and UEM Tools](/docs/policypak/configuration/delivery-methods/mdm/manual/uemtools/uemtools.md) to deploy your
 directives.
 
 The goals of Netwrix PolicyPak Java Rules Manager are as follows:

@@ -6,7 +6,7 @@ sidebar_position: 20
 
 # Exporting Collections
 
-Appendix A: [Using PolicyPak with MDM and UEM Tools](/docs/policypak/gettingstarted/mdmmanual/uemtools/uemtools.md) explains
+Appendix A: [Using PolicyPak with MDM and UEM Tools](/docs/policypak/configuration/delivery-methods/mdm/manual/uemtools/uemtools.md) explains
 how to use the PolicyPak Exporter to wrap up any PolicyPak directive and
 deliver it using an MDM service such as Microsoft Endpoint Manager (SCCM and Intune), KACE, and so
 on, as well as via PolicyPak Cloud.
@@ -49,7 +49,7 @@ Figure 32.
 
 :::note
 For a video showing how to export policies and use PolicyPak Exporter, watch
-[Deploying PolicyPakdirectives without Group Policy (PolicyPak Exporter Utility)](/docs/policypak/deliverymethods/mdm/videos/exportingtips/exporterutility.md).
+[Deploying PolicyPakdirectives without Group Policy (PolicyPak Exporter Utility)](/docs/policypak/configuration/delivery-methods/mdm/videos/exportingtips/exporterutility.md).
 :::
 
 
