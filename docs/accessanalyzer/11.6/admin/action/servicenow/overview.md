@@ -1,6 +1,6 @@
 ---
 title: "ServiceNow Action Module"
-description: "ServiceNow Action Module"
+description: "Connect Enterprise Auditor to ServiceNow and create incidents from collected data with the ServiceNow Action Module, including dependencies and permissions."
 sidebar_position: 90
 ---
 

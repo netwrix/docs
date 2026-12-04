@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Generate-Configuration"
-description: "Usercube-Generate-Configuration"
+description: "Generate an Identity Manager connector configuration from one CSV file or a list of CSV files using simpleconnector or complexconnector."
 sidebar_position: 200
 ---
 

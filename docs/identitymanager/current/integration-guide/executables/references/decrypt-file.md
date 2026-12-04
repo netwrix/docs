@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Decrypt-File"
-description: "Usercube-Decrypt-File"
+description: "Learn how to use the Identity Manager Usercube-Decrypt-File tool to decrypt files and save them to an output file or an OutPutConsole for PowerShell scripts."
 sidebar_position: 70
 ---
 

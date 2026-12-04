@@ -1,6 +1,6 @@
 ---
 title: "Dashboard"
-description: "Dashboard"
+description: "Learn how the Flashlight dashboard shows Spider status, reminders, charts, key tools, and the last Spider run summary so you can review account changes."
 sidebar_position: 60
 ---
 

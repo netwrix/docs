@@ -1,6 +1,6 @@
 ---
 title: "ServiceNow"
-description: "ServiceNow"
+description: "Configure the Access Analyzer ServiceNow node with your instance, user name, and password, and update ServiceNow authentication credentials."
 sidebar_position: 120
 ---
 

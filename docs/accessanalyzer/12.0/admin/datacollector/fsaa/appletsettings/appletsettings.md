@@ -1,6 +1,6 @@
 ---
 title: "FSAA: Applet Settings"
-description: "FSAA: Applet Settings"
+description: "Configure the FSAA applet launch mechanism, port number, log level, proxy affinity, timeouts, and certificate exchange options for Access Analyzer scans."
 sidebar_position: 30
 ---
 

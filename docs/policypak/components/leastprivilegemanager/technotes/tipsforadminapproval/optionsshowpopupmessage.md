@@ -1,6 +1,6 @@
 ---
 title: "How does the \"Show Pop-Up\" message checkbox work along side \"Force user re-authenticate\" and \"Justification text required\" checkboxes?"
-description: "How does the \"Show Pop-Up\" message checkbox work along side \"Force user re-authenticate\" and \"Justification text required\" checkboxes?"
+description: "Learn how Show popup message works with Force user re-authenticate and Justification text required in PolicyPak CSEs 23.6 and later, across four cases."
 sidebar_position: 80
 ---
 

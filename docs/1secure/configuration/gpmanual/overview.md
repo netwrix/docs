@@ -1,6 +1,6 @@
 ---
 title: "Group Policy"
-description: "Group Policy"
+description: "Learn how Netwrix 1Secure tracks Active Directory GPO changes and how to configure native audit settings automatically or manually for data collection."
 sidebar_position: 10
 ---
 

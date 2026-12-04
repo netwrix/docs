@@ -1,6 +1,6 @@
 ---
 title: "PowerShell API Integration"
-description: "PowerShell API Integration"
+description: "Use PowerShell to obtain information on or manipulate Threat Prevention policy and collection configurations without opening the Administration Console."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Creating a Change Request with the Old Form"
-description: "Creating a Change Request with the Old Form"
+description: "Create a Change Request in Strongpoint for NetSuite with the old form: fill in the Main and Scope fields, set the control level, and run Impact Analysis."
 sidebar_position: 100
 ---
 

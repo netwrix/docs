@@ -1,6 +1,6 @@
 ---
 title: "License Page"
-description: "License Page"
+description: "View your Access Information Center license, see which report and workflow features it enables, and upload an updated StealthAUDIT.lic license key."
 sidebar_position: 50
 ---
 

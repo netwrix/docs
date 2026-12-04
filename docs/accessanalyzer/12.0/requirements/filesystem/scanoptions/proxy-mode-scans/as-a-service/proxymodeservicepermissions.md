@@ -1,6 +1,6 @@
 ---
 title: "Proxy Mode as a Service Permissions"
-description: "Proxy Mode as a Service Permissions"
+description: "Learn the permissions, service credentials, and accounts Access Analyzer needs for File System scans in proxy mode as a service, and how to verify the setup."
 sidebar_position: 10
 ---
 

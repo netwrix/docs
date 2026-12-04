@@ -1,6 +1,6 @@
 ---
 title: "Connectors"
-description: "Connectors"
+description: "Find the Identity Manager access control rules for connectors, including rights to create and update resource types and to configure connector settings."
 sidebar_position: 20
 ---
 

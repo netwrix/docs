@@ -1,6 +1,6 @@
 ---
 title: "Creating an SoD Approval Request"
-description: "Creating an SoD Approval Request"
+description: "Learn how to create an SoD Approval request in Strongpoint for NetSuite, choose an exemption type and scope, and add employees to an approved exemption."
 sidebar_position: 30
 ---
 

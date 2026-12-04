@@ -1,6 +1,6 @@
 ---
 title: "General Info"
-description: "General Info"
+description: "Use the General Info tab in PolicyPak to change an email or password, resend the welcome letter, and open the Login Restrictions and Notification editors."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "5. Public Folders Job Group"
-description: "5. Public Folders Job Group"
+description: "Explore the Access Analyzer Public Folders job group for public folder sizing, content aging, entitlement, ownership, and Most Probable Owner."
 sidebar_position: 60
 ---
 

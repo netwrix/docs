@@ -1,6 +1,6 @@
 ---
 title: "Monitor Weak Passwords Use Case"
-description: "Monitor Weak Passwords Use Case"
+description: "Create a Threat Prevention policy with the Password Enforcement event type to monitor weak password creation and review events in Recent Events."
 sidebar_position: 10
 ---
 

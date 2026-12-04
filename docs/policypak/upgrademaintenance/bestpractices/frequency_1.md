@@ -1,6 +1,6 @@
 ---
 title: "How often is PolicyPak updated? And, must I update to the latest version? Are all versions supported?"
-description: "How often is PolicyPak updated? And, must I update to the latest version? Are all versions supported?"
+description: "Learn how often Netwrix PolicyPak Paks and the CSE are updated, whether you must update, and which versions are supported."
 sidebar_position: 40
 ---
 

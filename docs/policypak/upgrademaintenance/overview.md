@@ -1,6 +1,6 @@
 ---
 title: "Upgrade & Maintenance Overview"
-description: "Upgrade & Maintenance Overview"
+description: "Find Netwrix PolicyPak guidance on upgrading, ring methodology, update frequency, version numbers, performance questions, and AntiVirus configuration."
 sidebar_position: 1
 ---
 

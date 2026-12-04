@@ -1,6 +1,6 @@
 ---
 title: "Privileged Accounts Job Group"
-description: "Privileged Accounts Job Group"
+description: "Learn how the Access Analyzer Privileged Accounts Job Group highlights account activity to identify potential abuses or unused accounts to deprovision."
 sidebar_position: 80
 ---
 

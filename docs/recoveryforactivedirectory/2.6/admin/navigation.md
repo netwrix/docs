@@ -1,6 +1,6 @@
 ---
 title: "Navigate the Console"
-description: "Navigate the Console"
+description: "Find the Recovery Console navigation options in Recovery for Active Directory: the application header icons and the left navigation pane page links."
 sidebar_position: 10
 ---
 

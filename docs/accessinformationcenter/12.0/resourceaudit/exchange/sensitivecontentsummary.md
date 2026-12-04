@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "Sensitive Content Summary Report"
+description: "Find how many files in the Exchange environment have sensitive criteria matches, and review file paths in Access Information Center."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SP_RegisterAzureAppAuth Job"
-description: "SP_RegisterAzureAppAuth Job"
+description: "Use the SP_RegisterAzureAppAuth job to register a Microsoft Entra ID application and set permissions for SharePoint Online scans in Enterprise Auditor."
 sidebar_position: 60
 ---
 

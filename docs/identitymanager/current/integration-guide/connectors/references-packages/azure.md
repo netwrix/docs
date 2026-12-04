@@ -1,6 +1,6 @@
 ---
 title: "Azure"
-description: "Azure"
+description: "Learn how the Identity Manager Azure package exports Azure resources, role definitions, and role assignments, with its identifier and export details."
 sidebar_position: 30
 ---
 

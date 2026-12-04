@@ -1,6 +1,6 @@
 ---
 title: "Configuration Interface"
-description: "Configuration Interface"
+description: "Use the Privilege Secure Configuration interface to manage service accounts, service nodes, scheduled tasks, system settings, authentication, and SIEM servers."
 sidebar_position: 60
 ---
 

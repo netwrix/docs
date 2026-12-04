@@ -1,6 +1,6 @@
 ---
 title: "Configure a Workflow using Advanced dialog"
-description: "Configure a Workflow using Advanced dialog"
+description: "Learn how to add or edit a workflow in Data Classification using the Advanced dialog, including rule conditions, rule actions, and workflow conditions."
 sidebar_position: 30
 ---
 

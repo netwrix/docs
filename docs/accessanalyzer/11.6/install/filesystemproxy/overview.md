@@ -1,6 +1,6 @@
 ---
 title: "File System Proxy as a Service Overview"
-description: "File System Proxy as a Service Overview"
+description: "Learn how Enterprise Auditor scans file systems through a proxy service, including deployment methods and supported Windows Server versions."
 sidebar_position: 20
 ---
 

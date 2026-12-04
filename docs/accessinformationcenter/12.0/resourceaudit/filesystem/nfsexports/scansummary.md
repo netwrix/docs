@@ -1,6 +1,6 @@
 ---
 title: "Scan Summary Report"
-description: "Scan Summary Report"
+description: "View a summary of all Shared-type shares on the server in Access Information Center, including share name, path, subfolder count, and exception count."
 sidebar_position: 10
 ---
 

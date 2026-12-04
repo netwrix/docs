@@ -1,6 +1,6 @@
 ---
 title: "CreateConnectorsJobs"
-description: "CreateConnectorsJobs"
+description: "Use the CreateConnectorsJobs element in Identity Manager to create all jobs by connector for tasks launched from the connector page."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Get-JobSteps"
-description: "Usercube-Get-JobSteps"
+description: "Use this agent-side tool to list all tasks in a given job in Identity Manager, with an example and the required and optional arguments."
 sidebar_position: 210
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "What are the storage requirements when using PPGPCR with SQL server?"
-description: "What are the storage requirements when using PPGPCR with SQL server?"
+description: "Estimate the storage Netwrix PolicyPak PPGPCR uses for snapshots and the auditor scheduled task, and tune snapshots kept and check-ins per day."
 sidebar_position: 30
 ---
 

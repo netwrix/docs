@@ -1,6 +1,6 @@
 ---
 title: "Create a Connector"
-description: "Create a Connector"
+description: "Learn how to create a connector in Identity Manager via XML, including the entity model, entity mapping, UI display, and permissions."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How to install the PolicyPak Cloud Client for use in an Azure Virtual Desktop image"
-description: "How to install the PolicyPak Cloud Client for use in an Azure Virtual Desktop image"
+description: "Install the Netwrix PolicyPak Cloud client on an Azure Virtual Desktop master image to register computers to groups at startup and unregister at shutdown."
 sidebar_position: 100
 ---
 

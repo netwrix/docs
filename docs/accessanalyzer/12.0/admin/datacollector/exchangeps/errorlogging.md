@@ -1,6 +1,6 @@
 ---
 title: "ExchangePS: Error Logging"
-description: "ExchangePS: Error Logging"
+description: "Set how long Access Analyzer keeps PowerShell logs in the ExchangePS Data Collector Wizard: remove all log files or keep those newer than a set number of days."
 sidebar_position: 120
 ---
 

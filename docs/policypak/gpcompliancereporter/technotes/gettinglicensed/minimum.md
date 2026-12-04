@@ -1,6 +1,6 @@
 ---
 title: "Is there a minimum purchase for PolicyPak Group Policy Compliance Reporter?"
-description: "Is there a minimum purchase for PolicyPak Group Policy Compliance Reporter?"
+description: "Find out how to get a quote for Netwrix PolicyPak Group Policy Compliance Reporter by calling 800-883-8002 or using the contact link on the page."
 sidebar_position: 80
 ---
 

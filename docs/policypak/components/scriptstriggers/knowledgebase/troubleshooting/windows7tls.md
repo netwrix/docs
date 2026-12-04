@@ -1,6 +1,6 @@
 ---
 title: "How do I update Windows 7 machines to TLS 1.2 such that they work with PolicyPak Cloud?"
-description: "How do I update Windows 7 machines to TLS 1.2 such that they work with PolicyPak Cloud?"
+description: "Learn how to update Windows 7 machines to TLS 1.2 for use with PolicyPak Cloud, including Service Pack 1, KB3140245, the registry update, and scripts."
 sidebar_position: 80
 ---
 

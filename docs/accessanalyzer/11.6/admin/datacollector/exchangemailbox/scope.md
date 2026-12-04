@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMailbox: Scope"
-description: "ExchangeMailbox: Scope"
+description: "Define which mailboxes to query in Enterprise Auditor: all mailboxes, selected mailboxes from a server, or mailboxes listed in a table."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Adjusting Event Log Size and Retention Settings"
-description: "Adjusting Event Log Size and Retention Settings"
+description: "Increase event log size and set retention to overwrite as needed so Netwrix 1Secure audit data isn't lost, using Event Viewer, Group Policy, or the registry."
 sidebar_position: 30
 ---
 

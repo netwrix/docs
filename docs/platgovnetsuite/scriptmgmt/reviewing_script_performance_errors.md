@@ -1,6 +1,6 @@
 ---
 title: "Reviewing Script Performance and Errors"
-description: "Reviewing Script Performance and Errors"
+description: "Use Strongpoint for NetSuite to review script execution history, utilization, average run time, and error reports, and reset run time metrics."
 sidebar_position: 30
 ---
 

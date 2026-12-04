@@ -1,6 +1,6 @@
 ---
 title: "Indicator"
-description: ""
+description: "Learn how an Identity Manager indicator shows a banner next to a resource when its Binding matches an Item Value, with XML examples and property details."
 sidebar_position: 6
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Requirements to Deploy Virtual Appliance"
-description: "Requirements to Deploy Virtual Appliance"
+description: "Review the software requirements and default VM hardware configuration for deploying the Netwrix Data Classification virtual appliance on VMware or Hyper-V."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Built-in Reports"
-description: "Built-in Reports"
+description: "Run Data Classification built-in reports in a browser or export them to Excel to check classification coverage, clues, duplicates, and skipped files."
 sidebar_position: 10
 ---
 

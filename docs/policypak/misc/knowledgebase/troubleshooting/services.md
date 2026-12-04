@@ -1,6 +1,6 @@
 ---
 title: "What are the services installed by PolicyPak?"
-description: "What are the services installed by PolicyPak?"
+description: "Learn which three services the PolicyPak CSE installs, including the Helper and Watcher Services, and how they enforce policies in real-time."
 sidebar_position: 90
 ---
 

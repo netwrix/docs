@@ -1,6 +1,6 @@
 ---
 title: "Deleting False Positive Exclusion Filters"
-description: "Deleting False Positive Exclusion Filters"
+description: "Learn how to delete a False Positive Exclusion Filter in Access Analyzer by selecting it, clicking Delete Filter, and saving in the Sensitive Data view."
 sidebar_position: 30
 ---
 

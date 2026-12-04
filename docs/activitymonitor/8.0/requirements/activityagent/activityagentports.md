@@ -1,6 +1,6 @@
 ---
 title: "Activity Agent Ports"
-description: "Activity Agent Ports"
+description: "Find the firewall ports and protocols Netwrix Activity Monitor needs between the Activity Agent server and target devices such as CTERA, Nutanix, and Qumulo."
 sidebar_position: 10
 ---
 

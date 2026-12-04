@@ -1,6 +1,6 @@
 ---
 title: "Update AD Agent Installer"
-description: "Update AD Agent Installer"
+description: "Learn how to update the AD Agent installer in Activity Monitor by selecting the latest package, confirming the version, and then upgrading deployed agents."
 sidebar_position: 10
 ---
 

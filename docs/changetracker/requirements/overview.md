@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Review Change Tracker requirements, including the support matrix, ports, Hub installation, and the Gen 7 Windows, Gen 7 Linux, and Express agents."
 sidebar_position: 30
 ---
 

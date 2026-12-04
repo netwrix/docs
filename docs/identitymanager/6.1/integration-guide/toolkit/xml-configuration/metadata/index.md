@@ -1,6 +1,6 @@
 ---
 title: "Metadata"
-description: "Metadata"
+description: "Browse Identity Manager metadata topics, including AccessControlEntityType, Binding, Dimension, EntityType, Language, and Settings."
 sidebar_position: 60
 ---
 

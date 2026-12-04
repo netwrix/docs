@@ -1,6 +1,6 @@
 ---
 title: "How do I submit a process dump (PROCDUMP) and Process Monitor (PROCMON) capture of a hanging process?"
-description: "How do I submit a process dump (PROCDUMP) and Process Monitor (PROCMON) capture of a hanging process?"
+description: "Capture a PROCDUMP and PROCMON log of a hanging process in PolicyPak, find its PID in Process Explorer, save the PML file, and zip the outputs."
 sidebar_position: 60
 ---
 

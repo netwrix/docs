@@ -1,6 +1,6 @@
 ---
 title: "Access Analyzer Core Upgrade Instructions"
-description: "Access Analyzer Core Upgrade Instructions"
+description: "Upgrade Access Analyzer 12.0 on the same server by uninstalling the old version, installing the new one, and running the Upgrade Wizard."
 sidebar_position: 20
 ---
 

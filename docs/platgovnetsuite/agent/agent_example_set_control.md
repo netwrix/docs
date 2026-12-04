@@ -1,6 +1,6 @@
 ---
 title: "Example: Set an Agent Control"
-description: "Example: Set an Agent Control"
+description: "Set up an agent control in Strongpoint for NetSuite: build a Saved Search, create a customization record, and designate it as a Log control."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Default Metadata Tag Values"
-description: "Default Metadata Tag Values"
+description: "Review the default metadata tag values for tagging Sensitive Data Criteria in Access Analyzer, including GDPR, HIPAA, PCI, PII, SOX, and ITAR."
 sidebar_position: 40
 ---
 

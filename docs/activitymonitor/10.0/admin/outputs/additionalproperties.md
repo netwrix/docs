@@ -1,6 +1,6 @@
 ---
 title: "Additional Properties Tab"
-description: "Additional Properties Tab"
+description: "Set the reported hostname and the Comment shown in the Monitored Hosts & Services tab for an output in Netwrix Activity Monitor."
 sidebar_position: 120
 ---
 

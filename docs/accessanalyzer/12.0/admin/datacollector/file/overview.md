@@ -1,6 +1,6 @@
 ---
 title: "File Data Collector"
-description: "File Data Collector"
+description: "Use the Access Analyzer File Data Collector to find files and folders on target hosts and view their properties and permissions."
 sidebar_position: 220
 ---
 

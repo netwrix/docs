@@ -1,6 +1,6 @@
 ---
 title: "Specify Account or Group Window"
-description: "Specify Account or Group Window"
+description: "Learn how to add a Windows account or group in Netwrix Activity Monitor by choosing a domain, entering an NTAccount, UPN, or SID, and resolving it."
 sidebar_position: 20
 ---
 

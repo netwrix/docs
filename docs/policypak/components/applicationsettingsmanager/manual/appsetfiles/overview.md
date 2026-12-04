@@ -1,6 +1,6 @@
 ---
 title: "AppSet Files"
-description: "AppSet Files"
+description: "Learn which two files Netwrix PolicyPak AppSets need, the source pXML file and the extension DLL, and why you should back up your pXML files."
 sidebar_position: 40
 ---
 

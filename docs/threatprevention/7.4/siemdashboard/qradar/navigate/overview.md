@@ -1,6 +1,6 @@
 ---
 title: "Overview Dashboard"
-description: "Overview Dashboard"
+description: "Review Threat Prevention Active Directory events from the past three hours, including authentication attacks, AD changes, and GPO changes."
 sidebar_position: 10
 ---
 

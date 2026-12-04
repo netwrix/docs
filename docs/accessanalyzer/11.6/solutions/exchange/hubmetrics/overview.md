@@ -1,6 +1,6 @@
 ---
 title: "1.HUB Metrics Job Group"
-description: "1.HUB Metrics Job Group"
+description: "Learn how Enterprise Auditor parses Message Tracking Logs to report on mail-flow activity, delivery times, and message size."
 sidebar_position: 20
 ---
 

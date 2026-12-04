@@ -1,6 +1,6 @@
 ---
 title: "WMICollector: Summary (Results)"
-description: "WMICollector: Summary (Results)"
+description: "Review the configured query on the WMICollector Summary page in Access Analyzer, then click Finish to save changes or Cancel to close the WMI Browser wizard."
 sidebar_position: 40
 ---
 

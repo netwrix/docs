@@ -1,6 +1,6 @@
 ---
 title: "Slack"
-description: "Slack"
+description: "Learn how the Identity Manager Slack package manages Slack entities, including its identifier, export library, fulfill library, and incremental mode support."
 sidebar_position: 420
 ---
 

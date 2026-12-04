@@ -1,6 +1,6 @@
 ---
 title: "During CSE installation on a VM the following message is displayed indicating a reboot will be needed"
-description: "During CSE installation on a VM the following message is displayed indicating a reboot will be needed"
+description: "Learn why Netwrix PolicyPak CSE installation on a VM asks for a reboot and how to avoid it by installing the Microsoft Visual C++ Redistributable first."
 sidebar_position: 30
 ---
 

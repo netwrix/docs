@@ -1,6 +1,6 @@
 ---
 title: "Configuration Interface Overview"
-description: "Configuration Interface Overview"
+description: "Learn how Access Information Center administrators use the Configuration interface to manage console access, the database, licenses, and notifications."
 sidebar_position: 40
 ---
 

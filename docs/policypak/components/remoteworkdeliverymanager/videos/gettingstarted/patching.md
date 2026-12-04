@@ -1,6 +1,6 @@
 ---
 title: "Automatic Patching and Updates"
-description: "Automatic Patching and Updates"
+description: "Learn how to use the Always property in Netwrix PolicyPak Remote Work Delivery Manager to keep software updated, such as upgrading 7-Zip, on SMB and web shares."
 sidebar_position: 40
 ---
 # Automatic Patching and Updates

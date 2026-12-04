@@ -1,6 +1,6 @@
 ---
 title: "Modify the Identity Data Model"
-description: "Modify the Identity Data Model"
+description: "Update the Identity Manager identity data model with a data model scan that suggests removing empty properties, then check the changes in the directory."
 sidebar_position: 10
 ---
 

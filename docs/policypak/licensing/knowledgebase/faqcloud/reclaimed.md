@@ -1,6 +1,6 @@
 ---
 title: "What happens if PPCloud computers are offline for more than 7 days?"
-description: "What happens if PPCloud computers are offline for more than 7 days?"
+description: "Learn how Netwrix PolicyPak Cloud reclaims licenses when computers don't check in for 7 days, and what happens when they come back online."
 sidebar_position: 50
 ---
 

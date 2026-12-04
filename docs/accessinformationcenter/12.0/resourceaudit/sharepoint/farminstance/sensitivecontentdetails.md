@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Details Report"
-description: "Sensitive Content Details Report"
+description: "See which files in a site collection have criteria matches in Access Information Center, with path, count, and match details."
 sidebar_position: 60
 ---
 

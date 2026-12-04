@@ -1,6 +1,6 @@
 ---
 title: "Outlook Web Access > EX_OWATraffic Job"
-description: "Outlook Web Access > EX_OWATraffic Job"
+description: "Use the Access Analyzer EX_OWATraffic job to see Outlook Web Access traffic, set history retention in months, and run Top Servers and Top Users reports."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "What is the expected behavior on Windows 10 when you MODIFY an existing PolicyPak Scripts script?"
-description: "What is the expected behavior on Windows 10 when you MODIFY an existing PolicyPak Scripts script?"
+description: "Learn what happens in Netwrix PolicyPak Scripts when you modify an existing script: the REVERT script runs first, then the changed script runs."
 sidebar_position: 100
 ---
 

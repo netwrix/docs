@@ -1,6 +1,6 @@
 ---
 title: "User Reports"
-description: "User Reports"
+description: "Use Access Information Center User reports to see where a user has access, what they do with it, and which Active Directory or Entra ID permissions apply."
 sidebar_position: 130
 ---
 

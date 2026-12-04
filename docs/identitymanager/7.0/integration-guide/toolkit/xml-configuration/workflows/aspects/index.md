@@ -1,6 +1,6 @@
 ---
 title: "Aspects"
-description: "Aspects"
+description: "Browse Identity Manager aspects that modify or check property values, compute unique values, run scripts, launch workflows, and send notification emails."
 sidebar_position: 10
 ---
 

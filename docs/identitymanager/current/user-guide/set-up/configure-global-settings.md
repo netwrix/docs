@@ -1,6 +1,6 @@
 ---
 title: "Configure Global Settings"
-description: "Configure Global Settings"
+description: "Customize Identity Manager Settings, including look and feel, displayed languages, and whether users can only approve or deny access certification items."
 sidebar_position: 30
 ---
 

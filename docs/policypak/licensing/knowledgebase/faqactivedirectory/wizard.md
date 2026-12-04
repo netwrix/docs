@@ -1,6 +1,6 @@
 ---
 title: "The License Tool (LT) isn't permitting me to install License Files (or I am using AGPM, GPA, or GPOAdmin.) What should I try?"
-description: "The License Tool (LT) isn't permitting me to install License Files (or I am using AGPM, GPA, or GPOAdmin.) What should I try?"
+description: "Fix Netwrix PolicyPak On-Prem license install problems: paste the license into the License Tool, or import it into a GPO using License Management."
 sidebar_position: 110
 ---
 

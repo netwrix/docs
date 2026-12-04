@@ -1,6 +1,6 @@
 ---
 title: "Syslog Tab"
-description: "Syslog Tab"
+description: "Edit Activity Monitor Syslog output settings for SIEM integration, including the server and port, protocol, message framing, and message template."
 sidebar_position: 100
 ---
 

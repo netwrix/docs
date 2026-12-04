@@ -1,6 +1,6 @@
 ---
 title: "Remote Work Delivery Manager with PolicyPak Cloud and MDM Services"
-description: "Remote Work Delivery Manager with PolicyPak Cloud and MDM Services"
+description: "Learn how Netwrix PolicyPak Remote Work Delivery Manager creates policies in PolicyPak Cloud and works with your MDM service to keep files updated on endpoints."
 sidebar_position: 70
 ---
 

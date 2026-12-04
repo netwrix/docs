@@ -1,6 +1,6 @@
 ---
 title: "1-Box_Activity Scans Job"
-description: "1-Box_Activity Scans Job"
+description: "Configure the Access Analyzer 1-Box_Activity Scans Job to collect Box user activity events, with scoping by folder, user, timespan, and operation."
 sidebar_position: 20
 ---
 

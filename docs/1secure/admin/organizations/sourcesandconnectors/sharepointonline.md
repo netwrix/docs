@@ -1,6 +1,6 @@
 ---
 title: "Add a Source and Connectors for SharePoint Online"
-description: "Add a Source and Connectors for SharePoint Online"
+description: "Learn how to add a SharePoint Online data source in Netwrix 1Secure, set credentials, and turn on the Activity, State, and Data Classification connectors."
 sidebar_position: 50
 ---
 

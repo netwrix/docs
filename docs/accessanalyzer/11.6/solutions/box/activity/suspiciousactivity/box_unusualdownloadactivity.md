@@ -1,6 +1,6 @@
 ---
 title: "Box_UnusualDownloadActivity Job"
-description: "Box_UnusualDownloadActivity Job"
+description: "Access Analyzer highlights unusual Box download activity for a user on a specific day, which could indicate a compromised account or malicious insider."
 sidebar_position: 30
 ---
 

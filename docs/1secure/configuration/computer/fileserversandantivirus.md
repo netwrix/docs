@@ -1,6 +1,6 @@
 ---
 title: "File Servers and Antivirus"
-description: "File Servers and Antivirus"
+description: "Learn which 1Secure executables and folders to exclude from antivirus scanning on file servers to avoid delays while collecting data."
 sidebar_position: 80
 ---
 

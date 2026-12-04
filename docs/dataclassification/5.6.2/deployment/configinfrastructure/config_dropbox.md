@@ -1,6 +1,6 @@
 ---
 title: "Dropbox"
-description: "Configure Dropbox for Crawling"
+description: "Learn how to configure Dropbox for crawling in Netwrix Data Classification by creating a Dropbox app, setting permissions, and generating an access token."
 sidebar_position: 20
 ---
 

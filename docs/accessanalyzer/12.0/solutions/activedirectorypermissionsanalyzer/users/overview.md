@@ -1,6 +1,6 @@
 ---
 title: "1.Users Job Group"
-description: "1.Users Job Group"
+description: "Report on Active Directory permissions applied to user objects and find users who can reset another user's password with Access Analyzer."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Get-JobSteps"
-description: "Usercube-Get-JobSteps"
+description: "Learn how the Usercube agent-side tool returns the list of all tasks in a given job, with an example and a table of its arguments."
 sidebar_position: 210
 ---
 

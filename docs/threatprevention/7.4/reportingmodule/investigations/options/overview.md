@@ -1,6 +1,6 @@
 ---
 title: "Investigation Options"
-description: "Investigation Options"
+description: "Learn how to edit, subscribe to, export, duplicate, delete, and filter a saved investigation, and run queries on it, in Threat Prevention."
 sidebar_position: 10
 ---
 

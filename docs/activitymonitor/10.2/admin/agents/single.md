@@ -1,6 +1,6 @@
 ---
 title: "Single Activity Agent Deployment"
-description: "Single Activity Agent Deployment"
+description: "Learn how to deploy a single activity agent to a Windows server in Netwrix Activity Monitor, from setting the port and credentials to finishing the install."
 sidebar_position: 10
 ---
 

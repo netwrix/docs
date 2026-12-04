@@ -1,6 +1,6 @@
 ---
 title: "Oracle_DomainUserPermissions Job"
-description: "Oracle_DomainUserPermissions Job"
+description: "See how Access Analyzer reports Microsoft Active Directory domain user access to Oracle database objects at the instance and object level."
 sidebar_position: 10
 ---
 

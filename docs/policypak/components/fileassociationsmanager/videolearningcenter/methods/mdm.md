@@ -1,6 +1,6 @@
 ---
 title: "Managing File Associations with an MDM service"
-description: "Managing File Associations with an MDM service"
+description: "Learn how to export File Associations Manager settings to XML, wrap them in an MSI, and deploy them with Microsoft Endpoint Manager or any MDM service."
 sidebar_position: 10
 ---
 # Managing File Associations with an MDM service

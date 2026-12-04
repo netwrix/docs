@@ -1,6 +1,6 @@
 ---
 title: "Processing Settings"
-description: "Processing Settings"
+description: "Choose OCR, default clue, boosted scoring, and regex case sensitivity options for data processing in Data Classification setup."
 sidebar_position: 20
 ---
 

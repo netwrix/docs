@@ -1,6 +1,6 @@
 ---
 title: "Jobs with Errors"
-description: "Jobs with Errors"
+description: "Learn how Identity Manager sends notification emails to users with the necessary rights and permission when a job ends with an error."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Dropbox Solution"
-description: "Dropbox Solution"
+description: "Review Netwrix Access Analyzer Dropbox Solution requirements, including RAM, CPU, and disk space for the Console server and SQL Server by environment size."
 sidebar_position: 60
 ---
 

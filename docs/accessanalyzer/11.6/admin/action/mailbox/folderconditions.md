@@ -1,6 +1,6 @@
 ---
 title: "Mailbox: Folder Conditions"
-description: "Mailbox: Folder Conditions"
+description: "Customize Access Analyzer mailbox action folder search conditions by folder type, search terms in folder names, or specific folders to include or exclude."
 sidebar_position: 60
 ---
 

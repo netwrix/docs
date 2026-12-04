@@ -1,6 +1,6 @@
 ---
 title: "AccessCertificationOwnerFilter"
-description: ""
+description: "Learn how to filter entitlement assignments by owner, dimension, and risk score to set the scope of an Identity Manager Access Certification Campaign."
 sidebar_position: 3
 ---
 

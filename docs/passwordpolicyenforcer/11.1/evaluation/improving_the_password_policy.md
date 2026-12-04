@@ -1,6 +1,6 @@
 ---
 title: "Improve the Password Policy"
-description: "Improve the Password Policy"
+description: "Improve the Users policy in Password Policy Enforcer by turning on character substitution and backwards word detection in the Similarity and Dictionary rules."
 sidebar_position: 60
 ---
 

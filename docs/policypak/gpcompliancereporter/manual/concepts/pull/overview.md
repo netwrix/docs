@@ -1,6 +1,6 @@
 ---
 title: "Standalone (Pull) Mode Quick Start"
-description: "Standalone (Pull) Mode Quick Start"
+description: "Learn how the Snapshots, Tests, and Results panes work in PolicyPak standalone pull mode to create computer sets, define tests, and view results."
 sidebar_position: 40
 ---
 

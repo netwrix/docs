@@ -1,6 +1,6 @@
 ---
 title: "Add Users"
-description: "Add Users"
+description: "Add users to a Netwrix 1Secure organization and assign the Administrator, Editor, or Viewer role, or add Business Viewers and Co-Managing Administrators."
 sidebar_position: 70
 ---
 

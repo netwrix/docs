@@ -1,6 +1,6 @@
 ---
 title: "AD_UserPermissions Job"
-description: "AD_UserPermissions Job"
+description: "Use the AD_UserPermissions Job in Access Analyzer to analyze and report on permissions applied to Active Directory user objects at domain and enterprise levels."
 sidebar_position: 20
 ---
 

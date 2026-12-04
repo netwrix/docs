@@ -1,6 +1,6 @@
 ---
 title: "HIBP Updater"
-description: "HIBP Updater"
+description: "Use the HIBP Updater in Password Policy Enforcer to download the Have I Been Pwned database, choose full or incremental updates, and schedule tasks."
 sidebar_position: 140
 ---
 

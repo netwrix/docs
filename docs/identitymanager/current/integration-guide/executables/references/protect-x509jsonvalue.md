@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Protect-X509JsonValue"
-description: "Usercube-Protect-X509JsonValue"
+description: "Use the Identity Manager tool to encrypt only a few sensitive values, such as connection data from appsettings.agent.json, with RSA encryption."
 sidebar_position: 320
 ---
 

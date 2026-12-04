@@ -1,6 +1,6 @@
 ---
 title: "Customizations Overview"
-description: "Customizations Overview"
+description: "Learn how Strongpoint for NetSuite customization records document each customization, who uses it, and the joins between them, so you can assess change risk."
 sidebar_position: 40
 ---
 

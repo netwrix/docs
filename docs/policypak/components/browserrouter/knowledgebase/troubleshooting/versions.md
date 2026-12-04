@@ -1,6 +1,6 @@
 ---
 title: "When does PolicyPak Browser Router write v1 or v2 Enterprise Mode site lists?"
-description: "When does PolicyPak Browser Router write v1 or v2 Enterprise Mode site lists?"
+description: "See which IE10 and IE11 versions on Win7, Win8.1, and Win10 get EMIE v1 or v2 site lists written by PolicyPak Browser Router, and which get none."
 sidebar_position: 30
 ---
 

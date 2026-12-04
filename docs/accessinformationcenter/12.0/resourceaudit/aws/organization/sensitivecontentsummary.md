@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "Sensitive Content Summary Report"
+description: "See in Access Information Center how many files match sensitive criteria on an instance, with each file's path, source, and attributes."
 sidebar_position: 20
 ---
 

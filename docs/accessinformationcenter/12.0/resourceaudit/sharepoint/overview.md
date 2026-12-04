@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Reports"
-description: "SharePoint Reports"
+description: "Review SharePoint permissions, effective access, activity, and sensitive data in on-premise farms and SharePoint Online with Netwrix Access Analyzer."
 sidebar_position: 30
 ---
 

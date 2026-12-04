@@ -1,6 +1,6 @@
 ---
 title: "Block USB sticks using PolicyPak Cloud"
-description: "Block USB sticks using PolicyPak Cloud"
+description: "Learn how to use PolicyPak Device Manager with PolicyPak Cloud to sanction approved USB devices for specific users and block unknown USB sticks."
 sidebar_position: 10
 ---
 # Block USB sticks using PolicyPak Cloud

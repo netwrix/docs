@@ -1,6 +1,6 @@
 ---
 title: "App Registration and Configuration in Microsoft Entra ID"
-description: "App Registration and Configuration in Microsoft Entra ID"
+description: "Register and configure an app in Microsoft Entra ID to audit SharePoint Online, Entra ID, and Exchange Online in Netwrix 1Secure with modern authentication."
 sidebar_position: 20
 ---
 

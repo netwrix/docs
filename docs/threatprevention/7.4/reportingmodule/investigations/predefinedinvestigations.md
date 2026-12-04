@@ -1,6 +1,6 @@
 ---
 title: "Predefined Investigations Page"
-description: "Predefined Investigations Page"
+description: "Browse the saved Threat Prevention investigations for Computers, Groups, iNetOrgPerson, and Users, and see the filters each one applies."
 sidebar_position: 60
 ---
 

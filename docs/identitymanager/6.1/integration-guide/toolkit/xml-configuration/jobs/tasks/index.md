@@ -1,6 +1,6 @@
 ---
 title: "Tasks"
-description: "Tasks"
+description: "Find Identity Manager agent tasks and server tasks, including ExportTask, FulfillTask, SynchronizeTask, and ComputeRoleModelTask, with a short summary of each."
 sidebar_position: 20
 ---
 

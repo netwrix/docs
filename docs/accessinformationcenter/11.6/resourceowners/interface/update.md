@@ -1,6 +1,6 @@
 ---
 title: "Update Resource Wizard"
-description: "Update Resource Wizard"
+description: "Use the Update resource wizard in Access Information Center to change resource owners, edit the description, and set access groups for a resource."
 sidebar_position: 30
 ---
 

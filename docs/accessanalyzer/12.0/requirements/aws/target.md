@@ -1,6 +1,6 @@
 ---
 title: "Target Amazon Web Service Requirements, Permissions, and Ports"
-description: "Target Amazon Web Service Requirements, Permissions, and Ports"
+description: "Review the permissions and firewall port Access Analyzer needs to scan Amazon AWS IAM and S3 accounts with the AWS Data Collector."
 sidebar_position: 10
 ---
 

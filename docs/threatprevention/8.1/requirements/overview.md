@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Review the recommended server requirements for a production Threat Prevention install, including the application server, Agents, and SQL Server."
 sidebar_position: 20
 ---
 

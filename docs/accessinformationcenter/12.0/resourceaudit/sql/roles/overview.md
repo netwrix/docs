@@ -1,6 +1,6 @@
 ---
 title: "Roles Node Reports"
-description: "Roles Node Reports"
+description: "See which reports are available at the Roles node in Access Information Center, including Permissions, and which ones aren't populated."
 sidebar_position: 70
 ---
 

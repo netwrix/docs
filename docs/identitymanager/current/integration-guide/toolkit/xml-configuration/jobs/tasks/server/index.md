@@ -1,6 +1,6 @@
 ---
 title: "Server"
-description: "Server"
+description: "Browse Usercube tasks that compute the role model, compute risk scores, generate provisioning orders, and synchronize data."
 sidebar_position: 10
 ---
 

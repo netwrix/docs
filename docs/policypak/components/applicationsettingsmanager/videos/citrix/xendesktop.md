@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak & Citrix XenDesktop"
-description: "PolicyPak & Citrix XenDesktop"
+description: "Learn how Netwrix PolicyPak locks down application and operating system settings for XenDesktop users, which Citrix Profile Management can't do."
 sidebar_position: 60
 ---
 # PolicyPak & Citrix XenDesktop

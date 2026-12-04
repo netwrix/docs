@@ -1,6 +1,6 @@
 ---
 title: "AzureSQL Target Least Privilege Model"
-description: "AzureSQL Target Least Privilege Model"
+description: "Learn the role and permissions Access Analyzer needs for AzureSQL collections, and run the scripts that create a least privilege user."
 sidebar_position: 10
 ---
 

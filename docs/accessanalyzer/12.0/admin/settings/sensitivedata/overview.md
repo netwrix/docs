@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Data"
-description: "Sensitive Data"
+description: "Configure sensitive data search criteria and false positive exclusion filters in Access Analyzer. Requires a Sensitive Data Discovery license."
 sidebar_position: 110
 ---
 

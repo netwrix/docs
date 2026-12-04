@@ -1,6 +1,6 @@
 ---
 title: "Initial Product Configuration"
-description: "Initial Product Configuration"
+description: "Use the Product Configuration Wizard to set up Netwrix Data Classification, including the instance name, processing mode, and taxonomies, from your browser."
 sidebar_position: 80
 ---
 

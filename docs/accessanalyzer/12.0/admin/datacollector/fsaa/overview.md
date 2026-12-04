@@ -1,6 +1,6 @@
 ---
 title: "FileSystemAccess Data Collector"
-description: "FileSystemAccess Data Collector"
+description: "Learn how the Access Analyzer FileSystemAccess (FSAA) Data Collector gathers permissions, content, and activity data for Windows and NAS file systems."
 sidebar_position: 230
 ---
 

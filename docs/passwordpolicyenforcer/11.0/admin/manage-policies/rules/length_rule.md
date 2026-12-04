@@ -1,6 +1,6 @@
 ---
 title: "Length Rule"
-description: "Length Rule"
+description: "Set the Length rule in Password Policy Enforcer to reject passwords with too few or too many characters, using the At least, No more than, or Between options."
 sidebar_position: 80
 ---
 

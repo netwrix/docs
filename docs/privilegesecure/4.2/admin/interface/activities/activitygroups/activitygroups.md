@@ -1,6 +1,6 @@
 ---
 title: "Activity Groups Page"
-description: "Activity Groups Page"
+description: "View, create, and delete activity groups in Privilege Secure, and add or remove the activities they contain for cross platform tasks."
 sidebar_position: 30
 ---
 

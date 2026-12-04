@@ -1,6 +1,6 @@
 ---
 title: "Dell Unity Target Requirements"
-description: "Dell Unity Target Requirements"
+description: "Review Netwrix Access Analyzer permissions, EMC CEE requirements, and firewall ports for Dell Unity access and activity auditing scans."
 sidebar_position: 50
 ---
 

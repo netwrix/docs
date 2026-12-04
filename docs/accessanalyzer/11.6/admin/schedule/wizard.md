@@ -1,6 +1,6 @@
 ---
 title: "Schedule Wizard"
-description: "Schedule Wizard"
+description: "Configure scheduled tasks in Enterprise Auditor for jobs, job groups, Host Discovery queries, and Host Inventory queries, with triggers and options."
 sidebar_position: 10
 ---
 

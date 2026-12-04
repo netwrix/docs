@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Report"
-description: "Sensitive Content Report"
+description: "See paths and hit counts per collection where sensitive criteria matches were found on a selected resource in the Access Information Center."
 sidebar_position: 20
 ---
 

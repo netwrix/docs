@@ -1,6 +1,6 @@
 ---
 title: "Membership Analysis Job Group"
-description: "Membership Analysis Job Group"
+description: "Use the Access Analyzer Membership Analysis job group to find circular nesting, large, empty, nested, and potentially stale distribution groups."
 sidebar_position: 30
 ---
 

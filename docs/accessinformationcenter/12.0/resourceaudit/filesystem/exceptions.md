@@ -1,6 +1,6 @@
 ---
 title: "Exceptions Report"
-description: "Exceptions Report"
+description: "Use the Access Information Center Exceptions report at the File System node to find open shares and permissions granted to stale or disabled users."
 sidebar_position: 30
 ---
 

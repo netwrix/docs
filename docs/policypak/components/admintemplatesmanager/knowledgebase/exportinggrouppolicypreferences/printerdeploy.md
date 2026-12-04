@@ -1,6 +1,6 @@
 ---
 title: "How To deploy a TCP/IP Printer using Group Policy Preferences in PolicyPak Cloud"
-description: "How To deploy a TCP/IP Printer using Group Policy Preferences in PolicyPak Cloud"
+description: "Learn how to deploy a TCP/IP printer with Group Policy Preferences in Netwrix PolicyPak Cloud by creating and linking a new policy to a Computer Group."
 sidebar_position: 30
 ---
 

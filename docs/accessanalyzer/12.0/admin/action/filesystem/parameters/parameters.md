@@ -1,6 +1,6 @@
 ---
 title: "File System Action: Parameters"
-description: "File System Action: Parameters"
+description: "Open the operation-specific Parameters pages of the Access Analyzer File System Action wizard, including Change Owner, Add Tags, and Change Share Permissions."
 sidebar_position: 60
 ---
 

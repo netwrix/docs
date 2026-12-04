@@ -1,6 +1,6 @@
 ---
 title: "Calculations"
-description: "Calculations"
+description: "Learn how to review taxonomy classification score calculations in Data Classification, including the Clues, Boosts, and Related sections for a classified file."
 sidebar_position: 110
 ---
 

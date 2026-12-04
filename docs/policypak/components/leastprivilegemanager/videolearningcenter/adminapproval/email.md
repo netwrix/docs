@@ -1,6 +1,6 @@
 ---
 title: "Least Privilege Manager: Admin Approval Email method (with Notepad instead)"
-description: "Least Privilege Manager: Admin Approval Email method (with Notepad instead)"
+description: "Learn how to let users open Admin Approval messages with Notepad when no desktop mail client is available, using Least Privilege Manager."
 sidebar_position: 60
 ---
 # Least Privilege Manager: Admin Approval Email method (with Notepad instead)

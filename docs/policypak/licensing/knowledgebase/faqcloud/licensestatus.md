@@ -1,6 +1,6 @@
 ---
 title: "How do I understand my cloud licenses?"
-description: "How do I understand my cloud licenses?"
+description: "Learn how to read the License Status and Reports tabs in Netwrix PolicyPak Cloud to see consumed licenses and which machines are on the waiting list."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Which components within the PolicyPak product family will work with what operating system?"
-description: "Which components within the PolicyPak product family will work with what operating system?"
+description: "Check which PolicyPak components, including Preferences Manager and Cloud Agent, are compatible with each Windows and Windows Server operating system."
 sidebar_position: 110
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How can I manage a version of Java inside a ThinApp package ?"
-description: "How can I manage a version of Java inside a ThinApp package ?"
+description: "Learn how to use Netwrix PolicyPak Application Settings Manager to manage the Java version inside a ThinApp package by editing and recompiling a Java Pak."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Update an Individual Identity"
-description: "Update an Individual Identity"
+description: "Learn how to declare a new identity or act on an existing one in Identity Manager, including modifying data, managing positions, and suspending accounts."
 sidebar_position: 10
 ---
 

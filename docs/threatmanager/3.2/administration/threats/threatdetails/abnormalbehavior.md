@@ -1,6 +1,6 @@
 ---
 title: "Abnormal Behavior Threat Details"
-description: "Abnormal Behavior Threat Details"
+description: "Review Threat Manager abnormal behavior threats, including the Abnormality Summary, Activity Timeline, top 5 hosts and clients by activity, and event types."
 sidebar_position: 10
 ---
 

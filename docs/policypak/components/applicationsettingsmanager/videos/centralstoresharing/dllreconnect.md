@@ -1,6 +1,6 @@
 ---
 title: "Reconnecting DLLs"
-description: "Reconnecting DLLs"
+description: "Learn how to reconnect a PolicyPak DLL when the inner project name was changed and the Pak was deleted, fixing the \"DLL not found\" error."
 sidebar_position: 60
 ---
 # Reconnecting DLLs

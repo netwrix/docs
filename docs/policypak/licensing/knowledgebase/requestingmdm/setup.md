@@ -1,6 +1,6 @@
 ---
 title: "When licensing PolicyPakwith an MDM provider, what do I need to send in to PolicyPak?"
-description: "When licensing PolicyPakwith an MDM provider, what do I need to send in to PolicyPak?"
+description: "Learn what Netwrix PolicyPak needs to license you with an MDM provider: your UPN, the number of licenses, and proof of ownership of the MDM or domain."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Can I use both PolicyPakOn Premise mode and PolicyPak Cloud simultaneously? Do they clash?"
-description: "Can I use both PolicyPakOn Premise mode and PolicyPak Cloud simultaneously? Do they clash?"
+description: "Learn whether Netwrix PolicyPak On-Prem Suite and PolicyPak Cloud can be used together, how their policies merge, and which wins in a conflict."
 sidebar_position: 80
 ---
 

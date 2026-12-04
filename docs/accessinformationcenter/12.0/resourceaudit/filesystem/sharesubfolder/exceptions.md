@@ -1,6 +1,6 @@
 ---
 title: "Exceptions Report"
-description: "Exceptions Report"
+description: "Find trustees causing exceptions on a share or subfolder in Access Information Center, and review how each was granted rights in the Permission Source table."
 sidebar_position: 40
 ---
 

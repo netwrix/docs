@@ -1,6 +1,6 @@
 ---
 title: "How can I increase the depth of what PolicyPak reports (minidump files)."
-description: "How can I increase the depth of what PolicyPak reports (minidump files)."
+description: "Learn how to set the CrashDumpEnabled registry value with Group Policy Preferences or Netwrix PolicyPak to get deeper minidump file reports after a reboot."
 sidebar_position: 130
 ---
 

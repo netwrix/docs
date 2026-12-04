@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting Proxy Service"
-description: "Troubleshooting Proxy Service"
+description: "Fix Access Analyzer proxy service errors from installation and File System scans, and enable verbose logging with msiexec to troubleshoot the proxy server."
 sidebar_position: 60
 ---
 

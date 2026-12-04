@@ -1,6 +1,6 @@
 ---
 title: "Configure the Fulfill Task for a Connector"
-description: "Configure the Fulfill Task for a Connector"
+description: "Set up LDAP fulfillment in Identity Manager with a resource type mapping, connection information, and a fulfill task added to a job."
 sidebar_position: 90
 ---
 

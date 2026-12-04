@@ -1,6 +1,6 @@
 ---
 title: "Cleanup Job Group"
-description: "Cleanup Job Group"
+description: "Use the Access Analyzer Cleanup job group to report on stale files on target file servers, notify owners, quarantine files, and delete them."
 sidebar_position: 110
 ---
 

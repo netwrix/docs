@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud: What you need to get Started"
-description: "PolicyPak Cloud: What you need to get Started"
+description: "Find out what PolicyPak Cloud needs: a server promoted to a DC, a non-domain joined endpoint, and an optional domain joined machine for troubleshooting."
 sidebar_position: 10
 ---
 # PolicyPak Cloud: What you need to get Started

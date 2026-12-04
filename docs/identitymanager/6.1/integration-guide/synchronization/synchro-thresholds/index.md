@@ -1,6 +1,6 @@
 ---
 title: "Thresholds"
-description: "Thresholds"
+description: "Learn how Usercube thresholds stop synchronization when too many modifications occur, and how to configure them for entity types and connectors."
 sidebar_position: 20
 ---
 

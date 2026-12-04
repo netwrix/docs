@@ -1,6 +1,6 @@
 ---
 title: "Tweak Options Tab"
-description: "Tweak Options Tab"
+description: "Configure extended events operations for SQL activity monitoring on the Tweak Options tab of a SQL Server host's properties window in Activity Monitor."
 sidebar_position: 150
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Authentication Attacks Dashboard"
-description: "Authentication Attacks Dashboard"
+description: "Review authentication attack incidents from the past week in Threat Prevention, with a timeline, attack type breakdown, and attack details."
 sidebar_position: 30
 ---
 

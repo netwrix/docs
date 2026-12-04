@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the 4. Mailboxes Job Group"
-description: "Recommended Configurations for the 4. Mailboxes Job Group"
+description: "Review dependencies, connection profiles, schedule frequency, history retention, and query and analysis settings for the Access Analyzer 4. Mailboxes job group."
 sidebar_position: 10
 ---
 

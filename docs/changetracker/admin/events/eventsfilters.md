@@ -1,6 +1,6 @@
 ---
 title: "Using the Filter Panel"
-description: "Using the Filter Panel"
+description: "Use the Change Tracker Filter panel to narrow events by device, date range, username, file hash, or planned change schedule, with filters kept across tabs."
 sidebar_position: 10
 ---
 

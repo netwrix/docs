@@ -1,6 +1,6 @@
 ---
 title: "Access Certification"
-description: "Access Certification"
+description: "Configure Identity Manager access certification profiles, scopes of responsibility, and automatic, forwarded, and delegated assignments."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Resource Owners Overview"
-description: "Resource Owners Overview"
+description: "Learn how Access Information Center Ownership Administrators assign resource owners, what owners can do in the Owner portal, and the assignment workflow."
 sidebar_position: 50
 ---
 

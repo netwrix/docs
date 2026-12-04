@@ -1,6 +1,6 @@
 ---
 title: "Supported Formats for Scanning & Metadata"
-description: "Supported Formats for Scanning & Metadata"
+description: "Check which archive, document, email, spreadsheet, and image formats Sensitive Data Discovery can scan, and which are metadata only."
 sidebar_position: 10
 ---
 

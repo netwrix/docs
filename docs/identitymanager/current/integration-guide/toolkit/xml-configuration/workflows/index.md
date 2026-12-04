@@ -1,6 +1,6 @@
 ---
 title: "Workflows"
-description: "Workflows"
+description: "Find links to the Identity Manager pages for Homonymentitylink, Workflow, Aspects, and Forms from this workflows section."
 sidebar_position: 10
 ---
 

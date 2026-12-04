@@ -1,6 +1,6 @@
 ---
 title: "Index Maintenance"
-description: "Index Maintenance"
+description: "Use the built-in Index Cleaner tool in Netwrix Data Classification to maintain the index and keep data consistent after large deletions or DQS setup."
 sidebar_position: 10
 ---
 

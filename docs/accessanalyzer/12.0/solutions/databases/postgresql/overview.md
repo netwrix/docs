@@ -1,6 +1,6 @@
 ---
 title: "PostgreSQL Solution"
-description: "PostgreSQL Solution"
+description: "Use the Access Analyzer PostgreSQL Solution to find where sensitive data is stored, see who has access to it, and review PostgreSQL database configurations."
 sidebar_position: 50
 ---
 

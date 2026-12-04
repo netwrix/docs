@@ -1,6 +1,6 @@
 ---
 title: "Allowed Commands"
-description: "Allowed Commands"
+description: "Learn how Change Tracker flags new commands, approve untrusted commands with 2FA, and manage trusted commands for reports and policy templates."
 sidebar_position: 60
 ---
 

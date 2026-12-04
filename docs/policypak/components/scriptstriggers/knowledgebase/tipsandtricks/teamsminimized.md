@@ -1,6 +1,6 @@
 ---
 title: "How to run Microsoft Teams minimized to systray using PPScripts and PPAM"
-description: "How to run Microsoft Teams minimized to systray using PPScripts and PPAM"
+description: "Run Microsoft Teams minimized to the systray at logon with PolicyPak Scripts & Triggers and Application Settings Manager policies."
 sidebar_position: 110
 ---
 

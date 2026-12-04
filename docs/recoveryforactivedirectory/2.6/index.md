@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Recovery for Active Directory v2.6"
-description: "Netwrix Recovery for Active Directory v2.6"
+description: "Learn how Netwrix Recovery for Active Directory rolls back Active Directory objects or single attributes, and restores a domain controller or an entire forest."
 sidebar_position: 1
 ---
 

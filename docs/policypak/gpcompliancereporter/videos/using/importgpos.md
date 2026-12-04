@@ -1,6 +1,6 @@
 ---
 title: "Take existing GPOs and quickly bring them into PPGPCR (and keep them updated)"
-description: "Take existing GPOs and quickly bring them into PPGPCR (and keep them updated)"
+description: "Watch how to import tests from an OU into PolicyPak Group Policy Compliance Reporter and synchronize tests with the OU to keep them updated."
 sidebar_position: 20
 ---
 # Take existing GPOs and quickly bring them into PPGPCR (and keep them updated)

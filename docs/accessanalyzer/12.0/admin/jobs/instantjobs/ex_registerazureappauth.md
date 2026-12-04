@@ -1,6 +1,6 @@
 ---
 title: "EX_RegisterAzureAppAuth Job"
-description: "EX_RegisterAzureAppAuth Job"
+description: "Learn how to run the EX_RegisterAzureAppAuth job in Access Analyzer to register a Microsoft Entra ID application and set permissions for Exchange Online scans."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Site Collection, Site, List, Library, & Folder Level Reports"
-description: "Site Collection, Site, List, Library, & Folder Level Reports"
+description: "View Access Information Center reports for SharePoint on-premise farms and SharePoint Online, from site collection to folder level."
 sidebar_position: 90
 ---
 

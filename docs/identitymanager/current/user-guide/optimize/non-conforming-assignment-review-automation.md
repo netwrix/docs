@@ -1,6 +1,6 @@
 ---
 title: "Automate the Review of Non-conforming Assignments"
-description: "Automate the Review of Non-conforming Assignments"
+description: "Create automation rules in Identity Manager to approve or decline non-conforming assignments after a waiting period, then verify them."
 sidebar_position: 50
 ---
 

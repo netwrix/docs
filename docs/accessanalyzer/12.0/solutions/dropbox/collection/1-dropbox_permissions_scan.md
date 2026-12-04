@@ -1,6 +1,6 @@
 ---
 title: "1-Dropbox_Permissions Scan Job"
-description: "1-Dropbox_Permissions Scan Job"
+description: "Collect Dropbox access rights, sharing policies, configurations, and content with the Access Analyzer 1-Dropbox_Permissions Scan job, and configure its query."
 sidebar_position: 10
 ---
 

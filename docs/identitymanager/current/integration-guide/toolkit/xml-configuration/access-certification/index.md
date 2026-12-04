@@ -1,6 +1,6 @@
 ---
 title: "Access Certification"
-description: "Access Certification"
+description: "Find Identity Manager pages for the access certification campaign policy, access certification data filter, and access certification owner filter."
 sidebar_position: 10
 ---
 

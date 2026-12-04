@@ -1,6 +1,6 @@
 ---
 title: "Microsoft 365 Copilot"
-description: "Microsoft 365 Copilot"
+description: "Add a Microsoft 365 Copilot host to the Activity Monitor to report resources accessed during Copilot interactions, and edit its host properties."
 sidebar_position: 65
 ---
 

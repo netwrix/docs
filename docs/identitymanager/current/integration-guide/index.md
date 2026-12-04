@@ -1,6 +1,6 @@
 ---
 title: "Integration Guide"
-description: "Integration Guide"
+description: "Learn how integrators configure Netwrix Identity Manager to match project needs, including the IAM and IGA knowledge and technical skills the guide expects."
 sidebar_position: 30
 ---
 

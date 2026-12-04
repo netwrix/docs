@@ -1,6 +1,6 @@
 ---
 title: "Cameyo and PolicyPak Application Settings Manager"
-description: "Cameyo and PolicyPak Application Settings Manager"
+description: "Learn how Netwrix PolicyPak and Application Settings Manager secure the settings of apps delivered with Cameyo, using over 500 preconfigured Paks."
 sidebar_position: 40
 ---
 

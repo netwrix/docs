@@ -1,6 +1,6 @@
 ---
 title: "Ransomware Dashboard"
-description: "Ransomware Dashboard"
+description: "View ransomware information in Splunk with the Ransomware Dashboard for Activity Monitor, including potential perpetrators, outliers, and outlier events."
 sidebar_position: 20
 ---
 

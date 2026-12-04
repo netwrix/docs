@@ -1,6 +1,6 @@
 ---
 title: "Item-Level Targeting"
-description: "Item-Level Targeting"
+description: "Learn how Item-Level Targeting in Netwrix PolicyPak Preferences Manager filters which users and computers receive a Group Policy Preference item."
 sidebar_position: 30
 ---
 

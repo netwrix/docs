@@ -1,6 +1,6 @@
 ---
 title: "SQL_DatabasePrinciples Job"
-description: "SQL_DatabasePrinciples Job"
+description: "Use the Access Analyzer SQL_DatabasePrinciples job to review database principals across SQL and Azure SQL server instances, with analysis tasks and a report."
 sidebar_position: 10
 ---
 

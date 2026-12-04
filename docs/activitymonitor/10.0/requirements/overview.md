@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Review Activity Monitor requirements for the Console machine and agents, including supported Windows versions, RAM, processor, disk space, and .NET Framework."
 sidebar_position: 20
 ---
 

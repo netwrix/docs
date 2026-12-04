@@ -1,6 +1,6 @@
 ---
 title: "Hitachi Activity Auditing Configuration"
-description: "Hitachi Activity Auditing Configuration"
+description: "Learn how to enable auditing on an HNAS and configure the Activity Monitor to monitor activity coming from Hitachi device auditing."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Password Rejection Custom Script"
-description: "Password Rejection Custom Script"
+description: "Send an email notification to the perpetrator when an Active Directory password fails the Password Rules Filter in Threat Prevention."
 sidebar_position: 50
 ---
 

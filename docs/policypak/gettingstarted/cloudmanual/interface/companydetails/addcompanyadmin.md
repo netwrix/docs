@@ -1,6 +1,6 @@
 ---
 title: "Add Company Admin"
-description: "Add Company Admin"
+description: "Add a second company admin in PolicyPak by entering the user's details and roles, then clicking Create and Send Welcome Letter to finish setup."
 sidebar_position: 40
 ---
 

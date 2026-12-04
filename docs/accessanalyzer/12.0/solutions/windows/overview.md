@@ -1,6 +1,6 @@
 ---
 title: "Windows Solution"
-description: "Windows Solution"
+description: "Inventory, assess, and secure Windows desktops and servers with Access Analyzer, covering privileged accounts, security configuration, and compliance."
 sidebar_position: 160
 ---
 

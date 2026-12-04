@@ -1,6 +1,6 @@
 ---
 title: "When to Use \"Don't Elevate Open/Save Dialog\""
-description: "When to Use \"Don't Elevate Open/Save Dialog\""
+description: "Find out why Open/Save dialogs should run as a standard user in PolicyPak rules, and when to uncheck the option so they are elevated."
 sidebar_position: 50
 ---
 

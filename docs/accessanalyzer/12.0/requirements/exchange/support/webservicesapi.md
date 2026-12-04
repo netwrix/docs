@@ -1,6 +1,6 @@
 ---
 title: "Exchange Web Services API Permissions"
-description: "Exchange Web Services API Permissions"
+description: "Review the permissions the EWSMailbox and EWSPublicFolder data collectors need in Access Analyzer, including the Exchange Online hybrid requirement."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMailbox: Options"
-description: "ExchangeMailbox: Options"
+description: "Configure Access Analyzer search options such as message size units, folders, attachment types, and the large attachment threshold."
 sidebar_position: 50
 ---
 

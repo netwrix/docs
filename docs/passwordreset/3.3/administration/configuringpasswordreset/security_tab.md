@@ -1,6 +1,6 @@
 ---
 title: "Security Tab"
-description: "Security Tab"
+description: "Configure the Password Reset inactivity timeout, reset policies for AD password history and minimum age, and the lockout threshold for incorrect answers."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure destinations for Migration action"
-description: "Configure destinations for Migration action"
+description: "Configure migration sources and destinations for the Migration workflow action in Data Classification, including Box, CMIS, Google Drive, and SharePoint."
 sidebar_position: 10
 ---
 

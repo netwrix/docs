@@ -1,6 +1,6 @@
 ---
 title: "Change Management Overview"
-description: "Change Management Overview"
+description: "Learn how Strongpoint for NetSuite closed loop change management lets you set policies, route approvals, detect non-compliant changes, and manage deployments."
 sidebar_position: 100
 ---
 

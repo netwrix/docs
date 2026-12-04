@@ -1,6 +1,6 @@
 ---
 title: "Generic SQL"
-description: "Generic SQL"
+description: "Export data from a SQL database with the Generic SQL package in Identity Manager, and set ProviderDllName and ProviderClassFullName for unsupported databases."
 sidebar_position: 120
 ---
 

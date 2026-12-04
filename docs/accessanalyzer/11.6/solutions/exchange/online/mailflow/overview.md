@@ -1,6 +1,6 @@
 ---
 title: "Mailflow Job Group"
-description: "Mailflow Job Group"
+description: "Use Enterprise Auditor jobs to analyze Office 365 Message Tracking Logs and report on distribution list, domain, and mailbox mail flow."
 sidebar_position: 20
 ---
 

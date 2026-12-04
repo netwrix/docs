@@ -1,6 +1,6 @@
 ---
 title: "What does \"Unsupported item\" mean in PPGPCR reports and tests?"
-description: "What does \"Unsupported item\" mean in PPGPCR reports and tests?"
+description: "Find out why PPGPCR shows an Unsupported item alert when a GPO has data it can't test, and where the supported and unsupported list is in the manual."
 sidebar_position: 30
 ---
 

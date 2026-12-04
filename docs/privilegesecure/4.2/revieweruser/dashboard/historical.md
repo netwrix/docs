@@ -1,6 +1,6 @@
 ---
 title: "Historical Dashboard"
-description: "Historical Dashboard"
+description: "Review all created sessions and their status in the Privilege Secure Historical Sessions table, with search, filters, CSV export, session logs, and relaunch."
 sidebar_position: 40
 ---
 

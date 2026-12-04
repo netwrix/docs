@@ -1,6 +1,6 @@
 ---
 title: "SQLViewCreation: Time Window"
-description: "SQLViewCreation: Time Window"
+description: "Use the Source and Time Window page in Access Analyzer to choose which Access Analyzer Console data to include and set a time window for each table."
 sidebar_position: 60
 ---
 

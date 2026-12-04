@@ -1,6 +1,6 @@
 ---
 title: "Get Change Request"
-description: "Get Change Request"
+description: "Retrieve a change request by external ID with the Strongpoint for NetSuite API, including GET request, OAuth headers, and JSON response."
 sidebar_position: 10
 ---
 

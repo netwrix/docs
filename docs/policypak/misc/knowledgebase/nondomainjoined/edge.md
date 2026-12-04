@@ -1,6 +1,6 @@
 ---
 title: "How to use Scripts Manager to manually install and enable PolicyPak Browser Router for new Edge Chromium?"
-description: "How to use Scripts Manager to manually install and enable PolicyPak Browser Router for new Edge Chromium?"
+description: "Use Netwrix PolicyPak Scripts Manager to run a PowerShell script that installs the Browser Router extension on new Edge Chromium and turn it on."
 sidebar_position: 30
 ---
 

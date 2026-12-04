@@ -1,6 +1,6 @@
 ---
 title: "Collections and Policies"
-description: "Collections and Policies"
+description: "Learn how PolicyPak File Associations Manager collections group policies, add a policy on the Computer or User side, and set up for the Quickstart."
 sidebar_position: 20
 ---
 

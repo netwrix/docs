@@ -1,6 +1,6 @@
 ---
 title: "Instance Level Reports"
-description: "Instance Level Reports"
+description: "Find the Activity, Sensitive Content Details, and Sensitive Content Summary reports available at the instance level in Access Information Center."
 sidebar_position: 30
 ---
 

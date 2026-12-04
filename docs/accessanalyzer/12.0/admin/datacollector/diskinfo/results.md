@@ -1,6 +1,6 @@
 ---
 title: "DiskInfo: Results"
-description: "DiskInfo: Results"
+description: "Choose the data the Access Analyzer query returns, such as drive letter, free space, disk size, and fragmentation, on the wizard Results page."
 sidebar_position: 20
 ---
 

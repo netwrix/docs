@@ -1,6 +1,6 @@
 ---
 title: "ServiceNow"
-description: "ServiceNow"
+description: "Learn how the Strongpoint for NetSuite ServiceNow integration syncs tickets with NetSuite Change Requests, and how to deploy it and avoid double entry."
 sidebar_position: 20
 ---
 

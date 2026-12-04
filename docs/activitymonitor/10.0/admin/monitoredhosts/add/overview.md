@@ -1,6 +1,6 @@
 ---
 title: "Add New Host Window"
-description: "Add New Host Window"
+description: "Add a host to monitor in Activity Monitor from the Monitored Hosts & Services tab once an agent is deployed, with links to each supported host type."
 sidebar_position: 10
 ---
 

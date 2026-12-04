@@ -1,6 +1,6 @@
 ---
 title: "Create **roles** in Bulk"
-description: "Create **roles** in Bulk"
+description: "Learn how to create role naming rules in Netwrix Identity Manager to generate single roles and navigation rules in bulk from managed system entitlement names."
 sidebar_position: 10
 ---
 

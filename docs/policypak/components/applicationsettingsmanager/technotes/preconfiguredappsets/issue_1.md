@@ -1,6 +1,6 @@
 ---
 title: "Java: I don't see that any changes are working at all. What can I try first?"
-description: "Java: I don't see that any changes are working at all. What can I try first?"
+description: "Learn why Java changes from a Netwrix PolicyPak Pak may not apply, and how to disable the internal item-level targeting so the setting is delivered."
 sidebar_position: 450
 ---
 

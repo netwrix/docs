@@ -1,6 +1,6 @@
 ---
 title: "Tasks"
-description: "Tasks"
+description: "Learn how Identity Manager tasks run IGA actions as executables, why they keep data consistent, and how complete and incremental modes differ."
 sidebar_position: 10
 ---
 

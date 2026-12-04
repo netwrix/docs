@@ -1,6 +1,6 @@
 ---
 title: "DisplayPropertyGroup"
-description: "DisplayPropertyGroup"
+description: "Bundle entity properties into a fieldset in the Identity Manager UI, with an AD entries example and details on Identifier and DisplayName_L1."
 sidebar_position: 30
 ---
 

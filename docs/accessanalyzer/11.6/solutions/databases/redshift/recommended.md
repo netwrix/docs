@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configuration for the Redshift Solution"
-description: "Recommended Configuration for the Redshift Solution"
+description: "Learn how to assign the host list and Connection Profile at the 0.Collection job group, and set the run order, for the Access Analyzer Redshift Solution."
 sidebar_position: 10
 ---
 

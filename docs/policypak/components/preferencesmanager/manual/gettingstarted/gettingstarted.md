@@ -1,6 +1,6 @@
 ---
 title: "Quick Start"
-description: "Quick Start"
+description: "Use the Netwrix PolicyPak Preferences Manager quick start to deploy Group Policy Preference items without Group Policy and keep settings compliant offline."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Forest Page"
-description: "Forest Page"
+description: "Add forests, configure domain controller backups, view backup history, and start a forest recovery from the Forest page in Recovery for Active Directory."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "What if I accidentally install the 32 bit version of PolicyPak on a 64 bit machine or vice versa?"
-description: "What if I accidentally install the 32 bit version of PolicyPak on a 64 bit machine or vice versa?"
+description: "Learn how Netwrix PolicyPak MSIs handle an incorrect installation, and how a GPO with WMI filters can deliver the correct version to each computer."
 sidebar_position: 10
 ---
 

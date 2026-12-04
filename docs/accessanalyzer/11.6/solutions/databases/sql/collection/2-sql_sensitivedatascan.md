@@ -1,6 +1,6 @@
 ---
 title: "2-SQL_SensitiveDataScan Job"
-description: "2-SQL_SensitiveDataScan Job"
+description: "Learn how the 2-SQL_SensitiveDataScan Job in Enterprise Auditor finds sensitive data in SQL Server instances and databases, and how to configure its query."
 sidebar_position: 30
 ---
 

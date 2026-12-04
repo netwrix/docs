@@ -1,6 +1,6 @@
 ---
 title: "SoD Notifications"
-description: "SoD Notifications"
+description: "Learn how Strongpoint for NetSuite prompts you to request approval for an SoD violation, creates the change request, and emails approvers the details."
 sidebar_position: 50
 ---
 

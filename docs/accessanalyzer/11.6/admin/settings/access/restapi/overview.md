@@ -1,6 +1,6 @@
 ---
 title: "Web Service REST API for Applications Accessing Data Remotely"
-description: "Web Service REST API for Applications Accessing Data Remotely"
+description: "Learn how the Enterprise Auditor Web Service REST API uses an OAuth 2.0 client credentials grant and a Read-Only role to access data remotely."
 sidebar_position: 20
 ---
 

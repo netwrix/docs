@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting"
-description: "Troubleshooting"
+description: "Troubleshoot PolicyPak Browser Router: find guides for setup and routing between browsers, turn on logging with ADMX templates, and locate log files."
 sidebar_position: 130
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Understanding Processing Order and Precedence within a GPO"
-description: "Understanding Processing Order and Precedence within a GPO"
+description: "Learn how Netwrix PolicyPak Remote Work Delivery Manager processes policies and collections in a GPO, merges them, and resolves conflicts by delivery type."
 sidebar_position: 50
 ---
 

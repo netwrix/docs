@@ -1,6 +1,6 @@
 ---
 title: "Conclusion"
-description: "Conclusion"
+description: "Find out which advanced Password Reset topics the Administrator's Guide covers, including two-factor authentication, email alerts, DMZ setup, and SQL Server."
 sidebar_position: 70
 ---
 

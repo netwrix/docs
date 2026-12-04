@@ -1,6 +1,6 @@
 ---
 title: "Manage Firefox Bookmarks"
-description: "Manage Firefox Bookmarks"
+description: "Learn how to add or remove Firefox bookmarks on the menu or the Bookmarks Toolbar with Netwrix PolicyPak, using a Group Policy walkthrough video."
 sidebar_position: 50
 ---
 # Manage Firefox Bookmarks

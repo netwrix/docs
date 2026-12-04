@@ -1,6 +1,6 @@
 ---
 title: "Reverting the AppSet"
-description: "Reverting the AppSet"
+description: "Learn how PolicyPak Application Settings Manager settings revert when you move a user account to an OU the GPO doesn't affect and log back in."
 sidebar_position: 60
 ---
 

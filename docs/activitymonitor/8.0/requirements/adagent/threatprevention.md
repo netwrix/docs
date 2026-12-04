@@ -1,6 +1,6 @@
 ---
 title: "Getting Data from NTP for AD Activity Reporting"
-description: "Getting Data from NTP for AD Activity Reporting"
+description: "Set up Netwrix Threat Prevention to send policy event data to Netwrix Activity Monitor for Access Analyzer Active Directory Activity reporting."
 sidebar_position: 20
 ---
 

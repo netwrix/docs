@@ -1,6 +1,6 @@
 ---
 title: "conceptClassifier App Options"
-description: "conceptClassifier App Options"
+description: "Learn how to view and configure advanced conceptClassifier app options, including Write Mode, manual classification of cleared fields, and ignored users."
 sidebar_position: 30
 ---
 

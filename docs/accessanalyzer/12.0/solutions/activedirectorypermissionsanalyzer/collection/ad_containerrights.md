@@ -1,6 +1,6 @@
 ---
 title: "AD_ContainerRights Job"
-description: "AD_ContainerRights Job"
+description: "Learn how the Access Analyzer AD_ContainerRights Job uses the ADPermissions Data Collector to collect permissions on Active Directory containers."
 sidebar_position: 30
 ---
 

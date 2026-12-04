@@ -1,6 +1,6 @@
 ---
 title: "Offenses"
-description: "Offenses"
+description: "See the QRadar offenses the Activity Monitor App generates, including file system attacks by user and threshold-based ransomware detection, with definitions."
 sidebar_position: 30
 ---
 

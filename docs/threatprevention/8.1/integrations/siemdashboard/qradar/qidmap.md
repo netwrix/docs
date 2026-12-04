@@ -1,6 +1,6 @@
 ---
 title: "QIDmap Information for QRadar SIEM Integration"
-description: "QIDmap Information for QRadar SIEM Integration"
+description: "See how the Threat Prevention QIDmap maps events to QRadar low-level categories, with the EventID and Event Category matching and the 19001 fallback."
 sidebar_position: 30
 ---
 

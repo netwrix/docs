@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Review Activity Monitor production requirements for the Console machine, including operating systems, RAM, disk space, and the three agent types."
 sidebar_position: 20
 ---
 

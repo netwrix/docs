@@ -1,6 +1,6 @@
 ---
 title: "RSA Encryption"
-description: "RSA Encryption"
+description: "Learn how Netwrix Identity Manager (formerly Usercube) uses RSA encryption to protect sensitive values and files in the encrypted appsettings file."
 sidebar_position: 20
 ---
 

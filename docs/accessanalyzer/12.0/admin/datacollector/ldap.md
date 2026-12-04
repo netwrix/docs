@@ -1,6 +1,6 @@
 ---
 title: "LDAP Data Collector"
-description: "LDAP Data Collector"
+description: "Configure LDAP queries in Access Analyzer to return Active Directory objects and attributes, using wildcards, LDAP filters, and connection options."
 sidebar_position: 260
 ---
 

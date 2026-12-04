@@ -1,6 +1,6 @@
 ---
 title: "Send Notifications"
-description: "Send Notifications"
+description: "Set up SMTP so the Identity Manager Server and Agent can send notification and Reset Password emails via an external server or a pickup directory."
 sidebar_position: 50
 ---
 

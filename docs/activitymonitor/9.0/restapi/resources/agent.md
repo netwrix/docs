@@ -1,6 +1,6 @@
 ---
 title: "Agent"
-description: "Agent"
+description: "Look up Activity Monitor agent attributes, including host, authentication method, port, install state, and Threat Prevention agent version."
 sidebar_position: 10
 ---
 

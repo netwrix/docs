@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Auditing Configuration"
-description: "Microsoft Entra ID Auditing Configuration"
+description: "Register an app with Microsoft Entra ID for Enterprise Auditor, grant permissions, and copy the Client ID, Client Secret, and Tenant Name."
 sidebar_position: 10
 ---
 

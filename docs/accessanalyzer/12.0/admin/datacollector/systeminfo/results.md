@@ -1,6 +1,6 @@
 ---
 title: "SystemInfo: Results"
-description: "SystemInfo: Results"
+description: "Select which properties Access Analyzer gathers for a category on the Results page using Check all, Uncheck all, or Reset to defaults."
 sidebar_position: 20
 ---
 

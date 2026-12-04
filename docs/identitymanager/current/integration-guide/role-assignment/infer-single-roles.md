@@ -1,6 +1,6 @@
 ---
 title: "Infer Single Roles with a Bundle"
-description: "Infer Single Roles with a Bundle"
+description: "Learn how Identity Manager assigns several single roles through one bundle by creating a dimension and a bundle, then linking them with SingleRoleRule."
 sidebar_position: 70
 ---
 

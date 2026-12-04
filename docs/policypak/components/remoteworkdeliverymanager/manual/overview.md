@@ -1,6 +1,6 @@
 ---
 title: "Remote Work Delivery Manager"
-description: "Remote Work Delivery Manager"
+description: "Learn how Netwrix PolicyPak Remote Work Delivery Manager copies files from SMB shares or HTTP sources such as OneDrive and Dropbox to Windows desktops."
 sidebar_position: 10
 ---
 

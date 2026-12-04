@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Find instructions for installing and upgrading Netwrix Access Analyzer, the File System Proxy service, and the SharePoint Agent, plus initial Console setup."
 sidebar_position: 30
 ---
 

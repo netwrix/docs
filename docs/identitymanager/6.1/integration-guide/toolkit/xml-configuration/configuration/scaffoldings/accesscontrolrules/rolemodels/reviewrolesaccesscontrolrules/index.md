@@ -1,6 +1,6 @@
 ---
 title: "ReviewRolesAccessControlRules"
-description: "ReviewRolesAccessControlRules"
+description: "Generate the rights to access the access roles review pages for a given entity type and profile in Identity Manager, with a dashboard shortcut to the page."
 sidebar_position: 120
 ---
 

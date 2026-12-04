@@ -1,6 +1,6 @@
 ---
 title: "DropboxAccess: DLP Audit Settings"
-description: "DropboxAccess: DLP Audit Settings"
+description: "Configure Enterprise Auditor sensitive data discovery settings: file size limit, file types to scan, stored match hits, and differential scans."
 sidebar_position: 60
 ---
 

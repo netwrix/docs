@@ -1,6 +1,6 @@
 ---
 title: "Qumulo"
-description: "Qumulo"
+description: "Add a Qumulo host to Activity Monitor, choose a protocol, and send file activity to a log file or Syslog server, or feed it to SIEM products."
 sidebar_position: 120
 ---
 

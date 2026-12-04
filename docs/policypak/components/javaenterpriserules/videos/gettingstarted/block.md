@@ -1,6 +1,6 @@
 ---
 title: "Block ALL Java (with some exceptions)"
-description: "Block ALL Java (with some exceptions)"
+description: "Watch how PolicyPak Java Rules Manager blocks Java on all websites by default, then allows exceptions that map a specific Java version to a site."
 sidebar_position: 30
 ---
 # Block ALL Java (with some exceptions)

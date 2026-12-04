@@ -1,6 +1,6 @@
 ---
 title: "Universe"
-description: ""
+description: "Build a universe model in Identity Manager with entity instances and association instances, and choose display names or identifiers as Power BI column names."
 sidebar_position: 1
 ---
 

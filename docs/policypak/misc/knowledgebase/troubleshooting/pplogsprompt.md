@@ -1,6 +1,6 @@
 ---
 title: "How can I use Powershell to automatically say yes to the PPLOGS prompt?"
-description: "How can I use Powershell to automatically say yes to the PPLOGS prompt?"
+description: "Learn how to use PowerShell to automatically answer yes to the PPLOGS prompt and collect logs on a machine for Netwrix PolicyPak Support."
 sidebar_position: 180
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Browser Router User-Selected Default"
-description: "PolicyPak Browser Router User-Selected Default"
+description: "Learn how to set up the User Selectable default browser in Netwrix PolicyPak Browser Router so end-users can pick their own browser for sites without a route."
 sidebar_position: 60
 ---
 # PolicyPak Browser Router User-Selected Default

@@ -1,6 +1,6 @@
 ---
 title: "Usage Statistics Job Group"
-description: "Usage Statistics Job Group"
+description: "Use the Access Analyzer Usage Statistics job group to find long term SharePoint activity trends, including the most active sites and users and stale sites."
 sidebar_position: 20
 ---
 

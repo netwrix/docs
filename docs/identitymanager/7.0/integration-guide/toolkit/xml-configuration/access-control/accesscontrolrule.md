@@ -1,6 +1,6 @@
 ---
 title: "AccessControlRule"
-description: ""
+description: "Learn how an Identity Manager access control rule gives a profile permissions on an entity type, with filters and entries to grant or deny them."
 sidebar_position: 3
 ---
 

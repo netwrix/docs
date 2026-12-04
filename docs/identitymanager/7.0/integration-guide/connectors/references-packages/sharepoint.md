@@ -1,6 +1,6 @@
 ---
 title: "SharePoint"
-description: "SharePoint"
+description: "Learn how the Identity Manager SharePoint package exports sites, folders, SharePoint groups, and permissions, with its identifier and incremental mode support."
 sidebar_position: 400
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "What does it mean when PolicyPak Browser Router gives a pop-up saying to contact support to my end-users?"
-description: "What does it mean when PolicyPak Browser Router gives a pop-up saying to contact support to my end-users?"
+description: "Fix the PolicyPak Browser Router support pop-up by updating the Client Side Extension, checking security software, and gathering logs."
 sidebar_position: 120
 ---
 

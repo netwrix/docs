@@ -1,6 +1,6 @@
 ---
 title: "Connectors"
-description: "Connectors"
+description: "Learn how Usercube connectors link to managed systems to export data as CSV files and fulfill provisioning, with connections, entity types, and resource types."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "7.Activity Job Group"
-description: "7.Activity Job Group"
+description: "Use the Access Analyzer 7.Activity job group to generate summary and detail reports of SharePoint file, folder, and user activity on specified sites."
 sidebar_position: 90
 ---
 

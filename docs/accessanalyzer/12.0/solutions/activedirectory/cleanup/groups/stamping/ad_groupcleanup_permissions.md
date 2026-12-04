@@ -1,6 +1,6 @@
 ---
 title: "AD_GroupCleanup_Permissions Job"
-description: "AD_GroupCleanup_Permissions Job"
+description: "Use the Access Analyzer AD_GroupCleanup_Permissions job to see where security groups assign permissions and prioritize remediation of rarely used groups."
 sidebar_position: 10
 ---
 

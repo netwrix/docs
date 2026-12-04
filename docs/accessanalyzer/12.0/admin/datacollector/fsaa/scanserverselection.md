@@ -1,6 +1,6 @@
 ---
 title: "FSAA: Scan Server Selection"
-description: "FSAA: Scan Server Selection"
+description: "Configure the Access Analyzer scan server for File System Access Auditing, Activity, and Sensitive Data scans, using local, remote, or host list options."
 sidebar_position: 40
 ---
 

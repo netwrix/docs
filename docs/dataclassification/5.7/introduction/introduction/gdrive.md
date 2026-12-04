@@ -1,6 +1,6 @@
 ---
 title: "Configure G Suite and Google Drive for Crawling"
-description: "Configure G Suite and Google Drive for Crawling"
+description: "Set up a service account, JSON key, and Google Drive API so Netwrix Data Classification can crawl G Suite domains and Personal Google Drives."
 sidebar_position: 50
 ---
 

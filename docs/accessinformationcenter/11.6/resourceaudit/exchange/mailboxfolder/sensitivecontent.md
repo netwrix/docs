@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Report"
-description: "Sensitive Content Report"
+description: "View the Access Information Center Sensitive Content report for mailboxes and folders, with a list of files and a hit count per file for criteria matches."
 sidebar_position: 20
 ---
 

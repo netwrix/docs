@@ -1,6 +1,6 @@
 ---
 title: "Target Exchange Online Requirements, Permissions, and Ports"
-description: "Target Exchange Online Requirements, Permissions, and Ports"
+description: "See the permissions, roles, and firewall ports Access Analyzer needs to audit Exchange Online, listed for each data collector and Microsoft Graph API."
 sidebar_position: 30
 ---
 

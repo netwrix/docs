@@ -1,6 +1,6 @@
 ---
 title: "Configuration Utility"
-description: "Configuration Utility"
+description: "Register or unregister the RSAT Extension, update database information, and view licensing information in Recovery for Active Directory."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "Learn how the Access Analyzer 0.Collection Job Group collects, analyzes, and reports on database sizing, growth, and trends using EX_DBInfo and EX_PFInfo jobs."
 sidebar_position: 20
 ---
 

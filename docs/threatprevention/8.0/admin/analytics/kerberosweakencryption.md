@@ -1,6 +1,6 @@
 ---
 title: "Kerberos Weak Encryption"
-description: "Kerberos Weak Encryption Analytic Type"
+description: "Learn how the Threat Prevention Kerberos Weak Encryption analytic detects RC4_HMAC_MD5 tickets, how to configure its policy, and what incident data it collects."
 sidebar_position: 110
 ---
 

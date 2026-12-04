@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configuration for the SharePoint Solution"
-description: "Recommended Configuration for the SharePoint Solution"
+description: "Learn how to set the host list, Connection Profile, run order, and query and analysis settings for the SharePoint Solution in Access Analyzer."
 sidebar_position: 10
 ---
 

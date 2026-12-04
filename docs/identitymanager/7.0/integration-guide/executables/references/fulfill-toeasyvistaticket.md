@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Fulfill-ToEasyVistaTicket"
-description: "Usercube-Fulfill-ToEasyVistaTicket"
+description: "Use the Identity Manager Usercube-Fulfill-ToEasyVistaTicket executable to create tickets in an EasyVista instance, with examples and arguments."
 sidebar_position: 190
 ---
 

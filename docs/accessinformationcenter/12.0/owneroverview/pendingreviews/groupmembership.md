@@ -1,6 +1,6 @@
 ---
 title: "Group Membership Window"
-description: "Group Membership Window"
+description: "Learn how to open the Group Membership window from a group trustee link in a Netwrix Access Information Center review to see its direct members."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SoD Clean Up"
-description: "SoD Clean Up"
+description: "Use Strongpoint for NetSuite Saved Searches to find unused roles, unused logins, and multiple-role users, so you can clean up roles and reduce SoD violations."
 sidebar_position: 40
 ---
 

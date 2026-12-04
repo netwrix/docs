@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the 1. HUB Metrics Job Group"
-description: "Recommended Configurations for the 1. HUB Metrics Job Group"
+description: "Review recommended Access Analyzer settings for the 1. HUB Metrics Job Group, including dependencies, connection profile, and schedule."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Local Mode Port Requirements"
-description: "Local Mode Port Requirements"
+description: "See the TCP port 445 SMB firewall setting Access Analyzer needs for Access Auditing and Sensitive Data Discovery Auditing scans in local mode."
 sidebar_position: 20
 ---
 

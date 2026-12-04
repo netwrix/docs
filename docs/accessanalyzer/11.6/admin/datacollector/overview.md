@@ -1,6 +1,6 @@
 ---
 title: "Data Collectors"
-description: "Data Collectors"
+description: "Configure Enterprise Auditor data collectors by adding queries from the library and setting the General, Data Source, and Filters tabs."
 sidebar_position: 80
 ---
 

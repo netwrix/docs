@@ -1,6 +1,6 @@
 ---
 title: "Target Dropbox Requirements, Permissions, and Ports"
-description: "Target Dropbox Requirements, Permissions, and Ports"
+description: "See the Dropbox Team Administrator permission, access token, and firewall ports that Enterprise Auditor needs to scan Dropbox."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Add Activity Token Complexity Policy"
-description: "Add Activity Token Complexity Policy"
+description: "Add an Activity Token Complexity policy in Privilege Secure by setting a name, Must Start With, Must End With, Length, and character exclusions."
 sidebar_position: 10
 ---
 

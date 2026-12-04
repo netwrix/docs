@@ -1,6 +1,6 @@
 ---
 title: "Dimension"
-description: ""
+description: "Define a Dimension in Identity Manager as an organizational filter for the role model, with XML examples for hierarchical dimensions and property details."
 sidebar_position: 3
 ---
 

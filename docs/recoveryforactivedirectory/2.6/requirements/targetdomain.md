@@ -1,6 +1,6 @@
 ---
 title: "Target Domains"
-description: "Target Domains"
+description: "Find the Windows Server versions Recovery for Active Directory can back up and the service account permissions needed for backup, rollback, and recovery."
 sidebar_position: 40
 ---
 

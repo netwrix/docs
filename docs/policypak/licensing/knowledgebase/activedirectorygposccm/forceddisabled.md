@@ -1,6 +1,6 @@
 ---
 title: "Why is PolicyPak Preferences (original version) \"forced disabled\" by default?"
-description: "Why is PolicyPak Preferences (original version) \"forced disabled\" by default?"
+description: "Learn why Netwrix PolicyPak Preferences is forced disabled on domain joined machines and how to enable it with the license file and an ADMX setting."
 sidebar_position: 70
 ---
 

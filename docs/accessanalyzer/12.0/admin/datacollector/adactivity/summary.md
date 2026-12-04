@@ -1,6 +1,6 @@
 ---
 title: "ADActivity: Summary"
-description: "ADActivity: Summary"
+description: "Review the configuration settings on the Access Analyzer Active Directory Activity DC wizard Summary page, then click Finish to save or Cancel to close."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Exporting False Positive Exclusion Filters"
-description: "Exporting False Positive Exclusion Filters"
+description: "Learn how to export selected False Positive Exclusion Filters to a TXT file in Access Analyzer by choosing filters, clicking Export, and saving the file."
 sidebar_position: 50
 ---
 

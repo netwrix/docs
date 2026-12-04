@@ -1,6 +1,6 @@
 ---
 title: "EX_CircularNesting Job"
-description: "EX_CircularNesting Job"
+description: "Find circular nesting in distribution groups with Access Analyzer and review the Circular Nesting Details and Domain Summary tables."
 sidebar_position: 10
 ---
 

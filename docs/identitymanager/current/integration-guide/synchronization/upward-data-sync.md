@@ -1,6 +1,6 @@
 ---
 title: "Upward Data Synchronization"
-description: "Upward Data Synchronization"
+description: "Learn how Sync Up copies managed systems data into Identity Manager in complete, incremental, or initial mode, plus the export step."
 sidebar_position: 10
 ---
 

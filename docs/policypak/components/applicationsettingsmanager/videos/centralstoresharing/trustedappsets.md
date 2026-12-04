@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Application Setting Manager (Understanding Trusted AppSets)"
-description: "PolicyPak Application Setting Manager (Understanding Trusted AppSets)"
+description: "Learn how Netwrix PolicyPak Application Settings Manager ships signed AppSets, so the DLLs are digitally signed, unaltered, and known to come from Netwrix."
 sidebar_position: 80
 ---
 

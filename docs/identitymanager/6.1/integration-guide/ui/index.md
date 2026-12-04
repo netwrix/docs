@@ -1,6 +1,6 @@
 ---
 title: "User Interface"
-description: "User Interface"
+description: "Find the step-by-step guides that show how to customize the Usercube User Interface."
 sidebar_position: 160
 ---
 

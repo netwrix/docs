@@ -1,6 +1,6 @@
 ---
 title: "Console Restoration"
-description: "Console Restoration"
+description: "Restore the Activity Monitor Console by recovering Agents.ini and FileMonitor.lic, so it can connect to deployed agents."
 sidebar_position: 40
 ---
 

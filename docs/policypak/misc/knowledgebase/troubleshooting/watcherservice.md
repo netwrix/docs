@@ -1,6 +1,6 @@
 ---
 title: "I see many instances of the PolicyPak Watcher service running on my clients, is that normal?"
-description: "I see many instances of the PolicyPak Watcher service running on my clients, is that normal?"
+description: "Find out why you see many PolicyPak Watcher service instances on clients, and how client architecture and logged-in users change the count."
 sidebar_position: 100
 ---
 

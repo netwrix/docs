@@ -1,6 +1,6 @@
 ---
 title: "System Configuration"
-description: "System Configuration"
+description: "Learn how to specify Netwrix Data Classification settings, manage licenses, and set up user roles and security privileges in the management console."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud: General Tips about On-Prem to PP Cloud Export"
-description: "PolicyPak Cloud: General Tips about On-Prem to PP Cloud Export"
+description: "Learn how to copy and paste your on-prem directives to upload them to Netwrix PolicyPak Cloud, a faster way to get going."
 sidebar_position: 80
 ---
 # PolicyPak Cloud: General Tips about On-Prem to PP Cloud Export

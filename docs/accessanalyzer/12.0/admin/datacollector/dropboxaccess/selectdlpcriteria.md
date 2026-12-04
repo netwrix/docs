@@ -1,6 +1,6 @@
 ---
 title: "DropboxAccess: Select DLP Criteria"
-description: "DropboxAccess: Select DLP Criteria"
+description: "Select which system and user criteria Access Analyzer uses to search for sensitive data, and use the Edit button to create or customize user-defined criteria."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "FS_GroupUsage Job"
-description: "FS_GroupUsage Job"
+description: "Learn how the Access Analyzer FS_GroupUsage job reports on group usage from targeted file servers, with its analysis task and the Stale Groups report."
 sidebar_position: 10
 ---
 

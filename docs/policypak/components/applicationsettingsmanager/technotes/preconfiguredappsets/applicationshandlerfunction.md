@@ -1,6 +1,6 @@
 ---
 title: "Firefox: Why doesn't the Firefox Applications Handler function work as expected?"
-description: "Firefox: Why doesn't the Firefox Applications Handler function work as expected?"
+description: "Learn why Netwrix PolicyPak Firefox Application Handlers may not behave as expected, including hard-coded handlers, internal opening, and MIME types."
 sidebar_position: 260
 ---
 

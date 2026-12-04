@@ -1,6 +1,6 @@
 ---
 title: "Exceptions by Type Report"
-description: "Exceptions by Type Report"
+description: "Review exceptions of a selected type in Access Information Center, see affected trustees and paths, and trace how each trustee was granted SharePoint rights."
 sidebar_position: 10
 ---
 

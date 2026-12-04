@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud + Azure AD: Better Together for Computer ILT and Computer Policy Targeting"
-description: "PolicyPak Cloud + Azure AD: Better Together for Computer ILT and Computer Policy Targeting"
+description: "Learn how to connect your Netwrix PolicyPak Cloud account to Azure AD to turn on computer side targeting for ILT and link policies to Azure Groups."
 sidebar_position: 20
 ---
 # PolicyPak Cloud + Azure AD: Better Together for Computer ILT and Computer Policy Targeting

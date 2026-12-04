@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Procedure"
-description: "Upgrade Procedure"
+description: "Learn how to upgrade Netwrix Recovery for Active Directory from v2.5 to v2.6 by running NetwrixRecovery_Setup.exe and keeping your existing database."
 sidebar_position: 60
 ---
 

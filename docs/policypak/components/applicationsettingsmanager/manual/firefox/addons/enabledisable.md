@@ -1,6 +1,6 @@
 ---
 title: "Using PolicyPak to Enable or Disable Add-Ons"
-description: "Using PolicyPak to Enable or Disable Add-Ons"
+description: "Learn how PolicyPak enables or disables Firefox add-ons, including extensions, themes, and plugins, by GUID, friendly name, or wildcards."
 sidebar_position: 10
 ---
 

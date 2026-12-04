@@ -1,6 +1,6 @@
 ---
 title: "Manual Edits"
-description: "Manual Edits"
+description: "Learn when the PolicyPak Capture Wizard needs a little manual help to get an application's captured elements where they need to be."
 sidebar_position: 20
 ---
 

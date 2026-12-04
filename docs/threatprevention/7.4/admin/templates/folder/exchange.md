@@ -1,6 +1,6 @@
 ---
 title: "Exchange Folder Templates"
-description: "Exchange Folder Templates"
+description: "Find the Threat Prevention Exchange templates for managed folders, organization, recipient, role based access control, and server changes."
 sidebar_position: 50
 ---
 

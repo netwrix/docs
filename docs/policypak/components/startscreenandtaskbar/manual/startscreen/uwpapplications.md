@@ -1,6 +1,6 @@
 ---
 title: "Adding UWP Applications"
-description: "Adding UWP Applications"
+description: "Learn how to add a UWP application such as Windows Calculator to a PolicyPak policy as a tile, choosing the tile size and naming the policy."
 sidebar_position: 20
 ---
 

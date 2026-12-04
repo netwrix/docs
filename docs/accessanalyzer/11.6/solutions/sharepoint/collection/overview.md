@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "Use the Access Analyzer SharePoint 0.Collection Job Group to collect farm data with the SPAA Data Collector and run system scans and bulk imports."
 sidebar_position: 20
 ---
 

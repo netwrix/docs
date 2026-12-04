@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMetrics: Scope"
-description: "ExchangeMetrics: Scope"
+description: "Use the Exchange Metrics Scope page in Access Analyzer to set the time period to collect data for and choose how results are grouped by day, week, or month."
 sidebar_position: 20
 ---
 

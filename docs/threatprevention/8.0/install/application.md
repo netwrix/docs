@@ -1,6 +1,6 @@
 ---
 title: "Application Server Install"
-description: "Application Server Install"
+description: "Install Netwrix Threat Prevention Server with the setup wizard: select components, set Enterprise Manager ports, and enter SQL Server login details."
 sidebar_position: 10
 ---
 

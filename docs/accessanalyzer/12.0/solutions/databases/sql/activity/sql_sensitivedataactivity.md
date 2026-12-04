@@ -1,6 +1,6 @@
 ---
 title: "SQL_SensitiveDataActivity Job"
-description: "SQL_SensitiveDataActivity Job"
+description: "Review DML activity (UPDATE, INSERT, DELETE, TRUNCATE) against objects with sensitive data using the Access Analyzer SQL_SensitiveDataActivity Job."
 sidebar_position: 40
 ---
 

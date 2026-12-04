@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "Sensitive Content Summary Report"
+description: "Use the Access Information Center Sensitive Content report at the SQL Server node to see how many tables contain criteria matches, plus details on each table."
 sidebar_position: 20
 ---
 

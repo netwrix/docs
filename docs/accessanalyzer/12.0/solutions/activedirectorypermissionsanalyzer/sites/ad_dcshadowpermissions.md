@@ -1,6 +1,6 @@
 ---
 title: "AD_DCShadowPermissions Job"
-description: "AD_DCShadowPermissions Job"
+description: "Use the Access Analyzer AD_DCShadowPermissions job to find Active Directory users who could perform a DCShadow attack, and review its analysis tasks and report."
 sidebar_position: 10
 ---
 

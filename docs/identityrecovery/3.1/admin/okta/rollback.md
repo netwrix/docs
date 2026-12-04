@@ -1,6 +1,6 @@
 ---
 title: "Rollback Objects"
-description: "Rollback Objects"
+description: "Learn how to revert an Okta object to its previous state in Identity Recovery by selecting it in a tenant and running the Object Rollback wizard."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Public Folder: Operations"
-description: "Public Folder: Operations"
+description: "Choose the Public Folder action operations in Access Analyzer, including rename, change permissions, custom attributes, replicas, limits, and delete."
 sidebar_position: 50
 ---
 

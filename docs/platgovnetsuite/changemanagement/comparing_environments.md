@@ -1,6 +1,6 @@
 ---
 title: "Comparing Environments"
-description: "Comparing Environments"
+description: "Set up TBA credentials, run a comparison, and view customization differences between source and target accounts in Strongpoint."
 sidebar_position: 170
 ---
 

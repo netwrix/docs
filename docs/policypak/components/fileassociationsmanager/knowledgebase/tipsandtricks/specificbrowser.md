@@ -1,6 +1,6 @@
 ---
 title: "How can I associate .HTM files with a specific browser, like Internet Explorer?"
-description: "How can I associate .HTM files with a specific browser, like Internet Explorer?"
+description: "Learn how Netwrix PolicyPak File Associations Manager associates .HTM files with IE, and why it doesn't route URLs typed into Firefox or Chrome."
 sidebar_position: 20
 ---
 

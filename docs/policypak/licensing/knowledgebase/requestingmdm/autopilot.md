@@ -1,6 +1,6 @@
 ---
 title: "How do I license Autopilot pre-provisioning foouser and autopilot user for my Intune MDM service?"
-description: "How do I license Autopilot pre-provisioning foouser and autopilot user for my Intune MDM service?"
+description: "Learn why Intune Autopilot pre-provisioning may use fake accounts like foouser that need UPN licensing, and how to find the string in the registry."
 sidebar_position: 90
 ---
 

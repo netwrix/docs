@@ -1,6 +1,6 @@
 ---
 title: "Copying Cells"
-description: "Copying Cells"
+description: "Copy a cell from an interactive grid in an Access Analyzer report to the clipboard: select the cell, right-click it, and select Copy Cell Data."
 sidebar_position: 40
 ---
 

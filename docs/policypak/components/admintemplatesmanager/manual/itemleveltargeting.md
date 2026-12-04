@@ -1,6 +1,6 @@
 ---
 title: "Using Item-Level Targeting with Collections and Policies"
-description: "Using Item-Level Targeting with Collections and Policies"
+description: "Learn how to use Item-Level Targeting in PolicyPak to apply a collection or an individual policy only to selected users or computers, with examples."
 sidebar_position: 20
 ---
 

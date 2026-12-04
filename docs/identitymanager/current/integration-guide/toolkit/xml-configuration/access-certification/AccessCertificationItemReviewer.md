@@ -1,6 +1,6 @@
 ---
 title: "AccessCertificationItemReviewer"
-description: ""
+description: "Identity Manager junction table that associates certification items with their reviewers when a campaign uses multi-reviewer mode."
 sidebar_position: 3
 ---
 

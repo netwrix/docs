@@ -1,6 +1,6 @@
 ---
 title: "Membership Reviews"
-description: "Membership Reviews"
+description: "Keep roles up to date in Strongpoint for NetSuite by completing membership reviews, removing users, and assigning additional reviewers."
 sidebar_position: 40
 ---
 

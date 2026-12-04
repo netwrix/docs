@@ -1,6 +1,6 @@
 ---
 title: "Logs from the Client"
-description: "Logs from the Client"
+description: "Look up PolicyPak CSE log files from the client, including ppUser.log, ppSwitched.log, and ppComputer.log, with locations and what each log covers."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "EntityTypeMenuItem"
-description: "EntityTypeMenuItem"
+description: "Use the EntityTypeMenuItem scaffolding in Identity Manager to create menu items for an entity type and its connector in the Nav, Top, and Dashboard sections."
 sidebar_position: 60
 ---
 

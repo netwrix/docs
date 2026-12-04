@@ -1,6 +1,6 @@
 ---
 title: "Process Exclusions Tab"
-description: "Process Exclusions Tab"
+description: "Change which Windows processes Activity Monitor excludes from monitoring by adding, editing, or removing entries on an output's Process Exclusions tab."
 sidebar_position: 80
 ---
 

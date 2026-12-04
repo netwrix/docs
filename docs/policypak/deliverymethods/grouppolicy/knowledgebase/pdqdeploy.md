@@ -1,6 +1,6 @@
 ---
 title: "How to use PDQ Deploy to collect PPLOGS from remote computers then save them to a network location"
-description: "How to use PDQ Deploy to collect PPLOGS from remote computers then save them to a network location"
+description: "Create a PDQ Deploy package with Command steps that run pplogs on remote computers and save the PPLOGS zip files to a network share."
 sidebar_position: 10
 ---
 

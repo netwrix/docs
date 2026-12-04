@@ -1,6 +1,6 @@
 ---
 title: "Oracle_SensitiveDataPermissions Job"
-description: "Oracle_SensitiveDataPermissions Job"
+description: "Learn how the Oracle_SensitiveDataPermissions Job in Access Analyzer reports permissions on database objects with sensitive data on Oracle servers."
 sidebar_position: 10
 ---
 

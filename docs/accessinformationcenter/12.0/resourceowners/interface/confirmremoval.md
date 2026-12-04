@@ -1,6 +1,6 @@
 ---
 title: "Confirm Removal Window"
-description: "Confirm Removal Window"
+description: "Learn how to remove a resource from the Resource Owners interface in Access Information Center, and what happens to owner history and pending actions."
 sidebar_position: 50
 ---
 

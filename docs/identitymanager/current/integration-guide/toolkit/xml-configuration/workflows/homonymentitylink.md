@@ -1,6 +1,6 @@
 ---
 title: "HomonymEntityLink"
-description: ""
+description: "Configure the homonym workflow in Identity Manager with HomonymEntityLink, including its required properties and the Filter child element that finds homonyms."
 sidebar_position: 1
 ---
 

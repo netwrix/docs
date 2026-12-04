@@ -1,6 +1,6 @@
 ---
 title: "CompositeRole"
-description: ""
+description: "Declare a bundle in Identity Manager XML and review CompositeRole properties, including approval workflow, grace period, and maximum duration."
 sidebar_position: 3
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "XML Data Files from PolicyPak Start Screen Manager"
-description: "XML Data Files from PolicyPak Start Screen Manager"
+description: "Learn how to export PolicyPak Start Screen Manager settings for Windows 10 as an XML file, including a single policy, a collection, or the whole node."
 sidebar_position: 90
 ---
 

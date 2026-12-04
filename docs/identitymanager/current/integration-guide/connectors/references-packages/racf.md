@@ -1,6 +1,6 @@
 ---
 title: "RACF"
-description: "RACF"
+description: "Use the Identity Manager Mainframe/RACF package to export RACF users and profiles with Usercube-Export-Racf.dll, which has no fulfill or incremental mode."
 sidebar_position: 290
 ---
 

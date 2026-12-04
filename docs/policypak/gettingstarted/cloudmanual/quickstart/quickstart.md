@@ -1,6 +1,6 @@
 ---
 title: "Setup, Download, Install, and Verify"
-description: "Setup, Download, Install, and Verify"
+description: "Set up a test client, download the PolicyPak Cloud MSI, install the client-side extension manually, and verify that Netwrix PolicyPak Cloud is working."
 sidebar_position: 40
 ---
 

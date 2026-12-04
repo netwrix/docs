@@ -1,6 +1,6 @@
 ---
 title: "Create Roles in the Role Catalog"
-description: "Create Roles in the Role Catalog"
+description: "Learn how to define single roles in the Usercube role catalog to model entitlements, and create them manually or with role naming rules."
 sidebar_position: 90
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPakCloud: How to deploy PolicyPak specific settings (using in-cloud editors and exporting from on-prem)"
-description: "PolicyPakCloud: How to deploy PolicyPak specific settings (using in-cloud editors and exporting from on-prem)"
+description: "Learn how to deploy PolicyPak settings in Netwrix PolicyPak Cloud using in-cloud editors, or export on-prem directives as XML and upload them."
 sidebar_position: 50
 ---
 # PolicyPakCloud: How to deploy PolicyPak specific settings (using in-cloud editors and exporting from on-prem)

@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Details Report"
-description: "Sensitive Content Details Report"
+description: "See which tables on an instance have criteria matches, with criteria name, type, path, and count, in Access Information Center."
 sidebar_position: 10
 ---
 

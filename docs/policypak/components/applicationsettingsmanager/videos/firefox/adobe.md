@@ -1,6 +1,6 @@
 ---
 title: "Change Firefox application handler (like PDF) to Adobe Reader"
-description: "Change Firefox application handler (like PDF) to Adobe Reader"
+description: "Learn how PolicyPak makes Firefox open PDF files in Adobe Reader, or save or ask, for any extension type such as .pdf, .zip, and .rar."
 sidebar_position: 110
 ---
 # Change Firefox application handler (like PDF) to Adobe Reader

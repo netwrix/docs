@@ -1,6 +1,6 @@
 ---
 title: "How can I present a custom dialog (or no dialog) if Browser Router (or the CSE) stops working or crashes?"
-description: "How can I present a custom dialog (or no dialog) if Browser Router (or the CSE) stops working or crashes?"
+description: "Use the Netwrix PolicyPak ADMX setting to show default text, a custom title and text, or no dialog when Browser Router or the CSE has a problem."
 sidebar_position: 150
 ---
 

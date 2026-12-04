@@ -1,6 +1,6 @@
 ---
 title: "SMARTLog: Sample Host"
-description: "SMARTLog: Sample Host"
+description: "Configure the Sample Host page in the Access Analyzer SMARTLog wizard by choosing the local computer or another computer for a test query on the Criteria page."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Policy Templates: Security and Audit Policy Tracker"
-description: "Policy Templates: Security and Audit Policy Tracker"
+description: "Enable the Security and Audit Policy Tracker in Netwrix Change Tracker to detect changes to Windows security settings and audit policies."
 sidebar_position: 90
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Best Practices Folder Templates"
-description: "Best Practices Folder Templates"
+description: "Browse Threat Prevention Best Practices templates for Active Directory, Exchange, File System, and Object Lockdown, with setup notes and cautions."
 sidebar_position: 20
 ---
 

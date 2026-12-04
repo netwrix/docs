@@ -1,6 +1,6 @@
 ---
 title: "Least Privilege Manager Implementation QuickStart Guide"
-description: "Least Privilege Manager Implementation QuickStart Guide"
+description: "Follow this Netwrix PolicyPak Least Privilege Manager quickstart to remove local admin rights using GPOs, an MDM service like Intune, or PolicyPak Cloud."
 sidebar_position: 1
 ---
 

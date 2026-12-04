@@ -1,6 +1,6 @@
 ---
 title: "Configure Honeytoken Threats"
-description: "Configure Honeytoken Threats"
+description: "Choose a Honeytoken username format and set up LDAP monitoring for it in Threat Manager, Threat Prevention, or Activity Monitor using the copied LDAP filter."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PowerShellProv"
-description: "PowerShellProv"
+description: "Learn how PowerShellProv in Identity Manager synchronizes an external system with a custom PowerShell script, including its package characteristics."
 sidebar_position: 270
 ---
 

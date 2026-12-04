@@ -1,6 +1,6 @@
 ---
 title: "FS_QuarantineData Job"
-description: "FS_QuarantineData Job"
+description: "Learn how the Access Analyzer FS_QuarantineData job quarantines files pending cleanup and which action tasks to enable, such as breaking inherited permissions."
 sidebar_position: 10
 ---
 

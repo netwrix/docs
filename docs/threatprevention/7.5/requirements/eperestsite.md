@@ -1,6 +1,6 @@
 ---
 title: "EPE Rest Site Requirements"
-description: "EPE Rest Site Requirements"
+description: "Learn the IIS, DotNet, ASP.NET, and SQL Server requirements for installing the Enterprise Password Enforcer Rest Site with Threat Prevention."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Besides the installation of Design Studio, are there any additional components I need on my computer in order to create my own AppSets?"
-description: "Besides the installation of Design Studio, are there any additional components I need on my computer in order to create my own AppSets?"
+description: "Learn which extra software you need besides Design Studio to create AppSets in Netwrix PolicyPak: a free Visual C++ Express Edition and the apps you manage."
 sidebar_position: 10
 ---
 

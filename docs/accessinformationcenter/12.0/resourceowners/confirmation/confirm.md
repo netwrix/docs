@@ -1,6 +1,6 @@
 ---
 title: "Confirm Ownership Wizard"
-description: "Confirm Ownership Wizard"
+description: "Use the Confirm Ownership wizard in Access Information Center to review resource owners, remove any you skip, and send ownership confirmation emails."
 sidebar_position: 10
 ---
 

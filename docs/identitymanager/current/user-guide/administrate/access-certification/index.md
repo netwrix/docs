@@ -1,6 +1,6 @@
 ---
 title: "Perform Access Certification"
-description: "Perform Access Certification"
+description: "Learn how to perform access certification in Identity Manager by scheduling and executing a campaign to review assigned permissions for auditing purposes."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Proxy Mode Server Requirements"
-description: "Proxy Mode Server Requirements"
+description: "Review Access Analyzer proxy server requirements, including Windows Server versions, RAM, CPU cores, and disk space by environment size."
 sidebar_position: 10
 ---
 

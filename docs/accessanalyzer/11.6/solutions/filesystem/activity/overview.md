@@ -1,6 +1,6 @@
 ---
 title: "5.Activity Job Group"
-description: "5.Activity Job Group"
+description: "Report on activity events from file servers in Access Analyzer, including forensics, least privilege, security, and usage statistics."
 sidebar_position: 70
 ---
 

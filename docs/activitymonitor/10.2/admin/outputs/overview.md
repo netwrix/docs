@@ -1,6 +1,6 @@
 ---
 title: "Output Types"
-description: "Output Types"
+description: "Learn which output types Netwrix Activity Monitor offers for sending activity events to 1Secure, Access Analyzer, Syslog, Threat Manager, or log files."
 sidebar_position: 40
 ---
 

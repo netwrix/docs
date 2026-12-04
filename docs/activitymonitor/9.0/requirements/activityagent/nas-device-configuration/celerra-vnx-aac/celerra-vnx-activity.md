@@ -1,6 +1,6 @@
 ---
 title: "Dell Celerra & Dell VNX Activity Auditing Configuration"
-description: "Dell Celerra & Dell VNX Activity Auditing Configuration"
+description: "Follow the checklist to configure Dell Celerra and Dell VNX SMB audit events, install Dell CEE, and set up the Activity Monitor to monitor the host."
 sidebar_position: 20
 ---
 

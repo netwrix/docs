@@ -1,6 +1,6 @@
 ---
 title: "Chrome: How do I manage certificates with Google Chrome?"
-description: "Chrome: How do I manage certificates with Google Chrome?"
+description: "Learn how to manage certificates for Google Chrome in PolicyPak by using the IE + Certs features, which also set Chrome, and watch the how-to video."
 sidebar_position: 30
 ---
 

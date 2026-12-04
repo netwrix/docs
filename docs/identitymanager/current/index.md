@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Identity Manager 7.2"
-description: "Netwrix Identity Manager 7.2"
+description: "Find Netwrix Identity Manager guides for introduction, user configuration, XML integration, production installation, and migration to a new version."
 sidebar_position: 10
 ---
 

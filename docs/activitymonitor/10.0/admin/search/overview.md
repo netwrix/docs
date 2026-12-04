@@ -1,6 +1,6 @@
 ---
 title: "Search Feature"
-description: "Search Feature"
+description: "Use the Activity Monitor search feature to query monitored file, Active Directory, and SharePoint activity, then filter, sort, and export results."
 sidebar_position: 50
 ---
 

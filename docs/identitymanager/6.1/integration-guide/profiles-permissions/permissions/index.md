@@ -1,6 +1,6 @@
 ---
 title: "References: Permissions"
-description: "References: Permissions"
+description: "Look up Identity Manager permission paths, such as create, delete, query, and update, for access certification, access control, connectors, and provisioning."
 sidebar_position: 10
 ---
 

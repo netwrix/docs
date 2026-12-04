@@ -1,6 +1,6 @@
 ---
 title: "Does LT count users?"
-description: "Does LT count users?"
+description: "Learn how Netwrix PolicyPak licensing works: only the computer needs a license, and all users who log on receive PolicyPak computer and user GPOs."
 sidebar_position: 100
 ---
 

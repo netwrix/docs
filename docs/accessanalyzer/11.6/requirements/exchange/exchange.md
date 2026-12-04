@@ -1,6 +1,6 @@
 ---
 title: "Exchange Solution"
-description: "Exchange Solution"
+description: "Review Netwrix Enterprise Auditor requirements for Exchange scans, including RAM, CPU, and disk sizing for the console and SQL Server."
 sidebar_position: 80
 ---
 

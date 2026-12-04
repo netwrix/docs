@@ -1,6 +1,6 @@
 ---
 title: "Network Scan"
-description: "Network Scan"
+description: "Learn how to configure a multi-device network scan in Change Tracker, from defining devices and credentials to scheduling the Network Port Tracker."
 sidebar_position: 130
 ---
 

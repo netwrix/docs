@@ -1,6 +1,6 @@
 ---
 title: "Manage Firefox Plug-ins using PolicyPakand the PolicyPak DesignStudio"
-description: "Manage Firefox Plug-ins using PolicyPakand the PolicyPak DesignStudio"
+description: "Watch how Netwrix PolicyPak manages Firefox plugins, starting from an example Pak and making settings for whatever plugins you want."
 sidebar_position: 70
 ---
 # Manage Firefox Plug-ins using PolicyPakand the PolicyPak DesignStudio

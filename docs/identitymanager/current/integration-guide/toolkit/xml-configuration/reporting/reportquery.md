@@ -1,6 +1,6 @@
 ---
 title: "ReportQuery"
-description: ""
+description: "Define queries in Identity Manager to generate a report in a CSV file, with examples and the required properties for each query."
 sidebar_position: 1
 ---
 

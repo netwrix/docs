@@ -1,6 +1,6 @@
 ---
 title: "Access Control"
-description: "Access Control"
+description: "Browse Identity Manager pages for Accesscontrolpermission, Accesscontrolrule, Assignedprofile, Openidclient, Profile, and Profilecontext."
 sidebar_position: 10
 ---
 

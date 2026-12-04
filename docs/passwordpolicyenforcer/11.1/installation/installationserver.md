@@ -1,6 +1,6 @@
 ---
 title: "Install Password Policy Enforcer on a Server"
-description: "Install Password Policy Enforcer on a Server"
+description: "Install Password Policy Enforcer on a domain controller or server, choosing PPE Server, Configuration Console, and Mailer Service features step by step."
 sidebar_position: 20
 ---
 

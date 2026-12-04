@@ -1,6 +1,6 @@
 ---
 title: "WorkflowAddAndEndRecordEntityForm"
-description: "WorkflowAddAndEndRecordEntityForm"
+description: "Learn how Identity Manager displays a form to define the end date of an existing record and replace it with a new record at that date."
 sidebar_position: 10
 ---
 

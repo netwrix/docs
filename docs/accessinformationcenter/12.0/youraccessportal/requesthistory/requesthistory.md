@@ -1,6 +1,6 @@
 ---
 title: "Request History Page"
-description: "Request History Page"
+description: "Review the status of pending and processed access requests in the Your Access portal in Access Information Center, and cancel pending requests or view notes."
 sidebar_position: 20
 ---
 

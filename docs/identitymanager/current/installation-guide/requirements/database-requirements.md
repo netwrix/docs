@@ -1,6 +1,6 @@
 ---
 title: "Database"
-description: "Database"
+description: "Review Identity Manager database requirements: disk storage, SQL Server 2022 or later, authentication, roles, and the MAXDOP setting."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Elevating COM / CSLID Class Items"
-description: "Elevating COM / CSLID Class Items"
+description: "Learn how PolicyPak can elevate a COM / CSLID class item to overcome a UAC prompt by creating a COM Class Policy and choosing how to provide the CSLID."
 sidebar_position: 60
 ---
 

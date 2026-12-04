@@ -1,6 +1,6 @@
 ---
 title: "What are the most common questions about editing policies using the PolicyPakCloud policy editor (instead of using the MMC to upload to PolicyPak Cloud?)"
-description: "What are the most common questions about editing policies using the PolicyPakCloud policy editor (instead of using the MMC to upload to PolicyPak Cloud?)"
+description: "Find answers about creating and editing policies in the Netwrix PolicyPak Cloud editor, including Admin Templates, Security settings, and custom ADMX files."
 sidebar_position: 50
 ---
 

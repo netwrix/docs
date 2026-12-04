@@ -1,6 +1,6 @@
 ---
 title: "Access Requests Interface"
-description: "Access Requests Interface"
+description: "View pending requests, send reminders to owners, and review the audit trail of processed requests in Access Information Center."
 sidebar_position: 10
 ---
 

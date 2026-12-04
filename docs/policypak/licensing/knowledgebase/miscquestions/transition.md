@@ -1,6 +1,6 @@
 ---
 title: "Why must I transition from Legacy to Universal licenses (and what are the differences?)"
-description: "Why must I transition from Legacy to Universal licenses (and what are the differences?)"
+description: "Learn why Netwrix PolicyPak moved from Legacy to Universal licenses, and compare how each license type handles keys, capabilities, MDM, and components."
 sidebar_position: 30
 ---
 

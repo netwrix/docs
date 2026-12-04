@@ -1,6 +1,6 @@
 ---
 title: "License Management"
-description: "License Management"
+description: "Learn how to revoke a computer's license for a specific component in PolicyPak Cloud so the license returns to the pool for other computers to use."
 sidebar_position: 50
 ---
 

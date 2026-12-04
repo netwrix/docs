@@ -1,6 +1,6 @@
 ---
 title: "How to resolve error message \"Could not sync with cloud…\" caused by disabling TLS 1.0"
-description: "How to resolve error message \"Could not sync with cloud…\" caused by disabling TLS 1.0"
+description: "Fix the Netwrix PolicyPak Cloud Client sync and registration errors after disabling TLS 1.0 by adding the SchUseStrongCrypto registry DWORD and rebooting."
 sidebar_position: 60
 ---
 

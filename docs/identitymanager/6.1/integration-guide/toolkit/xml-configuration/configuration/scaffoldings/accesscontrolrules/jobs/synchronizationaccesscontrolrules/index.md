@@ -1,6 +1,6 @@
 ---
 title: "SynchronizationAccessControlRules"
-description: "SynchronizationAccessControlRules"
+description: "Generate execution rights for Prepare-Synchronization and synchronization tasks for a given profile in Identity Manager."
 sidebar_position: 120
 ---
 

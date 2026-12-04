@@ -1,6 +1,6 @@
 ---
 title: "Databases Tab"
-description: "Databases Tab"
+description: "Review the server database on a selected resource in Privilege Secure, including database name, members, and status, and search the table to filter results."
 sidebar_position: 10
 ---
 

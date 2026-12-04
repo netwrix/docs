@@ -1,6 +1,6 @@
 ---
 title: "SystemInfo: Shares List"
-description: "SystemInfo: Shares List"
+description: "Configure which shares Access Analyzer includes or excludes for File Shares, including system, special, hidden, and nested shared folders."
 sidebar_position: 30
 ---
 

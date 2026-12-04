@@ -1,6 +1,6 @@
 ---
 title: "Nutanix Target Requirements"
-description: "Nutanix Target Requirements"
+description: "Permissions and firewall ports Netwrix Enterprise Auditor requires for Access Auditing, Sensitive Data Discovery, and Activity Auditing on Nutanix."
 sidebar_position: 90
 ---
 

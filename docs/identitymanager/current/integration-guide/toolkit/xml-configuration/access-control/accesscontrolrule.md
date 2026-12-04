@@ -1,6 +1,6 @@
 ---
 title: "AccessControlRule"
-description: ""
+description: "Configure an access control rule in Identity Manager to give a profile permissions on an entity type, using entries and filters."
 sidebar_position: 3
 ---
 

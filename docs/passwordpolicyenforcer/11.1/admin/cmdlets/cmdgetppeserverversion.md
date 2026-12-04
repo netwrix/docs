@@ -1,6 +1,6 @@
 ---
 title: "Get-PPEServerVersion"
-description: "Get-PPEServerVersion"
+description: "Use the Get-PPEServerVersion cmdlet to return the Password Policy Enforcer server version from a domain controller or a locally installed PPE Server."
 sidebar_position: 140
 ---
 

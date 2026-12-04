@@ -1,6 +1,6 @@
 ---
 title: "Access Analyzer Core Installation"
-description: "Access Analyzer Core Installation"
+description: "Install the Access Analyzer Console with the Setup Wizard: choose a destination folder, add your license file, review license features, and install."
 sidebar_position: 20
 ---
 

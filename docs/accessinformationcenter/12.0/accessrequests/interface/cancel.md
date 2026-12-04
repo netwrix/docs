@@ -1,6 +1,6 @@
 ---
 title: "Cancel Request Wizard"
-description: "Cancel Request Wizard"
+description: "Learn how to cancel a pending access request in the Access Information Center, add an optional note for the requester, and find the request in Request History."
 sidebar_position: 10
 ---
 

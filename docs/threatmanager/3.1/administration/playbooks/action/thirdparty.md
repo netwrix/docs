@@ -1,6 +1,6 @@
 ---
 title: "Third-Party Applications Target Actions"
-description: "Third-Party Applications Target Actions"
+description: "Configure Threat Manager actions that target third-party applications such as ServiceNow, Duo, Microsoft Teams, Slack, Twilio, and VirusTotal."
 sidebar_position: 50
 ---
 

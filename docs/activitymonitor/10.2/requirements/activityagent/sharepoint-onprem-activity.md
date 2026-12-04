@@ -1,6 +1,6 @@
 ---
 title: "SharePoint On-Premise Activity Auditing Configuration"
-description: "SharePoint On-Premise Activity Auditing Configuration"
+description: "Enable SharePoint event auditing for each site collection on SharePoint 2013 through 2019 so Netwrix Activity Monitor can monitor activity."
 sidebar_position: 50
 ---
 

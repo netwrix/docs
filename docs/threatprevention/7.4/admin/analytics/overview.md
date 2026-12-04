@@ -1,6 +1,6 @@
 ---
 title: "Analytics Interface"
-description: "Analytics Interface"
+description: "Use the Threat Prevention Analytics interface to view incident graphs, turn analytic monitoring on or off, and protect analytic policies with permissions."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Home Folder"
-description: "Home Folder"
+description: "Learn how the Identity Manager Home Folder connector exports home folder names to a CSV file, including its prerequisites, connection settings, and output."
 sidebar_position: 80
 ---
 

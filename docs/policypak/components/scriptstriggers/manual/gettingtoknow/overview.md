@@ -1,6 +1,6 @@
 ---
 title: "Getting to Know Scripts & Triggers Manager"
-description: "Getting to Know Scripts & Triggers Manager"
+description: "Find the Netwrix PolicyPak Scripts & Triggers Manager node, learn how policies and collections differ, and download the sample scripts to follow along."
 sidebar_position: 30
 ---
 

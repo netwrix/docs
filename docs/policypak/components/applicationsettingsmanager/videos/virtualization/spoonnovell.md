@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak extends Group Policy to Spoon / Novell ZENworks App Virtualization"
-description: "PolicyPak extends Group Policy to Spoon / Novell ZENworks App Virtualization"
+description: "Watch how Netwrix PolicyPak uses Group Policy to deliver and lock down settings in Spoon and Novell ZENworks virtualized applications."
 sidebar_position: 60
 ---
 # PolicyPak extends Group Policy to Spoon / Novell ZENworks App Virtualization

@@ -1,6 +1,6 @@
 ---
 title: "ResourcePickerControlRules"
-description: "ResourcePickerControlRules"
+description: "Use ResourcePickerControlRules in Identity Manager to create the reading right of the resource picker for a profile, with an example and generated XML."
 sidebar_position: 30
 ---
 

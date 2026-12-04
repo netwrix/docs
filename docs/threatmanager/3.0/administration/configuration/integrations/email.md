@@ -1,6 +1,6 @@
 ---
 title: "Email Page"
-description: "Email Page"
+description: "Configure email notifications in Threat Manager by entering the mail server, port, and sender address, then send a test email and save settings."
 sidebar_position: 60
 ---
 

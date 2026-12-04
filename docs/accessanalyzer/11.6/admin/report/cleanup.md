@@ -1,6 +1,6 @@
 ---
 title: "Report Cleanup when Deleting a Job or Job Group"
-description: "Report Cleanup when Deleting a Job or Job Group"
+description: "Use the Delete Job and Delete Group wizards in Enterprise Auditor to delete a job or job group along with selected published reports."
 sidebar_position: 70
 ---
 

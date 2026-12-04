@@ -1,6 +1,6 @@
 ---
 title: "Server Configuration"
-description: "Server Configuration"
+description: "Set up Identity Manager Server end-user authentication, database connection, and general-purpose settings in appsettings.json or environment variables."
 sidebar_position: 10
 ---
 

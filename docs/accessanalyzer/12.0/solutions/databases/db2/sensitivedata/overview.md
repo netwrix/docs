@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Data Job Group"
-description: "Sensitive Data Job Group"
+description: "Use the Access Analyzer Sensitive Data job group to find where sensitive data exists in targeted Db2 database servers and who has access to it."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Threat Manager Tab"
-description: "Threat Manager Tab"
+description: "Edit the Activity Monitor connection to Netwrix Threat Manager by changing the server and port, App Token, and periodic AD Status Check event reporting."
 sidebar_position: 110
 ---
 

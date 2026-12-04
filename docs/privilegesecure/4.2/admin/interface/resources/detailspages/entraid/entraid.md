@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Details Page"
-description: "Microsoft Entra ID Details Page"
+description: "View and edit a Microsoft Entra ID tenant resource in Netwrix Privilege Secure, including tenant ID, email domain, group membership collection, and sync."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How do I turn on enhanced logging for PolicyPak Group Policy Compliance Reporter if asked to do so?"
-description: "How do I turn on enhanced logging for PolicyPak Group Policy Compliance Reporter if asked to do so?"
+description: "Turn on enhanced logging for Netwrix PolicyPak Group Policy Compliance Reporter using .reg files, then zip the logs and upload them to Support."
 sidebar_position: 70
 ---
 

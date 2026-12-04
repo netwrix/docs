@@ -1,6 +1,6 @@
 ---
 title: "0.Collection > EX_IISLogs Job"
-description: "0.Collection > EX_IISLogs Job"
+description: "Learn how the Access Analyzer EX_IISLogs Job collects IIS Logs for ActiveSync, Outlook Web Access, and Outlook Anywhere reports."
 sidebar_position: 20
 ---
 

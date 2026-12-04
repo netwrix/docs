@@ -1,6 +1,6 @@
 ---
 title: "Opportunistic Clearance"
-description: "Opportunistic Clearance"
+description: "Enable opportunistic clearance in Strongpoint to automatically clear low-risk non-compliant change logs for scripts, fields, records, and searches."
 sidebar_position: 180
 ---
 

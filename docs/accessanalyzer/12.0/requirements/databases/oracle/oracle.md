@@ -1,6 +1,6 @@
 ---
 title: "Target Oracle Requirements, Permissions, and Ports"
-description: "Target Oracle Requirements, Permissions, and Ports"
+description: "Review the permissions, firewall ports, and data collectors Access Analyzer needs to scan Oracle Database 12c, 18c, and 19c targets."
 sidebar_position: 40
 ---
 

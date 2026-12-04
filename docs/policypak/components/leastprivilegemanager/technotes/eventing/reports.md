@@ -1,6 +1,6 @@
 ---
 title: "How to use Netwrix Auditor to Report on PolicyPak events"
-description: "How to use Netwrix Auditor to Report on PolicyPak events"
+description: "Set up a Netwrix Auditor monitoring plan to collect PolicyPak events, filter event IDs, configure alerts, and view event log reports for LPM policies."
 sidebar_position: 20
 ---
 

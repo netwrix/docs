@@ -1,6 +1,6 @@
 ---
 title: "Setting Up Multi-Stream Approval"
-description: "Setting Up Multi-Stream Approval"
+description: "Set up multi-stream approval in Strongpoint for NetSuite: create a process record and policy, attach the process, and submit a change request."
 sidebar_position: 60
 ---
 

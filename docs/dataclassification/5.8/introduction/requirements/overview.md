@@ -1,6 +1,6 @@
 ---
 title: "Requirements to Install Netwrix Data Classification"
-description: "Requirements to Install Netwrix Data Classification"
+description: "Find the hardware requirements, software requirements, and account permissions to review before you deploy Netwrix Data Classification."
 sidebar_position: 30
 ---
 

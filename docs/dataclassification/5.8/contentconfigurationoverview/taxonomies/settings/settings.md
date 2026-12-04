@@ -1,6 +1,6 @@
 ---
 title: "Taxonomy Settings"
-description: "Taxonomy Settings"
+description: "Find out how to configure taxonomy settings in Data Classification, including the settings panel, global settings, and term settings."
 sidebar_position: 5
 ---
 

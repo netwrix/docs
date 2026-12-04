@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak & Netwrix Privilege Secure"
-description: "PolicyPak & Netwrix Privilege Secure"
+description: "Learn how the PolicyPak CSE is the agent for Netwrix Privilege Secure, brokering application launches with 2fa and recording the whole screen."
 sidebar_position: 90
 ---
 

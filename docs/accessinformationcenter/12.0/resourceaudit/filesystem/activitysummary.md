@@ -1,6 +1,6 @@
 ---
 title: "Activity Summary Report"
-description: "Activity Summary Report"
+description: "See total operations on files and folders for each scanned server, with event counts and statistics, in Access Analyzer."
 sidebar_position: 20
 ---
 

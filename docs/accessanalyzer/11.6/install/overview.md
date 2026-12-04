@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Find instructions for installing and upgrading Enterprise Auditor, the Sensitive Data Discovery Add-on, File System Proxy Service, and SharePoint Agent."
 sidebar_position: 30
 ---
 

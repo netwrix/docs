@@ -1,6 +1,6 @@
 ---
 title: "Push Change Request"
-description: "Push Change Request"
+description: "Send external ticket details to Strongpoint with a POST request to create a matching Change Request, including body fields, headers, and responses."
 sidebar_position: 60
 ---
 

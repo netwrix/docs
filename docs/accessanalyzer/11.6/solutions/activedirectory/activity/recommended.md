@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the 6.Activity Job Group"
-description: "Recommended Configurations for the 6.Activity Job Group"
+description: "Learn the dependencies, connection profile, scheduling, and history retention settings for Active Directory jobs in Enterprise Auditor."
 sidebar_position: 10
 ---
 

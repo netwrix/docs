@@ -1,6 +1,6 @@
 ---
 title: "Other Policy Delivery Mechanisms"
-description: "Other Policy Delivery Mechanisms"
+description: "Learn how PolicyPak Cloud licensing works alongside GPO, on-prem, and MDM delivery, and how directives merge when Group Policy conflicts."
 sidebar_position: 20
 ---
 

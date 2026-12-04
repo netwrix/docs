@@ -1,6 +1,6 @@
 ---
 title: "EX_MailboxSizes Job"
-description: "EX_MailboxSizes Job"
+description: "Use the Access Analyzer EX_MailboxSizes job to analyze mailbox sizing and growth and view reports on the largest mailboxes and Recoverable Items folders."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Access Analyzer Initial Configuration"
-description: "Access Analyzer Initial Configuration"
+description: "Run the Access Analyzer Configuration Wizard to set SQL Server options, the schedule service account, and usage statistics before opening the Console."
 sidebar_position: 30
 ---
 

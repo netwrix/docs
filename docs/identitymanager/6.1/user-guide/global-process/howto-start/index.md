@@ -1,6 +1,6 @@
 ---
 title: "How to Start"
-description: "How to Start"
+description: "Choose a starting path for Usercube: begin with the workforce directory, or connect an external system and optionally build the role model first."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Search Feature"
-description: "Search Feature"
+description: "Use the Activity Monitor search feature to query monitored activity by source type, then filter, sort, and export the results to a CSV or JSON file."
 sidebar_position: 50
 ---
 

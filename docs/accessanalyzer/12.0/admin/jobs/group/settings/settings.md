@@ -1,6 +1,6 @@
 ---
 title: "Job Groups Settings Node"
-description: "Job Groups Settings Node"
+description: "Configure a job group's Settings node in Access Analyzer: set Connection, History, Host Lists Assignment, Reporting, and Storage, or break inheritance."
 sidebar_position: 10
 ---
 

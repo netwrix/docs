@@ -1,6 +1,6 @@
 ---
 title: "NotificationTemplate"
-description: ""
+description: "Overwrite the subject or body of a native notification in Identity Manager with personalized Razor cshtml templates, with XML examples and properties."
 sidebar_position: 2
 ---
 

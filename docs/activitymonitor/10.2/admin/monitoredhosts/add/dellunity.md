@@ -1,6 +1,6 @@
 ---
 title: "Dell Unity"
-description: "Dell Unity"
+description: "Learn how to add a Dell Unity host to Netwrix Activity Monitor, choose protocols and operations, set log file or Syslog output, and edit host properties."
 sidebar_position: 40
 ---
 

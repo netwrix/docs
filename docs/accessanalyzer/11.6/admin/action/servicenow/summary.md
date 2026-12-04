@@ -1,6 +1,6 @@
 ---
 title: "ServiceNow Action: Summary"
-description: "ServiceNow Action: Summary"
+description: "Review the summary of the configured query in the Access Analyzer ServiceNow Action Module Wizard, then click Finish to save changes or Cancel to close."
 sidebar_position: 40
 ---
 

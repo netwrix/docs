@@ -1,6 +1,6 @@
 ---
 title: "Exchange"
-description: "Exchange"
+description: "Configure the Exchange node in Enterprise Auditor to set up MAPI connections, choose a connection setting by Exchange version, and test the connection."
 sidebar_position: 40
 ---
 

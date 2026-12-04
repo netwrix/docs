@@ -1,6 +1,6 @@
 ---
 title: "Proxy Mode as a Service Port Requirements"
-description: "Proxy Mode as a Service Port Requirements"
+description: "Firewall port requirements for Access Analyzer proxy mode as a service, including TCP ports 8766, 8767, 445, 135, 80, and 443 for FSAA and NetApp scans."
 sidebar_position: 20
 ---
 

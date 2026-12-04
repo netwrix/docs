@@ -1,6 +1,6 @@
 ---
 title: "How do I license PolicyPak if I use Azure / Azure Active Directory / Azure Active Directory Domain Services / AD Domain Controllers in Azure?"
-description: "How do I license PolicyPak if I use Azure / Azure Active Directory / Azure Active Directory Domain Services / AD Domain Controllers in Azure?"
+description: "License Netwrix PolicyPak with Active Directory, Azure Active Directory, Domain Controllers in Azure, or Azure AD Domain Services."
 sidebar_position: 40
 ---
 

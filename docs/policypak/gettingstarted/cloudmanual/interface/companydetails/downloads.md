@@ -1,6 +1,6 @@
 ---
 title: "Downloads"
-description: "Downloads"
+description: "Download the PolicyPak Cloud client from the Company Details tab, choosing the 32-bit or 64-bit version or both as a bundled ZIP, or an older version."
 sidebar_position: 30
 ---
 

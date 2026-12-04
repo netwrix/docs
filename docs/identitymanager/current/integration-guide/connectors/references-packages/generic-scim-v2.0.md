@@ -1,6 +1,6 @@
 ---
 title: "Generic SCIM v2.0"
-description: "Generic SCIM v2.0"
+description: "Learn how Identity Manager manages users and groups in any RFC 7643/7644-compliant SCIM 2.0 application, with package identifier and export details."
 sidebar_position: 111
 ---
 

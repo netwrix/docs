@@ -1,6 +1,6 @@
 ---
 title: "Are there any special PolicyPak licensing issues for virtual desktops?"
-description: "Are there any special PolicyPak licensing issues for virtual desktops?"
+description: "Find out how Netwrix PolicyPak licensing applies to Citrix shared machines, Multi-session Windows, and full VDI single-session virtual desktops."
 sidebar_position: 50
 ---
 

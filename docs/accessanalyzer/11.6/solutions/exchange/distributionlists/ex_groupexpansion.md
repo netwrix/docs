@@ -1,6 +1,6 @@
 ---
 title: "Effective Membership > EX_GroupExpansion Job"
-description: "Effective Membership > EX_GroupExpansion Job"
+description: "Learn how the Access Analyzer EX_GroupExpansion job expands the direct membership of distribution groups, and review its preconfigured analysis tasks."
 sidebar_position: 20
 ---
 

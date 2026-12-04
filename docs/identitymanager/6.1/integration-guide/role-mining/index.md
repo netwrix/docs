@@ -1,6 +1,6 @@
 ---
 title: "Role Mining"
-description: "Role Mining"
+description: "Learn how Usercube role mining analyzes existing role assignments to generate automatic and suggested rules, and how to simulate the results."
 sidebar_position: 100
 ---
 

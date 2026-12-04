@@ -1,6 +1,6 @@
 ---
 title: "Log Files"
-description: "Log Files"
+description: "Find where Threat Manager stores its component log files and which log to check when troubleshooting threat response, AD syncs, email, or licensing."
 sidebar_position: 10
 ---
 

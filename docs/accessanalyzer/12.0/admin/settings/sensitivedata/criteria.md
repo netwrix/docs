@@ -1,6 +1,6 @@
 ---
 title: "Criteria Tab"
-description: "Criteria Tab"
+description: "Use the Criteria Tab in Access Analyzer to add, remove, search, and edit the sensitive data criteria that Sensitive Data scan jobs inherit."
 sidebar_position: 10
 ---
 

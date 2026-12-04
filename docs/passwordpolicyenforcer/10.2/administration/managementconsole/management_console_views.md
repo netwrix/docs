@@ -1,6 +1,6 @@
 ---
 title: "Management Console Views"
-description: "Management Console Views"
+description: "Learn what each of the four Password Policy Enforcer management console views does, and how to configure the Compromised Password Checker and its schedule."
 sidebar_position: 10
 ---
 

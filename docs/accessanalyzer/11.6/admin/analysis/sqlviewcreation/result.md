@@ -1,6 +1,6 @@
 ---
 title: "SQLViewCreation: Result Type"
-description: "SQLViewCreation: Result Type"
+description: "Choose whether Enterprise Auditor outputs the combined data from two sourced tables as a SQL table or view, and customize the result name."
 sidebar_position: 80
 ---
 

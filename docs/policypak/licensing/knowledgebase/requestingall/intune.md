@@ -1,6 +1,6 @@
 ---
 title: "How do I manually count the number of computers in Intune, and manually acquire the Intune \"Company Name?\""
-description: "How do I manually count the number of computers in Intune, and manually acquire the Intune \"Company Name?\""
+description: "Learn how to manually count computers in Intune and get your Intune company name with a script when the PolicyPak Licensing Tool doesn't work as expected."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "TaskInstanceAdministrationAccessControlRules"
-description: "TaskInstanceAdministrationAccessControlRules"
+description: "Learn how Identity Manager generates access control to update task instances and which profile identifier the scaffolding requires."
 sidebar_position: 140
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ADInventory: Custom Attributes"
-description: "ADInventory: Custom Attributes"
+description: "Add custom Active Directory attributes to an Enterprise Auditor ADInventory scan manually or with the Custom Attributes Import Wizard."
 sidebar_position: 70
 ---
 

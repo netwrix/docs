@@ -1,6 +1,6 @@
 ---
 title: "Connections"
-description: "Connections"
+description: "Configure Identity Manager connections in appsettings.agent, use connection tables, refresh schemas, and set up export and fulfill tasks and secured options."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Jira"
-description: "Jira"
+description: "Learn how to set up the Strongpoint for NetSuite Jira Cloud integration, which syncs Jira tickets with NetSuite change requests and avoids double entry."
 sidebar_position: 10
 ---
 

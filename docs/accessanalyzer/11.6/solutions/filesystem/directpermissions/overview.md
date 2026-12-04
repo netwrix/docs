@@ -1,6 +1,6 @@
 ---
 title: "2.Direct Permissions Job Group"
-description: "2.Direct Permissions Job Group"
+description: "Use the Access Analyzer 2.Direct Permissions job group to report on direct permissions for domain users, local groups, nested shares, and SIDs on file servers."
 sidebar_position: 40
 ---
 

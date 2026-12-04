@@ -1,6 +1,6 @@
 ---
 title: "Reports via the Web Console"
-description: "Reports via the Web Console"
+description: "Learn how to log into the Web Console to view published Enterprise Auditor reports outside the Enterprise Auditor Console, including access roles and URLs."
 sidebar_position: 40
 ---
 

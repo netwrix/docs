@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and MobileIron MDM"
-description: "PolicyPak and MobileIron MDM"
+description: "Add the PolicyPak CSE MSI file, license MSI file, and settings MSI file, copy MSI product codes, and silently install on Windows devices."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Solution Upgrade Considerations"
-description: "Solution Upgrade Considerations"
+description: "Review Access Analyzer 12.0 upgrade items for Access Information Center, Sensitive Data Discovery, Active Directory, File System, and SharePoint solutions."
 sidebar_position: 10
 ---
 

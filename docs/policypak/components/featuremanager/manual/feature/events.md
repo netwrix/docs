@@ -1,6 +1,6 @@
 ---
 title: "Events"
-description: "Events"
+description: "See the PolicyPak Feature Manager for Windows events logged in the PolicyPak log, including when Windows features are installed, removed, or fail."
 sidebar_position: 20
 ---
 

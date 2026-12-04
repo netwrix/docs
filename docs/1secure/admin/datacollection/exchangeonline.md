@@ -1,6 +1,6 @@
 ---
 title: "Exchange Online Auditing"
-description: "Exchange Online Auditing"
+description: "Learn how to prepare an Exchange Online data source in Netwrix 1Secure, including the account for data collection and the Microsoft Entra ID app it needs."
 sidebar_position: 40
 ---
 

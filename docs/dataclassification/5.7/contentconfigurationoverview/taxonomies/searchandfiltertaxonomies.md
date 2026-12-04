@@ -1,6 +1,6 @@
 ---
 title: "Search and Filter Taxonomies"
-description: "Search and Filter Taxonomies"
+description: "Learn how to search taxonomy terms, apply the Sync Enabled treeview filter and source filter, and manage terms in the Data Classification tree view."
 sidebar_position: 80
 ---
 

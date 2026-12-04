@@ -1,6 +1,6 @@
 ---
 title: "AD_UserRights Job"
-description: "AD_UserRights Job"
+description: "Learn how the AD_UserRights Job in Access Analyzer collects permissions applied to users in Active Directory with the ADPermissions Data Collector."
 sidebar_position: 80
 ---
 

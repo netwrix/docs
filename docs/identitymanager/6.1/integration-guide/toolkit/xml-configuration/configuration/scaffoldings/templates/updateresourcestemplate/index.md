@@ -1,6 +1,6 @@
 ---
 title: "UpdateResourcesTemplate"
-description: "UpdateResourcesTemplate"
+description: "Learn which scaffoldings this Identity Manager template generates, its EntityType, Profile, and Property settings, and the resulting XML."
 sidebar_position: 80
 ---
 

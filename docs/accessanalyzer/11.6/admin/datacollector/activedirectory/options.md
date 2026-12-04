@@ -1,6 +1,6 @@
 ---
 title: "ActiveDirectory: Options"
-description: "ActiveDirectory: Options"
+description: "Choose how Access Analyzer formats collected results and returns multi-valued properties in one cell: concatenated or first value only."
 sidebar_position: 40
 ---
 

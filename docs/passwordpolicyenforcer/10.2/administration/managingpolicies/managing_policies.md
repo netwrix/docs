@@ -1,6 +1,6 @@
 ---
 title: "Managing Policies"
-description: "Managing Policies"
+description: "Learn how Netwrix Password Policy Enforcer supports up to 256 password policies and how to create, assign, prioritize, and test them."
 sidebar_position: 90
 ---
 

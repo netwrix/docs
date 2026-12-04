@@ -1,6 +1,6 @@
 ---
 title: "SP_StaleFiles Job"
-description: "SP_StaleFiles Job"
+description: "Use the SP_StaleFiles Job in Access Analyzer to find SharePoint files not modified in a year, with owner, editor, version, and size details."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Amazon (AWS) Reports"
-description: "Amazon (AWS) Reports"
+description: "Use Access Information Center Resource Audit to view AWS permissions and sensitive data reports, including the Sensitive Content Summary Report."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Process Guardian – Protect"
-description: "Process Guardian – Protect Event Type"
+description: "Configure the Threat Prevention Process Guardian – Protect event type to block untrusted processes from accessing LSASS or custom processes."
 sidebar_position: 200
 ---
 

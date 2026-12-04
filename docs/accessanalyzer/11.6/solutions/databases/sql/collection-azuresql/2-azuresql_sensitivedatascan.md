@@ -1,6 +1,6 @@
 ---
 title: "2-AzureSQL_SensitiveDataScan Job"
-description: "2-AzureSQL_SensitiveDataScan Job"
+description: "Use Access Analyzer to discover sensitive data in Azure SQL instances and databases based on pre-defined or user-defined search criteria."
 sidebar_position: 20
 ---
 

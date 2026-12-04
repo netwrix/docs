@@ -1,6 +1,6 @@
 ---
 title: "Policy Configuration"
-description: "Policy Configuration"
+description: "Learn how Threat Prevention policy settings are organized into the General, Event Type, and Actions tabs, and which are required for a policy to function."
 sidebar_position: 20
 ---
 

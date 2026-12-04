@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Learn how Netwrix Password Policy Enforcer checks new passwords immediately, rejects those that break the password policy, and explains why."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Jira Forge Set Up"
-description: "Jira Forge Set Up"
+description: "Set up the Strongpoint for NetSuite Jira integration: install the bundles and Forge app, then configure TBA credentials, status mapping, and project keys."
 sidebar_position: 2
 ---
 

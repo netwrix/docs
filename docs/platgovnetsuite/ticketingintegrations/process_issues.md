@@ -1,6 +1,6 @@
 ---
 title: "Process Issues"
-description: "Process Issues"
+description: "Learn how to create and manage Process Issues in Strongpoint for NetSuite, set type, severity, and status, link change requests, and run reports."
 sidebar_position: 5
 ---
 

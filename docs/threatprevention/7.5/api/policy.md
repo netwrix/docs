@@ -1,6 +1,6 @@
 ---
 title: "Policy APIs"
-description: "Policy APIs"
+description: "Use Threat Prevention commands to get, enable, disable, delete, add, and modify policies, and to export policies to or import them from an XML file."
 sidebar_position: 20
 ---
 

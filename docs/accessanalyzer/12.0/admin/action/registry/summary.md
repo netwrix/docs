@@ -1,6 +1,6 @@
 ---
 title: "Registry: Summary"
-description: "Registry: Summary"
+description: "Review the Registry Action Module Wizard configuration in Access Analyzer, then click Finish to save the action or Cancel to avoid saving accidental clicks."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Agent Properties Window"
-description: "Agent Properties Window"
+description: "Open the Agent Properties window in Activity Monitor with the Edit button on the Agents tab, and see which tabs apply to the AD, Activity, and Linux agents."
 sidebar_position: 50
 ---
 

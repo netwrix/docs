@@ -1,6 +1,6 @@
 ---
 title: "SQL Server"
-description: "SQL Server"
+description: "Add a SQL Server host to Netwrix Activity Monitor, choose events and objects to monitor, and send activity to a log file or Syslog server."
 sidebar_position: 150
 ---
 

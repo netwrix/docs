@@ -1,6 +1,6 @@
 ---
 title: "Policy Templates: Processes and Services"
-description: "Policy Templates: Processes and Services"
+description: "Set processes and Windows services as Required, Whitelisted, Blacklisted, or Graylisted in Change Tracker policies and alert on new ones."
 sidebar_position: 80
 ---
 

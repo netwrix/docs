@@ -1,6 +1,6 @@
 ---
 title: "Native Notifications"
-description: "Native Notifications"
+description: "See which native notifications Identity Manager sends, who receives them based on permissions, and how to customize the templates."
 sidebar_position: 10
 ---
 

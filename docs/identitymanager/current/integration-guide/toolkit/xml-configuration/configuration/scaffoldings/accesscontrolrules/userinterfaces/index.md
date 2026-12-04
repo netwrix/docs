@@ -1,6 +1,6 @@
 ---
 title: "User Interfaces"
-description: "User Interfaces"
+description: "See the ManageAccounts and SearchBarPageAccessControl references for access rights to SearchBar navigation elements in Identity Manager."
 sidebar_position: 10
 ---
 

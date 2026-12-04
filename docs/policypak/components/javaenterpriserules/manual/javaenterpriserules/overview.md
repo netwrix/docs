@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting"
-description: "Troubleshooting"
+description: "Troubleshoot Netwrix PolicyPak Java Rules Manager when RIA websites don't honor the version of Java JRE you expect on an endpoint."
 sidebar_position: 40
 ---
 

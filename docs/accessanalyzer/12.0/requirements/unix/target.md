@@ -1,6 +1,6 @@
 ---
 title: "Target Unix Requirements, Permissions, and Ports"
-description: "Target Unix Requirements, Permissions, and Ports"
+description: "Review the permissions, firewall ports, and least privilege commands Access Analyzer needs to scan Unix servers, including root and non-root account options."
 sidebar_position: 10
 ---
 

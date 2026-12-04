@@ -1,6 +1,6 @@
 ---
 title: "I get the message \"At least one security token in the message could not be validated\" during PPCloud client installation. How do I work around this?"
-description: "I get the message \"At least one security token in the message could not be validated\" during PPCloud client installation. How do I work around this?"
+description: "Fix the \"security token could not be validated\" message during Netwrix PolicyPak Cloud client installation by revoking the expired company certificate."
 sidebar_position: 80
 ---
 

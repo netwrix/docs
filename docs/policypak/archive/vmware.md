@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak: Manage VMware Workstation Hardware and Options"
-description: "PolicyPak: Manage VMware Workstation Hardware and Options"
+description: "Learn how PolicyPak delivers VMware Workstation Hardware and Options settings for a specific VM, including memory and shared folders, and grays out controls."
 sidebar_position: 120
 ---
 

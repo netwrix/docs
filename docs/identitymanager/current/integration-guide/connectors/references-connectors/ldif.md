@@ -1,6 +1,6 @@
 ---
 title: "LDIF"
-description: "LDIF"
+description: "Configure the Identity Manager LDIF connector to export entries from an LDIF file to a CSV file, with settings for filtering, attributes, and encoding."
 sidebar_position: 130
 ---
 

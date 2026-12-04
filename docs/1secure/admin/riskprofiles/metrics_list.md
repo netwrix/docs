@@ -1,6 +1,6 @@
 ---
 title: "Risk Metrics List"
-description: "Risk Metrics List"
+description: "Review the risk metrics in a 1Secure risk profile, including password settings, inactive accounts, administrative permissions, and MFA."
 sidebar_position: 20
 ---
 

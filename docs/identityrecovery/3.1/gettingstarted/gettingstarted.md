@@ -1,6 +1,6 @@
 ---
 title: "Getting Started"
-description: "Getting Started"
+description: "Learn how to install Netwrix Identity Recovery, sign in for the first time, set up domain and forest backups, add users, and configure notifications."
 sidebar_position: 10
 ---
 

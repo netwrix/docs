@@ -1,6 +1,6 @@
 ---
 title: "Diagnostics Page"
-description: "Diagnostics Page"
+description: "Download application logs and enable debug logging on the Diagnostics page of the Access Information Center Configuration interface for Netwrix Support."
 sidebar_position: 60
 ---
 

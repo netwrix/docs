@@ -1,6 +1,6 @@
 ---
 title: "Execute PS Script"
-description: "Execute PS Script"
+description: "Run Windows PowerShell scripts for a selected event from the Recent Events tab of a Threat Prevention policy using the Execute PS script right-click option."
 sidebar_position: 30
 ---
 

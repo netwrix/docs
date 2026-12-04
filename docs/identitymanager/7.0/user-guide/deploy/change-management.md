@@ -1,6 +1,6 @@
 ---
 title: "Plan Change Management"
-description: "Plan Change Management"
+description: "Learn how to plan change management for an Identity Manager IGA rollout: identify impacted populations, estimate impact with personas, and choose actions."
 sidebar_position: 10
 ---
 

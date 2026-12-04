@@ -1,6 +1,6 @@
 ---
 title: "Redshift_SensitiveDataScan Job"
-description: "Redshift_SensitiveDataScan Job"
+description: "Configure the Redshift_SensitiveDataScan job in Access Analyzer to find sensitive data in Redshift servers, set scan criteria, and review analysis tasks."
 sidebar_position: 20
 ---
 

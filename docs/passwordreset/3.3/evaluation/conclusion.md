@@ -1,6 +1,6 @@
 ---
 title: "Conclusion"
-description: "Conclusion"
+description: "Learn what to explore next in Password Reset, including two-factor authentication, email alerts, SQL Server database moves, and interface customization."
 sidebar_position: 70
 ---
 

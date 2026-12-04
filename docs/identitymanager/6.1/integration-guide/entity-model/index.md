@@ -1,6 +1,6 @@
 ---
 title: "Entity Model"
-description: "Entity Model"
+description: "Learn how the Usercube entity model defines metadata, entity types, properties, and associations, and maps external data to them."
 sidebar_position: 30
 ---
 

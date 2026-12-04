@@ -1,6 +1,6 @@
 ---
 title: "I'm using Cisco Anyconnect and all the computers I register via PolicyPak Cloud are being overwritten. Why is this and what can I do?"
-description: "I'm using Cisco Anyconnect and all the computers I register via PolicyPak Cloud are being overwritten. Why is this and what can I do?"
+description: "Learn why Cisco AnyConnect gives every computer the same MAC address, causing Netwrix PolicyPak Cloud to overwrite records, and how to match on UUID only."
 sidebar_position: 100
 ---
 

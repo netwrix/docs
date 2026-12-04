@@ -1,6 +1,6 @@
 ---
 title: "PasswordGenerationSetting"
-description: " "
+description: "Look up the PasswordGenerationSetting properties in Identity Manager, including the required AllowedSymbolChars and the setting's Identifier."
 sidebar_position: 7
 ---
 

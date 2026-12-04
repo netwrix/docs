@@ -1,6 +1,6 @@
 ---
 title: "Audit and Compliance Page"
-description: "Audit and Compliance Page"
+description: "Browse the saved Threat Manager investigations for audit and compliance, including AD changes, failed logins, and privileged account activity."
 sidebar_position: 50
 ---
 

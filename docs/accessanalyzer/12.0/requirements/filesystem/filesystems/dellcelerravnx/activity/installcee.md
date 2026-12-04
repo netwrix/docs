@@ -1,6 +1,6 @@
 ---
 title: "Install & Configure Dell CEE"
-description: "Install & Configure Dell CEE"
+description: "Install Dell CEE on a Windows or Linux server, set the registry key, and connect Data Movers using the cepp.conf file for Activity Monitor."
 sidebar_position: 10
 ---
 

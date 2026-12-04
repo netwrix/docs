@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Generate-Configuration"
-description: "Usercube-Generate-Configuration"
+description: "Generate a Usercube connector configuration from one CSV file or a list of CSV files with the simple or complex connector subcommand."
 sidebar_position: 200
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Results Pane"
-description: "Results Pane"
+description: "Learn how the Access Analyzer Results pane shows solution, job group, and job descriptions, configuration views, data tables, and reports for a console section."
 sidebar_position: 30
 ---
 

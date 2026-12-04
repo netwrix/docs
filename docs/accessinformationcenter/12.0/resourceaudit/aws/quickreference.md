@@ -1,6 +1,6 @@
 ---
 title: "Amazon (AWS) Reports Quick Reference Guide"
-description: "Amazon (AWS) Reports Quick Reference Guide"
+description: "Find which Access Information Center reports are available at the Amazon, Organization, and Bucket levels, including permissions and sensitive content reports."
 sidebar_position: 10
 ---
 

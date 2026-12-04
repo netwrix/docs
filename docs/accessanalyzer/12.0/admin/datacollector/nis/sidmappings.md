@@ -1,6 +1,6 @@
 ---
 title: "NIS: SID Mappings"
-description: "NIS: SID Mappings"
+description: "Use the SID Mappings page in Access Analyzer to add, edit, or remove Windows-style SID mappings for the Unix User ID and Group ID."
 sidebar_position: 50
 ---
 

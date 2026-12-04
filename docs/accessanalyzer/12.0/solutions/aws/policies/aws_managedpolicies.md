@@ -1,6 +1,6 @@
 ---
 title: "AWS_ManagedPolicies Job"
-description: "AWS_ManagedPolicies Job"
+description: "Use the Access Analyzer AWS_ManagedPolicies job to see Amazon-managed policies in the AWS Organization, their user or group assignment, and usage."
 sidebar_position: 30
 ---
 

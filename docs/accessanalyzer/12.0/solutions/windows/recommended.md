@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the Windows Solution"
-description: "Recommended Configurations for the Windows Solution"
+description: "Review the Access Analyzer Windows Solution dependencies, target hosts, Connection Profile, history retention, and notes on custom SQL views for reports."
 sidebar_position: 10
 ---
 

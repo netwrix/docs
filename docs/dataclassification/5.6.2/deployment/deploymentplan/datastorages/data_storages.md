@@ -1,6 +1,6 @@
 ---
 title: "Data Storages and Sizing"
-description: "Data Storages and Sizing"
+description: "Learn how to size the NDC SQL database and NDC Index for Netwrix Data Classification, with disk space estimates and environment ranges by object count."
 sidebar_position: 20
 ---
 

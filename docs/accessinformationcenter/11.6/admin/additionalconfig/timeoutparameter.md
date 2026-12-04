@@ -1,6 +1,6 @@
 ---
 title: "Timeout Parameter"
-description: "Timeout Parameter"
+description: "Change the Access Information Center session timeout, 15 minutes by default, by editing the AuthSessionTimeout value in the service config file."
 sidebar_position: 50
 ---
 

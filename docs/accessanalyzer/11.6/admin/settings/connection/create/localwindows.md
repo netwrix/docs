@@ -1,6 +1,6 @@
 ---
 title: "Local Windows Account for User Credentials"
-description: "Local Windows Account for User Credentials"
+description: "Learn which credentials Access Analyzer needs for a Local Windows Account, including user name, password, and Application or CyberArk password storage."
 sidebar_position: 20
 ---
 

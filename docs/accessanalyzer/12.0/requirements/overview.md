@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Review Access Analyzer requirements for the Console server, SQL Server, and Access Information Center, including supported Windows Server versions."
 sidebar_position: 20
 ---
 

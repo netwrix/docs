@@ -1,6 +1,6 @@
 ---
 title: "Upgrade ADMonitor"
-description: "Upgrade ADMonitor"
+description: "Learn how to upgrade the ADMonitor DLL in LSASS from the Agents interface in Threat Prevention without reinstalling the entire Agent."
 sidebar_position: 60
 ---
 

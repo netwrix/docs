@@ -1,6 +1,6 @@
 ---
 title: "Jira Forge"
-description: "Jira Forge"
+description: "Learn how Strongpoint for NetSuite integrates with Jira Cloud through Forge to sync Jira tickets with NetSuite change requests and customizations."
 sidebar_position: 1
 ---
 

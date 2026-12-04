@@ -1,6 +1,6 @@
 ---
 title: "First Launch"
-description: "First Launch"
+description: "Open the Netwrix Threat Manager console for the first time, set the built-in admin password, and choose whether to enable MFA with recovery codes."
 sidebar_position: 50
 ---
 

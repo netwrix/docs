@@ -1,6 +1,6 @@
 ---
 title: "View/Edit Host"
-description: "View/Edit Host"
+description: "Open the Host Details View in Access Analyzer to see collected host inventory, edit it manually, and export the selected host's inventory to an HTML file."
 sidebar_position: 160
 ---
 

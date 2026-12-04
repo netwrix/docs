@@ -1,6 +1,6 @@
 ---
 title: "Manage Different Users In The Same OU (And Reduce Number of GPOs) With PolicyPak"
-description: "Manage Different Users In The Same OU (And Reduce Number of GPOs) With PolicyPak"
+description: "Watch Netwrix PolicyPak admin template manager use item level targeting to manage different users in the same OU and reduce group policy objects."
 sidebar_position: 20
 ---
 

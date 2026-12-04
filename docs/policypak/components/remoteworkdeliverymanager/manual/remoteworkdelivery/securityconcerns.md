@@ -1,6 +1,6 @@
 ---
 title: "Security Concerns"
-description: "Security Concerns"
+description: "Learn how PolicyPak Remote Work Delivery Manager GPOs are readable by Authenticated Users by default, and how to harden a GPO to restrict who can read it."
 sidebar_position: 20
 ---
 

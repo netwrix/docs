@@ -1,6 +1,6 @@
 ---
 title: "0.Collection > EX_MailboxActivity Job"
-description: "0.Collection > EX_MailboxActivity Job"
+description: "Learn how the Access Analyzer EX_MailboxActivity job collects Native Mailbox Access Auditing logs from Exchange to report on mailbox logon activity."
 sidebar_position: 10
 ---
 

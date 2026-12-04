@@ -1,6 +1,6 @@
 ---
 title: "Server Mode"
-description: "Server Mode"
+description: "See how Group Policy Compliance Reporter Server stores Group Policy results from all computers and tests whether users and computers are compliant."
 sidebar_position: 40
 ---
 # Server Mode

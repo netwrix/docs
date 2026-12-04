@@ -1,6 +1,6 @@
 ---
 title: "Add a Content Source"
-description: "Add a Content Source"
+description: "Learn how to add a content source in Netwrix Data Classification from the administrative web console, and find instructions for each supported source type."
 sidebar_position: 10
 ---
 

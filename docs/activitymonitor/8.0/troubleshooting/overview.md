@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting and Maintenance"
-description: "Troubleshooting and Maintenance"
+description: "Update credential passwords, review trace logs, set antivirus exclusions, and back up or restore Activity Monitor."
 sidebar_position: 50
 ---
 

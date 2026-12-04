@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak for IrfanView"
-description: "PolicyPak for IrfanView"
+description: "Learn how Netwrix PolicyPak enforces and locks down IrfanView configuration settings through Group Policy, with a video walkthrough of the steps."
 sidebar_position: 50
 ---
 # PolicyPak for IrfanView

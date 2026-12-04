@@ -1,6 +1,6 @@
 ---
 title: "Predefined Script Variables"
-description: "Predefined Script Variables"
+description: "Find the variables Change Tracker script execution sets for usernames, passwords, and results, and learn the script command format."
 sidebar_position: 10
 ---
 

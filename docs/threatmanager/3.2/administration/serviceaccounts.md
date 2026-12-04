@@ -1,6 +1,6 @@
 ---
 title: "Service Accounts"
-description: "Service Accounts"
+description: "Use the Netwrix Threat Manager Service Accounts dashboard to identify and assess service accounts, check vulnerability and password age, and investigate abuse."
 sidebar_position: 50
 ---
 

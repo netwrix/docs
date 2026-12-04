@@ -1,6 +1,6 @@
 ---
 title: "Does PolicyPak have a Quick Start Guide?"
-description: "Does PolicyPak have a Quick Start Guide?"
+description: "Find the Netwrix PolicyPak Quick Start topic, which helps you get started with Netwrix PolicyPak immediately."
 sidebar_position: 10
 ---
 

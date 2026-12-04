@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting Application Manager – Basic Steps BEFORE calling or emailing Tech Support"
-description: "Troubleshooting Application Manager – Basic Steps BEFORE calling or emailing Tech Support"
+description: "Fix PolicyPak Application Manager settings not applying by checking the CSE, GPO linking, and licensing before contacting tech support."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "What if I don't run the license tool to \"True-Up\" my PolicyPak Group Policy Compliance Reporter every year?"
-description: "What if I don't run the license tool to \"True-Up\" my PolicyPak Group Policy Compliance Reporter every year?"
+description: "Learn what happens if you skip the yearly license tool True-Up for Netwrix PolicyPak Group Policy Compliance Reporter: the license expires and reporting stops."
 sidebar_position: 110
 ---
 

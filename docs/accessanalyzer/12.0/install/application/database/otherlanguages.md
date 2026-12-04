@@ -1,6 +1,6 @@
 ---
 title: "Non-English Language Environments"
-description: "Non-English Language Environments"
+description: "Learn the SQL Server collation requirements for installing Access Analyzer in non-English environments, and how to fix collation conflict errors."
 sidebar_position: 10
 ---
 

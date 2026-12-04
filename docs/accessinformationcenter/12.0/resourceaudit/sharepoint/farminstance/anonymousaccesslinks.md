@@ -1,6 +1,6 @@
 ---
 title: "Anonymous Access Links Report"
-description: "Anonymous Access Links Report"
+description: "See files shared through guest or anonymous access links, with site collection, access level, and URL, in Access Information Center."
 sidebar_position: 20
 ---
 

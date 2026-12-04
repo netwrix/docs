@@ -1,6 +1,6 @@
 ---
 title: "HashiCorp Integration"
-description: "HashiCorp Integration"
+description: "Learn how to map Privilege Secure to a HashiCorp vault by installing the Active Directory Secrets Engine and adding a HashiCorp connector for service accounts."
 sidebar_position: 30
 ---
 

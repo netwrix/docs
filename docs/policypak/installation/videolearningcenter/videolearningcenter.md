@@ -1,6 +1,6 @@
 ---
 title: "Video Learning Center"
-description: "Video Learning Center"
+description: "Browse PolicyPak videos on installation and upkeep, including how to keep your Method GPO and Active Directory setup up to date by auto-updating the CSE."
 sidebar_position: 20
 pagination_prev: null
 pagination_next: null

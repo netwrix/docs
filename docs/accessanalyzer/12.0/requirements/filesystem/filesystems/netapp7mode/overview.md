@@ -1,6 +1,6 @@
 ---
 title: "NetApp Data ONTAP 7-Mode Target Requirements"
-description: "NetApp Data ONTAP 7-Mode Target Requirements"
+description: "Review permissions, FPolicy API calls, and firewall ports Netwrix Access Analyzer needs to audit NetApp Data ONTAP 7-Mode targets."
 sidebar_position: 80
 ---
 

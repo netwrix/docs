@@ -1,6 +1,6 @@
 ---
 title: "SQL: Criteria"
-description: "SQL: Criteria"
+description: "Select which sensitive data criteria Access Analyzer scans for, using global criterion selection, system criteria, or user-defined criteria."
 sidebar_position: 40
 ---
 

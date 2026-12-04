@@ -1,6 +1,6 @@
 ---
 title: "How can I verify, test and/or reset my Domain Join (aka SecureChannel) from the endpoint to domain controller?"
-description: "How can I verify, test and/or reset my Domain Join (aka SecureChannel) from the endpoint to domain controller?"
+description: "Use PPUPDATE to check domain join status, then run Test-ComputerSecureChannel in PowerShell to test and repair a broken secure channel to a domain controller."
 sidebar_position: 60
 ---
 

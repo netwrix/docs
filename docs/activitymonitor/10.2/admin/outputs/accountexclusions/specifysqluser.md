@@ -1,6 +1,6 @@
 ---
 title: "Specify Sql User Name Window"
-description: "Specify Sql User Name Window"
+description: "Learn how to enter one or more SQL Server user names in the Activity Monitor Specify Sql User Name window and add the accounts to the field."
 sidebar_position: 30
 ---
 

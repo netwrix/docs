@@ -1,6 +1,6 @@
 ---
 title: "Using Clientless Auditing"
-description: "Using Clientless Auditing"
+description: "Use the built-in reports in PolicyPak push mode clientless auditing to see which computers and users are delivering auditing data to the server."
 sidebar_position: 50
 ---
 

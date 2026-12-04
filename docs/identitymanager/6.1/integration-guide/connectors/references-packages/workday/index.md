@@ -1,6 +1,6 @@
 ---
 title: "Workday"
-description: "Workday"
+description: "Review the Identity Manager Workday package, which manages users and groups in Workday, with its identifier, export file, and fulfill settings."
 sidebar_position: 460
 ---
 

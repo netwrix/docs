@@ -1,6 +1,6 @@
 ---
 title: "Exchange Online Search Results"
-description: "Exchange Online Search Results"
+description: "Review Exchange Online search results in Netwrix Activity Monitor, including event columns and search status, then filter, sort, and export the results."
 sidebar_position: 10
 ---
 

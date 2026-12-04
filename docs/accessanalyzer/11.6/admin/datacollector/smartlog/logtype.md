@@ -1,6 +1,6 @@
 ---
 title: "SMARTLog: Log Type"
-description: "SMARTLog: Log Type"
+description: "Select the log the Enterprise Auditor SMARTLog Data Collector processes, such as Windows Event Log or IIS, and see the IIS columns it requires."
 sidebar_position: 10
 ---
 

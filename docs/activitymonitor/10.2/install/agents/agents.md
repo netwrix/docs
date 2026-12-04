@@ -1,6 +1,6 @@
 ---
 title: "Agent Information"
-description: "Agent Information"
+description: "Learn how Activity Monitor agents are deployed, which event sources need a local or remote agent, and what information you need to install them."
 sidebar_position: 20
 ---
 

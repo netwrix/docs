@@ -1,6 +1,6 @@
 ---
 title: "SystemInfo: VIP Membership"
-description: "SystemInfo: VIP Membership"
+description: "Add users or groups to the VIPList in Access Analyzer SystemInfo to exclude them from probable ownership contact, or import from a file."
 sidebar_position: 50
 ---
 

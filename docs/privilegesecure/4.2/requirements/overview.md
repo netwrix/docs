@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Review the requirements for installing Netwrix Privilege Secure: application server, client, proxy server, and target environments."
 sidebar_position: 20
 ---
 

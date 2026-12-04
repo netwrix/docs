@@ -1,6 +1,6 @@
 ---
 title: "Workforce"
-description: "Workforce"
+description: "Learn what the BootstrapModule, ProfileModule, and WorkforceModule generate for Usercube, from default settings to access control rules."
 sidebar_position: 10
 ---
 

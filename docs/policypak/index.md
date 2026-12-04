@@ -1,6 +1,6 @@
 ---
 title: "Netwrix PolicyPak Documentation"
-description: "Netwrix PolicyPak Documentation"
+description: "Browse Netwrix PolicyPak manuals, tech notes, and videos for each component, plus resources on licensing, installation, and getting started."
 sidebar_position: 1
 ---
 

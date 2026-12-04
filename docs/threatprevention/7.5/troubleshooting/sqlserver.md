@@ -1,6 +1,6 @@
 ---
 title: "Restrict SQL Server Maximum Server Memory"
-description: "Restrict SQL Server Maximum Server Memory"
+description: "Set the SQL Server maximum server memory to 60-70% of total physical RAM in Management Studio so SQL Server doesn't use all available memory."
 sidebar_position: 60
 ---
 

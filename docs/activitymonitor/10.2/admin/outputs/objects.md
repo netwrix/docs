@@ -1,6 +1,6 @@
 ---
 title: "Objects Tab"
-description: "Objects Tab"
+description: "Change which SQL Server objects Activity Monitor tracks for an output by refreshing the object list and checking or unchecking items on the Objects tab."
 sidebar_position: 50
 ---
 

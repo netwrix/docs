@@ -1,6 +1,6 @@
 ---
 title: "Perform a Simulation"
-description: "Perform a Simulation"
+description: "Learn how to perform a simulation in Usercube to assess the impact of role and rule changes on the role model, then apply or cancel them."
 sidebar_position: 90
 ---
 

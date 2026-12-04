@@ -1,6 +1,6 @@
 ---
 title: "How do I manually collect logs if PPLOGS as User or Admin does not launch?"
-description: "How do I manually collect logs if PPLOGS as User or Admin does not launch?"
+description: "Collect PolicyPak admin and user logs by hand when PPLOGS will not launch: copy folders, export registry keys, save event logs, and zip them for support."
 sidebar_position: 70
 ---
 

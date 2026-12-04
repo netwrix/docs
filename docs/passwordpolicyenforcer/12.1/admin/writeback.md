@@ -1,6 +1,6 @@
 ---
 title: "Enforce Password Reset with Azure Password Writeback"
-description: "Enforce Password Reset with Azure Password Writeback"
+description: "Learn how to enable password writeback in Microsoft Entra ID so Password Policy Enforcer can check passwords users reset from Entra ID and O365."
 sidebar_position: 85
 ---
 

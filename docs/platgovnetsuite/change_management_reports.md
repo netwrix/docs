@@ -1,6 +1,6 @@
 ---
 title: "Change Management Reports"
-description: "Change Management Reports"
+description: "Use Strongpoint change management reports to review policy changes, non-compliant changes, approval overrides, and managed bundle updates."
 sidebar_position: 90
 ---
 

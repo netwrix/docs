@@ -1,6 +1,6 @@
 ---
 title: "Finder Policy"
-description: "Finder Policy"
+description: "Create a PolicyPak Finder policy so Standard Users can add or remove applications and files in protected folders, then test it with cloud-sync."
 sidebar_position: 70
 ---
 

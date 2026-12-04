@@ -1,6 +1,6 @@
 ---
 title: "Create the Workforce Repository"
-description: "Create the Workforce Repository"
+description: "Learn how to create the initial workforce repository in Identity Manager by loading identities from an Excel file and adjusting the data model."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Event Log Tab"
-description: "Event Log Tab"
+description: "Enable Event Log alerting in Netwrix Threat Prevention so checked events trigger alert notifications in the Windows Event Log, with steps to save the settings."
 sidebar_position: 20
 ---
 

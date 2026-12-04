@@ -1,6 +1,6 @@
 ---
 title: "Owner Portal Overview"
-description: "Owner Portal Overview"
+description: "Learn how owners open the Access Information Center Owner portal and use its Actions Panel, Assigned Resources table, and Ownership Status chart."
 sidebar_position: 20
 ---
 

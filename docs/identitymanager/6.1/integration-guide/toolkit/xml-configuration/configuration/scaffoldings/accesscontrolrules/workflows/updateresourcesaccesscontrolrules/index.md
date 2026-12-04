@@ -1,6 +1,6 @@
 ---
 title: "UpdateResourcesAccessControlRules"
-description: "UpdateResourcesAccessControlRules"
+description: "See the required EntityType and Profile properties for this Identity Manager scaffolding, plus an example and the XML configuration it generates."
 sidebar_position: 20
 ---
 

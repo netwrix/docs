@@ -1,6 +1,6 @@
 ---
 title: "Creating a Change Request from a Case"
-description: "Creating a Change Request from a Case"
+description: "Learn how to create a Change Request directly from a NetSuite Case in Strongpoint for NetSuite, and what to do if the Create Change Request button is missing."
 sidebar_position: 90
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Template Description"
-description: "Template Description"
+description: "Review the Identity Manager MS Excel template tabs and attributes, including User, UserRecord, and Organization, used to create the identities repository."
 sidebar_position: 30
 ---
 

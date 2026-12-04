@@ -1,6 +1,6 @@
 ---
 title: "Getting Started: Netwrix Privilege Secure + PolicyPak"
-description: "Getting Started: Netwrix Privilege Secure + PolicyPak"
+description: "Configure the Netwrix Privilege Secure and PolicyPak integration in three steps: enable it, bypass certificates for testing, and set the server URL and port."
 sidebar_position: 30
 ---
 

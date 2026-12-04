@@ -1,6 +1,6 @@
 ---
 title: "Update Credential Passwords"
-description: "Update Credential Passwords"
+description: "Learn how to update credential passwords in Activity Monitor for agent, archive, monitored host, and inactivity alerts email accounts."
 sidebar_position: 10
 ---
 

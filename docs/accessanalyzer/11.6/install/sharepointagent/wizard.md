@@ -1,6 +1,6 @@
 ---
 title: "Installing the SharePoint Agent"
-description: "Installing the SharePoint Agent"
+description: "Install the SharePoint Agent for Access Analyzer with the setup wizard, set the service account, and prepare the server to scan SharePoint farms."
 sidebar_position: 10
 ---
 

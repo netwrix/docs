@@ -1,6 +1,6 @@
 ---
 title: "Entra ID Solution"
-description: "Entra ID Solution"
+description: "Review Netwrix Access Analyzer Entra ID solution requirements for the Console server and SQL Server, including RAM, CPU, and disk space by environment size."
 sidebar_position: 70
 ---
 

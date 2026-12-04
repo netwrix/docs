@@ -1,6 +1,6 @@
 ---
 title: "Planned Changes Tab"
-description: "Planned Changes Tab"
+description: "Review Change Tracker planned changes, view their activity and enrolled devices, and filter to spot unplanned changes that may signal breach activity."
 sidebar_position: 40
 ---
 

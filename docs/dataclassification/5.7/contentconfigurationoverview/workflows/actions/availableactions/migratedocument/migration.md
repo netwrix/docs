@@ -1,6 +1,6 @@
 ---
 title: "Modify Migration action settings"
-description: "Modify Migration action settings"
+description: "Set the destination, rename mode, folder structure, and redaction plan for Data Classification migration actions in workflows."
 sidebar_position: 20
 ---
 

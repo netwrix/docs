@@ -1,6 +1,6 @@
 ---
 title: "Edit Customer-Level Portal Policies"
-description: "Edit Customer-Level Portal Policies"
+description: "Set customer-level portal policies in PolicyPak Cloud, including automatic logoff on idle and email-based 2FA one-time password lifetime."
 sidebar_position: 80
 ---
 

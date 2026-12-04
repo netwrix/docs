@@ -1,6 +1,6 @@
 ---
 title: "Position Change via Records"
-description: "Position Change via Records"
+description: "Learn how Identity Manager uses records and contexts to handle position changes, update entitlements, and simplify provisioning rules for movers."
 sidebar_position: 20
 ---
 

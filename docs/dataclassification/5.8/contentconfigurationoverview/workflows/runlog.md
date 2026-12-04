@@ -1,6 +1,6 @@
 ---
 title: "Workflow Operations Log"
-description: "Workflow Operations Log"
+description: "Use the Logs tab in Data Classification to view workflow audit trails, change the display period or number of logs, and clear unneeded logs."
 sidebar_position: 40
 ---
 

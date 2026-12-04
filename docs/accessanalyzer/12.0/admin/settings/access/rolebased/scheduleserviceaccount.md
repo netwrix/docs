@@ -1,6 +1,6 @@
 ---
 title: "Roles & the Schedule Service Account"
-description: "Roles & the Schedule Service Account"
+description: "Find which roles can set up the Access Analyzer Schedule Service Account and what rights its credentials need to schedule tasks and apply locks on jobs."
 sidebar_position: 30
 ---
 

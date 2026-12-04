@@ -1,6 +1,6 @@
 ---
 title: "Manually Configure Auditing in OneFS"
-description: "Manually Configure Auditing in OneFS"
+description: "Enable protocol access auditing, add audited zones, and set the CEE Server URI and Storage Cluster Name for Activity Monitor."
 sidebar_position: 20
 ---
 

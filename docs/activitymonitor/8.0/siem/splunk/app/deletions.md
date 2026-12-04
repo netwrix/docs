@@ -1,6 +1,6 @@
 ---
 title: "Deletions Dashboard"
-description: "Deletions Dashboard"
+description: "View deletion events in the Activity Monitor app for Splunk, with a timeline, top five users, and a table of the latest events for the last 24 hours."
 sidebar_position: 40
 ---
 

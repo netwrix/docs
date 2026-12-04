@@ -1,6 +1,6 @@
 ---
 title: "Creating a Policy"
-description: "Creating a Policy"
+description: "Learn how to create a policy in Password Policy Enforcer, copy settings from an existing policy, or start from a built-in Policy Template."
 sidebar_position: 10
 ---
 

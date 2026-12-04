@@ -1,6 +1,6 @@
 ---
 title: "What Not to Do (Some Examples)"
-description: "What Not to Do (Some Examples)"
+description: "Learn which PolicyPak Least Privilege Manager rule shortcuts to avoid, like elevating by Signature alone or whole folders, and grant only needed privilege."
 sidebar_position: 10
 ---
 

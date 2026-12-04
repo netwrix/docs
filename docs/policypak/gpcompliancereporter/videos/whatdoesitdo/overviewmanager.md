@@ -1,6 +1,6 @@
 ---
 title: "2 Minute Quick Overview for Managers"
-description: "2 Minute Quick Overview for Managers"
+description: "Learn how Netwrix PolicyPak Group Policy Compliance Reporter shows whether your Group Policy settings reached your computers and which ones are compliant."
 sidebar_position: 10
 ---
 # 2 Minute Quick Overview for Managers

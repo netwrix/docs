@@ -1,6 +1,6 @@
 ---
 title: "Tips and Tricks"
-description: "Tips and Tricks"
+description: "Learn how PolicyPak hides disabled Firefox add-ons and uses the Firefox AppSet checkboxes to block extension installs and hide the Add-ons Manager UI."
 sidebar_position: 50
 ---
 

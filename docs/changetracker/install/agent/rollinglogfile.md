@@ -1,6 +1,6 @@
 ---
 title: "Rolling Log File"
-description: "Rolling Log File"
+description: "Find the Change Tracker Agent rolling log file path on Windows and Linux, and use it for diagnostic information when the agent isn't functioning correctly."
 sidebar_position: 110
 ---
 

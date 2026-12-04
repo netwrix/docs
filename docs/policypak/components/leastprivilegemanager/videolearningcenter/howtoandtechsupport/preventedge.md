@@ -1,6 +1,6 @@
 ---
 title: "Prevent Edge from Launching"
-description: "Prevent Edge from Launching"
+description: "Learn how to block Microsoft Edge from launching with Netwrix PolicyPak Least Privilege Manager by denying execution, without removing Edge from your image."
 sidebar_position: 60
 ---
 # Prevent Edge from Launching

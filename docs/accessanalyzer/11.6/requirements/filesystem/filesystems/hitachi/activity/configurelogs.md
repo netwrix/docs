@@ -1,6 +1,6 @@
 ---
 title: "Configure Audit Logs on HNAS"
-description: "Configure Audit Logs on HNAS"
+description: "Configure HNAS audit logs for Access Analyzer: enable CIFS/Windows, set Mixed security mode, and set the log size and roll over policy."
 sidebar_position: 10
 ---
 

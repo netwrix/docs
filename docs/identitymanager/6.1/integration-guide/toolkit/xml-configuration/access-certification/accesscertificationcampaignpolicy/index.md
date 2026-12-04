@@ -1,6 +1,6 @@
 ---
 title: "AccessCertificationCampaignPolicy"
-description: "AccessCertificationCampaignPolicy"
+description: "Learn how the Identity Manager AccessCertificationCampaignPolicy object defines sets of reviewers for campaigns and which properties it requires."
 sidebar_position: 10
 ---
 

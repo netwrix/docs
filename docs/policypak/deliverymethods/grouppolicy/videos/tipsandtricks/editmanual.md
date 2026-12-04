@@ -1,6 +1,6 @@
 ---
 title: "Manual editing Item Level Targeting to affect local Admins and other local accounts"
-description: "Manual editing Item Level Targeting to affect local Admins and other local accounts"
+description: "Learn how to edit PolicyPak Item Level Targeting XML to apply policies to local administrators, local groups, and local users by adding their SIDs."
 sidebar_position: 10
 ---
 # Manual editing Item Level Targeting to affect local Admins and other local accounts

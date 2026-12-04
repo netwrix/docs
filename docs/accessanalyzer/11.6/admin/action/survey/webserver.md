@@ -1,6 +1,6 @@
 ---
 title: "Survey: Web Server"
-description: "Survey: Web Server"
+description: "Set the web server name, survey root path, and URL for the Access Analyzer survey website, and enable HTTPS on the Apache Tomcat survey server."
 sidebar_position: 50
 ---
 

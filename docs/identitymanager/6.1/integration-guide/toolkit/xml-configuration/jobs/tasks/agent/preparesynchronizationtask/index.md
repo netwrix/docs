@@ -1,6 +1,6 @@
 ---
 title: "PrepareSynchronizationTask"
-description: "PrepareSynchronizationTask"
+description: "Learn how the Usercube Prepare-Synchronization task cleanses CSV source files, computes changes, and sends clean exports to the server."
 sidebar_position: 90
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SG_LocalAdmins Job"
-description: "SG_LocalAdmins Job"
+description: "Use the Access Analyzer SG_LocalAdmins job to find effective local administrator group membership and spot privileged accounts to monitor."
 sidebar_position: 10
 ---
 

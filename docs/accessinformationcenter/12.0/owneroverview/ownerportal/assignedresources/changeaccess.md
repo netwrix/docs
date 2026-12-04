@@ -1,6 +1,6 @@
 ---
 title: "Change Resource Access Wizard"
-description: "Change Resource Access Wizard"
+description: "Learn how resource owners use the Access Information Center Owner portal to add, change, or remove user access, import users from a CSV file, and add notes."
 sidebar_position: 10
 ---
 

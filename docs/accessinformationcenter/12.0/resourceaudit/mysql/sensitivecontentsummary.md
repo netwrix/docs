@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "Sensitive Content Summary Report"
+description: "Use the Access Information Center MySQL Sensitive Content Summary report to see where criteria matches were found, with counts by server, criteria, and table."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Permissions by Data Collector (Matrix)"
-description: "Permissions by Data Collector (Matrix)"
+description: "Look up the protocols, ports, and recommended permissions each Access Analyzer data collector needs, including ActiveDirectory, ADActivity, and ADInventory."
 sidebar_position: 10
 ---
 

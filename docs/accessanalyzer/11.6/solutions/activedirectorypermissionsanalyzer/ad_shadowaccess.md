@@ -1,6 +1,6 @@
 ---
 title: "AD_ShadowAccess Job"
-description: "AD_ShadowAccess Job"
+description: "Find shadow access in Enterprise Auditor by generating the shortest path from non-privileged users to a domain administrative group or sensitive data."
 sidebar_position: 120
 ---
 

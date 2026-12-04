@@ -1,6 +1,6 @@
 ---
 title: "Local Policies Level Reports"
-description: "Local Policies Level Reports"
+description: "Learn which reports are available at the local policy level in Access Information Center, including the Effective Policy and Policy reports."
 sidebar_position: 70
 ---
 

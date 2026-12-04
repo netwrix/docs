@@ -1,6 +1,6 @@
 ---
 title: "AD_ComputerModifications Job"
-description: "AD_ComputerModifications Job"
+description: "Report on all changes to computer objects with the AD_ComputerModifications Job in Access Analyzer and its Computer Account Changes report."
 sidebar_position: 10
 ---
 

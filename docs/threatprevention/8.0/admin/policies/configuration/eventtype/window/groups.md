@@ -1,6 +1,6 @@
 ---
 title: "Select AD Groups Window"
-description: "Select AD Groups Window"
+description: "Learn how to use the Threat Prevention Select AD Groups window to browse or search Active Directory groups and add them to a filter."
 sidebar_position: 90
 ---
 

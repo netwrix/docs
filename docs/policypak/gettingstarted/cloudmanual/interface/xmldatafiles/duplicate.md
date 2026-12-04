@@ -1,6 +1,6 @@
 ---
 title: "Duplicate"
-description: "Duplicate"
+description: "Learn how to duplicate a policy in PolicyPak to safely copy its XML data file and edit the copy, which is created with a unique name."
 sidebar_position: 50
 ---
 

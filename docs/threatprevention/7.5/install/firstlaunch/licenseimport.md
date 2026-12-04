@@ -1,6 +1,6 @@
 ---
 title: "Import the License"
-description: "Import the License"
+description: "Learn how to import a Threat Prevention license key by saving the file from your Netwrix Sales Representative to the SIEnterpriseManager folder."
 sidebar_position: 10
 ---
 

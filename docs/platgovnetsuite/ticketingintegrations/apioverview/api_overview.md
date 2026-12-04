@@ -1,6 +1,6 @@
 ---
 title: "Integration API"
-description: "Integration API"
+description: "Use the Strongpoint for NetSuite Integration API to retrieve customizations and create, update, retrieve, and delete change requests from third-party apps."
 sidebar_position: 40
 ---
 

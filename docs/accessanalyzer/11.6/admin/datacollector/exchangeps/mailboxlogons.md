@@ -1,6 +1,6 @@
 ---
 title: "ExchangePS: Mailbox Logons"
-description: "ExchangePS: Mailbox Logons"
+description: "Select Delegate, Admin, and Owner mailbox logons to audit in Access Analyzer, and set the date range to return with Last or Between."
 sidebar_position: 80
 ---
 

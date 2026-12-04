@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Procedure"
-description: "Upgrade Procedure"
+description: "Upgrade Activity Monitor 9.0 on the existing console, then select activity agents in the Agents tab and upgrade them in batches for continuous monitoring."
 sidebar_position: 30
 ---
 

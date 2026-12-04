@@ -1,6 +1,6 @@
 ---
 title: "AD_ShadowAccess Job"
-description: "AD_ShadowAccess Job"
+description: "Find shadow access that leads to domain or sensitive data compromise in Access Analyzer, and configure the analysis tasks and view the reports."
 sidebar_position: 120
 ---
 

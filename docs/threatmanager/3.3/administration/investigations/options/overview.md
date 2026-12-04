@@ -1,6 +1,6 @@
 ---
 title: "Investigation Options"
-description: "Investigation Options"
+description: "Learn how to use the options at the top of a Threat Manager investigation, including edit, create threat, subscriptions, export, run query, and filters."
 sidebar_position: 10
 ---
 

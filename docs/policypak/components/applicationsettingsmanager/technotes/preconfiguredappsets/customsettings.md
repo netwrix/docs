@@ -1,6 +1,6 @@
 ---
 title: "Internet Explorer: How do I deploy custom settings to zones?"
-description: "Internet Explorer: How do I deploy custom settings to zones?"
+description: "Learn how to deploy custom settings to Internet Explorer zones with PolicyPak by changing options in the Custom Settings frame and leaving the dropdown unset."
 sidebar_position: 340
 ---
 

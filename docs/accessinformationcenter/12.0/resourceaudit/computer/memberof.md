@@ -1,6 +1,6 @@
 ---
 title: "Member Of Report"
-description: "Member Of Report"
+description: "Use the Access Information Center Member Of report to see every group a computer belongs to, with direct or nested membership and the paths behind it."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "1-SEEK System Scans Job"
-description: "1-SEEK System Scans Job"
+description: "Learn how the Access Analyzer 1-SEEK System Scans job collects sensitive data from file servers and how to configure its File System Scan query."
 sidebar_position: 60
 ---
 

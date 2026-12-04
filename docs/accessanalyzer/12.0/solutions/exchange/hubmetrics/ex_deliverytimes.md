@@ -1,6 +1,6 @@
 ---
 title: "EX_DeliveryTimes Job"
-description: "EX_DeliveryTimes Job"
+description: "Use the EX_DeliveryTimes Job in Access Analyzer to review organizational and server-level delivery times and spot potential SLA issues."
 sidebar_position: 30
 ---
 

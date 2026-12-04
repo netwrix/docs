@@ -1,6 +1,6 @@
 ---
 title: "Notification: Time Window"
-description: "Notification: Time Window"
+description: "Choose whether a Netwrix Enterprise Auditor notification includes only rows from the most recent run of the selected table, using the Time Window page."
 sidebar_position: 110
 ---
 

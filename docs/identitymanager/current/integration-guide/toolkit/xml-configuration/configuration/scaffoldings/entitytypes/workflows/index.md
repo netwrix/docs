@@ -1,6 +1,6 @@
 ---
 title: "Workflows"
-description: "Workflows"
+description: "Browse Identity Manager workflow pages to create menus for an entity, a workflow entity type, and its display table and search bar."
 sidebar_position: 10
 ---
 

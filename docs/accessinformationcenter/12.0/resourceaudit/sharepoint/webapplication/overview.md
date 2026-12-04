@@ -1,6 +1,6 @@
 ---
 title: "Web Application & Web Application URL Levels Reports"
-description: "Web Application & Web Application URL Levels Reports"
+description: "Use the Effective Policy and Policy reports at the web application and URL levels to review SharePoint on-premise farms in Access Information Center."
 sidebar_position: 60
 ---
 

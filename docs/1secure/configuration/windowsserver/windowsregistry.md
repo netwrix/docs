@@ -1,6 +1,6 @@
 ---
 title: "Configure Windows Registry Audit Settings"
-description: "Configure Windows Registry Audit Settings"
+description: "Set Successful audit permissions on the SOFTWARE and SYSTEM registry keys so 1Secure reports Who and When for changes on Windows servers."
 sidebar_position: 80
 ---
 

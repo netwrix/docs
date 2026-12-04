@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "Collect configuration settings, table privileges, and sensitive data from targeted PostgreSQL servers using Enterprise Auditor."
 sidebar_position: 20
 ---
 

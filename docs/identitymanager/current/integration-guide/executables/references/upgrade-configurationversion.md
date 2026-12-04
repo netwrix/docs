@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Upgrade-ConfigurationVersion"
-description: "Usercube-Upgrade-ConfigurationVersion"
+description: "Use the Identity Manager upgrade tool to migrate XML configuration files to the latest version, with required arguments and an example."
 sidebar_position: 370
 ---
 

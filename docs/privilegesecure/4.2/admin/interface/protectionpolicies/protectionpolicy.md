@@ -1,6 +1,6 @@
 ---
 title: "Add Protection Policy"
-description: "Add Protection Policy"
+description: "Learn how to add a Protection policy in Privilege Secure by entering a name and optional description, then link Resources, Users, and a Schedule."
 sidebar_position: 10
 ---
 

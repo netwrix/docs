@@ -1,6 +1,6 @@
 ---
 title: "AccessControlEntityType"
-description: "AccessControlEntityType"
+description: "Learn how an AccessControlEntityProperty assigns an entity property to a visibility group in Identity Manager, and see the VisibilityGroup property details."
 sidebar_position: 10
 ---
 

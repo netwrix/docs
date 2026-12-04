@@ -1,6 +1,6 @@
 ---
 title: "Members Report for a Built-in Group"
-description: "Members Report for a Built-in Group"
+description: "Use the Access Information Center Members report for a built-in group to see trustees, users, and groups in the audited group, and how each one is a member."
 sidebar_position: 90
 ---
 

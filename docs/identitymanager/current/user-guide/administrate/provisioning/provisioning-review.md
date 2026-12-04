@@ -1,6 +1,6 @@
 ---
 title: "Review Provisioning"
-description: "Review Provisioning"
+description: "Learn how to approve or decline addition, association, update, and deletion orders on the Provisioning Review page in Identity Manager before generation."
 sidebar_position: 10
 ---
 

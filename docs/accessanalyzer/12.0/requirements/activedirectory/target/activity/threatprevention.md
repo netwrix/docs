@@ -1,6 +1,6 @@
 ---
 title: "Send Active Directory Event Data from Netwrix Threat Prevention to Netwrix Access Analyzer"
-description: "Send Active Directory Event Data from Netwrix Threat Prevention to Netwrix Access Analyzer"
+description: "Configure Netwrix Threat Prevention to send Active Directory event data to Netwrix Activity Monitor so Netwrix Access Analyzer can collect it for auditing."
 sidebar_position: 20
 ---
 

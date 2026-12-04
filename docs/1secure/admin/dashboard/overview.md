@@ -1,6 +1,6 @@
 ---
 title: "1Secure Dashboard"
-description: "1Secure Dashboard"
+description: "Use the Netwrix 1Secure dashboard to review alerts, risk levels, and health status across managed organizations, and filter data by alert, tag, or timeframe."
 sidebar_position: 20
 ---
 

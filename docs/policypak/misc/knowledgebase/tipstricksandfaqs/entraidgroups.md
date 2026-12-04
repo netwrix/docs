@@ -1,6 +1,6 @@
 ---
 title: "How can I use Item Level Targeting to query Azure AD Groups?"
-description: "How can I use Item Level Targeting to query Azure AD Groups?"
+description: "Netwrix PolicyPak unsupported scripts determine Azure AD Group membership through Group Policy, PolicyPak Cloud, or PolicyPak MDM."
 sidebar_position: 70
 ---
 

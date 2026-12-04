@@ -1,6 +1,6 @@
 ---
 title: "Update AD Module Installer"
-description: "Update AD Module Installer"
+description: "Learn how to update the AD Module installer in Activity Monitor by selecting a new Threat Prevention Agent package, then use it to upgrade deployed agents."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Remove Redundant Assignments"
-description: "Remove Redundant Assignments"
+description: "Switch manual roles and resource types that a rule also assigns to calculated entitlements in Identity Manager, and verify the result."
 sidebar_position: 30
 ---
 

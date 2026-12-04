@@ -1,6 +1,6 @@
 ---
 title: "Change Detection: Additional Fields"
-description: "Change Detection: Additional Fields"
+description: "Choose additional fields to include with Access Analyzer change analysis, which help diagnose and analyze reported changes but don't detect change themselves."
 sidebar_position: 50
 ---
 

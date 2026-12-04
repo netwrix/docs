@@ -1,6 +1,6 @@
 ---
 title: "Investigations Interface"
-description: "Investigations Interface"
+description: "Use the Threat Prevention Investigations interface to run queries with custom filters, save investigations, and search for saved investigations by name."
 sidebar_position: 20
 ---
 

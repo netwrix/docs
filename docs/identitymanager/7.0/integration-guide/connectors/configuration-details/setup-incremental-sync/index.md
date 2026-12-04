@@ -1,6 +1,6 @@
 ---
 title: "Set Up Incremental Synchronization"
-description: "Set Up Incremental Synchronization"
+description: "Learn how to set up an incremental synchronization job in Identity Manager via XML, including agent permissions, authentication, scheduling, and validation."
 sidebar_position: 80
 ---
 

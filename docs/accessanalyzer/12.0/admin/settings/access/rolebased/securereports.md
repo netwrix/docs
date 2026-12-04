@@ -1,6 +1,6 @@
 ---
 title: "Securing Published Reports Only"
-description: "Securing Published Reports Only"
+description: "Learn how to secure published reports in Access Analyzer by enabling Role Based Access and assigning Administrator, Web Administrator, and Report Viewer roles."
 sidebar_position: 60
 ---
 

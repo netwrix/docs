@@ -1,6 +1,6 @@
 ---
 title: "FSAA Manual Certificate Configuration"
-description: "FSAA Manual Certificate Configuration"
+description: "Use FSAACertificateManager.exe to create and store the certificates for FSAA scans with manual certificate exchange in Access Analyzer, step by step."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Get-PPEBulkPasswordTest"
-description: "Get-PPEBulkPasswordTest"
+description: "Run the Password Policy Enforcer bulk password test of a policy against a text file of passwords and save the results as an html report in a folder."
 sidebar_position: 50
 ---
 

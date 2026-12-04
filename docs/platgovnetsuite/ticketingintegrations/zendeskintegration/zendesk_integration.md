@@ -1,6 +1,6 @@
 ---
 title: "Zendesk"
-description: "Zendesk"
+description: "Set up the Strongpoint for NetSuite Zendesk integration: install the NetSuite bundle and Zendesk app, then configure approvals for change requests."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Browser Extension Interface"
-description: "Browser Extension Interface"
+description: "Learn how the Netwrix Privilege Secure browser extension interface works, including the Activities, Current, and Settings tabs and starting web sessions."
 sidebar_position: 10
 ---
 

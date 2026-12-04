@@ -1,6 +1,6 @@
 ---
 title: "Create an Entity Type"
-description: "Create an Entity Type"
+description: "Create an entity type in Usercube that corresponds to the connector model, with scalar and navigation properties, keys, and datasheets."
 sidebar_position: 40
 ---
 

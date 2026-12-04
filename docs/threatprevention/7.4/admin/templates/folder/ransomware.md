@@ -1,6 +1,6 @@
 ---
 title: "Ransomware Folder Templates"
-description: "Ransomware Folder Templates"
+description: "See the Threat Prevention Ransomware folder templates that detect creation of encrypted files and ransomware warning files, and trigger an alert."
 sidebar_position: 110
 ---
 

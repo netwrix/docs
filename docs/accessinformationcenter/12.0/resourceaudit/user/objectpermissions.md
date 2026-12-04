@@ -1,6 +1,6 @@
 ---
 title: "Object Permissions Report"
-description: "Object Permissions Report"
+description: "See who has Active Directory permissions on a user object in Access Information Center, with trustee details, rights, and allow and deny masks."
 sidebar_position: 100
 ---
 

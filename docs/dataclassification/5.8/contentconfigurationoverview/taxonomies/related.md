@@ -1,6 +1,6 @@
 ---
 title: "Related"
-description: "Related"
+description: "Use the Related tab in Data Classification to view and edit non-hierarchical relationships between preferred terms in a SQL taxonomy."
 sidebar_position: 160
 ---
 

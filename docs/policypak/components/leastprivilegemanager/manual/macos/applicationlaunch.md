@@ -1,6 +1,6 @@
 ---
 title: "Using MacOS + Admin Approval (aka Application Launch + Challenge)"
-description: "Using MacOS + Admin Approval (aka Application Launch + Challenge)"
+description: "Learn how to use Admin Approval with Application Launch on macOS so users can run applications only when approved, using a matching rule in PolicyPak."
 sidebar_position: 30
 ---
 

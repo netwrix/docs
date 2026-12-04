@@ -1,6 +1,6 @@
 ---
 title: "Remove Changes Window"
-description: "Remove Changes Window"
+description: "Learn how the Access Information Center Remove changes window lets you confirm or cancel clearing owner-recommended changes and notes for a resource."
 sidebar_position: 20
 ---
 

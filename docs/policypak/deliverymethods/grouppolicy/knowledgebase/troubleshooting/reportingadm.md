@@ -1,6 +1,6 @@
 ---
 title: "The Group Policy \"Reporting ADM\" appears to stop functioning in one GPO. What can I do to fix it?"
-description: "The Group Policy \"Reporting ADM\" appears to stop functioning in one GPO. What can I do to fix it?"
+description: "Repair a damaged GPMC report in one GPO by backing it up, removing the reporting ADM, and forcing a change in the Netwrix PolicyPak editor."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How do I setup SecureRun when there are so many variables and still ensure my rules work no matter what version of the software I have I installed?"
-description: "How do I setup SecureRun when there are so many variables and still ensure my rules work no matter what version of the software I have I installed?"
+description: "Learn how to set up SecureRun rules in Netwrix PolicyPak that keep working across software versions, using Signature with File Info set to Higher or Equals."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Overview"
-description: "Overview"
+description: "Learn which service account permissions Threat Manager needs to sync Active Directory domains and Microsoft Entra ID tenants, with links to each topic."
 sidebar_position: 60
 ---
 

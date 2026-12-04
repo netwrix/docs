@@ -1,6 +1,6 @@
 ---
 title: "Target Windows Server and Desktop Requirements, Permissions, and Ports"
-description: "Target Windows Server and Desktop Requirements, Permissions, and Ports"
+description: "Review Access Analyzer requirements, permissions, and firewall ports for scanning Windows 7 and higher and Windows Server 2016 and later targets."
 sidebar_position: 10
 ---
 

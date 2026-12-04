@@ -1,6 +1,6 @@
 ---
 title: "My Dropbox link won't verify in Remote Work Delivery Manager"
-description: "My Dropbox link won't verify in Remote Work Delivery Manager"
+description: "Fix a Dropbox link that won't verify in Netwrix PolicyPak Remote Work Delivery Manager by creating a policy, then exporting and editing the XML."
 sidebar_position: 10
 ---
 

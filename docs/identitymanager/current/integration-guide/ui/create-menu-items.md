@@ -1,6 +1,6 @@
 ---
 title: "Create Menu Items"
-description: "Create Menu Items"
+description: "Learn how to create MenuItems that link to a workflow from an entity's resource list search bar and from the resource view in Identity Manager."
 sidebar_position: 20
 ---
 

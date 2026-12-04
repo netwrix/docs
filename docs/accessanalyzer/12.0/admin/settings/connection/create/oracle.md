@@ -1,6 +1,6 @@
 ---
 title: "Oracle for User Credentials"
-description: "Oracle for User Credentials"
+description: "Learn which Access Analyzer User Credentials fields apply to the Oracle account type, including Domain, user name, password, Role, and additional account types."
 sidebar_position: 90
 ---
 

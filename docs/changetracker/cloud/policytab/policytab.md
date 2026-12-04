@@ -1,6 +1,6 @@
 ---
 title: "Cloud Policy Tab"
-description: "Cloud Policy Tab"
+description: "Learn how to create a Cloud Policy and use the Change Tracker Cloud tab sub-tabs to review group performance, device scores, and failure analysis."
 sidebar_position: 20
 ---
 

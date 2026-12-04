@@ -1,6 +1,6 @@
 ---
 title: "Host Properties Window"
-description: "Host Properties Window"
+description: "Open a monitored host's Properties window in Netwrix Activity Monitor to change its settings, and see which tabs appear for each host type."
 sidebar_position: 20
 ---
 

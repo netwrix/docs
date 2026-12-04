@@ -1,6 +1,6 @@
 ---
 title: "Perform Role Mining"
-description: "Perform Role Mining"
+description: "Learn how to create a mining rule in Netwrix Identity Manager, simulate role mining, and verify the suggested single role rules based on existing assignments."
 sidebar_position: 20
 ---
 

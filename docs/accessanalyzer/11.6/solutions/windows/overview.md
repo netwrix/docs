@@ -1,6 +1,6 @@
 ---
 title: "Windows Solution"
-description: "Windows Solution"
+description: "Use the Enterprise Auditor Windows Solution to inventory, assess, and secure Windows desktop and server infrastructure from a central location."
 sidebar_position: 160
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Authoring Page"
-description: "Authoring Page"
+description: "Set the report name, header details, and Web Console publish options on the Access Analyzer Report Configuration wizard, and add tags to a report."
 sidebar_position: 10
 ---
 

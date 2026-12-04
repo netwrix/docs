@@ -1,6 +1,6 @@
 ---
 title: "Getting Started"
-description: "Getting Started"
+description: "Learn the first steps in Netwrix Change Tracker: set up two-factor authentication, collect device data, view reports, and manage planned changes."
 sidebar_position: 3
 ---
 

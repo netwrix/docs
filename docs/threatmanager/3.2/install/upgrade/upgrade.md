@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Procedure"
-description: "Upgrade Procedure"
+description: "Learn how to upgrade Threat Manager to the latest version, check Netwrix Activity Monitor compatibility, and stop Threat Manager services before upgrading."
 sidebar_position: 70
 ---
 

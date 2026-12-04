@@ -1,6 +1,6 @@
 ---
 title: "CyberArk Integration"
-description: "CyberArk Integration"
+description: "Set up Access Analyzer to retrieve service account passwords from the CyberArk Password Vault, including the Application Id and User Credentials."
 sidebar_position: 20
 ---
 

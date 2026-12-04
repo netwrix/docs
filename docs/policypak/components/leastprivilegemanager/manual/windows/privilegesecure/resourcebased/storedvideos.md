@@ -1,6 +1,6 @@
 ---
 title: "Watching Stored Videos"
-description: "Watching Stored Videos"
+description: "Review recorded session videos in the Historical videos section of the Netwrix Privilege Secure Dashboard after the session closes and the video is sent back."
 sidebar_position: 20
 ---
 

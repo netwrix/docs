@@ -1,6 +1,6 @@
 ---
 title: "Notification: Frequency"
-description: "Notification: Frequency"
+description: "Use the Notification Frequency page in Access Analyzer to generate notifications immediately or delay them until a frequency condition has been met."
 sidebar_position: 100
 ---
 

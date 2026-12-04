@@ -1,6 +1,6 @@
 ---
 title: "FS_SecurityAssessment Job"
-description: "FS_SecurityAssessment Job"
+description: "Learn how the Access Analyzer FS_SecurityAssessment job assesses file server security, which jobs it depends on, and what its Security Assessment report shows."
 sidebar_position: 140
 ---
 

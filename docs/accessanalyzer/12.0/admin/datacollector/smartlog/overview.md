@@ -1,6 +1,6 @@
 ---
 title: "SMARTLog Data Collector"
-description: "SMARTLog Data Collector"
+description: "Learn how the Access Analyzer SMARTLog Data Collector searches Windows Event Logs and Exchange IIS logs, plus its protocols, ports, and permissions."
 sidebar_position: 350
 ---
 

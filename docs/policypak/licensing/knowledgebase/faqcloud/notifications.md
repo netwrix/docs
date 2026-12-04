@@ -1,6 +1,6 @@
 ---
 title: "How do I stop getting emails which say : \"You have less than X% of your PolicyPak licenses available for your company\""
-description: "How do I stop getting emails which say : \"You have less than X% of your PolicyPak licenses available for your company\""
+description: "Stop PolicyPak license emails by unchecking the weekly inactive computers report or changing the Threshold in Notifications Configuration."
 sidebar_position: 20
 ---
 

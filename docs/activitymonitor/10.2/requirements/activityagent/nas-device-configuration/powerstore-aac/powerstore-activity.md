@@ -1,6 +1,6 @@
 ---
 title: "Dell PowerStore Activity Auditing Configuration"
-description: "Dell PowerStore Activity Auditing Configuration"
+description: "Learn how to configure Dell PowerStore SMB auditing so Netwrix Activity Monitor can capture events from Dell CEE, with a checklist of setup steps."
 sidebar_position: 40
 ---
 

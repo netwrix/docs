@@ -1,6 +1,6 @@
 ---
 title: "RunJobRepairAdministrationAccessControlRules"
-description: "RunJobRepairAdministrationAccessControlRules"
+description: "Learn how Identity Manager generates the rights to read task and job instances logs in the UI for a given profile, with an example and the Profile property."
 sidebar_position: 100
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Applying Settings to Client Machines"
-description: "Applying Settings to Client Machines"
+description: "Fix Group Policy Preferences settings that aren't applying to client machines by checking the PolicyPak CSE, licensing, and Item-Level Targeting."
 sidebar_position: 20
 ---
 

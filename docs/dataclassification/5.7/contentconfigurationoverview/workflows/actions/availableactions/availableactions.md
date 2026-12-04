@@ -1,6 +1,6 @@
 ---
 title: "Available Actions"
-description: "Available Actions"
+description: "Find which Data Classification workflow actions, including Email Alert and Migrate Document, are available for each content source type."
 sidebar_position: 10
 ---
 

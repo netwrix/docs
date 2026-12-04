@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Upgrade-DatabaseVersion"
-description: "Usercube-Upgrade-DatabaseVersion"
+description: "Run the migration scripts that upgrade the Identity Manager database structure to the most recent version, with examples and mode arguments."
 sidebar_position: 380
 ---
 

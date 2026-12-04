@@ -1,6 +1,6 @@
 ---
 title: "Hitachi"
-description: "Hitachi"
+description: "Add a Hitachi host to Activity Monitor, select the file and directory operations to monitor, and send activity to a Log File or Syslog Server."
 sidebar_position: 60
 ---
 

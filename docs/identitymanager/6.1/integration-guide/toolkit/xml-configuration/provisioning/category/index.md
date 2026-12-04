@@ -1,6 +1,6 @@
 ---
 title: "Category"
-description: "Category"
+description: "Declare a category in Identity Manager to group Composite Roles, Single Roles, and Resource Types, with its properties and an example."
 sidebar_position: 20
 ---
 

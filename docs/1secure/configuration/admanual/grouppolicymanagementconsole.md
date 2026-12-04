@@ -1,6 +1,6 @@
 ---
 title: "Group Policy Management Console"
-description: "Group Policy Management Console"
+description: "Install GPMC on the Netwrix Cloud Agent computer to audit Group Policy on Windows Server 2012 and above, Windows 8.1, or Windows 10."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Settings"
-description: "Settings"
+description: "Find Identity Manager settings that customize the application display, Dashboard link counts, password checks, task delegation, and the CleanDataBase task."
 sidebar_position: 80
 ---
 

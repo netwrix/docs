@@ -1,6 +1,6 @@
 ---
 title: "Computer Reports Quick Reference Guide"
-description: "Computer Reports Quick Reference Guide"
+description: "Compare the Access Information Center Computer Audit reports for activity, attribute changes, effective access, group membership, and permissions."
 sidebar_position: 10
 ---
 

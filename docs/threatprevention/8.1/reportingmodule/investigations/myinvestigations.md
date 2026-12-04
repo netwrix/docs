@@ -1,6 +1,6 @@
 ---
 title: "My Investigations"
-description: "My Investigations Page"
+description: "Find saved investigations in Netwrix Threat Prevention, see which ones you marked as favorites, and open one to run its query, edit it, subscribe, or export."
 sidebar_position: 70
 ---
 

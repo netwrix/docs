@@ -1,6 +1,6 @@
 ---
 title: "Tuning and Troubleshooting"
-description: "Tuning and Troubleshooting"
+description: "Learn how to tune Netwrix PolicyPak GPCR endpoints when the defaults need to change, plus common problems, solutions, and troubleshooting steps."
 sidebar_position: 30
 ---
 

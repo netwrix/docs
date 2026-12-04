@@ -1,6 +1,6 @@
 ---
 title: "Forms"
-description: "Forms"
+description: "Browse Identity Manager workflow forms to create, add, update, or delete resources and records, including forms that update several resources at once."
 sidebar_position: 10
 ---
 

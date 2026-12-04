@@ -1,6 +1,6 @@
 ---
 title: "EntityAssociationMapping"
-description: ""
+description: "Configure an association mapping in Identity Manager using properties such as Column1, Column2, Connector, and deleted and inserted link thresholds."
 sidebar_position: 5
 ---
 

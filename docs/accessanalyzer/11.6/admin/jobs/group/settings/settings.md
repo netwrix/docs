@@ -1,6 +1,6 @@
 ---
 title: "Job Groups Settings Node"
-description: "Job Groups Settings Node"
+description: "Learn how Access Analyzer job group Settings let you set custom configurations, break inheritance, and assign host lists, connection profiles, and storage."
 sidebar_position: 10
 ---
 

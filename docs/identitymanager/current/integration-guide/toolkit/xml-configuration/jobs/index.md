@@ -1,6 +1,6 @@
 ---
 title: "Jobs"
-description: "Jobs"
+description: "Find Identity Manager jobs information through links to the Job and Tasks pages."
 sidebar_position: 10
 ---
 

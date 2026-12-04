@@ -1,6 +1,6 @@
 ---
 title: "Connectors"
-description: "Connectors"
+description: "Find Identity Manager connector topics, including Agent, Connection, Connectiontable, Connector, Entitytypemapping, and Passwordresetsettings."
 sidebar_position: 10
 ---
 

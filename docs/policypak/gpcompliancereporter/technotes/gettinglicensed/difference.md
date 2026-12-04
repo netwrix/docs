@@ -1,6 +1,6 @@
 ---
 title: "What's the difference between Pull Mode, Push Mode and Standalone and Server components in the Group Policy Compliance Reporter?"
-description: "What's the difference between Pull Mode, Push Mode and Standalone and Server components in the Group Policy Compliance Reporter?"
+description: "Learn how Pull Mode in standalone and Push Mode with the server differ in Netwrix PolicyPak Group Policy Compliance Reporter, and when to use each."
 sidebar_position: 60
 ---
 

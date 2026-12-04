@@ -1,6 +1,6 @@
 ---
 title: "Effective Group Membership"
-description: "Effective Group Membership Event Type"
+description: "Set up the Effective Group Membership event type in Threat Prevention to catch security principals added to or removed from groups, with filter options."
 sidebar_position: 80
 ---
 

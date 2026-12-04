@@ -1,6 +1,6 @@
 ---
 title: "Overview Dashobard"
-description: "Overview Dashobard"
+description: "Learn what the File System Activity Overview dashboard in the Netwrix Activity Monitor App for Splunk shows, from active users and servers to latest events."
 sidebar_position: 10
 ---
 

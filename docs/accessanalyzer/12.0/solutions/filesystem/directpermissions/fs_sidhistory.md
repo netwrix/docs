@@ -1,6 +1,6 @@
 ---
 title: "FS_SIDHistory Job"
-description: "FS_SIDHistory Job"
+description: "Use Access Analyzer to report on trustees with a historical SID granted direct permissions on resources from targeted file servers."
 sidebar_position: 60
 ---
 

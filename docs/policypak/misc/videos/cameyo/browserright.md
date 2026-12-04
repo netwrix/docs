@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Browser Router + Cameyo: Right Browser for the Right Website"
-description: "PolicyPak Browser Router + Cameyo: Right Browser for the Right Website"
+description: "Learn how Netwrix PolicyPak and Cameyo help users get the right browser, such as IE, Chrome, or Firefox, for each website that requires it."
 sidebar_position: 20
 ---
 

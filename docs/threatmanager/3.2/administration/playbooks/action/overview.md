@@ -1,6 +1,6 @@
 ---
 title: "Action Configuration for Playbook Steps"
-description: "Action Configuration for Playbook Steps"
+description: "Configure preconfigured actions as playbook steps in Threat Manager, including Display Name, Action Type, and Continue on Error settings."
 sidebar_position: 70
 ---
 

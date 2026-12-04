@@ -1,6 +1,6 @@
 ---
 title: "Report Roles Tab"
-description: "Report Roles Tab"
+description: "Manage which accounts can view job reports in Access Analyzer by adding or deleting Report Viewers and controlling role inheritance from parent objects."
 sidebar_position: 50
 ---
 

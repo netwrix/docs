@@ -1,6 +1,6 @@
 ---
 title: "Using the Strongpoint SQL Library"
-description: "Using the Strongpoint SQL Library"
+description: "Find formulas used across Saved Searches in your account and reuse them in other searches with the SQL Library in Strongpoint for NetSuite Flashlight."
 sidebar_position: 40
 ---
 

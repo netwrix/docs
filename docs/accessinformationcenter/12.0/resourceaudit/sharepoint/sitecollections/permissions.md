@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "Permissions Report"
+description: "Use the Access Information Center Permissions report to see trustees with access to a SharePoint site, list, library, or folder, plus their roles and rights."
 sidebar_position: 40
 ---
 

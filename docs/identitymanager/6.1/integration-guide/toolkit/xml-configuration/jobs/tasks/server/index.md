@@ -1,6 +1,6 @@
 ---
 title: "Server Tasks"
-description: "Server Tasks"
+description: "Browse Usercube server tasks that compute the role model, generate provisioning orders, and synchronize data into the database."
 sidebar_position: 20
 ---
 

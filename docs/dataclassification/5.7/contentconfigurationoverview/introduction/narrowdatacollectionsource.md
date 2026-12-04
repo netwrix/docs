@@ -1,6 +1,6 @@
 ---
 title: "Narrow Data Collection Scope"
-description: "Narrow Data Collection Scope"
+description: "Use inclusions and exclusions to limit Data Classification collection to a specific set of documents within Exchange, File System, and Google Drive sources."
 sidebar_position: 20
 ---
 

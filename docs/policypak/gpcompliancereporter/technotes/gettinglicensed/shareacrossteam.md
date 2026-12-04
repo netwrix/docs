@@ -1,6 +1,6 @@
 ---
 title: "Can I share Compliance Reports, tests and history across my team?"
-description: "Can I share Compliance Reports, tests and history across my team?"
+description: "Learn how the Netwrix PolicyPak Group Policy Compliance Reporter server component shares tests, reports, and history with a team of Administrators."
 sidebar_position: 50
 ---
 

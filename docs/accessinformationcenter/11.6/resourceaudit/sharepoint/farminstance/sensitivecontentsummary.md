@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "Sensitive Content Summary Report"
+description: "Use Access Information Center to count files with criteria matches on each site collection and see file paths in a Details table."
 sidebar_position: 70
 ---
 

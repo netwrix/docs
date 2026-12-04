@@ -1,6 +1,6 @@
 ---
 title: "Dropbox for User Credentials"
-description: "Dropbox for User Credentials"
+description: "Learn which credentials Access Analyzer needs for the Dropbox account type in the User Credentials window, including password storage and the access token."
 sidebar_position: 70
 ---
 

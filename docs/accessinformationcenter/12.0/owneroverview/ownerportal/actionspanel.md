@@ -1,6 +1,6 @@
 ---
 title: "Actions Panel"
-description: "Actions Panel"
+description: "Use the Actions panel in the Access Information Center Owner portal to open Reviews, Access Requests, and My Access for resource reviews and access requests."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Getting Started with Agent"
-description: "Getting Started with Agent"
+description: "Choose the roles and control types you need for Agent controls in Strongpoint for NetSuite, such as record, record field, and transactional data controls."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Tags Job Group"
-description: "Tags Job Group"
+description: "Use the Access Analyzer Tags job group to report on content classification from targeted file servers, including MIP sensitivity labels and file tags."
 sidebar_position: 40
 ---
 

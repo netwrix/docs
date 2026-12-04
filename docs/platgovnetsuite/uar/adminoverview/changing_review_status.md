@@ -1,6 +1,6 @@
 ---
 title: "Changing a Single Review Status"
-description: "Changing a Single Review Status"
+description: "Change a single user access review in Strongpoint for NetSuite from Complete back to Not Started by editing the Review record, as an Administrator or UAR Admin."
 sidebar_position: 70
 ---
 

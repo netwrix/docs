@@ -1,6 +1,6 @@
 ---
 title: "EWSMailbox: Results"
-description: "EWSMailbox: Results"
+description: "Use the Results page of the Access Analyzer EWSMailbox data collector wizard to select which properties to gather, with Select All and Clear All options."
 sidebar_position: 90
 ---
 

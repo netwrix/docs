@@ -1,6 +1,6 @@
 ---
 title: "SG_PowerShellCommands Job"
-description: "SG_PowerShellCommands Job"
+description: "Use the Access Analyzer SG_PowerShellCommands job to list suspicious PowerShell commands on targeted hosts, customize the query, and send notifications."
 sidebar_position: 30
 ---
 

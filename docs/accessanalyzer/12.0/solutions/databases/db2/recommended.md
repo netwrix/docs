@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configuration for the Db2 Solution"
-description: "Recommended Configuration for the Db2 Solution"
+description: "Assign the host list and Connection Profile, then schedule and run the Access Analyzer Db2 Solution job groups in the recommended order."
 sidebar_position: 10
 ---
 

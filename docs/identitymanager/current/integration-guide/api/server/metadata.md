@@ -1,5 +1,6 @@
 ---
 title: "Metadata"
+description: "Learn how to get, create, update, and delete bindings, dimensions, and entity associations in Identity Manager, and how to get binding items."
 sidebar_position: 6
 ---
 

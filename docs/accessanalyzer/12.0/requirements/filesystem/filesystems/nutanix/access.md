@@ -1,6 +1,6 @@
 ---
 title: "Nutanix Appliance Access & Sensitive Data Auditing Configuration"
-description: "Nutanix Appliance Access & Sensitive Data Auditing Configuration"
+description: "Learn how to configure the account Access Analyzer uses to scan Nutanix appliances by assigning the Backup Admin: Backup Access only role in Prism Central."
 sidebar_position: 10
 ---
 

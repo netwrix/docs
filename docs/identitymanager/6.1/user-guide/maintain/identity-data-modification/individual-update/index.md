@@ -1,6 +1,6 @@
 ---
 title: "Update an Individual Identity"
-description: "Update an Individual Identity"
+description: "Declare a new identity or modify, suspend, reactivate, or delete an existing one in Usercube, then verify the update in the directory."
 sidebar_position: 10
 ---
 

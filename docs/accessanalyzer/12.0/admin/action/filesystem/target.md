@@ -1,6 +1,6 @@
 ---
 title: "File System Action: Target"
-description: "File System Action: Target"
+description: "Set the target file or folder path, host, and local or UNC path type for the Access Analyzer File System Action module."
 sidebar_position: 50
 ---
 

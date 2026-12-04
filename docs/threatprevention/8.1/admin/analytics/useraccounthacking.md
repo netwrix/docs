@@ -1,6 +1,6 @@
 ---
 title: "User Account Hacking"
-description: "User Account Hacking Analytic Type"
+description: "Configure the Threat Prevention User Account Hacking analytic to detect repeated failed logins on valid accounts, set triggers, and review incident data."
 sidebar_position: 120
 ---
 

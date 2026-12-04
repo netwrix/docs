@@ -1,6 +1,6 @@
 ---
 title: "Linux Agent Deployment"
-description: "Linux Agent Deployment"
+description: "Deploy a Linux agent in Activity Monitor: add the host, set the agent port, connect with a password, public key, or client certificate, and install."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SPAA Drop Tables & Views Workflow"
-description: "SPAA Drop Tables & Views Workflow"
+description: "Use the SP_DropTables job in Access Analyzer to clear SPAA Data Collector tables and views and remove SharePoint Solution functions, with steps to run it."
 sidebar_position: 160
 ---
 

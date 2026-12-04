@@ -1,6 +1,6 @@
 ---
 title: "Upgrading Tips"
-description: "Upgrading Tips"
+description: "Learn the recommended steps for upgrading Netwrix PolicyPak, from updating the GPMC and helper tools to rolling out the Client-Side Extension using rings."
 sidebar_position: 10
 ---
 
