@@ -21,6 +21,7 @@ import { platgovsalesforceRestructureRedirects } from './src/config/redirects/pl
 import { privilegeSecure2603Redirects } from './src/config/redirects/privilegesecure-26.03.js';
 import { isIndexableSite } from './src/config/indexing.js';
 import { identityRecovery31Redirects } from './src/config/redirects/identityrecovery-3.1.js';
+import { dataClassification58Redirects } from './src/config/redirects/dataclassification-5.8.js';
 import { endpointProtectorRestructureRedirects } from './src/config/redirects/endpointprotector-restructure.js';
 import { passwordPolicyEnforcer121Redirects } from './src/config/redirects/passwordpolicyenforcer-12.1.js';
 import robotsTxtPlugin from './src/plugins/robotsTxt.js';
@@ -251,6 +252,7 @@ const config = {
           ...(activeProductIds.includes('platgovsalesforce') ? platgovsalesforceRestructureRedirects : []),
           ...(activeProductIds.includes('privilegesecure') ? privilegeSecure2603Redirects : []),
           ...(activeProductIds.includes('identityrecovery') ? identityRecovery31Redirects : []),
+          ...(activeProductIds.includes('dataclassification') ? dataClassification58Redirects : []),
           ...(activeProductIds.includes('endpointprotector') ? endpointProtectorRestructureRedirects : []),
           ...(activeProductIds.includes('passwordpolicyenforcer') ? passwordPolicyEnforcer121Redirects : []),
           ...(activeProductIds.includes('changetracker')
