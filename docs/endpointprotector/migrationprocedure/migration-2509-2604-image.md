@@ -1,20 +1,20 @@
 ---
-title: "Migrating from the Current Image Platform to 2611"
-description: "Netwrix Endpoint Protector — migrating a 2509–2604 image-based Server to 2611 (2608 base image)."
+title: "Migrating from a 2509–2604 Server to 2611"
+description: "Migrate a 2509–2604 Endpoint Protector Server to 2611 by deploying the 2611 base image and restoring your System Backup v2 export."
 sidebar_position: 13
 ---
 
-<small><em>Document version: 1.2</em></small>
+<small><em>Document version: 1.3</em></small>
 
 ---
 
 :::note
-This article covers on-premises Endpoint Protector (EPP) Servers already running the current image-based platform — any version from **2509 through 2604**. If your server is still on a legacy 5.x release (5.7.0.0–5.9.4.2), see [Migrating from a Legacy 5.x Server to 2611](/docs/endpointprotector/migrationprocedure/migration-legacy-5x) instead. For an overview of how this fits together, start at the [EPP Appliance migration guide](/docs/endpointprotector/migrationprocedure/migrationguide).
+This article covers on-premises Endpoint Protector (EPP) Servers running the 2509–2604 image-based platform — any version from **2509 through 2604**. If your server is still on a legacy 5.x release (5.7.0.0–5.9.4.2), see [Migrating from a Legacy 5.x Server to 2611](/docs/endpointprotector/migrationprocedure/migration-legacy-5x) instead. For an overview of how this fits together, start at the [EPP Appliance migration guide](/docs/endpointprotector/migrationprocedure/migrationguide).
 :::
 
 ## Overview
 
-Since you're already on the image-based platform, migrating to 2611 doesn't require the intermediate version step that legacy 5.x servers need. The procedure has four parts: back up your configuration, deploy the new 2608 base image, apply the 2611 offline patch, and restore the backup onto it.
+Since you're already on the image-based platform, migrating to 2611 doesn't require the intermediate version step that legacy 5.x servers need. The procedure has three parts: back up your configuration, deploy the new 2611 base image, and restore the backup onto it. There's no intermediate 2608 step, and you don't need to apply a patch or activate a trial license before the restore.
 
 :::note
 If your server already runs 2608, you don't need to migrate. Apply the 2611 offline patch in **System Configuration** → **Server Update** → **Software Update**.
@@ -27,17 +27,17 @@ If your server already runs 2608, you don't need to migrate. Apply the 2611 offl
 | 2509, 2510, 2601, 2602, or 2604 | Migrate directly to 2611 — you don't need an intermediate version |
 
 :::tip
-The new server accepts a direct backup restore from any of 2509, 2510, 2601, 2602, 2604, 2608, or 2611. It's still good practice to upgrade to 2604 before migrating, since Netwrix labs validate the 2604 → 2608 path most thoroughly.
+The new server accepts a direct backup restore from any of 2509, 2510, 2601, 2602, 2604, 2608, or 2611.
 :::
 
 ---
 
 ## Pre-Migration Prerequisites and Checklist
 
-Complete **all** items in this checklist before beginning any migration activity. This list is shorter than the legacy 5.x path — items specific to upgrading from an old 5.x release (cumulative patch planning, first-time license verification, etc.) don't apply, since your server already has a valid license and is already on the current platform.
+Complete **all** items in this checklist before beginning any migration activity. This list is shorter than the legacy 5.x path — items specific to upgrading from an old 5.x release (cumulative patch planning, first-time license verification, etc.) don't apply, since your server already has a valid license and is already on the image-based platform.
 
 :::note
-If your current license includes the `php_els` field (used on the 2509–2604 image line to unlock OS patch updates), 2608 no longer requires it and ignores it. You don't need to do anything about `php_els`.
+If your current license includes the `php_els` field (used on the 2509–2604 image line to unlock OS patch updates), 2611 no longer requires it and ignores it. You don't need to do anything about `php_els`.
 :::
 
 ### Hypervisor Compatibility Check
@@ -54,7 +54,7 @@ If your current license includes the `php_els` field (used on the 2509–2604 im
 :::
 
 :::warning
-The 2608 image runs Ubuntu 26.04 LTS, a newer guest OS than the Ubuntu 22.04 LTS that 2509/2510/2604 use. Verify Ubuntu 26.04 LTS guest support with your hypervisor vendor before scheduling a migration maintenance window.
+The 2611 image runs Ubuntu 26.04 LTS, a newer guest OS than the Ubuntu 22.04 LTS that 2509/2510/2604 use. Verify Ubuntu 26.04 LTS guest support with your hypervisor vendor before scheduling a migration maintenance window.
 :::
 
 :::tip
@@ -82,7 +82,7 @@ You can verify disk space and current server versions in Appliance → Server In
 For authoritative CPU, RAM, and disk minimum recommendations, refer to the official User Manual: [Netwrix Endpoint Protector — Server Requirements](/docs/endpointprotector/requirements/server)
 
 :::warning
-The 2608 image adds CrateDB, which may raise the minimum disk, RAM, and CPU baseline above the values listed here, even though migration doesn't move historical data into CrateDB at deployment time. Check the linked Server Requirements documentation for current minimums before starting migration.
+The 2611 image includes CrateDB, which may raise the minimum disk, RAM, and CPU baseline above the values listed here, even though migration doesn't move historical data into CrateDB at deployment time. Check the linked Server Requirements documentation for current minimums before starting migration.
 :::
 
 :::tip
@@ -173,9 +173,9 @@ The System Configuration Backup doesn't include logs and file shadows — and Cr
 If your organization has compliance requirements for data retention (e.g., GDPR, HIPAA, SOX), never decommission the old server until you have confirmed that an alternative solution (SIEM, external export) meets log retention requirements.
 :::
 
-### Obtaining the 2611 Offline Patch
+### Obtaining the 2611 Base Image
 
-Download the 2611 offline patch from the [My Products portal on netwrix.com](https://customer.netwrix.com/sign_in.html?rf=my_products.html) before the maintenance window begins. You apply it to the 2608 base image after trial activation. Servers that stay on 2608 still need the Offline Activation Patch to activate Content Aware Protection or eDiscovery. Servers on 2611.0.1.x and later don't: activation no longer requires a connection to the Netwrix activation service, so you activate the modules directly.
+Download the 2611 Appliance Base Installer from the [My Products portal on netwrix.com](https://customer.netwrix.com/sign_in.html?rf=my_products.html) before the maintenance window begins. A server you deploy from the 2611 base image doesn't need the Offline Activation Patch. You still activate the server and the licensed modules after you restore your backup and import your license, but activation works without extra setup and no longer requires a connection to the Netwrix activation service, so you don't need to activate a trial license first.
 
 ### Pre-Migration Checklist Summary
 
@@ -189,9 +189,9 @@ Download the 2611 offline patch from the [My Products portal on netwrix.com](htt
 | 6 | Server resource counters noted (baseline) | ☐ |
 | 7 | Maintenance window communicated | ☐ |
 | 8 | Appliance → Server Information screenshot taken | ☐ |
-| 9 | EPP Client 2611 packages downloaded | ☐ |
+| 9 | EPP Client 2611 Hotfix 1 (2611.x.2.x) packages downloaded | ☐ |
 | 10 | Enforced Encryption (EE) Client 2611 packages downloaded (if applicable) | ☐ |
-| 11 | 2611 offline patch downloaded from the My Products portal | ☐ |
+| 11 | 2611 Appliance Base Installer downloaded from the My Products portal | ☐ |
 
 ---
 
@@ -213,7 +213,7 @@ Before deploying the new VM, decide whether the new server will use the **same o
 
 **Procedure:**
 - Shut down or isolate the old server before starting the new one.
-- Assign the old IP address to the new 2608 VM.
+- Assign the old IP address to the new 2611 VM.
 - DNS records remain unchanged.
 
 :::tip
@@ -238,9 +238,9 @@ If you use Enforced Encryption and change the IP/FQDN, every user with an EE-pro
 If you use SSO (Single Sign-On) and choose a different IP address instead of an FQDN for the new server, you must review your SSO configuration after you restore the backup. SSO response/callback URLs include the server address used at configuration time — changing the IP breaks them. After migration, either manually recreate the SSO configuration with the updated response URL, or open a Netwrix Support case so Netwrix Support updates it on the backend. See [Third-Party Integration Reconfiguration](#third-party-integration-reconfiguration) in Post-Migration Verification.
 :::
 
-### Deploying the 2608 Base Image
+### Deploying the 2611 Base Image
 
-1. Download the Endpoint Protector **2608** VM image from the [My Products portal on netwrix.com](https://customer.netwrix.com/sign_in.html?rf=my_products.html), or request it from your account team.
+1. Download the Endpoint Protector **2611** Appliance Base Installer (VM image) from the [My Products portal on netwrix.com](https://customer.netwrix.com/sign_in.html?rf=my_products.html), or request it from your account team.
 2. Deploy the VM in your hypervisor environment.
    - For full CPU, RAM, and storage recommendations see: [Netwrix Endpoint Protector — Server Requirements](/docs/endpointprotector/requirements/server)
 3. Configure the VM network settings:
@@ -262,33 +262,9 @@ How you do this depends on how you host and manage your environment. Options inc
 Blocking client connectivity prevents endpoints from registering with an incomplete server configuration. Restore connectivity only after the full restoration and verification is complete.
 :::
 
-### Activate Trial License on a Newly Deployed Image
+### Confirm the Server Version
 
-To upgrade a clean appliance, activate at least a Trial license. Go to **System Configuration** → **Licensing** and choose **Free Trial**. You'll import your existing license in a later step, after the 2611 patch and the backup restore.
-After successful activation, you should see a green banner at the top.
-
-![EPP License Trial activation](licensetrialactivation.webp)
-
-### Apply the 2611 Offline Patch to the 2608 Image
-
-With the trial license active, upgrade the fresh 2608 base image to 2611 before you restore your backup.
-
-1. Download the Endpoint Protector 2611 offline patch from the [My Products portal on netwrix.com](https://customer.netwrix.com/sign_in.html?rf=my_products.html).
-2. Go to **System Configuration** → **Server Update** → **Software Update** and click **Offline Patch Upload**.
-3. Select the 2611 patch file you downloaded and start the upload.
-
-![System Configuration → Software Update — patch upload and version progression](../admin/systemconfiguration/softwareupdate.webp)
-
-4. After the patch completes, refresh the browser and confirm in **Appliance → Server Information** that the server version is **2611.0.1.x**.
-5. Confirm the server is stable and all services are running before you continue to the backup restore.
-
-:::note
-Netwrix offline patches are cumulative, so one 2611 patch brings the 2608 base image directly to 2611. Online and air-gapped environments use the same patch file.
-:::
-
-:::tip
-Servers that stay on 2608 still need the Offline Activation Patch to activate Content Aware Protection or eDiscovery. Servers on 2611.0.1.x and later don't: activation no longer requires a connection to the Netwrix activation service, so you activate the modules directly. After you apply the 2611 patch, activate the modules as usual.
-:::
+After the new VM starts, go to **Appliance → Server Information** and confirm that the server version is **2611**. The 2611 base image is already on 2611, so you don't need to apply a 2611 offline patch. Activation works without extra setup, so you don't need to activate a trial license before you restore your backup.
 
 ### Restoring Your Backup onto 2611
 
@@ -518,6 +494,10 @@ After migration, verify:
 :::tip
 Don't start Audit Log Backup jobs immediately after migration. Allow the server to stabilize for 24 hours, then start a test backup and monitor its completion before scheduling recurring jobs.
 :::
+
+### Backend Security Updates
+
+For on-premises servers, applying backend security updates (Ubuntu operating system patches and system components) is the customer's responsibility. After the migration is verified, open **System Configuration** → **Server Update** → **Security Updates**, apply any available updates, and make this a routine task. See [Security Updates](/docs/endpointprotector/admin/systemconfiguration/overview#security-updates).
 
 ### Performance Baseline Comparison
 
