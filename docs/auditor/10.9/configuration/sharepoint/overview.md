@@ -83,7 +83,7 @@ properties for read access auditing.
 
 If you are using SharePoint 2019 or SharePoint Subscription Edition, adjust audit settings
 automatically with Auditor to enable this option. See the
-[Create a New Monitoring Plan](/docs/auditor/10.9/admin/monitoringplans/create.md) topic for additional
+[Create a New Monitoring Plan](/docs/auditor/10.9/configuration/monitoring-plans/create.md) topic for additional
 information.
 
 ## Enable SharePoint Administration Service

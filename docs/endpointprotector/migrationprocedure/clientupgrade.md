@@ -9,7 +9,7 @@ sidebar_position: 14
 ---
 
 :::note
-This article is common to both migration paths — [Migrating from a Legacy 5.x Server to 2611](/docs/endpointprotector/migrationprocedure/migration-legacy-5x) and [Migrating from the Current Image Platform to 2611](/docs/endpointprotector/migrationprocedure/migration-current-image). Complete your server migration first, then follow this article to bring EPP and Enforced Encryption (EE) clients up to the 2608 release.
+This article is common to both migration paths — [Migrating from a Legacy 5.x Server to 2611](/docs/endpointprotector/migrationprocedure/migration-legacy-5x) and [Migrating from a 2509–2604 Server to 2611](/docs/endpointprotector/migrationprocedure/migration-2509-2604-image). Complete your server migration first, then follow this article to bring EPP and Enforced Encryption (EE) clients up to the 2611 release.
 :::
 
 ## Overview
@@ -18,7 +18,7 @@ The 2611 server and its patches don't include client packages by default. You mu
 
 If you are using an external tool to manage your packages, you can ignore this article unless you are a Netwrix Enforced Encryption (EasyLock) customer — in that case, follow the instructions in this article.
 
-Download the Endpoint Protector Clients from the [My Products portal on netwrix.com](https://customer.netwrix.com/sign_in.html?rf=my_products.html), or request them from your account team.
+Download the Endpoint Protector Clients from the [My Products portal on netwrix.com](https://customer.netwrix.com/sign_in.html?rf=my_products.html), or request them from your account team. For the EPP Clients (Windows, macOS, and Linux), download the **2611 Hotfix 1** packages (version 2611.x.2.x). Hotfix 1 applies only to the EPP Client, not to the Enforced Encryption Client or the EPP Server.
 
 :::note
 The EPP Server Client Upgrade feature doesn't support Linux client upgrades — administrators must upgrade Linux clients manually.
@@ -82,8 +82,8 @@ The packages you need to upload depend on your current EPP client population and
 
 | Package | Notes |
 |---|---|
-| EPP Client 2611 (Windows) | Latest — primary target for all endpoints |
-| EPP Client 2611 (macOS) | Latest — primary target for all endpoints |
+| EPP Client 2611 Hotfix 1, 2611.x.2.x (Windows) | Latest — primary target for all endpoints |
+| EPP Client 2611 Hotfix 1, 2611.x.2.x (macOS) | Latest — primary target for all endpoints |
 | EPP Client 5.9.4.3 Hotfix 1 (Windows) | Bridge client — required only for endpoints still below 5.9.4.3 Hotfix 1 |
 | EPP Client 5.9.4.3 Hotfix 1 (macOS) | Bridge client — required only for endpoints still below 5.9.4.3 Hotfix 1 |
 | Checksum file for each client | Required for integrity verification |

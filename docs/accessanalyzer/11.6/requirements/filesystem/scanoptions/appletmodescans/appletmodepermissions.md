@@ -25,7 +25,7 @@ The local policy, “Network access: Don't allow storage of passwords and creden
 for network authentication” must be disabled for the applet to start.
 :::
 
-See the [Applet Mode Port Requirements](https://docs.netwrix.com/docs/accessanalyzer/12_0/requirements/filesystem/scanoptions/applet-mode-scans/appletmodeports) topic for firewall rule information.
+See the [Applet Mode Port Requirements](https://docs.netwrix.com/docs/accessanalyzer/12_0/solutions/filesystem/requirements/scanoptions/applet-mode-scans/appletmodeports) topic for firewall rule information.
 
 ## Accounts Used
 - **Job Execution:** Scheduled Task or Console User (launches the job)

@@ -24,7 +24,7 @@ For the jobs themselves, see the following Access Analyzer pages:
 
 ## Create the access role in Access Analyzer
 
-The access role gives Privilege Secure a Client ID and a Client secret that it uses to read data from Access Analyzer. For the full wizard, see [Assign application access](/docs/accessanalyzer/12_0/admin/settings/access/restapi/assignappaccess).
+The access role gives Privilege Secure a Client ID and a Client secret that it uses to read data from Access Analyzer. For the full wizard, see [Assign application access](/docs/accessanalyzer/12_0/integrations/rest-api/assignappaccess).
 
 1. In Access Analyzer, go to the **Access** node and select **Add Access** in the upper-right corner. The Access Role wizard opens.
 1. Select **An application accessing data remotely through Web Service**, and then click **Next**.
