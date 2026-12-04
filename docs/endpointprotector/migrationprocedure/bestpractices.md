@@ -12,7 +12,7 @@ The following best practices come from the complete migration workflow and apply
 
 | # | Best Practice |
 |---|---|
-| 01 | **Migrate immediately** — support for all 5.x versions ended 14 February 2026. Every day on a 5.x server is a day without security coverage. See [Netwrix Endpoint Protector Server Supportability](/docs/endpointprotector/supportability/server-supportability). |
+| 01 | **Migrate immediately** — support for all 5.x versions ended 14 February 2026. Every day on a 5.x server is a day without security coverage. See [Netwrix Endpoint Protector Server Supportability](/docs/endpointprotector/gettingstarted/supportability/server-supportability). |
 | 02 | Test the complete migration procedure in a lab environment before executing in production. |
 | 03 | Plan a maintenance window at least 2× your estimated migration duration. |
 | 04 | Communicate the maintenance window to all affected stakeholders and end users in advance. |

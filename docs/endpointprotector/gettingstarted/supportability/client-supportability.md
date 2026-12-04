@@ -43,7 +43,27 @@ To maintain full support and avoid disruptions, follow these recommendations:
 - Issue Reproduction: To ensure the most accurate troubleshooting, Netwrix Support will ask you to reproduce issues using the latest agent (and server, if applicable). This ensures that testing runs against the supported configuration and that Netwrix can deliver a fix more quickly. If you can't update your production environment immediately, validate the issue in a test environment using current versions.
 - The following decision tree shows how Netwrix can help you fastest:
 
-![EPP Support Case Decision Tree](EPP_Support_Case_Decision_Tree.png)
+```mermaid
+flowchart TD
+    Q1["Do you have an issue?"] --> Q2{"Are you running the<br/>latest EPP agent?"}
+
+    Q2 -->|"Yes"| Q3{"Are you on the latest EPP server<br/>(fully patched)?"}
+    Q2 -->|"No"| Q4{"Can you reproduce the issue using the<br/>latest agent in a test environment?"}
+
+    Q3 -->|"Yes"| A1["Proceed: Support will engage<br/>using your production logs."]
+    Q3 -->|"No"| A2["Recommendation: Update to the latest server<br/>or reproduce the issue in a test lab."]
+
+    Q4 -->|"Yes"| A3["Proceed: Share test logs with<br/>support for full analysis."]
+    Q4 -->|"No"| A4["Action required: Update your environment or replicate<br/>in a lab using supported versions."]
+
+    classDef proceed fill:#e8f8f0,stroke:#28a745,color:#1e7e34
+    classDef recommend fill:#fdf6d8,stroke:#d4ac0d,color:#7d6608
+    classDef action fill:#fdecea,stroke:#d9534f,color:#8a1f1b
+
+    class A1,A3 proceed
+    class A2 recommend
+    class A4 action
+```
 
 ## How to Get the Best Support Experience
 
