@@ -38,7 +38,7 @@ The `acme` mode with Let's Encrypt has requirements the manual certificate path 
 
 3. **An email address** for the ACME account. Let's Encrypt sends certificate expiry warnings and incident notices there.
 
-4. **A bootstrap certificate.** The web server needs something to serve during the minute or two before the first Let's Encrypt certificate arrives. The simplest choice is `--generate-self-signed-cert`, which creates a temporary self-signed pair; you can pass `--tls-cert`/`--tls-key` with existing files instead. Use `--tls-cert-validity-days` to set the bootstrap certificate's validity period — the default is 365 days, and the maximum is 36500. See the [Installer reference](installer-reference.md) for both flags.
+4. **No certificate files.** The installer generates the temporary certificate the web server uses until the first Let's Encrypt certificate arrives. Don't pass `--tls-cert`, `--tls-key` or `--generate-self-signed-cert` with `--issuer-mode`.
 
 :::warning
 The installer checks that the ACME flags are present, but it can't check that Let's Encrypt can actually reach your server. If DNS or the firewall is wrong, the install completes but the certificate stays pending and the site keeps serving the bootstrap certificate. See [If the certificate stays pending](#if-the-certificate-stays-pending).
@@ -46,20 +46,19 @@ The installer checks that the ACME flags are present, but it can't check that Le
 
 ## Install with automatic certificates
 
-Follow [Install Access Analyzer](run-the-installer.md) as usual, adding the ACME flags. You can skip the "Copy the TLS Certificate to the Server" step — `--generate-self-signed-cert` replaces it.
+Follow [Install Access Analyzer](run-the-installer.md) as usual, adding the ACME flags. Skip the "Copy the TLS Certificate to the Server" step, because you pass no certificate.
 
 ```bash
 sudo --preserve-env=LICENSE_KEY nwxctl install \
   --hostname dspm.example.com \
   --first-admin-email admin@example.com \
   --issuer-mode acme \
-  --acme-email ops@example.com \
-  --generate-self-signed-cert
+  --acme-email ops@example.com
 ```
 
 - `--issuer-mode acme` turns on automatic issuance.
 - This mode requires `--acme-email`.
-- `--generate-self-signed-cert` provides the bootstrap certificate.
+- You don't pass a certificate: the installer creates the temporary bootstrap certificate itself. `--issuer-mode` with `--tls-cert` or `--generate-self-signed-cert` is refused.
 
 Each flag also has an environment variable (`CERT_MANAGER_ISSUER_MODE`, `ACME_EMAIL`, `ACME_SERVER`), listed in the [Installer reference](installer-reference.md).
 
@@ -85,7 +84,7 @@ The issuer should name Let's Encrypt (for example `issuer=C=US, O=Let's Encrypt,
 If the site keeps serving the bootstrap certificate more than a few minutes after install, the challenge is failing. On the server:
 
 ```bash
-sudo kubectl describe certificate dspm-tls -n access-analyzer
+sudo kubectl describe certificate dspm-tls -n kube-system
 sudo kubectl get challenges -A
 ```
 
@@ -101,7 +100,7 @@ Fix the cause and the cluster retries automatically — no reinstall needed.
 
 If your organization runs its own ACME-compatible certificate authority (for example smallstep `step-ca`), point `--acme-server` at its directory URL and supply that CA's root chain with `--ca-bundle` so Access Analyzer's own services trust the certificates it issues.
 
-The bootstrap certificate must also chain to that bundle, so get one for the hostname from the same CA and pass it with `--tls-cert` and `--tls-key`. `--generate-self-signed-cert` doesn't work here: the installer rejects it whenever you supply a CA bundle.
+You don't supply a bootstrap certificate: the installer generates one, which serves until the first certificate from your CA arrives.
 
 ```bash
 sudo --preserve-env=LICENSE_KEY nwxctl install \
@@ -109,9 +108,7 @@ sudo --preserve-env=LICENSE_KEY nwxctl install \
   --issuer-mode acme \
   --acme-server https://ca.corp.example.com/acme/acme/directory \
   --acme-email pki-admins@corp.example.com \
-  --ca-bundle /etc/dspm/corp-root-ca.pem \
-  --tls-cert /etc/dspm/tls.crt \
-  --tls-key /etc/dspm/tls.key
+  --ca-bundle /etc/dspm/corp-root-ca.pem
 ```
 
 With a private CA the public-DNS requirement relaxes to: the hostname must resolve, and ports 80 and 443 must be reachable, **from the CA's network** rather than from the internet.

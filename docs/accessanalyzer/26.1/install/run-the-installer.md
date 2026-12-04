@@ -177,7 +177,7 @@ sudo --preserve-env=LICENSE_KEY nwxctl install --size <size> --target-revision <
 
 To install one release and keep the install on it, give `--target-revision` that release, such as `1.4.2`. Automatic updates don't move a pinned install: it stays on that release until you run `nwxctl upgrade --to <version>`, or `nwxctl auto-update on 1.*` to follow releases again.
 
-To preview the install without changing anything, add `--dry-run`. It prints the plan, for example `Would install Access Analyzer 1.* on dspm.corp.example.com (medium, hybrid, downloading 1.*, certificates: none). Nothing changed.`, and needs no root.
+To preview the install without changing anything, add `--dry-run`. It prints the plan, for example `Would install Access Analyzer 1.* on dspm.corp.example.com (medium, hybrid, downloading 1.*, certificates: none). Nothing changed.` A dry run needs no root on a server with no `/etc/dspm/installer.yaml`. Where that file exists, only root can read it, so run the dry run with `sudo` or it exits with code `3`.
 
 #### Download Progress
 
@@ -222,15 +222,15 @@ The installer runs its preflight checks first, then collects any value it doesn'
 <Tabs groupId="install-method">
 <TabItem value="prompts" label="Answer the prompts">
 
-When you run the installer with no flags in a terminal, it asks for each value it needs, one screen at a time: the hostname, the mode, the first administrator, the size tier, and the certificate method. `--mode` and `--size` answer the mode and size prompts in advance. A connected install also asks for the license key unless `LICENSE_KEY` is set in the environment. Use `sudo --preserve-env=LICENSE_KEY` to pass it through `sudo`. It asks only for values it doesn't already have, so a re-run skips what you answered before.
+When you run the installer with no flags in a terminal, it asks for each value it needs, one screen at a time: the hostname, the mode, the bundle directory for an air-gapped install, the first administrator, the size tier, and the certificate method. `--mode` and `--size` answer the mode and size prompts in advance. A connected install also asks for the license key unless `LICENSE_KEY` is set in the environment. Use `sudo --preserve-env=LICENSE_KEY` to pass it through `sudo`. It asks only for values it doesn't already have, so a re-run skips what you answered before.
 
 1. **Hostname** - enter the fully qualified domain name users open in their browsers, for example `dspm.corp.example.com`. If the server's own name is a valid choice, the installer offers it as a suggestion.
-2. **Mode** - choose **hybrid** for a connected install or **airgap** for an install from downloaded media.
+2. **Mode** - choose **hybrid** for a connected install or **airgap** for an install from downloaded media. If you choose **airgap**, the installer then asks for the **Bundle directory**: the release you carried in, as the downloaded archive or an extracted directory.
 3. **License Key** - appears only on a connected install when `LICENSE_KEY` isn't set in the environment. Paste your Netwrix license key in the form `XXXX-XXXX-XXXX-XXXX-XXXX-V3`. The installer validates it online before moving on. An air-gapped install skips this prompt.
 4. **First Admin Email** and **First Admin Name** - enter the email address of the first administrator, and optionally their full name. The address becomes their username.
 5. **Size** - choose the size tier. See [Size](../requirements/index.md#size).
 6. **Certificate** - choose how the installer gets the certificate: PEM files, a PFX file, a generated self-signed certificate, or ACME or AD CS. The installer asks this unless you set the certificate with flags or in `installer.yaml`. Choose the self-signed certificate and the installer writes a certificate and key for your hostname to `/etc/dspm/tls.crt` and `/etc/dspm/tls.key`, valid for 365 days, and moves any existing pair to `.bak` files. Browsers warn about a self-signed certificate, so use one for evaluation and replace it before production. If you choose PEM files, the installer then asks for **TLS Certificate File**, **TLS Private Key File**, and **CA Bundle File (optional)**. Press Enter to accept `/etc/dspm/tls.crt` and `/etc/dspm/tls.key`, or enter other paths. Fill in the CA bundle only if a private certificate authority issued the certificate. The installer checks that the certificate and key match, that the certificate hasn't expired, and that it covers the hostname you entered.
-7. Check the review screen. It lists the hostname, the mode, the size, the certificate, the first administrator, and the license key, shown as its first four and last four characters.
+7. Check the review screen. It lists the hostname, the license, the first administrator, the size, the mode, the certificate, the storage directory, and whether auto-update is on. The license key shows only its first and last groups, for example `NWX-••••-••••-7F3Q`. An air-gapped install shows `taken from the bundle (not validated online)` instead.
 8. Answer **Yes** to **Install?**. If you answer **No**, the installer exits with code `1` and `error: installation cancelled: review declined`, and installs nothing.
 
 Yes/No prompts submit as soon as you press `y` or `n`, so you don't need to press Enter afterwards.
@@ -301,7 +301,7 @@ To run the same checks without installing, use `sudo nwxctl preflight`. It check
 
 A ✗ stops the install with exit code `30`. There's no way to override it: fix the server or choose a smaller size, then run the installer again. Failures cover CPU cores, RAM, the 40 GB disk floor, DNS resolution of the hosts the installer connects to, and the availability of cgroups, a kernel feature the platform depends on.
 
-A ⚠ is a condition the install can continue past, such as less disk than the size recommends, less than about 16 GB free for the install media, no time-sync service, or antivirus software that may need exclusions. In a terminal the installer asks **Continue despite these warnings?**; answer **Yes** to continue. Without a terminal, warnings stop the install with exit code `2` unless you pass `--accept-warnings`.
+A ⚠ is a condition the install can continue past, such as less disk than the size recommends, less than about 16 GB free for the install media, no time-sync service, antivirus software that may need exclusions, or a hostname that resolves to an address on this server's networks that the server can't reach (often a stale `/etc/hosts` entry). In a terminal the installer asks **Continue despite these warnings?**; answer **Yes** to continue. Without a terminal, warnings stop the install with exit code `2` unless you pass `--accept-warnings`.
 
 The full list of checks, thresholds, and messages is in the [Installer reference](installer-reference.md#preflight-checks). The installer also writes the complete result of each run to `/var/log/dspm-preflight.json` (a `--dry-run` doesn't write it).
 
@@ -341,7 +341,7 @@ Open `http://<server-address>:8080`, sign in as `admin` with the password you re
 
 ## Troubleshooting the Media Download
 
-**The install stops and says the cluster was installed from the registry.** This host already has a registry install, which `nwxctl` doesn't support. See [Registry installs](convert-or-connect-an-install.md#registry-installs). {/* TODO(owner): confirm the wording for registry installs */}
+**The install stops and says the cluster was installed from the registry, or that an unfinished registry install left `/etc/rancher/k3s/registries.yaml` on this host.** The install exits with code `1` and changes nothing, because `nwxctl` has no registry mode. If the host has a registry install, back up what you need, run `sudo nwxctl uninstall` (it deletes all the install's data), then install again. If nothing is installed and only the file is left, delete `/etc/rancher/k3s/registries.yaml`, then install again. See [Registry installs](convert-or-connect-an-install.md#registry-installs). {/* TODO(owner): confirm the wording for registry installs */}
 
 **The install stops and mentions free space.** Free space on the media volume, or point the media elsewhere with `--tmp-dir`. The check counts media from other releases as free, because the installer would delete them, but it deletes nothing unless the check passes.
 

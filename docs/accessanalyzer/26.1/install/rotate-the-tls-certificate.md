@@ -36,7 +36,7 @@ Don't re-run the installer to change the certificate. The installer writes only 
    openssl pkcs12 -in cert.pfx -nocerts -nodes  -out /etc/dspm/tls.key
    ```
 
-2. If a private CA issued the certificate, get the issuing root CA in PEM form too, for example `/etc/dspm/internal-root-ca.pem`. A certificate from a private CA requires this: a full-chain PEM omits the root by convention, so the certificate file alone doesn't tell `nwxctl cert update` which CA to trust. Only a self-signed certificate can skip this.
+2. If a private CA issued the certificate, get the issuing root CA in PEM form too, for example `/etc/dspm/internal-root-ca.pem`. A certificate from a private CA needs this: a full-chain PEM omits the root by convention, so the certificate file alone doesn't tell `nwxctl cert update` which CA to trust. Without it, `nwxctl cert update` warns `none given; clients that don't trust the issuer will see errors` and rotates anyway, and the services then fail to trust the new certificate. Only a self-signed certificate, or a PFX that carries the chain, can skip this.
 
 3. Confirm the certificate covers the installed hostname. `nwxctl cert update` reads the hostname from `/etc/dspm/installer.yaml` and stops if the certificate's Subject Alternative Names don't cover it. Pass `--hostname` to override the value in that file, or to supply it when the file is missing.
 
@@ -171,7 +171,7 @@ The CA bundle should start with `-----BEGIN CERTIFICATE-----`, every application
 <details>
 <summary>Troubleshooting: recovering when cert rollback can't restore a snapshot</summary>
 
-If `nwxctl cert rollback` itself can't apply a snapshot, the snapshot directory still holds everything you need to recover manually. Each snapshot contains:
+If `nwxctl cert rollback` itself can't apply a snapshot, the snapshot directory still holds everything you need to recover manually. A snapshot contains:
 
 | File | Contents |
 |---|---|
@@ -179,6 +179,7 @@ If `nwxctl cert rollback` itself can't apply a snapshot, the snapshot directory 
 | `tls.key` | The previous private key. |
 | `params.json` | The previous `customCaBundle` and `caBundle` Helm parameter values (`caBundle` is already base64-encoded). |
 | `meta.yaml` | Timestamp, hostname, leaf certificate fingerprint, and expiry. |
+| `secret-ca.json` | The `ca.crt` the `dspm-tls` Secret held beside the certificate, or a record that it held none. Not every snapshot has this file. |
 
 Apply them directly:
 

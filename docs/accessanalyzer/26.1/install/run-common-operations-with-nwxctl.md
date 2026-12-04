@@ -98,7 +98,7 @@ sudo nwxctl doctor
 - That PostgreSQL, ClickHouse, and Redis accept connections.
 - That the web application answers an HTTPS request with a certificate that verifies, against the system's trusted roots or the install's own certificate, so a self-signed install passes. When the certificate doesn't verify, for example because it expired, the check also asks the `webapp` service and `core-api` directly and names any that don't answer.
 - How long the web TLS certificate stays valid.
-- Whether auto-update is on, and if it's off, why, such as an install pinned to one release or a version poller that's missing or suspended.
+- Whether auto-update is on, and if it's off, why, such as an install pinned to one release or a version poller that's missing or suspended. When `nwxctl` can't read the version poller, the row is a warning that reads `unknown`.
 
 The first line names the Access Analyzer version, the Kubernetes and operating system versions, and the hostname of the server, which Netwrix Support usually asks for first.
 
@@ -345,7 +345,8 @@ Completion reads the install's kubeconfig, so it offers names only to a user who
 
 | Problem | Cause and fix |
 |---|---|
-| `nwxctl: command not found` | On Red Hat Enterprise Linux (RHEL) and similar distributions, `/usr/local/bin` usually isn't on the `PATH`. Run `sudo /usr/local/bin/nwxctl`. If the file is missing, download it as [Download the Installer](run-the-installer.md#download-the-installer) describes. |
+| `nwxctl: command not found` | On Red Hat Enterprise Linux (RHEL) and similar distributions, `/usr/local/bin` usually isn't on the `PATH`. Run `sudo /usr/local/bin/nwxctl`. On a server you upgraded from the **Settings** page from a release before `nwxctl`, the upgrade installs the binary but can't create the link in `/usr/local/bin`. Run a command once by the binary's installed path, for example `sudo /var/lib/dspm/installer/nwxctl host disk`. That run creates the links and says so, and `nwxctl` works from then on. If neither file exists, download it as [Download the Installer](run-the-installer.md#download-the-installer) describes. |
 | `error: nwxctl <command> needs root: run with sudo` (exit code `3`) | The command needs root, or reads the cluster credentials that only root can read. Run it with `sudo`. |
 | `k3s API not answering; see systemctl status k3s-dspm` (exit code `10`) | The Kubernetes service on the server is down, or `--kubeconfig` names the wrong file. Host commands such as `nwxctl preflight` and `nwxctl host disk` still work, and `sudo nwxctl doctor` still checks the disk and the service. |
+| `the cluster runs a release from before the nwxctl pod, so this command cannot run on it yet` (exit code `10`) | The server still runs a release without the `nwxctl` pod, so commands that run in the cluster can't work yet. If an upgrade is running, wait for it to finish. If not, run `sudo nwxctl upgrade`, and add `--bundle-dir <directory>` on an air-gapped install. |
 | A command exits with code `2` and names a flag | The command needed an answer and had no terminal to ask, or `--no-input` was set. Give the value that the message names. |

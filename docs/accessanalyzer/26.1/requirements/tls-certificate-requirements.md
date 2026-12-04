@@ -41,7 +41,7 @@ Without the CA bundle, the install can finish, but the application never becomes
 
 Skip the CA bundle only if the certificate comes from a publicly trusted CA or is self-signed.
 
-`nwxctl cert update` is stricter. It requires `--ca-bundle` for any certificate that isn't self-signed, including one from a publicly trusted CA. Pass that CA's root certificate in PEM format. A PFX passed with `--tls-pfx` that includes the CA certificates supplies the bundle itself.
+`nwxctl cert update` warns when you leave out `--ca-bundle` for a certificate that isn't self-signed (`none given; clients that don't trust the issuer will see errors`) and rotates anyway. For a certificate from a private CA, the cluster's services then can't verify it, so pass the root certificate of the CA in PEM format. A PFX passed with `--tls-pfx` that includes the CA certificates supplies the bundle itself.
 
 ## Recommended Certificate Fields
 

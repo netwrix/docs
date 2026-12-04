@@ -15,13 +15,15 @@ sidebar_position: 4.2
 
 ## Registry Installs
 
-`nwxctl` has no registry mode, and it doesn't convert a registry install onto downloaded media. `nwxctl upgrade` refuses a registry install with exit code `16` and this message:
+`nwxctl` has no registry mode, and it doesn't convert a registry install onto downloaded media. `nwxctl upgrade` refuses a registry install with exit code `1` and this message:
 
 ```text
-this cluster was installed from the registry, which is no longer supported; reinstall from media
+cluster was not installed from offline media; this cluster was installed from the registry, which is no longer supported; reinstall from media
 ```
 
 Convert a registry install to downloaded media before you upgrade it to this release. Do the conversion on the release that still has it. A conversion has no way back to the registry.
+
+If you can't convert on the earlier release, `nwxctl install` also refuses a registry install, and says it changed nothing. Back up what you need, run `sudo nwxctl uninstall` (it deletes all the install's data), then run `nwxctl install` again. If an unfinished registry install left `/etc/rancher/k3s/registries.yaml` on a host with no cluster, delete that file instead.
 
 {/* TODO(owner): confirm the wording for registry installs. This repository has no earlier version of this install section to link; add a link to the earlier version's conversion page when it exists. */}
 

@@ -139,4 +139,4 @@ sudo nwxctl upgrade --bundle-dir /path/to/older-dspm-airgap-media --allow-downgr
 
 **The install upgraded itself again after a rollback.** Something turned automatic updates back on with a constraint that includes the newer release, such as `nwxctl auto-update on 1.*`. Run `nwxctl auto-update` to see the constraint the updater follows, set one that excludes the newer release, then check the result with steps 3 and 4.
 
-**`nwxctl upgrade` exits with code 16 saying automated sync is off.** Automated sync was left off. On a connected install, run `sudo nwxctl auto-update on`. On an air-gapped install, run `sudo nwxctl component resume netwrix`. Then retry.
+**`nwxctl downgrade` or `nwxctl upgrade` exits with code 16.** Automated sync is off, or a database restore is holding it off. If the message says a database restore paused automated sync, finish the restore first: its output lists the commands that bring the services back, and `nwxctl upgrade-status` shows `Held:` with the reason. Otherwise automated sync was left off. On a connected install, run `sudo nwxctl auto-update on`. On an air-gapped install, run `sudo nwxctl component resume netwrix`. Then retry.

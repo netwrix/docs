@@ -29,6 +29,8 @@ Run `nwxctl` with `sudo`. Only root can read the default kubeconfig at `/etc/ran
 
 :::note
 On Red Hat Enterprise Linux (RHEL) and similar distributions, `/usr/local/bin` usually isn't on the `PATH`, so `nwxctl` can fail with `command not found`. Run it by its full path instead, for example `sudo /usr/local/bin/nwxctl`.
+
+If you upgraded from the **Settings** page on a server that ran a release before `nwxctl`, the server has no `nwxctl` on its `PATH` yet. Run a command once as root by the binary's installed path, for example `sudo /var/lib/dspm/installer/nwxctl host disk`. That run makes the links in `/usr/local/bin` and prints `nwxctl: /usr/local/bin/nwxctl now runs this binary.`
 :::
 
 ## Download the Latest Installer
@@ -166,7 +168,7 @@ The version poller checks for new releases every 12 hours. When a newer release 
 
 Automatic updates can't upgrade an install on a release earlier than 1.2.0 to 1.2.0. [Upgrade it with the installer](#upgrade-to-120) instead.
 
-If an upgrade fails partway through deploying, the poller doesn't retry it. Fix the cause, then run `sudo nwxctl upgrade` on the host. `nwxctl auto-update` shows whether new releases install themselves and, if they don't, why, such as an install pinned to one release. It also shows whether Argo CD keeps the install matching its release (self-heal), whether the poller checks for releases and when it last checked, and the installed release. `nwxctl auto-update off` turns them off.
+If an upgrade fails partway through deploying, the poller doesn't retry it. `nwxctl upgrade-status` shows the poller's reason and ends with a `Next:` line, `nwxctl upgrade --to <release>`. Fix the cause, then run that command on the host with `sudo`. `nwxctl auto-update` shows whether new releases install themselves and, if they don't, why, such as an install pinned to one release. It also shows whether Argo CD keeps the install matching its release (self-heal), whether the poller checks for releases and when it last checked, and the installed release. `nwxctl auto-update off` turns them off.
 
 ### Upgrade from the host
 
@@ -305,7 +307,7 @@ A host that later gains internet access can [connect the air-gapped install](con
 </TabItem>
 <TabItem value="registry" label="Registry install">
 
-This release of `nwxctl` has no registry mode, so it can't upgrade or convert a registry install. `nwxctl upgrade` refuses it with exit code `16` and this message:
+This release of `nwxctl` has no registry mode, so it can't upgrade or convert a registry install. `nwxctl upgrade` refuses it with exit code `1` and this message:
 
 ```text
 this cluster was installed from the registry, which is no longer supported; reinstall from media
@@ -353,11 +355,11 @@ A rollback follows database schema changes only where the release allows it, so 
 | `1` | A check failed or the command couldn't do what you asked. The message says what, usually with a `Next:` line. | Read the message, or run `sudo nwxctl doctor`. |
 | `3` | The command needs root. | Run it with `sudo`. |
 | `10` | The install isn't reachable: the Kubernetes API is down, or `--kubeconfig` is wrong. | Run `systemctl status k3s-dspm`. Host commands such as `nwxctl preflight` still work. |
-| `16` | Automated sync is off for `netwrix`, so the upgrade would never apply. Also the exit code for a registry install, which `nwxctl upgrade` refuses. | On a connected install, run `sudo nwxctl auto-update on`. On an air-gapped install, run `sudo nwxctl component resume netwrix`. |
+| `16` | Automated sync is off for `netwrix`, so the upgrade would never apply. Also the exit code when the upgrade Job refuses to run the host's `nwxctl`, for example because it's older than the release needs. | On a connected install, run `sudo nwxctl auto-update on`. On an air-gapped install, run `sudo nwxctl component resume netwrix`. If `nwxctl upgrade-status` names a required installer version, install that `nwxctl` at `/usr/local/bin/nwxctl` (see [Download the Latest Installer](#download-the-latest-installer)), then start the upgrade again. |
 | `20` | No release matches, or the release has no media for this architecture. | Check the release number. |
 | `21` | The media was rejected: it's missing, is an archive passed to a connected install, has a bad signature, or is for another architecture. | Run `nwxctl media verify <directory>` and read what it reports. |
 | `40` | The command timed out waiting. | Run `sudo nwxctl upgrade-status --wait` or `sudo nwxctl status --wait` to keep waiting, or [roll back](#roll-back-an-upgrade). |
-| `60` | The upgrade is held. | Read the `Held:` reason in `nwxctl upgrade-status`. If it says a host upgrade paused automated sync, wait for it if it's still running, and don't resume sync while it runs. If it was interrupted, run `sudo nwxctl upgrade --bundle-dir <path>` again. If it ended without restoring sync, run `sudo nwxctl component resume netwrix`. |
+| `60` | The upgrade is held. | Read the `Held:` reason in `nwxctl upgrade-status`. If it says a host upgrade paused automated sync, wait for it if it's still running, and don't resume sync while it runs. If it was interrupted, run `sudo nwxctl upgrade --bundle-dir <path>` again. If it ended without restoring sync, run `sudo nwxctl component resume netwrix`. If it names a database restore, finish the restore first: its output lists the commands that bring the services back, and until then `upgrade`, `downgrade` and `auto-update on` are refused with code `16`. If it says no offline media is published for the release yet, wait for the media. If the upgrade stopped part-way, run the command on the `Next:` line, for example `sudo nwxctl upgrade --to <release>`. |
 | `130` | You interrupted the command with Ctrl+C. | Run the same command again. |
 
 ## Troubleshooting an Upgrade

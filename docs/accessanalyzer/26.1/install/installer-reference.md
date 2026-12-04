@@ -133,7 +133,7 @@ These flags control the underlying Kubernetes platform, ArgoCD, and Helm chart t
 | `--set` | none | Inline Helm value override in `key=value` form. Repeatable. |
 | `--in-cluster` | `false` | Run as the in-cluster upgrade Job. The app uses this flag. Don't run it on the host. |
 
-Registry mode is gone, so `--use-mirrored-images` is refused. `nwxctl uninstall` replaces the old uninstall flags. See [Uninstall](#uninstall).
+Registry mode is gone, so `--use-mirrored-images` is refused. `nwxctl install` also refuses, before it changes anything, a cluster that was installed from the Keygen registry, and a host where an unfinished registry install left `/etc/rancher/k3s/registries.yaml` naming the Keygen registry. Remove the cluster with `nwxctl uninstall` (it deletes all its data, so back up what you need), or delete that file when nothing is installed, then install again. `nwxctl uninstall` replaces the old uninstall flags. See [Uninstall](#uninstall).
 
 A custom data directory must be an absolute path to an existing, writable directory. It can't be `/`, can't sit under `/bin`, `/sbin`, `/boot`, `/dev`, `/etc`, `/lib`, `/lib64`, `/proc`, `/root`, `/run`, `/sys`, `/usr`, or `/var/log`, and can't contain quotes, backslashes, dollar signs, or backticks.
 
@@ -213,7 +213,7 @@ When the file supplies every required value and the installer runs in a terminal
 | 2 | Bad usage: an unknown command or flag, a missing argument, or a missing required value without a terminal. Also preflight warnings under `--no-input`, which `--accept-warnings` accepts. |
 | 3 | The command needs root. Run it with `sudo`. |
 | 10 | The cluster isn't reachable: the Kubernetes API is down, or `--kubeconfig` is wrong. Host commands still run. |
-| 16 | Automated sync is off for `netwrix`, so an upgrade would never apply. `nwxctl upgrade` also exits with `16` for a registry install. |
+| 16 | Automated sync is off for `netwrix`, so an upgrade would never apply. While a database restore holds automated sync, `nwxctl upgrade`, `nwxctl downgrade` and `nwxctl auto-update on` exit `16` too: finish the restore first, then run the commands it prints. |
 | 20 | No release matches, or the release has no media for this architecture. |
 | 21 | The media was rejected: it's missing, has a bad signature, or is for another architecture. |
 | 30 | Preflight checks failed (`--accept-warnings` covers only warnings). |
@@ -245,6 +245,7 @@ The installer compares RAM and disk against their thresholds with a 5% tolerance
 | `selinux` | SELinux isn't in enforcing mode. | WARN | The message says SELinux is enforcing and asks you to allow the platform's container policy or set SELinux to permissive. |
 | `antivirus` | The server has no known antivirus product installed or running: `mdatp`, CrowdStrike, ClamAV, Sophos, Carbon Black, or Trend Micro. | WARN | `antivirus software detected: <product> (exclusion hint: <hint>)` |
 | `network` | Each required host resolves in DNS and accepts a connection on port 443 within 5 seconds. The hosts are `api.keygen.sh` and the media download host. On an SELinux-enforcing host, the check also tests `api.github.com` and `rpm.rancher.io`. | FAIL when a name doesn't resolve; WARN when a connection times out or the host refuses it | `DNS resolution failed for: <hosts>` or `connection failed (timeout/refused) for: <hosts>` |
+| `dns` | Runs on a full-stack install or preflight when a hostname is set. It warns only when the hostname points at an address on one of this server's networks that the server itself cannot reach, such as a stale `/etc/hosts` entry. It passes when the name resolves to this server, and stays silent when the name doesn't resolve, resolves outside the server's networks (NAT), or resolves to an address that answers (a load balancer or virtual IP) or doesn't answer in time. | WARN | `<hostname> resolves to <address>, an address on this host's network that this host cannot reach, not to this host (<own address>)`, with `Next: point <hostname> at <own address> in /etc/hosts or DNS` |
 | `domain-join` | Whether the server belongs to an Active Directory domain. Informational only. | — | `no AD domain detected`, or a message naming the detected domain |
 | `clock-sync` | A time-sync service (`chronyd`, `ntpd`, or `systemd-timesyncd`) is running. | WARN | `no clock sync daemon detected; Kerberos authentication requires clocks within 5 minutes of the AD domain controller — install chronyd, ntpd, or systemd-timesyncd to eliminate clock-skew risk` |
 
@@ -340,7 +341,7 @@ Exit codes: 0 when everything is healthy, 40 when the timeout passes, and 1 for 
 
 | Form | Use it to |
 |---|---|
-| `nwxctl upgrade` | Upgrade a connected install to the newest release its version constraint allows. A registry install is refused with exit code `16`. {/* TODO(owner): confirm the wording for registry installs */} |
+| `nwxctl upgrade` | Upgrade a connected install to the newest release its version constraint allows. A registry install is refused with exit code `1`. {/* TODO(owner): confirm the wording for registry installs */} |
 | `nwxctl upgrade --to <version>` | Upgrade a connected install to an exact release. `--to` doesn't take a constraint. |
 | `nwxctl upgrade --bundle-dir <path>` | Upgrade from media you downloaded, such as on an air-gapped install. |
 | `nwxctl connect` | Connect an air-gapped install so it can download upgrades. |
@@ -394,7 +395,7 @@ An air-gapped install keeps its constraint, because it has no version poller. Se
 sudo nwxctl upgrade-status
 ```
 
-The output shows the steps and a state: `Idle`, `Running`, `Held`, `Succeeded`, or `Failed`. A held upgrade names the reason and the command that fixes it. Add `--wait` to follow a running upgrade and exit with its code, or `-o json` for `from`, `to`, `startedAgo`, `state`, `held`, and `steps`.
+The output shows the steps and a state: `Idle`, `Running`, `Held`, `Succeeded`, or `Failed`. A held upgrade names the reason and the command that fixes it: automated sync is off, a host upgrade has not turned sync back on, a database restore holds sync (`Held:  a database restore paused automated sync for netwrix`; finish the restore first), or an upgrade stopped part-way and the version poller won't retry it (`Next: nwxctl upgrade --to <release>` starts it again). Add `--wait` to follow a running upgrade and exit with its code (60 when it is held), or `-o json` for `from`, `to`, `startedAgo`, `state`, `held`, and `steps`, plus `message` and `requiredInstallerVersion` when the run recorded them.
 
 On an air-gapped install, while `sudo nwxctl upgrade --bundle-dir <path>` deploys the release in another session, which turns automated sync off for that part and back on when it's done, or after it stopped before turning sync back on, the state is `Held` with this reason:
 
@@ -431,8 +432,8 @@ Before it changes the host, `nwxctl agent install` stops if the host runs the Ac
 
 | Check | Minimum |
 |---|---|
-| Memory | 4 GB |
-| CPU cores | 2 |
+| Memory | 8 GB |
+| CPU cores | 4 |
 | Free disk | 5 GB. A media install needs about 7 GB for the media and its unpacked copy, and preflight warns below 8 GB. |
 
 | Code | Meaning |
@@ -516,9 +517,9 @@ From Access Analyzer 1.3.0, `nwxctl` replaces three older tools: `dspm-installer
 note: 'dspm-installer install-agent' is now 'nwxctl agent install'
 ```
 
-A later release removes the old names, so move scripts to `nwxctl` now. The old environment selectors, such as `DSPM_PREFLIGHT`, `DSPM_UNINSTALL`, `DSPM_REPAIR`, `DRY_RUN`, `DSPM_ASSUME_YES`, and `DSPM_FORCE`, work only through the old names. They have no effect on `nwxctl`: `DSPM_UNINSTALL=1 nwxctl install` installs.
+A later release removes the old names, so move scripts to `nwxctl` now. Two defaults change when you move: through the old names, an install without a terminal runs unattended and an upgrade waits until the install is healthy. `nwxctl install` without a terminal stops at the review screen (exit 2) unless you pass `--yes`, and `nwxctl upgrade` returns at once unless you pass `--wait`. The old environment selectors, such as `DSPM_PREFLIGHT`, `DSPM_UNINSTALL`, `DSPM_REPAIR`, `DRY_RUN`, `DSPM_ASSUME_YES`, and `DSPM_FORCE`, work only through the old names. They have no effect on `nwxctl`: `DSPM_UNINSTALL=1 nwxctl install` installs.
 
-`aa` is removed. An install or upgrade deletes the `/usr/local/bin/aa` link and its Bash completion file. The old `aa` ran itself with `sudo` on every command. `nwxctl` doesn't, so run it with `sudo`. Only `nwxctl kubectl` re-runs itself on a terminal.
+`aa` is removed. A host-side install, upgrade, or repair, a refresh of the host binary, or any run of `nwxctl` as root deletes the `/usr/local/bin/aa` link and its Bash completion file. An upgrade started in the web app can't write to `/usr/local/bin`, so on a host upgraded that way from a release before nwxctl, run a command once by the binary's installed path, for example `sudo /var/lib/dspm/installer/nwxctl host disk`. That run makes the `nwxctl`, `dspm-installer`, and `dspmctl` links and says so. The old `aa` ran itself with `sudo` on every command. `nwxctl` doesn't, so run it with `sudo`. Only `nwxctl kubectl` re-runs itself on a terminal.
 
 ### dspm-installer
 

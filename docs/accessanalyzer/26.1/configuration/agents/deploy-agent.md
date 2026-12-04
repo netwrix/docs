@@ -39,8 +39,8 @@ The agent host needs a Linux server of its own. You can't run `nwxctl agent inst
 | Operating system | A RHEL-family or Debian-family Linux distribution. Preflight warns on a distribution it doesn't recognize. |
 | Access | Root, either directly or through `sudo`. Without root, `nwxctl agent install` exits with code `3`. |
 | Architecture | The same CPU architecture as the server when the server runs from offline media. The in-cluster registry holds connector images only for the server's architecture, so `nwxctl agent install` refuses a host with another one. |
-| CPU | 2 cores. |
-| Memory | 4 GB. |
+| CPU | 4 cores. Preflight fails below this. |
+| Memory | 8 GB. Preflight fails below this. |
 | Disk | 5 GB free. A server that runs from offline media also needs room for the media and its unpacked copy, about 7 GB. The panel says about 8 GB of free disk, and preflight warns below 8 GB. |
 | Installer | The `nwxctl` binary for the host's architecture. See [Download the installer](../../install/run-the-installer.md#download-the-installer). |
 | Not the server | The host can't be the Access Analyzer server. `nwxctl agent install` refuses to run where `/etc/rancher/k3s/k3s.yaml` exists. |
@@ -211,11 +211,11 @@ Exit code `30` means preflight failed or you didn't accept its warnings. If `nwx
 
 | Message or cause | What to do |
 |---|---|
-| `this host runs the DSPM k3s server: run install-agent on a separate host` | Run the command on a different Linux host. |
+| `this host runs the DSPM k3s server: run nwxctl agent install on a separate host` | Run the command on a different Linux host. |
 | Exit code `3` | Run the command with `sudo`. |
 | `this host's architecture differs from the cluster's; its in-cluster registry holds no connector images for it` | Use a host with the server's CPU architecture. |
 | `the media's k3s is newer than the cluster's` | The release that the server runs from media moved k3s forward after you installed it. See [Agents can't join after a k3s change](#agents-cant-join-after-a-k3s-change). |
-| `this cluster has no license key to download its media with (it was installed with --airgap): pass --bundle-dir with the release's offline media` | Copy the media to the host and add `--bundle-dir`. |
+| `this cluster's registration bundle has no license key to download its media with, and its DSPM server serves no agent kit: pass --bundle-dir with the release's offline media, or, if the cluster is not an airgap install, ask its administrator to check the dspm-license Secret` | On an air-gapped server, copy the media to the host and add `--bundle-dir`. On a connected server, ask your administrator to check the license Secret, or run `nwxctl agent stage-kit` on the server so it serves the agent kit. |
 | Too little disk for the media | Free space on the volume that holds `/var/lib/dspm/media`. |
 | Media can't download, verify, or unpack | Run the command again. The download resumes. |
 | Preflight can't reach the server | Open TCP 6443 from the host to the server, and check DNS for the server's hostname. |

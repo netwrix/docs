@@ -10,7 +10,7 @@ These are behaviors of Access Analyzer 26.1 to plan around. Each item links to t
 
 The [installer](../install/index.md) **must** run as root or through `sudo`; _a non-root account cannot complete it_.
 
-Access Analyzer serves the web application only over HTTPS, and the installer never generates a certificate, so **you must have one ready** for the server's hostname, _which must be a DNS name rather than an IP address_. See [Requirements](../requirements/index.md).
+Access Analyzer serves the web application only over HTTPS, so the installer needs a certificate for the server's hostname, _which must be a DNS name rather than an IP address_. Bring one of your own, let the installer generate a self-signed one (`--generate-self-signed-cert`, for evaluation and labs), or hand issuance to the cluster with `--issuer-mode`. See [Requirements](../requirements/index.md).
 
 ## Sources
 
