@@ -8,7 +8,7 @@ sidebar_position: 40
 
 ## Upgrading From NPR V3.x
 
-Some planning is needed to ensure a smooth upgrade from NPR V3.x. A trial run on a lab network is
+Plan your upgrade from Netwrix Password Reset (NPR) V3.x before you start. A trial run on a lab network is
 recommended if you have not installed NPR before.
 
 ### Before You Begin
@@ -35,7 +35,7 @@ the Password Reset Server service account as you will need it during the upgrade
 ### Upgrading to V3.3
 
 Start the Password Reset Setup wizard (APR330.exe) and follow the prompts. The Setup wizard
-uninstalls the previous version, so there is no need to manually uninstall it.
+uninstalls the previous version, so you don't need to uninstall it manually.
 
 If the Password Reset Server and Web Interface are installed on different servers, then upgrade all
 servers before using the new version. The Password Reset Server and Web Interface are only tested
@@ -43,17 +43,17 @@ with matching versions.
 
 Restore any customized Web Interface files after upgrading. Don't restore APR.dll from the backup
 as it belongs to the previous version. You should keep a copy of the original Web Interface files
-and compare them with the files from the previous version using a file comparison tool. Any changes
-between versions should be merged into your customized files.
+and compare them with the files from the previous version using a file comparison tool. Merge any
+changes between versions into your customized files.
 
 The Password Reset V3.30 data console doesn't read the VerificationCode or EnrollRecord columns
-from the User table on SQL Server. Access to these columns can be denied for Data Console users
+from the User table on SQL Server. You can deny Data Console users access to these columns
 after upgrading all instances of the Data Console. See the
 [Using the Data Console](/docs/passwordreset/3.3/admin/data-console/using_the_data_console.md) topic for additional information.
 
 ## Upgrading From NPR V2.x
 
-As this is a major upgrade with many changes, some planning is needed to ensure a smooth upgrade. A
+This is a major upgrade with many changes, so plan it before you start. A
 trial run on a lab network is recommended, especially if you are customizing the user interface. See
 the [Editing the HTML Templates](/docs/passwordreset/3.3/configuration/html-templates.md) topic for additional information.
 
@@ -98,7 +98,7 @@ installation folder for NPR V2.x was below the Program Files (x86) folder, but i
 below the Program Files folder. The database files aren't moved automatically during an upgrade, so
 you should move them to the new installation folder (or a different folder) after upgrading.
 
-Follow the steps below to move the database files to the `\Program Files\Netwrix Password Reset\`
+Follow these steps to move the database files to the `\Program Files\Netwrix Password Reset\`
 folder.
 
 **Step 1 –** Close the Data Console if it is open.
@@ -132,7 +132,7 @@ This mode can't display the new HTML templates correctly. You can upgrade the Pa
 to the latest version, or configure existing installations to use IE 11 mode. This only works on
 Windows Vista and later with IE 9 or later.
 
-Follow the steps below to configure the Password Reset Client to use IE 11 mode.
+Follow these steps to configure the Password Reset Client to use IE 11 mode.
 
 **Step 1 –** Start the Registry Editor (regedit.exe).
 

@@ -6,12 +6,12 @@ sidebar_position: 20
 
 # Single Server Installation
 
-Follow the steps below to install the Web Interface and Password Reset Server on a single server.
+Follow these steps to install the Web Interface and Password Reset Server on a single server.
 
 **Step 1 –** Start the Password Reset Setup wizard (APR330.exe).
 
-**Step 2 –** The Setup wizard may ask you to backup some files if an older version of Password Reset
-is detected. Backup the files, and then click **Next**.
+**Step 2 –** The Setup wizard may ask you to backup some files if it detects an older version of Password
+Reset. Backup the files, and then click **Next**.
 
 **Step 3 –** Click **Next**.
 
@@ -25,7 +25,7 @@ is detected. Backup the files, and then click **Next**.
 account. The account is created and added to the Domain Admins group if it doesn't exist.
 
 :::note
-You can remove the account from the Domain Admins group later. If using an existing
+You can remove the account from the Domain Admins group later. If you use an existing
 account, ensure it has the required permissions. See the
 [Securing Password Reset](/docs/passwordreset/3.3/configuration/securing-password-reset.md) topic for additional information.
 :::
@@ -36,7 +36,7 @@ account, ensure it has the required permissions. See the
 **Virtual Directory** for the Web Interface.
 
 :::note
-The Web Interface should be installed in its own virtual directory.
+Install the Web Interface in its own virtual directory.
 :::
 
 **Step 10 –** Click **Next** twice.

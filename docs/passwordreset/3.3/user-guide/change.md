@@ -8,17 +8,17 @@ sidebar_position: 40
 
 Users should use the Change feature if they know their password and would like to change it.
 
-Follow the steps below to change an account password.
+Follow these steps to change an account password.
 
 **Step 1 –** Click the **Change** item in the menu.
 
 ![using_npr_10](/images/passwordreset/3.3/administration/using_npr_10.webp)
 
-**Step 2 –** Type a **Username** and **Domain**, and then click **Next**.
+**Step 2 –** Enter a **Username** and **Domain**, and then click **Next**.
 
 ![using_npr_11](/images/passwordreset/3.3/administration/using_npr_11.webp)
 
-**Step 3 –** Type the **Old Password**, **New Password**, and **Confirm Password**, and then click
+**Step 3 –** Enter the **Old Password**, **New Password**, and **Confirm Password**, and then click
 **Next**.
 
 **Step 4 –** Click **OK** to return to the menu.
