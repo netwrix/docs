@@ -6,7 +6,7 @@ sidebar_position: 10
 
 # Available Actions
 
-This section lists workflow actions available for the certain content source types.
+This table lists the workflow actions available for each content source type.
 
 | Content source type     | Available actions                                                                                                                                                                                                                                                                                                      |
 | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
