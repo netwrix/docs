@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Ports"
-description: "SQL Server Ports"
+description: "Review the protocols and ports Netwrix 1Secure needs for SQL Server, including TCP 1433, UDP 1434, and the dynamic range, for the Cloud Agent."
 sidebar_position: 10
 ---
 

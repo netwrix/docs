@@ -1,6 +1,6 @@
 ---
 title: "Add a Source and Connectors for Exchange Online"
-description: "Add a Source and Connectors for Exchange Online"
+description: "Learn how to add Exchange Online as a data source in Netwrix 1Secure, set the tenant ID and credentials, and turn on the activity connector."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure Basic Domain Audit Policies"
-description: "Configure Basic Domain Audit Policies"
+description: "Learn how to set basic domain audit policies in Group Policy Management so 1Secure can track account and group changes and identify originating workstations."
 sidebar_position: 20
 ---
 
