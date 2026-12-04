@@ -6,7 +6,7 @@ sidebar_position: 10
 
 # Add a Content Source
 
-To start processing your data, you need to add a corresponding content source to the Netwrix Data
+To start processing your data, add a content source to the Netwrix Data
 Classification scope.
 
 To add a content source:

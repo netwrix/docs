@@ -27,7 +27,7 @@ To access the **Sources** area, users require sufficient rights. See [User Manag
 ## Configuration tasks
 
 - [Initial Product Configuration](/docs/dataclassification/5.8/configuration/initial-configuration/overview.md): Run the Product Configuration Wizard.
-- [Configure IT Infrastructure](/docs/dataclassification/5.8/configuration/connectors/overview.md): Prepare Box, Dropbox, Exchange, NFS, Google Drive, and MIP for crawling.
+- [Configure IT Infrastructure](/docs/dataclassification/5.8/configuration/connectors/overview.md): Prepare Box, Dropbox, Exchange, NFS, Google Drive, and Microsoft Information Protection (MIP) for crawling.
 - [Content Sources](/docs/dataclassification/5.8/configuration/sources/overview.md): Add, manage, and group content sources.
 - [Taxonomies](/docs/dataclassification/5.8/configuration/taxonomies/introduction.md): Create and manage the taxonomies that classify your content.
 - [Workflows](/docs/dataclassification/5.8/configuration/workflows/overview.md): Automate actions on classified documents.

@@ -6,8 +6,7 @@ sidebar_position: 5
 
 # Taxonomy Settings
 
-This section contains information about taxonomies settings. Review the following for additional
-information:
+The following topics cover taxonomy settings:
 
 - [Taxonomy Settings Panel](/docs/dataclassification/5.8/configuration/taxonomies/settings/settingspanel.md)
 - [Global Settings](/docs/dataclassification/5.8/configuration/taxonomies/settings/globalsettings.md)
