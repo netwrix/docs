@@ -39,9 +39,9 @@ The agent host needs a Linux server of its own. You can't run `nwxctl agent inst
 | Operating system | A RHEL-family or Debian-family Linux distribution. Preflight warns on a distribution it doesn't recognize. |
 | Access | Root, either directly or through `sudo`. Without root, `nwxctl agent install` exits with code `3`. |
 | Architecture | The same CPU architecture as the server when the server runs from offline media. The in-cluster registry holds connector images only for the server's architecture, so `nwxctl agent install` refuses a host with another one. |
-| CPU | 4 cores. Preflight fails below this. |
-| Memory | 8 GB. Preflight fails below this. |
-| Disk | 5 GB free. A server that runs from offline media also needs room for the media and its unpacked copy, about 7 GB. The panel says about 8 GB of free disk, and preflight warns below 8 GB. |
+| CPU | 4 cores at minimum. See [Agent sizing](#agent-sizing). |
+| Memory | 8 GB at minimum. |
+| Disk | 5 GB free at minimum. A server that runs from offline media also needs room for the media and its unpacked copy, about 7 GB. The panel says about 8 GB of free disk, and preflight warns below 8 GB. |
 | Installer | The `nwxctl` binary for the host's architecture. See [Download the installer](../../install/run-the-installer.md#download-the-installer). |
 | Not the server | The host can't be the Access Analyzer server. `nwxctl agent install` refuses to run where `/etc/rancher/k3s/k3s.yaml` exists. |
 | Antivirus | The same real-time scanning exclusions as the server. See [Antivirus Exclusions](../../requirements/index.md#antivirus-exclusions). |
@@ -50,18 +50,20 @@ For example, an arm64 host can't join a server that runs from offline media on a
 
 ### Agent Sizing
 
-Preflight fails on a host with less than 4 CPU cores, 4 GB of memory, or 5 GB of free disk. An Access scan of a File Server source reserves 2 cores on its own, and the operating system and k3s need the rest. The more CPU and memory you give an agent, the more scans it runs at once.
+Preflight fails on a host with less than 4 CPU cores, 8 GB of memory, or 5 GB of free disk. An Access scan of a File Server source reserves 2 cores on its own, and the operating system and k3s need the rest. The more CPU and memory you give an agent, the more scans it runs at once.
 
 A scan creates one execution for each source, and each execution reserves CPU and memory on the agent that runs it. The agent starts an execution only when it has that much unreserved. An execution that doesn't fit waits until a running one finishes. The reservations don't change with the size of the agent or the size of the server.
 
-| Scan execution | Reserves | Runs at once on a 4-core, 4 GB agent |
+| Scan execution | Reserves | Runs at once on a 4-core, 8 GB agent |
 |---|---|---|
 | Access scan of a File Server source | 2 cores and 1 GB | 2 |
 | Access scan of a SharePoint Online source | 1 core and 768 MB | 4 |
-| Identity sync of an Active Directory or Entra ID source | 0.5 cores and 512 MB | 7 |
-| Sensitive data scan of a File Server or SharePoint Online source | About 0.5 cores and 250 MB | 8 |
+| Identity sync of an Active Directory or Entra ID source | 0.5 cores and 512 MB | 8 |
+| Sensitive data scan of a File Server or SharePoint Online source | About 0.9 cores and 550 MB | 4 |
 
-Scans need more CPU than memory. Every execution in the table reserves 1 GB of memory or less for each core it reserves. To run more, add cores, and give the agent about 1 GB of memory for each core, never less than the 4 GB minimum. More memory than that doesn't let the agent run more scans.
+Scans need more CPU than memory. Every execution in the table reserves 1 GB of memory or less for each core it reserves. To run more, add cores, and give the agent about 1 GB of memory for each core, never less than the 8 GB minimum. More memory than that doesn't let the agent start more scans at once. It does give sensitive data scans more room: one can use up to about 5 GB while it runs, far more than it reserves, which is why the minimum is 8 GB.
+
+{/* TODO(owner): confirm the memory-for-each-core advice. A sensitive data scan reserves about 550 MB (about 1.5 GB with OCR) but can use up to about 5 GB, so several at once can need more than 1 GB for each core. */}
 
 The agent's disk holds the scan components and the logs of the executions it runs. Scan results don't stay on the agent, because every execution sends them to the server.
 
@@ -151,7 +153,7 @@ On RHEL and similar distributions, `/usr/local/bin` usually isn't on the `PATH`,
 
 2. Paste the command from the panel and press Enter.
 
-   `nwxctl agent install` downloads k3s and the agent kit from the server, joins the node, and waits for it to be Ready. The download must finish before the start time the panel shows, so start the command right away.
+   `nwxctl agent install` downloads k3s and the agent kit from the server, joins the node, and waits for it to be Ready. The download must finish before the start time the panel shows, so start the command immediately.
 
    To use media that's already on the host, add `--bundle-dir <path>` to the command. The path is the archive, such as `/etc/dspm/media/dspm-airgap-media-v<version>-<arch>.tar.gz`, or the extracted directory.
 
