@@ -35,4 +35,4 @@ for compound term processing requires significantly more space, and overall thro
 may decrease (compared to the Keyword mode). Netwrix recommends this mode for knowledge management, data storage optimization, 
 legal search, and other content services.
 
-Proceed with configuring processing settings. See [Processing Settings](/docs/dataclassification/5.8/configuration/initial-configuration/processingsettings.md) next.
+Next, configure the processing settings. See [Processing Settings](/docs/dataclassification/5.8/configuration/initial-configuration/processingsettings.md).
