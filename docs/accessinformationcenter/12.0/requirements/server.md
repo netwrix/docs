@@ -20,6 +20,6 @@ Console, that server needs the following minimum specifications for Access Repor
 - .NET Framework 4.7.2+
 
 :::note
-If using any of the Access Information Center workflows (Resource Reviews or
+If you use any of the Access Information Center workflows (Resource Reviews or
 Self-Service Access Requests), you may need additional CPU cores, memory, and disk space.
 :::

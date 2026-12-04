@@ -25,7 +25,7 @@ When the Ownership Administrator assigns access groups, the Access Information C
 which groups grant access through folder permissions to the selected resource. The Access
 Information Center completes the evaluation of group access levels from the data collected by Access
 Analyzer. A list of possible groups is made available for the selected access level in the
-[Select Group Window](/docs/accessinformationcenter/12.0/resource-owners/interface/selectgroup.md). If no groups are listed that means the Access
+[Select Group Window](/docs/accessinformationcenter/12.0/resource-owners/interface/selectgroup.md). If the window lists no groups, the Access
 Information Center couldn't identify any groups for that access level. In these cases it will be
 necessary to set up a group with the appropriate permissions to the resource and rescan the host
 with Access Analyzer.

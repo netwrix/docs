@@ -28,7 +28,7 @@ topic refers to these as the Database service account and the Active Directory s
 
 **Commit Active Directory Changes**
 
-If configured and enabled, the Access Information Center can commit group membership changes within
+If you configure and enable this option, the Access Information Center can commit group membership changes within
 Active Directory. Committing changes is optional for change modeling, resource owner ad hoc changes,
 and the Entitlement Reviews workflow. The Self-Service Access Requests workflow requires it.
 
