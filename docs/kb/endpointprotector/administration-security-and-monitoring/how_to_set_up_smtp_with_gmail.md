@@ -31,7 +31,7 @@ Before you configure the e-mail server, set an e-mail address for your administr
 
 1. Open the **Endpoint Protector Web Console**.
 2. Go to **System Configuration** > **Mail Settings**.
-3. Set the **E-mail Authentication Type** to **Basic**. Gmail doesn't support the **OAuth** authentication type, which applies only to Microsoft Exchange Online.
+3. Set the **E-mail Authentication Type** to **Basic**. Gmail does not support the **OAuth** authentication type, which applies only to Microsoft Exchange Online.
 4. In the **E-mail Server Settings** section, select **SMTP** from the **E-mail Type** field.
 5. Fill in the fields as follows:
    - **E-mail Type:** SMTP
@@ -61,6 +61,4 @@ Before you configure the e-mail server, set an e-mail address for your administr
 8. Once all fields are complete, click **Save** in Endpoint Protector.
 9. Select **Send test email to my account** and click **Save** again. If the configuration is correct, a green banner will confirm that a test email was sent.
 
-:::tip
-If the test e-mail fails to send, review the **Mail Server Logs** tab under **System Configuration** > **Mail Settings** for detailed error messages.
-:::
+> **NOTE:** If the test e-mail fails to send, review the **Mail Server Logs** tab under **System Configuration** > **Mail Settings** for detailed error messages.

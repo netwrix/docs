@@ -34,9 +34,7 @@ Before you configure the e-mail server, set an e-mail address for your administr
    - **Basic** — standard username and password authentication. Supports the **Native** and **SMTP** e-mail types, with TLS 1.3.
    - **OAuth** — OAuth 2.0 authentication for Microsoft Exchange Online.
 
-:::note
-Microsoft is deprecating Basic authentication for SMTP AUTH on Exchange Online. See [Deprecation of Basic authentication in Exchange Online](https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/deprecation-of-basic-authentication-exchange-online) for the official announcement and timeline. If your mail server is Microsoft Exchange Online, select **OAuth** instead of **Basic** to keep e-mail alerts working.
-:::
+    > **NOTE:** Microsoft is deprecating Basic authentication for SMTP AUTH on Exchange Online. See [Deprecation of Basic authentication in Exchange Online](https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/deprecation-of-basic-authentication-exchange-online) for the official announcement and timeline. If your mail server is Microsoft Exchange Online, select **OAuth** instead of **Basic** to keep e-mail alerts working.
 
 3. Configure the fields for the authentication type you selected:
    - **Basic**: **E-mail Type** (**Native** or **SMTP**), **Hostname**, **SMTP Port**, **Username**, **Password**, and **Encryption type** based on the port selected.
@@ -45,9 +43,7 @@ Microsoft is deprecating Basic authentication for SMTP AUTH on Exchange Online. 
 5. To test the configuration, check **Send test email to my account**. Endpoint Protector sends a test e-mail to the administrator account when you save the settings.
 6. By default, the no-reply e-mail address is [noreply@endpointprotector.com](mailto:noreply@endpointprotector.com). To use a custom address, switch the no-reply e-mail address from **Default** to **Custom**.
 
-:::tip
-If e-mail delivery fails, review the **Mail Server Logs** tab under **System Configuration** > **Mail Settings** for detailed error messages. See [Mail Settings](/docs/endpointprotector/admin/systemconfiguration/mailsettings) for the full configuration reference, including Microsoft Azure prerequisites for OAuth.
-:::
+> **NOTE:** If e-mail delivery fails, review the **Mail Server Logs** tab under **System Configuration** > **Mail Settings** for detailed error messages. See [Mail Settings](/docs/endpointprotector/admin/systemconfiguration/mailsettings) for the full configuration reference, including Microsoft Azure prerequisites for OAuth.
 
 ### Create E-mail Alerts
 

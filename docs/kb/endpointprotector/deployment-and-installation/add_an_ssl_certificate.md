@@ -29,6 +29,7 @@ Follow the steps below to add an SSL certificate to Endpoint Protector:
    ![Server Maintenance section in the UI](../0-images/servlet_image_9e6a518233f7.png)
 
 2. Once a `.pem` SSL certificate is generated (`certificate.pem` and `certificate.key`), paste their contents into the self-signing certificate fields and save the changes.  
-   > **NOTE:** When copying the certificate and key, ensure you select the **BEGIN** and **END** lines.
+
+    > **NOTE:** When copying the certificate and key, ensure you select the **BEGIN** and **END** lines.
 
 3. Allow 5–10 minutes for the changes to apply, then close and re-open the console completely.

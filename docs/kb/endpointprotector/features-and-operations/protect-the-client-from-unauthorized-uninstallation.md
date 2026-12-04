@@ -32,9 +32,7 @@ This article explains how you can secure the Netwrix Endpoint Protector (EPP) cl
 
 For the full reference, see [Security Password for Uninstall Protection](/docs/endpointprotector/admin/systemconfiguration/systemsecurity#security-password-for-uninstall-protection) and [Tamper mode](/docs/endpointprotector/configuration/eppclients/agent#tamper-mode).
 
-:::note
-Tamper Mode requires EPP Client version 2605 Hotfix 1 or later (2605.x.2.x) for the full feature set.
-:::
+> **NOTE:** Tamper Mode requires EPP Client version 2605 Hotfix 1 or later (2605.x.2.x) for the full feature set.
 
 ## Instructions
 
@@ -58,6 +56,4 @@ Tamper Mode requires EPP Client version 2605 Hotfix 1 or later (2605.x.2.x) for 
 3. Update the policies on the endpoint manually or wait for the policies to be automatically updated based on the time set for **Policy Refresh Interval**.
 4. A machine or service reboot is recommended after enabling Tamper Mode for the setting to work correctly.
 
-:::important
-Tamper Mode restricts access to EPP resources. Don't enable it during pilot deployments or when troubleshooting use cases — enabling it can interfere with the diagnostic access those scenarios require.
-:::
+> **IMPORTANT:** Tamper Mode restricts access to EPP resources. Do not enable it during pilot deployments or when troubleshooting use cases — enabling it can interfere with the diagnostic access those scenarios require.

@@ -25,9 +25,7 @@ This article provides recommendations for ensuring seamless interaction between 
 
 These recommendations address network- and DPI-level conflicts. Many of the same vendors also require file, process, and registry-level security exclusions to prevent their antivirus/EDR scanning from interfering with the EPP Client. See [Security Exclusions](/docs/endpointprotector/requirements/client#security-exclusions) for the complete, authoritative exclusion list for Windows, macOS, and Linux.
 
-:::important
-Before escalating any EPP Client performance issue with a security vendor, confirm that the security exclusions above are configured and deployed on the affected endpoint, and that the computer has been rebooted afterward.
-:::
+> **IMPORTANT:** Before escalating any EPP Client performance issue with a security vendor, confirm that the security exclusions above are configured and deployed on the affected endpoint, and that the computer has been rebooted afterward.
 
 ## General Recommendations
 

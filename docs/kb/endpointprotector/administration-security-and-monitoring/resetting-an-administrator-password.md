@@ -42,9 +42,7 @@ For the full list of administrator account settings, roles, and password securit
 
 ![Require password change at next login option in Endpoint Protector](../0-images/ka0Qk000000EbSj_0EMQk00000CAaeP.png)
 
-:::warning
-The **Require password change at next login** setting is ignored for Active Directory imported administrators and for SSO users (Azure and OKTA). It's also overridden if **Enforce All Administrator Password Security at Next Login** is enabled under **System Configuration** > **System Security** — that setting takes priority and forces a password change for all users, not only administrators.
-:::
+> **IMPORTANT:** The **Require password change at next login** setting is ignored for Active Directory imported administrators and for SSO users (Azure and OKTA). It is also overridden if **Enforce All Administrator Password Security at Next Login** is enabled under **System Configuration** > **System Security** — that setting takes priority and forces a password change for all users, not only administrators.
 
 6. If you encounter any issues and are unable to reset the password, create a support ticket via the [Netwrix Support portal](https://www.netwrix.com/support.html) for assistance.
 7. If the server is hosted on your end, the support team will contact you to schedule a remote session for resetting the password in the server's backend.

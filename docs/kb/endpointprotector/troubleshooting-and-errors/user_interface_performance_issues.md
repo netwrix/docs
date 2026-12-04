@@ -29,7 +29,7 @@ The Endpoint Protector Console/User Interface is experiencing issues and other p
 4. **Insufficient CPU cores and RAM allocated to the server**, or a server that no longer meets the minimum sizing requirements.
 5. **Endpoint Protector Server upgrades or audit log backups running.** Performance can decrease during upgrades or backup operations.
 6. **Running older Endpoint Protector Server and Client versions.**
-7. **Third-party antivirus, EDR, or HIPS software scanning EPP Client or Server processes and files.** Security software that isn't configured with the required exclusions can compete with Endpoint Protector for CPU and RAM, and cause timeouts.
+7. **Third-party antivirus, EDR, or HIPS software scanning EPP Client or Server processes and files.** Security software that is not configured with the required exclusions can compete with Endpoint Protector for CPU and RAM, and cause timeouts.
 
 ## Resolutions
 

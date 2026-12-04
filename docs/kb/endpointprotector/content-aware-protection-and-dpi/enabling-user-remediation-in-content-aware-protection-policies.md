@@ -37,9 +37,7 @@ For the full reference, see [Block and Remediate Policies](/docs/endpointprotect
    ![Block and Remediate option in Content Aware Protection Policy](../0-images/ka0Qk000000FKT3_0EMQk00000CAP34.png)
 4. Click **Save** to confirm the changes. This will enable the User Remediation feature the next time the endpoint connects to the Netwrix Endpoint Protector Server.
 
-:::note
-You can manage additional Self Remediate settings, such as available justifications and the maximum remediation time interval, from **System Parameters** > [User Remediation](/docs/endpointprotector/admin/systempar#user-remediation).
-:::
+> **NOTE:** You can manage additional Self Remediate settings, such as available justifications and the maximum remediation time interval, from **System Parameters** > [User Remediation](/docs/endpointprotector/admin/systempar#user-remediation).
 
 ## Scope: Deep Packet Inspection Enabled vs. Disabled
 

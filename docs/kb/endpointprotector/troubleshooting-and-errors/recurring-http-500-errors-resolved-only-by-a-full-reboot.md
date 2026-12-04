@@ -40,9 +40,7 @@ In rare cases, this behavior can occur after a [server migration](/docs/endpoint
 2. If resources are below the recommended minimums, increase them before continuing.
 3. If resources already meet or exceed the minimums and the errors persist, raise a Netwrix Support ticket to request a review and adjustment of the server's PHP configuration.
 
-:::tip
-If you are troubleshooting general console slowness rather than specific HTTP 500 errors, see [User Interface Performance Issues](/docs/kb/endpointprotector/troubleshooting-and-errors/user_interface_performance_issues) for the full set of possible causes.
-:::
+> **NOTE:** If you are troubleshooting general console slowness rather than specific HTTP 500 errors, see [User Interface Performance Issues](/docs/kb/endpointprotector/troubleshooting-and-errors/user_interface_performance_issues) for the full set of possible causes.
 
 ## Related Links
 

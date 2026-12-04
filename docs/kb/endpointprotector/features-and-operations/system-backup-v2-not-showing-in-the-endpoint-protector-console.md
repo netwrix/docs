@@ -35,8 +35,6 @@ System Backup V2 is not available in the Netwrix Endpoint Protector console for 
 
 For the full reference, see [System Backup](/docs/endpointprotector/admin/systemmaintenance/backup).
 
-:::note
-Netwrix Endpoint Protector is available in two deployment models: **Netwrix-hosted SaaS** and **Customer-managed Self-Hosted (On-Premises)**. On the SaaS platform, Netwrix manages more of the underlying infrastructure directly, which is why System Backup V2 visibility can differ from what a Self-Hosted appliance shows in the console. See [Deployment Models: SaaS vs. Self-Hosted Update Cadence](/docs/endpointprotector/supportability/server-supportability#deployment-models-saas-vs-self-hosted-update-cadence) for the full comparison.
-:::
+> **NOTE:** Netwrix Endpoint Protector is available in two deployment models: **Netwrix-hosted SaaS** and **Customer-managed Self-Hosted (On-Premises)**. On the SaaS platform, Netwrix manages more of the underlying infrastructure directly, which is why System Backup V2 visibility can differ from what a Self-Hosted appliance shows in the console. See [Deployment Models: SaaS vs. Self-Hosted Update Cadence](/docs/endpointprotector/supportability/server-supportability#deployment-models-saas-vs-self-hosted-update-cadence) for the full comparison.
 
 If you are on a Self-Hosted deployment and System Backup V2 is not visible in the console, create a support ticket via the Netwrix Support portal for assistance: https://www.netwrix.com/support.html

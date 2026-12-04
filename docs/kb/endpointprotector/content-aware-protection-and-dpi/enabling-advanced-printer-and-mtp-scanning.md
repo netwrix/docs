@@ -31,9 +31,7 @@ Netwrix Endpoint Protector includes an improved method for Printer and MTP Conte
 
 For the full reference, see [File Tracing and Shadowing](/docs/endpointprotector/configuration/dc_module/globalsettings#file-tracing-and-shadowing) in the Global Settings documentation.
 
-:::note
-Advanced Printer and MTP Scanning works by loading a small DLL into supported Windows applications when they launch, hooking the Windows API functions responsible for printing and for copying files to MTP devices. For example, when a user opens Microsoft Word and prints a document, Endpoint Protector inspects the printed content through this DLL and can block the print operation if it contains sensitive data.
-:::
+> **NOTE:** Advanced Printer and MTP Scanning works by loading a small DLL into supported Windows applications when they launch, hooking the Windows API functions responsible for printing and for copying files to MTP devices. For example, when a user opens Microsoft Word and prints a document, Endpoint Protector inspects the printed content through this DLL and can block the print operation if it contains sensitive data.
 
 ## Instructions
 
@@ -44,10 +42,6 @@ Advanced Printer and MTP Scanning works by loading a small DLL into supported Wi
 4. Save your changes and ensure the updated settings are deployed to Netwrix Endpoint Protector Clients by waiting for the clients to update their policies.
 5. Restart the machines protected by Netwrix Endpoint Protector.
 
-:::note
-This feature is only available for Windows. A computer restart is required each time this feature is enabled or disabled.
-:::
+> **NOTE:** This feature is only available for Windows. A computer restart is required each time this feature is enabled or disabled.
 
-:::tip
-If a specific application experiences performance issues or unexpected behavior after you enable Advanced Printer and MTP Scanning, add it to the **Advanced Scanning Exceptions** list in the same **File Tracing and Shadowing** section. Endpoint Protector then skips DLL injection for that application.
-:::
+> **NOTE:** If a specific application experiences performance issues or unexpected behavior after you enable Advanced Printer and MTP Scanning, add it to the **Advanced Scanning Exceptions** list in the same **File Tracing and Shadowing** section. Endpoint Protector then skips DLL injection for that application.

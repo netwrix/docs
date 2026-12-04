@@ -71,6 +71,4 @@ For the full reference, see [Installation on macOS with Deep Packet Inspection a
 
 18. **Allow** the **Endpoint Protector Proxy Configuration** from the pop-up window.
 
-:::note
-If EPPNotifier is not visible or notifications do not display after the installation or upgrade of the Endpoint Protector Client on macOS, restart your machine. If the Endpoint Protector Client is installed and then uninstalled on macOS, you may still see EPPNotifier in the Notification settings. To remove it from the list, right-click and select "Reset notifications."
-:::
+> **NOTE:** If EPPNotifier is not visible or notifications do not display after the installation or upgrade of the Endpoint Protector Client on macOS, restart your machine. If the Endpoint Protector Client is installed and then uninstalled on macOS, you may still see EPPNotifier in the Notification settings. To remove it from the list, right-click and select "Reset notifications."
