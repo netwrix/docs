@@ -1,6 +1,6 @@
 ---
 title: "Database Configuration Wizard"
-description: "Database Configuration Wizard"
+description: "Use the Data Classification Database Configuration Wizard to set up crawling of database sources, choose tables, and review exceptions and summary."
 sidebar_position: 10
 ---
 

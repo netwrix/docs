@@ -1,6 +1,6 @@
 ---
 title: "Classification Rules (Clues)"
-description: "Classification Rules (Clues)"
+description: "Learn how clues define terms in Netwrix Data Classification, review predefined rules, add clues, check Doc Counts, and use suggested clues."
 sidebar_position: 5
 ---
 

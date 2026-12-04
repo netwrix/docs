@@ -1,6 +1,6 @@
 ---
 title: "Workflow Actions"
-description: "Workflow Actions"
+description: "See which Data Classification workflow actions run when rule conditions are triggered, and which are available for Exchange, SharePoint, and File System."
 sidebar_position: 30
 ---
 

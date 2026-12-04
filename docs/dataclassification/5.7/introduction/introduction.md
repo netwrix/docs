@@ -1,6 +1,6 @@
 ---
 title: "Deployment"
-description: "Deployment"
+description: "Find instructions for installing Netwrix Data Classification and setting up data sources, plus the deployment checklist, requirements, and permissions."
 sidebar_position: 20
 ---
 

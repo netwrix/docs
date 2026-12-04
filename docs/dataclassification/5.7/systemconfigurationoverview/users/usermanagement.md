@@ -1,6 +1,6 @@
 ---
 title: "User Management"
-description: "User Management"
+description: "Learn how to configure Windows or Microsoft Entra ID authentication, manage users, and set granular permissions in Netwrix Data Classification."
 sidebar_position: 20
 ---
 
