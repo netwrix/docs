@@ -9,7 +9,7 @@ sidebar_position: 180
 The ExchangeMailbox Data Collector extracts configuration details from the Exchange Store to provide
 statistical, content, permission, and sensitive data reporting on mailboxes. This is a MAPI-based
 data collector which requires you to enable and configure the **Settings** > **Exchange** node. See
-the [Exchange](/docs/accessanalyzer/12.0/admin/settings/exchange.md) topic for additional information.
+the [Exchange](/docs/accessanalyzer/12.0/configuration/exchange.md) topic for additional information.
 
 The ExchangeMailbox Data Collector is available with a special Access Analyzer license. See the
 [Exchange Solution](/docs/accessanalyzer/12.0/solutions/exchange/overview.md) topic for additional information.

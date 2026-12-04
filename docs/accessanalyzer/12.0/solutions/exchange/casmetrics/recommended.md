@@ -40,12 +40,12 @@ Modify hosts lists only in the 0. Collection Job Group or EX_ASPolicies Job.
 A Connection Profile must be set directly on the EX_IISLogs Job and the EX_ASPolicies Job.
 
 See the
-[Exchange Remote Connections Permissions](/docs/accessanalyzer/12.0/requirements/exchange/support/remoteconnections.md)
+[Exchange Remote Connections Permissions](/docs/accessanalyzer/12.0/solutions/exchange/requirements/support/remoteconnections.md)
 topic for the EX_IISLogs Job required permissions. See the
-[Exchange PowerShell Permissions](/docs/accessanalyzer/12.0/requirements/exchange/support/powershell.md) topic for
+[Exchange PowerShell Permissions](/docs/accessanalyzer/12.0/solutions/exchange/requirements/support/powershell.md) topic for
 the EX_ASPolicies Job requirements.
 
-See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional
+See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional
 information.
 
 **Schedule Frequency**

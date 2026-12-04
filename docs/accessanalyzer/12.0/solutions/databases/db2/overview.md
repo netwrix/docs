@@ -17,7 +17,7 @@ Permissions, and Sensitive Data.
 **Requirements, Permissions, and Ports**
 
 See the
-[Target Db2 Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/requirements/databases/db2.md) topic
+[Target Db2 Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/solutions/databases/requirements/db2.md) topic
 for additional information.
 
 **Sensitive Data Discovery Considerations**

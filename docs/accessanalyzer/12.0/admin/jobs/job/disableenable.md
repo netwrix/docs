@@ -12,7 +12,7 @@ Individual jobs can be disabled or enabled at the job group or job level. Disabl
 execute when the parent job group is run.
 
 If the role based access feature is enabled, the ability to enable and disable jobs is limited by
-the assigned role. See the [Role Based Access](/docs/accessanalyzer/12.0/admin/settings/access/rolebased/overview.md) topic
+the assigned role. See the [Role Based Access](/docs/accessanalyzer/12.0/configuration/role-based-access/overview.md) topic
 for additional information.
 
 ## Disable a Job

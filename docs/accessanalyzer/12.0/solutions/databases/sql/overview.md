@@ -21,7 +21,7 @@ security assessment for Microsoft SQL Server.
 **Requirements, Permissions, and Ports**
 
 See the
-[Target SQL Server Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/requirements/databases/sql/sql.md)
+[Target SQL Server Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/solutions/databases/requirements/sql/sql.md)
 topic for additional information.
 
 **Sensitive Data Discovery Considerations**

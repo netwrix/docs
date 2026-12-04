@@ -1,8 +1,10 @@
 export { default as NIMValue } from './1720.md';
 export { default as NIMLifeCycle } from './1721.md';
+export { default as NIMGovFundamentals } from './1722.md';
 export { default as NIMConcepts } from './2720.md';
 export { default as NIMArchitecture } from './2721.md';
 export { default as NIMProjectPlanning } from './2722.md';
+export { default as NIMTaskAllocation } from './2723.md';
 export { default as NIMIntro } from './3720.md';
 export { default as NIMReport } from './3721.md';
 export { default as NIMConnectors } from './3722.md';
@@ -14,5 +16,6 @@ export { default as NIMRisks } from './3727.md';
 export { default as NIMRoleMining } from './3728.md';
 export { default as NIMServerInstall } from './3729.md';
 export { default as NIMAgentInstall } from './3730.md';
+export { default as NIMAdminConnectors } from './3731.md';
 export { default as NIMDemo } from './5720.md';
 export { default as NIMAdditional } from './additional.md';

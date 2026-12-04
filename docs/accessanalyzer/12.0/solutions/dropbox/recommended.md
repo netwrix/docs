@@ -39,7 +39,7 @@ select the appropriate Connection Profile from the dropdown menu. See the
 topic for additional information on configuring the Dropbox credential. The Dropbox bulk import jobs
 require the same connection profile that the corresponding Dropbox scan jobs use.
 
-See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional information
+See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional information
 on creating Connection Profiles.
 
 **Schedule Frequency**

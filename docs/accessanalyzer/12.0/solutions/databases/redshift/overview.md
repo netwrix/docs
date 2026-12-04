@@ -21,7 +21,7 @@ Discovery enables the solution to search Redshift and AWS content for sensitive 
 **Requirements, Permissions, and Ports**
 
 See the
-[Target Redshift Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/requirements/databases/redshift.md)
+[Target Redshift Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/solutions/databases/requirements/redshift.md)
 topic for additional information.
 
 **Sensitive Data Discovery Considerations**
