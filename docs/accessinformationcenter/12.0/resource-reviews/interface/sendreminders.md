@@ -16,5 +16,5 @@ status.
 The window displays the action status. When the status indicates success, the application sends a reminder email to assigned owners. Click **OK** to close the Send Reminders window.
 
 :::tip
-Automatic weekly reminders can be configured on the [Notifications Page](/docs/accessinformationcenter/12.0/configuration/notifications.md) of the Configuration interface.
+You can configure automatic weekly reminders on the [Notifications Page](/docs/accessinformationcenter/12.0/configuration/notifications.md) of the Configuration interface.
 :::

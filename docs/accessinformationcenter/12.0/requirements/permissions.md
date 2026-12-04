@@ -13,7 +13,7 @@ topic refers to these as the Database service account and the Active Directory s
 - Database service account – Typically, this is the same account that Access Analyzer uses for a
   database service account. Installation requires this credential.
 
-    - If you choose to use a different account, it must have the following permissions:
+    - If you use a different account, it must have the following permissions:
 
         - Database Owner
         - Provisioned to use Default Schema of ‘dbo’
