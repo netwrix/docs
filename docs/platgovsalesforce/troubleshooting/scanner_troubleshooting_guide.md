@@ -66,7 +66,7 @@ Due to Salesforce governor limit constraints, the scanner processes metadata in 
 
 ### 1.3 Verifying Complete Metadata Documentation
 
-To confirm that all metadata has been successfully documented, verify the scanner completion status in the [Scanner Status](/docs/platgovsalesforce/configuration/config_and_stats.md#scanner-status) section of **Configuration and Stats**:
+To confirm that the scanner documented all metadata, verify the scanner completion status in the [Scanner Status](/docs/platgovsalesforce/configuration/config_and_stats.md#scanner-status) section of **Configuration and Stats**:
 
 1. Navigate to **Netwrix Dashboard** > **Settings** > **Configuration and Stats**
 2. Open the **Scanner Status** tab
