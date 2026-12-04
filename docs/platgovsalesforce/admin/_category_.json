@@ -1,0 +1,10 @@
+{
+  "label": "Administration",
+  "position": 60,
+  "collapsed": true,
+  "collapsible": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Run Strongpoint for Salesforce day to day: use reports, the scanner, tools, change enablement, clean up, release management, and technical debt workflows."
+  }
+}
