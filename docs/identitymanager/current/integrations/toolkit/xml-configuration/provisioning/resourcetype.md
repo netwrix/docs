@@ -142,7 +142,7 @@ A *ResourceBinaryRule* allows to specify the file that must be set to an assigne
 
 #### TimeOffset
 
-See [time offsets](./resourcetype.md#timeoffset-3).
+See [time offsets](./resourcetype.md#scalar-rule-timeoffset).
 
 
 ### Properties
@@ -215,7 +215,7 @@ The `ResourceFromDimension` rule above behaves as if you had created individual 
 
 #### TimeOffset
 
-See [time offsets](./resourcetype.md#timeoffset-3).
+See [time offsets](./resourcetype.md#scalar-rule-timeoffset).
 
 #### Parameterized roles
 
@@ -263,7 +263,7 @@ The following example declares a new rule to compute the parent distinguished na
 
 #### TimeOffset
 
-See [time offsets](./resourcetype.md#timeoffset-3).
+See [time offsets](./resourcetype.md#scalar-rule-timeoffset).
 
 
 ### Properties
@@ -343,7 +343,7 @@ The following example computes users' title in a given managed system, based on 
 <ScalarRule Property="title" Binding="PersonalTitle" IsMapped="false" />
 ```
 
-#### TimeOffset
+#### TimeOffset {#scalar-rule-timeoffset}
 
 :::info
 A scalar rule is applied according to reference start and end dates (configured through [record sections](./recordsection.md) and [context rules](./contextrule.md)), usually users' arrival and departure days. It means that, for a user matching the rule's criteria, a property is to be computed, by default, from the user's arrival day until their departure day.
@@ -443,7 +443,7 @@ The following example declares a new rule to give the resource type "AD_Entry_No
 
 ##### TimeOffset
 
-See [time offsets](./resourcetype.md#timeoffset-3).
+See [time offsets](./resourcetype.md#scalar-rule-timeoffset).
 
 
 ### Properties

@@ -12,7 +12,7 @@ This entity is used to configure the homonym workflow.
 <HomonymEntityLink FormEntityType="Referentiel_UserRecord" Identifier="Homonym_Referentiel_UserRecord"/>
 ```
 
-In this example the homonym is linked to a [Control](../user-interface/form.md#child-element-control) and it will be applied for the [Binding]( included in the [Control](../user-interface/form.md#child-element-control) where the homonym is located. See [how to configure homonym filters](.
+In this example the homonym is linked to a [Control](../user-interface/form.md#child-element-control) and it will be applied for the [Binding](../../bindings.md) included in the [Control](../user-interface/form.md#child-element-control) where the homonym is located. See [how to configure homonym filters](.
 ```xml
 <Form Identifier="Workflow_Referentiel_User_AdvancedStartInternal_Base" EntityType="Referentiel_UserRecord">
     <Control DisplayName_L1="Personal Data" OutputType="LayoutFieldset" HomonymEntityLink="Homonym_Referentiel_UserRecord">
