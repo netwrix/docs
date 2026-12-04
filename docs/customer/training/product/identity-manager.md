@@ -6,7 +6,7 @@ keywords: [training, course, identity manager]
 description: "Learn to use Netwrix Identity Manager through courses"
 ---
 
-import { NIMValue, NIMLifeCycle, NIMGovFundamentals, NIMConcepts, NIMArchitecture, NIMProjectPlanning, NIMIntro, NIMReport, NIMConnectors, NIMResources, NIMJobs, NIMRoleModel, NIMAccessCert, NIMRisks, NIMRoleMining, NIMServerInstall, NIMAgentInstall } from '@site/src/training/identity-manager';
+import { NIMValue, NIMLifeCycle, NIMGovFundamentals, NIMConcepts, NIMArchitecture, NIMProjectPlanning, NIMIntro, NIMReport, NIMConnectors, NIMResources, NIMJobs, NIMRoleModel, NIMAccessCert, NIMRisks, NIMRoleMining, NIMServerInstall, NIMAgentInstall, NIMAdminConnectors } from '@site/src/training/identity-manager';
 import { Company, NIM } from '@site/src/training/products';
 
 
@@ -31,6 +31,7 @@ This learning path teaches you how to use <NIM />. This product was formerly Net
 * 3728 <NIM /> – Role Mining
 * 3729 <NIM /> – How to Install an IGA Core Solution Server On-Premises
 * 3730 <NIM /> – How to Install an Agent
+* 3731 <NIM /> – How to Administrate Connectors
 
 <NIMValue />
 
@@ -65,3 +66,5 @@ This learning path teaches you how to use <NIM />. This product was formerly Net
 <NIMServerInstall />
 
 <NIMAgentInstall />
+
+<NIMAdminConnectors />
