@@ -13,7 +13,7 @@ Use roles to:
 - Restrict access to sensitive information assets by grouping entitlements in a form that is meaningful to the business.
 - Grant the minimum privileges required by an individual to perform his/her job.
 
-Roles can be requested manually, or they can be configured to be assigned automatically via a [Composite Role Rule](/docs/identitymanager/current/integration-guide/toolkit/xml-configuration/provisioning/compositerolerule).
+Roles can be requested manually, or they can be configured to be assigned automatically via a [Composite Role Rule](/docs/identitymanager/current/integrations/toolkit/xml-configuration/provisioning/compositerolerule).
 To further control access, roles can be related via required, inherited, or permitted relationships.
 
 
@@ -45,5 +45,5 @@ The following example declares a new composite role.
 | MaxDuration optional | **Type:** Int32 **Description:** Duration (in minutes) after which the role will be automatically revoked, if no earlier end date is specified. It impacts only the roles which are manually assigned after the maximum duration is set. Pre-assigned roles aren't impacted. If no duration is set on the role, the `MaxDuration` of the associated policy is applied. If the `MaxDuration` is set to 0 on the role, it prevents the associated policy from applying its `MaxDuration` to it. |
 | Policy required | **Type:** Int64 **Description:** Identifier of the policy that the role is part of. |
 | ProlongationWithoutApproval <span class="optionalAttribute">default value: 0</span> | **Type:** ProlongationWithoutApproval **Description:** Indicates whether the role can be extended without any validation. `0` - Inherited: gets the value from the policy. `1` - Enabled. `2` - Disabled. |
-| R0 <span class="optionalAttribute">default value: false</span> | **Type:** Boolean **Description:** `true` to set the dimension 0 (up to 3V following the [base32hex convention](/docs/identitymanager/current/integration-guide/toolkit/parameter-names)) as a required parameter when assigning the role. |
+| R0 <span class="optionalAttribute">default value: false</span> | **Type:** Boolean **Description:** `true` to set the dimension 0 (up to 3V following the [base32hex convention](/docs/identitymanager/current/integrations/toolkit/parameter-names)) as a required parameter when assigning the role. |
 | Tags optional | **Type:** String **Description:** Tags of the roles targeted by the campaign filter. The tag separator is `¤`. |
