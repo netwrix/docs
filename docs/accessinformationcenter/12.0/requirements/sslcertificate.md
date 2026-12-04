@@ -8,5 +8,5 @@ sidebar_position: 4
 
 To enable Secure Sockets Layer (SSL) for secure remote connections to the Access Information Center,
 you need a password-enabled certificate with a private key. This certificate should reside in a
-local folder for browsing before installing the Access Information Center. The certificate can
+local folder for browsing before you install the Access Information Center. The certificate can
 also be in any of the Local Machine certificate stores.

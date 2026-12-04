@@ -35,7 +35,7 @@ File System or SharePoint.
 ## Software Compatibility & Versions
 
 The Access Information Center version must be compatible with the existing Access Analyzer
-installation for proper functionality. If necessary,
+installation. If necessary,
 [Netwrix Support](https://www.netwrix.com/support.html) can confirm whether the two product versions
 are compatible.
 
