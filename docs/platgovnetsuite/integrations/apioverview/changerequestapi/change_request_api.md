@@ -16,7 +16,7 @@ The following are the Change Request API commands:
   customization and/or proposed customizations.
 - [Delete Customizations in a Change Request](/docs/platgovnetsuite/integrations/apioverview/changerequestapi/delete_customizations_change_request.md): removes
   customizations and/or proposed customizations.
-- [Get ERD](/docs/platgovnetsuite/integrations/apioverview/changerequestapi/get_erd.md): returns ERD URL links for each customization.
+- [Get ERD](/docs/platgovnetsuite/integrations/apioverview/changerequestapi/get_erd.md): returns Entity Relationship Diagram (ERD) URL links for each customization.
 - [Get Impact Analysis](/docs/platgovnetsuite/integrations/apioverview/changerequestapi/get_impact_analysis.md): returns the impact analysis data for each
   customization. Customizations are categorized as _Safe to Modify_, _Not Safe to Modify_, and
   _Inactive_.
