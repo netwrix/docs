@@ -105,96 +105,98 @@ In this section you can modify or add a DNS server address and then Save your ch
 
 ### Communication Security
 
-By default, Endpoint Protector encrypts all communication between Endpoint Protector Clients and the Endpoint Protector Server using mutual TLS (mTLS). Both sides present certificates during the TLS handshake, which protects data in transit against interception.
+By default, Endpoint Protector encrypts all communication between EPP Clients and the EPP Server using mutual TLS (mTLS). Both sides present certificates during the TLS handshake, which protects data in transit against interception.
 
-To further harden the registration and communication process, Endpoint Protector provides two additional, optional security features that build on this foundation: **Client Registration Certificate** and **Server Certificate Validation**. When enabled, these options introduce certificate pinning into the client lifecycle — verifying that communication is encrypted and
-that both endpoints are who they claim to be.
+Two optional features add certificate checks on top of mTLS:
 
-:::warning
-The Client Registration Certificate feature isn't available for Linux.
-:::
+- **Client Registration Certificate**: the EPP Server accepts a registration only from a client that presents a certificate signed by your certificate authority (CA).
+- **Server Certificate Validation**: the EPP Client verifies the EPP Server certificate on every request.
+
+The two features are independent. You can enable one or both.
 
 ### Client Registration Certificate
 
-The Client Registration Certificate feature adds a certificate verification component to the client registration process: the Endpoint Protector Server validates the client's certificate during the registration phase, so only clients presenting a cryptographic identity signed by a trusted CA can register.
-As a result, only authorized, managed devices can register with the EPP Server, even when they operate on shared or untrusted networks.
+With this feature on, the EPP Server rejects a registration request unless the endpoint presents a certificate signed by a CA that you uploaded. Only managed devices that hold an identity from your CA can register, even on shared or untrusted networks.
 
-**Configuration**
+The EPP Client finds the identity automatically. When the server answers a registration request with an unauthorized response, the Client searches the endpoint's certificate store for an identity issued by the CA that issued the EPP Server certificate. No installer option is involved.
 
-**Step 1 –** Enable the custom certiﬁcate setting and then upload the certiﬁcate chain, Root CA and
-Intermediate;
-
-When the custom certiﬁcate is **enabled** then:
-
-- Endpoint Protector Server will validate the client certiﬁcate at the registration phase
-- Endpoint Protector Client will not validate the server certiﬁcate
-
-When the custom certiﬁcate is **disabled** then:
-
-- Endpoint Protector Server will not validate the client certiﬁcate at the registration phase
-- Endpoint Protector Client will not validate the server certiﬁcate
-
-**Step 2 –** Enable the test certiﬁcate setting and then upload a **certiﬁcate signed by root CA**
-just for testing the signature (for example the Endpoint Protector Client certiﬁcate)
-
-**Step 3 –** Click **Save** and allow 2 minutes for Endpoint Protector to validate the information.
-A success message conﬁrms that Endpoint Protector added the custom certiﬁcate
-and that the test certiﬁcate is valid.
-
-**Requirements**
-
-:::note
-The same CA must issue the client registration authentication certiﬁcate and the Endpoint
-Protector server certiﬁcate.
+:::warning
+The Client Registration Certificate feature isn't available for Linux. Linux clients can't register while the feature is on.
 :::
 
+**Before you begin**
 
-For this feature to work, you must deploy cryptographic identities signed by the root CA on the
-endpoints.
+- Issue the EPP Server certificate and the client identities from the same CA.
+- Deploy a client identity (certificate and private key) signed by that CA to every endpoint that will register:
+  - On macOS, add the identity to the System Keychain, in the **My Certificates** section.
+  - On Windows, place the identity in the Certificate Manager, under **Local Computer\Certificates\Personal**.
+- Prepare a PEM file that contains the CA certificates (root and intermediate). Don't include the appliance's own CA certificate.
+- Optional: prepare one client certificate signed by that CA to test the signature.
 
-- On macOS, add these identities to the System Keychain in the "My Certiﬁcates" section
-- On Windows, place them in the Certiﬁcate Manager's Local Computer\Certiﬁcates\Personal
-  section
+:::note
+The same CA must issue the client registration authentication certificate and the Endpoint Protector Server certificate.
+:::
 
-![Register and then verify the Endpoint Protector Client certiﬁcate signature](clientregcert.webp)
+**Configure the feature**
+
+**Step 1 –** Go to **Appliance** > **Server Maintenance** > **Client Registration Certificate**, and turn on **Enable custom certificate**.
+
+**Step 2 –** Click **Upload Certificate** and select the PEM file that contains the CA chain.
+
+**Step 3 –** Optional: turn on **Test Certificate**, click **Upload Test Certificate**, and select a client certificate signed by that CA. If the signature doesn't match, Endpoint Protector refuses the configuration and shows "The test certificate is not valid!".
+
+**Step 4 –** Click **Save**. Endpoint Protector applies the configuration within about a minute and restarts the web server, so the console and client connections drop briefly. Wait for the success message.
+
+**Step 5 –** Install the EPP Server certificate issued by the same CA in the **Server Certificate** section, as the console reminds you after you save. This section isn't available on hosted AMI or failover setups.
+
+![Register and then verify the Endpoint Protector Client certificate signature](clientregcert.webp)
+
+**Impact**
+
+- New registrations and re-registrations require a client identity. Registered clients keep working until they must register again, for example after you change the Deep Packet Inspection certificate setting, which deletes the certificates the server issued.
+- To remove the feature, turn off **Enable custom certificate** and click **Save**. Endpoint Protector applies the change within a few minutes.
 
 ### Server Certificate Validation
 
-While Client Registration Certificate secures the registration phase, Server Certificate Validation extends certificate verification to all ongoing communication. When you enable it, the Endpoint Protector Client validates the server's SSL certificate on every outbound request — ensuring that clients only communicate with a trusted, legitimate Endpoint Protector Server and that attackers can't redirect them to a rogue or impersonated instance.
-The EPP Client verifies three key properties:
-- **Certificate trust** — a Certificate Authority that the endpoint trusts must issue the server certificate.
-- **Expiration date** — the server certificate must be valid and not expired.
-- **Hostname matching** — the server certificate's Common Name (CN) or Subject Alternative Name (SAN) must match the hostname the client is connecting to.
+With this feature on, the EPP Client validates the EPP Server certificate on every request to the server. The Client verifies that:
 
+- A CA that the endpoint trusts issued the certificate.
+- The certificate isn't expired.
+- The certificate matches the server hostname that the Client uses, through the Subject Alternative Name (SAN), or the Common Name (CN) when the certificate has no SAN.
 
 :::note
-Starting with version 5.9.0.0, enabling this option activates Endpoint Protector Server Certiﬁcate Validation for all Endpoint Protector Client communication, so all communication must use trusted and valid certiﬁcates.
+Starting with version 5.9.0.0, enabling this option activates Endpoint Protector Server Certificate Validation for all Endpoint Protector Client communication, so all communication must use trusted and valid certificates.
 :::
 
-**Configuration**
+**Before you enable it**
 
-From this section, you can conﬁgure Server Certiﬁcate Validation, which ensures that Endpoint Protector Clients validate the certiﬁcates used for all communication requests.
+- Install an EPP Server certificate issued by a CA that all managed endpoints trust. The endpoints' certificate stores don't trust the default appliance certificate.
+- ensure the Clients connect to the server with the FQDN that appears in the certificate.
+- ensure the certificate isn't expired.
 
-![From this section, you can conﬁgure Server Certiﬁcate Validation.](servercertalidation.webp)
+**Configure the feature**
 
-Before you enable it, verify that:
-- The EPP Server certificate is valid and not expired.
-- A CA that all managed endpoints trust issued the EPP Server certificate.
-- The EPP Server hostname matches the certificate's CN or SAN exactly.
+**Step 1 –** Go to **Appliance** > **Server Maintenance** > **Increased Communication Security**.
 
-**Client-Side Configuration**
-The server-side configuration alone isn't sufficient — you must also prepare the EPP Client to participate in certificate-based registration. You do this at installation time.
-When you install the Endpoint Protector Client on Windows or macOS, the installer wizard includes an **Increased Communication Security** checkbox. Enabling this option instructs the EPP Client to use the certificate-based authentication flow during registration and all subsequent communication with the EPP Server. For detailed installation steps and a walkthrough of the installer wizard, refer to the [Install the EPP Client](/docs/endpointprotector/install/eppclient/installeppclient.md#increased-communication-security) section.
+**Step 2 –** Turn on **Enable Server Certificate Validation** and click **Save**.
+
+![From this section, you can configure Server Certificate Validation.](servercertalidation.webp)
+
+The EPP Server sends the setting to all Clients at their next contact.
 
 :::warning
-use this feature responsibly. Improper certificate configuration combined with enabled certificate validation may disrupt Endpoint Protector Client to Endpoint Protector Server communication.
+Use this feature responsibly. Improper certificate configuration combined with enabled certificate validation may disrupt Endpoint Protector Client to Endpoint Protector Server communication.
 **For a successful connection, you must enable both server and client certificate validation.**
+Test with a pilot group first.
 :::
 
 :::note
-The Endpoint Protector Client reports all certiﬁcate validation statuses to the Endpoint
-Protector Server and stores them in the Endpoint Protector Client logs for debugging.
+The Endpoint Protector Client reports all certificate validation statuses to the Endpoint Protector Server and stores them in the Endpoint Protector Client logs for debugging.
 :::
+
+**Set the initial state at installation**
+
+The installer sets the starting value with the **Increased Communication Security** checkbox on Windows and macOS, or `EPPCLIENT_COMSEC=1` on Linux. See [Install the EPP Client](/docs/endpointprotector/install/eppclient/installeppclient.md#increased-communication-security).
 
 ### Appliance Operations
 

@@ -1,1 +1,1 @@
-<span>Netwrix Strongpoint for Salesforce</span>
+<span>Netwrix Platform Governance for Salesforce</span>
