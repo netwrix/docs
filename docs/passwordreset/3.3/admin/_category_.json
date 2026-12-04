@@ -1,0 +1,9 @@
+{
+  "label": "Administration",
+  "position": 50,
+  "collapsed": true,
+  "collapsible": true,
+  "link": {
+    "type": "generated-index"
+  }
+}

@@ -17,6 +17,7 @@ import { privilegeSecureDiscoveryLegacyPaths, privilegeSecureDiscoveryRedirects 
 import { threatPrevention81Redirects } from './src/config/redirects/threatprevention-8.1.js';
 import { directoryManager110Redirects } from './src/config/redirects/directorymanager-11.0.js';
 import { privilegeSecure42Redirects } from './src/config/redirects/privilegesecure-4.2.js';
+import { passwordReset33Redirects } from './src/config/redirects/passwordreset-3.3.js';
 import { platgovnetsuiteRestructureRedirects } from './src/config/redirects/platgovnetsuite-restructure.js';
 import { platgovsalesforceRestructureRedirects } from './src/config/redirects/platgovsalesforce-restructure.js';
 import { privilegeSecure2603Redirects } from './src/config/redirects/privilegesecure-26.03.js';
@@ -251,6 +252,7 @@ const config = {
           ...(activeProductIds.includes('threatprevention') ? threatPrevention81Redirects : []),
           ...(activeProductIds.includes('directorymanager') ? directoryManager110Redirects : []),
           ...(activeProductIds.includes('privilegesecure') ? privilegeSecure42Redirects : []),
+          ...(activeProductIds.includes('passwordreset') ? passwordReset33Redirects : []),
           ...(activeProductIds.includes('platgovsalesforce') ? platgovsalesforceRestructureRedirects : []),
           ...(activeProductIds.includes('platgovnetsuite') ? platgovnetsuiteRestructureRedirects : []),
           ...(activeProductIds.includes('privilegesecure') ? privilegeSecure2603Redirects : []),
