@@ -43,7 +43,7 @@ resources on the Access Analyzer server.
 **Requirements, Permissions, and Ports**
 
 See the
-[Target MySQL Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/requirements/databases/mysql.md)
+[Target MySQL Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/solutions/databases/requirements/mysql.md)
 topic for additional information.
 
 **Sensitive Data Discovery Considerations**

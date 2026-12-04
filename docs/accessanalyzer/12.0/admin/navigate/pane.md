@@ -15,7 +15,7 @@ will open a collapsible list that shows more navigation, configuration, and use 
 The items in the Navigation Pane are:
 
 - Settings – Opens the Global Settings section for configurations which affect the running of Access
-  Analyzer jobs. See the [Global Settings](/docs/accessanalyzer/12.0/admin/settings/overview.md) topic for additional
+  Analyzer jobs. See the [Global Settings](/docs/accessanalyzer/12.0/configuration/overview.md) topic for additional
   information.
 - Host Management – Opens the Host Management section for inventorying and managing hosts to be
   targeted by Access Analyzer jobs. See the [Host Management](/docs/accessanalyzer/12.0/admin/hostmanagement/overview.md) topic
@@ -130,11 +130,11 @@ Menu items include:
   report. See the [Reporting](/docs/accessanalyzer/12.0/admin/report/overview.md) topic for additional information.
 - Lock Group/Job – Locks job group or job, indicating configuration has been approved and the job
   group or job is ready to be scheduled/run. This option only applies to Role Based Access. See the
-  [Role Based Access](/docs/accessanalyzer/12.0/admin/settings/access/rolebased/overview.md) topic for additional information.
+  [Role Based Access](/docs/accessanalyzer/12.0/configuration/role-based-access/overview.md) topic for additional information.
 - Unlock Group/Job – Unlocks job group or job, indicating the configuration has not been approved or
   needs to be modified. Unlocking a job will prevent Job Initiators from scheduling or running the
   job. This option only applies to Role Based Access. See the
-  [Role Based Access](/docs/accessanalyzer/12.0/admin/settings/access/rolebased/overview.md) for additional information.
+  [Role Based Access](/docs/accessanalyzer/12.0/configuration/role-based-access/overview.md) for additional information.
 - Enable/Disable Jobs – Disables the selected job or job group and skips them during scan
   execution. When a job group is disabled, all existing jobs within the job group are disabled. See
   the [Disable or Enable a Job](/docs/accessanalyzer/12.0/admin/jobs/job/disableenable.md) topic for more information.
@@ -168,7 +168,7 @@ Menu items include:
   and/or the job log and SA_Debug log.
     - Save the ZIP file to a desired location, and optionally attach it to an email to
       [Netwrix Support](https://www.netwrix.com/support.html).
-    - Email option requires [Notification](/docs/accessanalyzer/12.0/admin/settings/notification.md) settings to be configured.
+    - Email option requires [Notification](/docs/accessanalyzer/12.0/configuration/notification.md) settings to be configured.
 - Create Job (Ctrl+Alt+A) – Creates a new job at the same location as the selected job group or job.
   See the [Create a New Job](/docs/accessanalyzer/12.0/admin/jobs/job/create.md) topic for additional information.
 - Add Instant Job – Opens the [Instant Job Wizard](/docs/accessanalyzer/12.0/admin/jobs/instantjobs/overview.md).

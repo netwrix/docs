@@ -12,7 +12,7 @@ transactions that transpire during the running of host discovery and host invent
 ![Discovery Log](/images/accessanalyzer/12.0/admin/hostdiscovery/discoverylog.webp)
 
 The Discovery Log logging level is configured within the **Settings** > **Host Discovery** node. See
-the [Host Discovery](/docs/accessanalyzer/12.0/admin/settings/hostdiscovery.md) topic for additional information.
+the [Host Discovery](/docs/accessanalyzer/12.0/configuration/host-discovery.md) topic for additional information.
 
 The following options are above the data grid:
 

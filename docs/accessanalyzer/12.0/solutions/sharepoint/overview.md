@@ -27,10 +27,10 @@ only target SharePoint on-premises.
 **Requirements, Permissions, and Ports**
 
 - Permissions vary based on the Scan Mode selected and target environment. See the
-  [SharePoint Support](/docs/accessanalyzer/12.0/requirements/sharepoint/sharepoint/sharepoint.md) topic for additional information.
+  [SharePoint Support](/docs/accessanalyzer/12.0/solutions/sharepoint/requirements/sharepoint/sharepoint.md) topic for additional information.
 
 - Ports vary based on the Scan Mode selected and target environment. See the
-  [SharePoint Scan Options](/docs/accessanalyzer/12.0/requirements/sharepoint/scanoptions/scanoptions.md) topic for
+  [SharePoint Scan Options](/docs/accessanalyzer/12.0/solutions/sharepoint/requirements/scanoptions/scanoptions.md) topic for
   additional information.
 
 :::note
