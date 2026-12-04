@@ -6,7 +6,7 @@ sidebar_position: 20
 
 # References: Connectors
 
-Connectors are the mechanisms that enable Identity Manager to read and write data to/from your organization's systems. Here is a list of reference connectors:
+Connectors let Identity Manager read and write data to and from your organization's systems. The following reference connectors are available:
 
 - [Active Directory](./activedirectory.md)
 

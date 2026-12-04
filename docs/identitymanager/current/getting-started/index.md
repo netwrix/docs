@@ -23,7 +23,7 @@ A basic knowledge of **Identity and Access Management** (IAM) and **Identity Gov
 
 ## First Steps
 
-Start with the [IGA and Netwrix Identity Manager](./overview/index.md) overview of IGA and Identity Manager.
+Start with the [IGA and Netwrix Identity Manager](./overview/index.md) overview.
 
 ## Next Steps
 

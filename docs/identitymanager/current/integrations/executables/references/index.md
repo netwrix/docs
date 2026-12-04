@@ -140,7 +140,7 @@ Encrypts the values of sensitive data.
 
 - [Usercube-RefreshSchema](./refreshschema.md)
 
-Refreshes the schema of a given connection. Takes as input a connection, and refreshes its schema. The result of the update is stored into the database.
+Refreshes the schema of a given connection and stores the result in the database.
 
 - [Usercube-Send-PasswordNotification ](./send-passwordnotification.md)
 
