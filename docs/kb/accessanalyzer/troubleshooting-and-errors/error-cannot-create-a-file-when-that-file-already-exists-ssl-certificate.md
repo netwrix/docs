@@ -57,8 +57,8 @@ Refer to the following steps to verify that the target port has a bound SSL cert
 
    Replace `481` with the target port.
 
-3. Bind a new certificate. For more information, see: [Enable SSL for the Web Console](https://docs.netwrix.com/docs/accessanalyzer/12_0/install/application/reports/secure#enable-ssl-for-the-web-console).
+3. Bind a new certificate. For more information, see: [Enable SSL for the Web Console](https://docs.netwrix.com/docs/accessanalyzer/12_0/install/reports/secure#enable-ssl-for-the-web-console).
 
 ## Related Articles
 
-- [Securing the Web Console](https://docs.netwrix.com/docs/accessanalyzer/12_0/install/application/reports/secure)
+- [Securing the Web Console](https://docs.netwrix.com/docs/accessanalyzer/12_0/install/reports/secure)

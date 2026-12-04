@@ -42,7 +42,7 @@ Ensure that a connection profile is configured with the required credentials. Se
 
 **History Retention**
 
-Default Retention Period. See the [History](/docs/accessanalyzer/12.0/admin/settings/history.md) topic for additional
+Default Retention Period. See the [History](/docs/accessanalyzer/12.0/configuration/history.md) topic for additional
 information.
 
 **Multi-Console Support**

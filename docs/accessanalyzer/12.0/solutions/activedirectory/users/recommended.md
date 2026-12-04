@@ -44,7 +44,7 @@ Only the **AD_WeakPasswords** Job requires a Connection Profile. It must be set 
 
 :::note
 The **AD_WeakPassword** Job can be executed with a least privilege credential. See the
-[Active Directory Auditing Configuration](/docs/accessanalyzer/12.0/requirements/activedirectory/target/access.md) topic for
+[Active Directory Auditing Configuration](/docs/accessanalyzer/12.0/solutions/activedirectory/requirements/target/access.md) topic for
 additional information.
 :::
 

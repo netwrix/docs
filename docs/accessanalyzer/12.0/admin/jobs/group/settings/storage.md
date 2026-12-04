@@ -8,7 +8,7 @@ sidebar_position: 50
 
 At the job group level, the Storage node identifies the Storage Profile assigned for the job group.
 You create all Storage Profiles at the global level (**Settings** > **Storage**). See the
-[Storage](/docs/accessanalyzer/12.0/admin/settings/storage/overview.md) topic for additional information.
+[Storage](/docs/accessanalyzer/12.0/configuration/storage/overview.md) topic for additional information.
 
 ![Job Group Storage Settings](/images/accessanalyzer/12.0/admin/jobs/group/storage.webp)
 

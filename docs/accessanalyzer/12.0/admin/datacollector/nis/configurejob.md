@@ -19,7 +19,7 @@ Create a Connection Profile and set the following information on the User Creden
 - Select Account Type – Unix Account
 - User name – Enter user name
 - Password Storage – Application (Uses the configured Profile Security setting as selected at the
-  **Settings** > **Application** node. See the [Application](/docs/accessanalyzer/12.0/admin/settings/application/overview.md)
+  **Settings** > **Application** node. See the [Application](/docs/accessanalyzer/12.0/configuration/application/overview.md)
   topic for additional information.)
 - Password/Confirm
 
@@ -43,7 +43,7 @@ Create a Connection Profile and set the following information on the User Creden
     - If desired, select this option and provide the key value
 
 After you create the Connection Profile, create the custom host list. See the
-[Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional information.
+[Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional information.
 
 ## Custom Host List
 

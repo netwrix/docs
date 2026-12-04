@@ -35,7 +35,7 @@ Read Access to the underlying Clarity Oracle database.
 
 **History Retention**
 
-Default Retention Period. See the [History](/docs/accessanalyzer/12.0/admin/settings/history.md) topic for additional
+Default Retention Period. See the [History](/docs/accessanalyzer/12.0/configuration/history.md) topic for additional
 information.
 
 **Multi-Console Support**
