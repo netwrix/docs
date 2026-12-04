@@ -6,8 +6,8 @@ sidebar_position: 40
 
 # Output Types
 
-After you start monitoring a domain or a host/service, you can send its event stream to multiple outputs. There
-are five types of outputs:
+After you start monitoring a domain or a host/service, you can send its event stream to multiple outputs.
+Activity Monitor has five output types:
 
 
 - **Netwrix 1Secure** – Sends file activity events to Netwrix 1Secure via Netwrix Cloud Agent.

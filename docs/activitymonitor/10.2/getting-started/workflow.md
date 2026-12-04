@@ -7,7 +7,7 @@ sidebar_position: 20
 # Getting Started Workflow
 
 After you read [what Activity Monitor does](/docs/activitymonitor/10.2/getting-started/overview.md), the following
-workflow gets you to activity monitoring quickly.
+workflow takes you from requirements to activity monitoring.
 
 ## Requirements
 
