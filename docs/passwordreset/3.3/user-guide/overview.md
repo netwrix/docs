@@ -18,8 +18,8 @@ Where [server] is the name or IP address of the server hosting the Web Interface
 
 ![using_npr](/images/passwordreset/3.3/administration/using_npr.webp)
 
-Users access the Enroll, Reset, Unlock, and Change features from the menu. These features are
-explained on the following pages:
+Users access the Enroll, Reset, Unlock, and Change features from the menu. The following
+pages explain these features:
 
 - [Enroll in Password Reset](/docs/passwordreset/3.3/user-guide/enroll.md)
 - [Reset a Forgotten Password](/docs/passwordreset/3.3/user-guide/reset.md)

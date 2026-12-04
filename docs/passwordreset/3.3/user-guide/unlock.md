@@ -9,23 +9,23 @@ sidebar_position: 30
 Users should use the Unlock feature if they know their password, but have entered it incorrectly too
 many times and locked out their account.
 
-Follow the steps below to unlock an account.
+To unlock an account, complete these steps:
 
 **Step 1 –** Click the **Unlock** item in the menu.
 
 ![using_npr_7](/images/passwordpolicyenforcer/11.0/passwordreset/administration/using_npr_7.webp)
 
-**Step 2 –** Type a **Username** and **Domain**, and then click **Next**.
+**Step 2 –** Enter a **Username** and **Domain**, and then click **Next**.
 
 ![using_npr_4](/images/passwordreset/3.3/administration/using_npr_4.webp)
 
-**Step 3 –** Type the **Answer** to the first question, and then click **Next**. Repeat until all
-questions are answered correctly.
+**Step 3 –** Enter the **Answer** to the first question, and then click **Next**. Repeat until you
+answer all questions correctly.
 
 ![using_npr_8](/images/passwordpolicyenforcer/11.0/passwordreset/administration/using_npr_8.webp)
 
-**Step 4 –** Password Reset may ask you to enter a verification code. The verification code is sent to your
-phone by e-mail or SMS. Type the **Code**, and then click **Next**.
+**Step 4 –** Password Reset may ask you to enter a verification code. Password Reset sends the verification code
+to your phone by e-mail or SMS. Enter the **Code**, and then click **Next**.
 
 ![using_npr_9](/images/passwordpolicyenforcer/11.0/passwordreset/administration/using_npr_9.webp)
 

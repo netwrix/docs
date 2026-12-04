@@ -9,27 +9,27 @@ sidebar_position: 20
 Users should use the Reset feature if they have forgotten their password. Resetting a password also
 unlocks the account if it is locked.
 
-Follow the steps below to reset an account password.
+To reset an account password, complete these steps:
 
 **Step 1 –** Click the **Reset** item in the menu.
 
 ![using_npr_1](/images/passwordreset/3.3/administration/using_npr_1.webp)
 
-**Step 2 –** Type a **Username** and **Domain**, and then click **Next**.
+**Step 2 –** Enter a **Username** and **Domain**, and then click **Next**.
 
 ![using_npr_2](/images/passwordreset/3.3/administration/using_npr_2.webp)
 
-**Step 3 –** Type the **Answer** to the first question, and then click **Next**. Repeat until all
-questions are answered correctly.
+**Step 3 –** Enter the **Answer** to the first question, and then click **Next**. Repeat until you
+answer all questions correctly.
 
 ![using_npr_3](/images/passwordpolicyenforcer/11.0/passwordreset/administration/using_npr_3.webp)
 
-**Step 4 –** Password Reset may ask you to enter a verification code. The verification code is sent to your
-phone by e-mail or SMS. Type the **Code**, and then click **Next**.
+**Step 4 –** Password Reset may ask you to enter a verification code. Password Reset sends the verification code
+to your phone by e-mail or SMS. Enter the **Code**, and then click **Next**.
 
 ![using_npr_5](/images/passwordpolicyenforcer/11.0/passwordreset/administration/using_npr_5.webp)
 
-**Step 5 –** Type the new **Password** into both text boxes, and then click **Next**.
+**Step 5 –** Enter the new **Password** in both text boxes, and then click **Next**.
 
 ![using_npr_6](/images/passwordpolicyenforcer/11.0/passwordreset/administration/using_npr_6.webp)
 

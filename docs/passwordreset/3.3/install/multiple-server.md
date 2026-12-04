@@ -30,12 +30,12 @@ The Password Reset Server responds with a datagram that has the following proper
 
 **Install Password Reset Server on an Internal Network**
 
-Follow the steps below to install the Password Reset Server on a server in the internal network.
+To install the Password Reset Server on a server in the internal network, complete these steps:
 
 **Step 1 –** Start the Password Reset Setup wizard (APR330.exe).
 
-**Step 2 –** The Setup wizard may ask you to backup some files if an older version of Password Reset
-is detected. Backup the files, and then click **Next**.
+**Step 2 –** The Setup wizard may ask you to backup some files if it detects an older version of Password
+Reset. Backup the files, and then click **Next**.
 
 **Step 3 –** Click **Next**.
 
@@ -43,11 +43,11 @@ is detected. Backup the files, and then click **Next**.
 
 **Step 5 –** Select the Server **Only option**, and then click **Next**.
 
-**Step 6 –** Type a **User Name**, **Domain**, and **Password** for the Password Reset service
+**Step 6 –** Enter a **User Name**, **Domain**, and **Password** for the Password Reset service
 account. The account is created and added to the Domain Admins group if it doesn't exist.
 
 :::note
-You can remove the account from the Domain Admins group later. If using an existing
+You can remove the account from the Domain Admins group later. If you use an existing
 account, ensure it has the required permissions. See the
 [Securing Password Reset](/docs/passwordreset/3.3/configuration/securing-password-reset.md) topic for additional information.
 :::
@@ -59,8 +59,8 @@ box is selected, and then click **Next** twice.
 
 :::note
 Open UDP port 5100 on the Password Reset Server computer if a host-based firewall other
-than the Windows Firewall is installed. This is needed in addition to the DMZ firewall rules
-above.
+than the Windows Firewall is installed. You need this in addition to the DMZ firewall
+rules.
 The Password Reset Setup wizard installs the Password Reset Server and associated files into the
 `\Program Files\Netwrix Password Reset\` folder by default. Use the SERVERDIR parameter to install
 the Password Reset Server to a different folder. For example, APR330.exe
@@ -69,12 +69,12 @@ SERVERDIR="D:\Programs\NPR\"
 
 **Install Web Interface Server in DMZ**
 
-Follow the steps below to install the Web Interface on a server in the DMZ.
+To install the Web Interface on a server in the DMZ, complete these steps:
 
 **Step 1 –** Start the Password Reset Setup wizard (APR330.exe).
 
-**Step 2 –** The Setup wizard may ask you to backup some files if an older version of Password Reset
-is detected. Backup the files, and then click **Next**.
+**Step 2 –** The Setup wizard may ask you to backup some files if it detects an older version of Password
+Reset. Backup the files, and then click **Next**.
 
 **Step 3 –** Click **Next**.
 
@@ -85,7 +85,7 @@ is detected. Backup the files, and then click **Next**.
 **Step 6 –** The Setup wizard may offer to install IIS. Click **OK** to install IIS.
 
 **Step 7 –** Select an **IIS Web Site** from the dropdown list, and optionally change the default
-**Virtual Directory** for the Web Interface. The Web Interface should be installed in its own
+**Virtual Directory** for the Web Interface. Install the Web Interface in its own
 virtual directory.
 
 **Step 8 –** Click **Next** twice.
@@ -105,10 +105,10 @@ installed the Password Reset Server onto.
 The Password Reset Setup wizard only installs one Web Interface on each server, but you can copy the
 files to another directory and publish several Web Interfaces from one server. Each directory can
 present a different user interface. The Web Interfaces all communicate with the
-same NPR Server because there is only one ServerIP value.
+same Password Reset Server because there is only one ServerIP value.
 
-Follow the steps below to configure the Web Interfaces to communicate with different Password Reset
-Servers.
+To configure the Web Interfaces to communicate with different Password Reset
+Servers, complete these steps:
 
 **Step 1 –** Start the Registry Editor (regedit.exe).
 
@@ -117,10 +117,10 @@ and **3.0** registry keys.
 
 **Step 3 –** Clear the data in the **ServerIP** registry value.
 
-**Step 4 –** Create a REG_SZ value for each Web Interface called ServerIP_VDIR where VDIR is the
+**Step 4 –** For each Web Interface, create a REG_SZ value called ServerIP_VDIR, where VDIR is the
 name of the virtual directory.
 
-For example, if the virtual directory is called Finance, then the registry value should be called
+For example, if the virtual directory is called Finance, then name the registry value
 ServerIP_Finance.
 
 **Step 5 –** Set each ServerIP_VDIR value to the IP address of the Password Reset Server.
