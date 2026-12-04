@@ -67,10 +67,10 @@ The FS_AzureTenantScan job requires a connection profile with the following user
   desired resource group
 - Password Storage – Application (Uses the configured Profile Security setting as selected at the
   **Settings** > **Application** node. See the
-  [Application](/docs/accessanalyzer/12.0/admin/settings/application/overview.md) topic for additional information.)
+  [Application](/docs/accessanalyzer/12.0/configuration/application/overview.md) topic for additional information.)
 - Key – Client secret value for the app registration
 
-See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional
+See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional
 information.
 
 ## Query for the FS_AzureTenantScan Job

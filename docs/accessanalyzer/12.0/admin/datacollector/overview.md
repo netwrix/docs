@@ -1,7 +1,7 @@
 ---
 title: "Data Collectors"
 description: "Configure Access Analyzer data collector queries: select tables, add pre-built queries from the library, and set up the General, Data Source, and Filters tabs."
-sidebar_position: 80
+sidebar_position: 70
 ---
 
 # Data Collectors

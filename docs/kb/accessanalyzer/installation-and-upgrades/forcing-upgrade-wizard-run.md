@@ -24,7 +24,7 @@ knowledge_article_id: ka0Qk000000FkwzIAC
 
 ## Overview
 
-This article explains how to manually trigger the [Upgrade Wizard in Netwrix Access Analyzer](https://docs.netwrix.com/docs/accessanalyzer/12_0/install/application/upgrade/wizard) (formerly Enterprise Auditor). The Upgrade Wizard updates solution jobs and configuration to the new version.
+This article explains how to manually trigger the [Upgrade Wizard in Netwrix Access Analyzer](https://docs.netwrix.com/docs/accessanalyzer/12_0/install/upgrade/wizard) (formerly Enterprise Auditor). The Upgrade Wizard updates solution jobs and configuration to the new version.
 
 By default, launching the console after an install or upgrade will invoke the wizard if an older version is detected. If the wizard does not appear, you can force it to run using a command-line switch or a configuration file adjustment.
 
@@ -64,4 +64,4 @@ If the command-line flag is not available or you prefer a configuration-based ap
 
 ## Related Link
 
-* [Access Analyzer Core Upgrade Instructions](https://docs.netwrix.com/docs/accessanalyzer/12_0/install/application/upgrade/wizard)
+* [Access Analyzer Core Upgrade Instructions](https://docs.netwrix.com/docs/accessanalyzer/12_0/install/upgrade/wizard)

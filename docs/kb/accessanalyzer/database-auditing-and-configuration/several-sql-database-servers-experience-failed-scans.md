@@ -43,10 +43,10 @@ Refer to the possible causes:
 
 Ensure that the service account has the necessary privileges, including **VIEW ANY DEFINITION** on the master database. This permission allows the account to view the definition of any object in the SQL server instance.
 
-While permissions requirements are outlined in existing documentation, for further guidance and troubleshooting, please refer to the following article: [Target SQL Server Requirements, Permissions, and Ports](https://docs.netwrix.com/docs/accessanalyzer/12_0/requirements/databases/sql/)
+While permissions requirements are outlined in existing documentation, for further guidance and troubleshooting, please refer to the following article: [Target SQL Server Requirements, Permissions, and Ports](https://docs.netwrix.com/docs/accessanalyzer/12_0/solutions/databases/requirements/sql/)
 
 (Reference: Netwrix Access Analyzer documentation linked above.)
 
 ## Related articles
 
-- [Target SQL Server Requirements, Permissions, and Ports](https://docs.netwrix.com/docs/accessanalyzer/12_0/requirements/databases/sql/)
+- [Target SQL Server Requirements, Permissions, and Ports](https://docs.netwrix.com/docs/accessanalyzer/12_0/solutions/databases/requirements/sql/)

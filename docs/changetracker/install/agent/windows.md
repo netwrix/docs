@@ -15,7 +15,7 @@ See the Users: User Administration topic for additional information.
 
 By default, the Agent registers using the name of the server, but you can customize this during
 installation or after installation by editing the Hub Details file. See the
-[First Run – HubDetails.xml File](/docs/changetracker/admin/settingstab/devicegroups.md) topic for additional
+[First Run – HubDetails.xml File](/docs/changetracker/configuration/devicegroups.md) topic for additional
 information.
 
 :::info
@@ -32,7 +32,7 @@ step of the installation, which also lets you test agent connectivity.
 To maximize performance, Gen 7 Agent operational files are located in
 _%PROGRAMDATA%\NNT\gen7agent.service_. If you ever need to provide the
 **rolling-log.txt** file to [Netwrix Support](https://www.netwrix.com/support.html), you can find
-it here. See the [First Run – HubDetails.xml File](/docs/changetracker/admin/settingstab/devicegroups.md) topic
+it here. See the [First Run – HubDetails.xml File](/docs/changetracker/configuration/devicegroups.md) topic
 for additional information on downloading the .xml file for agents.
 :::
 

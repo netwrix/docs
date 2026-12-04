@@ -9,7 +9,7 @@ sidebar_position: 50
 The Report Roles tab is part of the Role Bases Access feature of Access Analyzer. If Role Based
 Access has been enabled, the table displays all accounts that can view reports within the Web
 Console. If Role Based Access has not been enabled, all accounts have access to all reports, and the
-table is blank. See the [Role Based Access](/docs/accessanalyzer/12.0/admin/settings/access/rolebased/overview.md) topic
+table is blank. See the [Role Based Access](/docs/accessanalyzer/12.0/configuration/role-based-access/overview.md) topic
 for additional information.
 
 ![Report Roles tab of Job Properties](/images/accessanalyzer/12.0/admin/jobs/job/properties/reportroles.webp)

@@ -11,25 +11,25 @@ Starting with version 10.7, you can integrate Netwrix Auditor with Netwrix Privi
 You can configure the integration for the following Auditor data sources:
 
 - Active Directory. For details, see
-    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/admin/monitoringplans/activedirectory/overview.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
+    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/configuration/monitoring-plans/activedirectory/overview.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
 
 - Group Policy. For details, see
-    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/admin/monitoringplans/grouppolicy/overview.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
+    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/configuration/monitoring-plans/grouppolicy/overview.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
 
 - Logon Activity. For details, see
-    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/admin/monitoringplans/logonactivity/overview.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
+    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/configuration/monitoring-plans/logonactivity/overview.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
 
 - Microsoft Entra ID. For details, see
-    [How to Add Microsoft Entra ID Monitoring Plan Using Netwrix Privilege Secure](/docs/auditor/10.9/admin/monitoringplans/microsoftentraid/overview.md#how-to-add-microsoft-entra-id-monitoring-plan-using-netwrix-privilege-secure).
+    [How to Add Microsoft Entra ID Monitoring Plan Using Netwrix Privilege Secure](/docs/auditor/10.9/configuration/monitoring-plans/microsoftentraid/overview.md#how-to-add-microsoft-entra-id-monitoring-plan-using-netwrix-privilege-secure).
 
 - Windows File Server. For details, see
-    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/admin/monitoringplans/fileservers/windowsfileserver.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
+    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/configuration/monitoring-plans/fileservers/windowsfileserver.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
 
 - Windows Server. For details, see
-    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/admin/monitoringplans/windows/overview.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
+    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/configuration/monitoring-plans/windows/overview.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
 
 - Exchange. For details, see
-    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/admin/monitoringplans/exchange/overview.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
+    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/configuration/monitoring-plans/exchange/overview.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
 
 ## Software Requirements
 

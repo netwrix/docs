@@ -25,7 +25,7 @@ group or a job level.
     Host List Assignments isn't a global setting. The pre-configured solutions may
     contain Host List Assignments configured to use Global Default Host Lists, for example All
     Domain Controllers. See the
-    [Default Host Lists](/docs/accessanalyzer/12.0/admin/settings/hostinventory.md#default-host-lists) topic for additional
+    [Default Host Lists](/docs/accessanalyzer/12.0/configuration/host-inventory.md#default-host-lists) topic for additional
     information.
     :::
 

@@ -13,7 +13,7 @@ select report specific settings for emailing the report.
 
 The default setting for new and included reports is **Use default setting**, which keeps the
 inheritance from the global, job group, or job settings (see the
-[Email Report Options](/docs/accessanalyzer/12.0/admin/settings/reporting.md#email-report-options),
+[Email Report Options](/docs/accessanalyzer/12.0/configuration/reporting.md#email-report-options),
 [Reporting Node](/docs/accessanalyzer/12.0/admin/jobs/group/settings/reporting.md), and
 [Report Settings Tab](/docs/accessanalyzer/12.0/admin/jobs/job/properties/reportsettings.md) topics for additional
 information). If you want to keep the default, then you can skip this page of the wizard by clicking
@@ -21,7 +21,7 @@ information). If you want to keep the default, then you can skip this page of th
 
 :::note
 In order for reports to be emailed, the SMTP server information must be configured in the
-**Settings** > **Notification** node. See the [Notification](/docs/accessanalyzer/12.0/admin/settings/notification.md) topic
+**Settings** > **Notification** node. See the [Notification](/docs/accessanalyzer/12.0/configuration/notification.md) topic
 for additional information.
 :::
 

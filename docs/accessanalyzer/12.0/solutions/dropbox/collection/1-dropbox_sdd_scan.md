@@ -61,7 +61,7 @@ topic for additional information.
 **Step 6 –** On the Select DLP Criteria for This Scan page , add or remove criteria as desired.
 
 - (Optional) Create custom criteria with the **Edit** option. See the
-  [Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitivedatadiscovery/criteriaeditor/overview.md) topic
+  [Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitive-data-discovery/criteriaeditor/overview.md) topic
   for additional information.
 
 See the

@@ -24,7 +24,7 @@ effective role permissions.
 
 **Requirements, Permissions, and Ports**
 
-See the [Microsoft Entra ID Tenant Target Requirements](/docs/accessanalyzer/12.0/requirements/entraid/entraid/overview.md) topic
+See the [Microsoft Entra ID Tenant Target Requirements](/docs/accessanalyzer/12.0/solutions/entraid/requirements/entraid/overview.md) topic
 for additional information.
 
 **Location**
