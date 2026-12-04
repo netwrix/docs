@@ -6,7 +6,7 @@ keywords: [training, course, identity manager]
 description: "Learn about Netwrix Identity Manager through introductory courses"
 ---
 
-import { NIMValue, NIMLifeCycle, NIMConcepts, NIMArchitecture, NIMProjectPlanning, NIMIntro, NIMReport } from '@site/src/training/identity-manager';
+import { NIMValue, NIMLifeCycle, NIMGovFundamentals, NIMConcepts, NIMArchitecture, NIMProjectPlanning, NIMIntro, NIMReport } from '@site/src/training/identity-manager';
 import { NIM } from '@site/src/training/products';
 
 
@@ -16,6 +16,7 @@ This learning path introduces you to <NIM />, formerly Netwrix Usercube. It cont
 
 * 1720 <NIM /> – Valuable Features
 * 1721 <NIM /> – Identity & Identity Life Cycle
+* 1722 <NIM /> – Governance Fundamentals
 * 2720 <NIM /> – Concepts
 * 2721 <NIM /> – Architecture
 * 2722 <NIM /> – IGA Project Planning
@@ -25,6 +26,8 @@ This learning path introduces you to <NIM />, formerly Netwrix Usercube. It cont
 <NIMValue />
 
 <NIMLifeCycle />
+
+<NIMGovFundamentals />
 
 <NIMConcepts />
 
