@@ -223,7 +223,7 @@ If a server is stuck on 2608 because it can't reach the activation service, rede
 
 **Steps for a migration to 2611:**
 1. Download the 2611 Appliance Base Installer from the My Products portal before the migration maintenance window.
-2. Deploy the 2611 base image. You don't need to apply a patch, and activation works out of the box, so you don't need to activate a trial license first.
+2. Deploy the 2611 base image. You don't need to apply a patch, and activation works without extra setup, so you don't need to activate a trial license first.
 3. Restore your backup and import your license. Then activate the licensed modules.
 
 ---

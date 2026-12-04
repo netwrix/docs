@@ -45,11 +45,11 @@ Always address the EPP Server by a fully qualified domain name (FQDN), and confi
 :::
 
 :::tip Offline Activation Patch
-Servers that stay on 2608 still need the Offline Activation Patch to activate Content Aware Protection or eDiscovery. Servers on 2611 and later don't: activation no longer requires a connection to the Netwrix activation service, so you activate the modules directly. A server you deploy from the 2611 base image doesn't need the Offline Activation Patch. You still activate it, but activation works out of the box and no longer requires a connection to the Netwrix activation service, so you don't need to activate a trial license first. If a server is stuck on 2608 because it can't reach the activation service, see [Content Aware Protection or eDiscovery Can't Be Activated on 2608](/docs/endpointprotector/migrationprocedure/troubleshooting#content-aware-protection-or-ediscovery-cant-be-activated-on-2608).
+Servers that stay on 2608 still need the Offline Activation Patch to activate Content Aware Protection or eDiscovery. Servers on 2611 and later don't: activation no longer requires a connection to the Netwrix activation service, so you activate the modules directly. A server you deploy from the 2611 base image still needs activation, but activation works without extra setup, so you don't need to activate a trial license first. If a server is stuck on 2608 because it can't reach the activation service, see [Content Aware Protection or eDiscovery Can't Be Activated on 2608](/docs/endpointprotector/migrationprocedure/troubleshooting#content-aware-protection-or-ediscovery-cant-be-activated-on-2608).
 :::
 
 :::tip Keep a Routine for Backend Security Updates
-For on-premises servers, it's important to apply backend security updates (Ubuntu operating system patches and system components) as a routine, both before and after a migration. The new server doesn't update itself. See [Security Updates](/docs/endpointprotector/admin/systemconfiguration/overview#security-updates). Netwrix maintains SaaS-hosted servers, so this applies to self-hosted deployments only.
+For on-premises servers, apply backend security updates (Ubuntu operating system patches and system components) as a routine, both before and after a migration. The new server doesn't update itself. See [Security Updates](/docs/endpointprotector/admin/systemconfiguration/overview#security-updates). Netwrix maintains SaaS-hosted servers, so this applies to self-hosted deployments only.
 :::
 
 The migration path depends on where you're starting from:

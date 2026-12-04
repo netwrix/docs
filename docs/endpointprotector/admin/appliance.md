@@ -170,9 +170,9 @@ Starting with version 5.9.0.0, enabling this option activates Endpoint Protector
 
 **Before you enable it**
 
-- Install an EPP Server certificate issued by a CA that all managed endpoints trust. The default appliance certificate isn't trusted by the endpoints' certificate stores.
-- Make sure the Clients connect to the server with the FQDN that appears in the certificate.
-- Make sure the certificate isn't expired.
+- Install an EPP Server certificate issued by a CA that all managed endpoints trust. The endpoints' certificate stores don't trust the default appliance certificate.
+- ensure the Clients connect to the server with the FQDN that appears in the certificate.
+- ensure the certificate isn't expired.
 
 **Configure the feature**
 

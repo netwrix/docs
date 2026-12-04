@@ -79,7 +79,7 @@ For EPP Servers 2509 through 2604 (Ubuntu 22.04), allow these URLs:
 
 ### Before you apply updates
 
-To make sure the updates don't harm the system:
+To ensure the updates don't harm the system:
 
 - Test the updates in a test environment first.
 - Make a VM snapshot.

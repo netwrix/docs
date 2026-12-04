@@ -174,7 +174,7 @@ Set the option as follows:
 - **Windows (command line):** set the `CERTVALIDATIONPROP` property to `1` to validate the server certificate, or `0` to skip validation.
 - **Linux:** set `EPPCLIENT_COMSEC=1` in the `options.sh` file or as an environment variable. The default is `0`.
 
-Before you turn the option on, make sure that:
+Before you turn the option on, ensure that:
 
 - The EPP Server uses a certificate issued by a CA that the endpoint trusts.
 - The Client connects to the server with the FQDN that appears in the certificate.

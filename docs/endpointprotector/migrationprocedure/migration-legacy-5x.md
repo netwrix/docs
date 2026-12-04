@@ -180,7 +180,7 @@ If your organization has compliance requirements for data retention (e.g., GDPR,
 
 ### Obtaining the 2611 Base Image
 
-Download the 2611 Appliance Base Installer from the [My Products portal on netwrix.com](https://customer.netwrix.com/sign_in.html?rf=my_products.html) before the maintenance window begins. A server you deploy from the 2611 base image doesn't need the Offline Activation Patch. You still activate the server and the licensed modules after you restore your backup and import your license, but activation works out of the box and no longer requires a connection to the Netwrix activation service, so you don't need to activate a trial license first.
+Download the 2611 Appliance Base Installer from the [My Products portal on netwrix.com](https://customer.netwrix.com/sign_in.html?rf=my_products.html) before the maintenance window begins. A server you deploy from the 2611 base image doesn't need the Offline Activation Patch. You still activate the server and the licensed modules after you restore your backup and import your license, but activation works without extra setup and no longer requires a connection to the Netwrix activation service, so you don't need to activate a trial license first.
 
 ### Pre-Migration Checklist Summary
 
@@ -373,7 +373,7 @@ Blocking client connectivity prevents endpoints from registering with an incompl
 
 ### Confirm the Server Version
 
-After the new VM starts, go to **Appliance → Server Information** and confirm that the server version is **2611**. The 2611 base image is already on 2611, so you don't need to apply a 2611 offline patch. Activation works out of the box, so you don't need to activate a trial license before you restore your backup.
+After the new VM starts, go to **Appliance → Server Information** and confirm that the server version is **2611**. The 2611 base image is already on 2611, so you don't need to apply a 2611 offline patch. Activation works without extra setup, so you don't need to activate a trial license before you restore your backup.
 
 ### Restoring the 5.9.4.2 Backup onto 2611
 

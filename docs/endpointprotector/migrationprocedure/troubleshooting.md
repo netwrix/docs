@@ -233,7 +233,7 @@ If errors appear instead:
 
 **Resolution:** Use one of these options:
 
-- **Redeploy from the 2611 base image.** Deploy a new server from the 2611 Appliance Base Installer and restore your backup, as described in [Migrating from a 2509–2604 Server to 2611](/docs/endpointprotector/migrationprocedure/migration-2509-2604-image) or [Migrating from a Legacy 5.x Server to 2611](/docs/endpointprotector/migrationprocedure/migration-legacy-5x). Activation works out of the box on the new server.
+- **Redeploy from the 2611 base image.** Deploy a new server from the 2611 Appliance Base Installer and restore your backup, as described in [Migrating from a 2509–2604 Server to 2611](/docs/endpointprotector/migrationprocedure/migration-2509-2604-image) or [Migrating from a Legacy 5.x Server to 2611](/docs/endpointprotector/migrationprocedure/migration-legacy-5x). Activation works on the new server without extra setup.
 - **Request the Offline Activation Patch.** Contact Netwrix Support for the Offline Activation Patch file for 2608. It removes the online dependency, so you can activate the server offline, and then apply the 2611 offline patch in **System Configuration** → **Server Update** → **Software Update**.
 
 ## EPP Client
