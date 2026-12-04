@@ -77,4 +77,4 @@ The following report is available at the exceptions type level:
 
 | Report                                                      | Description                                                                                                                                                                |
 | ----------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Exceptions by Type Report](/docs/accessinformationcenter/12.0/resource-audit/sharepoint/exceptions/exceptionsbytype.md) | Provides details on the selected exception type. An exception is defined as a problem or risk to data governance security. This report includes a Permission Source table. |
+| [Exceptions by Type Report](/docs/accessinformationcenter/12.0/resource-audit/sharepoint/exceptions/exceptionsbytype.md) | Provides details on the selected exception type. An exception is a problem or risk to data governance security. This report includes a Permission Source table. |
