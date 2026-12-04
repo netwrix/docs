@@ -61,7 +61,7 @@ The PPE Mailer sends emails at 2:00 AM every day (local server time). Check the 
 The default Google OAuth2 timeout is 60 seconds. You can change this by setting `Configuration.GoogleOAuthTimeout` in `%ProgramFiles%\Netwrix\Password Policy Enforcer\PPEConfiguration.json`.
 :::
 
-## Mail service
+## Mail Service
 
 Install the Password Policy Enforcer Mailer Service on one server in the domain. Use the settings in the **Mail Service** tab to allow PPE to locate the mailer service.
 
@@ -73,7 +73,23 @@ Install the Password Policy Enforcer Mailer Service on one server in the domain.
 
 ## Rejection Email
 
+:::warning
+This tab's settings only affect users who attempt to change a password from within a Microsoft Entra ID tenant in a hybrid environment. Active Directory shares the actual messages.
+:::
+
+Use the **Rejection Email** tab to send users an email when they enter a new password that doesn't comply with the enforced policies. Select the checkbox at the top of the tab to turn the feature on. Each rejection email lists every policy rule that the password broke, so the user can choose a compliant password. You can also include a policy-specific message. To set it up, open the **Messages** tab of the policy and customize the **Rejection reason**.
+
+To limit who receives the email, you must follow the Active Directory hierarchy to specify a container, organizational unit, or group. If you leave this field empty, all users receive the email. You can also change how often PPE sends a rejection email to the same user, and set the sender address that users see in their inbox.
+
 ## Windows Notifications
+
+:::warning
+This tab's settings only affect users who attempt to change a password from within a Microsoft Entra ID tenant in a hybrid environment. Active Directory shares the actual messages. You must install the Windows notifications component in the PPE Configuration Console and PPE Client installer to use this functionality.
+:::
+
+Enable Windows Notifications in the **Windows Notifications** tab so that tenant users see a popup notification listing the reasons why PPE refused their password change. You can't customize this message. Provide the tenant ID, the application ID, the HTTPS port (8443 by default), the published API HTTPS URL, and the client's DNS domain. Optionally, click **Advanced settings** to define dedicated connector IP addresses.
+
+You can export both the connection file and the discovery profile and save them to the hard drive.
 
 ## License
 
