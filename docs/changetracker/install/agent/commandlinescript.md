@@ -53,4 +53,4 @@ These parameters aren't case sensitive.
 
 
 For more information on the **HubDetails.xml** nodes and settings, see the
-[First Run – HubDetails.xml File](/docs/changetracker/admin/settingstab/devicegroups.md) topic.
+[First Run – HubDetails.xml File](/docs/changetracker/configuration/devicegroups.md) topic.

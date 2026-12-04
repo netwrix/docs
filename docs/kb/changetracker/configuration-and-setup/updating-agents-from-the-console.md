@@ -321,6 +321,6 @@ A: Navigate to **Settings > Agents & Devices**. The **Devices** tab displays the
 ## Related Links
 
 - [Agent Updates (Official Documentation)](/docs/changetracker/admin/settingstab/agentsanddevices/agentupdates)
-- [Device Groups](/docs/changetracker/admin/settingstab/devicegroups)
+- [Device Groups](/docs/changetracker/configuration/devicegroups)
 - [Agent and Device Ports](/docs/changetracker/requirements/agentdeviceports)
 - [at Command ⸱ Red Hat 🡥](https://www.redhat.com/en/blog/linux-at-command)

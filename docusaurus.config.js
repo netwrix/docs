@@ -20,6 +20,7 @@ import { privilegeSecure2603Redirects } from './src/config/redirects/privilegese
 import { isIndexableSite } from './src/config/indexing.js';
 import { identityRecovery31Redirects } from './src/config/redirects/identityrecovery-3.1.js';
 import { endpointProtectorRestructureRedirects } from './src/config/redirects/endpointprotector-restructure.js';
+import { changeTrackerRestructureRedirects } from './src/config/redirects/changetracker-restructure.js';
 import robotsTxtPlugin from './src/plugins/robotsTxt.js';
 import markdownSourcePlugin from './src/plugins/markdownSource.js';
 import llmsTxtPlugin from './src/plugins/llmsTxt.js';
@@ -246,7 +247,7 @@ const config = {
           ...(activeProductIds.includes('identityrecovery') ? identityRecovery31Redirects : []),
           ...(activeProductIds.includes('endpointprotector') ? endpointProtectorRestructureRedirects : []),
           ...(activeProductIds.includes('changetracker')
-            ? [{ from: '/docs/changetracker/componentreleases', to: '/docs/changetracker' }]
+            ? [{ from: '/docs/changetracker/componentreleases', to: '/docs/changetracker/release-notes/whats-new' }, ...changeTrackerRestructureRedirects]
             : []),
           ...redirectProducts.filter(product => {
             // Only create redirects for products with multiple versions (not just 'current')

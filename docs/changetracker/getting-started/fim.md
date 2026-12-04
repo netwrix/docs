@@ -1,7 +1,7 @@
 ---
 title: "File Integrity Monitoring"
 description: "Learn how Netwrix Change Tracker file integrity monitoring detects changes to system and configuration files, and how to view FIM events."
-sidebar_position: 70
+sidebar_position: 2
 ---
 
 # File Integrity Monitoring

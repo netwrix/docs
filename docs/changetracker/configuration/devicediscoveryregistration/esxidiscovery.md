@@ -16,7 +16,7 @@ to vCenter using VMware PowerCLI and returns the list of hosts to the Hub.
   and executes the PowerCLI commands.
 - VMware PowerCLI installed on the discovery device.
 - A stored credential in Change Tracker with vCenter administrator (or read-only) access. See
-  [Credentials](/docs/changetracker/admin/settingstab/credentials.md) for details on
+  [Credentials](/docs/changetracker/configuration/credentials.md) for details on
   creating stored credentials.
 - Network connectivity from the discovery device to the vCenter server on port 443.
 

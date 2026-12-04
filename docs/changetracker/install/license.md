@@ -1,7 +1,7 @@
 ---
 title: "License"
 description: "View details of your current Change Tracker license and upload a new license key by pasting the code into the Add New License field."
-sidebar_position: 70
+sidebar_position: 50
 ---
 
 # License
