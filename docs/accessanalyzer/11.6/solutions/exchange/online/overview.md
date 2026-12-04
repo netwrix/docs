@@ -1,6 +1,6 @@
 ---
 title: "8.Exchange Online Job Group"
-description: "8.Exchange Online Job Group"
+description: "Use the Exchange Online job group in Enterprise Auditor to collect Office 365 message trace data and process Message Tracking Logs."
 sidebar_position: 90
 ---
 

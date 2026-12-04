@@ -1,6 +1,6 @@
 ---
 title: "Configure Local Audit Policies"
-description: "Configure Local Audit Policies"
+description: "Configure local audit policies for Auditor in the Local Security Policy snap-in by setting Success for account management, object access, and policy change."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Where are log files for the PolicyPak MacOS?"
-description: "Where are log files for the PolicyPak MacOS?"
+description: "Find the PolicyPak MacOS log file location at /Library/Application Support/PolicyPak/Logs. The files are small enough to attach to an email for an SRX."
 sidebar_position: 30
 ---
 

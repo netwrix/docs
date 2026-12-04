@@ -1,6 +1,6 @@
 ---
 title: "General Tab"
-description: "General Tab"
+description: "Manage the domain list, move the SQL Server Compact database files, and enable Password Policy Enforcer integration in the Password Reset configuration console."
 sidebar_position: 10
 ---
 

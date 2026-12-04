@@ -1,6 +1,6 @@
 ---
 title: "Monitoring Overview"
-description: "Monitoring Overview"
+description: "Check the status of Auditor monitoring plans, data sources, and items, and see which are Ready, need attention, or need action, with last processing times."
 sidebar_position: 20
 ---
 

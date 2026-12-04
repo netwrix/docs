@@ -1,6 +1,6 @@
 ---
 title: "Filter Editor"
-description: "Filter Editor"
+description: "Create complex filters, filter hidden columns, and save or open filters in the Password Reset Data Console using conditions, groups, and wildcards."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Command Line Interface"
-description: "Command Line Interface"
+description: "Run PPEMail.exe from the command line to simulate, send, or test email from the Password Policy Enforcer Mailer and find configuration errors."
 sidebar_position: 30
 ---
 

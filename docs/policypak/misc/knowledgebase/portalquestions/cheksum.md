@@ -1,6 +1,6 @@
 ---
 title: "How can I use a checksum to validate the PolicyPak download?"
-description: "How can I use a checksum to validate the PolicyPak download?"
+description: "Learn how to validate a PolicyPak download by comparing the SHA256 checksum in the portal with the certutil -hashfile result for BUILD ISO and ZIP files."
 sidebar_position: 40
 ---
 

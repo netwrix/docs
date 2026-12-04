@@ -1,6 +1,6 @@
 ---
 title: "OneDrive for Business Node Reports for SharePoint Online"
-description: "OneDrive for Business Node Reports for SharePoint Online"
+description: "Access Information Center offers the Anonymous Access Links Report and OneDrive Scan Summary Report for SharePoint Online at the OneDrive for Business node."
 sidebar_position: 70
 ---
 

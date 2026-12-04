@@ -1,6 +1,6 @@
 ---
 title: "History"
-description: "History"
+description: "Use the History button in PolicyPak to re-visit a scenario you tested before and repopulate the Results pane with your earlier tests and snapshot."
 sidebar_position: 40
 ---
 

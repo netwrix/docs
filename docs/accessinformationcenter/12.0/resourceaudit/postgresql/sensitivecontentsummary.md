@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "Sensitive Content Summary Report"
+description: "Use the Access Information Center Sensitive Content Summary report at the PostgreSQL node to see counts of databases and tables with sensitive criteria matches."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Citrix XenServer"
-description: "Citrix XenServer"
+description: "Import the Endpoint Protector virtual appliance into Citrix XenServer using an OVF file and the XenCenter Appliance Import wizard, step by step."
 sidebar_position: 40
 ---
 

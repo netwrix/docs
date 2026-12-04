@@ -1,6 +1,6 @@
 ---
 title: "EntityAssociationMapping"
-description: ""
+description: "Look up the properties of an entity association mapping in Identity Manager, including columns, connector, and association link thresholds."
 sidebar_position: 5
 ---
 

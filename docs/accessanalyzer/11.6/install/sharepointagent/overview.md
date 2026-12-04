@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Agent Installation"
-description: "SharePoint Agent Installation"
+description: "Learn how to install and upgrade the SharePoint Agent for Enterprise Auditor and review supported SharePoint versions and permissions."
 sidebar_position: 30
 ---
 

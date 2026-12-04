@@ -1,6 +1,6 @@
 ---
 title: "Registry: Summary"
-description: "Registry: Summary"
+description: "Review the configuration of a Registry action on the Summary page of the Registry Action Module Wizard in Access Analyzer, then click Finish when done."
 sidebar_position: 30
 ---
 

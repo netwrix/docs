@@ -1,5 +1,6 @@
 ---
 title: "Report"
+description: "Use the Identity Manager Report API to list, create, retrieve, update, and delete report queries, with parameters for query, page size, and continuation token."
 sidebar_position: 9
 ---
 

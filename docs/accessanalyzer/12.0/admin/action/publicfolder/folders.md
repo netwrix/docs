@@ -1,6 +1,6 @@
 ---
 title: "Public Folder: Folders"
-description: "Public Folder: Folders"
+description: "Choose which public folders the Access Analyzer Public Folder action targets by selecting an identifier field and a type: Entry ID or folder path and name."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "When using a remote SQL Server, GPCR Snapshot fails with error \"System.InvalidOperationException\" and \"MSDTC has been disabled\" in Debug log"
-description: "When using a remote SQL Server, GPCR Snapshot fails with error \"System.InvalidOperationException\" and \"MSDTC has been disabled\" in Debug log"
+description: "Fix the MSDTC disabled error when a GPCR snapshot fails with a remote SQL Server by enabling Network DTC Access and allowing DTC through the firewall."
 sidebar_position: 50
 ---
 

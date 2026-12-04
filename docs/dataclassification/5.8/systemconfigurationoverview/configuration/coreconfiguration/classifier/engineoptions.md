@@ -1,6 +1,6 @@
 ---
 title: "Engine Options"
-description: "Engine Options"
+description: "Review basic and advanced Data Classification engine options, such as regex scoring, Redis caching, and metadata matching."
 sidebar_position: 40
 ---
 

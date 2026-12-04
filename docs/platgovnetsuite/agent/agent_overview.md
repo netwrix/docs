@@ -1,6 +1,6 @@
 ---
 title: "Agent Overview"
-description: "Agent Overview"
+description: "Learn how Agent monitors key records and fields in NetSuite, logs changes, sends email alerts, and blocks edits to protect critical data."
 sidebar_position: 130
 ---
 

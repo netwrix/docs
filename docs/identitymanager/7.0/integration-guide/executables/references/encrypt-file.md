@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Encrypt-File"
-description: "Usercube-Encrypt-File"
+description: "Encrypt an input file or Powershell input console to an encrypted output file in Identity Manager using a store or PFX certificate."
 sidebar_position: 100
 ---
 

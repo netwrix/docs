@@ -1,6 +1,6 @@
 ---
 title: "Resolving Non-Compliant Changes"
-description: "Resolving Non-Compliant Changes"
+description: "Investigate noncompliant changes in Strongpoint for Salesforce, attach a change request, get approvals, and close the change log."
 sidebar_position: 80
 ---
 

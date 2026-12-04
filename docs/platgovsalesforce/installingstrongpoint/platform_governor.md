@@ -1,6 +1,6 @@
 ---
 title: "Platform Governor Status"
-description: "Platform Governor Status"
+description: "View live Salesforce Governor Limit usage in Strongpoint for Salesforce and set the threshold that reschedules executions to the next day."
 sidebar_position: 90
 ---
 

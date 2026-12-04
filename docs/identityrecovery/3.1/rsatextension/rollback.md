@@ -1,6 +1,6 @@
 ---
 title: "Object Rollback"
-description: "Object Rollback"
+description: "Learn how to roll back an Active Directory object to a previous Identity Recovery backup state from the ADUC console, including prerequisites and wizard steps."
 sidebar_position: 10
 ---
 

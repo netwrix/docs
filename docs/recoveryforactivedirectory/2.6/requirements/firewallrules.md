@@ -1,6 +1,6 @@
 ---
 title: "Firewall Rules for Forest Server Backups"
-description: "Firewall Rules for Forest Server Backups"
+description: "Find the TCP port 9001 firewall rules needed on the domain controller and application server to run a domain controller backup in Recovery for Active Directory."
 sidebar_position: 60
 ---
 

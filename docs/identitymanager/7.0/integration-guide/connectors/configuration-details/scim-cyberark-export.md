@@ -1,6 +1,6 @@
 ---
 title: "Export CyberArk Data via SCIM"
-description: "Export CyberArk Data via SCIM"
+description: "Set up a SCIM connector in Identity Manager to export CyberArk data to CSV source files for Upward Data Synchronization."
 sidebar_position: 160
 ---
 

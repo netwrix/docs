@@ -1,6 +1,6 @@
 ---
 title: "How can I allow \"Inline commands\" blocked by SecureRun when a random path or filename is created each time?"
-description: "How can I allow \"Inline commands\" blocked by SecureRun when a random path or filename is created each time?"
+description: "Learn how to create a SecureRun Combo Rule with Path, Command line, and Signature conditions to allow inline commands that use a random path or filename."
 sidebar_position: 10
 ---
 

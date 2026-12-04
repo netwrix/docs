@@ -1,6 +1,6 @@
 ---
 title: "Add or Edit GID Window"
-description: "Add or Edit GID Window"
+description: "Learn how to enter a GID for a Linux group in the Add or Edit GID window in Activity Monitor and add the group to the field where it opened."
 sidebar_position: 10
 ---
 

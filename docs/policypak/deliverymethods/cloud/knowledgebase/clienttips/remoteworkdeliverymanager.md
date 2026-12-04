@@ -1,6 +1,6 @@
 ---
 title: "How to use Remote Work Delivery Manager to apply Firewall policies"
-description: "How to use Remote Work Delivery Manager to apply Firewall policies"
+description: "Learn how to export a Windows firewall policy, host it at an external link, and apply it with Remote Work Delivery Manager in Netwrix PolicyPak Cloud."
 sidebar_position: 30
 ---
 

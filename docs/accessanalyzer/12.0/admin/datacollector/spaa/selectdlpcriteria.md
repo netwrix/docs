@@ -1,6 +1,6 @@
 ---
 title: "SPAA: Select DLP Criteria"
-description: "SPAA: Select DLP Criteria"
+description: "Configure which sensitive data criteria Access Analyzer scans for, using global settings or a selected list of system and user-defined criteria."
 sidebar_position: 100
 ---
 

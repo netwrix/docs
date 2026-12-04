@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Learn which Threat Prevention components the installer sets up, which files you can download, and which processes to exclude from antivirus software."
 sidebar_position: 30
 ---
 

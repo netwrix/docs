@@ -1,6 +1,6 @@
 ---
 title: "Policy Template Administration"
-description: "Policy Template Administration"
+description: "Edit, upload, and download configuration policy templates in Netwrix Change Tracker, and change which Device Groups they are associated with."
 sidebar_position: 10
 ---
 

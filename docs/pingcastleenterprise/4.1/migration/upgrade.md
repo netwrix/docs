@@ -1,4 +1,5 @@
 ---
+description: "Upgrade PingCastle Enterprise from version 3.5.1 to 4.1 in place with the new installer, including backup steps, configuration migration, and verification."
 sidebar_position: 1
 sidebar_label: Upgrade guide
 ---

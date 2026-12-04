@@ -1,6 +1,6 @@
 ---
 title: "AD_GroupPolicy Job"
-description: "AD_GroupPolicy Job"
+description: "Learn how the Access Analyzer AD_GroupPolicy Job audits Group Policies on the Domain Controller, including linked containers, configured settings, and reports."
 sidebar_position: 30
 ---
 

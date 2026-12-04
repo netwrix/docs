@@ -1,6 +1,6 @@
 ---
 title: "Switching from Standalone Mode to Server Mode within the Client"
-description: "Switching from Standalone Mode to Server Mode within the Client"
+description: "Switch PolicyPak from standalone mode to server mode by entering the remote server IP and port, then restart the client to use multi-user mode."
 sidebar_position: 20
 ---
 

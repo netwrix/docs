@@ -1,6 +1,6 @@
 ---
 title: ".Entra ID Inventory Solution"
-description: ".Entra ID Inventory Solution"
+description: "Use the .Entra ID Inventory Solution in Access Analyzer to inventory Microsoft Entra ID users, groups, and roles and find toxic conditions like nested groups."
 sidebar_position: 20
 ---
 

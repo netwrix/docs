@@ -1,6 +1,6 @@
 ---
 title: "SIEM Folder Templates"
-description: "SIEM Folder Templates"
+description: "See what each Threat Prevention template monitors, such as Failed Authentications and User Lockouts, and which need customization."
 sidebar_position: 140
 ---
 

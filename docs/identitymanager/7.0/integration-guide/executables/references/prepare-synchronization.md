@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Prepare-Synchronization"
-description: "Usercube-Prepare-Synchronization"
+description: "Learn how Usercube-Prepare-Synchronization cleanses exported CSV files, computes changes, and sends them to the server, with example usage and arguments."
 sidebar_position: 290
 ---
 

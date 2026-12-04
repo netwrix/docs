@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting Server Problems"
-description: "Troubleshooting Server Problems"
+description: "Fix PolicyPak server problems by confirming the service is running and the firewall allows incoming requests, then test with the firewall disabled."
 sidebar_position: 30
 ---
 

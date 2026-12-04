@@ -1,6 +1,6 @@
 ---
 title: "Write a Robot Framework Script"
-description: "Write a Robot Framework Script"
+description: "Learn how to write a Robot Framework script for Identity Manager, including script structure, required keywords, error handling, and how to test it."
 sidebar_position: 130
 ---
 

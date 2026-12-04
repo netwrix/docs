@@ -1,6 +1,6 @@
 ---
 title: "Specify Server"
-description: "Specify Server"
+description: "Specify where endpoint data is delivered by entering the PolicyPak GPCR server name and port, which must be open; port 50022 opens automatically on install."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Form"
-description: "Form"
+description: "Learn how to configure a Identity Manager form, with its controls, display settings, and properties such as HideRoles, WorkflowRequestType, and RecordFilter."
 sidebar_position: 50
 ---
 

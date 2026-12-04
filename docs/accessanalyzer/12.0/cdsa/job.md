@@ -1,6 +1,6 @@
 ---
 title: "CDSA Job"
-description: "CDSA Job"
+description: "Learn how the Access Analyzer CDSA Job generates PowerPoint presentations, and how to deliver the Classic or ePHI Security Assessment slide show or save PDFs."
 sidebar_position: 10
 ---
 

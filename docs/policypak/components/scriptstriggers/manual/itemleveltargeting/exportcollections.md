@@ -1,6 +1,6 @@
 ---
 title: "Exporting Collections"
-description: "Exporting Collections"
+description: "Learn how to export PolicyPak Scripts & Triggers Manager collections as XML from the User or Computer side for use with PolicyPak Exporter or PolicyPak Cloud."
 sidebar_position: 20
 ---
 

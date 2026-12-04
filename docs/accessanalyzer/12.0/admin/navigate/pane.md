@@ -1,6 +1,6 @@
 ---
 title: "Navigation Pane"
-description: "Navigation Pane"
+description: "Learn how the Access Analyzer Console Navigation Pane lists Settings, Host Management, Jobs, and Schedules, and what its right-click menus do."
 sidebar_position: 20
 ---
 

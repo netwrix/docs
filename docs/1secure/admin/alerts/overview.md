@@ -1,6 +1,6 @@
 ---
 title: "Alert Profiles"
-description: "Alert Profiles"
+description: "Learn how to add, rename, and delete alert profiles in 1Secure, assign them to organizations, and set email delivery settings for alert notifications."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "HIBP Updater"
-description: "HIBP Updater"
+description: "Use the HIBP Updater in Password Policy Enforcer to download and process the HIBP database, choose full or incremental updates, and schedule them."
 sidebar_position: 45
 ---
 

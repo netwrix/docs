@@ -1,6 +1,6 @@
 ---
 title: "User Management"
-description: "User Management"
+description: "Configure Windows, forms, and Microsoft Entra ID authentication and manage users and permissions in Netwrix Data Classification."
 sidebar_position: 20
 ---
 

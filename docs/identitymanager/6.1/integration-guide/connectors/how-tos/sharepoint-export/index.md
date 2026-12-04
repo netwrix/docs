@@ -1,6 +1,6 @@
 ---
 title: "Set up SharePoint's Export and Synchronization"
-description: "Set up SharePoint's Export and Synchronization"
+description: "Learn how to set up a SharePoint connector in Usercube to export data to CSV files, configure credentials, and prepare scheduled synchronization."
 sidebar_position: 150
 ---
 

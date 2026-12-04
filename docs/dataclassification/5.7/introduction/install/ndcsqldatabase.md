@@ -1,6 +1,6 @@
 ---
 title: "Configure NDC SQL database"
-description: "Configure NDC SQL database"
+description: "Configure the Microsoft SQL Server database that Netwrix Data Classification uses for metadata storage, including initial size, autogrowth, and recovery model."
 sidebar_position: 10
 ---
 

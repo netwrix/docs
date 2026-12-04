@@ -1,6 +1,6 @@
 ---
 title: "Connect to a Managed System"
-description: "Connect to a Managed System"
+description: "Create a Usercube connector with the SaaS agent, model the managed system's data structure, and set up connections and entity types."
 sidebar_position: 50
 ---
 

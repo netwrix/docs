@@ -1,6 +1,6 @@
 ---
 title: "SecureCopy(TM). Empower users to copy then elevate items"
-description: "SecureCopy(TM). Empower users to copy then elevate items"
+description: "Learn how Netwrix PolicyPak SecureCopy lets users right-click to copy .EXEs, .MSIs, and Scripts from a UNC share, then run them elevated."
 sidebar_position: 130
 ---
 # SecureCopy(TM). Empower users to copy then elevate items

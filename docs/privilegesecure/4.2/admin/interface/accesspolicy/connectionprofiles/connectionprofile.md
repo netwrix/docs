@@ -1,6 +1,6 @@
 ---
 title: "Add Connection Profile"
-description: "Add Connection Profile"
+description: "Learn how to add a connection profile in Privilege Secure, including proxy, session control, credential management, and approval workflow settings."
 sidebar_position: 10
 ---
 

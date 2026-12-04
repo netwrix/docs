@@ -1,6 +1,6 @@
 ---
 title: "Least Privilege Manager and SecureRun Implementation Best Practices"
-description: "Least Privilege Manager and SecureRun Implementation Best Practices"
+description: "Learn Least Privilege Manager and SecureRun best practices, including Global Settings auditing, the Auto Rules Generator, Admin Approval, and Self Elevation."
 sidebar_position: 80
 ---
 

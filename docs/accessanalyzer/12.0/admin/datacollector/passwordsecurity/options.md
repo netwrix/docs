@@ -1,6 +1,6 @@
 ---
 title: "PasswordSecurity: Options"
-description: "PasswordSecurity: Options"
+description: "Configure Access Analyzer scan options for SSL communication with Active Directory, historical password analysis, and cleartext password return."
 sidebar_position: 20
 ---
 

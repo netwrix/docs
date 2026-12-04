@@ -1,6 +1,6 @@
 ---
 title: "Okta"
-description: "Okta"
+description: "Configure the Okta connector in Netwrix Identity Manager to export users, groups, and applications to CSV files and to create, update, and delete Okta entries."
 sidebar_position: 180
 ---
 

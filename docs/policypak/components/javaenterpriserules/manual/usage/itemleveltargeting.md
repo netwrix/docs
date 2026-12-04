@@ -1,6 +1,6 @@
 ---
 title: "Using Item-Level Targeting with Collections and Policies"
-description: "Using Item-Level Targeting with Collections and Policies"
+description: "Learn how to apply Item-Level Targeting to collections and policies in PolicyPak Java Rules Manager to control where each policy applies."
 sidebar_position: 20
 ---
 

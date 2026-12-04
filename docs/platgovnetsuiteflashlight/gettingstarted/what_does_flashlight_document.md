@@ -1,6 +1,6 @@
 ---
 title: "What Does Flashlight Document?"
-description: "What Does Flashlight Document?"
+description: "See which NetSuite customizations Flashlight documents fully, partially, or not at all, including scripts, workflows, and saved searches."
 sidebar_position: 50
 ---
 

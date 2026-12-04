@@ -1,6 +1,6 @@
 ---
 title: "MDM / Intune Delivery Quick Start"
-description: "MDM / Intune Delivery Quick Start"
+description: "Follow the PolicyPak quick start for MDM delivery with Intune: install the Client Side Extensions and Admin Console, then add a license key."
 sidebar_position: 20
 ---
 

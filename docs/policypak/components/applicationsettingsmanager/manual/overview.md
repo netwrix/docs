@@ -1,6 +1,6 @@
 ---
 title: "Application Settings Manager"
-description: "Application Settings Manager"
+description: "Learn how Netwrix PolicyPak Application Settings Manager helps you configure, manage, lock down, and remediate desktop applications using preconfigured AppSets."
 sidebar_position: 10
 ---
 

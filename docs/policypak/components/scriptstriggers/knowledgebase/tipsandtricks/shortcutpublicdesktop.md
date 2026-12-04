@@ -1,6 +1,6 @@
 ---
 title: "How to create a shortcut under the Public Desktop using PolicyPak Scripts Manager"
-description: "How to create a shortcut under the Public Desktop using PolicyPak Scripts Manager"
+description: "Learn how to use Netwrix PolicyPak Scripts Manager to run a PowerShell script in a GPO that creates a WinZip shortcut on the Public Desktop."
 sidebar_position: 40
 ---
 

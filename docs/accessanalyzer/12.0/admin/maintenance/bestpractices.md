@@ -1,6 +1,6 @@
 ---
 title: "Best Practices"
-description: "Best Practices"
+description: "Learn Access Analyzer best practices, from scoping collection queries and using service accounts to what to avoid and what to send Netwrix Support."
 sidebar_position: 50
 ---
 

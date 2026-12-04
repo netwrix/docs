@@ -1,6 +1,6 @@
 ---
 title: "Nutanix"
-description: "Nutanix"
+description: "Set up Nutanix File Server auditing in Netwrix Auditor: create a REST API user account, open a TCP port, and configure a partner server."
 sidebar_position: 40
 ---
 

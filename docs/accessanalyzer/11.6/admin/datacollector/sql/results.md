@@ -1,6 +1,6 @@
 ---
 title: "SQL: Results"
-description: "SQL: Results"
+description: "Select the properties Enterprise Auditor gathers in the SQL Data Collector Wizard; available properties vary based on the category selected."
 sidebar_position: 90
 ---
 

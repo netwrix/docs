@@ -1,6 +1,6 @@
 ---
 title: "View Responses Window"
-description: "View Responses Window"
+description: "Review owner-recommended changes and notes for a resource in the Auditor View Responses window, and accept, decline, or defer each change."
 sidebar_position: 60
 ---
 

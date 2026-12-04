@@ -1,6 +1,6 @@
 ---
 title: "Application Settings"
-description: "Application Settings"
+description: "Learn which appsettings.json settings the Identity Manager agent supports, including ApplicationUri, Jobs, Scheduler, EncryptionCertificate, and Serilog."
 sidebar_position: 10
 ---
 

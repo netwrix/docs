@@ -1,6 +1,6 @@
 ---
 title: "Seal templates"
-description: "Seal templates"
+description: "Learn how to create and edit seal templates in Password Secure so you can reuse recurring seal configurations and attach them to data records quickly."
 sidebar_position: 50
 ---
 

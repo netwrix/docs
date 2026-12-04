@@ -1,6 +1,6 @@
 ---
 title: "AD_EmptyGroups Job"
-description: "AD_EmptyGroups Job"
+description: "Use the AD_EmptyGroups Job in Access Analyzer to find empty and single member groups to consolidate or clean up, and review its analysis tasks and reports."
 sidebar_position: 50
 ---
 

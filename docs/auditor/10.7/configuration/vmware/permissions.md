@@ -1,6 +1,6 @@
 ---
 title: "Permissions for VMware Server Auditing"
-description: "Permissions for VMware Server Auditing"
+description: "Learn which account permissions Netwrix Auditor needs to collect state-in-time and activity data from VMware hosts before you create a monitoring plan."
 sidebar_position: 20
 ---
 

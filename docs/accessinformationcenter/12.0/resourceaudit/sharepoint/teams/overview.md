@@ -1,6 +1,6 @@
 ---
 title: "Teams Node Reports for SharePoint Online"
-description: "Teams Node Reports for SharePoint Online"
+description: "Find the report available at the Teams node in Access Information Center, which summarizes Teams scans and provides information for SharePoint Online instances."
 sidebar_position: 80
 ---
 

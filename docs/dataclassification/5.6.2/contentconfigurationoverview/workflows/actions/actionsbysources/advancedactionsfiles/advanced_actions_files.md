@@ -1,6 +1,6 @@
 ---
 title: "Advanced Actions for File System"
-description: "Advanced Actions for File System"
+description: "Learn which advanced actions Data Classification offers for the File system content source type, including Update Permissions and Apply or Remove MIP Label."
 sidebar_position: 60
 ---
 

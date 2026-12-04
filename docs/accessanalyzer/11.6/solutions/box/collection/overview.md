@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "See how Enterprise Auditor collects and imports Box data on access rights, policies, configurations, activities, and content."
 sidebar_position: 20
 ---
 

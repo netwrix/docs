@@ -1,6 +1,6 @@
 ---
 title: "Chrome Revert Tips (Pre-CSE 1260)"
-description: "Chrome Revert Tips (Pre-CSE 1260)"
+description: "Learn how to revert Chrome settings with the Netwrix PolicyPak Chrome Pak, including why unchecking a setting fails and how to unlink the GPO instead."
 sidebar_position: 50
 ---
 # Chrome Revert Tips (Pre-CSE 1260)

@@ -1,6 +1,6 @@
 ---
 title: "Registry Inclusion/Exclusion Match Rules"
-description: "Registry Inclusion/Exclusion Match Rules"
+description: "Define Change Tracker registry key and value match rules to track the keys of interest, such as WinLogon, while excluding noisy values like DCacheUpdate."
 sidebar_position: 20
 ---
 

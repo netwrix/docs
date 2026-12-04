@@ -1,6 +1,6 @@
 ---
 title: "Deploy software with PolicyPak Cloud"
-description: "Deploy software with PolicyPak Cloud"
+description: "Learn how to deploy software to domain-joined and non-domain joined machines with Netwrix PolicyPak Cloud and Remote Work Delivery Manager."
 sidebar_position: 10
 ---
 # Deploy software with PolicyPak Cloud

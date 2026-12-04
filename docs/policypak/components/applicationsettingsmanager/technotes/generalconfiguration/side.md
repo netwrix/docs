@@ -1,6 +1,6 @@
 ---
 title: "Should I create PolicyPak Application Manager policies on the USER or COMPUTER side?"
-description: "Should I create PolicyPak Application Manager policies on the USER or COMPUTER side?"
+description: "Learn when to apply PolicyPak Application Manager policy on the User side, where it follows the user, or the Computer side, where all users get it."
 sidebar_position: 140
 ---
 

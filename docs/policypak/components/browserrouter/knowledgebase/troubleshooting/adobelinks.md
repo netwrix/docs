@@ -1,6 +1,6 @@
 ---
 title: "Hyperlinks in Adobe documents do not work when Browser Router is set as the Default Browser"
-description: "Hyperlinks in Adobe documents do not work when Browser Router is set as the Default Browser"
+description: "Fix Adobe PDF links that won't open when Netwrix PolicyPak Browser Router is the default browser by removing or excluding the Attack Surface Reduction Rule."
 sidebar_position: 230
 ---
 

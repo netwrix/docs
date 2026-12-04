@@ -1,6 +1,6 @@
 ---
 title: "AzureADResourceTypeMapping"
-description: " "
+description: "Configure the connection, invitation mode, and password reset setting for Microsoft Entra ID guest accounts in Identity Manager."
 sidebar_position: 1
 ---
 
@@ -15,6 +15,7 @@ import ResourcetypemappingIdentifier from '@site/docs/identitymanager/current/_p
   <Property Property="groups" DataSourceBacklinkColumnName="member" />
   <Property Property="displayName" IsDisplayNameProperty="true" />
   <Property Property="mail" IsMailProperty="true" />
+  <NavigationProperty Property="assignedRoles" AzureADProperty="directoryRoles" />
 </AzureADResourceTypeMapping>
 ```
 

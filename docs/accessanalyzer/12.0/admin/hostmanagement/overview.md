@@ -1,6 +1,6 @@
 ---
 title: "Host Management"
-description: "Host Management"
+description: "Use the Access Analyzer Host Management node to keep the master host list, collect host inventory, and manage default and custom host lists."
 sidebar_position: 30
 ---
 

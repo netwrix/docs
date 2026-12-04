@@ -1,6 +1,6 @@
 ---
 title: "Reconnection Period"
-description: "Reconnection Period"
+description: "Learn why PolicyPak computers must reconnect to PolicyPak Cloud every 14 days, what happens when a computer goes unlicensed, and how licenses are returned."
 sidebar_position: 10
 ---
 

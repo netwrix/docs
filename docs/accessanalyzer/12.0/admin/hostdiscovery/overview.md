@@ -1,6 +1,6 @@
 ---
 title: "Host Discovery Node"
-description: "Host Discovery Node"
+description: "Use the Host Discovery node in Access Analyzer to create queries that discover hosts to audit, review configured queries, and view the Discovery Log."
 sidebar_position: 40
 ---
 

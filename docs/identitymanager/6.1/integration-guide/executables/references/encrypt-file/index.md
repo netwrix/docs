@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Encrypt-File"
-description: "Usercube-Encrypt-File"
+description: "Learn how to use the Usercube tool to encrypt files or a Powershell input console with a certificate and save them as encrypted output files."
 sidebar_position: 100
 ---
 

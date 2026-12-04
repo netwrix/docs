@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Proxy Service Procedure"
-description: "Upgrade Proxy Service Procedure"
+description: "Upgrade the File System Proxy Service for Enterprise Auditor automatically with the FS_UpdateProxy instant job or manually on each server hosting the proxy."
 sidebar_position: 40
 ---
 

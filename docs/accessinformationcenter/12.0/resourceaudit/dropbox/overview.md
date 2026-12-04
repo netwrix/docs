@@ -1,6 +1,6 @@
 ---
 title: "Dropbox Reports"
-description: "Dropbox Reports"
+description: "View Dropbox permissions and sensitive data reports in Access Information Center by browsing resources in the Resource Audit interface."
 sidebar_position: 60
 ---
 

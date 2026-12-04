@@ -1,6 +1,6 @@
 ---
 title: "Create Search Requests"
-description: "Create Search Requests"
+description: "Create search requests in Data Classification by entering a Case ID, name, email address, and reference, and limit results to a specific date range."
 sidebar_position: 30
 ---
 

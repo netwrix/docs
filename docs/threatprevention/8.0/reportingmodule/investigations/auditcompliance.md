@@ -1,6 +1,6 @@
 ---
 title: "Audit and Compliance"
-description: "Audit and Compliance Page"
+description: "Open saved Threat Prevention investigations for Active Directory changes, logins, and LDAP searches, then run, modify, or export them."
 sidebar_position: 50
 ---
 

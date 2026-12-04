@@ -1,6 +1,6 @@
 ---
 title: "Create and Assign Profiles"
-description: "Create and Assign Profiles"
+description: "Learn how to create profiles in XML configuration and set up rules and the Set Internal User Profiles task to assign them automatically in Identity Manager."
 sidebar_position: 20
 ---
 

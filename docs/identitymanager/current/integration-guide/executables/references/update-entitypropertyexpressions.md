@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Update-EntityPropertyExpressions"
-description: "Usercube-Update-EntityPropertyExpressions"
+description: "Recompute the values of all properties defined via expressions in Identity Manager, usually to prepare for a connector's synchronization."
 sidebar_position: 360
 ---
 

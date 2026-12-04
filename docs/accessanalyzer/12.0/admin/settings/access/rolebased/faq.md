@@ -1,6 +1,6 @@
 ---
 title: "Role Based Access: FAQ"
-description: "Role Based Access: FAQ"
+description: "Find answers about Role Based Access in Access Analyzer, including locked jobs, the NEAUsers group, role changes, and AD group types in multi-domain setups."
 sidebar_position: 90
 ---
 

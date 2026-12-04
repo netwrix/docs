@@ -1,6 +1,6 @@
 ---
 title: "Use with on-prem Group Policy"
-description: "Use with on-prem Group Policy"
+description: "Learn how Netwrix PolicyPak Scripts Manager runs scripts with on-prem Group Policy, including apply and revert actions, run timing, and Item Level Targeting."
 sidebar_position: 10
 ---
 # Use with on-prem Group Policy

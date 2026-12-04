@@ -1,6 +1,6 @@
 ---
 title: "Deploy Real Group Policy using SCCM or Other Management System!"
-description: "Deploy Real Group Policy using SCCM or Other Management System!"
+description: "Learn how Netwrix PolicyPak exports Admin Templates, Preferences, and Security Settings to an MSI you can deploy with SCCM, KACE, or Altiris."
 sidebar_position: 20
 ---
 

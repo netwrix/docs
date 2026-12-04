@@ -1,6 +1,6 @@
 ---
 title: "Install the PostgreSQL Database Application"
-description: "Install the PostgreSQL Database Application"
+description: "Install the Netwrix PostgreSQL database application for Threat Manager with the setup wizard, and optionally tune postgres.conf memory settings."
 sidebar_position: 10
 ---
 

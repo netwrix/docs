@@ -1,6 +1,6 @@
 ---
 title: "Visibility"
-description: "Visibility"
+description: "Learn how read permissions control which records users see in Netwrix Password Secure, and how to set up independent departments using visibility settings."
 sidebar_position: 10
 ---
 

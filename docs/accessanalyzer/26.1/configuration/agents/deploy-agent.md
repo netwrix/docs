@@ -48,6 +48,25 @@ The agent host needs a Linux server of its own. You can't run `nwxctl agent inst
 
 For example, an arm64 host can't join a server that runs from offline media on an x86 machine. Use an x86 host, or build the server on matching hardware.
 
+### Agent Sizing
+
+Preflight fails on a host with less than 4 CPU cores, 4 GB of memory, or 5 GB of free disk. An Access scan of a File Server source reserves 2 cores on its own, and the operating system and k3s need the rest. The more CPU and memory you give an agent, the more scans it runs at once.
+
+A scan creates one execution for each source, and each execution reserves CPU and memory on the agent that runs it. The agent starts an execution only when it has that much unreserved. An execution that doesn't fit waits until a running one finishes. The reservations don't change with the size of the agent or the size of the server.
+
+| Scan execution | Reserves | Runs at once on a 4-core, 4 GB agent |
+|---|---|---|
+| Access scan of a File Server source | 2 cores and 1 GB | 2 |
+| Access scan of a SharePoint Online source | 1 core and 768 MB | 4 |
+| Identity sync of an Active Directory or Entra ID source | 0.5 cores and 512 MB | 7 |
+| Sensitive data scan of a File Server or SharePoint Online source | About 0.5 cores and 250 MB | 8 |
+
+Scans need more CPU than memory. Every execution in the table reserves 1 GB of memory or less for each core it reserves. To run more, add cores, and give the agent about 1 GB of memory for each core, never less than the 4 GB minimum. More memory than that doesn't let the agent run more scans.
+
+The agent's disk holds the scan components and the logs of the executions it runs. Scan results don't stay on the agent, because every execution sends them to the server.
+
+More agents or larger agents don't raise the server's capacity. The server still receives and stores the results of every scan, so the server's [size](../../requirements/index.md#size) still decides how much data the installation supports.
+
 ### Network Paths
 
 Every port in this table is open on the agent host or between the agent host and the server. `nwxctl agent install` opens the host-firewall rules itself; it doesn't open rules on network firewalls between the hosts.

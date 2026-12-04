@@ -1,6 +1,6 @@
 ---
 title: "Hardware Requirements"
-description: "Hardware Requirements"
+description: "Find Netwrix Auditor hardware requirements for CPUs, RAM, and disk space in full and client installations, with file data source sizing."
 sidebar_position: 20
 ---
 

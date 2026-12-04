@@ -1,6 +1,6 @@
 ---
 title: "Integrations Interface"
-description: "Integrations Interface"
+description: "Configure integrations with Netwrix products and third-party systems in Threat Prevention, and view all configured integrations."
 sidebar_position: 10
 ---
 

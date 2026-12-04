@@ -1,6 +1,6 @@
 ---
 title: "Advanced CyberArk Settings"
-description: "Advanced CyberArk Settings"
+description: "Override the default CyberArk connector behavior in Privilege Secure with custom PowerShell script blocks for checking out and checking in accounts."
 sidebar_position: 10
 ---
 

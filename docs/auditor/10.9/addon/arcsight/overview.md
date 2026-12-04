@@ -1,6 +1,6 @@
 ---
 title: "ArcSight"
-description: "ArcSight"
+description: "Learn how to set up the Netwrix Auditor Add-on for ArcSight, a PowerShell script that exports Activity Records in CEF format to ArcSight Logger."
 sidebar_position: 30
 ---
 

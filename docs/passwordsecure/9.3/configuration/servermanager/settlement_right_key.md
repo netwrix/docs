@@ -1,6 +1,6 @@
 ---
 title: "Settlement right key"
-description: "Settlement right key"
+description: "Learn how Password Secure finds passwords affected by a missing right key after version 8.3.0.13378 and how to fix repairable and irreparable records."
 sidebar_position: 50
 ---
 

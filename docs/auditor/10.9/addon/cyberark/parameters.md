@@ -1,6 +1,6 @@
 ---
 title: "Add-On Parameters"
-description: "Add-On Parameters"
+description: "Edit Settings.xml to set Auditor add-on parameters such as ListenUdpPort, NetwrixAuditorEndpoint, and LogLevel, and learn their default values."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How to Maintain the Workforce Directory"
-description: "How to Maintain the Workforce Directory"
+description: "Learn how to keep the workforce directory up to date in Identity Manager by returning after the How to Start process to update identity data."
 sidebar_position: 20
 ---
 

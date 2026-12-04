@@ -1,6 +1,6 @@
 ---
 title: "Entra ID Object Details Pages"
-description: "Entra ID Object Details Pages"
+description: "Learn how Threat Manager shows Microsoft Entra ID users, groups, applications, and roles, including profile cards, activity tabs, and tags."
 sidebar_position: 30
 ---
 

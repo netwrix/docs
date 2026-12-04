@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Server"
-description: "Usercube-Server"
+description: "Learn how to run the main Identity Manager Server with the Usercube-Server tool, set the --urls argument, and check the startup log for listening ports."
 sidebar_position: 350
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Schema and Resources"
-description: "Schema and Resources"
+description: "See the Agent, Host, Domain, Output, File, and Policy resources in Activity Monitor 9.0, and the GET, POST, PATCH, and DELETE requests."
 sidebar_position: 20
 ---
 

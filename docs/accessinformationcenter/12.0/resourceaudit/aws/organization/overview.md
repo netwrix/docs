@@ -1,6 +1,6 @@
 ---
 title: "Organization Level Reports"
-description: "Organization Level Reports"
+description: "Find Organization level reports in Access Information Center, including Sensitive Content Details and Sensitive Content Summary."
 sidebar_position: 30
 ---
 

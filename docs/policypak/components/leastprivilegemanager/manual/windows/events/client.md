@@ -1,6 +1,6 @@
 ---
 title: "Client Events"
-description: "Client Events"
+description: "Learn about Event 100, the only event ID for PolicyPak Least Privilege Manager client events, logged when a User or Computer picks up new policies."
 sidebar_position: 10
 ---
 

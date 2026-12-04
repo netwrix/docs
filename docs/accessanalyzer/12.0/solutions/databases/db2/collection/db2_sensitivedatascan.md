@@ -1,6 +1,6 @@
 ---
 title: "1-Db2_SensitiveDataScan"
-description: "1-Db2_SensitiveDataScan"
+description: "Configure the Access Analyzer 1-Db2_SensitiveDataScan job to find sensitive data in Db2 databases, set scan criteria and filters, and review its analysis tasks."
 sidebar_position: 10
 ---
 

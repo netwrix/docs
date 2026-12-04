@@ -1,6 +1,6 @@
 ---
 title: "Replay Viewer Window"
-description: "Replay Viewer Window"
+description: "Use the Privilege Secure Replay Viewer to watch recorded RDP, SSH, and Website host sessions, adjust playback speed, and review session details."
 sidebar_position: 10
 ---
 

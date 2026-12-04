@@ -1,6 +1,6 @@
 ---
 title: "Reporting"
-description: "Reporting"
+description: "Run, customize, and download Privilege Secure reports as PDF or CSV, or subscribe to them by email, using predefined, platform-based, and custom reports."
 sidebar_position: 60
 ---
 

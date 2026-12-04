@@ -1,6 +1,6 @@
 ---
 title: "Create a Taxonomy"
-description: "Create a Taxonomy"
+description: "Create an SQL taxonomy in Data Classification, import, merge, compare, export as XML, or remove taxonomies, and run bulk updates to clues."
 sidebar_position: 60
 ---
 

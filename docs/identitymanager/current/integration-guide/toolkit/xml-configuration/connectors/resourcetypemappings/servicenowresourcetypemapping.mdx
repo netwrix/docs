@@ -1,7 +1,7 @@
 ---
 title: "ServiceNowResourceTypeMapping"
-description: " "
-sidebar_position: 10
+description: "Configure how Identity Manager maps properties to ServiceNow for provisioning, including connection, password reset, and ticket settings."
+sidebar_position: 11
 ---
 
 import ResourcetypemappingIdentifier from '@site/docs/identitymanager/current/_partials/resourcetypemapping-identifier.mdx';
@@ -33,8 +33,8 @@ Below is an example of an incident ticket in ServiceNow, where relevant properti
 | TicketAdditionalInformation optional | **Type:** String **Description:** Information to add at the end of the description for all tickets created for this resource type.**Note:** only used with the [package for tickets](/integration-guide/connectors/references-packages/ServiceNow Ticket). |
 | TicketCallerId optional | **Type:** String **Description:** Attribute that corresponds to the identifier of the "caller" person in ServiceNow.**Note:** required when using the [package for tickets](/integration-guide/connectors/references-packages/ServiceNow Ticket). |
 | TicketCategory optional | **Type:** String **Description:** Category in which new tickets will be created in ServiceNow for this resource type.**Note:** only used with the [package for tickets](/integration-guide/connectors/references-packages/ServiceNow Ticket). |
-| TicketImpact <span class="optionalAttribute">default value: Low</span> | **Type:** TicketImpact **Description:** Impact of the ticket in ServiceNow: `Low`; `Medium`; `High`.**Note:** only used with the [package for tickets](/docs/identitymanager/current/integration-guide/connectors/references-packages/ServiceNow Ticket). |
+| TicketImpact <span class="optionalAttribute">default value: Low</span> | **Type:** TicketImpact **Description:** Impact of the ticket in ServiceNow: `Low`; `Medium`; `High`.**Note:** only used with the [package for tickets](../../../../connectors/references-packages/ServiceNow Ticket). |
 | TicketSubCategory optional | **Type:** String **Description:** Subcategory in which new tickets will be created in ServiceNow for this resource type.**Note:** only used with the [package for tickets](/integration-guide/connectors/references-packages/ServiceNow Ticket). |
-| TicketSynchroIsNotAvailable <span class="optionalAttribute">default value: false</span> | **Type:** Boolean **Description:** `true` to set synchronization as unavailable for this resource type. Once the ticket is closed and the resource is created, updated or deleted, then the assignment's status is directly set to `Verified`.**Note:** only used with the [package for tickets](/docs/identitymanager/current/integration-guide/connectors/references-packages/ServiceNow Ticket). |
-| TicketUrgency <span class="optionalAttribute">default value: Low</span> | **Type:** TicketUrgency **Description:** Urgency of the ticket in ServiceNow: `Low`; `Medium`; `High`.**Note:** only used with the [package for tickets](/docs/identitymanager/current/integration-guide/connectors/references-packages/ServiceNow Ticket). |
+| TicketSynchroIsNotAvailable <span class="optionalAttribute">default value: false</span> | **Type:** Boolean **Description:** `true` to set synchronization as unavailable for this resource type. Once the ticket is closed and the resource is created, updated or deleted, then the assignment's status is directly set to `Verified`.**Note:** only used with the [package for tickets](../../../../connectors/references-packages/ServiceNow Ticket). |
+| TicketUrgency <span class="optionalAttribute">default value: Low</span> | **Type:** TicketUrgency **Description:** Urgency of the ticket in ServiceNow: `Low`; `Medium`; `High`.**Note:** only used with the [package for tickets](../../../../connectors/references-packages/ServiceNow Ticket). |
 

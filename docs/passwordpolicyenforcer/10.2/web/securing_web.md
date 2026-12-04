@@ -1,6 +1,6 @@
 ---
 title: "Securing Password Policy Enforcer Web"
-description: "Securing Password Policy Enforcer Web"
+description: "Learn how to secure Password Policy Enforcer/Web by following Microsoft's web server recommendations and installing an SSL certificate for browser connections."
 sidebar_position: 50
 ---
 

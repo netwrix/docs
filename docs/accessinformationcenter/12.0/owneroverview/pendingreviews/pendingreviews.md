@@ -1,6 +1,6 @@
 ---
 title: "Owners & Resource Reviews"
-description: "Owners & Resource Reviews"
+description: "Learn how resource owners use the Access Information Center Owner portal to review pending resource reviews, recommend changes, and submit them for approval."
 sidebar_position: 30
 ---
 

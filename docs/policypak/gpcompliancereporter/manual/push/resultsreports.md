@@ -1,6 +1,6 @@
 ---
 title: "Producing Results Reports with Push Mode"
-description: "Producing Results Reports with Push Mode"
+description: "Use push mode in PolicyPak to add tests, select an RSOP source, and query all computers or a set at once for a compliance results report."
 sidebar_position: 60
 ---
 

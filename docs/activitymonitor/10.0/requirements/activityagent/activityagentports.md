@@ -1,6 +1,6 @@
 ---
 title: "Activity Agent Ports"
-description: "Activity Agent Ports"
+description: "Find the firewall ports and protocols Netwrix Activity Monitor needs for Agent server communication, plus extra rules for Nutanix, Qumulo, and NetApp."
 sidebar_position: 10
 ---
 

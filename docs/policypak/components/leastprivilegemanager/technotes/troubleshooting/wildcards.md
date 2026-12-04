@@ -1,6 +1,6 @@
 ---
 title: "How are wildcards supported when used with Path and Command-line arguments in Least Privilege Manager?"
-description: "How are wildcards supported when used with Path and Command-line arguments in Least Privilege Manager?"
+description: "Learn how wildcards work in PATH rules and Command-line arguments in Least Privilege Manager, with syntax examples for folder and file names."
 sidebar_position: 90
 ---
 

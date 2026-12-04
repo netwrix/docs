@@ -1,6 +1,6 @@
 ---
 title: "Deployment Scenarios"
-description: "Deployment Scenarios"
+description: "Choose where to run the add-on relative to Auditor and the SCVMM server, and see example configuration parameters for each scenario."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "MDM & UEM Tools"
-description: "MDM & UEM Tools"
+description: "Deliver Netwrix PolicyPak settings without Group Policy by exporting XML files, making MSI files, and using MDM or UEM tools."
 sidebar_position: 50
 ---
 

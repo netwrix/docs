@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Report"
-description: "Sensitive Content Report"
+description: "Review paths and hit counts per collection where sensitive criteria matches were found, and see the Matches table, in Access Information Center."
 sidebar_position: 20
 ---
 

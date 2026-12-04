@@ -1,6 +1,6 @@
 ---
 title: "Technical Files"
-description: "Technical Files"
+description: "Learn about the technical files Identity Manager can use or generate in its lifecycle, such as appsettings.connection and appsettings.environment."
 sidebar_position: 40
 ---
 

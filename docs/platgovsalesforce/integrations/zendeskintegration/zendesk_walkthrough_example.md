@@ -1,5 +1,6 @@
 ---
 title: Zendesk Walkthrough Example
+description: "Follow a Strongpoint for Salesforce Zendesk walkthrough to add customizations and data records to a ticket, request approval, and push or complete the CR."
 ---
 
 # Overview

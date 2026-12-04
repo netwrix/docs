@@ -1,6 +1,6 @@
 ---
 title: "Amazon Web Services"
-description: "Amazon Web Services"
+description: "Learn how the Netwrix Auditor add-on collects AWS CloudTrail logs with a PowerShell script and keeps Amazon Web Services audit data for longer periods."
 sidebar_position: 20
 ---
 

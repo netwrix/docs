@@ -1,6 +1,6 @@
 ---
 title: "Standard Reference Tables & Views for the ADInventory Data Collector"
-description: "Standard Reference Tables & Views for the ADInventory Data Collector"
+description: "Find the standard reference tables and views for the Access Analyzer ADInventory Data Collector, plus the exception types it can identify."
 sidebar_position: 10
 ---
 

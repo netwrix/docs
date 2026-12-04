@@ -1,6 +1,6 @@
 ---
 title: "Exchange Mailbox (EWS)"
-description: "Exchange Mailbox (EWS)"
+description: "Add an Exchange Mailbox (EWS) source in Netwrix Data Classification to crawl and classify a single mailbox using Modern or Basic authentication."
 sidebar_position: 30
 ---
 

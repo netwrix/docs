@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the MySQL Solution"
-description: "Recommended Configurations for the MySQL Solution"
+description: "Learn the recommended Access Analyzer configurations for the MySQL Solution, including host lists, Connection Profile, daily schedule, and run order."
 sidebar_position: 10
 ---
 

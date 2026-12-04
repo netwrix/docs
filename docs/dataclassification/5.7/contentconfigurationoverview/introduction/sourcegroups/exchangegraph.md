@@ -1,6 +1,6 @@
 ---
 title: "Dynamic Source Groups — Exchange (Graph)"
-description: "Dynamic Source Groups — Exchange (Graph)"
+description: "Configure Exchange (Graph) dynamic source groups for Exchange Online in Data Classification, including crawl range, match rules, and In-Place Archive."
 sidebar_position: 15
 ---
 

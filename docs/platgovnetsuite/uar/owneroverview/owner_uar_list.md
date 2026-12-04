@@ -1,6 +1,6 @@
 ---
 title: "Owner User Access Reviews List"
-description: "Owner User Access Reviews List"
+description: "Filter, sort, and export your global and single user access reviews, and check review statuses in Strongpoint for NetSuite."
 sidebar_position: 10
 ---
 

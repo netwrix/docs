@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Find the server requirements for a production Netwrix Identity Recovery install, covering the application server, SQL Server, and RSAT extension."
 sidebar_position: 20
 ---
 

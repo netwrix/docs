@@ -1,6 +1,6 @@
 ---
 title: "WorkflowEntityTypeDisplayTable"
-description: "WorkflowEntityTypeDisplayTable"
+description: "Learn how the Identity Manager scaffolding creates the display table of a workflow entity, with the EntityType property and example XML."
 sidebar_position: 80
 ---
 

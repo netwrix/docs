@@ -1,6 +1,6 @@
 ---
 title: "Slack"
-description: "Slack"
+description: "Identity Manager Slack package manages Slack entities, with export through Usercube-Export-Scim.dll and fulfill through Usercube-Fulfill-Scim.dll."
 sidebar_position: 420
 ---
 

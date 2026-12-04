@@ -1,6 +1,6 @@
 ---
 title: "Backup & Restoration"
-description: "Backup & Restoration"
+description: "Learn how to back up and restore the Netwrix Activity Monitor Console and the deployed agents, which store configuration settings and activity log files."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Jobs"
-description: "Jobs"
+description: "Find Identity Manager job pages for cleaning old tasks, creating access certification and initialization jobs, and synchronizing connectors or agents."
 sidebar_position: 10
 ---
 

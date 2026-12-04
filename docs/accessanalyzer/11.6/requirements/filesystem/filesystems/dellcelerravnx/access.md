@@ -1,6 +1,6 @@
 ---
 title: "Dell Celerra & Dell VNX Access & Sensitive Data Auditing Configuration"
-description: "Dell Celerra & Dell VNX Access & Sensitive Data Auditing Configuration"
+description: "Learn how to assign group membership for Dell Celerra and Dell VNX devices in Computer Management so an account can be provisioned in Access Analyzer."
 sidebar_position: 10
 ---
 

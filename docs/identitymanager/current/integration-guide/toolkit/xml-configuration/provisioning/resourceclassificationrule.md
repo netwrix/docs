@@ -1,6 +1,6 @@
 ---
 title: "ResourceClassificationRule"
-description: ""
+description: "Classify resources in Identity Manager with a C# expression, with an example for Active Directory accounts based on dn values."
 sidebar_position: 11
 ---
 

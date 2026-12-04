@@ -1,6 +1,6 @@
 ---
 title: "XML Data Files"
-description: "XML Data Files"
+description: "Manage PolicyPak XML data files: modify, download, duplicate, or delete them, see linked groups, and create policies by upload, template, or GPO backup."
 sidebar_position: 20
 ---
 

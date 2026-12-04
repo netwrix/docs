@@ -1,6 +1,6 @@
 ---
 title: "Notifications Page"
-description: "Notifications Page"
+description: "Set up Identity Recovery email notifications for completed backup jobs, including SMTP server, encryption method, and sender details."
 sidebar_position: 30
 ---
 

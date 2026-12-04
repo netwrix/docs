@@ -1,6 +1,6 @@
 ---
 title: "AppSets: Why do some AppSets have pre-defined Item Level Targeting for an EXACT version number, and others say \"Version 7 to 99\" (or similar)?"
-description: "AppSets: Why do some AppSets have pre-defined Item Level Targeting for an EXACT version number, and others say \"Version 7 to 99\" (or similar)?"
+description: "Learn why some PolicyPak AppSets use Item Level Targeting for an exact version while others say Version 7 to 99, using the Snagit 10 and 11 AppSets."
 sidebar_position: 510
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ResourceCorrelationRule"
-description: ""
+description: "Learn how a correlation rule in Identity Manager links resources to their owners, with examples, confidence rates, and property details."
 sidebar_position: 12
 ---
 

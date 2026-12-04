@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Group Policy Results Report"
-description: "Microsoft Group Policy Results Report"
+description: "Learn how Netwrix PolicyPak GPCR goes beyond the Microsoft Group Policy Results report to define compliance standards and share reports across your network."
 sidebar_position: 10
 ---
 

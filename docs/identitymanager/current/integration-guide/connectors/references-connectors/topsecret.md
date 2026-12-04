@@ -1,6 +1,6 @@
 ---
 title: "Top Secret"
-description: "Top Secret"
+description: "Learn how the Identity Manager Top Secret connector exports users and profiles from a Top Secret (TSS) instance, as part of the Mainframe package."
 sidebar_position: 330
 ---
 

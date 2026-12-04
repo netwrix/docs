@@ -1,6 +1,6 @@
 ---
 title: "Ransomware Dashboard"
-description: "Ransomware Dashboard"
+description: "Use the Ransomware Dashboard in the Netwrix Activity Monitor App for Splunk to view potential perpetrators, outliers, and file system change events."
 sidebar_position: 20
 ---
 

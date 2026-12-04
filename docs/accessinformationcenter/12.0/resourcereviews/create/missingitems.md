@@ -1,6 +1,6 @@
 ---
 title: "Missing Items Window"
-description: "Missing Items Window"
+description: "Find out why Access Information Center flags resources in the Missing Items window when you import a CSV resource list in the review wizard."
 sidebar_position: 20
 ---
 

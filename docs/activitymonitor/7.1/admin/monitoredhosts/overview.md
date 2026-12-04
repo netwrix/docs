@@ -1,6 +1,6 @@
 ---
 title: "Monitored Hosts Tab"
-description: "Monitored Hosts Tab"
+description: "Learn how to add, edit, enable, disable, and remove monitored hosts and outputs, and read host status in the Activity Monitor Monitored Hosts tab."
 sidebar_position: 30
 ---
 

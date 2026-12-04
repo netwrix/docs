@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Group Policy Auditing"
-description: "Permissions for Group Policy Auditing"
+description: "Learn which rights and group memberships the 1Secure data collection account needs for Group Policy auditing, and how to assign registry key read permissions."
 sidebar_position: 20
 ---
 

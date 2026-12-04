@@ -1,6 +1,6 @@
 ---
 title: "Using PP SCRIPTS to Revert Start Menu"
-description: "Using PP SCRIPTS to Revert Start Menu"
+description: "Learn how to use PolicyPak Scripts to restore a messed-up Start Menu to the Microsoft default or force a specific start layout through a GPO."
 sidebar_position: 20
 ---
 # Using PP SCRIPTS to Revert Start Menu

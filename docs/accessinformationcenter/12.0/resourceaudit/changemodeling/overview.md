@@ -1,6 +1,6 @@
 ---
 title: "Change Modeling"
-description: "Change Modeling"
+description: "Model changes to resource access and group membership in the Access Information Center, and see their impact on access across targeted file systems."
 sidebar_position: 180
 ---
 

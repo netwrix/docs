@@ -1,6 +1,6 @@
 ---
 title: "RoleReviewNotification"
-description: "RoleReviewNotification"
+description: "Send an Identity Manager reminder notification for role review, with examples and properties for the interval, subject, and templates."
 sidebar_position: 50
 ---
 

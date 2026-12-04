@@ -1,6 +1,6 @@
 ---
 title: "Using PP Browser Router on Citrix or RDS servers with published browser applications"
-description: "Using PP Browser Router on Citrix or RDS servers with published browser applications"
+description: "Learn how to set up Netwrix PolicyPak Browser Router routes on the computer side for Citrix or RDS servers, so browsers route to one another quickly."
 sidebar_position: 10
 ---
 # Using PP Browser Router on Citrix or RDS servers with published browser applications

@@ -1,6 +1,6 @@
 ---
 title: "Installing Strongpoint for NetSuite"
-description: "Installing Strongpoint for NetSuite"
+description: "Install Strongpoint for NetSuite by adding the bundle, setting list segment rows to 1,000, assigning a license, and then running the spider."
 sidebar_position: 10
 ---
 

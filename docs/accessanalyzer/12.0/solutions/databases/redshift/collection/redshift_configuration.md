@@ -1,6 +1,6 @@
 ---
 title: "Redshift_Configuration Job"
-description: "Redshift_Configuration Job"
+description: "Learn how the Access Analyzer Redshift_Configuration job returns additional configuration settings from Redshift servers with a preconfigured query."
 sidebar_position: 10
 ---
 

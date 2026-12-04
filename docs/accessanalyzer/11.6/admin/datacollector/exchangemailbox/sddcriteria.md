@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMailbox: SDD Criteria"
-description: "ExchangeMailbox: SDD Criteria"
+description: "Use the SDD Criteria page in Access Analyzer to select system and user criteria for sensitive data discovery and store matches in the database."
 sidebar_position: 40
 ---
 

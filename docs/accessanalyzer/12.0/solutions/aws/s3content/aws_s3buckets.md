@@ -1,6 +1,6 @@
 ---
 title: "AWS_S3Buckets Job"
-description: "AWS_S3Buckets Job"
+description: "Use the AWS_S3Buckets job in Access Analyzer to summarize AWS S3 buckets, including total object size and counts, and review the S3 Buckets report."
 sidebar_position: 10
 ---
 

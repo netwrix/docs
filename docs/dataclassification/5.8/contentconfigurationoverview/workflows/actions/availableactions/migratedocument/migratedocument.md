@@ -1,6 +1,6 @@
 ---
 title: "Migrate Document"
-description: "Migrate Document"
+description: "Configure the Migrate Document action in Netwrix Data Classification to copy or move files between content sources, with stub file and redaction options."
 sidebar_position: 20
 ---
 

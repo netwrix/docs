@@ -1,6 +1,6 @@
 ---
 title: "PowerShellSync"
-description: "PowerShellSync"
+description: "Write a PowerShell script that exports external system data to CSV files, and configure the connection for Usercube synchronization."
 sidebar_position: 200
 ---
 

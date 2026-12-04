@@ -1,6 +1,6 @@
 ---
 title: "Microsoft 365"
-description: "Microsoft 365"
+description: "Configure Auditor to audit Microsoft 365 components, including Exchange Online, Microsoft Entra ID, MS Teams, and SharePoint Online."
 sidebar_position: 70
 ---
 

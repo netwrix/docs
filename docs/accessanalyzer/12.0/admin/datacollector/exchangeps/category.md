@@ -1,6 +1,6 @@
 ---
 title: "ExchangePS: Category"
-description: "ExchangePS: Category"
+description: "Set connection options and choose a query category in the ExchangePS Data Collector Wizard, including mailbox, public folder, and Exchange ActiveSync auditing."
 sidebar_position: 20
 ---
 

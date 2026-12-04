@@ -1,6 +1,6 @@
 ---
 title: "AD_ContainerPermissions Job"
-description: "AD_ContainerPermissions Job"
+description: "Learn how the Access Analyzer AD_ContainerPermissions Job reports Active Directory permissions on container objects, with analysis tasks and a report."
 sidebar_position: 20
 ---
 

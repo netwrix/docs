@@ -1,6 +1,6 @@
 ---
 title: "FS_ResourceBasedGroups Job"
-description: "FS_ResourceBasedGroups Job"
+description: "Model proposed changes, create groups, and update members to transform file server permissions to resource-based groups in Access Analyzer."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Additional Reviewer Membership Reviews"
-description: "Additional Reviewer Membership Reviews"
+description: "Learn how additional reviewers in Strongpoint for NetSuite complete role membership reviews, remove users from a role, and read review notes."
 sidebar_position: 20
 ---
 

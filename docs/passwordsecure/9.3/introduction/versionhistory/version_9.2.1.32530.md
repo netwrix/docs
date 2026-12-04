@@ -1,6 +1,6 @@
 ---
 title: "Version 9.2.1.32530"
-description: "Version 9.2.1.32530"
+description: "Password Secure 9.2.1.32530 release notes: new server and API changes, plus fixes for the Windows App, Web App, and browser extension."
 sidebar_position: 10
 ---
 

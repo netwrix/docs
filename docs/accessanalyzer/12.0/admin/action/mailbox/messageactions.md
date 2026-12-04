@@ -1,6 +1,6 @@
 ---
 title: "Mailbox: Message Actions"
-description: "Mailbox: Message Actions"
+description: "Choose what Access Analyzer does with messages that match your search criteria: delete, permanently delete, move, or remove attachments and body text."
 sidebar_position: 80
 ---
 

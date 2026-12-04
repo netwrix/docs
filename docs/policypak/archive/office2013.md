@@ -1,6 +1,6 @@
 ---
 title: "Lockdown Microsoft Office Suite 2013"
-description: "Lockdown Microsoft Office Suite 2013"
+description: "Learn how Netwrix PolicyPak delivers, enforces, and automatically remediates Microsoft Office 2013 settings for Outlook, Word, and Excel users."
 sidebar_position: 160
 ---
 

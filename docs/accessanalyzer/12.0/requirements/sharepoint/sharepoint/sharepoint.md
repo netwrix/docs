@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Support"
-description: "SharePoint Support"
+description: "Learn how Access Analyzer audits SharePoint on-premise and SharePoint Online, including supported versions, data collectors, permissions, and firewall ports."
 sidebar_position: 20
 ---
 

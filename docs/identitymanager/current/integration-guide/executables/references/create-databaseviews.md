@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Create-DatabaseViews"
-description: "Usercube-Create-DatabaseViews"
+description: "Generate zz_ prefixed SQL views of the entity model in the Identity Manager database, with an example command and argument descriptions."
 sidebar_position: 60
 ---
 
@@ -15,24 +15,24 @@ For every **EntityType**, a matching SQL view is created from the UR_Resource ta
 The following example allows the user to connect to Identity Manager server at `http://identitymanager.contoso.com`, using the ClientId `Job` and Secret `secret`, to generate views for Identity Manager's database.
 
 ```shell
-./Usercube-Create-DatabaseViews.exe --api-secret secret --api-client-id Job --api-url "http://identitymanager.contoso.com" --log-level Debug
+./Usercube-Create-DatabaseViews.exe --api-secret OPENID_CLIENT_SECRET --api-client-id Job --api-url "http://identitymanager.contoso.com" --log-level Debug
 ```
 
 ## Arguments
 
- | Argument Name | Details | 
- | --- | --- | 
- | --progress-use-database optional | **Type** String **Description** Update progress in the SQL database. | 
- | --progress-use-database-child-instance optional | **Type** String **Description** Initiate child task instance. | 
- | --progress-use-api optional | **Type** String **Description** Update progress with the API. | 
- | --- | --- | 
- | --- | --- | 
- | --api-client-id required | **Type** String **Description** Login used to authenticate to the server. Every request from agent to server needs to be authenticated with an [OpenIdClient](../../../integration-guide/toolkit/xml-configuration/access-control/openidclient) Connect ClientId/Secret pair, linked to a profile with the relevant permissions. | 
- | --api-secret required | **Type** String **Description** Password used to authenticate to the server. Every request from agent to server needs to be authenticated with an [OpenIdClient](../../../integration-guide/toolkit/xml-configuration/access-control/openidclient) Connect ClientId/Secret pair, linked to a profile with the relevant permissions. | 
- | --api-url required | **Type** String **Description** URL of Identity Manager server. | 
- | --- | --- | 
- | --- | --- | 
- | --log-level optional | **Type** LogLevel **Description** Level of log information among: `Verbose`; `Debug`; `Information`; `Warning`; `Error`; `Fatal`. | 
+ | Argument Name | Details |
+ | --- | --- |
+ | --progress-use-database optional | **Type** String **Description** Update progress in the SQL database. |
+ | --progress-use-database-child-instance optional | **Type** String **Description** Initiate child task instance. |
+ | --progress-use-api optional | **Type** String **Description** Update progress with the API. |
+ | --- | --- |
+ | --- | --- |
+ | --api-client-id required | **Type** String **Description** Login used to authenticate to the server. Every request from agent to server needs to be authenticated with an [OpenIdClient](../../../integration-guide/toolkit/xml-configuration/access-control/openidclient) Connect ClientId/Secret pair, linked to a profile with the relevant permissions. |
+ | --api-secret required | **Type** String **Description** Password used to authenticate to the server. Every request from agent to server needs to be authenticated with an [OpenIdClient](../../../integration-guide/toolkit/xml-configuration/access-control/openidclient) Connect ClientId/Secret pair, linked to a profile with the relevant permissions. |
+ | --api-url required | **Type** String **Description** URL of Identity Manager server. |
+ | --- | --- |
+ | --- | --- |
+ | --log-level optional | **Type** LogLevel **Description** Level of log information among: `Verbose`; `Debug`; `Information`; `Warning`; `Error`; `Fatal`. |
 
 You can explore created views in the Identity Manager database's Views folder in SQL Server Management Studio
 

@@ -1,6 +1,6 @@
 ---
 title: "NoSQL: Options"
-description: "NoSQL: Options"
+description: "Configure Enterprise Auditor sensitive data scan settings for scanning all or limited documents, storing discovered data, and resuming after an error."
 sidebar_position: 30
 ---
 

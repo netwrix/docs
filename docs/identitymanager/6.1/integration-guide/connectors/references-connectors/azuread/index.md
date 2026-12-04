@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID"
-description: "Microsoft Entra ID"
+description: "Configure the Microsoft Entra ID connector in Usercube to export users and groups to CSV files and to create, update, and delete objects."
 sidebar_position: 30
 ---
 

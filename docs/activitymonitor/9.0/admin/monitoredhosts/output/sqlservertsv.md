@@ -1,6 +1,6 @@
 ---
 title: "SQL Server JSON Log File"
-description: "SQL Server JSON Log File"
+description: "Look up every column SQL Server Activity Monitor writes to its JSON log file, with field types, descriptions, and JSON examples for errors, logins, and logouts."
 sidebar_position: 60
 ---
 

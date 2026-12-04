@@ -1,6 +1,6 @@
 ---
 title: "Usercube-RefreshSchema"
-description: "Usercube-RefreshSchema"
+description: "Use the Usercube-RefreshSchema executable to update the schemas of a connection in Identity Manager, with example syntax and a list of its arguments."
 sidebar_position: 330
 ---
 
@@ -18,15 +18,15 @@ The credentials used to connect to the connection come from the [appsettings.age
 
 ## Arguments
 
- | Name | Details | 
- | --- | --- | 
- | --connection-id \*required | **Type** Integer **Description** Id of a connection whose schemas are updated. See the [Connection](../../../integration-guide/toolkit/xml-configuration/connectors/connection) topic for additional information. | 
- | --- | --- | 
- | --- | --- | 
- | --api-client-id required | **Type** String **Description** Login used to authenticate to the server. Every request from agent to server needs to be authenticated with an [OpenIdClient](../../../integration-guide/toolkit/xml-configuration/access-control/openidclient) Connect ClientId/Secret pair, linked to a profile with the relevant permissions. | 
- | --api-secret required | **Type** String **Description** Password used to authenticate to the server. Every request from agent to server needs to be authenticated with an [OpenIdClient](../../../integration-guide/toolkit/xml-configuration/access-control/openidclient) Connect ClientId/Secret pair, linked to a profile with the relevant permissions. | 
- | --api-url required | **Type** String **Description** URL of Identity Manager server. | 
- | --- | --- | 
- | --- | --- | 
- | --log-level optional | **Type** LogLevel **Description** Level of log information among: `Verbose`; `Debug`; `Information`; `Warning`; `Error`; `Fatal`. | 
+ | Name | Details |
+ | --- | --- |
+ | --connection-id \*required | **Type** Integer **Description** Id of a connection whose schemas are updated. See the [Connection](../../../integration-guide/toolkit/xml-configuration/connectors/connection) topic for additional information. |
+ | --- | --- |
+ | --- | --- |
+ | --api-client-id required | **Type** String **Description** Login used to authenticate to the server. Every request from agent to server needs to be authenticated with an [OpenIdClient](../../../integration-guide/toolkit/xml-configuration/access-control/openidclient) Connect ClientId/Secret pair, linked to a profile with the relevant permissions. |
+ | --api-secret required | **Type** String **Description** Password used to authenticate to the server. Every request from agent to server needs to be authenticated with an [OpenIdClient](../../../integration-guide/toolkit/xml-configuration/access-control/openidclient) Connect ClientId/Secret pair, linked to a profile with the relevant permissions. |
+ | --api-url required | **Type** String **Description** URL of Identity Manager server. |
+ | --- | --- |
+ | --- | --- |
+ | --log-level optional | **Type** LogLevel **Description** Level of log information among: `Verbose`; `Debug`; `Information`; `Warning`; `Error`; `Fatal`. |
 

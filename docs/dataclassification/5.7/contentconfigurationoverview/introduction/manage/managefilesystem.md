@@ -1,6 +1,6 @@
 ---
 title: "Manage File System"
-description: "Manage File System"
+description: "Include or exclude files and folders from crawling in Data Classification and configure tagging to write classification attributes to files."
 sidebar_position: 50
 ---
 

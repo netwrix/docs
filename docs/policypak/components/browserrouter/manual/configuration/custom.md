@@ -1,6 +1,6 @@
 ---
 title: "Using Custom Policies"
-description: "Using Custom Policies"
+description: "Learn how to use custom policies in PolicyPak Browser Router to route websites to browsers like Opera and Vivaldi or to virtualized browsers."
 sidebar_position: 50
 ---
 

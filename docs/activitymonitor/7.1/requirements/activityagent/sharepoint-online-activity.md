@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online Activity Auditing Configuration"
-description: "SharePoint Online Activity Auditing Configuration"
+description: "Register Netwrix Activity Monitor with Microsoft Entra ID, grant permissions, and enable SharePoint Online auditing."
 sidebar_position: 60
 ---
 

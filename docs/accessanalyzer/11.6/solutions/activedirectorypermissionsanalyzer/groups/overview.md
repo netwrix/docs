@@ -1,6 +1,6 @@
 ---
 title: "2.Groups Job Group"
-description: "2.Groups Job Group"
+description: "See how the 2.Groups Job Group in Access Analyzer reports Active Directory permissions on group objects and shows who can modify group membership."
 sidebar_position: 40
 ---
 

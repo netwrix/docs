@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and Microsoft VDI – Better Together to Manage Applications' settings"
-description: "PolicyPak and Microsoft VDI – Better Together to Manage Applications' settings"
+description: "See how Netwrix PolicyPak Application Manager delivers and enforces application settings in Microsoft VDI sessions so users can't work around them."
 sidebar_position: 10
 ---
 # PolicyPak and Microsoft VDI – Better Together to Manage Applications' settings

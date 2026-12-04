@@ -1,6 +1,6 @@
 ---
 title: "**Risk Management**"
-description: "**Risk Management**"
+description: "Learn how Identity Manager Risk Management identifies risks in entitlement assignments, sets exemption policies, and computes risk scores."
 sidebar_position: 40
 ---
 

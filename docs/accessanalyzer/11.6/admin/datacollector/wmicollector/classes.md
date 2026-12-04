@@ -1,6 +1,6 @@
 ---
 title: "WMICollector: Classes"
-description: "WMICollector: Classes"
+description: "Choose the namespace and class to use as a data source in the Access Analyzer WMICollector Classes page, including the default root\\CIMV2 namespace."
 sidebar_position: 20
 ---
 

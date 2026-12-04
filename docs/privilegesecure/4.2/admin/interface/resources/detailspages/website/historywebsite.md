@@ -1,6 +1,6 @@
 ---
 title: "History Tab for Website"
-description: "History Tab for Website"
+description: "Review session history for a selected website resource in Privilege Secure, search entries, view session logs, and check status, user, and access policy."
 sidebar_position: 50
 ---
 

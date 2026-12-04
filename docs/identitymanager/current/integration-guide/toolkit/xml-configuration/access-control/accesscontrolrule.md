@@ -1,6 +1,6 @@
 ---
 title: "AccessControlRule"
-description: ""
+description: "Configure an access control rule in Identity Manager to give a profile permissions on an entity type, using entries and filters."
 sidebar_position: 3
 ---
 
@@ -66,6 +66,16 @@ This condition is actually a comparison expression between two elements:
 2. a comparison value that can be constant, or originating from the user profile.
 
 ![Access Control Filter Schema](/images/identitymanager/accesscontrolfilter_schema.webp)
+
+### Scope of a rule
+
+A request starts from an entity type and follows a path of navigation properties, called the query binding, to the entities it reads. The rules of a profile are resolved level by level along this path, starting with the rule of the entity type the request starts from:
+
+- The filters of the rule of the starting entity type restrict the rows the path starts from. They apply to standard requests and to requests built by the server. Selectors (dropdowns and pickers) ignore them and apply only the filters expressed on the path.
+- The resolution moves on to the next entity type of the path only while the matching rules have no filter. It stops at the first level where a rule with a filter matches. The rules of different levels are never combined.
+- The filter of a rule on an entity type that the path only goes through is ignored, unless it is expressed on the path itself.
+
+This scope is the same whatever the mode of the navigation validation (`Disabled`, `LogOnly` or `Enforced`).
 
 
 ### Examples
@@ -139,7 +149,7 @@ Technically speaking, the filter here says that the rule's permissions apply onl
 
 #### Multiple filters
 
-The following example gives to the `RoleOfficerByCategory` profile the permission to review the roles of users from `Directory_User`, but only the roles of a category assigned to the current user, and whose assignment is stated as pending the first approval out of 1, 2 or 3.
+The following example gives to the `RoleOfficerByCategory` profile the permission to review the roles of users from `Directory_User`, but only the roles of a category assigned to the current user, and whose assignment is stated as pending the first approval out of 1, 2, or 3.
 
 ```xml
 <AccessControlRule Identifier="RoleOfficerByCategory_AssignedSingleRole_ReviewRoles_Directory_User_8" DisplayName_L1="Role Officer - Review Roles" EntityType="AssignedSingleRole" Profile="RoleOfficerByCategory">

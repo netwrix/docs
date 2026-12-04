@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations"
-description: "Recommended Configurations"
+description: "Configure the Access Analyzer SQL Solution 0.Collection Job Group with the right host list, Connection Profile, daily schedule, and run order."
 sidebar_position: 10
 ---
 

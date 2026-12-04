@@ -1,6 +1,6 @@
 ---
 title: "Plan Change Management"
-description: "Plan Change Management"
+description: "Learn how to prepare your organization for Usercube as a new IGA tool by identifying impacted populations, estimating impact, and choosing actions."
 sidebar_position: 10
 ---
 

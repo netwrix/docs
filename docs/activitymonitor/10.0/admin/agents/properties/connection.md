@@ -1,6 +1,6 @@
 ---
 title: "Connection Tab"
-description: "Connection Tab"
+description: "Use the Connection tab in Activity Monitor agent properties to modify the agent host server name and credentials for the Activity Agent and Linux agent."
 sidebar_position: 1
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "IBM QRadar"
-description: "IBM QRadar"
+description: "Learn how the Netwrix Auditor Add-on for SIEM sends audit data to IBM QRadar, with prerequisites for the Auditor server and the script computer."
 sidebar_position: 100
 ---
 

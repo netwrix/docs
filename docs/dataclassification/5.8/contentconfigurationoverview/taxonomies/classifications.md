@@ -1,6 +1,6 @@
 ---
 title: "Classifications"
-description: "Classifications"
+description: "Learn how Data Classification classifications show a document's file size, file type, and language, and how to open a term in the taxonomy tree."
 sidebar_position: 120
 ---
 

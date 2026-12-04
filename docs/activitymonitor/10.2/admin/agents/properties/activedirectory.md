@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Tab"
-description: "Active Directory Tab"
+description: "Configure Netwrix Activity Monitor agent settings for domain controllers, including Harden the Agent, Safe Mode, and DNS host name resolution."
 sidebar_position: 10
 ---
 

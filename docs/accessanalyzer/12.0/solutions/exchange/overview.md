@@ -1,6 +1,6 @@
 ---
 title: "Exchange Solution"
-description: "Exchange Solution"
+description: "Use the Access Analyzer Exchange Solution to audit and report on Exchange, identify risk, understand usage, and find sensitive data in mailboxes."
 sidebar_position: 120
 ---
 

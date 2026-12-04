@@ -1,6 +1,6 @@
 ---
 title: "Authentication"
-description: "Authentication"
+description: "Learn how Identity Manager API authentication works with OpenIdConnect, including how to define an OpenIdClient and build the client_id parameter."
 sidebar_position: 10
 ---
 

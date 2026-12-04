@@ -1,6 +1,6 @@
 ---
 title: "SIEM"
-description: "SIEM"
+description: "Learn how Netwrix Auditor Add-on for SIEM sends audit data to AlienVault USM through the Netwrix_Auditor_Integration event log, and review the prerequisites."
 sidebar_position: 210
 ---
 

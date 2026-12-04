@@ -1,6 +1,6 @@
 ---
 title: "How can I minimize or eliminate requests to authenticate to Netwrix Auditor (and what permissions are needed to see PolicyPak's Netwrix Auditor Reports?)"
-description: "How can I minimize or eliminate requests to authenticate to Netwrix Auditor (and what permissions are needed to see PolicyPak's Netwrix Auditor Reports?)"
+description: "Learn how to reduce authentication prompts when viewing Netwrix Auditor data in the Netwrix PolicyPak MMC and grant users access to PolicyPak reports."
 sidebar_position: 20
 ---
 

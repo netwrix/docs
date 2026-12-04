@@ -1,6 +1,6 @@
 ---
 title: "Exceptions Report"
-description: "Exceptions Report"
+description: "See which trustees cause exceptions on a SharePoint resource in the Access Information Center Exceptions report, and how each was granted access."
 sidebar_position: 30
 ---
 

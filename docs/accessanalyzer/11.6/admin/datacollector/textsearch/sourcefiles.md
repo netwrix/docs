@@ -1,6 +1,6 @@
 ---
 title: "TextSearch: Source Files"
-description: "TextSearch: Source Files"
+description: "Set the location, file names, file types, options, and last modification time filter that define which files Enterprise Auditor searches."
 sidebar_position: 10
 ---
 

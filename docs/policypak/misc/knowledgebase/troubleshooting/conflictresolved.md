@@ -1,6 +1,6 @@
 ---
 title: "What is the processing order of all policies and how are conflicts resolved (and how can I see the final RsOP) of those policies (between GPO, Cloud, XML, etc)?"
-description: "What is the processing order of all policies and how are conflicts resolved (and how can I see the final RsOP) of those policies (between GPO, Cloud, XML, etc)?"
+description: "Learn the precedence order Netwrix PolicyPak uses when Group Policy, PolicyPak Cloud, and XML file sources set the same value, and how conflicts resolve."
 sidebar_position: 40
 ---
 

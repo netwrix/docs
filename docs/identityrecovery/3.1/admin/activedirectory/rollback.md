@@ -1,6 +1,6 @@
 ---
 title: "Rollback Objects"
-description: "Rollback Objects"
+description: "Learn how to revert an Active Directory object to a previous backup in Identity Recovery, choosing attributes, a domain controller, and credentials."
 sidebar_position: 10
 ---
 

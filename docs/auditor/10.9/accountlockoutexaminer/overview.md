@@ -1,6 +1,6 @@
 ---
 title: "Account Lockout Examiner"
-description: "Account Lockout Examiner"
+description: "Find out why an Active Directory account keeps locking out with Netwrix Account Lockout Examiner, and compare version 4.1 with 5.x features and upgrade advice."
 sidebar_position: 90
 ---
 

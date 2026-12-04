@@ -1,6 +1,6 @@
 ---
 title: "Configuration > Redshift_DatabaseSizing Job"
-description: "Configuration > Redshift_DatabaseSizing Job"
+description: "Use the Access Analyzer Redshift_DatabaseSizing job to view Redshift database details and overall size, with analysis tasks and a Database Sizing report."
 sidebar_position: 30
 ---
 

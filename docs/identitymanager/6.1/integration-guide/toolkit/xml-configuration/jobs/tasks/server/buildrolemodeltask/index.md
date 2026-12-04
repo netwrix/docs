@@ -1,6 +1,6 @@
 ---
 title: "BuildRoleModelTask"
-description: "BuildRoleModelTask"
+description: "Apply role naming rules in Identity Manager to generate single roles and navigation rules from resources that match a given pattern."
 sidebar_position: 10
 ---
 

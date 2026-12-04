@@ -1,6 +1,6 @@
 ---
 title: "Show Elements List"
-description: "Show Elements List"
+description: "Use the Show Elements List in PolicyPak DesignStudio to find elements by name or ID number and see which are un-configured or work in Community Edition."
 sidebar_position: 20
 ---
 

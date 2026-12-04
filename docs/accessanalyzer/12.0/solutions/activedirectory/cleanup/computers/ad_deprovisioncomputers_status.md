@@ -1,6 +1,6 @@
 ---
 title: "AD_DeprovisionComputers_Status Job"
-description: "AD_DeprovisionComputers_Status Job"
+description: "Track computer deprovisioning progress in Access Analyzer with the Computer Deprovisioning report, which shows a cleanup progress line chart and detail tables."
 sidebar_position: 20
 ---
 

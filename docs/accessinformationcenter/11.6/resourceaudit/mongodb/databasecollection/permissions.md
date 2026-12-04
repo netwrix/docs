@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "Permissions Report"
+description: "See which permissions each trustee has on a selected resource, including direct and inherited rights, in Access Information Center."
 sidebar_position: 10
 ---
 

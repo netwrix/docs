@@ -1,6 +1,6 @@
 ---
 title: "Enable HTTP or HTTPS"
-description: "Enable HTTP or HTTPS"
+description: "Learn the commands to enable and check HTTP or HTTPS on a vFiler so the Activity Monitor Activity Agent can send ONTAPI calls to its data LIF."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Add New Resource Wizard"
-description: "Add New Resource Wizard"
+description: "Add a File System, SharePoint, or group resource in Access Information Center, assign owners, and set access groups with the five-page wizard."
 sidebar_position: 10
 ---
 

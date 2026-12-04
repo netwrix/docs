@@ -1,6 +1,6 @@
 ---
 title: "I installed the Admin Console MSI, but I don't see the PolicyPak node when I go to edit a GPO. Why?"
-description: "I installed the Admin Console MSI, but I don't see the PolicyPak node when I go to edit a GPO. Why?"
+description: "Find out why the Netwrix PolicyPak node is missing when you edit a GPO after the Admin Console MSI install, and which .Net Framework version to use."
 sidebar_position: 20
 ---
 

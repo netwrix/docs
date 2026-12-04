@@ -1,6 +1,6 @@
 ---
 title: "Activity Statistics Report"
-description: "Activity Statistics Report"
+description: "Review user activity by trustee on a selected server in Access Information Center, with Reads, Writes, Manages, and Deletes counts plus trend graphs."
 sidebar_position: 20
 ---
 

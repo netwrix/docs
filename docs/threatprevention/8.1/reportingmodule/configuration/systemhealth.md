@@ -1,6 +1,6 @@
 ---
 title: "System Health Interface"
-description: "System Health Interface"
+description: "Check whether Netwrix Threat Prevention application server services are online or offline and review each service's host, type, and status."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure FPolicy"
-description: "Configure FPolicy"
+description: "Configure FPolicy for Activity Monitor on NetApp SVMs, using automatic or manual setup, with TLS authentication, certificates, and Persistent Store options."
 sidebar_position: 30
 ---
 

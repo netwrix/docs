@@ -1,6 +1,6 @@
 ---
 title: "Active Directory App for QRadar"
-description: "Active Directory App for QRadar"
+description: "Install the Netwrix Active Directory App for QRadar, set up log sources for Threat Prevention data, and index StealthINTERCEPT logs to improve app performance."
 sidebar_position: 10
 ---
 

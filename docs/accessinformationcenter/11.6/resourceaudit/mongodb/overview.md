@@ -1,6 +1,6 @@
 ---
 title: "MongoDB Reports"
-description: "MongoDB Reports"
+description: "Explore MongoDB resources in the Resource Audit interface of Access Information Center and find Permissions and Sensitive Data Content reports."
 sidebar_position: 80
 ---
 

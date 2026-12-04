@@ -1,6 +1,6 @@
 ---
 title: "Group Policy"
-description: "Group Policy"
+description: "Configure the Group Policy data source in a Netwrix Auditor monitoring plan, including the domain and data collecting account options."
 sidebar_position: 100
 ---
 

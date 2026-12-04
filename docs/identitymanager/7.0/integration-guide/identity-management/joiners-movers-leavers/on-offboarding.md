@@ -1,6 +1,6 @@
 ---
 title: "Onboarding and Offboarding"
-description: "Onboarding and Offboarding"
+description: "Learn how Identity Manager handles onboarding and offboarding, from entitlement fulfillment for new users to removal at the end of the period of validity."
 sidebar_position: 10
 ---
 

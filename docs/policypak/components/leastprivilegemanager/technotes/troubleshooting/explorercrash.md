@@ -1,6 +1,6 @@
 ---
 title: "How-to Fix EXPLORER.EXE crash when right-clicking document files, pdf, docx, xlsx, etc.?"
-description: "How-to Fix EXPLORER.EXE crash when right-clicking document files, pdf, docx, xlsx, etc.?"
+description: "Stop EXPLORER.EXE from crashing on right-click by using Group Policy Preference items to delete SecureCopy registry keys that conflict with shell extensions."
 sidebar_position: 130
 ---
 

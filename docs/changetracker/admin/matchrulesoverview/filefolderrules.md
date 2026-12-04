@@ -1,6 +1,6 @@
 ---
 title: "File and Folder Match Filters for Inclusion and Exclusion Rules"
-description: "File and Folder Match Filters for Inclusion and Exclusion Rules"
+description: "Learn how to use Netwrix Change Tracker Enterprise match filters and Custom Pathmatch Definitions to include or exclude files and folders and cut change noise."
 sidebar_position: 10
 ---
 

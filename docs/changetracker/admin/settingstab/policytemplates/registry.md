@@ -1,6 +1,6 @@
 ---
 title: "Policy Templates: Registry"
-description: "Policy Templates: Registry"
+description: "Learn how to monitor Windows Registry keys and values in Change Tracker, add keys to a policy template, and filter trackers with exclusion rules."
 sidebar_position: 70
 ---
 

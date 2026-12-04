@@ -1,6 +1,6 @@
 ---
 title: "Create a Connector"
-description: "Create a Connector"
+description: "Implement a connector via XML to connect Netwrix Identity Manager to an external system, with the entity model, entity mapping, and permissions."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Alerts Timeline"
-description: "Alerts Timeline"
+description: "Review triggered alerts in Netwrix 1Secure, see the top 5 alert types by count, and filter by organization, alert, item, or timeframe."
 sidebar_position: 20
 ---
 

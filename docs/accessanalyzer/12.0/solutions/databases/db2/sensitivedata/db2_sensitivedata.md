@@ -1,6 +1,6 @@
 ---
 title: "Db2_SensitiveData Job"
-description: "Db2_SensitiveData Job"
+description: "Learn how the Access Analyzer Db2_SensitiveData job finds sensitive data in Db2 database servers, and review its analysis tasks and reports."
 sidebar_position: 10
 ---
 

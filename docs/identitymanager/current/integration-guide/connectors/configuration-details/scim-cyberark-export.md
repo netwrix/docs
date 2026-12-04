@@ -1,6 +1,6 @@
 ---
 title: "Export CyberArk Data via SCIM"
-description: "Export CyberArk Data via SCIM"
+description: "Set up a SCIM connector in Identity Manager to export CyberArk users, containers, and groups to CSV files for upward data synchronization."
 sidebar_position: 160
 ---
 
@@ -12,7 +12,7 @@ This guide shows how to set up a [SCIM](../../../integration-guide/connectors/re
 
 ### External system configuration
 
-Usually CyberArk provides the environment to use AAM (_Application Access Manager_) and SCIM (_System for Cross-domain Identity Management_). For example, PrivateArk Server, PrivateArk and other tools can be found on a VM-based environment.
+Usually CyberArk provides the environment to use AAM (_Application Access Manager_) and SCIM (_System for Cross-domain Identity Management_). For example, PrivateArk Server, PrivateArk, and other tools can be found on a VM-based environment.
 
 It is strongly recommended that you follow the official **CyberArk SCIM Server Implementation Guide** (the CyberArk team can provide this document) to set up the environment. When you've completed the installation or if CyberArk has already installed it, you can verify the installation:
 
@@ -20,7 +20,7 @@ It is strongly recommended that you follow the official **CyberArk SCIM Server I
 2. Check the presence of the following objects:
 
     - `Encryption-key`: The SCIM Server uses a local cache to store objects retrieved from the
-Vault. Although no credentials (other than the ones in the SCIM Config safe, which aren't stored on the cache) are retrieved, we encrypt the cache with this encryption key. The key is randomly generated, and not exposed by the installer, but can be changed if desired.
+Vault. Although no credentials (other than the ones in the SCIM Config safe, which aren't stored on the cache) are retrieved, the cache is encrypted with this encryption key. The key is randomly generated, and not exposed by the installer, but can be changed if desired.
     - `GlobalConfig.yml`: This is the configuration file for the overall SCIM server settings. It is
 responsible for the setting of performance parameters and additional added features.
     - `Usercube-account`: This is a privileged account to allow Identity Manager to authenticate its
@@ -39,7 +39,7 @@ Accounts, Permissions, and Users. This user is required by the CyberArk's Comman
         - `Client-user`: This is a CyberArk user for authenticating requests made to the SCIM server
 using the REST API. (The name Client-user' can change and be replaced by Identity Manager-user' for example.)
 
-Now we can consider that the installation is correct, the login is `Usercube-user` and the password `CyberArk1`.
+The installation is now correct; the login is `Usercube-user` and the password `CyberArk1`.
 
 ### Identity Manager configuration
 
@@ -69,8 +69,8 @@ In the newly created subsection, fill in:
 
 - The **Server** attribute with the CyberArk's address. It has the form:
 `https://host:port/CyberArk/scim`.
-- The **Login** attribute with the User's login value (in our example, `Usercube-user`).
-- The **Password** attribute with the User's login value (in our example, `Cyberark1`).
+- The **Login** attribute with the User's login value (in this example, `Usercube-user`).
+- The **Password** attribute with the User's login value (in this example, `Cyberark1`).
 
 > For example:
 >
@@ -119,7 +119,7 @@ The `Filter` and `FilterGroup` setting syntax is detailed in the [SCIM](../../..
 
 The following example sets up the **Users**, **ContainerPermissions**, **Containers** and **Groups** for export.
 
-For **Users**, we give an example for each type of attribute:
+For **Users**, here is an example for each type of attribute:
 
 - **userName** is an attribute of the base schema.
 - **ldapFullDN** is an attribute of the `urn:ietf:params:scim:schemas:cyberark:1.0:User` schema
@@ -182,7 +182,7 @@ It is strongly recommended that the applicative configuration be stored the
 - Use the [Connector](../../../integration-guide/toolkit/xml-configuration/connectors/connector) element to
   declare the connector with the following attributes:
 
-    - **Identifier** identifies this connector in the applicative configuration. We recommend using
+    - **Identifier** identifies this connector in the applicative configuration. Netwrix recommends using
       a meaningful name such as `CyberArk`. If several connections to several CyberArk targets are
       possible, only one CyberArk Connector per Agent is used. See the
       [Create a Working Directory](../../../installation-guide/production-ready/working-directory)
@@ -193,7 +193,7 @@ It is strongly recommended that the applicative configuration be stored the
       [appsettings.agent](../../../integration-guide/network-configuration/agent-configuration/appsettings-agent) >
       OpenID > AgentIdentifier.
 
-- Don't forget the `<?xml>` and `<ConfigurationFile>` elements (see example below).
+- Don't forget the `<?xml>` and `<ConfigurationFile>` elements (see the following example).
 
 > This example declares the `CyberArk` connector on the `Local` agent:
 >
@@ -454,7 +454,7 @@ usually declared in the configuration root folder `Nav.xml` file.
 
 #### Child menu item
 
-It is strongly recommended to use a new ```CyberArk Nav.xml``` file in the ```SCIMCyberArk``` connector's folder in order to add the CyberArk SCIM objects menu item.
+It is strongly recommended to use a new ```CyberArk Nav.xml``` file in the ```SCIMCyberArk``` connector's folder to add the CyberArk SCIM objects menu item.
 
 ##### Example
 
@@ -702,7 +702,7 @@ The ```ClientId/Secret``` pair hence created must be associated with the profile
 The following example creates a ```ClientId/Secret``` pair to be used by the Agent to authenticate to the Server and complete Jobs. The secret is hashed with the [Usercube-New-OpenIDSecret](../../../integration-guide/executables/references/new-openidsecret) tool.
 
 ```xml
-Conf/OpenIdClients.xml ... <OpenIdClient Identifier="Job" HashedSecret="K7gNU3sdo+Op8wNhqoVWhr5v6s1xYv72ol/pe/Unols=" DisplayName_L1="ClientId for Jobs" DisplayName_L2="ClientId pour les jobs" Profile="Administrator" /> ...
+Conf/OpenIdClients.xml ... <OpenIdClient Identifier="Job" HashedSecret="OPENID_CLIENT_HASH" DisplayName_L1="ClientId for Jobs" DisplayName_L2="ClientId pour les jobs" Profile="Administrator" /> ...
 ````
 
 #### Set up the Agent to use ClientId/Secret pairs
@@ -724,7 +724,7 @@ The Job itself uses the `DefaultOpenIdClient` value.
 >
 >                             appsettings.agent.json
 >
-> { ... "OpenID":{ "OpenIdClients": { "Job": "secret" }, "DefaultOpenIdClient": "Job" } }
+> { ... "OpenID":{ "OpenIdClients": { "Job": "OPENID_CLIENT_SECRET" }, "DefaultOpenIdClient": "Job" } }
 >
 > ```
 >
@@ -769,7 +769,7 @@ using the "Job/secret" authentication pair to connect to the Identity Manager Se
 
                     ```
 
-./Usercube-Invoke-Job.exe -j "CyberArk_Synchronize_Complete_Manually" --api-secret secret
+./Usercube-Invoke-Job.exe -j "CyberArk_Synchronize_Complete_Manually"
 --api-client-id Job --api-url "http://identitymanager.contoso.com"
 
 ````

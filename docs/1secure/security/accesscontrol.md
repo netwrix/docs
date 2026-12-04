@@ -1,6 +1,6 @@
 ---
 title: "Access Control"
-description: "Access Control"
+description: "Learn how Netwrix 1Secure segregates data by tenant and limits access with Azure AD accounts, Multi-Factor Authentication, and audited admin activity."
 sidebar_position: 30
 ---
 

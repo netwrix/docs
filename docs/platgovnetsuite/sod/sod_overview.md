@@ -1,6 +1,6 @@
 ---
 title: "SoD Overview"
-description: "SoD Overview"
+description: "Learn how Advanced SoD in Strongpoint for NetSuite logs violations, blocks critical role assignments, and handles exemptions for onboarding and offboarding."
 sidebar_position: 170
 ---
 

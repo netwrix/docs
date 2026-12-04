@@ -1,6 +1,6 @@
 ---
 title: "DisplayTable"
-description: ""
+description: "Set the design of an Identity Manager display table to table, list, or resourcetable, and set column properties for sorting and filtering."
 sidebar_position: 4
 ---
 

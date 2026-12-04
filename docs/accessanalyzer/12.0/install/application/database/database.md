@@ -1,6 +1,6 @@
 ---
 title: "Access Analyzer Database"
-description: "Access Analyzer Database"
+description: "Learn how the Access Analyzer database works, which permissions its account needs, what affects database size, and how to create and secure it in SQL Server."
 sidebar_position: 10
 ---
 

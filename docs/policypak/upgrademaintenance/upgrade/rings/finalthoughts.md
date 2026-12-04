@@ -1,6 +1,6 @@
 ---
 title: "Final Thoughts on Rings"
-description: "Final Thoughts on Rings"
+description: "Learn how PolicyPak suggests using rings to roll out the PolicyPak CSE, from a quick check on a few computers to about 30% and then the remainder."
 sidebar_position: 40
 ---
 

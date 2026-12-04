@@ -1,6 +1,6 @@
 ---
 title: "Exceptions Node Reports"
-description: "Exceptions Node Reports"
+description: "Learn how the Exceptions node in Access Information Center lists reports for disabled users, open resources, and stale users on file system servers."
 sidebar_position: 120
 ---
 

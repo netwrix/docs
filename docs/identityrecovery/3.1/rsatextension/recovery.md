@@ -1,6 +1,6 @@
 ---
 title: "Restore an Object"
-description: "Restore an Object"
+description: "Learn how to restore deleted users, computers, groups, and OUs from the Recycle Bin in ADUC using the Object Recovery wizard in Netwrix Identity Recovery."
 sidebar_position: 20
 ---
 

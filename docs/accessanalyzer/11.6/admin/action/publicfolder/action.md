@@ -1,6 +1,6 @@
 ---
 title: "Public Folder: Action"
-description: "Public Folder: Action"
+description: "Choose in Access Analyzer whether to define a new action or roll back a previously executed action on public folders; the Steps pane adjusts to match."
 sidebar_position: 10
 ---
 

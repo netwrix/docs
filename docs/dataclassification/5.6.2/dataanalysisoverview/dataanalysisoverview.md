@@ -1,6 +1,6 @@
 ---
 title: "Data Analysis"
-description: "Data Analysis"
+description: "View reports on product operation, indexing, and classification results, and use DSAR search in the Netwrix Data Classification management console."
 sidebar_position: 120
 ---
 

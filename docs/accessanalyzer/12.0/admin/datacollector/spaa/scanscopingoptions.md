@@ -1,6 +1,6 @@
 ---
 title: "SPAA: Scan Scoping Options"
-description: "SPAA: Scan Scoping Options"
+description: "Scope Access Analyzer SharePoint scans by adding or importing URLs, choosing include or exclude, and setting up host named site collections and virtual hosts."
 sidebar_position: 50
 ---
 

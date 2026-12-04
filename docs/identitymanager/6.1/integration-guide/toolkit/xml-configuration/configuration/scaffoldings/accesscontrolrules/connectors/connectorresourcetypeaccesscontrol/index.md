@@ -1,6 +1,6 @@
 ---
 title: "ConnectorResourceTypeAccessControl"
-description: "ConnectorResourceTypeAccessControl"
+description: "Generate access control rules that let a profile create and update resource types from the connector screen in Identity Manager."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Licensing Page"
-description: "Licensing Page"
+description: "Check whether your Identity Recovery license is valid and when it expires, and import a license key file to replace the 14-day trial license."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Agent Service Fails to Start Due to Service Timeout"
-description: "Agent Service Fails to Start Due to Service Timeout"
+description: "Fix an Agent service that fails to start in Threat Prevention by setting the NT Service timeout higher than the default of 30 seconds."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "What Logs do I need to send for troubleshooting LT (License Tool) or other MMC / .Net related functions?"
-description: "What Logs do I need to send for troubleshooting LT (License Tool) or other MMC / .Net related functions?"
+description: "Find which Netwrix PolicyPak logs to collect for the MMC editor or .NET tools like the License Tool, then ZIP the folder and upload it to your support case."
 sidebar_position: 30
 ---
 

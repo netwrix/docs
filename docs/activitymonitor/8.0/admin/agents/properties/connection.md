@@ -1,6 +1,6 @@
 ---
 title: "Connection Tab"
-description: "Connection Tab"
+description: "Use the Connection tab in Activity Monitor to change the agent host server name and the credentials for installation and communication, then test them."
 sidebar_position: 60
 ---
 

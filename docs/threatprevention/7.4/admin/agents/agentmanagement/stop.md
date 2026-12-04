@@ -1,6 +1,6 @@
 ---
 title: "Stop Agent"
-description: "Stop Agent"
+description: "Stop the Agent on a server in Threat Prevention for troubleshooting by using the Agents interface, entering credentials, and checking the task status."
 sidebar_position: 20
 ---
 

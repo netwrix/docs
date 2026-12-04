@@ -1,6 +1,6 @@
 ---
 title: "0-FSDFS System Scans Job"
-description: "0-FSDFS System Scans Job"
+description: "Learn how the Access Analyzer 0-FSDFS System Scans job enumerates root and link targets in the distributed file system and builds a dynamic host list."
 sidebar_position: 20
 ---
 

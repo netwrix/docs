@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak details with GPO contents appear deleted. How can I restore them?"
-description: "PolicyPak details with GPO contents appear deleted. How can I restore them?"
+description: "Learn how to restore PolicyPak settings that appear deleted from a GPO, using a full GPO backup or an Active Directory backup and Import from XML."
 sidebar_position: 10
 ---
 

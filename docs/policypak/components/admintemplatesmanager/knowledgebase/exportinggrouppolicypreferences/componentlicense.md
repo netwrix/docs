@@ -1,6 +1,6 @@
 ---
 title: "Where is my PolicyPak Preferences Component license and how do I request one?"
-description: "Where is my PolicyPak Preferences Component license and how do I request one?"
+description: "Find out why the Netwrix PolicyPak Preferences component is available only on request, when you need a license, and how to ask for one through Netwrix Support."
 sidebar_position: 10
 ---
 

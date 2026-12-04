@@ -1,6 +1,6 @@
 ---
 title: "Backup, Restore, and XML Export and Import"
-description: "Backup, Restore, and XML Export and Import"
+description: "Learn how to back up and restore Netwrix PolicyPak Application Settings Manager data with GPMC, and export and import AppSet settings as XML."
 sidebar_position: 50
 ---
 

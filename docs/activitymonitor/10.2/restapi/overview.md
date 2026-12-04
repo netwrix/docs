@@ -1,6 +1,6 @@
 ---
 title: "REST API"
-description: "REST API"
+description: "Learn how the Netwrix Activity Monitor REST API lets you manage agents, monitored hosts and services, and AD monitoring through the API Server."
 sidebar_position: 60
 ---
 

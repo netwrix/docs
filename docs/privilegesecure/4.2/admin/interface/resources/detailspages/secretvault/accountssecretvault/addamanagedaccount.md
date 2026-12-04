@@ -1,6 +1,6 @@
 ---
 title: "Add a Managed Account Window"
-description: "Add a Managed Account Window"
+description: "Learn how to add a managed account in Privilege Secure by entering the resource name, username, and optional password, then saving it to the secret vault."
 sidebar_position: 10
 ---
 

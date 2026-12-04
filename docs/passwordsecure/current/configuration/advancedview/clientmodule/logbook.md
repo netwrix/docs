@@ -1,6 +1,6 @@
 ---
 title: "Logbook"
-description: "Logbook"
+description: "View, filter, and group Netwrix Password Secure logbook entries to see which user changed what, with MSSQL archiving and Syslog transfer."
 sidebar_position: 70
 ---
 

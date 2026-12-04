@@ -1,6 +1,6 @@
 ---
 title: "Membership Changes Report"
-description: "Membership Changes Report"
+description: "Use Access Information Center to see groups with membership changes on a selected domain, with Added or Removed change types."
 sidebar_position: 20
 ---
 

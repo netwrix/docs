@@ -1,6 +1,6 @@
 ---
 title: "Date Last Used"
-description: "Date Last Used"
+description: "Learn how Strongpoint for Salesforce uses Date Last Used to show when customizations were last used, and how to set the DLU expiration period."
 sidebar_position: 40
 ---
 

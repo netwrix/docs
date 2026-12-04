@@ -1,6 +1,6 @@
 ---
 title: "NDC Server"
-description: "NDC Server"
+description: "Learn how to deploy Netwrix Data Classification Server on a physical server or virtual machine, and when to use Distributed Query Server mode."
 sidebar_position: 10
 ---
 

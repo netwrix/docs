@@ -1,6 +1,6 @@
 ---
 title: "What are the PolicyPak Build and Version numbers?"
-description: "What are the PolicyPak Build and Version numbers?"
+description: "Learn how to read PolicyPak build and version numbers, including the CSE number, the update letter, and the build number shown on Application Manager Paks."
 sidebar_position: 20
 ---
 

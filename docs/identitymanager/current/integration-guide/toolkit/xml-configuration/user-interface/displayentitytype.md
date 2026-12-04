@@ -1,6 +1,6 @@
 ---
 title: "DisplayEntityType"
-description: ""
+description: "Configure how Identity Manager displays an entity type in the UI, including its icon, color, plural display name, and dropdown priority."
 sidebar_position: 2
 ---
 

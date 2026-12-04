@@ -1,6 +1,6 @@
 ---
 title: "Technical Files"
-description: "Technical Files"
+description: "Find information about the technical files that Usercube can use or generate in its lifecycle, including the appsettings.connection file."
 sidebar_position: 40
 ---
 

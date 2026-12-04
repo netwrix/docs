@@ -1,6 +1,6 @@
 ---
 title: "System Settings Interface"
-description: "System Settings Interface"
+description: "Open the System Settings interface in Threat Prevention to reach system logs, user access controls, and licensing from the gear icon Configuration menu."
 sidebar_position: 30
 ---
 

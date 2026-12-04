@@ -1,6 +1,6 @@
 ---
 title: "Branding and Customization"
-description: "Branding and Customization"
+description: "Create a Global Settings Policy in PolicyPak to customize the Admin Approval, Block Message, and Self Elevate dialogs that users see."
 sidebar_position: 70
 ---
 

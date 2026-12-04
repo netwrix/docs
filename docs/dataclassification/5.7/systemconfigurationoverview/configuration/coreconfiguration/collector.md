@@ -1,6 +1,6 @@
 ---
 title: "Collector"
-description: "Collector"
+description: "Configure Netwrix Data Classification settings for max document size, collector threads, document images, and duplicate detection."
 sidebar_position: 30
 ---
 

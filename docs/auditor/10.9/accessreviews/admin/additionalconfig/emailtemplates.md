@@ -1,6 +1,6 @@
 ---
 title: "Email Templates"
-description: "Email Templates"
+description: "Customize the HTML notification email templates in Access Reviews, including substitution tokens and subject lines."
 sidebar_position: 10
 ---
 

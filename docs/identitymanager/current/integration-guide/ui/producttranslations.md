@@ -1,6 +1,6 @@
 ---
 title: "Import Product Translations into Identity Manager"
-description: "Import Product Translations into Identity Manager"
+description: "Learn how to write a JSON translation file and import product translations into Identity Manager with the configuration tool's --product-translation argument."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Linux Platform Policy Configuration"
-description: "Linux Platform Policy Configuration"
+description: "Configure Linux platform policy settings in Netwrix Privilege Secure, including built-in account, password complexity, scan schedule, and reset on mismatch."
 sidebar_position: 40
 ---
 

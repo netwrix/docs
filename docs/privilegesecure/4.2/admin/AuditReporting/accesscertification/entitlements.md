@@ -1,6 +1,6 @@
 ---
 title: "Entitlements Tab for Access Certification"
-description: "Entitlements Tab for Access Certification"
+description: "Review, approve, or deny user access entitlements in an access certification task, then commit changes and export them as CSV in Privilege Secure."
 sidebar_position: 20
 ---
 

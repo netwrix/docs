@@ -1,6 +1,6 @@
 ---
 title: "Access Report"
-description: "Access Report"
+description: "See which trustees have access to a domain object in Access Information Center, and how each trustee's rights are granted."
 sidebar_position: 10
 ---
 

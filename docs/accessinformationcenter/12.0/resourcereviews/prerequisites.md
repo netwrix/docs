@@ -1,6 +1,6 @@
 ---
 title: "Data Collection & Automation Prerequisites"
-description: "Data Collection & Automation Prerequisites"
+description: "Find the Access Analyzer job settings and Access Information Center group requirements for resource review data collection and automation."
 sidebar_position: 10
 ---
 

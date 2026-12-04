@@ -1,6 +1,6 @@
 ---
 title: "Tuning Group Policy Compliance Reporter"
-description: "Tuning Group Policy Compliance Reporter"
+description: "Learn how PolicyPak GPCR endpoints trigger the auditor, how much bandwidth each audit uses, and how ADMX files tune how often they contact the server."
 sidebar_position: 10
 ---
 

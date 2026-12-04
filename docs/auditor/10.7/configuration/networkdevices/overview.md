@@ -1,6 +1,6 @@
 ---
 title: "Network Devices"
-description: "Network Devices"
+description: "Find the steps to configure Cisco, Fortinet FortiGate, PaloAlto, Juniper, SonicWall, HPE Aruba, and Pulse Secure devices for monitoring in Netwrix Auditor."
 sidebar_position: 80
 ---
 

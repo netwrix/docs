@@ -1,6 +1,6 @@
 ---
 title: "Resources Page"
-description: "Resources Page"
+description: "See onboarded resources in Privilege Secure with their sessions, policies, and service accounts, and add, remove, or scan host resources."
 sidebar_position: 50
 ---
 

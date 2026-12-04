@@ -1,6 +1,6 @@
 ---
 title: "CLU: Summary"
-description: "CLU: Summary"
+description: "Review the query you created or edited on the Summary page of the Access Analyzer Command Line Utility Data Collector Wizard, then click Finish to save."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SPAA: Bulk Import Settings"
-description: "SPAA: Bulk Import Settings"
+description: "Configure Access Analyzer bulk import settings for access scan results and sensitive content scan results, including the Set Host ID option."
 sidebar_position: 80
 ---
 

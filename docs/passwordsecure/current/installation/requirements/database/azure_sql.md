@@ -1,6 +1,6 @@
 ---
 title: "Azure SQL"
-description: "Azure SQL"
+description: "Learn how Netwrix Password Secure works with Azure SQL, including SQL Authentication for the service user, database creation, and recommended collation."
 sidebar_position: 30
 ---
 

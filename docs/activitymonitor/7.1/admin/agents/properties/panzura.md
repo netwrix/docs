@@ -1,6 +1,6 @@
 ---
 title: "Panzura Tab"
-description: "Panzura Tab"
+description: "Configure the agent server port, a username with password, and an IPv4 or IPv6 allowlist to monitor Panzura devices in Activity Monitor."
 sidebar_position: 160
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Install the PP Cloud client with a PP Least Priv Manager Rule"
-description: "Install the PP Cloud client with a PP Least Priv Manager Rule"
+description: "Use a PP Least Priv Manager rule through Group Policy to get on-prem machines ready for the PolicyPak PP Cloud client, which requires local admin rights."
 sidebar_position: 10
 ---
 # Install the PP Cloud client with a PP Least Priv Manager Rule

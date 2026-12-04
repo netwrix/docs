@@ -1,6 +1,6 @@
 ---
 title: "What is the difference if I license my MDM machines' CSE using COMPANY NAME vs. UPN name?"
-description: "What is the difference if I license my MDM machines' CSE using COMPANY NAME vs. UPN name?"
+description: "Learn how licensing Netwrix PolicyPak CSEs by Intune company name differs from UPN name, why company name is recommended, and how ppupdate verifies it."
 sidebar_position: 70
 ---
 

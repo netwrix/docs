@@ -1,6 +1,6 @@
 ---
 title: "Create User Account to Access Nutanix REST API"
-description: "Create User Account to Access Nutanix REST API"
+description: "Learn how to create a user account for the Nutanix REST API in Auditor, using the ncli utility or the Nutanix Prism web portal for a Nutanix Files server."
 sidebar_position: 20
 ---
 

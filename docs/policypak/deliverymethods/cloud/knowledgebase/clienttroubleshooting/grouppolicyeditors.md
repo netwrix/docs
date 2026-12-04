@@ -1,6 +1,6 @@
 ---
 title: "How can I see the result of PolicyPak Cloud inside the Group Policy Editors?"
-description: "How can I see the result of PolicyPak Cloud inside the Group Policy Editors?"
+description: "Learn why Netwrix PolicyPak Cloud results don't appear in GPresult or RSOP.MSC, and how to verify settings with PPCLOUD /SYNC and the registry."
 sidebar_position: 10
 ---
 

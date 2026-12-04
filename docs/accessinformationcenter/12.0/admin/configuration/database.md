@@ -1,6 +1,6 @@
 ---
 title: "Database Page"
-description: "Database Page"
+description: "Change the SQL Server name, database, and service account settings for Access Information Center after installation, and update the SQL account password."
 sidebar_position: 40
 ---
 

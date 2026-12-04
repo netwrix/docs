@@ -1,6 +1,6 @@
 ---
 title: "Recover Objects"
-description: "Recover Objects"
+description: "Restore deleted Active Directory objects from the Recycle Bin in Recovery for Active Directory, with container, naming conflict, and user options."
 sidebar_position: 20
 ---
 

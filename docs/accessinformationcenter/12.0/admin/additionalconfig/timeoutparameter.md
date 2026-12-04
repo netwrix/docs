@@ -1,6 +1,6 @@
 ---
 title: "Timeout Parameter"
-description: "Timeout Parameter"
+description: "Change how long an Access Information Center session can sit idle before logout, 15 minutes by default, via AuthSessionTimeout."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Add Tags"
-description: "Add Tags"
+description: "Set Access Analyzer Add Tags parameters: append or overwrite existing tags, insert fields and environment variables, and pick Regular or Boldon James."
 sidebar_position: 70
 ---
 

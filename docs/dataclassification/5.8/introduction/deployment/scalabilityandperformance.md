@@ -1,6 +1,6 @@
 ---
 title: "Scalability and Performance"
-description: "Scalability and Performance"
+description: "See how Data Classification environments are sized by object count and when to cluster NDC Servers with DQS mode for large setups."
 sidebar_position: 30
 ---
 

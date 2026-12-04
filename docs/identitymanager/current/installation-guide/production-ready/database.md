@@ -1,6 +1,6 @@
 ---
 title: "Install the Database"
-description: "Install the Database"
+description: "Create and initialize the Identity Manager database by running the Usercube.sql script with SQL Server Management Studio or sqlcmd."
 sidebar_position: 20
 ---
 

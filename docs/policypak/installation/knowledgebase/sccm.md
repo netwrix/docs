@@ -1,6 +1,6 @@
 ---
 title: "How do I deploy the PolicyPak CSE via SCCM (or other systems management system) ?"
-description: "How do I deploy the PolicyPak CSE via SCCM (or other systems management system) ?"
+description: "Learn how to deploy the Netwrix PolicyPak CSE through SCCM with silent msiexec command lines, with no reboot, plus Browser Router caveats."
 sidebar_position: 10
 ---
 

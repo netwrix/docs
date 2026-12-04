@@ -1,6 +1,6 @@
 ---
 title: "Running the Spider"
-description: "Running the Spider"
+description: "Run the Strongpoint for NetSuite spider, confirm it finished on the Spider Status tab, validate the data, and ReSpider record types that have issues."
 sidebar_position: 20
 ---
 

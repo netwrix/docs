@@ -1,6 +1,6 @@
 ---
 title: "How do I revert to \"Legacy Browser Router Method & Features\" if directed?"
-description: "How do I revert to \"Legacy Browser Router Method & Features\" if directed?"
+description: "Learn how to enable the Revert to Legacy Browser Router Method & Features setting in Netwrix PolicyPak Browser Router when tech support directs you to."
 sidebar_position: 140
 ---
 

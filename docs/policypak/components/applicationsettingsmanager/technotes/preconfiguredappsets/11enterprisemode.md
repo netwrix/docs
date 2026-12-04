@@ -1,6 +1,6 @@
 ---
 title: "Internet Explorer: I'm trying to use IE 11's Enterprise Mode, but it doesn't appear to be working?"
-description: "Internet Explorer: I'm trying to use IE 11's Enterprise Mode, but it doesn't appear to be working?"
+description: "Troubleshoot Internet Explorer 11 Enterprise Mode not appearing when using Netwrix PolicyPak Application Manager, including the registry key to check."
 sidebar_position: 310
 ---
 

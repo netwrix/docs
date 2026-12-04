@@ -1,6 +1,6 @@
 ---
 title: "Exchange Online Monitoring Scope"
-description: "Exchange Online Monitoring Scope"
+description: "Learn how to exclude cmdlets, paths, and users from the Exchange Online monitoring scope in Netwrix Auditor by editing the text files in the auditing folder."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Settings"
-description: "Settings"
+description: "Switch the language between German and English, manage seal templates, tags, icons, and logos, and change the logged in user's password in Password Secure."
 sidebar_position: 20
 ---
 

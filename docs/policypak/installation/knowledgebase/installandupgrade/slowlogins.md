@@ -1,6 +1,6 @@
 ---
 title: "How do I troubleshoot slow logins (or other login problems), user profile issues, explorer.exe or other Windows problems? What if I'm having problems on ONE (or very few PCs)?"
-description: "How do I troubleshoot slow logins (or other login problems), user profile issues, explorer.exe or other Windows problems? What if I'm having problems on ONE (or very few PCs)?"
+description: "Troubleshoot slow logins, user profile issues, and explorer.exe problems with Netwrix PolicyPak, including what to do when only one or a few PCs are affected."
 sidebar_position: 20
 ---
 

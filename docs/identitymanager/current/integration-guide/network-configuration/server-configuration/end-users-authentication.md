@@ -1,6 +1,6 @@
 ---
 title: "End-User **authentication**"
-description: "End-User **authentication**"
+description: "Learn how end-users authenticate to Identity Manager with internal or external methods, including Integrated Windows authentication."
 sidebar_position: 30
 ---
 

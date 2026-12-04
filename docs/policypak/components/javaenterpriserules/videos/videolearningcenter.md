@@ -1,6 +1,6 @@
 ---
 title: "Video Learning Center"
-description: "Video Learning Center"
+description: "Watch PolicyPak Java Rules Manager videos on choosing which Java version runs for each website, blocking Java, deploying with PDQ Deploy, and XML Surgery."
 sidebar_position: 20
 pagination_prev: null
 pagination_next: null

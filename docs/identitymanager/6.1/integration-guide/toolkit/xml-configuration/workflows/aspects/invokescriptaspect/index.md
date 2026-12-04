@@ -1,6 +1,6 @@
 ---
 title: "InvokeScriptAspect"
-description: "InvokeScriptAspect"
+description: "Run a customized script on an agent in Usercube by setting the aspect's properties and a pointcut for the activity state that triggers it."
 sidebar_position: 50
 ---
 

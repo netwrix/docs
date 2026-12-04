@@ -1,6 +1,6 @@
 ---
 title: "Instant Job Wizard"
-description: "Instant Job Wizard"
+description: "Install an instant solution or instant job in Access Analyzer with the Instant Job Wizard, including host assignment, host lists, and individual hosts."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Protocols and Ports Required"
-description: "Protocols and Ports Required"
+description: "See which ports Netwrix Auditor needs open for inbound and outbound connections, and how to create Windows Firewall rules for data collection."
 sidebar_position: 80
 ---
 

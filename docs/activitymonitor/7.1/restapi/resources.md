@@ -1,6 +1,6 @@
 ---
 title: "Resources"
-description: "Resources"
+description: "Review REST API resources for Activity Monitor, including Agent attributes and examples for viewing, registering, modifying, and removing agents."
 sidebar_position: 20
 ---
 

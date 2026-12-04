@@ -1,6 +1,6 @@
 ---
 title: "Update License Key"
-description: "Update License Key"
+description: "Update the Access Analyzer license key to renew an expiring license, add Solutions, or enable Sensitive Data Discovery without a full installation."
 sidebar_position: 60
 ---
 

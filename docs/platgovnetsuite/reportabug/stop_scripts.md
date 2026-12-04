@@ -1,6 +1,6 @@
 ---
 title: "Stop Scripts"
-description: "Stop Scripts"
+description: "Learn how to stop the Strongpoint Spider scripts at any point during the spider process in Strongpoint for NetSuite and halt the next scheduled execution."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "On-Premises Environment"
-description: "On-Premises Environment"
+description: "Learn the recommended Usercube architecture for an on-premises environment, including the server, agents, and database mirror setup."
 sidebar_position: 20
 ---
 

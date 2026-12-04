@@ -1,6 +1,6 @@
 ---
 title: "Set Resources' Display Names"
-description: "Set Resources' Display Names"
+description: "Learn how to set the display name of resources for an entity type in Identity Manager using an existing property or an expression based on existing properties."
 sidebar_position: 50
 ---
 

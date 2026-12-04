@@ -1,6 +1,6 @@
 ---
 title: "Understanding Ordering of Tests and the RCT"
-description: "Understanding Ordering of Tests and the RCT"
+description: "Learn how PolicyPak GPCR builds the RCT from multiple tests, and how test order sets which test wins when tests conflict for the same value."
 sidebar_position: 50
 ---
 

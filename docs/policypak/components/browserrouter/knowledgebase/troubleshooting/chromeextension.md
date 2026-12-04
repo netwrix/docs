@@ -1,6 +1,6 @@
 ---
 title: "How can I use the only remaining PolicyPak published Chrome Extension with my older CSE? (CSE 18.7.1779.937 - 19.12.2283.849)"
-description: "How can I use the only remaining PolicyPak published Chrome Extension with my older CSE? (CSE 18.7.1779.937 - 19.12.2283.849)"
+description: "Learn how to use the remaining PolicyPak Chrome Extension with an older CSE by saving a JSON file and copying it to the Browser Router Client folder."
 sidebar_position: 210
 ---
 

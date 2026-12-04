@@ -1,6 +1,6 @@
 ---
 title: "Add Oracle Server Source"
-description: "Add Oracle Server Source"
+description: "Learn how to connect an Oracle server as a SQL Server source in Data Classification by entering the server, username, Container DB Service Name, and password."
 sidebar_position: 10
 ---
 

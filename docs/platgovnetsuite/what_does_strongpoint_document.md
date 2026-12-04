@@ -1,6 +1,6 @@
 ---
 title: "What is documented"
-description: "What is Documented?"
+description: "See which NetSuite customizations Strongpoint for NetSuite fully, partially, or doesn't document, and which changes Agent tracking covers."
 sidebar_position: 14
 ---
 

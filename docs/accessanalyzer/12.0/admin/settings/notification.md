@@ -1,6 +1,6 @@
 ---
 title: "Notification"
-description: "Notification"
+description: "Configure the SMTP mail server, encryption, port, sender information, and recipients for Access Analyzer email notifications, then send a test email."
 sidebar_position: 80
 ---
 

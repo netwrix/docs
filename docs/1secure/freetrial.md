@@ -1,6 +1,6 @@
 ---
 title: "Free Trial"
-description: "Free Trial"
+description: "Start a 14-day Netwrix 1Secure free trial, see object limits per source, connect cloud or on-premises data, and learn what happens afterward."
 sidebar_position: 10
 ---
 

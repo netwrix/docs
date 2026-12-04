@@ -1,6 +1,6 @@
 ---
 title: "EX_MailboxSizes Job"
-description: "EX_MailboxSizes Job"
+description: "Review the Access Analyzer EX_MailboxSizes job's analysis tasks and reports on mailbox sizing, growth, largest mailboxes, and dumpsters."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Approvals Dashboard"
-description: "Approvals Dashboard"
+description: "Review pending session requests in the Privilege Secure Approvals Dashboard, then approve or deny selected sessions, search the queue, and sort the columns."
 sidebar_position: 30
 ---
 

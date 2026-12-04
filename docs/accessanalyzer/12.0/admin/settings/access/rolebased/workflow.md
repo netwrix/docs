@@ -1,6 +1,6 @@
 ---
 title: "Workflow with Role Based Access Enabled"
-description: "Workflow with Role Based Access Enabled"
+description: "Learn how Access Analyzer jobs move from Job Builder to Job Approver, Job Initiator, and Job Viewer once Role Based Access is enabled and roles are assigned."
 sidebar_position: 70
 ---
 

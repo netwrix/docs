@@ -1,6 +1,6 @@
 ---
 title: "Object Permissions Report"
-description: "Object Permissions Report"
+description: "See which trustees hold Active Directory permissions on a group in Access Information Center, with direct or inherited source and masks."
 sidebar_position: 110
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Converting Existing IE Site List XMLs"
-description: "Converting Existing IE Site List XMLs"
+description: "Convert a Microsoft Enterprise Mode Internet Explorer site list XML into PolicyPak Browser Router rules, then import them into a new or existing collection."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Nuke mode, and why users can avoid your GPprefs settings"
-description: "Nuke mode, and why users can avoid your GPprefs settings"
+description: "See how Nuke mode removes registry values, why GPPreferences settings aren't reapplied offline, and how PolicyPak locks down the UI."
 sidebar_position: 200
 ---
 

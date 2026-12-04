@@ -1,6 +1,6 @@
 ---
 title: "Update Identity Data"
-description: "Update Identity Data"
+description: "Learn how to update identity data in Identity Manager for onboarding, offboarding, and position changes, individually, several at once, or on a massive scale."
 sidebar_position: 10
 ---
 

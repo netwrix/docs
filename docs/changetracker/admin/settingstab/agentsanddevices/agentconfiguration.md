@@ -1,6 +1,6 @@
 ---
 title: "Agent Configuration"
-description: "Agent Configuration"
+description: "Update an agent's HubDetails configuration remotely from the Agent Updates tab in Change Tracker, and learn which changes can cut agents off from the Hub."
 sidebar_position: 20
 ---
 

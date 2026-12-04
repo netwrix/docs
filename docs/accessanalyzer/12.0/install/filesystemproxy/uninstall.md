@@ -1,6 +1,6 @@
 ---
 title: "Uninstall Proxy Service Process"
-description: "Uninstall Proxy Service Process"
+description: "Learn how to uninstall the Access Analyzer File System Scanning Proxy from Control Panel, and when to manually remove SPN values in Active Directory."
 sidebar_position: 50
 ---
 

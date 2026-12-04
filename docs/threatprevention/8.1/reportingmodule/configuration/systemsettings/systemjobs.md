@@ -1,6 +1,6 @@
 ---
 title: "System Jobs"
-description: "System Jobs Page"
+description: "Configure the Threat Prevention Report Maintenance job to set report retention time, cleanup interval, and run time, and check its health."
 sidebar_position: 40
 ---
 

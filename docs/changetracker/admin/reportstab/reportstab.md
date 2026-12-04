@@ -1,6 +1,6 @@
 ---
 title: "Reports Tab"
-description: "Reports Tab"
+description: "Use the Reports tab in Change Tracker to run, add, schedule, and email compliance, executive summary, events, and planned change reports."
 sidebar_position: 50
 ---
 

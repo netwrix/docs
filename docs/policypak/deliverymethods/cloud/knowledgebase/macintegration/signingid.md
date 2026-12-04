@@ -1,6 +1,6 @@
 ---
 title: "How to get SigningID of the package?"
-description: "How to get SigningID of the package?"
+description: "Install the pkg on the machine, then run Pkgutil with --pkgs or --pkgs-plist in a terminal to list installed package IDs for PolicyPak."
 sidebar_position: 50
 ---
 

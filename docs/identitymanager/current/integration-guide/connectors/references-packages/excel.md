@@ -1,6 +1,6 @@
 ---
 title: "Excel"
-description: "Excel"
+description: "Learn how the Identity Manager Excel package exports Excel data sheets, including its identifier, export library, and incremental mode support."
 sidebar_position: 90
 ---
 

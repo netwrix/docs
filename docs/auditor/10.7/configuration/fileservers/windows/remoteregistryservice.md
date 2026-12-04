@@ -1,6 +1,6 @@
 ---
 title: "Enable Remote Registry Service"
-description: "Enable Remote Registry Service"
+description: "Steps to set the Remote Registry service Startup type to Automatic and start it from the Services window on the target server for Auditor."
 sidebar_position: 60
 ---
 

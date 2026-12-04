@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting Installation"
-description: "Troubleshooting Installation"
+description: "Fix PolicyPak Cloud client installation problems, including no internet connection, system time errors, and multiple registrations for one computer."
 sidebar_position: 20
 ---
 

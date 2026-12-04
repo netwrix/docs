@@ -1,6 +1,6 @@
 ---
 title: "GroupPolicy Data Collector"
-description: "GroupPolicy Data Collector"
+description: "Configure the Group Policy Data Collector Wizard in Access Analyzer to retrieve the GPO list, where GPOs are linked, and policy parts."
 sidebar_position: 240
 ---
 

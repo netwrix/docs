@@ -1,6 +1,6 @@
 ---
 title: "Manage Clues"
-description: "Manage Clues"
+description: "Learn how to edit, delete, bulk import, copy, and move clues for a selected taxonomy term set in Netwrix Data Classification."
 sidebar_position: 30
 ---
 

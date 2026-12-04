@@ -1,6 +1,6 @@
 ---
 title: "How do I turn on Debug logging if asked?"
-description: "How do I turn on Debug logging if asked?"
+description: "Learn how to turn on Debug logging for Netwrix PolicyPak by adding a registry key, rebooting, checking the logs, and running PPLOGS for your support case."
 sidebar_position: 120
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Exchange Online Ports"
-description: "Exchange Online Ports"
+description: "Review the protocols and ports that Netwrix Auditor for Office 365 needs for Exchange Online, including outbound TCP 80 and 443 from Netwrix Auditor Server."
 sidebar_position: 10
 ---
 

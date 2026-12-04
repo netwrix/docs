@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for AD Permissions Analyzer Solution"
-description: "Recommended Configurations for AD Permissions Analyzer Solution"
+description: "Learn dependencies, targeted hosts, Connection Profile, and workflow for running the Active Directory Permissions Analyzer in Enterprise Auditor."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Solution Methods"
-description: "Solution Methods"
+description: "Compare PolicyPak solution methods, including Active Directory/GPO, MDM, Cloud, Cloud Hybrid, Unified Endpoint Management, and Virtualization."
 sidebar_position: 10
 ---
 

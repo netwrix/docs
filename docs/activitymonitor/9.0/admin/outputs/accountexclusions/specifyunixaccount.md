@@ -1,6 +1,6 @@
 ---
 title: "Specify Unix Account Window"
-description: "Specify Unix Account Window"
+description: "Learn how to enter a UID in the Activity Monitor Specify Unix Account window, add multiple UIDs with a semicolon, comma, or space, and click OK."
 sidebar_position: 40
 ---
 

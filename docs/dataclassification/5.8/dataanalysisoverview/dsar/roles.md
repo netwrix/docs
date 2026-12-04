@@ -1,6 +1,6 @@
 ---
 title: "DSAR Roles"
-description: "DSAR Roles"
+description: "Learn what the DSAR User, DSAR Manager, and Super User roles in Data Classification can do, and how to configure them under Users > Permissions Management."
 sidebar_position: 10
 ---
 

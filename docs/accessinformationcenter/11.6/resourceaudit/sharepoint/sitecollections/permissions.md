@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "Permissions Report"
+description: "In Access Information Center, view trustees and their access levels compared to parent for a site collection, site, list, library, or folder."
 sidebar_position: 40
 ---
 

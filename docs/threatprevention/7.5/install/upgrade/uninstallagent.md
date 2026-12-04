@@ -1,6 +1,6 @@
 ---
 title: "Uninstall Agent"
-description: "Uninstall Agent"
+description: "Uninstall a Threat Prevention Agent with the Uninstall Agent Wizard or manually on the Agent server, so a newer version can be deployed."
 sidebar_position: 30
 ---
 

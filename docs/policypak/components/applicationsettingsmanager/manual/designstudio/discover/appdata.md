@@ -1,6 +1,6 @@
 ---
 title: "Configuration Data in %appdata%"
-description: "Configuration Data in %appdata%"
+description: "Learn where to look for an application's configuration data and how PolicyPak DesignStudio detects %appdata% and %localappdata% as a standard user."
 sidebar_position: 30
 ---
 

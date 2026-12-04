@@ -1,6 +1,6 @@
 ---
 title: "Match Rules Overview"
-description: "Match Rules Overview"
+description: "Find Change Tracker match rule guidance, including file and folder match filters and registry rules for inclusion and exclusion."
 sidebar_position: 80
 ---
 

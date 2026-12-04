@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Auditing Configuration"
-description: "Active Directory Auditing Configuration"
+description: "Review Access Analyzer Active Directory requirements, including data collectors, permissions, firewall ports, and least privilege model."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Integration with Group Policy (Basics: Installation, Backup, Restore and Reporting !)"
-description: "Integration with Group Policy (Basics: Installation, Backup, Restore and Reporting !)"
+description: "See how PolicyPak installs into Group Policy, backs up and restores with Group Policy, and works with GP Reporting in this video walkthrough."
 sidebar_position: 50
 ---
 # Integration with Group Policy (Basics: Installation, Backup, Restore and Reporting !)

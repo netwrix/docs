@@ -1,6 +1,6 @@
 ---
 title: "Health Status Dashboard"
-description: "Health Status Dashboard"
+description: "Use the Netwrix Auditor Health Status dashboard to check data collection, product health, and storage capacity with widgets, charts, and health log."
 sidebar_position: 10
 ---
 

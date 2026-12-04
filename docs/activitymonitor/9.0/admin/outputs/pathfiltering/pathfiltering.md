@@ -1,6 +1,6 @@
 ---
 title: "Path Filtering Tab"
-description: "Path Filtering Tab"
+description: "Include or exclude file paths to change monitoring scope in Activity Monitor, and test a path to see whether it is included or excluded."
 sidebar_position: 70
 ---
 

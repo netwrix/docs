@@ -1,6 +1,6 @@
 ---
 title: "Project Properties"
-description: "Project Properties"
+description: "Use the PolicyPak Project Properties tab to view the project name, target data type, data root, and predefined Item-Level Targeting conditions."
 sidebar_position: 30
 ---
 

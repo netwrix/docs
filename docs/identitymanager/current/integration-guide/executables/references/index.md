@@ -1,6 +1,6 @@
 ---
 title: "References: Executables"
-description: "References: Executables"
+description: "Find Identity Manager executables, such as Usercube-Agent, Usercube-Server, and Usercube-Invoke-Job, with a short description of what each one does."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Enterprise Auditor v11.6 Access Information Center"
-description: "Enterprise Auditor v11.6 Access Information Center"
+description: "Install and administer the Access Information Center, run resource audit reports, and manage resource owners, reviews, and access requests."
 sidebar_position: 10
 ---
 

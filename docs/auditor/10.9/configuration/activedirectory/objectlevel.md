@@ -1,6 +1,6 @@
 ---
 title: "Configure Object-Level Auditing"
-description: "Configure Object-Level Auditing"
+description: "Configure object-level auditing in Auditor for the Domain, Configuration, and Schema partitions to collect user activity and track AD configuration changes."
 sidebar_position: 70
 ---
 

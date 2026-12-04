@@ -1,6 +1,6 @@
 ---
 title: "EX_DomainMetrics Job"
-description: "EX_DomainMetrics Job"
+description: "Learn how the Access Analyzer EX_DomainMetrics Job shows where domain mail flow goes to and comes from, with analysis tasks and top external domain reports."
 sidebar_position: 50
 ---
 

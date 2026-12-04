@@ -1,6 +1,6 @@
 ---
 title: "Oracle Database"
-description: "Oracle Database"
+description: "Export data from an Oracle database with Identity Manager, and see package characteristics, default isolation level, and required download."
 sidebar_position: 240
 ---
 

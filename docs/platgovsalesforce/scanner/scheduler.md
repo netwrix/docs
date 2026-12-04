@@ -1,6 +1,6 @@
 ---
 title: "Scheduler"
-description: "Scheduler"
+description: "Set up automated scans in Strongpoint for Salesforce, choose frequency, day, and time, and avoid overlapping scanner schedules with scheduling best practices."
 sidebar_position: 10
 ---
 

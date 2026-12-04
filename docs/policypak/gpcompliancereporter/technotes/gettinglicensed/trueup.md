@@ -1,6 +1,6 @@
 ---
 title: "What is \"Truing Up\" for On-Premise products?"
-description: "What is \"Truing Up\" for On-Premise products?"
+description: "Learn how truing up works for Netwrix PolicyPak: your license catches up with usage at one-year intervals, and you renew computers and true up overage."
 sidebar_position: 100
 ---
 

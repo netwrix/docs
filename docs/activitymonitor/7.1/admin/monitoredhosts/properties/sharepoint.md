@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Tab"
-description: "SharePoint Tab"
+description: "Use the SharePoint tab in Activity Monitor to enable auditing on site collections, scope monitoring to specific site URLs, and set the audit polling interval."
 sidebar_position: 140
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Search Results"
-description: "SharePoint Search Results"
+description: "Review SharePoint search results in Netwrix Activity Monitor, including search status, column details for each event, and options to filter, sort, and export."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Database & Library Level Reports"
-description: "Database & Library Level Reports"
+description: "See which reports are available at the database and library levels in Access Information Center, including the Permissions Report and Sensitive Content Report."
 sidebar_position: 40
 ---
 

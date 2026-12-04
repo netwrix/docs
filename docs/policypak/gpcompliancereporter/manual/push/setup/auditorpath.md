@@ -1,6 +1,6 @@
 ---
 title: "Specify Auditor Path"
-description: "Specify Auditor Path"
+description: "Share the Auditor folder as Read::Everyone, then specify the UNC path to PPGPCR.Auditor.exe in the wizard when installing PolicyPak GPCR Server."
 sidebar_position: 20
 ---
 

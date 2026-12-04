@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the 1.Groups Job Group"
-description: "Recommended Configurations for the 1.Groups Job Group"
+description: "Learn the recommended configurations for the 1.Groups Job Group in Access Analyzer, including dependencies, schedule frequency, and analysis settings."
 sidebar_position: 10
 ---
 

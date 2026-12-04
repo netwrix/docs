@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak + FSLogix: Manage the Windows 10 Start Menu"
-description: "PolicyPak + FSLogix: Manage the Windows 10 Start Menu"
+description: "Learn how to use Netwrix PolicyPak to manage the Start Menu and Taskbar for applications that FSLogix hides or exposes to users."
 sidebar_position: 30
 ---
 

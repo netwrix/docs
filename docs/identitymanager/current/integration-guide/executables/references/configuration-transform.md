@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Configuration-Transform"
-description: "Usercube-Configuration-Transform"
+description: "Learn how to run Usercube-Configuration-Transform to replace text in files of a directory using a JSON transformation file, with input and output arguments."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Navigation"
-description: "Navigation"
+description: "Use Netwrix Auditor home screen tiles to create monitoring plans, search activity records, open reports, and check alerts and health status."
 sidebar_position: 10
 ---
 

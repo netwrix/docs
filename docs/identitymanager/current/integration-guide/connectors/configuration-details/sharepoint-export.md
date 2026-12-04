@@ -1,6 +1,6 @@
 ---
 title: "Set up SharePoint's Export and Synchronization"
-description: "Set up SharePoint's Export and Synchronization"
+description: "Set up the SharePoint connector in Identity Manager to export data to CSV files and build a job for regularly scheduled synchronization."
 sidebar_position: 180
 ---
 
@@ -16,7 +16,7 @@ This step is designed to grant Identity Manager a service account to authentica
 
 - Create a service account for Identity Manager in your Microsoft Entra ID (formerly Microsoft Azure
 AD).
-- Go the SharePoint sites which need to be scanned.
+- Go to the SharePoint sites to scan.
 - Log in using the organization credentials.
 - Go to the **Members List** in the right corner.
 - Click the **Add members** button.
@@ -98,7 +98,7 @@ The target path for these files can be set up using the following settings:
 
 ### SharePoint sites
 
-Different kinds of SharePoint sites exist. We will describe here the different cases that the integration team might encounter and how to handle them.
+Different kinds of SharePoint sites exist. This section describes the different cases that the integration team might encounter and how to handle them.
 
 #### Root site with subsites
 
@@ -108,7 +108,7 @@ Retrieved users can be assigned to/removed from all groups found, but can't be c
 
 #### Multiple sites
 
-A SharePoint can also have other sites which are not subsites of the root site. For example, the site ProjectTeam has a URL like ```https://contoso.sharepoint.com/sites/ProjectTeam```.
+A SharePoint can also have other sites which aren't subsites of the root site. For example, the site ProjectTeam has a URL like ```https://contoso.sharepoint.com/sites/ProjectTeam```.
 These sites can't be scanned from the root site by using the __Server__ attribute.
 
 To scan these sites, you have to export their URL from SharePoint in a CSV file and use the __CsvUrls__ attribute in the settings.
@@ -164,7 +164,7 @@ declare the connector with the following attributes:
     - **Agent** is the identifier of the Agent that runs this connector's export task. The Agent's
 identifier can be found in the agent's [appsettings.agent](../../../integration-guide/network-configuration/agent-configuration/appsettings-agent) configuration set > OpenID > AgentIdentifier setting attribute.
 
-- Don't forget the `<?xml>` and `<ConfigurationFile>` elements (see example below).
+- Don't forget the `<?xml>` and `<ConfigurationFile>` elements (see the following example).
 
 > This example declares the `SharePoint` connector on the `Local` agent:
 >
@@ -544,14 +544,14 @@ The following example creates a ```ClientId/Secret``` pair to be used by the Age
 
                         Conf/OpenIdClients.xml
 ...
- <OpenIdClient Identifier="Job" HashedSecret="K7gNU3sdo+Op8wNhqoVWhr5v6s1xYv72ol/pe/Unols=" DisplayName_L1="ClientId for Jobs" DisplayName_L2="ClientId pour les jobs" Profile="Administrator" />
+ <OpenIdClient Identifier="Job" HashedSecret="OPENID_CLIENT_HASH" DisplayName_L1="ClientId for Jobs" DisplayName_L2="ClientId pour les jobs" Profile="Administrator" />
 ...
 ````
 
 ```xml
 **Conf/OpenIdClients.xml**
 
-... <OpenIdClient Identifier="Job" HashedSecret="K7gNU3sdo+Op8wNhqoVWhr5v6s1xYv72ol/pe/Unols=" DisplayName_L1="ClientId for Jobs" DisplayName_L2="ClientId pour les jobs" Profile="Administrator" /> ...
+... <OpenIdClient Identifier="Job" HashedSecret="OPENID_CLIENT_HASH" DisplayName_L1="ClientId for Jobs" DisplayName_L2="ClientId pour les jobs" Profile="Administrator" /> ...
 ````
 
 
@@ -574,7 +574,7 @@ The Job itself uses the ```DefaultOpenIdClient``` value.
 >     ...
 >     "OpenID":{
 >         "OpenIdClients": {
->             "Job": "secret"
+>             "Job": "OPENID_CLIENT_SECRET"
 >          },
 >          "DefaultOpenIdClient": "Job"
 >     }
@@ -612,7 +612,7 @@ The following command can be scheduled. It executes the ```SharePoint_Synchroniz
 
                     ```
 
-./Usercube-Invoke-Job.exe -j "SharePoint_Synchronization_Delta" --api-secret secret --api-client-id Job --api-url "http://identitymanager.contoso.com"
+./Usercube-Invoke-Job.exe -j "SharePoint_Synchronization_Delta" --api-client-id Job --api-url "http://identitymanager.contoso.com"
 
 ````
 

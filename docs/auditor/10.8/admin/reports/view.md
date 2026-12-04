@@ -1,6 +1,6 @@
 ---
 title: "View Reports"
-description: "View Reports"
+description: "Learn how to view reports in Netwrix Auditor, apply filters to narrow results, and troubleshoot reports that show no data, including the required roles."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Reports"
-description: "Reports"
+description: "Use the two reports under the Reports tab in PolicyPak Cloud to check computer status and see which computers received which XML files."
 sidebar_position: 70
 ---
 

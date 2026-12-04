@@ -1,6 +1,6 @@
 ---
 title: "Group Membership Window"
-description: "Group Membership Window"
+description: "Learn how to open the Group Membership window from a group trustee link in a review to see the group's direct membership, then close it to return."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Templates Interface"
-description: "Templates Interface"
+description: "Browse pre-created policy templates in Threat Prevention, sort them by column, organize them in folders, and export or remove them from the right-click menu."
 sidebar_position: 90
 ---
 

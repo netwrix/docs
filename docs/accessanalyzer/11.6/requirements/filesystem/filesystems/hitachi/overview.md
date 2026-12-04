@@ -1,6 +1,6 @@
 ---
 title: "Hitachi Target Requirements"
-description: "Hitachi Target Requirements"
+description: "Permissions and firewall port requirements for Netwrix Enterprise Auditor access, sensitive data, and activity auditing on Hitachi devices."
 sidebar_position: 50
 ---
 

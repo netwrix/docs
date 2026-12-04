@@ -1,6 +1,6 @@
 ---
 title: "GPO Monitoring Dashboard"
-description: "GPO Monitoring Dashboard"
+description: "Review Group Policy Object changes in the Netwrix Threat Prevention GPO Monitoring dashboard cards, and set the time interval to search a different period."
 sidebar_position: 40
 ---
 

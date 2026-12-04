@@ -1,6 +1,6 @@
 ---
 title: "SQL: Settings"
-description: "SQL: Settings"
+description: "Configure the SQL Data Collector Settings page in Access Analyzer to remove Permissions, Audits, Sensitive Data, and Orphaned Rows from the database."
 sidebar_position: 60
 ---
 

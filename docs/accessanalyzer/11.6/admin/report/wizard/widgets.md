@@ -1,6 +1,6 @@
 ---
 title: "Widgets Page"
-description: "Widgets Page"
+description: "Configure Grid, Chart, and Text widgets in the Enterprise Auditor Report Configuration wizard to build the tables, charts, and text in a report."
 sidebar_position: 50
 ---
 

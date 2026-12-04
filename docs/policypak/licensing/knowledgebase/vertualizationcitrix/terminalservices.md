@@ -1,6 +1,6 @@
 ---
 title: "How are Terminal Services and/or Citrix connections licensed?"
-description: "How are Terminal Services and/or Citrix connections licensed?"
+description: "Learn how Netwrix PolicyPak licensing counts inbound Terminal Server and Citrix connections alongside Active Directory computers to stay compliant."
 sidebar_position: 10
 ---
 

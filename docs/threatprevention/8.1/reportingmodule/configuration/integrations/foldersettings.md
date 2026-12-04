@@ -1,6 +1,6 @@
 ---
 title: "Folder Settings"
-description: "Folder Settings Page"
+description: "Set the Investigation exports folder and add shared folders for subscription reports in Threat Prevention, including how to test, edit, and delete them."
 sidebar_position: 50
 ---
 

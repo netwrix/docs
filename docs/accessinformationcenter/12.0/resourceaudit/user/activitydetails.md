@@ -1,6 +1,6 @@
 ---
 title: "Activity Details Report"
-description: "Activity Details Report"
+description: "Review every activity event a user logged in the selected date range, plus permission changes, with column definitions in Access Information Center."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Explained: In about two minutes"
-description: "PolicyPak Explained: In about two minutes"
+description: "Watch a short overview of PolicyPak and learn how it helps IT admins and MSPs secure, manage, and keep applications, browsers, and Java settings compliant."
 sidebar_position: 10
 ---
 # PolicyPak Explained: In about two minutes

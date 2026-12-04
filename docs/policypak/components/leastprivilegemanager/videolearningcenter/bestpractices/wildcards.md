@@ -1,6 +1,6 @@
 ---
 title: "Least Privilege Manager and Wildcards"
-description: "Least Privilege Manager and Wildcards"
+description: "Learn a technique for using ELEVATE or ALLOW AND LOG rules in Least Privilege Manager when the underlying certificate keeps changing."
 sidebar_position: 60
 ---
 # Least Privilege Manager and Wildcards

@@ -1,6 +1,6 @@
 ---
 title: "Entity Types"
-description: "Entity Types"
+description: "Find Identity Manager documentation covering entity types and workflows."
 sidebar_position: 10
 ---
 

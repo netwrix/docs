@@ -1,6 +1,6 @@
 ---
 title: "Manage IE Programs Tab"
-description: "Manage IE Programs Tab"
+description: "Learn how to use Netwrix PolicyPak Application Manager to set how Internet Explorer opens links and disable add-ons such as Shockwave and Java."
 sidebar_position: 70
 ---
 # Manage IE Programs Tab

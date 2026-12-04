@@ -1,6 +1,6 @@
 ---
 title: "Select File System Objects Window"
-description: "Select File System Objects Window"
+description: "Learn how to pick file system paths for Threat Prevention filters by selecting an Agent, browsing the domain tree, and adding NAS device paths for monitoring."
 sidebar_position: 130
 ---
 

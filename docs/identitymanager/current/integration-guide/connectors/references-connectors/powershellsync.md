@@ -1,6 +1,6 @@
 ---
 title: "PowerShellSync"
-description: "PowerShellSync"
+description: "Export data from an external system with a PowerShell script that generates CSV files for Identity Manager, including prerequisites and settings."
 sidebar_position: 210
 ---
 

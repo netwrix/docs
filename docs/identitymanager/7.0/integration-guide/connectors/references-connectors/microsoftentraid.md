@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID"
-description: "Microsoft Entra ID"
+description: "Learn how the Identity Manager Microsoft Entra ID connector exports users and groups to CSV files and fulfills changes, with prerequisites and settings."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Effective Access Report for Entra ID Group"
-description: "Effective Access Report for Entra ID Group"
+description: "Review every resource an audited Entra ID group can access in the Access Information Center, the level of access granted, and the Permission Source table."
 sidebar_position: 40
 ---
 

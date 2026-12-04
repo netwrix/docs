@@ -1,6 +1,6 @@
 ---
 title: "1.Users and Groups Job Group"
-description: "1.Users and Groups Job Group"
+description: "Use the Access Analyzer Users and Groups job group to find duplicate, empty, and large groups, and review local users and password settings in Unix and Linux."
 sidebar_position: 20
 ---
 

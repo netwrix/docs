@@ -1,6 +1,6 @@
 ---
 title: "Knowledge Base"
-description: "Knowledge Base"
+description: "Browse PolicyPak GP Compliance Reporter Knowledge Base articles on getting started, getting licensed, and troubleshooting, including SQL server setup."
 sidebar_position: 10
 pagination_prev: null
 pagination_next: null

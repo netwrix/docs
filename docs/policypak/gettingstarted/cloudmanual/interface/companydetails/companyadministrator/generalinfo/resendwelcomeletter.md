@@ -1,6 +1,6 @@
 ---
 title: "Resend Welcome Letter"
-description: "Resend Welcome Letter"
+description: "Learn how an admin who can't log on can get access again when another admin sends a new welcome letter to reset the password in PolicyPak."
 sidebar_position: 20
 ---
 

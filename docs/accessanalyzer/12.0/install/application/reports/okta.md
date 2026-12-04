@@ -1,6 +1,6 @@
 ---
 title: "Creating an Application and Attributes in Okta"
-description: "Creating an Application and Attributes in Okta"
+description: "Create an Access Analyzer application in Okta from the WS-Fed template, add attributes, update WebServer.exe.config, and set up multi-factor authentication."
 sidebar_position: 90
 ---
 

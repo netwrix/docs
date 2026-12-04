@@ -1,6 +1,6 @@
 ---
 title: "Save Selected To List"
-description: "Save Selected To List"
+description: "Learn how to use Save Selected To List in Access Analyzer to create a static host list from hosts selected in the Host Management node's data grid."
 sidebar_position: 120
 ---
 

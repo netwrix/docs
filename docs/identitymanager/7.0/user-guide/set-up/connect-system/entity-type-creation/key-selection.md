@@ -1,6 +1,6 @@
 ---
 title: "Select Primary Keys"
-description: "Select Primary Keys"
+description: "Learn how to select key properties and a mapping key so Identity Manager can uniquely identify an entity type's resources throughout their lifecycle."
 sidebar_position: 30
 ---
 

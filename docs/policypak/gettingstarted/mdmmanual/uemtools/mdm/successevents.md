@@ -1,6 +1,6 @@
 ---
 title: "Checking Success Events"
-description: "Checking Success Events"
+description: "Look in the Windows Application log for 11707 success events to confirm the PolicyPak CSE MSI, license file MSI, and wrapped up policies MSI installed."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Moving to SQL Server"
-description: "Moving to SQL Server"
+description: "Learn how to move Password Reset from SQL Server Compact to SQL Server: set up the database, run the Data Copy wizard, and switch the connection."
 sidebar_position: 10
 ---
 

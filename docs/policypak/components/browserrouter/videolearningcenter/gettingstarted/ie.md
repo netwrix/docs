@@ -1,6 +1,6 @@
 ---
 title: "Manage Internet Explorer 11 and Edge Compatibility, Enterprise Modes and IE-in-Edge Mode"
-description: "Manage Internet Explorer 11 and Edge Compatibility, Enterprise Modes and IE-in-Edge Mode"
+description: "Learn how Netwrix PolicyPak Browser Router sets Internet Explorer Enterprise and Document modes and opens an Internet Explorer tab inside Edge."
 sidebar_position: 70
 ---
 # Manage Internet Explorer 11 and Edge Compatibility, Enterprise Modes and IE-in-Edge Mode

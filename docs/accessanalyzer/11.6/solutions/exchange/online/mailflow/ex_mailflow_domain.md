@@ -1,6 +1,6 @@
 ---
 title: "EX_Mailflow_Domain Job"
-description: "EX_Mailflow_Domain Job"
+description: "Access Analyzer job showing message counts sent to and received from external domains over 30 days, plus a Top Domains By Count report."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Why is my File Info Deny rule for SQL MGMT Studio version 14.x and lower not working?"
-description: "Why is my File Info Deny rule for SQL MGMT Studio version 14.x and lower not working?"
+description: "Fix a Least Privilege Manager File Info Deny rule that blocks only SQL Management Studio 14.0.17289.0 by replacing the PRODUCT name with a wildcard."
 sidebar_position: 110
 ---
 

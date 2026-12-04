@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Standalone Editor Introduction"
-description: "PolicyPak Standalone Editor Introduction"
+description: "Learn how to create or edit Netwrix PolicyPak policies without the GPMC by using the included Standalone Editor utility."
 sidebar_position: 50
 ---
 

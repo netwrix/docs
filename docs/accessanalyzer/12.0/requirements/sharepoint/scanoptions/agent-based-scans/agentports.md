@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Agent Ports"
-description: "SharePoint Agent Ports"
+description: "Review the firewall ports Access Analyzer needs to reach SharePoint SQL Server, the application server, LDAP, and the Agent server in Agent-based scans."
 sidebar_position: 20
 ---
 

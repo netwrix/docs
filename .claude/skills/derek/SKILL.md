@@ -30,7 +30,7 @@ Derek focuses on what's left: frontmatter validity, article type and structure, 
 # How to Review
 
 1. Read `.claude/references/kb-editing-conventions.md` from the repo root — this is the canonical rulebook. Read it before every batch, because it evolves per batch. Do not duplicate its content from memory.
-2. Read `kb_style_guide.md` from the repo root for product-name usage and any area not covered by the rulebook.
+2. KB articles keep their own SEO rules (description and keywords, rulebook §13). `.claude/references/seo-guide.md` covers the rest of the site and does not override the rulebook. Read `kb_style_guide.md` from the repo root for product-name usage and any area not covered by the rulebook.
 3. Read the article at `$1`. Always read the file directly from disk — do not use any version of this file that may be in context from earlier in the session.
 4. Identify the article type per rulebook §14.
 5. Work through each review area below.

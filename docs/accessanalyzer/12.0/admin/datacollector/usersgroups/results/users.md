@@ -1,6 +1,6 @@
 ---
 title: "UsersGroups: Users Category"
-description: "UsersGroups: Users Category"
+description: "Set up the Users category in Access Analyzer to collect all users, users in groups, or special users, and return additional properties."
 sidebar_position: 10
 ---
 

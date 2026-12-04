@@ -1,6 +1,6 @@
 ---
 title: "SQLViewCreation: Result Constraints"
-description: "SQLViewCreation: Result Constraints"
+description: "Use the SQLViewCreation Result Constraints page in Access Analyzer to allow duplicate or unique rows, limit the rows returned, and include ties."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "The removal of the assignment of application PolicyPak Client-Side Extension (32bit) from policy failed"
-description: "The removal of the assignment of application PolicyPak Client-Side Extension (32bit) from policy failed"
+description: "Resolve the System Event log error when Group Policy Software Deployment installs the PolicyPak Client-Side Extension by unchecking one checkbox."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Certificate Tab"
-description: "Certificate Tab"
+description: "View Activity Monitor Agent certificate status, replace the self-signed certificate with one from a Certification Authority, and use the command-line interface."
 sidebar_position: 5
 ---
 

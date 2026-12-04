@@ -1,6 +1,6 @@
 ---
 title: "Tags"
-description: "Tags"
+description: "Learn how Access Analyzer tags describe report content, how to find reports by tag in the Web Console, and which default reports include each tag."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AD_GroupPolicy Job"
-description: "AD_GroupPolicy Job"
+description: "Learn how the AD_GroupPolicy Job in Enterprise Auditor audits Group Policies on the Domain Controller, including linked containers, settings, and reports."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Creating Two Mass Updates"
-description: "Creating Two Mass Updates"
+description: "Set up mass updates in Strongpoint for NetSuite that flag bundle components as To Be Cleaned Up and related objects for investigation."
 sidebar_position: 10
 ---
 

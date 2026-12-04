@@ -1,6 +1,6 @@
 ---
 title: "EWSPublicFolder Data Collector"
-description: "EWSPublicFolder Data Collector"
+description: "Configure the Access Analyzer EWSPublicFolder Data Collector to extract public folder contents, permissions, and sensitive data in the Exchange Solution."
 sidebar_position: 160
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Navigation"
-description: "Navigation"
+description: "Learn how to move around the Access Information Center Home page, and which interfaces, roles, and license features apply to each workflow and portal."
 sidebar_position: 30
 ---
 

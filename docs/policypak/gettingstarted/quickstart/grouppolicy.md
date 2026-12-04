@@ -1,6 +1,6 @@
 ---
 title: "Group Policy Delivery Quick Start"
-description: "Group Policy Delivery Quick Start"
+description: "Follow the PolicyPak Group Policy Delivery quick start to install the Client Side Extensions and Admin Console, then add a license key or rename an endpoint."
 sidebar_position: 10
 ---
 

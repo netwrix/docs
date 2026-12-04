@@ -1,6 +1,6 @@
 ---
 title: "Investigating Through Saved Searches"
-description: "Investigating Through Saved Searches"
+description: "Build six saved searches, one per scenario, to identify customizations for investigation using Name, ScriptID, Type, and Date Last Used columns."
 sidebar_position: 50
 ---
 

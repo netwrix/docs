@@ -1,6 +1,6 @@
 ---
 title: "Jira Walkthrough Example"
-description: "Jira Walkthrough Example"
+description: "Follow an example of using the Strongpoint for Salesforce Jira integration to create a ticket, add customizations, assess risk, and complete a change request."
 sidebar_position: 20
 ---
 

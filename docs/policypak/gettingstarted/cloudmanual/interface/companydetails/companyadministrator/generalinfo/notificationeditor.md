@@ -1,6 +1,6 @@
 ---
 title: "Notification Editor"
-description: "Notification Editor"
+description: "Find where to edit notification configuration in PolicyPak, with a link to the Edit Notification Configuration topic for details on the operation."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AWS Solution"
-description: "AWS Solution"
+description: "Use Access Analyzer for AWS to audit AWS IAM and S3, showing who has access to your data, who is accessing it, and what sensitive data is stored."
 sidebar_position: 70
 ---
 

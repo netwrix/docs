@@ -1,6 +1,6 @@
 ---
 title: "Internet Explorer to PolicyPak Browser Router Site lists"
-description: "Internet Explorer to PolicyPak Browser Router Site lists"
+description: "Learn how to convert an existing Internet Explorer Enterprise Mode Site List file into a Netwrix PolicyPak Browser Router collection and use it right away."
 sidebar_position: 70
 ---
 # Internet Explorer to PolicyPak Browser Router Site lists

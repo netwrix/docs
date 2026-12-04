@@ -1,6 +1,6 @@
 ---
 title: "Exceptions Report by Type"
-description: "Exceptions Report by Type"
+description: "See which trustees and paths have exceptions of a selected type in Access Information Center, and how each trustee was granted rights."
 sidebar_position: 10
 ---
 

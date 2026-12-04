@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Windows Server Auditing"
-description: "Permissions for Windows Server Auditing"
+description: "Set up the Auditor data collection account for Windows servers, including local Administrators membership and Read permission on the registry key."
 sidebar_position: 120
 ---
 
@@ -50,8 +50,7 @@ Set\Services\EventLog\Security_.
 To assign permission using the Group Policy Management console:
 
 **Step 1 –** Open the Group Policy Management console on any domain controller in the target domain:
-navigate to Start > Windows Administrative Tools (Windows Server 2016/2019) or Administrative Tools
-(Windows 2012 R2 and below) > Group Policy Management.
+navigate to Start > Windows Administrative Tools > Group Policy Management.
 
 **Step 2 –** In the left pane, navigate to Forest: `<forest name>` > Domains > `<domain name>` >
 Domain Controllers. Right-click the effective domain controllers policy (by default, it is the

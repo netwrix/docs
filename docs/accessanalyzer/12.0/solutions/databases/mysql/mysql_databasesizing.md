@@ -1,6 +1,6 @@
 ---
 title: "Configuration > MySQL_DatabaseSizing Job"
-description: "Configuration > MySQL_DatabaseSizing Job"
+description: "Use the Access Analyzer MySQL_DatabaseSizing job to see MySQL database table sizes and overall database size, with analysis tasks and a Database Sizing report."
 sidebar_position: 30
 ---
 

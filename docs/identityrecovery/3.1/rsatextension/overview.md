@@ -1,6 +1,6 @@
 ---
 title: "RSAT Extension"
-description: "RSAT Extension"
+description: "Learn how the Identity Recovery RSAT Extension adds rollback and restore options to ADUC, and how to register it on the Recovery Application Server."
 sidebar_position: 60
 ---
 

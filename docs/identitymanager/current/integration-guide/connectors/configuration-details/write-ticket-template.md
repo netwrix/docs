@@ -1,6 +1,6 @@
 ---
 title: "Write a Template for a Ticket Connector"
-description: "Write a Template for a Ticket Connector"
+description: "Learn how a Ticket connector template in Identity Manager uses Mustache syntax and provisioning order attributes to fill in tickets."
 sidebar_position: 90
 ---
 

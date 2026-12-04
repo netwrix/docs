@@ -1,6 +1,6 @@
 ---
 title: "How to use PolicyPak Cloud Event Collector to Report and generate policies from the events generated"
-description: "How to use PolicyPak Cloud Event Collector to Report and generate policies from the events generated"
+description: "Learn how to use PolicyPak Cloud Event Collector to select company groups and Event IDs, view events on the Reports tab, and create policies from them."
 sidebar_position: 30
 ---
 

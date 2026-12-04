@@ -1,6 +1,6 @@
 ---
 title: "Work with Collected Data"
-description: "Work with Collected Data"
+description: "Open Event Viewer on the computer where you ran the add-on and review events in the Netwrix_Auditor_Integration log to augment SIEM with Auditor data."
 sidebar_position: 50
 ---
 

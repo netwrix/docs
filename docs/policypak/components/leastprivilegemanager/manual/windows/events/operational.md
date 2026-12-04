@@ -1,6 +1,6 @@
 ---
 title: "Operational Events"
-description: "Operational Events"
+description: "Learn how PolicyPak Least Privilege Manager groups operational events by category and ID range, and which fields each event records."
 sidebar_position: 30
 ---
 

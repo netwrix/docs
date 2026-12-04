@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Privilege Secure Client - Getting Started with MMC with/without PolicyPak"
-description: "Netwrix Privilege Secure Client - Getting Started with MMC with/without PolicyPak"
+description: "Choose a Group Policy snap-in, upgrade, install the Engine, and set the first policy that turns on the Netwrix Privilege Secure client."
 sidebar_position: 10
 ---
 # Netwrix Privilege Secure Client - Getting Started with MMC with/without PolicyPak

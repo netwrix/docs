@@ -1,6 +1,6 @@
 ---
 title: "Search Features"
-description: "Search Features"
+description: "Use the search bar and Recent Searches box in Access Information Center to find audit objects, search sensitive data with SDD, and reopen past searches."
 sidebar_position: 30
 ---
 

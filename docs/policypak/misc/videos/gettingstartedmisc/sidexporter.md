@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Extras: SID EXPORTER"
-description: "PolicyPak Extras: SID EXPORTER"
+description: "Watch a video on how to quickly get SIDs from on-prem or Azure AD and use them with Netwrix PolicyPak."
 sidebar_position: 30
 ---
 

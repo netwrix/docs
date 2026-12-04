@@ -1,6 +1,6 @@
 ---
 title: "Email Delivery Options"
-description: "Email Delivery Options"
+description: "Configure Password Policy Enforcer Mailer email delivery on the PPS Properties Email tab, using an SMTP server with TLS or a pickup folder."
 sidebar_position: 10
 ---
 

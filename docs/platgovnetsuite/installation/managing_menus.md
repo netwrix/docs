@@ -1,6 +1,6 @@
 ---
 title: "Managing Menus"
-description: "Managing Menus"
+description: "Learn how to hide or show menu items in Strongpoint through Installation Settings and the Menu Management tab, so menus show only what you use."
 sidebar_position: 90
 ---
 

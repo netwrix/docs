@@ -1,6 +1,6 @@
 ---
 title: "Copilot"
-description: "Copilot"
+description: "Learn how the Netwrix Auditor Add-On for Microsoft Copilot collects Copilot activity logs via an Azure App registration, with prerequisites and setup."
 sidebar_position: 70
 ---
 

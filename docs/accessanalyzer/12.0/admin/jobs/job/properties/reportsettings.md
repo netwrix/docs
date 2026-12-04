@@ -1,6 +1,6 @@
 ---
 title: "Report Settings Tab"
-description: "Report Settings Tab"
+description: "Configure how Access Analyzer publishes reports for a job, using default settings or custom Email settings with multiple addresses on the Report Settings tab."
 sidebar_position: 40
 ---
 

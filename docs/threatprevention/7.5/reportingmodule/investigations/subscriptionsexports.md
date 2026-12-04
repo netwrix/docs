@@ -1,6 +1,6 @@
 ---
 title: "Subscriptions and Exports"
-description: "Subscriptions and Exports Page"
+description: "Use the Threat Prevention Subscriptions and Exports page to view, edit, filter, run, turn on or off, and delete subscribed or scheduled export investigations."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SharePoint"
-description: "SharePoint"
+description: "Set up SharePoint auditing in Netwrix Auditor with audit log trimming, events auditing settings, and the SharePoint Administration Service."
 sidebar_position: 100
 ---
 

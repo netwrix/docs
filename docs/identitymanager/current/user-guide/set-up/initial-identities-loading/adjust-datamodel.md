@@ -1,6 +1,6 @@
 ---
 title: "Adjust the Workforce Data Model"
-description: "Adjust the Workforce Data Model"
+description: "Learn how to scan the workforce data model in Identity Manager, deactivate unused properties, and choose the display mode for fields in the UI."
 sidebar_position: 40
 ---
 

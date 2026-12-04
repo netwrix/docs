@@ -1,6 +1,6 @@
 ---
 title: "Get Customizations"
-description: "Get Customizations"
+description: "Send a POST request to the Strongpoint Customizations API to return a list of customizations using user-defined filters, and review the JSON response."
 sidebar_position: 10
 ---
 

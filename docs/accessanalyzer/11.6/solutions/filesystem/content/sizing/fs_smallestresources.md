@@ -1,6 +1,6 @@
 ---
 title: "FS_SmallestResources Job"
-description: "FS_SmallestResources Job"
+description: "Learn how the Access Analyzer FS_SmallestResources job reports on the smallest resources from targeted file servers, with its analysis tasks and report."
 sidebar_position: 30
 ---
 

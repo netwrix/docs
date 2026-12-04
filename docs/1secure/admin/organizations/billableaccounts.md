@@ -1,6 +1,6 @@
 ---
 title: "Billable Accounts"
-description: "Billable Accounts"
+description: "Learn how Netwrix 1Secure counts billable Active Directory and Microsoft Entra ID accounts, dedupes synced users, and excludes service accounts."
 sidebar_position: 60
 ---
 

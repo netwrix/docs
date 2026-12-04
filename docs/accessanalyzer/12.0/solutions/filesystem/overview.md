@@ -1,6 +1,6 @@
 ---
 title: "File System Solution"
-description: "File System Solution"
+description: "Learn how the Access Analyzer File System Solution audits Windows, NAS, Unix, and Linux file systems, covering access, activity, and sensitive data."
 sidebar_position: 130
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report for Entra ID Group"
-description: "Permissions Report for Entra ID Group"
+description: "Review every resource where an Entra ID group has direct or inherited permissions in Access Information Center, including collector, path, rights, and masks."
 sidebar_position: 130
 ---
 

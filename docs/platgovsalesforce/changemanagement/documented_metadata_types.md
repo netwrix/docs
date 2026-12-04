@@ -1,6 +1,6 @@
 ---
 title: "Documented Metadata Types"
-description: "Documented Metadata Types"
+description: "See which Salesforce metadata types Strongpoint for Salesforce documents, and how each maps to a category and subcategory."
 sidebar_position: 110
 ---
 

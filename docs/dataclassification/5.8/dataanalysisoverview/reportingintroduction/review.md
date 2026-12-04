@@ -1,6 +1,6 @@
 ---
 title: "Review Reports and Browse Classified Documents"
-description: "Review Reports and Browse Classified Documents"
+description: "Review the Document Tagging report and browse classified documents by term in Netwrix Data Classification, then filter results and export them to .csv or .xlsx."
 sidebar_position: 10
 ---
 

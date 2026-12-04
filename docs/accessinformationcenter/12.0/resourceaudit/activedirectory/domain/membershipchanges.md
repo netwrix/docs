@@ -1,6 +1,6 @@
 ---
 title: "Membership Changes Report"
-description: "Membership Changes Report"
+description: "See which Active Directory groups had members added or removed in a selected domain and date range, with trustee details, in Access Information Center."
 sidebar_position: 20
 ---
 

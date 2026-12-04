@@ -1,6 +1,6 @@
 ---
 title: "Recover a Forest"
-description: "Recover a Forest"
+description: "Learn how to recover a forest in Identity Recovery by building a restore playbook from domain controller backups and starting the automated recovery."
 sidebar_position: 10
 ---
 

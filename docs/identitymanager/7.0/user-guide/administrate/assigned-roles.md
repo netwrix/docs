@@ -1,6 +1,6 @@
 ---
 title: "Review and Modify Assigned Roles"
-description: "Review and Modify Assigned Roles"
+description: "Review, assign, edit, and remove user role assignments by category on the Assigned Roles page in Identity Manager, and export the filtered view to Excel."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Sync Page"
-description: "Active Directory Sync Page"
+description: "Add, view, and modify Active Directory Sync policies in Threat Manager, and review sync history for the domains synced to the database."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Website Details Page"
-description: "Website Details Page"
+description: "Review a website resource in Privilege Secure: its platform, logon URL, associated resource, domain controller, and service account, plus its tabs."
 sidebar_position: 30
 ---
 

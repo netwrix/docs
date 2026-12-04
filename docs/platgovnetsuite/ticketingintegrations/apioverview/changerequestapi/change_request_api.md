@@ -1,6 +1,6 @@
 ---
 title: "Change Request API"
-description: "Change Request API"
+description: "Use the Change Request API to get, add, update, and delete customizations, view ERD links and impact analysis, and push change requests in NetSuite."
 sidebar_position: 20
 ---
 

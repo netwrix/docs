@@ -1,6 +1,6 @@
 ---
 title: "Position Change via Records"
-description: "Position Change via Records"
+description: "Learn how Identity Manager uses records and contexts to update entitlements when users move, so they don't cumulate entitlements."
 sidebar_position: 20
 ---
 

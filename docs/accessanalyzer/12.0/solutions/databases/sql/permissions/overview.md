@@ -1,6 +1,6 @@
 ---
 title: "3.Permissions Job Group"
-description: "3.Permissions Job Group"
+description: "Use the Access Analyzer 3.Permissions Job Group to review instance, database, and object level permissions across all targeted SQL and Azure SQL servers."
 sidebar_position: 60
 ---
 

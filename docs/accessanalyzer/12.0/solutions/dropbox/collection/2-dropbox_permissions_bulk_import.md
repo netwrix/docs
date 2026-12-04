@@ -1,6 +1,6 @@
 ---
 title: "2-Dropbox_Permissions Bulk Import Job"
-description: "2-Dropbox_Permissions Bulk Import Job"
+description: "Learn how the Access Analyzer 2-Dropbox_Permissions Bulk Import job loads Dropbox scan data into the database for analysis tasks, and when not to run it."
 sidebar_position: 30
 ---
 

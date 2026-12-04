@@ -1,6 +1,6 @@
 ---
 title: "CleanDatabaseJob"
-description: "CleanDatabaseJob"
+description: "Learn how to use CleanDatabaseJob in Identity Manager to create a job that cleans old tasks and job instances in the InProgress state, with an XML example."
 sidebar_position: 10
 ---
 

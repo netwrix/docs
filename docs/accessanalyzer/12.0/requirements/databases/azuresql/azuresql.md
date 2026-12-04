@@ -1,6 +1,6 @@
 ---
 title: "AzureSQL Target Least Privilege Model"
-description: "AzureSQL Target Least Privilege Model"
+description: "Configure least privilege access for AzureSQL collections in Access Analyzer using the db_datareader role and Control permission."
 sidebar_position: 10
 ---
 

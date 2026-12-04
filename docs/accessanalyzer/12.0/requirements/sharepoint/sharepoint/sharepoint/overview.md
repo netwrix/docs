@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Target Requirements"
-description: "SharePoint Target Requirements"
+description: "Find the permissions and port requirements for Netwrix Access Analyzer to run Access Auditing and Activity Auditing scans on SharePoint farms."
 sidebar_position: 10
 ---
 

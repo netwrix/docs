@@ -1,6 +1,6 @@
 ---
 title: "User Access Page"
-description: "User Access Page"
+description: "Assign roles and authentication types to users and groups for Threat Manager console access, and set the login page style and token expiration time."
 sidebar_position: 20
 ---
 

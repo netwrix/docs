@@ -1,6 +1,6 @@
 ---
 title: "License Manager"
-description: "License Manager"
+description: "Use the License Manager in Strongpoint for NetSuite to add a license, assign licensed users, edit license details, and look up what each field and button does."
 sidebar_position: 70
 ---
 

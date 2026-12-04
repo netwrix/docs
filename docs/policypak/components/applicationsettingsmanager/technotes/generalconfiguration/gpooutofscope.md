@@ -1,6 +1,6 @@
 ---
 title: "What happens to Application Settings Manager settings when the PolicyPak license expires / if my company chooses not to renew?"
-description: "What happens to Application Settings Manager settings when the PolicyPak license expires / if my company chooses not to renew?"
+description: "Learn what happens to Netwrix PolicyPak Application Settings Manager settings when a license expires, including reverted settings and lost UI lockdown."
 sidebar_position: 20
 ---
 

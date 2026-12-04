@@ -1,6 +1,6 @@
 ---
 title: "Restrict Users' Rights"
-description: "Restrict Users' Rights"
+description: "Restrict users' rights in Identity Manager by assigning profiles based on dimensions, limiting an entity's visibility, and limiting a profile's permissions."
 sidebar_position: 30
 ---
 

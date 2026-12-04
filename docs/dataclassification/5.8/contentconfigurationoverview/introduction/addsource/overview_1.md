@@ -1,6 +1,6 @@
 ---
 title: "SharePoint"
-description: "SharePoint"
+description: "Add SharePoint site collections to Netwrix Data Classification, with shared crawling credentials, OCR mode, re-index period, and write-back of classifications."
 sidebar_position: 90
 ---
 

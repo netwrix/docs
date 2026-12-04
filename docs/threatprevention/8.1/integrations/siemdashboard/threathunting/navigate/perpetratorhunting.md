@@ -1,6 +1,6 @@
 ---
 title: "Perpetrator Hunting"
-description: "Perpetrator Hunting"
+description: "Search for threats by user name in Threat Prevention, with wildcard support, and view recent authentications, Active Directory changes, and File System events."
 sidebar_position: 10
 ---
 

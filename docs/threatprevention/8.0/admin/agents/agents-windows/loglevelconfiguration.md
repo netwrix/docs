@@ -1,6 +1,6 @@
 ---
 title: "Log Level Configuration Window"
-description: "Log Level Configuration Window"
+description: "See and set the log level for Threat Prevention Agents, the Enterprise Manager, and the Administration Console, with options from Debug to Fatal."
 sidebar_position: 40
 ---
 

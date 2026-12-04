@@ -1,6 +1,6 @@
 ---
 title: "Specify Account Window"
-description: "Specify Account Window"
+description: "Specify SharePoint system accounts or custom accounts in Activity Monitor, with multiple accounts separated by a semicolon."
 sidebar_position: 10
 ---
 

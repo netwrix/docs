@@ -1,6 +1,6 @@
 ---
 title: "Script Data Collector"
-description: "Script Data Collector"
+description: "Learn how the Access Analyzer Script Data Collector lets you add a custom VB Script to a query for conversions, compound queries, and external systems."
 sidebar_position: 320
 ---
 

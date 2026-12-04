@@ -1,6 +1,6 @@
 ---
 title: "Testing Your GPO"
-description: "Testing Your GPO"
+description: "Test your PolicyPak GPO by running GPupdate on an endpoint in the right OU, rebooting when prompted, and verifying features were added or removed."
 sidebar_position: 30
 ---
 

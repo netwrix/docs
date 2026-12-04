@@ -1,6 +1,6 @@
 ---
 title: "SystemInfo: Results"
-description: "SystemInfo: Results"
+description: "Select which properties Enterprise Auditor gathers for a category, using Check all, Uncheck all, and Reset to defaults on the Results page."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Deploy the Service"
-description: "Deploy the Service"
+description: "Deploy the Auditor ITSM Integration Service by running install.cmd, and configure proxy settings in the service configuration file if you use a proxy."
 sidebar_position: 40
 ---
 

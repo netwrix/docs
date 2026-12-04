@@ -1,6 +1,6 @@
 ---
 title: "Monitoring Overview"
-description: "Monitoring Overview"
+description: "Check Auditor monitoring plan, data source, and item statuses in the Monitoring Overview window, and learn what Ready, Pay attention, and Take action mean."
 sidebar_position: 20
 ---
 

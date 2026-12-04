@@ -1,6 +1,6 @@
 ---
 title: "Using Change Logs"
-description: "Using Change Logs"
+description: "Find out what changed, who changed it, and the system notes for a NetSuite record, and review Change Log fields in Strongpoint for NetSuite."
 sidebar_position: 140
 ---
 

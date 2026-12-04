@@ -1,6 +1,6 @@
 ---
 title: "Golden Ticket Analytic Type"
-description: "Golden Ticket Analytic Type"
+description: "Set up the Golden Tickets analytic in Threat Prevention to detect Kerberos tickets over the maximum user ticket lifetime or renewal, then review incidents."
 sidebar_position: 80
 ---
 

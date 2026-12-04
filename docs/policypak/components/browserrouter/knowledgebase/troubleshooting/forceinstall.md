@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Browser Router removes other Chrome ‘force installed' extensions. How can I work around this?"
-description: "PolicyPak Browser Router removes other Chrome ‘force installed' extensions. How can I work around this?"
+description: "Keep user-side Chrome forced installed extensions with Netwrix PolicyPak Browser Router, using an ADMX setting and an extension string."
 sidebar_position: 50
 ---
 

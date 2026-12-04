@@ -1,6 +1,6 @@
 ---
 title: "How do I start credit card billing with PolicyPak SaaS Edition?"
-description: "How do I start credit card billing with PolicyPak SaaS Edition?"
+description: "Start Netwrix PolicyPak SaaS / Cloud billing in the PolicyPak Portal: click SaaS Billing, then Start Subscription, and follow the directions."
 sidebar_position: 90
 ---
 

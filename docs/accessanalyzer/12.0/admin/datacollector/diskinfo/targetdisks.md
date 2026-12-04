@@ -1,6 +1,6 @@
 ---
 title: "DiskInfo: Target Disks"
-description: "DiskInfo: Target Disks"
+description: "Select which target disks Access Analyzer queries: all storage devices, a single drive letter, all mount points, or a registry lookup on the target host."
 sidebar_position: 10
 ---
 

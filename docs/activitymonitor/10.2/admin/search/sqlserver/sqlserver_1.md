@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Search Results"
-description: "SQL Server Search Results"
+description: "Learn how to read SQL Server search results in Netwrix Activity Monitor, including the event columns, search status, and how to filter, sort, and export."
 sidebar_position: 10
 ---
 

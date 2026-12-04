@@ -1,6 +1,6 @@
 ---
 title: "DisplayEntityAssociation"
-description: ""
+description: "Reference for the Entity Association displayed in the Identity Manager interface, with the IsHierarchical property and its default value of false."
 sidebar_position: 1
 ---
 

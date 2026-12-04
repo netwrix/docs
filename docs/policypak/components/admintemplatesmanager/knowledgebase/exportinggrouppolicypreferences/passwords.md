@@ -1,6 +1,6 @@
 ---
 title: "How do I use passwords with Group Policy Preferences items within PolicyPak Cloud?"
-description: "How do I use passwords with Group Policy Preferences items within PolicyPak Cloud?"
+description: "Learn how to add a password to a Group Policy Preferences item in Netwrix PolicyPak Cloud by generating a cPassword value and uploading the XML."
 sidebar_position: 70
 ---
 

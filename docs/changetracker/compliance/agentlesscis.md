@@ -1,6 +1,6 @@
 ---
 title: "Agentless CIS Windows Server & Desktop Compliance Reports"
-description: "Agentless CIS Windows Server & Desktop Compliance Reports"
+description: "Set up a proxied Windows device in Netwrix Change Tracker and run agentless CIS compliance reports for Windows Server and Desktop through a master proxy."
 sidebar_position: 50
 ---
 

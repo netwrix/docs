@@ -1,6 +1,6 @@
 ---
 title: "Role Based Access"
-description: "Role Based Access"
+description: "Learn how Role Based Access lets Access Analyzer users work without local Administrator rights and secure published reports in the Web Console."
 sidebar_position: 10
 ---
 

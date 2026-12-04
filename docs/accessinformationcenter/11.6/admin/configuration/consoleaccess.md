@@ -1,6 +1,6 @@
 ---
 title: "Console Access Page"
-description: "Console Access Page"
+description: "Add, modify, and remove console users in the Access Information Center, assign roles, and limit access by resource type or server."
 sidebar_position: 10
 ---
 

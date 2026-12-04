@@ -1,6 +1,6 @@
 ---
 title: "Configure Windows Server for Monitoring"
-description: "Configure Windows Server for Monitoring"
+description: "Set up a Windows Server for monitoring with Netwrix 1Secure, either automatically or manually, including audit policies, event log sizes, and firewall rules."
 sidebar_position: 10
 ---
 

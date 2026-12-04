@@ -1,6 +1,6 @@
 ---
 title: "How do I deploy the PolicyPak Cloud Client via command line silently?"
-description: "How do I deploy the PolicyPak Cloud Client via command line silently?"
+description: "Run msiexec commands to silently install the Netwrix PolicyPak Cloud Client with no UI and no restart, use a JOINTOKEN, and collect install logs."
 sidebar_position: 120
 ---
 

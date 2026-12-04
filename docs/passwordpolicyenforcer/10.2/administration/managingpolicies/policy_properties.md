@@ -1,6 +1,6 @@
 ---
 title: "Policy Properties"
-description: "Policy Properties"
+description: "Rename, enable, or disable a Password Policy Enforcer policy, and set its character set, compliance level, and the program that runs after a password change."
 sidebar_position: 30
 ---
 

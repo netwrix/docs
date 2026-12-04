@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Integrates with Specops Deploy"
-description: "PolicyPak Integrates with Specops Deploy"
+description: "Watch how Netwrix PolicyPak manages software deployed with Specops Deploy through Group Policy, including App-V applications, in this video."
 sidebar_position: 30
 ---
 # PolicyPak Integrates with Specops Deploy

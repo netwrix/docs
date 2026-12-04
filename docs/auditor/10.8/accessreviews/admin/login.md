@@ -1,6 +1,6 @@
 ---
 title: "URL & Login"
-description: "URL & Login"
+description: "Learn how to open the Access Reviews Console by URL, log in with domain credentials, and see which landing page each user role gets in Auditor."
 sidebar_position: 50
 ---
 

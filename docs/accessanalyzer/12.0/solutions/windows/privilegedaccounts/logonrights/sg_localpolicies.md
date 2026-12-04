@@ -1,6 +1,6 @@
 ---
 title: "SG_LocalPolicies Job"
-description: "SG_LocalPolicies Job"
+description: "Learn how the Access Analyzer SG_LocalPolicies job finds privileged accounts with high server access, and review its analysis tasks and reports."
 sidebar_position: 30
 ---
 

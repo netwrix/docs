@@ -1,6 +1,6 @@
 ---
 title: "Maintenance and Troubleshooting"
-description: "Maintenance and Troubleshooting"
+description: "Fix missing collected data in Auditor by checking service account rights, communication port number, data source monitoring, and settings.xml."
 sidebar_position: 50
 ---
 

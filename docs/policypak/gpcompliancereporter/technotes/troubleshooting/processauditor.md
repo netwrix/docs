@@ -1,6 +1,6 @@
 ---
 title: "When does the Auditor process send up events to the server?"
-description: "When does the Auditor process send up events to the server?"
+description: "Learn which Group Policy event IDs start the PPGPCR Auditor, and how its defaults and ADMX settings decide whether it sends events to the server."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Password Changes Custom Script"
-description: "Password Changes Custom Script"
+description: "Use this Threat Prevention script to email a user when their Active Directory password changes, and add the environmental variables first."
 sidebar_position: 40
 ---
 

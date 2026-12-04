@@ -1,4 +1,5 @@
 ---
+description: "Schedule recurring Active Directory scans in PingCastle Enterprise using credential profiles, custom run-as accounts, and privileged scan options."
 sidebar_position: 1
 sidebar_label: Active Directory scans
 ---

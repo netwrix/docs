@@ -1,6 +1,6 @@
 ---
 title: "Microsoft 365"
-description: "Microsoft 365"
+description: "Learn how to configure Microsoft 365 auditing in Auditor for Exchange Online, Microsoft Entra ID, MS Teams, and SharePoint Online."
 sidebar_position: 70
 ---
 

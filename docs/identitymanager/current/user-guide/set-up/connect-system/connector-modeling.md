@@ -1,6 +1,6 @@
 ---
 title: "Model the Data"
-description: "Model the Data"
+description: "Learn how to choose a connector model for a managed system in Identity Manager, with User, User-Group, Account-Profile-Transaction, and Star templates."
 sidebar_position: 10
 ---
 

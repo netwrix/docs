@@ -1,6 +1,6 @@
 ---
 title: "Database"
-description: "Database"
+description: "Learn how the Database package in Identity Manager updates the Identity Manager database for each provisioning order for HR systems and authoritative systems."
 sidebar_position: 460
 ---
 

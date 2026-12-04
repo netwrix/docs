@@ -1,6 +1,6 @@
 ---
 title: "Provision Salesforce Users' Profiles via SCIM"
-description: "Provision Salesforce Users' Profiles via SCIM"
+description: "Learn how to provision a user's account profile in Salesforce with the SCIM connector in Identity Manager, including the type property and mapping to configure."
 sidebar_position: 170
 ---
 

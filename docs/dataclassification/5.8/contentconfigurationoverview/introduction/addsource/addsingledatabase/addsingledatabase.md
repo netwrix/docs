@@ -1,6 +1,6 @@
 ---
 title: "Add Single Database"
-description: "Add Single Database"
+description: "Configure Netwrix Data Classification to crawl and classify content in SQL Server, MySQL, PostgreSQL, and Oracle databases using the Database source screen."
 sidebar_position: 120
 ---
 

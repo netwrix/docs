@@ -1,6 +1,6 @@
 ---
 title: "Passwords"
-description: "Passwords"
+description: "Learn how to use the Passwords module in Netwrix Password Secure to add, open, reveal, duplicate, move, and export password records using ribbon functions."
 sidebar_position: 10
 ---
 

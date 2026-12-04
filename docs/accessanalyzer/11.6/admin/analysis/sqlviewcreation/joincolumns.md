@@ -1,6 +1,6 @@
 ---
 title: "SQLViewCreations: Join Columns"
-description: "SQLViewCreations: Join Columns"
+description: "Select a join column from each of two tables and choose an Inner, Right Outer, Left Outer, or Full Outer join type in Enterprise Auditor."
 sidebar_position: 30
 ---
 

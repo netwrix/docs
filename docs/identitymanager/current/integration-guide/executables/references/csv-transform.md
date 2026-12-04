@@ -1,6 +1,6 @@
 ---
 title: "Usercube-CSV-Transform"
-description: "Usercube-CSV-Transform"
+description: "Use Identity Manager arguments to rename headers, concatenate columns, define a primary key, and handle multi-valued columns in a file."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ProvisioningPolicy"
-description: "ProvisioningPolicy"
+description: "Identity Manager: get, create, update, and delete an assigned composite role or an assigned resource binary using the provided identifier."
 sidebar_position: 80
 ---
 

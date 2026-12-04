@@ -1,6 +1,6 @@
 ---
 title: "Creating a Custom List and Fields"
-description: "Creating a Custom List and Fields"
+description: "Learn how to create the custom list and seven custom fields on customization records that Strongpoint for NetSuite uses to track bundle removal scenarios."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Onboarding and Offboarding"
-description: "Onboarding and Offboarding"
+description: "Learn how Identity Manager handles onboarding and offboarding through workflows or HR synchronization, from entitlement fulfillment to the period of validity."
 sidebar_position: 10
 ---
 

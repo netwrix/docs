@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and VMware Horizon View with ThinApp Assigned Packages"
-description: "PolicyPak and VMware Horizon View with ThinApp Assigned Packages"
+description: "See how Netwrix PolicyPak delivers settings to ThinApp packages assigned in VMware Horizon View so users can't work around them."
 sidebar_position: 50
 ---
 # PolicyPak and VMware Horizon View with ThinApp Assigned Packages

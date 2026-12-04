@@ -1,6 +1,6 @@
 ---
 title: "IBM QRadar"
-description: "IBM QRadar"
+description: "Learn how Netwrix Auditor Add-on for SIEM moves audit data from Netwrix Auditor to QRadar with a PowerShell script, and review the prerequisites."
 sidebar_position: 100
 ---
 

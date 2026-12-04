@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Protect-CertificatePassword"
-description: "Usercube-Protect-CertificatePassword"
+description: "Encrypt a .pfx archive password so the encrypted version can be stored in a configuration file in place of the plain text one in Identity Manager."
 sidebar_position: 300
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Firewall Ports"
-description: "Firewall Ports"
+description: "Find the default firewall ports Threat Prevention needs for Enterprise Manager, Agent, Administration Console, and SQL Server communication."
 sidebar_position: 70
 ---
 

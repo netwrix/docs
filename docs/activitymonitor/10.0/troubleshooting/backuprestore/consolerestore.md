@@ -1,6 +1,6 @@
 ---
 title: "Console Restoration"
-description: "Console Restoration"
+description: "Restore the list of agents managed on the Activity Monitor Console by restoring the Agents.ini and FileMonitor.lic files, then starting the console."
 sidebar_position: 40
 ---
 

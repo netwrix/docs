@@ -1,6 +1,6 @@
 ---
 title: "Optimize"
-description: "Optimize"
+description: "Learn how Identity Manager helps you optimize identity management, from creating an HR connector and managing risks to automating assignments and role mining."
 sidebar_position: 40
 ---
 

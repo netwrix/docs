@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud: Adding New Admins"
-description: "PolicyPak Cloud: Adding New Admins"
+description: "Watch this PolicyPak Cloud video to learn how to add a new company admin, send a welcome letter, and create a request that another admin confirms."
 sidebar_position: 40
 ---
 # PolicyPak Cloud: Adding New Admins

@@ -1,6 +1,6 @@
 ---
 title: "Analytics Interface"
-description: "Analytics Interface"
+description: "Use the Threat Prevention Analytics interface to monitor authentication incidents in Active Directory, view graphs, and enable or configure each analytic type."
 sidebar_position: 70
 ---
 

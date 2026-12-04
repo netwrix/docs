@@ -1,6 +1,6 @@
 ---
 title: "Using the Data Console"
-description: "Using the Data Console"
+description: "Open the Password Reset Data Console to view and export request data, browse the Recent Activity chart, Audit Log and Users tabs, and filter events."
 sidebar_position: 40
 ---
 

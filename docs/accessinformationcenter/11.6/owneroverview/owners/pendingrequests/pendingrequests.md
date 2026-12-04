@@ -1,6 +1,6 @@
 ---
 title: "Pending Access Requests"
-description: "Pending Access Requests"
+description: "View pending access requests for your resources in the Access Information Center Owner portal, then accept, decline, or grant a different access level."
 sidebar_position: 30
 ---
 

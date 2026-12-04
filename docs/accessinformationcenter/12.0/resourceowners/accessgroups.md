@@ -1,6 +1,6 @@
 ---
 title: "Access Groups"
-description: "Access Groups"
+description: "Learn how to set up Read, Modify, and Full Control access groups for File System and SharePoint resources managed through the Access Information Center."
 sidebar_position: 20
 ---
 

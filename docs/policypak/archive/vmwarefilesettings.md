@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak: Manage and lockdown a specific VMware Workstation's VMX file settings"
-description: "PolicyPak: Manage and lockdown a specific VMware Workstation's VMX file settings"
+description: "Learn how to use PolicyPak Design Studio to target a specific VMware Workstation VMX file, deliver settings through a GPO, and lock them down for users."
 sidebar_position: 130
 ---
 

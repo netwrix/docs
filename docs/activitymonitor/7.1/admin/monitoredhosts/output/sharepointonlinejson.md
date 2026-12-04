@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online JSON Log File"
-description: "SharePoint Online JSON Log File"
+description: "Review the attributes that SharePoint Online Activity Monitor writes to its JSON log file, with descriptions and examples for the base schema."
 sidebar_position: 50
 ---
 

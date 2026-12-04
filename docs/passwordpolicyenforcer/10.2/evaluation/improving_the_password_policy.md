@@ -1,6 +1,6 @@
 ---
 title: "Improving the Password Policy"
-description: "Improving the Password Policy"
+description: "Learn how to enable character substitution detection and bi-directional analysis on the User Logon Name and Dictionary rules in Password Policy Enforcer."
 sidebar_position: 60
 ---
 

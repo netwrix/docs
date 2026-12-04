@@ -1,6 +1,6 @@
 ---
 title: "Governance"
-description: "Governance"
+description: "See how Usercube flags non-conforming assignments for review, with tools like access certification, risk management, and reporting."
 sidebar_position: 30
 ---
 

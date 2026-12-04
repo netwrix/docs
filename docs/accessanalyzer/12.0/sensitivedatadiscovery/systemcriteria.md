@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Data System Criteria"
-description: "Sensitive Data System Criteria"
+description: "Review the default Sensitive Data System Criteria in Access Analyzer, with the metadata, category, and validation for each, such as IBAN and Credentials."
 sidebar_position: 30
 ---
 

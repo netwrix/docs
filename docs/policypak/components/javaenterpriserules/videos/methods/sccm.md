@@ -1,6 +1,6 @@
 ---
 title: "Use SCCM, KACE, etc to specify different websites for different Java"
-description: "Use SCCM, KACE, etc to specify different websites for different Java"
+description: "Learn how PolicyPak Java Rules Manager exports Java rules to an MSI with the Exporter Tool so SCCM, KACE, or Intune can deploy them without Group Policy."
 sidebar_position: 40
 ---
 # Use SCCM, KACE, etc to specify different websites for different Java

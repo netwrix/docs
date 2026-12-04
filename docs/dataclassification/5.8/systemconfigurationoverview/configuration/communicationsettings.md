@@ -1,6 +1,6 @@
 ---
 title: "Communication Settings"
-description: "Communication Settings"
+description: "Set up SMTP email servers, email groups, and health service notifications in Netwrix Data Classification to send report subscriptions and error alerts."
 sidebar_position: 20
 ---
 

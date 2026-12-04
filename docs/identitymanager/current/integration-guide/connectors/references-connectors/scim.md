@@ -1,6 +1,6 @@
 ---
 title: "SCIM"
-description: "SCIM"
+description: "Configure the Identity Manager SCIM connector to export and fulfill entities from a SCIM compliant application, including Salesforce, Slack, and cyberark."
 sidebar_position: 260
 ---
 
@@ -28,7 +28,7 @@ This page is about:
 System for Cross-domain Identity Management (SCIM) is a Request for Comments (RFC) standard. It describes a REST API with specific endpoints to get and set data in a web application for IGA purposes. It allows an identity provider to manage the web application's accounts. For more details about SCIM and RFC, see the [IETF document](https://tools.ietf.org/html/rfc7644).
 
 :::note
- Similarly to the Salesforce REST-based API, SCIM for Salesforce enables reading and writing attributes, but writes to a smaller subset. For example, the following properties are manageable by the Salesforce REST-based API but not SCIM: `PermissionSetGroup`, `PermissionSetLicense`, `UserPermissionsKnowledgeUser`, `UserPermissionsInteractionUser`, `UserPermissionsSupportUser`, `CallCenterId`, `SenderEmail`. 
+ Similarly to the Salesforce REST-based API, SCIM for Salesforce enables reading and writing attributes, but writes to a smaller subset. For example, the following properties are manageable by the Salesforce REST-based API but not SCIM: `PermissionSetGroup`, `PermissionSetLicense`, `UserPermissionsKnowledgeUser`, `UserPermissionsInteractionUser`, `UserPermissionsSupportUser`, `CallCenterId`, `SenderEmail`.
 :::
 See the [Salesforce's documentation](https://help.salesforce.com/s/articleView?id=sf.identity_scim_rest_api.htm&type=5) for additional information.
 
@@ -65,11 +65,11 @@ To connect to the Salesforce application do the following:
 
 ![salesforce-manageconnectedapps](/images/identitymanager/salesforce-manageconnectedapps.webp)
 
-**Step 6 –** Go to **Manage Connected Apps** and click on the newly created application.
+**Step 6 –** Go to **Manage Connected Apps** and click the newly created application.
 
 ![salesforce-manageconsumerdetails](/images/identitymanager/salesforce-manageconsumerdetails.webp)
 
-**Step 7 –** Click on **Manage Consumer Details**.
+**Step 7 –** Click **Manage Consumer Details**.
 
 ![salesforce-consumerkey](/images/identitymanager/salesforce-consumerkey.webp)
 
@@ -87,7 +87,7 @@ To enable the OAuth authentication do the following:
 
 ![oauthauthentication](/images/identitymanager/oauthauthentication.webp)
 
-**Step 3 –** Go to **OAuth** and **OpenID Connect Settings** in the **Identity** drop-down menu, enable the option to **Allow OAuth Username-Password Flows**.
+**Step 3 –** Go to **OAuth** and **OpenID Connect Settings** in the **Identity** dropdown menu, enable the option to **Allow OAuth Username-Password Flows**.
 
 **Reset the user token**
 
@@ -97,11 +97,11 @@ To reset the user token do the following:
 
 ![salesforce-usertoken-settings](/images/identitymanager/salesforce-usertoken-settings.webp)
 
-**Step 2 –** Click on **Settings** under the profile details.
+**Step 2 –** Click **Settings** under the profile details.
 
 ![salesforce-resetseuritytoken](/images/identitymanager/salesforce-resetseuritytoken.webp)
 
-**Step 3 –** Click on **Reset My Security Token**.
+**Step 3 –** Click **Reset My Security Token**.
 
 ![salesforce-checkemail](/images/identitymanager/salesforce-checkemail.webp)
 
@@ -131,7 +131,7 @@ The configuration of the Salesforce connector is completed.
 
 This process is configured through a connection in the UI and/or the XML configuration, and in the ***appsettings.agent.json*** > **Connections** section. See the [Connection](../../../integration-guide/toolkit/xml-configuration/connectors/connection) topic for additional information.
 
-Code attributes enclosed with `<>` need to be replaced with a custom value before entering the script in the command line.
+Replace code attributes enclosed with `<>` with a custom value before you enter the script in the command line.
 
 ```json
 *appsettings.agent.json*
@@ -147,7 +147,7 @@ Code attributes enclosed with `<>` need to be replaced with a custom value befor
 ```
 
 :::tip
- Remember, the identifier of the connection and thus the name of the subsection must: 
+ Remember, the identifier of the connection and thus the name of the subsection must:
 :::
 - Be unique
 - Not begin with a digit
@@ -155,7 +155,7 @@ Code attributes enclosed with `<>` need to be replaced with a custom value befor
 
 The following example gets information via SCIM on a web application whose URL base is `https://example.for.doc.com`:
 
-Code attributes enclosed with `<>` need to be replaced with a custom value before entering the script in the command line.
+Replace code attributes enclosed with `<>` with a custom value before you enter the script in the command line.
 
 ```json
 *appsettings.agent.json*
@@ -175,25 +175,25 @@ Code attributes enclosed with `<>` need to be replaced with a custom value befor
 }
 ```
 
-Here we use an account's credentials (login and password) with our application's credentials (ApplicationId and ApplicationKey).
+This example uses an account's credentials (login and password) with the application's credentials (ApplicationId and ApplicationKey).
 
 The filter `?filter=active eq \"true\"` retrieves active Users from the external system.
 
 #### Setting attributes
 
- | Name | Type | Description | 
- | --- | --- | --- | 
- | Filter optional | String | Filters applied in the SCIM request retrieving the entities. You should write the filters as you would write them in the URL (including the "?"). For more details on the syntax, see the [RFC document](https://tools.ietf.org/html/rfc7644#rfc-document). Syntax:EntityNameInSCIM1&#124;scimFilter1\*EntityNameInSCIM2&#124;scimFilter2\*EntityNameInSCIM3&#124;scimFilter3 | 
- | OAuth2Url optional | String | URL which get tokens for the requests. The system can usually find this information, but sometimes the system gets it wrong, like Salesforce for example. | 
- | PageSize default value: 200 | String | Maximum number of elements returned by one request. | 
- | Server required | String | URL of the SCIM endpoints of your application, excluding /v2. | 
- | ApplicationId optional | String | Login of the application or of the application's Id provider. | 
- | Login optional | String | Login of the account. | 
- | OAuthToken optional | String | Generated OAuth token to connect to the application. | 
- | Password optional | String | Password of the account. | 
- | ScimSyntax default value: RFC | String | Type of SCIM implementation: RFC - used for the systems that follow SCIM's rules; Salesforce - required when this connector targets Salesforce; <b>cyberark</b> - required when this connector targets <b>cyberark</b>. | 
+ | Name | Type | Description |
+ | --- | --- | --- |
+ | Filter optional | String | Filters applied in the SCIM request retrieving the entities. You should write the filters as you would write them in the URL (including the "?"). For more details on the syntax, see the [RFC document](https://tools.ietf.org/html/rfc7644#rfc-document). Syntax:EntityNameInSCIM1&#124;scimFilter1\*EntityNameInSCIM2&#124;scimFilter2\*EntityNameInSCIM3&#124;scimFilter3 |
+ | OAuth2Url optional | String | URL which get tokens for the requests. The system can usually find this information, but sometimes the system gets it wrong, like Salesforce for example. |
+ | PageSize default value: 200 | String | Maximum number of elements returned by one request. |
+ | Server required | String | URL of the SCIM endpoints of your application, excluding /v2. |
+ | ApplicationId optional | String | Login of the application or of the application's Id provider. |
+ | Login optional | String | Login of the account. |
+ | OAuthToken optional | String | Generated OAuth token to connect to the application. |
+ | Password optional | String | Password of the account. |
+ | ScimSyntax default value: RFC | String | Type of SCIM implementation: RFC - used for the systems that follow SCIM's rules; Salesforce - required when this connector targets Salesforce; <b>cyberark</b> - required when this connector targets <b>cyberark</b>. |
 
-The credential attributes (ApplicationId, ApplicationKey, Login and Password) are used to obtain a token from the application for our requests.
+The credential attributes (ApplicationId, ApplicationKey, Login, and Password) are used to obtain a token from the application for requests.
 
 ### Output details
 
@@ -212,17 +212,17 @@ See the [Application Settings](../../../integration-guide/network-configuration/
 
 For the connector to work properly, the connection tables must follow the naming conventions too: `<identifier>_<entity> for entities and <identifier>_members_<entity>` for links.
 
-If the connection column describes a sub-property, then the name should have the following pattern: `{property}:{sub-property}`. The character ":" should not be used in other situations.
+If the connection column describes a sub-property, then the name should have the following pattern: `{property}:{sub-property}`. The character ":" shouldn't be used in other situations.
 
-For example, if we want to retrieve information about Users, Groups and Groups' members, we should have the following configuration:
+For example, to retrieve information about Users, Groups, and Groups' members, use the following configuration:
 
-Code attributes enclosed with `<>` need to be replaced with a custom value before entering the script in the command line.
+Replace code attributes enclosed with `<>` with a custom value before you enter the script in the command line.
 
 ```xml
 <EntityTypeMapping Identifier="Salesforce_User" Connector="Salesforce" <b>ConnectionTable="SCIMExport_Users"</b>>  <Property Identifier="SF_id" <b>ConnectionColumn="id"</b> IsPrimaryKey="true" />  <Property Identifier="givenName" <b>ConnectionColumn="name:givenName"</b> />  <Property Identifier="emails" <b>ConnectionColumn="emails:value"</b> /></EntityTypeMapping><EntityTypeMapping Identifier="Salesforce_Group" Connector="Salesforce" <b>ConnectionTable="SCIMExport_Groups"</b>>  <Property Identifier="SF_id" <b>ConnectionColumn="id"</b> IsPrimaryKey="true" />  <Property Identifier="display" <b>ConnectionColumn="displayName"</b> /></EntityTypeMapping><EntityAssociationMapping Identifier="Salesforce_Group_Members" <b>Column1="value"</b> EntityPropertyMapping1="Salesforce_Group:SF_id" <b>Column2="MemberId"</b> EntityPropertyMapping2="Salesforce_User:SF_id" Connector="Salesforce" <b>ConnectionTable="SCIMExport_members_Groups"</b> />
 ```
 
-We would have SCIMExport_Users.csv with the column headers id, `name:givenName` and `emails:value`, `SCIMExport_Groups.csv` with the column headers id and `displayName`, and `SCIMExport_members_Groups.csv` with the column headers value and `MemberId`.
+This configuration produces SCIMExport_Users.csv with the column headers id, `name:givenName` and `emails:value`, `SCIMExport_Groups.csv` with the column headers id and `displayName`, and `SCIMExport_members_Groups.csv` with the column headers value and `MemberId`.
 
 Each column contains the value of the corresponding attribute. SCIM attributes are described in the [RFC document](https://tools.ietf.org/html/rfc7643).
 
@@ -263,30 +263,30 @@ Same as for export, fulfill is configured through connections.
 > }
 > ```
 >
-> Here we use an account's credentials (login and password) with our application's credentials
+> This example uses an account's credentials (login and password) with the application's credentials
 > (ApplicationId and ApplicationKey).
 >
-> We specify that bulk requests are supported with a maximum of 10 operations per request.
+> This specifies that bulk requests are supported with a maximum of 10 operations per request.
 
 #### Setting attributes
 
- | Name | Type | Description | 
- | --- | --- | --- | 
- | BulkMaxOperation optional | Int32 | Maximum number of operations which can be sent in one bulk request. | 
- | ServiceSupportBulk optional | Boolean | True to allow bulk requests. depends on the web application's SCIM implementation. See the [RFC document](https://tools.ietf.org/html/rfc7644#rfc-document) for additional information. | 
- | Server required | String | URL of the SCIM endpoints of your application, excluding /v2. | 
- | ApplicationId optional | String | Login of the application or of the application's Id provider. | 
- | ApplicationKey optional | String | Password of the application or of the application's Id provider. | 
- | Login optional | String | Login of the account. | 
- | OAuthToken optional | String | Generated OAuth token to connect to the application. | 
- | Password optional | String | Password of the account. | 
- | ScimSyntax default value: RFC | String | Type of SCIM implementation: RFC - used for the systems that follow SCIM's rules; Salesforce - required when this connector targets Salesforce; <b>cyberark</b> - required when this connector targets <b>cyberark</b>. | 
+ | Name | Type | Description |
+ | --- | --- | --- |
+ | BulkMaxOperation optional | Int32 | Maximum number of operations which can be sent in one bulk request. |
+ | ServiceSupportBulk optional | Boolean | True to allow bulk requests. depends on the web application's SCIM implementation. See the [RFC document](https://tools.ietf.org/html/rfc7644#rfc-document) for additional information. |
+ | Server required | String | URL of the SCIM endpoints of your application, excluding /v2. |
+ | ApplicationId optional | String | Login of the application or of the application's Id provider. |
+ | ApplicationKey optional | String | Password of the application or of the application's Id provider. |
+ | Login optional | String | Login of the account. |
+ | OAuthToken optional | String | Generated OAuth token to connect to the application. |
+ | Password optional | String | Password of the account. |
+ | ScimSyntax default value: RFC | String | Type of SCIM implementation: RFC - used for the systems that follow SCIM's rules; Salesforce - required when this connector targets Salesforce; <b>cyberark</b> - required when this connector targets <b>cyberark</b>. |
 
-The credential attributes (ApplicationId, ApplicationKey, Login, and Password) are used to obtain a token from the application for our requests.
+The credential attributes (ApplicationId, ApplicationKey, Login, and Password) are used to obtain a token from the application for requests.
 
 ### Password reset
 
-This connector does not reset passwords.
+This connector doesn't reset passwords.
 
 ### Credential protection
 
@@ -295,15 +295,15 @@ Data protection can be ensured through:
 - RSA encryption, configured in the `appsettings.encrypted.agent.json` file
 - An Azure Key Vault safe
 
- | Attribute | Naming Convention for the Key in Azure Key Vault | 
- | --- | --- | 
- | ApplicationId | Connections--`<identifier>`--ApplicationId | 
- | ApplicationKey | Connections--`<identifier>`--ApplicationKey | 
- | BulkMaxOperation | Connections--`<identifier>`--BulkMaxOperation | 
- | Login | Connections--`<identifier>`--Login | 
- | Password | Connections--`<identifier>`--Password | 
- | ServiceSupportBulk | Connections--`<identifier>`--ServiceSupportBulk | 
- | Server | Connections--`<identifier>`--Server | 
+ | Attribute | Naming Convention for the Key in Azure Key Vault |
+ | --- | --- |
+ | ApplicationId | Connections--`<identifier>`--ApplicationId |
+ | ApplicationKey | Connections--`<identifier>`--ApplicationKey |
+ | BulkMaxOperation | Connections--`<identifier>`--BulkMaxOperation |
+ | Login | Connections--`<identifier>`--Login |
+ | Password | Connections--`<identifier>`--Password |
+ | ServiceSupportBulk | Connections--`<identifier>`--ServiceSupportBulk |
+ | Server | Connections--`<identifier>`--Server |
 
 - A <b>cyberark</b> Vault able to store Active Directory's Login, Password, and Server.
 
@@ -313,7 +313,7 @@ Protected attributes are stored inside a safe in <b>cyberark</b>, into an accoun
 
 For example:
 
-Code attributes enclosed with `<>` need to be replaced with a custom value before entering the script in the command line.
+Replace code attributes enclosed with `<>` with a custom value before you enter the script in the command line.
 
 ```json
 *appsettings.<b>cyberark</b>.agent.json*

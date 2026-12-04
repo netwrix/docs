@@ -1,6 +1,6 @@
 ---
 title: "SQLViewCreation: Time Window"
-description: "SQLViewCreation: Time Window"
+description: "Use the Source and Time Window page in Enterprise Auditor to choose which source data to include and set the time window for each table in the analysis."
 sidebar_position: 60
 ---
 

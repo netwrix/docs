@@ -1,6 +1,6 @@
 ---
 title: "Using Pull Mode (with or without PPGPCR server)"
-description: "Using Pull Mode (with or without PPGPCR server)"
+description: "Use Netwrix PolicyPak GP Compliance Reporter in Pull / Standalone mode to request Group Policy settings from endpoints without the PPGPCR server."
 sidebar_position: 20
 ---
 # Using Pull Mode (with or without PPGPCR server)

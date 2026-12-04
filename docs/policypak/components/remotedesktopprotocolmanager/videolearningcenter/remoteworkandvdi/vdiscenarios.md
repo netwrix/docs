@@ -1,6 +1,6 @@
 ---
 title: "Create and update .RDP files for end-users for Remote Work and VDI scenarios"
-description: "Create and update .RDP files for end-users for Remote Work and VDI scenarios"
+description: "Learn how Netwrix PolicyPak RDP Manager creates and updates .RDP files on user desktops, with display, color depth, and local resource settings."
 sidebar_position: 10
 ---
 

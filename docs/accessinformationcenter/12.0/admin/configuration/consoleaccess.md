@@ -1,6 +1,6 @@
 ---
 title: "Console Access Page"
-description: "Console Access Page"
+description: "Add, modify, and remove console users in Access Information Center, assign roles, limit access by resource type or server, and manage the Builtin Administrator."
 sidebar_position: 10
 ---
 

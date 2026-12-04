@@ -1,6 +1,6 @@
 ---
 title: "Plugins for Additional Actions"
-description: "Plugins for Additional Actions"
+description: "Learn how to add workflow actions in Netwrix Data Classification with sample or custom plugins, detect them on the Plugins tab, and enable them."
 sidebar_position: 20
 ---
 

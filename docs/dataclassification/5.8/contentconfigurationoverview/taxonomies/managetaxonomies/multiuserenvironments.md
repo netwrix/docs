@@ -1,6 +1,6 @@
 ---
 title: "Multi-User Environments"
-description: "Multi-User Environments"
+description: "Enable user locking in Data Classification Taxonomy Manager so multiple users can reserve classes, then lock and unlock them."
 sidebar_position: 10
 ---
 

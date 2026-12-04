@@ -1,6 +1,6 @@
 ---
 title: "SMARTLog: Log Type"
-description: "SMARTLog: Log Type"
+description: "Select the log type for the Access Analyzer SMARTLog Data Collector to process, and review the IIS log column requirements."
 sidebar_position: 10
 ---
 

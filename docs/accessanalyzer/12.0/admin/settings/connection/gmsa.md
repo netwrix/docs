@@ -1,6 +1,6 @@
 ---
 title: "Group Managed Service Accounts (gMSA) Configuration"
-description: "Group Managed Service Accounts (gMSA) Configuration"
+description: "Set up Access Analyzer to run jobs and scheduled tasks with a gMSA/MSA account, including prerequisites and FSAA remote scan requirements."
 sidebar_position: 30
 ---
 

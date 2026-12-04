@@ -1,6 +1,6 @@
 ---
 title: "Which settings can be managed with the Preferences Manager component?"
-description: "Which settings can be managed with the Preferences Manager component?"
+description: "Learn which settings Netwrix PolicyPak Preferences Manager can manage, covering every Group Policy Preference with more than twenty configurable options."
 sidebar_position: 20
 ---
 

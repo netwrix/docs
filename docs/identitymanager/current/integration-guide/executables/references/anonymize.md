@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Anonymize"
-description: "Usercube-Anonymize"
+description: "Use the Usercube-Anonymize tool in Identity Manager to anonymize strings, numbers, emails, and RDN values in a CSV file or SQL database."
 sidebar_position: 20
 ---
 

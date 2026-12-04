@@ -1,6 +1,6 @@
 ---
 title: "Host Discovery"
-description: "Host Discovery"
+description: "Configure how Access Analyzer handles newly discovered hosts, set the Host Discovery log level, and choose how long the query log is retained."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Applet Mode Port Requirements"
-description: "Applet Mode Port Requirements"
+description: "Review the firewall ports Access Analyzer needs for FSAA and Sensitive Data Discovery Auditing scans in applet mode: TCP 445 (SMB), 8767, and 8766."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Recording a session"
-description: "Recording a session"
+description: "Learn how to record RDP and SSH sessions in Password Secure, then view and filter the recordings in the Applications module and skip inactivity."
 sidebar_position: 10
 ---
 

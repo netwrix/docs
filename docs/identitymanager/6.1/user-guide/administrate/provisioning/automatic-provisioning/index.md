@@ -1,6 +1,6 @@
 ---
 title: "Provision Automatically"
-description: "Provision Automatically"
+description: "Learn how Usercube writes to managed systems automatically, including provisioning states, how to implement automated provisioning, and how to verify it."
 sidebar_position: 30
 ---
 

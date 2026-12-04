@@ -1,6 +1,6 @@
 ---
 title: "Standard Reference Tables & Views for the ADInventory Data Collector"
-description: "Standard Reference Tables & Views for the ADInventory Data Collector"
+description: "Look up the standard reference tables and views the ADInventory Data Collector writes in Enterprise Auditor, plus how to read AD exception types."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PostgreSQL"
-description: "PostgreSQL"
+description: "Export data from a PostgreSQL database with the Identity Manager Database/PostgreSQL package, which uses Usercube-Export-Sql.dll."
 sidebar_position: 260
 ---
 

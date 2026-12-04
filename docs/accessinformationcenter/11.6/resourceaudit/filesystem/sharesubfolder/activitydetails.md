@@ -1,6 +1,6 @@
 ---
 title: "Activity Details Report"
-description: "Activity Details Report"
+description: "Review every logged operation in the Access Information Center Activity Details report, including trustee, path, access, and Permission Changes columns."
 sidebar_position: 10
 ---
 

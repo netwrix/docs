@@ -1,6 +1,6 @@
 ---
 title: "Getting Started Managing Internet Explorer"
-description: "Getting Started Managing Internet Explorer"
+description: "Install the Netwrix PolicyPak client side extension and place the Internet Explorer Pak in the central store to start managing Internet Explorer."
 sidebar_position: 10
 ---
 # Getting Started Managing Internet Explorer

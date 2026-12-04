@@ -1,6 +1,6 @@
 ---
 title: "1. Cleanup Assessment > FS_CleanupAssessment Job"
-description: "1. Cleanup Assessment > FS_CleanupAssessment Job"
+description: "Use the Access Analyzer FS_CleanupAssessment job to assess stale files on target file servers, set staleness parameters, and review cleanup reports."
 sidebar_position: 10
 ---
 

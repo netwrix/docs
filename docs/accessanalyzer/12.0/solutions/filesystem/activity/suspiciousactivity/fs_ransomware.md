@@ -1,6 +1,6 @@
 ---
 title: "FS_Ransomware Job"
-description: "FS_Ransomware Job"
+description: "Learn how Access Analyzer identifies abnormally high numbers of user updates and highlights activity on known ransomware artifacts."
 sidebar_position: 60
 ---
 

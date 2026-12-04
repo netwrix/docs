@@ -1,6 +1,6 @@
 ---
 title: "Logging On to PolicyPak Cloud for the First Time"
-description: "Logging On to PolicyPak Cloud for the First Time"
+description: "Log on to PolicyPak Cloud for the first time, accept the EULA, and set up two-factor authentication (2FA) using email or an authenticator app like Authy."
 sidebar_position: 10
 ---
 

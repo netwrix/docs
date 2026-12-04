@@ -1,6 +1,6 @@
 ---
 title: "0.Collection > AD_ActivityCollection Job"
-description: "0.Collection > AD_ActivityCollection Job"
+description: "Import Netwrix Activity Monitor logs into the Access Analyzer Database from a network share or API Server, and set the retention period."
 sidebar_position: 20
 ---
 

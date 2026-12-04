@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the Box Solution"
-description: "Recommended Configurations for the Box Solution"
+description: "Review recommended configurations for the Box Solution in Access Analyzer, including host lists, Connection Profile, Access Token, query settings, and workflow."
 sidebar_position: 10
 ---
 

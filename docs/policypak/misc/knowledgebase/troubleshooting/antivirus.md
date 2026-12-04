@@ -1,6 +1,6 @@
 ---
 title: "Why does my mail anti-virus service claim that the PolicyPak download ISO or ZIP has a virus?"
-description: "Why does my mail anti-virus service claim that the PolicyPak download ISO or ZIP has a virus?"
+description: "Learn why a mail anti-virus service may flag the Netwrix PolicyPak download ISO or ZIP: the Guidance folder includes example VBScript files."
 sidebar_position: 20
 ---
 

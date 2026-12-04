@@ -1,6 +1,6 @@
 ---
 title: "Configure Exchange Administrator Audit Logging Settings"
-description: "Configure Exchange Administrator Audit Logging Settings"
+description: "Set Exchange Administrator Audit Logging with Exchange Management Shell commands so Netwrix 1Secure can report who changed on-premises Exchange servers."
 sidebar_position: 60
 ---
 

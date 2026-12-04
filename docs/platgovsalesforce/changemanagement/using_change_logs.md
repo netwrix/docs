@@ -1,6 +1,6 @@
 ---
 title: "Using Change Logs"
-description: "Using Change Logs"
+description: "Use Change Logs in Strongpoint for Salesforce to review the type of change, who made it, the new and old values, and audit fields."
 sidebar_position: 70
 ---
 

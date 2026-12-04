@@ -1,6 +1,6 @@
 ---
 title: "Box"
-description: "Box"
+description: "Set up crawling and classification of content in a Box Enterprise account in Netwrix Data Classification, using JSON import plus basic and advanced settings."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "URLs Tab for Microsoft Entra ID"
-description: "URLs Tab for Microsoft Entra ID"
+description: "Use the Privilege Secure URLs tab for Microsoft Entra ID to view authorized URLs and their match types, and to add, edit, remove, search, and refresh them."
 sidebar_position: 10
 ---
 

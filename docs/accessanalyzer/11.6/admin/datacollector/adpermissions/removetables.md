@@ -1,6 +1,6 @@
 ---
 title: "Remove ADPermissions Tables"
-description: "Remove ADPermissions Tables"
+description: "Learn how to create a job with the ADPermissions Data Collector and the Remove Tables category to clear collected data in Enterprise Auditor."
 sidebar_position: 80
 ---
 

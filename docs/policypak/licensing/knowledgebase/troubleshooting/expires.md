@@ -1,6 +1,6 @@
 ---
 title: "I have a pop-up saying \"License expires soon\" or \"Licenses expire in X days\" when editing a GPO. What do I do?"
-description: "I have a pop-up saying \"License expires soon\" or \"Licenses expire in X days\" when editing a GPO. What do I do?"
+description: "Fix the License expires soon pop-up in GPMC when editing a GPO by unlinking old license GPOs, running GPupdate /force, and checking PolicyPak registry keys."
 sidebar_position: 30
 ---
 

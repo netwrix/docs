@@ -1,6 +1,6 @@
 ---
 title: "Vocabulary"
-description: "Vocabulary"
+description: "Learn the PolicyPak DesignStudio vocabulary, including the workspace, projects, forms, tabs, frames, and elements, used to design and modify an application."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ADActivity: Results"
-description: "ADActivity: Results"
+description: "Select which properties the ADActivity data collector gathers in Access Analyzer, one at a time or with the Select All and Clear All buttons."
 sidebar_position: 60
 ---
 

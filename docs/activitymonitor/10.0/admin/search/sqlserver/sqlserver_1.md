@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Search Results"
-description: "SQL Server Search Results"
+description: "Review Activity Monitor SQL Server search results, including event columns like User, Operation, and Database, and filter, sort, or export the data."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Application Manager Roles and Responsibilities"
-description: "Application Manager Roles and Responsibilities"
+description: "Learn how Netwrix PolicyPak roles are split between Pak creators and GPO administrators, and which components to install for creating and deploying Paks."
 sidebar_position: 80
 ---
 

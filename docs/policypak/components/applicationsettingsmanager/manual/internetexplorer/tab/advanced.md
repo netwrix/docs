@@ -1,6 +1,6 @@
 ---
 title: "Advanced Tab"
-description: "Advanced Tab"
+description: "Learn how the IE Advanced tab, which varies by version of IE, can be configured with the PolicyPak IE AppSet, as shown for IE 11."
 sidebar_position: 80
 ---
 

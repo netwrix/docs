@@ -1,6 +1,6 @@
 ---
 title: "Multi-User Environments"
-description: "Multi-User Environments"
+description: "Learn how to enable user locking in Taxonomy Manager so multiple users can edit taxonomy classes at once without overwriting each other's work."
 sidebar_position: 30
 ---
 

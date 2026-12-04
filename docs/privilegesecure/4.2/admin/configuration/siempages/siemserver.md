@@ -1,6 +1,6 @@
 ---
 title: "SIEM Server Page"
-description: "SIEM Server Page"
+description: "Configure SIEM Servers in Privilege Secure by setting the host, server type, port, protocol, and template, then view processed events."
 sidebar_position: 10
 ---
 

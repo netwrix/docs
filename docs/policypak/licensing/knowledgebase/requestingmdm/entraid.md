@@ -1,6 +1,6 @@
 ---
 title: "If I have both Azure joined and Hybrid Azure AD joined machines, how do I count the exact number of licenses I need?"
-description: "If I have both Azure joined and Hybrid Azure AD joined machines, how do I count the exact number of licenses I need?"
+description: "Count Netwrix PolicyPak licenses for on-prem AD and GPO, Azure AD joined, and Hybrid Azure AD joined machines using PowerShell, paying once per machine."
 sidebar_position: 20
 ---
 

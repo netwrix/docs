@@ -1,6 +1,6 @@
 ---
 title: "File System Changes"
-description: "File System Changes Event Type"
+description: "Set up Threat Prevention policies to monitor file create, read, write, delete, and rename actions, filtered by path, Agent, and perpetrator."
 sidebar_position: 110
 ---
 

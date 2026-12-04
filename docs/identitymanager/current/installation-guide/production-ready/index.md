@@ -1,6 +1,6 @@
 ---
 title: "Production-Ready Installation Guide"
-description: "Production-Ready Installation Guide"
+description: "Follow this guide to install Identity Manager for production, from choosing the database, Agent, and authentication setup to running the Server with IIS."
 sidebar_position: 40
 ---
 

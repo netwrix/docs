@@ -1,6 +1,6 @@
 ---
 title: "QIDmap Information for QRadar SIEM Integration"
-description: "QIDmap Information for QRadar SIEM Integration"
+description: "See how a QIDmap lets QRadar categorize Threat Prevention events, with EventID, Event Category, Low Level Category, and Event Name mappings for the DSM."
 sidebar_position: 30
 ---
 

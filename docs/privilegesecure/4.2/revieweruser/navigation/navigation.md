@@ -1,6 +1,6 @@
 ---
 title: "Navigation"
-description: "Navigation"
+description: "Learn how to use the Privilege Secure Console navigation for reviewers, including the interfaces, Help link, User Menu, and the icons used across the console."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "What happens if there is an outage on PolicyPak Cloud ?"
-description: "What happens if there is an outage on PolicyPak Cloud ?"
+description: "Learn what happens on Netwrix PolicyPak Cloud during an outage, including join and sync errors, and how existing clients keep their delivered policy settings."
 sidebar_position: 150
 ---
 

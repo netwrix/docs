@@ -1,6 +1,6 @@
 ---
 title: "Passphrases"
-description: "Passphrases"
+description: "Set a minimum length in Password Policy Enforcer so passphrases can skip selected rules, and learn how disabled rules affect the compliance level."
 sidebar_position: 60
 ---
 

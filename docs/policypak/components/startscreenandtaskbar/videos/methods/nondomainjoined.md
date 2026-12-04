@@ -1,6 +1,6 @@
 ---
 title: "PolicyPakStart Screen & Taskbar Manager: Manage non-domain joined machines using PolicyPak Cloud"
-description: "PolicyPakStart Screen & Taskbar Manager: Manage non-domain joined machines using PolicyPak Cloud"
+description: "Learn how to export Start Screen and Taskbar settings as XML and deliver them with Netwrix PolicyPak Cloud to non-domain joined machines."
 sidebar_position: 10
 ---
 # PolicyPakStart Screen & Taskbar Manager: Manage non-domain joined machines using PolicyPak Cloud

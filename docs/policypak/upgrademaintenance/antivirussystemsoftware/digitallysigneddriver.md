@@ -1,6 +1,6 @@
 ---
 title: "Why am I prompted about a Digitally Signed Driver for PolicyPak CSE (and how do I work around it)?"
-description: "Why am I prompted about a Digitally Signed Driver for PolicyPak CSE (and how do I work around it)?"
+description: "Resolve the digitally signed driver prompt when installing Netwrix PolicyPak CSE by installing Microsoft update KB 3033929 on Windows 7."
 sidebar_position: 30
 ---
 

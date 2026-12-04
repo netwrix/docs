@@ -1,6 +1,6 @@
 ---
 title: "Install Remote Desktop Monitor Service on Target RDP Hosts"
-description: "Install Remote Desktop Monitor Service on Target RDP Hosts"
+description: "Install the Netwrix Privilege Secure Remote Desktop Monitor service on target RDP hosts to view and search Windows event activity in the Live Session Viewer."
 sidebar_position: 40
 ---
 

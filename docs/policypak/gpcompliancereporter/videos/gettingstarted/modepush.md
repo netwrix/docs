@@ -1,6 +1,6 @@
 ---
 title: "Setting up Client-less Endpoint Auditing (Push Mode with Server)"
-description: "Setting up Client-less Endpoint Auditing (Push Mode with Server)"
+description: "Watch how to set up client-less push-based endpoint auditing in Netwrix PolicyPak GP Compliance Reporter Server so clients send Group Policy data to the server."
 sidebar_position: 30
 ---
 # Setting up Client-less Endpoint Auditing (Push Mode with Server)

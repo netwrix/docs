@@ -1,6 +1,6 @@
 ---
 title: "FS_WeekendActivity Job"
-description: "FS_WeekendActivity Job"
+description: "See how Access Analyzer reports weekend file server activity and the user accounts that perform the most weekend activity."
 sidebar_position: 100
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Export Data"
-description: "Export Data"
+description: "Export all columns in the Access Analyzer host list data grid to an HTML, XML, or CSV file, and choose a name and location for the shareable file."
 sidebar_position: 70
 ---
 

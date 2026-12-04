@@ -1,6 +1,6 @@
 ---
 title: "Records Supported by Agent Searches and Controls"
-description: "Records Supported by Agent Searches and Controls"
+description: "See which record types, including Customer, Vendor, Item, and Workflow, Agent searches and controls support in Strongpoint for NetSuite."
 sidebar_position: 20
 ---
 

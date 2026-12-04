@@ -1,6 +1,6 @@
 ---
 title: "Monitoring Plans"
-description: "Monitoring Plans"
+description: "Create a monitoring plan in Netwrix Auditor, add items to monitor, start data collection, view collected data, and import historical snapshots."
 sidebar_position: 30
 ---
 

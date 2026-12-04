@@ -1,6 +1,6 @@
 ---
 title: "Db2_EffectivePermissions Job"
-description: "Db2_EffectivePermissions Job"
+description: "Use Access Analyzer to view effective user and role permissions on objects in targeted Db2 database servers, summarized by database."
 sidebar_position: 20
 ---
 

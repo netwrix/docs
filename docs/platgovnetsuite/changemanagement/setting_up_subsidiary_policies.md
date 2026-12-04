@@ -1,6 +1,6 @@
 ---
 title: "Setting Up Subsidiary Policies"
-description: "Setting Up Subsidiary Policies"
+description: "Set up subsidiary-specific change policies in Strongpoint, require Subsidiary Process Approval, attach policies to processes, and select approvers."
 sidebar_position: 30
 ---
 

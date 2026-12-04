@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Find Change Tracker requirements, Hub installation steps for Windows, and Gen 7 Agent installation guides for Windows, Linux, and scripted command line use."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Run the Add-On with PowerShell"
-description: "Run the Add-On with PowerShell"
+description: "Learn how to run the Netwrix Auditor add-on for IBM QRadar in Windows PowerShell, add script parameters, and apply filters to Activity Records."
 sidebar_position: 30
 ---
 

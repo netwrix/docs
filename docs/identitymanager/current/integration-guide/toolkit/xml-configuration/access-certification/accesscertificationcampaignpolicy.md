@@ -1,6 +1,6 @@
 ---
 title: "AccessCertificationCampaignPolicy"
-description: ""
+description: "Learn how a campaign policy defines sets of reviewers in Identity Manager, and see the required DisplayName_L1 and Identifier properties."
 sidebar_position: 1
 ---
 

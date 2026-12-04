@@ -1,6 +1,6 @@
 ---
 title: "Scheduler Service Install"
-description: "Scheduler Service Install"
+description: "Install the Scheduler Service on a remote server for Privilege Secure, then register it with the Privilege Secure server using key exchange and a command line."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Windows Tab"
-description: "Windows Tab"
+description: "Choose whether Activity Monitor reports a Windows host name as a NETBIOS name or a fully qualified domain name, and preview how the name appears."
 sidebar_position: 170
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ADM/X Files – why they cannot prevent user shenanigans"
-description: "ADM/X Files – why they cannot prevent user shenanigans"
+description: "Watch why ADM and ADMX files deliver settings only once and cannot lock them down, and how Netwrix PolicyPak redelivers and locks down application settings."
 sidebar_position: 10
 ---
 

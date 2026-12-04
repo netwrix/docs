@@ -1,6 +1,6 @@
 ---
 title: "Microsoft August 2024 Updates Breaking New Item-Level Targeting in GPOs"
-description: "Microsoft August 2024 Updates Breaking New Item-Level Targeting in GPOs"
+description: "Fix the missing \"User in Group\" option in Netwrix PolicyPak and Microsoft Item Level Targeting editors after the August 2024 updates, using three workarounds."
 sidebar_position: 45
 ---
 

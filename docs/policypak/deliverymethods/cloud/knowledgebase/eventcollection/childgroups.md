@@ -1,6 +1,6 @@
 ---
 title: "How can I keep the same or specify different parameters for Event Collection for child groups? How does a computer behave if a member of multiple groups?"
-description: "How can I keep the same or specify different parameters for Event Collection for child groups? How does a computer behave if a member of multiple groups?"
+description: "Learn how PolicyPak child groups inherit Event Collector settings with Allow Child Merge or Allow Child Override, and how computers in multiple groups behave."
 sidebar_position: 10
 ---
 

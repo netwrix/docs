@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Activity Auditing Configuration"
-description: "Active Directory Activity Auditing Configuration"
+description: "Set up Netwrix Activity Monitor to send Active Directory activity to Access Analyzer with an API server, domain controller agents, and a profile."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure Domain for Monitoring Active Directory"
-description: "Configure Domain for Monitoring Active Directory"
+description: "Learn how to set up an Active Directory domain for monitoring in Netwrix 1Secure, either automatically or manually, and which audit procedures to complete."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Nasuni"
-description: "Nasuni"
+description: "Learn how to add a Nasuni Edge Appliance host to Activity Monitor, set the API key, choose operations to monitor, and send activity to a log file or Syslog."
 sidebar_position: 80
 ---
 

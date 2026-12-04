@@ -1,6 +1,6 @@
 ---
 title: "Uninstall Netwrix Password Policy Enforcer"
-description: "Uninstall Netwrix Password Policy Enforcer"
+description: "Learn how to uninstall Netwrix Password Policy Enforcer, including the PPE Server, Configuration Console, Mailer, and client, using Programs and Features."
 sidebar_position: 120
 ---
 

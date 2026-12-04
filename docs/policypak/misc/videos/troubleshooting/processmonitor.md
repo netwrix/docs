@@ -1,6 +1,6 @@
 ---
 title: "Process Monitor 101"
-description: "Process Monitor 101"
+description: "Learn how to download Process Monitor, capture events while you reproduce a problem, and save a PML file for a PolicyPak support case."
 sidebar_position: 30
 ---
 

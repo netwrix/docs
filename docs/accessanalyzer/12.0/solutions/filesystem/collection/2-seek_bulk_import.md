@@ -1,6 +1,6 @@
 ---
 title: "2-SEEK Bulk Import Job"
-description: "2-SEEK Bulk Import Job"
+description: "Learn how the Access Analyzer 2-SEEK Bulk Import job brings collected sensitive data from targeted file servers into SQL server using the FSAA Data Collector."
 sidebar_position: 90
 ---
 

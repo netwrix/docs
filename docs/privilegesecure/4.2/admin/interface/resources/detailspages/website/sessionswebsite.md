@@ -1,6 +1,6 @@
 ---
 title: "Sessions Tab for Website"
-description: "Sessions Tab for Website"
+description: "Review the sessions of a website resource in Privilege Secure, including requester, login account, activity, start, end, and status, and open session logs."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Understanding the Difference Between PolicyPak and GPO Change Management Tools"
-description: "Understanding the Difference Between PolicyPak and GPO Change Management Tools"
+description: "Learn how Netwrix PolicyPak differs from GPO change management tools like Microsoft AGPM and Quest GPOADmin, and how it works alongside them."
 sidebar_position: 10
 ---
 

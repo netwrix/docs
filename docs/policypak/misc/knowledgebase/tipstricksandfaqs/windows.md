@@ -1,6 +1,6 @@
 ---
 title: "Which Windows Client and Server are currently supported by PolicyPak?"
-description: "Which Windows Client and Server are currently supported by PolicyPak?"
+description: "See which Windows clients and Servers Netwrix PolicyPak supports, including versions not yet at Microsoft end of service and exceptions in the release notes."
 sidebar_position: 150
 ---
 

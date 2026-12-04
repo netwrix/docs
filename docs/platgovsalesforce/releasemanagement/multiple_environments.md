@@ -1,6 +1,6 @@
 ---
 title: "Multiple Environment Deployments"
-description: "Multiple Environment Deployments"
+description: "Learn how to push and pull change requests between Production and Development/Testing environments with Strongpoint for Salesforce installed."
 sidebar_position: 40
 ---
 

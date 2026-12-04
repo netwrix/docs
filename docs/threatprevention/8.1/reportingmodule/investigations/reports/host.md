@@ -1,6 +1,6 @@
 ---
 title: "Host Details"
-description: "Host Details Page"
+description: "See a host's profile details and its direct and indirect group memberships on the Netwrix Threat Prevention Host Details page."
 sidebar_position: 20
 ---
 

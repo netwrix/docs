@@ -1,6 +1,6 @@
 ---
 title: "Conclusion"
-description: "Conclusion"
+description: "Learn what to do after installing and testing Netwrix Password Policy Enforcer, including where to find advanced administration topics and the Web application."
 sidebar_position: 80
 ---
 

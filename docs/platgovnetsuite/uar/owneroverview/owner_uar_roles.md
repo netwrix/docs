@@ -1,6 +1,6 @@
 ---
 title: "My Roles"
-description: "My Roles"
+description: "View your assigned roles as a UAR Owner in Strongpoint for NetSuite, filter the list, check role notes, and export to CSV or PDF."
 sidebar_position: 40
 ---
 

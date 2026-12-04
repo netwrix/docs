@@ -1,6 +1,6 @@
 ---
 title: "6-SPAC_BulkImport Job"
-description: "6-SPAC_BulkImport Job"
+description: "Learn how the 6-SPAC_BulkImport Job in Enterprise Auditor imports SPAC Tier 2 database information into the SQL database, and how to configure its query."
 sidebar_position: 60
 ---
 

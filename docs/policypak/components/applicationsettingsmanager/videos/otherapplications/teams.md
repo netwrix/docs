@@ -1,6 +1,6 @@
 ---
 title: "Managing Teams Settings"
-description: "Managing Teams Settings"
+description: "Use Netwrix PolicyPak Application Settings Manager to set Microsoft Teams options such as auto-start, open in background, and register Teams as chat app."
 sidebar_position: 20
 ---
 # Managing Teams Settings

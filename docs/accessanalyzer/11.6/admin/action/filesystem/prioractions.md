@@ -1,6 +1,6 @@
 ---
 title: "File System Action: Prior Actions"
-description: "File System Action: Prior Actions"
+description: "See previously executed actions in a table when you select Rollback a previously executed action on the Action page in Access Analyzer."
 sidebar_position: 30
 ---
 

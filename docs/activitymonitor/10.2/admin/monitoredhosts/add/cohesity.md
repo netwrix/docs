@@ -1,6 +1,6 @@
 ---
 title: "Cohesity SmartFiles"
-description: "Add Cohesity SmartFiles"
+description: "Learn how to add a Cohesity SmartFiles host to Activity Monitor, from entering the cluster name and API key to choosing views and operations."
 sidebar_position: 12
 ---
 

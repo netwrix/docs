@@ -1,6 +1,6 @@
 ---
 title: "Running Job Details"
-description: "Running Job Details"
+description: "Review a running job's Current, History, and Queued Jobs tabs in Enterprise Auditor to track task status, read messages, and reorder or remove queued jobs."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Reverse Proxy"
-description: "Reverse Proxy"
+description: "Learn how to install Usercube behind an nginx reverse proxy, with a basic nginx.conf configuration, static file serving, and load balancing across servers."
 sidebar_position: 50
 ---
 

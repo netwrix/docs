@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak MMC: Showing History of items you create"
-description: "PolicyPak MMC: Showing History of items you create"
+description: "See who changed what and when in Netwrix PolicyPak, and perform a point-in-time rollback without needing a full change management tool like AGPM."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Logging Locations"
-description: "Logging Locations"
+description: "Find where PolicyPak Remote Work Delivery Manager stores its log files and which logs to check when files don't copy as expected."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Entra: Results"
-description: "Entra: Results"
+description: "Use the Results page of the Entra Data Collector Wizard in Access Analyzer to select which properties to gather from Microsoft Entra ID."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Indirect Permissions"
-description: "Indirect Permissions"
+description: "Learn how Usercube computes indirect permissions inherited through assignments and how to configure Indirect Resource Rules for them."
 sidebar_position: 100
 ---
 

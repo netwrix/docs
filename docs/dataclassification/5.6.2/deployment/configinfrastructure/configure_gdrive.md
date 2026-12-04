@@ -1,6 +1,6 @@
 ---
 title: "G Suite and Google Drive"
-description: "Configure G Suite and Google Drive for Crawling"
+description: "Set up a service account with OAuth 2.0 so Netwrix Data Classification can crawl G Suite domains and Personal Google Drives, with steps for each drive type."
 sidebar_position: 50
 ---
 

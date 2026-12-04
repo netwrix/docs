@@ -1,6 +1,6 @@
 ---
 title: "SIEM Generic Integration for Event Log Export"
-description: "SIEM Generic Integration for Event Log Export"
+description: "Learn how the Netwrix Auditor Event Log Export Add-on, a PowerShell script, sends audit data to your SIEM through a Windows event log."
 sidebar_position: 230
 ---
 

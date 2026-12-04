@@ -1,6 +1,6 @@
 ---
 title: "Activity Templates"
-description: "Activity Templates"
+description: "Learn how Identity Manager workflow activity templates work, including Action, Review, and Persist, plus the states and transitions each template implements."
 sidebar_position: 10
 ---
 

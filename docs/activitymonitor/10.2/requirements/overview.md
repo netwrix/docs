@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Review Activity Monitor Console requirements for production, including supported Windows versions, RAM, processor, disk space, and agent deployment types."
 sidebar_position: 20
 ---
 

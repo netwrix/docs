@@ -1,6 +1,6 @@
 ---
 title: "AD_DomainInfo Job"
-description: "AD_DomainInfo Job"
+description: "Use the Access Analyzer AD_DomainInfo Job to report on domains, sites, and trusts, including object counts, functional levels, and trust directions."
 sidebar_position: 40
 ---
 

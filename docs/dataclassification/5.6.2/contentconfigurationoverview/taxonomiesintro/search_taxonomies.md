@@ -1,6 +1,6 @@
 ---
 title: "Search and Filter Taxonomies"
-description: "Search and Filter Taxonomies"
+description: "Search taxonomy terms in Data Classification, filter the tree view by Sync Enabled or source, and manage terms by right-clicking or drag-and-drop."
 sidebar_position: 50
 ---
 

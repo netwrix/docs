@@ -1,6 +1,6 @@
 ---
 title: "Members Report"
-description: "Members Report"
+description: "Review all trustees, users, and groups that belong to an audited group in Access Information Center, including direct and nested membership paths."
 sidebar_position: 80
 ---
 

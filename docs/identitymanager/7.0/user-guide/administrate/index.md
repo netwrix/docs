@@ -1,6 +1,6 @@
 ---
 title: "Administrate"
-description: "Administrate"
+description: "Use Identity Manager's Admin section to generate reports, provision, review non-conforming assignments, run access certification, and request entitlements."
 sidebar_position: 30
 ---
 

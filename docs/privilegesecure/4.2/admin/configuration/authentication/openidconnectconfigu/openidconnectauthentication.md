@@ -1,6 +1,6 @@
 ---
 title: "OpenID Connect Authentication"
-description: "OpenID Connect Authentication"
+description: "Set up OpenID login for Privilege Secure with an Okta account: add Okta users, match them to AD users by Login Format, and assign them to applications."
 sidebar_position: 10
 ---
 

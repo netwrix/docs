@@ -1,6 +1,6 @@
 ---
 title: "Dimension"
-description: ""
+description: "Define an organizational filter for the Identity Manager role model with XML examples, hierarchical settings, and property details."
 sidebar_position: 3
 ---
 

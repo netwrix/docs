@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Action Target"
-description: "Active Directory Action Target"
+description: "Use the Target page in Access Analyzer to pick the source table fields and field types, such as DN, GUID, and SID, that identify Active Directory objects."
 sidebar_position: 10
 ---
 

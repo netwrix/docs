@@ -1,6 +1,6 @@
 ---
 title: "How To Videos"
-description: "How To Videos"
+description: "Watch Flashlight videos on troubleshooting, cleaning up, documenting, and analyzing your NetSuite account, and on using metrics and alerts."
 sidebar_position: 70
 ---
 

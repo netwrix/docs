@@ -1,6 +1,6 @@
 ---
 title: "Organize Resources' Datasheets"
-description: "Organize Resources' Datasheets"
+description: "Learn how to create display groups in Identity Manager to change how a resource's data is organized in the UI instead of the default alphabetic order."
 sidebar_position: 60
 ---
 

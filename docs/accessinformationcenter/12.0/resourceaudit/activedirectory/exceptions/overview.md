@@ -1,6 +1,6 @@
 ---
 title: "Exceptions Node Reports"
-description: "Exceptions Node Reports"
+description: "Find which exception types Access Analyzer reports for a domain, including circular nesting, empty groups, large tokens, and stale users."
 sidebar_position: 60
 ---
 

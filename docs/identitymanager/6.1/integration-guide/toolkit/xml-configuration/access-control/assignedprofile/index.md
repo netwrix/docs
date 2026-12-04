@@ -1,6 +1,6 @@
 ---
 title: "AssignedProfile"
-description: "AssignedProfile"
+description: "Learn how an assigned profile allows or denies a user a scope of responsibility in Usercube, and review its properties and default values."
 sidebar_position: 40
 ---
 

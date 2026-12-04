@@ -1,6 +1,6 @@
 ---
 title: "Application"
-description: "Application"
+description: "Configure Access Analyzer application settings, including log level, profile security, usage statistics, grid view parameters, cleanup, and exit options."
 sidebar_position: 20
 ---
 

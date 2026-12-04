@@ -1,6 +1,6 @@
 ---
 title: "I'm an OU admin and not a domain administrator. Can I use PolicyPak in my OU and not the whole domain?"
-description: "I'm an OU admin and not a domain administrator. Can I use PolicyPak in my OU and not the whole domain?"
+description: "Find out whether you need to be a domain administrator to use Netwrix PolicyPak. The only requirement is the ability to create and link GPOs."
 sidebar_position: 40
 ---
 

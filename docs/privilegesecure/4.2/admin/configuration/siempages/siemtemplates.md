@@ -1,6 +1,6 @@
 ---
 title: "SIEM Templates Page"
-description: "SIEM Templates Page"
+description: "Configure custom SIEM templates in Privilege Secure to set the format of event data sent to third-party SIEM solutions, or use the CEF and LEEF templates."
 sidebar_position: 20
 ---
 

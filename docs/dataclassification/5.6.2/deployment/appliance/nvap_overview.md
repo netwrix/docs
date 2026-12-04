@@ -1,6 +1,6 @@
 ---
 title: "Virtual Deployment"
-description: "Virtual Deployment"
+description: "Deploy Netwrix Data Classification as a virtual appliance on Microsoft Hyper-V or VMware vSphere, with Windows Server 2022, 2019, or 2016 evaluation images."
 sidebar_position: 20
 ---
 

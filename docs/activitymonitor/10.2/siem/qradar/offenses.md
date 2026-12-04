@@ -1,6 +1,6 @@
 ---
 title: "Offenses"
-description: "Offenses"
+description: "See which QRadar offenses the Netwrix Activity Monitor App can generate, including file system attacks by user and ransomware detection."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Using the Helper Utility"
-description: "Using the Helper Utility"
+description: "Use the Start Screen & Taskbar Manager Helper utility to export registered and UWP applications to XML, then import them into PolicyPak policies."
 sidebar_position: 60
 ---
 

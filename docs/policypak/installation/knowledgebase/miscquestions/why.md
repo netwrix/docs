@@ -1,6 +1,6 @@
 ---
 title: "Why does PolicyPak require a CSE / client installation piece? I want to do it all using what Microsoft ships in the box but don't want to install anything else."
-description: "Why does PolicyPak require a CSE / client installation piece? I want to do it all using what Microsoft ships in the box but don't want to install anything else."
+description: "Learn why Netwrix PolicyPak needs one more Group Policy client-side extension (CSE), how it differs from an agent, and how the MSI can be deployed."
 sidebar_position: 20
 ---
 

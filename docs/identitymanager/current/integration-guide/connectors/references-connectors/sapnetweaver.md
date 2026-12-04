@@ -1,6 +1,6 @@
 ---
 title: "SAP Netweaver"
-description: "SAP Netweaver"
+description: "Configure the Identity Manager connector to export users, roles, role memberships, and groups from SAP to CSV files and fulfill changes to SAP."
 sidebar_position: 250
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Box Solution"
-description: "Box Solution"
+description: "Use the Access Analyzer Box solution to monitor Box access rights, policies, configurations, activities, and content with jobs for Box for Business."
 sidebar_position: 80
 ---
 

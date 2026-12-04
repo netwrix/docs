@@ -1,6 +1,6 @@
 ---
 title: "Permissions for SQL Server Auditing"
-description: "Permissions for SQL Server Auditing"
+description: "Set up the data collection account for SQL Server auditing in 1Secure, including the System Administrator role and Windows authentication."
 sidebar_position: 20
 ---
 

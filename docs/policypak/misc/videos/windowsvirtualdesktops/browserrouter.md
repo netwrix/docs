@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak + WVD: Browser Router ... the right browser for the right website"
-description: "PolicyPak + WVD: Browser Router ... the right browser for the right website"
+description: "Watch how Netwrix PolicyPak Browser Router sends each website to the right browser in Windows Virtual Desktop, sets a default browser, and blocks sites."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AAD_EmptyGroups Job"
-description: "AAD_EmptyGroups Job"
+description: "Use the Access Analyzer AAD_EmptyGroups Job to find empty groups and single user groups in Microsoft Entra ID for consolidation or cleanup."
 sidebar_position: 30
 ---
 

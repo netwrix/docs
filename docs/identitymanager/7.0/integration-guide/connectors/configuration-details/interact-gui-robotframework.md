@@ -1,6 +1,6 @@
 ---
 title: "Interact with a GUI Application via Robot Framework"
-description: "Interact with a GUI Application via Robot Framework"
+description: "Learn how to write an Identity Manager Robot Framework script that uses the FlaUI library and XPath locators to interact with a GUI application."
 sidebar_position: 150
 ---
 

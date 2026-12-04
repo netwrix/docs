@@ -1,6 +1,6 @@
 ---
 title: "How can I use the PolicyPakPowerShell module to know which GPOs have any PolicyPak data or directives?"
-description: "How can I use the PolicyPakPowerShell module to know which GPOs have any PolicyPak data or directives?"
+description: "Use the Netwrix PolicyPak PowerShell module and the get-ppGPOs command to list which GPOs contain PolicyPak Client Side Extension data types."
 sidebar_position: 30
 ---
 

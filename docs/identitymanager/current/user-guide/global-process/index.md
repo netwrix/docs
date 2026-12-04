@@ -1,6 +1,6 @@
 ---
 title: "Global Process"
-description: "Global Process"
+description: "Learn how Identity Manager integration processes follow one another, including how to start, maintain the workforce directory, and implement a new system."
 sidebar_position: 10
 ---
 

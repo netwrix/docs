@@ -1,6 +1,6 @@
 ---
 title: "EventLog Data Collector"
-description: "EventLog Data Collector"
+description: "Configure the Enterprise Auditor EventLog Data Collector to search event logs on target systems and extract details, with its protocols, ports, and permissions."
 sidebar_position: 130
 ---
 

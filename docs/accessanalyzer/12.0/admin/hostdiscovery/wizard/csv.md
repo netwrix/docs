@@ -1,6 +1,6 @@
 ---
 title: "Import From a Local CSV File"
-description: "Import From a Local CSV File"
+description: "Create an Access Analyzer Host Discovery query that imports a host list from a local CSV file, with steps for credentials, options, and inventory."
 sidebar_position: 50
 ---
 

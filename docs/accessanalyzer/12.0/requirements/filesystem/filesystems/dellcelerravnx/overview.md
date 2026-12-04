@@ -1,6 +1,6 @@
 ---
 title: "Dell Celerra & Dell VNX Target Requirements"
-description: "Dell Celerra & Dell VNX Target Requirements"
+description: "Review the permissions, firewall ports, and Activity Monitor settings Netwrix Access Analyzer needs to scan and monitor Dell Celerra and Dell VNX devices."
 sidebar_position: 30
 ---
 

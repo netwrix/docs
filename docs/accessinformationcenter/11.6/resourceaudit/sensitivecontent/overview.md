@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Reports"
-description: "Sensitive Content Reports"
+description: "Search with SDD in the Content Audit interface of Access Information Center to see where potentially sensitive data was found."
 sidebar_position: 160
 ---
 

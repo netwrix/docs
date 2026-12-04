@@ -1,6 +1,6 @@
 ---
 title: "EWSPublicFolder: Results"
-description: "EWSPublicFolder: Results"
+description: "Use the Results page in Access Analyzer to select which properties to gather for a category, with checkboxes, Select All, and Clear All options."
 sidebar_position: 70
 ---
 

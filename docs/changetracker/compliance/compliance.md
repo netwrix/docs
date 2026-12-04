@@ -1,6 +1,6 @@
 ---
 title: "Compliance"
-description: "Compliance"
+description: "Review Netwrix Change Tracker compliance scores for device groups, compare reports, export results, and upload CIS and other compliance report templates."
 sidebar_position: 80
 ---
 

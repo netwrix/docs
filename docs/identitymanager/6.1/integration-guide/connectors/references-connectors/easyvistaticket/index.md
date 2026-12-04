@@ -1,6 +1,6 @@
 ---
 title: "EasyVista Ticket"
-description: "EasyVista Ticket"
+description: "Learn how the EasyVista Ticket connector in Usercube opens incident and request tickets in EasyVista for manual provisioning, plus its prerequisites."
 sidebar_position: 60
 ---
 

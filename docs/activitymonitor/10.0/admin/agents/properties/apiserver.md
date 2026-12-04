@@ -1,6 +1,6 @@
 ---
 title: "API Server Tab"
-description: "API Server Tab"
+description: "Set the API server port, register applications with permissions and client credentials, and limit access by IP whitelist in Activity Monitor."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "DropboxAccess: DLP Audit Settings"
-description: "DropboxAccess: DLP Audit Settings"
+description: "Set DLP audit settings for Dropbox in Access Analyzer: file size limits, file types to scan, stored match hits, and differential scans."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Agent"
-description: "Agent"
+description: "Review the Agent properties in Identity Manager, including DisplayName_L1, Identifier, State (Unknown, Online, or Offline), and URI for running agents."
 sidebar_position: 10
 ---
 

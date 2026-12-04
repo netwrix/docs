@@ -1,6 +1,6 @@
 ---
 title: "Extras"
-description: "Extras"
+description: "Learn about the supporting features in Netwrix Password Secure, such as password rules, the password generator, and reports."
 sidebar_position: 10
 ---
 

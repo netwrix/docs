@@ -1,6 +1,6 @@
 ---
 title: "UX_CriticalFiles Job"
-description: "UX_CriticalFiles Job"
+description: "Review owners of critical files such as passwd, shadow, and sudoers in audited Unix and Linux environments with the Access Analyzer UX_CriticalFiles job."
 sidebar_position: 20
 ---
 

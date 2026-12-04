@@ -1,6 +1,6 @@
 ---
 title: "Use Cases"
-description: "Use Cases"
+description: "Learn how Identity Recovery restores deleted objects, rolls back object, attribute, and GPO changes, and backs up and restores domain controllers."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Public Folder: MAPI Settings"
-description: "Public Folder: MAPI Settings"
+description: "Configure MAPI settings for the Access Analyzer Public Folder action using the Global setting, System Attendant, or an Exchange Mailbox."
 sidebar_position: 40
 ---
 

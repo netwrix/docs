@@ -1,6 +1,6 @@
 ---
 title: "Access Request Reminder Email"
-description: "Access Request Reminder Email"
+description: "Learn how the Request Administrator sends reminder email for pending access requests in Access Information Center and how owners reach the Access Requests page."
 sidebar_position: 20
 ---
 

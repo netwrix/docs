@@ -1,6 +1,6 @@
 ---
 title: "Netwrix File Activity Monitor App for QRadar"
-description: "Netwrix File Activity Monitor App for QRadar"
+description: "Install the Netwrix File Activity Monitor App from IBM X-Force Exchange, add a log source, and view Activity Monitor file events in QRadar."
 sidebar_position: 10
 ---
 

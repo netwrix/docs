@@ -1,6 +1,6 @@
 ---
 title: "ProvisioningAccessControlRules"
-description: "ProvisioningAccessControlRules"
+description: "Identity Manager scaffolding that creates entity and association instances in a universe from a template, with the Profile property and generated XML."
 sidebar_position: 50
 ---
 

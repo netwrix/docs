@@ -1,6 +1,6 @@
 ---
 title: "What kinds of licenses are there for PolicyPak Group Policy Compliance Reporter?"
-description: "What kinds of licenses are there for PolicyPak Group Policy Compliance Reporter?"
+description: "Learn about the two license types for Netwrix PolicyPak Group Policy Compliance Reporter, including the Trial License and the Paid License with its XML file."
 sidebar_position: 20
 ---
 

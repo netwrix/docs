@@ -1,6 +1,6 @@
 ---
 title: "How do I use Least Privilege Manager to Elevate .reg files to allow import by standard users"
-description: "How do I use Least Privilege Manager to Elevate .reg files to allow import by standard users"
+description: "Learn how to use Least Privilege Manager to elevate .reg files so standard users can import them, using a new Executable Policy or a new Script Policy."
 sidebar_position: 40
 ---
 

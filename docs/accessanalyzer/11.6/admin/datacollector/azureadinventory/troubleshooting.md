@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting AzureADInventory Data Collector"
-description: "Troubleshooting AzureADInventory Data Collector"
+description: "Clear AzureADInventory standard reference tables and change XML parameters to address timeout and closed connection errors in Enterprise Auditor."
 sidebar_position: 80
 ---
 

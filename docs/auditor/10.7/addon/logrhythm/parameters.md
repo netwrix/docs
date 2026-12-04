@@ -1,6 +1,6 @@
 ---
 title: "Define Parameters"
-description: "Define Parameters"
+description: "Set the Auditor Server host, user name, and password, plus in-script parameters for EventID generation, before you run or schedule the add-on."
 sidebar_position: 10
 ---
 

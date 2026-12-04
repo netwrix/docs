@@ -1,6 +1,6 @@
 ---
 title: "Panzura CloudFS Monitoring"
-description: "Panzura CloudFS Monitoring"
+description: "Enable auditing on Panzura CloudFS automatically or manually, and set the network port and firewall rules for Netwrix Activity Monitor."
 sidebar_position: 110
 ---
 

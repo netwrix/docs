@@ -1,6 +1,6 @@
 ---
 title: "Set-PPEDefaultPolicy"
-description: "Set-PPEDefaultPolicy"
+description: "Use the Set-PPEDefaultPolicy cmdlet to set a Password Policy Enforcer policy as the default by passing its name with the -PolicyName parameter."
 sidebar_position: 190
 ---
 

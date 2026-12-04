@@ -1,6 +1,6 @@
 ---
 title: "SUDO"
-description: "SUDO"
+description: "Create a PolicyPak SUDO rule so a standard user can run SUDO commands without an admin password, using the Elevate action."
 sidebar_position: 40
 ---
 

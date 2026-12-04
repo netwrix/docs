@@ -1,6 +1,6 @@
 ---
 title: "SQLscripting Analysis Module"
-description: "SQLscripting Analysis Module"
+description: "Use the Access Analyzer SQLscripting analysis module to apply SQL scripting to a job, check script syntax, and set parameters in the SQL Script Editor."
 sidebar_position: 50
 ---
 

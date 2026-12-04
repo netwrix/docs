@@ -1,6 +1,6 @@
 ---
 title: "LSASS Folder Templates"
-description: "LSASS Folder Templates"
+description: "Browse the Threat Prevention LSASS templates folder, including LSASS Guardian - Monitor and Protect, which detect or prevent other processes altering LSASS."
 sidebar_position: 80
 ---
 

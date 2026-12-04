@@ -1,6 +1,6 @@
 ---
 title: "2-AAD_Exceptions Job"
-description: "2-AAD_Exceptions Job"
+description: "Learn how Enterprise Auditor identifies large groups, deeply nested groups, and stale users, and how to customize the analysis task parameters."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Firefox: How do I troubleshoot adding Certificates with PolicyPak and Firefox?"
-description: "Firefox: How do I troubleshoot adding Certificates with PolicyPak and Firefox?"
+description: "Troubleshoot adding certificates with PolicyPak and Firefox: check Firefox ESR, DER binary format, file syntax, and the ppSwitched.log and Firefox log."
 sidebar_position: 100
 ---
 

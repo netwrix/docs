@@ -1,6 +1,6 @@
 ---
 title: "Understanding Rings"
-description: "Understanding Rings"
+description: "Learn how to use rings to test a new Netwrix PolicyPak client-side extension (CSE) on a small group of computers before rolling it out to all machines."
 sidebar_position: 20
 ---
 

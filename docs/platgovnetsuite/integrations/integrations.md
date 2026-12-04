@@ -1,6 +1,6 @@
 ---
 title: "Integrations"
-description: "Integrations"
+description: "Connect Strongpoint for NetSuite to Jira, ServiceNow, and Zendesk, or use the Integration API and mapping tool to link external ticketing systems."
 sidebar_position: 160
 ---
 

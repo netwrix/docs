@@ -1,6 +1,6 @@
 ---
 title: "Adding a Collection"
-description: "Adding a Collection"
+description: "Learn how to add a collection in PolicyPak Admin Templates Manager to group policies and apply them with Item-Level Targeting to certain users or machines."
 sidebar_position: 20
 ---
 

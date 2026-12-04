@@ -1,6 +1,6 @@
 ---
 title: "Manage File System"
-description: "Manage File System"
+description: "Learn how to include or exclude files and folders from crawling and configure tagging of DOC, PPT, XLS, and PDF files in Netwrix Data Classification."
 sidebar_position: 50
 ---
 

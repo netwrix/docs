@@ -1,6 +1,6 @@
 ---
 title: "Create and Configure Oracle Wallet"
-description: "Create and Configure Oracle Wallet"
+description: "Learn how to create Oracle Wallet files, install Oracle Instant Client, and configure HTTP proxy connections for Netwrix Auditor."
 sidebar_position: 50
 ---
 

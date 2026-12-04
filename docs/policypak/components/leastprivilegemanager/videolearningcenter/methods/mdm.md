@@ -1,6 +1,6 @@
 ---
 title: "Using Least Privilege Manager with your MDM service"
-description: "Using Least Privilege Manager with your MDM service"
+description: "Learn how to use Least Privilege Manager with your own MDM service to export a policy as an MSI and elevate an app that triggers a UAC prompt."
 sidebar_position: 20
 ---
 # Using Least Privilege Manager with your MDM service

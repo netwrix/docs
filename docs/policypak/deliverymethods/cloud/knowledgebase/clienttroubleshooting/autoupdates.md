@@ -1,6 +1,6 @@
 ---
 title: "My cloud client lost it's join to PolicyPak Cloud , and a re-install of the cloud MSI I previously downloaded isn't working / re-syncing. What should I do?"
-description: "My cloud client lost it's join to PolicyPak Cloud , and a re-install of the cloud MSI I previously downloaded isn't working / re-syncing. What should I do?"
+description: "Fix a PolicyPak Cloud client that lost its join or stopped getting policies by re-downloading the Cloud Client MSI from COMPANY DETAILS and installing it."
 sidebar_position: 110
 ---
 

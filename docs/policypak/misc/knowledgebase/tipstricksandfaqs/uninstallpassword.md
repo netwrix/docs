@@ -1,6 +1,6 @@
 ---
 title: "Set and Manage the Uninstallation Password for PolicyPak Client-Side Extension"
-description: "Set and Manage the Uninstallation Password for PolicyPak Client-Side Extension"
+description: "Learn how to set, update, and use an uninstallation password for the PolicyPak Client-Side Extension installer with the UNPASSWORD and NEWUNPASSWORD options."
 sidebar_position: 210
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Google Chrome: Clear Browsing History, Cookies, Password, Images and more"
-description: "Google Chrome: Clear Browsing History, Cookies, Password, Images and more"
+description: "Use Netwrix PolicyPak to clear browsing history, passwords, and cookies in Google Chrome at launch, and stop Chrome running in the background."
 sidebar_position: 20
 ---
 # Google Chrome: Clear Browsing History, Cookies, Password, Images and more

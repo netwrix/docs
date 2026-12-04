@@ -1,6 +1,6 @@
 ---
 title: "EWSPublicFolder: Search Filter"
-description: "EWSPublicFolder: Search Filter"
+description: "Apply a search filter for mailboxes in the environment by clicking Add Filter to open the Filter Wizard in Access Analyzer."
 sidebar_position: 60
 ---
 

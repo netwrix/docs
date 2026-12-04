@@ -1,6 +1,6 @@
 ---
 title: "Action Folder Templates"
-description: "Action Folder Templates"
+description: "Browse Threat Prevention Actions folder templates that email admins or users about group membership changes, account enablement, lockouts, and password events."
 sidebar_position: 10
 ---
 

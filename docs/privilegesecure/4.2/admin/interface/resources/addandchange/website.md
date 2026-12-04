@@ -1,6 +1,6 @@
 ---
 title: "Add New Website"
-description: "Add New Website"
+description: "Learn how to add a website resource to the Privilege Secure Console from the Policy Resources page, including logon URL and service account settings."
 sidebar_position: 30
 ---
 

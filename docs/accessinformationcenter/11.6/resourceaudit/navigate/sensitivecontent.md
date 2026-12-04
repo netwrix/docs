@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Audit Interface"
-description: "Sensitive Content Audit Interface"
+description: "Find sensitive content by searching a criteria value in Access Information Center, and see which Enterprise Auditor option must be enabled."
 sidebar_position: 70
 ---
 

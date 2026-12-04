@@ -1,6 +1,6 @@
 ---
 title: "Predefined Investigations Page"
-description: "Predefined Investigations Page"
+description: "View built-in saved investigations in Threat Manager, then run a query, add a subscription, or export a report for each one."
 sidebar_position: 60
 ---
 

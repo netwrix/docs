@@ -1,6 +1,6 @@
 ---
 title: "Dropbox"
-description: "Dropbox"
+description: "Configure the Dropbox source in Netwrix Data Classification: enter the app key, app secret, and authorization code, and set OCR mode and source group."
 sidebar_position: 20
 ---
 

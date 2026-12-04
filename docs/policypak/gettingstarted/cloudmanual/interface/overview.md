@@ -1,6 +1,6 @@
 ---
 title: "Web Interface and Controls"
-description: "Web Interface and Controls"
+description: "Learn how Netwrix PolicyPak Cloud licenses computers and delivers XML directives, and explore its web interface tabs, from License Status to Billing."
 sidebar_position: 50
 ---
 

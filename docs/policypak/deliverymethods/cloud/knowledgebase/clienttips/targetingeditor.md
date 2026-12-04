@@ -1,6 +1,6 @@
 ---
 title: "Using Targeting Editor in PolicyPak Cloud Settings"
-description: "Using Targeting Editor in PolicyPak Cloud Settings"
+description: "Learn how to get the SID of a user or group and enter it in the Targeting Editor to target Netwrix PolicyPak Cloud settings to that user or group."
 sidebar_position: 90
 ---
 

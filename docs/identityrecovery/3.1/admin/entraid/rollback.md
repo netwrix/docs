@@ -1,6 +1,6 @@
 ---
 title: "Rollback Objects"
-description: "Rollback Objects"
+description: "Learn how to revert an Entra ID object to its previous state in Identity Recovery by using the Object Rollback wizard and confirming the changes."
 sidebar_position: 10
 ---
 

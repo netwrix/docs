@@ -1,6 +1,6 @@
 ---
 title: "Logging Locations"
-description: "Logging Locations"
+description: "Find where PolicyPak File Associations Manager log files are stored, what each ppUser log records, and which conditions to verify when troubleshooting."
 sidebar_position: 20
 ---
 

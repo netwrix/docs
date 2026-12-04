@@ -1,6 +1,6 @@
 ---
 title: "How are BYOD \"Workplace Joined\" (aka Intune Registered) counted toward licensing?"
-description: "How are BYOD \"Workplace Joined\" (aka Intune Registered) counted toward licensing?"
+description: "Learn how the Netwrix PolicyPak Licensing Tool counts Azure Active Directory registered and joined computers in Intune, including BYOD Workplace Joined devices."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Work with Collected Data"
-description: "Work with Collected Data"
+description: "Search Azure SQL Managed Instance activity records in Netwrix Auditor, then subscribe to reports, create alerts, or export filtered data to PDF or CSV."
 sidebar_position: 30
 ---
 

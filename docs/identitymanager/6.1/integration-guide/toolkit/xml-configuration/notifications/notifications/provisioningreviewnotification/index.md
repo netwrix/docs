@@ -1,6 +1,6 @@
 ---
 title: "ProvisioningReviewNotification"
-description: "ProvisioningReviewNotification"
+description: "Configure Identity Manager reminder notifications for provisioning review, including the reminder interval, email templates, and subject."
 sidebar_position: 30
 ---
 

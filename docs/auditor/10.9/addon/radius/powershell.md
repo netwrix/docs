@@ -1,6 +1,6 @@
 ---
 title: "Run the Add-On with PowerShell"
-description: "Run the Add-On with PowerShell"
+description: "Learn how to run an Auditor add-on in Windows PowerShell by entering the script path, adding parameters with values, and checking that execution completed."
 sidebar_position: 30
 ---
 

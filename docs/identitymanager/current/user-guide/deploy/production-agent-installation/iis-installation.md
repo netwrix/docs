@@ -1,6 +1,6 @@
 ---
 title: "Install IIS via Server Manager"
-description: "Install IIS via Server Manager"
+description: "Install IIS with Server Manager on Windows Server to prepare the production agent installation, using Add roles and features and the Web Server (IIS) role."
 sidebar_position: 20
 ---
 

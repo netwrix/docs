@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "Sensitive Content Summary Report"
+description: "Use the Access Information Center Sensitive Content Summary report at the Dropbox node to see file counts for criteria matches and file paths."
 sidebar_position: 20
 ---
 

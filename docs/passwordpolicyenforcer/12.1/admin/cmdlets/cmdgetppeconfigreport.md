@@ -1,6 +1,6 @@
 ---
 title: "Get-PPEConfigReport"
-description: "Get-PPEConfigReport"
+description: "Use the Get-PPEConfigReport cmdlet to save a Password Policy Enforcer configuration report to a folder you specify. Requires an elevated PowerShell session."
 sidebar_position: 60
 ---
 

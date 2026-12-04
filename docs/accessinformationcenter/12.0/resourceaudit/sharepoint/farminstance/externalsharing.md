@@ -1,6 +1,6 @@
 ---
 title: "External Sharing Report"
-description: "External Sharing Report"
+description: "See which SharePoint Online resources are shared with external users, including resource type, email, access level, and URL, in Access Information Center."
 sidebar_position: 40
 ---
 

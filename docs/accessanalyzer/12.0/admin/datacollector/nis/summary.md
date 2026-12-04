@@ -1,6 +1,6 @@
 ---
 title: "NIS: Summary"
-description: "NIS: Summary"
+description: "Review the configuration settings on the Summary page of the Access Analyzer NIS Data Collector Wizard, then click Finish to save changes or Cancel to close."
 sidebar_position: 80
 ---
 

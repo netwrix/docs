@@ -1,6 +1,6 @@
 ---
 title: "appsettings.environment"
-description: "appsettings.environment"
+description: "Identity Manager stores Mail Settings, session timeout, and Deployment Access overrides in appsettings.environment.json, applied on Reload."
 sidebar_position: 20
 ---
 

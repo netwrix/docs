@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Scripts + Triggers: Shutdown scripts on computer side"
-description: "PolicyPak Scripts + Triggers: Shutdown scripts on computer side"
+description: "Learn how to run a shutdown script on the computer side with PolicyPak Scripts and Triggers, using Group Policy, Intune, or PolicyPak cloud."
 sidebar_position: 40
 ---
 # PolicyPak Scripts + Triggers: Shutdown scripts on computer side

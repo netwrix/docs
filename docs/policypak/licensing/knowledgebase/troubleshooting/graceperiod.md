@@ -1,6 +1,6 @@
 ---
 title: "How do I make the Grace Period licensing pop-up go away?"
-description: "How do I make the Grace Period licensing pop-up go away?"
+description: "Learn why the Netwrix PolicyPak CSE grace period licensing pop-up appears and how to stop or enable it with the ADMX setting for your CSE version."
 sidebar_position: 70
 ---
 

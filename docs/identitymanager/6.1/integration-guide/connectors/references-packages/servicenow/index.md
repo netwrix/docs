@@ -1,6 +1,6 @@
 ---
 title: "ServiceNow"
-description: "ServiceNow"
+description: "Learn how the Usercube ServiceNow package manages any data in the CMDB, including users and roles, and supports incremental synchronization."
 sidebar_position: 380
 ---
 

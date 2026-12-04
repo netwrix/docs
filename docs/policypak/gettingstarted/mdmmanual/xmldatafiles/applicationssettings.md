@@ -1,6 +1,6 @@
 ---
 title: "XML Data Files from PolicyPak Applications Settings Manager"
-description: "XML Data Files from PolicyPak Applications Settings Manager"
+description: "Learn how to export an existing PolicyPak Application Settings Manager directive in a GPO to an XML data file by using Export settings to XMLData File."
 sidebar_position: 10
 ---
 

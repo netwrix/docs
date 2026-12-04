@@ -1,6 +1,6 @@
 ---
 title: "Application Server"
-description: "Application Server"
+description: "Check Netwrix Privilege Secure application server requirements: Windows Server versions, RAM, cores, and disk space by admin count, plus permissions."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Installing ServiceNow in NetSuite"
-description: "Installing ServiceNow in NetSuite"
+description: "Install the ServiceNow Integration bundle in NetSuite, connect it to ServiceNow, and set conditions for action buttons and the Strongpoint NetSuite tab."
 sidebar_position: 10
 ---
 

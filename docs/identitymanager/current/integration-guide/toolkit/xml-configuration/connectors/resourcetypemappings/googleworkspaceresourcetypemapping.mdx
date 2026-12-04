@@ -1,0 +1,25 @@
+---
+title: "GoogleWorkspaceResourceTypeMapping"
+description: "Defines how Netwrix Identity Manager provisions resources to Google Workspace through a Google Workspace connection. Each mapping must declare a key property: the property that uniquely identifies a resource in Google Workspace."
+sidebar_position: 4
+---
+
+import ResourcetypemappingIdentifier from '@site/docs/identitymanager/current/_partials/resourcetypemapping-identifier.mdx';
+
+<ResourcetypemappingIdentifier />
+
+## Examples
+```xml
+<GoogleWorkspaceResourceTypeMapping Identifier="GOOGLE_Entry_User" Connection="GOOGLE" PasswordResetSetting="ToSelf">
+  <KeyProperty Property="id" />
+</GoogleWorkspaceResourceTypeMapping>
+```
+
+
+## Properties
+
+|Property|Details|
+|---|---|
+| Connection required | **Type:** String **Description:** Identifier of the corresponding connection. |
+| PasswordResetSetting optional | **Type:** String **Description:** Identifier of the corresponding password reset setting. |
+

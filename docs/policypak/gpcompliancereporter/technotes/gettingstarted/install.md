@@ -1,6 +1,6 @@
 ---
 title: "Installing and Configuring PolicyPak GPCR for use with SQL Server using SQL Authentication"
-description: "Installing and Configuring PolicyPak GPCR for use with SQL Server using SQL Authentication"
+description: "Install PolicyPak GPCR Server and Client with SQL Server using SQL authentication, including DTC and Windows Defender Firewall settings."
 sidebar_position: 40
 ---
 

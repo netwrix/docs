@@ -1,6 +1,6 @@
 ---
 title: "Monitoring"
-description: "Monitoring"
+description: "Generate the access control rule that gives a profile permission to query the monitoring screen in Identity Manager."
 sidebar_position: 10
 ---
 

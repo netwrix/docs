@@ -1,6 +1,6 @@
 ---
 title: "What if I have multiple domain names within the MDM I want to license?"
-description: "What if I have multiple domain names within the MDM I want to license?"
+description: "Learn how Netwrix PolicyPak MDM licenses a single email domain, and how Intune customers can provide company information to cover many domain names."
 sidebar_position: 30
 ---
 

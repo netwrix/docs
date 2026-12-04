@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Policy Templates"
-description: "Upgrade Policy Templates"
+description: "Import new and updated policy templates into Threat Prevention after an upgrade, and choose how to handle duplicate templates and collections."
 sidebar_position: 10
 ---
 

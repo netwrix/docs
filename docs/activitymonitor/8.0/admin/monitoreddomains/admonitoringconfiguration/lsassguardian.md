@@ -1,6 +1,6 @@
 ---
 title: "LSASS Guardian Tab"
-description: "LSASS Guardian Tab"
+description: "Set up the LSASS Guardian tab in Activity Monitor to monitor or block LSASS code injections using Operations, Processes, Servers, and Users filters."
 sidebar_position: 50
 ---
 

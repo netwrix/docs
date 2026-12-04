@@ -1,6 +1,6 @@
 ---
 title: "WorkflowAccessControlRules"
-description: "WorkflowAccessControlRules"
+description: "Generate rights in Identity Manager to access the task page and visualize the workflows to be executed for a given entity type and profile."
 sidebar_position: 30
 ---
 

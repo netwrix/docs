@@ -1,6 +1,6 @@
 ---
 title: "SP_Teams"
-description: "SP_Teams"
+description: "Learn how the Access Analyzer SP_Teams job reports on SharePoint Teams activity, sensitive data, and collected data summaries, and which analysis tasks it runs."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Identity Lifecycle: Joiners, Movers and Leavers"
-description: "Identity Lifecycle: Joiners, Movers and Leavers"
+description: "Learn how Identity Manager handles the Joiners, Movers and Leavers (JML) process through records, workflows, or synchronization to the HR system."
 sidebar_position: 20
 ---
 

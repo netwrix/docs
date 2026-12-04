@@ -1,6 +1,6 @@
 ---
 title: "Create/Edit a Configuration Monitoring Policy"
-description: "Create/Edit a Configuration Monitoring Policy"
+description: "Create or edit a Configuration Monitoring Policy template in Netwrix Change Tracker to track files, registry keys, and services with match specifications."
 sidebar_position: 20
 ---
 

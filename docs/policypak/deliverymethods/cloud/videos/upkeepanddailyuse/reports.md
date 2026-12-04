@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud Reporting Demo"
-description: "PolicyPak Cloud Reporting Demo"
+description: "Watch a demo of the Netwrix PolicyPak Cloud portal Reports tab to see which XML files your non-domain joined machines are receiving."
 sidebar_position: 10
 ---
 # PolicyPak Cloud Reporting Demo

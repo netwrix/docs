@@ -1,6 +1,6 @@
 ---
 title: "Manage Google Chrome using Group Policy, SCCM or your own management utility"
-description: "Manage Google Chrome using Group Policy, SCCM or your own management utility"
+description: "Watch how Netwrix PolicyPak enforces Google Chrome settings like phishing protection, saved passwords, and camera access using Group Policy or SCCM."
 sidebar_position: 10
 ---
 # Manage Google Chrome using Group Policy, SCCM or your own management utility

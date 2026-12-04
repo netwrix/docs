@@ -1,6 +1,6 @@
 ---
 title: "System Settings"
-description: "System Settings"
+description: "Configure Endpoint Protector system settings, including session timeout, Smart Groups, client updates, log rotation, and Content Aware Protection thresholds."
 sidebar_position: 30
 ---
 

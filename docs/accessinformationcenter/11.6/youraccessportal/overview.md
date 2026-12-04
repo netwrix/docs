@@ -1,6 +1,6 @@
 ---
 title: "Your Access Portal Overview"
-description: "Your Access Portal Overview"
+description: "Use the Your Access portal in Netwrix Access Information Center to view your current access, submit access requests, and check the status of your requests."
 sidebar_position: 90
 ---
 

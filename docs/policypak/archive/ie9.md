@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak: Manage Internet Explorer (IE9) Using Group Policy"
-description: "PolicyPak: Manage Internet Explorer (IE9) Using Group Policy"
+description: "Watch how Netwrix PolicyPak uses its pre-configured pak for Internet Explorer 9 to set, hide, and disable Internet Options settings with Group Policy."
 sidebar_position: 220
 ---
 

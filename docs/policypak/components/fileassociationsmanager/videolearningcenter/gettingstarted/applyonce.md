@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak File Associations Manager: Apply once (and drift)"
-description: "PolicyPak File Associations Manager: Apply once (and drift)"
+description: "Use PolicyPak File Associations Manager to apply file associations once so users can change them, or set policies to Always, Once, or Once when forced."
 sidebar_position: 20
 ---
 # PolicyPak File Associations Manager: Apply once (and drift)

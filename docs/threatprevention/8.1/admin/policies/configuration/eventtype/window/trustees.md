@@ -1,6 +1,6 @@
 ---
 title: "Select Active Directory Trustees Window"
-description: "Select Active Directory Trustees Window"
+description: "Learn how to pick Exchange trustees to include or exclude in a Threat Prevention filter by using Browse Mode or Search Mode and an agent connection."
 sidebar_position: 80
 ---
 

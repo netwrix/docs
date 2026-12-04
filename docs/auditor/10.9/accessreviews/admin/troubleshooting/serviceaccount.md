@@ -1,6 +1,6 @@
 ---
 title: "Application Service Account"
-description: "Application Service Account"
+description: "Change the Windows account that runs the Netwrix Auditor Access Reviews service in Service Control Manager, and check where the account is in use first."
 sidebar_position: 20
 ---
 

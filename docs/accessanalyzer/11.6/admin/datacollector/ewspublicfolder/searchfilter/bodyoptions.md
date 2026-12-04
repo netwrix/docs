@@ -1,6 +1,6 @@
 ---
 title: "EWSPublicFolder FW: BodyOptions"
-description: "EWSPublicFolder FW: BodyOptions"
+description: "Use the BodyOptions page of the EWSPublicFolder Filter Wizard in Access Analyzer to select the size of messages in KB, MB, or GB."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Alerts Interface"
-description: "Alerts Interface"
+description: "View recent Security, Operations, and Configuration events as alerts in Threat Prevention, and learn how to filter by hours, refresh, clear, and export to CSV."
 sidebar_position: 50
 ---
 

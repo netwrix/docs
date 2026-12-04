@@ -1,6 +1,6 @@
 ---
 title: "Set the Working Directory's Permissions"
-description: "Set the Working Directory's Permissions"
+description: "Set the pool's permissions on the working directory, with Full control on the Temp, Work, and Mails folders, to prepare the Identity Manager production agent."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Change Monitoring"
-description: "Change Monitoring"
+description: "Set up change monitoring in Strongpoint for Salesforce to log changes, report non-compliant ones, and assign policies by type or to specific customizations."
 sidebar_position: 30
 ---
 

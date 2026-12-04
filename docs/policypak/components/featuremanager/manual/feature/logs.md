@@ -1,6 +1,6 @@
 ---
 title: "Logging Locations"
-description: "Logging Locations"
+description: "Find where Netwrix PolicyPak Feature Manager for Windows stores its log files and which logs to check when a feature isn't installed or uninstalled as expected."
 sidebar_position: 10
 ---
 

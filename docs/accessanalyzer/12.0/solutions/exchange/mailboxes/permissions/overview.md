@@ -1,6 +1,6 @@
 ---
 title: "Permissions Job Group"
-description: "Permissions Job Group"
+description: "Learn how the Access Analyzer Permissions job group collects and reports on mailbox access, including Mailbox Rights, Delegation, and Folder Permissions."
 sidebar_position: 40
 ---
 

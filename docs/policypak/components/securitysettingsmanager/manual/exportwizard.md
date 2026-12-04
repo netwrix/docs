@@ -1,6 +1,6 @@
 ---
 title: "Using the PolicyPak Security Settings Manager Export Wizard"
-description: "Using the PolicyPak Security Settings Manager Export Wizard"
+description: "Walk through the PolicyPak Security Settings Manager Export Wizard to export GPO security settings, set Item-Level Targeting, and save an XML file."
 sidebar_position: 20
 ---
 

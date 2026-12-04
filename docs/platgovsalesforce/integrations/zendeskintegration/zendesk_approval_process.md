@@ -1,5 +1,6 @@
 ---
 title: Approval Process - Zendesk Integration
+description: "Learn how Strongpoint for Salesforce – Zendesk Integration handles Change Request approval in Zendesk, in Salesforce, or with no approval needed."
 ---
 
 # Overview

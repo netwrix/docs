@@ -1,6 +1,6 @@
 ---
 title: "Oracle_UnusualActivity Job"
-description: "Oracle_UnusualActivity Job"
+description: "Review Access Analyzer analysis tasks and the Unusual Hourly Activity report that find Oracle user activity outliers using a modified z-score."
 sidebar_position: 70
 ---
 

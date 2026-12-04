@@ -1,6 +1,6 @@
 ---
 title: "Run the Add-On with PowerShell"
-description: "Run the Add-On with PowerShell"
+description: "Learn how to run the Netwrix Auditor add-on with PowerShell, set script parameters, and review the event log, ID mapping files, and filters it applies."
 sidebar_position: 40
 ---
 

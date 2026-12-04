@@ -1,6 +1,6 @@
 ---
 title: "SCIM v2.0"
-description: "SCIM v2.0"
+description: "Configure NIM to export and provision users and groups with an RFC 7643/7644-compliant SCIM 2.0 endpoint, including connection settings."
 sidebar_position: 261
 ---
 

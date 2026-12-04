@@ -1,6 +1,6 @@
 ---
 title: "Groups Tab for Microsoft Entra ID"
-description: "Groups Tab for Microsoft Entra ID"
+description: "View the cloud-only Microsoft Entra ID (formerly Azure AD) groups on a selected resource in Privilege Secure, and see how hybrid groups are handled."
 sidebar_position: 30
 ---
 

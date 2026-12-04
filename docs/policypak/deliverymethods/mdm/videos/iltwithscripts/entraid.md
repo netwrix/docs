@@ -1,6 +1,6 @@
 ---
 title: "Determine the Azure AAD Group Membership for User or Computers"
-description: "Determine the Azure AAD Group Membership for User or Computers"
+description: "Learn how to use Netwrix PolicyPak and scripts to find which Azure AD groups a user or computer belongs to, then use Item Level Targeting on it."
 sidebar_position: 10
 ---
 # Determine the Azure AAD Group Membership for User or Computers

@@ -1,6 +1,6 @@
 ---
 title: "Agent Backup"
-description: "Agent Backup"
+description: "Learn how to back up the Netwrix Activity Monitor agent, including the SBTFileMon.ini file, stored passwords, SAMConfig.xml, and activity log files."
 sidebar_position: 10
 ---
 

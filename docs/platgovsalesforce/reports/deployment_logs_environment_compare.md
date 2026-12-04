@@ -1,6 +1,6 @@
 ---
 title: "Environment Compare Logs"
-description: "Environment Compare Logs"
+description: "Review Strongpoint for Salesforce environment comparisons, including different record counts, users, change requests, and compare filters."
 sidebar_position: 40
 ---
 

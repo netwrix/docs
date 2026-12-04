@@ -1,6 +1,6 @@
 ---
 title: "User Notifications"
-description: "User Notifications"
+description: "Set up a personalized alerting profile for each Netwrix Change Tracker user, choosing which notification types they get by Device Group via email or syslog."
 sidebar_position: 90
 ---
 

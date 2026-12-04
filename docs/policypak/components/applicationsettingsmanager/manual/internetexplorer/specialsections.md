@@ -1,6 +1,6 @@
 ---
 title: "How to Use Special Sections"
-description: "How to Use Special Sections"
+description: "Learn how to use special sections in PolicyPak, including when to set MODE=REPLACE or MODE=MERGE on the first line and what the default is."
 sidebar_position: 20
 ---
 

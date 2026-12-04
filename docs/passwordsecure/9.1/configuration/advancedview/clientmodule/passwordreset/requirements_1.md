@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "User rights and target system requirements for creating a Password Reset in Netwrix Password Secure, including Microsoft Remote Admin Tools."
 sidebar_position: 10
 ---
 

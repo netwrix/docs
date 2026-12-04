@@ -1,6 +1,6 @@
 ---
 title: "AzureADInventory Data Collector"
-description: "AzureADInventory Data Collector"
+description: "Use the AzureADInventory Data Collector in Access Analyzer to catalog user and group objects from Microsoft Entra ID, with its permissions and wizard pages."
 sidebar_position: 70
 ---
 

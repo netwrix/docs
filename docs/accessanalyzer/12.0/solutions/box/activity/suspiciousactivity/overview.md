@@ -1,6 +1,6 @@
 ---
 title: "Suspicious Activity Job Group"
-description: "Suspicious Activity Job Group"
+description: "Learn how the Access Analyzer Suspicious Activity Job Group finds abnormal Box activity, including failed logins, unusual downloads, and weekend activity."
 sidebar_position: 20
 ---
 

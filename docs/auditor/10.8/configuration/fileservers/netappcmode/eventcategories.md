@@ -1,6 +1,6 @@
 ---
 title: "Configure Event Categories and Log"
-description: "Configure Event Categories and Log"
+description: "Configure the auditing state, event categories, log format, and log size limit on an SVM for Netwrix Auditor, and set the logs retention period."
 sidebar_position: 40
 ---
 

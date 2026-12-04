@@ -1,6 +1,6 @@
 ---
 title: "GPO Setting Changes"
-description: "GPO Setting Changes Event Type"
+description: "Set up the Threat Prevention GPO Setting Changes event type to report modified GPO settings, scoped by GPO, perpetrator, or advanced filter."
 sidebar_position: 140
 ---
 

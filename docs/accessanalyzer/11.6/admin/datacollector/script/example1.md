@@ -1,6 +1,6 @@
 ---
 title: "Script Example 1: Conversion of Data"
-description: "Script Example 1: Conversion of Data"
+description: "See an Enterprise Auditor script that queries System Up Time with Perfmon and converts seconds to days, hours, minutes, and seconds."
 sidebar_position: 70
 ---
 

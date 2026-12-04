@@ -1,6 +1,6 @@
 ---
 title: "Standard Reference Tables & Views for the AzureADInventory Data Collector"
-description: "Standard Reference Tables & Views for the AzureADInventory Data Collector"
+description: "Look up the standard reference tables and views the AzureADInventory Data Collector writes in Enterprise Auditor, plus what each exception type means."
 sidebar_position: 10
 ---
 

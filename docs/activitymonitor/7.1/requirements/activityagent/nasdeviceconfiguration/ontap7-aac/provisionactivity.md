@@ -1,6 +1,6 @@
 ---
 title: "Provision FPolicy Account"
-description: "Provision FPolicy Account"
+description: "Create a NetApp account for Activity Monitor in three parts: create a role with API and CLI access, assign it to a group, and add the domain user."
 sidebar_position: 10
 ---
 

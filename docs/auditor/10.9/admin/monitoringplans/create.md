@@ -1,6 +1,6 @@
 ---
 title: "Create a New Monitoring Plan"
-description: "Create a New Monitoring Plan"
+description: "Create a monitoring plan in Auditor with the Monitoring Plan Wizard: choose a data source, set the data collecting account, and configure audit settings."
 sidebar_position: 10
 ---
 

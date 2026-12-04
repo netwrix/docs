@@ -1,6 +1,6 @@
 ---
 title: "macOS Deployment"
-description: "macOS Deployment"
+description: "Learn how to deploy the Endpoint Protector macOS client with Microsoft Intune by uploading the .pkg package, assigning groups, and adding a shell script."
 sidebar_position: 20
 ---
 

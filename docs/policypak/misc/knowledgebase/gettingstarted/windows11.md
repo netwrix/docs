@@ -1,6 +1,6 @@
 ---
 title: "How does PolicyPak support (and not support) Windows 11?"
-description: "How does PolicyPak support (and not support) Windows 11?"
+description: "Learn how Netwrix PolicyPak supports Windows 11 with CSE version 3068 and later, including Browser Router and Feature Manager."
 sidebar_position: 40
 ---
 

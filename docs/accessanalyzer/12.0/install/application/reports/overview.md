@@ -1,6 +1,6 @@
 ---
 title: "Reports via the Web Console"
-description: "Reports via the Web Console"
+description: "Learn how to log into the Access Analyzer Web Console to view published reports, including the required UPN, access roles, default address, and login steps."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Enable Write Classifications"
-description: "Enable Write Classifications"
+description: "Set up tagging in Netwrix Data Classification to write taxonomy classifications to Office and PDF files globally or for a single source."
 sidebar_position: 130
 ---
 

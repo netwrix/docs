@@ -1,6 +1,6 @@
 ---
 title: "Base32 Parameter Names"
-description: "Base32 Parameter Names"
+description: "Learn how Usercube uses base32hex numbers to write attribute names and dimension parameters, with decimal equivalents for numbers from 0 to 127."
 sidebar_position: 70
 ---
 

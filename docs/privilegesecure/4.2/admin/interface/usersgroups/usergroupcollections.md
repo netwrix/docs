@@ -1,6 +1,6 @@
 ---
 title: "User and Group Collections Page"
-description: "User and Group Collections Page"
+description: "View Privilege Secure user and group collections, see active and scheduled sessions and access policies, and add or remove accounts in a collection."
 sidebar_position: 40
 ---
 

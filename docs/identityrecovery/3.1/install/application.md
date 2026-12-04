@@ -1,6 +1,6 @@
 ---
 title: "Install the Application"
-description: "Install the Application"
+description: "Learn how to run the Identity Recovery Setup wizard step by step, from the SQL Server and service account settings to the web host and HTTPS options."
 sidebar_position: 10
 ---
 

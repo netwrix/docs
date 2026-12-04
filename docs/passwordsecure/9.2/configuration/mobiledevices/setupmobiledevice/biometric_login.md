@@ -1,6 +1,6 @@
 ---
 title: "Biometric login"
-description: "Biometric login"
+description: "Set up biometric login in the Password Secure app on iOS or Android using Touch ID, fingerprint, Face ID, or facial recognition to log in to the database."
 sidebar_position: 30
 ---
 

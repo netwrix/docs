@@ -1,6 +1,6 @@
 ---
 title: "Is PolicyPak Group Policy Compliance Reporter licensed on a per-user basis or a per-computer basis?"
-description: "Is PolicyPak Group Policy Compliance Reporter licensed on a per-user basis or a per-computer basis?"
+description: "Learn how PolicyPak Group Policy Compliance Reporter is licensed per computer, with desktops, laptops, VDI, and Terminal Services/Citrix connections counting."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Add New Database"
-description: "Add New Database"
+description: "Add a Microsoft SQL Server or Oracle database to Privilege Secure from the Resources page, then save the configuration and click Scan Now."
 sidebar_position: 60
 ---
 

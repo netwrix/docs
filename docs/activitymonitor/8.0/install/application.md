@@ -1,6 +1,6 @@
 ---
 title: "Install Application"
-description: "Install Application"
+description: "Follow the Netwrix Activity Monitor Setup wizard steps to install the application, choose a destination folder, and open the Activity Monitor Console."
 sidebar_position: 10
 ---
 

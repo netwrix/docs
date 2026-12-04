@@ -1,6 +1,6 @@
 ---
 title: "Clue Building Reports"
-description: "Clue Building Reports"
+description: "Use the Data Classification clue building reports: Auto Classification Review, Classification Misses, and Clue Coverage."
 sidebar_position: 30
 ---
 

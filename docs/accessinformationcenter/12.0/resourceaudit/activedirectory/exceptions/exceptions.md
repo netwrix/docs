@@ -1,6 +1,6 @@
 ---
 title: "Exceptions Report"
-description: "Exceptions Report"
+description: "Review Active Directory exceptions on the domain, such as deeply nested groups and stale membership, in the Access Information Center."
 sidebar_position: 20
 ---
 

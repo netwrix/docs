@@ -1,6 +1,6 @@
 ---
 title: "Example: Field Changes Related to an Approved Record Change"
-description: "Example: Field Changes Related to an Approved Record Change"
+description: "See how Strongpoint for NetSuite links change logs for a new Wish List record type and its fields to an approved Change Request after Respider Now."
 sidebar_position: 20
 ---
 

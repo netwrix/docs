@@ -1,6 +1,6 @@
 ---
 title: "Timeout Parameter for the Web Console"
-description: "Timeout Parameter for the Web Console"
+description: "Change the Access Analyzer Web Console timeout from the default 15 minutes by editing the SessionTimeout value in the WebServer.exe.config file."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Manage Firefox Pop-Ups and Permissions using Group Policy"
-description: "Manage Firefox Pop-Ups and Permissions using Group Policy"
+description: "Learn how Netwrix PolicyPak lets you use Group Policy to allow or block Firefox pop-ups and set per-website permissions like camera and microphone."
 sidebar_position: 30
 ---
 # Manage Firefox Pop-Ups and Permissions using Group Policy

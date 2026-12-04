@@ -1,6 +1,6 @@
 ---
 title: "Running Instances Node"
-description: "Running Instances Node"
+description: "Monitor running jobs in Access Analyzer, check status and queue position, view details and logs, open the schedule, or stop a job."
 sidebar_position: 50
 ---
 

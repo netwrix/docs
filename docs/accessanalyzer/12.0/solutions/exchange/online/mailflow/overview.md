@@ -1,6 +1,6 @@
 ---
 title: "Mailflow Job Group"
-description: "Mailflow Job Group"
+description: "Access Analyzer Mailflow job group parses Office 365 message tracking logs and reports on distribution list, domain, and mailbox mail flow."
 sidebar_position: 20
 ---
 

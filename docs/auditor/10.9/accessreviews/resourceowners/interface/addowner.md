@@ -1,6 +1,6 @@
 ---
 title: "Add Owner Window"
-description: "Add Owner Window"
+description: "Search Active Directory for a user account and select it as a resource owner in Auditor, choosing the correct domain when several are known."
 sidebar_position: 30
 ---
 

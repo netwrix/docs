@@ -1,6 +1,6 @@
 ---
 title: "Domains Page"
-description: "Domains Page"
+description: "View backup status for each domain in Identity Recovery, run a backup on demand, and add, edit, or delete domain configurations and backup schedules."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Using Preconfigured Collections and File Associations"
-description: "Using Preconfigured Collections and File Associations"
+description: "Download the Guidance XMLs ZIP from the PolicyPak Portal and import preconfigured collections into Netwrix PolicyPak File Associations Manager."
 sidebar_position: 80
 ---
 
