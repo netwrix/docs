@@ -12,7 +12,7 @@ assigned for the job group.
 ![Job Group History Settings](/images/accessanalyzer/12.0/admin/jobs/group/history.webp)
 
 By default, Access Analyzer sets all job groups to inherit the **Use Default Setting** option from
-the global level (**Settings** > **History**) or a parent job group. See the [History](/docs/accessanalyzer/12.0/admin/settings/history.md)
+the global level (**Settings** > **History**) or a parent job group. See the [History](/docs/accessanalyzer/12.0/configuration/history.md)
 topic for additional information.
 
 :::warning

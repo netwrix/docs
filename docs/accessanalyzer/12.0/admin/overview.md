@@ -1,7 +1,7 @@
 ---
 title: "Administration"
 description: "Learn how Access Analyzer data collectors, analysis modules, action modules, and reporting help you manage access to data, systems, and applications."
-sidebar_position: 40
+sidebar_position: 50
 ---
 
 # Administration

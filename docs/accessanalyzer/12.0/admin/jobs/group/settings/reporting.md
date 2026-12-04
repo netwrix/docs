@@ -9,7 +9,7 @@ sidebar_position: 40
 At the job group level, the **Reporting** node identifies the report publishing and email
 configurations assigned for the job group. By default, Access Analyzer sets all job groups to
 inherit the reporting settings, the **Use default setting** option, from the global level
-(**Settings** > **Reporting**), or a parent job group. See the [Reporting](/docs/accessanalyzer/12.0/admin/settings/reporting.md) topic for
+(**Settings** > **Reporting**), or a parent job group. See the [Reporting](/docs/accessanalyzer/12.0/configuration/reporting.md) topic for
 additional information.
 
 :::note

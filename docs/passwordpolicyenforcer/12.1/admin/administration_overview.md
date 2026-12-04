@@ -1,7 +1,7 @@
 ---
 title: "Administration"
 description: "Learn how Netwrix Password Policy Enforcer rejects weak passwords immediately, explains why, and keeps passwords compatible with other systems."
-sidebar_position: 40
+sidebar_position: 10
 ---
 
 # Administration
@@ -13,5 +13,5 @@ Unlike password cracking products that check passwords after the operating syste
 You can also use Password Policy Enforcer to ensure that passwords are compatible with other systems, and to synchronize passwords with other networks and applications.
 
 :::note
-The [Evaluate Password Policy Enforcer](/docs/passwordpolicyenforcer/12.1/evaluation/evaluation_overview.md) contains step-by-step instructions to help you install, configure, and evaluate Password Policy Enforcer. Consider using the Evaluation Guide if you are using Password Policy Enforcer for the first time, before installing and deploying on your domains.
+If you are using Password Policy Enforcer for the first time, follow the [Quick Start](../getting-started/quick-start.md) before you install and deploy on your domains.
 :::

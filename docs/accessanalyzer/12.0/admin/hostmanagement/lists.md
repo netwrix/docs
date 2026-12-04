@@ -39,7 +39,7 @@ Dynamic host lists group hosts according to selected criteria within the host in
 Access Analyzer refreshes a host inventory record, it automatically adds or removes hosts from
 dynamic host lists according to the criteria set for the list. They include
 both the default host lists and custom created dynamic host lists. See the
-[Host Inventory](/docs/accessanalyzer/12.0/admin/settings/hostinventory.md) topic for a list of the default host lists and
+[Host Inventory](/docs/accessanalyzer/12.0/configuration/host-inventory.md) topic for a list of the default host lists and
 instructions on controlling which of these lists are visible under the Host Management node.
 
 Create custom dynamic host lists by filtering the data grid and using the

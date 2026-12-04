@@ -31,7 +31,7 @@ sensitive data.
 **Requirements, Permissions, and Ports**
 
 See the
-[Target Amazon Web Service Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/requirements/aws/target.md)
+[Target Amazon Web Service Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/solutions/aws/requirements/target.md)
 topic for additional information.
 
 **Sensitive Data Discovery Considerations**

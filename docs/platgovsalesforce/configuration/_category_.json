@@ -1,0 +1,10 @@
+{
+  "label": "Configuration",
+  "position": 50,
+  "collapsed": true,
+  "collapsible": true,
+  "link": {
+    "type": "doc",
+    "id": "settings_overview"
+  }
+}

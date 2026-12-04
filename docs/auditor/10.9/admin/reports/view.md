@@ -43,13 +43,13 @@ If no data is displayed in the report, you may need to do the following:
 
 1. Ensure that the Audit Database settings are configured properly in the monitoring plan, and
    that data is written to databases that reside on the default SQL Server instance. See the
-   [Audit Database](/docs/auditor/10.9/admin/settings/auditdatabase.md) topic for additional information.
+   [Audit Database](/docs/auditor/10.9/configuration/audit-database.md) topic for additional information.
 2. For SSRS-based reports - verify that SSRS (SQL Server Reporting Services) settings are configured
-   properly. See the [Audit Database](/docs/auditor/10.9/admin/settings/auditdatabase.md) topic for additional
+   properly. See the [Audit Database](/docs/auditor/10.9/configuration/audit-database.md) topic for additional
    information.
 3. For state-in-time reports - verify that the monitoring plan that provides data for the report has
    the corresponding option selected. See the
-   [Create a New Monitoring Plan](/docs/auditor/10.9/admin/monitoringplans/create.md) topic for additional information.
+   [Create a New Monitoring Plan](/docs/auditor/10.9/configuration/monitoring-plans/create.md) topic for additional information.
 
 ## Customize Report with Filters
 

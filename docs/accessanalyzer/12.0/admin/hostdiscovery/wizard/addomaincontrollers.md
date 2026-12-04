@@ -32,7 +32,7 @@ Directory server (Discover Domain Controllers)** option. Click **Next**.
     - Credentials in this connection profile – Use the dropdown list to select a Connection Profile
       from those preconfigured at the global level (**Settings** > **Connection**)
 
-    See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional information on
+    See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional information on
     Connection Profiles.
 
 Click **Next** to continue.
@@ -110,7 +110,7 @@ the discovery query.
     - Credentials in this connection profile – Use the dropdown list to select a Connection Profile
       from those preconfigured at the global level (**Settings** > **Connection**)
 
-    See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional information on
+    See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional information on
     Connection Profiles.
 
 Click **Next** to continue.
@@ -145,5 +145,5 @@ discovery query completes** is enabled on the Inventory page, the account used f
 local administrator rights on every discovered domain controller — effectively equivalent to
 Domain Admin. Use a dedicated, tightly scoped service account for this purpose rather than an
 existing Domain Admin credential. See the
-[Host Inventory](/docs/accessanalyzer/12.0/admin/settings/hostinventory.md) topic for details.
+[Host Inventory](/docs/accessanalyzer/12.0/configuration/host-inventory.md) topic for details.
 :::

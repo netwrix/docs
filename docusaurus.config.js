@@ -8,7 +8,9 @@ import { readFileSync, existsSync } from 'fs';
 import { resolve } from 'path';
 import { themes as prismThemes } from 'prism-react-renderer';
 import { generateDocusaurusPlugins, generateNavbarDropdowns, PRODUCTS, versionToUrl, getDefaultVersion, getLatestVersionUrlMap, getActiveProducts, getActiveVersions, generateRouteBasePath } from './src/config/products.js';
+import { auditor109Redirects } from './src/config/redirects/auditor-10.9.js';
 import { accessAnalyzer261Redirects } from './src/config/redirects/accessanalyzer-26.1.js';
+import { accessAnalyzer120Redirects } from './src/config/redirects/accessanalyzer-12.0.js';
 import { pingcastleSplitRedirects } from './src/config/redirects/pingcastle-split.js';
 import { threatManager33Redirects } from './src/config/redirects/threatmanager-3.3.js';
 import { privilegeSecureDiscoveryLegacyPaths, privilegeSecureDiscoveryRedirects } from './src/config/redirects/privilegesecurediscovery.js';
@@ -21,6 +23,7 @@ import { isIndexableSite } from './src/config/indexing.js';
 import { identityRecovery31Redirects } from './src/config/redirects/identityrecovery-3.1.js';
 import { endpointProtectorRestructureRedirects } from './src/config/redirects/endpointprotector-restructure.js';
 import { changeTrackerRestructureRedirects } from './src/config/redirects/changetracker-restructure.js';
+import { passwordPolicyEnforcer121Redirects } from './src/config/redirects/passwordpolicyenforcer-12.1.js';
 import robotsTxtPlugin from './src/plugins/robotsTxt.js';
 import markdownSourcePlugin from './src/plugins/markdownSource.js';
 import llmsTxtPlugin from './src/plugins/llmsTxt.js';
@@ -233,6 +236,10 @@ const config = {
       {
         redirects: [
           ...(activeProductIds.includes('accessanalyzer') ? accessAnalyzer261Redirects : []),
+          ...(activeProductIds.includes('accessanalyzer')
+            && activeVersionsByProduct.accessanalyzer.map(versionToUrl).includes('12_0')
+            ? accessAnalyzer120Redirects : []),
+          ...(activeProductIds.includes('auditor') ? auditor109Redirects : []),
           ...pingcastleSplitRedirects
             .filter(({ productId, version }) => activeProductIds.includes(productId)
               && (version === null || activeVersionsByProduct[productId].map(versionToUrl).includes(version)))
@@ -246,6 +253,7 @@ const config = {
           ...(activeProductIds.includes('privilegesecure') ? privilegeSecure2603Redirects : []),
           ...(activeProductIds.includes('identityrecovery') ? identityRecovery31Redirects : []),
           ...(activeProductIds.includes('endpointprotector') ? endpointProtectorRestructureRedirects : []),
+          ...(activeProductIds.includes('passwordpolicyenforcer') ? passwordPolicyEnforcer121Redirects : []),
           ...(activeProductIds.includes('changetracker')
             ? [{ from: '/docs/changetracker/componentreleases', to: '/docs/changetracker/release-notes/whats-new' }, ...changeTrackerRestructureRedirects]
             : []),

@@ -38,7 +38,7 @@ level. However, since this may not be the Connection Profile with the necessary 
 assigned hosts, click the radio button for the **Select one of the following user defined profiles**
 option and select the appropriate Connection Profile dropdown menu.
 
-See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional
+See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional
 information.
 
 **Schedule Frequency**
