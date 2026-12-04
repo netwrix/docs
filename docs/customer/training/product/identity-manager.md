@@ -6,11 +6,11 @@ keywords: [training, course, identity manager]
 description: "Learn to use Netwrix Identity Manager through courses"
 ---
 
-import { NIMValue, NIMLifeCycle, NIMGovFundamentals, NIMConcepts, NIMArchitecture, NIMProjectPlanning, NIMIntro, NIMReport, NIMConnectors, NIMResources, NIMJobs, NIMRoleModel, NIMAccessCert, NIMRisks, NIMRoleMining, NIMServerInstall, NIMAgentInstall, NIMAdminConnectors } from '@site/src/training/identity-manager';
+import { NIMValue, NIMLifeCycle, NIMGovFundamentals, NIMConcepts, NIMArchitecture, NIMProjectPlanning, NIMTaskAllocation, NIMIntro, NIMReport, NIMConnectors, NIMResources, NIMJobs, NIMRoleModel, NIMAccessCert, NIMRisks, NIMRoleMining, NIMServerInstall, NIMAgentInstall, NIMAdminConnectors } from '@site/src/training/identity-manager';
 import { Company, NIM } from '@site/src/training/products';
 
 
-Estimated length: 7 hours 40 minutes
+Estimated length: 8 hours 15 minutes
 
 This learning path teaches you how to use <NIM />. This product was formerly Netwrix Usercube. It contains the following courses:
 
@@ -20,6 +20,7 @@ This learning path teaches you how to use <NIM />. This product was formerly Net
 * 2720 <NIM /> – Concepts
 * 2721 <NIM /> – Architecture
 * 2722 <NIM /> – IGA Project Planning
+* 2723 <NIM /> – Task Allocation
 * 3720 Introduction to <NIM />
 * 3721 <NIM /> – Reporting & Business Intelligence
 * 3722 <NIM /> – Connectors & Synchronization
@@ -44,6 +45,8 @@ This learning path teaches you how to use <NIM />. This product was formerly Net
 <NIMArchitecture />
 
 <NIMProjectPlanning />
+
+<NIMTaskAllocation />
 
 <NIMIntro />
 
