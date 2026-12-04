@@ -66,7 +66,7 @@ Manages Home Folders.
 
 - [JSON](./json.md)
 
-Generate JSON files for each provisioning order. These JSON can then be used by custom scripts.
+Generate JSON files for each provisioning order. Custom scripts can then use these JSON files.
 
 - [LDIF](./ldif.md)
 

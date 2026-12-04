@@ -15,7 +15,7 @@ ensure that Identity Manager's agent requirements are met before going further. 
 
 ## Agent Working Directory
 
-The agent runtime content should be extracted from the runtime archive following the instructions provided in the [Create a Working Directory](./working-directory.md) topic.
+Extract the agent runtime content from the runtime archive by following the instructions provided in the [Create a Working Directory](./working-directory.md) topic.
 
 In the **separate** agent setup, the agent is usually installed on a different workstation from the server.
 
@@ -203,7 +203,7 @@ To fix the **missing** permissions follow the steps:
 
 The working directory permissions are all set.
 
-The same steps have to be performed on the runtime, the data collection **and** the provisioning orders directories. See the[Create a Working Directory](./working-directory.md) **and** [Application Settings](../../configuration/network-configuration/agent-configuration/appsettings.md) topics for additional information.
+Perform the same steps on the runtime, the data collection **and** the provisioning orders directories. See the[Create a Working Directory](./working-directory.md) **and** [Application Settings](../../configuration/network-configuration/agent-configuration/appsettings.md) topics for additional information.
 
 ## Name the Agent
 

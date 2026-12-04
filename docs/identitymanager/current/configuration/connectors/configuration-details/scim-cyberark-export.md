@@ -45,7 +45,7 @@ The installation is now correct; the login is `Usercube-user` and the password `
 
 This step sets up the Identity Manager Agent to use the SCIM connector and access the CyberArk data.
 
-The settings must be entered in the appsettings.agent > Connections section. See the [SCIM](../references-connectors/scim.md) topic for additional information.
+Enter the settings in the appsettings.agent > Connections section. See the [SCIM](../references-connectors/scim.md) topic for additional information.
 
 #### Connect to the target CyberArk instance
 

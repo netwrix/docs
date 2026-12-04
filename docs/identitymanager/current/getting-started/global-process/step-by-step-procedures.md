@@ -53,7 +53,7 @@ The [Optimize](../../configuration/optimize/index.md) procedures show how to enh
 > For example, learn how to adjust the identity model and the role model to make them
 > resemble the company's reality, learn how to improve the data quality by automating entitlement
 > assignment decisions, or by automatically provisioning assignments to the managed systems. Learn
-> how to push the automation wall thanks to Identity Manager's AI with role mining.
+> how to increase automation with role mining, which uses Identity Manager's AI.
 
 ### Deploy
 

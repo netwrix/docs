@@ -37,7 +37,7 @@ Microsoft Exchange Fulfill.
 
 This step sets up the Identity Manager Agent to use the Active Directory and PowerShell connectors to fulfill the Microsoft Exchange mailboxes.
 
-The settings must be entered in `appsettings.agent.json > Connections`. For more details, see the [Active Directory](../references-connectors/activedirectory.md) and [PowerShellProv](../references-connectors/powershellprov.md) sections.
+Enter the settings in `appsettings.agent.json > Connections`. For more details, see the [Active Directory](../references-connectors/activedirectory.md) and [PowerShellProv](../references-connectors/powershellprov.md) sections.
 
 #### Add Sections
 

@@ -115,7 +115,7 @@ Below is an example of an access control rule where the `Administrator` profile 
 
 ## Create Menu Items in the UI
 
-[Menu Item](../../../integrations/toolkit/xml-configuration/user-interface/menuitem.md)must be defined to make the workflow accessible in the UI.
+Define a [Menu Item](../../../integrations/toolkit/xml-configuration/user-interface/menuitem.md) to make the workflow accessible in the UI.
 
 Creating a new resource, an interesting location for this workflow could be the users list page.
 

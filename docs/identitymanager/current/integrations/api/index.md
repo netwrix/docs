@@ -10,7 +10,7 @@ Agent and server expose a REST API.
 
 ## OpenAPI Definition
 
-This feature is optional and must be activated by the Swagger settings section. See the [Application Settings](../../configuration/network-configuration/server-configuration/general-purpose.md) topic for additional information.
+This feature is optional. Activate it in the Swagger settings section. See the [Application Settings](../../configuration/network-configuration/server-configuration/general-purpose.md) topic for additional information.
 
 The page `[Usercube application's URL]/swagger` can be used to explore and test the API.
 

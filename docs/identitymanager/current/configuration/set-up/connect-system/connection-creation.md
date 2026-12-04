@@ -114,7 +114,7 @@ In order to verify the process:
 
     ![Check Connection](/images/identitymanager/connectioncreation_checkconnection_v602.webp)
 
-Some connectors have both incremental and complete setting modes. See the [Jobs](../../../admin/tasks-jobs/jobs.md)topic for additional information. They are relatively independent so they both need to be tested.
+Some connectors have both incremental and complete setting modes. See the [Jobs](../../../admin/tasks-jobs/jobs.md)topic for additional information. They are relatively independent, so test both.
 
 2. check that the connection appears in the **Connections** frame with the right options, and
 without the Failed icon.

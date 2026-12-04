@@ -13,7 +13,7 @@ Some configuration string must be specified in multiple languages. For this, the
 </EntityType>
 ```
 
-Languages list must be specified by [Language](./xml-configuration/metadata/language.md) elements.
+Specify the list of languages with [Language](./xml-configuration/metadata/language.md) elements.
 
 ```
 **<Language Code="en-US" IndicatorNumber="1" />  <Language Code="fr-FR" IndicatorNumber="2" />**

@@ -24,7 +24,7 @@ Resource types, single roles and bundles can be grouped into [Categories](../../
 
 ### Policy
 
-A [Policy](../../integrations/toolkit/xml-configuration/provisioning/policy.md) is a set of assignment rules. At least one policy must be declared.
+A [Policy](../../integrations/toolkit/xml-configuration/provisioning/policy.md) is a set of assignment rules. Declare at least one policy.
 
 All resource types, single roles and bundles and categories belong to a policy.
 

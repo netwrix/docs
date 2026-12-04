@@ -6,7 +6,7 @@ sidebar_position: 50
 
 # Synchronization
 
-The documentation is not yet available for this page and will be completed in the near future.
+The documentation isn't yet available for this page and will be completed in the near future.
 
 See the [Upward Data Synchronization](./upward-data-sync.md) topic for additional information.
 
