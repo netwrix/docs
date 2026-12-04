@@ -12,7 +12,7 @@ Examine the Active Directory state-in-time data on the user account attributes:
 
 To instruct Netwrix Auditor to collect data needed for the report, ensure that **Collect data for
 state-in-time reports** option is selected in the corresponding monitoring plan properties. See the
-[Settings for Data Collection](/docs/auditor/10.9/admin/monitoringplans/create.md#settings-for-data-collection)
+[Settings for Data Collection](/docs/auditor/10.9/configuration/monitoring-plans/create.md#settings-for-data-collection)
 topic for additional information.
 
 ## User Accounts - Attributes
@@ -26,7 +26,7 @@ Supported object types and attributes are listed in the
 
 For this report to function properly, you must enable the **Collect data for state-in-time reports**
 option for the data source in the monitoring plan settings. See the
-[Settings for Data Collection](/docs/auditor/10.9/admin/monitoringplans/create.md#settings-for-data-collection)
+[Settings for Data Collection](/docs/auditor/10.9/configuration/monitoring-plans/create.md#settings-for-data-collection)
 topic for additional information.
 
 ### Tips to Work with Report
