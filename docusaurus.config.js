@@ -17,6 +17,7 @@ import { privilegeSecureDiscoveryLegacyPaths, privilegeSecureDiscoveryRedirects 
 import { threatPrevention81Redirects } from './src/config/redirects/threatprevention-8.1.js';
 import { directoryManager110Redirects } from './src/config/redirects/directorymanager-11.0.js';
 import { privilegeSecure42Redirects } from './src/config/redirects/privilegesecure-4.2.js';
+import { passwordReset33Redirects } from './src/config/redirects/passwordreset-3.3.js';
 import { platgovnetsuiteRestructureRedirects } from './src/config/redirects/platgovnetsuite-restructure.js';
 import { platgovsalesforceRestructureRedirects } from './src/config/redirects/platgovsalesforce-restructure.js';
 import { privilegeSecure2603Redirects } from './src/config/redirects/privilegesecure-26.03.js';
@@ -25,6 +26,7 @@ import { identityRecovery31Redirects } from './src/config/redirects/identityreco
 import { dataClassification58Redirects } from './src/config/redirects/dataclassification-5.8.js';
 import { endpointProtectorRestructureRedirects } from './src/config/redirects/endpointprotector-restructure.js';
 import { identityManagerCurrentRedirects } from './src/config/redirects/identitymanager-current.js';
+import { accessInformationCenter120Redirects } from './src/config/redirects/accessinformationcenter-12.0.js';
 import { changeTrackerRestructureRedirects } from './src/config/redirects/changetracker-restructure.js';
 import { passwordPolicyEnforcer121Redirects } from './src/config/redirects/passwordpolicyenforcer-12.1.js';
 import robotsTxtPlugin from './src/plugins/robotsTxt.js';
@@ -252,6 +254,7 @@ const config = {
           ...(activeProductIds.includes('threatprevention') ? threatPrevention81Redirects : []),
           ...(activeProductIds.includes('directorymanager') ? directoryManager110Redirects : []),
           ...(activeProductIds.includes('privilegesecure') ? privilegeSecure42Redirects : []),
+          ...(activeProductIds.includes('passwordreset') ? passwordReset33Redirects : []),
           ...(activeProductIds.includes('platgovsalesforce') ? platgovsalesforceRestructureRedirects : []),
           ...(activeProductIds.includes('platgovnetsuite') ? platgovnetsuiteRestructureRedirects : []),
           ...(activeProductIds.includes('privilegesecure') ? privilegeSecure2603Redirects : []),
@@ -259,6 +262,7 @@ const config = {
           ...(activeProductIds.includes('dataclassification') ? dataClassification58Redirects : []),
           ...(activeProductIds.includes('endpointprotector') ? endpointProtectorRestructureRedirects : []),
           ...(activeProductIds.includes('identitymanager') ? identityManagerCurrentRedirects : []),
+          ...(activeProductIds.includes('accessinformationcenter') ? accessInformationCenter120Redirects : []),
           ...(activeProductIds.includes('passwordpolicyenforcer') ? passwordPolicyEnforcer121Redirects : []),
           ...(activeProductIds.includes('changetracker')
             ? [{ from: '/docs/changetracker/componentreleases', to: '/docs/changetracker/release-notes/whats-new' }, ...changeTrackerRestructureRedirects]
