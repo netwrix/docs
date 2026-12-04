@@ -64,7 +64,7 @@ Used field.
 - For scripts the DLU is the last execution date as determined by audit, error, or debug logs in
   server execution log. To get accurate data while maximizing performance, Netwrix
   recommends setting all deployments to AUDIT logging status and setting at least one Audit tag. See
-  [Script Management](/docs/platgovnetsuite/scriptmgmt/script_mgmt_overview.md) for details.
+  [Script Management](/docs/platgovnetsuite/script-management/script_mgmt_overview.md) for details.
 - Blank DLU for scripts indicates that it has not been used since Strongpoint for NetSuite
   was installed OR it is set in error mode and has not thrown an error.
 
