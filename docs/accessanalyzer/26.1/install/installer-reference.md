@@ -511,7 +511,7 @@ For the logs of the Access Analyzer services themselves, and for support bundles
 
 ## Coming from dspm-installer, dspmctl, and aa
 
-From Access Analyzer 1.3.0, `nwxctl` replaces three older tools: `dspm-installer`, `dspmctl`, and `aa`. `dspm-installer` and `dspmctl` still work as old names for the same binary. When you type one, it runs the `nwxctl` command and, on a terminal, prints the new spelling:
+From Access Analyzer 1.3.1, `nwxctl` replaces three older tools: `dspm-installer`, `dspmctl`, and `aa`. `dspm-installer` and `dspmctl` still work as old names for the same binary. When you type one, it runs the `nwxctl` command and, on a terminal, prints the new spelling:
 
 ```text
 note: 'dspm-installer install-agent' is now 'nwxctl agent install'

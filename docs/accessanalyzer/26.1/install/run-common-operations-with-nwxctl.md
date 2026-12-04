@@ -6,7 +6,7 @@ sidebar_position: 5.6
 
 Every Access Analyzer service runs as a pod on the server's Kubernetes cluster. Day-to-day tasks such as checking that the services are up, opening a database shell, or restarting a service would otherwise need `kubectl` commands that name the `access-analyzer` namespace, the pod, the container, and the cluster credentials every time. The `nwxctl` command fills those in for you.
 
-`nwxctl` comes with Access Analyzer 1.3.0 and later. The installer adds `nwxctl` to the server when it installs Access Analyzer. `/usr/local/bin/nwxctl` is a link to the host binary at `/var/lib/dspm/installer/nwxctl`. Before every command, the host binary compares its version with the cluster's and refreshes itself when the cluster is newer, so it always matches the release the server runs. `nwxctl uninstall` removes Access Analyzer from the server.
+`nwxctl` comes with Access Analyzer 1.3.1 and later. The installer adds `nwxctl` to the server when it installs Access Analyzer. `/usr/local/bin/nwxctl` is a link to the host binary at `/var/lib/dspm/installer/nwxctl`. Before every command, the host binary compares its version with the cluster's and refreshes itself when the cluster is newer, so it always matches the release the server runs. `nwxctl uninstall` removes Access Analyzer from the server.
 
 If you used `aa` on an earlier release, see [Coming from dspm-installer, dspmctl, and aa](installer-reference.md#coming-from-dspm-installer-dspmctl-and-aa). `aa` is gone, and each of its commands has an `nwxctl` form.
 

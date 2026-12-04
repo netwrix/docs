@@ -6,7 +6,9 @@ sidebar_position: 20
 
 The latest Access Analyzer release is {{appVersion}}. It ships with `nwxctl` {{installerVersion}}.
 
-{/* TODO: name the first Access Analyzer release whose installer is nwxctl */}
+Access Analyzer 1.3.1 is the first release whose installer is `nwxctl`. For earlier releases, the table lists the `dspm-installer` version.
+
+{/* TODO(owner): at the 1.3.1 release, add its row to src/config/releases/accessanalyzer-26.1.js. nwxctl has the release's own version number. */}
 
 {{releaseTable}}
 
