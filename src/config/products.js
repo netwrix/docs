@@ -383,9 +383,16 @@ const ALL_PRODUCTS = [
     icon: '',
     versions: [
       {
+        version: '12.2',
+        label: '12.2',
+        isLatest: true,
+        sidebarFile: './sidebars/passwordpolicyenforcer/12.2.js',
+      },
+      {
         version: '12.1',
         label: '12.1',
-        isLatest: true,
+        isLatest: false,
+        hidden: true,
         sidebarFile: './sidebars/passwordpolicyenforcer/12.1.js',
       },
       {
@@ -424,7 +431,7 @@ const ALL_PRODUCTS = [
         sidebarFile: './sidebars/passwordpolicyenforcer/10.2.js',
       },
     ],
-    defaultVersion: '12.1',
+    defaultVersion: '12.2',
   },
   {
     id: 'passwordreset',
