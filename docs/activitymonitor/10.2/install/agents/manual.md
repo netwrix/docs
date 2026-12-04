@@ -94,15 +94,15 @@ msiexec.exe /i C:\SBFileMonAgent.msi AGENT_PORT=1234 AGENTINSTALLLOCATION="D:\AM
 ## Add the Activity Agent to the Console
 
 Before deploying the Activity Monitor agent, ensure all
-[Activity Agent Server Requirements](/docs/activitymonitor/10.2/requirements/activityagent/activityagent.md) have been met, including
+[Activity Agent Server Requirements](/docs/activitymonitor/10.2/requirements/activity-agent.md) have been met, including
 those for NAS devices when applicable.
 
 :::note
 These steps are specific to deploying activity agents for monitoring file systems,
 SharePoint, SQL Server, Azure, and Office 365 environments. See the
-[Active Directory Agent Deployment](/docs/activitymonitor/10.2/admin/agents/activedirectory.md) section for
+[Active Directory Agent Deployment](/docs/activitymonitor/10.2/install/agents/activedirectory.md) section for
 instruction on deploying the AD agent. See the
-[Linux Agent Deployment](/docs/activitymonitor/10.2/admin/agents/linux.md) topic for instructions on deploying agents
+[Linux Agent Deployment](/docs/activitymonitor/10.2/install/agents/linux.md) topic for instructions on deploying agents
 to Linux servers.
 :::
 
@@ -114,7 +114,7 @@ to Linux servers.
 ![Install New Agent Page](/images/activitymonitor/9.0/install/agent/installnew.webp)
 
 **Step 3 –** Specify the server name where the agent will be deployed. To add multiple server names,
-see the [Multiple Activity Agents Deployment](/docs/activitymonitor/10.2/admin/agents/multiple.md) topic for
+see the [Multiple Activity Agents Deployment](/docs/activitymonitor/10.2/install/agents/multiple.md) topic for
 additional information. Click **Next**.
 
 ![Agent Port Configuration](/images/activitymonitor/9.0/install/agent/portdefault.webp)
@@ -125,7 +125,7 @@ additional information. Click **Next**.
 
 **Step 5 –** On the Credentials to Connect to the Servers page, specify the credentials for the
 server to which the agent is deployed. See the
-[Single Activity Agent Deployment](/docs/activitymonitor/10.2/admin/agents/single.md) topic for additional
+[Single Activity Agent Deployment](/docs/activitymonitor/10.2/install/agents/single.md) topic for additional
 information on credential options. Click **Connect**.
 
 :::note
