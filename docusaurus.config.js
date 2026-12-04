@@ -25,6 +25,7 @@ import { isIndexableSite } from './src/config/indexing.js';
 import { identityRecovery31Redirects } from './src/config/redirects/identityrecovery-3.1.js';
 import { dataClassification58Redirects } from './src/config/redirects/dataclassification-5.8.js';
 import { endpointProtectorRestructureRedirects } from './src/config/redirects/endpointprotector-restructure.js';
+import { identityManagerCurrentRedirects } from './src/config/redirects/identitymanager-current.js';
 import { accessInformationCenter120Redirects } from './src/config/redirects/accessinformationcenter-12.0.js';
 import { changeTrackerRestructureRedirects } from './src/config/redirects/changetracker-restructure.js';
 import { passwordPolicyEnforcer121Redirects } from './src/config/redirects/passwordpolicyenforcer-12.1.js';
@@ -260,6 +261,7 @@ const config = {
           ...(activeProductIds.includes('identityrecovery') ? identityRecovery31Redirects : []),
           ...(activeProductIds.includes('dataclassification') ? dataClassification58Redirects : []),
           ...(activeProductIds.includes('endpointprotector') ? endpointProtectorRestructureRedirects : []),
+          ...(activeProductIds.includes('identitymanager') ? identityManagerCurrentRedirects : []),
           ...(activeProductIds.includes('accessinformationcenter') ? accessInformationCenter120Redirects : []),
           ...(activeProductIds.includes('passwordpolicyenforcer') ? passwordPolicyEnforcer121Redirects : []),
           ...(activeProductIds.includes('changetracker')

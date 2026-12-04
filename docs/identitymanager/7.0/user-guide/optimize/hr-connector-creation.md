@@ -8,7 +8,7 @@ sidebar_position: 20
 
 How to create a connector dedicated to the automation of identity management (creation, update,
 deletion), via the synchronization of HR data into Identity Manager and internal provisioning. See
-the [Connect to a Managed System](/docs/identitymanager/current/user-guide/set-up/connect-system) topic for more information about provisioning.
+the [Connect to a Managed System](/docs/identitymanager/current/configuration/set-up/connect-system) topic for more information about provisioning.
 
 ## Overview
 
@@ -34,7 +34,7 @@ as contractor data, or the projects employees are working on. This can mean that
   most of the time.
 
 For this reason, build the first iteration of the project upon a manual data upload to
-[Create the Workforce Repository](/docs/identitymanager/current/user-guide/set-up/initial-identities-loading).
+[Create the Workforce Repository](/docs/identitymanager/current/configuration/set-up/initial-identities-loading).
 
 This way, you don't have to wait for the agent's implementation to create the first profiles and
 start connecting systems (AD, SAB, SAP, etc.). Value is created faster, and you can focus on IGA
@@ -53,7 +53,7 @@ inside Identity Manager.
 
 As Identity Manager can feed all managed systems, it can also feed itself thanks to specific
 connections such as the
-[InternalWorkflow](/docs/identitymanager/current/integration-guide/connectors/references-connectors/internalworkflow)
+[InternalWorkflow](/docs/identitymanager/current/configuration/connectors/references-connectors/internalworkflow)
 connection. It means that the corresponding connector can launch workflows within Identity
 Manager and keep track.
 
@@ -68,7 +68,7 @@ This operation should be performed in cooperation with HR staff who can access H
 | ------------------------------- | ------------ |
 | Identity Repository. (required) | HR connector |
 
-See the [Create the Workforce Repository](/docs/identitymanager/current/user-guide/set-up/initial-identities-loading) topic
+See the [Create the Workforce Repository](/docs/identitymanager/current/configuration/set-up/initial-identities-loading) topic
 for additional information.
 
 ## Create an HR Connector
@@ -76,27 +76,27 @@ for additional information.
 Create an HR connector by proceeding as follows:
 
 1. Outside Identity Manager,
-   [Model the Data](/docs/identitymanager/current/user-guide/set-up/connect-system/connector-modeling) of your connector.
+   [Model the Data](/docs/identitymanager/current/configuration/set-up/connect-system/connector-modeling) of your connector.
 2. Declare an HR connector using your local agent. See the
-   [Create the Connector](/docs/identitymanager/current/user-guide/set-up/connect-system/connector-declaration) topic for
+   [Create the Connector](/docs/identitymanager/current/configuration/set-up/connect-system/connector-declaration) topic for
    additional information.
 
     ![HR Connector Declaration](/images/identitymanager/hr_connectordeclaration_v602.webp)
 
 3. Create an Export CSV connection for each HR file to connect. See the
-   [Create a Connection](/docs/identitymanager/current/user-guide/set-up/connect-system/connection-creation) topic for
+   [Create a Connection](/docs/identitymanager/current/configuration/set-up/connect-system/connection-creation) topic for
    additional information.
 
     ![HR Connection](/images/identitymanager/hr_connection_v602.webp)
 
-4. [Create an Entity Type](/docs/identitymanager/current/user-guide/set-up/connect-system/entity-type-creation) corresponding
+4. [Create an Entity Type](/docs/identitymanager/current/configuration/set-up/connect-system/entity-type-creation) corresponding
    to your model. For example:
 
     ![HR Entity Type - Scalar Properties](/images/identitymanager/hr_entitytypes_v602.webp)
 
     ![HR Entity Type - Navigation Properties](/images/identitymanager/hr_entitytypen_v602.webp)
 
-5. Don't forget to reload and [Synchronize Data](/docs/identitymanager/current/user-guide/set-up/synchronization) to access
+5. Don't forget to reload and [Synchronize Data](/docs/identitymanager/current/configuration/set-up/synchronization) to access
    HR data within Identity Manager.
 
     ![Reload](/images/identitymanager/entitytypecreation_reload_v522.webp)

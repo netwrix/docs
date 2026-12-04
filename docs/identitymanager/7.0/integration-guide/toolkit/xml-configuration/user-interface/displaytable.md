@@ -6,7 +6,7 @@ sidebar_position: 4
 
 A table displays a collections of entity type data grouped into rows.
 
-[Customize display tables](/docs/identitymanager/current/integration-guide/ui/how-tos/custom-display-table).
+[Customize display tables](/docs/identitymanager/current/admin/ui/how-tos/custom-display-table).
 
 
 ## Examples
