@@ -12,7 +12,7 @@ How to create an [Entity Type](../../../../integrations/toolkit/xml-configuratio
 
 An entity type is a model of a managed system's data. It defines the shape of the associated resources (instances of said model) and not the intent (that would be a resource type). See the [Create a Resource Type](../../categorization/resource-type-creation.md) topic for additional information. It defines a set of properties describing said resources and linking them together.
 
-An entity type models the representation of a certain group of resources inside Identity Manager. It is a relational model, made of properties ([Define Scalar Properties](./scalar-property-definition.md)) and links between entity types ([Define Navigation Properties](./navigation-property-definition.md)), both described later.
+An entity type models the representation of a certain group of resources inside Identity Manager. It is a relational model, made of properties ([Define Scalar Properties](./scalar-property-definition.md)) and links between entity types ([Define Navigation Properties](./navigation-property-definition.md)).
 
 ![Entity Type - Schema](/images/identitymanager/entitytypecreation_schema.webp)
 

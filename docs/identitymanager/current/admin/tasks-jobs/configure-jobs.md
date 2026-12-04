@@ -12,7 +12,7 @@ There are two important jobs in Identity Manager: the Complete Job and the Incre
 
 ## Job Scaffoldings
 
-There are six scaffoldings in Identity Manager to automatically create jobs in the configuration:
+Identity Manager provides six scaffoldings that automatically create jobs in the configuration:
 
 - A job for all connectors on an Agent (Complete/Incremental mode); See the
 [Create Agent Synchro Complete](../../integrations/toolkit/xml-configuration/configuration/scaffoldings/jobs/createagentsynchrocomplete.md) and [Create Agent Synchro Incremental](../../integrations/toolkit/xml-configuration/configuration/scaffoldings/jobs/createagentsynchroincremental.md) topics for additional information.

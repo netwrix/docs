@@ -20,7 +20,7 @@ For advanced users, if the UI isn't enough, you can also configure Identity Mana
 
 ### Database
 
-Identity Manager's application configuration, whether it is made from the UI or the XML files, is stored in a database which should never be modified manually.
+Identity Manager stores its application configuration, whether made from the UI or the XML files, in a database. Never modify this database manually.
 
 ## Network Configuration
 

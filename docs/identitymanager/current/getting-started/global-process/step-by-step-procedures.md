@@ -26,7 +26,7 @@ These pages are made of step-by-step procedures that take the reader through set
 
 The procedures are meant to guide the reader through a **standard setup**, based on Identity Manager's IGA Core Solution, and with Netwrix Identity Manager (formerly Usercube) suggestions and recommendations. Any advanced configuration can be performed later using the content of the [Toolkit for XML Configuration](../../integrations/toolkit/index.md).
 
-Thus, even when having very specific needs, Netwrix Identity Manager (formerly Usercube) still recommends starting the project with the basics presented in these procedures. The IGA solution can be enhanced later on with the help of Netwrix experts. This way, IGA value can already be delivered while the project continues for optimization purposes.
+Thus, even when having very specific needs, Netwrix Identity Manager (formerly Usercube) still recommends starting the project with the basics presented in these procedures. Netwrix experts can help you enhance the IGA solution later. This way, IGA value can already be delivered while the project continues for optimization purposes.
 
 ## Content
 
@@ -36,7 +36,7 @@ Some activities are grouped together when they depend on each other to create va
 
 While some activities must be performed before others for technical and/or functional reasons, the order isn't absolute. follow the instructions and recommendations detailed with the [Global Process](./index.md).
 
-All activities are organized into bigger sections which are distinguishable by their functional intent: set up; administrate; optimize; deploy and maintain.
+Activities are grouped into sections by functional intent: set up; administrate; optimize; deploy and maintain.
 
 ### Set up
 
