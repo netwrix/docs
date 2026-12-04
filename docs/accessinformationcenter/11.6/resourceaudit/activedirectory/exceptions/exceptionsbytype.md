@@ -1,6 +1,6 @@
 ---
 title: "Exceptions by Type Report"
-description: "Exceptions by Type Report"
+description: "See problems or risks to Active Directory security for an exception type in Access Information Center, with Member Of and Members tables."
 sidebar_position: 10
 ---
 

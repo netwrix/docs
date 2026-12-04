@@ -1,6 +1,6 @@
 ---
 title: "I created a Collection and/or items, but I don't see them in the Group Policy settings report. Why and how can I fix it?"
-description: "I created a Collection and/or items, but I don't see them in the Group Policy settings report. Why and how can I fix it?"
+description: "Find out why Collections and items made in Netwrix PolicyPak Admin Templates Manager are missing from the Group Policy Settings report and how to fix it."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Deliver Group Policy Admin Templates Using Your MDM Service"
-description: "Deliver Group Policy Admin Templates Using Your MDM Service"
+description: "Learn how Netwrix PolicyPak delivers Group Policy ADMX settings to MDM enrolled Windows 10 machines by exporting them as an MSI for your MDM service."
 sidebar_position: 20
 ---
 # Deliver Group Policy Admin Templates Using Your MDM Service

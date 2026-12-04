@@ -1,6 +1,6 @@
 ---
 title: "Exceptions Report"
-description: "Exceptions Report"
+description: "Review the Access Information Center server-level Exceptions report to find open shares and permissions granted to stale or disabled users on a selected server."
 sidebar_position: 30
 ---
 

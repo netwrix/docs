@@ -1,6 +1,6 @@
 ---
 title: "File System Supported Platforms"
-description: "File System Supported Platforms"
+description: "See which Windows file servers, Azure Files, NAS devices, and Unix platforms Netwrix Access Analyzer supports for File System Access Auditing and scans."
 sidebar_position: 20
 ---
 

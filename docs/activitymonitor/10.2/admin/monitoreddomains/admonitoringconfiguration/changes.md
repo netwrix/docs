@@ -1,6 +1,6 @@
 ---
 title: "Changes Tab"
-description: "Changes Tab"
+description: "Set Activity Monitor AD change filters by attributes, classes, context, hosts, IP addresses, objects, operations, servers, and users."
 sidebar_position: 20
 ---
 

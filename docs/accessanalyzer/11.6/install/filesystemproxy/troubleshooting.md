@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting Proxy Service"
-description: "Troubleshooting Proxy Service"
+description: "Fix Netwrix Enterprise Auditor proxy installation and File System scan errors, and turn on verbose logging for the proxy server."
 sidebar_position: 60
 ---
 

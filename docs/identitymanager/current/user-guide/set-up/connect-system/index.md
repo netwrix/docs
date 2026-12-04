@@ -1,6 +1,6 @@
 ---
 title: "Connect to a Managed System"
-description: "Connect to a Managed System"
+description: "Create a connector in Identity Manager with the SaaS agent to link a managed system: model the data, add a connection, and set up an entity type."
 sidebar_position: 60
 ---
 

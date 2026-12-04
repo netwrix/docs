@@ -1,6 +1,6 @@
 ---
 title: "Members Report for a Built-in Group"
-description: "Members Report for a Built-in Group"
+description: "See the Access Information Center report listing trustees, users, and groups in a built-in group, with direct or nested membership paths."
 sidebar_position: 90
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Install the Server"
-description: "Install the Server"
+description: "Install the Identity Manager Server on IIS, set the license key, create a service account, and configure database and working directory permissions."
 sidebar_position: 30
 ---
 

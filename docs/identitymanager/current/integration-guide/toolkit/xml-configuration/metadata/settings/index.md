@@ -1,6 +1,6 @@
 ---
 title: "Settings"
-description: "Settings"
+description: "Browse the Identity Manager settings that customize the application display, dashboard item number, custom links, password tests, and task delegation."
 sidebar_position: 10
 ---
 

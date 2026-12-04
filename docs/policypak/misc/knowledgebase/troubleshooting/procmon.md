@@ -1,6 +1,6 @@
 ---
 title: "How to use ProcMon to track changes over time to specific registry keys"
-description: "How to use ProcMon to track changes over time to specific registry keys"
+description: "Set up a ProcMon filter on a registry path, drop filtered events, and wait for a change to recur, then collect Netwrix PolicyPak logs for support."
 sidebar_position: 170
 ---
 

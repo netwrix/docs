@@ -1,6 +1,6 @@
 ---
 title: "Use the Client Credentials to Grant a Refesh Token"
-description: "Use the Client Credentials to Grant a Refesh Token"
+description: "Request a refresh token in Access Analyzer using client credentials, with required parameters, an example request, and the 401 response."
 sidebar_position: 30
 ---
 

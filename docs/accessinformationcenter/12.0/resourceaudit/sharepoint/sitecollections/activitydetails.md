@@ -1,6 +1,6 @@
 ---
 title: "Activity Details Report"
-description: "Activity Details Report"
+description: "Review user activity events by site collection, site, list, library, or folder in Access Information Center, with an Active Users Trend graph."
 sidebar_position: 10
 ---
 

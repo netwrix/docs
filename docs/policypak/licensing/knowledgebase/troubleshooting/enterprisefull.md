@@ -1,6 +1,6 @@
 ---
 title: "Action Recommended PolicyPak Customers to transition from \"Enterprise\" Licenses to \"Enterprise Full\" licenses."
-description: "Action Recommended PolicyPak Customers to transition from \"Enterprise\" Licenses to \"Enterprise Full\" licenses."
+description: "Learn why PolicyPak customers should move from Enterprise to Enterprise Full licenses, who is affected, the CSE 23.6.3557 prerequisite, and how to request keys."
 sidebar_position: 80
 ---
 

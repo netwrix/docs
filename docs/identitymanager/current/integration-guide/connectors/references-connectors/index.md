@@ -1,6 +1,6 @@
 ---
 title: "References: Connectors"
-description: "References: Connectors"
+description: "Browse the reference list of Identity Manager connectors that read and write data, including Active Directory, Okta, ServiceNow, SAP, SCIM, and Workday."
 sidebar_position: 20
 ---
 

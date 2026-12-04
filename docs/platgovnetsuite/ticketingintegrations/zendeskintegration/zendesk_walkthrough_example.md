@@ -1,6 +1,6 @@
 ---
 title: "Zendesk Walkthrough Example"
-description: "Zendesk Walkthrough Example"
+description: "See how to create a Zendesk ticket and a change request in Strongpoint for NetSuite, with bundles and existing or proposed customizations."
 sidebar_position: 10
 ---
 

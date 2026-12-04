@@ -1,6 +1,6 @@
 ---
 title: "Evaluate Policy"
-description: "Evaluate Policy"
+description: "Learn how the Identity Manager assignment policy algorithm computes expected assignments and the differences from existing assignments."
 sidebar_position: 40
 ---
 

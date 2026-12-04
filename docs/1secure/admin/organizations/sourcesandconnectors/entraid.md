@@ -1,6 +1,6 @@
 ---
 title: "Add a Source and Connectors for Microsoft Entra ID"
-description: "Add a Source and Connectors for Microsoft Entra ID"
+description: "Learn how to add a Microsoft Entra ID source in Netwrix 1Secure, enter tenant and credential details, and enable the Activity, Logons, and State connectors."
 sidebar_position: 20
 ---
 

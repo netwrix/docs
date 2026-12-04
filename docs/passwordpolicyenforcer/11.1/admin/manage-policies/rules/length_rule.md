@@ -1,6 +1,6 @@
 ---
 title: "Length Rule"
-description: "Length Rule"
+description: "Set the minimum, maximum, or a range of characters that passwords must contain by enabling the Length rule in Password Policy Enforcer."
 sidebar_position: 80
 ---
 

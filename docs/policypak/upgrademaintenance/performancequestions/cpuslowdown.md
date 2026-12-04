@@ -1,6 +1,6 @@
 ---
 title: "How would I verify if PolicyPak Client Side Extension is / is not causing high or CPU disk slowdowns?"
-description: "How would I verify if PolicyPak Client Side Extension is / is not causing high or CPU disk slowdowns?"
+description: "Use Task Manager and perfmon to check whether Netwrix PolicyPak is causing high disk or CPU use, and see what to send to support if it is."
 sidebar_position: 20
 ---
 

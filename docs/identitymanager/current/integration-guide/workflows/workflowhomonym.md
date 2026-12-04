@@ -1,6 +1,6 @@
 ---
 title: "Workflow Homonym"
-description: "Workflow Homonym"
+description: "Set up homonym detection in Identity Manager workflows to check whether a resource already exists and prevent duplicates, using entity links and filters."
 sidebar_position: 40
 ---
 

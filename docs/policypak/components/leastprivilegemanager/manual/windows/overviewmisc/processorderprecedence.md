@@ -1,6 +1,6 @@
 ---
 title: "Processing Order and Precedence within a GPO"
-description: "Processing Order and Precedence within a GPO"
+description: "Learn how PolicyPak processes collections and policies in numerical order and how precedence applies to Cloud, files, and Group Policy."
 sidebar_position: 90
 ---
 

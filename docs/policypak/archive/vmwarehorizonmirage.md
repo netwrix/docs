@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and VMware Horizon Mirage"
-description: "PolicyPak and VMware Horizon Mirage"
+description: "Watch how Netwrix PolicyPak manages application settings for layers delivered to desktops by VMware Horizon Mirage, including WinZip and Mozilla Firefox."
 sidebar_position: 150
 ---
 

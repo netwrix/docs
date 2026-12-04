@@ -1,6 +1,6 @@
 ---
 title: "How does PolicyPakhandle right-click menus in Windows 11 / Why does \"Copy with PolicyPak SecureCopy™\" always show in Windows 11?"
-description: "How does PolicyPakhandle right-click menus in Windows 11 / Why does \"Copy with PolicyPak SecureCopy™\" always show in Windows 11?"
+description: "Learn why Netwrix PolicyPak always shows Copy with PolicyPak SecureCopy in Windows 11 right-click menus, even when it is unavailable and grayed out."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Survey: Test Survey"
-description: "Survey: Test Survey"
+description: "Test your survey configuration in Access Analyzer, then run a full survey against a single user to verify it matches your design criteria."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure Infrastructure for Monitoring Logon Activity"
-description: "Configure Infrastructure for Monitoring Logon Activity"
+description: "Set up your IT infrastructure for 1Secure Logon Activity monitoring by adjusting audit settings automatically or configuring your domain manually."
 sidebar_position: 30
 ---
 

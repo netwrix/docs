@@ -1,6 +1,6 @@
 ---
 title: "WMICollector: Properties"
-description: "WMICollector: Properties"
+description: "Select the properties to extract with WMICollector in Access Analyzer, and return data from all process instances or one selected instance."
 sidebar_position: 30
 ---
 

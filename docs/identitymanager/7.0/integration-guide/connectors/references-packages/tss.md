@@ -1,6 +1,6 @@
 ---
 title: "TSS"
-description: "TSS"
+description: "Use the TSS package to export Top Secret users and profiles with Usercube-Export-Tss.dll; this Identity Manager package has no fulfill and no incremental mode."
 sidebar_position: 430
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Exempted File Extensions"
-description: "Exempted File Extensions"
+description: "Review the list of file extensions that are always exempted from Sensitive Data Discovery scans in Access Analyzer."
 sidebar_position: 20
 ---
 

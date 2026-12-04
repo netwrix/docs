@@ -1,6 +1,6 @@
 ---
 title: "Standard Reference Tables & Views for the ADActivity Data Collector"
-description: "Standard Reference Tables & Views for the ADActivity Data Collector"
+description: "Find the reference tables and views the ADActivity Data Collector writes to in Enterprise Auditor, including events, LDAP, and process data."
 sidebar_position: 10
 ---
 

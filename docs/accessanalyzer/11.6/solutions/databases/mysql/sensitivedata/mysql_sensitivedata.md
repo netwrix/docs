@@ -1,6 +1,6 @@
 ---
 title: "MySQL_SensitiveData Job"
-description: "MySQL_SensitiveData Job"
+description: "Review the analysis tasks and reports in the Access Analyzer MySQL_SensitiveData Job to see sensitive data found on targeted MySQL servers by database."
 sidebar_position: 10
 ---
 

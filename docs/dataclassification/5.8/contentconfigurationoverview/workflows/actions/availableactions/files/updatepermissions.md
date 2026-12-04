@@ -1,6 +1,6 @@
 ---
 title: "Update Permissions"
-description: "Update Permissions"
+description: "Set up the Data Classification action that grants, denies, or removes file system permissions on classified documents, including inherited ones."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AAD_UserDirSync Job"
-description: "AAD_UserDirSync Job"
+description: "See how the Access Analyzer AAD_UserDirSync Job summarizes on-premises Active Directory syncing in Microsoft Entra ID, with its analysis tasks and report."
 sidebar_position: 50
 ---
 

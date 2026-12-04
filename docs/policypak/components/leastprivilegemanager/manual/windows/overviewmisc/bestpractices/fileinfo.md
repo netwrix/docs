@@ -1,6 +1,6 @@
 ---
 title: "Deeper Dive on File Info"
-description: "Deeper Dive on File Info"
+description: "Learn how the File Info Condition in PolicyPak Least Privilege Manager matches EXE and MSI files using File Info, Product Info, and product codes."
 sidebar_position: 20
 ---
 

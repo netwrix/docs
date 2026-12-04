@@ -1,6 +1,6 @@
 ---
 title: "Various XML Settings"
-description: "Various XML Settings"
+description: "Configure Usercube settings for configuration version, application display, custom links, number of dashboard links, and password generation."
 sidebar_position: 60
 ---
 

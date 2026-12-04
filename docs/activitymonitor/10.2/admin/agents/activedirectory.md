@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Agent Deployment"
-description: "Active Directory Agent Deployment"
+description: "Learn how to deploy Activity Monitor AD agents to domain controllers, including read-only ones, by choosing domains, testing connections, and installing."
 sidebar_position: 40
 ---
 

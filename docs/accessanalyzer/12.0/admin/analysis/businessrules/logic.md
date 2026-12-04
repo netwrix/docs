@@ -1,6 +1,6 @@
 ---
 title: "Logic Tab"
-description: "Logic Tab"
+description: "Use the Logic tab in Access Analyzer to select a table, add conditions, check the SQL statement, and add exceptions to the scorecard action."
 sidebar_position: 10
 ---
 

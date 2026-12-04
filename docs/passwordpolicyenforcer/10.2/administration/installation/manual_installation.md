@@ -1,6 +1,6 @@
 ---
 title: "Manual Installation (Express Setup)"
-description: "Manual Installation (Express Setup)"
+description: "Install Password Policy Enforcer manually with the Express option on every computer that should enforce the password policy in small to medium networks."
 sidebar_position: 20
 ---
 

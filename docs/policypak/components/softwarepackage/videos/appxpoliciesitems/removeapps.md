@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak: Remove built-in Windows 10 / 11 apps (including those in-the-box) included with Windows!"
-description: "PolicyPak: Remove built-in Windows 10 / 11 apps (including those in-the-box) included with Windows!"
+description: "Learn how Netwrix PolicyPak removes built-in apps on Windows 10 and Windows 11, and where wildcards may and may not be used to remove applications."
 sidebar_position: 20
 ---
 # PolicyPak: Remove built-in Windows 10 / 11 apps (including those in-the-box) included with Windows!

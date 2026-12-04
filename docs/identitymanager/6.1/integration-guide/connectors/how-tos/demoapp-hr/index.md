@@ -1,6 +1,6 @@
 ---
 title: "Run the HR Demo Application"
-description: "Run the HR Demo Application"
+description: "Learn how to run the HR demo application from the Usercube SDK, including setting CSVPath, starting HR.exe, and choosing another port."
 sidebar_position: 30
 ---
 

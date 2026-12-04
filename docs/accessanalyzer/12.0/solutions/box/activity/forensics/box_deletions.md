@@ -1,6 +1,6 @@
 ---
 title: "Box_Deletions Job"
-description: "Box_Deletions Job"
+description: "Use Access Analyzer to identify file and folder deletions in Box over the past 30 days and see which users performed those deletion events."
 sidebar_position: 10
 ---
 

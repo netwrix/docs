@@ -1,6 +1,6 @@
 ---
 title: "AccessReviews"
-description: "AccessReviews"
+description: "Find the Identity Manager AccessReviewAdministrationAccessControlRules page, which generates the permissions to administrate campaign creation."
 sidebar_position: 10
 ---
 

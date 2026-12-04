@@ -1,6 +1,6 @@
 ---
 title: "Scoping > SP_TrusteeAccess Job"
-description: "Scoping > SP_TrusteeAccess Job"
+description: "Scope a list of users in Access Analyzer with the SP_TrusteeAccess job to report on their effective access across SharePoint, using the UserScoping.csv file."
 sidebar_position: 10
 ---
 

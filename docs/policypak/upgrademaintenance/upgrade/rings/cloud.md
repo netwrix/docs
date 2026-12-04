@@ -1,6 +1,6 @@
 ---
 title: "Rings with PolicyPak Cloud"
-description: "Rings with PolicyPak Cloud"
+description: "Use PolicyPak Cloud groups as rings to test a new CSE or Cloud Client on a small group of computers, then roll it out to more groups or all machines."
 sidebar_position: 10
 ---
 

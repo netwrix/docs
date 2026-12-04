@@ -1,6 +1,6 @@
 ---
 title: "Why is my Wildcard rule not applying to top level WWW site?"
-description: "Why is my Wildcard rule not applying to top level WWW site?"
+description: "Find out why a PolicyPak Browser Router wildcard rule ignores www, and how to work around it with a URL policy or a different wildcard policy."
 sidebar_position: 160
 ---
 

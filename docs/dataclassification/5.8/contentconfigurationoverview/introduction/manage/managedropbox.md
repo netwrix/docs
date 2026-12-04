@@ -1,6 +1,6 @@
 ---
 title: "Dropbox"
-description: "Dropbox"
+description: "Learn how to exclude Dropbox files and folders from crawling in Data Classification using full URLs, wildcards, and optional metadata conditions."
 sidebar_position: 30
 ---
 

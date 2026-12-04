@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak supplements VMware View"
-description: "PolicyPak supplements VMware View"
+description: "Watch how PolicyPak works with VMware View to set application settings and prevent users from working around them using Group Policy."
 sidebar_position: 230
 ---
 

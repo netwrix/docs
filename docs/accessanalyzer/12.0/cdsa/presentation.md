@@ -1,6 +1,6 @@
 ---
 title: "Presentation Dependencies"
-description: "Presentation Dependencies"
+description: "Find which jobs supply data to each slide in the Netwrix Credential and Data Security Assessment (CDSA) presentation."
 sidebar_position: 20
 ---
 

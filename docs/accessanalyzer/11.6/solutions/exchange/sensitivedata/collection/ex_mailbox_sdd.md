@@ -1,6 +1,6 @@
 ---
 title: "EX_Mailbox_SDD Job"
-description: "EX_Mailbox_SDD Job"
+description: "Learn how the EX_Mailbox_SDD job finds sensitive data in Exchange mailboxes and how to scope its EWSMailbox query in Enterprise Auditor."
 sidebar_position: 10
 ---
 

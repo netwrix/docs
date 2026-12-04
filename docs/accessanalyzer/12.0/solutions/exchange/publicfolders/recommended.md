@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the 5. Public Folders Job Group"
-description: "Recommended Configurations for the 5. Public Folders Job Group"
+description: "Review dependencies, target hosts, Connection Profiles, schedule, history retention, and query settings for the Access Analyzer 5. Public Folders job group."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Baseline Overview Tab"
-description: "Baseline Overview Tab"
+description: "Review Change Tracker baseline compliance over time with the Timeline, Group Performance, Device Scores, and Failures Analysis charts to plan remediation."
 sidebar_position: 40
 ---
 

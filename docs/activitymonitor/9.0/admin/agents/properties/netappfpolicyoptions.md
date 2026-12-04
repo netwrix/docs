@@ -1,6 +1,6 @@
 ---
 title: "NetApp FPolicy Options Tab"
-description: "NetApp FPolicy Options Tab"
+description: "Configure FPolicy server settings in Activity Monitor for a NetApp Data ONTAP Cluster-Mode device, including the server port, authentication, and IP whitelist."
 sidebar_position: 120
 ---
 

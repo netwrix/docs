@@ -1,6 +1,6 @@
 ---
 title: "Indirect Permissions"
-description: "Indirect Permissions"
+description: "Learn how Identity Manager computes indirect permissions inherited through assignments, configure Indirect Resource Rules, and see where they appear."
 sidebar_position: 120
 ---
 

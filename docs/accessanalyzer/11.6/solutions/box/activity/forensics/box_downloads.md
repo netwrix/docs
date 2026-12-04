@@ -1,6 +1,6 @@
 ---
 title: "Box_Downloads Job"
-description: "Box_Downloads Job"
+description: "See how the Access Analyzer Box_Downloads Job reports Box download events from the past 30 days, with its analysis tasks and report."
 sidebar_position: 20
 ---
 

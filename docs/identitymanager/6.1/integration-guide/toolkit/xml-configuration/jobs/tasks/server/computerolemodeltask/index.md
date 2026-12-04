@@ -1,6 +1,6 @@
 ---
 title: "ComputeRoleModelTask"
-description: "ComputeRoleModelTask"
+description: "Apply role model rules to resource types in Usercube by entity type, and learn the notification, archiving, and property settings for the task."
 sidebar_position: 40
 ---
 

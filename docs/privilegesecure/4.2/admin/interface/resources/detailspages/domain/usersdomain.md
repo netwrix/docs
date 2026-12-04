@@ -1,6 +1,6 @@
 ---
 title: "Users Tab for Domain"
-description: "Users Tab for Domain"
+description: "Review domain users on a resource in Privilege Secure, and onboard, manage, verify, and rotate account passwords or view password history."
 sidebar_position: 10
 ---
 

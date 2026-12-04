@@ -1,6 +1,6 @@
 ---
 title: "Exporting Policies and Collections"
-description: "Exporting Policies and Collections"
+description: "Learn how to export a PolicyPak policy or collection to an XML file for later use with PolicyPak Exporter or PolicyPak Cloud by using Export to XML."
 sidebar_position: 50
 ---
 

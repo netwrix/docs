@@ -1,6 +1,6 @@
 ---
 title: "Installation Overview"
-description: "Installation Overview"
+description: "Follow the Strongpoint for NetSuite installation steps to install the bundle, set access to the Strongpoint tab, manage users, and set role permissions."
 sidebar_position: 20
 ---
 

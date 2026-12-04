@@ -1,6 +1,6 @@
 ---
 title: "PolicyPakCloud: Use in-cloud ADMX settings maintained by PolicyPak for Windows, Office, Chrome and more"
-description: "PolicyPakCloud: Use in-cloud ADMX settings maintained by PolicyPak for Windows, Office, Chrome and more"
+description: "Create and link a new policy in the Netwrix PolicyPak Cloud editor, add item-level targeting, and sync it to an endpoint with ppcloud /sync."
 sidebar_position: 60
 ---
 # PolicyPakCloud: Use in-cloud ADMX settings maintained by PolicyPak for Windows, Office, Chrome and more

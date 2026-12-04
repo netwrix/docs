@@ -1,6 +1,6 @@
 ---
 title: "Active Dashboard"
-description: "Active Dashboard"
+description: "Use the Privilege Secure Active Dashboard to create, end, and search sessions, view session logs, and check each session's status, host, and end time."
 sidebar_position: 10
 ---
 

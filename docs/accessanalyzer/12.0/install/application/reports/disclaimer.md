@@ -1,6 +1,6 @@
 ---
 title: "Configuring Login Page Disclaimer"
-description: "Configuring Login Page Disclaimer"
+description: "Add a custom disclaimer message to the Access Analyzer Web Console login page using a Disclaimer.txt file and the WebServer.exe.config file."
 sidebar_position: 70
 ---
 

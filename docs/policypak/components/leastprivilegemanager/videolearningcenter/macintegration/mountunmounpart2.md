@@ -1,6 +1,6 @@
 ---
 title: "Least Privilege Manager for Mac: Mount / Unmount Part II"
-description: "Least Privilege Manager for Mac: Mount / Unmount Part II"
+description: "Learn advanced parameters in Least Privilege Manager for Mac that you can mix and match to tune the mounting, unmounting, and elevation experience."
 sidebar_position: 110
 ---
 

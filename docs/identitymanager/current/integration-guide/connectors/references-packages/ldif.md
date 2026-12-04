@@ -1,6 +1,6 @@
 ---
 title: "LDIF"
-description: "LDIF"
+description: "Learn how the Identity Manager LDIF package exports entries from a LDIF file, including its identifier, export library, and lack of incremental mode."
 sidebar_position: 160
 ---
 

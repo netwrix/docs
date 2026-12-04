@@ -1,6 +1,6 @@
 ---
 title: "ResourceClassificationRule"
-description: ""
+description: "Use this Identity Manager rule type to classify resources with a C# expression, and see an example for Active Directory accounts."
 sidebar_position: 11
 ---
 

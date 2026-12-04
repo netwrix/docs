@@ -1,6 +1,6 @@
 ---
 title: "Agents and Devices"
-description: "Agents and Devices"
+description: "Edit device attributes such as Group, Type, and Credentials in Netwrix Change Tracker, enable Diagnostic Mode, and block events from a device."
 sidebar_position: 20
 ---
 

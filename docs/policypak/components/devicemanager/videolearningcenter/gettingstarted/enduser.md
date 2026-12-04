@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Device Manager and End-User Emails to Support"
-description: "PolicyPak Device Manager and End-User Emails to Support"
+description: "Watch this video to set up PolicyPak Device Manager so users in the field can report requests to un-block their USBs and other devices."
 sidebar_position: 60
 ---
 

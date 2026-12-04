@@ -1,6 +1,6 @@
 ---
 title: "How to import a WLAN / 802.11 / Wireless profile from a Network Share using PolicyPak Scripts Manager?"
-description: "How to import a WLAN / 802.11 / Wireless profile from a Network Share using PolicyPak Scripts Manager?"
+description: "Learn how to export a WLAN profile with netsh and import it from a network share using Netwrix PolicyPak Scripts Manager in a GPO on the Computer side."
 sidebar_position: 10
 ---
 

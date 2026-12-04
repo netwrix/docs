@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak + WVD: Reducing number of GPOs and using GPOs with Brains"
-description: "PolicyPak + WVD: Reducing number of GPOs and using GPOs with Brains"
+description: "Learn how Netwrix PolicyPak Admin Template Manager reduces the number of GPOs for WVD and decides which settings reach which machines at what times."
 sidebar_position: 60
 ---
 

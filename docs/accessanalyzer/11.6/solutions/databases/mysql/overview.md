@@ -1,6 +1,6 @@
 ---
 title: "MySQL Solution"
-description: "MySQL Solution"
+description: "Learn how Enterprise Auditor finds MySQL databases and shows who has access to data and where sensitive data is stored."
 sidebar_position: 30
 ---
 

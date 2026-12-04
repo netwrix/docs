@@ -1,6 +1,6 @@
 ---
 title: "API query grammar"
-description: "API query grammar"
+description: "Write Identity Manager queries with the squery parameter using joins, select, where, order by, operators, and historization filters."
 sidebar_position: 20
 ---
 

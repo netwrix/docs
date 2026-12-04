@@ -1,6 +1,6 @@
 ---
 title: "Windows File Server Activity Auditing Configuration"
-description: "Windows File Server Activity Auditing Configuration"
+description: "Learn how to deploy an Activity Agent for Netwrix Activity Monitor on a Windows file server or cluster, with single role and multi-role setup steps."
 sidebar_position: 80
 ---
 

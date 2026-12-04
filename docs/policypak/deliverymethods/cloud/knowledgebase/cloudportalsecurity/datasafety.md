@@ -1,6 +1,6 @@
 ---
 title: "What data is stored in PolicyPak Cloud, and how is that data safely communicated and stored ?"
-description: "What data is stored in PolicyPak Cloud, and how is that data safely communicated and stored ?"
+description: "See what endpoint data Netwrix PolicyPak Cloud stores, how it is stored in SQL Azure at rest, and how client communication is always encrypted."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure a Proxy for Azure and Entra ID Connections"
-description: "Configure a Proxy for Azure and Entra ID Connections"
+description: "Set up proxy settings in the Azure Service appsettings.json file so Netwrix Threat Manager can reach Azure and Entra ID through a proxy server."
 sidebar_position: 50
 ---
 

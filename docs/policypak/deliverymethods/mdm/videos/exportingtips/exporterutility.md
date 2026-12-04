@@ -1,6 +1,6 @@
 ---
 title: "Deploying PolicyPak directives without Group Policy (PolicyPak Exporter Utility)"
-description: "Deploying PolicyPak directives without Group Policy (PolicyPak Exporter Utility)"
+description: "Learn how to export Netwrix PolicyPak directives as XML and wrap them in an MSI with the PolicyPak Exporter Utility for deployment without Group Policy."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Test Policy"
-description: "Test Policy"
+description: "Simulate a password change in Password Policy Enforcer to test a policy by user or run a bulk password test from a text file, then review the results."
 sidebar_position: 60
 ---
 

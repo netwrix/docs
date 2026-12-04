@@ -1,6 +1,6 @@
 ---
 title: "Notification: Summary"
-description: "Notification: Summary"
+description: "Review the settings from earlier wizard pages on the Summary page of the Access Analyzer Notification Data Analysis Module, then click Finish to save or Cancel."
 sidebar_position: 120
 ---
 

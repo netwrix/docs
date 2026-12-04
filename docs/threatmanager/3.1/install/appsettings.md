@@ -1,6 +1,6 @@
 ---
 title: "Modify Service Configuration Settings"
-description: "Modify Service Configuration Settings"
+description: "Learn how to override Threat Manager service settings with an appsettings.json file, restart the service to apply changes, and fix JSON errors."
 sidebar_position: 45
 ---
 

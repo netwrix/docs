@@ -1,6 +1,6 @@
 ---
 title: "How To deploy a TCP/IP Printer using PolicyPak Remote Work Delivery Manager"
-description: "How To deploy a TCP/IP Printer using PolicyPak Remote Work Delivery Manager"
+description: "Learn how to deploy a TCP/IP printer with PolicyPak Remote Work Delivery Manager by copying a zipped driver and running PowerShell post-copy actions."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak GP Compliance Reporter: Using an Existing GPO as a test"
-description: "PolicyPak GP Compliance Reporter: Using an Existing GPO as a test"
+description: "Watch how Netwrix PolicyPak Group Policy Compliance Reporter turns an existing GPO backup into a test and checks whether its settings reached target computers."
 sidebar_position: 10
 ---
 # PolicyPak GP Compliance Reporter: Using an Existing GPO as a test

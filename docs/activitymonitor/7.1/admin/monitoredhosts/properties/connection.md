@@ -1,6 +1,6 @@
 ---
 title: "Connection Tab"
-description: "Connection Tab"
+description: "Configure App Registration settings, including Tenant ID and Client ID, for Microsoft Entra ID hosts in Activity Monitor."
 sidebar_position: 20
 ---
 

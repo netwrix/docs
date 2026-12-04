@@ -1,6 +1,6 @@
 ---
 title: "Why does my LPM rule for Product Info not work when the MSI is on a NAS share?"
-description: "Why does my LPM rule for Product Info not work when the MSI is on a NAS share?"
+description: "Fix PolicyPak LPM elevate rules using Product info that fail for an MSI on a NAS share by granting Domain Computers Read access in NTFS permissions."
 sidebar_position: 160
 ---
 

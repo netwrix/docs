@@ -1,6 +1,6 @@
 ---
 title: "When must I use the PolicyPakCloud Client installer versus the on-prem PolicyPak CSE?"
-description: "When must I use the PolicyPakCloud Client installer versus the on-prem PolicyPak CSE?"
+description: "Learn how the Netwrix PolicyPak Cloud Client joins a machine to PolicyPak Cloud, claims a license, and downloads policies and the Client Side Extension."
 sidebar_position: 20
 ---
 

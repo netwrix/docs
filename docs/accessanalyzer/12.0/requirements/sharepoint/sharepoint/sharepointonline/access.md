@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online Access & Sensitive Data Auditing Configuration"
-description: "SharePoint Online Access & Sensitive Data Auditing Configuration"
+description: "Configure Modern Authentication for Netwrix Access Analyzer SharePoint Online auditing with a self-signed certificate and a Microsoft Entra ID app."
 sidebar_position: 10
 ---
 

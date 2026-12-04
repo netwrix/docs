@@ -1,6 +1,6 @@
 ---
 title: "System Health Interface"
-description: "System Health Interface"
+description: "View Threat Manager database statistics, event totals by threat type, and job summaries, with links to the Backlog, Action Queue, Agents, and Services pages."
 sidebar_position: 55
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Exceptions Node Report"
-description: "Exceptions Node Report"
+description: "Find SharePoint exception reports in Access Information Center, including disabled users, open resources, stale users, and unresolved SIDs."
 sidebar_position: 100
 ---
 

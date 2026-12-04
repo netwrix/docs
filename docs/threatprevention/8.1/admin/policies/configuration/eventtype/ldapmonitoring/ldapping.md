@@ -1,6 +1,6 @@
 ---
 title: "LDAP Ping Operations Use Case"
-description: "LDAP Ping Operations Use Case"
+description: "Use the LDAP query filter in Threat Prevention to monitor and block anonymous LDAP Ping queries that ask whether a user account exists."
 sidebar_position: 20
 ---
 

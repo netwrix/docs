@@ -1,6 +1,6 @@
 ---
 title: "Monitored Hosts & Services Tab"
-description: "Monitored Hosts & Services Tab"
+description: "Use the Monitored Hosts & Services tab in Activity Monitor to add, edit, enable, disable, and remove monitored hosts and outputs, and to check status."
 sidebar_position: 30
 ---
 

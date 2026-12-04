@@ -1,6 +1,6 @@
 ---
 title: "5.1.0 to 5.1.1"
-description: "5.1.0 to 5.1.1"
+description: "Migrate Identity Manager server and agent settings from 5.1.0 to 5.1.1, including TestUserStore, external login, working directories, and logger changes."
 sidebar_position: 40
 ---
 

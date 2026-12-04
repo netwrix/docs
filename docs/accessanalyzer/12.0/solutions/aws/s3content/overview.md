@@ -1,6 +1,6 @@
 ---
 title: "7.S3 Content Job Group"
-description: "7.S3 Content Job Group"
+description: "Learn how the Access Analyzer 7.S3 Content job group reports on AWS S3 buckets, including total object size and counts, and identifies bucket tags."
 sidebar_position: 90
 ---
 

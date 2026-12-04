@@ -1,6 +1,6 @@
 ---
 title: "Perform Role Mining"
-description: "Perform Role Mining"
+description: "Create a mining rule in Usercube to suggest single role rules from existing role assignments, then simulate and verify the results."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Apply Additional Classification"
-description: "Apply Additional Classification"
+description: "Configure the Manual Classification workflow action in Data Classification to add terms from one taxonomy to a document, or remove all classifications."
 sidebar_position: 40
 ---
 

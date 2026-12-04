@@ -1,6 +1,6 @@
 ---
 title: "Using the ERD"
-description: "Using the ERD"
+description: "Use the Strongpoint for NetSuite ERD to review customization relationships and dependencies by record type, apply filters, and enable ERD Search."
 sidebar_position: 20
 ---
 

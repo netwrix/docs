@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Invoke-Job"
-description: "Usercube-Invoke-Job"
+description: "Use the Usercube-Invoke-Job tool in Identity Manager to launch a job on the agent side, and learn how its state machine runs tasks and handles errors."
 sidebar_position: 220
 ---
 

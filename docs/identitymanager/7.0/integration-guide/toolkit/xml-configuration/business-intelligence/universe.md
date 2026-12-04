@@ -1,6 +1,6 @@
 ---
 title: "Universe"
-description: ""
+description: "Learn how to configure a universe in Identity Manager XML, with entity instances and association instances, for Query module and Power BI reports."
 sidebar_position: 1
 ---
 

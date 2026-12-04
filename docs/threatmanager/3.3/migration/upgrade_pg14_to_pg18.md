@@ -1,6 +1,6 @@
 ---
 title: "Upgrade PostgreSQL 14 to 18"
-description: "Upgrade PostgreSQL 14 to 18"
+description: "Move the Netwrix Threat Manager database from PostgreSQL 14 to PostgreSQL 18, then verify the upgrade, roll back if needed, and clean up."
 sidebar_position: 35
 ---
 

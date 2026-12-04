@@ -1,6 +1,6 @@
 ---
 title: "3-AD_Exceptions Job"
-description: "3-AD_Exceptions Job"
+description: "Find toxic conditions in Active Directory with the Access Analyzer 3-AD_Exceptions Job, including large, empty, and stale groups, and adjust its parameters."
 sidebar_position: 40
 ---
 

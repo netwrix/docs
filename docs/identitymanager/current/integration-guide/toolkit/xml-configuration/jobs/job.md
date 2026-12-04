@@ -1,6 +1,6 @@
 ---
 title: "Job"
-description: ""
+description: "Learn how a job in Identity Manager runs a succession of tasks, with examples for task override, dependent tasks, and steps, and a table of properties."
 sidebar_position: 1
 ---
 

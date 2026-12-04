@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting ILT with the ILT Validator Tool"
-description: "Troubleshooting ILT with the ILT Validator Tool"
+description: "Use the ILT Validator Tool to troubleshoot whether a policy, collection, or root should apply to a machine or user in Netwrix PolicyPak."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Reporting on Collected Events"
-description: "Reporting on Collected Events"
+description: "Use the Computers (Collected Events) report for PolicyPak Least Privilege Manager for macOS to set a time period, filter columns, and export to Excel or CSV."
 sidebar_position: 50
 ---
 

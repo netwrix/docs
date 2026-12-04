@@ -1,6 +1,6 @@
 ---
 title: "Recycling the User Lists within PolicyPak Exporter"
-description: "Recycling the User Lists within PolicyPak Exporter"
+description: "Learn how to reuse user lists in PolicyPak Exporter by exporting from the Select Users dialog, then using Import or Copy From to fill another list."
 sidebar_position: 30
 ---
 

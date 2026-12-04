@@ -1,6 +1,6 @@
 ---
 title: "I want to license the whole domain (or main OU), but I don't want to pay for every computer in that domain (or main OU)"
-description: "I want to license the whole domain (or main OU), but I don't want to pay for every computer in that domain (or main OU)"
+description: "Learn how PolicyPak licensing counts a whole domain or main OU, and how to lower your count by subtracting servers or selecting only OUs with client computers."
 sidebar_position: 60
 ---
 

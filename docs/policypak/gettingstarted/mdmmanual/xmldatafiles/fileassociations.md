@@ -1,6 +1,6 @@
 ---
 title: "XML Data Files from PolicyPak File Associations Manager"
-description: "XML Data Files from PolicyPak File Associations Manager"
+description: "Learn how to export a single PolicyPak File Associations Manager entry or a whole collection by right-clicking under Computer Configuration | PolicyPak."
 sidebar_position: 60
 ---
 

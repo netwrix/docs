@@ -1,6 +1,6 @@
 ---
 title: "Governance"
-description: "Governance"
+description: "Identity Manager governance tools control entitlement assignments through reporting, access certification campaigns, and risk management."
 sidebar_position: 120
 ---
 

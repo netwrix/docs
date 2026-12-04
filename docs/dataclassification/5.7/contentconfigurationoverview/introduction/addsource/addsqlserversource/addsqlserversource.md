@@ -1,6 +1,6 @@
 ---
 title: "SQL Server"
-description: "SQL Server"
+description: "Configure the SQL Server source in Data Classification to crawl MS SQL, MySQL, PostgreSQL, and Oracle servers, including authentication and OCR options."
 sidebar_position: 110
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Target Db2 Requirements, Permissions, and Ports"
-description: "Target Db2 Requirements, Permissions, and Ports"
+description: "Access Analyzer requirements for Db2 targets: IBM Data Server clients and drivers, Active Directory permissions, and firewall ports."
 sidebar_position: 10
 ---
 

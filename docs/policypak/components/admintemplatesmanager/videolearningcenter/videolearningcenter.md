@@ -1,6 +1,6 @@
 ---
 title: "Video Learning Center"
-description: "Video Learning Center"
+description: "Watch PolicyPak videos on exporting GPOs to PolicyPak Cloud, MDM, and SCCM, Admin Templates Manager, and Preferences for printers, drive maps, and shortcuts."
 sidebar_position: 20
 pagination_prev: null
 pagination_next: null

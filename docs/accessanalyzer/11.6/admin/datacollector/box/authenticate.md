@@ -1,6 +1,6 @@
 ---
 title: "Box: Authenticate"
-description: "Box: Authenticate"
+description: "Configure the connection to your Box environment in Enterprise Auditor by authorizing with Enterprise Admin credentials to generate an authorization code."
 sidebar_position: 80
 ---
 

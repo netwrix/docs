@@ -1,6 +1,6 @@
 ---
 title: "Manual Ticket and CUD Resources"
-description: "Manual Ticket and CUD Resources"
+description: "Learn how Identity Manager opens manual provisioning tickets, creates virtual resources, and which rights are needed to create, update, or delete them."
 sidebar_position: 180
 ---
 

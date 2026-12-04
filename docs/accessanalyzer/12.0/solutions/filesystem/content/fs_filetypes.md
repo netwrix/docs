@@ -1,6 +1,6 @@
 ---
 title: "File Types > FS_FileTypes Job"
-description: "File Types > FS_FileTypes Job"
+description: "Learn how the Access Analyzer FS_FileTypes job reports on file types from targeted file servers, with ranked file extensions and file types by share."
 sidebar_position: 10
 ---
 

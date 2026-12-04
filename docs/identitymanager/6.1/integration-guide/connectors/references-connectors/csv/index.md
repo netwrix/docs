@@ -1,6 +1,6 @@
 ---
 title: "CSV"
-description: "CSV"
+description: "Configure the Identity Manager CSV connector to export data from a CSV file, with setting attributes for Path, Encoding, Separator, and ValuesToTrim."
 sidebar_position: 40
 ---
 

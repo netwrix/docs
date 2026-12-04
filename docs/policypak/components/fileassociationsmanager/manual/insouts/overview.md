@@ -1,6 +1,6 @@
 ---
 title: "Ins and Outs"
-description: "Ins and Outs"
+description: "Learn how PolicyPak File Associations Manager maps a file extension like .pdf to an application, how it works, and what its limitations are on Windows 10."
 sidebar_position: 10
 ---
 

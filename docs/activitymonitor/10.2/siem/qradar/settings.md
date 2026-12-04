@@ -1,6 +1,6 @@
 ---
 title: "Settings"
-description: "Settings"
+description: "Open Settings in the Netwrix Activity Monitor App for QRadar, paste the QRadar SEC token into the field, and click Save so the app can use it."
 sidebar_position: 20
 ---
 

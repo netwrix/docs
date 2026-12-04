@@ -1,6 +1,6 @@
 ---
 title: "Host Investigation Dashboard"
-description: "Host Investigation Dashboard"
+description: "Learn how to open the Host Investigation dashboard in the Activity Monitor App for QRadar and review file activity, users, resources, and offenses for a host."
 sidebar_position: 60
 ---
 

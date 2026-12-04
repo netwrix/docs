@@ -1,6 +1,6 @@
 ---
 title: "Archive"
-description: "Archive"
+description: "Browse the list of archived PolicyPak Knowledge Base articles and video topics, including Java, VMware, Internet Explorer, and Group Policy Preferences."
 sidebar_position: 999
 ---
 

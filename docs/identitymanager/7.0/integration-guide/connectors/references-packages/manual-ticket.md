@@ -1,6 +1,6 @@
 ---
 title: "Manual Ticket"
-description: "Manual Ticket"
+description: "Use the Manual Ticket package in Identity Manager to open manual provisioning tickets, with its identifier, fulfill component, and package characteristics."
 sidebar_position: 170
 ---
 

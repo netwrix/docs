@@ -1,6 +1,6 @@
 ---
 title: "Collection > PF_EntitlementScans Job"
-description: "Collection > PF_EntitlementScans Job"
+description: "Learn how the Access Analyzer PF_EntitlementScans job uses the ExchangePS Data Collector to collect public folder permissions, and how to scope it."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Template Configuration"
-description: "Template Configuration"
+description: "Learn how to configure a Threat Prevention template using the General, Event Type, and Actions tabs, which set what it monitors or blocks."
 sidebar_position: 10
 ---
 

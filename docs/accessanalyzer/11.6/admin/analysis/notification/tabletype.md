@@ -1,6 +1,6 @@
 ---
 title: "Notification: Table Type"
-description: "Notification: Table Type"
+description: "Choose the table type for Access Analyzer notifications on the Source Table Selection page, with Change Detection Table or Other as the data source."
 sidebar_position: 10
 ---
 

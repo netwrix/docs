@@ -1,6 +1,6 @@
 ---
 title: "Activities Pane"
-description: "Activities Pane"
+description: "Learn how the Access Analyzer Activities pane lists the activities available for the selected console section and which console sections have one."
 sidebar_position: 40
 ---
 

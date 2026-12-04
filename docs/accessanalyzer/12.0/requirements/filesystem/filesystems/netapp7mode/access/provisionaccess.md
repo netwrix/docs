@@ -1,6 +1,6 @@
 ---
 title: "Provision Account"
-description: "Provision Account"
+description: "Set up a user account with the privileges required to run Access Auditing and Sensitive Data Discovery Auditing scans from Access Analyzer."
 sidebar_position: 10
 ---
 

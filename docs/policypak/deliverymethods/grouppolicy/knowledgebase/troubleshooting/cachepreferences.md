@@ -1,6 +1,6 @@
 ---
 title: "How does caching of item level targeting work when Microsoft ILT (Preferences ILT) is used?"
-description: "How does caching of item level targeting work when Microsoft ILT (Preferences ILT) is used?"
+description: "Learn how PolicyPak caches Preferences item level targeting results, when ILT is re-evaluated, and how the 500ms and 5 second timeouts work."
 sidebar_position: 20
 ---
 

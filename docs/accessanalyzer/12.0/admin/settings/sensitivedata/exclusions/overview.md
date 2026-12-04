@@ -1,6 +1,6 @@
 ---
 title: "False Positives Tab"
-description: "False Positives Tab"
+description: "Use the False Positives tab in Access Analyzer to add, edit, delete, import, and export exclusion filters that remove matches from Sensitive Data reports."
 sidebar_position: 20
 ---
 

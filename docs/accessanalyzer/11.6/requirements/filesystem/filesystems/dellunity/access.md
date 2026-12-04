@@ -1,6 +1,6 @@
 ---
 title: "Dell Unity Access & Sensitive Data Auditing Configuration"
-description: "Dell Unity Access & Sensitive Data Auditing Configuration"
+description: "Assign Backup Operators and Power Users group membership on Dell Unity devices to provision an account for Access Analyzer auditing."
 sidebar_position: 10
 ---
 

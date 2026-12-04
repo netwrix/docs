@@ -1,6 +1,6 @@
 ---
 title: "What editors are there in PolicyPak Cloud (and when would I need a \"Fake DC\" to do editing?)"
-description: "What editors are there in PolicyPak Cloud (and when would I need a \"Fake DC\" to do editing?)"
+description: "See which policy types the PolicyPak Cloud editors support, how complete each one is, and when you still need the MMC snap-in on an editing station."
 sidebar_position: 60
 ---
 

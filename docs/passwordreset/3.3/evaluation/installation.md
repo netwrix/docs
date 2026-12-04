@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Install Password Reset on one evaluation server: learn how the Web Interface and Password Reset Server work, then run the setup wizard step by step."
 sidebar_position: 10
 ---
 

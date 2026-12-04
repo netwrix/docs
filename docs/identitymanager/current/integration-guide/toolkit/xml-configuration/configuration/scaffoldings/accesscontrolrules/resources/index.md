@@ -1,6 +1,6 @@
 ---
 title: "Resources"
-description: "Resources"
+description: "Find Identity Manager topics that generate access control rules and permissions to view, create, update, delete, and query resources and browse their history."
 sidebar_position: 10
 ---
 

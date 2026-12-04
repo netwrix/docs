@@ -1,6 +1,6 @@
 ---
 title: "1.Users and Roles Job Group"
-description: "1.Users and Roles Job Group"
+description: "Use the Access Analyzer 1.Users and Roles Job Group to review Oracle user security, role members, system administrators, and password policy compliance."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Server"
-description: "Server"
+description: "Learn what Usercube tasks such as Build Role Model, Compute Risk Scores, Deploy Configuration, Synchronize, and Send Notifications do."
 sidebar_position: 10
 ---
 

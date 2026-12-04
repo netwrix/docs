@@ -1,6 +1,6 @@
 ---
 title: "SMARTLog: Target Log"
-description: "SMARTLog: Target Log"
+description: "Select the logs to collect in Enterprise Auditor by entering a path, a file mask, and choosing which log files to process."
 sidebar_position: 30
 ---
 

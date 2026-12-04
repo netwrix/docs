@@ -1,6 +1,6 @@
 ---
 title: "Manage Taxonomies"
-description: "Manage Taxonomies"
+description: "Learn how to create, import, merge, compare, back up, delete, and bulk update taxonomies in Data Classification from the Global Settings tab."
 sidebar_position: 40
 ---
 

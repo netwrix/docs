@@ -1,6 +1,6 @@
 ---
 title: "SoD Test Case Scenarios"
-description: "SoD Test Case Scenarios"
+description: "Try Strongpoint for NetSuite SoD rule tests: assign admin roles, set conflicting permissions, and clear violations with change requests."
 sidebar_position: 110
 ---
 

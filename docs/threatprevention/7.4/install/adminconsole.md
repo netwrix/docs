@@ -1,6 +1,6 @@
 ---
 title: "Administration Console Remote Install"
-description: "Administration Console Remote Install"
+description: "Install the Administration Console on a remote machine with Netwrix Threat Prevention, from the Win Console setup steps to copying the certificate files."
 sidebar_position: 50
 ---
 

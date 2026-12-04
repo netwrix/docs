@@ -1,6 +1,6 @@
 ---
 title: "Enabling Priority Mode for Multiple XML Items"
-description: "Enabling Priority Mode for Multiple XML Items"
+description: "Learn how to control the execution order of multiple XMLs wrapped into an MSI in PolicyPak, using Priority Mode or the Process Layer field."
 sidebar_position: 40
 ---
 

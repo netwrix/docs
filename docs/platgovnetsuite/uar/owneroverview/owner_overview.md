@@ -1,6 +1,6 @@
 ---
 title: "UAR Owner"
-description: "UAR Owner"
+description: "Learn how UAR owners log in from NetSuite, use the owner dashboard, and complete Role Permission Reviews and Membership Reviews assigned to them."
 sidebar_position: 40
 ---
 

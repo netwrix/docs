@@ -1,6 +1,6 @@
 ---
 title: "What Admin Console MSI and CSE versions are supported for PolicyPak Admin Templates Manager ?"
-description: "What Admin Console MSI and CSE versions are supported for PolicyPak Admin Templates Manager ?"
+description: "Find the least supported combination of Admin Console MSI (MMC snap-in) and CSE versions for Netwrix PolicyPak Admin Templates Manager, plus upgrade guidance."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Using Agent Lookback"
-description: "Using Agent Lookback"
+description: "Learn how to run an agent control from a past date through today in single-day batches with Agent Lookback in Strongpoint, and how to review run history."
 sidebar_position: 30
 ---
 

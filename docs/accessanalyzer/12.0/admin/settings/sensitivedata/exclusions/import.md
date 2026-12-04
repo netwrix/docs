@@ -1,6 +1,6 @@
 ---
 title: "Importing False Positive Exclusion Filters"
-description: "Importing False Positive Exclusion Filters"
+description: "Import a TXT file of file paths into Access Analyzer to exclude false positives from Sensitive Data reports, scoped to one source and criteria set."
 sidebar_position: 40
 ---
 

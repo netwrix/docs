@@ -1,6 +1,6 @@
 ---
 title: "Provision FPolicy Account"
-description: "Provision FPolicy Account"
+description: "Provision an FPolicy account for Activity Monitor by creating a role, assigning it to a group, and adding a user to the group."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Reports"
-description: "SQL Server Reports"
+description: "Find SQL Server permissions, activity, and sensitive data reports in the Resource Audit interface of Access Information Center, organized by instance."
 sidebar_position: 120
 ---
 

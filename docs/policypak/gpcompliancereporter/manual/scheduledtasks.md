@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting Scheduled Tasks"
-description: "Troubleshooting Scheduled Tasks"
+description: "Check the status of the PolicyPak GPCR endpoint scheduled task and verify its action starts PPGPCR.Auditor.exe from the proper location."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Use the Client Credentials Grant to Obtain an Access Token"
-description: "Use the Client Credentials Grant to Obtain an Access Token"
+description: "Learn how Access Analyzer applications use the Client Credentials grant with a Client ID and Client Secret to request an access token from the token endpoint."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Global Device Manager Policies"
-description: "Global Device Manager Policies"
+description: "Create a Device Manager Global Settings policy in Netwrix PolicyPak to set which device types to manage and see the user's USB access and notifications."
 sidebar_position: 10
 ---
 

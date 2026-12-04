@@ -1,6 +1,6 @@
 ---
 title: "Step 1: Maintenance Operation"
-description: "Step 1: Maintenance Operation"
+description: "Choose a Data Classification index maintenance operation: rebuild the index, re-collect from sources, or delete all indexed content."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Allowed Members Tab for Protection Policies"
-description: "Allowed Members Tab for Protection Policies"
+description: "Use the Allowed Members tab in Privilege Secure to add groups to a protection policy and edit members so others are removed from the local group."
 sidebar_position: 30
 ---
 

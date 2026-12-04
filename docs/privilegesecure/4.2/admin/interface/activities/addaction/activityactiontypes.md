@@ -1,6 +1,6 @@
 ---
 title: "Action Types"
-description: "Action Types"
+description: "Browse the actions you can add to a Privilege Secure activity, including pre-session (grant), session (connect), and post-session (remove) actions."
 sidebar_position: 10
 ---
 

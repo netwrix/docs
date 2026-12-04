@@ -1,6 +1,6 @@
 ---
 title: "Hierarchy"
-description: "Hierarchy"
+description: "Learn how the PolicyPak Hierarchy tab shows every element in a granular view and highlights the matching element on the main page when you click it."
 sidebar_position: 10
 ---
 

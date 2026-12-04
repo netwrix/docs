@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and AGPM"
-description: "PolicyPak and AGPM"
+description: "Learn how Netwrix PolicyPak works with Microsoft AGPM, and watch a video on using both together for full reporting, history, and rollback capabilities."
 sidebar_position: 20
 ---
 

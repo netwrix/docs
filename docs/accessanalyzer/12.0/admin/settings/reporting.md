@@ -1,6 +1,6 @@
 ---
 title: "Reporting"
-description: "Reporting"
+description: "Set the Web Console URL, publish options, and email report content for Access Analyzer, and allow JavaScript in Microsoft Edge."
 sidebar_position: 90
 ---
 

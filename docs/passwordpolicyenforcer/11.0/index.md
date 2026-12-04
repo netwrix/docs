@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Password Policy Enforcer v11.0"
-description: "Netwrix Password Policy Enforcer v11.0"
+description: "Review Netwrix Password Policy Enforcer 11 requirements for domain and local user accounts, including supported Windows Server and workstation versions."
 sidebar_position: 1
 ---
 

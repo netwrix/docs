@@ -1,6 +1,6 @@
 ---
 title: "PostgreSQL"
-description: "PostgreSQL"
+description: "Learn how to export data from a PostgreSQL database with the Identity Manager PostgreSQL package, including its identifier, export DLL, and provider details."
 sidebar_position: 260
 ---
 

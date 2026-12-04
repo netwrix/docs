@@ -1,6 +1,6 @@
 ---
 title: "AD Users Tab"
-description: "AD Users Tab"
+description: "Customize Active Directory queries in Activity Monitor by setting domain controllers, lookup timeout, cache TTL, and maximum cache size."
 sidebar_position: 30
 ---
 

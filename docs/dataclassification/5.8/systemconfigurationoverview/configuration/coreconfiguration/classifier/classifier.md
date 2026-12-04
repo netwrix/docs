@@ -1,6 +1,6 @@
 ---
 title: "Classifier"
-description: "Classifier"
+description: "Configure Netwrix Data Classification engine settings, including general, monitored content, and engine options, and run the Cleaner or reset caches."
 sidebar_position: 10
 ---
 

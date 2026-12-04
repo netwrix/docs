@@ -1,6 +1,6 @@
 ---
 title: "Advanced Actions for Exchange"
-description: "Advanced Actions for Exchange"
+description: "Configure the Delete email and Move email workflow actions for Exchange content sources in Data Classification, including delete modes and target folders."
 sidebar_position: 60
 ---
 

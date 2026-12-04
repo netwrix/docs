@@ -1,6 +1,6 @@
 ---
 title: "Windows Solution"
-description: "Windows Solution"
+description: "Review Netwrix Access Analyzer Windows Solution requirements for RAM, CPU cores, and disk space on the Console server and SQL Server by environment size."
 sidebar_position: 120
 ---
 

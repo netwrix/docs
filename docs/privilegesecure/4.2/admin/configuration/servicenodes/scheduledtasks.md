@@ -1,6 +1,6 @@
 ---
 title: "Scheduled Tasks Page"
-description: "Scheduled Tasks Page"
+description: "Use the Privilege Secure Scheduled Tasks page to search tasks by name, check last and next run times, recurrence, and status, and view logs."
 sidebar_position: 20
 ---
 

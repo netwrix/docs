@@ -1,6 +1,6 @@
 ---
 title: "Data Retention Policy Page"
-description: "Data Retention Policy Page"
+description: "Configure Identity Recovery data retention to delete backup data older than a set number of days or after Active Directory purges tombstone objects."
 sidebar_position: 50
 ---
 

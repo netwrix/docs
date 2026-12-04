@@ -1,6 +1,6 @@
 ---
 title: "Taxonomy Settings Panel"
-description: "Taxonomy Settings Panel"
+description: "Learn how Data Classification taxonomy settings work, including content filters, max categories, default threshold, default clues, count mode, and empty nodes."
 sidebar_position: 10
 ---
 

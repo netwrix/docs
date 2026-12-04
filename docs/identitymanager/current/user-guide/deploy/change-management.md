@@ -1,6 +1,6 @@
 ---
 title: "Plan Change Management"
-description: "Plan Change Management"
+description: "Identify impacted populations, estimate their size and impact, and implement change management methods for an Identity Manager installation."
 sidebar_position: 10
 ---
 

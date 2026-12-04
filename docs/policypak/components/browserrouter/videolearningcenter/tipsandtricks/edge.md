@@ -1,6 +1,6 @@
 ---
 title: "Route all sites to Edge (with some exceptions)"
-description: "Route all sites to Edge (with some exceptions)"
+description: "Use Netwrix PolicyPak Browser Router to route all HTTP and HTTPS traffic to Edge, with exceptions that open in Chrome or Internet Explorer."
 sidebar_position: 60
 ---
 # Route all sites to Edge (with some exceptions)

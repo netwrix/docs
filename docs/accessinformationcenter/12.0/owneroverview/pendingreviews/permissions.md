@@ -1,6 +1,6 @@
 ---
 title: "Perform a Permissions Review"
-description: "Perform a Permissions Review"
+description: "Learn how to review trustee permissions in Access Information Center, recommend changes or removals, add notes, and submit them to the Review Administrator."
 sidebar_position: 30
 ---
 

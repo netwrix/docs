@@ -1,6 +1,6 @@
 ---
 title: "Registry: Target Hosts"
-description: "Registry: Target Hosts"
+description: "Use the Target Hosts page in the Access Analyzer Registry action to choose the field that identifies the hosts whose registries the action examines or alters."
 sidebar_position: 10
 ---
 

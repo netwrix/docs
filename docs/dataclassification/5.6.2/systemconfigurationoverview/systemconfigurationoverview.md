@@ -1,6 +1,6 @@
 ---
 title: "System Configuration"
-description: "System Configuration"
+description: "Use the System Configuration section of the Netwrix Data Classification management console to specify settings, manage licenses, and set up user roles."
 sidebar_position: 110
 ---
 

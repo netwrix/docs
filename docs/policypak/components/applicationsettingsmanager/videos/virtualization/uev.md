@@ -1,6 +1,6 @@
 ---
 title: "Microsoft User Experience Virtualization (UE-V) enhanced by PolicyPak"
-description: "Microsoft User Experience Virtualization (UE-V) enhanced by PolicyPak"
+description: "Learn how Netwrix PolicyPak and Microsoft UE-V work together: UE-V roams user preference settings while PolicyPak delivers and enforces IT settings."
 sidebar_position: 30
 ---
 # Microsoft User Experience Virtualization (UE-V) enhanced by PolicyPak

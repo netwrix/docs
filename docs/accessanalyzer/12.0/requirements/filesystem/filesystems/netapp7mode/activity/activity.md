@@ -1,6 +1,6 @@
 ---
 title: "NetApp Data ONTAP 7-Mode Activity Auditing Configuration"
-description: "NetApp Data ONTAP 7-Mode Activity Auditing Configuration"
+description: "Review the checklist for auditing NetApp Data ONTAP 7-Mode activity with Access Analyzer: FPolicy account, firewall ports, FPolicy setup, and agent deployment."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Enterprise Auditor Database"
-description: "Enterprise Auditor Database"
+description: "Learn how the Enterprise Auditor database works, which permissions its account needs, how to size it, and how to secure it with SQL Server Management Studio."
 sidebar_position: 10
 ---
 

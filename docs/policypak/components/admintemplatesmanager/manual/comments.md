@@ -1,6 +1,6 @@
 ---
 title: "Using Comments"
-description: "Using Comments"
+description: "Learn how to add your own note or description to a policy directive in PolicyPak by editing the setting, and view the comments in the GPO table view."
 sidebar_position: 40
 ---
 

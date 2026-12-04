@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online Search Query"
-description: "SharePoint Online Search Query"
+description: "Search SharePoint Online activity recorded to a File output in Activity Monitor using query filters, then sort and export results."
 sidebar_position: 70
 ---
 

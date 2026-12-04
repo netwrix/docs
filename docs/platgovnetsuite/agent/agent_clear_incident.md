@@ -1,6 +1,6 @@
 ---
 title: "Clearing a Control Incident"
-description: "Clearing a Control Incident"
+description: "Resolve a control incident in Strongpoint for NetSuite by editing its record, adding a resolution description, and setting the status to Closed."
 sidebar_position: 50
 ---
 

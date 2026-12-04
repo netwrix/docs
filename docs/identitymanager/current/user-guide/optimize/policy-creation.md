@@ -1,6 +1,6 @@
 ---
 title: "Create a Policy"
-description: "Create a Policy"
+description: "Learn how to create a policy in Netwrix Identity Manager, from opening Access Policies to filling in the fields and verifying the new policy in the list."
 sidebar_position: 40
 ---
 

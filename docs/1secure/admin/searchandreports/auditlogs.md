@@ -1,6 +1,6 @@
 ---
 title: "Generate a Self-Audit Report"
-description: "Generate a Self-Audit Report"
+description: "Generate the Netwrix 1Secure self-audit report to review changes to connectors, data sources, and audit scope, including before and after values."
 sidebar_position: 60
 ---
 

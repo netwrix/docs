@@ -1,6 +1,6 @@
 ---
 title: "Activity Details Report"
-description: "Activity Details Report"
+description: "Review every logged operation at the share and subfolder levels in Access Information Center, including trustee details, access results, and permission changes."
 sidebar_position: 10
 ---
 

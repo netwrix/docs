@@ -1,6 +1,6 @@
 ---
 title: "Target Box Requirements, Permissions, and Ports"
-description: "Target Box Requirements, Permissions, and Ports"
+description: "Review the requirements, permissions, and firewall ports Access Analyzer for Box needs to scan Box for Business."
 sidebar_position: 10
 ---
 

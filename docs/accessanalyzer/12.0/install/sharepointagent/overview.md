@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Agent Installation"
-description: "SharePoint Agent Installation"
+description: "Learn how to install and upgrade the SharePoint Agent for Access Analyzer, including supported SharePoint versions and service account permissions for scans."
 sidebar_position: 30
 ---
 

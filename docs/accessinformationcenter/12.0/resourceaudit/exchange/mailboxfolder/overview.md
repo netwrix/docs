@@ -1,6 +1,6 @@
 ---
 title: "Mailbox & Folder Level Reports"
-description: "Mailbox & Folder Level Reports"
+description: "Find which Access Information Center reports are available at the mailbox and folder level: Activity, Permissions, and Sensitive Content."
 sidebar_position: 40
 ---
 

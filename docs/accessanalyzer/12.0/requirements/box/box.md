@@ -1,6 +1,6 @@
 ---
 title: "Box Solution"
-description: "Box Solution"
+description: "Review Netwrix Access Analyzer Box Solution requirements for the Console server and SQL Server, including RAM, CPU, and disk space by environment size."
 sidebar_position: 40
 ---
 

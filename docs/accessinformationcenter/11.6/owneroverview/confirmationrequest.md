@@ -1,6 +1,6 @@
 ---
 title: "Owner Confirmation Request Email"
-description: "Owner Confirmation Request Email"
+description: "Learn how to confirm or decline resource ownership in the Access Information Center from the Ownership Confirmation Request email, and suggest other owners."
 sidebar_position: 10
 ---
 

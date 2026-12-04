@@ -1,6 +1,6 @@
 ---
 title: "Block and Allow USB and CD-ROMs with your MDM solution"
-description: "Block and Allow USB and CD-ROMs with your MDM solution"
+description: "Learn how Netwrix PolicyPak Device Manager lets you block USB sticks and allow only specific users and devices through Intune or another MDM service."
 sidebar_position: 20
 ---
 # Block and Allow USB and CD-ROMs with your MDM solution

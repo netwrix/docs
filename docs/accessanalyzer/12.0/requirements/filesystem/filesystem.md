@@ -1,6 +1,6 @@
 ---
 title: "File System Solution"
-description: "File System Solution"
+description: "Review Netwrix Access Analyzer File System solution requirements for the Console server and SQL Server, including RAM, CPU, disk space, and permissions."
 sidebar_position: 90
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Firefox: How do I set \"Allow Now\", \"Allow and Remember\" or \"Block Plugin\" as plug-ins are requested?"
-description: "Firefox: How do I set \"Allow Now\", \"Allow and Remember\" or \"Block Plugin\" as plug-ins are requested?"
+description: "Use Netwrix PolicyPak Application Settings Manager and the Firefox Pak to allow or block plug-ins, including Java, when Firefox asks for permission."
 sidebar_position: 230
 ---
 

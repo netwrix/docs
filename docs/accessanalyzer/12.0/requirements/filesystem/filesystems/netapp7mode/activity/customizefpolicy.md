@@ -1,6 +1,6 @@
 ---
 title: "Customize FPolicy Policy Name"
-description: "Customize FPolicy Policy Name"
+description: "Name FPolicy something other than StealthAUDIT by adding FPOLICY_POLICY_NAME to the Activity Monitor agent's sbtfilemon.ini file."
 sidebar_position: 40
 ---
 

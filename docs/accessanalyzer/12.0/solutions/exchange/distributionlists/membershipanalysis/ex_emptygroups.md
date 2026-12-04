@@ -1,6 +1,6 @@
 ---
 title: "EX_EmptyGroups Job"
-description: "EX_EmptyGroups Job"
+description: "Use the EX_EmptyGroups job in Access Analyzer to find empty distribution groups for cleanup and review its preconfigured analysis tasks and result tables."
 sidebar_position: 20
 ---
 

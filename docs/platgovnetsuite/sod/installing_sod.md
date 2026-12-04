@@ -1,6 +1,6 @@
 ---
 title: "Installing SoD"
-description: "Installing SoD"
+description: "Install the Strongpoint SoD Bundle and SoD Library Bundle in NetSuite using SuiteBundler Search & Install Bundles, then add permissions to Custom Roles."
 sidebar_position: 10
 ---
 

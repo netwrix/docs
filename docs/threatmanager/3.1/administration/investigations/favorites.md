@@ -1,6 +1,6 @@
 ---
 title: "Favorites Page"
-description: "Favorites Page"
+description: "Learn how to view saved investigations on the Favorites page in Threat Manager, and add or remove a favorite investigation using the star icon."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Integrations Page"
-description: "Netwrix Integrations Page"
+description: "Connect Recovery for Active Directory to Netwrix Threat Prevention to view audit history and activity data for objects, and set account access."
 sidebar_position: 40
 ---
 

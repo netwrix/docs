@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud shows \"The license certificate has expired\". Why is this?"
-description: "PolicyPak Cloud shows \"The license certificate has expired\". Why is this?"
+description: "Learn why PolicyPak Cloud shows the license certificate has expired when you run the ppcloud command, and how the WAITING LIST affects your computer."
 sidebar_position: 130
 ---
 

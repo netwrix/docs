@@ -1,6 +1,6 @@
 ---
 title: "Account Exclusions Tab"
-description: "Account Exclusions Tab"
+description: "Exclude accounts from monitoring by name in Activity Monitor. Add or remove Windows, Unix, SharePoint, or SQL accounts for each host type."
 sidebar_position: 10
 ---
 

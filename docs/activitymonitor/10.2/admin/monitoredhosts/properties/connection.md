@@ -1,6 +1,6 @@
 ---
 title: "Connection Tab"
-description: "Connection Tab"
+description: "Set the tenant ID, client ID, and client secret for Microsoft Entra ID, Exchange Online, and SharePoint Online hosts in Activity Monitor."
 sidebar_position: 20
 ---
 

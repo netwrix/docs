@@ -1,6 +1,6 @@
 ---
 title: "Getting Started"
-description: "Getting Started"
+description: "Learn how Netwrix PolicyPak Cloud delivers PolicyPak and Microsoft directives, and how its trial account is set up with 10 licenses valid for 30 days."
 sidebar_position: 20
 ---
 

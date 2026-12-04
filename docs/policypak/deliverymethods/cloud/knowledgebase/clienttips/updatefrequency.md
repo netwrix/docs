@@ -1,6 +1,6 @@
 ---
 title: "How often does the PolicyPak cloud client pull down new or updated directives?"
-description: "How often does the PolicyPak cloud client pull down new or updated directives?"
+description: "Find out that the Netwrix PolicyPak cloud client pulls new or updated directives every 60 minutes, and how PPUPDATE or PPCLOUD /SYNC forces an update."
 sidebar_position: 50
 ---
 

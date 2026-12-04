@@ -1,6 +1,6 @@
 ---
 title: "Gathering License Tool logs (LT.exe)"
-description: "Gathering License Tool logs (LT.exe)"
+description: "Find where Netwrix PolicyPak stores LT.exe log files after License Request Key errors, and how to ZIP the folder to send to the Support team."
 sidebar_position: 90
 ---
 

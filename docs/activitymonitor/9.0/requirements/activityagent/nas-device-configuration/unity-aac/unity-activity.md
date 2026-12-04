@@ -1,6 +1,6 @@
 ---
 title: "Dell Unity Activity Auditing Configuration"
-description: "Dell Unity Activity Auditing Configuration"
+description: "Configure Dell Unity to audit SMB access events in Netwrix Activity Monitor with a checklist covering Dell CEE, Unisphere, and the activity agent."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Activity Report"
-description: "Activity Report"
+description: "Learn how to read the Activity report for imported data in Access Information Center, including columns such as Access Time, Trustee Name, Operation, and Path."
 sidebar_position: 20
 ---
 

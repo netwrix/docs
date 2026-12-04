@@ -1,6 +1,6 @@
 ---
 title: "SG_WDigestSettings Job"
-description: "SG_WDigestSettings Job"
+description: "Use Access Analyzer to list WDigest settings on targeted hosts and find hosts that store cleartext passwords in memory."
 sidebar_position: 30
 ---
 

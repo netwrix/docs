@@ -1,6 +1,6 @@
 ---
 title: "How do I create a Secondary (or Accounting) contact within the Portal to enable another person to participate in PolicyPak (including downloads, updates, etc.)?"
-description: "How do I create a Secondary (or Accounting) contact within the Portal to enable another person to participate in PolicyPak (including downloads, updates, etc.)?"
+description: "Learn how a Primary contact can invite Secondary or Accounting contacts in the PolicyPak portal, and which technical and renewal emails each one gets."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Workflow"
-description: ""
+description: "Learn how to define a workflow in Identity Manager as a series of activities, with XML examples and the properties for workflows and activities."
 sidebar_position: 2
 ---
 

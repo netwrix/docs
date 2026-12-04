@@ -1,6 +1,6 @@
 ---
 title: "Programs Tab"
-description: "Programs Tab"
+description: "Use PolicyPak Application Settings Manager to enable or disable Internet Explorer plugins, toolbars, extensions, accelerators, and search providers."
 sidebar_position: 60
 ---
 

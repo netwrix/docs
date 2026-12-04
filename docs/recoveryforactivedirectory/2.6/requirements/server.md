@@ -1,6 +1,6 @@
 ---
 title: "Application Server Requirements"
-description: "Application Server Requirements"
+description: "Find the Windows Server versions, RAM, disk space, and permissions needed to install the Recovery for Active Directory application server."
 sidebar_position: 10
 ---
 

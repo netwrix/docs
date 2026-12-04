@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Reports Quick Reference"
-description: "Active Directory Reports Quick Reference"
+description: "Find which Active Directory reports are available in the Resources pane of Access Information Center at the node, domain, domain object, and exception levels."
 sidebar_position: 10
 ---
 

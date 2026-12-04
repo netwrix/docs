@@ -1,6 +1,6 @@
 ---
 title: "Reporting Node"
-description: "Reporting Node"
+description: "Review and set the report publishing and email settings for an Access Analyzer job group, including inheritance from the global level or a parent job group."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Create an Entity Type"
-description: "Create an Entity Type"
+description: "Learn how to create an entity type in Identity Manager that models a connector's data, from scalar properties and primary keys to display names and datasheets."
 sidebar_position: 40
 ---
 

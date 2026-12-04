@@ -1,6 +1,6 @@
 ---
 title: "Shared Folders Node Report"
-description: "Shared Folders Node Report"
+description: "Find the Scan Summary Report available at the Shared Folder node in Access Information Center, and where to read about share and subfolder level reports."
 sidebar_position: 100
 ---
 

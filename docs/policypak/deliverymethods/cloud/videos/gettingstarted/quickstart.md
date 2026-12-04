@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud: QuickStart"
-description: "PolicyPak Cloud: QuickStart"
+description: "Learn how to download your client, use sample policies, create your first policies, and bring on-prem policies into Netwrix PolicyPak Cloud."
 sidebar_position: 20
 ---
 

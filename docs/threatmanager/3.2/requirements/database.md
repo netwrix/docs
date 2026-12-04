@@ -1,6 +1,6 @@
 ---
 title: "Database Server Requirements"
-description: "Database Server Requirements"
+description: "Check Threat Manager database server requirements, including supported Windows Server versions, required .NET components, and antivirus exclusions."
 sidebar_position: 20
 ---
 

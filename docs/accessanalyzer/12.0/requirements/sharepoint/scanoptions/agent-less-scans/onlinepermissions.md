@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online Permissions"
-description: "SharePoint Online Permissions"
+description: "See the Tenant Global Administrator role and API permissions Access Analyzer needs to scan SharePoint Online in Agent-less mode."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "XML Data Files from Least Privilege Manager"
-description: "XML Data Files from Least Privilege Manager"
+description: "Learn how to export PolicyPak Least Privilege Manager settings as an XML file, whether a single policy, a collection, or the whole node."
 sidebar_position: 20
 ---
 

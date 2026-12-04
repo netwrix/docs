@@ -1,6 +1,6 @@
 ---
 title: "Administrator Overview"
-description: "Administrator Overview"
+description: "Learn how Access Information Center administrators use the Configuration interface, including first launch, navigation, login instructions, and troubleshooting."
 sidebar_position: 30
 ---
 

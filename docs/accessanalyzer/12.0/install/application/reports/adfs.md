@@ -1,6 +1,6 @@
 ---
 title: "Configuring the Web Console to use ADFS"
-description: "Configuring the Web Console to use ADFS"
+description: "Set up Access Analyzer Web Console single sign-on with ADFS: add a relying party trust, edit WebServer.exe.config, and restart the Web Server service."
 sidebar_position: 80
 ---
 

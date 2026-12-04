@@ -1,6 +1,6 @@
 ---
 title: "Additional Reviewer Overview"
-description: "Additional Reviewer Overview"
+description: "Open the User Access Review dashboard in Strongpoint for NetSuite as an Additional Reviewer to find assigned reviews, history, and notifications."
 sidebar_position: 50
 ---
 

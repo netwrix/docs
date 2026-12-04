@@ -1,6 +1,6 @@
 ---
 title: "Set/Reset Users Password"
-description: "Set/Reset Users Password"
+description: "Set or reset user passwords with a specified value in the Access Analyzer Active Directory Action Module Wizard, and require a password change at next logon."
 sidebar_position: 100
 ---
 

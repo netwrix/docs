@@ -1,6 +1,6 @@
 ---
 title: "E-mail Tab"
-description: "E-mail Tab"
+description: "Configure how Password Reset sends e-mail through an SMTP server or pickup folder, set triggers, and edit e-mail templates by language and macro."
 sidebar_position: 30
 ---
 

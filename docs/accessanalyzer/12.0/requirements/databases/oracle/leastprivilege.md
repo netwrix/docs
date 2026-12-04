@@ -1,6 +1,6 @@
 ---
 title: "Oracle Target Least Privilege Model"
-description: "Oracle Target Least Privilege Model"
+description: "Review the least privileges Access Analyzer needs for an Oracle target, from Create Session to SELECT grants for permission, sensitive data, and activity scans."
 sidebar_position: 10
 ---
 

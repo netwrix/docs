@@ -1,6 +1,6 @@
 ---
 title: "Application Settings"
-description: "Application Settings"
+description: "Look up Identity Manager server settings in appsettings.json, including ApplicationUri, License, Agents, Serilog, Swagger, and folder paths."
 sidebar_position: 10
 ---
 

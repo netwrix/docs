@@ -1,6 +1,6 @@
 ---
 title: "Will I need a license server to manage my PolicyPak licenses?"
-description: "Will I need a license server to manage my PolicyPak licenses?"
+description: "Learn why Netwrix PolicyPak needs no license server: licenses are contained within a Group Policy Object and linked to the domain or a specific OU."
 sidebar_position: 10
 ---
 

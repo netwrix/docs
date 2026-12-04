@@ -1,6 +1,6 @@
 ---
 title: "System Maintenance Period Error"
-description: "System Maintenance Period Error"
+description: "Learn why Strongpoint for NetSuite shows a System Maintenance Period error and how to fix it by turning off the Take Website Offline for Maintenance setting."
 sidebar_position: 90
 ---
 

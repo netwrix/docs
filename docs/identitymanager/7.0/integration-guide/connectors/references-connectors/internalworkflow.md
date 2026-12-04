@@ -1,6 +1,6 @@
 ---
 title: "InternalWorkflow"
-description: "InternalWorkflow"
+description: "Configure the Identity Manager Internal Workflow connector to read provisioning orders and start workflows for creation, update, and deletion using a JSON file."
 sidebar_position: 90
 ---
 

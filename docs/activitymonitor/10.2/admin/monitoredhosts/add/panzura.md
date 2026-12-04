@@ -1,6 +1,6 @@
 ---
 title: "Panzura"
-description: "Panzura"
+description: "Add a Panzura host to Netwrix Activity Monitor, set credentials and protocol, pick operations to monitor, and send activity to a log file or Syslog."
 sidebar_position: 110
 ---
 

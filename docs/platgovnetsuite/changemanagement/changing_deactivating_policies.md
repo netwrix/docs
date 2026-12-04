@@ -1,6 +1,6 @@
 ---
 title: "Changing or Deactivating Policies"
-description: "Changing or Deactivating Policies"
+description: "Learn how to modify or deactivate a policy in Strongpoint for NetSuite by creating a change request with the Policy Change Approval type."
 sidebar_position: 40
 ---
 

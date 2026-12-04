@@ -1,6 +1,6 @@
 ---
 title: "2.High Risk Sites > SP_OpenAccess Job"
-description: "2.High Risk Sites > SP_OpenAccess Job"
+description: "Use the Access Analyzer SP_OpenAccess Job to find SharePoint site collections where broad access leaves high risk data open to many employees."
 sidebar_position: 40
 ---
 

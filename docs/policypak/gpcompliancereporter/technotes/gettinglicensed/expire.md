@@ -1,6 +1,6 @@
 ---
 title: "What happens if I try to use PolicyPakGroup Policy Compliance Reporter in unlicensed places? What happens if the PolicyPak Group Policy Compliance Reporter license expires?"
-description: "What happens if I try to use PolicyPakGroup Policy Compliance Reporter in unlicensed places? What happens if the PolicyPak Group Policy Compliance Reporter license expires?"
+description: "Find out what PolicyPak Group Policy Compliance Reporter returns in unlicensed places and when it stops reporting on computers if the license expires."
 sidebar_position: 90
 ---
 

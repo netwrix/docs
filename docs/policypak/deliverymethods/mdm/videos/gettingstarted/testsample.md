@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and MDM walk before you run"
-description: "PolicyPak and MDM walk before you run"
+description: "Test Netwrix PolicyPak MDM by hand first: install the Client-Side Extension, license file, and example MSI, then check them with PP update."
 sidebar_position: 20
 ---
 # PolicyPak and MDM walk before you run

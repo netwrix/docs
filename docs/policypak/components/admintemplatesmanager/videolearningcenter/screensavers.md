@@ -1,6 +1,6 @@
 ---
 title: "The Ultimate Guide to Managing Screensavers"
-description: "The Ultimate Guide to Managing Screensavers"
+description: "Learn how to give most computers a standard screensaver policy while letting selected computers skip it, using Netwrix PolicyPak Admin Templates Manager."
 sidebar_position: 10
 ---
 # The Ultimate Guide to Managing Screensavers

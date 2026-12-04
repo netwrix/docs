@@ -1,6 +1,6 @@
 ---
 title: "Qumulo Target Requirements"
-description: "Qumulo Target Requirements"
+description: "Review the permissions and firewall port requirements for scanning Qumulo devices with Netwrix Access Analyzer and monitoring them with Activity Monitor."
 sidebar_position: 110
 ---
 

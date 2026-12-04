@@ -1,6 +1,6 @@
 ---
 title: "Integration Mapping"
-description: "Integration Mapping"
+description: "Map customizations between an external system and NetSuite in Strongpoint by uploading a .csv file, then review the results in the Summary and ERD."
 sidebar_position: 10
 ---
 

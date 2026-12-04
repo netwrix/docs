@@ -1,6 +1,6 @@
 ---
 title: "Identity Management"
-description: "Identity Management"
+description: "Learn how Identity Manager manages identities with a central repository, an entity-relationship model, and connectors for managed systems."
 sidebar_position: 10
 ---
 

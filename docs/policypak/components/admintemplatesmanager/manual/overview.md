@@ -1,6 +1,6 @@
 ---
 title: "Administrative Templates Manager"
-description: "Administrative Templates Manager"
+description: "Learn how PolicyPak Admin Templates Manager lets you assemble Admin Template settings into collections, set Item-Level Targeting, and deliver policies."
 sidebar_position: 10
 ---
 

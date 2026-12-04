@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the 8. Exchange Online Job Group"
-description: "Recommended Configurations for the 8. Exchange Online Job Group"
+description: "Review the recommended host list, connection profile, schedule, query, and analysis settings for the 8. Exchange Online job group in Access Analyzer."
 sidebar_position: 10
 ---
 

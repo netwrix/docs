@@ -1,6 +1,6 @@
 ---
 title: "Reconcile a Role"
-description: "Reconcile a Role"
+description: "Approve or decline Identity Manager role suggestions for non-conforming permissions, then trigger provisioning and verify the result."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Setting Preferred Forms"
-description: "Setting Preferred Forms"
+description: "Learn how to set the preferred form for a record type, such as Change Request, in Strongpoint for NetSuite by using the Forms tab and saving."
 sidebar_position: 50
 ---
 

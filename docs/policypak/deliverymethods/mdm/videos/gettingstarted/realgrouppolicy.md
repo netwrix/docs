@@ -1,6 +1,6 @@
 ---
 title: "Deploying Real Group Policy (and Extra PolicyPak Settings) Overview"
-description: "Deploying Real Group Policy (and Extra PolicyPak Settings) Overview"
+description: "Watch how Netwrix PolicyPak delivers real Group Policy settings and extra PolicyPak settings to Windows 10 machines enrolled in your existing MDM service."
 sidebar_position: 10
 ---
 # Deploying Real Group Policy (and Extra PolicyPak Settings) Overview

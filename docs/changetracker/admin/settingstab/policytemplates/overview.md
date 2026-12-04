@@ -1,6 +1,6 @@
 ---
 title: "Policy Templates"
-description: "Policy Templates"
+description: "Browse Change Tracker policy templates for file integrity, registry, software, services, and accounts, and learn to create or edit a monitoring policy."
 sidebar_position: 10
 ---
 

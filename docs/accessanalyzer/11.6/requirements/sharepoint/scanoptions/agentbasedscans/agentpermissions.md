@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Agent Permissions"
-description: "SharePoint Agent Permissions"
+description: "See the permissions required for Enterprise Auditor SharePoint Agent-based scans, including the less privilege and least privilege models."
 sidebar_position: 10
 ---
 

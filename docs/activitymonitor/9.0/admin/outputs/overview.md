@@ -1,6 +1,6 @@
 ---
 title: "Output Types"
-description: "Output Types"
+description: "Learn how Activity Monitor sends activity events to File, Syslog, or Netwrix Threat Manager outputs and which Output Properties tabs apply to each host type."
 sidebar_position: 40
 ---
 

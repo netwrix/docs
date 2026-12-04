@@ -1,6 +1,6 @@
 ---
 title: "Apache Directory"
-description: "Apache Directory"
+description: "Review the Identity Manager package that manages users and groups in Apache Directory, including its identifier, export, and fulfill files."
 sidebar_position: 20
 ---
 

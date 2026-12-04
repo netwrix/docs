@@ -1,6 +1,6 @@
 ---
 title: "Managing Workflows"
-description: "Managing Workflows"
+description: "Learn how to create, modify, delete, clone, enable, disable, and rename automated workflows for specific content in the Data Classification web console."
 sidebar_position: 20
 ---
 

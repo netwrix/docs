@@ -1,6 +1,6 @@
 ---
 title: "Bad User ID (by Source Host) Analytic Type"
-description: "Bad User ID (by Source Host) Analytic Type"
+description: "Configure the Bad User ID (by source host) analytic in Threat Prevention, set the number of days, and review incidents from failed logins by bad user accounts."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak: How to get mailto: to open in Office 365"
-description: "PolicyPak: How to get mailto: to open in Office 365"
+description: "Use PolicyPak File Associations Manager to make the mailto protocol open the OWA Compose message window in Office 365 when you click an email address."
 sidebar_position: 20
 ---
 # PolicyPak: How to get mailto: to open in Office 365

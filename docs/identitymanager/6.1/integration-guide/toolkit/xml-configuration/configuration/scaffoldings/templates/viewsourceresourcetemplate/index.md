@@ -1,6 +1,6 @@
 ---
 title: "ViewSourceResourceTemplate"
-description: "ViewSourceResourceTemplate"
+description: "Learn how Identity Manager creates the display table and gives a profile the rights to see the permissions and sources of an entity."
 sidebar_position: 90
 ---
 

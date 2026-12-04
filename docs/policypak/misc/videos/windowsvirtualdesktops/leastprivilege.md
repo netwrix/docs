@@ -1,6 +1,6 @@
 ---
 title: "Least Privilege Manager + Windows Virtual Desktop"
-description: "Least Privilege Manager + Windows Virtual Desktop"
+description: "Learn how Netwrix PolicyPak Least Privilege Manager elevates apps for Standard Users on WVD and lets users update the Remote Desktop app themselves."
 sidebar_position: 100
 ---
 

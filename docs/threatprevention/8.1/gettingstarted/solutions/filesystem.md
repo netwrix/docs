@@ -1,6 +1,6 @@
 ---
 title: "File System"
-description: "File System"
+description: "Learn how Threat Prevention for File System records changes and access on Windows file systems and NAS devices, alerts in real time, and blocks events."
 sidebar_position: 40
 ---
 

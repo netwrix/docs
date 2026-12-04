@@ -1,6 +1,6 @@
 ---
 title: "Windows File Server Activity Auditing Configuration"
-description: "Windows File Server Activity Auditing Configuration"
+description: "Learn how to deploy an Activity Agent so Netwrix Activity Monitor can monitor Windows file servers, including Windows File System Clusters and DFS Namespaces."
 sidebar_position: 80
 ---
 

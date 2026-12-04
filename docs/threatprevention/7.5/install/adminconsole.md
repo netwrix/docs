@@ -1,6 +1,6 @@
 ---
 title: "Administration Console Remote Install"
-description: "Administration Console Remote Install"
+description: "Install the Threat Prevention Administration Console on a standalone workstation, set Enterprise Manager ports, and copy the ca-crt.pem certificate file."
 sidebar_position: 50
 ---
 

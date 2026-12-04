@@ -1,6 +1,6 @@
 ---
 title: "Creating an Approved Change Request to Clear a Violation"
-description: "Creating an Approved Change Request to Clear a Violation"
+description: "Assign a non-compliant role to an employee, then create an approved change request in Strongpoint to clear the resulting SoD violation."
 sidebar_position: 80
 ---
 

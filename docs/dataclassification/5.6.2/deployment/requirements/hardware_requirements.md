@@ -1,6 +1,6 @@
 ---
 title: "Hardware Requirements"
-description: "Hardware Requirements"
+description: "Find Netwrix Data Classification hardware requirements for the server and SQL Server, including cores, RAM, hard disk, and virtualization platforms."
 sidebar_position: 10
 ---
 

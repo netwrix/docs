@@ -1,6 +1,6 @@
 ---
 title: "How does custom menu item text work after builds 23.8 and later?"
-description: "How does custom menu item text work after builds 23.8 and later?"
+description: "Learn how custom menu item text behaves in PolicyPak builds 23.8 and later, based on whether Admin Approval is enabled and whether a rule matches."
 sidebar_position: 90
 ---
 

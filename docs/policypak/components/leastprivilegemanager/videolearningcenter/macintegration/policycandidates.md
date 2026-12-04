@@ -1,6 +1,6 @@
 ---
 title: "Mac Policy Candidates Admin Tool"
-description: "Mac Policy Candidates Admin Tool"
+description: "Use the PolicyPak Mac Policy Candidates Admin tool to generate Allow, Deny, and Elevate XML files, test them, and search a Mac for applications."
 sidebar_position: 150
 ---
 

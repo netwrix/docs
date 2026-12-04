@@ -1,6 +1,6 @@
 ---
 title: "Scaffoldings"
-description: "Scaffoldings"
+description: "Learn how Identity Manager scaffoldings generate XML fragments as configuration shortcuts, and browse access control rules references."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Messages"
-description: "Messages"
+description: "Edit Password Policy Enforcer message templates for password policy guidelines, live policy feedback, and rejection reasons, in multiple languages."
 sidebar_position: 50
 ---
 

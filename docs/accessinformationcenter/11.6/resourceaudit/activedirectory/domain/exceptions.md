@@ -1,6 +1,6 @@
 ---
 title: "Exceptions Report"
-description: "Exceptions Report"
+description: "View the Access Information Center Exceptions report to find Active Directory security risks on a domain, like deeply nested groups and stale membership."
 sidebar_position: 10
 ---
 

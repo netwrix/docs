@@ -1,6 +1,6 @@
 ---
 title: "5.Policies Job Group"
-description: "5.Policies Job Group"
+description: "Use the Access Analyzer 5.Policies job group to review AWS IAM policies, the permissions they grant, and where they apply in the AWS organization."
 sidebar_position: 70
 ---
 

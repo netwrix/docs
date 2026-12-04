@@ -1,6 +1,6 @@
 ---
 title: "Group Policy Preferences: Item Level Targeting"
-description: "Group Policy Preferences: Item Level Targeting"
+description: "PolicyPak video: use item-level targeting to filter Group Policy Preferences items by IP address range, operating system, or computer name."
 sidebar_position: 280
 ---
 

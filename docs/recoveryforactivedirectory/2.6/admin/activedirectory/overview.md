@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Page"
-description: "Active Directory Page"
+description: "Browse domains and objects in Recovery for Active Directory, then search, roll back, recover deleted objects, and view audit history."
 sidebar_position: 40
 ---
 

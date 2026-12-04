@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting Client and Endpoint Problems"
-description: "Troubleshooting Client and Endpoint Problems"
+description: "Troubleshoot PolicyPak GPCR client and endpoint problems, including connection errors, license errors, warning messages, and forcing the auditor to run."
 sidebar_position: 20
 ---
 

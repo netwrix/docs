@@ -1,6 +1,6 @@
 ---
 title: "For Resource Creation (Mono Record)"
-description: "For Resource Creation (Mono Record)"
+description: "Create an Identity Manager workflow that adds a new resource with one record, including forms, permissions, menu items, and homonym detection."
 sidebar_position: 10
 ---
 

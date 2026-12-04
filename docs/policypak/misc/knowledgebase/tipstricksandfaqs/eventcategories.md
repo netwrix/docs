@@ -1,6 +1,6 @@
 ---
 title: "List of PolicyPak Event Categories and IDs"
-description: "List of PolicyPak Event Categories and IDs"
+description: "Look up PolicyPak event IDs and descriptions by category, including policy processing, general, and operational events for each feature."
 sidebar_position: 180
 ---
 

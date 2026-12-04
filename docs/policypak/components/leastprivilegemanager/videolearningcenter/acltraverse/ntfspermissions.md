@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak ACL and File Traverse: Let any application in Programfiles overcome NTFS permissions"
-description: "PolicyPak ACL and File Traverse: Let any application in Programfiles overcome NTFS permissions"
+description: "Learn how PolicyPak lets any application overcome File ACLs and NTFS permissions, even when you don't know which applications your users are running."
 sidebar_position: 30
 ---
 # PolicyPak ACL and File Traverse: Let any application in Programfiles overcome NTFS permissions

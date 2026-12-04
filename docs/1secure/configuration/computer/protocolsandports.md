@@ -1,6 +1,6 @@
 ---
 title: "Protocols and Ports Required for Monitoring File Servers"
-description: "Protocols and Ports Required for Monitoring File Servers"
+description: "Find the protocols and ports Netwrix 1Secure needs open between Netwrix Cloud Agent, domain controllers, and monitored computers for file server monitoring."
 sidebar_position: 10
 ---
 

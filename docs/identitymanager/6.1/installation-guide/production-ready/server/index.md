@@ -1,6 +1,6 @@
 ---
 title: "Install the Server"
-description: "Install the Server"
+description: "Install the Usercube Server as an IIS website, set up the license key, select a service account, and set database and working directory permissions."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Exchange Server"
-description: "Exchange Server"
+description: "Set up an Exchange Server source in Netwrix Data Classification to crawl and classify mailboxes with Modern or Basic authentication."
 sidebar_position: 50
 ---
 

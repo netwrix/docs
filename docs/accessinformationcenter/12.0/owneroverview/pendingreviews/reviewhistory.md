@@ -1,6 +1,6 @@
 ---
 title: "Review History Page"
-description: "Review History Page"
+description: "Review completed resource reviews in Access Information Center, including reviewer details and decisions, and open Review Details for recommended changes."
 sidebar_position: 70
 ---
 

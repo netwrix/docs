@@ -1,6 +1,6 @@
 ---
 title: "Fine Tune a Threat"
-description: "Fine Tune a Threat"
+description: "Set a threat's status, threat level, response, rollup, and exclusions in Threat Manager, and adjust threat-specific settings such as Forged Ticket."
 sidebar_position: 10
 ---
 

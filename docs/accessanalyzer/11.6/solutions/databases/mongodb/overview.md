@@ -1,6 +1,6 @@
 ---
 title: "MongoDB Solution"
-description: "MongoDB Solution"
+description: "Use Enterprise Auditor for MongoDB to find where databases exist, see who has access to your data, and learn where sensitive data is stored."
 sidebar_position: 20
 ---
 

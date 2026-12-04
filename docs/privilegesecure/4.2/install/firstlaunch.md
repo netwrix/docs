@@ -1,6 +1,6 @@
 ---
 title: "First Launch"
-description: "First Launch"
+description: "Run the Netwrix Privilege Secure Setup Wizard to set up the primary Administrator, register MFA, sync Active Directory, and add a resource."
 sidebar_position: 20
 ---
 

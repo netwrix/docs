@@ -1,6 +1,6 @@
 ---
 title: "Should I backup my Pak files?"
-description: "Should I backup my Pak files?"
+description: "Learn why you should back up both pXML files and Netwrix PolicyPak Extension DLL files, and why pXML files matter most since Design Studio recompiles DLLs."
 sidebar_position: 200
 ---
 

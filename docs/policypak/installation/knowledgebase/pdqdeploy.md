@@ -1,6 +1,6 @@
 ---
 title: "Managing Group Policy using PolicyPak and PDQ Deploy"
-description: "Managing Group Policy using PolicyPak and PDQ Deploy"
+description: "Watch how to set up Netwrix PolicyPak with PDQ Deploy: install the admin console, add Pak files to the Central Store, and deploy the client side extension."
 sidebar_position: 10
 ---
 

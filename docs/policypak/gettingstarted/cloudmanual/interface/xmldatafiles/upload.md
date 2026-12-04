@@ -1,6 +1,6 @@
 ---
 title: "Upload XML Data File"
-description: "Upload XML Data File"
+description: "Upload an XML data file to PolicyPak Cloud from an exported on-prem policy or pasted text from PolicyPak or Microsoft Group Policy Preferences."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "1-SPSEEK_SystemScans Job"
-description: "1-SPSEEK_SystemScans Job"
+description: "Learn how Access Analyzer builds the Tier2 SPDLP database repositories for sensitive content in SharePoint and how to customize its scan query."
 sidebar_position: 10
 ---
 

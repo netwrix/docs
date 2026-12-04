@@ -1,6 +1,6 @@
 ---
 title: "Trim the MMC console for OU admins"
-description: "Trim the MMC console for OU admins"
+description: "Learn how to hide PolicyPak snap-ins, such as Java Rules Manager and Browser Router, from OU admins in the MMC console using ADMX templates."
 sidebar_position: 40
 ---
 # Trim the MMC console for OU admins

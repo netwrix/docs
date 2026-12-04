@@ -1,6 +1,6 @@
 ---
 title: "EX_Mailbox_SDD Job"
-description: "EX_Mailbox_SDD Job"
+description: "Learn how the Access Analyzer EX_Mailbox_SDD job finds sensitive data in Exchange mailboxes, and how to scope the query, adjust criteria, and set filters."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "File Activity Monitor App for Splunk"
-description: "File Activity Monitor App for Splunk"
+description: "Install the Stealthbits File Activity Monitor App for Splunk and add a data input to receive events from Activity Monitor or Threat Prevention."
 sidebar_position: 20
 ---
 

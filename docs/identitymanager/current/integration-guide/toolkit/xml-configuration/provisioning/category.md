@@ -1,6 +1,6 @@
 ---
 title: "Category"
-description: ""
+description: "Learn how to declare a category in Identity Manager to group Bundles, Single Roles, and Resource Types, with an XML example and a list of its properties."
 sidebar_position: 2
 ---
 

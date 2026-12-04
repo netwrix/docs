@@ -1,6 +1,6 @@
 ---
 title: "Branding the UI and Dialogs"
-description: "Branding the UI and Dialogs"
+description: "Learn how to use Netwrix PolicyPak's branding feature to customize the UI and dialogs end-users see with your logo, colors, and messages."
 sidebar_position: 140
 ---
 # Branding the UI and Dialogs

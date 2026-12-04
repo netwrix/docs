@@ -1,6 +1,6 @@
 ---
 title: "Add Application"
-description: "Add Application"
+description: "Learn how to add an Application in Privilege Secure so external entities can use the REST API, with a certificate serial number and API key."
 sidebar_position: 20
 ---
 

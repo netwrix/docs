@@ -1,6 +1,6 @@
 ---
 title: "Using LT for license cleanup"
-description: "Using LT for license cleanup"
+description: "Use the PolicyPak licensing tool (LT) to find active licenses with Quick Search or Full Search, delete old or expired ones, and import missing licenses."
 sidebar_position: 30
 ---
 

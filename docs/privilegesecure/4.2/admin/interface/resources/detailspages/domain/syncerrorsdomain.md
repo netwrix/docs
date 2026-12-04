@@ -1,6 +1,6 @@
 ---
 title: "Sync Errors Tab for Domain"
-description: "Sync Errors Tab for Domain"
+description: "Review the synchronization error log for a selected domain resource in Privilege Secure, with the time and message of each event, and resize or sort columns."
 sidebar_position: 50
 ---
 

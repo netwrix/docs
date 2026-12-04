@@ -1,6 +1,6 @@
 ---
 title: "Setup and Clientless Auditing"
-description: "Setup and Clientless Auditing"
+description: "Set up clientless auditing in PolicyPak by clicking the Audit Setup button, choosing a setup option, and following each step in the Audit Setup Wizard."
 sidebar_position: 40
 ---
 

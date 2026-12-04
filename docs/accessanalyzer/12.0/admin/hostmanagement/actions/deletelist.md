@@ -1,6 +1,6 @@
 ---
 title: "Delete List"
-description: "Delete List"
+description: "Learn how to delete a host list in Access Analyzer, confirm the deletion, and choose whether orphaned hosts are removed from the master host table."
 sidebar_position: 40
 ---
 

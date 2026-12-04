@@ -1,6 +1,6 @@
 ---
 title: "Context"
-description: ""
+description: "Learn how an Identity Manager context defines resources' scopes of responsibility and review its Automatic and D0 properties."
 sidebar_position: 5
 ---
 

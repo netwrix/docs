@@ -1,6 +1,6 @@
 ---
 title: "TaskAdministrationAccessControlRules"
-description: "TaskAdministrationAccessControlRules"
+description: "Generate all rights for access to the job administration page for a profile in Identity Manager, and see the generated XML for an example."
 sidebar_position: 130
 ---
 

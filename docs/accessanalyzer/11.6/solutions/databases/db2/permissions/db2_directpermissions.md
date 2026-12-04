@@ -1,6 +1,6 @@
 ---
 title: "Db2_DirectPermissions Job"
-description: "Db2_DirectPermissions Job"
+description: "Use Access Analyzer to view direct user and role permissions on database objects in targeted Db2 database servers, with a summary by database."
 sidebar_position: 10
 ---
 

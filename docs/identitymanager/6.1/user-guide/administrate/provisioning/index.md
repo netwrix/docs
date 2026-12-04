@@ -1,6 +1,6 @@
 ---
 title: "Provision"
-description: "Provision"
+description: "Learn how Usercube writes changes to managed systems through manual or automatic provisioning, with provisioning states, review, and steps to verify the result."
 sidebar_position: 30
 ---
 

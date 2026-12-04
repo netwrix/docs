@@ -1,6 +1,6 @@
 ---
 title: "AD_GroupPermissions Job"
-description: "AD_GroupPermissions Job"
+description: "Use the Access Analyzer AD_GroupPermissions job to report on Active Directory permissions applied to group objects, with analysis tasks and a report."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and Quest's GPOADmin Tool"
-description: "PolicyPak and Quest's GPOADmin Tool"
+description: "Watch how Netwrix PolicyPak works with Quest GPOADmin check-in, check-out, deploy, and differences report workflows for Group Policy Objects."
 sidebar_position: 30
 ---
 

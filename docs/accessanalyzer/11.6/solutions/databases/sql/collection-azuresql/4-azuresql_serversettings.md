@@ -1,6 +1,6 @@
 ---
 title: "4-AzureSQL_ServerSettings Job"
-description: "4-AzureSQL_ServerSettings Job"
+description: "Collect Azure SQL instance and database configuration settings in Access Analyzer so they can be evaluated against recommended best practices."
 sidebar_position: 40
 ---
 

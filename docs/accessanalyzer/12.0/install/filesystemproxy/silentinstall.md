@@ -1,6 +1,6 @@
 ---
 title: "Silent Installer Option for Proxy"
-description: "Silent Installer Option for Proxy"
+description: "Silently install the File System Proxy Service for Access Analyzer with msiexec, running as LocalSystem or a service account."
 sidebar_position: 30
 ---
 

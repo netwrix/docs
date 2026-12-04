@@ -1,6 +1,6 @@
 ---
 title: "Approving Policy Changes"
-description: "Approving Policy Changes"
+description: "Learn how to submit a policy change request, add approvers, and approve or reject it in Strongpoint for NetSuite, then deploy and complete it."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "List of Collections Window"
-description: "List of Collections Window"
+description: "Add, edit, remove, and export collections, check policy dependencies, and set the Expand Groups option for Perpetrators and Objects in Threat Prevention."
 sidebar_position: 10
 ---
 

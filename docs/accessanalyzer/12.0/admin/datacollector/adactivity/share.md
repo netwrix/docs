@@ -1,6 +1,6 @@
 ---
 title: "ADActivity: Share"
-description: "ADActivity: Share"
+description: "Configure the Share page in the Access Analyzer ADActivity wizard to set the UNC path to AD Activity archives and include sub-directories on the share."
 sidebar_position: 40
 ---
 

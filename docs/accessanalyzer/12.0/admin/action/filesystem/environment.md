@@ -1,6 +1,6 @@
 ---
 title: "File System Action: Environment"
-description: "File System Action: Environment"
+description: "Select and connect to a sample host on the Environment page of the Access Analyzer File System Action to load remote environment variables for scoping."
 sidebar_position: 40
 ---
 

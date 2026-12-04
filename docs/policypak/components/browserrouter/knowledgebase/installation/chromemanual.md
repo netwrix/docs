@@ -1,6 +1,6 @@
 ---
 title: "How-to manually install and enable PolicyPak Browser Router (PPBR) extension for Google Chrome?"
-description: "How-to manually install and enable PolicyPak Browser Router (PPBR) extension for Google Chrome?"
+description: "Install the Netwrix PolicyPak Browser Router extension for Google Chrome manually from a .CRX file using Group Policy Preferences and registry settings."
 sidebar_position: 60
 ---
 

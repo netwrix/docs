@@ -1,6 +1,6 @@
 ---
 title: "Access Requests Overview"
-description: "Access Requests Overview"
+description: "Learn how Request Administrators manage the Access Information Center Self-Service Access Requests workflow, including prerequisites, steps, and roles."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Clean Up Overview"
-description: "Clean Up Overview"
+description: "Use Strongpoint for NetSuite clean up tools to find unused customizations, track clean-up status, and create change requests."
 sidebar_position: 50
 ---
 

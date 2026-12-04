@@ -1,6 +1,6 @@
 ---
 title: "Working with Groups"
-description: "Working with Groups"
+description: "Learn how PolicyPak Cloud groups compare to Group Policy OUs, and how to create company groups, add computers, link XML policies, and use built-in groups."
 sidebar_position: 10
 ---
 

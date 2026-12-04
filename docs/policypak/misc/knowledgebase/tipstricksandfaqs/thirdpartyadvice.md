@@ -1,6 +1,6 @@
 ---
 title: "How does PolicyPak handle STIGs and/or CIS Benchmarks and/or other 3rd party Advice?"
-description: "How does PolicyPak handle STIGs and/or CIS Benchmarks and/or other 3rd party Advice?"
+description: "Learn how Netwrix PolicyPak converts STIG guidance and works with CIS Benchmark GPOs, including reporting, Item Level Targeting, and export."
 sidebar_position: 130
 ---
 

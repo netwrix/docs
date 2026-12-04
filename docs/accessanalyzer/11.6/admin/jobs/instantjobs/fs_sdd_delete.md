@@ -1,6 +1,6 @@
 ---
 title: "FS_SDD_DELETE Job"
-description: "FS_SDD_DELETE Job"
+description: "Use the Access Analyzer FS_SDD_DELETE instant job to permanently delete Sensitive Data Discovery data from the Tier 1 database by criteria, host, or both."
 sidebar_position: 45
 ---
 

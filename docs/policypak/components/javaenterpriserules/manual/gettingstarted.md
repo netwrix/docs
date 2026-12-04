@@ -1,6 +1,6 @@
 ---
 title: "Quick Start"
-description: "Quick Start"
+description: "Follow the PolicyPak Java Rules Manager Quick Start to create a collection and policies that map websites to Java versions or block a site, then test them."
 sidebar_position: 20
 ---
 

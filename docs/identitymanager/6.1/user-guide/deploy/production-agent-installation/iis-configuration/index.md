@@ -1,6 +1,6 @@
 ---
 title: "Configure the Pool and Site"
-description: "Configure the Pool and Site"
+description: "Set up the IIS application pool, site, SSL certificate, and https binding before installing the Identity Manager production agent."
 sidebar_position: 30
 ---
 

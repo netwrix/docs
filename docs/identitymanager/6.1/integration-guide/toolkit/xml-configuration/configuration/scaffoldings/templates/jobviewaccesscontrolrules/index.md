@@ -1,6 +1,6 @@
 ---
 title: "JobViewAccessControlRules"
-description: "JobViewAccessControlRules"
+description: "Use scaffolding in Identity Manager to generate a set of rights to view all JobInstances, TaskInstances, and logs for a given profile."
 sidebar_position: 60
 ---
 

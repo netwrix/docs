@@ -1,6 +1,6 @@
 ---
 title: "1Secure Cloud Agent Tab"
-description: "1Secure Cloud Agent Tab"
+description: "Set up the connection between Activity Monitor and Netwrix 1Secure Cloud Agent, including the server and port, an enrollment code, and re-enrollment."
 sidebar_position: 41
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Exporting Information to Excel"
-description: "Exporting Information to Excel"
+description: "Export removal scenarios 5 and 6 to Excel in Strongpoint for NetSuite to find customizations affected by a bundle removal and the records to replicate."
 sidebar_position: 60
 ---
 

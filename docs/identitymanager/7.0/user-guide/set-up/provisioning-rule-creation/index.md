@@ -1,6 +1,6 @@
 ---
 title: "Create a Provisioning Rule"
-description: "Create a Provisioning Rule"
+description: "Define scalar, navigation, and query rules in Netwrix Identity Manager to compute and provision target values from source values."
 sidebar_position: 90
 ---
 

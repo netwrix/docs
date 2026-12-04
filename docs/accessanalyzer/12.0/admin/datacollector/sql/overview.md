@@ -1,6 +1,6 @@
 ---
 title: "SQL Data Collector"
-description: "SQL Data Collector"
+description: "Learn how the Access Analyzer SQL Data Collector gathers database configuration, permissions, and sensitive data details for Db2, MySQL, Oracle, and SQL Server."
 sidebar_position: 360
 ---
 

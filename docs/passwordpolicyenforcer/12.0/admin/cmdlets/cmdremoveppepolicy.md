@@ -1,6 +1,6 @@
 ---
 title: "Remove-PPEPolicy"
-description: "Remove-PPEPolicy"
+description: "Learn the syntax of the Remove-PPEPolicy cmdlet, which removes a Password Policy Enforcer policy by name, with its parameters and an example."
 sidebar_position: 180
 ---
 

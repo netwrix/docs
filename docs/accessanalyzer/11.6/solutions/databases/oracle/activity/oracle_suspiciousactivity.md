@@ -1,6 +1,6 @@
 ---
 title: "Oracle_SuspiciousActivity Job"
-description: "Oracle_SuspiciousActivity Job"
+description: "Review suspicious Oracle database user activity in Access Analyzer using the job's analysis tasks and the Suspicious Activity report."
 sidebar_position: 60
 ---
 

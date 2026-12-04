@@ -1,6 +1,6 @@
 ---
 title: "Host Discovery"
-description: "Host Discovery"
+description: "Configure how Enterprise Auditor handles newly discovered hosts, the Host Discovery log level, and the log retention period."
 sidebar_position: 60
 ---
 

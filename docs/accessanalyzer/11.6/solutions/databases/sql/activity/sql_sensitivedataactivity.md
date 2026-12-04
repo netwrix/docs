@@ -1,6 +1,6 @@
 ---
 title: "SQL_SensitiveDataActivity Job"
-description: "SQL_SensitiveDataActivity Job"
+description: "Learn how the Access Analyzer SQL_SensitiveDataActivity Job reports UPDATE, INSERT, DELETE, and TRUNCATE activity on objects containing sensitive data."
 sidebar_position: 40
 ---
 

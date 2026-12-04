@@ -1,6 +1,6 @@
 ---
 title: "PasswordSecurity Data Collector"
-description: "PasswordSecurity Data Collector"
+description: "Learn how the Access Analyzer PasswordSecurity Data Collector checks Active Directory passwords against breached and custom dictionaries."
 sidebar_position: 290
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Domain Summary Report"
-description: "Domain Summary Report"
+description: "See which domains Access Analyzer has scanned, with NetBIOS names, user, group, and computer counts, and last scan time, in Access Information Center."
 sidebar_position: 20
 ---
 

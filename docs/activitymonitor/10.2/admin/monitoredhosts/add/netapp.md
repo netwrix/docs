@@ -1,6 +1,6 @@
 ---
 title: "NetApp"
-description: "NetApp"
+description: "Learn how to add a NetApp Data ONTAP host to Activity Monitor, including FPolicy setup, protocols, monitored operations, and log file or Syslog output."
 sidebar_position: 90
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Start Screen & Taskbar Manager"
-description: "Start Screen & Taskbar Manager"
+description: "Learn how Netwrix PolicyPak Start Screen & Taskbar Manager places tiles in Start Menu groups and pins or removes Taskbar applications on Windows 10."
 sidebar_position: 30
 ---
 

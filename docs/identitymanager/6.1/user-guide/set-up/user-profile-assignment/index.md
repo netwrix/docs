@@ -1,6 +1,6 @@
 ---
 title: "Assign Users a Profile"
-description: "Assign Users a Profile"
+description: "Learn how to assign profiles to users in Usercube manually or automatically, delegate a profile, and verify that profile assignment works."
 sidebar_position: 100
 ---
 

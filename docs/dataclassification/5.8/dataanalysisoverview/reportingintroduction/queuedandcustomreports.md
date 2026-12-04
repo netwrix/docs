@@ -1,6 +1,6 @@
 ---
 title: "Queued and Custom Reports"
-description: "Queued and Custom Reports"
+description: "Learn how Data Classification queues large report exports for download from the Queued Reports dashboard and how to add custom reports with plugins."
 sidebar_position: 70
 ---
 

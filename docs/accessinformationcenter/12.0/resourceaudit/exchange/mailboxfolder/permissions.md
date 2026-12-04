@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "Permissions Report"
+description: "View a trustee's direct and inherited permissions on a mailbox or folder in Access Information Center, with Active Directory details."
 sidebar_position: 10
 ---
 

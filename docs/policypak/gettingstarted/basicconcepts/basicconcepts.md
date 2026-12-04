@@ -1,6 +1,6 @@
 ---
 title: "Introduction and Basic Concepts"
-description: "Introduction and Basic Concepts"
+description: "Learn what each Netwrix PolicyPak policy does, including Application Settings Manager, Least Privilege Manager, Browser Router, and Admin Templates Manager."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Criteria Matches Window"
-description: "Criteria Matches Window"
+description: "Open the Criteria Matches window in Access Information Center to see each criteria match on a file, including its name, type, and highlighted data."
 sidebar_position: 50
 ---
 

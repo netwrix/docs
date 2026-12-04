@@ -1,6 +1,6 @@
 ---
 title: "Storage Tab"
-description: "Storage Tab"
+description: "Configure the Storage Profile for a job in Access Analyzer by using the default setting or selecting a different profile on the Storage tab of Job Properties."
 sidebar_position: 60
 ---
 

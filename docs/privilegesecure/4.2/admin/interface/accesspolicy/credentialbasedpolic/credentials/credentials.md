@@ -1,6 +1,6 @@
 ---
 title: "Credentials Tab for Credential Based Access Policies"
-description: "Credentials Tab for Credential Based Access Policies"
+description: "Use the Credentials tab in Privilege Secure to add or remove credentials on a Credential Based access policy, and to search, filter, and sort the table."
 sidebar_position: 30
 ---
 

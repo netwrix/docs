@@ -1,6 +1,6 @@
 ---
 title: "Virtualized Applications"
-description: "Virtualized Applications"
+description: "Learn which application virtualization technologies PolicyPak Application Settings Manager supports and how it manages those applications using Group Policy."
 sidebar_position: 50
 ---
 

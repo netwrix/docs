@@ -1,6 +1,6 @@
 ---
 title: "Installing Compliance Reporter Server and Client"
-description: "Installing Compliance Reporter Server and Client"
+description: "Learn how to license PPGPCR endpoints and server, install the Compliance Reporter server and Admin Console, and connect the client in multi-user mode."
 sidebar_position: 10
 ---
 # Installing Compliance Reporter Server and Client

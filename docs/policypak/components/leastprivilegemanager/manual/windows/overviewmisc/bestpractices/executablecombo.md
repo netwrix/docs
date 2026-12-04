@@ -1,6 +1,6 @@
 ---
 title: "Creating and Using Executable Combo Rules"
-description: "Creating and Using Executable Combo Rules"
+description: "Learn how to create Combo rules in PolicyPak Least Privilege Manager that match Signature and File Info together to elevate an application."
 sidebar_position: 30
 ---
 

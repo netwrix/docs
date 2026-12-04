@@ -1,6 +1,6 @@
 ---
 title: "Query an Active Directory Server (General)"
-description: "Query an Active Directory Server (General)"
+description: "Create a Host Discovery query in Enterprise Auditor to scan a domain controller for computer objects in specified containers."
 sidebar_position: 20
 ---
 

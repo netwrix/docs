@@ -1,6 +1,6 @@
 ---
 title: "How do I fully reset my Azure AD connection between Azure and PolicyPak Cloud to start over?"
-description: "How do I fully reset my Azure AD connection between Azure and PolicyPak Cloud to start over?"
+description: "Revoke permissions for the PolicyPak Azure AD Connector application, then create, activate, and sync the configuration in Netwrix PolicyPak Cloud."
 sidebar_position: 10
 ---
 

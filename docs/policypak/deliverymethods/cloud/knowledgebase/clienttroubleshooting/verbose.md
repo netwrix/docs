@@ -1,6 +1,6 @@
 ---
 title: "How to enable verbose MSIEXEC logging for the installation of PolicyPak Cloud Client MSI/Client Side Extension MSI?"
-description: "How to enable verbose MSIEXEC logging for the installation of PolicyPak Cloud Client MSI/Client Side Extension MSI?"
+description: "Learn how to run the msiexec command to create a verbose installation log file for Netwrix PolicyPak, and set where the log is saved and its level."
 sidebar_position: 200
 ---
 

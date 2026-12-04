@@ -1,6 +1,6 @@
 ---
 title: "Installation Overview"
-description: "Installation Overview"
+description: "Check Netwrix Access Information Center prerequisites: Access Analyzer solutions, service account permissions, SSL certificate, server specs, and browsers."
 sidebar_position: 20
 ---
 

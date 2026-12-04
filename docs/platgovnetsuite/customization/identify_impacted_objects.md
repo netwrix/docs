@@ -1,6 +1,6 @@
 ---
 title: "Identifying Impacted Objects"
-description: "Identifying Impacted Objects"
+description: "Find impacted customizations in Strongpoint for NetSuite using the customization list, quick search, ERD view, impact search form, and process documentation."
 sidebar_position: 40
 ---
 

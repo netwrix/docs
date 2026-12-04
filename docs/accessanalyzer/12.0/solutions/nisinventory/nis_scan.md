@@ -1,6 +1,6 @@
 ---
 title: "NIS Scan Job"
-description: "NIS Scan Job"
+description: "Configure the Access Analyzer NIS Scan job to set the NIS domain, collect user and group data from a NIS server, and review its analysis tasks."
 sidebar_position: 20
 ---
 

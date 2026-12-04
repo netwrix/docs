@@ -1,6 +1,6 @@
 ---
 title: "Domain"
-description: "Domain"
+description: "Look up the Domain object in Activity Monitor, including its attributes, outputs, policies, and master agent, with a response example."
 sidebar_position: 20
 ---
 

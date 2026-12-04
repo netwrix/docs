@@ -1,6 +1,6 @@
 ---
 title: "What are the ways I can install the PolicyPak Cloud Client on Remote Machines?"
-description: "What are the ways I can install the PolicyPak Cloud Client on Remote Machines?"
+description: "Learn the ways to install the Netwrix PolicyPak Cloud Client on remote machines, including PDQ Deploy, SCCM, MDT, VPN, Remote Assistance, MDM, and RMM tools."
 sidebar_position: 70
 ---
 

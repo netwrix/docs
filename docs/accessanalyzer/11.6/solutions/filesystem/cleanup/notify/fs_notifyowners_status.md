@@ -1,6 +1,6 @@
 ---
 title: "FS_NotifyOwners_Status Job"
-description: "FS_NotifyOwners_Status Job"
+description: "Learn how the Access Analyzer FS_NotifyOwners_Status job summarizes share owner notifications from the FS_NotifyOwners job, with its analysis task and report."
 sidebar_position: 20
 ---
 

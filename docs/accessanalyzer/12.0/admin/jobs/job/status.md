@@ -1,6 +1,6 @@
 ---
 title: "Status Node"
-description: "Status Node"
+description: "Use the Status node in Access Analyzer to view the ConnectStatus, Job Stats, Task Stats, and Messages tables for host connection, runtime details, and errors."
 sidebar_position: 10
 ---
 

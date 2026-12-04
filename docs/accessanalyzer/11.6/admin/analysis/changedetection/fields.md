@@ -1,6 +1,6 @@
 ---
 title: "Change Detection: Fields"
-description: "Change Detection: Fields"
+description: "Choose which columns Access Analyzer change detection reports on, with Check All, Uncheck All, and a combined single change record option."
 sidebar_position: 40
 ---
 

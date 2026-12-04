@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Procedure"
-description: "Upgrade Procedure"
+description: "Upgrade Access Information Center by running the new MSI without uninstalling, with config and email template customizations preserved."
 sidebar_position: 30
 ---
 

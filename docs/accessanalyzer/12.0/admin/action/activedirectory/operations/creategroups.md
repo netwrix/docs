@@ -1,6 +1,6 @@
 ---
 title: "Create Groups"
-description: "Create Groups"
+description: "Configure the Access Analyzer Active Directory action to create groups on a target, setting the OU, group name, group scope, and group type."
 sidebar_position: 40
 ---
 

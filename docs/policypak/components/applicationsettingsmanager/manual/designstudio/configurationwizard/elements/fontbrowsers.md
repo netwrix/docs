@@ -1,6 +1,6 @@
 ---
 title: "Font Browsers"
-description: "Font Browsers"
+description: "Learn how PolicyPak converts a button to a font browser, and how the Font Browser button uses one or two text boxes for the font name and size."
 sidebar_position: 60
 ---
 

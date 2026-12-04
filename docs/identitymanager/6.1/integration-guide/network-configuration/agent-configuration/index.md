@@ -1,6 +1,6 @@
 ---
 title: "Agent Configuration"
-description: "Agent Configuration"
+description: "Configure the Usercube Agent, protect credentials with RSA encryption, CyberArk Vault, or Azure Key Vault, and learn the merge priority."
 sidebar_position: 20
 ---
 

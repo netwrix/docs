@@ -1,6 +1,6 @@
 ---
 title: "appsettings.agent"
-description: "appsettings.agent"
+description: "Configure the agent for Identity Manager with connections, password reset settings, additional databases, OpenID information, and task configuration."
 sidebar_position: 20
 ---
 

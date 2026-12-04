@@ -1,6 +1,6 @@
 ---
 title: "If multiple Least Privilege Manager rules would apply, which rule takes precedence?"
-description: "If multiple Least Privilege Manager rules would apply, which rule takes precedence?"
+description: "Learn the order PPLPM uses to evaluate Least Privilege Manager rules, from explicit computer and user rules to inherited parent rules and SecureRun."
 sidebar_position: 50
 ---
 

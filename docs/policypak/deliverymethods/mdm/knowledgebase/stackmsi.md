@@ -1,6 +1,6 @@
 ---
 title: "How can I \"stack\" PolicyPak MSIs so the XML items inside the MSI execute in a predictable order?"
-description: "How can I \"stack\" PolicyPak MSIs so the XML items inside the MSI execute in a predictable order?"
+description: "Learn how to control the processing order of XML items in Netwrix PolicyPak Exporter MSIs using Enable Priority Mode and the Policy Layer field."
 sidebar_position: 10
 ---
 

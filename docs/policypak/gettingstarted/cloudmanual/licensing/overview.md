@@ -1,6 +1,6 @@
 ---
 title: "Licensing with PolicyPak Cloud Components"
-description: "Licensing with PolicyPak Cloud Components"
+description: "Learn how Netwrix PolicyPak Cloud licensing works for the Legacy, SaaS, Professional, and Enterprise editions, with post-pay billing examples."
 sidebar_position: 60
 ---
 

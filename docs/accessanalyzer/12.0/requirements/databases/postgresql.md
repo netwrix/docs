@@ -1,6 +1,6 @@
 ---
 title: "Target PostgreSQL Requirements, Permissions, and Ports"
-description: "Target PostgreSQL Requirements, Permissions, and Ports"
+description: "Review the requirements, permissions, and firewall ports Access Analyzer needs to scan PostgreSQL databases, including TCP 389 and the default port 5432."
 sidebar_position: 50
 ---
 

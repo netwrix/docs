@@ -1,6 +1,6 @@
 ---
 title: "Adjust DHCP Server Operational Log Settings"
-description: "Adjust DHCP Server Operational Log Settings"
+description: "Learn how to set the DHCP Server Operational log size to 4 GB and choose a retention method in Event Viewer so 1Secure can monitor DHCP changes."
 sidebar_position: 70
 ---
 

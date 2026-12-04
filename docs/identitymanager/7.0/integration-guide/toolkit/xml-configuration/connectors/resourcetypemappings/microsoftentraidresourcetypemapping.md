@@ -1,6 +1,6 @@
 ---
 title: "Microsoft EntraID Resource Type Mapping"
-description: "Microsoft EntraID Resource Type Mapping"
+description: "Configure a Microsoft Entra ID resource type mapping in Identity Manager with connection, object class, and invitation properties."
 sidebar_position: 10
 ---
 

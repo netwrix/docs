@@ -1,6 +1,6 @@
 ---
 title: "Creating SoD Rules"
-description: "Creating SoD Rules"
+description: "Learn how to create SoD rules in Strongpoint for NetSuite, set role or permission-based controls, add restrictions, and bulk import rules from a CSV file."
 sidebar_position: 20
 ---
 

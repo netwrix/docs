@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online"
-description: "SharePoint Online"
+description: "Add a SharePoint Online integration in Netwrix 1Secure to deliver subscribed Activity and Risk Assessment Dashboard reports to a SharePoint folder."
 sidebar_position: 30
 ---
 

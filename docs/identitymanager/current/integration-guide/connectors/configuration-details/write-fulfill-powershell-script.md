@@ -1,6 +1,6 @@
 ---
 title: "Write a PowerShell Script for Provisioning"
-description: "Write a PowerShell Script for Provisioning"
+description: "Learn how to write a PowerShell script for the PowerShellProv connector in Identity Manager, from checking ChangeType to processing orders and logging."
 sidebar_position: 100
 ---
 

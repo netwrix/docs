@@ -1,6 +1,6 @@
 ---
 title: "MySQL Solution"
-description: "MySQL Solution"
+description: "Learn how Access Analyzer for MySQL shows where MySQL databases and sensitive data exist, who has access, and which platforms, licenses, and job groups apply."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Client"
-description: "Client"
+description: "See which browsers Privilege Secure supports, including Edge Chromium, Chrome, Safari, and Firefox, and turn off compatibility mode."
 sidebar_position: 20
 ---
 

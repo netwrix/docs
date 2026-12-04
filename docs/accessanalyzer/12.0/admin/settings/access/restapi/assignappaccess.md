@@ -1,6 +1,6 @@
 ---
 title: "Assign Application Access through the Web Service"
-description: "Assign Application Access through the Web Service"
+description: "Assign an application access to database objects through the Web Service in Access Analyzer, then generate a Client ID and Client secret with an expiration."
 sidebar_position: 10
 ---
 

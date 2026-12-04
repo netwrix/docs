@@ -1,6 +1,6 @@
 ---
 title: "Why do I see slowdowns on my machines when PolicyPak Preferences is licensed and computers domain joined? Can this be worked around?"
-description: "Why do I see slowdowns on my machines when PolicyPak Preferences is licensed and computers domain joined? Can this be worked around?"
+description: "Learn why slowdowns can occur on domain joined computers when Netwrix PolicyPak Preferences is licensed, and how to un-license the component."
 sidebar_position: 40
 ---
 

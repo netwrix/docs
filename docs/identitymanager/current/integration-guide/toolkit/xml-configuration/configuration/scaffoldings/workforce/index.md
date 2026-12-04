@@ -1,6 +1,6 @@
 ---
 title: "Workforce"
-description: "Workforce"
+description: "Explore the Usercube modules that generate default settings, access control rules from composite profiles, and the workforce repository."
 sidebar_position: 10
 ---
 

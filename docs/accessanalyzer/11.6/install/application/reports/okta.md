@@ -1,6 +1,6 @@
 ---
 title: "Creating an Application and Attributes in Okta"
-description: "Creating an Application and Attributes in Okta"
+description: "Create an Enterprise Auditor application in Okta using the WS-Fed template, add attributes, and configure multi-factor authentication."
 sidebar_position: 90
 ---
 

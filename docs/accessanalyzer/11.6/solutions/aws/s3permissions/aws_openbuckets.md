@@ -1,6 +1,6 @@
 ---
 title: "AWS_OpenBuckets Job"
-description: "AWS_OpenBuckets Job"
+description: "Use the Access Analyzer AWS_OpenBuckets job to find AWS S3 buckets with permissions assigned to everyone, and review its Open Buckets report."
 sidebar_position: 30
 ---
 

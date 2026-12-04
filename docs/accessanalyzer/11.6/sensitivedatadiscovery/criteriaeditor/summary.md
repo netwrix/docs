@@ -1,6 +1,6 @@
 ---
 title: "Summary Criteria"
-description: "Summary Criteria"
+description: "Configure Summary criteria in Access Analyzer by combining Keyword and Regular Expression (Pattern) sub-criteria, match type, and character proximity settings."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Revoke Company's Certificate"
-description: "Revoke Company's Certificate"
+description: "Revoke your company's certificate in PolicyPak Cloud to re-issue the x509 certificate if a Cloud client MSI is lost or unexpected machines appear."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: ".Active Directory Inventory Solution"
-description: ".Active Directory Inventory Solution"
+description: "Learn how Access Analyzer collects user, group membership, and computer details from domains, with required permissions, ports, and jobs."
 sidebar_position: 10
 ---
 

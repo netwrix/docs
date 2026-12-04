@@ -1,6 +1,6 @@
 ---
 title: "Azure"
-description: "Azure"
+description: "Configure the Identity Manager Azure connector to export Azure resources, role definitions, and role assignments to CSV files."
 sidebar_position: 20
 ---
 

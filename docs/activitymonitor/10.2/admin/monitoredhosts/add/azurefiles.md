@@ -1,6 +1,6 @@
 ---
 title: "Azure Files"
-description: "Add Azure Files Storage Accounts"
+description: "Learn how to add Azure Files storage accounts to Activity Monitor, connect with a Tenant ID, Client ID, and Client Secret, and choose accounts to monitor."
 sidebar_position: 11
 ---
 

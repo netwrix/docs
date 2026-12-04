@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud Portal - Adding new company admins - Quickstart"
-description: "PolicyPak Cloud Portal - Adding new company admins - Quickstart"
+description: "Learn how to request a new company admin in the Netwrix PolicyPak Cloud Portal and how Company Admin Manager admins approve or reject the request."
 sidebar_position: 20
 ---
 

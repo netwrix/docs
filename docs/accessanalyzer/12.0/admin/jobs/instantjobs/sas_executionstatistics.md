@@ -1,6 +1,6 @@
 ---
 title: "SAS_ExecutionStatistics Job"
-description: "SAS_ExecutionStatistics Job"
+description: "Use the SAS_ExecutionStatistics Job in Access Analyzer to track job and analysis performance history and find tasks with abnormally long run times."
 sidebar_position: 50
 ---
 

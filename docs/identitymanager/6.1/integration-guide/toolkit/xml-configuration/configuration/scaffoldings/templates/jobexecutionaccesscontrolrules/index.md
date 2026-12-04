@@ -1,6 +1,6 @@
 ---
 title: "JobExecutionAccessControlRules"
-description: "JobExecutionAccessControlRules"
+description: "Assign a profile the rights to execute any job and view all job instances, task instances, and logs with this Identity Manager scaffolding."
 sidebar_position: 50
 ---
 

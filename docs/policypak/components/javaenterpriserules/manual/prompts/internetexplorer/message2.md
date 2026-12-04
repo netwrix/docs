@@ -1,6 +1,6 @@
 ---
 title: "IE Message 2"
-description: "IE Message 2"
+description: "PolicyPak: stop the Internet Explorer Java message about opening outside of Protected mode by setting Group Policy Preferences registry values."
 sidebar_position: 20
 ---
 

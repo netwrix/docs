@@ -1,6 +1,6 @@
 ---
 title: "Create a Connection"
-description: "Create a Connection"
+description: "Learn how to create a connection in a connector in Identity Manager, choose a package, refresh schemas, and verify the connection with Check Connection."
 sidebar_position: 30
 ---
 

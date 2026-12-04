@@ -1,6 +1,6 @@
 ---
 title: "System"
-description: "System"
+description: "Set log level, log targets, retention, and maximum database size in Netwrix Data Classification, and export your configuration for support."
 sidebar_position: 60
 ---
 

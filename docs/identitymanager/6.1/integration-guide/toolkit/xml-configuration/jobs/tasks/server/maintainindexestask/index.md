@@ -1,6 +1,6 @@
 ---
 title: "MaintainIndexesTask"
-description: "MaintainIndexesTask"
+description: "Maintain indexes, update statistics for all database tables, and clean up data inconsistencies in Identity Manager, with threshold settings."
 sidebar_position: 110
 ---
 

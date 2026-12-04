@@ -1,6 +1,6 @@
 ---
 title: "Finding Change Requests from Jira"
-description: "Finding Change Requests from Jira"
+description: "Create a Saved Search in Strongpoint for NetSuite that filters on Originated system to list change requests that came from Jira."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "I'm having trouble running the Licensing Tool (LT) and counting computers with Intune. What troubleshooting information can I send PolicyPak support?"
-description: "I'm having trouble running the Licensing Tool (LT) and counting computers with Intune. What troubleshooting information can I send PolicyPak support?"
+description: "Run PowerShell commands in an elevated session to collect Intune computer count output and send the screenshots or Output.txt file to PolicyPak support."
 sidebar_position: 60
 ---
 

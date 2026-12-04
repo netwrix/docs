@@ -1,6 +1,6 @@
 ---
 title: "**Risk Management**"
-description: "**Risk Management**"
+description: "Learn how Identity Manager Risk Management identifies segregation of duties and high privilege risks and scores identities for audits."
 sidebar_position: 40
 ---
 

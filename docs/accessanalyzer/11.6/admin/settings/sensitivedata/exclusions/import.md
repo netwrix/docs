@@ -1,6 +1,6 @@
 ---
 title: "Importing False Positive Exclusion Filters"
-description: "Importing False Positive Exclusion Filters"
+description: "Import a TXT file of file paths into Enterprise Auditor to exclude those files from Sensitive Data reports, choosing a source and criteria."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Upgrade to the Latest Version"
-description: "Upgrade to the Latest Version"
+description: "Learn how to upgrade Netwrix Data Classification to 5.8, including prerequisites, backups, stopping services, DQS environments, and updating taxonomies."
 sidebar_position: 50
 ---
 

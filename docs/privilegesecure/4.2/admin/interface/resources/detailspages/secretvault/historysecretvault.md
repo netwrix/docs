@@ -1,6 +1,6 @@
 ---
 title: "History Tab for Secret Vault"
-description: "History Tab for Secret Vault"
+description: "Use the History tab in Privilege Secure to search session history for a Secret Vault resource, view session logs, and check status, user, and policy."
 sidebar_position: 30
 ---
 

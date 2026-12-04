@@ -1,6 +1,6 @@
 ---
 title: "ManageAccounts"
-description: "ManageAccounts"
+description: "Give a profile access to the Manage Accounts button for users of an entity type in Identity Manager, and grant permissions to see their accounts."
 sidebar_position: 10
 ---
 

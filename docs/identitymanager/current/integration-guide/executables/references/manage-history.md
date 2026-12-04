@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Manage-History"
-description: "Usercube-Manage-History"
+description: "Purge old history, optimize versions, and remove duplicates in the Usercube database to reduce its size and enhance database performance."
 sidebar_position: 260
 ---
 

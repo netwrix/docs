@@ -1,6 +1,6 @@
 ---
 title: "Bad User ID (by User)"
-description: "Bad User ID (by User) Analytic Type"
+description: "Learn how to configure the Bad User ID (by user) analytic in Netwrix Threat Prevention to detect failed logins from non-existing accounts and review incidents."
 sidebar_position: 20
 ---
 

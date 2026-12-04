@@ -1,6 +1,6 @@
 ---
 title: "How can I best install PolicyPak Cloud for remote clients over a slow link/internet connection?"
-description: "How can I best install PolicyPak Cloud for remote clients over a slow link/internet connection?"
+description: "Learn how to install the Netwrix PolicyPak Cloud client on remote machines with slow internet by deploying the Client-Side Extension MSI offline first."
 sidebar_position: 80
 ---
 

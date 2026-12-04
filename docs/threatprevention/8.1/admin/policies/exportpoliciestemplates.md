@@ -1,6 +1,6 @@
 ---
 title: "Export Policies and Templates Window"
-description: "Export Policies and Templates Window"
+description: "Export selected policy or template configurations to an XML file in Threat Prevention, with optional notes and password encryption of sensitive fields."
 sidebar_position: 30
 ---
 

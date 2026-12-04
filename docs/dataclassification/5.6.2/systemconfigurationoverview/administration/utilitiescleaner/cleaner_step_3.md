@@ -1,6 +1,6 @@
 ---
 title: "Step 3: Summary"
-description: "Step 3: Summary"
+description: "Review the selected operation and its options in Data Classification, then click Next to confirm and start the maintenance operation."
 sidebar_position: 30
 ---
 

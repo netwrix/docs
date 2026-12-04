@@ -1,6 +1,6 @@
 ---
 title: "Change Email"
-description: "Change Email"
+description: "Learn how to change your email address in PolicyPak by confirming the change from both the original and new addresses with 2FA style codes."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "XML Data Files from PolicyPak Preferences Manager"
-description: "XML Data Files from PolicyPak Preferences Manager"
+description: "Create XML data files from Group Policy Preference items in PolicyPak by dragging them from the MMC console or exporting items from an existing GPO."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How can I fix MMC display problems when my admin console uses high DPI?"
-description: "How can I fix MMC display problems when my admin console uses high DPI?"
+description: "Fix PolicyPak MMC display problems on high DPI admin consoles by using the Group Policy editor to set a policy that applies only to the admin station."
 sidebar_position: 50
 ---
 

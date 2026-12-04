@@ -1,6 +1,6 @@
 ---
 title: "Software Package Manager + Deploying Applications via WinGet"
-description: "Software Package Manager + Deploying Applications via WinGet"
+description: "Watch a video on using Netwrix PolicyPak Software Package Manager to mass deploy applications with WinGet and keep them updated."
 sidebar_position: 10
 ---
 # Software Package Manager + Deploying Applications via WinGet

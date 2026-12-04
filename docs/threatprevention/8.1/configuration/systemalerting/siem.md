@@ -1,6 +1,6 @@
 ---
 title: "SIEM Tab"
-description: "SIEM Tab"
+description: "Configure a SIEM server and profiles in Netwrix Threat Prevention, assign them to events, set suppression times, and add custom SIEM mapping files."
 sidebar_position: 30
 ---
 

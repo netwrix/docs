@@ -1,6 +1,6 @@
 ---
 title: "Oracle_SensitiveDataActivity Job"
-description: "Oracle_SensitiveDataActivity Job"
+description: "Use this Access Analyzer job to view DML activity (UPDATE, INSERT, DELETE, TRUNCATE) against Oracle objects containing sensitive data."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "What are the two ways that can I install the GPMC on my Admin Station (Server or Windows 10) machine?"
-description: "What are the two ways that can I install the GPMC on my Admin Station (Server or Windows 10) machine?"
+description: "Learn how to install the GPMC on a server through Server Manager or on Windows 10 with RSAT tools or a DISM command before installing Netwrix PolicyPak."
 sidebar_position: 30
 ---
 

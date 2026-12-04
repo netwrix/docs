@@ -1,6 +1,6 @@
 ---
 title: "GroupPolicy: Category"
-description: "GroupPolicy: Category"
+description: "Choose a query category in the Access Analyzer GroupPolicy Data Collector: Group Policy Objects, Policies State, Policies State for all GPOs, or Local policies."
 sidebar_position: 10
 ---
 

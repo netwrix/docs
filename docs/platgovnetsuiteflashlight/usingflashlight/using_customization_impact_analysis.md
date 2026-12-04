@@ -1,6 +1,6 @@
 ---
 title: "Using Customization Impact Analysis"
-description: "Using Customization Impact Analysis"
+description: "Run the Customization Impact Search in Strongpoint for NetSuite Flashlight to see which scripts, workflows, and searches depend on a field before you change it."
 sidebar_position: 60
 ---
 

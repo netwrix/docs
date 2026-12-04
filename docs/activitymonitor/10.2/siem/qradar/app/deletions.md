@@ -1,6 +1,6 @@
 ---
 title: "Deletions Dashboard"
-description: "Deletions Dashboard"
+description: "View deletion event timelines, the top five users, and the latest events in the Netwrix Activity Monitor App for QRadar, and adjust the time interval."
 sidebar_position: 40
 ---
 

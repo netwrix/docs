@@ -1,6 +1,6 @@
 ---
 title: "Configure Box for Crawling"
-description: "Configure Box for Crawling"
+description: "Set up a custom Box app so Netwrix Data Classification can crawl your Box content: check API call limits, create a JWT app, and authorize it."
 sidebar_position: 10
 ---
 

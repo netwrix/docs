@@ -1,6 +1,6 @@
 ---
 title: "List Segments Field Can't be Edited"
-description: "List Segments Field Can't be Edited"
+description: "Resolve a gray Number of Rows in List Segments field in Strongpoint for NetSuite using General Preferences and Overriding Preferences."
 sidebar_position: 30
 ---
 

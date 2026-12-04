@@ -1,6 +1,6 @@
 ---
 title: "AWS: Login Roles"
-description: "AWS: Login Roles"
+description: "Add the AWS roles Access Analyzer uses to scan AWS accounts, import them from a CSV file, and set the maximum session duration in hours."
 sidebar_position: 20
 ---
 

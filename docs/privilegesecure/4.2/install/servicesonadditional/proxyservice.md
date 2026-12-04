@@ -1,6 +1,6 @@
 ---
 title: "Proxy Service Install"
-description: "Proxy Service Install"
+description: "Install the NPS Proxy Service on a remote server and register it with the proxy server for Netwrix Privilege Secure."
 sidebar_position: 10
 ---
 

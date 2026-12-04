@@ -1,6 +1,6 @@
 ---
 title: "Copying and Pasting Valid PolicyPak Items"
-description: "Copying and Pasting Valid PolicyPak Items"
+description: "Learn how to paste a Group Policy Preference item into the PolicyPak Exporter from the clipboard and use Validate, which changes to Save on success."
 sidebar_position: 20
 ---
 

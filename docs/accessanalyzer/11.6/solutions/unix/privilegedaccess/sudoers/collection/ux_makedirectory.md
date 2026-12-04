@@ -1,6 +1,6 @@
 ---
 title: "UX_MakeDirectory Job"
-description: "UX_MakeDirectory Job"
+description: "Learn how the UX_MakeDirectory job uses the Unix Data Collector to create a temporary Enterprise Auditor directory on the target host for UX_ParseSudoers."
 sidebar_position: 10
 ---
 

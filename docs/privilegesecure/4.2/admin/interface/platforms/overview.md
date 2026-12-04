@@ -1,6 +1,6 @@
 ---
 title: "Platforms Page"
-description: "Platforms Page"
+description: "Use the Platforms page in Privilege Secure to apply default configurations across resources by platform type, and to copy, search, or delete platforms."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Proxy Mode with Applet Permissions"
-description: "Proxy Mode with Applet Permissions"
+description: "Learn the permissions, privileges, and account requirements for File System scans in Proxy Mode with Applet in Access Analyzer, and how to verify the setup."
 sidebar_position: 10
 ---
 

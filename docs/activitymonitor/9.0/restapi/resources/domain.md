@@ -1,6 +1,6 @@
 ---
 title: "Domain"
-description: "Domain"
+description: "Look up the attributes Activity Monitor returns for a domain, including outputs, domain controllers, the Master agent, and policies."
 sidebar_position: 20
 ---
 

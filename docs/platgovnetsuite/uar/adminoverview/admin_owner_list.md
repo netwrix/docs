@@ -1,6 +1,6 @@
 ---
 title: "Owner List"
-description: "Owner List"
+description: "Add, change, or remove role owners in Strongpoint for NetSuite user access reviews, filter the list, and export owner change notes."
 sidebar_position: 10
 ---
 

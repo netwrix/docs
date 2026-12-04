@@ -1,6 +1,6 @@
 ---
 title: "Custom Reports"
-description: "Custom Reports"
+description: "Learn how to create, modify, and delete custom reports in 1Secure by saving a filter set, so you don't have to rebuild it each time."
 sidebar_position: 50
 ---
 

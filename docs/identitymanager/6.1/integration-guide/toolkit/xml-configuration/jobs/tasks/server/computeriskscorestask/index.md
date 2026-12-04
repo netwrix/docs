@@ -1,6 +1,6 @@
 ---
 title: "ComputeRiskScoresTask"
-description: "ComputeRiskScoresTask"
+description: "Learn how the Identity Manager ComputeRiskScoresTask updates risk scores using risk settings, including its BatchSize, Dirty, and Identifier properties."
 sidebar_position: 30
 ---
 

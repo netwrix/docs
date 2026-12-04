@@ -1,6 +1,6 @@
 ---
 title: "Authentication Tab"
-description: "Authentication Tab"
+description: "Configure Netwrix Activity Monitor authentication filters for a domain, including hosts, IP addresses, servers, users, protocols, and Forged PAC detection."
 sidebar_position: 30
 ---
 

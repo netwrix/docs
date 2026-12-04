@@ -1,6 +1,6 @@
 ---
 title: "Step 3: Prepare a management station to create PolicyPak policies"
-description: "Step 3: Prepare a management station to create PolicyPak policies"
+description: "Set up a PolicyPak management station by installing the Admin Console MSI on a machine joined to Active Directory or on a local machine."
 sidebar_position: 30
 ---
 

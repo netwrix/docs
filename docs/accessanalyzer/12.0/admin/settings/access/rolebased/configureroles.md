@@ -1,6 +1,6 @@
 ---
 title: "Configuring Roles"
-description: "Configuring Roles"
+description: "Configure Access Analyzer roles for a least privilege access model: set up the installation account, create SQL Server database roles, and assign users to them."
 sidebar_position: 40
 ---
 

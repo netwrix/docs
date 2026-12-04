@@ -1,6 +1,6 @@
 ---
 title: "Configure Microsoft Exchange for Crawling and Classification"
-description: "Configure Microsoft Exchange for Crawling and Classification"
+description: "Configure Exchange permissions for Netwrix Data Classification, using Basic authentication for on-premise servers and Modern authentication for Exchange Online."
 sidebar_position: 30
 ---
 

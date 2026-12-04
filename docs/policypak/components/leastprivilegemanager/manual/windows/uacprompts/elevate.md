@@ -1,6 +1,6 @@
 ---
 title: "Elevating Least Privilege Manager Helper Tools"
-description: "Elevating Least Privilege Manager Helper Tools"
+description: "Learn how to elevate the PolicyPak Least Privilege Manager Helper Tools with preconfigured rules from the PolicyPak Portal so users avoid UAC prompts."
 sidebar_position: 10
 ---
 

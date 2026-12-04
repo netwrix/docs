@@ -1,6 +1,6 @@
 ---
 title: "Import Virtual Machine from Image to Hyper-V"
-description: "Import Virtual Machine from Image to Hyper-V"
+description: "Import the Netwrix Data Classification virtual appliance into Hyper-V Manager with the Import virtual machine wizard, then start the new virtual machine."
 sidebar_position: 50
 ---
 

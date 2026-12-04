@@ -1,6 +1,6 @@
 ---
 title: "Host Investigation Dashboard"
-description: "Host Investigation Dashboard"
+description: "Learn how to open the Host Investigation dashboard in Activity Monitor by searching a host IP address and review file activity, users, resources, and offenses."
 sidebar_position: 60
 ---
 

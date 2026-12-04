@@ -1,6 +1,6 @@
 ---
 title: "Login Restrictions Editor"
-description: "Login Restrictions Editor"
+description: "Set login restrictions per admin in PolicyPak by specifying an IP address or IP range to allow or block logins, instead of applying them per company."
 sidebar_position: 30
 ---
 

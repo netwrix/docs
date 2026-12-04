@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Review Activity Monitor server requirements, including supported Windows operating systems, RAM, processor, disk space, .NET Framework, and agent types."
 sidebar_position: 20
 ---
 

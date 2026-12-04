@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Taskbar Manager: Quick Demo"
-description: "PolicyPak Taskbar Manager: Quick Demo"
+description: "Watch a demo of PolicyPak Taskbar Manager pinning icons to the Windows 10 Taskbar with Group Policy, SCCM, or MDM, using Merge or Replace mode."
 sidebar_position: 30
 ---
 # PolicyPak Taskbar Manager: Quick Demo

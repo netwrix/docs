@@ -1,6 +1,6 @@
 ---
 title: "How must I configure my Anti-virus or system-level software to work with PolicyPak CSE?"
-description: "How must I configure my Anti-virus or system-level software to work with PolicyPak CSE?"
+description: "Learn which PolicyPak processes, folders, and DLLs to exclude so Antivirus and security software such as Sophos, Defender, and Carbon Black work with CSE."
 sidebar_position: 20
 ---
 

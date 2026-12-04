@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations"
-description: "Recommended Configurations"
+description: "Review recommended Access Analyzer settings for the Azure SQL 0.Collection Job Group: dependencies, host list, Connection Profile, schedule, and run order."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Notification"
-description: "Notification"
+description: "Set up the SMTP server, authentication, encryption, and sender information for Enterprise Auditor email notifications, and send a test email."
 sidebar_position: 80
 ---
 

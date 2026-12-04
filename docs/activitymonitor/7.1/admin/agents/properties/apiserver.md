@@ -1,6 +1,6 @@
 ---
 title: "API Server Tab"
-description: "API Server Tab"
+description: "Enable API access on an Activity Monitor agent, set the server port, register applications, and whitelist IPv4 or IPv6 hosts."
 sidebar_position: 40
 ---
 

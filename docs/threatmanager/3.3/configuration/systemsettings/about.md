@@ -1,6 +1,6 @@
 ---
 title: "About Threat Manager Page"
-description: "About Threat Manager Page"
+description: "Find the Threat Manager application version and copyright details, and view third-party licenses by expanding each entry or opening its external license page."
 sidebar_position: 50
 ---
 

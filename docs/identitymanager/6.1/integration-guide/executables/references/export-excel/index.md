@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Export-Excel"
-description: "Usercube-Export-Excel"
+description: "Export XLSX sheets to CSV files with Identity Manager, and skip lines, trim values, ignore sheets, or use a regex file name."
 sidebar_position: 140
 ---
 

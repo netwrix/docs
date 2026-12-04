@@ -1,6 +1,6 @@
 ---
 title: "Best Practices"
-description: "Best Practices"
+description: "Learn what to do and avoid in Enterprise Auditor, such as scoping queries, using service accounts, and what details to give support."
 sidebar_position: 50
 ---
 

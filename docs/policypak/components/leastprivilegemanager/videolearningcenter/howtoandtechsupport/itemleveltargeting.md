@@ -1,6 +1,6 @@
 ---
 title: "Least Privilege Manager: Use Item Level Targeting to hone in when rules apply."
-description: "Least Privilege Manager: Use Item Level Targeting to hone in when rules apply."
+description: "Learn how to use Item Level Targeting in Netwrix PolicyPak Least Privilege Manager to apply rules only by operating system, security group, or IP address."
 sidebar_position: 100
 ---
 # Least Privilege Manager: Use Item Level Targeting to hone in when rules apply.

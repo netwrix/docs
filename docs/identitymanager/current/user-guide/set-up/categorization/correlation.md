@@ -1,6 +1,6 @@
 ---
 title: "Correlate Resources"
-description: "Correlate Resources"
+description: "Learn how to create correlation rules in Identity Manager that match accounts to their owners, set confidence rates, and verify the results."
 sidebar_position: 20
 ---
 

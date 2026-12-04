@@ -1,6 +1,6 @@
 ---
 title: "AccessCertificationOwnerFilter"
-description: "AccessCertificationOwnerFilter"
+description: "Define the scope of entitlement assignments to certify in a Usercube access certification campaign by filtering on owner attributes and risk."
 sidebar_position: 30
 ---
 

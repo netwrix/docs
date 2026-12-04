@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud Event Forwarding to Splunk"
-description: "PolicyPak Cloud Event Forwarding to Splunk"
+description: "Set up an Event Forwarder in Netwrix PolicyPak Cloud to send Least Privilege Manager logs to Splunk, then check forwarded events. Removed as of 25.8.4354."
 sidebar_position: 20
 ---
 

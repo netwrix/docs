@@ -1,6 +1,6 @@
 ---
 title: "Hitachi"
-description: "Hitachi"
+description: "Learn how to add a Hitachi NAS host to Activity Monitor, set the log path and operations to monitor, and send activity to a log file or Syslog server."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SIEM Dashboards"
-description: "SIEM Dashboards"
+description: "Learn how Threat Prevention integrates with SIEM dashboards, including IBM QRadar and Splunk for Active Directory and Threat Hunting, and view syslog output."
 sidebar_position: 90
 ---
 

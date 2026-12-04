@@ -1,5 +1,6 @@
 ---
 title: "Resource"
+description: "Identity Manager API reference for getting, creating, updating, and deleting resources by entity type and identifier, with query and paging options."
 sidebar_position: 10
 ---
 

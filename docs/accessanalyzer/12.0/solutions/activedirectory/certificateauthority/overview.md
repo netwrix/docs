@@ -1,6 +1,6 @@
 ---
 title: "7.Certificate Authority Job Group"
-description: "7.Certificate Authority Job Group"
+description: "Review Access Analyzer Certificate Authority settings, permissions, and access rights, and spot certificate requests that might expire soon."
 sidebar_position: 70
 ---
 

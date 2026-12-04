@@ -1,6 +1,6 @@
 ---
 title: "User Behavior Analytics Dashboard"
-description: "User Behavior Analytics Dashboard"
+description: "Review potential behavior anomalies and analyzed authentication events over a specified time interval in the Threat Prevention dashboard."
 sidebar_position: 70
 ---
 

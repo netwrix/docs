@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Solution"
-description: "Active Directory Solution"
+description: "Find RAM, CPU, and disk space requirements for the Netwrix Enterprise Auditor Console and SQL Server when using the Active Directory Solution."
 sidebar_position: 10
 ---
 

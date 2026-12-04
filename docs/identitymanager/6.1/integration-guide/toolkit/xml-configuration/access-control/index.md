@@ -1,6 +1,6 @@
 ---
 title: "Access Control"
-description: "Access Control"
+description: "Find Identity Manager access control topics for AccessControlPermission, AccessControlRule, AssignedProfile, OpenIdClient, Profile, and ProfileContext."
 sidebar_position: 10
 ---
 

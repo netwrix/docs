@@ -1,6 +1,6 @@
 ---
 title: "Why can't I opt out of Emails when I'm an PolicyPak Customer?"
-description: "Why can't I opt out of Emails when I'm an PolicyPak Customer?"
+description: "Learn why PolicyPak customers can't opt out of emails, which help keep your product up to date and free of bugs and make you aware of security concerns."
 sidebar_position: 30
 ---
 

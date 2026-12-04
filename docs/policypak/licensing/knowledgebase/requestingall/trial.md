@@ -1,6 +1,6 @@
 ---
 title: "What is the fastest way to get started in an PolicyPak trial, without running the License Request Tool?"
-description: "What is the fastest way to get started in an PolicyPak trial, without running the License Request Tool?"
+description: "Start a Netwrix PolicyPak trial fast without the License Request Tool by renaming a computer or giving your domain name, Intune company name, or UPN."
 sidebar_position: 10
 ---
 

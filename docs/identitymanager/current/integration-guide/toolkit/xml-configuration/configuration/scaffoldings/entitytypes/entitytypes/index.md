@@ -1,6 +1,6 @@
 ---
 title: "Entity Types"
-description: "Entity Types"
+description: "Browse Identity Manager entity type references for connector mappings, display names, display tables, menu items, search bars, and report item menus."
 sidebar_position: 10
 ---
 

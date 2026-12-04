@@ -1,6 +1,6 @@
 ---
 title: "Applet Mode Permissions"
-description: "Applet Mode Permissions"
+description: "Learn the account, folder WRITE access, .NET Framework, and Remote Registry requirements for File System scans in applet mode in Access Analyzer."
 sidebar_position: 10
 ---
 

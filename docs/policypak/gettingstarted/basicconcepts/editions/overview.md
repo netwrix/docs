@@ -1,6 +1,6 @@
 ---
 title: "Editions, Solutions, Paks, and Policies"
-description: "Editions, Solutions, Paks, and Policies"
+description: "See which solutions, Paks, and policies come with each Netwrix PolicyPak edition, and which solution methods each edition allows."
 sidebar_position: 10
 ---
 

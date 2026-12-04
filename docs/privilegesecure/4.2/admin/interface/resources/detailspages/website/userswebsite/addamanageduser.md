@@ -1,6 +1,6 @@
 ---
 title: "Add a Managed User Window"
-description: "Add a Managed User Window"
+description: "Learn how to add or edit a managed user account on a Website resource in Privilege Secure, including display name, username, and password."
 sidebar_position: 10
 ---
 

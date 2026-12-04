@@ -1,6 +1,6 @@
 ---
 title: "AccessCertificationDataFilter"
-description: ""
+description: "Set which entitlement assignments an Identity Manager Access Certification Campaign covers, filtering by category, resource type, and tags."
 sidebar_position: 2
 ---
 

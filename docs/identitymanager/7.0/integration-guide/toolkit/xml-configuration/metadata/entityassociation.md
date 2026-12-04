@@ -1,6 +1,6 @@
 ---
 title: "EntityAssociation"
-description: ""
+description: "Model one-to-many and many-to-many associations in Identity Manager metadata, with XML examples and a reference of the properties."
 sidebar_position: 4
 ---
 

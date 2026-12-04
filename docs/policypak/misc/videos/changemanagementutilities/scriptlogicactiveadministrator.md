@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and Quest (ScriptLogic) ActiveAdministrator"
-description: "PolicyPak and Quest (ScriptLogic) ActiveAdministrator"
+description: "Watch how Netwrix PolicyPak works alongside ActiveAdministrator to manage GPOs, including check-out, check-in, and publishing from the GPO repository."
 sidebar_position: 50
 ---
 

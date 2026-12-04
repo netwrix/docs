@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Activity Auditing Configuration"
-description: "Active Directory Activity Auditing Configuration"
+description: "Set up Activity Monitor to provide Active Directory domain activity to Access Analyzer using an API server or a File Archive Repository."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Multi-User Environments"
-description: "Multi-User Environments"
+description: "Learn how to enable user locking in Data Classification so multiple users can lock classes in Taxonomy Manager and avoid overwriting each other's edits."
 sidebar_position: 10
 ---
 

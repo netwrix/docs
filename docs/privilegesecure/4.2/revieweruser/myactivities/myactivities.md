@@ -1,6 +1,6 @@
 ---
 title: "My Activities Page"
-description: "My Activities Page"
+description: "Learn how Privilege Secure shows your activities as cards, sorted alphabetically or by Access Policy, and how to create an Activity Session."
 sidebar_position: 30
 ---
 

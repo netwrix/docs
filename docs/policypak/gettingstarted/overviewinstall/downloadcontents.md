@@ -1,6 +1,6 @@
 ---
 title: "Step 1: Get the download and inspect its contents"
-description: "Step 1: Get the download and inspect its contents"
+description: "Extract the downloaded PolicyPak ZIP and the three ZIP files inside it, then learn which unpacked folders you need to begin installation."
 sidebar_position: 10
 ---
 

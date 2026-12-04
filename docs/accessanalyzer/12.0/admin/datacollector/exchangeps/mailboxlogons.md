@@ -1,6 +1,6 @@
 ---
 title: "ExchangePS: Mailbox Logons"
-description: "ExchangePS: Mailbox Logons"
+description: "Define which mailbox logon events to return in Access Analyzer by selecting Delegate, Admin, or Owner logons and setting a date range."
 sidebar_position: 80
 ---
 

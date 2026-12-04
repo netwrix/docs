@@ -1,6 +1,6 @@
 ---
 title: "Active Directory"
-description: "Active Directory"
+description: "Set up the Usercube Active Directory connector to export and fulfill users and groups, including prerequisites and connection attributes."
 sidebar_position: 10
 ---
 

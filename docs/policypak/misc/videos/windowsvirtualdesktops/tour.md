@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak + Windows Virtual Desktop .. Better Together Tour"
-description: "PolicyPak + Windows Virtual Desktop .. Better Together Tour"
+description: "See how Netwrix PolicyPak adds icon visibility on the Start Screen and Taskbar and gets the right browser for the right website."
 sidebar_position: 80
 ---
 

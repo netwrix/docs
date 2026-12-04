@@ -1,6 +1,6 @@
 ---
 title: "EX_SendAs Job"
-description: "EX_SendAs Job"
+description: "Learn how the Access Analyzer EX_SendAs job uses the ExchangePS Data Collector to collect Active Directory rights applied to Exchange mailboxes."
 sidebar_position: 40
 ---
 

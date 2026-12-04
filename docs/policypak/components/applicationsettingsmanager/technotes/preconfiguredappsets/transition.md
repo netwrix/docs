@@ -1,6 +1,6 @@
 ---
 title: "Firefox: How do I make Application Settings Manager work with Firefox 115 and later (and how do I transition existing settings?"
-description: "Firefox: How do I make Application Settings Manager work with Firefox 115 and later (and how do I transition existing settings?"
+description: "Learn how to make Netwrix PolicyPak Application Settings Manager work with Firefox ESR 115 and later and transition existing settings."
 sidebar_position: 90
 ---
 

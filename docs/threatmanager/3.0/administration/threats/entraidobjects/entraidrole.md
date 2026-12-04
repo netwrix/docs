@@ -1,6 +1,6 @@
 ---
 title: "Role Details Page"
-description: "Role Details Page"
+description: "Learn how to view a role's description, Object ID, and tenant, plus its eligible and active assignments, on the Threat Manager Role Details page."
 sidebar_position: 30
 ---
 

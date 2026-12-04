@@ -1,6 +1,6 @@
 ---
 title: "Connector"
-description: ""
+description: "Define a connector in Identity Manager with entity types, associations, and mappings, and see its properties, including thresholds and job settings."
 sidebar_position: 4
 ---
 

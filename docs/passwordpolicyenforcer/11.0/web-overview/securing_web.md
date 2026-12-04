@@ -1,6 +1,6 @@
 ---
 title: "Secure Password Policy Enforcer Web"
-description: "Secure Password Policy Enforcer Web"
+description: "Learn how to secure Password Policy Enforcer Web, including installing an SSL certificate so browsers connect to the web server over an encrypted connection."
 sidebar_position: 50
 ---
 

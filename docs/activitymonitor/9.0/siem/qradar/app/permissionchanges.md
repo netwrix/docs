@@ -1,6 +1,6 @@
 ---
 title: "Permission Changes Dashboard"
-description: "Permission Changes Dashboard"
+description: "Review permission changes in Netwrix Activity Monitor App for QRadar with an activity timeline, top users, and latest events."
 sidebar_position: 30
 ---
 

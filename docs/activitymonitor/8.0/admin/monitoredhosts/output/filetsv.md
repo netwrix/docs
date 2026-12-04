@@ -1,6 +1,6 @@
 ---
 title: "File TSV Log File"
-description: "File TSV Log File"
+description: "Look up every column File Activity Monitor writes to a TSV log file, including operation types, object types, and Sub-Operation attribute details."
 sidebar_position: 10
 ---
 

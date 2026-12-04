@@ -1,6 +1,6 @@
 ---
 title: "URL & Login"
-description: "URL & Login"
+description: "Find the Access Information Center URL and default port, open it locally or remotely, and log in with domain credentials or via the Web Console."
 sidebar_position: 60
 ---
 

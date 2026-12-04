@@ -1,6 +1,6 @@
 ---
 title: "Connect Power BI to Usercube"
-description: "Connect Power BI to Usercube"
+description: "Connect Power BI Desktop to Usercube using the server URL and an OpenIdClient, then load universe tables into reports and clear the cache."
 sidebar_position: 10
 ---
 

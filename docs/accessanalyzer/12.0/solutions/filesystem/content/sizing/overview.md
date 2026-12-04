@@ -1,6 +1,6 @@
 ---
 title: "Sizing Job Group"
-description: "Sizing Job Group"
+description: "Use the Access Analyzer Sizing job group to report on file sizing information, including empty, largest, and smallest resources, from targeted file servers."
 sidebar_position: 20
 ---
 

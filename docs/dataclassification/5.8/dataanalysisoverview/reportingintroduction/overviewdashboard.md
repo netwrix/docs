@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Documents Dashboard"
-description: "Sensitive Documents Dashboard"
+description: "Use the Netwrix Data Classification dashboard to see where sensitive files live, which taxonomies and terms tag them, and how old they are."
 sidebar_position: 40
 ---
 

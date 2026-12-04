@@ -1,6 +1,6 @@
 ---
 title: "Exchange Reports Quick Reference Guide"
-description: "Exchange Reports Quick Reference Guide"
+description: "Find the Access Information Center Exchange reports available at the node, server, and mailbox and folder levels, including permissions and sensitive content."
 sidebar_position: 10
 ---
 

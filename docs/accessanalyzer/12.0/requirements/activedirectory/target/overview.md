@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Domain Target Requirements"
-description: "Active Directory Domain Target Requirements"
+description: "Review the permissions, AD Agent deployment needs, and firewall port requirements for scanning Active Directory domains with Netwrix Access Analyzer."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Configuration-Transform"
-description: "Usercube-Configuration-Transform"
+description: "Learn how the Identity Manager tool applies transformations from a JSON file to a directory and saves the result in an output folder."
 sidebar_position: 50
 ---
 

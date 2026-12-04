@@ -1,6 +1,6 @@
 ---
 title: "ADPermissions: Summary"
-description: "ADPermissions: Summary"
+description: "Review the ADPermissions Data Collector wizard settings on the Summary page in Access Analyzer, then click Finish to save or Cancel to close."
 sidebar_position: 70
 ---
 

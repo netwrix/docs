@@ -1,6 +1,6 @@
 ---
 title: "Member Changes Report"
-description: "Member Changes Report"
+description: "See which members were added to or removed from an audited group in a selected date range, with trustee details, in Access Information Center."
 sidebar_position: 50
 ---
 

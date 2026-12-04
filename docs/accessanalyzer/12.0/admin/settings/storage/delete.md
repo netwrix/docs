@@ -1,6 +1,6 @@
 ---
 title: "Delete a Storage Profile"
-description: "Delete a Storage Profile"
+description: "Delete a Storage Profile from the Access Analyzer Console. The procedure doesn't delete databases from the SQL Server; it only removes the profile."
 sidebar_position: 40
 ---
 

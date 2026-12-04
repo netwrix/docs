@@ -1,6 +1,6 @@
 ---
 title: "SingleRole"
-description: ""
+description: "Declare a single role in Identity Manager with an XML example and properties for approval, category, grace period, and maximum duration."
 sidebar_position: 16
 ---
 

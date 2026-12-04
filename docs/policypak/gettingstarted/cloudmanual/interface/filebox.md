@@ -1,6 +1,6 @@
 ---
 title: "File Box"
-description: "File Box"
+description: "Add external links for Remote Work Delivery Manager and upload ZIP files with ADMX and ADML settings for custom applications in PolicyPak Cloud."
 sidebar_position: 30
 ---
 

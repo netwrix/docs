@@ -1,6 +1,6 @@
 ---
 title: "Customize a Native Notification"
-description: "Customize a Native Notification"
+description: "Replace the default cshtml template of a native notification in Identity Manager using a Notification Template XML element."
 sidebar_position: 70
 ---
 

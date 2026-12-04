@@ -1,6 +1,6 @@
 ---
 title: "Using Remote Work Delivery Manager on the Computer Side"
-description: "Using Remote Work Delivery Manager on the Computer Side"
+description: "Learn how PolicyPak Remote Work Delivery Manager delivers scripts on the Computer side, including System or User context and switched mode."
 sidebar_position: 40
 ---
 

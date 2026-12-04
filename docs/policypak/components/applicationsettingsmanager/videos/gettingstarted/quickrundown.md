@@ -1,6 +1,6 @@
 ---
 title: "PPGP Quick Rundown: Application Manager"
-description: "PPGP Quick Rundown: Application Manager"
+description: "Watch how to get started with PolicyPak Application Settings Manager, from the central store to managing WinZip, Firefox, and Java."
 sidebar_position: 30
 ---
 # PPGP Quick Rundown: Application Manager

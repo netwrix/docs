@@ -1,6 +1,6 @@
 ---
 title: "Console Backup"
-description: "Console Backup"
+description: "Learn how to back up the list of agents managed in the Activity Monitor Console by saving the Agents.ini file, the license file, and agent passwords."
 sidebar_position: 30
 ---
 

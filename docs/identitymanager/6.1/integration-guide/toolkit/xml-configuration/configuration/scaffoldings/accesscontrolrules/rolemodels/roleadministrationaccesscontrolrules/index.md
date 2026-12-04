@@ -1,6 +1,6 @@
 ---
 title: "RoleAdministrationAccessControlRules"
-description: "RoleAdministrationAccessControlRules"
+description: "Generate Identity Manager rights to open the access configuration pages and create, update, or delete policies, roles, resource types, and rules."
 sidebar_position: 140
 ---
 

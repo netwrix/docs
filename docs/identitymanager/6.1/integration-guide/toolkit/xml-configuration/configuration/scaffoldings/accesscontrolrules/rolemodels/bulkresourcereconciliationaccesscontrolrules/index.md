@@ -1,6 +1,6 @@
 ---
 title: "BulkResourceReconciliationAccessControlRules"
-description: "BulkResourceReconciliationAccessControlRules"
+description: "Assign a profile the rights to reconcile several resources simultaneously from an entity type in Identity Manager, and see the generated XML."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Changing the Firefox Default Search Engine in one-click"
-description: "Changing the Firefox Default Search Engine in one-click"
+description: "Learn how to use PolicyPak and Group Policy to change the Firefox default search engine to Google or Bing and hide the Search preferences tab."
 sidebar_position: 20
 ---
 # Changing the Firefox Default Search Engine in one-click

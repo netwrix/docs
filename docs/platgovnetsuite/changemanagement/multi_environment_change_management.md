@@ -1,6 +1,6 @@
 ---
 title: "Multi-Environment Change Management"
-description: "Multi-Environment Change Management"
+description: "Push change requests between Production and Testing in Strongpoint for NetSuite and compare environments before and after deployment."
 sidebar_position: 190
 ---
 

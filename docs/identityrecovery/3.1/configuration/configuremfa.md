@@ -1,6 +1,6 @@
 ---
 title: "Configure Multi-Factor Authentication"
-description: "Configure Multi-Factor Authentication"
+description: "Learn how to enable or disable multi-factor authentication for your Identity Recovery account using an authenticator app such as Google Authenticator."
 sidebar_position: 25
 ---
 

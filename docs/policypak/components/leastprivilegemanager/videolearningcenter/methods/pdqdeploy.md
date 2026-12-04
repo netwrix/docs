@@ -1,6 +1,6 @@
 ---
 title: "Deploying Apps that Require Admin Rights Using PolicyPak and PDQ Deploy"
-description: "Deploying Apps that Require Admin Rights Using PolicyPak and PDQ Deploy"
+description: "Learn how Netwrix PolicyPak Least Privilege Manager lets apps deployed with PDQ Deploy run with admin rights, so standard users avoid the UAC prompt."
 sidebar_position: 30
 ---
 # Deploying Apps that Require Admin Rights Using PolicyPak and PDQ Deploy

@@ -1,6 +1,6 @@
 ---
 title: "Oracle_ServerPermissions Job"
-description: "Oracle_ServerPermissions Job"
+description: "See how Access Analyzer reports effective database level permissions across audited Oracle database servers, including analysis tasks and a report."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Why do I sometimes see PolicyPak Cloud security settings and sometimes see on-prem GPO security settings?"
-description: "Why do I sometimes see PolicyPak Cloud security settings and sometimes see on-prem GPO security settings?"
+description: "Learn why Security Settings from PolicyPak Cloud and on-prem Group Policy overwrite each other in one INF file, and why to use only one method."
 sidebar_position: 30
 ---
 

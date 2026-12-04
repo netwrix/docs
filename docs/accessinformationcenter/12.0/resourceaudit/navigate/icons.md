@@ -1,6 +1,6 @@
 ---
 title: "AIC Icons"
-description: "AIC Icons"
+description: "Identify the icons Netwrix Access Information Center uses for resource types and trustee types, such as users, groups, and computers."
 sidebar_position: 10
 ---
 

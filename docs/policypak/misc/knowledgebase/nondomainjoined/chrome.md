@@ -1,6 +1,6 @@
 ---
 title: "Which items in Chrome will, and will not work when non-domain joined?"
-description: "Which items in Chrome will, and will not work when non-domain joined?"
+description: "See which Chrome settings work and which don't when a computer isn't domain joined, using the Chrome Pak in Netwrix PolicyPak Application Manager."
 sidebar_position: 20
 ---
 

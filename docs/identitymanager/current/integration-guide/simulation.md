@@ -1,6 +1,6 @@
 ---
 title: "Simulation"
-description: "Simulation"
+description: "Learn how Identity Manager simulations let you assess the impact of role and rule changes with simulation reports before you confirm or cancel them."
 sidebar_position: 110
 ---
 

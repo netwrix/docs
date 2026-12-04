@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Target Requirements"
-description: "SharePoint Target Requirements"
+description: "Permissions and port requirements for Netwrix Enterprise Auditor Access, Sensitive Data, and Activity Auditing scans on SharePoint farms."
 sidebar_position: 10
 ---
 

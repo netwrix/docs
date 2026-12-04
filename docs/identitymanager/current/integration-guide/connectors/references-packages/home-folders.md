@@ -1,6 +1,6 @@
 ---
 title: "Home Folders"
-description: "Home Folders"
+description: "Review the Identity Manager Home Folders package, which manages Home Folders, including its identifier, export file, and whether it supports incremental mode."
 sidebar_position: 140
 ---
 

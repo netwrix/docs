@@ -1,6 +1,6 @@
 ---
 title: "Role Details Page"
-description: "Role Details Page"
+description: "Learn how the Threat Manager Role Details page shows a role's profile information and its eligible and active member assignments."
 sidebar_position: 30
 ---
 

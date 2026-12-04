@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Learn how to install Threat Manager with the setup launcher, set up PostgreSQL, add Action Services, and connect Activity Monitor or Threat Prevention."
 sidebar_position: 30
 ---
 

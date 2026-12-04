@@ -1,6 +1,6 @@
 ---
 title: "Redshift Solution"
-description: "Redshift Solution"
+description: "Use pre-configured Enterprise Auditor audit jobs and reports to review Redshift data collection, configuration, and sensitive data."
 sidebar_position: 60
 ---
 

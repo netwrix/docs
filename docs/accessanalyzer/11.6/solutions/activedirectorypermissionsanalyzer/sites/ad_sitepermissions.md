@@ -1,6 +1,6 @@
 ---
 title: "AD_SitePermissions Job"
-description: "AD_SitePermissions Job"
+description: "Use the Access Analyzer AD_SitePermissions Job to report on Active Directory permissions applied to site objects in targeted domains, with tables and a report."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SetInternalUserProfilesTask"
-description: "SetInternalUserProfilesTask"
+description: "Run the profile rules of the resource types you set in Identity Manager to create, modify, or delete profiles in automatic mode."
 sidebar_position: 200
 ---
 

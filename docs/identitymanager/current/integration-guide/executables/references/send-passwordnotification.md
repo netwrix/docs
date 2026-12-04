@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Send-PasswordNotification"
-description: "Usercube-Send-PasswordNotification"
+description: "Learn how to manually send a password initialization mail notification in Identity Manager, and see the required and optional arguments."
 sidebar_position: 340
 ---
 

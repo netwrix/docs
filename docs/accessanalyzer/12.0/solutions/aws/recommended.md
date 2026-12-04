@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configuration for the AWS Solution"
-description: "Recommended Configuration for the AWS Solution"
+description: "Learn the recommended Access Analyzer configuration for the AWS Solution, including the Connection Profile, run order, query scoping, and schedule frequency."
 sidebar_position: 10
 ---
 

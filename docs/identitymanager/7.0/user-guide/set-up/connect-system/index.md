@@ -1,6 +1,6 @@
 ---
 title: "Connect to a Managed System"
-description: "Connect to a Managed System"
+description: "Learn how to connect Identity Manager to a managed system by creating a connector with the SaaS agent, including connections, entity types, and resource types."
 sidebar_position: 60
 ---
 

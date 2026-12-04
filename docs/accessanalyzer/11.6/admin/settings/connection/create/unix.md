@@ -1,6 +1,6 @@
 ---
 title: "Unix Account for User Credentials"
-description: "Unix Account for User Credentials"
+description: "See the credentials Access Analyzer requires for a Unix Account, including user name, password, SSH ports, and Open SSH or PuTTY private keys."
 sidebar_position: 30
 ---
 

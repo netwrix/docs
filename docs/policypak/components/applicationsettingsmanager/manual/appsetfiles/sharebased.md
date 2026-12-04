@@ -1,6 +1,6 @@
 ---
 title: "Share-Based Storage for PolicyPak Extension DLLs"
-description: "Share-Based Storage for PolicyPak Extension DLLs"
+description: "Store PolicyPak extension DLLs on a regular or DFS share instead of Central Storage, then show the AppSets in the MMC with Manage Share-Based Central Stores."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Unix: Edit Script"
-description: "Unix: Edit Script"
+description: "Use the Edit Script page of the Access Analyzer Unix Data Collector Wizard to customize the shell script in the textbox before you continue setup."
 sidebar_position: 30
 ---
 

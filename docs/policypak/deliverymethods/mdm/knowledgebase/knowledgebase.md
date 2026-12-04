@@ -1,6 +1,6 @@
 ---
 title: "Knowledge Base"
-description: "Knowledge Base"
+description: "Browse PolicyPak Knowledge Base articles for getting started with MDM, including how to stack MSIs so the XML items inside run in a predictable order."
 sidebar_position: 10
 pagination_prev: null
 pagination_next: null

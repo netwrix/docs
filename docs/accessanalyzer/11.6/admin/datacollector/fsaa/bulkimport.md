@@ -1,6 +1,6 @@
 ---
 title: "FSAA: Bulk Import Settings"
-description: "FSAA: Bulk Import Settings"
+description: "Configure bulk import settings in Access Analyzer, including how to import partial scan data from a partially scanned host when a scan stops before completion."
 sidebar_position: 130
 ---
 

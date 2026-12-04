@@ -1,6 +1,6 @@
 ---
 title: "Xml Configuration"
-description: "Xml Configuration"
+description: "Find Identity Manager XML configuration pages for access certification, access control, connectors, notifications, provisioning, and workflows."
 sidebar_position: 10
 ---
 

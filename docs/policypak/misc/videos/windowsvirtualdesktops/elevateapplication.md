@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak + WVD: Elevate application inside WVD and bypass UAC prompts"
-description: "PolicyPak + WVD: Elevate application inside WVD and bypass UAC prompts"
+description: "Learn how Netwrix PolicyPak Least Privilege Manager elevates an app for standard users on Windows Virtual Desktop, with no admin credentials needed."
 sidebar_position: 30
 ---
 

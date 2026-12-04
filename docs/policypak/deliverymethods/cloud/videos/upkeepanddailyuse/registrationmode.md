@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud: Strict vs. Loose Computer Registration Mode"
-description: "PolicyPak Cloud: Strict vs. Loose Computer Registration Mode"
+description: "Learn how Strict and Loose computer registration modes in PolicyPak Cloud decide which groups a computer lands in after you reinstall the cloud client."
 sidebar_position: 20
 ---
 # PolicyPak Cloud: Strict vs. Loose Computer Registration Mode

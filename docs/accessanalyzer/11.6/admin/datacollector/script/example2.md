@@ -1,6 +1,6 @@
 ---
 title: "Script Example 2: Command Query"
-description: "Script Example 2: Command Query"
+description: "See an Enterprise Auditor script example that reads a SQL Server database list and uses the File System Data Collector to inventory database paths and sizes."
 sidebar_position: 80
 ---
 

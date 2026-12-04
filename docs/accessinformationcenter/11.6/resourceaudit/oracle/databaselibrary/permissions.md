@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "Permissions Report"
+description: "View trustee permissions on a selected database or library in Access Information Center, including direct or inherited type, rights, and allow and deny masks."
 sidebar_position: 10
 ---
 

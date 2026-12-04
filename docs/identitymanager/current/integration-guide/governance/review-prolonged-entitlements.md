@@ -1,6 +1,6 @@
 ---
 title: "Review Prolonged Entitlements"
-description: "Review Prolonged Entitlements"
+description: "Let a manager approve or decline prolonged entitlements in the Role Review screen by adding access control rules in Identity Manager."
 sidebar_position: 30
 ---
 

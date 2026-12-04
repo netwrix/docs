@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Learn how Threat Prevention policies, policy templates, Analytics, Agents, and the Enterprise Manager work together to monitor events and respond to them."
 sidebar_position: 40
 ---
 

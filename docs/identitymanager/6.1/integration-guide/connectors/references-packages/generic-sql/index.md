@@ -1,6 +1,6 @@
 ---
 title: "Generic SQL"
-description: "Generic SQL"
+description: "Learn how Usercube exports data from a SQL database and which properties to fill in for a database that its packages don't handle."
 sidebar_position: 120
 ---
 

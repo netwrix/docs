@@ -1,6 +1,6 @@
 ---
 title: "Manual Ticket"
-description: "Manual Ticket"
+description: "Learn how the Manual Ticket package opens manual provisioning tickets in Identity Manager, with its identifier, fulfill library, and export settings."
 sidebar_position: 170
 ---
 

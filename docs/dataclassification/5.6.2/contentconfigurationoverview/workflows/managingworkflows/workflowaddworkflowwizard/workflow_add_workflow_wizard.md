@@ -1,6 +1,6 @@
 ---
 title: "Create a Workflow using Add Workflow Wizard"
-description: "Create a Workflow using Add Workflow Wizard"
+description: "Launch the Add Workflow wizard in the administrative web console to create an automated workflow for certain types of documents in Data Classification."
 sidebar_position: 10
 ---
 

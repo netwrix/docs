@@ -1,6 +1,6 @@
 ---
 title: "Email Tab"
-description: "Email Tab"
+description: "Configure SMTP host settings and Message Profiles, then assign profiles to events and policies to send Threat Prevention alert emails to recipients."
 sidebar_position: 10
 ---
 

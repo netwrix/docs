@@ -1,6 +1,6 @@
 ---
 title: "Add Subscription"
-description: "Add Subscription"
+description: "Add a subscription in Threat Manager to email investigation report results to recipients as an attachment in CSV, PDF, JSON, or Excel format."
 sidebar_position: 30
 ---
 

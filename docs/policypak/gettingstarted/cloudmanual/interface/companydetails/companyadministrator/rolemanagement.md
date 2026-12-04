@@ -1,6 +1,6 @@
 ---
 title: "Role Management"
-description: "Role Management"
+description: "Learn which roles PolicyPak Cloud lets you assign to other admins, such as Authentication Options Admin and Customer Admin Manager."
 sidebar_position: 30
 ---
 

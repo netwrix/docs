@@ -1,6 +1,6 @@
 ---
 title: "PolicyPakPortal: How to download PolicyPak and get free training"
-description: "PolicyPakPortal: How to download PolicyPak and get free training"
+description: "New to Netwrix PolicyPak? Get started by understanding the PolicyPak Portal, where you can download PolicyPak and get free training."
 sidebar_position: 10
 ---
 

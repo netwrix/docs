@@ -1,6 +1,6 @@
 ---
 title: "File System Reports Quick Reference Guide"
-description: "File System Reports Quick Reference Guide"
+description: "Find which Access Analyzer File System reports are available at the node, server, local policy, and NFS Exports levels in the Resources pane."
 sidebar_position: 10
 ---
 

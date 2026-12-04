@@ -1,6 +1,6 @@
 ---
 title: "Configuration Data in VirtualStore"
-description: "Configuration Data in VirtualStore"
+description: "Learn how PolicyPak DesignStudio handles VirtualStore redirection so configuration data reaches both 32-bit and 64-bit client machines."
 sidebar_position: 20
 ---
 

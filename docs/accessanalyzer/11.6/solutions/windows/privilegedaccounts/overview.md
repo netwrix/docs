@@ -1,6 +1,6 @@
 ---
 title: "Privileged Accounts Job Group"
-description: "Privileged Accounts Job Group"
+description: "Use the Access Analyzer Privileged Accounts job group to assess who has administrative privileges, including local administrators and service accounts."
 sidebar_position: 50
 ---
 

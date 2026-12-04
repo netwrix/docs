@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Start Screen & Taskbar Manager crashes, hangs or is slow when running Group Policy update. Why?"
-description: "PolicyPak Start Screen & Taskbar Manager crashes, hangs or is slow when running Group Policy update. Why?"
+description: "Fix Netwrix PolicyPak Start Screen & Taskbar Manager crashes, hangs, or slowness during Group Policy update by enabling the WAP Push Message Routing Service."
 sidebar_position: 50
 ---
 

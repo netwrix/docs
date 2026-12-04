@@ -1,6 +1,6 @@
 ---
 title: "Add a Resource Group"
-description: "Add a Resource Group"
+description: "Add a resource group in Privilege Secure: set the name, map it to an OU, choose Auto-Onboard, add notification emails, and manage Local Administrator accounts."
 sidebar_position: 10
 ---
 

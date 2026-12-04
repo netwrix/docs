@@ -1,6 +1,6 @@
 ---
 title: "CyberArk"
-description: "CyberArk"
+description: "Learn how the Identity Manager CyberArk package manages CyberArk entities, including user and group assignments, with export and fulfill details."
 sidebar_position: 60
 ---
 

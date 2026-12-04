@@ -1,6 +1,6 @@
 ---
 title: "SPAA: Results"
-description: "SPAA: Results"
+description: "Use the Results page to select which properties Enterprise Auditor gathers, checking them individually or with the Select All and Clear All buttons."
 sidebar_position: 140
 ---
 

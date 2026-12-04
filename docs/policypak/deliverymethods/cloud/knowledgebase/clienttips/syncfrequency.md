@@ -1,6 +1,6 @@
 ---
 title: "When does PolicyPaksync to PolicyPak Cloud?"
-description: "When does PolicyPaksync to PolicyPak Cloud?"
+description: "Find out when the Netwrix PolicyPak Cloud client syncs: once an hour after the computer starts, so a 2:22 start means the next sync is at 3:22."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How to get signature info from pkg installer?"
-description: "How to get signature info from pkg installer?"
+description: "Run pkgutil --check-signature in a terminal to see a pkg installer's signature status and certificate chain, and pull its CN, OU, and O signing details."
 sidebar_position: 20
 ---
 

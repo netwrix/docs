@@ -1,6 +1,6 @@
 ---
 title: "0.Collection > EX_MBSize Job"
-description: "0.Collection > EX_MBSize Job"
+description: "Learn how the Access Analyzer EX_MBSize job uses the ExchangePS Data Collector to collect mailbox sizes and counts from Exchange environments."
 sidebar_position: 10
 ---
 

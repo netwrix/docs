@@ -1,6 +1,6 @@
 ---
 title: "Re-Deploy Settings at application launch"
-description: "Re-Deploy Settings at application launch"
+description: "Learn how Netwrix PolicyPak automatically re-delivers settings when users re-launch an application, configurable per Pak, in this video demonstration."
 sidebar_position: 40
 ---
 # Re-Deploy Settings at application launch

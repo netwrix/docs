@@ -1,6 +1,6 @@
 ---
 title: "Load Identities to Identity Manager"
-description: "Load Identities to Identity Manager"
+description: "Load identities into Identity Manager for the first time using an Excel template: collect HR data, fill the template, upload it, and verify the result."
 sidebar_position: 20
 ---
 

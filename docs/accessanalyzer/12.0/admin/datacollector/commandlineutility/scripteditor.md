@@ -1,6 +1,6 @@
 ---
 title: "CLU: Script Editor"
-description: "CLU: Script Editor"
+description: "Create or edit the Visual Basic script that parses the data collector output file in the Access Analyzer Command Line Utility Data Collector Wizard."
 sidebar_position: 50
 ---
 

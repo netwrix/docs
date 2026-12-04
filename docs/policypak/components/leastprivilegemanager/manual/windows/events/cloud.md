@@ -1,6 +1,6 @@
 ---
 title: "Creating Policy from PolicyPak Cloud Events"
-description: "Creating Policy from PolicyPak Cloud Events"
+description: "Select Event IDs in PolicyPak Cloud Event Collector, view events in the Reports section, and use the wizard to create policies from forwarded events."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "References: Packages"
-description: "References: Packages"
+description: "Browse Identity Manager connector packages for Active Directory, Azure, ServiceNow, SAP, and Workday, and learn how to add a package dll to the Runtime folder."
 sidebar_position: 30
 ---
 

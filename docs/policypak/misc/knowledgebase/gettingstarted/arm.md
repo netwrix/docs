@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak ARM Support Supportability Statement"
-description: "PolicyPak ARM Support Supportability Statement"
+description: "Find out how Netwrix PolicyPak supports ARM processors on Windows 11 Home or Pro, including the CSE, MMC console, Licensing Tool, and Extras tools."
 sidebar_position: 60
 ---
 

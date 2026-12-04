@@ -1,6 +1,6 @@
 ---
 title: "Migration Guide"
-description: "Migration Guide"
+description: "Migrate Netwrix Identity Manager to the latest version with steps for the server with integrated agent and the agent, plus v6.0 to v6.1 notes."
 sidebar_position: 50
 ---
 

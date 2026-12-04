@@ -1,6 +1,6 @@
 ---
 title: "FSAA: Scan Server Selection"
-description: "FSAA: Scan Server Selection"
+description: "Select the server that runs an Enterprise Auditor file system scan, including automatic, local, and remote options, and set fallback behavior."
 sidebar_position: 40
 ---
 

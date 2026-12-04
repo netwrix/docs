@@ -1,6 +1,6 @@
 ---
 title: "File System Scan Options"
-description: "File System Scan Options"
+description: "Compare Access Analyzer File System scan modes (local, applet, and proxy with applet or as a service) and find the permission and port requirements for each."
 sidebar_position: 10
 ---
 

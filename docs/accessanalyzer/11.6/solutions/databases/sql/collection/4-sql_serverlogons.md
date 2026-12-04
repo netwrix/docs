@@ -1,6 +1,6 @@
 ---
 title: "4-SQL_ServerLogons Job"
-description: "4-SQL_ServerLogons Job"
+description: "Learn how the 4-SQL_ServerLogons Job in Access Analyzer captures SQL server logon activity, including successful or failed logons, using the AppnLogSQL query."
 sidebar_position: 50
 ---
 

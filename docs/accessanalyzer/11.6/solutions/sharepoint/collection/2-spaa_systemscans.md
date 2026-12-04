@@ -1,6 +1,6 @@
 ---
 title: "2-SPAA_SystemScans Job"
-description: "2-SPAA_SystemScans Job"
+description: "Learn how the Access Analyzer 2-SPAA_SystemScans job collects permissions, users, and groups in a SharePoint farm, and how to customize its scan settings."
 sidebar_position: 20
 ---
 

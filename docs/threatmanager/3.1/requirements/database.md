@@ -1,6 +1,6 @@
 ---
 title: "Database Server Requirements"
-description: "Database Server Requirements"
+description: "Review Threat Manager database server requirements, including supported Windows Server versions, .NET components, and PostgreSQL antivirus guidance."
 sidebar_position: 20
 ---
 

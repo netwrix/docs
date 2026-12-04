@@ -1,6 +1,6 @@
 ---
 title: "FSAA: Scan Settings"
-description: "FSAA: Scan Settings"
+description: "Configure Access Analyzer scan settings: choose Windows SMB/CIFS and NFS shares, enable scan streaming, and set NetApp communication security."
 sidebar_position: 60
 ---
 

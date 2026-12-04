@@ -1,6 +1,6 @@
 ---
 title: "Paks"
-description: "Paks"
+description: "Learn how PolicyPak Paks deliver policies (components) and which Paks Enterprise, Professional, and SaaS customers receive based on their edition."
 sidebar_position: 20
 ---
 

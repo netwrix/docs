@@ -1,6 +1,6 @@
 ---
 title: "Approvals Dashboard"
-description: "Approvals Dashboard"
+description: "Use the Netwrix Privilege Secure Approvals Dashboard to search pending session requests, then approve or deny them, and review status, host, and ticket details."
 sidebar_position: 30
 ---
 

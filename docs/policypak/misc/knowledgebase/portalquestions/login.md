@@ -1,6 +1,6 @@
 ---
 title: "Portal login troubleshooting"
-description: "Portal login troubleshooting"
+description: "Fix Netwrix PolicyPak Portal and Cloud Portal login problems by using an incognito window, trying another browser, or clearing cookies and cache."
 sidebar_position: 50
 ---
 

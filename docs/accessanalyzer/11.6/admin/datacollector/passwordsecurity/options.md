@@ -1,6 +1,6 @@
 ---
 title: "PasswordSecurity: Options"
-description: "PasswordSecurity: Options"
+description: "Choose Enterprise Auditor scan options to use SSL with Active Directory, analyze historical passwords, and return cleartext passwords."
 sidebar_position: 20
 ---
 

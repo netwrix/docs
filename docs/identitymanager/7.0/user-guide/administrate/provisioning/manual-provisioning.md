@@ -1,6 +1,6 @@
 ---
 title: "Provision Manually"
-description: "Provision Manually"
+description: "Learn how to provision manually in Identity Manager: handle manual provisioning orders, use Bulk Provision, and verify changes in managed systems."
 sidebar_position: 20
 ---
 

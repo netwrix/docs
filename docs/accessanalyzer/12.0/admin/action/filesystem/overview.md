@@ -1,6 +1,6 @@
 ---
 title: "File System Action Module"
-description: "File System Action Module"
+description: "Use the File System Action Module in Access Analyzer to change attributes and permissions, and to copy, delete, move, and rename Windows file system contents."
 sidebar_position: 30
 ---
 

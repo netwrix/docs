@@ -1,6 +1,6 @@
 ---
 title: "UX_NFS Job"
-description: "UX_NFS Job"
+description: "Use the Access Analyzer UX_NFS job to find potentially insecure NFS share options by risk level and report on hosts with many risky shares."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "The CSE auto-updater feature appears to not be working. What can I do?"
-description: "The CSE auto-updater feature appears to not be working. What can I do?"
+description: "Fix the Netwrix PolicyPak CSE auto-updater by upgrading client machines to CSE build 721 or later, with steps for builds 605-703, 704-711, and 712."
 sidebar_position: 270
 ---
 

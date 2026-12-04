@@ -1,6 +1,6 @@
 ---
 title: "Company Details"
-description: "Company Details"
+description: "Configure PolicyPak Cloud company name, time zone, and computer registration mode, plus login restrictions, company administrators, and downloads."
 sidebar_position: 50
 ---
 

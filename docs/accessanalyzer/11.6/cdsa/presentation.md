@@ -1,6 +1,6 @@
 ---
 title: "Presentation Dependencies"
-description: "Presentation Dependencies"
+description: "See which Access Analyzer jobs supply data to each slide in the Netwrix_CDSA_Presentation.pptx file, such as Data Security and Stale Data."
 sidebar_position: 20
 ---
 

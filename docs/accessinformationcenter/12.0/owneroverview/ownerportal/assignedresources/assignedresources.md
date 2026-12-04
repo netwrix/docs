@@ -1,6 +1,6 @@
 ---
 title: "Assigned Resources"
-description: "Assigned Resources"
+description: "See which resources are assigned to you in the Access Information Center Owner portal, then confirm or decline ownership, change access, and open audits."
 sidebar_position: 10
 ---
 

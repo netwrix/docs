@@ -1,6 +1,6 @@
 ---
 title: "SPAA: Additional Scoping"
-description: "SPAA: Additional Scoping"
+description: "Limit the scan by depth and enable differential scans so the Enterprise Auditor SPAA scan parses only files that changed since the last scan."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Connectors"
-description: "Connectors"
+description: "Identity Manager API endpoints for agents, connections, connection packages, and connectors, with squery, PageSize, and api-version parameters."
 sidebar_position: 30
 ---
 

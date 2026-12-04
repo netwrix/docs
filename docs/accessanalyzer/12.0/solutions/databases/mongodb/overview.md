@@ -1,6 +1,6 @@
 ---
 title: "MongoDB Solution"
-description: "MongoDB Solution"
+description: "Use Access Analyzer for MongoDB to find MongoDB databases, see who has access to data, and locate sensitive data across MongoDB 5.0, 6.0, and 7.0."
 sidebar_position: 20
 ---
 

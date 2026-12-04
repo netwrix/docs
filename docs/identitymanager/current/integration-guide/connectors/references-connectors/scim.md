@@ -1,6 +1,6 @@
 ---
 title: "SCIM"
-description: "SCIM"
+description: "Configure the Identity Manager SCIM connector to export and fulfill entities from a SCIM compliant application, including Salesforce, Slack, and cyberark."
 sidebar_position: 260
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Access Expiration Email"
-description: "Access Expiration Email"
+description: "See how Access Information Center emails users when temporary access expires and they are removed, and how Request History shows it."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "CompositeRole"
-description: ""
+description: "Define a composite role in Identity Manager and set properties such as ApprovalWorkflowType, GracePeriod, MaxDuration, and Category."
 sidebar_position: 3
 ---
 

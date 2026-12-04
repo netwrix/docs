@@ -1,6 +1,6 @@
 ---
 title: "Best Practices of MSI installations from the Windows Store (UWP Applications)"
-description: "Best Practices of MSI installations from the Windows Store (UWP Applications)"
+description: "Watch a video showing how PolicyPak and UWP rules let you elevate an MSI that comes from the Windows Store."
 sidebar_position: 30
 ---
 

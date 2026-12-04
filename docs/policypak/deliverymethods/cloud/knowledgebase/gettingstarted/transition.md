@@ -1,6 +1,6 @@
 ---
 title: "How do I transition from PolicyPakusing Group Policy or SCCM method to PolicyPak Cloud"
-description: "How do I transition from PolicyPakusing Group Policy or SCCM method to PolicyPak Cloud"
+description: "Learn how to move existing PolicyPak settings from Group Policy or SCCM to PolicyPak Cloud by exporting XML, linking it to groups, and deploying the client."
 sidebar_position: 10
 ---
 

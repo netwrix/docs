@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Permissions Analyzer Solution"
-description: "Active Directory Permissions Analyzer Solution"
+description: "Use the Access Analyzer Active Directory Permissions Analyzer Solution to see effective permissions on AD users, groups, computers, and organizational units."
 sidebar_position: 50
 ---
 

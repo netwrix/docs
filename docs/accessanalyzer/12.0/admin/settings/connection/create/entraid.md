@@ -1,6 +1,6 @@
 ---
 title: "Azure Active Directory for User Credentials"
-description: "Azure Active Directory for User Credentials"
+description: "See the Client ID, Password Storage, and Key credentials that Access Analyzer needs for the Microsoft Entra ID account type in a Connection Profile."
 sidebar_position: 60
 ---
 

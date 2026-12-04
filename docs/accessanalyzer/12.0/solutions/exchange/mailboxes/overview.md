@@ -1,6 +1,6 @@
 ---
 title: "4.Mailboxes Job Group"
-description: "4.Mailboxes Job Group"
+description: "Use Access Analyzer to run data collection, analysis, and reports on mailbox features, logons, permissions, and sizing in Exchange."
 sidebar_position: 50
 ---
 

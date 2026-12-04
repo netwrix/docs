@@ -1,6 +1,6 @@
 ---
 title: "Install Application"
-description: "Install Application"
+description: "Run the NetwrixActivityMonitorSetup.msi wizard to install Netwrix Activity Monitor, choose a destination folder, and open the Activity Monitor Console."
 sidebar_position: 10
 ---
 

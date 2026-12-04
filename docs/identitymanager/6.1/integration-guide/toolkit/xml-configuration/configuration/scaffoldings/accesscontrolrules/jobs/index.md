@@ -1,6 +1,6 @@
 ---
 title: "Jobs"
-description: "Jobs"
+description: "Find Identity Manager access control rule scaffoldings for jobs, covering job administration, job logs, synchronization, and provisioning rights."
 sidebar_position: 30
 ---
 

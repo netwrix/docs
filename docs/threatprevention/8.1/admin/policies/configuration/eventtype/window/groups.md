@@ -1,6 +1,6 @@
 ---
 title: "Select AD Groups Window"
-description: "Select AD Groups Window"
+description: "Choose Active Directory groups to add to a Threat Prevention filter by browsing the domain tree or searching, then confirm your selection with OK."
 sidebar_position: 90
 ---
 

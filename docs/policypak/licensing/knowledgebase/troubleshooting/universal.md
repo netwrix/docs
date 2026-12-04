@@ -1,6 +1,6 @@
 ---
 title: "I unlicensed my machine by removing a universal license, my machine still appears licensed. Why is this?"
-description: "I unlicensed my machine by removing a universal license, my machine still appears licensed. Why is this?"
+description: "Learn why a machine still appears licensed after you remove a universal license: the Netwrix PolicyPak CSE caches licenses for 24 hours, even if rebooted."
 sidebar_position: 50
 ---
 

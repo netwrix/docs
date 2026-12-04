@@ -1,6 +1,6 @@
 ---
 title: "EX_StaleMailboxes Job"
-description: "EX_StaleMailboxes Job"
+description: "Find orphaned and stale mailboxes in Access Analyzer with analysis tasks and the Orphaned Mailboxes and Stale Users reports."
 sidebar_position: 30
 ---
 

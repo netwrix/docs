@@ -1,6 +1,6 @@
 ---
 title: "1.Open Access > FS_OpenAccess Job"
-description: "1.Open Access > FS_OpenAccess Job"
+description: "Learn how the Access Analyzer FS_OpenAccess job reports on open access from targeted file servers, including its analysis tasks and preconfigured reports."
 sidebar_position: 30
 ---
 

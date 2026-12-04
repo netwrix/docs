@@ -1,6 +1,6 @@
 ---
 title: "How can use Item Level Targeting to apply a Group Policy Preferences or PolicyPak item when the user is not a member of Domain Admins and also is not a member of the local Admin group?"
-description: "How can use Item Level Targeting to apply a Group Policy Preferences or PolicyPak item when the user is not a member of Domain Admins and also is not a member of the local Admin group?"
+description: "Use Item Level Targeting so a Group Policy Preferences or Netwrix PolicyPak item applies only to users outside Domain Admins and the local Administrators group."
 sidebar_position: 10
 ---
 

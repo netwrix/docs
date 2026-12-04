@@ -1,6 +1,6 @@
 ---
 title: "Resolving Non-Compliant Changes"
-description: "Resolving Non-Compliant Changes"
+description: "Learn how to resolve non-compliant changes in Strongpoint by attaching a change request to a change log or by running a Mass Update."
 sidebar_position: 150
 ---
 

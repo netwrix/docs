@@ -1,6 +1,6 @@
 ---
 title: "Windows"
-description: "Windows"
+description: "Move the Change Tracker database files on Windows by stopping IIS and MongoDB, editing the dbpath parameter in mongod.cfg, and restarting both services."
 sidebar_position: 20
 ---
 

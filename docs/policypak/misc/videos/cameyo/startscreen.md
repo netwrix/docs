@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and Cameyo: Start Screen and Taskbar Magic Tricks"
-description: "PolicyPak and Cameyo: Start Screen and Taskbar Magic Tricks"
+description: "Learn how PolicyPak places tiles on the Start Menu or Taskbar so users know what to click to launch Cameyo apps, and how to open local files."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SQL_SysAdmins Job"
-description: "SQL_SysAdmins Job"
+description: "Use the Access Analyzer SQL_SysAdmins Job to see which users hold SQL server administration roles across targeted SQL or Azure SQL servers."
 sidebar_position: 60
 ---
 

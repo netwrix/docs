@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Export-Csv"
-description: "Usercube-Export-Csv"
+description: "Learn how to use Usercube-Export-Csv to export a CSV file, set a separator, use a regex file name, and choose between complete and incremental paths."
 sidebar_position: 120
 ---
 

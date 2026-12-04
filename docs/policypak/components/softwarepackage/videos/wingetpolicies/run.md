@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and WinGet-Run"
-description: "PolicyPak and WinGet-Run"
+description: "Learn how to use winget.run to find package names and test them, then use Netwrix PolicyPak to deliver those applications to your endpoints via WinGet."
 sidebar_position: 20
 ---
 # PolicyPak and WinGet-Run

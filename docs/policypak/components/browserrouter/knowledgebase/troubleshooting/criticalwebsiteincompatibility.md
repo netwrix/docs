@@ -1,6 +1,6 @@
 ---
 title: "I'm having a \"Browser Router Emergency\" or some kind of critical website incompatibility. What can I do?"
-description: "I'm having a \"Browser Router Emergency\" or some kind of critical website incompatibility. What can I do?"
+description: "Troubleshoot a Browser Router Emergency or website incompatibility in Netwrix PolicyPak by testing the CSE, checking routes, and disabling Browser Router."
 sidebar_position: 20
 ---
 

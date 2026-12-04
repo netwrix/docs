@@ -1,6 +1,6 @@
 ---
 title: "Automate Assignments"
-description: "Automate Assignments"
+description: "Learn how to automate entitlement assignment in Netwrix Identity Manager with Role Mining, assignment rules, and reports, and how to move the automation wall."
 sidebar_position: 60
 ---
 

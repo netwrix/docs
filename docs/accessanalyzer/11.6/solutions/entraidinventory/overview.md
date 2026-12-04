@@ -1,6 +1,6 @@
 ---
 title: ".Entra ID Inventory Solution"
-description: ".Entra ID Inventory Solution"
+description: "Inventory Microsoft Entra ID in Enterprise Auditor and identify nested groups, circular nesting, disabled users, and duplicate groups."
 sidebar_position: 20
 ---
 

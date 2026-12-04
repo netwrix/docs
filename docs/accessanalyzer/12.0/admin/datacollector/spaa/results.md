@@ -1,6 +1,6 @@
 ---
 title: "SPAA: Results"
-description: "SPAA: Results"
+description: "Use the Results wizard page in Access Analyzer to select which properties to gather, checking them one by one or using the Select All and Clear All buttons."
 sidebar_position: 140
 ---
 

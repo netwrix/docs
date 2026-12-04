@@ -1,6 +1,6 @@
 ---
 title: "Client (Admin Console) Installation"
-description: "Client (Admin Console) Installation"
+description: "Learn how to install the PolicyPak GPCR client (admin console) on Windows 10 or Server 2012 or higher, including .NET Framework 3.5 and GPMC requirements."
 sidebar_position: 30
 ---
 

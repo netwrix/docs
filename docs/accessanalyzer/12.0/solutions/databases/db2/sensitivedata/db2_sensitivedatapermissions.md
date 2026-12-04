@@ -1,6 +1,6 @@
 ---
 title: "Db2_SensitiveDataPermissions Job"
-description: "Db2_SensitiveDataPermissions Job"
+description: "Access Analyzer shows all types of permissions on database objects containing sensitive data across the targeted Db2 database servers."
 sidebar_position: 20
 ---
 

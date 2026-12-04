@@ -1,6 +1,6 @@
 ---
 title: "Understanding Workflows"
-description: "Understanding Workflows"
+description: "Learn how Data Classification workflows automate actions on documents after a classification decision, and set up conditions, rules, and actions."
 sidebar_position: 30
 ---
 

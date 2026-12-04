@@ -1,6 +1,6 @@
 ---
 title: "RSAT Extension"
-description: "RSAT Extension"
+description: "Learn how this MMC snap-in adds Recovery for Active Directory rollback and recovery right-click options and a Recycle Bin to the ADUC console."
 sidebar_position: 50
 ---
 

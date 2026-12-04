@@ -1,6 +1,6 @@
 ---
 title: "File System Action: Prior Actions"
-description: "File System Action: Prior Actions"
+description: "Use the Prior Actions page of the File System Action wizard to see previously executed actions in a table when you select Rollback a previously executed action."
 sidebar_position: 30
 ---
 

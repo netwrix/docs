@@ -1,6 +1,6 @@
 ---
 title: "User Investigation Dashboard"
-description: "User Investigation Dashboard"
+description: "Learn how to open the User Investigation dashboard in the Netwrix Activity Monitor App for QRadar and review a user's file activity, servers, and offenses."
 sidebar_position: 50
 ---
 

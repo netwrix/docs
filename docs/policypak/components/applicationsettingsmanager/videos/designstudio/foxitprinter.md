@@ -1,6 +1,6 @@
 ---
 title: "Design Studio – FoxIT Printer Settings Tutorial"
-description: "Design Studio – FoxIT Printer Settings Tutorial"
+description: "Watch a PolicyPak Design Studio tutorial on capturing FoxIT Reader print dialogue settings from the Registry with the Capture Wizard, then locking them down."
 sidebar_position: 50
 ---
 # Design Studio – FoxIT Printer Settings Tutorial

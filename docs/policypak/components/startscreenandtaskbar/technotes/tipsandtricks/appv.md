@@ -1,6 +1,6 @@
 ---
 title: "Can Microsoft App-V applications work with PolicyPak Starts Screen and Taskbar Manager?"
-description: "Can Microsoft App-V applications work with PolicyPak Starts Screen and Taskbar Manager?"
+description: "Learn how to add a Microsoft App-V application icon to the Windows Starts Screen with a GPO in Netwrix PolicyPak Starts Screen Manager."
 sidebar_position: 30
 ---
 

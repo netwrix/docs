@@ -1,6 +1,6 @@
 ---
 title: "2.PF > EX_PFInfo Job"
-description: "2.PF > EX_PFInfo Job"
+description: "Learn how the Access Analyzer EX_PFInfo job uses MAPI to gather Public Folder Database information on sizing, growth, and trends."
 sidebar_position: 20
 ---
 

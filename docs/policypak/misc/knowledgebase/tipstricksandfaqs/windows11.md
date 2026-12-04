@@ -1,6 +1,6 @@
 ---
 title: "How can I use Item Level Targeting to specify a specific Windows 10 build and/or LTSC/LTSB?"
-description: "How can I use Item Level Targeting to specify a specific Windows 10 build and/or LTSC/LTSB?"
+description: "Use PolicyPak Item Level Targeting with a WMI Query or Registry match to target a specific Windows 10 build number, minor build UBR, or LTSB/LTSC."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "For Microsoft Entra ID"
-description: "For Microsoft Entra ID"
+description: "Set up incremental synchronization for a Microsoft Entra ID connector in Identity Manager, then schedule the job and validate it from the Job Execution page."
 sidebar_position: 10
 ---
 

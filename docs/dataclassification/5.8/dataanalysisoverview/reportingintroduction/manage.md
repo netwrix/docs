@@ -1,6 +1,6 @@
 ---
 title: "Manage Reports"
-description: "Manage Reports"
+description: "Learn how to generate and export reports as CSV or XLSX, and save and load report configuration templates in Netwrix Data Classification."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "FS_DEFEND_SDD Job"
-description: "FS_DEFEND_SDD Job"
+description: "Export sensitive data matches to Threat Manager with the Enterprise Auditor FS_DEFEND_SDD job and a Web Services (JWT) Connection Profile."
 sidebar_position: 30
 ---
 

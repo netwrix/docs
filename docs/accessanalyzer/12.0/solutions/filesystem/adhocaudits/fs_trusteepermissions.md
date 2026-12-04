@@ -1,6 +1,6 @@
 ---
 title: "FS_TrusteePermissions Job"
-description: "FS_TrusteePermissions Job"
+description: "Configure the Access Analyzer FS_TrusteePermissions job to report on trustees from file servers and review the Trustee Permissions Audit report."
 sidebar_position: 20
 ---
 

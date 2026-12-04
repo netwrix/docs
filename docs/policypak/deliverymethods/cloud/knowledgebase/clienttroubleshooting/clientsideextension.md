@@ -1,6 +1,6 @@
 ---
 title: "When rolling out PolicyPak Cloud, the Client Side Extension does not get installed with the Cloud Client on initial rollout"
-description: "When rolling out PolicyPak Cloud, the Client Side Extension does not get installed with the Cloud Client on initial rollout"
+description: "Fix the Client Side Extension not installing with the Netwrix PolicyPak Cloud Client by deleting the malformed cached file or installing it manually."
 sidebar_position: 170
 ---
 

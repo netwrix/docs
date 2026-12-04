@@ -1,6 +1,6 @@
 ---
 title: "Default Metadata Tag Values"
-description: "Default Metadata Tag Values"
+description: "See the default tags and value descriptions that describe Sensitive Data Criteria in Enterprise Auditor, such as GDPR, HIPAA, PCI, PII, and SOX."
 sidebar_position: 40
 ---
 

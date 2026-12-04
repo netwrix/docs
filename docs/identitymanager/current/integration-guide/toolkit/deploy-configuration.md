@@ -1,6 +1,6 @@
 ---
 title: "Deploy the Configuration"
-description: "Deploy the Configuration"
+description: "Learn how to deploy the XML configuration for Identity Manager locally on-premise or remotely for SaaS, using the Deploy-Configuration and Login executables."
 sidebar_position: 90
 ---
 

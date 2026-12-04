@@ -1,6 +1,6 @@
 ---
 title: "How can I change the behavior of \"Run as Admin\" with Least Privilege Manager and how has it changed from previous versions?"
-description: "How can I change the behavior of \"Run as Admin\" with Least Privilege Manager and how has it changed from previous versions?"
+description: "Learn how to change Run as Administrator behavior in Netwrix PolicyPak Least Privilege Manager with ADMX settings, and what changed starting in CSE 3425."
 sidebar_position: 50
 ---
 

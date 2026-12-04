@@ -1,6 +1,6 @@
 ---
 title: "History Tab"
-description: "History Tab"
+description: "Configure Data Retention and Log Retention periods for a job on the History tab in Access Analyzer, or keep the default settings inherited from a job group."
 sidebar_position: 90
 ---
 

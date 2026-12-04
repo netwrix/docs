@@ -1,6 +1,6 @@
 ---
 title: "Additional Configuration"
-description: "Additional Configuration"
+description: "Learn how the Graph, Info, Logs, User Edits, and User Suggestions tabs work in Netwrix Data Classification taxonomies, from term history to user feedback."
 sidebar_position: 170
 ---
 

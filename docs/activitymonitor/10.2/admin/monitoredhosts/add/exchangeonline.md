@@ -1,6 +1,6 @@
 ---
 title: "Exchange Online"
-description: "Exchange Online"
+description: "Learn how to add an Exchange Online host to Activity Monitor, from choosing an agent and connecting to Azure to setting exclusions and log output."
 sidebar_position: 50
 ---
 

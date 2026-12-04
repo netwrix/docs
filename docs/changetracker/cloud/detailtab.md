@@ -1,6 +1,6 @@
 ---
 title: "Detail Tab"
-description: "Detail Tab"
+description: "Filter the Compliance Score Report in Change Tracker by device and score range, and open any device's score to view its full Cloud Compliance report."
 sidebar_position: 30
 ---
 

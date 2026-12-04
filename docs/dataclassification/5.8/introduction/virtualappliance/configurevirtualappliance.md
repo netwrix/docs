@@ -1,6 +1,6 @@
 ---
 title: "Configure Virtual Appliance"
-description: "Configure Virtual Appliance"
+description: "Configure your Netwrix Data Classification virtual appliance: set the computer name, network, and domain or workgroup, then add a license in the web console."
 sidebar_position: 40
 ---
 

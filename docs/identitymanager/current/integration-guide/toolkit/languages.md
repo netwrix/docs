@@ -1,6 +1,6 @@
 ---
 title: "Languages"
-description: "Languages"
+description: "Learn how Identity Manager configures strings in multiple languages using _L1 to _L8 attribute suffixes and Language elements with ISO 639 and ISO 3166 codes."
 sidebar_position: 50
 ---
 

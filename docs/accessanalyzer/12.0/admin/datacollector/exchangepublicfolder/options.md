@@ -1,6 +1,6 @@
 ---
 title: "ExchangePublicFolder: Options"
-description: "ExchangePublicFolder: Options"
+description: "Configure Access Analyzer Exchange Public Folder query options, including message size units, subfolder message counters, and the large attachment threshold."
 sidebar_position: 40
 ---
 

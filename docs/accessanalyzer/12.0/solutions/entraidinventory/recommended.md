@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the .Entra ID Inventory Job Group"
-description: "Recommended Configurations for the .Entra ID Inventory Job Group"
+description: "Learn the recommended settings for the .Entra ID Inventory job group in Access Analyzer, including connection profile, schedule frequency, and workflow."
 sidebar_position: 10
 ---
 

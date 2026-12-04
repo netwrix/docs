@@ -1,6 +1,6 @@
 ---
 title: "Concurrent Logins"
-description: "Concurrent Logins Analytic Type"
+description: "Learn how to configure the Netwrix Threat Prevention Concurrent Logins analytic to detect one account logging in from multiple hosts, and review incident data."
 sidebar_position: 50
 ---
 

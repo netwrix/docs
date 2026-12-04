@@ -1,6 +1,6 @@
 ---
 title: "Using the Configuration Wizard"
-description: "Using the Configuration Wizard"
+description: "Learn how the Netwrix PolicyPak Configuration Wizard sets your element's settings and what to try when the wizard says no changes were detected."
 sidebar_position: 30
 ---
 

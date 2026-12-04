@@ -1,6 +1,6 @@
 ---
 title: "Precedence"
-description: "Precedence"
+description: "Learn how PolicyPak Application Settings Manager merges settings from Group Policy, XML data files, and PolicyPak Cloud, and which source wins in a conflict."
 sidebar_position: 10
 ---
 

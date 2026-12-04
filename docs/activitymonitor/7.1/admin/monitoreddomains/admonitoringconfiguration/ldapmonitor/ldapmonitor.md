@@ -1,6 +1,6 @@
 ---
 title: "LDAP Monitor Tab"
-description: "LDAP Monitor Tab"
+description: "Scope LDAP monitoring in Activity Monitor by filtering on hosts, LDAP queries and results, operations, servers, and users from the LDAP Monitor tab."
 sidebar_position: 60
 ---
 

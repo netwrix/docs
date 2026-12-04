@@ -1,6 +1,6 @@
 ---
 title: "Delete Workflow"
-description: "Delete Workflow"
+description: "Learn how to delete a single workflow or all workflows in a scope, such as Global, from the Workflows list in Data Classification."
 sidebar_position: 30
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "Job"
+description: "Create, update, delete, and return jobs, job instances, job steps, and tasks in Identity Manager, and send a job notification."
 sidebar_position: 5
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Creating a Ticket and Change Request for ServiceNow"
-description: "Creating a Ticket and Change Request for ServiceNow"
+description: "Learn how to create a ServiceNow ticket and change request in Strongpoint NetSuite, add customizations, run impact analysis, view ERDs, and submit."
 sidebar_position: 20
 ---
 

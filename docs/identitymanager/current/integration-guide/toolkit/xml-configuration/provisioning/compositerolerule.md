@@ -1,6 +1,6 @@
 ---
 title: "CompositeRoleRule"
-description: ""
+description: "Learn how a bundle rule assigns a bundle to users who match given criteria in Identity Manager, with an XML example and a list of properties."
 sidebar_position: 4
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Modify Migration action settings"
-description: "Modify Migration action settings"
+description: "Configure Migration action settings in Data Classification, including destination, rename mode, folder structure, and redaction plan."
 sidebar_position: 10
 ---
 

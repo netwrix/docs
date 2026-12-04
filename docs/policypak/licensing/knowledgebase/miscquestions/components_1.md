@@ -1,6 +1,6 @@
 ---
 title: "What items and components are licensed, and what components are free?"
-description: "What items and components are licensed, and what components are free?"
+description: "Find out which Netwrix PolicyPak components and Group Policy Compliance Reporter endpoints need a license, and which admin stations and tools are free."
 sidebar_position: 20
 ---
 

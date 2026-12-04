@@ -1,6 +1,6 @@
 ---
 title: "ActiveDirectory: Results"
-description: "ActiveDirectory: Results"
+description: "Use the Results page of the Active Directory Data Collector Wizard to select which object properties Enterprise Auditor gathers for each category."
 sidebar_position: 30
 ---
 

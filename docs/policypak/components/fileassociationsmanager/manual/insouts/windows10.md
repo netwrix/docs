@@ -1,6 +1,6 @@
 ---
 title: "Managing Windows 10 File Associations with the In-Box Method"
-description: "Managing Windows 10 File Associations with the In-Box Method"
+description: "Learn how to set Windows 10 file associations with DISM and Group Policy, and why this manual method is harder than PolicyPak File Associations Manager."
 sidebar_position: 20
 ---
 

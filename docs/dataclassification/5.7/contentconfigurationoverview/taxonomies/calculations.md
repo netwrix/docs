@@ -1,6 +1,6 @@
 ---
 title: "Calculations"
-description: "Calculations"
+description: "Review how Data Classification calculates classification scores for a taxonomy, including the Clues, Boosts, and Related sections shown by the Calculator icon."
 sidebar_position: 110
 ---
 

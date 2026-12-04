@@ -1,6 +1,6 @@
 ---
 title: "Add Hosts"
-description: "Add Hosts"
+description: "Learn how to create a new host list in Access Analyzer with the Host List Wizard, entering hosts manually or importing them and setting inventory credentials."
 sidebar_position: 10
 ---
 

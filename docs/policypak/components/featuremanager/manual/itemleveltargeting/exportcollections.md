@@ -1,6 +1,6 @@
 ---
 title: "Exporting Collections"
-description: "Exporting Collections"
+description: "Export a PolicyPak collection or policy to XML for later use with PolicyPak Exporter or PolicyPak Cloud, and learn how Item-Level Targeting is kept."
 sidebar_position: 20
 ---
 

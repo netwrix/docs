@@ -1,6 +1,6 @@
 ---
 title: "Core 7.2"
-description: "Core 7.2"
+description: "Netwrix Strongpoint for NetSuite adds a ticketing Integration API and a suitelet that resets script schedules after sandbox refreshes."
 sidebar_position: 20
 ---
 

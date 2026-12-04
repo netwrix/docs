@@ -1,6 +1,6 @@
 ---
 title: "UsersGroups: Summary"
-description: "UsersGroups: Summary"
+description: "Review the summary of your configured query in the Access Analyzer Users and Groups Browser wizard, then click Finish to save changes or Cancel to close."
 sidebar_position: 20
 ---
 

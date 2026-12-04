@@ -1,6 +1,6 @@
 ---
 title: "WorkflowCreateRecordEntityForm"
-description: "WorkflowCreateRecordEntityForm"
+description: "Learn how the Identity Manager WorkflowCreateRecordEntityForm displays a form to create a new resource with a record, with an example and its properties."
 sidebar_position: 40
 ---
 

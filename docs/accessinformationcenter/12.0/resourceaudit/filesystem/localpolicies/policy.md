@@ -1,6 +1,6 @@
 ---
 title: "Policy Report"
-description: "Policy Report"
+description: "View the Policy report in Access Information Center to see policies assigned to a local policy, with trustee name, account, ObjectSid, and allow or deny access."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How to import a WLAN / 802.11 / Wireless profile from Dropbox using PolicyPak Scripts Manager"
-description: "How to import a WLAN / 802.11 / Wireless profile from Dropbox using PolicyPak Scripts Manager"
+description: "Learn how to export a WLAN profile with netsh, host it on Dropbox, and import it to computers with a PowerShell script in Netwrix PolicyPak Scripts Manager."
 sidebar_position: 20
 ---
 

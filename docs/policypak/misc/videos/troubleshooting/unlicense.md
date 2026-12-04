@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak CSE Troubleshooting: Unlicense all components, and re-license the one to isolate"
-description: "PolicyPak CSE Troubleshooting: Unlicense all components, and re-license the one to isolate"
+description: "Learn how to use PolicyPak ADMX settings to prevent all client side extension components from being licensed, then unwind them one by one to isolate a slowdown."
 sidebar_position: 60
 ---
 

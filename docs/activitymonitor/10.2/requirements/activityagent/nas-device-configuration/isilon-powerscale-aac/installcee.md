@@ -1,6 +1,6 @@
 ---
 title: "Install Dell CEE"
-description: "Install Dell CEE"
+description: "Learn how to install Dell CEE for Netwrix Activity Monitor, including the services it adds and the registry key settings that forward events to the agent."
 sidebar_position: 10
 ---
 

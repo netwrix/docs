@@ -1,6 +1,6 @@
 ---
 title: "Configure NDC SQL database"
-description: "Configure NDC SQL database"
+description: "Set up the Netwrix Data Classification SQL database in SQL Server Management Studio: initial size, file growth, maximum file size, and recovery model."
 sidebar_position: 10
 ---
 

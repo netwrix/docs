@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Export Manager with MDM (like Intune)"
-description: "PolicyPak Export Manager with MDM (like Intune)"
+description: "Learn how to wrap exported Group Policy settings into an MSI with Netwrix PolicyPak and deploy it to endpoints with Intune or Workspace ONE."
 sidebar_position: 30
 ---
 # PolicyPak Export Manager with MDM (like Intune)

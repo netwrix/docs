@@ -1,6 +1,6 @@
 ---
 title: "Enable Single Sign-On"
-description: "Enable Single Sign-On"
+description: "Enable single sign-on for the Web Console in Access Analyzer with Windows authentication by editing WebServer.exe.config and setting Local Intranet sites."
 sidebar_position: 40
 ---
 

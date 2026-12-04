@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configuration for the Db2 Solution"
-description: "Recommended Configuration for the Db2 Solution"
+description: "Learn how to assign the host list and Connection Profile for the Db2 Solution in Access Analyzer and the order to run its job groups."
 sidebar_position: 10
 ---
 

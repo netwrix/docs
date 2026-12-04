@@ -1,6 +1,6 @@
 ---
 title: "User Interface"
-description: "User Interface"
+description: "Find the how-to guide for customizing the Identity Manager user interface."
 sidebar_position: 160
 ---
 

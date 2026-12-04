@@ -1,6 +1,6 @@
 ---
 title: "Integration Device"
-description: "Integration Device"
+description: "Check the hardware, software, and administrator account requirements for the Identity Manager integration device in SaaS installations."
 sidebar_position: 10
 ---
 

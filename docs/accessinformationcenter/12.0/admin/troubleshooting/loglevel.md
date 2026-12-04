@@ -1,6 +1,6 @@
 ---
 title: "Change Log Level"
-description: "Change Log Level"
+description: "Edit the AccessInformationCenter.Service.exe.config file to set the Access Information Center LogLevel to Error, Warning, Info, or Debug for troubleshooting."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "When should I upgrade or not upgrade the PolicyPak CSE?"
-description: "When should I upgrade or not upgrade the PolicyPak CSE?"
+description: "Learn when to upgrade the Netwrix PolicyPak CSE, how to read build notes for recommended updates, and why support only covers the latest CSE."
 sidebar_position: 30
 ---
 

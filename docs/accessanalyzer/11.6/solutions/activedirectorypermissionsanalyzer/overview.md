@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Permissions Analyzer Solution"
-description: "Active Directory Permissions Analyzer Solution"
+description: "Use Enterprise Auditor to see who has access to what in Active Directory, with reports on domains, groups, users, and computers."
 sidebar_position: 50
 ---
 

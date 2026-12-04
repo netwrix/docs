@@ -1,6 +1,6 @@
 ---
 title: "File Activity Monitor App for Splunk"
-description: "File Activity Monitor App for Splunk"
+description: "Explore the predefined Netwrix File Activity Monitor App for Splunk dashboards for file activity, ransomware, permission changes, and deletions."
 sidebar_position: 10
 ---
 

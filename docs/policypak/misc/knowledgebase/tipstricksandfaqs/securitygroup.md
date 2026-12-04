@@ -1,6 +1,6 @@
 ---
 title: "Is the Security Group Item Level Targeting (ILT) option recursive or not?"
-description: "Is the Security Group Item Level Targeting (ILT) option recursive or not?"
+description: "Learn how the PolicyPak Security Group Item Level Targeting (ILT) option behaves: Direct by default when Primary Group is unchecked, Recursive when checked."
 sidebar_position: 20
 ---
 

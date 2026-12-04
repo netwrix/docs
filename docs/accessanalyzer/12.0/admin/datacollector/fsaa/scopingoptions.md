@@ -1,6 +1,6 @@
 ---
 title: "FSAA: Scoping Options"
-description: "FSAA: Scoping Options"
+description: "Use the FSAA Scoping Options page in Access Analyzer to include or exclude shares and folders, set priority, and import or export .fsaascope files."
 sidebar_position: 90
 ---
 

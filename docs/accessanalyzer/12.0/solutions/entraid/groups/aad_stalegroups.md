@@ -1,6 +1,6 @@
 ---
 title: "AAD_StaleGroups Job"
-description: "AAD_StaleGroups Job"
+description: "Use the Access Analyzer AAD_StaleGroups Job to find Microsoft Entra ID groups with stale users who never logged on, are inactive 30 days, or are disabled."
 sidebar_position: 80
 ---
 

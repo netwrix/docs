@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Setup Launcher"
-description: "Netwrix Setup Launcher"
+description: "Use the Netwrix Setup Launcher to check prerequisites, install the PostgreSQL database, and install the Netwrix Privilege Secure application."
 sidebar_position: 10
 ---
 

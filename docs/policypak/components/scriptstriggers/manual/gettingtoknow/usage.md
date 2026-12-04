@@ -1,6 +1,6 @@
 ---
 title: "Using PolicyPak Scripts and Triggers"
-description: "Using PolicyPak Scripts and Triggers"
+description: "Learn how to use PolicyPak scripts and triggers to map a printer when a user opens Acrobat Reader and remove it when the application is closed."
 sidebar_position: 30
 ---
 
