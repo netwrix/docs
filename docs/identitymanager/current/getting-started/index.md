@@ -12,7 +12,7 @@ Netwrix Identity Manager (formerly Usercube) strongly recommends starting here t
 
 ## Target Audience
 
-This section is meant to be read by:
+This section is intended for:
 
 - **Integrators** who configure Identity Manager to match their projects' needs;
 - **IGA project managers** who want to get a better understanding of Identity Manager.

@@ -10,7 +10,7 @@ How to reduce the number of roles in the model by configuring **roles with param
 
 ## Overview
 
-The assignment of a role to a user gives them an entitlement, usually a group membership, thanks to a navigation rule. See the [Create Roles in the Role Catalog](../set-up/single-roles-catalog-creation/index.md) topic for additional information.
+The assignment of a role to a user gives them an entitlement, usually a group membership, through a navigation rule. See the [Create Roles in the Role Catalog](../set-up/single-roles-catalog-creation/index.md) topic for additional information.
 
 ![Simple Role](/images/identitymanager/parameterizedroles_simplerole.webp)
 

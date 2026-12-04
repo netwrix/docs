@@ -116,7 +116,7 @@ Manages the data history stored in the database. It can purge old data or consol
 
 - [Usercube-New-OpenIDSecret](./new-openidsecret.md)
 
-Allows to generate the hashed password of the secret to connect to the given client for agent side job Identity Manager.
+Generates the hashed password of the secret to connect to the given client for agent side job Identity Manager.
 
 - [Usercube-PasswordGenerator](./passwordgenerator.md)
 

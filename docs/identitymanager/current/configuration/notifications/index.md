@@ -10,5 +10,5 @@ Identity Manager can send notification emails when an action is expected, or a j
 
 Identity Manager provides [Native Notifications](./native/index.md) for usual cases, for example provisioning review, resource reconciliation, and role reconciliation.
 
-[Custom Notifications](./custom.md) can be configured for specific needs, to be triggered by a workflow, or periodically via a task.
+You can configure [Custom Notifications](./custom.md) for specific needs, triggered by a workflow or periodically by a task.
 

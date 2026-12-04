@@ -20,7 +20,7 @@ Required knowledge includes:
 
 ## Overview
 
-The installation of Identity Manager requires architectural decisions to be made. An [Overview](./overview.md) of the architecture and available configurations will help you make informed decisions.
+The installation of Identity Manager requires architectural decisions. An [Overview](./overview.md) of the architecture and available configurations will help you make informed decisions.
 
 ## Next Steps
 

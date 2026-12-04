@@ -12,5 +12,5 @@ See the [Upward Data Synchronization](./upward-data-sync.md) topic for additiona
 
 See how to [Synchronize Data](../set-up/synchronization.md)for a given managed system.
 
-See how to anticipate changes due to synchronization thanks to [Thresholds](./synchro-thresholds.md).
+See how to anticipate changes due to synchronization with [Thresholds](./synchro-thresholds.md).
 
