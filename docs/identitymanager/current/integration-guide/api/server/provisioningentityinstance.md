@@ -1,5 +1,6 @@
 ---
 title: "ProvisioningEntityInstance"
+description: "Get all policies by query or one policy by identifier with the Identity Manager ProvisioningEntityInstance API, using paging and API version parameters."
 sidebar_position: 7
 ---
 

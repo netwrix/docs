@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and PowerShell"
-description: "PolicyPak and PowerShell"
+description: "Use the Netwrix PolicyPak PowerShell module to request and register licenses, find inactive computers, and discover which GPOs contain PolicyPak items."
 sidebar_position: 60
 ---
 

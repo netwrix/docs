@@ -1,6 +1,6 @@
 ---
 title: "2. Notify Job Group"
-description: "2. Notify Job Group"
+description: "Use the Access Analyzer 2. Notify job group to notify file server resource owners that data is pending cleanup and to summarize the notifications sent."
 sidebar_position: 20
 ---
 

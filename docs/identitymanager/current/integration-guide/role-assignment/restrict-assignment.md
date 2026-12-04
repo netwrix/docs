@@ -1,6 +1,6 @@
 ---
 title: "Restrict the Assignment"
-description: "Restrict the Assignment"
+description: "Learn how to restrict role and resource type assignment in Identity Manager with dimensions, single roles, type rules, and navigation rules."
 sidebar_position: 60
 ---
 

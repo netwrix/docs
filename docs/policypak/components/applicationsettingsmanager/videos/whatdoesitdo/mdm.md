@@ -1,6 +1,6 @@
 ---
 title: "Managing Application Settings on your MDM enrolled machines"
-description: "Managing Application Settings on your MDM enrolled machines"
+description: "Learn how to export PolicyPak application settings for Firefox, Java, and Chrome, wrap them in an MSI, and deploy it to MDM-enrolled machines."
 sidebar_position: 40
 ---
 # Managing Application Settings on your MDM enrolled machines

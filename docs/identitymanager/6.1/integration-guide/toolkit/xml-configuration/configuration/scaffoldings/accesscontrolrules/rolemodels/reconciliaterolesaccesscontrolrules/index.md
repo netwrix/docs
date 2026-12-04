@@ -1,6 +1,6 @@
 ---
 title: "ReconciliateRolesAccessControlRules"
-description: "ReconciliateRolesAccessControlRules"
+description: "Generate the rights to access the reconcile roles pages for a given entity type and profile in Identity Manager, plus a dashboard shortcut."
 sidebar_position: 90
 ---
 

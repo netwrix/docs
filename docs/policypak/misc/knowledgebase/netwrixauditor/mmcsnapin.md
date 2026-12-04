@@ -1,6 +1,6 @@
 ---
 title: "How do I configure the MMC snap-in to open GPOs in Netwrix Auditor?"
-description: "How do I configure the MMC snap-in to open GPOs in Netwrix Auditor?"
+description: "Configure the PolicyPak MMC snap-in to open GPOs in Netwrix Auditor by uploading an RDL report to SSRS and entering the report string, or by using ADMX files."
 sidebar_position: 10
 ---
 

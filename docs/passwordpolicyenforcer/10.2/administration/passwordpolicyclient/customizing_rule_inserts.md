@@ -1,6 +1,6 @@
 ---
 title: "Customizing Rule Inserts"
-description: "Customizing Rule Inserts"
+description: "Edit the Policy and Reason inserts of a Password Policy Enforcer rule to change the Password Policy and Rejection Reason messages users see."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Deploy and Manage Firefox with PDQ Deploy and PolicyPak"
-description: "Deploy and Manage Firefox with PDQ Deploy and PolicyPak"
+description: "Watch how to deploy Firefox with PDQ Deploy, then use Netwrix PolicyPak to lock down the homepage and security settings so users can't work around them."
 sidebar_position: 50
 ---
 # Deploy and Manage Firefox with PDQ Deploy and PolicyPak

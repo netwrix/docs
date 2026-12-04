@@ -1,6 +1,6 @@
 ---
 title: "Source Groups"
-description: "Source Groups"
+description: "Learn how to create source groups in Data Classification, edit group settings such as indexing and content collection, and use Dynamic Source Groups."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMailbox Data Collector"
-description: "ExchangeMailbox Data Collector"
+description: "Configure Access Analyzer to extract Exchange Store details for statistical, content, permission, and sensitive data reporting on mailboxes."
 sidebar_position: 180
 ---
 

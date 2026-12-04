@@ -1,6 +1,6 @@
 ---
 title: "Databases Node Reports"
-description: "Databases Node Reports"
+description: "Find which reports appear at the Databases node in Access Information Center, including the Activity Report and Sensitive Content Report."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Instantiating Jobs into the Jobs Tree"
-description: "Instantiating Jobs into the Jobs Tree"
+description: "Learn how to add an external job or job group to the Enterprise Auditor Jobs tree by placing it in the Jobs directory and refreshing the tree."
 sidebar_position: 30
 ---
 

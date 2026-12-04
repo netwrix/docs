@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Threat Manager Honeytoken Threats Use Case"
-description: "Netwrix Threat Manager Honeytoken Threats Use Case"
+description: "Copy the LDAP filter from a Honeytoken policy in Threat Manager and paste it into Threat Prevention to configure LDAP monitoring."
 sidebar_position: 30
 ---
 

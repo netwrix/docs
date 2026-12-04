@@ -1,6 +1,6 @@
 ---
 title: "WorkflowUpdateRecordEntitiesForm"
-description: "WorkflowUpdateRecordEntitiesForm"
+description: "Configure the Identity Manager workflow form that updates data for several resources simultaneously, with an example and child elements."
 sidebar_position: 70
 ---
 

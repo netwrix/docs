@@ -1,6 +1,6 @@
 ---
 title: "Configuration Data Using Sysinternals Process Monitor"
-description: "Configuration Data Using Sysinternals Process Monitor"
+description: "Learn how to use Sysinternals Process Monitor to find where an application stores its configuration data, then point PolicyPak DesignStudio to that location."
 sidebar_position: 40
 ---
 

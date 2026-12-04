@@ -1,6 +1,6 @@
 ---
 title: "Reviewing SharePoint Dashboard"
-description: "Reviewing SharePoint Dashboard"
+description: "Open the SharePoint dashboard in Data Classification to check index size by entity and the percentage of classified versus unclassified content."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud Client Commands"
-description: "PolicyPak Cloud Client Commands"
+description: "Use the ppcloud command from an elevated command prompt to sync, check status, update the CSE, and unregister a PolicyPak Cloud client."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Installation & Configuration Overview"
-description: "Installation & Configuration Overview"
+description: "Find instructions for installing Access Analyzer, the binaries and license key it needs, and how to secure the database and configure the Web Console."
 sidebar_position: 10
 ---
 

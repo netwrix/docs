@@ -1,6 +1,6 @@
 ---
 title: "Secure Netwrix Data Classification"
-description: "Secure Netwrix Data Classification"
+description: "Limit Administration Console access, encrypt SQL Server connections and Text.cse, and restrict endpoints in Netwrix Data Classification."
 sidebar_position: 10
 ---
 

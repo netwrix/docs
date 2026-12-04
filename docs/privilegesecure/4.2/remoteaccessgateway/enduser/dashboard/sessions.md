@@ -1,6 +1,6 @@
 ---
 title: "Sessions Interface"
-description: "Sessions Interface"
+description: "Start an activity session from the Active Sessions dashboard in Privilege Secure, then set the resolution, send Ctrl+Alt+Delete, or close the session."
 sidebar_position: 50
 ---
 

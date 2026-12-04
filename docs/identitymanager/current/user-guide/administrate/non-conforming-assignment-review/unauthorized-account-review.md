@@ -1,6 +1,6 @@
 ---
 title: "Review an Unauthorized Account"
-description: "Review an Unauthorized Account"
+description: "Use the Resource Reconciliation page in Identity Manager to confirm account deletion or authorize an account, then run provisioning."
 sidebar_position: 30
 ---
 

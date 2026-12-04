@@ -1,6 +1,6 @@
 ---
 title: "Configure Jobs"
-description: "Configure Jobs"
+description: "Learn how Identity Manager job scaffoldings define permissions for creating and using jobs, including Complete and Incremental Synchronization jobs."
 sidebar_position: 40
 ---
 

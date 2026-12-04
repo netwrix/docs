@@ -1,6 +1,6 @@
 ---
 title: "Setting Up PolicyPak Cloud Groups for Event Collection"
-description: "Setting Up PolicyPak Cloud Groups for Event Collection"
+description: "Learn how to add computers to PolicyPak Cloud groups, configure Event Collection settings, and force an upload of cloud.log data with a command."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How must I prepare for my PolicyPak QuickStart / Onboarding?"
-description: "How must I prepare for my PolicyPak QuickStart / Onboarding?"
+description: "Prepare for your PolicyPak QuickStart or onboarding session by setting up the GPMC machine, test endpoints, software downloads, and licensing."
 sidebar_position: 80
 ---
 

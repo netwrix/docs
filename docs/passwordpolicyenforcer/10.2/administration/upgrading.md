@@ -1,6 +1,6 @@
 ---
 title: "Upgrading"
-description: "Upgrading"
+description: "Learn how to upgrade Password Policy Enforcer 10.2 from v9.x, v8.x, or v7.x, including the Password Policy Server, Password Policy Client, and Mailer."
 sidebar_position: 30
 ---
 

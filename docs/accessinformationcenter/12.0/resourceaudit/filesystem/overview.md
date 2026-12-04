@@ -1,6 +1,6 @@
 ---
 title: "File System Reports"
-description: "File System Reports"
+description: "Use Access Information Center File System reports to review shares, permissions, effective access, activity, and sensitive content in your environment."
 sidebar_position: 20
 ---
 

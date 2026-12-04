@@ -1,6 +1,6 @@
 ---
 title: "Write a Robot Framework Script"
-description: "Write a Robot Framework Script"
+description: "Structure a Robot Framework script for Usercube provisioning with the required ExecuteAdd, ExecuteDelete, and ExecuteModify functions."
 sidebar_position: 100
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configuring Password Reset"
-description: "Configuring Password Reset"
+description: "Open the NPR Configuration Console from the Start menu to edit Password Reset settings, get tab help with F1, and apply changes with Apply or OK."
 sidebar_position: 30
 ---
 

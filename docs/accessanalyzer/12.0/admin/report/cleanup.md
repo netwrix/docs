@@ -1,6 +1,6 @@
 ---
 title: "Report Cleanup when Deleting a Job or Job Group"
-description: "Report Cleanup when Deleting a Job or Job Group"
+description: "Learn how to delete published reports when you delete a job or job group in Access Analyzer, using the Delete Job and Delete Group wizards."
 sidebar_position: 80
 ---
 

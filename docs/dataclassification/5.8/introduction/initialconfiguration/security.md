@@ -1,6 +1,6 @@
 ---
 title: "Security"
-description: "Security"
+description: "Choose how to control access to the administrative web console in the Data Classification wizard, with User Management and Super Users or access for all users."
 sidebar_position: 40
 ---
 

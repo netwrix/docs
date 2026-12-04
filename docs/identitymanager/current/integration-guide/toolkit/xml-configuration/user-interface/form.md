@@ -1,6 +1,6 @@
 ---
 title: "Form"
-description: ""
+description: "Define a Form in Identity Manager with controls, form type, display settings, and properties such as HideRoles, WorkflowRequestType, and RecordFilter."
 sidebar_position: 5
 ---
 

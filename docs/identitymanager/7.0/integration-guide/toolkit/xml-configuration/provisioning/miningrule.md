@@ -1,6 +1,6 @@
 ---
 title: "MiningRule"
-description: ""
+description: "Configure mining rules in Identity Manager to run role mining and suggest single role rules, with XML examples and property details."
 sidebar_position: 8
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Group Details Page"
-description: "Group Details Page"
+description: "Review a Microsoft Entra ID group in Threat Manager, including its threats, members, group memberships, owners, and assigned roles across five tabs."
 sidebar_position: 20
 ---
 

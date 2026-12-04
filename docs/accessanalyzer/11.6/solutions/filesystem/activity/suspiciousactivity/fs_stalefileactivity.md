@@ -1,6 +1,6 @@
 ---
 title: "FS_StaleFileActivity Job"
-description: "FS_StaleFileActivity Job"
+description: "Learn how the Access Analyzer FS_StaleFileActivity job reports user activity on stale files from targeted file servers, with its analysis task and report."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "General Options"
-description: "General Options"
+description: "Review the general classification engine settings in Data Classification, including Max Categories, Classifier Threads, and Retain Existing Metadata Mode."
 sidebar_position: 10
 ---
 

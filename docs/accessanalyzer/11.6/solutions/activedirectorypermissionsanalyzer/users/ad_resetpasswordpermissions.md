@@ -1,6 +1,6 @@
 ---
 title: "AD_ResetPasswordPermissions Job"
-description: "AD_ResetPasswordPermissions Job"
+description: "Use the Access Analyzer AD_ResetPasswordPermissions job to find Active Directory users who can reset another user's password within the targeted domains."
 sidebar_position: 10
 ---
 

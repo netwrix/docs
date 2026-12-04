@@ -1,6 +1,6 @@
 ---
 title: "Jobs"
-description: "Jobs"
+description: "Learn how Access Analyzer jobs run data collection, analysis, actions, and reports, and how to use the job description page and inherited settings."
 sidebar_position: 20
 ---
 

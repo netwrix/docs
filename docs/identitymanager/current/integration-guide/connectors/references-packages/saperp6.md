@@ -1,6 +1,6 @@
 ---
 title: "SAP ERP 6.0"
-description: "SAP ERP 6.0"
+description: "Review the Identity Manager package that manages users and roles in SAP ERP 6.0, including its identifier, export file, and fulfill file."
 sidebar_position: 330
 ---
 

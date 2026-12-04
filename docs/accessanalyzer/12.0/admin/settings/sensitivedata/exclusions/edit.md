@@ -1,6 +1,6 @@
 ---
 title: "Editing False Positive Exclusion Filters"
-description: "Editing False Positive Exclusion Filters"
+description: "Learn how to edit a false positive exclusion filter in Access Analyzer by changing the File Path, Source type, and Search Criteria, then saving your changes."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "TextSearch: Advanced Criteria"
-description: "TextSearch: Advanced Criteria"
+description: "Configure advanced criteria in Access Analyzer to search for text across an entire row or in a specified column, and open the Filter builder."
 sidebar_position: 30
 ---
 

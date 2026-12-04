@@ -1,6 +1,6 @@
 ---
 title: "Define **scalar** Properties"
-description: "Define **scalar** Properties"
+description: "Map or create scalar properties for an Entity Type in Identity Manager and set their formats and advanced settings."
 sidebar_position: 20
 ---
 

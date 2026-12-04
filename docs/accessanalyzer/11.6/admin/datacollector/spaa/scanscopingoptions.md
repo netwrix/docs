@@ -1,6 +1,6 @@
 ---
 title: "SPAA: Scan Scoping Options"
-description: "SPAA: Scan Scoping Options"
+description: "Use the Scan Scoping Options page in Access Analyzer to include or exclude URLs, import a CSV, and scope to host named site collections or Virtual Hosts."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Tools"
-description: "Tools"
+description: "Create Join Tokens on the Tools tab in PolicyPak Cloud and append them to the Cloud client install so computers automatically join specific groups."
 sidebar_position: 60
 ---
 

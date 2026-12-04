@@ -1,6 +1,6 @@
 ---
 title: "File Properties (Folder Summary) Tab"
-description: "File Properties (Folder Summary) Tab"
+description: "Configure file property collection settings in Access Analyzer, including probable owners, file types, and metadata tags from Microsoft Office files."
 sidebar_position: 30
 ---
 

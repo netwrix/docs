@@ -1,6 +1,6 @@
 ---
 title: "File System"
-description: "File System"
+description: "Add Windows directories, SAMBA, or NFS shares as folders, or individual files, to the Netwrix Data Classification index and set each source's options."
 sidebar_position: 30
 ---
 

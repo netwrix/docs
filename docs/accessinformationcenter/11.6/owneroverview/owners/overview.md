@@ -1,6 +1,6 @@
 ---
 title: "Owners & Access Requests"
-description: "Owners & Access Requests"
+description: "Learn how resource owners approve or deny domain user access requests in Access Information Center, by email or the Owner portal, and view request history."
 sidebar_position: 40
 ---
 

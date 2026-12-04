@@ -1,6 +1,6 @@
 ---
 title: "CreateResourceIncrementalAccessControlRules"
-description: "CreateResourceIncrementalAccessControlRules"
+description: "Generate an access control rule in Identity Manager that gives a profile permission to query incrementally modified resources."
 sidebar_position: 10
 ---
 

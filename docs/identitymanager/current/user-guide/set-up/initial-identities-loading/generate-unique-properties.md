@@ -1,6 +1,6 @@
 ---
 title: "Configure Unique Property Generation"
-description: "Configure Unique Property Generation"
+description: "Configure Identity Manager to generate unique identifiers, email addresses, and logins for users who lack them, and choose a generation rule for each."
 sidebar_position: 10
 ---
 

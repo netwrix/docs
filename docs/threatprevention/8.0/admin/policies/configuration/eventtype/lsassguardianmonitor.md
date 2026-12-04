@@ -1,6 +1,6 @@
 ---
 title: "Process Guardian – Monitor"
-description: "Process Guardian – Monitor Event Type"
+description: "Configure Threat Prevention filters that generate an event when a process not on the white list attempts to access a target process."
 sidebar_position: 190
 ---
 

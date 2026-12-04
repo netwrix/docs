@@ -1,6 +1,6 @@
 ---
 title: "AWS Solution"
-description: "AWS Solution"
+description: "Learn how the Enterprise Auditor AWS Solution audits AWS IAM and S3, showing who has access to data, who is accessing it, and where sensitive data lives."
 sidebar_position: 70
 ---
 

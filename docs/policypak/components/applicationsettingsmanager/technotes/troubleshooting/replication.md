@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting Group Policy Replication Problems"
-description: "Troubleshooting Group Policy Replication Problems"
+description: "Find out why Group Policy replication gives PolicyPak inconsistent results, and use gpupdate, DCDIAG, GPOTOOL, and DFSDIAG to check SYSVOL."
 sidebar_position: 30
 ---
 

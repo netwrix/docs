@@ -1,6 +1,6 @@
 ---
 title: "Exchange Mailbox (Graph)"
-description: "Exchange Mailbox (Graph)"
+description: "Add an Exchange Online mailbox source in Netwrix Data Classification using the Microsoft Graph API, with authentication, crawl range, and OCR settings."
 sidebar_position: 35
 ---
 

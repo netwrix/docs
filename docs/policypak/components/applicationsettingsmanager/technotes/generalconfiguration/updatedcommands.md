@@ -1,6 +1,6 @@
 ---
 title: "What is the difference between running the gp update (Microsoft) and ppupdate (PolicyPak) commands?"
-description: "What is the difference between running the gp update (Microsoft) and ppupdate (PolicyPak) commands?"
+description: "Learn how gpupdate and ppupdate differ: gpupdate refreshes all GPOs on a computer, while Netwrix PolicyPak ppupdate only updates PolicyPak settings in a GPO."
 sidebar_position: 150
 ---
 

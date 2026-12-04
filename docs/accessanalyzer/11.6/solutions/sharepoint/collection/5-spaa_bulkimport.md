@@ -1,6 +1,6 @@
 ---
 title: "5-SPAA_BulkImport Job"
-description: "5-SPAA_BulkImport Job"
+description: "Import SPAA Tier 2 database information into the Enterprise Auditor SQL database, and configure the query settings and view analysis tasks."
 sidebar_position: 50
 ---
 

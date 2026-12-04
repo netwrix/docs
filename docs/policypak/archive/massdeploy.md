@@ -1,6 +1,6 @@
 ---
 title: "Mass Deploy the PolicyPak CSE using GPSI"
-description: "Mass Deploy the PolicyPak CSE using GPSI"
+description: "Watch how to deploy the Netwrix PolicyPak client side extension to multiple machines at once using Group Policy Software installation."
 sidebar_position: 30
 ---
 

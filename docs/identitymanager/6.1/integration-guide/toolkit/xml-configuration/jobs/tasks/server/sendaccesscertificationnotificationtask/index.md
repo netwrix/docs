@@ -1,6 +1,6 @@
 ---
 title: "SendAccessCertificationNotificationTask"
-description: "SendAccessCertificationNotificationTask"
+description: "Identity Manager task that notifies assigned users with pending access certification items in a campaign marked with NotificationNeeded."
 sidebar_position: 160
 ---
 

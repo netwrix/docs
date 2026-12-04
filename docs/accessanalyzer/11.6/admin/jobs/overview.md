@@ -1,6 +1,6 @@
 ---
 title: "Jobs Tree"
-description: "Jobs Tree"
+description: "Learn how Enterprise Auditor organizes job groups and jobs, what the tree icons mean, how jobs execute, and how to track configuration changes."
 sidebar_position: 70
 ---
 

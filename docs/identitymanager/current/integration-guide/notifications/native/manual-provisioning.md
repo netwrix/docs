@@ -1,6 +1,6 @@
 ---
 title: "Manual Provisioning"
-description: "Manual Provisioning"
+description: "Learn when Identity Manager sends manual provisioning notifications, which users receive them, and which profile permission path is required to get them."
 sidebar_position: 30
 ---
 

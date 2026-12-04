@@ -1,6 +1,6 @@
 ---
 title: "Provision FPolicy Account"
-description: "Provision FPolicy Account"
+description: "Create a role, group, and domain user with the privileges Activity Monitor needs to connect its Activity Agent to the FPolicy engine and run NetApp API calls."
 sidebar_position: 10
 ---
 

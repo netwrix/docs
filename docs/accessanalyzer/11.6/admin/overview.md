@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Learn how Enterprise Auditor uses data collectors, analysis modules, action modules, and reporting to manage and control access to data and systems."
 sidebar_position: 40
 ---
 

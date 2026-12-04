@@ -1,5 +1,6 @@
 ---
 title: "Report"
+description: "Use the Identity Manager Report API to list, get, create, update, and delete single roles through the ReportQuery endpoints, with query and paging parameters."
 sidebar_position: 9
 ---
 

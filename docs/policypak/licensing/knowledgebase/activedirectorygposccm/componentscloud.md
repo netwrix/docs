@@ -1,6 +1,6 @@
 ---
 title: "What if I want to unlicense specific components via ADMX or PolicyPak Cloud?"
-description: "What if I want to unlicense specific components via ADMX or PolicyPak Cloud?"
+description: "Learn how to unlicense a specific PolicyPak component using Group Policy ADMX settings or PolicyPak Cloud Admin Templates, and verify the result with PPUPDATE."
 sidebar_position: 30
 ---
 

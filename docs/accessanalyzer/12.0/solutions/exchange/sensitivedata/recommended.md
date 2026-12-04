@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the 7. Sensitive Data Job Group"
-description: "Recommended Configurations for the 7. Sensitive Data Job Group"
+description: "Learn the recommended Access Analyzer configurations for the 7. Sensitive Data Job Group: dependencies, target hosts, connection profile, and queries."
 sidebar_position: 10
 ---
 

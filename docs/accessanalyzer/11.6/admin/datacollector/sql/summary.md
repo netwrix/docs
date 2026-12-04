@@ -1,6 +1,6 @@
 ---
 title: "SQL: Summary"
-description: "SQL: Summary"
+description: "Review the configuration settings on the SQL Data Collector Wizard Summary page in Access Analyzer, then click Finish to save changes or Cancel to close."
 sidebar_position: 110
 ---
 

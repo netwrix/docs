@@ -1,6 +1,6 @@
 ---
 title: "Can I use PolicyPak Cloud to deliver certificates ?"
-description: "Can I use PolicyPak Cloud to deliver certificates ?"
+description: "Learn how to deliver certificates with PolicyPak Cloud by exporting Public Key Policies from a GPO to XML, then uploading it to make a cert Trusted Root CA."
 sidebar_position: 10
 ---
 

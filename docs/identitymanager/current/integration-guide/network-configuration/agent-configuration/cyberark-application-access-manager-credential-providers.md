@@ -1,6 +1,6 @@
 ---
 title: "CyberArk's AAM Credential Providers"
-description: "CyberArk's AAM Credential Providers"
+description: "Connect Identity Manager to CyberArk AAM Credential Providers to store connector credentials in a vault instead of plain text in appsettings.agent.json."
 sidebar_position: 50
 ---
 

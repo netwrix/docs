@@ -1,6 +1,6 @@
 ---
 title: "Generic LDAP"
-description: "Generic LDAP"
+description: "Review package characteristics for managing entries in an LDAP compliant directory in Identity Manager, including the export and fulfill files."
 sidebar_position: 100
 ---
 

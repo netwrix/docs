@@ -1,6 +1,6 @@
 ---
 title: "How to Block running PowerShell 2.0 using Least Privilege Manager"
-description: "How to Block running PowerShell 2.0 using Least Privilege Manager"
+description: "Block PowerShell Version 2 in PolicyPak Least Privilege Manager without repeated block events in the event log, using two policy rules as a workaround."
 sidebar_position: 110
 ---
 

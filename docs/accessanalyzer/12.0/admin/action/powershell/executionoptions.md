@@ -1,6 +1,6 @@
 ---
 title: "PowerShell Action: Execution Options"
-description: "PowerShell Action: Execution Options"
+description: "Set Access Analyzer PowerShell action execution options: run the script locally or on a remote target server, reuse sessions, and use impersonation."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Host Inventory"
-description: "Host Inventory"
+description: "Choose which properties Access Analyzer collects during host inventory, tune threads and timeouts, and set which default host lists appear in Host Management."
 sidebar_position: 70
 ---
 

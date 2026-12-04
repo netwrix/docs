@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Audit Interface"
-description: "Sensitive Content Audit Interface"
+description: "Learn how to open the Access Information Center Sensitive Content Audit interface by searching a criteria value, and which Access Analyzer option enables it."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SG_AccountPrivileges Job"
-description: "SG_AccountPrivileges Job"
+description: "Learn how the Access Analyzer SG_AccountPrivileges job uses a PowerShell Data Collector to identify account privileges on all Windows hosts."
 sidebar_position: 20
 ---
 

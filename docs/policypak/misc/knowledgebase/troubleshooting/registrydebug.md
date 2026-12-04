@@ -1,6 +1,6 @@
 ---
 title: "What are the advanced CSE troubleshooting registry debugging items?"
-description: "What are the advanced CSE troubleshooting registry debugging items?"
+description: "Find the Netwrix PolicyPak troubleshooting registry keys, including NoTrial, ProcessFilter, Minidumps, EnableGPNotifications, and ExtendedLogs, with their data."
 sidebar_position: 140
 ---
 

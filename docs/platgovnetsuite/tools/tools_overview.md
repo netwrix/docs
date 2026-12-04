@@ -1,6 +1,6 @@
 ---
 title: "Tools Overview"
-description: "Tools Overview"
+description: "Use the Strongpoint Tools menu to run the Spider, browse the SQL Formula library, and run a Standard Field Impact Analysis to find dependencies."
 sidebar_position: 30
 ---
 

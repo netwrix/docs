@@ -1,6 +1,6 @@
 ---
 title: "Monitor NAS Devices"
-description: "Monitor NAS Devices"
+description: "Learn how to monitor NAS devices in Threat Prevention by creating a policy with the File System Changes event type and entering NAS paths to monitor."
 sidebar_position: 10
 ---
 

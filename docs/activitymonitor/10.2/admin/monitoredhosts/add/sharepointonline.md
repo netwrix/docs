@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online"
-description: "SharePoint Online"
+description: "Add a SharePoint Online host to Netwrix Activity Monitor, connect it to Microsoft Entra ID, and send activity to a log file or Syslog server."
 sidebar_position: 140
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "OpenIdClient"
-description: ""
+description: "Declare an OpenID Connect clientId and hashed secret for Identity Manager API calls, and assign a Profile and optional Profile Context to each client."
 sidebar_position: 5
 ---
 

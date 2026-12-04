@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Scan Options"
-description: "SharePoint Scan Options"
+description: "Compare agent-based and agent-less SharePoint scans in Enterprise Auditor, including on-premise and online targets, permissions, and ports."
 sidebar_position: 10
 ---
 

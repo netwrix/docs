@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "Learn how the Access Analyzer SharePoint 0.Collection job group gathers farm data with the SPAA Data Collector, and in what order to run its jobs."
 sidebar_position: 20
 ---
 

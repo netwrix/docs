@@ -1,6 +1,6 @@
 ---
 title: "Modify"
-description: "Modify"
+description: "Learn how to edit an XML data file with the in-cloud editor in PolicyPak Cloud, or update items without one using an XML export from the MMC console."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SQL Custom Connection Profile & Default Dynamic Host List"
-description: "SQL Custom Connection Profile & Default Dynamic Host List"
+description: "Set up the Access Analyzer Connection Profile and Host List for the SQL Data Collector, including the default dynamic SQL Servers host list."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "Sensitive Content Summary Report"
+description: "Use the Access Information Center Sensitive Content Summary report at the Amazon node to see counts of files with criteria matches and review file details."
 sidebar_position: 20
 ---
 

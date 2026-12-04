@@ -1,6 +1,6 @@
 ---
 title: "Backup and Recovery"
-description: "Backup and Recovery"
+description: "Back up key files, folders, and scheduled tasks from the Access Analyzer Console server, then restore them on a new server."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Notifications Page"
-description: "Notifications Page"
+description: "Configure SMTP server settings, sender options, and weekly owner reminders for email in the Access Information Center, and send a test message."
 sidebar_position: 30
 ---
 

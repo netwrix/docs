@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Learn how to install Netwrix Password Reset V3.23, from system requirements to single or multiple server setups with a DMZ, and upgrade from V3.x."
 sidebar_position: 20
 ---
 

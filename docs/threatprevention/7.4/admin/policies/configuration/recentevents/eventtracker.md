@@ -1,6 +1,6 @@
 ---
 title: "Event Tracker Window"
-description: "Event Tracker Window"
+description: "Use the Threat Prevention Event Tracker window to mark events and incidents as New or Reviewed, add review comments, and filter the data grid by tracking state."
 sidebar_position: 20
 ---
 

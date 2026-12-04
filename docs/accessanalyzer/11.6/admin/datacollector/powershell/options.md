@@ -1,6 +1,6 @@
 ---
 title: "PowerShell: Options"
-description: "PowerShell: Options"
+description: "Set whether Enterprise Auditor runs the script remotely on the target host or from the Console server, and whether it uses the job credentials."
 sidebar_position: 20
 ---
 

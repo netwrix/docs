@@ -1,6 +1,6 @@
 ---
 title: "How AppSets and Settings are Delivered and Reverted"
-description: "How AppSets and Settings are Delivered and Reverted"
+description: "Learn when PolicyPak Application Settings Manager evaluates AppSets and settings, and how they are deleted, applied, or skipped on the user and computer side."
 sidebar_position: 30
 ---
 

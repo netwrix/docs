@@ -1,6 +1,6 @@
 ---
 title: ".Active Directory Inventory Solution"
-description: ".Active Directory Inventory Solution"
+description: "Review supported platforms, permissions, ports, and jobs for collecting user, group membership, and computer details in Enterprise Auditor."
 sidebar_position: 10
 ---
 

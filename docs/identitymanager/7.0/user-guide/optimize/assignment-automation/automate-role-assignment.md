@@ -1,6 +1,6 @@
 ---
 title: "Automate Role Assignments"
-description: "Automate Role Assignments"
+description: "Create single role and composite role assignment rules in Netwrix Identity Manager to automatically assign roles to identities."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Usercube-RefreshSchema"
-description: "Usercube-RefreshSchema"
+description: "Use the Usercube-RefreshSchema executable to update the schemas of a connection in Identity Manager, with example syntax and a list of its arguments."
 sidebar_position: 330
 ---
 

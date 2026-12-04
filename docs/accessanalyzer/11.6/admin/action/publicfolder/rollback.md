@@ -1,6 +1,6 @@
 ---
 title: "Public Folder: Rollback"
-description: "Public Folder: Rollback"
+description: "Use the Access Analyzer Public Folder Action Module Wizard Rollback page to enable rollback and add an optional comment saved with the rollback."
 sidebar_position: 60
 ---
 

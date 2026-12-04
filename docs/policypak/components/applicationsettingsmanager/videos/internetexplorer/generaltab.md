@@ -1,6 +1,6 @@
 ---
 title: "Manage IE General tab"
-description: "Manage IE General tab"
+description: "Learn how Netwrix PolicyPak Application Manager sets secondary start pages and disables the General tab in Internet Explorer through Group Policy."
 sidebar_position: 50
 ---
 # Manage IE General tab

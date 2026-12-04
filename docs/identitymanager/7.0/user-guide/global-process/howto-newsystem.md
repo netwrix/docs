@@ -1,6 +1,6 @@
 ---
 title: "How to Implement a New System"
-description: "How to Implement a New System"
+description: "Learn the steps to connect a new system to Identity Manager, from creating the connector and synchronizing data to choosing the production or role model path."
 sidebar_position: 30
 ---
 

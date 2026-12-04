@@ -1,6 +1,6 @@
 ---
 title: "Configure AWS for Scans"
-description: "Configure AWS for Scans"
+description: "Set up AWS roles and managed policies so Access Analyzer can scan multiple AWS accounts from one scanning account, including S3, Org, and IAM."
 sidebar_position: 20
 ---
 

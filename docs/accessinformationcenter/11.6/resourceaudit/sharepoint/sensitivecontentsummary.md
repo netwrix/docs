@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "Sensitive Content Summary Report"
+description: "Use the Access Information Center Sensitive Content Summary report to see counts of files with criteria matches in SharePoint farms and SharePoint Online."
 sidebar_position: 30
 ---
 

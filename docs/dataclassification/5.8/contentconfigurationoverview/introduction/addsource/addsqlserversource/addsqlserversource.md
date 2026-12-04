@@ -1,6 +1,6 @@
 ---
 title: "SQL Server"
-description: "SQL Server"
+description: "Add a SQL Server source in Netwrix Data Classification to crawl MS SQL, MySQL, PostgreSQL, and Oracle databases, and set authentication and OCR options."
 sidebar_position: 110
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Using Item-Level Targeting with Collections and Policies"
-description: "Using Item-Level Targeting with Collections and Policies"
+description: "Learn how to use Item-Level Targeting with collections and policies in Netwrix PolicyPak Remote Work Delivery Manager to control which computers get settings."
 sidebar_position: 40
 ---
 

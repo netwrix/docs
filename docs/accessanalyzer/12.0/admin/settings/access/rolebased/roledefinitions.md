@@ -1,6 +1,6 @@
 ---
 title: "Role Definitions"
-description: "Role Definitions"
+description: "Review each Access Analyzer role available once Role Based Access is enabled, from Administrator to Report Viewer, and the rights each one grants."
 sidebar_position: 10
 ---
 

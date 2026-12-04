@@ -1,6 +1,6 @@
 ---
 title: "Provision Manually"
-description: "Provision Manually"
+description: "Learn how to manually provision orders in Usercube: set up the manual connection, handle creation, edit, and deletion orders, use bulk provisioning, and verify."
 sidebar_position: 20
 ---
 

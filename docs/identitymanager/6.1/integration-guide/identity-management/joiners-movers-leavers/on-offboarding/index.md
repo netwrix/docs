@@ -1,6 +1,6 @@
 ---
 title: "Onboarding and Offboarding"
-description: "Onboarding and Offboarding"
+description: "Learn how Usercube handles onboarding and offboarding, from creating a resource and assigning entitlements to removing them when the validity period ends."
 sidebar_position: 10
 ---
 

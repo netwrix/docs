@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak + FSLogix: Elevating applications when needed (and available by FSLogix)"
-description: "PolicyPak + FSLogix: Elevating applications when needed (and available by FSLogix)"
+description: "Learn how to use Netwrix PolicyPak Least Privilege Manager to run TreeSize Free with admin rights while FSLogix hides it from other users."
 sidebar_position: 70
 ---
 

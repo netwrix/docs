@@ -1,6 +1,6 @@
 ---
 title: "Configure FPolicy"
-description: "Configure FPolicy"
+description: "Learn how to manually configure FPolicy for NetApp Data ONTAP 7-Mode devices in Activity Monitor, or let it create the policy automatically."
 sidebar_position: 30
 ---
 

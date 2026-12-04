@@ -1,6 +1,6 @@
 ---
 title: "Live Tracking"
-description: "Live Tracking"
+description: "Learn how Change Tracker live tracking captures file changes in real time on Windows with the Gen 7 Agent minifilter driver and on Linux with Sysdig."
 sidebar_position: 20
 ---
 

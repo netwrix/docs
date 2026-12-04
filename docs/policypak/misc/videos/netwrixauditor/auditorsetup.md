@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and Netwrix Auditor - Setup Steps"
-description: "PolicyPak and Netwrix Auditor - Setup Steps"
+description: "See the initial setup steps for connecting Netwrix PolicyPak and Netwrix Auditor, so you are ready to connect the two products."
 sidebar_position: 20
 ---
 

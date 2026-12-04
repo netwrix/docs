@@ -1,6 +1,6 @@
 ---
 title: "BootstrapModule"
-description: "BootstrapModule"
+description: "Generate the default settings required to start using Usercube and the Workforce Core Solution module."
 sidebar_position: 10
 ---
 

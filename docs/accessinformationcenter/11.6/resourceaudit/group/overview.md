@@ -1,6 +1,6 @@
 ---
 title: "Group Reports"
-description: "Group Reports"
+description: "Use Access Information Center Group reports to see where a group has access, who its members are, what membership changes occurred, and its permissions."
 sidebar_position: 140
 ---
 

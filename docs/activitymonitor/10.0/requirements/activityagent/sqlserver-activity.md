@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Activity Auditing Configuration"
-description: "SQL Server Activity Auditing Configuration"
+description: "Set up a SQL login for Netwrix Activity Monitor with the server permissions it needs, using Windows or SQL authentication, plus an optional logon trigger."
 sidebar_position: 70
 ---
 

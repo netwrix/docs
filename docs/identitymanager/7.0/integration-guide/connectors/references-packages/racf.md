@@ -1,6 +1,6 @@
 ---
 title: "RACF"
-description: "RACF"
+description: "See how the Identity Manager RACF package exports RACF users and profiles, including its display name, identifier, and export library."
 sidebar_position: 290
 ---
 

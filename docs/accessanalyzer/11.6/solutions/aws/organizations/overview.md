@@ -1,6 +1,6 @@
 ---
 title: "1.Organizations Job Group"
-description: "1.Organizations Job Group"
+description: "Analyze AWS Organization accounts and password policies, and find users outside the primary AWS Identity Source with Access Analyzer."
 sidebar_position: 30
 ---
 

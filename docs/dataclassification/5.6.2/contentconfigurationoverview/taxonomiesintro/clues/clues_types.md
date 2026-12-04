@@ -1,6 +1,6 @@
 ---
 title: "Types of Clues"
-description: "Types of Clues"
+description: "Learn how Data Classification matches documents with standard, case-sensitive, metadata, phonetic, regex, and required terms clues."
 sidebar_position: 10
 ---
 

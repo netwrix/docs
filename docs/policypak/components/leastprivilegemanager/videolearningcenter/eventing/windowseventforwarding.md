@@ -1,6 +1,6 @@
 ---
 title: "Using Windows Event Forwarding to search for interesting events"
-description: "Using Windows Event Forwarding to search for interesting events"
+description: "Learn how to set up Windows Event Forwarding with Group Policy to collect interesting events from Netwrix PolicyPak Least Privilege Manager on one collector."
 sidebar_position: 40
 ---
 # Using Windows Event Forwarding to search for interesting events

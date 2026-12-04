@@ -1,6 +1,6 @@
 ---
 title: "UpdateResourcesTemplate"
-description: " "
+description: "Learn which scaffoldings Identity Manager generates for an entity: display names, display tables, menus, workflows, and access control rules."
 sidebar_position: 8
 ---
 

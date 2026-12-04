@@ -1,6 +1,6 @@
 ---
 title: "Export Company Certificate as .PFX"
-description: "Export Company Certificate as .PFX"
+description: "Export the company certificate as a .PFX file from PolicyPak Cloud for advanced client installation scenarios directed by PolicyPak Support."
 sidebar_position: 90
 ---
 

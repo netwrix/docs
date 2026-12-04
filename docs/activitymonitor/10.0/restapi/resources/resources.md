@@ -1,6 +1,6 @@
 ---
 title: "Schema and Resources"
-description: "Schema and Resources"
+description: "Review the Activity Monitor 10.0 API resources (Agent, Host, Domain, Output, File, and Policy) and the GET, POST, PATCH, and DELETE requests."
 sidebar_position: 20
 ---
 

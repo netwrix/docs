@@ -1,6 +1,6 @@
 ---
 title: "File System"
-description: "File System"
+description: "Add Windows folders, SMB (CIFS) shares, NFS shares, or individual files as content sources in Netwrix Data Classification for crawling and classification."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Windows File Server Activity Auditing Configuration"
-description: "Windows File Server Activity Auditing Configuration"
+description: "Set up Netwrix Access Analyzer to collect Windows file server activity, with credential rights, cluster host lists, and host mapping."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Profiles"
-description: "Profiles"
+description: "Browse Identity Manager access control rule scaffoldings that give a profile rights to create, update, delete, and query profiles."
 sidebar_position: 50
 ---
 

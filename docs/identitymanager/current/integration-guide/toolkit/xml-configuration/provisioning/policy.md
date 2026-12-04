@@ -1,6 +1,6 @@
 ---
 title: "Policy"
-description: ""
+description: "Learn how to declare a policy in Identity Manager and set its properties, such as provisioning, grace period, maximum duration, and review comment options."
 sidebar_position: 9
 ---
 

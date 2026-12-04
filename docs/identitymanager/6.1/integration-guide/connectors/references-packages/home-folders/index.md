@@ -1,6 +1,6 @@
 ---
 title: "Home Folders"
-description: "Home Folders"
+description: "See the Usercube Home Folders package characteristics, including its identifier, export file, fulfill value, and incremental mode setting."
 sidebar_position: 140
 ---
 

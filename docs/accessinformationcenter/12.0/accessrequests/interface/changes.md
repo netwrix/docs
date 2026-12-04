@@ -1,6 +1,6 @@
 ---
 title: "Changes Window"
-description: "Changes Window"
+description: "Open the Changes window in Access Information Center to see the event time, status, group name, update type, and member name for a request."
 sidebar_position: 20
 ---
 

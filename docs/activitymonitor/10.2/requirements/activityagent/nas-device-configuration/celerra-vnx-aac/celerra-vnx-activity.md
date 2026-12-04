@@ -1,6 +1,6 @@
 ---
 title: "Dell Celerra & Dell VNX Activity Auditing Configuration"
-description: "Dell Celerra & Dell VNX Activity Auditing Configuration"
+description: "Configure a Dell Celerra or VNX device to audit SMB access events and forward them through Dell CEE to Netwrix Activity Monitor."
 sidebar_position: 20
 ---
 

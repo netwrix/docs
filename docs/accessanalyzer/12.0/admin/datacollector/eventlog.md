@@ -1,6 +1,6 @@
 ---
 title: "EventLog Data Collector"
-description: "EventLog Data Collector"
+description: "Configure the Access Analyzer EventLog Data Collector to search and extract event log details, with its RPC and WMI protocols, ports, and permissions."
 sidebar_position: 140
 ---
 

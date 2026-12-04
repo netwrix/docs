@@ -1,6 +1,6 @@
 ---
 title: "TextSearch: Summary"
-description: "TextSearch: Summary"
+description: "Review a summary of the configured query in the Access Analyzer Text Search Data Collector Wizard, then click Finish to save changes or Cancel to close."
 sidebar_position: 50
 ---
 

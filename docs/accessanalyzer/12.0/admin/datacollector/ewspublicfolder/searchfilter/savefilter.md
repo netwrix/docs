@@ -1,6 +1,6 @@
 ---
 title: "EWSPublicFolder FW: Save Filter"
-description: "EWSPublicFolder FW: Save Filter"
+description: "Name and describe a custom filter on the Save Filter page of the EWSPublicFolder filter wizard in Access Analyzer using the Filter Name and Description boxes."
 sidebar_position: 50
 ---
 

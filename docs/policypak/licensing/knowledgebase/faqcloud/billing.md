@@ -1,6 +1,6 @@
 ---
 title: "How exactly does monthly billing work with PolicyPak SaaS Edition?"
-description: "How exactly does monthly billing work with PolicyPak SaaS Edition?"
+description: "Learn how monthly billing works for Netwrix PolicyPak SaaS Edition: charges on the highest number of computers used, billed on the last day of the month."
 sidebar_position: 40
 ---
 

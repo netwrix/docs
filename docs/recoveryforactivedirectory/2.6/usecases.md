@@ -1,6 +1,6 @@
 ---
 title: "Use Cases"
-description: "Use Cases"
+description: "Learn how Recovery for Active Directory can recover deleted objects, roll back object, attribute, and GPO changes, and back up and restore domain controllers."
 sidebar_position: 3
 ---
 

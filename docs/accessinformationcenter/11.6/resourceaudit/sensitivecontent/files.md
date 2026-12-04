@@ -1,6 +1,6 @@
 ---
 title: "Files Report"
-description: "Files Report"
+description: "Use the Access Information Center Files report to list files matching Sensitive Data Discovery criteria, with Matches, Activity, and Permissions tables."
 sidebar_position: 20
 ---
 

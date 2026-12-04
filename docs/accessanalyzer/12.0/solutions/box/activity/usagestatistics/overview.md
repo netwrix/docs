@@ -1,6 +1,6 @@
 ---
 title: "Usage Statistics Job Group"
-description: "Usage Statistics Job Group"
+description: "Find long-term activity and usage trends across your Box environment, such as most active or stale folders, with Access Analyzer."
 sidebar_position: 30
 ---
 

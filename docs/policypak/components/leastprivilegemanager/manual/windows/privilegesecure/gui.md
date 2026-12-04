@@ -1,6 +1,6 @@
 ---
 title: "Getting Started: GUI"
-description: "Getting Started: GUI"
+description: "Learn how to start with PolicyPak and Netwrix Privilege Secure, install the Group Policy Snap-in or the PolicyPak Admin Console, and see which nodes appear."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Enterprise Auditor Initial Configuration"
-description: "Enterprise Auditor Initial Configuration"
+description: "Configure the Enterprise Auditor Console after installation: set up the SQL Server database, the schedule service account, and usage statistics in the wizard."
 sidebar_position: 30
 ---
 

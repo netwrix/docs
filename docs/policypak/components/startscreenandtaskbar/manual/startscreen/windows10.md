@@ -1,6 +1,6 @@
 ---
 title: "Creating a Windows 10 Screen Collection and Group"
-description: "Creating a Windows 10 Screen Collection and Group"
+description: "Create a Windows 10 Start Screen collection and group in Netwrix PolicyPak Start Screen Manager, and pick a Partial (Preserve) or Full (Replace) layout."
 sidebar_position: 10
 ---
 

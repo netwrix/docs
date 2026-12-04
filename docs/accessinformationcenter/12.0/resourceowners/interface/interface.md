@@ -1,6 +1,6 @@
 ---
 title: "Resource Owners Interface"
-description: "Resource Owners Interface"
+description: "Manage resource ownership in Access Information Center: add, import, update, or remove resources and track owner confirmation status."
 sidebar_position: 10
 ---
 

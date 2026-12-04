@@ -1,6 +1,6 @@
 ---
 title: "Content Server"
-description: "Content Server"
+description: "Configure the Content Server source in Data Classification: set the URL, credentials, volume ID, write-back, and re-index period to crawl and classify content."
 sidebar_position: 60
 ---
 

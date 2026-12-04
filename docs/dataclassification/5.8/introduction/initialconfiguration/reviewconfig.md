@@ -1,6 +1,6 @@
 ---
 title: "Review Your Configuration"
-description: "Review Your Configuration"
+description: "Review your Data Classification configuration on the final wizard step, then add a source, add a taxonomy, take the product tour, or get help."
 sidebar_position: 60
 ---
 

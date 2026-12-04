@@ -1,6 +1,6 @@
 ---
 title: "Troubleshoot"
-description: "Troubleshoot"
+description: "Fix Identity Manager synchronization and provisioning problems, such as errored exports, blocked provisioning orders, and exceeded thresholds."
 sidebar_position: 20
 ---
 

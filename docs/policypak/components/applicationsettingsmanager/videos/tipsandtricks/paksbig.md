@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak App Settings Manager: Finding items in big Paks"
-description: "PolicyPak App Settings Manager: Finding items in big Paks"
+description: "Learn how to find settings in large PolicyPak Application Settings Manager Paks by opening the Pak in PolicyPak Design Studio and searching with CTRL+F."
 sidebar_position: 100
 ---
 # PolicyPak App Settings Manager: Finding items in big Paks

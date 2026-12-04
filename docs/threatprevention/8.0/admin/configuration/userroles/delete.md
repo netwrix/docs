@@ -1,6 +1,6 @@
 ---
 title: "Delete User"
-description: "Delete User"
+description: "Remove a user in the Threat Prevention Administration Console from the Users and Roles window, and save changes by clicking OK."
 sidebar_position: 30
 ---
 

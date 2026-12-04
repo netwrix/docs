@@ -1,6 +1,6 @@
 ---
 title: "RolePolicyNotification"
-description: "RolePolicyNotification"
+description: "Learn about the RolePolicyNotification reminder notification for role model tasks in Identity Manager, and its Identifier property, a unique string identifier."
 sidebar_position: 40
 ---
 

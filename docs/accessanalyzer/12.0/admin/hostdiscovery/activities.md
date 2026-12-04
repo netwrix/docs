@@ -1,6 +1,6 @@
 ---
 title: "Host Discovery Queries Activities Pane"
-description: "Host Discovery Queries Activities Pane"
+description: "Learn how the Access Analyzer Activities pane lets you create, edit, run, stop, schedule, and delete Host Discovery queries and view generated host lists."
 sidebar_position: 20
 ---
 

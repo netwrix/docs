@@ -1,6 +1,6 @@
 ---
 title: "Internal Resources"
-description: "Internal Resources"
+description: "Learn how the Identity Manager connector opens manual provisioning tickets, including the Ticket/Identity Manager and Create/Update/Delete resources packages."
 sidebar_position: 100
 ---
 

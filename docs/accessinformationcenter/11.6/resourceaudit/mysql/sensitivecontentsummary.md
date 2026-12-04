@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "Sensitive Content Summary Report"
+description: "See a count of databases where criteria matches were found, plus Details on the tables where they were found, in Access Information Center."
 sidebar_position: 20
 ---
 

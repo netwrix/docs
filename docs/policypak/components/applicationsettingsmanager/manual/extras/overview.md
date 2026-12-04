@@ -1,6 +1,6 @@
 ---
 title: "Extras"
-description: "Extras"
+description: "Learn extra Netwrix PolicyPak Application Settings Manager features, including Item-Level Targeting, multiple AppSets with priority, and AppSet comments."
 sidebar_position: 30
 ---
 

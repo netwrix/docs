@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Exporter Tips, Tricks, and Notes"
-description: "PolicyPak Exporter Tips, Tricks, and Notes"
+description: "Learn Netwrix PolicyPak Exporter tips, including modifying existing MSI files, pasting XML directives, recycling user lists, and enabling Priority Mode."
 sidebar_position: 40
 ---
 

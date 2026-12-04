@@ -1,6 +1,6 @@
 ---
 title: "Add Owner Window"
-description: "Add Owner Window"
+description: "Learn how to assign a resource owner in Access Information Center by selecting a calculated probable owner or searching Active Directory for a user."
 sidebar_position: 40
 ---
 

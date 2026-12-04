@@ -1,6 +1,6 @@
 ---
 title: "Security Settings Manager"
-description: "Security Settings Manager"
+description: "Learn how Netwrix PolicyPak Security Settings Manager delivers Microsoft security settings without Group Policy, and which settings it doesn't support."
 sidebar_position: 40
 ---
 

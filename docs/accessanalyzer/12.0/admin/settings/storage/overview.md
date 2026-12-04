@@ -1,6 +1,6 @@
 ---
 title: "Storage"
-description: "Storage"
+description: "Learn what Access Analyzer Storage Profiles hold for connecting to a SQL Server database, and how to add, set as default, or delete a profile."
 sidebar_position: 130
 ---
 

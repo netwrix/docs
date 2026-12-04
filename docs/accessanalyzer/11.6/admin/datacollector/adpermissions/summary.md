@@ -1,6 +1,6 @@
 ---
 title: "ADPermissions: Summary"
-description: "ADPermissions: Summary"
+description: "Review the configuration settings on the Access Analyzer ADPermissions Data Collector Wizard Summary page, then click Finish to save your changes."
 sidebar_position: 70
 ---
 

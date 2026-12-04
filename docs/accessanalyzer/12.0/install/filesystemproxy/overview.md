@@ -1,6 +1,6 @@
 ---
 title: "File System Proxy as a Service Overview"
-description: "File System Proxy as a Service Overview"
+description: "Learn how Access Analyzer uses proxy servers to scan large File System environments, with pre-installed or ad hoc service deployment."
 sidebar_position: 20
 ---
 

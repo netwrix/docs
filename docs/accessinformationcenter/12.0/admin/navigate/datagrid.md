@@ -1,6 +1,6 @@
 ---
 title: "Data Grid Features"
-description: "Data Grid Features"
+description: "Learn how to search, filter, sort, resize, and hide columns in Access Information Center tables, and export the table data to CSV or Excel."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SP_InactiveSites Job"
-description: "SP_InactiveSites Job"
+description: "Find the least active Sites or Site Collections in Access Analyzer and review the Inactive Sites report on Sites with no activity for 30 days."
 sidebar_position: 10
 ---
 

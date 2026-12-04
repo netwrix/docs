@@ -1,6 +1,6 @@
 ---
 title: "Push Mode Concepts"
-description: "Push Mode Concepts"
+description: "Learn how PolicyPak GPCR push mode works, from the scheduled task and auditor EXE to endpoints pushing Group Policy results data to the server."
 sidebar_position: 30
 ---
 

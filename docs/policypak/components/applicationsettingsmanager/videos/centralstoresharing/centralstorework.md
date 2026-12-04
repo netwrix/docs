@@ -1,6 +1,6 @@
 ---
 title: "Working with Others and using the Central Store"
-description: "Working with Others and using the Central Store"
+description: "Learn how Netwrix PolicyPak lets you share Paks with other administrators by copying compiled DLLs into the Central Store in the SYSVOL Policies folder."
 sidebar_position: 20
 ---
 # Working with Others and using the Central Store

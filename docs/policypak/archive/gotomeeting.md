@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak: Manage GoToMeeting using Group Policy, SCCM or your own management utility"
-description: "PolicyPak: Manage GoToMeeting using Group Policy, SCCM or your own management utility"
+description: "Learn how Netwrix PolicyPak delivers, enforces, and locks down GoToMeeting settings through Group Policy, so users can't change them, even in the registry."
 sidebar_position: 100
 ---
 

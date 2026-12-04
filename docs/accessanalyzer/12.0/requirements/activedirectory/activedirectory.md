@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Solution"
-description: "Active Directory Solution"
+description: "Find Netwrix Access Analyzer Active Directory Solution RAM, CPU, and disk requirements for the Console and SQL Server by environment size."
 sidebar_position: 10
 ---
 

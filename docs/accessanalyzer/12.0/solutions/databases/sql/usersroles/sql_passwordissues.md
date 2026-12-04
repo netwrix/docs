@@ -1,6 +1,6 @@
 ---
 title: "SQL_PasswordIssues Job"
-description: "SQL_PasswordIssues Job"
+description: "Learn how the Access Analyzer SQL_PasswordIssues Job checks SQL and Azure SQL login passwords for weak, shared, and missing passwords and policy compliance."
 sidebar_position: 20
 ---
 

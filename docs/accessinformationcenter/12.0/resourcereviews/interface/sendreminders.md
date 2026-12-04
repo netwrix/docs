@@ -1,6 +1,6 @@
 ---
 title: "Send Reminders Window"
-description: "Send Reminders Window"
+description: "Send immediate reminder emails to assigned owners of active reviews in Access Information Center Resource Reviews, and check the action status."
 sidebar_position: 40
 ---
 

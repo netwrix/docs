@@ -1,6 +1,6 @@
 ---
 title: "2.Privileged Access Job Group"
-description: "2.Privileged Access Job Group"
+description: "Access Analyzer jobs identify rights granted via sudoers and owners of critical files in audited Unix and Linux environments."
 sidebar_position: 30
 ---
 

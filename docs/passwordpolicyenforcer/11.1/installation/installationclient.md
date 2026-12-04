@@ -1,6 +1,6 @@
 ---
 title: "Install Password Policy Enforcer Client"
-description: "Install Password Policy Enforcer Client"
+description: "Install the Password Policy Enforcer client on a workstation, test it, and create Windows Firewall or other firewall rules for the Password Policy Server."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Understanding Processing Order and Precedence"
-description: "Understanding Processing Order and Precedence"
+description: "Learn how PolicyPak Browser Router decides which policy wins, covering processing order, precedence across delivery methods, and URL, wildcard, and RegEx rules."
 sidebar_position: 100
 ---
 

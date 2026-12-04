@@ -1,6 +1,6 @@
 ---
 title: "Indicator"
-description: ""
+description: "Configure an Identity Manager Indicator that shows a banner on resource tiles and forms when a Binding matches an Item Value by a Comparison operator."
 sidebar_position: 6
 ---
 

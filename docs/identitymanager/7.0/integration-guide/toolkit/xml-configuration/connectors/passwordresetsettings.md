@@ -1,6 +1,6 @@
 ---
 title: "PasswordResetSettings"
-description: ""
+description: "Configure Identity Manager password reset settings, including automatic generation, password length and character counts, strength check, and notifications."
 sidebar_position: 7
 ---
 

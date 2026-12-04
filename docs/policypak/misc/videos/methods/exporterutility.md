@@ -1,6 +1,6 @@
 ---
 title: "Deploying PolicyPak directives without Group Policy (PolicyPak Exporter Utility)"
-description: "Deploying PolicyPak directives without Group Policy (PolicyPak Exporter Utility)"
+description: "Learn how to use the PolicyPak Exporter Utility to export directives as XML and wrap them in an MSI for deployment with Intune, SCCM, or KACE."
 sidebar_position: 10
 ---
 

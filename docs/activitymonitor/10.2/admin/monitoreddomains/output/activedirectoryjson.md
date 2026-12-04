@@ -1,6 +1,6 @@
 ---
 title: "Active Directory JSON Log File"
-description: "Active Directory JSON Log File"
+description: "Look up every attribute Active Directory Activity Monitor writes to its JSON log file, including affected object, agent, Kerberos, and logon fields."
 sidebar_position: 10
 ---
 

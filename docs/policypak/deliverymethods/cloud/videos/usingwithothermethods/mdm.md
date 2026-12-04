@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud + MDM Services: Install Cloud Client + automatically join PPC Groups and get policy."
-description: "PolicyPak Cloud + MDM Services: Install Cloud Client + automatically join PPC Groups and get policy."
+description: "Use your MDM service, such as Intune, to deploy the Netwrix PolicyPak Cloud client with a join token so computers join groups and get policies."
 sidebar_position: 10
 ---
 # PolicyPak Cloud + MDM Services: Install Cloud Client + automatically join PPC Groups and get policy.

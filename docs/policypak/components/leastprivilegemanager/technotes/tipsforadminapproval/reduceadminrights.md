@@ -1,6 +1,6 @@
 ---
 title: "Can I use Least Privilege Manager to LOWER / remove admin rights from Administrators from an application or process, like Internet Explorer?"
-description: "Can I use Least Privilege Manager to LOWER / remove admin rights from Administrators from an application or process, like Internet Explorer?"
+description: "Learn how Netwrix PolicyPak Least Privilege Manager forces an Administrator to run an application like Internet Explorer with Standard User rights."
 sidebar_position: 10
 ---
 

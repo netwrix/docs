@@ -1,6 +1,6 @@
 ---
 title: "How do I revert to \"Legacy File Associations Methods & Features\" if directed (especially for LTSB/LTSC)?"
-description: "How do I revert to \"Legacy File Associations Methods & Features\" if directed (especially for LTSB/LTSC)?"
+description: "Learn how to revert Netwrix PolicyPak File Associations Manager to the Legacy File Assoc Method & Features setting on LTSB or LTSC when support asks."
 sidebar_position: 50
 ---
 

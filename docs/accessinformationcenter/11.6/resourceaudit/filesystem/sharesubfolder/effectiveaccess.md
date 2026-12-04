@@ -1,6 +1,6 @@
 ---
 title: "Effective Access Report"
-description: "Effective Access Report"
+description: "See who has access to a share or subfolder in Access Information Center, with each trustee's effective access level and a Permission Source table."
 sidebar_position: 30
 ---
 

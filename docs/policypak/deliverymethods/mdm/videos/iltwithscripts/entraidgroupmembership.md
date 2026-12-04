@@ -1,6 +1,6 @@
 ---
 title: "Use PolicyPak cloud + Azure AAD Group Membership for User or Computers"
-description: "Use PolicyPak cloud + Azure AAD Group Membership for User or Computers"
+description: "Learn how Netwrix PolicyPak Cloud and Azure AD can query User or Computer groups, then use Item Level Targeting to trigger GPPrefs or PolicyPak items."
 sidebar_position: 20
 ---
 # Use PolicyPak cloud + Azure AAD Group Membership for User or Computers

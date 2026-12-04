@@ -1,6 +1,6 @@
 ---
 title: "Discovering Configuration Data Locations"
-description: "Discovering Configuration Data Locations"
+description: "Find where an application stores its configuration data, from HKEY_Current_User\\Software in the registry to program files folders and %localappdata%."
 sidebar_position: 50
 ---
 

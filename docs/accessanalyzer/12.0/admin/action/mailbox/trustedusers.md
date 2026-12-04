@@ -1,6 +1,6 @@
 ---
 title: "Mailbox: Trusted Users"
-description: "Mailbox: Trusted Users"
+description: "Select trusted user delegates for the Add Delegates and Remove Delegates operations in the Access Analyzer Mailbox action wizard."
 sidebar_position: 110
 ---
 

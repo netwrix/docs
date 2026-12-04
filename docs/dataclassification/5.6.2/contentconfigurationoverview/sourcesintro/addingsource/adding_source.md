@@ -1,6 +1,6 @@
 ---
 title: "Add a Content Source"
-description: "Add a Content Source"
+description: "Add a content source to the Netwrix Data Classification scope using the Add source wizard, with links for Box, Dropbox, Exchange, SharePoint, and more."
 sidebar_position: 10
 ---
 

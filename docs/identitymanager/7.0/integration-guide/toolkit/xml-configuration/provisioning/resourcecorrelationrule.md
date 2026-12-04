@@ -1,6 +1,6 @@
 ---
 title: "ResourceCorrelationRule"
-description: ""
+description: "See how correlation rules link resources to their owners in Identity Manager, with XML examples and properties for bindings, expressions, and confidence rate."
 sidebar_position: 12
 ---
 

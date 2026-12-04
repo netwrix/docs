@@ -1,6 +1,6 @@
 ---
 title: "Reporting"
-description: "Reporting"
+description: "Use the Data Classification Reports area to view document progress, index size by source type, classification coverage, and classification overlap."
 sidebar_position: 10
 ---
 

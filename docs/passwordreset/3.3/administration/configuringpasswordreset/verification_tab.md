@@ -1,6 +1,6 @@
 ---
 title: "Verification Tab"
-description: "Verification Tab"
+description: "Set up verification codes in Password Reset for resets and unlocks: enable automatic enrollment, send codes by e-mail or SMS, and set code length and expiry."
 sidebar_position: 40
 ---
 

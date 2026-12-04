@@ -1,6 +1,6 @@
 ---
 title: "PgSQL_SensitiveDataPermissions Job"
-description: "PgSQL_SensitiveDataPermissions Job"
+description: "Review permissions on database objects with sensitive data across targeted PostgreSQL servers using the Access Analyzer PgSQL_SensitiveDataPermissions Job."
 sidebar_position: 20
 ---
 

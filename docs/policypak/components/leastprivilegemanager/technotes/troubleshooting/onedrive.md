@@ -1,6 +1,6 @@
 ---
 title: "How do I overcome OneDrive block prompts when SecureRun is on?"
-description: "How do I overcome OneDrive block prompts when SecureRun is on?"
+description: "Stop OneDrive block prompts with SecureRun on by creating Netwrix PolicyPak Least Privilege Manager allow and log rules for the required OneDrive executables."
 sidebar_position: 100
 ---
 

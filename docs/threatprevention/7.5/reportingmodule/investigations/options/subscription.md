@@ -1,6 +1,6 @@
 ---
 title: "Add Subscription"
-description: "Add Subscription"
+description: "Add a subscription in Threat Prevention to email an investigation's report results to recipients as an attachment on a Once, Daily, Weekly, or Monthly schedule."
 sidebar_position: 30
 ---
 

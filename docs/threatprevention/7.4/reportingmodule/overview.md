@@ -1,6 +1,6 @@
 ---
 title: "Reporting Module"
-description: "Reporting Module"
+description: "Use the Threat Manager Reporting Module with Threat Prevention to run ad-hoc investigations, save reports, schedule exports, and subscribe to recurring reports."
 sidebar_position: 70
 ---
 

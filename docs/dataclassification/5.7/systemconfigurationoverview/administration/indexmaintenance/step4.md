@@ -1,6 +1,6 @@
 ---
 title: "Step 4: Process"
-description: "Step 4: Process"
+description: "Learn what happens in Data Classification while a selected maintenance operation runs: search results are unavailable until it completes."
 sidebar_position: 40
 ---
 

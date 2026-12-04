@@ -1,6 +1,6 @@
 ---
 title: "Mailbox: Sampling Host"
-description: "Mailbox: Sampling Host"
+description: "Use the Mailbox Sampling Host page in the Action Wizard to choose which Exchange server to target, including the Alias and Client Access Server options."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Log Level Configuration Window"
-description: "Log Level Configuration Window"
+description: "Set log levels for Agents, the Enterprise Manager, and the Administration Console in Netwrix Threat Prevention, and download Agent logs as a ZIP archive."
 sidebar_position: 40
 ---
 

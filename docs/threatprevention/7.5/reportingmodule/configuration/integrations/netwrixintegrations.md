@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Integrations"
-description: "Netwrix Integrations Page"
+description: "Add, view, edit, and test Netwrix integrations in the Threat Prevention Reporting Module, and set the default data source for Investigation reports."
 sidebar_position: 60
 ---
 

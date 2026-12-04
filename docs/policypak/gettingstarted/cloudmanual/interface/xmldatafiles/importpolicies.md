@@ -1,6 +1,6 @@
 ---
 title: "Import Policies from GPO Backup"
-description: "Import Policies from GPO Backup"
+description: "Learn how to import existing on-prem GPOs into PolicyPak Cloud from a zipped GPO backup, choose which policies to keep, and review them in XML Data Files."
 sidebar_position: 100
 ---
 

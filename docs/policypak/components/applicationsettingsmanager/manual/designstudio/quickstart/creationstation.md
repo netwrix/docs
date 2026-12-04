@@ -1,6 +1,6 @@
 ---
 title: "Preparing Your PolicyPak Creation Station"
-description: "Preparing Your PolicyPak Creation Station"
+description: "Set up a PolicyPak creation station for PolicyPak DesignStudio by installing the .NET Framework, Visual Studio Express Edition, and DesignStudio."
 sidebar_position: 10
 ---
 

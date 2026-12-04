@@ -1,6 +1,6 @@
 ---
 title: "Lock and/or Unlock Account Custom Script"
-description: "Lock and/or Unlock Account Custom Script"
+description: "See the Threat Prevention script that sends an email notification when an Active Directory account is locked or unlocked, and the variables to add."
 sidebar_position: 30
 ---
 

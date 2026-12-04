@@ -1,6 +1,6 @@
 ---
 title: "OktaResourceTypeMapping"
-description: " "
+description: "Review the Identity Manager Okta mapping properties Connection, DefaultObjectClass, and PasswordResetSetting, including their types and descriptions."
 sidebar_position: 8
 ---
 

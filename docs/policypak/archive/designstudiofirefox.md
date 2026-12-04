@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak: Use the DesignStudio to manage FireFox's about:config settings"
-description: "PolicyPak: Use the DesignStudio to manage FireFox's about:config settings"
+description: "Learn how to use the PolicyPak DesignStudio to add about:config settings to your Firefox Pak, then set them in a Group Policy Object."
 sidebar_position: 50
 ---
 

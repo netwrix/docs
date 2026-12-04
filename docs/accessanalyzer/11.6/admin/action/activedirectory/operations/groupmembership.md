@@ -1,6 +1,6 @@
 ---
 title: "Group Membership"
-description: "Group Membership"
+description: "Configure the Group Membership page in Access Analyzer to add or remove group members, target a group by OU or NT style name, and use a ChangeType column."
 sidebar_position: 80
 ---
 

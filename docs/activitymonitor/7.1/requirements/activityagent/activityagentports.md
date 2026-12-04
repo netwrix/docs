@@ -1,6 +1,6 @@
 ---
 title: "Activity Agent Ports"
-description: "Activity Agent Ports"
+description: "Look up the firewall ports and protocols Netwrix Activity Monitor needs for the Activity Agent server, including Dell, NetApp, and Nutanix devices."
 sidebar_position: 10
 ---
 

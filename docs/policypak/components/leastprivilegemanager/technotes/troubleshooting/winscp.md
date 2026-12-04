@@ -1,6 +1,6 @@
 ---
 title: "Why is my File Info Deny rule for WinSCP Setup 17.x and lower not working?"
-description: "Why is my File Info Deny rule for WinSCP Setup 17.x and lower not working?"
+description: "Fix a File Info Deny rule in Least Privilege Manager that fails to block WinSCP Setup 17.x and lower by using wildcards for the file name and product name."
 sidebar_position: 120
 ---
 

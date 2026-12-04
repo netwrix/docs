@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Agent Permissions"
-description: "SharePoint Agent Permissions"
+description: "Review the permissions the Access Analyzer service account needs for agent-based SharePoint scans, including the less privilege and least privilege models."
 sidebar_position: 10
 ---
 

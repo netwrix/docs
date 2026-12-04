@@ -1,6 +1,6 @@
 ---
 title: "Upgrade SharePoint Agent"
-description: "Upgrade SharePoint Agent"
+description: "Uninstall the previous SharePoint Agent, install the new version, and let the SharePoint Solution use it in Access Analyzer 12.0."
 sidebar_position: 20
 ---
 

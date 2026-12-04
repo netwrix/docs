@@ -1,6 +1,6 @@
 ---
 title: "Agent"
-description: ""
+description: "Review the Agent entity in Identity Manager, which holds all running agents, with properties such as DisplayName_L1, Identifier, State, and URI."
 sidebar_position: 1
 ---
 

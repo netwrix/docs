@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud Logs and Automatically Pushing via Email"
-description: "PolicyPak Cloud Logs and Automatically Pushing via Email"
+description: "Learn how to email Netwrix PolicyPak Cloud customer log files to your own system on a daily, weekly, or monthly schedule as an encrypted zip file."
 sidebar_position: 30
 ---
 # PolicyPak Cloud Logs and Automatically Pushing via Email

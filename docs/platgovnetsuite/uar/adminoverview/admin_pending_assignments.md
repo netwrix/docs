@@ -1,6 +1,6 @@
 ---
 title: "Pending Role Assignments"
-description: "Pending Role Assignments"
+description: "Find roles without owners in Strongpoint for NetSuite, assign role owners, set review due dates, and filter or export the pending list."
 sidebar_position: 20
 ---
 

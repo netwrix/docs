@@ -1,6 +1,6 @@
 ---
 title: "Generic SCIM"
-description: "Generic SCIM"
+description: "Learn how Identity Manager manages entities in a SCIM compatible application, with export and fulfill packages and incremental mode support."
 sidebar_position: 110
 ---
 

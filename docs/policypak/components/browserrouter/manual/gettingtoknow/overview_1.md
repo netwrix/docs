@@ -1,6 +1,6 @@
 ---
 title: "Understanding Default Browser Policies"
-description: "Understanding Default Browser Policies"
+description: "Learn how PolicyPak Browser Router default browser policies work, including User Selectable and applying a default one time."
 sidebar_position: 20
 ---
 

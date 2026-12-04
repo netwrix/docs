@@ -1,6 +1,6 @@
 ---
 title: "Activity Statistics Report"
-description: "Activity Statistics Report"
+description: "Review per-user read, write, manage, and delete counts on a server over a date range in Access Information Center, with Active Users and Traffic Trend graphs."
 sidebar_position: 20
 ---
 

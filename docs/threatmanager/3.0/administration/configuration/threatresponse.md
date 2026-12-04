@@ -1,6 +1,6 @@
 ---
 title: "Threat Response Page"
-description: "Threat Response Page"
+description: "Create Threat Manager playbooks with steps that run preconfigured actions for Active Directory, Entra ID, Windows, Slack, and ServiceNow in response to threats."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the 3.Computers Job Group"
-description: "Recommended Configurations for the 3.Computers Job Group"
+description: "Learn the recommended Access Analyzer configurations for the 3.Computers Job Group, including dependencies, schedule frequency, analysis settings, and workflow."
 sidebar_position: 10
 ---
 

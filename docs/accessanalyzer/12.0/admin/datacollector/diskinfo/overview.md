@@ -1,6 +1,6 @@
 ---
 title: "DiskInfo Data Collector"
-description: "DiskInfo Data Collector"
+description: "Learn how the DiskInfo Data Collector in Access Analyzer enumerates disks and their properties, plus its protocols, ports, permissions, and wizard pages."
 sidebar_position: 100
 ---
 

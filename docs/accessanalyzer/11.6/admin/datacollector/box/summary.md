@@ -1,6 +1,6 @@
 ---
 title: "Box: Summary"
-description: "Box: Summary"
+description: "Review the configuration settings in the Box Data Collector Wizard in Access Analyzer, then click Finish to save changes or Cancel to close."
 sidebar_position: 100
 ---
 

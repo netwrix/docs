@@ -1,6 +1,6 @@
 ---
 title: "Data Console"
-description: "Data Console"
+description: "Open the Password Reset Data Console to view recent activity charts, filter audit log events, review user data, and export the Audit Log and Users tabs."
 sidebar_position: 40
 ---
 

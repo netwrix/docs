@@ -1,6 +1,6 @@
 ---
 title: "Attribute Changes Report"
-description: "Attribute Changes Report"
+description: "See every Active Directory attribute change to an audited group in a date range, with scan time, old value, and new value, in Access Information Center."
 sidebar_position: 20
 ---
 

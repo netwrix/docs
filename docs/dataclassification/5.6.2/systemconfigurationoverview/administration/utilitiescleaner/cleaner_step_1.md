@@ -1,6 +1,6 @@
 ---
 title: "Step 1: Maintenance Operation"
-description: "Step 1: Maintenance Operation"
+description: "Choose a maintenance operation in Data Classification: Rebuild Index (with optional Shrink), Re-Collect Index, or Delete Index, and see what each one does."
 sidebar_position: 10
 ---
 

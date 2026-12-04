@@ -1,6 +1,6 @@
 ---
 title: "3-FSAC Exceptions Job"
-description: "3-FSAC Exceptions Job"
+description: "Review the analysis tasks Access Analyzer uses to find exceptions in collected access information, and learn how to customize their parameters."
 sidebar_position: 110
 ---
 

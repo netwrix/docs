@@ -1,6 +1,6 @@
 ---
 title: "ADInventory: Custom Attributes"
-description: "ADInventory: Custom Attributes"
+description: "Add custom Active Directory attributes to an Access Analyzer ADInventory scan by entering them manually or importing them for User, Group, or Computer objects."
 sidebar_position: 70
 ---
 

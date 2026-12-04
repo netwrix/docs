@@ -1,6 +1,6 @@
 ---
 title: "Shared Folders Node Report"
-description: "Shared Folders Node Report"
+description: "Learn which report is available at the Shared Folder node in Access Information Center and where to find reports under the share nodes."
 sidebar_position: 100
 ---
 

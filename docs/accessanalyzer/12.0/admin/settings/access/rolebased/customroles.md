@@ -1,6 +1,6 @@
 ---
 title: "Custom Roles"
-description: "Custom Roles"
+description: "Create a custom role in Access Analyzer by editing rba-roles.conf to combine the rights of other roles, with examples of default role privileges."
 sidebar_position: 20
 ---
 

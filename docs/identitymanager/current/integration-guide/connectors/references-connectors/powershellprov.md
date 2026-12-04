@@ -1,6 +1,6 @@
 ---
 title: "PowerShellProv"
-description: "PowerShellProv"
+description: "Configure the Identity Manager connector that writes to an external system via a PowerShell script, with Edition and Options settings."
 sidebar_position: 200
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Enforce Multiple Policies"
-description: "Enforce Multiple Policies"
+description: "Learn how Password Policy Enforcer enforces up to 256 password policies, and how to copy a policy, assign it to groups, and test the results."
 sidebar_position: 70
 ---
 

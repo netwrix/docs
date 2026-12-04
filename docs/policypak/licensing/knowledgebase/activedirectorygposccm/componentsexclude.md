@@ -1,6 +1,6 @@
 ---
 title: "How do I specifically exclude or prevent a component from performing processing by modifying the license file?"
-description: "How do I specifically exclude or prevent a component from performing processing by modifying the license file?"
+description: "Edit your PolicyPak Universal License file to stop specific components from processing, for both Type 1 and Type 2 licenses, then verify with PPUPDATE."
 sidebar_position: 50
 ---
 

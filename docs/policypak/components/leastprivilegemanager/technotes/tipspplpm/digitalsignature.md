@@ -1,6 +1,6 @@
 ---
 title: "How secure is it just to use the digital signature? Can someone spoof a digital signature?"
-description: "How secure is it just to use the digital signature? Can someone spoof a digital signature?"
+description: "Learn whether a digital signature can be spoofed in PolicyPak and how combo rules that pair Signature with File Info add security."
 sidebar_position: 30
 ---
 

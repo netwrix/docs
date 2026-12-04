@@ -1,6 +1,6 @@
 ---
 title: "File Actions"
-description: "File Actions"
+description: "Configure a File action in Netwrix Threat Prevention to write policy event data to a log file in XML or CSV format, with file name and size limit settings."
 sidebar_position: 10
 ---
 

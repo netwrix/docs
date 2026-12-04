@@ -1,6 +1,6 @@
 ---
 title: "ExchangePS: Scope by Mailboxes"
-description: "ExchangePS: Scope by Mailboxes"
+description: "Define specific mailboxes to search in Access Analyzer by retrieving mailboxes, then adding or removing them in the Selected Mailboxes list."
 sidebar_position: 50
 ---
 

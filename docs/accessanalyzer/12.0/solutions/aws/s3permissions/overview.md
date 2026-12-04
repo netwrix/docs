@@ -1,6 +1,6 @@
 ---
 title: "6.S3 Permissions Job Group"
-description: "6.S3 Permissions Job Group"
+description: "Use the Access Analyzer 6.S3 Permissions job group to review AWS S3 bucket permissions, including broken inheritance, effective permissions, and open buckets."
 sidebar_position: 80
 ---
 

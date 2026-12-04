@@ -1,6 +1,6 @@
 ---
 title: "Add a Storage Profile"
-description: "Add a Storage Profile"
+description: "Learn how to add a Storage Profile in Access Analyzer by entering the SQL Server name, choosing an authentication mode, and testing the connection."
 sidebar_position: 10
 ---
 

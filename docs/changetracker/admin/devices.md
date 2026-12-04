@@ -1,6 +1,6 @@
 ---
 title: "Device Tab"
-description: "Device Tab"
+description: "View device details, group membership, event history, and past compliance reports, and run ad hoc compliance reports from the Change Tracker Device tab."
 sidebar_position: 30
 ---
 

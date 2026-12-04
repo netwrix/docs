@@ -1,6 +1,6 @@
 ---
 title: "SingleRoleRule"
-description: ""
+description: "Declare a rule that assigns a single role to users who match given criteria in Identity Manager, with XML examples and properties."
 sidebar_position: 17
 ---
 

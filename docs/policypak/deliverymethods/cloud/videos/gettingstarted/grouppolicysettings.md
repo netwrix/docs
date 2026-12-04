@@ -1,6 +1,6 @@
 ---
 title: "PolicyPakCloud: How to deploy Microsoft Group Policy Settings using PolicyPak Cloud"
-description: "PolicyPakCloud: How to deploy Microsoft Group Policy Settings using PolicyPak Cloud"
+description: "Learn how to deploy Microsoft Group Policy settings with Netwrix PolicyPak Cloud using in-cloud editors, or by uploading a directive exported as XML."
 sidebar_position: 40
 ---
 

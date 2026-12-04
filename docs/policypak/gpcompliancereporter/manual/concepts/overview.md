@@ -1,6 +1,6 @@
 ---
 title: "Pull and Push Modes"
-description: "Pull and Push Modes"
+description: "Learn how pull and push modes work in PolicyPak GPCR, including how endpoints deliver data to a central server so administrators can share tests and results."
 sidebar_position: 20
 ---
 

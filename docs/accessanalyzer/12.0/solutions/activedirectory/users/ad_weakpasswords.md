@@ -1,6 +1,6 @@
 ---
 title: "AD_WeakPasswords Job"
-description: "AD_WeakPasswords Job"
+description: "Access Analyzer job that checks user account password hashes against dictionaries, flags exceptions, and shows how to configure the query."
 sidebar_position: 120
 ---
 

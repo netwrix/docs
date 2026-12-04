@@ -1,6 +1,6 @@
 ---
 title: "Top Navigation"
-description: "Top Navigation"
+description: "Learn what the Access Analyzer Menu Bar and Button Bar offer, from creating, running, and scheduling jobs to managing queries and reports."
 sidebar_position: 10
 ---
 

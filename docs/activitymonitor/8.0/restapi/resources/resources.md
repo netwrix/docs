@@ -1,6 +1,6 @@
 ---
 title: "Schema and Resources"
-description: "Schema and Resources"
+description: "Learn the Activity Monitor 8.0 API resources (Agent, Host, Domain, Output) and the GET, POST, PATCH, and DELETE requests used to manage them."
 sidebar_position: 20
 ---
 

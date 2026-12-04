@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Guidance"
-description: "Upgrade Guidance"
+description: "Learn how to stay supported with Netwrix PolicyPak by keeping the client-side extension (CSE) current and setting up a clean machine to test new CSE versions."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Sql Server Entitlements"
-description: "Sql Server Entitlements"
+description: "Learn how the Identity Manager connector exports Microsoft SQL Server logins, users, and roles to CSV files, including prerequisites and connection settings."
 sidebar_position: 320
 ---
 

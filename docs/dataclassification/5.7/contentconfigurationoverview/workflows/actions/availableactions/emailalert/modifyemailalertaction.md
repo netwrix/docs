@@ -1,6 +1,6 @@
 ---
 title: "Modify Email Alert action settings"
-description: "Modify Email Alert action settings"
+description: "Learn how to modify Email Alert action settings in Data Classification workflows, including email recipients, SMTP config, subject, and email body template."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Document Reports"
-description: "Document Reports"
+description: "Use Data Classification document reports to review tagging, duplicates, near duplicates, and page statuses, filtered by URL and source group."
 sidebar_position: 50
 ---
 

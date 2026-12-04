@@ -1,6 +1,6 @@
 ---
 title: "Management Console"
-description: "Management Console"
+description: "Install and open the Password Policy Enforcer management console, set global properties, and disable or enable the product without uninstalling."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How It Works"
-description: "How It Works"
+description: "Learn how Netwrix Data Classification works, from the Collector, Indexer, and Classifier services to the QueryServer, NDC SQL Database, and NDC Index Database."
 sidebar_position: 20
 ---
 

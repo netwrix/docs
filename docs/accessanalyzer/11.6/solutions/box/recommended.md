@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the Box Solution"
-description: "Recommended Configurations for the Box Solution"
+description: "Learn how to set up the Box Solution in Access Analyzer, including target hosts, Connection Profile, Access Token, query settings, and workflow steps."
 sidebar_position: 10
 ---
 

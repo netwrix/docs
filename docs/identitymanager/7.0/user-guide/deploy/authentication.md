@@ -1,6 +1,6 @@
 ---
 title: "Set Up User Authentication"
-description: "Set Up User Authentication"
+description: "Learn how to set up user authentication so end-users can authenticate and use the Identity Manager application, with a link to related details."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AD_GroupProbableOwners Job"
-description: "AD_GroupProbableOwners Job"
+description: "Learn how the Access Analyzer AD_GroupProbableOwners Job finds probable owners for Active Directory groups, with its analysis tasks and Probable Owners report."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Role Model"
-description: "Role Model"
+description: "Learn how the Identity Manager role model uses roles, bundles, assignment rules, and dimensions to enforce your entitlement assignment policy."
 sidebar_position: 80
 ---
 

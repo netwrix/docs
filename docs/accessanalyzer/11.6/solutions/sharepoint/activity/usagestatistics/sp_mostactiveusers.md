@@ -1,6 +1,6 @@
 ---
 title: "SP_MostActiveUsers Job"
-description: "SP_MostActiveUsers Job"
+description: "Access Analyzer shows the most active users from the last 30 days on monitored SharePoint servers by Reads, Updates, Deletes, and Permission changes."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Settings"
-description: "Settings"
+description: "Open Settings with the gear icon next to the Search box in Netwrix Activity Monitor App for QRadar, and save your QRadar SEC token there."
 sidebar_position: 20
 ---
 

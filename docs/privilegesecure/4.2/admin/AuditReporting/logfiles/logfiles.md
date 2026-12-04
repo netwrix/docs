@@ -1,6 +1,6 @@
 ---
 title: "Log Files Page"
-description: "Log Files Page"
+description: "Use the Log Files page in Privilege Secure to search log files, view their contents, and sort log entries from oldest or newest at the top."
 sidebar_position: 50
 ---
 

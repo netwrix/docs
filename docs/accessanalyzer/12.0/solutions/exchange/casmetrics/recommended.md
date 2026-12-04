@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the 2. CAS Metrics Job Group"
-description: "Recommended Configurations for the 2. CAS Metrics Job Group"
+description: "Review Access Analyzer recommended configurations for the 2. CAS Metrics Job Group, including dependencies, host lists, connection profiles, and schedule."
 sidebar_position: 10
 ---
 

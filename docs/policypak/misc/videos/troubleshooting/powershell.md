@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak User PowerShell to find all PolicyPak GPOs"
-description: "PolicyPak User PowerShell to find all PolicyPak GPOs"
+description: "Use a PowerShell applet to find which GPOs contain Netwrix PolicyPak XMLs and see where your PolicyPak settings are located."
 sidebar_position: 50
 ---
 

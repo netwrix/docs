@@ -1,6 +1,6 @@
 ---
 title: "Manage Kerberos Encryption Warning for the Web Console"
-description: "Manage Kerberos Encryption Warning for the Web Console"
+description: "Fix the Access Analyzer Web Console Kerberos encryption error by setting Local Security Policy, Group Policy, and Active Directory Users and Computers options."
 sidebar_position: 20
 ---
 

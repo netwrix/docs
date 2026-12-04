@@ -1,6 +1,6 @@
 ---
 title: "Authentication Monitoring"
-description: "Authentication Monitoring Event Type"
+description: "Set Threat Prevention policy filters to monitor Kerberos, TGT, TGS, and NTLM authentication requests by protocol, domain, success, and host."
 sidebar_position: 60
 ---
 

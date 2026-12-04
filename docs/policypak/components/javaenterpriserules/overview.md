@@ -1,6 +1,6 @@
 ---
 title: "Java Enterprise Rules Manager"
-description: "Java Enterprise Rules Manager"
+description: "Use PolicyPak Java Rules Manager to map Java versions to specific Java applets, reduce end-user Java prompts, and block applets with custom messages."
 sidebar_position: 30
 ---
 

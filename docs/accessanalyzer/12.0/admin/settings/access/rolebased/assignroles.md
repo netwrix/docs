@@ -1,6 +1,6 @@
 ---
 title: "Assign User to Role Members"
-description: "Assign User to Role Members"
+description: "Assign, edit, and delete user roles in Access Analyzer to enable Role Based Access, including the required Administrator role and the NEAUsers group."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "OpenPortScan Job Group"
-description: "OpenPortScan Job Group"
+description: "Learn how the Access Analyzer OpenPortScan job group reveals open ports and their executables on targeted systems by remotely running netstat on hosts."
 sidebar_position: 20
 ---
 

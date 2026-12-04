@@ -1,6 +1,6 @@
 ---
 title: "FAQ"
-description: "FAQ"
+description: "Find answers about Strongpoint for NetSuite, including SOC1 reports, sandbox installation, data privacy, setup effort, and who needs a license."
 sidebar_position: 200
 ---
 

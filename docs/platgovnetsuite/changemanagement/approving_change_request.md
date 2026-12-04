@@ -1,6 +1,6 @@
 ---
 title: "Approving a Change Request"
-description: "Approving a Change Request"
+description: "Approve or reject a Change Request in Strongpoint for NetSuite and see how statuses change, including administrator overrides."
 sidebar_position: 120
 ---
 

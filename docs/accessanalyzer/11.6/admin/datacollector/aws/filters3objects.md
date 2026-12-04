@@ -1,6 +1,6 @@
 ---
 title: "AWS: Filter S3 Objects"
-description: "AWS: Filter S3 Objects"
+description: "Filter which S3 objects Access Analyzer queries for permissions and sensitive data by adding buckets or creating custom filters with ARN wildcards."
 sidebar_position: 30
 ---
 

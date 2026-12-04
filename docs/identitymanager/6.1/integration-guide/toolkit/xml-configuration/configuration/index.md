@@ -1,6 +1,6 @@
 ---
 title: "Configuration"
-description: "Configuration"
+description: "Go to the Scaffoldings topic from the Configuration page in Identity Manager."
 sidebar_position: 30
 ---
 

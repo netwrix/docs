@@ -1,6 +1,6 @@
 ---
 title: "Enable Multiple Domain Access"
-description: "Enable Multiple Domain Access"
+description: "Let users from other domains reach the Web Console in Access Analyzer by editing the AuthenticationDomains parameter in WebServer.exe.config."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Licensing Information"
-description: "Licensing Information"
+description: "Find out whether the PolicyPak GPCR server, client, and endpoint need a license, how to request one, and what the RSOP report shows."
 sidebar_position: 20
 ---
 

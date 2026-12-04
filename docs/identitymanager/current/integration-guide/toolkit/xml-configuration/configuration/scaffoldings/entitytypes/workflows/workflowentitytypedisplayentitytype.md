@@ -1,6 +1,6 @@
 ---
 title: "WorkflowEntityTypeDisplayEntityType"
-description: " "
+description: "Set the required EntityType property to identify the entity type involved in scaffolding in Identity Manager, with an example and the generated XML."
 sidebar_position: 7
 ---
 

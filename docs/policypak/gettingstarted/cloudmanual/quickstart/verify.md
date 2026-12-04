@@ -1,6 +1,6 @@
 ---
 title: "Verifying PolicyPak Cloud Is Working"
-description: "Verifying PolicyPak Cloud Is Working"
+description: "Verify PolicyPak Cloud is working by checking pre-populated XML directives on a joined machine and running ppcloud /sync to see groups and licenses."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How can I use Item Level Targeting to specify Windows Virtual Desktops (WVD) Multi-session Windows?"
-description: "How can I use Item Level Targeting to specify Windows Virtual Desktops (WVD) Multi-session Windows?"
+description: "Use Item Level Targeting in PolicyPak to target WVD Multi-session Windows with a Windows 10 operating system check and a WMI query."
 sidebar_position: 170
 ---
 

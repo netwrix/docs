@@ -1,6 +1,6 @@
 ---
 title: "SQL_CMDShell Job"
-description: "SQL_CMDShell Job"
+description: "Use the Access Analyzer SQL_CMDShell Job to check whether xp_cmdshell is enabled or disabled on SQL and Azure SQL servers."
 sidebar_position: 30
 ---
 

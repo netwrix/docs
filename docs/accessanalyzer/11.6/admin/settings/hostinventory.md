@@ -1,6 +1,6 @@
 ---
 title: "Host Inventory"
-description: "Host Inventory"
+description: "Choose which properties Enterprise Auditor collects from target hosts, tune threads and timeouts, and set which default host lists appear in Host Management."
 sidebar_position: 70
 ---
 

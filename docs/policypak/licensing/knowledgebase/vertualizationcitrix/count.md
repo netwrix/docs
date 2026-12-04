@@ -1,6 +1,6 @@
 ---
 title: "What must I show to prove my current RDS and/or Citrix, or other Multi-Session windows concurrent license count for PolicyPak Cloud (or if on-prem LT cannot auto-discover them)?"
-description: "What must I show to prove my current RDS and/or Citrix, or other Multi-Session windows concurrent license count for PolicyPak Cloud (or if on-prem LT cannot auto-discover them)?"
+description: "Learn which screenshots from the Microsoft RDS licensing tool or Citrix License Admin Console prove your concurrent connection count for Netwrix PolicyPak."
 sidebar_position: 40
 ---
 

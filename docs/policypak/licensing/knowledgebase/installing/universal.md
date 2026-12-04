@@ -1,6 +1,6 @@
 ---
 title: "What is the best way to roll out New Universal licenses if I already have Original licenses?"
-description: "What is the best way to roll out New Universal licenses if I already have Original licenses?"
+description: "Learn how to roll out new Universal licenses alongside Original licenses in PolicyPak by using two GPOs, so machines with old or new CSE stay licensed."
 sidebar_position: 10
 ---
 

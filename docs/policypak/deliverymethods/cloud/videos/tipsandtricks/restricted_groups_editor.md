@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud: Restricted Groups Editor"
-description: "PolicyPak Cloud: Restricted Groups Editor"
+description: "Learn how to bring existing GPO Restricted Groups into Netwrix PolicyPak Cloud, then add or edit local group members and SIDs in the cloud editor."
 sidebar_position: 40
 ---
 # PolicyPak Cloud: Restricted Groups Editor

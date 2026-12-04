@@ -1,6 +1,6 @@
 ---
 title: "How do I ensure that settings will revert when the policy no longer applies (by Group Policy, File, or PolicyPak Cloud)?"
-description: "How do I ensure that settings will revert when the policy no longer applies (by Group Policy, File, or PolicyPak Cloud)?"
+description: "Learn how PolicyPak settings revert when a policy no longer applies, and where revert must be set in Application Manager and Preferences Manager."
 sidebar_position: 80
 ---
 

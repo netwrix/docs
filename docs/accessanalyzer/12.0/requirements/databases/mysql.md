@@ -1,6 +1,6 @@
 ---
 title: "Target MySQL Requirements, Permissions, and Ports"
-description: "Target MySQL Requirements, Permissions, and Ports"
+description: "Review the requirements, permissions, and firewall ports needed for Access Analyzer to scan MySQL 5.x, MySQL 8.x, Amazon MySQL RDS, Aurora, and MariaDB 10.x."
 sidebar_position: 30
 ---
 

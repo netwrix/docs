@@ -1,6 +1,6 @@
 ---
 title: "Completing and Validating a Change Request"
-description: "Completing and Validating a Change Request"
+description: "Learn how to validate a Change Request in Strongpoint for NetSuite by running Respider Now and the Compare Tool, then mark it Complete."
 sidebar_position: 130
 ---
 

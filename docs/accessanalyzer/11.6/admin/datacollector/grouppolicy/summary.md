@@ -1,6 +1,6 @@
 ---
 title: "GroupPolicy: Summary"
-description: "GroupPolicy: Summary"
+description: "Review the summary of your configured query in the Access Analyzer Group Policy Data Collector Wizard, then click Finish to save changes or Cancel to close."
 sidebar_position: 50
 ---
 

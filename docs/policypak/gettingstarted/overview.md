@@ -1,6 +1,6 @@
 ---
 title: "Getting Started"
-description: "Getting Started"
+description: "Get started with Netwrix PolicyPak: download from the Customer Portal, get licensed, and choose Cloud, Group Policy, or MDM deployment videos."
 sidebar_position: 2
 ---
 

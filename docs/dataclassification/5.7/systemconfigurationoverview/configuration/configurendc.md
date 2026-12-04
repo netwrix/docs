@@ -1,6 +1,6 @@
 ---
 title: "MIP Labels Configuration"
-description: "MIP Labels Configuration"
+description: "Enable MIP labels in Netwrix Data Classification by completing the MIP Configuration wizard and mapping Azure application fields such as Client ID and Tenant."
 sidebar_position: 70
 ---
 

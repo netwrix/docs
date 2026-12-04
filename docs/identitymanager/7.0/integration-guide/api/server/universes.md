@@ -1,5 +1,6 @@
 ---
 title: "Universes"
+description: "Identity Manager Universes API reference for getting the PowerBI model, PowerBI table data, and universe policies by query or identifier."
 sidebar_position: 15
 ---
 

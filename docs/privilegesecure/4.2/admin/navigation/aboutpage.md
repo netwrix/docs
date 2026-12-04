@@ -1,6 +1,6 @@
 ---
 title: "About Page"
-description: "About Page"
+description: "Check Privilege Secure license type, expiration, and licenses applied, view third party components, and upload a new license file."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Install the Threat Manager Application"
-description: "Install the Threat Manager Application"
+description: "Install the Threat Manager application with the Setup wizard, choosing the install folder, connecting to the PostgreSQL database, and setting firewall rules."
 sidebar_position: 20
 ---
 

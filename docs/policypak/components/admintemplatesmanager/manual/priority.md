@@ -1,6 +1,6 @@
 ---
 title: "Understanding Priority"
-description: "Understanding Priority"
+description: "Learn how PolicyPak Admin Templates Manager processes policy settings from lowest to highest and how to raise or lower the priority of an AppSet."
 sidebar_position: 30
 ---
 

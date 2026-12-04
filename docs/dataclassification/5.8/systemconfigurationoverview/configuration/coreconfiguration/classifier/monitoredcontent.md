@@ -1,6 +1,6 @@
 ---
 title: "MonitoredContent"
-description: "MonitoredContent"
+description: "Set up Data Classification to re-classify only monitored content by choosing a Monitored Document Indicator term and a 1 to 180 day minimum interval."
 sidebar_position: 20
 ---
 

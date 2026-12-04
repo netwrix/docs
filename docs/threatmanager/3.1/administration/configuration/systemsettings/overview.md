@@ -1,6 +1,6 @@
 ---
 title: "System Settings Interface"
-description: "System Settings Interface"
+description: "Open the System Settings interface in Threat Manager to reach system logs, user access controls, licensing, system jobs, and the About page."
 sidebar_position: 60
 ---
 

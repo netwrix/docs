@@ -1,6 +1,6 @@
 ---
 title: "Why do I have to run the licensing tool / what information is gathered and sent to PolicyPak for my trial (or becoming a customer?)"
-description: "Why do I have to run the licensing tool / what information is gathered and sent to PolicyPak for my trial (or becoming a customer?)"
+description: "Learn why the Netwrix PolicyPak Licensing tool is needed, what domain, OU, computer, and Terminal Services data it collects, and what it never gathers."
 sidebar_position: 20
 ---
 

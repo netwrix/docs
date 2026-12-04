@@ -1,6 +1,6 @@
 ---
 title: "SQL_PublicPermissions Job"
-description: "SQL_PublicPermissions Job"
+description: "Use the Access Analyzer SQL_PublicPermissions Job to list SQL server logins with the PUBLIC role and the permissions assigned to it, plus a report."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SQL: Custom SQL Query"
-description: "SQL: Custom SQL Query"
+description: "Configure the Custom SQL Query page in the Access Analyzer SQL Data Collector wizard: choose a data source and database, enter a script, and validate it."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Web Services (JWT) for User Credentials"
-description: "Web Services (JWT) for User Credentials"
+description: "Learn which credentials Access Analyzer needs for the Web Services (JWT) account type in the User Credentials window, including the StealthDEFEND App Token."
 sidebar_position: 80
 ---
 

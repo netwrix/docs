@@ -1,6 +1,6 @@
 ---
 title: "Folder Settings Page"
-description: "Folder Settings Page"
+description: "Set the Investigation exports folder and add shared folders for subscription exports in Threat Manager, including Credential Profile and user access settings."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Start-PPEHibpUpdater"
-description: "Start-PPEHibpUpdater"
+description: "Update the HIBP database in Password Policy Enforcer from an NTLM hashes file or the Netwrix website, as either a full or incremental update."
 sidebar_position: 230
 ---
 

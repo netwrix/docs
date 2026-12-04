@@ -1,6 +1,6 @@
 ---
 title: "ExchangePublicFolder: Probable Owner"
-description: "ExchangePublicFolder: Probable Owner"
+description: "Configure how Access Analyzer determines a probable owner for Exchange public folders, including owner weights, exclusions, and output options."
 sidebar_position: 50
 ---
 

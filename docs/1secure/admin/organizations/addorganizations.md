@@ -1,6 +1,6 @@
 ---
 title: "Add Organizations"
-description: "Add Organizations"
+description: "Learn how to add an organization in Netwrix 1Secure, from setting its name, timezone, and profiles to choosing data sources, sites, agents, and connectors."
 sidebar_position: 20
 ---
 

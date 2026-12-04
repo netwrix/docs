@@ -1,6 +1,6 @@
 ---
 title: "Exceptions Report by Type"
-description: "Exceptions Report by Type"
+description: "Review the Exceptions report by type in Access Information Center, including trustee names, paths, group membership, and the Permission Source table."
 sidebar_position: 10
 ---
 

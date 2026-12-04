@@ -1,6 +1,6 @@
 ---
 title: "About Tab"
-description: "About Tab"
+description: "Check Password Reset version and license details and install a new license key by copying the license e-mail and using Get license from clipboard."
 sidebar_position: 70
 ---
 

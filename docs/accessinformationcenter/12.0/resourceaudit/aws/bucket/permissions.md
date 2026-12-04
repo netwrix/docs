@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "Permissions Report"
+description: "See which permissions a trustee has on a selected resource at the Bucket level in Access Information Center, including rights, masks, and account status."
 sidebar_position: 10
 ---
 

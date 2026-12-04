@@ -1,6 +1,6 @@
 ---
 title: "Import the License"
-description: "Import the License"
+description: "Learn how to import a Threat Prevention license key by saving the .key file to the SIEnterpriseManager folder, and when to restart Enterprise Manager."
 sidebar_position: 10
 ---
 

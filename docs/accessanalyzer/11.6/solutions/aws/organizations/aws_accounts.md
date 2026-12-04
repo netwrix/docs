@@ -1,6 +1,6 @@
 ---
 title: "AWS_Accounts Job"
-description: "AWS_Accounts Job"
+description: "Learn how the Access Analyzer AWS_Accounts job reports on accounts in each AWS Organization, finds the Master Account, and lists its analysis tasks."
 sidebar_position: 10
 ---
 

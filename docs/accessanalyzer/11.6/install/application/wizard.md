@@ -1,6 +1,6 @@
 ---
 title: "Enterprise Auditor Core Installation"
-description: "Enterprise Auditor Core Installation"
+description: "Follow the Enterprise Auditor Setup Wizard steps to install the Enterprise Auditor Console, from saving the license file to choosing a destination folder."
 sidebar_position: 20
 ---
 

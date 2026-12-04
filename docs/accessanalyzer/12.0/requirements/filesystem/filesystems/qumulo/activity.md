@@ -1,6 +1,6 @@
 ---
 title: "Qumulo Activity Auditing Configuration"
-description: "Qumulo Activity Auditing Configuration"
+description: "Set up Qumulo for Netwrix Activity Monitor by creating an account with the Observers role and switching audit event format from CSV to JSON."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Connection Node"
-description: "Connection Node"
+description: "Learn how the Connection node sets the Connection Profile for an Access Analyzer job group, including default, system default, and user defined options."
 sidebar_position: 10
 ---
 

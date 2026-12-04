@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Proxy Service Procedure"
-description: "Upgrade Proxy Service Procedure"
+description: "Upgrade the File System Proxy Service in Access Analyzer using the FS_UpdateProxy instant job or manual steps on each proxy server."
 sidebar_position: 40
 ---
 

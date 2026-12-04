@@ -1,6 +1,6 @@
 ---
 title: "Login Restrictions"
-description: "Login Restrictions"
+description: "Use the Login restrictions button in PolicyPak to limit account access to a single IP address or a range of allowed IP addresses, or deny specific ones."
 sidebar_position: 10
 ---
 

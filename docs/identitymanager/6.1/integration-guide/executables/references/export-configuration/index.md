@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Export-Configuration"
-description: "Usercube-Export-Configuration"
+description: "Learn how to use Usercube-Export-Configuration to export basic, marked, translation, and scaffolding configuration from the database as XML or JSON files."
 sidebar_position: 110
 ---
 

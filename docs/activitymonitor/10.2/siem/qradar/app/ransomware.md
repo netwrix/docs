@@ -1,6 +1,6 @@
 ---
 title: "Ransomware Dashboard"
-description: "Ransomware Dashboard"
+description: "Review suspected ransomware offenses, file activity details, and top file extensions in the Netwrix Activity Monitor App for QRadar dashboard."
 sidebar_position: 20
 ---
 

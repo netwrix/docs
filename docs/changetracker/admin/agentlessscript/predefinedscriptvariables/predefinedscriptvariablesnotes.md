@@ -1,6 +1,6 @@
 ---
 title: "Notes"
-description: "Notes"
+description: "Reference notes for Change Tracker script commands, including Capture, Execute, Send, Replace, and WaitFor, plus how comment lines and newlines are handled."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "HIPAA Folder Templates"
-description: "HIPAA Folder Templates"
+description: "Find Threat Prevention HIPAA folder templates by standard and see which need you to specify the files and folders to monitor."
 sidebar_position: 30
 ---
 

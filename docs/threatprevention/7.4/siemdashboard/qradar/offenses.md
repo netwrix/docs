@@ -1,6 +1,6 @@
 ---
 title: "INTERCEPT Offenses in QRadar"
-description: "INTERCEPT Offenses in QRadar"
+description: "See which QRadar offenses the Netwrix Active Directory App generates for Threat Prevention Authentication Analytics incidents and what each offense detects."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AnyID_Salesforce Job"
-description: "AnyID_Salesforce Job"
+description: "Configure and run the Access Analyzer AnyID_Salesforce job to collect Salesforce contact phone, address, email, and date of birth using API access."
 sidebar_position: 40
 ---
 

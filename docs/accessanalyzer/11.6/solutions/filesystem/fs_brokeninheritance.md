@@ -1,6 +1,6 @@
 ---
 title: "3.Broken Inheritance > FS_BrokenInheritance Job"
-description: "3.Broken Inheritance > FS_BrokenInheritance Job"
+description: "Learn how the Access Analyzer FS_BrokenInheritance job reports on broken inheritance on file servers, its analysis tasks, parameter, and reports."
 sidebar_position: 50
 ---
 

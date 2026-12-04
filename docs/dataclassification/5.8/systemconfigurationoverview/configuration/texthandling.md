@@ -1,6 +1,6 @@
 ---
 title: "Text Processing"
-description: "Text Processing"
+description: "Configure Data Classification text processing: Best Bets, synonyms, language detection, OCR language mapping, extraction methods, and text patterns."
 sidebar_position: 60
 ---
 

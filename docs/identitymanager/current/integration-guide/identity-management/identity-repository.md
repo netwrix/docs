@@ -1,6 +1,6 @@
 ---
 title: "Identity Repository"
-description: "Identity Repository"
+description: "Learn which data is useful for the Identity Manager repository and how to create or update it with an Excel file, workflows, or HR files."
 sidebar_position: 10
 ---
 

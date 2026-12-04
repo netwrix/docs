@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Password Reset v3.3 Documentation"
-description: "Netwrix Password Reset v3.3 Documentation"
+description: "Learn how Password Reset lets users securely change passwords and unlock accounts themselves, cutting password-related help desk calls."
 sidebar_position: 1
 ---
 

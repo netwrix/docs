@@ -1,6 +1,6 @@
 ---
 title: "Deploying the Client-Side Extension to Multiple Clients"
-description: "Deploying the Client-Side Extension to Multiple Clients"
+description: "Learn how to deploy the Netwrix PolicyPak client-side extension (CSE) to multiple clients with PDQ Deploy, MEMCM, Intune, or Group Policy Software Installation."
 sidebar_position: 50
 ---
 

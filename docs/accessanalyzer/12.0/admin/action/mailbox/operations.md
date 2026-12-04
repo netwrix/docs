@@ -1,6 +1,6 @@
 ---
 title: "Mailbox: Operations"
-description: "Mailbox: Operations"
+description: "Choose the operation for a mailbox action in Access Analyzer, such as Delete Mailbox Contents, Add Delegates, or Remove Stale SIDS."
 sidebar_position: 10
 ---
 

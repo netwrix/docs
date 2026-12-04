@@ -1,6 +1,6 @@
 ---
 title: "Getting to Know Feature Manager for Windows"
-description: "Getting to Know Feature Manager for Windows"
+description: "Learn how Netwrix PolicyPak Feature Manager for Windows collections and policies work, and how Item-Level Targeting lets you target policies by criteria."
 sidebar_position: 10
 ---
 

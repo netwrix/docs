@@ -1,6 +1,6 @@
 ---
 title: "Setting Up Policies"
-description: "Setting Up Policies"
+description: "Set up the default policy in Strongpoint for NetSuite, including change controls, approvers, process, customization, control, and SoD policies."
 sidebar_position: 20
 ---
 

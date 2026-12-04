@@ -1,6 +1,6 @@
 ---
 title: "View Results"
-description: "View Results"
+description: "View data processing statistics, crawled content, document status, and classifications for a source in Data Classification."
 sidebar_position: 70
 ---
 

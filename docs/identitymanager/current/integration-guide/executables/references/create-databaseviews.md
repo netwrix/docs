@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Create-DatabaseViews"
-description: "Usercube-Create-DatabaseViews"
+description: "Generate zz_ prefixed SQL views of the entity model in the Identity Manager database, with an example command and argument descriptions."
 sidebar_position: 60
 ---
 

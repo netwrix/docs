@@ -1,6 +1,6 @@
 ---
 title: "How do PolicyPak Scripts Manager PowerShell Scripts behave when PowerShell is blocked or disabled using the following methods?"
-description: "How do PolicyPak Scripts Manager PowerShell Scripts behave when PowerShell is blocked or disabled using the following methods?"
+description: "See how Netwrix PolicyPak Scripts Manager PowerShell scripts behave when PowerShell is blocked by Least Privilege Manager or a Software Restriction Policy."
 sidebar_position: 60
 ---
 

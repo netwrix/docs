@@ -1,6 +1,6 @@
 ---
 title: "Thresholds"
-description: "Thresholds"
+description: "Identity Manager thresholds stop synchronization or provisioning when too many modifications occur. Learn how to set them for connectors and entity types."
 sidebar_position: 20
 ---
 

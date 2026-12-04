@@ -1,6 +1,6 @@
 ---
 title: "OneDrive Scan Summary Report"
-description: "OneDrive Scan Summary Report"
+description: "View the Access Information Center OneDrive Scan Summary report for scanned personal drives, including user name, site URL, resource counts, and exceptions."
 sidebar_position: 20
 ---
 

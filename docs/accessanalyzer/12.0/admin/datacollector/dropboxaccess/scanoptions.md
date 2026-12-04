@@ -1,6 +1,6 @@
 ---
 title: "DropboxAccess: Scan Options"
-description: "DropboxAccess: Scan Options"
+description: "Generate an Access Token on the DropboxAccess Scan Options page so Access Analyzer can scan your Dropbox environment, then use it in a Connection Profile."
 sidebar_position: 40
 ---
 

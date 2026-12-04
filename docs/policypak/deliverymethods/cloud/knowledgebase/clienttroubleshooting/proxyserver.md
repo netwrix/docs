@@ -1,6 +1,6 @@
 ---
 title: "How must my Proxy Server be configured to allow PolicyPak Cloud communication?"
-description: "How must my Proxy Server be configured to allow PolicyPak Cloud communication?"
+description: "Learn which hosts to allow on your Proxy Server for Netwrix PolicyPak Cloud client communication, which is encrypted end to end and uses HTTPS on port 443."
 sidebar_position: 50
 ---
 

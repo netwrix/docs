@@ -1,6 +1,6 @@
 ---
 title: "Auditing Tab"
-description: "Auditing Tab"
+description: "Use the Auditing tab in Activity Monitor to enable protocol access auditing on a Dell Isilon host and choose which access zones are monitored."
 sidebar_position: 10
 ---
 

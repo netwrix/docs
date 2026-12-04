@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "Permissions Report"
+description: "View trustee permissions on a selected mailbox or folder in Access Information Center, with permission type, rights, and allow and deny masks."
 sidebar_position: 10
 ---
 

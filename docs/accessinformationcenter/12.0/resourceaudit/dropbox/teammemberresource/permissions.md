@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "Permissions Report"
+description: "See the permissions a trustee has on a selected resource in Access Information Center, including trustee details, rights, and allow and deny masks."
 sidebar_position: 10
 ---
 

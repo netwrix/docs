@@ -1,6 +1,6 @@
 ---
 title: "Monitored Domains Tab"
-description: "Monitored Domains Tab"
+description: "Add outputs, edit monitoring settings, and remove domains, then check the monitoring status of Active Directory domains in Activity Monitor."
 sidebar_position: 20
 ---
 

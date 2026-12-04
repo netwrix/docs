@@ -1,6 +1,6 @@
 ---
 title: "Core Configuration"
-description: "Core Configuration"
+description: "Review Config settings in Data Classification, see which values differ from the default, start the product tour, run the Cleaner tool, or reset the QS caches."
 sidebar_position: 10
 ---
 

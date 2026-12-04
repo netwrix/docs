@@ -1,6 +1,6 @@
 ---
 title: "Roles & the Schedule Service Account"
-description: "Roles & the Schedule Service Account"
+description: "Learn which roles and rights the Enterprise Auditor Schedule Service Account needs to schedule tasks and apply locks on jobs."
 sidebar_position: 30
 ---
 

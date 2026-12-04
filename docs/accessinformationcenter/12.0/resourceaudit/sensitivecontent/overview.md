@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Reports"
-description: "Sensitive Content Reports"
+description: "Learn how to open Sensitive Content reports in Access Information Center by searching SDD criteria, and which roles and Access Analyzer settings you need."
 sidebar_position: 160
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "XML Data Files from PolicyPak Admin Templates Manager"
-description: "XML Data Files from PolicyPak Admin Templates Manager"
+description: "Learn how to export a PolicyPak Admin Templates Manager policy to XML or a collection as XML, and keep the Item-Level Targeting set within them."
 sidebar_position: 50
 ---
 

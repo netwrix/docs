@@ -1,6 +1,6 @@
 ---
 title: "Role Mining"
-description: "Role Mining"
+description: "Learn how Netwrix Identity Manager role mining analyzes existing assignments to suggest single role rules, with simulation and memory limit guidance."
 sidebar_position: 100
 ---
 

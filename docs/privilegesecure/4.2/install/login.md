@@ -1,6 +1,6 @@
 ---
 title: "Log Into the Privilege Secure Console"
-description: "Log Into the Privilege Secure Console"
+description: "Learn how to log in to the Privilege Secure Console in a browser, choose an authentication connector, enter your MFA code, and reach the Dashboard."
 sidebar_position: 30
 ---
 

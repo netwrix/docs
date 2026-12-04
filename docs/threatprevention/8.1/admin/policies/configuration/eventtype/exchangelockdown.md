@@ -1,6 +1,6 @@
 ---
 title: "Exchange Lockdown"
-description: "Exchange Lockdown Event Type"
+description: "Set up Exchange Lockdown in Netwrix Threat Prevention to block or allow Exchange logons and mailbox or folder permission changes using filters."
 sidebar_position: 100
 ---
 

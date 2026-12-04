@@ -1,6 +1,6 @@
 ---
 title: "Create an HR Connector"
-description: "Create an HR Connector"
+description: "Learn how to create an HR connector in Identity Manager: model the data, declare the connector, create Export CSV connections and entity types, and synchronize."
 sidebar_position: 20
 ---
  

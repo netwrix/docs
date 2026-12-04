@@ -1,6 +1,6 @@
 ---
 title: "PostgreSQL Reports"
-description: "PostgreSQL Reports"
+description: "Find PostgreSQL permissions and sensitive data content reports in the Resource Audit interface of Access Information Center, collected by Access Analyzer."
 sidebar_position: 110
 ---
 

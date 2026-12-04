@@ -1,6 +1,6 @@
 ---
 title: "Chrome: Why do I have extra tabs appear when I open Chrome on an endpoint?"
-description: "Chrome: Why do I have extra tabs appear when I open Chrome on an endpoint?"
+description: "Learn why extra tabs appear when Chrome opens on an endpoint with Netwrix PolicyPak, and how to uncheck \"Always reapply this setting\" in Set Pages."
 sidebar_position: 70
 ---
 

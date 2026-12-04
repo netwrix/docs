@@ -1,6 +1,6 @@
 ---
 title: "For Microsoft Entra ID"
-description: "For Microsoft Entra ID"
+description: "Learn how to create a Microsoft Entra ID connector in Identity Manager, from prerequisites and connection settings to the entity model and entity mapping."
 sidebar_position: 10
 ---
 

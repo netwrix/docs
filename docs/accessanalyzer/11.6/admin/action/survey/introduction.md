@@ -1,6 +1,6 @@
 ---
 title: "Survey: Introduction"
-description: "Survey: Introduction"
+description: "Write the introductory text for the Access Analyzer survey landing page, and insert dynamic fields such as username to personalize it for each recipient."
 sidebar_position: 20
 ---
 

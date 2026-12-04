@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting"
-description: "Troubleshooting"
+description: "Use PolicyPak Least Privilege Manager log files to troubleshoot rules that don't bypass UAC, bypass it unexpectedly, or block items from running."
 sidebar_position: 120
 ---
 

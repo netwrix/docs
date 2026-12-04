@@ -1,6 +1,6 @@
 ---
 title: "Upgrade from Agent App to Gen 7 Agent"
-description: "Upgrade from Agent App to Gen 7 Agent"
+description: "Learn how to upgrade from an Agent App (1.0.0.x) to the Gen 7 Agent in Change Tracker, including stopping the service, installing, and removing the old agent."
 sidebar_position: 60
 ---
 

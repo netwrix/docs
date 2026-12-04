@@ -1,6 +1,6 @@
 ---
 title: "Using the PolicyPak Exporter to Make MSIs"
-description: "Using the PolicyPak Exporter to Make MSIs"
+description: "Use the PolicyPak Exporter to wrap Group Policy Preferences XML files into an MSI that you can deploy with Microsoft Endpoint Manager, KACE, or PDQ Deploy."
 sidebar_position: 10
 ---
 

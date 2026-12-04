@@ -1,6 +1,6 @@
 ---
 title: "Permissions Tab"
-description: "Permissions Tab"
+description: "Set which users and groups can enroll in Password Reset and change their passwords, using the Permissions tab's allow and exclude group options."
 sidebar_position: 60
 ---
 

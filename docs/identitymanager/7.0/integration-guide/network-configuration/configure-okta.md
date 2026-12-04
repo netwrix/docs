@@ -1,6 +1,6 @@
 ---
 title: "Configure Okta"
-description: "Configure Okta"
+description: "Learn how to configure Okta as an OpenID Connect sign-in for Identity Manager, from creating the app and setting redirect URLs to editing appsettings.json."
 sidebar_position: 70
 ---
 

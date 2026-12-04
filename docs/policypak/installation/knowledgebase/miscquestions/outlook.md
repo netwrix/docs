@@ -1,6 +1,6 @@
 ---
 title: "How can I fix Outlook To-Do bar flashing when GP or PolicyPak does a background refresh?"
-description: "How can I fix Outlook To-Do bar flashing when GP or PolicyPak does a background refresh?"
+description: "Stop the Outlook To-Do bar from flashing during a GP or PolicyPak background refresh by installing the Microsoft update KB3191883 from May 2018."
 sidebar_position: 30
 ---
 

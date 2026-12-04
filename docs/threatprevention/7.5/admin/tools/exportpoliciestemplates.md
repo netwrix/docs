@@ -1,6 +1,6 @@
 ---
 title: "Export Policies and Templates Window"
-description: "Export Policies and Templates Window"
+description: "Export collections, policies, templates, event consumers, and alerts from the Threat Prevention Administration Console to an XML file, with optional encryption."
 sidebar_position: 10
 ---
 

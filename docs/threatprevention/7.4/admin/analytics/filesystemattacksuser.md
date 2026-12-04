@@ -1,6 +1,6 @@
 ---
 title: "File System Attacks (by User) Analytic Type"
-description: "File System Attacks (by User) Analytic Type"
+description: "Configure the Threat Prevention analytic that identifies many file changes by one account in a short time, with optional automatic lockdown."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Mailbox: Delegate Rights"
-description: "Mailbox: Delegate Rights"
+description: "Set a permission level for each mailbox folder, including Calendar, Tasks, and Inbox, on the Access Analyzer Delegate Rights page of the Add Delegates wizard."
 sidebar_position: 120
 ---
 

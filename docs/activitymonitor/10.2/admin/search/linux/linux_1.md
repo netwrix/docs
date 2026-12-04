@@ -1,6 +1,6 @@
 ---
 title: "Linux Search Results"
-description: "Linux Search Results"
+description: "Review Activity Monitor search results for Linux agents, including column details for each event, search status, and options to filter, sort, and export."
 sidebar_position: 10
 ---
 

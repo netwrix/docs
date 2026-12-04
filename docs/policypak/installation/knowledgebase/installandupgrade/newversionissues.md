@@ -1,6 +1,6 @@
 ---
 title: "What can I do if I installed a new CSE version and it's causing problems (slowdowns or other issues?)"
-description: "What can I do if I installed a new CSE version and it's causing problems (slowdowns or other issues?)"
+description: "Troubleshoot a new PolicyPak CSE version causing slowdowns or other problems: reboot, disable the driver, roll back, and collect PPLOGS for support."
 sidebar_position: 30
 ---
 

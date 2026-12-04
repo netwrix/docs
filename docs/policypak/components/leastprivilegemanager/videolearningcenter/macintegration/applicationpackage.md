@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Least Priv Manager for Macs Application Package Support"
-description: "PolicyPak Least Priv Manager for Macs Application Package Support"
+description: "Learn how Netwrix PolicyPak for Mac hooks into PolicyPak Cloud to remove local admin rights and do Least Privilege Functions on Macs."
 sidebar_position: 30
 ---
 

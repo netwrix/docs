@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting"
-description: "Troubleshooting"
+description: "Troubleshoot Netwrix PolicyPak Scripts & Triggers Manager by finding its log files, checking your GPO setup, and sending logs to support with PPLOGS.EXE."
 sidebar_position: 50
 ---
 

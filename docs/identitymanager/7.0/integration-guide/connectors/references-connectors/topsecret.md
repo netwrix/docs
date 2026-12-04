@@ -1,6 +1,6 @@
 ---
 title: "Top Secret"
-description: "Top Secret"
+description: "Learn how the Identity Manager connector for Top Secret (TSS) exports users and profiles from a Top Secret instance."
 sidebar_position: 320
 ---
 

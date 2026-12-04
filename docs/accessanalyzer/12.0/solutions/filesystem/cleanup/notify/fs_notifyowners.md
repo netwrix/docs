@@ -1,6 +1,6 @@
 ---
 title: "FS_NotifyOwners Job"
-description: "FS_NotifyOwners Job"
+description: "Set up the Notify Owners action in Access Analyzer to email owners of shares with pending cleanup data, using the Send Mail Action Module Wizard."
 sidebar_position: 10
 ---
 

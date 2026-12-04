@@ -1,6 +1,6 @@
 ---
 title: "SIEM Output Viewer"
-description: "SIEM Output Viewer"
+description: "View, verify, and troubleshoot the real-time event data Threat Prevention sends to syslog (SIEM), including host, port, protocol, SSL, and error status."
 sidebar_position: 70
 ---
 

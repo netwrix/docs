@@ -1,6 +1,6 @@
 ---
 title: "Query an Active Directory server (Discover Domain Controllers)"
-description: "Query an Active Directory server (Discover Domain Controllers)"
+description: "Create a Host Discovery query in Access Analyzer that returns only domain controllers, scoped by domain and site, with options for credentials and inventory."
 sidebar_position: 40
 ---
 

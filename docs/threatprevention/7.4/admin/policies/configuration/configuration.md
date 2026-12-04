@@ -1,6 +1,6 @@
 ---
 title: "Policy Configuration"
-description: "Policy Configuration"
+description: "Learn how Threat Prevention policy components work, including the General, Event Type, Actions, and Recent Events tabs, and which ones a policy requires."
 sidebar_position: 20
 ---
 

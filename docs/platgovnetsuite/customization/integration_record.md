@@ -1,6 +1,6 @@
 ---
 title: "Integration Records"
-description: "Integration Records"
+description: "Learn how Strongpoint for NetSuite documents NetSuite integrations with Integration Records, tracks changes in Change Logs, and sets token-based authentication."
 sidebar_position: 70
 ---
 

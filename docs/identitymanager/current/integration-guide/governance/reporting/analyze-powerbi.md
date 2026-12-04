@@ -1,6 +1,6 @@
 ---
 title: "Analyze Identity Manager's Data with Power BI"
-description: "Analyze Identity Manager's Data with Power BI"
+description: "Learn how to build a universe model from Identity Manager data, connect Power BI, customize queries, and publish reports for end-users."
 sidebar_position: 20
 ---
 

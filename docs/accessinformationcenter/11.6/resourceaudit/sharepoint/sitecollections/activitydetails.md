@@ -1,6 +1,6 @@
 ---
 title: "Activity Details Report"
-description: "Activity Details Report"
+description: "See Access Information Center user activity events for a selected server and date range, plus an Active Users Trend line graph."
 sidebar_position: 10
 ---
 

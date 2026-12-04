@@ -1,6 +1,6 @@
 ---
 title: "EasyVista"
-description: "EasyVista"
+description: "Use the EasyVista package in Identity Manager to manage users inside an EasyVista instance, with support for incremental synchronization."
 sidebar_position: 70
 ---
 

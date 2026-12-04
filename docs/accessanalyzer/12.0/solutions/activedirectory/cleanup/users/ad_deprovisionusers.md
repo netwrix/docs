@@ -1,6 +1,6 @@
 ---
 title: "AD_DeprovisionUsers Job"
-description: "AD_DeprovisionUsers Job"
+description: "Learn how Access Analyzer deprovisions stale and unused user accounts by moving them to a staging OU, disabling them, and deleting them."
 sidebar_position: 10
 ---
 

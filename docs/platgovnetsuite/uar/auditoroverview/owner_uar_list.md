@@ -1,6 +1,7 @@
 ---
 sidebar_position: 20
 title: Owner List
+description: "Look up the owner list in the Strongpoint for NetSuite product documentation."
 hide_title: true
 ---
 

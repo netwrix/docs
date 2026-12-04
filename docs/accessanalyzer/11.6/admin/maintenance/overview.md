@@ -1,6 +1,6 @@
 ---
 title: "Application Maintenance and Best Practices"
-description: "Application Maintenance and Best Practices"
+description: "Maintain and troubleshoot the Enterprise Auditor Console, including antivirus exclusions, updating passwords, and backup and recovery."
 sidebar_position: 120
 ---
 

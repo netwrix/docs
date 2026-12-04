@@ -1,6 +1,6 @@
 ---
 title: "SG_MicrosoftLAPS Job"
-description: "SG_MicrosoftLAPS Job"
+description: "Learn how the Access Analyzer SG_MicrosoftLAPS job assesses LAPS local policies on targeted hosts using a registry query, an analysis task, and a report."
 sidebar_position: 20
 ---
 

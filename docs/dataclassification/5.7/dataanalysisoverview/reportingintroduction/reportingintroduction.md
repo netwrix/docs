@@ -1,6 +1,6 @@
 ---
 title: "Reporting"
-description: "Reporting"
+description: "Use Data Classification reports to view document progress, index size by source type, and classification coverage and distribution across site collections."
 sidebar_position: 10
 ---
 

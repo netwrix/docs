@@ -1,6 +1,6 @@
 ---
 title: "TargetResourceReportMenus"
-description: "TargetResourceReportMenus"
+description: "Create the Item menu for an entity's report in Identity Manager so it is displayed in the report view, using the EntityType property."
 sidebar_position: 80
 ---
 

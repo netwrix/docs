@@ -1,6 +1,6 @@
 ---
 title: "Event Filtering Configuration Window"
-description: "Event Filtering Configuration Window"
+description: "Configure Threat Prevention event filtering to exclude noise, DNS, and authentication events from monitoring and to set a latency threshold for AD event alerts."
 sidebar_position: 50
 ---
 

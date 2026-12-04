@@ -1,6 +1,6 @@
 ---
 title: "Firefox: How can I deliver Certificates to \"Certificate Authority\" store and select \"websites\", \"mail users\" and \"software makers\"?"
-description: "Firefox: How can I deliver Certificates to \"Certificate Authority\" store and select \"websites\", \"mail users\" and \"software makers\"?"
+description: "Learn how to deliver certificates to the Firefox Certificate Authority store with Netwrix PolicyPak and select websites, mail users, and software makers."
 sidebar_position: 110
 ---
 

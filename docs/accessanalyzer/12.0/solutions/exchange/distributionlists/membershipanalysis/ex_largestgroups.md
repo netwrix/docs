@@ -1,6 +1,6 @@
 ---
 title: "EX_LargestGroups Job"
-description: "EX_LargestGroups Job"
+description: "Learn how the EX_LargestGroups job in Access Analyzer identifies distribution groups with a high member count and how to view its Group Details analysis task."
 sidebar_position: 30
 ---
 

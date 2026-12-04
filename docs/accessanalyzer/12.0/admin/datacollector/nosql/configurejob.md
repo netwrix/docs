@@ -1,6 +1,6 @@
 ---
 title: "NoSQL Custom Connection Profile & Host List"
-description: "NoSQL Custom Connection Profile & Host List"
+description: "Set up a custom connection profile with Active Directory or SQL credentials and a host list of MongoDB servers for the NoSQL Data Collector in Access Analyzer."
 sidebar_position: 10
 ---
 

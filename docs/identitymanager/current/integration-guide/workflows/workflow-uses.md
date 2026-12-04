@@ -1,6 +1,6 @@
 ---
 title: "Workflow Uses"
-description: "Workflow Uses"
+description: "Learn how Identity Manager workflows manage onboarding, user modifications, IT resource modifications, and offboarding of users."
 sidebar_position: 30
 ---
 

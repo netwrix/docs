@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "Learn how the Access Analyzer 0.Collection job group gathers access control information, activity events, and sensitive data from targeted file servers."
 sidebar_position: 20
 ---
 

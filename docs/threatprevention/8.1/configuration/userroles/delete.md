@@ -1,6 +1,6 @@
 ---
 title: "Delete User"
-description: "Delete User"
+description: "Learn how to delete a user in the Threat Prevention Administration Console, including the rule that at least one active administrator must always remain."
 sidebar_position: 30
 ---
 

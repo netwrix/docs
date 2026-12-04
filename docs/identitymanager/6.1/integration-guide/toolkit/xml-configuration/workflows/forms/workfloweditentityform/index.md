@@ -1,6 +1,6 @@
 ---
 title: "WorkflowEditEntityForm"
-description: "WorkflowEditEntityForm"
+description: "Learn how Identity Manager workflows display a form to update or delete an existing resource, using MainControl and SummaryControl."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How do I license my Citrix, RDS, WVD, VDI or other multi-session Windows version with PolicyPak Cloud ?"
-description: "How do I license my Citrix, RDS, WVD, VDI or other multi-session Windows version with PolicyPak Cloud ?"
+description: "Learn how Netwrix PolicyPak Cloud licensing works on Citrix, RDS, and WVD multi-session Windows, and why you need an agreement for extra licenses."
 sidebar_position: 20
 ---
 

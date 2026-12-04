@@ -1,6 +1,6 @@
 ---
 title: "SYSPREP Error with PolicyPak Client-Side Extension"
-description: "SYSPREP Error with PolicyPak Client-Side Extension"
+description: "Fix the SYSPREP error caused by the PolicyPak CSE 24.2.3799 or later by removing the LPM appx package with a PowerShell command before SYSPREP."
 sidebar_position: 200
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Resource Audit Interface"
-description: "Resource Audit Interface"
+description: "Open Access Information Center Resource Audit reports on permissions, effective access, activity, and sensitive data for scanned resources."
 sidebar_position: 20
 ---
 

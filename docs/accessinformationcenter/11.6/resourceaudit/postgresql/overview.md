@@ -1,6 +1,6 @@
 ---
 title: "PostgreSQL Reports"
-description: "PostgreSQL Reports"
+description: "Learn how to open PostgreSQL reports in the Access Information Center Resource Audit interface, including Permissions and Sensitive Data Content reports."
 sidebar_position: 110
 ---
 

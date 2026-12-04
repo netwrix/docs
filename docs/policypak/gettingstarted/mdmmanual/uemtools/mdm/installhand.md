@@ -1,6 +1,6 @@
 ---
 title: "Installing by Hand"
-description: "Installing by Hand"
+description: "Install the PolicyPak CSE, license MSI file, and examples by hand on test machines to rule out licensing, wrong CSE, and XML-to-MSI wrapping issues."
 sidebar_position: 10
 ---
 

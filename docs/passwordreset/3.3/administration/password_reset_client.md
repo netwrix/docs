@@ -1,6 +1,6 @@
 ---
 title: "Password Reset Client"
-description: "Password Reset Client"
+description: "Learn how to install the Password Reset client with Group Policy, configure its browser settings and restricted path, and add a license key to the PRC."
 sidebar_position: 80
 ---
 

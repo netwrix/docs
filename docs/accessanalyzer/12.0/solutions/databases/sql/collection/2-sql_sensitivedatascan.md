@@ -1,6 +1,6 @@
 ---
 title: "2-SQL_SensitiveDataScan Job"
-description: "2-SQL_SensitiveDataScan Job"
+description: "Learn how the Access Analyzer 2-SQL_SensitiveDataScan job finds sensitive data in SQL Server instances and databases, and how to configure its query."
 sidebar_position: 30
 ---
 

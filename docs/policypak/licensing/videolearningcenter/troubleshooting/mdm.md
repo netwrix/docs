@@ -1,6 +1,6 @@
 ---
 title: "MDM Intune company name troubleshooting"
-description: "MDM Intune company name troubleshooting"
+description: "Run the PolicyPak MDM Intune company name troubleshooting steps when support asks you to."
 sidebar_position: 40
 ---
 

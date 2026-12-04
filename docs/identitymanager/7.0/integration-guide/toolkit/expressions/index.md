@@ -1,6 +1,6 @@
 ---
 title: "Expressions"
-description: "Expressions"
+description: "Define Identity Manager attributes with built-in functions or C# expressions, and use QueryHandler, the logger service, and the white list."
 sidebar_position: 40
 ---
 

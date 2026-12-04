@@ -1,6 +1,6 @@
 ---
 title: "Governance"
-description: "Governance"
+description: "Learn how Identity Manager identifies non-conforming assignments, lets users remove them or keep them as exceptions, and supports access certification."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Exchange"
-description: "Microsoft Exchange"
+description: "Review the Identity Manager Microsoft Exchange package, which manages mailboxes and supports incremental synchronization."
 sidebar_position: 190
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "NIS: NIS Settings"
-description: "NIS: NIS Settings"
+description: "Configure the NIS domain name and an optional sample NIS server in the NIS Data Collector wizard, then test the connection in Access Analyzer."
 sidebar_position: 40
 ---
 

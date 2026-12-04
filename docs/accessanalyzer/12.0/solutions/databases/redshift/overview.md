@@ -1,6 +1,6 @@
 ---
 title: "Redshift Solution"
-description: "Redshift Solution"
+description: "Use the Access Analyzer Redshift Solution to run audit jobs and reports on Redshift data collection, configuration, and sensitive data, and see who has access."
 sidebar_position: 60
 ---
 

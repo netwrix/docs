@@ -1,6 +1,6 @@
 ---
 title: "How does caching of Item Level Targeting work when PolicyPak ILT (ILT 2.0 Engine) is used?"
-description: "How does caching of Item Level Targeting work when PolicyPak ILT (ILT 2.0 Engine) is used?"
+description: "Learn how PolicyPak caches Item Level Targeting evaluation results in memory for 15 seconds and how to change the MemoryCacheLifetime value."
 sidebar_position: 30
 ---
 

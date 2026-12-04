@@ -1,6 +1,6 @@
 ---
 title: "UsersGroups: Groups Category"
-description: "UsersGroups: Groups Category"
+description: "Set up the Groups Query category in Access Analyzer to collect all groups, local groups, or selected groups, and return the rights each group has."
 sidebar_position: 20
 ---
 

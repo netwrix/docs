@@ -1,6 +1,6 @@
 ---
 title: "Activity Days Sample for Recommendations"
-description: "Activity Days Sample for Recommendations"
+description: "Change the 90-day default activity sample that Access Information Center uses for Resource Review recommendations by editing the ActivityDays setting."
 sidebar_position: 10
 ---
 

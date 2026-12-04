@@ -1,6 +1,6 @@
 ---
 title: "Policy"
-description: ""
+description: "Learn how a policy in Identity Manager, a sub-group of the role model containing roles and rules, is declared, with examples and properties."
 sidebar_position: 9
 ---
 

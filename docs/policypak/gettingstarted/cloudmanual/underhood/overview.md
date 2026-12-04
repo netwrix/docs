@@ -1,6 +1,6 @@
 ---
 title: "Underneath the Hood and Troubleshooting"
-description: "Underneath the Hood and Troubleshooting"
+description: "Find where Netwrix PolicyPak Cloud downloads XML data, troubleshoot Cloud client installation and connection problems, and use command line syntax."
 sidebar_position: 70
 ---
 

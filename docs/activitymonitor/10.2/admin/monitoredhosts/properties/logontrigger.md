@@ -1,6 +1,6 @@
 ---
 title: "Logon Trigger Tab"
-description: "Logon Trigger Tab"
+description: "Configure a logon trigger for a SQL Server host in Activity Monitor so it can capture client IP addresses, and check the trigger status."
 sidebar_position: 70
 ---
 

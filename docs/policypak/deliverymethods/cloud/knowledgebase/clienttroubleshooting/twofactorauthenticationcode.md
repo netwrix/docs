@@ -1,6 +1,6 @@
 ---
 title: "Two-factor Authentication: You're not receiving code for email-based two-factor authentication"
-description: "Two-factor Authentication: You're not receiving code for email-based two-factor authentication"
+description: "Fix missing email-based two-factor authentication codes in Netwrix PolicyPak by adding PolicyPak.com to the trusted sites in the NoScript plug-in."
 sidebar_position: 140
 ---
 

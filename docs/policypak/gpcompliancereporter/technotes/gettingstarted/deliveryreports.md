@@ -1,6 +1,6 @@
 ---
 title: "Do I need the Group Policy Compliance Reporter product if I use PolicyPakCloud or PolicyPak MDM? (Or, how do I get delivery reports for Group Policy, Cloud or MDM directives?)"
-description: "Do I need the Group Policy Compliance Reporter product if I use PolicyPakCloud or PolicyPak MDM? (Or, how do I get delivery reports for Group Policy, Cloud or MDM directives?)"
+description: "Learn whether you need Group Policy Compliance Reporter with PolicyPak Cloud or MDM, and how to get delivery reports for Group Policy, Cloud, and MDM settings."
 sidebar_position: 20
 ---
 

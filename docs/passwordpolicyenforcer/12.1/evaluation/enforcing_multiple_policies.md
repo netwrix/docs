@@ -1,6 +1,6 @@
 ---
 title: "Enforce Multiple Policies"
-description: "Enforce Multiple Policies"
+description: "Learn how Password Policy Enforcer applies up to 256 password policies per domain or computer, and how to copy, assign, and test a stricter Admins policy."
 sidebar_position: 70
 ---
 

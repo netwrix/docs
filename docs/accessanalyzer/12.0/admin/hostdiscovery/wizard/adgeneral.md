@@ -1,6 +1,6 @@
 ---
 title: "Query an Active Directory Server (General)"
-description: "Query an Active Directory Server (General)"
+description: "Create a Host Discovery query in Access Analyzer that scans a domain controller or specified server for computer objects, scoped to containers or hosts."
 sidebar_position: 20
 ---
 

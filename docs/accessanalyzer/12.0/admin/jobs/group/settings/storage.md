@@ -1,6 +1,6 @@
 ---
 title: "Storage Node"
-description: "Storage Node"
+description: "Learn how the Storage node sets the Storage Profile for an Access Analyzer job group, including default inheritance and choosing a non-default profile."
 sidebar_position: 50
 ---
 

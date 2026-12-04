@@ -1,6 +1,6 @@
 ---
 title: "Sync Service Administration"
-description: "Sync Service Administration"
+description: "Configure ServiceNow device discovery, raise incidents for unplanned changes, and review Sync Service configuration options in Change Tracker."
 sidebar_position: 20
 ---
 

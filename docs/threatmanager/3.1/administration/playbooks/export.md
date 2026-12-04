@@ -1,6 +1,6 @@
 ---
 title: "Export a Playbook"
-description: "Export a Playbook"
+description: "Learn how to export a playbook from the Threat Manager Console by selecting it, clicking the Export icon, and choosing a directory for the downloaded file."
 sidebar_position: 40
 ---
 

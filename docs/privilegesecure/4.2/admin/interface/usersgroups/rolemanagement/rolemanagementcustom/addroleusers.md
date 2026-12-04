@@ -1,6 +1,6 @@
 ---
 title: "Add Role Users Window"
-description: "Add Role Users Window"
+description: "Add onboarded users, groups, applications, collections, and local users to a custom role in Privilege Secure using the Add Role Users window."
 sidebar_position: 50
 ---
 

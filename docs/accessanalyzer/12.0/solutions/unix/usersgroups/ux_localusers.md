@@ -1,6 +1,6 @@
 ---
 title: "UX_LocalUsers Job"
-description: "UX_LocalUsers Job"
+description: "See how the Access Analyzer UX_LocalUsers job gives an overview of local users in audited Unix and Linux environments, with its analysis tasks and report."
 sidebar_position: 60
 ---
 

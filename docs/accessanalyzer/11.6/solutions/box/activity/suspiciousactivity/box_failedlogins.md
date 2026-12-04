@@ -1,6 +1,6 @@
 ---
 title: "Box_FailedLogins Job"
-description: "Box_FailedLogins Job"
+description: "Use the Box_FailedLogins Job in Access Analyzer to find failed logon events from the last 30 days and review them in a Failed Logins report."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AzureADInventory: Results"
-description: "AzureADInventory: Results"
+description: "Choose which Microsoft Entra ID properties Enterprise Auditor gathers and find them in the SA_AzureADInventory_DEFAULT table."
 sidebar_position: 60
 ---
 

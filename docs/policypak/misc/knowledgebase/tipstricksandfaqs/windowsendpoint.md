@@ -1,6 +1,6 @@
 ---
 title: "How do I make an Item Level Target for Windows 10 or Windows 11 endpoints"
-description: "How do I make an Item Level Target for Windows 10 or Windows 11 endpoints"
+description: "Create a PolicyPak Item Level Target for Windows 10 and Windows 11 endpoints using an Operating System filter or Registry Match."
 sidebar_position: 190
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Checking the Version"
-description: "Checking the Version"
+description: "Learn how PolicyPak Java Rules Manager maps an RIA to a Java version, and what the \"Exact\" and \"Latest in family\" settings do when matching."
 sidebar_position: 20
 ---
 

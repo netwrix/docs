@@ -1,6 +1,6 @@
 ---
 title: "Storage Tab"
-description: "Storage Tab"
+description: "Use the Storage tab in Access Analyzer Job Properties to keep the default storage setting or pick a different Storage Profile for a single job."
 sidebar_position: 60
 ---
 

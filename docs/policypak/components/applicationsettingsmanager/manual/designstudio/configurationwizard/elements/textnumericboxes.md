@@ -1,6 +1,6 @@
 ---
 title: "Text Boxes and Numeric Boxes"
-description: "Text Boxes and Numeric Boxes"
+description: "Learn how PolicyPak text boxes and numeric boxes detect any change, and how to select the default and revert values and the linked label."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Use Group Policy to dictate which version of Java for what website"
-description: "Use Group Policy to dictate which version of Java for what website"
+description: "Watch a PolicyPak demo that uses Group Policy to set which Java version each website uses or to block Java websites entirely."
 sidebar_position: 10
 ---
 # Use Group Policy to dictate which version of Java for what website

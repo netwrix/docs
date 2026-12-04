@@ -1,6 +1,6 @@
 ---
 title: "Create the Entity Type"
-description: "Create the Entity Type"
+description: "Learn how to create an Entity Type in Identity Manager from the connector page, fill in the identifier, name, and icon, and choose a source for its properties."
 sidebar_position: 10
 ---
 

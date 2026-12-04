@@ -1,6 +1,6 @@
 ---
 title: "Email Service"
-description: "Email Service"
+description: "Configure Privilege Secure email notification settings such as From Address, SMTP hostname, port, and TLS, and review outgoing mail in the Email Queue."
 sidebar_position: 20
 ---
 

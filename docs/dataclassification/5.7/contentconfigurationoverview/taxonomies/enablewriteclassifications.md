@@ -1,6 +1,6 @@
 ---
 title: "Enable Write Classifications"
-description: "Enable Write Classifications"
+description: "Learn how to enable tagging in Netwrix Data Classification so classification attributes are written back to DOC, PPT, XLS, and PDF files."
 sidebar_position: 130
 ---
 

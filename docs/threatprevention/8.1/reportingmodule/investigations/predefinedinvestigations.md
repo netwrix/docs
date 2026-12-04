@@ -1,6 +1,6 @@
 ---
 title: "Predefined Investigations"
-description: "Predefined Investigations Page"
+description: "Browse the built-in Threat Prevention investigations for Computers, Groups, iNetOrgPerson, and Users, see their filters, and run, subscribe to, or export them."
 sidebar_position: 60
 ---
 

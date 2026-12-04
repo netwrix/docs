@@ -1,6 +1,6 @@
 ---
 title: "XML Data Files from PolicyPak Feature Manager"
-description: "XML Data Files from PolicyPak Feature Manager"
+description: "Export PolicyPak Feature Manager settings as an XML file, whether a single policy, a collection, or the whole node, using computer rules."
 sidebar_position: 120
 ---
 

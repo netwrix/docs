@@ -1,6 +1,6 @@
 ---
 title: "Engine Options"
-description: "Engine Options"
+description: "Review Data Classification engine options, including boosted Phrasematch and Regex scoring, Redis caching, and case-insensitive regex processing."
 sidebar_position: 40
 ---
 

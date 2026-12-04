@@ -1,6 +1,6 @@
 ---
 title: "PolicyPakPreferences with PolicyPak Exporter"
-description: "PolicyPakPreferences with PolicyPak Exporter"
+description: "Learn how PolicyPak Exporter wraps Group Policy Preferences items into an MSI so SCCM, Windows Intune, KACE, or other software can deploy them."
 sidebar_position: 170
 ---
 

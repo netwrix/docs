@@ -1,6 +1,6 @@
 ---
 title: "Is there an \"Active Directory Connector\" to map on-prem OUs and Groups to PolicyPak Cloud?"
-description: "Is there an \"Active Directory Connector\" to map on-prem OUs and Groups to PolicyPak Cloud?"
+description: "Find out why PolicyPak Cloud has no Active Directory connector: most companies don't want something reaching into their Active Directory."
 sidebar_position: 50
 ---
 

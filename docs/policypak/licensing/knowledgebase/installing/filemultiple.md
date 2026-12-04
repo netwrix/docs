@@ -1,6 +1,6 @@
 ---
 title: "I received multiple license files back from the Sales team (one for each PolicyPak component.) Should I install all of them?"
-description: "I received multiple license files back from the Sales team (one for each PolicyPak component.) Should I install all of them?"
+description: "Install every Netwrix PolicyPak license file from Sales, one per component, using LT to enable the Client Side Extension on endpoints."
 sidebar_position: 20
 ---
 

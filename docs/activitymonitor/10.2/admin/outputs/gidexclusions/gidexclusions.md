@@ -1,6 +1,6 @@
 ---
 title: "GID Exclusions Tab"
-description: "GID Exclusions Tab"
+description: "Add, edit, or remove excluded groups by GID on a Linux host output's Properties window to change monitoring scope in Netwrix Activity Monitor."
 sidebar_position: 30
 ---
 

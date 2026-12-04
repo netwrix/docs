@@ -1,6 +1,6 @@
 ---
 title: "SAP S/4 HANA"
-description: "SAP S/4 HANA"
+description: "Identity Manager package for SAP S/4 HANA that manages users and roles, with export and fulfill connectors and no incremental mode."
 sidebar_position: 340
 ---
 

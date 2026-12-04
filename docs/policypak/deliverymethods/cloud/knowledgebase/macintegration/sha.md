@@ -1,6 +1,6 @@
 ---
 title: "How to get SHA of the package"
-description: "How to get SHA of the package"
+description: "Run the shasum command on a package file to get its SHA for PolicyPak, with examples using the -a 256 and -a 512 options."
 sidebar_position: 40
 ---
 

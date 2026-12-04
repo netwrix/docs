@@ -1,6 +1,6 @@
 ---
 title: "Term Settings"
-description: "Term Settings"
+description: "Learn how to configure term settings in Data Classification, including Available for Tagging, Synchronise Term, Relevance Threshold, and Boosts options."
 sidebar_position: 30
 ---
 

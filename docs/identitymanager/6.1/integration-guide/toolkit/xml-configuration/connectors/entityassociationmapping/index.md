@@ -1,6 +1,6 @@
 ---
 title: "EntityAssociationMapping"
-description: "EntityAssociationMapping"
+description: "Map associations between entity type properties in Usercube and set connector, columns, and thresholds for inserted and deleted lines."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Set Notifications' Languages"
-description: "Set Notifications' Languages"
+description: "Set the language of Identity Manager notification emails by defining a first language or a LanguageCode in MailSetting in the XML configuration."
 sidebar_position: 30
 ---
 

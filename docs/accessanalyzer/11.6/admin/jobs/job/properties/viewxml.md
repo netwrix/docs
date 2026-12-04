@@ -1,6 +1,6 @@
 ---
 title: "View Job XML File"
-description: "View Job XML File"
+description: "Click View XML in the Job Properties window of Enterprise Auditor to open a job's XML file with its job, query, and reporting configurations."
 sidebar_position: 100
 ---
 

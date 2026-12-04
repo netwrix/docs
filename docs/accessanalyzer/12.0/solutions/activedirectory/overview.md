@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Solution"
-description: "Active Directory Solution"
+description: "Use Access Analyzer Active Directory audit jobs and reports for troubleshooting, analyzing effective permissions, and tracking changes."
 sidebar_position: 40
 ---
 

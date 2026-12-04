@@ -1,6 +1,6 @@
 ---
 title: "Command Line Interface"
-description: "Command Line Interface"
+description: "Use msiexec commands for silent install and uninstall of Netwrix Password Policy Enforcer components, and run PPEMail.exe to simulate, send, or test email."
 sidebar_position: 70
 ---
 

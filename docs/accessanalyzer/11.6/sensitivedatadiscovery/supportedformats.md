@@ -1,6 +1,6 @@
 ---
 title: "Supported Formats for Scanning & Metadata"
-description: "Supported Formats for Scanning & Metadata"
+description: "See which archive, document, email, spreadsheet, and image formats the Access Analyzer Sensitive Data Discovery Add-On can scan or extract metadata from."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Workflow Homonym"
-description: "Workflow Homonym"
+description: "Learn how to configure homonym detection in Identity Manager workflows, from creating a homonym entity link and display table to setting the form control."
 sidebar_position: 40
 ---
 

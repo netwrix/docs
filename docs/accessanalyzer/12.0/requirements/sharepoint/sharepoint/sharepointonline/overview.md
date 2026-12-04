@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online Target Requirements"
-description: "SharePoint Online Target Requirements"
+description: "Review the permissions and port requirements for Netwrix Access Analyzer to run Access Auditing and Activity Auditing scans on SharePoint Online."
 sidebar_position: 20
 ---
 

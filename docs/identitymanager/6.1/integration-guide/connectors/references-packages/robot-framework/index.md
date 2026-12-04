@@ -1,6 +1,6 @@
 ---
 title: "Robot Framework"
-description: "Robot Framework"
+description: "Learn how the Robot Framework package fulfills an external system with a Robot Framework script in Identity Manager, with its identifier and fulfill DLL."
 sidebar_position: 310
 ---
 

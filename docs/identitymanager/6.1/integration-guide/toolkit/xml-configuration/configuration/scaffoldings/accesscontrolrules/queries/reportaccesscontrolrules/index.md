@@ -1,6 +1,6 @@
 ---
 title: "ReportAccessControlRules"
-description: "ReportAccessControlRules"
+description: "Use ReportAccessControlRules in Identity Manager to generate the rights to access the report view for a profile, with a property reference and example XML."
 sidebar_position: 20
 ---
 

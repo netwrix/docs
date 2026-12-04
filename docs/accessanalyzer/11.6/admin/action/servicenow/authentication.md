@@ -1,6 +1,6 @@
 ---
 title: "ServiceNow Action: Authentication"
-description: "ServiceNow Action: Authentication"
+description: "Sign in to a ServiceNow account in Enterprise Auditor with global ServiceNow credentials or an instance, user name, and password."
 sidebar_position: 10
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "AccessCertification"
+description: "Create, update, delete, and return access certification campaigns, plus list policies and access certification items, in Identity Manager."
 sidebar_position: 1
 ---
 

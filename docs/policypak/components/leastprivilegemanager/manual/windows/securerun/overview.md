@@ -1,6 +1,6 @@
 ---
 title: "Quick Start - Using SecureRun™ to Block Threats and Unknown Software"
-description: "Quick Start - Using SecureRun™ to Block Threats and Unknown Software"
+description: "Learn how to create a SecureRun policy in PolicyPak Least Privilege Manager to block unknown applications and MSI files while allowing one approved app."
 sidebar_position: 20
 ---
 

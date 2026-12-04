@@ -1,6 +1,6 @@
 ---
 title: "Exchange2K: Results"
-description: "Exchange2K: Results"
+description: "Use the Results page of the Access Analyzer Exchange 2K+ Data Collector Wizard to select properties to gather with Check All, Uncheck All, or Reset Defaults."
 sidebar_position: 30
 ---
 

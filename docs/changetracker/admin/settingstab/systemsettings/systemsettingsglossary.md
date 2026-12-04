@@ -1,6 +1,6 @@
 ---
 title: "System Settings Glossary"
-description: "System Settings Glossary"
+description: "Look up defaults and descriptions for Netwrix Change Tracker system settings like session timeout, event retention, and syslog time."
 sidebar_position: 10
 ---
 

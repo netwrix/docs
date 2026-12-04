@@ -1,6 +1,6 @@
 ---
 title: "Type 1: Java Messages for Firefox and Internet Explorer"
-description: "Type 1: Java Messages for Firefox and Internet Explorer"
+description: "Stop the Application Blocked by Java Security message in Internet Explorer and Firefox by adding sites to Java Site List Exceptions with Netwrix PolicyPak."
 sidebar_position: 10
 ---
 

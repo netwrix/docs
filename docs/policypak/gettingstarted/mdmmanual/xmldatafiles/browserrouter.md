@@ -1,6 +1,6 @@
 ---
 title: "XML Data Files from PolicyPak Browser Router"
-description: "XML Data Files from PolicyPak Browser Router"
+description: "Learn how to export PolicyPak Browser Router settings as an XML file from a collection under Computer Configuration or User Configuration."
 sidebar_position: 30
 ---
 

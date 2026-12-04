@@ -1,6 +1,6 @@
 ---
 title: "Log into the Recovery Console"
-description: "Log into the Recovery Console"
+description: "Learn how to open the Recovery Console for Recovery for Active Directory locally or remotely, then sign in with Domain\\Username and multi-factor authentication."
 sidebar_position: 40
 ---
 

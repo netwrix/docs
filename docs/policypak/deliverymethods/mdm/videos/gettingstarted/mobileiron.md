@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and MobileIron MDM"
-description: "PolicyPak and MobileIron MDM"
+description: "Learn how Netwrix PolicyPak delivers real Group Policy settings and PolicyPak settings to Windows 10 machines joined to the MobileIron MDM service."
 sidebar_position: 40
 ---
 # PolicyPak and MobileIron MDM

@@ -1,6 +1,6 @@
 ---
 title: "Classify Resources"
-description: "Classify Resources"
+description: "Create classification rules in Identity Manager to assign resource types to uncorrelated resources, set a confidence rate, and verify results."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Learn how Netwrix Password Policy Enforcer rejects passwords that don't comply with the password policy and explains why, so users set strong passwords."
 sidebar_position: 40
 ---
 

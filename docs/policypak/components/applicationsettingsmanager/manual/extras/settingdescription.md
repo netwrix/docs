@@ -1,6 +1,6 @@
 ---
 title: "Setting a Description"
-description: "Setting a Description"
+description: "Learn how to add your own note or description to each AppSet in PolicyPak and see those notes displayed within the GPMC reports."
 sidebar_position: 40
 ---
 

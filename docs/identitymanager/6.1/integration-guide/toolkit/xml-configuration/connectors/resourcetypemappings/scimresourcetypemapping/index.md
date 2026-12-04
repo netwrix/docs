@@ -1,6 +1,6 @@
 ---
 title: "ScimResourceTypeMapping"
-description: "ScimResourceTypeMapping"
+description: "Configure a resource type mapping in Identity Manager with the same identifier as its resource type and set the Connection property."
 sidebar_position: 70
 ---
 

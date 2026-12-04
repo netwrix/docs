@@ -1,6 +1,6 @@
 ---
 title: "Import From a Local CSV File"
-description: "Import From a Local CSV File"
+description: "Create a Host Discovery query in Enterprise Auditor that imports hosts from a CSV file, with steps for credentials, options, and inventory."
 sidebar_position: 50
 ---
 

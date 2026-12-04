@@ -1,6 +1,6 @@
 ---
 title: "Dashboard Tab"
-description: "Dashboard Tab"
+description: "Use the Netwrix Change Tracker Dashboard to view planned and unplanned changes, compliance trends, and device problems, and set auto refresh."
 sidebar_position: 10
 ---
 

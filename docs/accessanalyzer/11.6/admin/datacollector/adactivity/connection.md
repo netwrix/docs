@@ -1,6 +1,6 @@
 ---
 title: "ADActivity: SAM Connection"
-description: "ADActivity: SAM Connection"
+description: "Set the API server port, SSL encryption, and Test SAM host in Netwrix Activity Monitor, and learn how the Refresh token works for Active Directory data."
 sidebar_position: 30
 ---
 

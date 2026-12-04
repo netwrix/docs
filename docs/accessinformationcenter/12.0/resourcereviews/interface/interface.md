@@ -1,6 +1,6 @@
 ---
 title: "Resource Reviews Interface"
-description: "Resource Reviews Interface"
+description: "Learn how Review Administrators in Access Information Center create, run, stop, and track reviews, and view instance details, statuses, and approvals."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Approving Exemptions to SoD Rules"
-description: "Approving Exemptions to SoD Rules"
+description: "Create a change request in Strongpoint for NetSuite to get approval for an SoD rule exemption, then assign the non-compliant role to an employee."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Install Package"
-description: "Install Package"
+description: "Learn how to install an AppX package from the Microsoft Store using the Netwrix PolicyPak Software Package Manager AppX policy and a copied store link."
 sidebar_position: 20
 ---
 

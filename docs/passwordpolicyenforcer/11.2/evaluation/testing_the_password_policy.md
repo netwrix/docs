@@ -1,6 +1,6 @@
 ---
 title: "Test the Password Policy"
-description: "Test the Password Policy"
+description: "Test a Password Policy Enforcer policy from the configuration console, the Windows Change Password screen, or the Active Directory Users and Computers console."
 sidebar_position: 50
 ---
 

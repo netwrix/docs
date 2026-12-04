@@ -1,6 +1,6 @@
 ---
 title: "Internal Resources"
-description: "Internal Resources"
+description: "Learn how the Internal Resources connector opens manual provisioning tickets in Usercube and see its Ticket/identitymanager packages."
 sidebar_position: 100
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "UpdateResourcesMenus"
-description: "UpdateResourcesMenus"
+description: "Set the required EntityType property for UpdateResourcesMenus in Identity Manager, with an example and the generated XML configuration."
 sidebar_position: 30
 ---
 

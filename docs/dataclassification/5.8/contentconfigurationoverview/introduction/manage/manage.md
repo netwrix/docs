@@ -1,6 +1,6 @@
 ---
 title: "Manage Sources and Control Data Processing"
-description: "Manage Sources and Control Data Processing"
+description: "Use the General tab in Data Classification to delete, re-collect, re-index, re-classify, pause, resume, or group sources and edit their settings."
 sidebar_position: 50
 ---
 

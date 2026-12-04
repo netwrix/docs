@@ -1,6 +1,6 @@
 ---
 title: "How to run WebEx Meeting as regular user when SecureRun is enabled"
-description: "How to run WebEx Meeting as regular user when SecureRun is enabled"
+description: "Create Netwrix PolicyPak Least Privilege Manager policies to elevate or allow WebEx files so a regular user can run WebEx Meeting with SecureRun enabled."
 sidebar_position: 50
 ---
 

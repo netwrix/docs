@@ -1,6 +1,6 @@
 ---
 title: "Public Folder: MAPI Settings"
-description: "Public Folder: MAPI Settings"
+description: "Configure MAPI settings for the Public Folder action in Enterprise Auditor, including Global setting, System Attendant, and Exchange Mailbox options."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "2-Oracle_SensitiveDataScan Job"
-description: "2-Oracle_SensitiveDataScan Job"
+description: "Learn how the 2-Oracle_SensitiveDataScan job in Access Analyzer finds sensitive data in Oracle databases and how to configure its query and criteria."
 sidebar_position: 30
 ---
 

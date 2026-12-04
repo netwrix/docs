@@ -1,6 +1,6 @@
 ---
 title: "AD_PasswordExpirationNotification Job"
-description: "AD_PasswordExpirationNotification Job"
+description: "Use the Access Analyzer AD_PasswordExpirationNotification job to find Active Directory passwords about to expire and email users and a help desk."
 sidebar_position: 10
 ---
 

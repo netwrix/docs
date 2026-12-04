@@ -1,6 +1,6 @@
 ---
 title: "Configuration Backup"
-description: "Configuration Backup"
+description: "Create a Netwrix Data Classification configuration backup to copy sources, SharePoint taxonomies, and workflows from a development to a production environment."
 sidebar_position: 20
 ---
 

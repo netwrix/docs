@@ -1,6 +1,6 @@
 ---
 title: "Review Prolonged Entitlements"
-description: "Review Prolonged Entitlements"
+description: "Learn how to let a manager review prolonged entitlements in Identity Manager by adding access control rules for single and composite roles in a grace period."
 sidebar_position: 30
 ---
 

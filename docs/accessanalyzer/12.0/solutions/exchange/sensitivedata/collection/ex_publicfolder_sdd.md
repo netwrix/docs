@@ -1,6 +1,6 @@
 ---
 title: "EX_PublicFolder_SDD Job"
-description: "EX_PublicFolder_SDD Job"
+description: "Learn how the EX_PublicFolder_SDD job in Access Analyzer finds sensitive data in Exchange public folders and how to configure its query, criteria, and filters."
 sidebar_position: 20
 ---
 

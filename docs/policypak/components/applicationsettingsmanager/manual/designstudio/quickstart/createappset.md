@@ -1,6 +1,6 @@
 ---
 title: "Creating Your First AppSet"
-description: "Creating Your First AppSet"
+description: "Use the PolicyPak Capture Wizard to capture an application's settings as tabs, then adjust and compile the AppSet in PolicyPak DesignStudio."
 sidebar_position: 20
 ---
 

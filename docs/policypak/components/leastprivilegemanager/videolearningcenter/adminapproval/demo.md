@@ -1,6 +1,6 @@
 ---
 title: "Admin Approval demo"
-description: "Admin Approval demo"
+description: "Watch a demo of PolicyPak Admin Approval, which helps users install applications when no rule is in place and there may be no Internet."
 sidebar_position: 10
 ---
 # Admin Approval demo

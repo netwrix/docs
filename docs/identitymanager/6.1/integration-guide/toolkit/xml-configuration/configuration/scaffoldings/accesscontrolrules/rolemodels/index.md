@@ -1,6 +1,6 @@
 ---
 title: "RoleModels"
-description: "RoleModels"
+description: "Learn which Identity Manager rules generate the permissions to access the role review, provisioning review, and role reconciliation pages."
 sidebar_position: 80
 ---
 

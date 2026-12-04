@@ -1,6 +1,6 @@
 ---
 title: "Create My Activity Session"
-description: "Create My Activity Session"
+description: "Learn how to create an activity session in Privilege Secure: select an Activity, click Create Session, choose resources, and start the session."
 sidebar_position: 10
 ---
 

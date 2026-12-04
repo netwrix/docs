@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Access Analyzer (formerly Enterprise Auditor) v12.0 Documentation"
-description: "Netwrix Access Analyzer (formerly Enterprise Auditor) v12.0 Documentation"
+description: "Learn how Netwrix Access Analyzer collects and analyzes data, and explore its instant solutions for Active Directory, Entra ID, AWS, Box, databases, and more."
 sidebar_position: 1
 ---
 

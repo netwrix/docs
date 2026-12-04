@@ -1,6 +1,6 @@
 ---
 title: "Deliver Group Policy to Domain Joined and non-Domain Joined machines thru the Cloud"
-description: "Deliver Group Policy to Domain Joined and non-Domain Joined machines thru the Cloud"
+description: "Learn how Netwrix PolicyPak Cloud deploys group policy settings to domain joined or non-domain joined machines through the cloud."
 sidebar_position: 60
 ---
 

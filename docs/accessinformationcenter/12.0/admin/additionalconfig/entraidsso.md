@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Single Sign-On"
-description: "Microsoft Entra ID Single Sign-On"
+description: "Set up Microsoft Entra ID SSO for the Access Information Center by registering a SAML application and updating the service config file with WsFederation values."
 sidebar_position: 70
 ---
 

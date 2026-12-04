@@ -1,6 +1,6 @@
 ---
 title: "Should I put lots of Paks (or other PP directives into one GPO?)"
-description: "Should I put lots of Paks (or other PP directives into one GPO?)"
+description: "Learn the Netwrix PolicyPak best practice of using one GPO for each thing you manage, with Item Level Targeting to set who gets settings and when."
 sidebar_position: 250
 ---
 

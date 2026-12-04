@@ -1,6 +1,6 @@
 ---
 title: "Modifying Existing MSI Files with PolicyPak Exporter"
-description: "Modifying Existing MSI Files with PolicyPak Exporter"
+description: "Open and edit an existing MSI file in PolicyPak Exporter, change users and XML data files, and raise the product version to upgrade with your deployment tool."
 sidebar_position: 10
 ---
 

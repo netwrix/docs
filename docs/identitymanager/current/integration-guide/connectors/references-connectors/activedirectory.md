@@ -1,6 +1,6 @@
 ---
 title: "Active Directory"
-description: "Active Directory"
+description: "Configure the Identity Manager Active Directory connector to export users and groups to CSV files and provision to AD, with prerequisites and settings."
 sidebar_position: 10
 ---
 

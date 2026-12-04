@@ -1,6 +1,6 @@
 ---
 title: "Manage Firefox Plug-ins Per Website"
-description: "Manage Firefox Plug-ins Per Website"
+description: "Learn how to use PolicyPak for Firefox to always allow a plug-in for a specific website, and find the plug-in short name with DB Browser for SQLite."
 sidebar_position: 40
 ---
 # Manage Firefox Plug-ins Per Website

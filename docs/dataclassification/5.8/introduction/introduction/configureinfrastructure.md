@@ -1,6 +1,6 @@
 ---
 title: "Set Up MIP Integration"
-description: "Set Up MIP Integration"
+description: "Register an Azure app, export a certificate from IIS, and upload the .CER file to connect Netwrix Data Classification with MIP."
 sidebar_position: 70
 ---
 

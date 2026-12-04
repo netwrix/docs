@@ -1,6 +1,6 @@
 ---
 title: "Knowledge Base"
-description: "Knowledge Base"
+description: "Find PolicyPak Cloud articles on getting started, client troubleshooting, portal security, licensing, Mac integration, and event collection."
 sidebar_position: 10
 pagination_prev: null
 pagination_next: null

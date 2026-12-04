@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configuration for the File System Solution"
-description: "Recommended Configuration for the File System Solution"
+description: "Learn the recommended Access Analyzer File System Solution setup: host lists, Connection Profile, schedule frequency, run order, and query configuration."
 sidebar_position: 10
 ---
 

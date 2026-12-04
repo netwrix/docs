@@ -1,6 +1,6 @@
 ---
 title: "I see many instances of the PolicyPak Watcher (ppWatcher) service running on my clients, is that normal? And how can I check memory usage?"
-description: "I see many instances of the PolicyPak Watcher (ppWatcher) service running on my clients, is that normal? And how can I check memory usage?"
+description: "Learn why many PolicyPak Watcher service instances run on a client, how logged-in users change the count, and how to check memory usage."
 sidebar_position: 10
 ---
 

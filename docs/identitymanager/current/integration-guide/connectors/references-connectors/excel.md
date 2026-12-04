@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Excel"
-description: "Microsoft Excel"
+description: "Configure the Identity Manager Microsoft Excel connector to export each spreadsheet of an XLSX file to a CSV file, with sheet options and value trimming."
 sidebar_position: 140
 ---
 

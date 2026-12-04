@@ -1,6 +1,6 @@
 ---
 title: "Dell Tab"
-description: "Dell Tab"
+description: "View or change the Dell Celerra/VNX, Isilon/PowerScale, PowerStore, or Unity host monitored for activity in Activity Monitor."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How can I move a computer from one PolicyPak Cloud group to another via command line?"
-description: "How can I move a computer from one PolicyPak Cloud group to another via command line?"
+description: "Learn the PolicyPak Cloud command line syntax to move a computer to another group with ppcloud /move and a jointoken, run from an elevated command prompt."
 sidebar_position: 150
 ---
 

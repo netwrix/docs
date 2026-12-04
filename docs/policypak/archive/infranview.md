@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak: Manage InfranView using Group Policy, SCCM or your own management utility"
-description: "PolicyPak: Manage InfranView using Group Policy, SCCM or your own management utility"
+description: "Watch how Netwrix PolicyPak enforces and locks down IrfanView settings with Group Policy so users get the same experience every time they launch it."
 sidebar_position: 80
 ---
 

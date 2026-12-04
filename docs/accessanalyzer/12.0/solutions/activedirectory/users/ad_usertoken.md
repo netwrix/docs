@@ -1,6 +1,6 @@
 ---
 title: "AD_UserToken Job"
-description: "AD_UserToken Job"
+description: "Use the Access Analyzer AD_UserToken Job to report SIDs and estimated token size per user and identify token bloat that affects login."
 sidebar_position: 110
 ---
 

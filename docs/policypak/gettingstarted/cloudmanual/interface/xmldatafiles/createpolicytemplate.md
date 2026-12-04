@@ -1,6 +1,6 @@
 ---
 title: "Create Policy from Template"
-description: "Create Policy from Template"
+description: "Use the Create Policy from Template action in PolicyPak to quickly implement the 2019 security templates for workstations, then change any of the policies."
 sidebar_position: 90
 ---
 

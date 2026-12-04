@@ -1,6 +1,6 @@
 ---
 title: "CustomLink1Setting"
-description: "CustomLink1Setting"
+description: "Learn how Identity Manager displays a given static HTML file at a custom URL address, and which properties set its path, URL, and identifier."
 sidebar_position: 30
 ---
 

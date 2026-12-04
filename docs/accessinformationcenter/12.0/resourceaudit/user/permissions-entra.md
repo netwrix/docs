@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report for Entra ID User"
-description: "Permissions Report for Entra ID User"
+description: "Use the Access Information Center Permissions report to see every resource where an Entra ID user has direct or inherited permissions, plus rights and masks."
 sidebar_position: 120
 ---
 

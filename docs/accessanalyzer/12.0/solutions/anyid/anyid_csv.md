@@ -1,6 +1,6 @@
 ---
 title: "AnyID_CSV Job"
-description: "AnyID_CSV Job"
+description: "Import identities and attributes from a CSV file with the Access Analyzer AnyID_CSV job, then review the CSV Imports report."
 sidebar_position: 10
 ---
 

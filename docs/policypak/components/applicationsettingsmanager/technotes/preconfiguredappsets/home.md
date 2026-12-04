@@ -1,6 +1,6 @@
 ---
 title: "Chrome: How to Configure Chrome HomePage using Application Manager"
-description: "Chrome: How to Configure Chrome HomePage using Application Manager"
+description: "Learn how to configure the Chrome home page in PolicyPak Application Manager, including the Home Button action and the specific pages that open at launch."
 sidebar_position: 20
 ---
 

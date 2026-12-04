@@ -1,6 +1,6 @@
 ---
 title: "AD Monitoring Configuration Window"
-description: "AD Monitoring Configuration Window"
+description: "Open the AD Monitoring Configuration window in Netwrix Activity Monitor to edit how AD events are monitored using the Global Filters, Changes, and other tabs."
 sidebar_position: 10
 ---
 

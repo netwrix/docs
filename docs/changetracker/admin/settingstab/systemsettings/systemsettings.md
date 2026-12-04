@@ -1,6 +1,6 @@
 ---
 title: "System Settings"
-description: "System Settings"
+description: "Edit SMTP, Active Directory, and Syslog server settings in Change Tracker, test email and messages, enforce a password policy, and reset the UI."
 sidebar_position: 50
 ---
 

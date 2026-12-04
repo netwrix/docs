@@ -1,6 +1,6 @@
 ---
 title: "How does Browser Router function when Internet Explorer is removed from the machine?"
-description: "How does Browser Router function when Internet Explorer is removed from the machine?"
+description: "Learn how Netwrix PolicyPak Browser Router routes wildcard and URL routes to Edge, and uses IE mode, once Internet Explorer is removed from the machine."
 sidebar_position: 260
 ---
 

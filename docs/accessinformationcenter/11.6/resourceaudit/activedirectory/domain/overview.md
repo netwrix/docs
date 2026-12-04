@@ -1,6 +1,6 @@
 ---
 title: "Domain Level Reports"
-description: "Domain Level Reports"
+description: "Find the Access Information Center reports available at the Domain level, including Exceptions, Membership Changes, and Principal Attribute Changes."
 sidebar_position: 40
 ---
 

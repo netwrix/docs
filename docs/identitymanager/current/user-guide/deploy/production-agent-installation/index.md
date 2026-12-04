@@ -1,6 +1,6 @@
 ---
 title: "Install the Production Agent"
-description: "Install the Production Agent"
+description: "Learn how to install a production agent separate from the server in Identity Manager, from the working directory and IIS setup to verifying the install."
 sidebar_position: 20
 ---
 

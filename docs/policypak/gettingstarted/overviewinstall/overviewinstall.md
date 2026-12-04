@@ -1,6 +1,6 @@
 ---
 title: "Installation Quick Start"
-description: "Installation Quick Start"
+description: "Follow the Netwrix PolicyPak quick start to unpack files, prepare an endpoint and a management station, and deliver policies by Group Policy or MDM."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Dell Isilon/PowerScale Target Requirements"
-description: "Dell Isilon/PowerScale Target Requirements"
+description: "Find the permissions, NFS export settings, and firewall ports Netwrix Access Analyzer needs to scan Dell Isilon/PowerScale devices."
 sidebar_position: 40
 ---
 

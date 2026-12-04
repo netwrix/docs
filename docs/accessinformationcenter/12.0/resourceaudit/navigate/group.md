@@ -1,6 +1,6 @@
 ---
 title: "Group Audit Interface"
-description: "Group Audit Interface"
+description: "Open the Access Information Center Group Audit interface for an Active Directory or Entra ID group and use its Reports, Results, and Group Membership panes."
 sidebar_position: 50
 ---
 

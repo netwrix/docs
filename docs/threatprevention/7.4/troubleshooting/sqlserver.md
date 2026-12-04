@@ -1,6 +1,6 @@
 ---
 title: "Restrict SQL Server Maximum Server Memory"
-description: "Restrict SQL Server Maximum Server Memory"
+description: "In Threat Prevention troubleshooting, limit SQL Server maximum server memory to 60-70% of total physical RAM to avoid starving other applications."
 sidebar_position: 60
 ---
 

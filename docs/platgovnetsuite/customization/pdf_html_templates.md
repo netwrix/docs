@@ -1,6 +1,6 @@
 ---
 title: "Advanced PDF / HTML Templates"
-description: "Advanced PDF / HTML Templates"
+description: "See how Strongpoint for NetSuite documents custom print and email templates and how to protect change request templates from overwrites."
 sidebar_position: 60
 ---
 

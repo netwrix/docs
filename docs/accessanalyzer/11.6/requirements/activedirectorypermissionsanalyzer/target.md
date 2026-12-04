@@ -1,6 +1,6 @@
 ---
 title: "Domain Target Requirements, Permissions, and Ports"
-description: "Domain Target Requirements, Permissions, and Ports"
+description: "Find the Active Directory versions, domain controller requirements, permissions, and ports Enterprise Auditor needs to scan domains."
 sidebar_position: 10
 ---
 

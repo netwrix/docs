@@ -1,6 +1,6 @@
 ---
 title: "Configuration"
-description: "Configuration"
+description: "Configure the domain list and Password Policy Enforcer integration, and install a license key in Password Policy Enforcer/Web."
 sidebar_position: 40
 ---
 

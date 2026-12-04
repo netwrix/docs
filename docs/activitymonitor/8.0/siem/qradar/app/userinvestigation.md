@@ -1,6 +1,6 @@
 ---
 title: "User Investigation Dashboard"
-description: "User Investigation Dashboard"
+description: "Open the User Investigation dashboard in the Activity Monitor app for QRadar to review a user's total actions, file servers, resources, and file activity."
 sidebar_position: 50
 ---
 

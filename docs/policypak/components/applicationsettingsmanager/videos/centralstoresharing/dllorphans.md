@@ -1,6 +1,6 @@
 ---
 title: "Understanding and fixing PolicyPak DLL Orphans"
-description: "Understanding and fixing PolicyPak DLL Orphans"
+description: "Learn how Netwrix PolicyPak orphaned DLLs happen in a GPO and how to find and repair them with the GPOTouch utility's Find & Repair Orphaned Paks function."
 sidebar_position: 50
 ---
 # Understanding and fixing PolicyPak DLL Orphans

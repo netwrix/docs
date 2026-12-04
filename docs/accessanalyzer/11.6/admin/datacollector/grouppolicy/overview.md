@@ -1,6 +1,6 @@
 ---
 title: "GroupPolicy Data Collector"
-description: "GroupPolicy Data Collector"
+description: "Use the GroupPolicy Data Collector in Enterprise Auditor to retrieve GPOs and their links, policy settings, and effective security policies on workstations."
 sidebar_position: 230
 ---
 

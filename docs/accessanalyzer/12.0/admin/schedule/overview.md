@@ -1,6 +1,6 @@
 ---
 title: "Schedules"
-description: "Schedules"
+description: "Learn how to schedule jobs, job groups, Host Discovery queries, and Host Inventory queries in Access Analyzer using the Schedule wizard."
 sidebar_position: 60
 ---
 

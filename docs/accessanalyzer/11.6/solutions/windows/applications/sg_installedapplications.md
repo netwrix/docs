@@ -1,6 +1,6 @@
 ---
 title: "SG_InstalledApplications Job"
-description: "SG_InstalledApplications Job"
+description: "Learn how the Access Analyzer SG_InstalledApplications job identifies installed applications on targeted hosts, with its query, analysis tasks, and reports."
 sidebar_position: 20
 ---
 

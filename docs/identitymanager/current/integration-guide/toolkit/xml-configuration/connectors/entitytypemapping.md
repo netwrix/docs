@@ -1,6 +1,6 @@
 ---
 title: "EntityTypeMapping"
-description: ""
+description: "Identity Manager entity type mapping links entity type properties to managed system source columns, sets the connector and CSV file, and sets line thresholds."
 sidebar_position: 6
 ---
 

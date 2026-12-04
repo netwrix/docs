@@ -1,6 +1,6 @@
 ---
 title: "Model Changes in the AIC"
-description: "Model Changes in the AIC"
+description: "Learn how to model group membership changes in Access Information Center by adding or removing members and seeing the effect on a trustee's effective access."
 sidebar_position: 10
 ---
 

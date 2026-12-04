@@ -1,6 +1,6 @@
 ---
 title: "Authentication"
-description: "Authentication"
+description: "Learn how Usercube API authentication uses the OpenIdConnect protocol, how to define an OpenId client, and which scope accesses the API."
 sidebar_position: 10
 ---
 

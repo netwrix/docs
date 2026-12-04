@@ -1,6 +1,6 @@
 ---
 title: "SQL: Rowkey"
-description: "SQL: Rowkey"
+description: "Learn how to set the Rowkey for a SQL query in Access Analyzer by selecting properties individually or with the Select All and Clear All buttons."
 sidebar_position: 100
 ---
 

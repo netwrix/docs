@@ -1,6 +1,6 @@
 ---
 title: "Modify MIP Label"
-description: "Modify MIP Label"
+description: "Apply or remove a Microsoft Information Protection label for a classified file using a Data Classification workflow action."
 sidebar_position: 20
 ---
 

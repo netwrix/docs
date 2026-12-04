@@ -1,6 +1,6 @@
 ---
 title: "2-AD_Changes Job"
-description: "2-AD_Changes Job"
+description: "Track Active Directory changes in Access Analyzer since the last Active Directory Inventory Job Group run, and set up email notifications."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Access Request Updated Email"
-description: "Access Request Updated Email"
+description: "Learn what the Access Information Center emails say when a resource owner approves or denies your access request, and where to see the decision."
 sidebar_position: 10
 ---
 

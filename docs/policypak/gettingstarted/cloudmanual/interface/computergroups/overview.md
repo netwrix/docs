@@ -1,6 +1,6 @@
 ---
 title: "Computer Groups"
-description: "Computer Groups"
+description: "Learn how to use the Computer Groups tab in PolicyPak to work with built-in and company groups, create policies with in-cloud editors, and link XML data files."
 sidebar_position: 40
 ---
 

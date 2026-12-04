@@ -1,6 +1,6 @@
 ---
 title: "End-User Authentication"
-description: "End-User Authentication"
+description: "Learn how Usercube end-users authenticate, including internal and external methods, the Identity Server RSA key pair, and appsettings configuration."
 sidebar_position: 30
 ---
 

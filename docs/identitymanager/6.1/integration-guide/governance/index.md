@@ -1,6 +1,6 @@
 ---
 title: "Governance"
-description: "Governance"
+description: "Use Usercube reporting, certification campaigns, and risk management to control entitlement assignments and measure IGA policy efficiency."
 sidebar_position: 120
 ---
 

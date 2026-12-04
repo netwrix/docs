@@ -1,6 +1,6 @@
 ---
 title: "Windows Solution"
-description: "Windows Solution"
+description: "Review Netwrix Enterprise Auditor Windows Solution requirements, including RAM, CPU, and disk space for the Console server and SQL Server by environment size."
 sidebar_position: 120
 ---
 

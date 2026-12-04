@@ -1,6 +1,6 @@
 ---
 title: "1.Groups Job Group"
-description: "1.Groups Job Group"
+description: "Identify effective group membership in Active Directory and find nested, stale, duplicate, empty, and largest groups with the Access Analyzer Groups Job Group."
 sidebar_position: 10
 ---
 

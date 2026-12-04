@@ -1,6 +1,6 @@
 ---
 title: "Does PolicyPak admin console need to be installed on Domain Controller (DC)?"
-description: "Does PolicyPak admin console need to be installed on Domain Controller (DC)?"
+description: "Find out whether the Netwrix PolicyPak admin console must be installed on a Domain Controller, and where the admin console MSI and CSE MSI go."
 sidebar_position: 10
 ---
 

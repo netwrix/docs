@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "Sensitive Content Summary Report"
+description: "See how many PostgreSQL tables on an instance have sensitive criteria matches, with a Details table showing path, column, and match count."
 sidebar_position: 20
 ---
 

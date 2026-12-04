@@ -1,6 +1,6 @@
 ---
 title: "Export Search Results"
-description: "Export Search Results"
+description: "Export Data Classification search and browse results with Quick Export for under 1000 results, or queue a report and get an email notification when it finishes."
 sidebar_position: 60
 ---
 

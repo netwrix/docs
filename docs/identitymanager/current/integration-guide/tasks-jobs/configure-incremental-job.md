@@ -1,6 +1,6 @@
 ---
 title: "Configure an Incremental Job"
-description: "Configure an Incremental Job"
+description: "Make an Identity Manager job incremental with DoNotDeleteChanges, the Set Recently Modified Flag task, and Dirty set on the next tasks."
 sidebar_position: 60
 ---
 

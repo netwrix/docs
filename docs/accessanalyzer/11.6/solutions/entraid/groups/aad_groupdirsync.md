@@ -1,6 +1,6 @@
 ---
 title: "AAD_GroupDirSync Job"
-description: "AAD_GroupDirSync Job"
+description: "Use the Access Analyzer AAD_GroupDirSync job to summarize on-premises Active Directory syncing in Microsoft Entra ID and review the Group Syncing report."
 sidebar_position: 40
 ---
 

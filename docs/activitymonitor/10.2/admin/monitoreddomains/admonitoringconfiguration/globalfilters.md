@@ -1,6 +1,6 @@
 ---
 title: "Global Filters Tab"
-description: "Global Filters Tab"
+description: "Configure Global Filters in Netwrix Activity Monitor to exclude noise, AD DNS, machine account, host, and account authentication events from monitoring."
 sidebar_position: 10
 ---
 

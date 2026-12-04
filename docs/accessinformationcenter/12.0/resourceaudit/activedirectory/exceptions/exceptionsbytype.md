@@ -1,6 +1,6 @@
 ---
 title: "Exceptions by Type Report"
-description: "Exceptions by Type Report"
+description: "Review Access Information Center details for a selected Active Directory exception type, including trustee columns and the Member Of and Members tables."
 sidebar_position: 10
 ---
 

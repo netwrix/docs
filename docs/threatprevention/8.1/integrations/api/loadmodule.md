@@ -1,6 +1,6 @@
 ---
 title: "Load the PowerShell Module"
-description: "Load the PowerShell Module"
+description: "Learn how to import the Netwrix Threat Prevention PowerShell module and connect to the Enterprise Manager so you can run the APIs in each session."
 sidebar_position: 10
 ---
 

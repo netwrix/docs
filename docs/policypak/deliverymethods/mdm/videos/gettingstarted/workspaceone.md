@@ -1,6 +1,6 @@
 ---
 title: "PolicyPakand Workspace One (Airwatch) MDM: Deploy Group Policy and PolicyPak superpowers today"
-description: "PolicyPakand Workspace One (Airwatch) MDM: Deploy Group Policy and PolicyPak superpowers today"
+description: "Watch how Netwrix PolicyPak delivers real Group Policy settings and PolicyPak settings to Windows 10 machines joined to Workspace One (Airwatch) MDM."
 sidebar_position: 50
 ---
 # PolicyPakand Workspace One (Airwatch) MDM: Deploy Group Policy and PolicyPak superpowers today

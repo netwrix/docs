@@ -1,6 +1,6 @@
 ---
 title: "Rings with PolicyPak and an MDM Service"
-description: "Rings with PolicyPak and an MDM Service"
+description: "Learn how to deploy the PolicyPak CSE in rings with an MDM service like Microsoft Intune by creating simple and dynamic computer groups."
 sidebar_position: 20
 ---
 

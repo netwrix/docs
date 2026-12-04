@@ -1,6 +1,6 @@
 ---
 title: "Policy Templates: FIM File Integrity for Legacy Platforms/Agentless Operation"
-description: "Policy Templates: FIM File Integrity for Legacy Platforms/Agentless Operation"
+description: "Learn how Netwrix Change Tracker provides agentless file integrity monitoring for legacy platforms such as HP NonStop through a Master Proxy Agent."
 sidebar_position: 50
 ---
 

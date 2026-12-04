@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Find your way around the Change Tracker console and its tabs: Dashboard, Events, Device, Overview, Planned Changes, Reports, and Settings."
 sidebar_position: 50
 ---
 

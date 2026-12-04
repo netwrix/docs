@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak with Group Policy Method: Getting Started"
-description: "PolicyPak with Group Policy Method: Getting Started"
+description: "Watch a quick PolicyPak video rundown of Admin Templates Manager, Least Privilege Manager, and Browser Router, and learn where to find more detail."
 sidebar_position: 30
 ---
 # PolicyPak with Group Policy Method: Getting Started

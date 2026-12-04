@@ -1,6 +1,6 @@
 ---
 title: "How do I automate BitLocker deployment for my enterprise with Group Policy and PolicyPak?"
-description: "How do I automate BitLocker deployment for my enterprise with Group Policy and PolicyPak?"
+description: "Automate BitLocker deployment with one GPO in Group Policy and Netwrix PolicyPak, saving recovery passwords and key packages to Active Directory."
 sidebar_position: 90
 ---
 

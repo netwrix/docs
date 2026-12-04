@@ -1,6 +1,6 @@
 ---
 title: "Select Active Directory Perpetrators Window"
-description: "Select Active Directory Perpetrators Window"
+description: "Learn how to browse or search for AD users and groups, pick them in the Results pane, and add them to perpetrator filters in Threat Prevention."
 sidebar_position: 70
 ---
 

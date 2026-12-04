@@ -1,6 +1,6 @@
 ---
 title: "System Configuration Settings"
-description: "System Configuration Settings"
+description: "Set up Netwrix Data Classification exclusions for AD domains and attachments, No Index entries, proxy server use, and service suspension schedules."
 sidebar_position: 50
 ---
 

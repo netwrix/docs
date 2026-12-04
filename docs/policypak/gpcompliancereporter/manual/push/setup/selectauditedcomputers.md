@@ -1,6 +1,6 @@
 ---
 title: "Select Audited Computers"
-description: "Select Audited Computers"
+description: "Choose which computers PolicyPak accepts Group Policy results from by selecting Domain Computers or a self-made Active Directory group as audited computers."
 sidebar_position: 10
 ---
 

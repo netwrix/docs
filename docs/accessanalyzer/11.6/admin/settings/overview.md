@@ -1,6 +1,6 @@
 ---
 title: "Global Settings"
-description: "Global Settings"
+description: "Configure Enterprise Auditor settings such as access, connection, storage, notification, and schedule, and see how settings inherit to jobs."
 sidebar_position: 20
 ---
 

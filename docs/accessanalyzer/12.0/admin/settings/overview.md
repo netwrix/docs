@@ -1,6 +1,6 @@
 ---
 title: "Global Settings"
-description: "Global Settings"
+description: "Configure Access Analyzer global settings that jobs inherit, including connection, storage, notification, reporting, and schedule options."
 sidebar_position: 20
 ---
 

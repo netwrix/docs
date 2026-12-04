@@ -1,6 +1,6 @@
 ---
 title: "5. Public Folders Job Group"
-description: "5. Public Folders Job Group"
+description: "Learn how the Enterprise Auditor Public Folders job group reports on public folder sizing, content aging, ownership, and Most Probable Owner."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Role Review"
-description: "Role Review"
+description: "Documentation for this Identity Manager page isn't available yet, but it will be completed soon."
 sidebar_position: 50
 ---
 

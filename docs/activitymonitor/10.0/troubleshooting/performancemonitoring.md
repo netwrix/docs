@@ -1,6 +1,6 @@
 ---
 title: "Performance Monitoring"
-description: "Performance Monitoring"
+description: "Find the Activity Monitor performance counters for NetApp, VNX, Isilon, Unity, and Outputs, plus system-wide counters, to help diagnose performance issues."
 sidebar_position: 40
 ---
 

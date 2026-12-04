@@ -1,6 +1,6 @@
 ---
 title: "FulfillTask"
-description: "FulfillTask"
+description: "Retrieve provisioning orders for a Usercube connector or resource type to make changes in a system, with examples and property details."
 sidebar_position: 40
 ---
 

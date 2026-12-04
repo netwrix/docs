@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Browser Router: Set the Windows 10 Default Browser (once) then drift"
-description: "PolicyPak Browser Router: Set the Windows 10 Default Browser (once) then drift"
+description: "Learn how Netwrix PolicyPak Browser Router applies a default browser once, lets users change it, or snaps it back when gpupdate/force is run."
 sidebar_position: 10
 ---
 # PolicyPak Browser Router: Set the Windows 10 Default Browser (once) then drift

@@ -1,6 +1,6 @@
 ---
 title: "5.Open Access > AD_OpenAccess Job"
-description: "5.Open Access > AD_OpenAccess Job"
+description: "Learn how the Access Analyzer AD_OpenAccess Job reports Active Directory open access for Domain Users, Authenticated Users, and Everyone in targeted domains."
 sidebar_position: 70
 ---
 

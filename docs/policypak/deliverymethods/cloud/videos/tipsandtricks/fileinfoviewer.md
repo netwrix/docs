@@ -1,6 +1,6 @@
 ---
 title: "PP Cloud + File Info Viewer: Get file info, without the MMC console"
-description: "PP Cloud + File Info Viewer: Get file info, without the MMC console"
+description: "Use the File Information Viewer to get signature and file info for an application, then copy and paste it into PolicyPak Cloud editors without the on-prem MMC."
 sidebar_position: 30
 ---
 # PP Cloud + File Info Viewer: Get file info, without the MMC console

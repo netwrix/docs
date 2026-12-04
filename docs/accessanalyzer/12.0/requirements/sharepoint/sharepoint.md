@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Solution"
-description: "SharePoint Solution"
+description: "Review Netwrix Access Analyzer SharePoint solution requirements, including RAM, CPU, and disk space for the Console and SQL Server by environment size."
 sidebar_position: 100
 ---
 

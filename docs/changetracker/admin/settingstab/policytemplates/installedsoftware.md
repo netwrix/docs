@@ -1,6 +1,6 @@
 ---
 title: "Policy Templates: Installed Software and Updates"
-description: "Policy Templates: Installed Software and Updates"
+description: "Learn how to enable Change Tracker to track installed software and Windows updates on Windows hosts, and how the Repeat setting controls polling frequency."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Least Privilege Manager: Re-Authenticate with Self Elevate"
-description: "Least Privilege Manager: Re-Authenticate with Self Elevate"
+description: "Learn how Least Privilege Manager can require end-users to re-authenticate with the same credentials they used at logon when they use the Self Elevate method."
 sidebar_position: 90
 ---
 # Least Privilege Manager: Re-Authenticate with Self Elevate

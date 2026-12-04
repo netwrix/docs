@@ -1,6 +1,6 @@
 ---
 title: "SharePoint"
-description: "SharePoint"
+description: "Add a SharePoint host to Netwrix Activity Monitor, choose which changes to audit, and send the activity to a log file or Syslog server."
 sidebar_position: 130
 ---
 

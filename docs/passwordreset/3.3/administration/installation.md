@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Install Password Reset on a single server or across a DMZ, review system requirements, and upgrade from V3.x with steps for the Web Interface and Server."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "It appears that PolicyPak is processing AppSet entries from another Group Policy Object. How is this possible?"
-description: "It appears that PolicyPak is processing AppSet entries from another Group Policy Object. How is this possible?"
+description: "Learn why PolicyPak processes AppSet entries from another Group Policy Object after a GPMC copy or import, and fix it with export and import as XML."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Tenant Target Requirements"
-description: "Microsoft Entra ID Tenant Target Requirements"
+description: "Review Netwrix Access Analyzer requirements for scanning Microsoft Entra ID, including app registration, Entra roles permissions, and TCP ports 80 and 443."
 sidebar_position: 10
 ---
 

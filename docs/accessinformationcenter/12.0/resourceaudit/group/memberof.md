@@ -1,6 +1,6 @@
 ---
 title: "Member Of Report"
-description: "Member Of Report"
+description: "See every group an audited group belongs to in Access Information Center, including direct and nested membership paths and Active Directory details."
 sidebar_position: 60
 ---
 

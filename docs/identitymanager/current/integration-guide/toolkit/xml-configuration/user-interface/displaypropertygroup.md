@@ -1,6 +1,6 @@
 ---
 title: "DisplayPropertyGroup"
-description: ""
+description: "Learn how a display property group in Identity Manager bundles entity properties in a fieldset in the UI, with an example for AD entries."
 sidebar_position: 3
 ---
 

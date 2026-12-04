@@ -1,6 +1,6 @@
 ---
 title: "File System Proxy Service Installation"
-description: "File System Proxy Service Installation"
+description: "Install the File System Proxy Service for Netwrix Access Analyzer with the setup wizard, choose a service account, and set a custom port or background priority."
 sidebar_position: 10
 ---
 

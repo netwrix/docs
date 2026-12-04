@@ -1,6 +1,6 @@
 ---
 title: "History Rule"
-description: "History Rule"
+description: "Stop password reuse in Password Policy Enforcer by number of changes or days, choose a hash function, and see where history is stored."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How to import GPOs to PolicyPak Cloud"
-description: "How to import GPOs to PolicyPak Cloud"
+description: "Learn how to back up GPOs and import them into Netwrix PolicyPak Cloud with a wizard, then link the imported policies to Computer Groups."
 sidebar_position: 50
 ---
 # How to import GPOs to PolicyPak Cloud

@@ -1,6 +1,6 @@
 ---
 title: "Entra ID Solution"
-description: "Entra ID Solution"
+description: "Use the Access Analyzer Entra ID Solution audit jobs and reports to find administrative and security concerns with Microsoft Entra ID users and groups."
 sidebar_position: 110
 ---
 

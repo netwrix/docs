@@ -1,6 +1,6 @@
 ---
 title: "Least Privileged Access > FS_LeastPrivilegedAccess Job"
-description: "Least Privileged Access > FS_LeastPrivilegedAccess Job"
+description: "Use the Access Analyzer FS_LeastPrivilegedAccess job to find where trustees don't use their file server permissions and to get recommended group ACL changes."
 sidebar_position: 20
 ---
 

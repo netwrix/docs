@@ -1,6 +1,6 @@
 ---
 title: "File System Enterprise Auditor"
-description: "File System Enterprise Auditor Event Type"
+description: "Configure Threat Prevention filters for paths, agents, and processes to send File System activity to Netwrix Access Analyzer."
 sidebar_position: 125
 ---
 

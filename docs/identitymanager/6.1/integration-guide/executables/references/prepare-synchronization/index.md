@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Prepare-Synchronization"
-description: "Usercube-Prepare-Synchronization"
+description: "Learn how Usercube cleanses exported CSV files on the Agent side, computes incremental changes, and sends clean exports to the server over HTTP."
 sidebar_position: 290
 ---
 

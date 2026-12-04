@@ -1,6 +1,6 @@
 ---
 title: "Action Modules"
-description: "Action Modules"
+description: "Learn how to create, configure, and run Access Analyzer action modules, from source table requirements to the Action Properties page and the Actions node."
 sidebar_position: 100
 ---
 

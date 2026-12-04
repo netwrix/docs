@@ -1,6 +1,6 @@
 ---
 title: "Tile"
-description: ""
+description: "Learn how to configure a tile in Identity Manager, including picture-text and inline data-icon designs, Item properties, and XML examples."
 sidebar_position: 9
 ---
 

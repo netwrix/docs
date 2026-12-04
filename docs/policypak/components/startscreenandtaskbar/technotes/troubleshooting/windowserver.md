@@ -1,6 +1,6 @@
 ---
 title: "When does PolicyPak Start Screen & Taskbar Manager work on Server 2019, 2016, 2012 R2?"
-description: "When does PolicyPak Start Screen & Taskbar Manager work on Server 2019, 2016, 2012 R2?"
+description: "Find out which Netwrix PolicyPak Start Screen Manager and Taskbar Manager components work on Server 2019, Server 2016, and Server 2012 R2."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Dell Celerra & Dell VNX Activity Auditing Configuration"
-description: "Dell Celerra & Dell VNX Activity Auditing Configuration"
+description: "Configure Dell Celerra and VNX devices to audit SMB access events with Dell CEE, using a checklist for Access Analyzer Activity Monitor setup."
 sidebar_position: 20
 ---
 

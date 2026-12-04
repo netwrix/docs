@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "Learn how the Access Analyzer MySQL Solution Collection group gathers summary information from targeted MySQL Servers for further analysis and reports."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Content Type Hubs"
-description: "SharePoint Content Type Hubs"
+description: "Configure a workflow in Netwrix Data Classification for SharePoint to run against all sites that consume a Content Type Hub, with steps to add the hub."
 sidebar_position: 10
 ---
 

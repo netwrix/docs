@@ -1,6 +1,6 @@
 ---
 title: "AD_KerberoastingRisk Job"
-description: "AD_KerberoastingRisk Job"
+description: "Use the Access Analyzer AD_KerberoastingRisk job to find Active Directory accounts vulnerable to kerberoasting and configure its weak encryption parameters."
 sidebar_position: 60
 ---
 

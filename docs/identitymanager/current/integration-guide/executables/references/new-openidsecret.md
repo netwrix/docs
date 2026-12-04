@@ -1,6 +1,6 @@
 ---
 title: "Usercube-New-OpenIDSecret"
-description: "Usercube-New-OpenIDSecret"
+description: "Use Usercube-New-OpenIDSecret.exe to generate a random client secret and its hash for an OpenIdClient, and to rotate an existing secret in Identity Manager."
 sidebar_position: 270
 ---
 

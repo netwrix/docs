@@ -1,6 +1,6 @@
 ---
 title: "Crafting the User Interface of Your AppSet"
-description: "Crafting the User Interface of Your AppSet"
+description: "Learn three ways to craft a target application's user interface in PolicyPak, and how to capture subdialogs."
 sidebar_position: 30
 ---
 

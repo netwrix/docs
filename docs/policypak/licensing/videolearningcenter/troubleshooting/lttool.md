@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak LT Tool Problems"
-description: "PolicyPak LT Tool Problems"
+description: "Use this workaround when the Netwrix PolicyPak LT tool has problems and you still need to count your number of Intune connected machines."
 sidebar_position: 60
 ---
 

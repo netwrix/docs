@@ -1,6 +1,6 @@
 ---
 title: "Perform a Sensitive Data Review"
-description: "Perform a Sensitive Data Review"
+description: "Recommend Keep, Remove, or Not Sensitive for files in a Sensitive Data review in Access Information Center and add notes before submitting."
 sidebar_position: 40
 ---
 

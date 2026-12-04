@@ -1,6 +1,6 @@
 ---
 title: "Configure Empty FPolicy"
-description: "Configure Empty FPolicy"
+description: "Configure an empty FPolicy in Access Analyzer for FSAA scans: create the security role, login, external engine, event, policy, and scope, then enable it."
 sidebar_position: 10
 ---
 

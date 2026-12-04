@@ -1,6 +1,6 @@
 ---
 title: "Thresholds"
-description: "Thresholds"
+description: "Learn how Identity Manager thresholds stop synchronization and provisioning when too many changes occur, and how to set absolute and relative limits."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Customer Log"
-description: "Customer Log"
+description: "Learn how the PolicyPak Cloud customer log records configuration actions, filters by what, when, and who, and lets you compare and revert policy edits."
 sidebar_position: 70
 ---
 

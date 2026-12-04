@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting Item Level Targeting (ILT) Evaluations when using the PolicyPak ILT Engine"
-description: "Troubleshooting Item Level Targeting (ILT) Evaluations when using the PolicyPak ILT Engine"
+description: "Troubleshoot Item Level Targeting evaluations in Netwrix PolicyPak using ILT engine log files, cached results, and an ADMX setting to revert to Microsoft ILT."
 sidebar_position: 160
 ---
 

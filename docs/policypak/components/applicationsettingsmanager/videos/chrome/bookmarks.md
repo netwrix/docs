@@ -1,6 +1,6 @@
 ---
 title: "Manage Google Chrome Bookmarks"
-description: "Manage Google Chrome Bookmarks"
+description: "Learn how to deliver Chrome bookmarks with the Netwrix PolicyPak pre-configured PAK for Google Chrome using the Managed Bookmarks option on the Extras tab."
 sidebar_position: 30
 ---
 # Manage Google Chrome Bookmarks

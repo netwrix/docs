@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Page"
-description: "Active Directory Page"
+description: "Set up the Active Directory service account for Access Information Center, allow multiple domains, commit group changes, and update the password."
 sidebar_position: 20
 ---
 

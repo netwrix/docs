@@ -1,6 +1,6 @@
 ---
 title: "Teams Scan Summary"
-description: "Teams Scan Summary"
+description: "Review the Access Information Center Teams Scan Summary report to see team names, URLs, resource counts, and exception counts for scanned Teams servers."
 sidebar_position: 10
 ---
 

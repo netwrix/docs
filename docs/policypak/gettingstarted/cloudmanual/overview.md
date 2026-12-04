@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud Quick Start"
-description: "PolicyPak Cloud Quick Start"
+description: "Get started with Netwrix PolicyPak Cloud to deliver Group Policy and PolicyPak special settings to non-domain-joined, on-prem, or remote machines."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "View Tabs and Dashboards for the Organization"
-description: "View Tabs and Dashboards for the Organization"
+description: "Learn how to use the Managed organizations page in Netwrix 1Secure to review the Sources, Sites, Credentials, Users, and Subscriptions tabs and open dashboards."
 sidebar_position: 50
 ---
 

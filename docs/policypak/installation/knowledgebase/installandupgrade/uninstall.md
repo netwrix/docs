@@ -1,6 +1,6 @@
 ---
 title: "The CSE won't uninstall or allow in-place upgrade. What should I do?"
-description: "The CSE won't uninstall or allow in-place upgrade. What should I do?"
+description: "Fix a Netwrix PolicyPak CSE that won't uninstall or allow an in-place upgrade by using MSICUU, MSIZAP, and PDQ Deploy to deploy the latest CSE."
 sidebar_position: 10
 ---
 

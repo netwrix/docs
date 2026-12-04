@@ -1,6 +1,6 @@
 ---
 title: "Bad User ID (by Source Host)"
-description: "Bad User ID (by Source Host) Analytic Type"
+description: "Learn how the Netwrix Threat Prevention Bad User ID (by source host) analytic flags failed logins with nonexistent accounts, and how to configure and review it."
 sidebar_position: 10
 ---
 

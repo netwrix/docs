@@ -1,6 +1,6 @@
 ---
 title: "Policy Templates: FIM File Integrity"
-description: "Policy Templates: FIM File Integrity"
+description: "Set polling frequency, tracked folder paths, file hashing algorithms, and tracked attributes in Netwrix Change Tracker file integrity monitoring templates."
 sidebar_position: 30
 ---
 

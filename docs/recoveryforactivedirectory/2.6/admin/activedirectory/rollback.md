@@ -1,6 +1,6 @@
 ---
 title: "Rollback Objects"
-description: "Rollback Objects"
+description: "Roll back an Active Directory object, such as a user account, group, or organizational unit, to its previous state in Recovery for Active Directory."
 sidebar_position: 10
 ---
 

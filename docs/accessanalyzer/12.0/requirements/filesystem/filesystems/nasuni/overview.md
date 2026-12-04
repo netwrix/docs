@@ -1,6 +1,6 @@
 ---
 title: "Nasuni Target Requirements"
-description: "Nasuni Target Requirements"
+description: "Find the permissions and firewall ports Netwrix Access Analyzer needs for Access Auditing and Activity Auditing scans on Nasuni Edge Appliances."
 sidebar_position: 70
 ---
 

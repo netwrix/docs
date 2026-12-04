@@ -1,6 +1,6 @@
 ---
 title: "Standard Reference Tables & Views"
-description: "Standard Reference Tables & Views"
+description: "Look up the standard reference tables and views the ADPermissions Data Collector writes in Access Analyzer, including ACLs, domains, permissions, and audits."
 sidebar_position: 10
 ---
 

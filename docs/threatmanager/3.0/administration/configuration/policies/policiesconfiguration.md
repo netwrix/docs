@@ -1,6 +1,6 @@
 ---
 title: "Policy Configuration"
-description: "Policy Configuration"
+description: "Configure a Threat Manager Honeytoken policy: set the token username, password, and domain, test the policy, deploy to hosts, and review history."
 sidebar_position: 10
 ---
 

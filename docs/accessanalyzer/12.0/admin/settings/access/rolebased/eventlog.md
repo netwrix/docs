@@ -1,6 +1,6 @@
 ---
 title: "Roles and the Event Log"
-description: "Roles and the Event Log"
+description: "See which Role Based Access activities the Access Analyzer Event Log records, including job creations, deletions, and executions."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Securing the Access Information Center"
-description: "Securing the Access Information Center"
+description: "Learn how to enable SSL for the Access Information Center website, create an SSL binding, and set up Windows single sign-on with local intranet settings."
 sidebar_position: 20
 ---
 

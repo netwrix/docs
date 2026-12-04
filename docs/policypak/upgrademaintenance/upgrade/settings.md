@@ -1,6 +1,6 @@
 ---
 title: "Specific Upgrades for Application Settings Manager"
-description: "Specific Upgrades for Application Settings Manager"
+description: "Update AppSets, the Admin Console, and PolicyPak DesignStudio, and use GPOTouch to update each GPO for Netwrix PolicyPak Application Settings Manager."
 sidebar_position: 30
 ---
 

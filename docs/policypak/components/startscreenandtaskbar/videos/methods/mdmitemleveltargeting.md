@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Start Screen Manager: Manage Windows 10 Start Screen & Taskbar with your MDM (Advanced scenarios with ILT)"
-description: "PolicyPak Start Screen Manager: Manage Windows 10 Start Screen & Taskbar with your MDM (Advanced scenarios with ILT)"
+description: "Watch how Netwrix PolicyPak Start Screen Manager builds one Start Menu policy, exports it as XML, wraps it in an MSI, and delivers it through your MDM service."
 sidebar_position: 30
 ---
 # PolicyPak Start Screen Manager: Manage Windows 10 Start Screen & Taskbar with your MDM (Advanced scenarios with ILT)

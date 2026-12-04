@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "Sensitive Content Summary Report"
+description: "See how many Dropbox files contain sensitive criteria matches in Access Information Center, with columns for criteria and a Details table of file paths."
 sidebar_position: 20
 ---
 

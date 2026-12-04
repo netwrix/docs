@@ -1,6 +1,6 @@
 ---
 title: "Welcome"
-description: "Welcome"
+description: "Learn how Strongpoint for NetSuite documents your customizations, tracks changes, manages scripts, and supports compliance inside your NetSuite account."
 sidebar_label: Netwrix Strongpoint for NetSuite
 sidebar_position: 10
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Jira Forge FAQs and Basic Troubleshooting"
-description: "Jira Forge FAQs and Basic Troubleshooting"
+description: "Find answers about installing the Strongpoint for NetSuite Forge app next to Connect, lost settings data, major versus minor updates, and existing tickets."
 sidebar_position: 4
 ---
 

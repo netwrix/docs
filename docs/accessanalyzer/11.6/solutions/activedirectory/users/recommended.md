@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the 2.Users Job Group"
-description: "Recommended Configurations for the 2.Users Job Group"
+description: "Learn the recommended settings for the Access Analyzer 2.Users Job Group, including dependencies, targeted hosts, Connection Profile, schedule, and workflow."
 sidebar_position: 10
 ---
 

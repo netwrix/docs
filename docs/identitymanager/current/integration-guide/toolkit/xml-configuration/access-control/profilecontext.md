@@ -1,6 +1,6 @@
 ---
 title: "ProfileContext"
-description: ""
+description: "Learn how an Identity Manager profile context defines the connected users scope of responsibility and how to declare one using Category and D0."
 sidebar_position: 7
 ---
 

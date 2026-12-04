@@ -1,6 +1,6 @@
 ---
 title: "Two-Factor Options"
-description: "Two-Factor Options"
+description: "Choose which two-factor (2FA) method an admin must use in PolicyPak, email-based, application-based, or both, so every user has at least one method."
 sidebar_position: 20
 ---
 

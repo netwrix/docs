@@ -1,6 +1,6 @@
 ---
 title: "Configuring the Password Policy Client"
-description: "Configuring the Password Policy Client"
+description: "Configure the Password Policy Client with the administrative template, Active Directory GPOs, or Local Group Policy Editor, and change display settings."
 sidebar_position: 10
 ---
 

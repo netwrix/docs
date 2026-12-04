@@ -1,6 +1,6 @@
 ---
 title: "SharePoint TSV Log File"
-description: "SharePoint TSV Log File"
+description: "Review the columns that SharePoint Activity Monitor writes to a TSV log file for Access Analyzer v10.0 and earlier consoles, with a description of each."
 sidebar_position: 40
 ---
 

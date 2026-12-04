@@ -1,6 +1,6 @@
 ---
 title: "Built-in Reports"
-description: "Built-in Reports"
+description: "Run Netwrix Data Classification built-in reports on indexing, classification, and system operation, export them to Excel or CSV, and enable change logging."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configuration"
-description: "Configuration"
+description: "Learn how to configure Usercube through the UI, XML files in the Conf folder, and the appsettings.json and appsettings.agent.json network files."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Session Timeout"
-description: "Session Timeout"
+description: "Learn how the Privilege Secure Remote Access Gateway logs users out after 20 minutes of inactivity and how to click Stay Logged In after the warning."
 sidebar_position: 20
 ---
 

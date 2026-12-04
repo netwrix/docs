@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Learn how to use the Activity Monitor Console to deploy agents, configure monitored hosts and domains, search activity logs, and set trace levels."
 sidebar_position: 40
 ---
 

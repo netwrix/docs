@@ -1,6 +1,6 @@
 ---
 title: "Associate Programs to Universal Windows Apps (Metro Apps)"
-description: "Associate Programs to Universal Windows Apps (Metro Apps)"
+description: "Use PolicyPak File Associations Manager to map MP4 and other Windows 10 movie types to a Universal Windows Platform app like Metro Media Player Pro."
 sidebar_position: 30
 ---
 # Associate Programs to Universal Windows Apps (Metro Apps)

@@ -1,6 +1,6 @@
 ---
 title: "ResourceType"
-description: ""
+description: "Declare a resource type in Identity Manager using XML examples, and learn properties like DependsOn and DiscardManualAssignments."
 sidebar_position: 13
 ---
 

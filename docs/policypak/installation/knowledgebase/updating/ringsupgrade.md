@@ -1,6 +1,6 @@
 ---
 title: "How can I roll out the latest PolicyPak CSE with Active Directory in a controlled manner using Rings ?"
-description: "How can I roll out the latest PolicyPak CSE with Active Directory in a controlled manner using Rings ?"
+description: "Learn how to roll out the Netwrix PolicyPak Client-Side Extension in rings using specific dates and times or a relative number of hours."
 sidebar_position: 10
 ---
 

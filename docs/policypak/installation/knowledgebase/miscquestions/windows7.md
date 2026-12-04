@@ -1,6 +1,6 @@
 ---
 title: "What must I install on Windows 7 to make PolicyPak work as expected?"
-description: "What must I install on Windows 7 to make PolicyPak work as expected?"
+description: "Find which patches Windows 7 needs, in 32-bit and 64-bit versions, so Netwrix PolicyPak binaries signed with a newer hash algorithm work as expected."
 sidebar_position: 40
 ---
 

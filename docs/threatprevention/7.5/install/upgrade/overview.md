@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Procedure"
-description: "Upgrade Procedure"
+description: "Upgrade Threat Prevention from StealthINTERCEPT 7.3.9, Threat Prevention 7.4, or an earlier 7.5 build to 7.5, and learn how to upgrade Agents."
 sidebar_position: 110
 ---
 

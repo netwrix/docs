@@ -1,6 +1,6 @@
 ---
 title: "Workflow"
-description: "Workflow"
+description: "Learn how to declare a Usercube workflow and its activities, including the activity templates and the properties of each, with examples."
 sidebar_position: 40
 ---
 

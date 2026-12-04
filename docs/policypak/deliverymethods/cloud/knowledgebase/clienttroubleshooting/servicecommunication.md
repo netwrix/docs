@@ -1,6 +1,6 @@
 ---
 title: "Troubleshoot communication from the Cloud Client and Cloud Service"
-description: "Troubleshoot communication from the Cloud Client and Cloud Service"
+description: "Troubleshoot Netwrix PolicyPak Cloud client connection failures by running PPCLOUD /SYNC, testing with Telnet, and checking proxy, date, and time issues."
 sidebar_position: 20
 ---
 

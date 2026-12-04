@@ -1,6 +1,6 @@
 ---
 title: "Type 3: Java Messages for Internet Explorer"
-description: "Type 3: Java Messages for Internet Explorer"
+description: "Learn tips to eliminate Java messages that users see when they use Internet Explorer, with guidance from PolicyPak."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "OpenIdClient"
-description: ""
+description: "Learn how to declare an OpenID Connect clientId and hashed secret in Identity Manager, assign a Profile and Profile Context, and set its properties."
 sidebar_position: 5
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting Auditing Problems"
-description: "Troubleshooting Auditing Problems"
+description: "Resolve PolicyPak auditing problems with computers not in the group and missing endpoint data from a missing scheduled task or group membership."
 sidebar_position: 40
 ---
 

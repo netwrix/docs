@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Changes"
-description: "Active Directory Changes Event Type"
+description: "Configure the Threat Prevention Active Directory Changes event type to monitor object and attribute adds, deletes, modifies, moves, and renames using filters."
 sidebar_position: 10
 ---
 

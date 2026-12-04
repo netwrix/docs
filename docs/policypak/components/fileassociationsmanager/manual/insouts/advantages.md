@@ -1,6 +1,6 @@
 ---
 title: "Advantages of Using File Associations Manager"
-description: "Advantages of Using File Associations Manager"
+description: "See how PolicyPak File Associations Manager sets file extension associations through Group Policy without rebuilding a workstation, plus its known limitations."
 sidebar_position: 30
 ---
 

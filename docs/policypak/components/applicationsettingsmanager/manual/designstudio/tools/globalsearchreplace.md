@@ -1,6 +1,6 @@
 ---
 title: "Global Search and Replace"
-description: "Global Search and Replace"
+description: "Use the global search and replace function in PolicyPak DesignStudio, from the Tools menu or Ctrl+R, to replace words within text or actions."
 sidebar_position: 30
 ---
 

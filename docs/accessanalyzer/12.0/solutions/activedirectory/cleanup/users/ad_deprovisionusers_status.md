@@ -1,6 +1,6 @@
 ---
 title: "AD_DeprovisionUsers_Status Job"
-description: "AD_DeprovisionUsers_Status Job"
+description: "Learn how the Access Analyzer AD_DeprovisionUsers_Status Job tracks deprovisioning actions and reports daily progress of the Stale User Deprovisioning campaign."
 sidebar_position: 20
 ---
 

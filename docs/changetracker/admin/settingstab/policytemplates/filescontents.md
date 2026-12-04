@@ -1,6 +1,6 @@
 ---
 title: "Policy Templates: File Contents"
-description: "Policy Templates: File Contents"
+description: "Set up the File Contents Tracker in Netwrix Change Tracker to monitor config file settings, choose a polling frequency, and use regex to track only key entries."
 sidebar_position: 40
 ---
 

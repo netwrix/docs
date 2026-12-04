@@ -1,6 +1,6 @@
 ---
 title: "BuildUniqueValueAspect"
-description: "BuildUniqueValueAspect"
+description: "Configure BuildUniqueValueAspect in Identity Manager to compute a unique value for a property, with C# or SQL expressions, a uniqueness check, and a pointcut."
 sidebar_position: 40
 ---
 

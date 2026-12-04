@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Export-Scim-2.0"
-description: "Usercube-Export-Scim-2.0"
+description: "Export entries from a SCIM 2.0 API (RFC 7644) to CSV files in Identity Manager, using OAuth2 client credentials or a static bearer token."
 sidebar_position: 151
 ---
 

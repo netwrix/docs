@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak + WVD: Manage the Start Screen and Taskbar"
-description: "PolicyPak + WVD: Manage the Start Screen and Taskbar"
+description: "Learn how to use Netwrix PolicyPak to place WVD icons on the Start Screen and Taskbar so users can find and launch their applications."
 sidebar_position: 40
 ---
 

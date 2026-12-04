@@ -1,6 +1,6 @@
 ---
 title: "Sessions Tab for Microsoft Entra ID"
-description: "Sessions Tab for Microsoft Entra ID"
+description: "View session details for a Microsoft Entra ID resource in Privilege Secure, including who requested it, login account, activity, start, end, and status."
 sidebar_position: 40
 ---
 

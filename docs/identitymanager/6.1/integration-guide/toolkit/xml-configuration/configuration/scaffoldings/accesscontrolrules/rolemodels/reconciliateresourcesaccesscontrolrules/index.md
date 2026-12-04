@@ -1,6 +1,6 @@
 ---
 title: "ReconciliateResourcesAccessControlRules"
-description: "ReconciliateResourcesAccessControlRules"
+description: "Generate the right to access the reconcile resources pages for a given entity type and profile in Identity Manager, with a dashboard shortcut."
 sidebar_position: 80
 ---
 

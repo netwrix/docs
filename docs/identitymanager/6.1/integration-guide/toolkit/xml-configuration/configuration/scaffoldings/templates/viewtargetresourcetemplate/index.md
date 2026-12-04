@@ -1,6 +1,6 @@
 ---
 title: "ViewTargetResourceTemplate"
-description: "ViewTargetResourceTemplate"
+description: "Create the entity view, report, and rights for a given profile in Identity Manager, and see the properties and generated XML."
 sidebar_position: 100
 ---
 

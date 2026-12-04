@@ -1,6 +1,6 @@
 ---
 title: "AD_DSRM Job"
-description: "AD_DSRM Job"
+description: "Learn how the Access Analyzer AD_DSRM job collects domain controller registry data for the DSRMAdminLogonBehavior key and why values of 1 or 2 matter."
 sidebar_position: 20
 ---
 

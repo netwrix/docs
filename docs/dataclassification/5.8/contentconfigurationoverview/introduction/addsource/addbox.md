@@ -1,6 +1,6 @@
 ---
 title: "Box"
-description: "Box"
+description: "Set up crawling and classification of Box Enterprise content in Netwrix Data Classification, including credentials and tag writeback."
 sidebar_position: 10
 ---
 

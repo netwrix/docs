@@ -1,6 +1,6 @@
 ---
 title: "Clear Modeled Changes"
-description: "Clear Modeled Changes"
+description: "Learn how to clear modeled changes in Access Information Center without signing out, using the Group Membership Changes window to remove selected changes."
 sidebar_position: 40
 ---
 

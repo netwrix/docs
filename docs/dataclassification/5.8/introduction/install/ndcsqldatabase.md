@@ -1,6 +1,6 @@
 ---
 title: "Configure NDC SQL database"
-description: "Configure NDC SQL database"
+description: "Set up the Netwrix Data Classification metadata database on SQL Server or PostgreSQL, including file size, recovery model, and WAL settings."
 sidebar_position: 10
 ---
 

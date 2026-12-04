@@ -1,6 +1,6 @@
 ---
 title: "Jobs Tree"
-description: "Jobs Tree"
+description: "Learn how the Access Analyzer Jobs tree organizes jobs and job groups, what its icons mean, how jobs execute, and how the Changes window tracks changes."
 sidebar_position: 70
 ---
 

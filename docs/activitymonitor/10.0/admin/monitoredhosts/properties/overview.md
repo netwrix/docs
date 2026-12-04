@@ -1,6 +1,6 @@
 ---
 title: "Host Properties Window"
-description: "Host Properties Window"
+description: "Learn how to open a host's Properties window in Activity Monitor and which configuration tabs appear for each type of monitored host."
 sidebar_position: 20
 ---
 

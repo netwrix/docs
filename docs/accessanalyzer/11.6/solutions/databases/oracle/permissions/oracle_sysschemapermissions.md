@@ -1,6 +1,6 @@
 ---
 title: "Oracle_SysSchemaPermissions Job"
-description: "Oracle_SysSchemaPermissions Job"
+description: "Use the Oracle_SysSchemaPermissions Job in Access Analyzer to see which users have access to SYS schema objects across audited Oracle servers."
 sidebar_position: 50
 ---
 

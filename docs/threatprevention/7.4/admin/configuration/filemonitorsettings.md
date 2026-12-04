@@ -1,6 +1,6 @@
 ---
 title: "File Monitor Settings Window"
-description: "File Monitor Settings Window"
+description: "Configure global Threat Prevention file monitoring and blocking: log retention days, Microsoft Office temporary file filtering, and excluded accounts."
 sidebar_position: 60
 ---
 

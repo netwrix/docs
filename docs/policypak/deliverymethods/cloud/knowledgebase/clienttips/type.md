@@ -1,6 +1,6 @@
 ---
 title: "Are PolicyPak Cloud policies processed on User or Computer side (and why do I only sometimes see User or Computer side ILT?)"
-description: "Are PolicyPak Cloud policies processed on User or Computer side (and why do I only sometimes see User or Computer side ILT?)"
+description: "Learn whether Netwrix PolicyPak Cloud policies are processed on the User or Computer side, and why User or Computer side ILT only sometimes appears."
 sidebar_position: 140
 ---
 

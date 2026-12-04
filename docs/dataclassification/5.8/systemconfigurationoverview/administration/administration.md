@@ -1,6 +1,6 @@
 ---
 title: "Administrative Tasks"
-description: "Administrative Tasks"
+description: "Learn how to administer Netwrix Data Classification from the management console, including index maintenance and configuration backup tasks."
 sidebar_position: 40
 ---
 

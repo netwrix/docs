@@ -1,6 +1,6 @@
 ---
 title: "Multiple Activity Agents Deployment"
-description: "Multiple Activity Agents Deployment"
+description: "Learn how to deploy Activity Monitor agents to multiple hosts at once by entering or importing host names, setting credentials, and choosing install options."
 sidebar_position: 20
 ---
 

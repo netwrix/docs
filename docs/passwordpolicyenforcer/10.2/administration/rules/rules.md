@@ -1,6 +1,6 @@
 ---
 title: "Rules"
-description: "Rules"
+description: "Learn how Netwrix Password Policy Enforcer rules accept or reject passwords, and how to use Detect Character Substitution and Tolerance settings."
 sidebar_position: 100
 ---
 

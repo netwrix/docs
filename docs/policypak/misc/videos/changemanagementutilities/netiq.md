@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Integrates with NetIQ GPA"
-description: "PolicyPak Integrates with NetIQ GPA"
+description: "Learn how NetIQ Group Policy Administrator adds check-out, check-in, and approval workflow to Group Policy Objects and how PolicyPak settings work with it."
 sidebar_position: 40
 ---
 

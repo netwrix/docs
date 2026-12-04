@@ -1,6 +1,6 @@
 ---
 title: "Database"
-description: "Database"
+description: "Configure the Database source in Data Classification: choose tables, views, and queries to crawl, set table options, and write taxonomy tags back to columns."
 sidebar_position: 20
 ---
 

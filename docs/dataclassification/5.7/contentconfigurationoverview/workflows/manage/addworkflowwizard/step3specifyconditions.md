@@ -1,6 +1,6 @@
 ---
 title: "Step 3. Specify Conditions for Processing"
-description: "Step 3. Specify Conditions for Processing"
+description: "Choose which documents a Data Classification workflow processes, using classification, taxonomy term filters, or document age."
 sidebar_position: 30
 ---
 

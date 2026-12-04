@@ -1,6 +1,6 @@
 ---
 title: "System Reports"
-description: "System Reports"
+description: "Use Data Classification system reports to find skipped files, failed writes, text extraction failures, and invalid term links."
 sidebar_position: 60
 ---
 

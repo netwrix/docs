@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "Permissions Report"
+description: "Review trustees with permissions on a share or subfolder in Access Information Center, compare them to the parent, and identify stale permissions."
 sidebar_position: 50
 ---
 

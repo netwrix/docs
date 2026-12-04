@@ -1,6 +1,6 @@
 ---
 title: "Update_Schema Job"
-description: "Update_Schema Job"
+description: "Learn how the Update_Schema job creates and updates the tables, views, and functions used by the Databases Solution in Access Analyzer, and when to run it."
 sidebar_position: 10
 ---
 

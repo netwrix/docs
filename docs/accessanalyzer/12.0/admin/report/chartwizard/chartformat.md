@@ -1,6 +1,6 @@
 ---
 title: "Chart Format"
-description: "Chart Format"
+description: "Use the Chart Format page in Access Analyzer to set an element title, choose a chart type, show data labels, and limit the number of data points."
 sidebar_position: 10
 ---
 

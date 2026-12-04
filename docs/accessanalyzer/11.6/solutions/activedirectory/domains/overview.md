@@ -1,6 +1,6 @@
 ---
 title: "5.Domains Job Group"
-description: "5.Domains Job Group"
+description: "Use the Access Analyzer 5.Domains Job Group to review domains, sites, and trusts and spot domain level configurations that may put your environment at risk."
 sidebar_position: 50
 ---
 

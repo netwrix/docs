@@ -1,6 +1,6 @@
 ---
 title: "Archiving Tab"
-description: "Archiving Tab"
+description: "Enable archiving for an activity agent in Netwrix Activity Monitor, set a disk quota, and move archived logs to a local share or a UNC network path."
 sidebar_position: 6
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Import License Key"
-description: "Import License Key"
+description: "Learn how to import a license key file in the Activity Monitor Console, replacing the temporary 10-day trial license or an expired key, then apply it."
 sidebar_position: 40
 ---
 

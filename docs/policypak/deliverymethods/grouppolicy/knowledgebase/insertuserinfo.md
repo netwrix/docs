@@ -1,6 +1,6 @@
 ---
 title: "How to insert User information in any Application via Group Policies?"
-description: "How to insert User information in any Application via Group Policies?"
+description: "Learn how to use Group Policy registry items with LDAP item-level targeting to read Active Directory user attributes and fill the Identity tab in Adobe Acrobat."
 sidebar_position: 10
 ---
 

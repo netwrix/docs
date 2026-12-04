@@ -1,6 +1,6 @@
 ---
 title: "Navigation"
-description: "Navigation"
+description: "Learn how to open Strongpoint for NetSuite features from the Strongpoint tab menu or the Strongpoint Overview dashboard, based on your license type."
 sidebar_position: 18
 ---
 

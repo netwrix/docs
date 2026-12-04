@@ -1,6 +1,6 @@
 ---
 title: "Using ADMX Files to Tune the Auditor"
-description: "Using ADMX Files to Tune the Auditor"
+description: "Use the PolicyPak GPCR ADMX files to tune PPGPCR.Auditor.exe on endpoints, including check-ins per day, run times, logon, and network change."
 sidebar_position: 10
 ---
 

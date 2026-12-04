@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Threat Manager from 3.1 to 3.2"
-description: "Upgrade Threat Manager from 3.1 to 3.2"
+description: "Upgrade Threat Manager 3.1 to 3.2 by updating PostgreSQL 14.13.x to 14.20.x and running the installer, with an optional move to PostgreSQL 18."
 sidebar_position: 35
 ---
 

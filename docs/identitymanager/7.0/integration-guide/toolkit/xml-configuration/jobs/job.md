@@ -1,6 +1,6 @@
 ---
 title: "Job"
-description: ""
+description: "Configure a job in Identity Manager as a succession of tasks, with examples for task override, dependent tasks, and steps, plus a reference of job properties."
 sidebar_position: 1
 ---
 

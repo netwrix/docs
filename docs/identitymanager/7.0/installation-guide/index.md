@@ -1,6 +1,6 @@
 ---
 title: "Installation Guide"
-description: "Installation Guide"
+description: "Install Identity Manager in a production environment, with the audience and required Windows Server, IIS, and SQL Server administration knowledge."
 sidebar_position: 40
 ---
 

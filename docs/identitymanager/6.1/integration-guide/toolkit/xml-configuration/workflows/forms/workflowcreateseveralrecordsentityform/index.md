@@ -1,6 +1,6 @@
 ---
 title: "WorkflowCreateSeveralRecordsEntityForm"
-description: "WorkflowCreateSeveralRecordsEntityForm"
+description: "Display a form in Identity Manager to create a new resource with one or several records, with an example and child elements."
 sidebar_position: 50
 ---
 

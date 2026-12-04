@@ -1,6 +1,6 @@
 ---
 title: "CSV"
-description: "CSV"
+description: "Learn how the Identity Manager CSV package exports CSV files to prepare synchronization, including its identifier, export DLL, and incremental mode support."
 sidebar_position: 50
 ---
 

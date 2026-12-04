@@ -1,6 +1,6 @@
 ---
 title: "Entitlement Assignment"
-description: "Entitlement Assignment"
+description: "Learn how Identity Manager assigns roles as entitlements, covering approval workflows, provisioning states, and non-conforming assignments."
 sidebar_position: 10
 ---
 

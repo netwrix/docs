@@ -1,6 +1,6 @@
 ---
 title: "Installation Guide"
-description: "Installation Guide"
+description: "Install Identity Manager in a production environment with guidance for system administrators and architects on architecture and available configurations."
 sidebar_position: 40
 ---
 

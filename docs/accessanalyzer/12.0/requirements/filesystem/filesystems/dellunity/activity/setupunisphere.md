@@ -1,6 +1,6 @@
 ---
 title: "Unity Initial Setup with Unisphere"
-description: "Unity Initial Setup with Unisphere"
+description: "Configure a Unity device with Unisphere for Activity Monitor by setting up Events Publishing, adding the CEPA server, and enabling NFS and SMB events."
 sidebar_position: 20
 ---
 

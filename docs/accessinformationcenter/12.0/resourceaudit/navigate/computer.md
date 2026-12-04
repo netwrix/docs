@@ -1,6 +1,6 @@
 ---
 title: "Computer Audit Interface"
-description: "Computer Audit Interface"
+description: "Find out how to open the Computer Audit interface in Access Information Center by searching for a computer, and see which three panes it contains."
 sidebar_position: 60
 ---
 

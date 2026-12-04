@@ -1,6 +1,6 @@
 ---
 title: "SingleRole"
-description: ""
+description: "Declare a single role in Identity Manager to grant entitlements under a user-friendly name, with an XML example and property descriptions."
 sidebar_position: 16
 ---
 

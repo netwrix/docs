@@ -1,6 +1,6 @@
 ---
 title: "Various XML Settings"
-description: "Various XML Settings"
+description: "Review the mandatory Identity Manager settings in the applicative configuration, including AppDisplay, CustomLinks, and password generation."
 sidebar_position: 60
 ---
 

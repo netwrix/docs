@@ -1,6 +1,6 @@
 ---
 title: "5.Sensitive Data > Dropbox_SensitiveData Job"
-description: "5.Sensitive Data > Dropbox_SensitiveData Job"
+description: "Use the Access Analyzer Dropbox_SensitiveData job to see where sensitive data sits in Dropbox, who has access to it, and its sharing policies."
 sidebar_position: 70
 ---
 

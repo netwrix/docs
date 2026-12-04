@@ -1,6 +1,6 @@
 ---
 title: "Deploy"
-description: "Deploy"
+description: "Learn how to plan change management, install the production agent, set up user authentication, and implement Usercube in Identity Manager."
 sidebar_position: 50
 ---
 

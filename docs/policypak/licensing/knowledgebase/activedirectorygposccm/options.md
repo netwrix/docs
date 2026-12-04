@@ -1,6 +1,6 @@
 ---
 title: "My organization doesn't permit me to run the LT (PolicyPak Licensing Tool) or provide the XML information it produces. What are my other options?"
-description: "My organization doesn't permit me to run the LT (PolicyPak Licensing Tool) or provide the XML information it produces. What are my other options?"
+description: "Use PowerShell to get your AD computer count and domain FQDN for a PolicyPak license key when you can't run the LT or provide its XML."
 sidebar_position: 20
 ---
 

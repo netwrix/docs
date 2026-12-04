@@ -1,6 +1,6 @@
 ---
 title: "Workflow Actions"
-description: "Workflow Actions"
+description: "Find which Data Classification workflow actions run when rule conditions match, from Email Alert and Migration to actions for Exchange and SharePoint."
 sidebar_position: 30
 ---
 

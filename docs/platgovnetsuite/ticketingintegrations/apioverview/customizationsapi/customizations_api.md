@@ -1,6 +1,6 @@
 ---
 title: "Customizations API"
-description: "Customizations API"
+description: "Retrieve customizations from a NetSuite account with Strongpoint for NetSuite, and try the Get Customizations command in Postman."
 sidebar_position: 10
 ---
 

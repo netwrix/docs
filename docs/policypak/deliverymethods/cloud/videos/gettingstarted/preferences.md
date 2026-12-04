@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud + GPPrefs (More examples)"
-description: "PolicyPak Cloud + GPPrefs (More examples)"
+description: "Watch how to create and deploy Group Policy Preferences for drive maps, printers, registry settings, and shortcuts in the Netwrix PolicyPak Cloud portal."
 sidebar_position: 100
 ---
 # PolicyPak Cloud + GPPrefs (More examples)

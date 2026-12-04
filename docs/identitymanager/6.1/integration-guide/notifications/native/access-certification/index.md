@@ -1,6 +1,6 @@
 ---
 title: "Access Certification"
-description: "Access Certification"
+description: "Documentation for this Identity Manager page isn't available yet and will be completed in the near future."
 sidebar_position: 20
 ---
 

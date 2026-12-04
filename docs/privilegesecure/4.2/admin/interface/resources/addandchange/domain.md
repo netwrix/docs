@@ -1,6 +1,6 @@
 ---
 title: "Add New Domain"
-description: "Add New Domain"
+description: "Add a domain to the Privilege Secure console by entering the domain name and service account, then testing the connection and saving."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "What's New"
-description: "What's New"
+description: "See what changed in Password Reset v3.3, including updated branding, the Policy Enforcer 9.0 protocol requirement, encryption option and a link to bug fixes."
 sidebar_position: 2
 ---
 

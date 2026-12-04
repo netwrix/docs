@@ -1,6 +1,6 @@
 ---
 title: "Single Activity Agent Deployment"
-description: "Single Activity Agent Deployment"
+description: "Deploy a single activity agent in Activity Monitor: set the server name, port, credentials, and install path, then choose Windows agent settings."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Add Custom Role"
-description: "Add Custom Role"
+description: "Use the Add Role window in Privilege Secure to add a role to the Users & Groups Role Management module by entering a Role Name and saving."
 sidebar_position: 10
 ---
 

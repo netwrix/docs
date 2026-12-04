@@ -1,6 +1,6 @@
 ---
 title: "DisplayTable"
-description: ""
+description: "Learn how to configure a DisplayTable in Identity Manager, with XML examples, design options such as table, list, and resourcetable, and column properties."
 sidebar_position: 4
 ---
 

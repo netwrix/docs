@@ -1,6 +1,6 @@
 ---
 title: "Managing IE Proxy server with Advanced settings"
-description: "Managing IE Proxy server with Advanced settings"
+description: "Learn how PolicyPak sets Internet Explorer proxy server settings in LAN settings, including the Advanced button for HTTP, Secure, and FTP entries."
 sidebar_position: 10
 ---
 # Managing IE Proxy server with Advanced settings

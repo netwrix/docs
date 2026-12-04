@@ -1,6 +1,6 @@
 ---
 title: "Quick Start Guide"
-description: "Quick Start Guide"
+description: "Install the Identity Manager bootstrap version step by step, from the Usercube.pfx certificate and database to starting the server and signing in."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Internal Item-Level Targeting for the AppSet Itself"
-description: "Internal Item-Level Targeting for the AppSet Itself"
+description: "Bypass Item-Level Targeting filters in PolicyPak Application Settings Manager AppSets with the Predefined Item-Level Targeting switch."
 sidebar_position: 20
 ---
 

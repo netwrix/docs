@@ -1,6 +1,6 @@
 ---
 title: "How to trigger an update of the PolicyPakClient Side Extension and Cloud Client via command line using PolicyPak Cloud versus Group Policy (OnPrem) Edition"
-description: "How to trigger an update of the PolicyPakClient Side Extension and Cloud Client via command line using PolicyPak Cloud versus Group Policy (OnPrem) Edition"
+description: "Run ppcloud or ppupdate from a CMD prompt to update the PolicyPak Client Side Extension and Cloud Client in either edition."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Credentials Page"
-description: "Credentials Page"
+description: "Review discovered accounts in Privilege Secure, filter by method or type, and manage, rotate, verify, or view password history for service accounts."
 sidebar_position: 60
 ---
 

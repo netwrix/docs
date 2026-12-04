@@ -1,6 +1,6 @@
 ---
 title: "I always use a proxy and the cloud client cannot seem to make contact with the services (see FAQ Item #3 above first.) What else can I try?"
-description: "I always use a proxy and the cloud client cannot seem to make contact with the services (see FAQ Item #3 above first.) What else can I try?"
+description: "Set a proxy for the Netwrix PolicyPak cloud service running as Local Service by copying two registry keys to the .DEFAULT profile."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Azure SQL Auditing Configuration"
-description: "Azure SQL Auditing Configuration"
+description: "Configure Azure SQL auditing for Access Analyzer: create a custom role, register an application, and add role assignments in the Azure portal."
 sidebar_position: 20
 ---
 

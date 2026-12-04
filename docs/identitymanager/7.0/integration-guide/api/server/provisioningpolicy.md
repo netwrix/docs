@@ -1,5 +1,6 @@
 ---
 title: "ProvisioningPolicy"
+description: "Get, create, update, and delete assigned composite roles and assigned resource navigations using the Identity Manager API and its query grammar."
 sidebar_position: 8
 ---
 

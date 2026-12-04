@@ -1,6 +1,6 @@
 ---
 title: "How do I license machines to work on-premise if I'm an PolicyPak Cloud Customer?"
-description: "How do I license machines to work on-premise if I'm an PolicyPak Cloud Customer?"
+description: "Learn how Netwrix PolicyPak Cloud customers license machines for on-premise use with Group Policy, by edition: Cloud Monthly, Professional, Enterprise, or SaaS."
 sidebar_position: 10
 ---
 

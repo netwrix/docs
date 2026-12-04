@@ -1,6 +1,6 @@
 ---
 title: "SQL_Logons Job"
-description: "SQL_Logons Job"
+description: "Review failed and successful logon activity across targeted SQL and Azure SQL servers with the Access Analyzer SQL_Logons Job, its analysis tasks, and report."
 sidebar_position: 20
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "Resource"
+description: "Use the Identity Manager Resource API to get, create, update, and delete resources by entity type, with query, page size, and continuation token parameters."
 sidebar_position: 10
 ---
 

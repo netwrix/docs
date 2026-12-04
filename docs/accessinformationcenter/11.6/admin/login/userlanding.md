@@ -1,6 +1,6 @@
 ---
 title: "User Landing Page"
-description: "User Landing Page"
+description: "See where each Access Information Center user role lands after login, including Administrator, Reader, Owner portal, and Your Access portal."
 sidebar_position: 10
 ---
 

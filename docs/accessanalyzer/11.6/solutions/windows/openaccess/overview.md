@@ -1,6 +1,6 @@
 ---
 title: "Open Access Job Group"
-description: "Open Access Job Group"
+description: "Learn how the Open Access job group in Access Analyzer finds instances of open access in the audited environment and enumerates folders with open access."
 sidebar_position: 40
 ---
 

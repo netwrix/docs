@@ -1,6 +1,6 @@
 ---
 title: "Attribute Changes Report"
-description: "Attribute Changes Report"
+description: "Review every attribute change to an audited group in a selected date range, with scan time, attribute, old value, and new value, in Access Information Center."
 sidebar_position: 20
 ---
 

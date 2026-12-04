@@ -1,6 +1,6 @@
 ---
 title: "1.Groups Job Group"
-description: "1.Groups Job Group"
+description: "Use the Access Analyzer 1.Groups job group to find circular nesting, duplicate, empty, and stale groups, plus sync issues, in Microsoft Entra ID."
 sidebar_position: 20
 ---
 

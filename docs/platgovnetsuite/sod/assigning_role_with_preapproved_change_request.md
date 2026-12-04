@@ -1,6 +1,6 @@
 ---
 title: "Assigning an Employee Role with a Pre-Approved Change Request"
-description: "Assigning an Employee Role with a Pre-Approved Change Request"
+description: "Create a pre-approved SoD change request in Strongpoint for NetSuite, then assign a non-compliant role to an employee from the Employees list."
 sidebar_position: 70
 ---
 

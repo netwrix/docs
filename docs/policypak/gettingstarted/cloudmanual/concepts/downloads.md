@@ -1,6 +1,6 @@
 ---
 title: "Downloading On-Prem Software from the Portal"
-description: "Downloading On-Prem Software from the Portal"
+description: "Learn how to download the PolicyPak on-prem Bits, AppSets, manuals, and XML examples from the PolicyPak Customer Portal to build a small on-prem test lab."
 sidebar_position: 20
 ---
 

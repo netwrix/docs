@@ -1,6 +1,6 @@
 ---
 title: "EX_Mailflow_DL Job"
-description: "EX_Mailflow_DL Job"
+description: "See how the Access Analyzer EX_Mailflow_DL job reports distribution list usage, with direct member counts and the Top DLs by Received Count report."
 sidebar_position: 20
 ---
 

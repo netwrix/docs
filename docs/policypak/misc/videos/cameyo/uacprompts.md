@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak + Cameyo: Overcoming UAC prompts for Published Applications"
-description: "PolicyPak + Cameyo: Overcoming UAC prompts for Published Applications"
+description: "Watch how Netwrix PolicyPak Least Privilege Manager overcomes the problem of Cameyo published apps that won't run with standard user rights."
 sidebar_position: 10
 ---
 

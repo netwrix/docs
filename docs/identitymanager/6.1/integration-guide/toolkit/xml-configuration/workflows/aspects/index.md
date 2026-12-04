@@ -1,6 +1,6 @@
 ---
 title: "Aspects"
-description: "Aspects"
+description: "Learn how Usercube aspects handle concerns that cut across workflows, with types that modify values, assert input, run scripts, and send notification emails."
 sidebar_position: 10
 ---
 

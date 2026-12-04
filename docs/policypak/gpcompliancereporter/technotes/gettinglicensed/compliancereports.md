@@ -1,6 +1,6 @@
 ---
 title: "I want to generate Compliance reports on Microsoft GP Preferences/Admin Templates and/or Security Settings. Which license do I need?"
-description: "I want to generate Compliance reports on Microsoft GP Preferences/Admin Templates and/or Security Settings. Which license do I need?"
+description: "Learn which Netwrix PolicyPak license covers Group Policy Compliance Reporter for GP Preferences, Admin Templates, and Security Settings reports."
 sidebar_position: 40
 ---
 

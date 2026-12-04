@@ -1,6 +1,6 @@
 ---
 title: "Provisioning"
-description: "Provisioning"
+description: "Learn how to use Thresholds to anticipate changes caused by provisioning, and how to implement and perform provisioning in Identity Manager."
 sidebar_position: 60
 ---
 

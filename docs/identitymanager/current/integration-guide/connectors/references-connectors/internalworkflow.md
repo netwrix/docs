@@ -1,6 +1,6 @@
 ---
 title: "InternalWorkflow"
-description: "InternalWorkflow"
+description: "Configure the Identity Manager connector that starts workflows from provisioning orders of type Added, Modified, or Deleted using a JSON file."
 sidebar_position: 90
 ---
 
