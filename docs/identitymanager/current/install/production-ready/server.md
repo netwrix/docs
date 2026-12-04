@@ -199,7 +199,7 @@ to do
 
 The working directory permissions are all set.
 
-The same steps have to be performed on the runtime, the data collection **and** the provisioning orders directories. See the [Create a Working Directory](./working-directory.md) **and** [Application Settings](../../configuration/network-configuration/agent-configuration/appsettings.md) topics for additional information.
+Perform the same steps on the runtime, the data collection **and** the provisioning orders directories. See the [Create a Working Directory](./working-directory.md) **and** [Application Settings](../../configuration/network-configuration/agent-configuration/appsettings.md) topics for additional information.
 
 ## Encryption **and** Authentication Key Pairs
 
@@ -346,7 +346,7 @@ This can be achieved using the [Microsoft Management Console (MMC)](https://en.w
 
 ## DNS
 
-Your organization's DNS needs to be updated according to the requirements indicated in Hostname **and** DNS. See the [Server](../../requirements/server-requirements.md) topic for additional information.
+Update your organization's DNS according to the requirements indicated in Hostname **and** DNS. See the [Server](../../requirements/server-requirements.md) topic for additional information.
 
 ## Test Your Installation
 

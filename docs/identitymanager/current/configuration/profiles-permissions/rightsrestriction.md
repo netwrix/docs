@@ -77,7 +77,7 @@ restricted, and link them to a visibility group.
 >
     > ```
 
-As a result, all the properties listed in the access control entity type are hidden from users by default when they have the usual permissions written above. See the [Dimension](../../integrations/toolkit/xml-configuration/metadata/dimension.md) topic for additional information.
+As a result, all the properties listed in the access control entity type are hidden from users by default when they have the usual permissions shown in the [Overview](#overview) example. See the [Dimension](../../integrations/toolkit/xml-configuration/metadata/dimension.md) topic for additional information.
 
 To be able to see these properties, a user must have these permissions with a full access.
 

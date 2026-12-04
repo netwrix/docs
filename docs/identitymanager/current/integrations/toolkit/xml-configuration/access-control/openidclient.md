@@ -14,7 +14,7 @@ The secret must be strong enough to protect access to the API.
 :::
 
 
-Secrets must be generated with the [Usercube-New-OpenIDSecret](../../../executables/references/new-openidsecret.md) tool, which generates a cryptographically secure random secret and its hash. Each clientId must have its own secret.
+Generate secrets with the [Usercube-New-OpenIDSecret](../../../executables/references/new-openidsecret.md) tool, which generates a cryptographically secure random secret and its hash. Each clientId must have its own secret.
 Rotating existing secrets regularly is recommended.
 
 Each clientId must have a scope of responsibility. The *Profile* and *ContextId* properties assign a required Profile and an optional Profile Context.

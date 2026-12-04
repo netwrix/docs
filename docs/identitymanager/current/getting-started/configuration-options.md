@@ -12,7 +12,7 @@ There are several options for configuring Identity Manager.
 
 ### User Interface
 
-Netwrix Identity Manager (formerly Usercube) strongly recommends that Identity Manager be configured, as much as possible, via the UI.
+Netwrix Identity Manager (formerly Usercube) strongly recommends that you configure Identity Manager through the UI as much as possible.
 
 ### XML files
 

@@ -21,7 +21,7 @@ of data. This is very often used for debugging or testing, less often in product
 2. Input data from the UI. This requires configuring the UI and is the most straightforward way for
 a reasonable amount of data. This is often used to input reference data that is not in the managed systems, or for which no source of truth exists.
 3. Load data from a CSV file. This is how data from managed systems are loaded most of the time. See
-the [Upward Data Synchronization](../configuration/synchronization/upward-data-sync.md) topic for additional information. Any reference of identity data can be loaded into Identity Manager using CSV files. This is useful if the target organization already possess such files or can produce them easily.
+the [Upward Data Synchronization](../configuration/synchronization/upward-data-sync.md) topic for additional information. Any reference of identity data can be loaded into Identity Manager using CSV files. This is useful if the target organization already possess such files or can produce them.
 4. Compute new resources from existing resources. This can be achieved by using the provisioning
 tools in a very specific way that is called _internal_ provisioning. This is often used to create the reference data from managed systems.
 5. Insert data directly in the `UR_Resource` table from SQL queries. This is not very safe and
