@@ -6,7 +6,7 @@ sidebar_position: 30
 
 # Quick Start
 
-Follow this quick start to create and test a working password policy on one computer with two test accounts. Your users aren't affected.
+Follow this quick start to create and test a working Password Policy Enforcer (PPE) password policy on one computer with two test accounts. Your users aren't affected.
 
 ## Prepare the computer
 
