@@ -19,12 +19,22 @@ Edits to one version do not propagate to the other. Update each version that nee
 
 ## Structure Differences Between Versions
 
-Version 3.3 has a deeper directory hierarchy than 3.23:
+Version 3.3 follows the standard documentation zones (see `.claude/references/documentation-section-guide.md`):
 
-- **3.3** splits configuration into `administration/configuringpasswordreset/` (7 tab-specific files: general, enroll, email, verification, security, permissions, about), data console into `administration/usingthedataconsole/` (3 files), and database into `administration/workingwiththedatabase/` (2 files). Also includes `what_new.md`.
-- **3.23** keeps these as single flat files under `administration/` (e.g., `configuring_password_reset.md`, `using_the_data_console.md`, `working_with_the_database.md`). Has `persuading_users_to_enroll.md` which 3.3 does not.
+| Zone | Path | Content |
+|------|------|---------|
+| Release Notes | `release-notes/` | One What's New stub that links to Community |
+| Getting Started | `getting-started/` | Product overview and next steps |
+| Requirements | `requirements/` | System requirements and components |
+| Install and Update | `install/` | Install types, single and multiple server setup, upgrade |
+| Configuration | `configuration/` | Configuration Console tabs, securing, HTML templates |
+| Administration | `admin/` | `data-console/` and `database/` |
+| User Guide | `user-guide/` | Enroll, reset, unlock, change, error messages, Password Reset Client |
+| Integrations | `integrations/` | Password Policy Enforcer |
 
-Both versions share the same top-level sections: `administration/`, `evaluation/`, and `kb/`.
+Moved pages are redirected from their old addresses in `src/config/redirects/passwordreset-3.3.js`. The old `evaluation/` zone was removed because it restated the main pages.
+
+- **3.23** keeps the old layout: flat files under `administration/` (e.g., `configuring_password_reset.md`, `using_the_data_console.md`, `working_with_the_database.md`) and an `evaluation/` zone. It has `persuading_users_to_enroll.md`, which 3.3 does not.
 
 ## Image Paths — Cross-Product References
 

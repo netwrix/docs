@@ -49,7 +49,7 @@ the hosting server in the browser. Also, network, system administrators may need
 configurations, DNS settings, etc.).
 
 The server name in the URL can be replaced with an alias. See the
-[Alias Server Host Name](/docs/accessinformationcenter/12.0/admin/additionalconfig/aliasserver.md) topic for additional information.
+[Alias Server Host Name](/docs/accessinformationcenter/12.0/configuration/additionalconfig/aliasserver.md) topic for additional information.
 
 ## Login Page
 

@@ -32,7 +32,7 @@ report title to view the report.
 
 The most common place to view reports is the Web Console. For information on how to access the Web
 Console, see the
-[Log into the Web Console](/docs/accessanalyzer/12.0/install/application/reports/overview.md#log-into-the-web-console)
+[Log into the Web Console](/docs/accessanalyzer/12.0/install/reports/overview.md#log-into-the-web-console)
 topic.
 
 ![Web Console Home page](/images/accessanalyzer/12.0/admin/report/webconsolehome.webp)
@@ -55,7 +55,7 @@ for additional information.
 :::note
 Any browser used to access the Web Console must have JavaScript allowed for the site. See
 the
-[Configure JavaScript Settings for the Web Console](/docs/accessanalyzer/12.0/admin/settings/reporting.md#configure-javascript-settings-for-the-web-console)
+[Configure JavaScript Settings for the Web Console](/docs/accessanalyzer/12.0/configuration/reporting.md#configure-javascript-settings-for-the-web-console)
 topic for additional information.
 
 :::

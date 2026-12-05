@@ -34,7 +34,7 @@ To start collecting data with Netwrix Auditor, you need to create a monitoring p
 data collection, notification, and storage settings and add a source-specific item. This
 recommendation will appear if you don't have any monitoring plans configured. Clicking the **Add
 plan** button opens the New Monitoring Plan wizard. See the
-[Create a New Plan](/docs/auditor/10.9/admin/monitoringplans/create.md) topic for additional information about plans
+[Create a New Plan](/docs/auditor/10.9/configuration/monitoring-plans/create.md) topic for additional information about plans
 configuration. After you complete the plan, Netwrix Auditor prompts you to add an item to your
 plan; otherwise, the configuration remains incomplete and the product can't collect data. Auditor
 automatically suggests item types associated with your data source.
@@ -44,7 +44,7 @@ automatically suggests item types associated with your data source.
 If you have a license for several applications, Netwrix suggests enabling each undeployed data
 source for each purchased application if they were never deployed before. Clicking the **Add plan**
 button opens the New Monitoring Plan wizard. Select the data source you want to monitor with Netwrix
-Auditor and see the [Create a New Plan](/docs/auditor/10.9/admin/monitoringplans/create.md) topic for additional
+Auditor and see the [Create a New Plan](/docs/auditor/10.9/configuration/monitoring-plans/create.md) topic for additional
 information about further configuration.
 
 ### Enable State-in-Time Data Collection
@@ -55,7 +55,7 @@ collection for your data source. See the
 [State–in–Time Reports](/docs/auditor/10.9/admin/reports/types/stateintime/overview.md) topic for additional information
 about the available reports. Clicking the **Go to data source** button opens the settings page of
 the data source to which this recommendation applies. See the
-[Manage Data Sources](/docs/auditor/10.9/admin/monitoringplans/datasources.md) topic for additional information.
+[Manage Data Sources](/docs/auditor/10.9/configuration/monitoring-plans/datasources.md) topic for additional information.
 
 **NOTE:** Netwrix Auditor doesn't show this recommendation for File Servers data sources
 (Windows-based file shares, NetApp Filers, Dell Data Storage, etc.). Navigate to your file server
@@ -79,7 +79,7 @@ Netwrix recommends creating a new monitoring plan for the Logon Activity data so
 details around interactive and non-interactive logons, including failed logon attempts, and users
 logon and logoff activity on domain controllers in the audited domain. Clicking the **Add plan**
 button opens the New Monitoring Plan wizard with the Logon Activity as a selected data source. See
-the [Create a New Plan](/docs/auditor/10.9/admin/monitoringplans/create.md) topic for additional information about further
+the [Create a New Plan](/docs/auditor/10.9/configuration/monitoring-plans/create.md) topic for additional information about further
 configuration.
 
 ### Enable Alerts

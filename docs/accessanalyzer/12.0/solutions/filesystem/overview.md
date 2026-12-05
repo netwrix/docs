@@ -33,17 +33,17 @@ There is a limit of 100 file system hosts that can be scanned simultaneously.
 
 **Supported Platforms**
 
-- See the [File System Supported Platforms](/docs/accessanalyzer/12.0/requirements/filesystem/filesystems/filesystems.md) topic for a
+- See the [File System Supported Platforms](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/filesystems/filesystems.md) topic for a
   full list of supported platforms.
 
 **Requirements, Permissions, and Ports**
 
 - Permissions vary based on the Scan Mode Option selected. See the
-  [File System Supported Platforms](/docs/accessanalyzer/12.0/requirements/filesystem/filesystems/filesystems.md) topic for additional
+  [File System Supported Platforms](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/filesystems/filesystems.md) topic for additional
   information.
 
 - Ports vary based on the Scan Mode Option selected. See the
-  [File System Scan Options](/docs/accessanalyzer/12.0/requirements/filesystem/scanoptions/scanoptions.md) topic for
+  [File System Scan Options](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/scanoptions/scanoptions.md) topic for
   additional information.
 
 **Sensitive Data Discovery Considerations**

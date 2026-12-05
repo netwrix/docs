@@ -13,7 +13,7 @@ activity with the scan.
 :::note
 This job requires an Microsoft Entra ID application with the appropriate permissions to
 perform the scan. See the
-[Microsoft Entra ID Tenant Target Requirements](/docs/accessanalyzer/12.0/requirements/entraid/entraid/overview.md) topic for
+[Microsoft Entra ID Tenant Target Requirements](/docs/accessanalyzer/12.0/solutions/entraid/requirements/entraid/overview.md) topic for
 information on the prerequisites for this job.
 :::
 

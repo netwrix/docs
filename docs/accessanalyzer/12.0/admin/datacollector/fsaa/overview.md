@@ -20,13 +20,13 @@ available with a special Access Analyzer license. See the
 **Ports**
 
 - Ports vary based on the Scan Mode Option selected. See the
-  [File System Scan Options](/docs/accessanalyzer/12.0/requirements/filesystem/scanoptions/scanoptions.md) topic for
+  [File System Scan Options](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/scanoptions/scanoptions.md) topic for
   additional information.
 
 **Permissions**
 
 - Permissions vary based on the Scan Mode Option selected. See the
-  [File System Supported Platforms](/docs/accessanalyzer/12.0/requirements/filesystem/filesystems/filesystems.md) topic for
+  [File System Supported Platforms](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/filesystems/filesystems.md) topic for
   additional information.
 
 **Sensitive Data Discovery Considerations**

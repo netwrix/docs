@@ -6,7 +6,7 @@ sidebar_position: 20
 
 # Exporting Collections
 
-[Using PolicyPak with MDM and UEM Tools](/docs/policypak/gettingstarted/mdmmanual/uemtools/uemtools.md) explains how to use
+[Using PolicyPak with MDM and UEM Tools](/docs/policypak/configuration/delivery-methods/mdm/manual/uemtools/uemtools.md) explains how to use
 the PolicyPak Exporter to wrap up any PolicyPak directives and deliver
 them using Microsoft Endpoint Manager (SCCM and Intune), KACE, you own MDM service, or PolicyPak Cloud. However, we recommend NOT using PolicyPak File Associations
 Manager directives with PolicyPak Cloud or an MDM service. This is because PolicyPak File Associations Manager directives cannot work with non-domain-joined machines.
@@ -20,7 +20,7 @@ using PolicyPak Cloud.
 :::note
 For a video demonstrating the use of PolicyPak Cloud with domain-joined
 machines. See the
-[PolicyPakCloud and PolicyPak OnPremise – Together using PPCloud Licenses](/docs/policypak/deliverymethods/cloud/videos/usingwithothermethods/onpremise.md)
+[PolicyPakCloud and PolicyPak OnPremise – Together using PPCloud Licenses](/docs/policypak/configuration/delivery-methods/cloud/videos/usingwithothermethods/onpremise.md)
 topic for additional information.
 :::
 
@@ -31,7 +31,7 @@ Cloud, right-click the collection or the policy, and select **Export to XML**.
 :::note
 For a video showing how to export policies and how to use PolicyPak
 Exporter.See the
-[Deploying PolicyPakdirectives without Group Policy (PolicyPak Exporter Utility)](/docs/policypak/deliverymethods/mdm/videos/exportingtips/exporterutility.md)
+[Deploying PolicyPakdirectives without Group Policy (PolicyPak Exporter Utility)](/docs/policypak/configuration/delivery-methods/mdm/videos/exportingtips/exporterutility.md)
 topic for additional information.
 :::
 

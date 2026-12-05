@@ -41,8 +41,8 @@ Defines the rule to assign a profile to user when matched.
 
 |Property|Details|
 |---|---|
-| B0 optional | **Type:** Int64 **Description:** Represents the first dimension binding definition. The 127 other dimension bindings can be referred to by 127 more parameters from B1 to B3V following the [base32hex convention](/docs/identitymanager/current/integration-guide/toolkit/parameter-names). |
+| B0 optional | **Type:** Int64 **Description:** Represents the first dimension binding definition. The 127 other dimension bindings can be referred to by 127 more parameters from B1 to B3V following the [base32hex convention](/docs/identitymanager/current/integrations/toolkit/parameter-names). |
 | IsDenied <span class="optionalAttribute">default value: false</span> | **Type:** Boolean **Description:** Profile denied to the user when matched. |
 | Profile required | **Type:** Int64 **Description:** Identifier of the profile rule. |
-| RootExpression optional | **Type:** String **Description:** C# expression to apply on the source entity type of the context resource type. [C# expressions](/docs/identitymanager/current/integration-guide/toolkit/expressions#c-expressions). |
-| SubExpression optional | **Type:** String **Description:** C# expression to apply on the target entity type of the context resource type. [C# expressions](/docs/identitymanager/current/integration-guide/toolkit/expressions#c-expressions). |
+| RootExpression optional | **Type:** String **Description:** C# expression to apply on the source entity type of the context resource type. [C# expressions](/docs/identitymanager/current/integrations/toolkit/expressions#c-expressions). |
+| SubExpression optional | **Type:** String **Description:** C# expression to apply on the target entity type of the context resource type. [C# expressions](/docs/identitymanager/current/integrations/toolkit/expressions#c-expressions). |

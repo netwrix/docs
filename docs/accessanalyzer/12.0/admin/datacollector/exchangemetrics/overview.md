@@ -10,7 +10,7 @@ The ExchangeMetrics Data Collector collects Mail-Flow metrics from the Exchange 
 Logs on the Exchange servers. Some examples of this include server volume and message size
 statistics. This data collector runs as an applet over RPC connection to process and collect
 summarized metrics from the Message Tracking Log. See the
-[Exchange Support and Permissions Explained](/docs/accessanalyzer/12.0/requirements/exchange/support/support.md)
+[Exchange Support and Permissions Explained](/docs/accessanalyzer/12.0/solutions/exchange/requirements/support/support.md)
 topic for a complete list of supported platforms.
 
 The ExchangeMetrics Data Collector has been preconfigured within the Exchange Solution. Both this
@@ -31,7 +31,7 @@ data collector and the solution are available with a special Access Analyzer lic
 
 - Member of the local Administrator group on the targeted Exchange servers
 
-See the [Exchange Mail-Flow Permissions](/docs/accessanalyzer/12.0/requirements/exchange/support/mailflow.md) topic
+See the [Exchange Mail-Flow Permissions](/docs/accessanalyzer/12.0/solutions/exchange/requirements/support/mailflow.md) topic
 for additional information.
 
 ## ExchangeMetrics Query Configuration

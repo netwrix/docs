@@ -9,7 +9,7 @@ sidebar_position: 210
 The ExchangePublicFolder Data Collector audits an Exchange Public Folder, including contents,
 permissions, ownership, and replicas. This is a MAPI-based data collector which requires the
 **Settings > Exchange** node, which you must enable and configure. See the
-[Exchange](/docs/accessanalyzer/12.0/admin/settings/exchange.md) topic for additional information.
+[Exchange](/docs/accessanalyzer/12.0/configuration/exchange.md) topic for additional information.
 
 The Exchange Solution preconfigures the ExchangePublicFolder Data Collector. Both this data
 collector and the solution are available with a special Access Analyzer license. See the
@@ -65,7 +65,7 @@ break inheritance, and then select one of the following options:
 - Exchange Mailbox (2010 and newer) – Enter the Exchange mailbox
 - Client Access Server – Enter the CAS
 
-See the [Exchange](/docs/accessanalyzer/12.0/admin/settings/exchange.md) topic for additional information.
+See the [Exchange](/docs/accessanalyzer/12.0/configuration/exchange.md) topic for additional information.
 
 In the Sampling server section, enter the Exchange server that Access Analyzer will use to test the
 connection settings. Click **Test sampling server** to ensure there is access to the server. The box

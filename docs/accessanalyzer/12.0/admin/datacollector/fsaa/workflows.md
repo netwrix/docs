@@ -80,7 +80,7 @@ process.
 :::
 
 
-Follow the [Upgrade Proxy Service Procedure](/docs/accessanalyzer/12.0/install/filesystemproxy/upgrade.md) and use
+Follow the [Upgrade Proxy Service Procedure](/docs/accessanalyzer/12.0/solutions/filesystem/filesystemproxy/upgrade.md) and use
 the FS_UpdateProxy Job.
 
 ## Remove Host Category

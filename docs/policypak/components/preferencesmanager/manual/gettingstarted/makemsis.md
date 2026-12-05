@@ -8,7 +8,7 @@ sidebar_position: 10
 
 :::note
 For an overview of the PolicyPak Exporter utility, please watch this video:
-[](https://www.policypak.com/video/endpointpolicymanager-preferences-with-endpointpolicymanager-exporter.html)[PolicyPakPreferences with PolicyPak Exporter](/docs/policypak/archive/preferencesexporter.md)l.
+[PolicyPakPreferences with PolicyPak Exporter](https://www.policypak.com/video/endpointpolicymanager-preferences-with-endpointpolicymanager-exporter.html).
 :::
 
 
@@ -67,7 +67,7 @@ we've saved it to the desktop as Deploy GPP MSI.msi.
 
 ![quickstart_using_policypak_8](/images/policypak/preferences/quickstart_using_endpointpolicymanager_8.webp)
 
-See Appendix A: [Using PolicyPak with MDM and UEM Tools](/docs/policypak/gettingstarted/mdmmanual/uemtools/uemtools.md) for
+See Appendix A: [Using PolicyPak with MDM and UEM Tools](/docs/policypak/configuration/delivery-methods/mdm/manual/uemtools/uemtools.md) for
 additional information on the PolicyPak Exporter utility
 
 

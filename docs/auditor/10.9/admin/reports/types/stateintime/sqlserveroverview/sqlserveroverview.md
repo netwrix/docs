@@ -17,5 +17,5 @@ configuration settings:
 
 To instruct Netwrix Auditor to collect data needed for these reports, select the **Collect data
 for state-in-time reports** option in the corresponding monitoring plan properties. See
-the [Settings for Data Collection](/docs/auditor/10.9/admin/monitoringplans/create.md#settings-for-data-collection)
+the [Settings for Data Collection](/docs/auditor/10.9/configuration/monitoring-plans/create.md#settings-for-data-collection)
 topic for additional information. By default, data collection will run daily at 4 AM.

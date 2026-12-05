@@ -14,7 +14,7 @@ example, by following thse steps:
 ![663_1_q10-img-1](/images/policypak/cloud/security/580_1_q10-img-1.webp)
 
 **Step 2 –** Export it using PP Settings Manager to an XML. See the
-[PolicyPakCloud: How to deploy Microsoft Group Policy Settings using PolicyPak Cloud](/docs/policypak/deliverymethods/cloud/videos/gettingstarted/grouppolicysettings.md) topic
+[PolicyPakCloud: How to deploy Microsoft Group Policy Settings using PolicyPak Cloud](/docs/policypak/configuration/delivery-methods/cloud/videos/gettingstarted/grouppolicysettings.md) topic
 for additional information.
 
 **Step 3 –** Uplaod it to PolicyPak Cloud. This would make the specified cert Trusted

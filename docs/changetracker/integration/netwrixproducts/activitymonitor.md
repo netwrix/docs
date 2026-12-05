@@ -27,7 +27,7 @@ tracking**. This feature doesn't affect Linux devices.
   Agent MSI installs Netwrix Activity Monitor (including the `SBTService` Windows service)
   automatically as part of the agent installation.
 - A FIM policy with live tracking applied to the device from the Hub. See
-  [Policy Templates: FIM File Integrity](/docs/changetracker/admin/settingstab/policytemplates/fimfiles.md)
+  [Policy Templates: FIM File Integrity](/docs/changetracker/configuration/policytemplates/fimfiles.md)
   for additional information.
 
 ## How it works

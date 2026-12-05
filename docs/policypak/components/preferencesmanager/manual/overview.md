@@ -7,7 +7,7 @@ sidebar_position: 20
 # Preferences Manager
 
 :::note
-Before reading this section, please ensure you have read the [Installation Quick Start](/docs/policypak/gettingstarted/overviewinstall/overviewinstall.md), which will help you
+Before reading this section, ensure you have read the [Installation Quick Start](/docs/policypak/install/overviewinstall.md), which will help you
 learn to do the following:
 :::
 
@@ -17,7 +17,7 @@ learn to do the following:
 - Set up a computer in Trial mode or Licensed mode
 - Set up a common OU structure
 - Optionally, if you don't want to use Group Policy, read the section in Appendix A:
-  [Using PolicyPak with MDM and UEM Tools](/docs/policypak/gettingstarted/mdmmanual/uemtools/uemtools.md) on Group Policy and
+  [Using PolicyPak with MDM and UEM Tools](/docs/policypak/configuration/delivery-methods/mdm/manual/uemtools/uemtools.md) on Group Policy and
   non–Group Policy methods (MEMCM, KACE, and MDM service or Netwrix PolicyPak Cloud) to deploy your directives.
 
 Microsoft Group Policy Preferences are great because they let you configure 21 categories of items,
@@ -47,9 +47,9 @@ PolicyPak Preferences Manager does the following jobs:
 - In conjunction with the PolicyPak Cloud service, or your own mobile device
   management (MDM) service, you can deliver Group Policy Preference items to computers over the
   Internet (to both domain-joined and non-domain-joined machines). For more information on PolicyPak Cloud, see Appendix E:
-  [Setup, Download, Install, and Verify](/docs/policypak/gettingstarted/cloudmanual/quickstart/quickstart.md) and User Guide. For more
+  [Setup, Download, Install, and Verify](/docs/policypak/configuration/delivery-methods/cloud/manual/quickstart/quickstart.md) and User Guide. For more
   information about using PolicyPak with an MDM service, see Appendix A:
-  [Using PolicyPak with MDM and UEM Tools](/docs/policypak/gettingstarted/mdmmanual/uemtools/uemtools.md).
+  [Using PolicyPak with MDM and UEM Tools](/docs/policypak/configuration/delivery-methods/mdm/manual/uemtools/uemtools.md).
 
 :::note
 If you use the PolicyPak Cloud service, you can deliver Group Policy

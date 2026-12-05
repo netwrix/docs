@@ -74,6 +74,6 @@ Cloud. In domain-joined scenarios that component is automatically disabled until
 
 
 See
-[Why is PolicyPak Preferences (original version) "forced disabled" by default?](/docs/policypak/licensing/knowledgebase/activedirectorygposccm/forceddisabled.md)
+[Why is PolicyPak Preferences (original version) "forced disabled" by default?](/docs/policypak/install/licensing/knowledgebase/activedirectorygposccm/forceddisabled.md)
 
 

@@ -40,6 +40,6 @@ function when the machine is domain-joined.
 
 
 For more information on how to use exported policies with PolicyPak Cloud or PolicyPak MDM see
-[Using PolicyPak with MDM and UEM Tools](/docs/policypak/gettingstarted/mdmmanual/uemtools/uemtools.md). 
+[Using PolicyPak with MDM and UEM Tools](/docs/policypak/configuration/delivery-methods/mdm/manual/uemtools/uemtools.md). 
 
 
