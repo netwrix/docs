@@ -435,8 +435,8 @@ See the [User Activity](/docs/auditor/10.9/configuration/useractivity/overview.m
 
 Auditor supports monitoring the following versions:
 
-- VMware ESX/ESXi: 6.0 – 6.7, 7.0, 8.0
-- VMware vCenter Server: 6.0 – 6.7, 7.0, 8.0
+- VMware ESX/ESXi: 6.0 – 6.7, 7.0, 8.0, 9.0
+- VMware vCenter Server: 6.0 – 6.7, 7.0, 8.0, 9.0
 
 See the [VMware](/docs/auditor/10.9/configuration/vmware/overview.md) topic for additional information.
 
