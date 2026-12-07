@@ -8,16 +8,16 @@ sidebar_position: 35
 
 _Agent Cross Match_ extends the filter capabilities of a control by using two saved searches: the _main search_ (the control's saved search) and the _Cross Match search_ (a second saved search). The results of the Cross Match search are used to join the results of the main search. The join uses the intersecting field that's defined in the **Cross Match Field**.
 
-For example, use Cross Match to remove false positives from a search for transactions touched by employees from IT Department. The main search returns all transactions modified for the day, while the Cross Match search returns employees from the IT Department, and Cross Match returns only the transactions where the employee who touched the transaction also belongs to the IT Department.
+For example, use Cross Match to remove false positives from a search for transactions that employees in the IT Department touched. The main search returns all transactions modified that day. The Cross Match search returns the employees in the IT Department. Cross Match then returns only the transactions that an IT Department employee touched.
 
-The Agent Cross Match is accessed from the Customization record for the control.
+You set up Cross Match on the Controls tab of the control's Customization record.
 
 Before you begin, create the saved search to use as the Cross Match search. For the Greater Than, Lesser Than, and Equal To operators, the first result column of this search must contain the value to compare.
 
 1. Open **Strongpoint** > **Financial Controls** > **Controls**.
 2. **Edit** the control to run.
 3. Open the **Controls** tab.
-4. Set **Control Type** to **Large Control**. Cross Match is supported for Large Controls as well as Lookback Controls.
+4. Set **Control Type** to **Large Control**. Cross Match is supported for Large Controls as well as Lookback Controls. See [Using Agent Lookback](./agent_lookback.md).
 5. Set **Cross Match Control** to the Cross Match search. This is the secondary search used for the join.
 6. Set the **Cross Match Field**. This is the main search field to match with the results of the Cross Match search. Skip this step if you use the Multiple Columns operator.
 7. Set **Cross Match Operator**. For the available operators, see [Cross Match operators](#cross-match-operators).
