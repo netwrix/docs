@@ -42,7 +42,7 @@ Each of the two comparisons can use the Text, Number, or Date data type.
 
 To set up a Multiple Columns Cross Match:
 
-1. Set **Cross Match Operator** to **Multiple Columns**. A **Cross Match Table** replaces the **Cross Match Field**.  The table has two rows, so you can define up to two comparisons. In this case, a row matches only when both comparisons are true.
+1. Set **Cross Match Operator** to **Multiple Columns**. A **Cross Match Table** replaces the **Cross Match Field**. The table has two rows, so you can define up to two comparisons. In this case, a row matches only when both comparisons are true.
 2. In each row of the Cross Match Table, set the following:
    - **Data Type**: the data type to compare as.
    - **Main Control Search Columns**: the main search column to compare.
