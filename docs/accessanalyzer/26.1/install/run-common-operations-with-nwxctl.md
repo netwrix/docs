@@ -157,7 +157,7 @@ Two other commands check the host and work when the cluster doesn't. `nwxctl hos
 
 ## Explain Argo CD Applications That Aren't Healthy
 
-Argo CD deploys Access Analyzer as a set of applications. `nwxctl` calls each one a component. When `nwxctl doctor` or `nwxctl status` shows a component that isn't `Synced` and `Healthy`, `nwxctl component list` shows which ones, and why. It first asks Argo CD to compare every component with its release again, so a component Argo CD left `Progressing` after its pods became ready shows its real health. The line below the list names the command to run next: `nwxctl component sync <component>` for a component that's `OutOfSync`, once its cause is fixed, and `nwxctl service why` for one that's `Synced` but not `Healthy`.
+Argo CD deploys Access Analyzer as a set of applications. `nwxctl` calls each one a component. When `nwxctl doctor` or `nwxctl status` shows a component that isn't `Synced` and `Healthy`, `nwxctl component list` shows which ones, and why. It first asks Argo CD to compare every component with its release again, so a component Argo CD left `Progressing` after its pods became ready shows its real health. The line after the list names the command to run next: `nwxctl component sync <component>` for a component that's `OutOfSync`, once its cause is fixed, and `nwxctl service why` for one that's `Synced` but not `Healthy`.
 
 ```bash
 sudo nwxctl component list
@@ -183,7 +183,7 @@ Read the output this way:
 
 - A service is ready when both numbers in its `READY` column match, such as `2/2`.
 - A `RESTARTS` count that keeps growing points to a service that crashes. Run `sudo nwxctl service why <service>` to see why it last stopped and its logs from before the restart.
-- Each line below the table names the command to run next, such as `nwxctl service why` for a service that isn't ready and `nwxctl component list` for a component that needs attention.
+- Each line after the table names the command to run next, such as `nwxctl service why` for a service that isn't ready and `nwxctl component list` for a component that needs attention.
 
 Add `--wait` to block until everything is healthy, for example after an upgrade or a restart. `--timeout` sets how long to wait, 30 minutes by default, and the command exits with code `40` when it runs out. `nwxctl info` shows the version, mode, size, hostname, certificate source, auto-update setting, last upgrade, and license expiry.
 

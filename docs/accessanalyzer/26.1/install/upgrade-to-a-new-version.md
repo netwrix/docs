@@ -17,7 +17,7 @@ How you upgrade Access Analyzer depends on how you installed it.
 |---|---|
 | **Connected** (the default) | The upgrade downloads the new release's offline media from Netwrix, verifies it, and loads it into the cluster. Start it from the **Settings** page, let the version poller start it, or run `nwxctl upgrade` on the host. |
 | **Air-gapped** | You download the new media on a connected machine, copy it to the server, and run `nwxctl upgrade --bundle-dir`. |
-| **Registry** (a connected install made before media installs, or with `DSPM_MEDIA_INSTALL=false`) | Not supported by `nwxctl`. Convert the install before you upgrade it to this release. See the [Registry install](#upgrade) tab. |
+| **Registry** (a connected install made before media installs, or with `DSPM_MEDIA_INSTALL=false`) | `nwxctl` doesn't support it. Convert the install before you upgrade it to this release. See the [Registry install](#upgrade) tab. |
 
 {/* TODO(owner): confirm the wording for registry installs */}
 
@@ -84,7 +84,7 @@ An install on a release earlier than 1.2.0 can upgrade to 1.2.0, or to any later
 |---|---|
 | **Connected** | `sudo nwxctl upgrade` |
 | **Air-gapped** | `sudo nwxctl upgrade --bundle-dir <path-to-archive>`, after you [download the new release](#download-the-new-release) |
-| **Registry** | Not supported by `nwxctl`. See the [Registry install](#upgrade) tab. |
+| **Registry** | `nwxctl` doesn't support it. See the [Registry install](#upgrade) tab. |
 
 These commands upgrade to the newest release the install's version constraint allows. To upgrade to a specific release, add `--to <version>` to the connected command.
 

@@ -341,7 +341,7 @@ Exit codes: 0 when everything is healthy, 40 when the timeout passes, and 1 for 
 
 | Form | Use it to |
 |---|---|
-| `nwxctl upgrade` | Upgrade a connected install to the newest release its version constraint allows. A registry install is refused with exit code `1`. {/* TODO(owner): confirm the wording for registry installs */} |
+| `nwxctl upgrade` | Upgrade a connected install to the newest release its version constraint allows. It refuses a registry install with exit code `1`. {/* TODO(owner): confirm the wording for registry installs */} |
 | `nwxctl upgrade --to <version>` | Upgrade a connected install to an exact release. `--to` doesn't take a constraint. |
 | `nwxctl upgrade --bundle-dir <path>` | Upgrade from media you downloaded, such as on an air-gapped install. |
 | `nwxctl connect` | Connect an air-gapped install so it can download upgrades. |
