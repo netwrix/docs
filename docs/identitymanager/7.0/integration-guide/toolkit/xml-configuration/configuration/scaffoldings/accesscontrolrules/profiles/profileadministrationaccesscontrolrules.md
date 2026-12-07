@@ -12,7 +12,7 @@ Profiles are listed on the **Profiles** screen, from **Settings** in the **Confi
 
 ![Profiles](/images/identitymanager/AccessControl_Profiles_V603.webp)
 
-[Profile API reference](/docs/identitymanager/current/integration-guide/api/server/accesscontrol).
+[Profile API reference](/docs/identitymanager/current/integrations/api/server/accesscontrol).
 
 
 

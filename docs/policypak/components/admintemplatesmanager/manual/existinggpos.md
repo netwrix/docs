@@ -15,7 +15,7 @@ settings (known as REG.POL settings), and then specify a target GPO, to create a
 
 :::note
 See the
-[Reduce GPOs (and/or export them for use with PolicyPak Cloud or with MDM)](/docs/policypak/deliverymethods/grouppolicy/videos/tipsandtricks/exportgpos.md)
+[Reduce GPOs (and/or export them for use with PolicyPak Cloud or with MDM)](/docs/policypak/configuration/delivery-methods/grouppolicy/videos/tipsandtricks/exportgpos.md)
 topic for more information.
 :::
 

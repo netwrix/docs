@@ -28,7 +28,7 @@ title: "How Does Access Analyzer Determine If Exchange Traffic Is Internal vs. I
 
 This article explains how Netwrix Access Analyzer decides whether Exchange Metrics traffic is internal or Internet traffic, which domains it treats as local, and why mail for a domain can appear as Internet traffic.
 
-> **NOTE:** This article applies to on-premises Exchange only. Exchange Metrics collection (1. HUB Metrics) supports Exchange 2010, 2013, 2016, and 2019. It does not support Exchange Online. See [Exchange Support and Permissions Explained](/docs/accessanalyzer/12_0/requirements/exchange/support).
+> **NOTE:** This article applies to on-premises Exchange only. Exchange Metrics collection (1. HUB Metrics) supports Exchange 2010, 2013, 2016, and 2019. It does not support Exchange Online. See [Exchange Support and Permissions Explained](/docs/accessanalyzer/12_0/solutions/exchange/requirements/support).
 
 At the start of each Exchange Metrics collection run, Access Analyzer builds a list of local domains. It compares the sender and recipient domains of each message against that list. Access Analyzer reports a domain that is not on the list as Internet traffic.
 

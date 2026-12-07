@@ -6,7 +6,7 @@ sidebar_position: 40
 
 # Exporting Collections
 
-Appendix A: [Using PolicyPak with MDM and UEM Tools](/docs/policypak/gettingstarted/mdmmanual/uemtools/uemtools.md) explains how
+Appendix A: [Using PolicyPak with MDM and UEM Tools](/docs/policypak/configuration/delivery-methods/mdm/manual/uemtools/uemtools.md) explains how
 to use the Netwrix PolicyPak Exporter to wrap up any PolicyPak directives and deliver them using Microsoft Endpoint Manager (SCCM and Intune), KACE,
 your own MDM service, or PolicyPak Cloud.
 

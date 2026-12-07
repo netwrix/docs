@@ -1,0 +1,12 @@
+---
+title: "Role Assignment"
+description: "Learn how Identity Manager role assignment detects missing or non-conforming assignments so users get the appropriate access rights."
+sidebar_position: 80
+---
+
+# Role Assignment
+
+Once the role model is established, role assignment can be performed, i.e. missing or non-conforming assignments can be detected in order to give users the appropriate access rights.
+
+Be sure to read first the documentation about the role model. See the [Role Model](../role-model/index.md) topic for additional information.
+

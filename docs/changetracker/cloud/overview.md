@@ -1,7 +1,7 @@
 ---
 title: "Cloud Tracker"
 description: "See how Change Tracker uses automated change control to keep cloud and container configurations secure and detect breaches early."
-sidebar_position: 100
+sidebar_position: 90
 ---
 
 # Cloud Tracker

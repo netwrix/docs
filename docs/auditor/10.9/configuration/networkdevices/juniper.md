@@ -38,7 +38,7 @@ To configure your Juniper devices, do the following:
     AND
 
     `<port number>` is the name of the UDP port that Netwrix Auditor uses to listen to network
-    devices (port 514 by default). [Network Devices](/docs/auditor/10.9/admin/monitoringplans/networkdevices.md)
+    devices (port 514 by default). [Network Devices](/docs/auditor/10.9/configuration/monitoring-plans/networkdevices.md)
 
     # set system syslog time-format `<current year>`
 

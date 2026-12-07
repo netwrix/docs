@@ -151,7 +151,7 @@ The 0.Collection jobs that comprise the DFS auditing component are:
     - The Connection Profile and required permissions for the 0-FSDFS System Scans job are the same
       as those required for collecting system data from supported Windows operating systems. They
       are dependent on the file system scan option being used. See the
-      [File System Scan Options](/docs/accessanalyzer/12.0/requirements/filesystem/scanoptions/scanoptions.md) topic
+      [File System Scan Options](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/scanoptions/scanoptions.md) topic
       for additional information.
     - The target host you should assign to the 0-FSDFS System Scans job depends on the type of
       DFS namespace being audited:
@@ -535,7 +535,7 @@ topic for additional information.
 :::tip
 Remember, changes made in the Criteria Editor are global for Sensitive Data Discovery in Access
 Analyzer. See the
-[Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitivedatadiscovery/criteriaeditor/overview.md) topic
+[Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitive-data-discovery/criteriaeditor/overview.md) topic
 for additional information.
 :::
 
@@ -555,7 +555,7 @@ topic for additional information and instructions.
 This feature works for all scan modes when targeting Windows machines.
 
 For additional information on preserving Last Access Time during SDD scans and Metadata tag
-collection, see the [File System Supported Platforms](/docs/accessanalyzer/12.0/requirements/filesystem/filesystems/filesystems.md)
+collection, see the [File System Supported Platforms](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/filesystems/filesystems.md)
 topic.
 
 **File System Sensitive Data Discovery Auditing (SEEK) Jobs**

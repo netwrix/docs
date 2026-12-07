@@ -6,7 +6,7 @@ sidebar_position: 60
 
 # Exporting Collections
 
-In Appendix A:[Using PolicyPak with MDM and UEM Tools](/docs/policypak/gettingstarted/mdmmanual/uemtools/uemtools.md), you can
+In Appendix A:[Using PolicyPak with MDM and UEM Tools](/docs/policypak/configuration/delivery-methods/mdm/manual/uemtools/uemtools.md), you can
 learn how to use the Netwrix PolicyPak Exporter to wrap up
 PolicyPak directives and deliver them using PolicyPak Cloud, an MDM
 service, or a non-Group Policy method such as MEMCM, KACE, and so on.
@@ -46,7 +46,7 @@ Here are some helpful tips to decide which side to use:
 
 :::note
 See
-[Deploying PolicyPakdirectives without Group Policy (PolicyPak Exporter Utility)](/docs/policypak/deliverymethods/mdm/videos/exportingtips/exporterutility.md)
+[Deploying PolicyPakdirectives without Group Policy (PolicyPak Exporter Utility)](/docs/policypak/configuration/delivery-methods/mdm/videos/exportingtips/exporterutility.md)
 for additional information on how to export policies and use PolicyPak Exporter
 :::
 

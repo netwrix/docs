@@ -134,7 +134,7 @@ For Clean Up, create new change requests and assign them to the customizations. 
 
 ### Manage the Change or Clean Up as Appropriate
 
-See [Change Management](/docs/platgovnetsuite/changemanagement/change_management_overview.md) for information about creating and managing change requests. After the appropriate investigations are conducted and approvals are obtained, the customization can be changed based on company policies and procedures.
+See [Change Management](/docs/platgovnetsuite/change-management/change_management_overview.md) for information about creating and managing change requests. After the appropriate investigations are conducted and approvals are obtained, the customization can be changed based on company policies and procedures.
 
 Some of the items being changed, such as the description or owner, can be direct list edited or bulk
 edited like any other NetSuite data directly in a view such as Unused Fields.

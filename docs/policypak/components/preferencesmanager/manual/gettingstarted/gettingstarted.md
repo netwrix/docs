@@ -16,7 +16,7 @@ introduce the following:
 
 :::note
 See Appendix E:
-[Installation Quick Start](/docs/policypak/gettingstarted/overviewinstall/overviewinstall.md) and User Guide for
+[Installation Quick Start](/docs/policypak/install/overviewinstall.md) and User Guide for
 additoinal information on PolicyPak Preferences Manager in use with PolicyPak Cloud
 :::
 

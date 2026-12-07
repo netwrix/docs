@@ -19,7 +19,7 @@ In the Connection section, select the method for connecting to the target Exchan
 - Use Global setting – Reads from the global configuration from the **Settings** > **Exchange**
   node, specifically the **Client Access Server** (CAS) field
 
-    - See the [Exchange](/docs/accessanalyzer/12.0/admin/settings/exchange.md) topic for additional information on these
+    - See the [Exchange](/docs/accessanalyzer/12.0/configuration/exchange.md) topic for additional information on these
       settings
 
 - Use specific server – Use a different server from what is set in core

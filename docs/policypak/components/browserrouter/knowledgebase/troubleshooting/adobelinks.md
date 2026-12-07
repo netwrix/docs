@@ -40,6 +40,6 @@ issue with Adobe and Browser Router.
 For a list of additional PolicyPak items that may need to be excluded please see the
 KB below:
 
-[How must I configure my Anti-virus or system-level software to work with PolicyPak CSE?](/docs/policypak/upgrademaintenance/antivirussystemsoftware/antivirus.md)
+[How must I configure my Anti-virus or system-level software to work with PolicyPak CSE?](/docs/policypak/upgrade-maintenance/antivirus-and-system-software/antivirus.md)
 
 

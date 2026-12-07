@@ -9,7 +9,7 @@ sidebar_position: 10
 About Netwrix PolicyPak Least Privilege Manager
 
 Before reading this section, please ensure you have read the
-[Installation Quick Start](/docs/policypak/gettingstarted/overviewinstall/overviewinstall.md) topics, which will help
+[Installation Quick Start](/docs/policypak/install/overviewinstall.md) topics, which will help
 you learn to do the following:
 
 - Install the Admin MSI on your GPMC machine
@@ -19,7 +19,7 @@ you learn to do the following:
 
 Optionally, this manual demonstrates how to use on-prem Active Directory and Group Policy to deploy
 PolicyPak Least Privilege Manager directives. If you don't want to use Group Policy,
-read the [MDM & UEM Tools](/docs/policypak/gettingstarted/mdmmanual/overview.md) topics for additional information on how to deploy
+read the [MDM & UEM Tools](/docs/policypak/configuration/delivery-methods/mdm/manual/overview.md) topics for additional information on how to deploy
 your directives.
 
 PolicyPak Least Privilege Manager enables you to do the following:
@@ -111,7 +111,7 @@ Templates Manager and our other products’ XML files and wrap them into a porta
 deployment using Microsoft Endpoint Manager (SCCM and Intune), or your own systems management
 software.
 
-The [MDM & UEM Tools](/docs/policypak/gettingstarted/mdmmanual/overview.md) topics explain how to use the PolicyPak
+The [MDM & UEM Tools](/docs/policypak/configuration/delivery-methods/mdm/manual/overview.md) topics explain how to use the PolicyPak
 Exporter to wrap up any PolicyPak directives and deliver them using Microsoft Endpoint
 Manager (SCCM and Intune), KACE, your own MDM service, or PolicyPak Cloud.
 

@@ -28,14 +28,14 @@ Using the radio buttons, select where the applet runs:
   textbox. This option uses proxy architecture and requires the targeted server to have the File
   System Proxy deployed.
 
-    - See the [File System Proxy Service Installation](/docs/accessanalyzer/12.0/install/filesystemproxy/wizard.md)
+    - See the [File System Proxy Service Installation](/docs/accessanalyzer/12.0/solutions/filesystem/filesystemproxy/wizard.md)
       topic for additional information
 
 - Specific Remote Servers by Host List – Assign hosts from a custom created host list for scanning.
   This option uses proxy architecture and requires the targeted servers to have the File System
   Proxy deployed
 
-    - See the [File System Proxy Service Installation](/docs/accessanalyzer/12.0/install/filesystemproxy/wizard.md)
+    - See the [File System Proxy Service Installation](/docs/accessanalyzer/12.0/solutions/filesystem/filesystemproxy/wizard.md)
       topic for additional information
 
     ![Select Host Lists window](/images/accessanalyzer/12.0/admin/datacollector/fsaa/selecthostlists.webp)
@@ -47,7 +47,7 @@ Using the radio buttons, select where the applet runs:
 It is best practice in global implementations to use a specific remote server or proxy scanner
 that is located in the same data center as the target hosts. This is particularly beneficial if the
 Access Analyzer Console server is in a different data center. See the
-[Proxy Scanning Architecture](/docs/accessanalyzer/12.0/install/filesystemproxy/overview.md#proxy-scanning-architecture)
+[Proxy Scanning Architecture](/docs/accessanalyzer/12.0/solutions/filesystem/filesystemproxy/overview.md#proxy-scanning-architecture)
 topic for additional information.
 :::
 

@@ -68,7 +68,7 @@ This will be needed to add the agent to the console.
 Before deploying the Activity agent in a Linux environment, ensure all Prerequisites have been met.
 To effectively monitor activity on a Linux host, deploy an agent to the host.
 See the
-[Linux Agent Server Requirements](/docs/activitymonitor/10.2/requirements/linuxagent.md) topic for additional
+[Linux Agent Server Requirements](/docs/activitymonitor/10.2/requirements/linux-agent.md) topic for additional
 information.
 
 **Step 1 –** Open the Activity Monitor Console.

@@ -1,7 +1,7 @@
 ---
 title: "Integration Mapping"
 description: "Map customizations between an external system and NetSuite in Strongpoint by uploading a .csv file, then review the results in the Summary and ERD."
-sidebar_position: 10
+sidebar_position: 50
 ---
 
 # Integration Mapping
@@ -51,7 +51,7 @@ Don't change the specified headings. The following is the template:
 ## Open Integration Mapping tool
 
 The Mapping Tool menu item is hidden by default. If you don't see the option in your menu, refer to
-the [Managing Menus](/docs/platgovnetsuite/installation/managing_menus.md) topic for information on making it
+the [Managing Menus](/docs/platgovnetsuite/configuration/managing_menus.md) topic for information on making it
 available.
 
 Open **Strongpoint** > **Integrations** > **Mapping Tool**
