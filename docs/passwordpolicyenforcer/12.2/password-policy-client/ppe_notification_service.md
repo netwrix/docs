@@ -11,5 +11,6 @@ During the Password Policy Client installation, select the **Windows notificatio
 You can trigger a test notification by running the following command:
 
 ```powershell
-& 'C:\Program Files\Netwrix\Password Policy Enforcer\PPENotificationService.exe' --test-notification
+& 'C:\Program Files\Netwrix\Password Policy Enforcer\PPENotificationService.exe' `
+    --test-notification
 ```
