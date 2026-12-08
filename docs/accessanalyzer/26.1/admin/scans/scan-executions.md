@@ -197,9 +197,18 @@ Use **Search paths…** and the two filters to narrow the list:
 | Filter | Options |
 |---|---|
 | **Files from** | **This run**, the default, or **The whole source**. A differential run only looks at new or changed files, so choose **The whole source** to see every file's latest outcome. |
-| **Files that** | **Would be encrypted**, the default, **Were encrypted**, **Kept the label they had**, **Are not Office files**, **Could not be read**, **Could not be checked**, **Got a label that does not encrypt**, **Were skipped, encryption is off**, or **Every file with a label**. |
+| **Files that** | **Would be encrypted**, the default, **Were encrypted**, **Kept the label they had**, **Are not Office files**, **Have a label that cannot be applied**, **Could not be read**, **Could not be checked**, **Were in use**, **Are too large to label**, **Were not written, no safety copy could be kept**, **Got a label that does not encrypt**, **Were skipped, encryption is off**, or **Every file with a label**. |
 
 The tab opens on **Would be encrypted**, so a run that applied only labels that don't encrypt looks empty at first. Select **Got a label that does not encrypt** or **Every file with a label** to see its files.
+
+Four of the **Files that** options list more than one outcome:
+
+| Option | Outcomes it lists |
+|---|---|
+| **Kept the label they had** | **Already had this label**, **Kept a more sensitive label**, **Kept a label this app does not know**, and **Kept, the label would remove protection**. |
+| **Have a label that cannot be applied** | **Label not ready in Microsoft yet**, **Not applied, the label lets users choose permissions**, and **Label no longer synced**. The problem is with the label, so it affects every file the label was chosen for. |
+| **Were in use** | **Left as saved, it changed while being labeled** and **Left as it is, someone has it checked out or open**. |
+| **Could not be read** | **Access denied**, **The file server refused access**, **File not found**, and **Could not be read**. |
 
 ### Label outcomes
 

@@ -45,6 +45,7 @@ Access Analyzer identifies an Office file by its content, not by its file extens
 - The Admin role in Access Analyzer.
 - An app registration in your Microsoft Entra tenant, with a certificate and the Microsoft Graph permissions that [Connect to Microsoft Purview](connect-to-microsoft-purview.md#before-you-begin) lists.
 - For File Server sources, a service account that can modify the files. Access Analyzer writes each label with the source's own service account.
+- For File Server sources, a network path from the Access Analyzer server to the file server over SMB. The server writes each label itself, also for a source that an agent scans.
 - For labels that encrypt, and to classify protected files, the Azure Rights Management requirements in [Labels that encrypt](labels-that-encrypt.md#requirements).
 
 Access Analyzer connects to one Purview account for the whole installation.
