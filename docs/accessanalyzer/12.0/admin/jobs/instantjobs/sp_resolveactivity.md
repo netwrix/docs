@@ -35,9 +35,9 @@ Runtime Details:
   [4-SPSEEK_BulkImport Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/4-spseek_bulkimport.md),
   and the
   [6-SPAC_BulkImport Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/6-spac_bulkimport.md).
-  Run all of them before running this job. The 5-SPAA_BulkImport and 6-SPAC_BulkImport Jobs use the **Bulk Import Access
-  Scan Results** and **Bulk Import SharePoint Activity Scan Results** categories of the SharePoint
-  Access Analyzer (SPAA) Data Collector. See the
+  Run all of them before running this job. The 5-SPAA_BulkImport and 6-SPAC_BulkImport Jobs use the
+  **Bulk Import Access Scan Results** and **Bulk Import SharePoint Activity Scan Results**
+  categories of the SharePoint Access Analyzer (SPAA) Data Collector. See the
   [SPAA: Category](/docs/accessanalyzer/12.0/admin/datacollector/spaa/category.md) topic for more
   information.
 - Target Hosts – One or more SharePoint hosts whose activity data you want to resolve. Assign them
@@ -52,8 +52,8 @@ Runtime Details:
 :::note
 The job resolves activity only after you import the host's SharePoint Access scan results. If you
 haven't imported the host's most recent SharePoint Access scan results with **Bulk Import Access
-Scan Results**, the job reports every stage as **Skipped** and changes nothing. This protects against linking activity
-to the wrong resources and trustees. To fix this, run the 5-SPAA_BulkImport Job (the **Bulk
+Scan Results**, the job reports every stage as **Skipped** and changes nothing. This protects
+against linking activity to the wrong resources and trustees. To fix this, run the 5-SPAA_BulkImport Job (the **Bulk
 Import Access Scan Results** category) for the host, and then run this job again. If the host has no
 scan data, run the 2-SPAA_SystemScans Job or the 1-SPSEEK_SystemScans Job first.
 :::
