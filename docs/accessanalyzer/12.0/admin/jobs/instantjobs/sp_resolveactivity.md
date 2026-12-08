@@ -96,8 +96,7 @@ The **Status** values mean the following:
 
 - **Aborted** – You canceled the job
 - **Skipped** – The stage didn't run, either because you haven't imported the host's most recent
-  SharePoint Access scan results, as the note at the top of this page describes, or because an
-  earlier stage failed
+  SharePoint Access scan results or because an earlier stage failed
 
 If a stage reports **Failed**, the job logs the errors and warnings. To review them, select the
 **Jobs** > **SP_ResolveActivity** > **Status** > **Messages** table, or select the
