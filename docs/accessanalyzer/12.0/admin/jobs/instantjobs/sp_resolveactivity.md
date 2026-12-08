@@ -6,48 +6,62 @@ sidebar_position: 80
 
 # SP_ResolveActivity Job
 
-The SP_ResolveActivity Job resolves SharePoint activity data in the Access Analyzer database. It
-maps activity resources, trustees, web applications, and site collections to the entries collected
-by the SharePoint Access scans, then updates the resource and trustee IDs on activity events and
-group membership changes. It is available through the Instant Job Library under the SharePoint
-library. See the
+The SP_ResolveActivity Job links SharePoint activity data in the Access Analyzer database to the
+resources and trustees collected by the SharePoint Access scans. It maps activity resources,
+trustees, web applications, and site collections to the entries those scans collected, then updates
+the resource and trustee IDs on activity events and group membership changes. Run it when SharePoint
+activity data doesn't link to the resources and trustees from the SharePoint Access scans, for
+example when you imported activity before the access scan data. The job is available through the
+Instant Job Library under the SharePoint library. See the
 [Instant Job Wizard](/docs/accessanalyzer/12.0/admin/jobs/instantjobs/overview.md) topic for
 instructions to add this instant job into the Jobs tree.
 
 Runtime Details:
 
 - Dependencies – Run the SharePoint Access scan and the SharePoint Activity scan, and import both
-  into the Access Analyzer database, before running this job
+  into the Access Analyzer database with the **Bulk Import Access Scan Results** and **Bulk Import
+  SharePoint Activity Scan Results** categories before running this job. See the
+  [SPAA: Category](/docs/accessanalyzer/12.0/admin/datacollector/spaa/category.md) topic for more
+  information.
 - Target Hosts – SharePoint host whose activity data you want to resolve
-- Scheduling – Run as needed, after each SharePoint Access scan import
+- Scheduling – Run as needed, after each SharePoint Access scan or SharePoint Activity scan import
 - History Retention – Not supported. Turn it off
 - Multi-console Support – Not supported
 - Additional Notes – The job doesn't run any analysis or action tasks. It only runs the
   Resolve Activity query task
 
 :::note
-The job resolves activity only when the data in the Access Analyzer database was imported from the
-SharePoint Access scan stored for the host. If the scan data doesn't match, the job
-skips every stage and reports each as **Skipped**. Run the SharePoint Access scan and import it
-again, then re-run the job.
+The job skips every stage and reports each as **Skipped** when the Tier 1 and Tier 2 scan
+continuity IDs (`ScanContinuityId`) don't match. To fix this, run the SharePoint Access scan again,
+import the results, and then run this job again.
 :::
+
+{/* TODO: confirm the plain-language meaning of the Tier 1 and Tier 2 ScanContinuityId mismatch and whether re-running the Access scan resolves it. */}
 
 ## Query for the SP_ResolveActivity Job
 
-The SP_ResolveActivity Job uses the SharePointAccess Data Collector for the following query:
+The SP_ResolveActivity Job uses the
+[SharePointAccess Data Collector](/docs/accessanalyzer/12.0/admin/datacollector/spaa/overview.md)
+for the following query:
 
-- Resolve Activity – Resolves SharePoint activity resources
+- Resolve Activity – Resolves SharePoint activity resources and trustees against the SharePoint
+  Access scan data
 
 Navigate to the **Jobs** > **SP_ResolveActivity** > **Configure** node and select **Queries** to
 view the query.
 
 :::warning
-Don't modify the query. It is preconfigured for this job.
+Don't modify the query. It comes preconfigured for this job.
 :::
 
 ## Output of the SP_ResolveActivity Job
 
-The job returns one row for each resolution stage. The stages run in the following order:
+{/* TODO: state where the results appear (for example, the Results node) and what to do when a stage reports Failed or an Unresolved value of -1. */}
+
+The job returns one row for each resolution stage. Each stage is named after the database table, or
+table and column, that it updates. See the
+[Standard Reference Tables & Views for the SPAA Data Collector](/docs/accessanalyzer/12.0/admin/datacollector/spaa/standardtables.md)
+topic for table descriptions. The stages run in the following order:
 
 | Stage | What it resolves |
 | --- | --- |
@@ -66,5 +80,5 @@ Each row has the following columns:
 | --- | --- |
 | Stage | The resolution stage |
 | Resolved | The number of rows this run resolved for the stage |
-| Unresolved | The number of rows still unresolved after the run. A value of `-1` means the count couldn't be measured |
+| Unresolved | The number of rows still unresolved after the run. A value of `-1` means the job didn't measure the count |
 | Status | **Success**, **Failed**, **Aborted** (the job was canceled), or **Skipped** |
