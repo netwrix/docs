@@ -31,8 +31,9 @@ The options on the Category page are:
 - The **Maintenance** category runs upkeep tasks for the data collector and the Access Analyzer
   database, and has two selections to choose from:
     - Update agent service – Updates the binaries for hosts running the agent service
-    - Resolve SharePoint Activity Resources – Links imported SharePoint activity resources and
-      trustees to the resources and trustees from the imported SharePoint Access scan results. The
+    - Resolve SharePoint Activity Resources – Links imported SharePoint activity (resources,
+      trustees, web applications, site collections, and group membership changes) to the matching
+      entries from the imported SharePoint Access scan results. The
       [SP_ResolveActivity Job](/docs/accessanalyzer/12.0/admin/jobs/instantjobs/sp_resolveactivity.md)
       uses this query.
 

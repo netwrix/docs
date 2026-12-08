@@ -11,10 +11,11 @@ resources and trustees collected by the SharePoint Access scans. It maps activit
 trustees, web applications, and site collections to the entries those scans collected, then updates
 the resource and trustee IDs on activity events and group membership changes.
 
-Run this job after you import SharePoint Access or SharePoint Activity scan results, or whenever
-SharePoint activity data doesn't link to the resources and trustees from the SharePoint Access
-scans, for example when you imported activity before the access scan data. The symptom is empty
-resource or trustee IDs in the SA_SPAC_ActivityEvents and SA_SPAC_GroupMembershipChanges tables.
+Run this job after you import both the SharePoint Access and SharePoint Activity scan results, and
+again after each later import of either one. Also run it whenever SharePoint activity data doesn't
+link to the resources and trustees from the SharePoint Access scans, for example when you imported
+activity before the access scan data. The symptom is empty resource or trustee IDs in the
+SA_SPAC_ActivityEvents and SA_SPAC_GroupMembershipChanges tables.
 
 The job is available through the Instant Job Library under the SharePoint library. See the
 [Instant Job Wizard](/docs/accessanalyzer/12.0/admin/jobs/instantjobs/overview.md) topic for
@@ -22,15 +23,27 @@ instructions to add this instant job into the Jobs tree.
 
 Runtime Details:
 
-- Dependencies – Run the SharePoint Access scan and the SharePoint Activity scan, and import both
-  into the Access Analyzer database with the **Bulk Import Access Scan Results** and **Bulk Import
-  SharePoint Activity Scan Results** categories of the SharePoint Access Analyzer (SPAA) Data
-  Collector before running this job. See the
+- Dependencies – Run the
+  [2-SPAA_SystemScans Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/2-spaa_systemscans.md)
+  or the
+  [1-SPSEEK_SystemScans Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/1-spseek_systemscans.md),
+  and the
+  [3-SPAC_SystemScans Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/3-spac_systemscans.md),
+  and then their imports: the
+  [5-SPAA_BulkImport Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/5-spaa_bulkimport.md)
+  or the
+  [4-SPSEEK_BulkImport Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/4-spseek_bulkimport.md),
+  and the
+  [6-SPAC_BulkImport Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/6-spac_bulkimport.md).
+  Run all of them before running this job. The SPAA and SPAC imports use the **Bulk Import Access
+  Scan Results** and **Bulk Import SharePoint Activity Scan Results** categories of the SharePoint
+  Access Analyzer (SPAA) Data Collector. See the
   [SPAA: Category](/docs/accessanalyzer/12.0/admin/datacollector/spaa/category.md) topic for more
   information.
 - Target Hosts – One or more SharePoint hosts whose activity data you want to resolve. Assign them
   on the job's **Configure** > **Hosts** node
-- Scheduling – Run as needed, after each SharePoint Access scan or SharePoint Activity scan import
+- Scheduling – Run as needed, after each import by the 5-SPAA_BulkImport Job, the
+  4-SPSEEK_BulkImport Job, or the 6-SPAC_BulkImport Job
 - History Retention – Not supported. Turn it off
 - Multi-console Support – Not supported
 - Additional Notes – The job doesn't run any analysis or action tasks. It only runs the
@@ -40,9 +53,9 @@ Runtime Details:
 The job resolves activity only after you import the host's SharePoint Access scan results. If you
 haven't imported the host's most recent SharePoint Access scan results with **Bulk Import Access
 Scan Results**, the job reports every stage as **Skipped** and changes nothing. This protects against linking activity
-to the wrong resources and trustees. To fix this, run the **Bulk Import Access Scan Results**
-category for the host, and then run this job again. If the host has no scan data, run the
-SharePoint Access scan first.
+to the wrong resources and trustees. To fix this, run the 5-SPAA_BulkImport Job (the **Bulk
+Import Access Scan Results** category) for the host, and then run this job again. If the host has no
+scan data, run the 2-SPAA_SystemScans Job or the 1-SPSEEK_SystemScans Job first.
 :::
 
 ## Query for the SP_ResolveActivity Job
@@ -90,13 +103,14 @@ Each row has the following columns:
 | --- | --- |
 | Stage | The resolution stage |
 | Resolved | The number of rows this run resolved for the stage |
-| Unresolved | The number of rows still unresolved after the run. A value of `-1` means the job couldn't count the unresolved rows for that stage. The job logs a warning with the cause. Check the **Messages** table, then run the job again |
+| Unresolved | The number of rows still unresolved after the run. A value of `-1` means the job couldn't count the unresolved rows for that stage. The job logs a warning with the cause. Check the **Jobs** > **SP_ResolveActivity** > **Status** > **Messages** table, and then run the job again |
 | Status | **Success**, **Failed**, **Aborted**, or **Skipped** |
 
 The **Status** values mean the following:
 
 - **Success** – The stage finished. Check **Unresolved** for rows the job couldn't match
-- **Failed** – The stage stopped with an error. See the following paragraph to review the errors
+- **Failed** – The stage stopped with an error. Review the errors in the **Messages** table or the
+  job log
 - **Aborted** – You canceled the job
 - **Skipped** – The stage didn't run, either because you haven't imported the host's most recent
   SharePoint Access scan results or because an earlier stage failed
