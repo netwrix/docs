@@ -28,10 +28,11 @@ The options on the Category page are:
     - Scan SharePoint Activity – Scans SharePoint activity log files
     - Bulk Import SharePoint Activity Scan Results – Imports SharePoint activity into the Access
       Analyzer database
-- The **Maintenance** category has two selections to choose from:
+- The **Maintenance** category runs upkeep tasks for the data collector and the Access Analyzer
+  database, and has two selections to choose from:
     - Update agent service – Updates the binaries for hosts running the agent service
-    - Resolve SharePoint Activity Resources – Resolves unresolved activity resources and trustees
-      against imported access data. The
+    - Resolve SharePoint Activity Resources – Links imported SharePoint activity resources and
+      trustees to the resources and trustees from the imported SharePoint Access scan results. The
       [SP_ResolveActivity Job](/docs/accessanalyzer/12.0/admin/jobs/instantjobs/sp_resolveactivity.md)
       uses this query.
 
