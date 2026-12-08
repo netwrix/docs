@@ -9,10 +9,12 @@ sidebar_position: 80
 The SP_ResolveActivity Job links SharePoint activity data in the Access Analyzer database to the
 resources and trustees collected by the SharePoint Access scans. It maps activity resources,
 trustees, web applications, and site collections to the entries those scans collected, then updates
-the resource and trustee IDs on activity events and group membership changes. Run it when SharePoint
-activity data doesn't link to the resources and trustees from the SharePoint Access scans, for
-example when you imported activity before the access scan data. The job is available through the
-Instant Job Library under the SharePoint library. See the
+the resource and trustee IDs on activity events and group membership changes.
+
+Run this job when SharePoint activity data doesn't link to the resources and trustees from the
+SharePoint Access scans, for example when you imported activity before the access scan data.
+
+The job is available through the Instant Job Library under the SharePoint library. See the
 [Instant Job Wizard](/docs/accessanalyzer/12.0/admin/jobs/instantjobs/overview.md) topic for
 instructions to add this instant job into the Jobs tree.
 
@@ -31,12 +33,12 @@ Runtime Details:
   Resolve Activity Resources query task
 
 :::note
-The job skips every stage and reports each as **Skipped** when the Tier 1 and Tier 2 scan
-continuity IDs (`ScanContinuityId`) don't match. To fix this, run the SharePoint Access scan again,
-import the results, and then run this job again.
+The job resolves activity only when the SharePoint Access data in the Access Analyzer database came
+from the scan the host holds. If the host's scan data was replaced or reset since the last
+import, or the host holds no scan data, the job skips every stage, reports each as **Skipped**, and
+changes nothing. This protects against linking activity to the wrong resources and trustees. To fix
+this, run the SharePoint Access bulk import for the host, and then run this job again.
 :::
-
-{/* TODO: confirm the plain-language meaning of the Tier 1 and Tier 2 ScanContinuityId mismatch and whether re-running the Access scan resolves it. */}
 
 ## Query for the SP_ResolveActivity Job
 
@@ -48,8 +50,8 @@ for the following query:
   SharePoint Access scan data
 
 Navigate to the **Jobs** > **SP_ResolveActivity** > **Configure** node and select **Queries** to
-view the query. In the SharePoint Access Auditor Data Collector Wizard, the query is on the
-**Category** page under **Maintenance**.
+view the query. In the SharePoint Access Auditor Data Collector Wizard (the wizard for the
+SharePointAccess Data Collector), the query is on the **Category** page under **Maintenance**.
 
 :::warning
 Don't modify the query. It comes preconfigured for this job.
@@ -62,7 +64,8 @@ Don't modify the query. It comes preconfigured for this job.
 The job returns one row for each resolution stage. Each stage is named after the database table, or
 table and column, that it updates. See the
 [Standard Reference Tables & Views for the SPAA Data Collector](/docs/accessanalyzer/12.0/admin/datacollector/spaa/standardtables.md)
-topic for table descriptions. The stages run in the following order:
+topic for more information on the SharePoint activity tables. The stages run in the following
+order:
 
 | Stage | What it resolves |
 | --- | --- |
