@@ -20,7 +20,7 @@ Runtime Details:
   into the Access Analyzer database, before running this job
 - Target Hosts – SharePoint host whose activity data you want to resolve
 - Scheduling – Run as needed, after each SharePoint Access scan import
-- History Retention – Not supported and should be turned off
+- History Retention – Not supported. Turn it off
 - Multi-console Support – Not supported
 - Additional Notes – The job doesn't run any analysis or action tasks. It only runs the
   Resolve Activity query task
@@ -65,6 +65,6 @@ Each row has the following columns:
 | Column | Description |
 | --- | --- |
 | Stage | The resolution stage |
-| Resolved | The number of rows resolved by this run for the stage |
+| Resolved | The number of rows this run resolved for the stage |
 | Unresolved | The number of rows still unresolved after the run. A value of `-1` means the count couldn't be measured |
 | Status | **Success**, **Failed**, **Aborted** (the job was canceled), or **Skipped** |
