@@ -35,7 +35,7 @@ Runtime Details:
   [4-SPSEEK_BulkImport Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/4-spseek_bulkimport.md),
   and the
   [6-SPAC_BulkImport Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/6-spac_bulkimport.md).
-  Run all of them before running this job. The SPAA and SPAC imports use the **Bulk Import Access
+  Run all of them before running this job. The 5-SPAA_BulkImport and 6-SPAC_BulkImport Jobs use the **Bulk Import Access
   Scan Results** and **Bulk Import SharePoint Activity Scan Results** categories of the SharePoint
   Access Analyzer (SPAA) Data Collector. See the
   [SPAA: Category](/docs/accessanalyzer/12.0/admin/datacollector/spaa/category.md) topic for more
