@@ -47,9 +47,7 @@ For the complete list of default Administrators Groups and the full breakdown of
    - **Enforce login IP restrictions:** Restrict login attempts to specific IP addresses.
    - **Require password change at next login:** Force the administrator to change their password at first login.
 
-:::warning
-The **Require password change at next login** setting is ignored if **Enforce All Administrator Password Security at Next Login** is enabled for Active Directory imported users or for SSO users (Azure and OKTA).
-:::
+    > **IMPORTANT:** The **Require password change at next login** setting is ignored if **Enforce All Administrator Password Security at Next Login** is enabled for Active Directory imported users or for SSO users (Azure and OKTA).
 
 4. Optional: Enable additional settings as needed:
    - **Failed Login Alert:** Receive alerts for failed login attempts.
@@ -63,6 +61,4 @@ The **Require password change at next login** setting is ignored if **Enforce Al
    - Provide a group name, select roles, add a description, and assign administrators.
    - Endpoint Protector ships with several default Administrators Groups, including **Read Only Administrators**, **Device Control Administrators**, **Helpdesk**, and **Maintenance Administrators**. See [Administrators Groups](/docs/endpointprotector/admin/systemconfiguration/adminandaccess#administrators-groups) for the complete list, a screenshot of this section, and the sections each group can access.
 
-:::note
-The **Read Only** role cannot be combined with any other roles. The **Support** section is always available to all administrators, regardless of assigned roles. For the full breakdown of which permissions each role grants, see the [User Role Matrix](/docs/endpointprotector/admin/systemconfiguration/adminandaccess#user-role-matrix).
-:::
+> **NOTE:** The **Read Only** role cannot be combined with any other roles. The **Support** section is always available to all administrators, regardless of assigned roles. For the full breakdown of which permissions each role grants, see the [User Role Matrix](/docs/endpointprotector/admin/systemconfiguration/adminandaccess#user-role-matrix).

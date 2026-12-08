@@ -44,6 +44,4 @@ Once the allowlist is assigned to the policy, the Content Aware Protection polic
 
 For the full reference, see [Denylists and Allowlists](/docs/endpointprotector/configuration/denylistsallowlists/overview) and [Allowed Files](/docs/endpointprotector/configuration/denylistsallowlists/allowlists#allowed-files).
 
-:::note
-Allowed Files allowlists exclude specific files by file identity, not by file type or location. If you instead want to exclude entire categories of low-risk file types (such as media or archive files) from inspection, use a [MIME Type](/docs/endpointprotector/configuration/denylistsallowlists/allowlists#mime-type) allowlist instead — several are defined by default.
-:::
+> **NOTE:** Allowed Files allowlists exclude specific files by file identity, not by file type or location. If you instead want to exclude entire categories of low-risk file types (such as media or archive files) from inspection, use a [MIME Type](/docs/endpointprotector/configuration/denylistsallowlists/allowlists#mime-type) allowlist instead — several are defined by default.

@@ -20,18 +20,14 @@ tags:
   - kb
 ---
 
-:::danger
-The procedures and instructions provided in this document are intended for use by experienced administrators. Proceeding with these steps is done entirely at your own risk. Netwrix is not responsible for any data loss, system instability, or other issues that may arise from following these instructions. Ensure that you have a complete backup of your system before making any changes.
-:::
+> **IMPORTANT:** The procedures and instructions provided in this document are intended for use by experienced administrators. Proceeding with these steps is done entirely at your own risk. Netwrix is not responsible for any data loss, system instability, or other issues that may arise from following these instructions. Ensure that you have a complete backup of your system before making any changes.
 
 ## Overview
 
 This article outlines the steps to boot the Endpoint Protector (EPP) On-Prem appliance into single-user (recovery) mode to change the `epproot` user password and optimize appliance performance. These steps apply only to **on-premises** deployments.  
 They do **not** work for appliances hosted in cloud environments.
 
-:::note
-This procedure changes the `epproot` Linux user account password used for SSH and console access to the appliance. It's separate from the **Backend Console Setup Password**, an optional web UI safeguard that gates access to the Backend Console view. See [Backend Console Setup Password](/docs/endpointprotector/admin/systemconfiguration/systemsecurity#backend-console-setup-password) for that feature — don't confuse the two when troubleshooting access issues.
-:::
+> **NOTE:** This procedure changes the `epproot` Linux user account password used for SSH and console access to the appliance. It is separate from the **Backend Console Setup Password**, an optional web UI safeguard that gates access to the Backend Console view. See [Backend Console Setup Password](/docs/endpointprotector/admin/systemconfiguration/systemsecurity#backend-console-setup-password) for that feature — do not confuse the two when troubleshooting access issues.
 
 ---
 
@@ -56,9 +52,7 @@ This procedure changes the `epproot` Linux user account password used for SSH an
    passwd epproot
    ```
 
-   :::note
-   When requested, input the new password.
-   :::
+    > **NOTE:** When requested, input the new password.
 
 5. Reboot the appliance with the command:
 
@@ -74,9 +68,7 @@ This procedure changes the `epproot` Linux user account password used for SSH an
    sudo su
    ```
 
-   :::note
-   When requested, use the password for the `epproot` user.
-   :::
+    > **NOTE:** When requested, use the password for the `epproot` user.
 
 8. Backup the **Nginx**, **MySQL**, and **PHP-FPM** configuration files:
 
@@ -86,9 +78,7 @@ This procedure changes the `epproot` Linux user account password used for SSH an
    cp -p /opt/alt/php56/etc/php-fpm.conf{,.bkp}
    ```
 
-   :::note
-   The `{,.bkp}` syntax creates a copy of each file in the same location with `.bkp` appended, preserving metadata (permissions, ownership, and timestamps).
-   :::
+    > **NOTE:** The `{,.bkp}` syntax creates a copy of each file in the same location with `.bkp` appended, preserving metadata (permissions, ownership, and timestamps).
 
 9. Run the following command and note down the number of CPU cores and the memory assigned to the VM:
 
@@ -221,8 +211,6 @@ This procedure changes the `epproot` Linux user account password used for SSH an
 
 14. If any of the services fail to start, review the relevant configuration files for errors.  
 
-    :::note
-    You can restore the backup files created in Step 8 if necessary.
-    :::
+    > **NOTE:** You can restore the backup files created in Step 8 if necessary.
 
 ---

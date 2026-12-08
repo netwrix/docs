@@ -37,14 +37,10 @@ For the full reference, see [Enforced Encryption Settings](/docs/endpointprotect
 2. Under **File Tracing and Shadowing**, enable both **File Tracing** and **File Shadowing**.
 3. Go to **Enforced Encryption** > **EasyLock** and enable the **File Tracing** option.
 
-:::note
-The global (Device Control) **File Tracing** and **File Shadowing** settings and the EasyLock-specific **File Tracing** setting are independent — enabling one doesn't automatically enable the other. Enable both if you need file tracing and shadowing to apply to Enforced Encryption transfers.
-:::
+> **NOTE:** The global (Device Control) **File Tracing** and **File Shadowing** settings and the EasyLock-specific **File Tracing** setting are independent — enabling one does not automatically enable the other. Enable both if you need file tracing and shadowing to apply to Enforced Encryption transfers.
 
-:::tip
-Whether File Tracing data for EasyLock transfers reaches the server immediately depends on whether the Endpoint Protector Client is present on the computer where the transfer occurs:
-- **Client present:** Tracing data sends to the Endpoint Protector Server automatically, regardless of whether File Tracing is enabled for that specific computer through Device Control.
-- **Client not present:** Tracing data is stored locally on the device in encrypted form, and sends later from any other computer with the Endpoint Protector Client installed. Enable **Offline File Tracing** (an extension of File Tracing in the same Enforced Encryption Settings section) to support this scenario.
-
-File Shadowing for EasyLock transfers, by contrast, is always a real-time event — no shadowing information is ever stored on the device — and requires both the Endpoint Protector Client to be present and File Shadowing enabled on that computer through Device Control.
-:::
+> **NOTE:** Whether File Tracing data for EasyLock transfers reaches the server immediately depends on whether the Endpoint Protector Client is present on the computer where the transfer occurs:
+> - **Client present:** Tracing data sends to the Endpoint Protector Server automatically, regardless of whether File Tracing is enabled for that specific computer through Device Control.
+> - **Client not present:** Tracing data is stored locally on the device in encrypted form, and sends later from any other computer with the Endpoint Protector Client installed. Enable **Offline File Tracing** (an extension of File Tracing in the same Enforced Encryption Settings section) to support this scenario.
+>
+> File Shadowing for EasyLock transfers, by contrast, is always a real-time event — no shadowing information is ever stored on the device — and requires both the Endpoint Protector Client to be present and File Shadowing enabled on that computer through Device Control.

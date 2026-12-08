@@ -37,7 +37,7 @@ Netwrix Endpoint Protector Server includes a session timeout feature for the Adm
    - **Session Timeout**: Set the amount of time (between `5` and `60` minutes) a user can be inactive before the session expires.
    - **Timeout Counter**: Set the countdown duration (between `5` seconds and one minute less than the Session Timeout) for the session timeout warning.
 
-> **NOTE:** If **Session Timeout** is set to `5` minutes and **Timeout Counter** is set to `60` seconds, after `4` minutes of inactivity a pop-up window will notify you that you will be logged out in `60` seconds.
+    > **NOTE:** If **Session Timeout** is set to `5` minutes and **Timeout Counter** is set to `60` seconds, after `4` minutes of inactivity a pop-up window will notify you that you will be logged out in `60` seconds.
 
 3. If no activity occurs during the countdown, Netwrix Endpoint Protector displays a message indicating the session will expire. You can choose to log out or continue your session, which resets the session timeout interval.  
    ![Session expiration warning in Endpoint Protector Management Console](../0-images/ka0Qk000000ESnd_0EMQk00000C7LTp.png)

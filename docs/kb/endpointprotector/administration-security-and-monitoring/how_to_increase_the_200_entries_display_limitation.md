@@ -23,9 +23,7 @@ The default limit of 200 entries is set to improve Endpoint Protector server per
 
 ## Instructions
 
-:::warning
-Use this feature wisely. Large search results can impact overall server performance. To improve server performance for large queries, Netwrix strongly recommends increasing the assigned EPP Server sizing.
-:::
+> **IMPORTANT:** Use this feature wisely. Large search results can impact overall server performance. To improve server performance for large queries, Netwrix strongly recommends increasing the assigned EPP Server sizing.
 
 To increase the display limit, follow these steps:
 

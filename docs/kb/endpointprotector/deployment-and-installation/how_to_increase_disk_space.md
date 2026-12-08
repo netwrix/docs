@@ -63,7 +63,7 @@ These instructions apply only to **on-premises** EPP appliances.
 
    ![Partition listing screenshot](../0-images/a05c59666d4d5d06b571009b1e7309e5.png)
 
-   > **NOTE:** The last partition may vary depending on your environment.
+    > **NOTE:** The last partition may vary depending on your environment.
 
 5. **Stop Endpoint Protector services**.
 
@@ -81,7 +81,7 @@ These instructions apply only to **on-premises** EPP appliances.
    pkill -f run_workers.php
    ```
 
-   > **NOTE:** If a service is not running, proceed to the next command.
+    > **NOTE:** If a service is not running, proceed to the next command.
 
 6. **Unmount the identified partition**.
 
@@ -109,7 +109,9 @@ These instructions apply only to **on-premises** EPP appliances.
      ```bash
      resizepart 3 100%
      ```
+
      > **NOTE:** If prompted about available space, type `fix` to continue.
+
    - Run `p` again to verify the new partition size:
      ```bash
      p

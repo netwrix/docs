@@ -57,8 +57,8 @@ If the EPP Client cannot communicate with the EPP Server at all, this remote met
 
 8. Under the events, locate the uploaded artifact or client logs and click **Download**.
 
-   > **NOTE:**
-   > The artifact may not be available for immediate download and may display a "File not found" error. It can take 20–30 minutes before the file is ready to download.
+    > **NOTE:**
+    > The artifact may not be available for immediate download and may display a "File not found" error. It can take 20–30 minutes before the file is ready to download.
 
    ![Artifact or client logs available for download](../0-images/servlet_image_823648e31f8f.png)
 

@@ -12,7 +12,7 @@ Use the search function above to find specific articles or browse through all En
 
 ## Need Help?
 
-If you can't find what you're looking for:
+If you cannot find what you are looking for:
 1. Use the search function above
 2. Check the main Endpoint Protector documentation
 3. Contact [Netwrix support](https://www.netwrix.com/support.html)

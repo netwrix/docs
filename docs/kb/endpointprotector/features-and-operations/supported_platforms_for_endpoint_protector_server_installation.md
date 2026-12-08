@@ -46,6 +46,4 @@ Server virtualization compatibility is a separate question from **version suppor
   - **macOS**: the current release plus the three prior major versions (n-3), aligned with Apple's three-year maintenance cycle.
   - **Linux**: Ubuntu LTS and Red Hat Enterprise Linux versions within their official support lifecycle; other distributions require a Feature Request via Netwrix Support.
 
-:::note
-Only the **latest** EPP Agent version is fully (Active) supported at any given time — all other agent versions are in Limited or Discontinued support. Netwrix Support requires reproducing issues on the latest agent version before proceeding with a support case.
-:::
+> **NOTE:** Only the **latest** EPP Agent version is fully (Active) supported at any given time — all other agent versions are in Limited or Discontinued support. Netwrix Support requires reproducing issues on the latest agent version before proceeding with a support case.
