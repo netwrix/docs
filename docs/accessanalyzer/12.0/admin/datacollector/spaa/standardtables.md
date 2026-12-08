@@ -99,6 +99,9 @@ Data Collector:
 
 ## SharePoint Activity Auditing Tables & Views
 
+Resolving links each activity row to the matching resource or trustee from the SharePoint Access
+scan data.
+
 The tables and their associated views are:
 
 **Activity Changes Tables (SPAC)**
@@ -120,7 +123,7 @@ The
 fills in the resource and trustee IDs in the SA_SPAC_ActivityEvents, SA_SPAC_ActivityResources,
 SA_SPAC_ActivitySiteCollections, SA_SPAC_ActivityTrustees, SA_SPAC_ActivityWebApplications, and
 SA_SPAC_GroupMembershipChanges tables when it resolves the activity against the SharePoint Access
-scan data. Until the job runs, these IDs are empty.
+scan data. Rows imported after the job's last run have empty IDs until you run the job again.
 
 Views are the recommended way for Access Analyzer users to obtain the information gathered by the
 SPAA Data Collector. They contain additional information for building queries. The following

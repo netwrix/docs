@@ -6,8 +6,8 @@ sidebar_position: 80
 
 # SP_ResolveActivity Job
 
-The SP_ResolveActivity Job links SharePoint activity data in the Access Analyzer database to the
-resources and trustees collected by the SharePoint Access scans. It maps activity resources,
+The SP_ResolveActivity instant job links SharePoint activity data in the Access Analyzer database to
+the resources and trustees collected by the SharePoint Access scans. It maps activity resources,
 trustees, web applications, and site collections to the entries those scans collected, then updates
 the resource and trustee IDs on activity events and group membership changes.
 
@@ -23,21 +23,23 @@ instructions to add this instant job into the Jobs tree.
 
 Runtime Details:
 
-- Dependencies – Run the
-  [2-SPAA_SystemScans Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/2-spaa_systemscans.md)
-  or the
-  [1-SPSEEK_SystemScans Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/1-spseek_systemscans.md),
-  and the
-  [3-SPAC_SystemScans Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/3-spac_systemscans.md),
-  and then their imports: the
-  [5-SPAA_BulkImport Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/5-spaa_bulkimport.md)
-  or the
-  [4-SPSEEK_BulkImport Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/4-spseek_bulkimport.md),
-  and the
-  [6-SPAC_BulkImport Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/6-spac_bulkimport.md).
-  Run all of them before running this job. The 5-SPAA_BulkImport and 6-SPAC_BulkImport Jobs use the
-  **Bulk Import Access Scan Results** and **Bulk Import SharePoint Activity Scan Results**
-  categories of the SharePoint Access Analyzer (SPAA) Data Collector. See the
+- Dependencies – Run the following jobs, in this order, before running this job:
+    1. The
+       [2-SPAA_SystemScans Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/2-spaa_systemscans.md)
+       or the
+       [1-SPSEEK_SystemScans Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/1-spseek_systemscans.md)
+    2. The
+       [3-SPAC_SystemScans Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/3-spac_systemscans.md)
+    3. The
+       [5-SPAA_BulkImport Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/5-spaa_bulkimport.md)
+       or the
+       [4-SPSEEK_BulkImport Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/4-spseek_bulkimport.md)
+    4. The
+       [6-SPAC_BulkImport Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/6-spac_bulkimport.md)
+
+  The 5-SPAA_BulkImport and 6-SPAC_BulkImport Jobs use the **Bulk Import Access Scan Results** and
+  **Bulk Import SharePoint Activity Scan Results** categories of the SharePoint Access Analyzer
+  (SPAA) Data Collector. See the
   [SPAA: Category](/docs/accessanalyzer/12.0/admin/datacollector/spaa/category.md) topic for more
   information.
 - Target Hosts – One or more SharePoint hosts whose activity data you want to resolve. Assign them
@@ -50,12 +52,12 @@ Runtime Details:
   Resolve SharePoint Activity Resources query task
 
 :::note
-The job resolves activity only after you import the host's SharePoint Access scan results. If you
-haven't imported the host's most recent SharePoint Access scan results with **Bulk Import Access
-Scan Results**, the job reports every stage as **Skipped** and changes nothing. This protects
-against linking activity to the wrong resources and trustees. To fix this, run the 5-SPAA_BulkImport Job (the **Bulk
-Import Access Scan Results** category) for the host, and then run this job again. If the host has no
-scan data, run the 2-SPAA_SystemScans Job or the 1-SPSEEK_SystemScans Job first.
+The job resolves activity only after you import the host's most recent SharePoint Access scan
+results. If you haven't, the job reports every stage as **Skipped** and changes nothing. This
+protects against linking activity to the wrong resources and trustees. To fix this, run the
+5-SPAA_BulkImport Job or the 4-SPSEEK_BulkImport Job for the host, and then run this job again. If
+the host has no scan data, run the 2-SPAA_SystemScans Job or the 1-SPSEEK_SystemScans Job first,
+and then the matching bulk import job.
 :::
 
 ## Query for the SP_ResolveActivity Job
@@ -92,10 +94,10 @@ order:
 | SA_SPAC_ActivityTrustees | Activity trustees mapped to the trustees collected by the SharePoint Access scans |
 | SA_SPAC_ActivityWebApplications | Web applications referenced by activity, mapped to the web applications collected by the SharePoint Access scans |
 | SA_SPAC_ActivitySiteCollections | Site collections referenced by activity, mapped to the site collections collected by the SharePoint Access scans |
-| SA_SPAC_ActivityEvents.ResourceID | Resource IDs on activity events |
-| SA_SPAC_ActivityEvents.TrusteeID | Trustee IDs on activity events |
-| SA_SPAC_GroupMembershipChanges.GroupTrusteeID | Group trustee IDs on group membership changes |
-| SA_SPAC_GroupMembershipChanges.MemberTrusteeID | Member trustee IDs on group membership changes |
+| SA_SPAC_ActivityEvents.ResourceID | Resource IDs on activity events, set from the resolved activity resources |
+| SA_SPAC_ActivityEvents.TrusteeID | Trustee IDs on activity events, set from the resolved activity trustees |
+| SA_SPAC_GroupMembershipChanges.GroupTrusteeID | Group trustee IDs on group membership changes, set from the resolved activity trustees |
+| SA_SPAC_GroupMembershipChanges.MemberTrusteeID | Member trustee IDs on group membership changes, set from the resolved activity trustees |
 
 Each row has the following columns:
 
@@ -103,7 +105,7 @@ Each row has the following columns:
 | --- | --- |
 | Stage | The resolution stage |
 | Resolved | The number of rows this run resolved for the stage |
-| Unresolved | The number of rows still unresolved after the run. A value of `-1` means the job couldn't count the unresolved rows for that stage. The job logs a warning with the cause. Check the **Jobs** > **SP_ResolveActivity** > **Status** > **Messages** table, and then run the job again |
+| Unresolved | The number of rows still unresolved after the run. A value of `-1` means the job couldn't count the unresolved rows for that stage. The job logs a warning with the cause. Check the **Jobs** > **SP_ResolveActivity** > **Status** > **Messages** table, fix the cause, and then run the job again |
 | Status | **Success**, **Failed**, **Aborted**, or **Skipped** |
 
 The **Status** values mean the following:
@@ -117,6 +119,7 @@ The **Status** values mean the following:
 
 If a stage reports **Failed**, the job logs the errors and warnings. To review them, select the
 **Jobs** > **SP_ResolveActivity** > **Status** > **Messages** table, or select the
-**SP_ResolveActivity** job in the Jobs tree and click **View Log**. See the [Status](/docs/accessanalyzer/12.0/admin/jobs/job/status.md) and
+**SP_ResolveActivity** job in the Jobs tree and click **View Log**. See the
+[Status](/docs/accessanalyzer/12.0/admin/jobs/job/status.md) and
 [Jobs](/docs/accessanalyzer/12.0/admin/jobs/job/overview.md) topics for more information. After
 you fix the cause, run the job again.
