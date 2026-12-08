@@ -135,7 +135,7 @@ A scan of every source tests such sources again before it starts, and reads each
 
 A partly read source lists what it didn't read in lines that start "Not scanned:" and "To fix:". Where a platform refused some items, the source shows **Details** and **Export**.
 
-**Details** opens the list, grouped by reason with a count for each, and each item with what the platform answered in a word: **Refused**, **Locked**, **Not found**, **Slowed down**, or **No answer**. One line under the list gives the platform's own answers for Netwrix Support. **Show all** lists the rest, and a long list has a search box, "Search by item or reason". **Export** downloads the whole list as a CSV file with **Item**, **Status**, **Code**, and **Reason** columns.
+**Details** opens the list, grouped by reason with a count for each, and each item with what the platform answered in a word: **Refused**, **Locked**, **Not found**, **Slowed down**, or **No answer**. One line under the list gives the platform's own answers for Netwrix Support. **Show all** lists the rest, and a long list has a search box, "Search by item or reason". **Export** downloads the whole list as a CSV file with **Item**, **Status**, **Code**, and **Reason** columns. A very long list is cut short, and for sites its last line says how many more sites weren't read and aren't listed.
 
 ## Activity read over more than one scan
 

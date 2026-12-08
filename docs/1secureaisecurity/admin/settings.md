@@ -105,15 +105,7 @@ A source that runs out of time is read in part, and the scan drawer says "Raise 
 
 ### Retention
 
-Retention shows how long scan results are kept before 1Secure removes them. Netwrix sets these periods. The card shows them under "Set by Netwrix.", and you can't change them.
-
-| Data | Kept for |
-|------|----------|
-| Agent activity | 180 days, counted from when the activity happened. |
-| Trend history | 400 days. |
-| Acknowledged alerts | 90 days, counted from the acknowledgment. Open alerts are never removed. |
-
-The periods may change after the Beta.
+Retention shows how long scan results are kept before 1Secure removes them. Netwrix sets these periods. Each is a number of days. Its info icon says "Set by Netwrix.", and you can't change them.
 
 ### Marked as not AI-related
 

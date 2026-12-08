@@ -24,7 +24,7 @@ The dialog is the same for every platform.
 6. Click **Done**.
 
 :::info
-On the eight Microsoft platforms that share one app registration, the dialog starts with **Sign in with Microsoft** if your 1Secure offers one-click consent. They are Microsoft Entra ID, Azure AI Foundry, Azure RBAC, Microsoft Copilot Studio, Agent 365, Power Platform, SharePoint Online, and SharePoint agents. [Connect every Microsoft source](/docs/1secureaisecurity/configuration/sources/connect-every-microsoft-source.md) covers them together. A Global Administrator or Privileged Role Administrator clicks it, accepts the permissions, and returns to the dialog's test answer with nothing pasted. **Use an app registration instead** opens the fields for an administrator who registers the application themselves.
+On the eight Microsoft platforms that share one app registration, the dialog starts with **Sign in with Microsoft** if your 1Secure offers one-click consent. They are Microsoft Entra ID, Azure AI Foundry, Azure RBAC, Microsoft Copilot Studio, Agent 365, Power Platform, SharePoint Online, and SharePoint agents. [Connect every Microsoft source](/docs/1secureaisecurity/configuration/sources/connect-every-microsoft-source.md) covers them together. A Global Administrator clicks it, accepts the permissions, and returns to the dialog's test answer with nothing pasted. **Use an app registration instead** opens the fields for an administrator who registers the application themselves.
 :::
 
 ### Edit a source
@@ -101,6 +101,7 @@ The Beta connects the platforms 1Secure can reach over the public internet. A se
 * [Microsoft Security Copilot](/docs/1secureaisecurity/configuration/sources/microsoft-security-copilot.md): the Microsoft-built Security Copilot agents that have an Entra agent identity, labeled on the Entra ID credential.
 * [Microsoft Copilot Studio](/docs/1secureaisecurity/configuration/sources/microsoft-copilot-studio.md): Copilot Studio agents across the tenant, and optionally their knowledge sources.
 * [Agent 365](/docs/1secureaisecurity/configuration/sources/agent-365.md): the organization's agent catalog, and which agents the organization registered.
+* [Microsoft Entra Global Secure Access](/docs/1secureaisecurity/configuration/sources/microsoft-entra-global-secure-access.md): the AI apps people reach through Microsoft Entra Internet Access, who reached them, and from which devices. It uses the Entra ID credential.
 * [Microsoft Defender for Endpoint](/docs/1secureaisecurity/configuration/sources/microsoft-defender-for-endpoint.md): the AI tools installed on onboarded machines and who signs in there.
 * [CrowdStrike Falcon](/docs/1secureaisecurity/configuration/sources/crowdstrike-falcon.md): the AI tools Falcon Discover finds installed on each host, and who last signed in there.
 * [Tanium](/docs/1secureaisecurity/configuration/sources/tanium.md): the AI tools Tanium finds on each endpoint and who last signed in there. With Threat Response, it also reads the AI tools run and the AI services called.

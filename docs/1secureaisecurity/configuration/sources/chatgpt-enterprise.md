@@ -54,6 +54,8 @@ With the Compliance API key:
 * Every user in the workspace, for their email, role, and status. The scan shows a user as the owner of what they own, with their role and status on the owner. If AI Security also reads the organization's directory, the user's email matches them to the directory user. The scan doesn't list a user who owns nothing.
 
 
+OpenAI retires custom GPTs on 11 December 2026, or on 28 February 2027 for a workspace with an approved deferral. After that, the scan says "OpenAI has retired custom GPTs, so this workspace's GPTs are shown as last read."
+
 How sharing reads:
 
 | Sharing in ChatGPT | Shown as |

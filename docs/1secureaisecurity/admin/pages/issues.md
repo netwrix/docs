@@ -8,7 +8,7 @@ sidebar_position: 5
 
 The Issues page lists what is wrong now across your agents and identities. Use it to decide what to fix first, to mark an issue resolved, or to make an exception for one.
 
-![Issues page on the Open tab with By action and All issues, the Open issues, Since the last scan, and Fix progress cards, and the By category cards](/images/1secureaisecurity/pages/issues-page.webp)
+![Issues page on the Open tab with By action and All issues, the Open issues, Since the last scan, and Fix progress cards, and a card for each category](/images/1secureaisecurity/pages/issues-page.webp)
 
 ## Cards
 
