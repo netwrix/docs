@@ -239,7 +239,7 @@ These sentences can appear on any permission's line or card.
 |--------------|------------|
 | The Microsoft sign in window closed before it finished. Ask a Global Administrator to select [button]. | Ask a Global Administrator to click the button the sentence names, **Let 1Secure do it** or **Finish Power Platform setup**. |
 | The grant was made, and Microsoft takes a few minutes to apply it, so it isn't recorded yet. Select Test again shortly. | Wait a few minutes, then click **Test again**. |
-| Microsoft can take minutes to apply a role. You can continue while 1Secure checks. | Wait, or carry on. 1Secure tests the sources it opens again for a short while. This shows on a permission's line of the **Connect Microsoft** step while the granted role applies, and the line reads **Applying**. |
+| Microsoft can take minutes to apply a role. You can continue while 1Secure checks. | Wait, or continue. 1Secure tests the sources it opens again for a short while. This shows on a permission's line of the **Connect Microsoft** step while the granted role applies, and the line reads **Applying**. |
 | Entra ID isn't connected with a Microsoft sign in here, so there is nothing to finish. | The Microsoft sign in isn't offered here. Grant the permission yourself, as **Do it yourself** on the card describes. |
 
 On a permission's line or card, a sentence from [First sign-in](#first-sign-in) that ends "so nothing was connected" ends instead with that permission's ending:

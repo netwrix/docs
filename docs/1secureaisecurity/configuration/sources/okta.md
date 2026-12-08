@@ -8,7 +8,7 @@ sidebar_position: 67
 
 Connect Okta so AI Security can read one Okta org's app integrations, their assignments and grants, and the org's API tokens. One source reads one org, so connect each org as its own source. There are two ways to connect:
 
-* **Service app**, recommended. You create an API service app in Okta, grant it read scopes and an admin role, and enter its client ID and private key in AI Security. The app belongs to the org, not to a person. AI Security signs in with the key and reads with a token that lasts one hour and carries only the read scopes below.
+* **Service app**, recommended. You create an API service app in Okta, grant it read scopes and an admin role, and enter its client ID and private key in AI Security. The app belongs to the org, not to a person. AI Security signs in with the key and reads with a token that lasts one hour and carries only the read scopes in [Grant the scopes](#grant-the-scopes).
 * **API token**. A token you create as an Okta admin, which Okta calls an SSWS token. It has no scopes of its own: it acts with the admin role of the person who creates it, and it stops working when that person is deactivated.
 
 ## Before you start

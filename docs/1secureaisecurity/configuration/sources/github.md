@@ -146,7 +146,7 @@ GitHub lists fine-grained personal access tokens only to a GitHub App, so with a
 
 ## Permissions
 
-A GitHub App's permissions are in the table under [Create the GitHub App](#create-the-github-app). A classic token's scopes are below.
+A GitHub App's permissions are in the table under [Create the GitHub App](#create-the-github-app). A classic token's scopes are in the following table.
 
 | Token scope or plan | What AI Security reads with it | Scan without it |
 |---------------------|--------------------------------|-----------------|
