@@ -88,7 +88,7 @@ Each row has the following columns:
 | Stage | The resolution stage |
 | Resolved | The number of rows this run resolved for the stage |
 | Unresolved | The number of rows still unresolved after the run. A value of `-1` means the job couldn't count the rows for that stage, for example because the count after the run failed. The job logs a warning when this happens |
-| Status | **Success**, **Failed**, **Aborted** (you canceled the job), or **Skipped** (the stage didn't run, either because the SharePoint Access data doesn't match the host's current scan data, as the note at the top of this page describes, or because an earlier stage failed) |
+| Status | **Success**, **Failed**, **Aborted** (you canceled the job), or **Skipped** (the stage didn't run, either because the SharePoint Access data doesn't match the host's current scan data, or because an earlier stage failed) |
 
 If a stage reports **Failed**, the job logs the errors and warnings. To review them, select the
 **Jobs** > **SP_ResolveActivity** > **Status** > **Messages** table, or click **View Log** on the
