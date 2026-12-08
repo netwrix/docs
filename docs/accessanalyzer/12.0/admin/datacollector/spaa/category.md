@@ -1,6 +1,6 @@
 ---
 title: "SPAA: Category"
-description: "Choose a query category on the Access Analyzer Category page: SharePoint Access Audits, Sensitive Content, or SharePoint Activity Audits scans and bulk imports."
+description: "Choose a query category on the SPAA Data Collector Category page: SharePoint access, sensitive content, and activity scans, bulk imports, and maintenance tasks."
 sidebar_position: 30
 ---
 
@@ -28,6 +28,13 @@ The options on the Category page are:
     - Scan SharePoint Activity – Scans SharePoint activity log files
     - Bulk Import SharePoint Activity Scan Results – Imports SharePoint activity into the Access
       Analyzer database
+- The **Maintenance** category runs upkeep tasks for the data collector and the Access Analyzer
+  database, and has two selections to choose from:
+    - Update agent service – Updates the binaries for hosts running the agent service
+    - Resolve SharePoint Activity Resources – Links imported SharePoint activity resources and
+      trustees to the resources and trustees from the imported SharePoint Access scan results. The
+      [SP_ResolveActivity Job](/docs/accessanalyzer/12.0/admin/jobs/instantjobs/sp_resolveactivity.md)
+      uses this query.
 
 :::tip
 Remember, the sensitive data discovery options require you to install the Sensitive Data Discovery
