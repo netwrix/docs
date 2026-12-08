@@ -28,7 +28,7 @@ Runtime Details:
 - History Retention – Not supported. Turn it off
 - Multi-console Support – Not supported
 - Additional Notes – The job doesn't run any analysis or action tasks. It only runs the
-  Resolve Activity query task
+  Resolve Activity Resources query task
 
 :::note
 The job skips every stage and reports each as **Skipped** when the Tier 1 and Tier 2 scan
@@ -44,11 +44,12 @@ The SP_ResolveActivity Job uses the
 [SharePointAccess Data Collector](/docs/accessanalyzer/12.0/admin/datacollector/spaa/overview.md)
 for the following query:
 
-- Resolve Activity – Resolves SharePoint activity resources and trustees against the SharePoint
-  Access scan data
+- Resolve Activity Resources – Resolves SharePoint activity resources and trustees against the
+  SharePoint Access scan data
 
 Navigate to the **Jobs** > **SP_ResolveActivity** > **Configure** node and select **Queries** to
-view the query.
+view the query. In the SharePoint Access Auditor Data Collector Wizard, the query is on the
+**Category** page under **Maintenance**.
 
 :::warning
 Don't modify the query. It comes preconfigured for this job.
