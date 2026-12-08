@@ -33,11 +33,12 @@ Runtime Details:
   Resolve Activity Resources query task
 
 :::note
-The job resolves activity only when the SharePoint Access data in the Access Analyzer database came
-from the scan the host holds. If the host's scan data was replaced or reset since the last
+The job resolves activity only when the SharePoint Access data in the Access Analyzer database
+matches the latest SharePoint Access scan data stored for the host. If the host's scan data was replaced or reset since the last
 import, or the host holds no scan data, the job skips every stage, reports each as **Skipped**, and
 changes nothing. This protects against linking activity to the wrong resources and trustees. To fix
-this, run the SharePoint Access bulk import for the host, and then run this job again.
+this, run the **Bulk Import Access Scan Results** category for the host, and then run this job
+again.
 :::
 
 ## Query for the SP_ResolveActivity Job
@@ -46,8 +47,8 @@ The SP_ResolveActivity Job uses the
 [SharePointAccess Data Collector](/docs/accessanalyzer/12.0/admin/datacollector/spaa/overview.md)
 for the following query:
 
-- Resolve Activity Resources – Resolves SharePoint activity resources and trustees against the
-  SharePoint Access scan data
+- Resolve Activity Resources – Resolves SharePoint activity resources, trustees, web applications,
+  site collections, and group membership changes against the SharePoint Access scan data
 
 Navigate to the **Jobs** > **SP_ResolveActivity** > **Configure** node and select **Queries** to
 view the query. In the SharePoint Access Auditor Data Collector Wizard (the wizard for the
@@ -64,7 +65,7 @@ Don't modify the query. It comes preconfigured for this job.
 The job returns one row for each resolution stage. Each stage is named after the database table, or
 table and column, that it updates. See the
 [Standard Reference Tables & Views for the SPAA Data Collector](/docs/accessanalyzer/12.0/admin/datacollector/spaa/standardtables.md)
-topic for more information on the SharePoint activity tables. The stages run in the following
+topic for more information on the SA_SPAC_ActivityEvents table. The stages run in the following
 order:
 
 | Stage | What it resolves |
