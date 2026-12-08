@@ -6,4 +6,10 @@ sidebar_position: 20
 
 # PPE Notification Service
 
-During Password Policy Enforcer Client installation, assuming you check the "Windows notifications" component to be installed, the PPENotificationService.exe file also gets installed. You can use it to trigger test notification or run a self test to check system configuration.
+During the Password Policy Client installation, select the **Windows notifications** component to also install `PPENotificationService.exe`. You can use it to trigger a test notification or run a self test that checks the system configuration.
+
+You can trigger a test notification by running the following command:
+
+```powershell
+& 'C:\Program Files\Netwrix\Password Policy Enforcer\PPENotificationService.exe' --test-notification
+```
