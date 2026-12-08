@@ -14,3 +14,10 @@ You can trigger a test notification by running the following command:
 & 'C:\Program Files\Netwrix\Password Policy Enforcer\PPENotificationService.exe' `
     --test-notification
 ```
+
+Alternatively, you can run a self test via the following command:
+
+```powershell
+& 'C:\Program Files\Netwrix\Password Policy Enforcer\PPENotificationService.exe' `
+    --self-test
+```
