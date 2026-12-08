@@ -103,12 +103,17 @@ The tables and their associated views are:
 
 **Activity Changes Tables (SPAC)**
 
-| Tables                  | Details                                                                                |
-| ----------------------- | -------------------------------------------------------------------------------------- |
-| SA_SPAC_ActivityDates   | Contains a list of all dates of activities collected during scans.                     |
-| SA_SPAC_ActivityEvents  | Contains all of the logged activity events.                                            |
-| SA_SPAC_ActivitySources | Contains a list of all sources of activity collected during scans.                     |
-| SA_SPAC_EventNames      | Contains a list of SharePoint event names, their IDs, and a description of each event. |
+| Tables                          | Details                                                                                                                                                      |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| SA_SPAC_ActivityDates           | Contains a list of all dates of activities collected during scans.                                                                                           |
+| SA_SPAC_ActivityEvents          | Contains all of the logged activity events.                                                                                                                  |
+| SA_SPAC_ActivityResources       | Contains the resources referenced by activity. Each row holds the ID of the matching resource in SA_SPAA_Resources after the resource is resolved.            |
+| SA_SPAC_ActivitySiteCollections | Contains the site collections referenced by activity. Each row holds the ID of the matching resource in SA_SPAA_Resources after the site collection is resolved. |
+| SA_SPAC_ActivitySources         | Contains a list of all sources of activity collected during scans.                                                                                           |
+| SA_SPAC_ActivityTrustees        | Contains the trustees referenced by activity. Each row holds the ID of the matching trustee in SA_SPAA_Trustees after the trustee is resolved.                |
+| SA_SPAC_ActivityWebApplications | Contains the web applications referenced by activity. Each row holds the ID of the matching resource in SA_SPAA_Resources after the web application is resolved. |
+| SA_SPAC_EventNames              | Contains a list of SharePoint event names, their IDs, and a description of each event.                                                                       |
+| SA_SPAC_GroupMembershipChanges  | Contains the group membership changes recorded in activity events. Each row holds the IDs of the matching group and member trustees in SA_SPAA_Trustees after they are resolved. |
 
 Views are the recommended way for Access Analyzer users to obtain the information gathered by the
 SPAA Data Collector. They contain additional information for building queries. The following
