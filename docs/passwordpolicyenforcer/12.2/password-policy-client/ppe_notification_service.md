@@ -8,16 +8,18 @@ sidebar_position: 20
 
 During the Password Policy Client installation, select the **Windows notifications** component to also install `PPENotificationService.exe`. You can use it to trigger a test notification or run a self test that checks the system configuration.
 
-You can trigger a test notification by running the following command:
+You can trigger a test notification popping up on the screen by running the following command:
 
 ```powershell
 & 'C:\Program Files\Netwrix\Password Policy Enforcer\PPENotificationService.exe' `
     --test-notification
 ```
 
-You can also run a self test by running the following command:
+You can also perform a self test with the following command:
 
 ```powershell
 & 'C:\Program Files\Netwrix\Password Policy Enforcer\PPENotificationService.exe' `
     --self-test
 ```
+
+It will generate a report and a log entry, saving them into `C:\Program Files\Netwrix\Password Policy Enforcer\Logs\` and `C:\Program Files\Netwrix\Password Policy Enforcer\Data\`, respectively.
