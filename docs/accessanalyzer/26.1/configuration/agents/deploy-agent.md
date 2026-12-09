@@ -24,7 +24,7 @@ Which steps the command takes on the host depends on how you installed the serve
 | In hybrid mode (a connected install) | Downloads the Kubernetes distribution (k3s) and the agent kit from the server, and installs from them. |
 | In air-gapped mode | Installs from offline media that you copy to the host and name with `--bundle-dir`. |
 
-`nwxctl` has no registry mode, so a server installed from the Netwrix registry isn't supported. Convert it to downloaded media before you add agents to it, on the release that still has the conversion.
+`nwxctl` has no registry mode, so a server installed from the Netwrix registry isn't supported. On the release that still has the conversion, convert it to downloaded media before you add agents to it.
 
 {/* TODO(owner): confirm the wording for registry installs */}
 

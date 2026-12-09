@@ -379,7 +379,7 @@ A cluster that still runs a release with no `nwxctl` pod has no pod to run the u
 
 ### Move to an Older Release
 
-`nwxctl downgrade`, and `nwxctl upgrade --to <older-version> --allow-downgrade`, first stop a connected install that follows a release constraint from following it, because the version poller would otherwise install the newer release again at its next check. After its first line, the command prints:
+On a connected install that follows a release constraint, `nwxctl downgrade` and `nwxctl upgrade --to <older-version> --allow-downgrade` first stop the install from following it, because the version poller would otherwise install the newer release again at its next check. After its first line, the command prints:
 
 ```text
 No longer following 1.*, so the version poller does not upgrade it again. To follow releases again: nwxctl auto-update on 1.*
@@ -397,7 +397,7 @@ sudo nwxctl upgrade-status
 
 The output shows the steps and a state: `Idle`, `Running`, `Held`, `Succeeded`, or `Failed`. A held upgrade names the reason and the command that fixes it: automated sync is off, a host upgrade has not turned sync back on, a database restore holds sync (`Held:  a database restore paused automated sync for netwrix`; finish the restore first), or an upgrade stopped part-way and the version poller won't retry it (`Next: nwxctl upgrade --to <release>` starts it again). Add `--wait` to follow a running upgrade and exit with its code (60 when it is held), or `-o json` for `from`, `to`, `startedAgo`, `state`, `held`, and `steps`, plus `message` and `requiredInstallerVersion` when the run recorded them.
 
-On an air-gapped install, while `sudo nwxctl upgrade --bundle-dir <path>` deploys the release in another session, which turns automated sync off for that part and back on when it's done, or after it stopped before turning sync back on, the state is `Held` with this reason:
+On an air-gapped install, `sudo nwxctl upgrade --bundle-dir <path>` turns automated sync off while it deploys the release and back on when it's done. While it runs in another session, or after it stopped before turning sync back on, the state is `Held` with this reason:
 
 ```text
 Held:  a host upgrade paused automated sync for netwrix and has not turned it back on   Next: wait for it if it is still running; if it stopped, run it again: sudo nwxctl upgrade --bundle-dir DIR; if it ended without restoring sync, run: sudo nwxctl component resume netwrix

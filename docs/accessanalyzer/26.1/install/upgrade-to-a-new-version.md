@@ -291,9 +291,9 @@ Before it changes anything, the command checks that the server runs from offline
 
    Exit code `0` means the cluster runs the new release and every application is healthy. For any other code, see [Upgrade exit codes](#upgrade-exit-codes).
 
-On an air-gapped install, `--bundle-dir` takes the archive or an extracted directory. An archive is unpacked into the media directory first, as for an install, and the unpacked copy is removed after a healthy upgrade. `nwxctl media verify <directory>` checks an extracted directory before you use it. `--allow-downgrade` lifts the "newer version" check for an intentional redeploy of the same version or a downgrade. `--kubeconfig` and `--argocd-namespace` override the defaults if you installed with non-default values. See [The `upgrade` command](installer-reference.md#the-upgrade-command) for every flag.
+On an air-gapped install, `--bundle-dir` takes the archive or an extracted directory. The command unpacks an archive into the media directory first, as for an install, and removes the unpacked copy after a healthy upgrade. `nwxctl media verify <directory>` checks an extracted directory before you use it. `--allow-downgrade` lifts the "newer version" check for an intentional redeploy of the same version or a downgrade. `--kubeconfig` and `--argocd-namespace` override the defaults if you installed with non-default values. See [The `upgrade` command](installer-reference.md#the-upgrade-command) for every flag.
 
-While `sudo nwxctl upgrade --bundle-dir` deploys the release in one session, which turns automated sync off for that part and back on when it's done, or after it stopped before turning sync back on, `nwxctl upgrade-status` in another session shows the state `Held`:
+`sudo nwxctl upgrade --bundle-dir` turns automated sync off while it deploys the release and back on when it's done. While it runs in one session, or after it stopped before turning sync back on, `nwxctl upgrade-status` in another session shows the state `Held`:
 
 ```text
 State: Held
