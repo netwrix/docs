@@ -22,4 +22,4 @@ You can also perform a self test with the following command:
     --self-test
 ```
 
-It will generate a report and a log entry, saving them into `C:\Program Files\Netwrix\Password Policy Enforcer\Logs\` and `C:\Program Files\Netwrix\Password Policy Enforcer\Data\`, respectively.
+It will generate a report and a log entry, saving them into `C:\Program Files\Netwrix\Password Policy Enforcer\Data\` and `C:\Program Files\Netwrix\Password Policy Enforcer\Logs\`, respectively.
