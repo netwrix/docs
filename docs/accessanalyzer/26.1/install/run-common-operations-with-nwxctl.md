@@ -31,6 +31,9 @@ If you used `aa` on an earlier release, see [Coming from dspm-installer, dspmctl
 | List failed scans | `sudo nwxctl scan list --failed` |
 | Show database sizes | `sudo nwxctl db size` |
 | Show the applied database migrations | `sudo nwxctl db migrations` |
+| Pick a built-in database query from a list | `sudo nwxctl db query` |
+| List the PostgreSQL tables | `sudo nwxctl db query pg-tables` |
+| List the ClickHouse tables | `sudo nwxctl db query ch-tables` |
 | Show service and application status | `sudo nwxctl status` |
 | Open a PostgreSQL shell on the `access_analyzer` database | `sudo nwxctl db shell postgres` |
 | Run one PostgreSQL statement | `sudo nwxctl db shell postgres -- -c "<statement>"` |
@@ -216,7 +219,7 @@ sudo nwxctl db shell redis -- ping
 
 To run a file of statements, redirect it into the command, for example `sudo nwxctl db shell postgres < cleanup.sql`.
 
-`nwxctl db query <database> "<query>"` runs one query and prints the result. It refuses a result over 8 MiB or 10,000 rows, so narrow the query.
+`nwxctl db query <database> "<query>"` runs one query and prints the result. It refuses a result over 8 MiB or 10,000 rows, so narrow the query. For common questions, such as which tables exist, `nwxctl db query` also has built-in queries that need no SQL, as [Run a Built-in Query](#run-a-built-in-query) describes.
 
 :::warning
 Changes you make in a database shell are permanent. Before you change or delete data, confirm that a recent backup exists, as [Backups](../configuration/settings/backups.md) describes, and change data only when Netwrix Support asks you to. The SQL text of `db query` and the arguments after `--` travel in the request from the host to the pod, which the Kubernetes API server audit log records, so don't put passwords or other secrets in them.
@@ -320,6 +323,51 @@ When the cluster can't be read, the `Release` row reads `(unreachable: ...)` and
 | `nwxctl db migrations` | The schema version applied to PostgreSQL and ClickHouse, and to the job queue that Access Analyzer keeps in PostgreSQL, with the number of migrations still pending |
 
 Netwrix Support might ask for the output of `nwxctl db migrations` when an upgrade doesn't finish.
+
+### Run a Built-in Query
+
+`nwxctl db query` comes with read-only queries for common support questions, such as which tables exist or which scans failed, so you don't need to know the database schema or write SQL. To see them, run `nwxctl db query` with no arguments:
+
+```bash
+sudo nwxctl db query
+```
+
+On a terminal, `nwxctl` lists the built-in queries and asks which one to run. When the query needs a scan execution ID, it asks for the ID too. It prints the command it runs as `$ nwxctl db query ...`, so you can type it directly next time. Without a terminal, or with `--no-input`, it lists the queries and runs nothing.
+
+To run a built-in query directly, give its name in place of the database and the query:
+
+```bash
+sudo nwxctl db query pg-tables
+```
+
+The output names the database and describes the query, then shows the result as a table and the number of rows. A name that doesn't match a built-in query gets a suggestion.
+
+| Query | Database | Shows |
+|---|---|---|
+| `pg-tables` | PostgreSQL | Which tables exist, with estimated rows and size |
+| `ch-tables` | ClickHouse | Which databases and tables exist, with engine, rows, and size |
+| `pg-scan-failures-recent` | PostgreSQL | Which scan executions failed in the last 7 days, and with what error |
+| `pg-scan-executions-stuck` | PostgreSQL | Which scan executions have been active for over an hour |
+| `pg-river-jobs-by-state` | PostgreSQL | The background job backlog by queue, kind, and state |
+| `pg-river-jobs-failed` | PostgreSQL | Which background jobs are retrying or were discarded, and their last error |
+| `pg-blocked-sessions` | PostgreSQL | Which sessions wait on a lock, and who blocks them |
+| `pg-active-statements` | PostgreSQL | What PostgreSQL is running right now |
+| `pg-connections` | PostgreSQL | Connections in use against `max_connections` |
+| `ch-running-queries` | ClickHouse | What ClickHouse is running right now |
+| `ch-unfinished-mutations` | ClickHouse | Mutations that are stuck or failing. A mutation is an `ALTER TABLE` change that ClickHouse applies in the background. |
+| `ch-active-parts-per-partition` | ClickHouse | Tables accumulating too many parts, listed by partition |
+| `ch-disks` | ClickHouse | How full the data disk is, as ClickHouse sees it |
+| `ch-error-counts-hourly` | ClickHouse | Which services logged errors in the last 24 hours |
+| `ch-execution-logs <scan-execution-id>` | ClickHouse | The log lines of one scan execution from the last 7 days, newest first |
+| `ch-failed-queries` | ClickHouse | Which queries failed in the last day, and why |
+
+Built-in queries can only read, and the database enforces it: PostgreSQL runs each one in a read-only transaction, and ClickHouse runs it with the `readonly` setting. The database stops a built-in query that runs longer than 60 seconds.
+
+Each built-in query returns a limited number of rows, such as 200 tables or 100 log lines. When a result reaches that limit, the output ends with a line such as `ch-disks stops at 10 rows, so there may be more.` Statement text, errors, and log lines are shortened to 200 or 300 characters.
+
+`ch-execution-logs` takes the ID of a scan execution, which is a UUID, for example `sudo nwxctl db query ch-execution-logs 0b7e2c1a-4d5f-4e8a-9c3b-2f1a6d8e7b90`. Give it the ID of the execution that did the work. A parent execution starts child executions and logs little of its own. `pg-scan-failures-recent` and `pg-scan-executions-stuck` show each execution's ID in the `ID` column, and its parent's ID in the `PARENT_EXECUTION_ID` column.
+
+`nwxctl` redacts credentials in the result the way it redacts log text, on a best-effort basis only. Statement text, errors, and log lines can still hold file paths and values quoted in SQL statements, so read the output before you share it.
 
 ## Read Logs
 
