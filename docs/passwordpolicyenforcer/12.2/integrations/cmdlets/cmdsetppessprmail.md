@@ -1,20 +1,38 @@
 ---
 title: "Set-PPESsprMail"
-description: "Reference for the Set-PPESsprMail cmdlet in Password Policy Enforcer (PPE), with its syntax, parameters, and an example."
+description: "Use the Set-PPESsprMail cmdlet to set password rejection email settings for all users or selected OUs and security groups in Password Policy Enforcer."
 sidebar_position: 211
 ---
 
 # Set-PPESsprMail
 
-{/* TODO: describe what the Set-PPESsprMail cmdlet does */}
+The **Set-PPESsprMail** cmdlet configures rejection emails for all users or users in selected OUs/security groups. It changes only the settings you specify. The subject and text are set per language in the policy.
 
 **SYNTAX**
 
-{/* TODO: add the Set-PPESsprMail syntax */}
+**Set-PPESsprMail** [**-AllowedOus** `<_string_>`] [**-Enable** `<_int_>`] [**-LimitedGroups** `<_string_>`] [**-RateLimitMinutes** `<_int_>`] [**-RateLimitSeconds** `<_int_>`] [`<_CommonParameters_>`]
 
 **PARAMETERS**
 
-{/* TODO: describe the Set-PPESsprMail parameters */}
+**-AllowedOus** `<_string_>`
+
+Specify the OUs whose users receive rejection emails. {/* TODO: add the accepted format */}
+
+**-Enable** `<_int_>`
+
+{/* TODO: describe the -Enable values */}
+
+**-LimitedGroups** `<_string_>`
+
+Specify the security groups whose users receive rejection emails. {/* TODO: add the accepted format */}
+
+**-RateLimitMinutes** `<_int_>`
+
+{/* TODO: describe -RateLimitMinutes */}
+
+**-RateLimitSeconds** `<_int_>`
+
+{/* TODO: describe -RateLimitSeconds */}
 
 `<_CommonParameters_>`
 
@@ -24,4 +42,4 @@ This cmdlet supports the common parameters: **Verbose**, **Debug**, **ErrorActio
 
 **EXAMPLE**
 
-{/* TODO: add an example of Set-PPESsprMail */}
+{/* TODO: add an example */}

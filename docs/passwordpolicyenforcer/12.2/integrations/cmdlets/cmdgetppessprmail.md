@@ -1,20 +1,18 @@
 ---
 title: "Get-PPESsprMail"
-description: "Reference for the Get-PPESsprMail cmdlet in Password Policy Enforcer (PPE), with its syntax, parameters, and an example."
+description: "Use the Get-PPESsprMail cmdlet to get the password rejection email settings for selected AD OUs in Password Policy Enforcer (PPE)."
 sidebar_position: 141
 ---
 
 # Get-PPESsprMail
 
-{/* TODO: describe what the Get-PPESsprMail cmdlet does */}
+The **Get-PPESsprMail** cmdlet returns the rejection email settings for users in the selected AD OUs.
 
 **SYNTAX**
 
-{/* TODO: add the Get-PPESsprMail syntax */}
+**Get-PPESsprMail** [`<_CommonParameters_>`]
 
 **PARAMETERS**
-
-{/* TODO: describe the Get-PPESsprMail parameters */}
 
 `<_CommonParameters_>`
 
@@ -24,4 +22,4 @@ This cmdlet supports the common parameters: **Verbose**, **Debug**, **ErrorActio
 
 **EXAMPLE**
 
-{/* TODO: add an example of Get-PPESsprMail */}
+{/* TODO: add an example */}

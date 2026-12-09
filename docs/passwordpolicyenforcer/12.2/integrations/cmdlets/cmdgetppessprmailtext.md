@@ -1,20 +1,26 @@
 ---
 title: "Get-PPESsprMailText"
-description: "Reference for the Get-PPESsprMailText cmdlet in Password Policy Enforcer (PPE), with its syntax, parameters, and an example."
+description: "Use the Get-PPESsprMailText cmdlet to get the Entra SSPR email subject and text for a policy language in Password Policy Enforcer (PPE)."
 sidebar_position: 142
 ---
 
 # Get-PPESsprMailText
 
-{/* TODO: describe what the Get-PPESsprMailText cmdlet does */}
+The **Get-PPESsprMailText** cmdlet gets the Entra SSPR email subject and text for a policy language.
 
 **SYNTAX**
 
-{/* TODO: add the Get-PPESsprMailText syntax */}
+**Get-PPESsprMailText** **-Language** `{English | Bulgarian | Chinese_Simplified | Chinese_Traditional | Croatian | Czech | Danish | Dutch | Estonian | Finnish | French | German | Greek | Hungarian | Italian | Japanese | Korean | Latvian | Lithuanian | Norwegian | Polish | Portuguese_Brazil | Portuguese_Portugal | Romanian | Russian | Slovak | Slovenian | Spanish | Swedish | Thai | Turkish}` **-PolicyName** `<_string_>` [`<_CommonParameters_>`]
 
 **PARAMETERS**
 
-{/* TODO: describe the Get-PPESsprMailText parameters */}
+**-Language** `{English | Bulgarian | Chinese_Simplified | Chinese_Traditional | Croatian | Czech | Danish | Dutch | Estonian | Finnish | French | German | Greek | Hungarian | Italian | Japanese | Korean | Latvian | Lithuanian | Norwegian | Polish | Portuguese_Brazil | Portuguese_Portugal | Romanian | Russian | Slovak | Slovenian | Spanish | Swedish | Thai | Turkish}`
+
+Specify the policy language. Valid values are: English, Bulgarian, Chinese_Simplified, Chinese_Traditional, Croatian, Czech, Danish, Dutch, Estonian, Finnish, French, German, Greek, Hungarian, Italian, Japanese, Korean, Latvian, Lithuanian, Norwegian, Polish, Portuguese_Brazil, Portuguese_Portugal, Romanian, Russian, Slovak, Slovenian, Spanish, Swedish, Thai, Turkish.
+
+**-PolicyName** `<_string_>`
+
+Specify the name of the policy.
 
 `<_CommonParameters_>`
 
@@ -24,4 +30,4 @@ This cmdlet supports the common parameters: **Verbose**, **Debug**, **ErrorActio
 
 **EXAMPLE**
 
-{/* TODO: add an example of Get-PPESsprMailText */}
+{/* TODO: add an example */}

@@ -1,20 +1,34 @@
 ---
 title: "Set-PPESsprMailText"
-description: "Reference for the Set-PPESsprMailText cmdlet in Password Policy Enforcer (PPE), with its syntax, parameters, and an example."
+description: "Use the Set-PPESsprMailText cmdlet to set the Entra SSPR email subject or text for a policy language in Password Policy Enforcer (PPE)."
 sidebar_position: 212
 ---
 
 # Set-PPESsprMailText
 
-{/* TODO: describe what the Set-PPESsprMailText cmdlet does */}
+The **Set-PPESsprMailText** cmdlet sets the Entra SSPR email subject or text for a policy language. An empty value clears the language override.
 
 **SYNTAX**
 
-{/* TODO: add the Set-PPESsprMailText syntax */}
+**Set-PPESsprMailText** **-Language** `{English | Bulgarian | Chinese_Simplified | Chinese_Traditional | Croatian | Czech | Danish | Dutch | Estonian | Finnish | French | German | Greek | Hungarian | Italian | Japanese | Korean | Latvian | Lithuanian | Norwegian | Polish | Portuguese_Brazil | Portuguese_Portugal | Romanian | Russian | Slovak | Slovenian | Spanish | Swedish | Thai | Turkish}` **-PolicyName** `<_string_>` [**-Body** `<_string_>`] [**-Subject** `<_string_>`] [`<_CommonParameters_>`]
 
 **PARAMETERS**
 
-{/* TODO: describe the Set-PPESsprMailText parameters */}
+**-Language** `{English | Bulgarian | Chinese_Simplified | Chinese_Traditional | Croatian | Czech | Danish | Dutch | Estonian | Finnish | French | German | Greek | Hungarian | Italian | Japanese | Korean | Latvian | Lithuanian | Norwegian | Polish | Portuguese_Brazil | Portuguese_Portugal | Romanian | Russian | Slovak | Slovenian | Spanish | Swedish | Thai | Turkish}`
+
+Specify the policy language. Valid values are: English, Bulgarian, Chinese_Simplified, Chinese_Traditional, Croatian, Czech, Danish, Dutch, Estonian, Finnish, French, German, Greek, Hungarian, Italian, Japanese, Korean, Latvian, Lithuanian, Norwegian, Polish, Portuguese_Brazil, Portuguese_Portugal, Romanian, Russian, Slovak, Slovenian, Spanish, Swedish, Thai, Turkish.
+
+**-PolicyName** `<_string_>`
+
+Specify the name of the policy.
+
+**-Body** `<_string_>`
+
+Specify the email body text. Use `[REASON]` in the body for the rejection message and `[USERNAME]` for the user name.
+
+**-Subject** `<_string_>`
+
+Specify the email subject.
 
 `<_CommonParameters_>`
 
@@ -24,4 +38,4 @@ This cmdlet supports the common parameters: **Verbose**, **Debug**, **ErrorActio
 
 **EXAMPLE**
 
-{/* TODO: add an example of Set-PPESsprMailText */}
+{/* TODO: add an example */}
