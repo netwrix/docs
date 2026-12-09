@@ -66,7 +66,7 @@ The job resolves activity only after the results of the host's latest SharePoint
 imported into the Access Analyzer database. If the latest scan's results haven't been imported, the
 job reports every stage as **Skipped** and changes nothing. Skipping the stages prevents the job from
 linking activity to the wrong resources and trustees. The job checks each target host separately, so
-a host with a missing import is skipped without affecting the other hosts. To fix this, run the
+it skips a host with a missing import without affecting the other hosts. To fix this, run the
 5-SPAA_BulkImport Job or the 4-SPSEEK_BulkImport Job for the host, and then run this job again. If
 the host has no scan data, run the 2-SPAA_SystemScans Job or the 1-SPSEEK_SystemScans Job first,
 and then the matching bulk import job.
