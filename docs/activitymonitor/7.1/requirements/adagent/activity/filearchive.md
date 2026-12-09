@@ -1,6 +1,6 @@
 ---
 title: "File Archive Repository Option"
-description: "File Archive Repository Option"
+description: "Configure Netwrix Activity Monitor to archive logs to a network share, set the domain output, and collect AD Activity data in Enterprise Auditor."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "Sensitive Content Summary Report"
+description: "Count Oracle databases with criteria matches and review the table paths and columns holding sensitive data in Access Information Center."
 sidebar_position: 20
 ---
 

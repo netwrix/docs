@@ -1,6 +1,6 @@
 ---
 title: "Breached Password"
-description: "Breached Password Analytic Type"
+description: "Configure the Breached Password analytic in Threat Prevention to detect multiple failed authentications followed by a successful one within a set interval."
 sidebar_position: 30
 ---
 

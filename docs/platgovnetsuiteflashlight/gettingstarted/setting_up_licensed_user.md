@@ -1,6 +1,6 @@
 ---
 title: "Setting up a Licensed User"
-description: "Setting up a Licensed User"
+description: "Set up a licensed user with full access in Strongpoint for NetSuite Flashlight, or switch those permissions to an existing user, from Users & License Manager."
 sidebar_position: 20
 ---
 

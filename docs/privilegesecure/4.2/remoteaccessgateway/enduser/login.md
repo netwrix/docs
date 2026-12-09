@@ -1,6 +1,6 @@
 ---
 title: "First Time Login"
-description: "First Time Login"
+description: "Log in to the Remote Access Gateway in Netwrix Privilege Secure for the first time, choose an authentication connector, and register with an MFA authenticator."
 sidebar_position: 10
 ---
 

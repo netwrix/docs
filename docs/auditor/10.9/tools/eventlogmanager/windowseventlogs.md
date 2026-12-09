@@ -1,6 +1,6 @@
 ---
 title: "Windows Event Logs"
-description: "Windows Event Logs"
+description: "Learn how to enable the Remote Registry service on target computers by setting Startup type to Automatic and confirming the Running status in Auditor."
 sidebar_position: 10
 ---
 

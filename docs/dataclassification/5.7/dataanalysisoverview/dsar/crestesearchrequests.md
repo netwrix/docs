@@ -1,6 +1,6 @@
 ---
 title: "Create Search Requests"
-description: "Create Search Requests"
+description: "Create a DSAR search request in Data Classification using Case ID, name, email address, and reference fields, and limit results with a date range."
 sidebar_position: 30
 ---
 

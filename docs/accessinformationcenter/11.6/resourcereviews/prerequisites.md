@@ -1,6 +1,6 @@
 ---
 title: "Data Collection & Automation Prerequisites"
-description: "Data Collection & Automation Prerequisites"
+description: "Review the Netwrix Enterprise Auditor data collection settings and Access Information Center automation requirements for access and Sensitive Data reviews."
 sidebar_position: 10
 ---
 

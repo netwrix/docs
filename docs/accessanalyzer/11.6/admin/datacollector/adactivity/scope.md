@@ -1,6 +1,6 @@
 ---
 title: "ADActivity: Scope"
-description: "ADActivity: Scope"
+description: "Set the relative or absolute timespan and choose event types and days to store on the Enterprise Auditor Scoping and Retention page."
 sidebar_position: 50
 ---
 

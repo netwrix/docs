@@ -1,6 +1,6 @@
 ---
 title: "License Manager Window"
-description: "License Manager Window"
+description: "See which Threat Prevention modules are licensed, check the Enterprise license expiration date, and set alerts 14 days before the license expires."
 sidebar_position: 30
 ---
 

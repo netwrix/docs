@@ -1,6 +1,6 @@
 ---
 title: "Manual Provisioning"
-description: "Manual Provisioning"
+description: "Learn when Usercube sends manual provisioning notifications and which users receive them, based on the profile permission for the source entity type."
 sidebar_position: 30
 ---
 

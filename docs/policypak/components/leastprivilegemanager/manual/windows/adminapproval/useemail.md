@@ -1,6 +1,6 @@
 ---
 title: "Using Email for Admin Approval"
-description: "Using Email for Admin Approval"
+description: "Set up email for Admin Approval in PolicyPak Least Privilege Manager so users can send request codes to the Helpdesk or support instead of calling."
 sidebar_position: 30
 ---
 

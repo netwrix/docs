@@ -1,6 +1,6 @@
 ---
 title: "Configuration Options"
-description: "Configuration Options"
+description: "Use the Config area in Data Classification to set global system configuration settings and show hidden options with Advanced Settings."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Manage-Configuration Dependent Indexes"
-description: "Usercube-Manage-Configuration Dependent Indexes"
+description: "Create SQL indexes, indexed views for dashboard counters, and workflow indexes in Usercube from the latest deployed configuration."
 sidebar_position: 250
 ---
 

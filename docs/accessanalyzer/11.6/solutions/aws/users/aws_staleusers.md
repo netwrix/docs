@@ -1,6 +1,6 @@
 ---
 title: "AWS_StaleUsers Job"
-description: "AWS_StaleUsers Job"
+description: "Find stale users in Access Analyzer by checking when each user last logged in or used an access key, and change the default of 60 days."
 sidebar_position: 40
 ---
 

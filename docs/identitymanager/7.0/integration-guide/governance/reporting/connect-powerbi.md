@@ -1,6 +1,6 @@
 ---
 title: "Connect Power BI to Identity Manager"
-description: "Connect Power BI to Identity Manager"
+description: "Connect Power BI Desktop to Identity Manager using the server URL and OpenIdClient, then load universe tables to build reports and clear the cache."
 sidebar_position: 10
 ---
 

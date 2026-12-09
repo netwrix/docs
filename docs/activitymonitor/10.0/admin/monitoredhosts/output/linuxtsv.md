@@ -1,6 +1,6 @@
 ---
 title: "Linux TSV Log File"
-description: "Linux TSV Log File"
+description: "Look up each column Linux Activity Monitor writes to a TSV log file, such as operation type, path, protocol, and share name, with descriptions."
 sidebar_position: 20
 ---
 

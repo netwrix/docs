@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the 4. Mailboxes Job Group"
-description: "Recommended Configurations for the 4. Mailboxes Job Group"
+description: "Review Access Analyzer dependencies, connection profiles, schedules, history retention, and query and analysis settings for the 4. Mailboxes job group."
 sidebar_position: 10
 ---
 
@@ -13,7 +13,7 @@ This job group requires you to enable the following items:
 - Exchange Access Auditing is enabled in the Exchange environment
 
     - This is required for the Logons Job Group. See the
-      [Enable Exchange Mailbox Access Auditing](/docs/accessanalyzer/12.0/requirements/exchange/support/powershell.md#enable-exchange-mailbox-access-auditing)
+      [Enable Exchange Mailbox Access Auditing](/docs/accessanalyzer/12.0/solutions/exchange/requirements/support/powershell.md#enable-exchange-mailbox-access-auditing)
       topic for additional information.
 
 Successfully run the following job groups first:
@@ -55,7 +55,7 @@ Set a Connection Profile directly on the collection jobs within each sub-job gro
 
 - **Sizing** > **0. Collection** > **EX_MBSize** Job
 
-See the [Exchange PowerShell Permissions](/docs/accessanalyzer/12.0/requirements/exchange/support/powershell.md)
+See the [Exchange PowerShell Permissions](/docs/accessanalyzer/12.0/solutions/exchange/requirements/support/powershell.md)
 topic for the required permissions. See the
 [Exchange Custom Connection Profile & Host List](/docs/accessanalyzer/12.0/admin/datacollector/exchangeps/configurejob.md)
 topic for additional information.

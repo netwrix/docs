@@ -1,6 +1,6 @@
 ---
 title: "Inactive User Tracker"
-description: "Inactive User Tracker"
+description: "Set up an Auditor Inactive User Tracker monitoring plan to find inactive user and computer accounts, notify managers, and disable, move, or delete them."
 sidebar_position: 30
 ---
 
@@ -44,7 +44,7 @@ performs the following tasks:
 
 | Option                                                                     | Description                                                                                                                                                                                                                              |
 | -------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Specify the account to use to collect data: - User name - Password | Enter the account to use for data collection. See the [Data Collecting Account](/docs/auditor/10.9/admin/monitoringplans/dataaccounts.md) topic for additional information about the full list of the rights and permissions for the account. To use a group Managed Service Account (gMSA) instead of a user account, see the [Use a Group Managed Service Account (gMSA)](/docs/auditor/10.9/tools/inactiveusertracker/gmsa.md) topic. |
+| Specify the account to use to collect data: - User name - Password | Enter the account to use for data collection. See the [Data Collecting Account](/docs/auditor/10.9/configuration/monitoring-plans/dataaccounts.md) topic for additional information about the full list of the rights and permissions for the account. To use a group Managed Service Account (gMSA) instead of a user account, see the [Use a Group Managed Service Account (gMSA)](/docs/auditor/10.9/tools/inactiveusertracker/gmsa.md) topic. |
 | Consider user inactive after                                               | Specify the inactivity period after which Auditor considers a user inactive.                                                                                                                                                      |
 | Customize the report template                                              | Click Edit to edit the notification template, for example, modify the text of the message. You can use HTML tags when editing a template.                                                                                                |
 | Attach report as a CSV files                                               | Select this option to receive reports attached to emails as CSV files.                                                                                                                                                                   |

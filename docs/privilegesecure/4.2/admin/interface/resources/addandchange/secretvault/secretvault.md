@@ -1,6 +1,6 @@
 ---
 title: "Add Secret Vault"
-description: "Add Secret Vault"
+description: "Learn how to add a secret vault resource in Privilege Secure from the Policy Resources page by entering a name, platform, and optional description."
 sidebar_position: 50
 ---
 

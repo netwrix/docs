@@ -1,6 +1,6 @@
 ---
 title: "BulkRoleReconciliationAccessControlRules"
-description: "BulkRoleReconciliationAccessControlRules"
+description: "Generate the permissions to perform bulk validations on the Role Reconciliation page in Identity Manager with this scaffolding."
 sidebar_position: 50
 ---
 

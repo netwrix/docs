@@ -1,6 +1,6 @@
 ---
 title: "ExchangePS Data Collector"
-description: "ExchangePS Data Collector"
+description: "Learn how the Access Analyzer ExchangePS Data Collector uses Exchange CMDlets and Remote PowerShell to return Exchange data, plus its ports and permissions."
 sidebar_position: 200
 ---
 
@@ -34,7 +34,7 @@ this data collector and the solution are available with a special Access Analyze
 - Discovery Management Role
 - Organization Management Role
 
-See the [Exchange PowerShell Permissions](/docs/accessanalyzer/12.0/requirements/exchange/support/powershell.md)
+See the [Exchange PowerShell Permissions](/docs/accessanalyzer/12.0/solutions/exchange/requirements/support/powershell.md)
 topic for additional information.
 
 ## Remote PowerShell
@@ -53,7 +53,7 @@ $sess=New-PSSession -ConnectionUri 'https://{exchangeserver}/powershell?serializ
 Import-PSSession $sess
 ```
 
-See the [Exchange PowerShell Permissions](/docs/accessanalyzer/12.0/requirements/exchange/support/powershell.md)
+See the [Exchange PowerShell Permissions](/docs/accessanalyzer/12.0/solutions/exchange/requirements/support/powershell.md)
 topic for instructions on enabling Remote PowerShell.
 
 ## The Exchange Applet

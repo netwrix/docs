@@ -1,6 +1,6 @@
 ---
 title: "Dell Isilon/PowerScale Target Requirements"
-description: "Dell Isilon/PowerScale Target Requirements"
+description: "Review the permissions, NFS export settings, and firewall ports Enterprise Auditor needs to scan and monitor Dell Isilon/PowerScale devices."
 sidebar_position: 30
 ---
 

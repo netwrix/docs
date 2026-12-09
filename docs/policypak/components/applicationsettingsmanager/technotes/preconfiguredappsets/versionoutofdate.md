@@ -1,6 +1,6 @@
 ---
 title: "Java: How to disable prompt \"Your Java version is out of date.\"?"
-description: "Java: How to disable prompt \"Your Java version is out of date.\"?"
+description: "Learn how to disable the Java \"Your Java version is out of date\" prompt using PolicyPak's Pre-configured PAK for Java, with Java 7 and Java 8 steps."
 sidebar_position: 400
 ---
 

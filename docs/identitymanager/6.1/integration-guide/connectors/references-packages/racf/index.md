@@ -1,6 +1,6 @@
 ---
 title: "RACF"
-description: "RACF"
+description: "Learn how the Usercube Mainframe/RACF package exports RACF users and profiles, and check its identifier, fulfill, and incremental mode values."
 sidebar_position: 290
 ---
 

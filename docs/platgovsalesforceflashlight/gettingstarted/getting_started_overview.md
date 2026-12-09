@@ -1,6 +1,6 @@
 ---
 title: "Getting Started Overview"
-description: "Getting Started Overview"
+description: "Install Flashlight by Strongpoint for Salesforce, run the Getting Started Wizard for your first scan, and learn the dashboard, scheduler, and reports."
 sidebar_position: 30
 ---
 

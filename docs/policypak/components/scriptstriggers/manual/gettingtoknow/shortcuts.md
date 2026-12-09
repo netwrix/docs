@@ -1,6 +1,6 @@
 ---
 title: "Quick Start - Making and Removing Shortcuts"
-description: "Quick Start - Making and Removing Shortcuts"
+description: "Create a PolicyPak Scripts & Triggers Manager policy that uses PowerShell scripts to add a desktop shortcut and remove it when the policy falls out of scope."
 sidebar_position: 10
 ---
 

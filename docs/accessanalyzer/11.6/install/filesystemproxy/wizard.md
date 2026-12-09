@@ -1,6 +1,6 @@
 ---
 title: "File System Proxy Service Installation"
-description: "File System Proxy Service Installation"
+description: "Install the File System Proxy Service with the setup wizard in Netwrix Enterprise Auditor, and set a custom port or background priority."
 sidebar_position: 10
 ---
 

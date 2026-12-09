@@ -1,6 +1,6 @@
 ---
 title: "Box_Sharing Job"
-description: "Box_Sharing Job"
+description: "Review Box sharing activity from the past 30 days with the Box_Sharing Job in Access Analyzer, including its analysis tasks and Sharing Activity Summary report."
 sidebar_position: 60
 ---
 

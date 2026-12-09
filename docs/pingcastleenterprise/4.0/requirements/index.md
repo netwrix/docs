@@ -1,4 +1,5 @@
 ---
+description: "Check PingCastle Enterprise requirements: Windows Server versions, SQL Server editions, IIS, ASP.NET 10.0 Hosting Bundle, logon providers, and ports."
 sidebar_position: 1
 sidebar_label: Requirements
 ---

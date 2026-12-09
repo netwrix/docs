@@ -1,6 +1,6 @@
 ---
 title: "Reports Tab"
-description: "Reports Tab"
+description: "Use the Reports tab in Change Tracker to run, add, schedule, and email compliance, executive summary, events, and planned change reports."
 sidebar_position: 50
 ---
 
@@ -36,7 +36,7 @@ prevents reports from remaining in storage forever and using resources unnecessa
 Tracker emails most reports at the time of production; you then either consume them or store them
 externally, removing the need to store reports long term at the Change Tracker Hub. Don't worry —
 the events remain as long as needed, governed by the separate DaysToKeepEventsFor system setting.
-See [System Settings](/docs/changetracker/admin/settingstab/systemsettings/systemsettings.md) for
+See [System Settings](/docs/changetracker/configuration/systemsettings/systemsettings.md) for
 more information. You can regenerate reports at any time in the future, if needed.
 :::
 

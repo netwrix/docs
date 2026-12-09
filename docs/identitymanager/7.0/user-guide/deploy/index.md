@@ -1,6 +1,6 @@
 ---
 title: "Deploy"
-description: "Deploy"
+description: "Plan change management, install the production agent with IIS, set directory permissions, and set up user authentication for Identity Manager."
 sidebar_position: 50
 ---
 

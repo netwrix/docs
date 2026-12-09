@@ -1,6 +1,6 @@
 ---
 title: "Process Guardian – Protect"
-description: "Process Guardian – Protect Event Type"
+description: "Set up filters in Threat Prevention to prevent processes that aren't white listed from accessing LSASS or any other custom process."
 sidebar_position: 200
 ---
 

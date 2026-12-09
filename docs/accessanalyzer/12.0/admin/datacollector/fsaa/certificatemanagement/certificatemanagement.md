@@ -1,6 +1,6 @@
 ---
 title: "FSAA Applet Certificate Management Overview"
-description: "FSAA Applet Certificate Management Overview"
+description: "Learn how FSAA secures Data Collector and Applet communication with HTTPS and compare three certificate exchange options."
 sidebar_position: 160
 ---
 

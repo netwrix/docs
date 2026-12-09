@@ -1,6 +1,6 @@
 ---
 title: "Schedule Database Maintenance"
-description: "Schedule Database Maintenance"
+description: "Schedule the Threat Prevention database maintenance job to run once now, once later, or on a daily, weekly, or monthly rotation by setting start date and time."
 sidebar_position: 30
 ---
 

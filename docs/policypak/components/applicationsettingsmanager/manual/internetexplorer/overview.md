@@ -1,6 +1,6 @@
 ---
 title: "Internet Explorer AppSet"
-description: "Internet Explorer AppSet"
+description: "Learn to use the Microsoft Internet Explorer 8 and Later AppSet with PolicyPak Application Settings Manager on the User or Computer side."
 sidebar_position: 100
 ---
 

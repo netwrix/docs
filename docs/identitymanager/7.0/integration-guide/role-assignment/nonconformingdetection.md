@@ -1,6 +1,6 @@
 ---
 title: "Non-Conforming Assignments"
-description: "Non-Conforming Assignments"
+description: "Learn how Identity Manager compares conforming and existing assignments to find non-conforming or missing accounts and sends them for review."
 sidebar_position: 110
 ---
 

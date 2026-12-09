@@ -1,6 +1,6 @@
 ---
 title: "ExchangePS: Scope by Public Folders"
-description: "ExchangePS: Scope by Public Folders"
+description: "Scope an ExchangePS query to selected public folders or a selected table, and choose whether to include children, in the Access Analyzer data collector wizard."
 sidebar_position: 60
 ---
 

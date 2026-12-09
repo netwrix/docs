@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Agent Deployment"
-description: "Active Directory Agent Deployment"
+description: "Deploy the Activity Monitor AD agent to every domain controller, including read only domain controllers, to monitor Active Directory, in batches if needed."
 sidebar_position: 40
 ---
 

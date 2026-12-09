@@ -1,6 +1,6 @@
 ---
 title: "References: Connectors"
-description: "References: Connectors"
+description: "Browse reference connectors that let Usercube read and write data, including Active Directory, Microsoft Entra ID, SAP, ServiceNow, Okta, and Workday."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Box_PermissionChanges Job"
-description: "Box_PermissionChanges Job"
+description: "See Box permission changes from the past 30 days with the Access Analyzer Box_PermissionChanges Job, its preconfigured analysis tasks, and report."
 sidebar_position: 50
 ---
 

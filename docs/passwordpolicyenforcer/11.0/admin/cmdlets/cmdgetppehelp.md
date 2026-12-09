@@ -1,6 +1,6 @@
 ---
 title: "Get-PPEHelp"
-description: "Get-PPEHelp"
+description: "Use the Get-PPEHelp cmdlet to list available Password Policy Enforcer cmdlets or get help for a specific cmdlet with the -Cmdlet parameter."
 sidebar_position: 90
 ---
 

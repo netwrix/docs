@@ -1,6 +1,6 @@
 ---
 title: "File System Attacks (by User)"
-description: "File System Attacks (by User) Analytic Type"
+description: "Set up the File System Attacks (by User) analytic in Threat Prevention to detect many file changes by one account in a short time and lock out perpetrators."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Intune"
-description: "Microsoft Intune"
+description: "Learn how to deploy Netwrix Endpoint Protector to multiple endpoints by using the MSI application in Microsoft Intune, a cloud-based MDM and MAM service."
 sidebar_position: 50
 ---
 

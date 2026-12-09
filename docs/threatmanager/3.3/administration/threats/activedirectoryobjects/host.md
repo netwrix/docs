@@ -1,6 +1,6 @@
 ---
 title: "Host Details Page"
-description: "Host Details Page"
+description: "Review threats, activity trends, and group memberships for a selected host in Threat Manager, plus the host profile details shown at the top of the page."
 sidebar_position: 30
 ---
 

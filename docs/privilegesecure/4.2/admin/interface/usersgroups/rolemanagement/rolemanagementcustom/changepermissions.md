@@ -1,6 +1,6 @@
 ---
 title: "Change Permission Assignment"
-description: "Change Permission Assignment"
+description: "Learn how to add or remove permissions on a custom role in Privilege Secure from the Role Management page under Users & Groups."
 sidebar_position: 10
 ---
 

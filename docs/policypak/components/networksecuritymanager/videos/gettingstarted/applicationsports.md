@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Network Security Manager - Applications and Ports"
-description: "PolicyPak Network Security Manager - Applications and Ports"
+description: "Watch this video to see how PolicyPak Network Security Manager locks down applications so they can only use specific IPs and ports."
 sidebar_position: 30
 ---
 

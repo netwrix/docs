@@ -1,6 +1,6 @@
 ---
 title: "Enable Remote Registry and Windows Management Instrumentation Services"
-description: "Enable Remote Registry and Windows Management Instrumentation Services"
+description: "Enable Remote Registry and Windows Management Instrumentation services for Auditor by setting Startup type to Automatic and starting them."
 sidebar_position: 20
 ---
 

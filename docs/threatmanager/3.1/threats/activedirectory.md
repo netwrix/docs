@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Threats"
-description: "Active Directory Threats"
+description: "Review the Active Directory threats Threat Manager monitors, including Golden Ticket, Kerberoasting, DCSync, DCShadow, Pass-the-Ticket, and Zerologon."
 sidebar_position: 10
 ---
 

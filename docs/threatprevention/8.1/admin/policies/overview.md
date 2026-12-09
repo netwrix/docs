@@ -1,6 +1,6 @@
 ---
 title: "Policies Interface"
-description: "Policies Interface"
+description: "Learn how to view, sort, enable, disable, export, and remove policies in the Threat Prevention Policies interface, and organize them in folders."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Why would it sometimes takes two logoffs and logons to see Start Screen or Taskbar changes?"
-description: "Why would it sometimes takes two logoffs and logons to see Start Screen or Taskbar changes?"
+description: "Learn why Netwrix PolicyPak Start Screen & Taskbar policies are written but not seen until another log off and log on, in two scenarios."
 sidebar_position: 130
 ---
 

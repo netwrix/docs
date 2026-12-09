@@ -1,6 +1,6 @@
 ---
 title: "Events"
-description: "Events"
+description: "Look up PolicyPak Remote Work Delivery Manager events in the PolicyPak log for General, SMB File Copy jobs, and HTTP/Web Jobs, and learn about Event Forwarding."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Scan Summary Report"
-description: "Scan Summary Report"
+description: "Use the Access Information Center Scan Summary report at the Shared Folders node to see each share's name, type, path, subfolder count, and exceptions."
 sidebar_position: 10
 ---
 

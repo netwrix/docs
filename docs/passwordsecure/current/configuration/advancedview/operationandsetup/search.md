@@ -1,6 +1,6 @@
 ---
 title: "Search"
-description: "Search"
+description: "Find records in Password Secure with quick search and list search, including multiple terms, quotation marks, and negations."
 sidebar_position: 60
 ---
 

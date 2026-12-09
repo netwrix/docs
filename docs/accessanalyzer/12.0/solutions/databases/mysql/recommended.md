@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the MySQL Solution"
-description: "Recommended Configurations for the MySQL Solution"
+description: "Learn the recommended Access Analyzer configurations for the MySQL Solution, including host lists, Connection Profile, daily schedule, and run order."
 sidebar_position: 10
 ---
 
@@ -28,7 +28,7 @@ schedule it.
 
 The SQL Data Collector requires a specific set of permissions. For the MySQL Solution, the
 credentials configured in the Connection Profile must be able to access the MySQL Database. See the
-[Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional information on
+[Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional information on
 permissions and creating a SQL custom connection profile.
 
 The Connection Profile is set to Use the Default Profile, as configured at the global settings

@@ -1,6 +1,6 @@
 ---
 title: "Change Detection Analysis Module"
-description: "Change Detection Analysis Module"
+description: "Use the Change Detection analysis module in Enterprise Auditor to track added, changed, or missing data items by comparing collections, with history enabled."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Automate Add-On Execution"
-description: "Automate Add-On Execution"
+description: "Learn how to create a scheduled task in Task Scheduler that runs the Auditor add-on daily, so your SIEM solution receives the most recent audit data."
 sidebar_position: 40
 ---
 

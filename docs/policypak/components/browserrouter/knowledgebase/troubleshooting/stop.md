@@ -1,6 +1,6 @@
 ---
 title: "How can I stop websites automatically routing to Edge when I expect them to be shown in IE (and/or I get an endless loop). Why is this?"
-description: "How can I stop websites automatically routing to Edge when I expect them to be shown in IE (and/or I get an endless loop). Why is this?"
+description: "Learn why Internet Explorer sites redirect to Edge or loop, and how to turn off Microsoft's redirection so Netwrix PolicyPak Browser Router controls routing."
 sidebar_position: 220
 ---
 

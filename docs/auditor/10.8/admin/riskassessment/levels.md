@@ -1,6 +1,6 @@
 ---
 title: "How Risk Levels Are Estimated"
-description: "How Risk Levels Are Estimated"
+description: "Learn how Netwrix Auditor estimates Low, Medium, and High risk levels for user accounts, permissions, data, and infrastructure, with formulas and thresholds."
 sidebar_position: 20
 ---
 

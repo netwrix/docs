@@ -1,6 +1,6 @@
 ---
 title: "Optimize"
-description: "Optimize"
+description: "Learn how to modify the identity data model, create an HR connector, manage risks, automate assignments, and perform a simulation in Usercube."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "License Manager Window"
-description: "License Manager Window"
+description: "Find the Threat Prevention modules you are licensed for, their available event types, and the expiration date under an Enterprise license."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Requirements"
-description: "SQL Server Requirements"
+description: "Check supported Windows Server and SQL Server versions, RAM, CPU, and disk sizing, and database permissions needed to run Recovery for Active Directory."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AD_AdminSDHolder Job"
-description: "AD_AdminSDHolder Job"
+description: "Review permissions on the AdminSDHolder container in Active Directory and find suspicious non-default ones across audited domains in Access Analyzer."
 sidebar_position: 10
 ---
 

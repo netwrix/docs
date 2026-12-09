@@ -1,6 +1,6 @@
 ---
 title: "How to quickly troubleshoot PolicyPak Browser Router"
-description: "How to quickly troubleshoot PolicyPak Browser Router"
+description: "Troubleshoot PolicyPak Browser Router by checking licensing, GPOs, the default browser setting, and logs, then gather files to send to support."
 sidebar_position: 280
 ---
 
@@ -53,7 +53,7 @@ In DEFAULT PROGRAMS, verify that PPBRAgent is the Default Browser for HTTP and H
 :::warning
 For Non-Domain Joined machines, we (PolicyPak) cannot set this automatically. For more
 information on this
-problem, [Which PolicyPak items will not work when the computer is non-domain joined (or the computer is NEVER connected to the Internet)?](/docs/policypak/misc/knowledgebase/nondomainjoined/limitations.md)
+problem, [Which PolicyPak items will not work when the computer is non-domain joined (or the computer is NEVER connected to the Internet)?](/docs/policypak/knowledge-base/general/nondomainjoined/limitations.md)
 :::
 
 

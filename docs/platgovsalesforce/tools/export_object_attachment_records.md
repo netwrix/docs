@@ -1,6 +1,6 @@
 ---
 title: "Export Attachment Records"
-description: "Export Attachment Records"
+description: "Find Strongpoint for Salesforce export files in Export Attachment records, and learn how to open the tab in Salesforce Lightning and Classic views."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SPAA: SharePoint Data Collection Settings"
-description: "SPAA: SharePoint Data Collection Settings"
+description: "Configure Access Analyzer SharePoint data collection settings, including probable owners, personal site handling, document tags, and preferred zone."
 sidebar_position: 40
 ---
 

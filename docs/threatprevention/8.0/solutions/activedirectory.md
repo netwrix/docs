@@ -1,6 +1,6 @@
 ---
 title: "Active Directory"
-description: "Active Directory"
+description: "Learn how Threat Prevention for Active Directory detects, blocks, and alerts on changes, authentication activity, and GPO edits, and browse its event types."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Windows File Server Ports"
-description: "Windows File Server Ports"
+description: "Review the protocols and ports Netwrix Auditor for File Servers needs for Windows File Servers, and enable the Windows Firewall inbound connection rules."
 sidebar_position: 10
 ---
 

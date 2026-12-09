@@ -1,6 +1,6 @@
 ---
 title: "Agent Configuration"
-description: "Agent Configuration"
+description: "Learn how to configure Identity Manager Agent and protect credentials with RSA encryption, CyberArk Vault, or Azure Key Vault, plus how settings files merge."
 sidebar_position: 20
 ---
 

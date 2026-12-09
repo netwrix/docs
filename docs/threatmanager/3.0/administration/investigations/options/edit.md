@@ -1,6 +1,6 @@
 ---
 title: "Edit or Duplicate an Investigation"
-description: "Edit or Duplicate an Investigation"
+description: "Learn how to edit a saved investigation in Threat Manager, or duplicate it with Open as new to change its name, folder, owner, and access roles."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Change Detection: Input Scope"
-description: "Change Detection: Input Scope"
+description: "Set the input scope for Change Detection in Enterprise Auditor: tables from the current job or all tables in the SQL Server database."
 sidebar_position: 10
 ---
 

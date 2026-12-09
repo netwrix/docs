@@ -1,6 +1,6 @@
 ---
 title: "Notifications (Typed)"
-description: "Notifications (Typed)"
+description: "Find the reminder notification in Identity Manager for access certification, manual provisioning, provisioning review, and role review."
 sidebar_position: 20
 ---
 

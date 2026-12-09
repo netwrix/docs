@@ -1,6 +1,6 @@
 ---
 title: "Operational Events"
-description: "Operational Events"
+description: "Learn how PolicyPak Least Privilege Manager groups operational events by category and ID range, and which fields each event records."
 sidebar_position: 30
 ---
 
@@ -13,7 +13,7 @@ Events in section are divided into the following categories:
 - Audit/Discovery events (Event ID 6200+)
 - Admin Approval events (Event ID 6300+)
 
-See the [List of PolicyPak Event Categories and IDs](/docs/policypak/misc/knowledgebase/tipstricksandfaqs/eventcategories.md)
+See the [List of PolicyPak Event Categories and IDs](/docs/policypak/knowledge-base/general/tipstricksandfaqs/eventcategories.md)
 topic for all event IDs.
 
 Each event ID will have the following fields:

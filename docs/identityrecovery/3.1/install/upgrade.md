@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Procedure"
-description: "Upgrade Procedure"
+description: "Learn how to upgrade Netwrix Identity Recovery to version 3.1 by running the setup file and updating the connection string settings afterward."
 sidebar_position: 60
 ---
 

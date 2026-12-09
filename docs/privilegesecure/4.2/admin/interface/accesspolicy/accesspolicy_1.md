@@ -1,6 +1,6 @@
 ---
 title: "Add Access Policy"
-description: "Add Access Policy"
+description: "Learn how to add an access policy in Privilege Secure by setting the name, description, type, and connection profile, then saving the policy."
 sidebar_position: 10
 ---
 

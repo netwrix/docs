@@ -1,6 +1,6 @@
 ---
 title: "Dynamic Source Groups — Exchange"
-description: "Dynamic Source Groups — Exchange"
+description: "Set up Exchange dynamic source groups in Data Classification, including authentication type, match rules, and crawl range."
 sidebar_position: 10
 ---
 

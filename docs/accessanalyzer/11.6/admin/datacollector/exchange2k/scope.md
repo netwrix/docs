@@ -1,6 +1,6 @@
 ---
 title: "Exchange2K: Scope"
-description: "Exchange2K: Scope"
+description: "Define where to search in Access Analyzer by connecting to the default domain or a domain or server, then add or remove OUs from the scope."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "NIS: Results"
-description: "NIS: Results"
+description: "Use the NIS Data Collector Wizard Results page in Access Analyzer to select Unix properties to gather with checkboxes or the Select All and Clear All buttons."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "IndirectResourceRule"
-description: ""
+description: "Learn how an indirect resource rule in Identity Manager links a resource to its indirect groups, with an XML example and a list of its properties."
 sidebar_position: 7
 ---
 

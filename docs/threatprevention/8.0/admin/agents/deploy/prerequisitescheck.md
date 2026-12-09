@@ -1,6 +1,6 @@
 ---
 title: "Prerequisites Check Window"
-description: "Prerequisites Check Window"
+description: "Learn how Threat Prevention checks credentials and the minimum .NET Framework version before Agent deployment, and what to do after a Success or Failed status."
 sidebar_position: 30
 ---
 

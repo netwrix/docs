@@ -1,6 +1,6 @@
 ---
 title: "Product Tour"
-description: "Product Tour"
+description: "Learn how the Privilege Secure product tour guides new users on first login, how to stop it, and how to restart it from the user menu."
 sidebar_position: 40
 ---
 

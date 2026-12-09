@@ -1,6 +1,6 @@
 ---
 title: "Use PolicyPak Cloud to deploy PP Least Privilege Manager rules"
-description: "Use PolicyPak Cloud to deploy PP Least Privilege Manager rules"
+description: "Learn how PolicyPak Cloud and Least Privilege Manager elevate an application that throws a UAC prompt for standard users on a non-domain joined machine."
 sidebar_position: 10
 ---
 # Use PolicyPak Cloud to deploy PP Least Privilege Manager rules

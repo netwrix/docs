@@ -1,6 +1,6 @@
 ---
 title: "Data Grid Functionality"
-description: "Data Grid Functionality"
+description: "Sort, group, and filter data grids in the Access Analyzer Console with the right-click menu, footer summations, Custom Filter, and Advanced Search."
 sidebar_position: 50
 ---
 

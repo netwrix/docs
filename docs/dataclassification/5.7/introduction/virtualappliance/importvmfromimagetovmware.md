@@ -1,6 +1,6 @@
 ---
 title: "Import Virtual Machine from Image to VMware"
-description: "Import Virtual Machine from Image to VMware"
+description: "Import the Netwrix Data Classification virtual appliance into VMware using Deploy OVF Template in vSphere, then power on the VM."
 sidebar_position: 20
 ---
 

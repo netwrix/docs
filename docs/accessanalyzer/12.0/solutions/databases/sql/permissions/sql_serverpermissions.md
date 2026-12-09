@@ -1,6 +1,6 @@
 ---
 title: "SQL_ServerPermissions Job"
-description: "SQL_ServerPermissions Job"
+description: "Access Analyzer reports effective server level permissions across all audited SQL and Azure SQL server instances."
 sidebar_position: 50
 ---
 

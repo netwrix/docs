@@ -1,6 +1,6 @@
 ---
 title: "Security Job Group"
-description: "Security Job Group"
+description: "Use the Access Analyzer Security job group to report on administrator, high risk, and local user activity events from targeted file servers."
 sidebar_position: 30
 ---
 

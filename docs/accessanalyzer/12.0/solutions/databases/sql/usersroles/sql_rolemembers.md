@@ -1,6 +1,6 @@
 ---
 title: "SQL_RoleMembers Job"
-description: "SQL_RoleMembers Job"
+description: "Learn how the Access Analyzer SQL_RoleMembers Job reports role members in SQL server role groups at instance and database level, and its analysis tasks."
 sidebar_position: 30
 ---
 

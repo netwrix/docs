@@ -1,6 +1,6 @@
 ---
 title: "EX_UserOverview Job"
-description: "EX_UserOverview Job"
+description: "Learn how the EX_UserOverview job in Access Analyzer correlates mailbox size, mailbox access rights, mail flow metrics, and remote connectivity for each user."
 sidebar_position: 100
 ---
 

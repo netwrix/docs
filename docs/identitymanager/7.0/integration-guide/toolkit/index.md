@@ -1,6 +1,6 @@
 ---
 title: "Toolkit for XML Configuration"
-description: "Toolkit for XML Configuration"
+description: "Learn how Netwrix Identity Manager (formerly Usercube) XML configuration files are edited, then imported with the Deploy Configuration Task or exported."
 sidebar_position: 210
 ---
 

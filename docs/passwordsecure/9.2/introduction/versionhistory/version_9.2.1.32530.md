@@ -1,6 +1,6 @@
 ---
 title: "Version 9.2.1.32530"
-description: "Version 9.2.1.32530"
+description: "Release notes for Password Secure version 9.2.1.32530: new configuration database naming, plus fixes for the Windows app, web app, browser extension, and API."
 sidebar_position: 10
 ---
 

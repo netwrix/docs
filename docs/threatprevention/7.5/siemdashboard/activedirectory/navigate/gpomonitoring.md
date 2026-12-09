@@ -1,6 +1,6 @@
 ---
 title: "GPO Monitoring Dashboard"
-description: "GPO Monitoring Dashboard"
+description: "Use the Threat Prevention GPO Monitoring dashboard to review top Group Policy Objects, change status, changes by domain, and change event details."
 sidebar_position: 30
 ---
 

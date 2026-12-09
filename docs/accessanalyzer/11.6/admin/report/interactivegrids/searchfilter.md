@@ -1,6 +1,6 @@
 ---
 title: "Searching and Filtering Data"
-description: "Searching and Filtering Data"
+description: "Search, sort, and filter interactive grid data in Access Analyzer reports, including enumerated tables, date ranges, and numeric comparison operators."
 sidebar_position: 20
 ---
 

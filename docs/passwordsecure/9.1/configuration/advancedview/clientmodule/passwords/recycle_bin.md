@@ -1,6 +1,6 @@
 ---
 title: "Recycle Bin"
-description: "Recycle Bin"
+description: "Learn how to move passwords to the recycle bin in Password Secure, then view and permanently delete deleted passwords you are entitled to."
 sidebar_position: 70
 ---
 

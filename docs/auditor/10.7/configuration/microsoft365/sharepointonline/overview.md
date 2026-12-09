@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online"
-description: "SharePoint Online"
+description: "Configure native audit settings for SharePoint Online in Netwrix Auditor, including the unified audit log, a data collecting account, and ports."
 sidebar_position: 30
 ---
 

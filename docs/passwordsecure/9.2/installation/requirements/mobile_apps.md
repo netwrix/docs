@@ -1,6 +1,6 @@
 ---
 title: "Mobile Apps"
-description: "Mobile Apps"
+description: "Check the minimum and recommended iOS, iPadOS, and Android versions for the Password Secure mobile apps on devices with the official OS."
 sidebar_position: 50
 ---
 

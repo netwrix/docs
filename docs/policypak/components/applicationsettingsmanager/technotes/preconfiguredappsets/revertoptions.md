@@ -1,6 +1,6 @@
 ---
 title: "Firefox: How can I use PolicyPak to revert Firefox's Options back to the \"Old Style\" ?"
-description: "Firefox: How can I use PolicyPak to revert Firefox's Options back to the \"Old Style\" ?"
+description: "Watch how Netwrix PolicyPak delivers Firefox settings and turns off In-content Preferences so Options open in the old window format instead of a tab."
 sidebar_position: 130
 ---
 

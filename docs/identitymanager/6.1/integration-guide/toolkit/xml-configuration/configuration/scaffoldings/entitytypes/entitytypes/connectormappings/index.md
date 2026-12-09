@@ -1,6 +1,6 @@
 ---
 title: "ConnectorMappings"
-description: "ConnectorMappings"
+description: "Generate the mapping of an entity in a given connector in Identity Manager, using the Connector and EntityType attributes and a CSV file."
 sidebar_position: 10
 ---
 

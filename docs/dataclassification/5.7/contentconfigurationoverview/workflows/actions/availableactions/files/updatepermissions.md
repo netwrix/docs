@@ -1,6 +1,6 @@
 ---
 title: "Update Permissions"
-description: "Update Permissions"
+description: "Configure the Data Classification workflow action to grant, deny, or remove file system permissions on a classified document, including inherited permissions."
 sidebar_position: 10
 ---
 

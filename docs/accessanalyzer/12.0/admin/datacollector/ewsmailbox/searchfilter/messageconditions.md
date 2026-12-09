@@ -1,6 +1,6 @@
 ---
 title: "EWSMailbox FW: Message Conditions"
-description: "EWSMailbox FW: Message Conditions"
+description: "Set EWSMailbox filter conditions in Access Analyzer by choosing a message category, conditions such as search terms, attachments, or dates, and values."
 sidebar_position: 30
 ---
 

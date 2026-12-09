@@ -1,6 +1,6 @@
 ---
 title: "Exchange Solution"
-description: "Exchange Solution"
+description: "Use the Access Analyzer Exchange Solution to audit and report on Exchange, identify risk, understand usage, and find sensitive data in mailboxes."
 sidebar_position: 120
 ---
 
@@ -22,15 +22,15 @@ public folders to discover where sensitive information of any type exists.
 - Exchange 2010 (Limited)
 
 See the
-[Exchange Support and Permissions Explained](/docs/accessanalyzer/12.0/requirements/exchange/support/support.md) topic
+[Exchange Support and Permissions Explained](/docs/accessanalyzer/12.0/solutions/exchange/requirements/support/support.md) topic
 for additional information.
 
 **Requirements, Permissions, and Ports**
 
 See the
-[Target Exchange Servers Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/requirements/exchange/target.md)
+[Target Exchange Servers Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/solutions/exchange/requirements/target.md)
 and
-[Target Exchange Online Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/requirements/exchange/exchangeonline/exchangeonline.md)
+[Target Exchange Online Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/solutions/exchange/requirements/exchangeonline/exchangeonline.md)
 topics for additional information.
 
 **Sensitive Data Discovery Considerations**
@@ -108,4 +108,4 @@ The following job groups comprise the Exchange Solution:
 The MAPI-based data collectors require both Access Analyzer MAPI CDO and Microsoft Exchange MAPI CDO
 on the Access Analyzer Console server. After you install them, configure the
 **Settings** > **Exchange** node for proper connection to the Exchange server. See the
-[Exchange](/docs/accessanalyzer/12.0/admin/settings/exchange.md) topic for additional information.
+[Exchange](/docs/accessanalyzer/12.0/configuration/exchange.md) topic for additional information.

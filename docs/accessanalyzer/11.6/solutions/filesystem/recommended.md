@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configuration for the File System Solution"
-description: "Recommended Configuration for the File System Solution"
+description: "Set up the File System Solution in Enterprise Auditor: host lists, Connection Profiles, schedule, run order, and query configuration."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Administrate"
-description: "Administrate"
+description: "Learn how to generate reports, review provisioning and non-conforming assignments, run access certification campaigns, and request entitlements in Usercube."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Understanding Processing Order and Precedence"
-description: "Understanding Processing Order and Precedence"
+description: "Learn how PolicyPak Feature Manager for Windows processes policies and collections in numerical order, merges them, and resolves conflicts and precedence."
 sidebar_position: 10
 ---
 

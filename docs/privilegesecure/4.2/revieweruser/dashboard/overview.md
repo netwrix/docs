@@ -1,6 +1,6 @@
 ---
 title: "Dashboard Interface"
-description: "Dashboard Interface"
+description: "Use the Privilege Secure Dashboard interface to see an overview of activity sessions, users, and resources, including active, scheduled, and previous sessions."
 sidebar_position: 40
 ---
 

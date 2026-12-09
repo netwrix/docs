@@ -1,6 +1,6 @@
 ---
 title: "Creating the Virtual Machine"
-description: "Creating the Virtual Machine"
+description: "Create and start the Endpoint Protector virtual machine in Azure from your disks, set the size, public IP, and HTTP and HTTPS ports, then connect to it."
 sidebar_position: 30
 ---
 

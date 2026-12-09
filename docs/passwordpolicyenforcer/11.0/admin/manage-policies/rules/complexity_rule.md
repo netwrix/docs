@@ -1,6 +1,6 @@
 ---
 title: "Characters (Complexity) Rule"
-description: "Characters (Complexity) Rule"
+description: "Set the required and available character sets for the Complexity rule in Password Policy Enforcer, and make the rule mandatory."
 sidebar_position: 30
 ---
 

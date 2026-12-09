@@ -100,6 +100,12 @@ jobs:
             NODE_OPTIONS: "--max-old-space-size=16384"
             NODE_ENV: ${{ needs.determine-environment.outputs.environment }}
 
+        # KB copies must canonicalize to a page that exists, stay out of the sitemap, and robots.txt must exist.
+        # Non-blocking until it has run clean across a full build; a failure shows as an ignored step in the log.
+        - name: Check canonical links, sitemap, and robots.txt
+          continue-on-error: true
+          run: node scripts/seo/check-canonicals.mjs build
+
         # PR runs stop before the deploy steps below, so the built site is only
         # reachable as an artifact. Kept PR-only: on push the build is deployed,
         # and uploading 1.5GB there cost ~4.5min for nothing.

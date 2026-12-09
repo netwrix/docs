@@ -1,5 +1,6 @@
 ---
 title: "Metadata"
+description: "Get, create, update, and delete bindings, dimensions, and entity associations in Identity Manager, and get binding items according to a query."
 sidebar_position: 6
 ---
 

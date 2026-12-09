@@ -1,6 +1,6 @@
 ---
 title: "Automated Installation (Advanced Setup)"
-description: "Automated Installation (Advanced Setup)"
+description: "Learn how to install Password Policy Enforcer on many domain controllers using Group Policy, from creating a distribution point to restarting each computer."
 sidebar_position: 10
 ---
 

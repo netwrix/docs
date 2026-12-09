@@ -1,6 +1,6 @@
 ---
 title: "appsettings.agent"
-description: "appsettings.agent"
+description: "Configure the Usercube agent in appsettings.agent.json with connections, databases, OpenId, password reset settings, and task configuration."
 sidebar_position: 20
 ---
 

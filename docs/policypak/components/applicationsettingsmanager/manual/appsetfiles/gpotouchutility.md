@@ -1,6 +1,6 @@
 ---
 title: "Using GPOTouch Utility to Automatically Update Storage"
-description: "Using GPOTouch Utility to Automatically Update Storage"
+description: "Use the PolicyPak GPOTouch utility to refresh Group Policy Objects with the latest AppSets from Central Storage, Share-Based Storage, or Local Store."
 sidebar_position: 50
 ---
 

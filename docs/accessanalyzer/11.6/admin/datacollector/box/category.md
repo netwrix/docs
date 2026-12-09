@@ -1,6 +1,6 @@
 ---
 title: "Box: Category"
-description: "Box: Category"
+description: "Use the Category page in the Access Analyzer Box Data Collector to choose a Box Activity Audit or Box Permission Audit scan or import for Box Enterprise."
 sidebar_position: 20
 ---
 

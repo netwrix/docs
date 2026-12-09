@@ -1,6 +1,6 @@
 ---
 title: "Deployment Checklist"
-description: "Deployment Checklist"
+description: "Use the Netwrix Data Classification deployment checklist to prepare an evaluation server, install, configure, add a source, and review results."
 sidebar_position: 20
 ---
 

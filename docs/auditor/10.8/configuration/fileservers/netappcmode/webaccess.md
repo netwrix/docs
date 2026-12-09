@@ -1,6 +1,6 @@
 ---
 title: "Configure ONTAPI/RESTAPI Web Access"
-description: "Configure ONTAPI/RESTAPI Web Access"
+description: "Set up ONTAPI and RESTAPI web access on a NetApp ONTAP cluster for Netwrix Auditor, including External Web Services, SVM settings, SSL-only access, and roles."
 sidebar_position: 10
 ---
 

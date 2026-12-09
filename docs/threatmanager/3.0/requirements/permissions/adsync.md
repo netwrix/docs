@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Active Directory Sync"
-description: "Permissions for Active Directory Sync"
+description: "See the permissions the Threat Manager credential needs for Active Directory Sync to read groups, users, computers, deleted objects, and GMSA objects."
 sidebar_position: 10
 ---
 

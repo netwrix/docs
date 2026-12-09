@@ -1,6 +1,6 @@
 ---
 title: "Firefox: Why don't I see Bookmarks and Pop-Ups settings set when user has NEVER run Firefox before?"
-description: "Firefox: Why don't I see Bookmarks and Pop-Ups settings set when user has NEVER run Firefox before?"
+description: "Learn why Netwrix PolicyPak Firefox Pop-Ups and bookmark settings don't appear until a user runs Firefox for the first time."
 sidebar_position: 270
 ---
 

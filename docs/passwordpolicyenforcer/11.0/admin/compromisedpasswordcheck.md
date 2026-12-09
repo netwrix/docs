@@ -1,6 +1,6 @@
 ---
 title: "Compromised Password Check"
-description: "Compromised Password Check"
+description: "Set up the Compromised Password Check in Netwrix Password Policy Enforcer to find compromised passwords, notify users by email, and schedule the check."
 sidebar_position: 30
 ---
 

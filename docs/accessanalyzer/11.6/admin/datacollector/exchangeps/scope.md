@@ -1,6 +1,6 @@
 ---
 title: "ExchangePS: Scope"
-description: "ExchangePS: Scope"
+description: "Choose how the data collector scopes mailboxes in Enterprise Auditor: no scoping, or by database, mailbox, server, or public folder."
 sidebar_position: 30
 ---
 

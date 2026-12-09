@@ -1,6 +1,6 @@
 ---
 title: "General Tab"
-description: "General Tab"
+description: "Learn how to manage the Internet Explorer General tab with Netwrix PolicyPak Application Settings Manager, including how to set Secondary Start Pages."
 sidebar_position: 10
 ---
 

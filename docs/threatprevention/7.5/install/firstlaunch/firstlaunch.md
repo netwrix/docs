@@ -1,6 +1,6 @@
 ---
 title: "First Launch"
-description: "First Launch"
+description: "Learn what to expect when the Administration Console administrator first launches Threat Prevention: the license warning, policy templates, and Agents."
 sidebar_position: 20
 ---
 

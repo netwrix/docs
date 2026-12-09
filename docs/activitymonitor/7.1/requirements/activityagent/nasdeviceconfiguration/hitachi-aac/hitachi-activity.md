@@ -1,6 +1,6 @@
 ---
 title: "Hitachi Activity Auditing Configuration"
-description: "Hitachi Activity Auditing Configuration"
+description: "Learn how to enable auditing on HNAS and set the logs path, credentials, and polling interval so Activity Monitor can monitor Hitachi activity."
 sidebar_position: 50
 ---
 

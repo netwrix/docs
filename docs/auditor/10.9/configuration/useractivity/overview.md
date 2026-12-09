@@ -1,6 +1,6 @@
 ---
 title: "User Activity"
-description: "User Activity"
+description: "Configure Netwrix Auditor for user activity auditing with required services, ports, and .NET Framework 4.8, and review session actions."
 sidebar_position: 120
 ---
 

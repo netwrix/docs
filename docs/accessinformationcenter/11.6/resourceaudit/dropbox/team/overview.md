@@ -1,6 +1,6 @@
 ---
 title: "Team Level Reports"
-description: "Team Level Reports"
+description: "See which reports are available at the Team level in Access Information Center, including the Sensitive Content Details and Sensitive Content Summary reports."
 sidebar_position: 30
 ---
 

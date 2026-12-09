@@ -1,6 +1,6 @@
 ---
 title: "Azure Key Vault"
-description: "Azure Key Vault"
+description: "Learn how to save appsettings.agent.json string values as secrets in Azure Key Vault and configure Usercube to connect to the vault."
 sidebar_position: 40
 ---
 

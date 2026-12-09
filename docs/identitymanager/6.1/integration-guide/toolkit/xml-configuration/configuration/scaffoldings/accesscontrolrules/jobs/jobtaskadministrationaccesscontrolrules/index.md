@@ -1,6 +1,6 @@
 ---
 title: "JobTaskAdministrationAccessControlRules"
-description: "JobTaskAdministrationAccessControlRules"
+description: "Learn how JobTaskAdministrationAccessControlRules generates all permissions for the JobStep entity in Identity Manager, including its required profile property."
 sidebar_position: 30
 ---
 

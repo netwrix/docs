@@ -1,6 +1,6 @@
 ---
 title: "5-SQL_ServerSettings Job"
-description: "5-SQL_ServerSettings Job"
+description: "Learn how the Access Analyzer 5-SQL_ServerSettings Job collects SQL instance and database settings and how to scope its Configuration and Server queries."
 sidebar_position: 60
 ---
 

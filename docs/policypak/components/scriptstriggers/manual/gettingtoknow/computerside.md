@@ -1,6 +1,6 @@
 ---
 title: "Using PolicyPak Scripts on the Computer Side"
-description: "Using PolicyPak Scripts on the Computer Side"
+description: "Learn how PolicyPak Scripts & Triggers Manager delivers scripts on the Computer side, in System or User context, without Loopback."
 sidebar_position: 20
 ---
 

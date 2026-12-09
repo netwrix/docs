@@ -1,6 +1,6 @@
 ---
 title: "StealthAUDIT MAPI CDO Installation"
-description: "StealthAUDIT MAPI CDO Installation"
+description: "Install the Enterprise Auditor MAPI CDO and Microsoft Exchange MAPI CDO to enable the Settings > Exchange node, with requirements and steps."
 sidebar_position: 50
 ---
 

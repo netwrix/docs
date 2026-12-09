@@ -1,6 +1,6 @@
 ---
 title: "Permissions for SharePoint Online Auditing"
-description: "Permissions for SharePoint Online Auditing"
+description: "Learn which permissions Auditor needs to audit SharePoint Online and OneDrive for Business, using a Microsoft Entra ID app with modern or basic authentication."
 sidebar_position: 20
 ---
 

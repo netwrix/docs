@@ -1,6 +1,6 @@
 ---
 title: "Security"
-description: "Security"
+description: "Restrict access to the Data Classification administrative web console by enabling user management and adding super users, or allow access for all users."
 sidebar_position: 40
 ---
 

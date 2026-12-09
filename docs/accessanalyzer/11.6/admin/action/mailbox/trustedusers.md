@@ -1,6 +1,6 @@
 ---
 title: "Mailbox: Trusted Users"
-description: "Mailbox: Trusted Users"
+description: "Select trusted user delegates for the Add Delegates and Remove Delegates operations in Access Analyzer, from a data table column or a list."
 sidebar_position: 110
 ---
 

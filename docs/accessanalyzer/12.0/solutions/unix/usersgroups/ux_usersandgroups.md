@@ -1,6 +1,6 @@
 ---
 title: "0.Collection > UX_UsersAndGroups Job"
-description: "0.Collection > UX_UsersAndGroups Job"
+description: "Learn how the Access Analyzer UX_UsersAndGroups job collects Unix user and group data from /etc/passwd and /etc/shadow, with its queries and analysis tasks."
 sidebar_position: 10
 ---
 

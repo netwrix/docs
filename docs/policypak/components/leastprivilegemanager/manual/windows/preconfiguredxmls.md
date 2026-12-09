@@ -1,6 +1,6 @@
 ---
 title: "Preconfigured XMLs"
-description: "Preconfigured XMLs"
+description: "Download PolicyPak Least Privilege Manager preconfigured XMLs from the PolicyPak Portal to help users install applications without Admin rights."
 sidebar_position: 50
 ---
 

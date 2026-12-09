@@ -1,6 +1,6 @@
 ---
 title: "SystemInfo: Options"
-description: "SystemInfo: Options"
+description: "Choose options for File Shares, Open File Shares, and Network Interface (NIC) in Access Analyzer, such as subfolder depth and size units."
 sidebar_position: 80
 ---
 

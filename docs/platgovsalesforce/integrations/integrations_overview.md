@@ -1,7 +1,7 @@
 ---
 title: "Integrations"
-description: "Integrations"
-sidebar_position: 100
+description: "Learn how Strongpoint for Salesforce integrates with external ticketing systems like Jira to push change tickets into Change Requests and reconcile change logs."
+sidebar_position: 1
 ---
 
 # Integrations
@@ -14,7 +14,7 @@ including the impact analysis, release management and change reconciliation feat
 
 Integrations with Salesforce include:
 
-- [Jira](/docs/platgovsalesforce/changemanagement/creating_change_request.md)
+- [Jira](/docs/platgovsalesforce/change-enablement/creating_change_request.md)
 
 ## Jira
 

@@ -1,6 +1,6 @@
 ---
 title: "WMICollector Data Collector"
-description: "WMICollector Data Collector"
+description: "Learn how the WMICollector Data Collector in Enterprise Auditor identifies WMI class and namespace data, plus its protocols, ports, and permissions."
 sidebar_position: 400
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Connector"
-description: "Connector"
+description: "Learn how a Usercube connector maps managed system data to the entity model using entity types, associations, and mappings, with an HR CSV example."
 sidebar_position: 40
 ---
 

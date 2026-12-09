@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Means Granted"
-description: "SQL Server Means Granted"
+description: "Investigate how accounts were granted explicit and inherited permissions on a selected SQL Server object in Netwrix Auditor."
 sidebar_position: 40
 ---
 

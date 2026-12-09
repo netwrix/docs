@@ -1,6 +1,6 @@
 ---
 title: "LDAP Dashboard"
-description: "LDAP Dashboard"
+description: "See top users, top source hosts, and LDAP query details in the Threat Prevention LDAP dashboard, and search events in a custom time interval."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Unix Solution"
-description: "Unix Solution"
+description: "Learn how the Access Analyzer Unix Solution reports on users and groups, privileged access rights, and NFS and Samba sharing for Unix and Linux systems."
 sidebar_position: 150
 ---
 
@@ -22,7 +22,7 @@ configurations.
 
 **Requirements, Permissions, and Ports**
 
-See the [Target Unix Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/requirements/unix/target.md) topic
+See the [Target Unix Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/solutions/unix/requirements/target.md) topic
 for additional information.
 
 **Location**

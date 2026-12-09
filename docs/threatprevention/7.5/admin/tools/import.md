@@ -1,6 +1,6 @@
 ---
 title: "Import Window"
-description: "Import Window"
+description: "Import policies, templates, and collections from an XML file into Threat Prevention, and set destination folders and how existing items are handled."
 sidebar_position: 20
 ---
 

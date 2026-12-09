@@ -1,6 +1,6 @@
 ---
 title: "Proxy Service"
-description: "Proxy Service"
+description: "View the name and value properties of a selected proxy service on a host on the Proxy Service page in Netwrix Privilege Secure."
 sidebar_position: 30
 ---
 

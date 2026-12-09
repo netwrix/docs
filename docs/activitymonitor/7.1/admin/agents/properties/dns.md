@@ -1,6 +1,6 @@
 ---
 title: "DNS Tab"
-description: "DNS Tab"
+description: "Configure how the Activity Monitor agent queries and caches DNS results, including DNS servers, lookup timeout, cache TTL, maximum cache size, and parallelism."
 sidebar_position: 90
 ---
 

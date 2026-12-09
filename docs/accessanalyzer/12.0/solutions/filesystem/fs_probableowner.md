@@ -1,6 +1,6 @@
 ---
 title: "6.Probable Owner > FS_ProbableOwner Job"
-description: "6.Probable Owner > FS_ProbableOwner Job"
+description: "Learn how the Access Analyzer FS_ProbableOwner job reports on probable owners of file server resources, and review its analysis tasks and report."
 sidebar_position: 80
 ---
 

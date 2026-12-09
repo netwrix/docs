@@ -1,6 +1,6 @@
 ---
 title: "LDAP Monitoring"
-description: "LDAP Monitoring Event Type"
+description: "Use Threat Prevention event filters to scope policies to LDAP queries by runtime, success, perpetrator, query, result, attributes, and hosts."
 sidebar_position: 160
 ---
 

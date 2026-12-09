@@ -1,6 +1,6 @@
 ---
 title: "Elevating ActiveX Items"
-description: "Elevating ActiveX Items"
+description: "Use PolicyPak ActiveX rules to permit a CAB file for Standard Users, and click Validate & Add to check whether the CAB is signed."
 sidebar_position: 70
 ---
 

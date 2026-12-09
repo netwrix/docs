@@ -1,6 +1,6 @@
 ---
 title: "Introduction Guide"
-description: "Introduction Guide"
+description: "Get an overview of Netwrix Identity Manager's principles, main objectives, and capabilities, and see who the guide is for before using the Integration Guide."
 sidebar_position: 10
 ---
 

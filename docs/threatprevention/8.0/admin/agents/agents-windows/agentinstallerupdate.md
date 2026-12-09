@@ -1,6 +1,6 @@
 ---
 title: "Agent Installer Update Window"
-description: "Agent Installer Update Window"
+description: "Download the latest Netwrix Threat Prevention Agent installer, compare it with the installed version, and apply the update from the Agents interface."
 sidebar_position: 10
 ---
 

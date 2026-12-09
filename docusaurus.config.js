@@ -8,18 +8,30 @@ import { readFileSync, existsSync } from 'fs';
 import { resolve } from 'path';
 import { themes as prismThemes } from 'prism-react-renderer';
 import { generateDocusaurusPlugins, generateNavbarDropdowns, PRODUCTS, versionToUrl, getDefaultVersion, getLatestVersionUrlMap, getActiveProducts, getActiveVersions, generateRouteBasePath } from './src/config/products.js';
+import { auditor109Redirects } from './src/config/redirects/auditor-10.9.js';
 import { accessAnalyzer261Redirects } from './src/config/redirects/accessanalyzer-26.1.js';
+import { accessAnalyzer120Redirects } from './src/config/redirects/accessanalyzer-12.0.js';
 import { pingcastleSplitRedirects } from './src/config/redirects/pingcastle-split.js';
 import { threatManager33Redirects } from './src/config/redirects/threatmanager-3.3.js';
 import { privilegeSecureDiscoveryLegacyPaths, privilegeSecureDiscoveryRedirects } from './src/config/redirects/privilegesecurediscovery.js';
 import { threatPrevention81Redirects } from './src/config/redirects/threatprevention-8.1.js';
 import { directoryManager110Redirects } from './src/config/redirects/directorymanager-11.0.js';
 import { privilegeSecure42Redirects } from './src/config/redirects/privilegesecure-4.2.js';
+import { passwordReset33Redirects } from './src/config/redirects/passwordreset-3.3.js';
+import { platgovnetsuiteRestructureRedirects } from './src/config/redirects/platgovnetsuite-restructure.js';
 import { platgovsalesforceRestructureRedirects } from './src/config/redirects/platgovsalesforce-restructure.js';
 import { privilegeSecure2603Redirects } from './src/config/redirects/privilegesecure-26.03.js';
 import { isIndexableSite } from './src/config/indexing.js';
 import { identityRecovery31Redirects } from './src/config/redirects/identityrecovery-3.1.js';
+import { dataClassification58Redirects } from './src/config/redirects/dataclassification-5.8.js';
+import { endpointProtectorRestructureRedirects } from './src/config/redirects/endpointprotector-restructure.js';
+import { identityManagerCurrentRedirects } from './src/config/redirects/identitymanager-current.js';
+import { accessInformationCenter120Redirects } from './src/config/redirects/accessinformationcenter-12.0.js';
+import { changeTrackerRestructureRedirects } from './src/config/redirects/changetracker-restructure.js';
+import { policyPakRestructureRedirects } from './src/config/redirects/policypak-restructure.js';
+import { passwordPolicyEnforcer121Redirects } from './src/config/redirects/passwordpolicyenforcer-12.1.js';
 import robotsTxtPlugin from './src/plugins/robotsTxt.js';
+import markdownSourcePlugin from './src/plugins/markdownSource.js';
 import llmsTxtPlugin from './src/plugins/llmsTxt.js';
 import { docVariablesPreprocessor } from './src/config/docVariables.js';
 
@@ -184,6 +196,11 @@ const config = {
         theme: {
           customCss: './src/css/custom.css',
         },
+        // The KB articles copied into each product version duplicate /docs/kb/...; list only the originals.
+        // /docs/<product>/kb/** is a single-version product, /docs/<product>/<version>/kb/** a versioned one.
+        sitemap: {
+          ignorePatterns: ['/docs/*/kb/**', '/docs/*/*/kb/**'],
+        },
       }),
     ],
   ],
@@ -205,6 +222,9 @@ const config = {
       // Writes build/robots.txt: crawlable on docs.netwrix.com only
       robotsTxtPlugin,
 
+      // Serves each doc's Markdown source at /md-source/ (dev server and build) for the Markdown toggle and AI tools
+      markdownSourcePlugin,
+
       // Writes build/llms.txt: an index of each product's latest version for AI tools (docs.netwrix.com only)
       llmsTxtPlugin,
 
@@ -222,6 +242,10 @@ const config = {
       {
         redirects: [
           ...(activeProductIds.includes('accessanalyzer') ? accessAnalyzer261Redirects : []),
+          ...(activeProductIds.includes('accessanalyzer')
+            && activeVersionsByProduct.accessanalyzer.map(versionToUrl).includes('12_0')
+            ? accessAnalyzer120Redirects : []),
+          ...(activeProductIds.includes('auditor') ? auditor109Redirects : []),
           ...pingcastleSplitRedirects
             .filter(({ productId, version }) => activeProductIds.includes(productId)
               && (version === null || activeVersionsByProduct[productId].map(versionToUrl).includes(version)))
@@ -231,11 +255,19 @@ const config = {
           ...(activeProductIds.includes('threatprevention') ? threatPrevention81Redirects : []),
           ...(activeProductIds.includes('directorymanager') ? directoryManager110Redirects : []),
           ...(activeProductIds.includes('privilegesecure') ? privilegeSecure42Redirects : []),
+          ...(activeProductIds.includes('passwordreset') ? passwordReset33Redirects : []),
           ...(activeProductIds.includes('platgovsalesforce') ? platgovsalesforceRestructureRedirects : []),
+          ...(activeProductIds.includes('platgovnetsuite') ? platgovnetsuiteRestructureRedirects : []),
           ...(activeProductIds.includes('privilegesecure') ? privilegeSecure2603Redirects : []),
           ...(activeProductIds.includes('identityrecovery') ? identityRecovery31Redirects : []),
+          ...(activeProductIds.includes('dataclassification') ? dataClassification58Redirects : []),
+          ...(activeProductIds.includes('endpointprotector') ? endpointProtectorRestructureRedirects : []),
+          ...(activeProductIds.includes('identitymanager') ? identityManagerCurrentRedirects : []),
+          ...(activeProductIds.includes('accessinformationcenter') ? accessInformationCenter120Redirects : []),
+          ...(activeProductIds.includes('passwordpolicyenforcer') ? passwordPolicyEnforcer121Redirects : []),
+          ...(activeProductIds.includes('policypak') ? policyPakRestructureRedirects : []),
           ...(activeProductIds.includes('changetracker')
-            ? [{ from: '/docs/changetracker/componentreleases', to: '/docs/changetracker' }]
+            ? [{ from: '/docs/changetracker/componentreleases', to: '/docs/changetracker/release-notes/whats-new' }, ...changeTrackerRestructureRedirects]
             : []),
           ...redirectProducts.filter(product => {
             // Only create redirects for products with multiple versions (not just 'current')

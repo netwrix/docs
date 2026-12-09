@@ -1,6 +1,6 @@
 ---
 title: "Change Detection Analysis Module"
-description: "Change Detection Analysis Module"
+description: "Track additional, changed, or missing data items in an Access Analyzer view or table by comparing the latest collection to previous ones."
 sidebar_position: 30
 ---
 
@@ -14,7 +14,7 @@ most recent collection.
 This module compares values collected for two different query instances. Therefore, as change
 detection depends on the existence of a **JobRunTimeKey**, history must be enabled and data
 collected at least twice to produce comparison results. Configure History settings under the job’s
-**Settings** > **History** node. See the [History](/docs/accessanalyzer/12.0/admin/settings/history.md) topic for additional
+**Settings** > **History** node. See the [History](/docs/accessanalyzer/12.0/configuration/history.md) topic for additional
 information.
 
 ## Configuration

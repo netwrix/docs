@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Procedure"
-description: "Upgrade Procedure"
+description: "Learn how to upgrade Activity Monitor to 7.1: install the console, select the activity agents to upgrade, and optionally deploy AD agents."
 sidebar_position: 30
 ---
 

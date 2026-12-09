@@ -1,6 +1,6 @@
 ---
 title: "Licensing"
-description: "Licensing"
+description: "Manage Endpoint Protector licenses: import licenses, view license details for modules and endpoints, and use free trials of modules."
 sidebar_position: 40
 ---
 

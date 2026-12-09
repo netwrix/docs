@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Single Sign-On"
-description: "Microsoft Entra ID Single Sign-On"
+description: "Set up Microsoft Entra ID single sign-on for the Access Analyzer Web Console by registering a SAML application and editing the WebServer.exe.config file."
 sidebar_position: 50
 ---
 

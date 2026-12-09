@@ -1,6 +1,6 @@
 ---
 title: "Alerts Interface"
-description: "Alerts Interface"
+description: "View recent Security, Operations, and Configuration alerts in Threat Prevention, filter by count or hours, export to CSV, and review alert severity details."
 sidebar_position: 50
 ---
 

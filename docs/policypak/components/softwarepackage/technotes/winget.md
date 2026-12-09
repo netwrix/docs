@@ -1,6 +1,6 @@
 ---
 title: "How to install WinGet on a server that you are using as a management station (unsupported)?"
-description: "How to install WinGet on a server that you are using as a management station (unsupported)?"
+description: "Install Winget on a server management station with Chocolaty to create Netwrix PolicyPak Software Package Manager policies (unsupported)."
 sidebar_position: 10
 ---
 

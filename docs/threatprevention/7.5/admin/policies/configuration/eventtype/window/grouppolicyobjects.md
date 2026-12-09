@@ -1,6 +1,6 @@
 ---
 title: "Select Active Directory Group Policy Objects Window"
-description: "Select Active Directory Group Policy Objects Window"
+description: "Learn how to use the Select Active Directory Group Policy Objects window in Threat Prevention to pick GPOs from a domain tree and add them to a filter."
 sidebar_position: 50
 ---
 

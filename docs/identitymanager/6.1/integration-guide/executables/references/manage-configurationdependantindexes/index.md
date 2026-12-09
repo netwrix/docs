@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Manage-ConfigurationDependantIndexes"
-description: "Usercube-Manage-ConfigurationDependantIndexes"
+description: "Create SQL indexes, statistics, and indexed views in Identity Manager to optimize entity searches, record joins, and dashboard counters."
 sidebar_position: 250
 ---
 

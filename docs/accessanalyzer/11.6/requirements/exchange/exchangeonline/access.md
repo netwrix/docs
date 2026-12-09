@@ -1,6 +1,6 @@
 ---
 title: "Exchange Online Auditing Configuration"
-description: "Exchange Online Auditing Configuration"
+description: "Configure Exchange Online auditing in Enterprise Auditor: create a self-signed certificate, register a Microsoft Entra ID application, and grant permissions."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "File System Action: Rollback"
-description: "File System Action: Rollback"
+description: "Enable rollback for a File System action in Access Analyzer to undo failed actions, and add a comment to identify the rollback. Not all actions support it."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "System Security"
-description: "System Security"
+description: "Set Endpoint Protector uninstall and sensitive data passwords, limit data access to super administrators, and enforce user password rules."
 sidebar_position: 20
 ---
 

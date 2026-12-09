@@ -1,6 +1,6 @@
 ---
 title: "File Properties (Folder Summary) Tab"
-description: "File Properties (Folder Summary) Tab"
+description: "Set file property collection for a scan in Access Analyzer, including probable owners, file types, and tags or keywords from file metadata."
 sidebar_position: 30
 ---
 

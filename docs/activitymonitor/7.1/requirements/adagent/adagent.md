@@ -1,6 +1,6 @@
 ---
 title: "AD Agent Server Requirements"
-description: "AD Agent Server Requirements"
+description: "See Activity Monitor agent server requirements for Active Directory, including operating systems, RAM, cores, disk space, and permissions."
 sidebar_position: 20
 ---
 

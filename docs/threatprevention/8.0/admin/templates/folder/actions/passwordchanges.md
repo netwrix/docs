@@ -1,6 +1,6 @@
 ---
 title: "Password Changes Custom Script"
-description: "Password Changes Custom Script"
+description: "Threat Prevention script that sends an email notification when an Active Directory password changes, with the variables to add before execution."
 sidebar_position: 40
 ---
 

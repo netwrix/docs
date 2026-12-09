@@ -1,6 +1,6 @@
 ---
 title: "WorkforceModule"
-description: "WorkforceModule"
+description: "Learn how the WorkforceModule element generates the workforce repository in Identity Manager, with an example, its IsEnabled property, and child elements."
 sidebar_position: 20
 ---
 

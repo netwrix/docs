@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Invoke-Job"
-description: "Usercube-Invoke-Job"
+description: "Use the Usercube-Invoke-Job tool to launch a job on the agent side, and learn how its state machine runs tasks, handles errors, and restarts blocked jobs."
 sidebar_position: 220
 ---
 

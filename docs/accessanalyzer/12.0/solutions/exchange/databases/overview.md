@@ -1,6 +1,6 @@
 ---
 title: "3.Databases Job Group"
-description: "3.Databases Job Group"
+description: "Learn how the Access Analyzer 3. Databases Job Group collects and reports on Exchange database sizing, growth, and trends, plus its MAPI CDO requirements."
 sidebar_position: 40
 ---
 
@@ -25,4 +25,4 @@ Access Analyzer MAPI CDO and Microsoft Exchange MAPI CDO to be installed on the 
 Console server. After these are installed, the **Settings** > **Exchange** node must be
 configured for proper connection to the Exchange server.
 
-See the [Exchange](/docs/accessanalyzer/12.0/admin/settings/exchange.md) topic for additional information.
+See the [Exchange](/docs/accessanalyzer/12.0/configuration/exchange.md) topic for additional information.

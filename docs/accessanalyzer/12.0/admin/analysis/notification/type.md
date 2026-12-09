@@ -1,6 +1,6 @@
 ---
 title: "Notification: Type"
-description: "Notification: Type"
+description: "Choose one or more notification types in the Access Analyzer Notification Data Analysis Module wizard: Email, Command-line Executable, or Event Log."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting"
-description: "Troubleshooting"
+description: "Check common problems and fixes for Netwrix PolicyPak Application Settings Manager and its client-side extension (CSE) before contacting technical support."
 sidebar_position: 80
 ---
 

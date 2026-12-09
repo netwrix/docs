@@ -1,6 +1,6 @@
 ---
 title: "appsettings.agent"
-description: "appsettings.agent"
+description: "Configure the Identity Manager agent in appsettings.agent.json, including connections, databases, OpenId, password reset settings, and SourcesRootPaths."
 sidebar_position: 20
 ---
 

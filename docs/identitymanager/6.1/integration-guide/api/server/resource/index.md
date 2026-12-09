@@ -1,6 +1,6 @@
 ---
 title: "Resource"
-description: "Resource"
+description: "Learn how to get, create, update, and delete resources in Identity Manager, and get the resources modified after a given date."
 sidebar_position: 100
 ---
 

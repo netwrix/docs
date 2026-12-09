@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Password Reset"
-description: "Netwrix Password Reset"
+description: "Learn how Password Reset lets users securely change their password and unlock their account on their own, even if forgotten, cutting help desk calls."
 sidebar_position: 1
 ---
 

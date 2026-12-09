@@ -1,6 +1,6 @@
 ---
 title: "Delete a Storage Profile"
-description: "Delete a Storage Profile"
+description: "Learn how to delete a Storage Profile from the Enterprise Auditor Console without removing any databases from the SQL Server."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Admin Approval, Branding, Customization and Automatically Createing Rules"
-description: "Admin Approval, Branding, Customization and Automatically Createing Rules"
+description: "Set up PolicyPak Device Manager Admin Approval, brand dialogs, and use the Approver tool to authorize devices and create rules from email request codes."
 sidebar_position: 40
 ---
 

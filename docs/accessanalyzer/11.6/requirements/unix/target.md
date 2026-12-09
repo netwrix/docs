@@ -1,6 +1,6 @@
 ---
 title: "Target Unix Requirements, Permissions, and Ports"
-description: "Target Unix Requirements, Permissions, and Ports"
+description: "Review Enterprise Auditor for Unix requirements for scanning Unix servers, including root or least privilege permissions and firewall ports."
 sidebar_position: 10
 ---
 

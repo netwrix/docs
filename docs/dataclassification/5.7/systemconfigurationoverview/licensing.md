@@ -1,6 +1,6 @@
 ---
 title: "Licensing"
-description: "Licensing"
+description: "Add a license in Netwrix Data Classification and review the Licensing Summary for source and feature licenses, status, tagging write back, and expiry date."
 sidebar_position: 10
 ---
 

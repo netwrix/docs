@@ -1,6 +1,6 @@
 ---
 title: "RunJobNotificationAccessControlRules"
-description: "RunJobNotificationAccessControlRules"
+description: "Use RunJobNotificationAccessControlRules in Identity Manager to generate access control for notifications sent when a job finishes in an error state."
 sidebar_position: 90
 ---
 

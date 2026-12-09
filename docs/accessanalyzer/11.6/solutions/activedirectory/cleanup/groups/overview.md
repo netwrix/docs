@@ -1,6 +1,6 @@
 ---
 title: "1.Groups Job Group"
-description: "1.Groups Job Group"
+description: "Learn how the Access Analyzer Job Group safely deprovisions groups and stamps security groups with the resources they are given access to."
 sidebar_position: 20
 ---
 

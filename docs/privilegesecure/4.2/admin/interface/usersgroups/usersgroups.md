@@ -1,6 +1,6 @@
 ---
 title: "Users & Groups Page"
-description: "Users & Groups Page"
+description: "View session information for onboarded users and groups in Privilege Secure, and search, filter, add, or remove accounts, and sort table columns."
 sidebar_position: 40
 ---
 

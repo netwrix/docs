@@ -1,6 +1,6 @@
 ---
 title: "Video Learning Center"
-description: "Video Learning Center"
+description: "Watch PolicyPak Remote Work Delivery Manager videos on installing software with SMB or web-based shares, mass copying files, and automatic patching."
 sidebar_position: 20
 pagination_prev: null
 pagination_next: null

@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID App Registration"
-description: "Microsoft Entra ID App Registration"
+description: "Create a Microsoft Entra ID app registration, grant Graph API permissions, and get the App ID, App Secret, and Tenant ID for Netwrix Privilege Secure."
 sidebar_position: 20
 ---
 

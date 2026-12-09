@@ -1,6 +1,6 @@
 ---
 title: "Deploying Remote Event Receivers for SharePoint"
-description: "Deploying Remote Event Receivers for SharePoint"
+description: "Deploy remote event receivers in Data Classification to specific Site Collections or to all of them by using a source URL."
 sidebar_position: 40
 ---
 

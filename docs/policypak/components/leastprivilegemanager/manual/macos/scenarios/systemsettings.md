@@ -1,6 +1,6 @@
 ---
 title: "System Settings Policy"
-description: "System Settings Policy"
+description: "Use PolicyPak to deny, allow, or elevate System Settings so standard users can change Date&Time and Wi-Fi settings without administrator involvement."
 sidebar_position: 10
 ---
 

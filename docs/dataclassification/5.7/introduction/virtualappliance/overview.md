@@ -1,6 +1,6 @@
 ---
 title: "Virtual Deployment"
-description: "Virtual Deployment"
+description: "Learn how to deploy Netwrix Data Classification as a virtual appliance on Microsoft Hyper-V or VMware vSphere, with Windows Server 2022 or 2019 options."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Taxonomy Settings Panel"
-description: "Taxonomy Settings Panel"
+description: "Review Data Classification taxonomy settings, including content filters, max categories, default threshold, default clues, count mode, and empty node display."
 sidebar_position: 10
 ---
 

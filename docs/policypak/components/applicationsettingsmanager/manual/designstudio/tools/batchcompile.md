@@ -1,6 +1,6 @@
 ---
 title: "Batch Compile"
-description: "Batch Compile"
+description: "Learn how to use the Batch Compile tool in PolicyPak DesignStudio to compile multiple AppSets at once, select XML files, and compile in the background."
 sidebar_position: 50
 ---
 

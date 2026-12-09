@@ -1,6 +1,6 @@
 ---
 title: "Folder Settings"
-description: "Folder Settings Page"
+description: "Set the Investigation exports local folder and add shared folders for subscription exports in Threat Prevention, with credential profile and user access."
 sidebar_position: 50
 ---
 

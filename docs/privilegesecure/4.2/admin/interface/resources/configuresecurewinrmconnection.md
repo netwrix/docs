@@ -1,6 +1,6 @@
 ---
 title: "Configure Secure WinRM Connection Window"
-description: "Configure Secure WinRM Connection Window"
+description: "Set up a secure WinRM connection for a selected host in Netwrix Privilege Secure by importing, pushing an NPS certificate, or generating a self-signed one."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Roles"
-description: "Roles"
+description: "Learn how roles in Netwrix Password Secure map departments, create new roles, and grant permissions, so users only access what they are entitled to."
 sidebar_position: 50
 ---
 

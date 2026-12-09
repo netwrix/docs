@@ -1,6 +1,6 @@
 ---
 title: "Created passwords"
-description: "Created passwords"
+description: "See which passwords and Password Resets Password Secure creates after you click Finish in the Discovery Service, and what data each one shows."
 sidebar_position: 50
 ---
 

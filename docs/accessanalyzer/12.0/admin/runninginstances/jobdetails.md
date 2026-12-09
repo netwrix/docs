@@ -1,6 +1,6 @@
 ---
 title: "Running Job Details"
-description: "Running Job Details"
+description: "Review a running job's Current, History, and Queued Jobs tabs in Access Analyzer to see task status, runtime, messages, and queue order, and to stop jobs."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Tab"
-description: "Active Directory Tab"
+description: "Configure Netwrix Activity Monitor agent settings for domain controllers, including Harden the Agent, Safe Mode, and DNS host name resolution."
 sidebar_position: 10
 ---
 
@@ -56,7 +56,7 @@ used for Active Directory Activity Monitoring from the Threat Prevention Admin C
 
 **Step 1 –** Configure the File, Syslog, or Threat Manager outputs on the Monitored Domains Tab in
 the Activity Monitor Console. See the
-[Output for Monitored Domains](/docs/activitymonitor/10.2/admin/monitoreddomains/output/output.md) topic for additional information.
+[Output for Monitored Domains](/docs/activitymonitor/10.2/configuration/monitored-domains/output/output.md) topic for additional information.
 
 **Step 2 –** Within the Threat Prevention Admin Console, select the Threat Manager Event Sink
 Configuration Window option under the Configuration menu, and enter `amqp://localhost:4499` within the

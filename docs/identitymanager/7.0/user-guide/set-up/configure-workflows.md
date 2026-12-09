@@ -1,6 +1,6 @@
 ---
 title: "Configure Onboarding Workflows"
-description: "Configure Onboarding Workflows"
+description: "Configure onboarding workflows in Netwrix Identity Manager: choose which workflows need a review step, adjust homonym detection, and verify the setup."
 sidebar_position: 40
 ---
 

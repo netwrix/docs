@@ -1,6 +1,6 @@
 ---
 title: "Data Subject Access Requests"
-description: "Data Subject Access Requests"
+description: "Use Netwrix Data Classification to run Data Subject Access Requests against indexed content sources without elevated access or inappropriate data exposure."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "EX_LargestGroups Job"
-description: "EX_LargestGroups Job"
+description: "Use the EX_LargestGroups job in Access Analyzer to identify Exchange distribution groups with a high member count and view the preconfigured analysis task."
 sidebar_position: 30
 ---
 

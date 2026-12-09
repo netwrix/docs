@@ -1,6 +1,6 @@
 ---
 title: "Upgrade ADMonitor"
-description: "Upgrade ADMonitor"
+description: "Learn how to update the ADMonitor DLL in LSASS from the Agents interface in Netwrix Threat Prevention without uninstalling and reinstalling the Agent."
 sidebar_position: 60
 ---
 

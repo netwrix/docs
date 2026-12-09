@@ -57,7 +57,7 @@ The following example generates a universe `U8_Users` based on the entity type `
 </UniverseDataModel>
 ```
 
-When [getting Identity Manager data in Power BI](/docs/identitymanager/current/integration-guide/governance/reporting/how-tos/connect-powerbi), the following is displayed:
+When [getting Identity Manager data in Power BI](/docs/identitymanager/current/admin/governance/reporting/how-tos/connect-powerbi), the following is displayed:
 ![Universe (ExcludedProperty)](/images/identitymanager/universe_excluded.webp)
 
 ### MappingPath

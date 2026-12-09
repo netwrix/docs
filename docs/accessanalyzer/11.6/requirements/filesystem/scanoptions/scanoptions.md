@@ -1,6 +1,6 @@
 ---
 title: "File System Scan Options"
-description: "File System Scan Options"
+description: "Compare Enterprise Auditor File System scan modes: local, applet, proxy with applet, and proxy as a service, plus their permissions and ports."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Classifier"
-description: "Classifier"
+description: "Configure Data Classification engine settings on the Classifier tab, including general options, monitored content, engine options, and advanced settings."
 sidebar_position: 10
 ---
 

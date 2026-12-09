@@ -1,6 +1,6 @@
 ---
 title: "Run the Banking Demo Application"
-description: "Run the Banking Demo Application"
+description: "Learn how to run the Banking demo application from the Usercube SDK, fill the BankingSystem database, and open it at localhost:5000."
 sidebar_position: 20
 ---
 

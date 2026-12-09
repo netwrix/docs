@@ -1,6 +1,6 @@
 ---
 title: "Editing False Positive Exclusion Filters"
-description: "Editing False Positive Exclusion Filters"
+description: "Edit the File Path, Source type, and Search Criteria of a false positive exclusion filter in Enterprise Auditor, then save."
 sidebar_position: 20
 ---
 

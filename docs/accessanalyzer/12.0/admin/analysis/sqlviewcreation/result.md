@@ -1,6 +1,6 @@
 ---
 title: "SQLViewCreation: Result Type"
-description: "SQLViewCreation: Result Type"
+description: "Choose whether Access Analyzer outputs the combined data from two sourced tables as a SQL table or view, and set the result name on the Result Type page."
 sidebar_position: 80
 ---
 

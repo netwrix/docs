@@ -1,4 +1,5 @@
 ---
+description: "Troubleshoot PingCastle Enterprise: view and download logs, edit appsettings.Production.json, fix common errors, and reset the administrator password."
 sidebar_position: 1
 sidebar_label: Troubleshooting
 ---

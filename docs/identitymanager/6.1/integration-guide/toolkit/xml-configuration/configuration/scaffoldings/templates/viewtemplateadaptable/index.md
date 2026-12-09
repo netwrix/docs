@@ -1,6 +1,6 @@
 ---
 title: "ViewTemplateAdaptable"
-description: "ViewTemplateAdaptable"
+description: "Set a default display name for an entity type's resources, display them in an adaptable table, and give view permissions in Identity Manager."
 sidebar_position: 120
 ---
 

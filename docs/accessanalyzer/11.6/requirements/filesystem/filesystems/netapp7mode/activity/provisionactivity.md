@@ -1,6 +1,6 @@
 ---
 title: "Provision FPolicy Account"
-description: "Provision FPolicy Account"
+description: "Create a user account for the Activity Monitor Activity Agent to connect to the FPolicy engine, by creating a role, creating a group, and adding a user."
 sidebar_position: 10
 ---
 

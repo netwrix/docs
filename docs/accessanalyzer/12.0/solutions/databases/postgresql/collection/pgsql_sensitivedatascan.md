@@ -1,6 +1,6 @@
 ---
 title: "PgSQL_SensitiveDataScan Job"
-description: "PgSQL_SensitiveDataScan Job"
+description: "Set up the Access Analyzer PgSQL_SensitiveDataScan job to find sensitive data in PostgreSQL databases with the SQL Data Collector and set scan criteria."
 sidebar_position: 20
 ---
 
@@ -59,7 +59,7 @@ may significantly increase scan time.
 [SQL Data Collector](/docs/accessanalyzer/12.0/admin/datacollector/sql/overview.md) page. By default, the
 Sensitive Data Scan job is configured to scan for criteria configured in the Global Criteria
 settings. See the
-[Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitivedatadiscovery/criteriaeditor/overview.md)
+[Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitive-data-discovery/criteriaeditor/overview.md)
 topic for additional information.
 
 ![Filters page](/images/accessanalyzer/12.0/solutions/databases/postgresql/collection/sensitivedatascanfilter.webp)

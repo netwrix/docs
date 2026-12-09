@@ -1,6 +1,6 @@
 ---
 title: "Flexible Import Reports Quick Reference"
-description: "Flexible Import Reports Quick Reference"
+description: "Find which imported data reports, including Activity, Permissions, and Sensitive Content, appear at each Resources pane level in Access Information Center."
 sidebar_position: 10
 ---
 

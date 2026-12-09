@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting"
-description: "Troubleshooting"
+description: "Troubleshoot the Netwrix Privilege Secure Console with the Enablement Toolkit and sign RDP files to remove the untrusted publisher warning."
 sidebar_position: 80
 ---
 

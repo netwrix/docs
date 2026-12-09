@@ -1,6 +1,6 @@
 ---
 title: "Version Numbers"
-description: "Version Numbers"
+description: "Update PolicyPak Application Settings Manager, DesignStudio tools, and the CSE, and find the version numbers to have ready before contacting tech support."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Exchange Reports"
-description: "Exchange Reports"
+description: "Find Exchange Permissions reports and Sensitive Data Content reports in the Access Information Center Resource Audit interface by browsing the Resources pane."
 sidebar_position: 70
 ---
 

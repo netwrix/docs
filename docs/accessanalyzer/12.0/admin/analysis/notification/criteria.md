@@ -1,6 +1,6 @@
 ---
 title: "Notification: Criteria"
-description: "Notification: Criteria"
+description: "Choose when Access Analyzer sends a notification: use no criteria, simple criteria on a property or column value, or advanced criteria."
 sidebar_position: 40
 ---
 

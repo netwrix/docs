@@ -1,6 +1,6 @@
 ---
 title: "AD_SIDHistory Job"
-description: "AD_SIDHistory Job"
+description: "Use the Access Analyzer AD_SIDHistory Job to list historical SIDs and flag SIDHistory exceptions on AD user objects that may indicate compromise."
 sidebar_position: 70
 ---
 

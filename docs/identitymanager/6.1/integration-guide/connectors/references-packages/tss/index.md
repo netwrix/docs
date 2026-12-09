@@ -1,6 +1,6 @@
 ---
 title: "TSS"
-description: "TSS"
+description: "Learn how the Identity Manager TSS connector exports Top Secret users and profiles, with its package identifier, export DLL, and incremental mode details."
 sidebar_position: 430
 ---
 

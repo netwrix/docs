@@ -1,6 +1,6 @@
 ---
 title: "Connectors"
-description: "Connectors"
+description: "Identity Manager connector permissions to create and update resource types, generate provisioning orders, and configure connector settings."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Roles module"
-description: "Roles module"
+description: "Learn which functions the Password Secure Web Application roles module offers, such as add, delete, notifications, permissions, user rights, and print."
 sidebar_position: 40
 ---
 

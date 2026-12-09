@@ -1,4 +1,5 @@
 ---
+description: "Configure the PingCastle Enterprise data path, Enterprise API URL, agent export level, max concurrent scans, and execution history retention for scans."
 sidebar_position: 9
 ---
 # Scanning and Scheduling

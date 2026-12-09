@@ -1,6 +1,6 @@
 ---
 title: "Is Least Privilege Manager compatible alongside an existing installation of Microsoft Applocker?"
-description: "Is Least Privilege Manager compatible alongside an existing installation of Microsoft Applocker?"
+description: "Learn how Netwrix PolicyPak Least Privilege Manager works alongside Microsoft AppLocker, including direct rules, Admin Approval, and SecureRun."
 sidebar_position: 40
 ---
 

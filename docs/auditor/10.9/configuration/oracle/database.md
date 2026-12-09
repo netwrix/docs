@@ -1,6 +1,6 @@
 ---
 title: "Configure Oracle Database for Auditing"
-description: "Configure Oracle Database for Auditing"
+description: "Set up Unified Auditing for Oracle Database 12c to 23c in Netwrix Auditor using sqlplus to create and enable audit policies for the actions you need."
 sidebar_position: 20
 ---
 

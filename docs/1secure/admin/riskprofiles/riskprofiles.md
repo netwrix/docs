@@ -1,6 +1,6 @@
 ---
 title: "Manage Risk Profiles"
-description: "Manage Risk Profiles"
+description: "Create, view, rename, and delete risk profiles in Netwrix 1Secure, and assign a profile to your managed organizations to run risk reports."
 sidebar_position: 60
 ---
 

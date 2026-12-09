@@ -1,6 +1,6 @@
 ---
 title: "Reports"
-description: "Reports"
+description: "Review Netwrix Auditor predefined, compliance, and custom reports to track IT infrastructure changes and validate compliance with FISMA, HIPAA, PCI, and SOX."
 sidebar_position: 50
 ---
 
@@ -14,7 +14,7 @@ Search technology.
 To review intelligence data, you must have the Global administrator or Global reviewer role
 in the product. The users assigned the Reviewer role on a certain plan or folder have a limited
 access to data—only within a delegated scope. See the
-[Role-Based Access and Delegation](/docs/auditor/10.9/admin/monitoringplans/delegation.md) topic for additional
+[Role-Based Access and Delegation](/docs/auditor/10.9/configuration/monitoring-plans/delegation.md) topic for additional
 information.
 
 ![allactivedirectorychanges_thumb_0_0](/images/auditor/10.9/admin/reports/allactivedirectorychanges_thumb_0_0.webp)

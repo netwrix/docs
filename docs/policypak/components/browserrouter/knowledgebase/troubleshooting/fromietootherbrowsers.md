@@ -1,6 +1,6 @@
 ---
 title: "Why don't routes work from IE to other browsers?"
-description: "Why don't routes work from IE to other browsers?"
+description: "Troubleshoot Netwrix PolicyPak Browser Router not routing from IE by testing Enhanced Protection Mode and third-party extension settings."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Log Files Tab"
-description: "Log Files Tab"
+description: "Change activity log settings in Activity Monitor, such as log file path, retention period, headers, and UNC paths, for each domain and host type."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SettingsAccessControlRules"
-description: "SettingsAccessControlRules"
+description: "Generate the permissions that configure Workforce Core Solution module and connector settings for a profile in Identity Manager."
 sidebar_position: 20
 ---
 

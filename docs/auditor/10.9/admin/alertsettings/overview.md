@@ -1,6 +1,6 @@
 ---
 title: "Alerts"
-description: "Alerts"
+description: "Configure Auditor alerts that trigger on specific events, manage predefined alerts, create custom alerts with your own filters, and apply tags to them."
 sidebar_position: 70
 ---
 

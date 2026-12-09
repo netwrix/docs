@@ -1,6 +1,6 @@
 ---
 title: "Add Tags"
-description: "Add Tags"
+description: "Configure the Add Tags parameters in the Access Analyzer File System Action Module Wizard to append or overwrite regular and Boldon James file tags."
 sidebar_position: 70
 ---
 

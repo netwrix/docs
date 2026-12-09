@@ -1,6 +1,6 @@
 ---
 title: "Cloud Policy Setup Wizard"
-description: "Cloud Policy Setup Wizard"
+description: "Set up a Cloud Tracker policy in Change Tracker with AWS, Azure, or Google Cloud credentials and fix PowerShell module errors."
 sidebar_position: 10
 ---
 

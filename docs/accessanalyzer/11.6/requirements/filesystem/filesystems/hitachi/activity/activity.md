@@ -1,6 +1,6 @@
 ---
 title: "Hitachi Activity Auditing Configuration"
-description: "Hitachi Activity Auditing Configuration"
+description: "Enable auditing per file system on an HNAS and configure the Activity Monitor in Access Analyzer to monitor activity from Hitachi device auditing."
 sidebar_position: 10
 ---
 

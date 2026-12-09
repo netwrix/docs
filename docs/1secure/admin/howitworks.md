@@ -1,6 +1,6 @@
 ---
 title: "How It Works"
-description: "How It Works"
+description: "Learn how Netwrix 1Secure collects data with the On-Prem Agent, stores it by tenant in Azure databases, and presents it in the web portal."
 sidebar_position: 110
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Policy Tab"
-description: "Policy Tab"
+description: "Review current and previous compliance assessments in Change Tracker, including failure details, group performance, device score bands, and report options."
 sidebar_position: 30
 ---
 

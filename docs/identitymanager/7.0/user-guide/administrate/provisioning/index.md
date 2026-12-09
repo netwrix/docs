@@ -1,6 +1,6 @@
 ---
 title: "Provision"
-description: "Provision"
+description: "Learn how Identity Manager writes changes to external systems through manual or automatic provisioning, provisioning review, and provisioning states."
 sidebar_position: 30
 ---
 

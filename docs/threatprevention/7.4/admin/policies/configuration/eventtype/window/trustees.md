@@ -1,6 +1,6 @@
 ---
 title: "Select Active Directory Trustees Window"
-description: "Select Active Directory Trustees Window"
+description: "Use the Select Active Directory Trustees window in Threat Prevention to browse or search for Exchange trustees to include or exclude in a filter."
 sidebar_position: 80
 ---
 

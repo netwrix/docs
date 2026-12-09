@@ -1,6 +1,6 @@
 ---
 title: "Business Rules Analysis Module"
-description: "Business Rules Analysis Module"
+description: "Learn how the Access Analyzer Business Rules analysis module compares baseline values to business rules and lists exceptions and deviations in a scorecard."
 sidebar_position: 20
 ---
 

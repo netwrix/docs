@@ -1,6 +1,6 @@
 ---
 title: "Add a Source and Connectors for Active Directory"
-description: "Add a Source and Connectors for Active Directory"
+description: "Learn how to add an Active Directory data source and connectors to an organization in Netwrix 1Secure, including site, credentials, and audit settings."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Tags Node"
-description: "Tags Node"
+description: "Learn how Threat Prevention tags organize templates as folders under the TAGS node, and how a template can appear in several tag folders at once."
 sidebar_position: 100
 ---
 

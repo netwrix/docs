@@ -1,6 +1,6 @@
 ---
 title: "Theory of Operation and Moving Parts"
-description: "Theory of Operation and Moving Parts"
+description: "Learn how Netwrix PolicyPak Java Rules Manager automates the Java Deployment Rule Set feature and which moving parts you need before you start."
 sidebar_position: 10
 ---
 

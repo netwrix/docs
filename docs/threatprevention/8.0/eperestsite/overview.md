@@ -1,6 +1,6 @@
 ---
 title: "EPE Rest Site"
-description: "EPE Rest Site"
+description: "Learn how the Threat Prevention EPE Rest Site lets third-party applications submit a candidate password to check it against current EPE rules."
 sidebar_position: 80
 ---
 

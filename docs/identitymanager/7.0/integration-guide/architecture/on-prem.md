@@ -1,6 +1,6 @@
 ---
 title: "On-Premises Environment"
-description: "On-Premises Environment"
+description: "Learn the architecture Identity Manager recommends on-premises, including the server, agents, and database with a mirror and backup."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Support"
-description: "SharePoint Support"
+description: "Find data collectors, permissions, ports, and supported versions for auditing SharePoint on-premise and SharePoint Online with Enterprise Auditor."
 sidebar_position: 20
 ---
 

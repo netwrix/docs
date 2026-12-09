@@ -1,6 +1,6 @@
 ---
 title: "Azure Storage Page"
-description: "Azure Storage Page"
+description: "Add, edit, or remove Azure storage containers used for domain controller backups in Netwrix Identity Recovery, and review each container's details."
 sidebar_position: 12
 ---
 

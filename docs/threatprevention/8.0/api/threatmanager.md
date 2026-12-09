@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Threat Manager APIs"
-description: "Netwrix Threat Manager APIs"
+description: "Use Threat Prevention commands to set where event data is sent, retrieve the settings, and manage LDAP Deception trap options."
 sidebar_position: 50
 ---
 

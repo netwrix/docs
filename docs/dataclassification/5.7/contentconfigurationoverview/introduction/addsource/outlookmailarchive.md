@@ -1,6 +1,6 @@
 ---
 title: "Outlook Mail Archive"
-description: "Outlook Mail Archive"
+description: "Set up the Outlook Mail Archive source in Data Classification to crawl and classify PST file content, add mailboxes, and choose an image processing mode."
 sidebar_position: 80
 ---
 

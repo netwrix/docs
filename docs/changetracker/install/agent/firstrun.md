@@ -1,6 +1,6 @@
 ---
 title: "Agent First Run"
-description: "Agent First Run"
+description: "Open the local UI for the Netwrix Change Tracker Gen 7 Agent on its host to view operational status and troubleshoot the agent after its first run."
 sidebar_position: 70
 ---
 

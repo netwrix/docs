@@ -1,6 +1,6 @@
 ---
 title: "Import Virtual Machine from Image to Hyper-V"
-description: "Import Virtual Machine from Image to Hyper-V"
+description: "Learn how to unzip the virtual appliance package and use the Hyper-V Manager Import virtual machine wizard to import Netwrix Auditor on your Hyper-V server."
 sidebar_position: 20
 ---
 

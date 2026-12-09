@@ -1,6 +1,6 @@
 ---
 title: "FS_DEFEND_SDD Job"
-description: "FS_DEFEND_SDD Job"
+description: "Use the Access Analyzer FS_DEFEND_SDD job to send sensitive data matches to Threat Manager, with host list and Web Services (JWT) profile steps."
 sidebar_position: 30
 ---
 
@@ -92,4 +92,4 @@ Create a Connection Profile and set the following information on the User Creden
   selected at the **Settings** > **Application** node
 - Access Token – Copy and paste the Threat Manager App Token
 
-See the [Application](/docs/accessanalyzer/12.0/admin/settings/application/overview.md) topic for additional information.
+See the [Application](/docs/accessanalyzer/12.0/configuration/application/overview.md) topic for additional information.

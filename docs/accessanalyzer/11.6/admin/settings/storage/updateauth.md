@@ -1,6 +1,6 @@
 ---
 title: "Update Authentication Credentials in a Storage Profile"
-description: "Update Authentication Credentials in a Storage Profile"
+description: "Learn how to update the authentication password for a Storage Profile in the Enterprise Auditor Console from the Settings Storage page."
 sidebar_position: 20
 ---
 

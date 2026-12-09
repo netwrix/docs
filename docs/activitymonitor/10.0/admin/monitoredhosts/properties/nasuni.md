@@ -1,6 +1,6 @@
 ---
 title: "Nasuni Tab"
-description: "Nasuni Tab"
+description: "Edit Nasuni host settings in Activity Monitor, including the filer, username, password, protocol, and HTTPS trusted server certificate options."
 sidebar_position: 90
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the MySQL Solution"
-description: "Recommended Configurations for the MySQL Solution"
+description: "Set the host list, Connection Profile, daily schedule, and run order for the MySQL Solution in Enterprise Auditor."
 sidebar_position: 10
 ---
 

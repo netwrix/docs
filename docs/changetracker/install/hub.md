@@ -1,6 +1,6 @@
 ---
 title: "Hub"
-description: "Hub"
+description: "Install the Change Tracker Hub with the wizard, choose bundled MongoDB Community or an existing instance, and set the Admin password."
 sidebar_position: 10
 ---
 

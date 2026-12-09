@@ -1,6 +1,6 @@
 ---
 title: "Licensing Page"
-description: "Licensing Page"
+description: "View license details such as customer, type, and expiration date, and import a new license key file in the Threat Manager System Settings."
 sidebar_position: 30
 ---
 

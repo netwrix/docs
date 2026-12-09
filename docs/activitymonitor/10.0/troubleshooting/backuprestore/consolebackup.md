@@ -1,6 +1,6 @@
 ---
 title: "Console Backup"
-description: "Console Backup"
+description: "Back up the list of agents managed on the Activity Monitor Console, including the Agents.ini file, the license file, and agent passwords stored separately."
 sidebar_position: 30
 ---
 

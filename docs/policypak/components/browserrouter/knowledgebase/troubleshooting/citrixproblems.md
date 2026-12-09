@@ -1,6 +1,6 @@
 ---
 title: "Chrome and Citrix problems"
-description: "Chrome and Citrix problems"
+description: "Fix Google Chrome not launching on a Citrix desktop by killing Chrome.exe or using Netwrix PolicyPak Application Settings Manager."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Solutions"
-description: "Solutions"
+description: "See the pre-defined Threat Prevention solutions for Active Directory, Exchange, File System, LDAP, and Enterprise Password Enforcer, and their modules."
 sidebar_position: 30
 ---
 

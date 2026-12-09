@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Threat Prevention Integration"
-description: "Netwrix Threat Prevention Integration"
+description: "Learn how to send Active Directory data from Threat Prevention v6.0+ to Threat Manager by generating an App Token and configuring the Threat Manager Event Sink."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Reduce or specify Service Account Rights"
-description: "Reduce or specify Service Account Rights"
+description: "Learn how to use PolicyPak Least Privilege Manager to run a service with a customized token and specific token privileges instead of Local System."
 sidebar_position: 70
 ---
 # Reduce or specify Service Account Rights

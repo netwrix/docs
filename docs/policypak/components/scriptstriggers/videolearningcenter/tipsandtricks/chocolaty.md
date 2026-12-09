@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Scripts: Automate Software deployments with PP Scripts and Chocolaty.org"
-description: "PolicyPak Scripts: Automate Software deployments with PP Scripts and Chocolaty.org"
+description: "Use Netwrix PolicyPak Scripts with Chocolaty to remotely install and uninstall software on endpoints without bringing up a server infrastructure."
 sidebar_position: 10
 ---
 # PolicyPak Scripts: Automate Software deployments with PP Scripts and Chocolaty.org

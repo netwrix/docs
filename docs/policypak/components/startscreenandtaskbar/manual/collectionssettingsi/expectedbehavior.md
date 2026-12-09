@@ -1,6 +1,6 @@
 ---
 title: "Expected Behavior When Policies No Longer Apply"
-description: "Expected Behavior When Policies No Longer Apply"
+description: "Learn what happens to Start Menu groups and icons when a PolicyPak Start Screen & Taskbar Manager policy no longer applies, reverts, or is deleted."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Stop Review Window"
-description: "Stop Review Window"
+description: "Confirm stopping active reviews in Access Information Center, which removes resources from owners' Pending Reviews list."
 sidebar_position: 50
 ---
 

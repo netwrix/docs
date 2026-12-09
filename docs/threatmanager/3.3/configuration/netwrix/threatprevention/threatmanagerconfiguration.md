@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Threat Manager Configuration Window"
-description: "Netwrix Threat Manager Configuration Window"
+description: "Connect Threat Prevention to Netwrix Threat Manager with an app token, then set up Honey Token LDAP substitution and Forged PAC event data."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AWS_StaleGroups Job"
-description: "AWS_StaleGroups Job"
+description: "Learn how the Access Analyzer AWS_StaleGroups job highlights groups with stale members and how to configure the days without log in parameter."
 sidebar_position: 30
 ---
 

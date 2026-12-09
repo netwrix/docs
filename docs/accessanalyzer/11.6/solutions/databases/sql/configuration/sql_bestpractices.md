@@ -1,6 +1,6 @@
 ---
 title: "SQL_BestPractices Job"
-description: "SQL_BestPractices Job"
+description: "Use the Access Analyzer SQL_BestPractices Job to find SQL and Azure SQL server settings that deviate from Microsoft Best Practices, with a report and tables."
 sidebar_position: 20
 ---
 

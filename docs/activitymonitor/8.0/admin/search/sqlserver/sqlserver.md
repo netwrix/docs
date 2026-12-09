@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Search Query"
-description: "SQL Server Search Query"
+description: "Search SQL Server activity recorded to a File output in Activity Monitor, scope results with General, User, and SQL filters, then sort and export them."
 sidebar_position: 80
 ---
 

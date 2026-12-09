@@ -1,6 +1,6 @@
 ---
 title: "Add Policies Window"
-description: "Add Policies Window"
+description: "Learn how to add policies to a custom role in Privilege Secure by searching, selecting from Available Policies, and clicking Add on the Role Management page."
 sidebar_position: 20
 ---
 

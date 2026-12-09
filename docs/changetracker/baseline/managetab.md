@@ -1,6 +1,6 @@
 ---
 title: "Manage Tab"
-description: "Manage Tab"
+description: "Use the Netwrix Change Tracker Manage tab to review Baseline Policy exceptions, then extend, add, or delete rules and apply changes with a justification."
 sidebar_position: 60
 ---
 

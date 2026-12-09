@@ -1,6 +1,6 @@
 ---
 title: "Scope an Effective Access Report"
-description: "Scope an Effective Access Report"
+description: "Change an Effective Access report's scope in Access Information Center by limiting hosts, excluding open access resources, and including nested resources."
 sidebar_position: 80
 ---
 

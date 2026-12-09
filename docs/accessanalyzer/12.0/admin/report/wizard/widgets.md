@@ -1,6 +1,6 @@
 ---
 title: "Widgets Page"
-description: "Widgets Page"
+description: "Configure Grid, Chart, and Text widgets on the Widgets page of the Report Configuration wizard in Access Analyzer to build the tables and charts in a report."
 sidebar_position: 50
 ---
 

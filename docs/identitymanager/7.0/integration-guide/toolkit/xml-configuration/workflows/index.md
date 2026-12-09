@@ -1,6 +1,6 @@
 ---
 title: "Workflows"
-description: "Workflows"
+description: "Find Identity Manager topics on workflows, including Homonymentitylink, Workflow, Aspects, and Forms."
 sidebar_position: 10
 ---
 

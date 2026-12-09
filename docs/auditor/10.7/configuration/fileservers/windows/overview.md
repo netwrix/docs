@@ -1,6 +1,6 @@
 ---
 title: "Windows File Servers"
-description: "Windows File Servers"
+description: "Configure native audit settings for Windows file servers in Netwrix Auditor, including audit policies, event log size, Remote Registry, and firewall rules."
 sidebar_position: 70
 ---
 

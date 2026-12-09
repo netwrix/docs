@@ -1,6 +1,6 @@
 ---
 title: "Admin Console (Item Level Targeting): Why would I want to bypass Internal (pre-defined) Item Level Targeting?"
-description: "Admin Console (Item Level Targeting): Why would I want to bypass Internal (pre-defined) Item Level Targeting?"
+description: "Learn why to bypass Internal Item Level Targeting in Netwrix PolicyPak, such as restrictive filters, custom install paths, and virtualized applications."
 sidebar_position: 10
 ---
 

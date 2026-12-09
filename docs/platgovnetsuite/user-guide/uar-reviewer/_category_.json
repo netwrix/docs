@@ -1,0 +1,10 @@
+{
+  "label": "UAR Additional Reviewer",
+  "position": 20,
+  "collapsed": true,
+  "collapsible": true,
+  "link": {
+    "type": "doc",
+    "id": "add_reviewer_overview"
+  }
+}

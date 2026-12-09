@@ -1,6 +1,6 @@
 ---
 title: "Analyze Usercube's Data with Power BI"
-description: "Analyze Usercube's Data with Power BI"
+description: "Learn how to prepare Usercube's data as a universe model, connect it to Power BI, and generate user-friendly reports for end-users."
 sidebar_position: 20
 ---
 

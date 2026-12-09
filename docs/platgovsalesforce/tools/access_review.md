@@ -1,6 +1,6 @@
 ---
 title: "Access Review Assistant"
-description: "Access Review Assistant"
+description: "Use the Access Review Assistant in Strongpoint for Salesforce to view permissions and profiles by object, user, or permission set, and export results to Excel."
 sidebar_position: 90
 ---
 
@@ -9,7 +9,7 @@ sidebar_position: 90
 The Access Review Assistant creates a comprehensive display of permissions and profiles for a
 selected **Object**, **User**, or **Profile / PermissionSet**. You can export the results to Excel.
 The Access Review Assistant feature is available with the Intelligent Change Enablement and
-Enterprise Compliance [licenses](/docs/platgovsalesforce/installingstrongpoint/features_by_license_type.md).
+Enterprise Compliance [licenses](/docs/platgovsalesforce/requirements/features-by-license-type.md).
 
 :::note
 Run the scanners before you perform comparisons to ensure you have the latest data.

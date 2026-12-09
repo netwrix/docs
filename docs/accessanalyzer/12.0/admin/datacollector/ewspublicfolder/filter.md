@@ -1,6 +1,6 @@
 ---
 title: "EWSPublicFolder: Filter"
-description: "EWSPublicFolder: Filter"
+description: "Filter a public folder scan in Access Analyzer by including or excluding folders and attachments and by limiting message and attachment size."
 sidebar_position: 50
 ---
 

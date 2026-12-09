@@ -1,6 +1,6 @@
 ---
 title: "Install the Configuration Console"
-description: "Install the Configuration Console"
+description: "Install the Netwrix Password Policy Enforcer Configuration Console on any server or workstation using the server .msi file or silent installation."
 sidebar_position: 50
 ---
 

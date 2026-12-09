@@ -1,6 +1,6 @@
 ---
 title: "Register for Microsoft Entra ID"
-description: "Register for Microsoft Entra ID"
+description: "Register Usercube as an application in Microsoft Entra ID, get the application ID and client secret, and grant directory permissions."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Splunk"
-description: "Splunk"
+description: "Set up Splunk credentials, an SPL query policy template, and proxied devices so Change Tracker turns Splunk logs into change events for agentless monitoring."
 sidebar_position: 40
 ---
 

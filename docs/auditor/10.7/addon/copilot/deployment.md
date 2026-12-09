@@ -1,6 +1,6 @@
 ---
 title: "Deployment Procedure"
-description: "Deployment Procedure"
+description: "Accept the EULA, install the add-on, set up a storage account and Azure App, and enter Active Directory credentials for Netwrix Auditor."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AD_AccessChanges Job"
-description: "AD_AccessChanges Job"
+description: "Review the AD_AccessChanges Job in Access Analyzer to see which resources and groups drive access changes and spot access sprawl and provisioning issues."
 sidebar_position: 10
 ---
 

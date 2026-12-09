@@ -1,6 +1,6 @@
 ---
 title: "Indexer"
-description: "Indexer"
+description: "Configure Data Classification indexer settings, including indexer threads, near duplicate detection, indexer delay, indexer polling, and DocumentID mapping."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Add Database Source"
-description: "Add Database Source"
+description: "Configure a database source in Data Classification to crawl and classify content in Microsoft SQL Server, MySQL, and Oracle databases."
 sidebar_position: 20
 ---
 

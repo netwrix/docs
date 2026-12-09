@@ -1,6 +1,6 @@
 ---
 title: "Define Parameters"
-description: "Define Parameters"
+description: "Set Netwrix Auditor add-on connection parameters, such as the Auditor Server host and user credentials, and in-script settings for EventID generation."
 sidebar_position: 10
 ---
 

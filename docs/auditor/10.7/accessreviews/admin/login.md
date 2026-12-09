@@ -1,6 +1,6 @@
 ---
 title: "URL & Login"
-description: "URL & Login"
+description: "Find the URL and login steps for the Access Reviews Console in Auditor, including domain credentials, localhost access, and landing pages by user role."
 sidebar_position: 50
 ---
 

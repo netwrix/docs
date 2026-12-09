@@ -1,4 +1,5 @@
 ---
+description: "Learn how PingCastle Enterprise 4.0 Entra scanning assesses a Microsoft Entra ID tenant, connects an app registration, and schedules scans."
 sidebar_position: 2
 ---
 # Entra Scanning

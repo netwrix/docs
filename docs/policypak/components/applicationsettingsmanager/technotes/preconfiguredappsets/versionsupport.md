@@ -1,6 +1,6 @@
 ---
 title: "AppSets: How will I know that an existing AppSet will work with the version of the application I have today (and tomorrow)?"
-description: "AppSets: How will I know that an existing AppSet will work with the version of the application I have today (and tomorrow)?"
+description: "Learn whether an existing AppSet keeps working as applications update, and how Netwrix PolicyPak Design Studio captures new settings."
 sidebar_position: 530
 ---
 

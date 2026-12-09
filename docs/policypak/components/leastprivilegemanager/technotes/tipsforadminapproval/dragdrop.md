@@ -1,6 +1,6 @@
 ---
 title: "I elevated an application, but drag and drop between the elevated and other non-elevated applications isn't working anymore. What can I try?"
-description: "I elevated an application, but drag and drop between the elevated and other non-elevated applications isn't working anymore. What can I try?"
+description: "Fix drag and drop between elevated and other applications in Netwrix PolicyPak by using a customized token to lower the Integrity level."
 sidebar_position: 20
 ---
 

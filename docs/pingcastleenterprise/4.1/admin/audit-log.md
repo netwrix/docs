@@ -1,4 +1,5 @@
 ---
+description: "Use the PingCastle Enterprise audit log to see who changed what and when, review before and after values per property, and set retention and export limits."
 sidebar_position: 7
 ---
 # Audit Log

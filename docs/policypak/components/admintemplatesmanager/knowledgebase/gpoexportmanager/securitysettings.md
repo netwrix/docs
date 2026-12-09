@@ -1,6 +1,6 @@
 ---
 title: "Which security settings can be exported by GPO Export Manager?"
-description: "Which security settings can be exported by GPO Export Manager?"
+description: "See which security settings Netwrix PolicyPak Security Settings Manager supports, including Registry and File System, and which it doesn't."
 sidebar_position: 10
 ---
 

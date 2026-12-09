@@ -1,6 +1,6 @@
 ---
 title: "Create Resources"
-description: "Create Resources"
+description: "Learn how to create resource type rules in Identity Manager that assign target resources to users, and how to verify the rules and their impact on assignments."
 sidebar_position: 10
 ---
 

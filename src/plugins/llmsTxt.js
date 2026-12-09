@@ -5,7 +5,7 @@ import { PRODUCTS, getDefaultVersion, generateRouteBasePath } from '../config/pr
 
 const SITE_NAME = 'Netwrix Documentation';
 const SITE_SUMMARY =
-  'Product documentation for Netwrix security products. Each link below goes to the latest version of a product. Other versions are listed in the version selector on each product page.';
+  'Product documentation for Netwrix security products. Each link below goes to the latest version of a product. Other versions are listed in the version selector on each product page. Most pages have a Markdown source: it is linked from the page head (`<link rel="alternate" type="text/markdown">`) and served at /md-source/ followed by the path of the page file under docs/.';
 
 /** Route of a product's latest version, for example /docs/accessanalyzer/12_0. */
 export function latestRoute(product) {

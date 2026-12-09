@@ -1,6 +1,6 @@
 ---
 title: "File-Based Repository for Long-Term Archive"
-description: "File-Based Repository for Long-Term Archive"
+description: "Learn how to move the Auditor Long-Term Archive, set retention, check capacity, and assign the account permissions needed for the file-based repository."
 sidebar_position: 60
 ---
 

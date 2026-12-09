@@ -1,6 +1,6 @@
 ---
 title: "File System Action: Operation"
-description: "File System Action: Operation"
+description: "Choose an operation from the Available Operations dropdown for a File System Action in Access Analyzer, which determines the available pages."
 sidebar_position: 20
 ---
 

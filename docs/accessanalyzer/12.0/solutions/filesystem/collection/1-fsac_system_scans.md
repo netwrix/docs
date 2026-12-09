@@ -1,6 +1,6 @@
 ---
 title: "1-FSAC System Scans Job"
-description: "1-FSAC System Scans Job"
+description: "Learn how the 1-FSAC System Scans job collects file system activity in Access Analyzer and how to configure the Activity Scan query, including retention days."
 sidebar_position: 50
 ---
 

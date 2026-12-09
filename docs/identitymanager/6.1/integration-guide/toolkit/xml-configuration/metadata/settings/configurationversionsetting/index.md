@@ -1,6 +1,6 @@
 ---
 title: "ConfigurationVersionSetting"
-description: "ConfigurationVersionSetting"
+description: "Track the current configuration version in Identity Manager and learn the Description, Identifier, Misc, and Version properties of this setting."
 sidebar_position: 20
 ---
 

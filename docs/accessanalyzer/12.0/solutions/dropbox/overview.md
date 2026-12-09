@@ -1,6 +1,6 @@
 ---
 title: "Dropbox Solution"
-description: "Dropbox Solution"
+description: "Use the Access Analyzer Dropbox Solution to report on effective access, sharing, group membership, and content, and find sensitive data in Dropbox."
 sidebar_position: 100
 ---
 
@@ -21,7 +21,7 @@ scanning the targeted Dropbox site. Key information includes:
 
 Dropbox can scan the contents of over 400 file types to discover which files contain sensitive data
 using Sensitive Data Discovery. See the
-[Sensitive Data Discovery](/docs/accessanalyzer/12.0/sensitivedatadiscovery/overview.md) topic for additional
+[Sensitive Data Discovery](/docs/accessanalyzer/12.0/sensitive-data-discovery/overview.md) topic for additional
 information.
 
 **Supported Platforms**
@@ -30,7 +30,7 @@ information.
 
 **Requirements, Permissions, and Ports**
 
-See the [Target Dropbox Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/requirements/dropbox/target.md)
+See the [Target Dropbox Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/solutions/dropbox/requirements/target.md)
 topic for additional information.
 
 **Sensitive Data Discovery Considerations**

@@ -1,6 +1,6 @@
 ---
 title: "EX_Mailbox_SDD Job"
-description: "EX_Mailbox_SDD Job"
+description: "Learn how the Access Analyzer EX_Mailbox_SDD job finds sensitive data in Exchange mailboxes, and how to scope the query, adjust criteria, and set filters."
 sidebar_position: 10
 ---
 
@@ -88,7 +88,7 @@ See the [EWSMailbox: Criteria](/docs/accessanalyzer/12.0/admin/datacollector/ews
 additional information.
 
 - (Optional) To create custom criteria, see the
-  [Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitivedatadiscovery/criteriaeditor/overview.md)
+  [Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitive-data-discovery/criteriaeditor/overview.md)
   topic for additional information
 
 ![EWS Mailbox Data Collector Wizard Filter page](/images/accessanalyzer/12.0/solutions/exchange/sensitivedata/collection/mailboxfiltersettings.webp)

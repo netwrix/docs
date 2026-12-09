@@ -1,6 +1,6 @@
 ---
 title: "SQL Server"
-description: "SQL Server"
+description: "Learn how Netwrix 1Secure audits SQL Server logons, including successful and failed SQL and Windows attempts, and which setup steps come next."
 sidebar_position: 50
 ---
 

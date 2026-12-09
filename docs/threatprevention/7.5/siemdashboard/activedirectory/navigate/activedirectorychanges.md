@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Changes Dashboard"
-description: "Active Directory Changes Dashboard"
+description: "See which cards the Threat Prevention Active Directory Changes dashboard shows, including changes by type and domain, top client IPs, and top perpetrators."
 sidebar_position: 10
 ---
 

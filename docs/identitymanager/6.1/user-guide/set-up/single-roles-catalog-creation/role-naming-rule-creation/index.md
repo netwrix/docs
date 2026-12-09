@@ -1,6 +1,6 @@
 ---
 title: "Create Roles in Bulk"
-description: "Create Roles in Bulk"
+description: "Create role naming rules in Identity Manager to generate single roles and navigation rules in bulk from managed system names, then verify them."
 sidebar_position: 10
 ---
 

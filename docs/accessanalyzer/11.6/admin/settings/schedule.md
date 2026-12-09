@@ -1,6 +1,6 @@
 ---
 title: "Schedule"
-description: "Schedule"
+description: "Create, edit, and delete Schedule Service Accounts in Enterprise Auditor, and learn the permissions and account types needed to run scheduled tasks."
 sidebar_position: 100
 ---
 

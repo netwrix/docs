@@ -1,6 +1,6 @@
 ---
 title: "AD Replication Lockdown Event Type"
-description: "AD Replication Lockdown Event Type"
+description: "Block replication requests from non-domain controllers in Threat Prevention by allowing known domain controllers with event filters."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Analysis Node"
-description: "Analysis Node"
+description: "Use the Analysis node in Enterprise Auditor to create, configure, reorder, validate, and run analysis tasks on collected data for a selected job."
 sidebar_position: 30
 ---
 

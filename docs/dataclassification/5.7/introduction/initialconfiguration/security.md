@@ -1,6 +1,6 @@
 ---
 title: "Security"
-description: "Security"
+description: "Choose how access to the administrative web console is controlled in Data Classification by enabling User Management or allowing access for all users."
 sidebar_position: 40
 ---
 

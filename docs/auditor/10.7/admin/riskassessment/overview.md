@@ -1,6 +1,6 @@
 ---
 title: "IT Risk Assessment Overview"
-description: "IT Risk Assessment Overview"
+description: "Use the Netwrix Auditor risk assessment dashboard to find stale accounts and loose password policies, and configure monitoring plans."
 sidebar_position: 90
 ---
 

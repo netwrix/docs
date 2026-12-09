@@ -1,6 +1,6 @@
 ---
 title: "Oracle_SchemaChanges Job"
-description: "Oracle_SchemaChanges Job"
+description: "See schema changes across audited Oracle instances in Access Analyzer, with a summary per instance and the Schema Change Activity report."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Review Non-conforming Assignments"
-description: "Review Non-conforming Assignments"
+description: "Approve or decline Identity Manager suggestions for non-conforming roles, unreconciled properties, and unauthorized accounts after each synchronization."
 sidebar_position: 40
 ---
 

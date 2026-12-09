@@ -1,6 +1,6 @@
 ---
 title: "5.Domains Job Group"
-description: "5.Domains Job Group"
+description: "Use the Access Analyzer 5.Domains job group to review domains, sites, and trusts, and find domain level configurations and kerberoasting risks."
 sidebar_position: 50
 ---
 

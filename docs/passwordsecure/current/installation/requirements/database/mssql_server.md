@@ -1,6 +1,6 @@
 ---
 title: "MSSQL Server"
-description: "MSSQL Server"
+description: "See the minimum and recommended MS SQL Server versions, service user, collation, and port 1433 TCP requirements for Netwrix Password Secure."
 sidebar_position: 20
 ---
 

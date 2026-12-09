@@ -1,6 +1,6 @@
 ---
 title: "ActiveSync > EX_ActiveSync Job"
-description: "ActiveSync > EX_ActiveSync Job"
+description: "Learn how the Access Analyzer EX_ActiveSync job shows ActiveSync traffic, with its analysis tasks, history retention setting, and preconfigured reports."
 sidebar_position: 30
 ---
 

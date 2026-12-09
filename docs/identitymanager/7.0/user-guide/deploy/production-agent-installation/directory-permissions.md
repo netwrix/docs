@@ -1,6 +1,6 @@
 ---
 title: "Set the Working Directory's Permissions"
-description: "Set the Working Directory's Permissions"
+description: "Learn how to set the pool's permissions on the working directory and give it Full control of the Temp, Work, and Mails folders in Identity Manager."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Script Data Collector"
-description: "Script Data Collector"
+description: "Learn how the Script Data Collector adds a custom script to Enterprise Auditor queries for conversions, compound queries, and external systems."
 sidebar_position: 310
 ---
 

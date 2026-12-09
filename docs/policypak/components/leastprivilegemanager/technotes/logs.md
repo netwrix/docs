@@ -1,6 +1,6 @@
 ---
 title: "Logging guide for Least Privilege Manager for Mac Clients"
-description: "Logging guide for Least Privilege Manager for Mac Clients"
+description: "Learn how to read local Mac logs, send them to Netwrix PolicyPak Cloud with Event Collection, and report on collected events for Least Privilege Manager."
 sidebar_position: 10
 ---
 
@@ -119,7 +119,7 @@ Notes on Collection configuration:
   all selected IDs will be included and uploaded in the shortest interval set.
 
 See the
-[How can I keep the same or specify different parameters for Event Collection for child groups? How does a computer behave if a member of multiple groups?](/docs/policypak/deliverymethods/cloud/knowledgebase/eventcollection/childgroups.md)
+[How can I keep the same or specify different parameters for Event Collection for child groups? How does a computer behave if a member of multiple groups?](/docs/policypak/configuration/delivery-methods/cloud/knowledgebase/eventcollection/childgroups.md)
 topic for additional information.
 
 Forcing Event submission

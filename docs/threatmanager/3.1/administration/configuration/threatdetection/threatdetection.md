@@ -1,6 +1,6 @@
 ---
 title: "Threat Detection Page"
-description: "Threat Detection Page"
+description: "View and configure threats detected by Threat Manager, check the status of every threat in the Overview table, and create custom threats."
 sidebar_position: 10
 ---
 

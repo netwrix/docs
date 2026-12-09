@@ -1,6 +1,6 @@
 ---
 title: "SelectAllPerformedByAssociationQueryHandlerSetting"
-description: "SelectAllPerformedByAssociationQueryHandlerSetting"
+description: "Identity Manager setting that enables task delegation to a group of people, with its Binding, Identifier, and RootEntityType properties."
 sidebar_position: 100
 ---
 

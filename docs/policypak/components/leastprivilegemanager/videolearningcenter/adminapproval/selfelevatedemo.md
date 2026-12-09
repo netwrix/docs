@@ -1,6 +1,6 @@
 ---
 title: "Self Elevate Mode"
-description: "Self Elevate Mode"
+description: "Use PPLPM Self Elevate mode in PolicyPak to get past UAC prompts without specific rules, letting users break the glass in an emergency."
 sidebar_position: 70
 ---
 # Self Elevate Mode

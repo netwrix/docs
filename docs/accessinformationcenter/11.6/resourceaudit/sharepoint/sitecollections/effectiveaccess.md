@@ -1,6 +1,6 @@
 ---
 title: "Effective Access Report"
-description: "Effective Access Report"
+description: "See all trustees with access to a selected resource, their effective access level, and permission sources in Access Information Center."
 sidebar_position: 20
 ---
 

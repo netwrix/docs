@@ -1,6 +1,6 @@
 ---
 title: "Billable Users"
-description: "Billable Users Report"
+description: "Review the 1Secure Billable Users report on enabled Active Directory and Entra ID accounts, apply filters, and export results as an XLSX file."
 sidebar_position: 110
 ---
 

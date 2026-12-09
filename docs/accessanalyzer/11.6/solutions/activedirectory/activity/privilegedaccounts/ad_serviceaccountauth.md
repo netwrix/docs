@@ -1,6 +1,6 @@
 ---
 title: "AD_ServiceAccountAuth Job"
-description: "AD_ServiceAccountAuth Job"
+description: "Use the Access Analyzer AD_ServiceAccountAuth Job to see when a service account, identified by servicePrincipalName, was last active and to find stale ones."
 sidebar_position: 20
 ---
 

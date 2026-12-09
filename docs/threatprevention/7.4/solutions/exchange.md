@@ -1,6 +1,6 @@
 ---
 title: "Exchange"
-description: "Exchange"
+description: "Learn how Threat Prevention for Exchange audits non-owner mailbox access, access rights changes, and message item events, and find its Exchange event types."
 sidebar_position: 30
 ---
 

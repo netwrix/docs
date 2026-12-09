@@ -1,6 +1,6 @@
 ---
 title: "CreateDatabaseViewsTask"
-description: "CreateDatabaseViewsTask"
+description: "Learn how this task generates entity model SQL views in the Usercube database, all prefixed by zz_, and which properties it takes."
 sidebar_position: 20
 ---
 

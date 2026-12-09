@@ -1,6 +1,6 @@
 ---
 title: "AD Changes Dashboard"
-description: "AD Changes Dashboard"
+description: "Review Active Directory change events in Threat Prevention by type, domain, client IP, and perpetrator, and set the time interval to search."
 sidebar_position: 20
 ---
 

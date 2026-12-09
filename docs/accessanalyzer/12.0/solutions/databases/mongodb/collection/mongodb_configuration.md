@@ -1,6 +1,6 @@
 ---
 title: "MongoDB_Configuration Job"
-description: "MongoDB_Configuration Job"
+description: "Learn how the Access Analyzer MongoDB_Configuration job collects MongoDB server instance and database configuration settings using the NoSQL Data Collector."
 sidebar_position: 10
 ---
 

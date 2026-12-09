@@ -1,6 +1,6 @@
 ---
 title: "Active Directory State-In-Time Reports"
-description: "Active Directory State-In-Time Reports"
+description: "Use the Netwrix Auditor User Accounts - Attributes report to discover Active Directory user accounts with settings that violate company policies."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "UsersGroups Data Collector"
-description: "UsersGroups Data Collector"
+description: "Learn how the Enterprise Auditor UsersGroups Data Collector audits local and domain user and group accounts, with its protocols, ports, and permissions."
 sidebar_position: 390
 ---
 

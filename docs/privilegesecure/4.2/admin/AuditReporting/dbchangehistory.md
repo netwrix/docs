@@ -1,6 +1,6 @@
 ---
 title: "DB Change History Page"
-description: "DB Change History Page"
+description: "Search and filter Privilege Secure database change history by Additions, Updates, and Deletes, data table, and date range, and sort entries by column."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Learn how to navigate and use the Netwrix Privilege Secure Console to run activity-based sessions with just in time permissions and delegated access."
 sidebar_position: 40
 ---
 

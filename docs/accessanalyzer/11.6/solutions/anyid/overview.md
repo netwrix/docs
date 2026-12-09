@@ -1,6 +1,6 @@
 ---
 title: "AnyID Connectors Solution"
-description: "AnyID Connectors Solution"
+description: "Use Enterprise Auditor AnyID Connectors to pull identities from CSV, EpicClarity, Paycom, and Salesforce and find where subject data is stored."
 sidebar_position: 60
 ---
 

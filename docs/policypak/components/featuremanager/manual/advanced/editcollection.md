@@ -1,6 +1,6 @@
 ---
 title: "Editing a Collection"
-description: "Editing a Collection"
+description: "Edit a PolicyPak collection to add a comment, change its state, and set the Existing Features, Existing Optional Features, and Reboot Mode options."
 sidebar_position: 30
 ---
 

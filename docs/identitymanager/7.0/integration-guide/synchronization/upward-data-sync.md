@@ -1,6 +1,6 @@
 ---
 title: "Upward Data Synchronization"
-description: "Upward Data Synchronization"
+description: "Learn how Identity Manager Sync Up copies managed systems data into the resource repository using incremental, complete, and initial modes."
 sidebar_position: 10
 ---
 

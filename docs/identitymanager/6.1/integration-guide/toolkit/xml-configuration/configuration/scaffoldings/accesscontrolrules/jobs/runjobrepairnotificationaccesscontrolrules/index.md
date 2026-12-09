@@ -1,6 +1,6 @@
 ---
 title: "RunJobRepairNotificationAccessControlRules"
-description: "RunJobRepairNotificationAccessControlRules"
+description: "Generate access control in Identity Manager to send a notification when a relaunch job finishes with an error state, using the Profile property."
 sidebar_position: 110
 ---
 

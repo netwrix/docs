@@ -1,6 +1,6 @@
 ---
 title: "How-To create a folder shortcut in Windows 10 Start Menu using PolicyPak Starts Screen Manager?"
-description: "How-To create a folder shortcut in Windows 10 Start Menu using PolicyPak Starts Screen Manager?"
+description: "Learn how to create a folder shortcut tile in the Windows 10 Start Menu with PolicyPak Starts Screen Manager, using an explorer.exe command-line string."
 sidebar_position: 50
 ---
 

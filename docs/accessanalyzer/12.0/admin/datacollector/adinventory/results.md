@@ -1,6 +1,6 @@
 ---
 title: "ADInventory: Results"
-description: "ADInventory: Results"
+description: "Select which Active Directory properties to gather in the Access Analyzer ADInventory Results page, using Select All, Clear All, or individual choices."
 sidebar_position: 30
 ---
 

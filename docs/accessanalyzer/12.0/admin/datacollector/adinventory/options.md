@@ -1,6 +1,6 @@
 ---
 title: "ADInventory: Options"
-description: "ADInventory: Options"
+description: "Configure ADInventory Options in Access Analyzer: set SSL encryption, collect SID history, and run differential scans that track changes since the last scan."
 sidebar_position: 50
 ---
 

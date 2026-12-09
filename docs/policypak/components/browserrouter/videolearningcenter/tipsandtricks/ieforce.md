@@ -1,6 +1,6 @@
 ---
 title: "Force all websites to IE (but have some exceptions)"
-description: "Force all websites to IE (but have some exceptions)"
+description: "Learn how to use Netwrix PolicyPak Browser Router to send all websites to Internet Explorer while setting exceptions for specific sites like Chrome or Firefox."
 sidebar_position: 30
 ---
 # Force all websites to IE (but have some exceptions)

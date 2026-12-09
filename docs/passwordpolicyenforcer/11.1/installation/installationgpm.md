@@ -1,6 +1,6 @@
 ---
 title: "Install with Group Policy Management"
-description: "Install with Group Policy Management"
+description: "Learn how to install Password Policy Enforcer on domain controllers with Group Policy Management by creating a distribution point and a Group Policy Object."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Add Activities and Activity Groups Window"
-description: "Add Activities and Activity Groups Window"
+description: "Learn how to add activities and activity groups to an access policy in Privilege Secure by searching, filtering, and selecting them in this window."
 sidebar_position: 10
 ---
 

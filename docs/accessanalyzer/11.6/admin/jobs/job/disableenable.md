@@ -1,6 +1,6 @@
 ---
 title: "Disable or Enable a Job"
-description: "Disable or Enable a Job"
+description: "Learn how to disable or enable a job or job group from the Jobs tree in Access Analyzer so disabled jobs don't run with the parent job group."
 sidebar_position: 60
 ---
 

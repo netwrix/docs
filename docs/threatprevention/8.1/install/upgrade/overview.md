@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Procedure"
-description: "Upgrade Procedure"
+description: "Upgrade Threat Prevention from 7.5, 8.0, or an earlier 8.1 build to 8.1 on the same machine, and check the 8.1 logging changes before you start."
 sidebar_position: 110
 ---
 

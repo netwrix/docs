@@ -1,6 +1,6 @@
 ---
 title: "Application Details Page"
-description: "Application Details Page"
+description: "Review a Microsoft Entra ID application's threats, activity summary, group membership, and role assignments in Threat Manager."
 sidebar_position: 40
 ---
 

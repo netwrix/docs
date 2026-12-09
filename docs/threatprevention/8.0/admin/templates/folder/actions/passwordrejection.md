@@ -1,6 +1,6 @@
 ---
 title: "Password Rejection Custom Script"
-description: "Password Rejection Custom Script"
+description: "Use this C# action script in Threat Prevention to email a perpetrator when their Active Directory password is rejected, and see the SMTP variables to set."
 sidebar_position: 50
 ---
 

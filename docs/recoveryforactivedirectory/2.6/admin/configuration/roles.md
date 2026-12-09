@@ -1,6 +1,6 @@
 ---
 title: "Users and Roles Page"
-description: "Users and Roles Page"
+description: "Add users and groups to Recovery for Active Directory, assign the Administrator or Operator role, change roles, and remove console access."
 sidebar_position: 20
 ---
 

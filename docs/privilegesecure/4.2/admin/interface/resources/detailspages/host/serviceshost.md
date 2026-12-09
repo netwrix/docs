@@ -1,6 +1,6 @@
 ---
 title: "Services Tab for Host"
-description: "Services Tab for Host"
+description: "Use the Services tab in Privilege Secure to view services on a selected host resource, filter by Managed or Unmanaged, search, and sort the table columns."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Investigate Filters"
-description: "Investigate Filters"
+description: "Learn how to narrow Threat Prevention investigation results with six filter categories: Policy, Who, When, Where, What, and Other."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "File Search Results"
-description: "File Search Results"
+description: "Read Activity Monitor file search results, including the columns shown for each event and how to filter, sort, and export results."
 sidebar_position: 10
 ---
 

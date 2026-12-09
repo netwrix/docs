@@ -1,6 +1,6 @@
 ---
 title: "User Roles Tab"
-description: "User Roles Tab"
+description: "See whether a user has an application role in Privilege Secure, then add or remove role assignments and search, sort, or refresh the roles table."
 sidebar_position: 80
 ---
 

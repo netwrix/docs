@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Protect-X509JsonValue"
-description: "Usercube-Protect-X509JsonValue"
+description: "Use the --values argument in Identity Manager to encrypt individual values, such as an OpenId client secret, with RSA encryption."
 sidebar_position: 320
 ---
 

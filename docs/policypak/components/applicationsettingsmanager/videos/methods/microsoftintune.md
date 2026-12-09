@@ -1,6 +1,6 @@
 ---
 title: "Perform Desktop Lockdown using Microsoft Intune"
-description: "Perform Desktop Lockdown using Microsoft Intune"
+description: "Learn how to take Netwrix PolicyPak directives and use Microsoft Intune to deploy them for desktop lockdown of application settings like Firefox and WinZip."
 sidebar_position: 10
 ---
 # Perform Desktop Lockdown using Microsoft Intune

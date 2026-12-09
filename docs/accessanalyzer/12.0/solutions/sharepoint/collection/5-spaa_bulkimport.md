@@ -1,6 +1,6 @@
 ---
 title: "5-SPAA_BulkImport Job"
-description: "5-SPAA_BulkImport Job"
+description: "Learn how Access Analyzer imports SPAA Tier 2 database information to its SQL database, configure the job query, and review its analysis tasks."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Event Tracker Window"
-description: "Event Tracker Window"
+description: "Learn how to mark events and incidents as New or Reviewed, add review comments, and filter the data grid by tracking state in Netwrix Threat Prevention."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Query an Active Directory server (Discover Domain Controllers)"
-description: "Query an Active Directory server (Discover Domain Controllers)"
+description: "Create a Host Discovery query in Enterprise Auditor that returns only domain controllers, scoped by domain and site."
 sidebar_position: 40
 ---
 

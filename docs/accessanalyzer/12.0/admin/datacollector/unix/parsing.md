@@ -1,6 +1,6 @@
 ---
 title: "Unix: Parsing"
-description: "Unix: Parsing"
+description: "Configure the Access Analyzer Unix Data Collector Parsing page: set columns, delimiter options, and how extra delimited fields are handled in command output."
 sidebar_position: 40
 ---
 

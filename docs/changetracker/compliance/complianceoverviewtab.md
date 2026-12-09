@@ -1,6 +1,6 @@
 ---
 title: "Overview Tab"
-description: "Overview Tab"
+description: "Track compliance with your hardened build standard in Netwrix Change Tracker, and manage CIS Benchmark templates and report layout templates."
 sidebar_position: 20
 ---
 
@@ -20,7 +20,7 @@ report.
   systems — for example, PCI DSS and NIST 800-53.
 - **Risk by Group** – You can assign a Risk score via **Settings** > **Groups**, which adds a
   dimension to help you prioritize focus on groups. See the
-  [Device Groups](/docs/changetracker/admin/settingstab/devicegroups.md) topic for additional information.
+  [Device Groups](/docs/changetracker/configuration/devicegroups.md) topic for additional information.
 
 ## Template Management
 

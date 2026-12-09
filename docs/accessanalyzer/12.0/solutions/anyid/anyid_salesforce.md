@@ -1,6 +1,6 @@
 ---
 title: "AnyID_Salesforce Job"
-description: "AnyID_Salesforce Job"
+description: "Configure and run the AnyID_Salesforce job in Access Analyzer to collect Salesforce contact phone, address, email, and date of birth."
 sidebar_position: 40
 ---
 
@@ -42,7 +42,7 @@ Ensure that a connection profile is configured with the required credentials. Se
 
 **History Retention**
 
-Default Retention Period. See the [History](/docs/accessanalyzer/12.0/admin/settings/history.md) topic for additional
+Default Retention Period. See the [History](/docs/accessanalyzer/12.0/configuration/history.md) topic for additional
 information.
 
 **Multi-Console Support**

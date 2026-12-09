@@ -1,6 +1,6 @@
 ---
 title: "Report Configuration Wizard"
-description: "Report Configuration Wizard"
+description: "Use the Access Analyzer Report Configuration Wizard to set authoring, e-mail, publish security, layout, and widget options for a new or existing report."
 sidebar_position: 30
 ---
 

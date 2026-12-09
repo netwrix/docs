@@ -1,6 +1,6 @@
 ---
 title: "Prepare the Computer"
-description: "Prepare the Computer"
+description: "Prepare a computer to evaluate Password Policy Enforcer by disabling the Windows password policy rules and creating the PPETestUser and PPETestAdmin accounts."
 sidebar_position: 10
 ---
 

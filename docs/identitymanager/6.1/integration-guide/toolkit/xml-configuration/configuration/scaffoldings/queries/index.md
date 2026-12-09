@@ -1,6 +1,6 @@
 ---
 title: "queries"
-description: "queries"
+description: "Identity Manager: create a ReportQuery with a default Query on all entity properties, or entity and association instances in a universe."
 sidebar_position: 70
 ---
 

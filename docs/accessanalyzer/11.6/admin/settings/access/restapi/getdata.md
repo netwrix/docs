@@ -1,6 +1,6 @@
 ---
 title: "Use Access Token to Get Data from the Enterprise Auditor Endpoint"
-description: "Use Access Token to Get Data from the Enterprise Auditor Endpoint"
+description: "Use an access token with PowerShell to call Enterprise Auditor API endpoints, retrieve data from a table or view, and execute a stored procedure."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configuration Backup"
-description: "Configuration Backup"
+description: "Create a Netwrix Data Classification configuration backup to migrate source registrations, workflows, and settings from development to another environment."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Registry Data Collector"
-description: "Registry Data Collector"
+description: "Learn how Enterprise Auditor queries the registry for keys, key values, and permissions in 32-bit or 64-bit views, with wildcard support."
 sidebar_position: 300
 ---
 

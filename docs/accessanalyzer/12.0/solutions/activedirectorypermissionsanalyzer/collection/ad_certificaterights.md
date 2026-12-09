@@ -1,6 +1,6 @@
 ---
 title: "AD_CertificateRights Job"
-description: "AD_CertificateRights Job"
+description: "Learn how the Access Analyzer AD_CertificateRights job collects Active Directory permissions on certificate objects using the ADPermissions data collector."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AWS_InlinePolicies Job"
-description: "AWS_InlinePolicies Job"
+description: "Learn how the Access Analyzer AWS_InlinePolicies job reports on inline policies assigned directly to AWS users or groups, with analysis tasks and a report."
 sidebar_position: 20
 ---
 

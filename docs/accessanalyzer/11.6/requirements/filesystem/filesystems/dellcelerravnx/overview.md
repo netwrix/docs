@@ -1,6 +1,6 @@
 ---
 title: "Dell Celerra & Dell VNX Target Requirements"
-description: "Dell Celerra & Dell VNX Target Requirements"
+description: "Review permissions and firewall port requirements for scanning and monitoring Dell Celerra and Dell VNX with Netwrix Enterprise Auditor."
 sidebar_position: 20
 ---
 

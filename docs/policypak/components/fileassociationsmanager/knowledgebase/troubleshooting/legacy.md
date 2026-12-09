@@ -1,6 +1,6 @@
 ---
 title: "How do I revert to \"Legacy File Associations Methods & Features\" if directed (especially for LTSB/LTSC)?"
-description: "How do I revert to \"Legacy File Associations Methods & Features\" if directed (especially for LTSB/LTSC)?"
+description: "Learn how to revert Netwrix PolicyPak File Associations Manager to the Legacy File Assoc Method & Features setting on LTSB or LTSC when support asks."
 sidebar_position: 50
 ---
 
@@ -17,10 +17,10 @@ First, be sure you are eligible to use this function by copying the latest Polic
 ADMX files to your Central Store or using PolicyPak Cloud.
 
 Directions for Central Store:
-[Troubleshooting with ADMX files](/docs/policypak/deliverymethods/cloud/videos/gettingstarted/admxfiles.md)
+[Troubleshooting with ADMX files](/docs/policypak/configuration/delivery-methods/cloud/videos/gettingstarted/admxfiles.md)
 
 Directions for PolicyPak Cloud (if they are not already pre-placed there):
-[PolicyPak Cloud: Upload and use your own ADMX files to PolicyPak Cloud](/docs/policypak/deliverymethods/cloud/videos/gettingstarted/admxfiles.md)
+[PolicyPak Cloud: Upload and use your own ADMX files to PolicyPak Cloud](/docs/policypak/configuration/delivery-methods/cloud/videos/gettingstarted/admxfiles.md)
 
 Then, the setting you should use if directed by support is entitled:
 

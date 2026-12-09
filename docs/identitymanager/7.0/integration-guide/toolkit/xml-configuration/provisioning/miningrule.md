@@ -1,13 +1,13 @@
 ---
 title: "MiningRule"
-description: ""
+description: "Configure mining rules in Identity Manager to run role mining and suggest single role rules, with XML examples and property details."
 sidebar_position: 8
 ---
 
-After roles are assigned to users, Identity Manager can use mining rules to perform role mining. Role mining means that Identity Manager analyzes existing assignments to suggest [single role rules](/docs/identitymanager/current/integration-guide/toolkit/xml-configuration/provisioning/singlerolerule) which will assign [single roles](/docs/identitymanager/current/integration-guide/toolkit/xml-configuration/provisioning/singlerole) to certain users matching given criteria.
+After roles are assigned to users, Identity Manager can use mining rules to perform role mining. Role mining means that Identity Manager analyzes existing assignments to suggest [single role rules](/docs/identitymanager/current/integrations/toolkit/xml-configuration/provisioning/singlerolerule) which will assign [single roles](/docs/identitymanager/current/integrations/toolkit/xml-configuration/provisioning/singlerole) to certain users matching given criteria.
 
 :::info
-The [role mining task](/docs/identitymanager/current/integration-guide/toolkit/xml-configuration/jobs/tasks/server/getroleminingtask) replaces the existing single role rules in the specified rule policy with the new generated ones.
+The [role mining task](/docs/identitymanager/current/integrations/toolkit/xml-configuration/jobs/tasks/server/getroleminingtask) replaces the existing single role rules in the specified rule policy with the new generated ones.
 :::
 
 

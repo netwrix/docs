@@ -1,6 +1,6 @@
 ---
 title: "Enable HTTP or HTTPS"
-description: "Enable HTTP or HTTPS"
+description: "Enable HTTP or HTTPS on a vFiler so the Activity Monitor Activity Agent can send ONTAPI calls to its data LIF, and check the status of each."
 sidebar_position: 20
 ---
 

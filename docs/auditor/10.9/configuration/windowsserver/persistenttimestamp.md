@@ -1,6 +1,6 @@
 ---
 title: "Configure Enable Persistent Time Stamp Policy"
-description: "Configure Enable Persistent Time Stamp Policy"
+description: "Learn how to enable the Enable Persistent Time Stamp policy on target servers for Auditor, using Local Group Policy Editor or Group Policy, to track shutdowns."
 sidebar_position: 90
 ---
 

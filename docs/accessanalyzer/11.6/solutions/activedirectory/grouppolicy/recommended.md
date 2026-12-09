@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the 4.Group Policy Job Group"
-description: "Recommended Configurations for the 4.Group Policy Job Group"
+description: "Review recommended Enterprise Auditor settings for the 4.Group Policy Job Group, including hosts, Connection Profile, and schedule."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Authoring Page"
-description: "Authoring Page"
+description: "Set the report name, header details, and Web Console publish options on the Access Analyzer Report Configuration wizard, and add tags to a report."
 sidebar_position: 10
 ---
 
@@ -36,7 +36,7 @@ Configure the following settings as required:
   Console when it is generated.
     - Use default setting – Applies the Global report settings, or the settings configured at the
       job group or job levels if inheritance has been broken. (See the
-      [Publish Option](/docs/accessanalyzer/12.0/admin/settings/reporting.md#publish-option),
+      [Publish Option](/docs/accessanalyzer/12.0/configuration/reporting.md#publish-option),
       [Reporting Node](/docs/accessanalyzer/12.0/admin/jobs/group/settings/reporting.md), and
       [Report Settings Tab](/docs/accessanalyzer/12.0/admin/jobs/job/properties/reportsettings.md) topics for additional
       information.)

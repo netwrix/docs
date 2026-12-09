@@ -1,6 +1,6 @@
 ---
 title: "Resource Owners Overview"
-description: "Resource Owners Overview"
+description: "Learn how Ownership Administrators assign resource owners in Netwrix Auditor Access Reviews, confirm ownership, and notify owners."
 sidebar_position: 30
 ---
 

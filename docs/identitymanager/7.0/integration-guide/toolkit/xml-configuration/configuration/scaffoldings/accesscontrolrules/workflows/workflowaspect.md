@@ -1,6 +1,6 @@
 ---
 title: "WorkflowAspect"
-description: " "
+description: "Set the required Profile property that identifies the profile involved in scaffolding in Identity Manager, and review an example with its generated XML."
 sidebar_position: 4
 ---
 

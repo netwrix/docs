@@ -1,6 +1,6 @@
 ---
 title: "Review Behavior Anomalies Dashboard"
-description: "Review Behavior Anomalies Dashboard"
+description: "Review the Behavior Anomalies dashboard in Auditor to see risk score trends, the top five users by risk score, and users who provoked alerts."
 sidebar_position: 10
 ---
 
@@ -8,7 +8,7 @@ sidebar_position: 10
 
 To review the Behavior Anomalies dashboard, process, and filter anomalies in user profiles, you must
 be assigned the Global administrator or Global reviewer role in the product. See the
-[Role-Based Access and Delegation](/docs/auditor/10.9/admin/monitoringplans/delegation.md) topic for additional
+[Role-Based Access and Delegation](/docs/auditor/10.9/configuration/monitoring-plans/delegation.md) topic for additional
 information.
 
 You can add any elements (a dashboard, report, alert, risk, etc.) to the Auditor Home screen to

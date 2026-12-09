@@ -1,6 +1,6 @@
 ---
 title: "CompositeRoleRule"
-description: ""
+description: "Learn how Identity Manager assigns a composite role to users who match given criteria, with an example rule and its properties."
 sidebar_position: 4
 ---
 

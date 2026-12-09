@@ -1,6 +1,6 @@
 ---
 title: "Exchange Online Activity Auditing Configuration"
-description: "Exchange Online Activity Auditing Configuration"
+description: "Register a Microsoft Entra ID app, grant permissions, and enable auditing so Netwrix Activity Monitor can collect and monitor Exchange Online activity."
 sidebar_position: 20
 ---
 

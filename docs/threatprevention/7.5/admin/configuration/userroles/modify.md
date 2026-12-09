@@ -1,6 +1,6 @@
 ---
 title: "Modify User Access"
-description: "Modify User Access"
+description: "Change a user's assigned rights in Threat Prevention by switching between the Administrator and Console Operator roles in the Users and Roles window."
 sidebar_position: 20
 ---
 

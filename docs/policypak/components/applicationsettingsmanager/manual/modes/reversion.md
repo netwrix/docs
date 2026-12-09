@@ -1,6 +1,6 @@
 ---
 title: "Reversion Mode"
-description: "Reversion Mode"
+description: "Learn how reversion mode in PolicyPak Application Settings Manager restores the default value when a GPO falls out of scope, and what the default does."
 sidebar_position: 30
 ---
 

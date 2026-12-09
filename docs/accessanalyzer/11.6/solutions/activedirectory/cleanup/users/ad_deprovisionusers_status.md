@@ -1,6 +1,6 @@
 ---
 title: "AD_DeprovisionUsers_Status Job"
-description: "AD_DeprovisionUsers_Status Job"
+description: "Track all actions taken by the Access Analyzer deprovisioning workflow and review the User Deprovisioning report."
 sidebar_position: 20
 ---
 

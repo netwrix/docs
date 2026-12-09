@@ -1,6 +1,6 @@
 ---
 title: "Standard Reference Tables & Views For the Box Data Collector"
-description: "Standard Reference Tables & Views For the Box Data Collector"
+description: "Look up the Access Analyzer Box Data Collector standard reference tables and views, including collaborations, groups, users, files, folders, and events."
 sidebar_position: 10
 ---
 

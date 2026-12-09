@@ -1,6 +1,6 @@
 ---
 title: "Using Flashlight Overview"
-description: "Using Flashlight Overview"
+description: "Learn how to use Flashlight tools to view object dependencies, scan your Salesforce instance, search objects, export to Excel, and access reports."
 sidebar_position: 40
 ---
 

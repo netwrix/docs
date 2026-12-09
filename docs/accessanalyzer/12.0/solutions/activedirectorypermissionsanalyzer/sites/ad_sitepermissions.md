@@ -1,6 +1,6 @@
 ---
 title: "AD_SitePermissions Job"
-description: "AD_SitePermissions Job"
+description: "Use the AD_SitePermissions Job to report on all Active Directory permissions applied to site objects within the targeted domains."
 sidebar_position: 20
 ---
 

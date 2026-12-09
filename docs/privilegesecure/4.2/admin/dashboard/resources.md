@@ -1,6 +1,6 @@
 ---
 title: "Resources Dashboard"
-description: "Resources Dashboard"
+description: "Use the Privilege Secure Resources dashboard to view active and scheduled sessions, policies, and service accounts, and to add, remove, or scan resources."
 sidebar_position: 60
 ---
 

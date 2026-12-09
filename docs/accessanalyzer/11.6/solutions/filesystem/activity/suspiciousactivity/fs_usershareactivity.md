@@ -1,6 +1,6 @@
 ---
 title: "FS_UserShareActivity Job"
-description: "FS_UserShareActivity Job"
+description: "Learn how the Access Analyzer FS_UserShareActivity job reports normal user activity in file server shares, with its analysis tasks and preconfigured reports."
 sidebar_position: 90
 ---
 

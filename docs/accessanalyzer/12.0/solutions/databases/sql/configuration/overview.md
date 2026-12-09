@@ -1,6 +1,6 @@
 ---
 title: "4.Configuration Job Group"
-description: "4.Configuration Job Group"
+description: "Find SQL and Azure SQL server configuration vulnerabilities in Access Analyzer, including authentication, xp_cmdshell, and linked servers."
 sidebar_position: 70
 ---
 

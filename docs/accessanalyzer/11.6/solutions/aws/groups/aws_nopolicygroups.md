@@ -1,6 +1,6 @@
 ---
 title: "AWS_NoPolicyGroups Job"
-description: "AWS_NoPolicyGroups Job"
+description: "Use the Access Analyzer AWS_NoPolicyGroups job to find groups with no policies assigned and view the Groups With No Policies report."
 sidebar_position: 20
 ---
 

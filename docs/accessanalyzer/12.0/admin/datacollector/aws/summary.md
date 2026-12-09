@@ -1,6 +1,6 @@
 ---
 title: "AWS: Summary"
-description: "AWS: Summary"
+description: "Review the summary of a configured query in the Access Analyzer Amazon Web Services Data Collector Wizard, then click Finish to save or Cancel to close."
 sidebar_position: 70
 ---
 

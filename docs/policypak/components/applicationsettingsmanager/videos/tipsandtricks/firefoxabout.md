@@ -1,6 +1,6 @@
 ---
 title: "PPAM: Convert from 2 to 4 AppSet for Firefox About:Config AppSet"
-description: "PPAM: Convert from 2 to 4 AppSet for Firefox About:Config AppSet"
+description: "Learn how to convert Netwrix PolicyPak 2AppSet Firefox about-config settings to 4AppSet by backing up, exporting XML Settings Data, and importing."
 sidebar_position: 80
 ---
 # PPAM: Convert from 2 to 4 AppSet for Firefox About:Config AppSet

@@ -1,6 +1,6 @@
 ---
 title: "FS_RestoreInheritance Job"
-description: "FS_RestoreInheritance Job"
+description: "Learn how the Access Analyzer FS_RestoreInheritance job finds candidates and restores permission inheritance to previously quarantined files."
 sidebar_position: 30
 ---
 

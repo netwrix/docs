@@ -1,6 +1,6 @@
 ---
 title: "DropboxAccess Data Collector"
-description: "DropboxAccess Data Collector"
+description: "Learn how the DropboxAccess Data Collector audits access, group membership, and content in Dropbox, plus its protocols, ports, permissions, and wizard pages."
 sidebar_position: 120
 ---
 

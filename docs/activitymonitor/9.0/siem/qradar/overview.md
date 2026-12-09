@@ -1,6 +1,6 @@
 ---
 title: "Netwrix File Activity Monitor App for QRadar"
-description: "Netwrix File Activity Monitor App for QRadar"
+description: "Install the Netwrix File Activity Monitor App for QRadar and set up QRadar to receive file activity events from Activity Monitor or Threat Prevention."
 sidebar_position: 10
 ---
 

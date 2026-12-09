@@ -1,6 +1,6 @@
 ---
 title: "Extras Tab"
-description: "Extras Tab"
+description: "Use the Extras tab in the PolicyPak IE AppSet to set menu bar icons and add or remove certificates in IE certificate stores by file or thumbprint."
 sidebar_position: 90
 ---
 

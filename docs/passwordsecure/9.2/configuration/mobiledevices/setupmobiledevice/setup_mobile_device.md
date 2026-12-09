@@ -1,6 +1,6 @@
 ---
 title: "Setup"
-description: "Setup"
+description: "Learn the requirements for Netwrix Password Secure Mobile Apps, including the Web Application and Server Manager, and find the app setup chapters."
 sidebar_position: 20
 ---
 

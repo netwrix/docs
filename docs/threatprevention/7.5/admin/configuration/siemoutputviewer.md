@@ -1,6 +1,6 @@
 ---
 title: "SIEM Output Viewer"
-description: "SIEM Output Viewer"
+description: "View the event data Threat Prevention writes to syslog (SIEM) in real time, check each message's status for errors, and save the output to a text file."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Notification Analysis Module"
-description: "Notification Analysis Module"
+description: "Use the Notification Data analysis module in Access Analyzer to send email or command-line notifications to selected targets based on table values."
 sidebar_position: 40
 ---
 
@@ -13,7 +13,7 @@ The Notification Data Analysis Module has the following prerequisites:
 
 - Configure the **Notification** node in the global settings
 
-    - See the [Notification](/docs/accessanalyzer/12.0/admin/settings/notification.md) topic for additional information
+    - See the [Notification](/docs/accessanalyzer/12.0/configuration/notification.md) topic for additional information
 
 - Enable History for the table specified as the source
 

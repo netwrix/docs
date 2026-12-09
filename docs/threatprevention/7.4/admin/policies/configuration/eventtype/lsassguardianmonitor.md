@@ -1,6 +1,6 @@
 ---
 title: "LSASS Guardian – Monitor Event Type"
-description: "LSASS Guardian – Monitor Event Type"
+description: "Learn how the Threat Prevention LSASS Guardian – Monitor event type flags processes not on the white list and how to set its filters."
 sidebar_position: 190
 ---
 

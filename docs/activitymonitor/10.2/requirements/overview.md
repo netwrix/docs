@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Review Activity Monitor Console requirements for production, including supported Windows versions, RAM, processor, disk space, and agent deployment types."
 sidebar_position: 20
 ---
 
@@ -30,17 +30,18 @@ The following servers are required for installation of the application:
 
     - Activity monitoring of Windows file servers, Network Attached Storage (NAS) devices, Azure Files, Microsoft Entra ID, SharePoint On-premise, 
       SharePoint Online, Exchange Online, and SQL Server. Deploy the agent on a Windows Server. 
-      See the [Activity Agent Server Requirements](/docs/activitymonitor/10.2/requirements/activityagent/activityagent.md) topic
+      See the [Activity Agent Server Requirements](/docs/activitymonitor/10.2/requirements/activity-agent.md) topic
       for additional information.
     - Active Directory monitoring – Deploy the agent to every domain controller to monitor Active Directory
-      domains. See the [AD Agent Server Requirements](/docs/activitymonitor/10.2/requirements/adagent/adagent.md) topic for additional information.
+      domains. See the [AD Agent Server Requirements](/docs/activitymonitor/10.2/requirements/ad-agent.md) topic for additional information.
     - Linux monitoring – Deploy the agent to Linux servers to monitor them. See the
-      [Linux Agent Server Requirements](/docs/activitymonitor/10.2/requirements/linuxagent.md) topic for additional information.
+      [Linux Agent Server Requirements](/docs/activitymonitor/10.2/requirements/linux-agent.md) topic for additional information.
 
 **Target Environment Considerations**
 
 The target environment encompasses all servers, devices, or infrastructure to be monitored by
-Activity Monitor. Most solutions have additional target requirements.
+Activity Monitor. Most solutions have additional target requirements. The procedures that enable
+auditing on each target are in [Data Source Setup](/docs/activitymonitor/10.2/configuration/data-sources/overview.md).
 
 ## Activity Monitor Console Machine Requirements
 

@@ -1,6 +1,6 @@
 ---
 title: "Jira Upload Add On Not Showing"
-description: "Jira Upload Add On Not Showing"
+description: "Fix the missing Jira Upload add on in Strongpoint for Salesforce by confirming you are a Jira administrator and enabling development mode."
 sidebar_position: 40
 ---
 

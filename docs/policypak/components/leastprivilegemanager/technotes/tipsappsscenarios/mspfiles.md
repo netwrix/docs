@@ -1,6 +1,6 @@
 ---
 title: "How do I elevate .MSP files such as Adobe Acrobat updates?"
-description: "How do I elevate .MSP files such as Adobe Acrobat updates?"
+description: "Learn how to elevate .MSP installation files such as Adobe update files by creating a combo executable LPM rule for msiexec.exe with a Command-Line Condition."
 sidebar_position: 90
 ---
 

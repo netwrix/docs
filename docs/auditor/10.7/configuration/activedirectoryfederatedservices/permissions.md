@@ -1,6 +1,6 @@
 ---
 title: "Permissions for AD FS Auditing"
-description: "Permissions for AD FS Auditing"
+description: "Check the group membership the data collection account needs on a target federation server before creating a monitoring plan in Auditor."
 sidebar_position: 20
 ---
 

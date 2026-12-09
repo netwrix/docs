@@ -1,6 +1,6 @@
 ---
 title: "Use Filters in Simple Mode"
-description: "Use Filters in Simple Mode"
+description: "Add, modify, and remove filters to narrow search results in Netwrix Auditor Simple mode, and copy or paste searches with the Tools menu."
 sidebar_position: 10
 ---
 

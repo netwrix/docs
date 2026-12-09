@@ -1,6 +1,6 @@
 ---
 title: "The Superpowers"
-description: "The Superpowers"
+description: "Learn about enforcement, reversion, applock, offline, and switched modes, the superpowers of Netwrix PolicyPak's Application Settings Manager."
 sidebar_position: 50
 ---
 # The Superpowers

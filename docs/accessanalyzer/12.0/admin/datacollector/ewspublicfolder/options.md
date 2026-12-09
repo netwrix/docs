@@ -1,6 +1,6 @@
 ---
 title: "EWSPublicFolder: Options"
-description: "EWSPublicFolder: Options"
+description: "Configure Access Analyzer scan options for Exchange Web Services, including certificate errors, job host matching, and authentication type."
 sidebar_position: 20
 ---
 

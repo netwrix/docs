@@ -1,6 +1,6 @@
 ---
 title: "Examining Lockouts"
-description: "Examining Lockouts"
+description: "Find out why an Active Directory account was locked out with Netwrix Account Lockout Examiner, and adjust settings and troubleshoot examination errors."
 sidebar_position: 20
 ---
 

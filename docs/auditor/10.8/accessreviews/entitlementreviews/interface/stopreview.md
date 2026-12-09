@@ -1,6 +1,6 @@
 ---
 title: "Stop Review Window"
-description: "Stop Review Window"
+description: "Confirm stopping active reviews from the Manage Reviews page in Auditor Entitlement Reviews, and see how stopping affects owners' Pending Reviews lists."
 sidebar_position: 50
 ---
 

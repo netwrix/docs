@@ -1,6 +1,6 @@
 ---
 title: "FS_LocalUsersAndGroups Job"
-description: "FS_LocalUsersAndGroups Job"
+description: "Learn how the Access Analyzer FS_LocalUsersAndGroups job reports local users and groups with direct permissions on resources from targeted file servers."
 sidebar_position: 30
 ---
 

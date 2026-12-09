@@ -1,6 +1,6 @@
 ---
 title: "Dell Isilon/PowerScale"
-description: "Dell Isilon/PowerScale"
+description: "Add a Dell Isilon/PowerScale host to Activity Monitor and choose protocols, operations, and log file or Syslog output for file activity monitoring."
 sidebar_position: 20
 ---
 

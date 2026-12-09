@@ -1,6 +1,6 @@
 ---
 title: "Navigate the Active Directory App for QRadar"
-description: "Navigate the Active Directory App for QRadar"
+description: "Learn how to navigate the Netwrix Active Directory App for QRadar dashboards, run User and Host Investigation searches, and use table and graph card features."
 sidebar_position: 10
 ---
 

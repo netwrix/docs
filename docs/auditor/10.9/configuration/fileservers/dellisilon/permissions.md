@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Dell Isilon/PowerScale Auditing"
-description: "Permissions for Dell Isilon/PowerScale Auditing"
+description: "Learn which permissions the data collection account needs to audit a Dell Isilon/PowerScale cluster, with shell script or manual configuration steps in Auditor."
 sidebar_position: 40
 ---
 

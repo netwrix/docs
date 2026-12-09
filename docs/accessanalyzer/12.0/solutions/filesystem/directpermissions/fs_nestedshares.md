@@ -1,6 +1,6 @@
 ---
 title: "FS_NestedShares Job"
-description: "FS_NestedShares Job"
+description: "Learn how the Access Analyzer FS_NestedShares job reports on nested shares with direct permissions on targeted file servers, and review its analysis tasks."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Creating the Central Store for Group Policy andPolicyPak"
-description: "Creating the Central Store for Group Policy andPolicyPak"
+description: "Learn how to create a central store for Group Policy and Netwrix PolicyPak, including the paks used to manage applications in the Application Settings Manager."
 sidebar_position: 10
 ---
 # Creating the Central Store for Group Policy andPolicyPak

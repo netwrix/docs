@@ -1,6 +1,6 @@
 ---
 title: "Auto Retry Tab"
-description: "Auto Retry Tab"
+description: "Schedule an Access Analyzer job to re-execute against hosts with Offline, Failed, Errors, or Warnings status using the Auto Retry tab in Job Properties."
 sidebar_position: 80
 ---
 

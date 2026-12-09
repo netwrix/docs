@@ -1,6 +1,6 @@
 ---
 title: "SQL_Activity Job"
-description: "SQL_Activity Job"
+description: "Use the Access Analyzer SQL_Activity Job to view user activity in SQL server instances and databases, with analysis tasks and a User Activity Summary report."
 sidebar_position: 10
 ---
 

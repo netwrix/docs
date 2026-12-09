@@ -1,6 +1,6 @@
 ---
 title: "Built-in Reports"
-description: "Built-in Reports"
+description: "Run built-in Data Classification reports in a browser or export to Excel, such as Classification Coverage, Duplicate Detection, and Term History."
 sidebar_position: 10
 ---
 

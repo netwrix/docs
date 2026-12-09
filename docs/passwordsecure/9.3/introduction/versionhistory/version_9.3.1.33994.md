@@ -1,6 +1,6 @@
 ---
 title: "Version 9.3.1.33994"
-description: "Version 9.3.1.33994"
+description: "Learn what is new, improved, and fixed in Password Secure, including SDK API key retrieval and improved ECC migration performance."
 sidebar_position: 3
 ---
 

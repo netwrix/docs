@@ -1,4 +1,5 @@
 ---
+description: "Manage your account in PingCastle Enterprise: update profile, notifications, password, and two-factor authentication, and view sessions."
 sidebar_position: 6
 sidebar_label: Manage accounts
 ---

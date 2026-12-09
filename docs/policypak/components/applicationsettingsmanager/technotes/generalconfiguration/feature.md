@@ -1,6 +1,6 @@
 ---
 title: "I deselected the Applock feature, Disable whole tab in target application, but the elements are still grayed out. How can I fix this?"
-description: "I deselected the Applock feature, Disable whole tab in target application, but the elements are still grayed out. How can I fix this?"
+description: "Learn why grayed-out elements stay disabled in PolicyPak Applock and how selecting Force display of whole tab in application restores the UI."
 sidebar_position: 90
 ---
 

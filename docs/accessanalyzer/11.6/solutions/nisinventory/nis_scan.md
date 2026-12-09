@@ -1,6 +1,6 @@
 ---
 title: "NIS Scan Job"
-description: "NIS Scan Job"
+description: "Learn how the NIS Scan job in Access Analyzer inventories users, groups, and group membership, and how to set the NIS domain name for its query."
 sidebar_position: 20
 ---
 

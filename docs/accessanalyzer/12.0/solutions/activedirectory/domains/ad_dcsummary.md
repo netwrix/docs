@@ -1,6 +1,6 @@
 ---
 title: "AD_DCSummary Job"
-description: "AD_DCSummary Job"
+description: "Learn how Access Analyzer reports each domain controller's FSMO role, bridgehead server status, global catalog status, and time server."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Breached Password"
-description: "Breached Password Analytic Type"
+description: "Set up the Breached Password analytic in Threat Prevention to catch failed authentications followed by a success, and review each incident."
 sidebar_position: 30
 ---
 

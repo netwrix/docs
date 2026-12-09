@@ -1,6 +1,6 @@
 ---
 title: "Welcome"
-description: "Welcome"
+description: "Strongpoint for Salesforce documents your customizations, tracks changes, and analyzes scripts, with change management and compliance tools."
 sidebar_label: Netwrix Strongpoint for Salesforce
 sidebar_position: 1
 ---

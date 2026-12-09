@@ -1,6 +1,6 @@
 ---
 title: "ServiceNow"
-description: "ServiceNow"
+description: "Add a ServiceNow integration to Netwrix 1Secure and set delivery options so alerts arrive as tickets or work notes for your assignment group."
 sidebar_position: 20
 ---
 

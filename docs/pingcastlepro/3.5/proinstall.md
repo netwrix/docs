@@ -1,4 +1,5 @@
 ---
+description: "Install and configure PingCastle Pro, covering requirements, databases, Azure authentication, and quick or custom installation."
 slug: /
 sidebar_position: 5
 ---

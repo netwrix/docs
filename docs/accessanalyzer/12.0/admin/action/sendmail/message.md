@@ -1,6 +1,6 @@
 ---
 title: "SendMail Action: Message"
-description: "SendMail Action: Message"
+description: "Set the subject and body text of an email in the Access Analyzer SendMail action, insert data fields, load message templates, and preview the message."
 sidebar_position: 20
 ---
 

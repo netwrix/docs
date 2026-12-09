@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Scripts and Triggers: Get to understand login script trigger with GP and MDM systems !"
-description: "PolicyPak Scripts and Triggers: Get to understand login script trigger with GP and MDM systems !"
+description: "Learn how to use Netwrix PolicyPak Scripts Manager log-on triggers with Group Policy and MDM services like Intune, including export to MSI."
 sidebar_position: 10
 ---
 # PolicyPak Scripts and Triggers: Get to understand login script trigger with GP and MDM systems !

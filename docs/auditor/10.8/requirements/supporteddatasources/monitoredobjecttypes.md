@@ -1,6 +1,6 @@
 ---
 title: "Monitored Object Types, Actions, and Attributes"
-description: "Monitored Object Types, Actions, and Attributes"
+description: "See the object types, actions, and attributes Netwrix Auditor monitors for each data source, such as Active Directory and VMware."
 sidebar_position: 10
 ---
 

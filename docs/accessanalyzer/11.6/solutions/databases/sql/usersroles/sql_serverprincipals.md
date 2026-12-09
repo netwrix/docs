@@ -1,6 +1,6 @@
 ---
 title: "SQL_ServerPrincipals Job"
-description: "SQL_ServerPrincipals Job"
+description: "Learn how the Access Analyzer SQL_ServerPrincipals Job reports instance-level server principals on SQL or Azure SQL servers, with its analysis tasks and report."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Expressions"
-description: "Expressions"
+description: "Define Identity Manager attributes with built-in functions or C# expressions, and use QueryHandler, the logger service, and the white list."
 sidebar_position: 40
 ---
 
@@ -138,7 +138,7 @@ C#:resource:logger.LogDebug("Name={0}", resource.Name); return resource.Name;
 
 ### White list
 
-The following .NET libraries from the white list can be used in C# expressions and [Razor notification templates](/docs/identitymanager/current/integration-guide/toolkit/xml-configuration/notifications/notificationtemplate).
+The following .NET libraries from the white list can be used in C# expressions and [Razor notification templates](/docs/identitymanager/current/integrations/toolkit/xml-configuration/notifications/notificationtemplate).
 
 **Authorized Namespaces**
 
@@ -247,7 +247,7 @@ However, here is a whitelist of methods that can be called with these kinds of a
 
 ### Razor template white list
 
-[Razor notification templates](/docs/identitymanager/current/integration-guide/toolkit/xml-configuration/notifications/notificationtemplate) share the same white list as C# expressions, with the following additions:
+[Razor notification templates](/docs/identitymanager/current/integrations/toolkit/xml-configuration/notifications/notificationtemplate) share the same white list as C# expressions, with the following additions:
 
 **Additional authorized classes:**
 

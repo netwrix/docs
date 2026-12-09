@@ -1,6 +1,6 @@
 ---
 title: "Getting Started with Standard Policies"
-description: "Getting Started with Standard Policies"
+description: "Learn how to copy and install Notepad++ from a share using a standard policy in PolicyPak Remote Work Delivery Manager and a GPO, step by step."
 sidebar_position: 10
 ---
 

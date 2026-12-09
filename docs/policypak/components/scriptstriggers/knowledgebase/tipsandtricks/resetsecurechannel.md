@@ -1,6 +1,6 @@
 ---
 title: "How to Reset Secure Channel for computers that have fallen out of sync with domain while working remotely by using Scripts Manager in PolicyPak Cloud"
-description: "How to Reset Secure Channel for computers that have fallen out of sync with domain while working remotely by using Scripts Manager in PolicyPak Cloud"
+description: "Reset the Secure Channel on computers that fell out of sync with the domain by running an elevated PowerShell script with PolicyPak Scripts Manager."
 sidebar_position: 70
 ---
 

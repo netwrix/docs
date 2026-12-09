@@ -1,6 +1,6 @@
 ---
 title: "Sync Service Installation"
-description: "Sync Service Installation"
+description: "Install the Change Tracker Sync Service on Windows Server 2022 and set up the Hub connection, ServiceNow authentication, URLs, and ITSM account."
 sidebar_position: 10
 ---
 

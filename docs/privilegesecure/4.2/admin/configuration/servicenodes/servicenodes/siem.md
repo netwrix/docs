@@ -1,6 +1,6 @@
 ---
 title: "SIEM Service"
-description: "SIEM Service"
+description: "View SIEM event details for a selected service in Privilege Secure, search messages, filter by Sent or Not Sent status, and sort columns such as SIEM Host."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "HIBP Updater"
-description: "HIBP Updater"
+description: "Use the HIBP Updater in Password Policy Enforcer to download and process the HIBP database, choose full or incremental updates, and schedule them."
 sidebar_position: 45
 ---
 
@@ -118,7 +118,7 @@ can access the files. Then access your policy in Password Policy Enforcer, enabl
 to the database directory within the replication group. For more information, see 
 <a href="https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/jj127250(v=ws.11)?redirectedfrom=MSDN">Windows DFS replication</a> in the Microsoft documentation.
 
-See the [Compromised Rule](./manage-policies/rules/compromised_rule.md) topic for additional information.
+See the [Compromised Rule](../policies/rules/compromised_rule.md) topic for additional information.
 
 :::warning
 Read hash files only from a local disk. Using shared hash files

@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Integrations Page"
-description: "Netwrix Integrations Page"
+description: "Add, view, and edit a Netwrix integration in Threat Manager, including the database host, Credential Profile, catalog names, and Policy Sync details."
 sidebar_position: 90
 ---
 

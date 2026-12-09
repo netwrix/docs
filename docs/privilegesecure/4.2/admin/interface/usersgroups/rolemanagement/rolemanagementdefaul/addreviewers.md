@@ -1,6 +1,6 @@
 ---
 title: "Add Reviewers Window"
-description: "Add Reviewers Window"
+description: "Use the Add Reviewers window in Privilege Secure to search onboarded users, groups, and applications, and grant them the Reviewer role."
 sidebar_position: 20
 ---
 

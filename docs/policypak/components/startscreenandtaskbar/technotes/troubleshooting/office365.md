@@ -1,6 +1,6 @@
 ---
 title: "Why don't I see Office 2016, Office 2019, or Office 365 icons or tiles using Start Screen Manager?"
-description: "Why don't I see Office 2016, Office 2019, or Office 365 icons or tiles using Start Screen Manager?"
+description: "Fix blank Office 2016, Office 2019, and Office 365 tiles in Netwrix PolicyPak Start Screen Manager by using the Start Screen Helper Tool on an Office machine."
 sidebar_position: 150
 ---
 

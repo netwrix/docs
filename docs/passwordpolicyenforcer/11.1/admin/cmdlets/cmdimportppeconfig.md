@@ -1,6 +1,6 @@
 ---
 title: "Import-PPEConfig"
-description: "Import-PPEConfig"
+description: "Learn how to use the Import-PPEConfig cmdlet to import a Password Policy Enforcer configuration file, with the -File parameter, syntax, and an example."
 sidebar_position: 160
 ---
 

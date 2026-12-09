@@ -1,6 +1,6 @@
 ---
 title: "AppSets: What is the official support policy for the pre-configured AppSets?"
-description: "AppSets: What is the official support policy for the pre-configured AppSets?"
+description: "Learn the Netwrix PolicyPak support policy for pre-configured AppSets: the engine is supported, while the AppSets are examples with best effort support."
 sidebar_position: 520
 ---
 

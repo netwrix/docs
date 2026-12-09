@@ -1,6 +1,6 @@
 ---
 title: "Script Methods and Properties"
-description: "Script Methods and Properties"
+description: "Look up the methods and properties supported by Query and Working Query objects, such as Execute, Reset, and ResultData, in Access Analyzer."
 sidebar_position: 40
 ---
 
