@@ -40,7 +40,7 @@ To ensure optimal security, performance, and access to the latest features, Netw
 
 ### Stay Protected
 
-For detailed information about the support policies and recommended upgrade paths, visit the **Supportability** section, which includes both [Client Statement](supportability/client-supportability.md) and [Server Statement](supportability/server-supportability.md) guidance.
+For detailed information about the support policies and recommended upgrade paths, visit the **Supportability** section, which includes both [Client Statement](gettingstarted/supportability/client-supportability.md) and [Server Statement](gettingstarted/supportability/server-supportability.md) guidance.
 
 ## Getting Started
 

@@ -45,6 +45,8 @@ const MOVED_PAGES = {
   'install/migrationprocedure/migrationguide': 'migrationprocedure/migrationguide',
   'install/migrationprocedure/troubleshooting': 'migrationprocedure/troubleshooting',
   'requirements/components': 'gettingstarted/components',
+  'supportability/client-supportability': 'gettingstarted/supportability/client-supportability',
+  'supportability/server-supportability': 'gettingstarted/supportability/server-supportability',
 };
 
 export const endpointProtectorRestructureRedirects = Object.entries(MOVED_PAGES).map(

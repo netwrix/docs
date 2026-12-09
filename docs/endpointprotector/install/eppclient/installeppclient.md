@@ -21,7 +21,7 @@ large networks.
 When enabling Debug logging, deploying a fresh installation, or during upgrade processes that require a reload of critical drivers/services (such as Deep Packet Inspection (DPI), browser plugins, or Outlook add-ins), restart the operating system. This mandatory first step in troubleshooting ensures that all dependencies initialize properly.
 :::
 
-To see which distributions EPP supports, check the [supportability article](/docs/endpointprotector/supportability/client-supportability.md).
+To see which distributions EPP supports, check the [supportability article](/docs/endpointprotector/gettingstarted/supportability/client-supportability.md).
 
 For Windows and Mac, installing the EPP Client requires minimal input. The
 installation folder and server information come pre-configured, and you can download the EPP Client from
@@ -48,7 +48,7 @@ Netwrix provides optional distributions on the product portal upon request, afte
 - SUSE
 - SLED Linux Enterprise Server
 
-Beyond this list, Netwrix can also build a Client for the latest version of other custom Linux distributions on request, as a **Feature Request (FR)** through Netwrix Support. Netwrix Product Management reviews and prioritizes these requests, which may involve a billable service. For details, see [Linux Clients](/docs/endpointprotector/supportability/client-supportability.md#linux-clients) in the Netwrix Endpoint Protector Agent Support Policy.
+Beyond this list, Netwrix can also build a Client for the latest version of other custom Linux distributions on request, as a **Feature Request (FR)** through Netwrix Support. Netwrix Product Management reviews and prioritizes these requests, which may involve a billable service. For details, see [Linux Clients](/docs/endpointprotector/gettingstarted/supportability/client-supportability.md#linux-clients) in the Netwrix Endpoint Protector Agent Support Policy.
 
 ![EPP Client installer on the endpoint](setupagent.webp)
 
