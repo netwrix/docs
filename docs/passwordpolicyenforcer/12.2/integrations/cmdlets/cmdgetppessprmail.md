@@ -22,4 +22,10 @@ This cmdlet supports the common parameters: **Verbose**, **Debug**, **ErrorActio
 
 **EXAMPLE**
 
-{/* TODO: add an example */}
+PS C:\> Get-PPESsprMail
+
+```text
+Enabled    AllowedOus                RateLimitSeconds LimitedGroups
+-------    ----------                ---------------- -------------
+True/False OU=ExampleOU,DC=ExampleDC
+```

@@ -30,4 +30,10 @@ This cmdlet supports the common parameters: **Verbose**, **Debug**, **ErrorActio
 
 **EXAMPLE**
 
-{/* TODO: add an example */}
+PS C:\> Get-PPESsprMailText -Language English -PolicyName "ExamplePolicy"
+
+```text
+PolicyName Language Subject Body
+---------- -------- ------- ----
+Policy     English
+```
