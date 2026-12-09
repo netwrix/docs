@@ -16,7 +16,7 @@ Use this page to prepare a CA-issued certificate and check it **before** install
 | Private key | `/etc/dspm/tls.key` | `--tls-key` | Yes |
 | Issuing root CA | None. The interactive wizard pre-fills `/etc/dspm/ca-bundle.pem`. | `--ca-bundle` | Yes, if an internal/private CA issued the certificate |
 
-If you have a PFX/P12 file, pass it with `--tls-pfx` instead of `--tls-cert` and `--tls-key`. The installer splits it into the certificate, key, and CA bundle itself. Supply the PFX password with `--tls-pfx-password-file`, the `DSPM_TLS_PFX_PASSWORD` environment variable, or the terminal prompt. `dspm-installer update-cert` accepts the same two flags.
+If you have a PFX/P12 file, pass it with `--tls-pfx` instead of `--tls-cert` and `--tls-key`. The installer splits it into the certificate, key, and CA bundle itself. Supply the PFX password with `--tls-pfx-password-file`, the `NWX_TLS_PFX_PASSWORD` environment variable, or the terminal prompt. `nwxctl cert update` accepts the same two flags.
 
 If the PFX ends at an intermediate CA rather than the root, the CA bundle the installer derives also ends at the intermediate. Go-based services in the cluster accept that, but Node and older Python clients may reject the certificate. Include the root in the PFX, or pass `--ca-bundle` alongside `--tls-pfx`.
 
@@ -41,7 +41,7 @@ Without the CA bundle, the install can finish, but the application never becomes
 
 Skip the CA bundle only if the certificate comes from a publicly trusted CA or is self-signed.
 
-`dspm-installer update-cert` is stricter. It requires `--ca-bundle` for any certificate that isn't self-signed, including one from a publicly trusted CA. Pass that CA's root certificate in PEM format. A PFX passed with `--tls-pfx` that includes the CA certificates supplies the bundle itself.
+`nwxctl cert update` warns when you leave out `--ca-bundle` for a certificate that isn't self-signed (`none given; clients that don't trust the issuer will see errors`) and rotates anyway. For a certificate from a private CA, the cluster's services then can't verify it, so pass the root certificate of the CA in PEM format. A PFX passed with `--tls-pfx` that includes the CA certificates supplies the bundle itself.
 
 ## Recommended Certificate Fields
 
@@ -53,7 +53,7 @@ A certificate for Access Analyzer should have the following fields. Most CA "Web
 | Subject CN | Same as the hostname | The installer doesn't check it. Include it for readability. |
 | Extended Key Usage (EKU) | `TLS Web Server Authentication` (serverAuth) | The installer requires this when it verifies the chain against your CA bundle, and browsers require it too. A certificate issued from a client-authentication or user template fails. |
 | Key Usage | `Digital Signature`, and `Key Encipherment` for RSA keys | Browsers expect these for a server certificate. |
-| Validity | Your CA's policy | Plan the renewal date. Rotate with `dspm-installer update-cert`. |
+| Validity | Your CA's policy | Plan the renewal date. Rotate with `nwxctl cert update`. |
 
 **Wildcards.** A wildcard SAN such as `*.example.com` covers `dspm.example.com`. It doesn't cover `example.com` or `dspm.sub.example.com`.
 
@@ -133,25 +133,32 @@ The CA bundle file holds the root:
 
 ## Check Your Certificate Before Install Day
 
-### With the Installer
+### With nwxctl
 
-On the Access Analyzer host, run the installer's pre-install checks. They validate the certificate exactly as the install does, and change nothing:
+On the Access Analyzer host, run `nwxctl cert update` with `--dry-run`. It validates the certificate files on the host and changes nothing. It needs no cluster access, so it works before Access Analyzer is installed.
 
 ```bash
-sudo dspm-installer --preflight \
+sudo nwxctl cert update --dry-run \
   --hostname dspm.example.com \
   --tls-cert /etc/dspm/tls.crt \
   --tls-key  /etc/dspm/tls.key \
   --ca-bundle /etc/dspm/ca-bundle.pem
 ```
 
-Leave out `--ca-bundle` for a publicly trusted or self-signed certificate. Look for the TLS line in the output. A pass reads `certificate ... and key ... are valid; SANs cover dspm.example.com`. If the certificate expires within 30 days, the line also includes `, expires in <n> days so renew it before install day` before the SANs clause.
+Use `--tls-pfx` with `--tls-pfx-password-file` in place of `--tls-cert` and `--tls-key` if you have a PFX file. Leave out `--ca-bundle` for a publicly trusted or self-signed certificate.
 
-Always pass `--hostname`. Without it the installer skips the SAN comparison and the check still passes, with the message `; hostname not checked, pass --hostname to verify the SANs`.
+Always pass `--hostname` before the install. The dry run takes the hostname and the issuer mode from the answers file, `/etc/dspm/installer.yaml`. With no file, `--hostname` is required. A file that exists but that your user can't read stops the command with exit code `1` and the message `run this with sudo`.
 
-When the certificate doesn't cover the hostname, the TLS line fails and names the hostnames the certificate does cover. In this example, the certificate is for `dspm.corp.example.com`, so a check against `dspm.example.com` fails:
+The command checks that the certificate's names cover the hostname and that the key matches the certificate. When the certificate doesn't cover the hostname, or the files don't match, the command fails and says why.
 
-![dspm-installer --preflight failing the tls check because the certificate is valid for dspm.corp.example.com, not dspm.example.com](/images/accessanalyzer/26.1/install/preflight-tls.webp)
+In this example, the certificate is for `dspm.corp.example.com`, so a check against `dspm.example.com` fails. The command exits with code `2`, a usage error, not `1`, and prints:
+
+```text
+error: the certificate does not cover dspm.example.com (it covers dspm.corp.example.com)
+Run 'nwxctl cert update --help' for usage.
+```
+
+![nwxctl cert update --dry-run failing because the certificate is valid for dspm.corp.example.com, not dspm.example.com](/images/accessanalyzer/26.1/install/nwxctl-cert-update-dry-run.webp)
 
 ### With OpenSSL
 
@@ -211,7 +218,7 @@ You can run these checks on any machine with OpenSSL, before the files reach the
 | `TLS certificate has expired` | The certificate is past its end date. | Obtain a new certificate. |
 | `TLS certificate does not chain to the provided CA bundle` | The CA bundle holds the wrong root, an intermediate is missing from `tls.crt`, or the EKU lacks serverAuth. | Supply the root that issued the chain, add missing intermediates to `tls.crt`, or reissue from a Web Server template. |
 | `TLS CA bundle file contains no valid PEM certificates` | The bundle is DER, empty, or holds only non-certificate PEM blocks. | Supply the root CA certificate in PEM format. |
-| Install finishes but the app never becomes healthy | You installed a private-CA certificate without `--ca-bundle`. | Run `dspm-installer update-cert` with `--ca-bundle`. |
+| Install finishes but the app never becomes healthy | You installed a private-CA certificate without `--ca-bundle`. | Run `nwxctl cert update` with `--ca-bundle`. |
 
 ## Request a Certificate From Your CA
 

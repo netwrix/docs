@@ -1,76 +1,31 @@
 ---
 title: Convert or Connect an Install
-description: How to convert a registry install onto downloaded media, or connect an air-gapped install so it can check for and download upgrades.
+description: How to connect an air-gapped install so it can check for and download upgrades, and what to do with a registry install before you upgrade it.
 sidebar_position: 4.2
 ---
 
-Two commands change how an existing install gets its upgrades. Both run on the server with `dspm-installer upgrade`, and neither reinstalls Access Analyzer.
+`nwxctl connect` changes how an existing air-gapped install gets its upgrades. It runs on the server and doesn't reinstall Access Analyzer.
 
 | You have | You want | Use |
 |---|---|---|
-| A registry install (made before media installs, or with `DSPM_MEDIA_INSTALL=false`) | Upgrades from downloaded media, like any connected install | [`upgrade --download`](#convert-a-registry-install) |
-| An air-gapped install on a host that now has internet access | Upgrades from the **Settings** page, automatically, or with `upgrade --download` | [`--connect`](#connect-an-air-gapped-install) |
+| An air-gapped install on a host that now has internet access | Upgrades from the **Settings** page, automatically, or with `nwxctl upgrade` | [`nwxctl connect`](#connect-an-air-gapped-install) |
+| A registry install (made before media installs, or with `DSPM_MEDIA_INSTALL=false`) | Upgrades from downloaded media, like any connected install | [Convert it before you upgrade](#registry-installs) |
 
-Both commands need the `dspm-installer` binary from the release you're moving to. See [Download the installer](run-the-installer.md#download-the-installer).
+`nwxctl connect` needs the `nwxctl` binary from the release you're moving to. See [Download the installer](run-the-installer.md#download-the-installer).
 
-## Convert a Registry Install
+## Registry Installs
 
-A cluster installed from the registry can move onto downloaded media without a reinstall. Later upgrades then work as on any connected media install. The cluster stays online throughout.
+`nwxctl` has no registry mode, and it doesn't convert a registry install onto downloaded media. `nwxctl upgrade` refuses a registry install with exit code `1` and this message:
 
-```bash
-sudo dspm-installer upgrade --download
+```text
+cluster was not installed from offline media; this cluster was installed from the registry, which is no longer supported; reinstall from media
 ```
 
-On a registry install, `--download` converts the install on its own. You don't need `--migrate`. Adding it does the same thing.
+Convert a registry install to downloaded media before you upgrade it to this release. Do the conversion on the release that still has it. A conversion has no way back to the registry.
 
-The recording passes `--migrate` explicitly. It runs `--dry-run` first to print the plan, then converts a registry install. The command downloads the media, switches the cluster to it, waits for every application to become healthy, and prints `Migrated`. The installed release and the target are the same here, so the release stays at v1.2.0.
+If you can't convert on the earlier release, `nwxctl install` also refuses a registry install, and says it changed nothing. Back up what you need, run `sudo nwxctl uninstall` (it deletes all the install's data), then run `nwxctl install` again. If an unfinished registry install left `/etc/rancher/k3s/registries.yaml` on a host with no cluster, delete that file instead.
 
-![dspm-installer upgrade --download --migrate with --dry-run, then downloading the media, deploying it, switching the cluster to offline media, and reporting the migration](/images/accessanalyzer/26.1/install/upgrade-migrate.webp)
-
-To convert and upgrade to a specific release in the same run, add `--target-revision`:
-
-```bash
-sudo dspm-installer upgrade --download --target-revision <version>
-```
-
-To convert without changing release, pass the installed release. Run `sudo dspmctl version` to find it.
-
-```bash
-sudo dspm-installer upgrade --download --target-revision <installed-version>
-```
-
-The conversion needs `--download`, so a registry install can't convert straight to air-gapped media. Convert it while it's online.
-
-`--download` reads the license key from `/etc/dspm/installer.yaml`. If the host has no saved key, pass the key through the environment, as [Upgrade from the host](upgrade-to-a-new-version.md#upgrade-from-the-host) shows.
-
-### Before You Start
-
-The command checks these conditions. If any fail, it exits with code `16` and changes nothing.
-
-- The root application is healthy.
-- Automated sync is on.
-- The `access-analyzer/dspm-license` Secret exists.
-- The target release isn't older than the installed release or the installer.
-
-The conversion also refuses, with exit code `15`, while any agent node runs on a different CPU architecture from the server. The in-cluster registry holds images only for the server's architecture. The message names the nodes. A conversion that's already under way can still finish when you run it again.
-
-### What the Conversion Does
-
-1. Sets up the in-cluster registry and git server.
-2. Loads the media over the running release and takes ownership of what's already there.
-3. Switches the root application, and any child application that still points at the registry, to the in-cluster git server.
-4. Turns automated sync back on and waits for every application to become healthy.
-5. Deletes the old registry credentials (`argocd/keygen-oci-creds`).
-
-You can re-run every step. If the conversion stops partway, run the same command again.
-
-:::warning
-A conversion has no way back to the registry.
-:::
-
-### Convert Automatically
-
-To convert a cluster without running the command, set `versionPoller.migrateToMedia: true` in the apps chart. The version poller starts the conversion on its next run.
+{/* TODO(owner): confirm the wording for registry installs. This repository has no earlier version of this install section to link; add a link to the earlier version's conversion page when it exists. */}
 
 ## Connect an Air-Gapped Install
 
@@ -78,29 +33,27 @@ An air-gapped install has no license and doesn't check for updates. If the host 
 
 ```bash
 read -rs LICENSE_KEY && export LICENSE_KEY
-sudo --preserve-env=LICENSE_KEY dspm-installer upgrade --connect
+sudo nwxctl connect --yes --license-key "$LICENSE_KEY"
 ```
 
-`--connect` checks the license key first. It exits with code `16` if the host can't reach `api.keygen.sh`, and with code `10` if Netwrix rejects the key. It then stores the key, turns on the version poller, and clears the air-gapped setting. Nothing redeploys. The cluster keeps running the release it has.
+`nwxctl connect` is the short form of `nwxctl mode set hybrid`. It checks that the host reaches `api.keygen.sh` and validates the license key. It then enables the version poller and switches the install from air-gapped to hybrid. Nothing redeploys. The cluster keeps running the release it has.
 
-`--connect` takes only the license key, `--dry-run`, `--kubeconfig`, and `--timeout`. Add `--dry-run` to run the checks without changing anything.
+The key travels in the arguments the host sends to the cluster, so the Kubernetes API server audit log can record it. `nwxctl connect` takes the license key, `--yes` to skip the confirmation, and `--dry-run`. Add `--dry-run` to run the checks without changing anything. `nwxctl connect` waits up to 5 minutes for the version poller's access, and exits with code `40` if it doesn't come. The install is hybrid either way. The output names the command to run if that happens.
 
-The recording runs `--connect --dry-run`, then the real `--connect`. Afterwards `upgrade --download` reports that the cluster is already on the newest release and changes nothing.
+{/* TODO(owner): recording of nwxctl connect --dry-run, nwxctl connect, and nwxctl auto-update to be made on an air-gapped install, after the release (R4-report.md: row 7 not recorded, the recording VM is hybrid) */}
 
-![dspm-installer upgrade --connect with --dry-run, then connecting the cluster to the release service, then upgrade --download finding nothing newer](/images/accessanalyzer/26.1/install/upgrade-connect.webp)
+Afterwards, upgrade from the **Settings** page, automatically, or with `nwxctl upgrade`. See [Upgrade to a new version](upgrade-to-a-new-version.md).
 
-Afterwards, upgrade from the **Settings** page, automatically, or with `upgrade --download`. See [Upgrade to a new version](upgrade-to-a-new-version.md).
-
-`--connect` doesn't change the release, so connecting and upgrading takes two commands:
+`nwxctl connect` doesn't change the release, so connecting and upgrading takes two commands:
 
 ```bash
-sudo --preserve-env=LICENSE_KEY dspm-installer upgrade --connect
-sudo dspm-installer upgrade --download --target-revision <version>
+sudo nwxctl connect --yes --license-key "$LICENSE_KEY"
+sudo nwxctl upgrade --to <version>
 ```
 
-Run `upgrade --connect` first. On an air-gapped install, `upgrade --download` refuses and exits with code `16`.
+Run `nwxctl connect` first. On an air-gapped install, `nwxctl upgrade` without `--bundle-dir` refuses.
 
-`--connect` refuses a cluster that's already connected, and a cluster installed from the registry, because that cluster converts with [`upgrade --download`](#convert-a-registry-install).
+`nwxctl connect` refuses two kinds of cluster. It refuses one that's already connected, even under `--dry-run`, using exit code `2` and a message that the install is already hybrid. It also refuses one installed from the registry, because that cluster has to be converted first. See [Registry installs](#registry-installs).
 
 :::warning
 Only a reinstall can return a connected install to air-gapped.
@@ -108,8 +61,5 @@ Only a reinstall can return a connected install to air-gapped.
 
 ## Troubleshooting
 
-**The command exits with code `16`.** A precondition failed and nothing changed. Read the message, fix the condition, and run the command again.
+**The command can't reach `api.keygen.sh`, or Netwrix rejects the license key.** Nothing changed. Check the key and the host's outbound access, then try again.
 
-**The command exits with code `10`.** Netwrix rejected the license key. Check the key and try again.
-
-**`--migrate` exits with code `15`.** The command couldn't load the media, or an agent node runs on a different CPU architecture from the server. Read the message, fix the cause, and run the command again.
