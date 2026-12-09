@@ -103,12 +103,25 @@ The tables and their associated views are:
 
 **Activity Changes Tables (SPAC)**
 
-| Tables                  | Details                                                                                |
-| ----------------------- | -------------------------------------------------------------------------------------- |
-| SA_SPAC_ActivityDates   | Contains a list of all dates of activities collected during scans.                     |
-| SA_SPAC_ActivityEvents  | Contains all of the logged activity events.                                            |
-| SA_SPAC_ActivitySources | Contains a list of all sources of activity collected during scans.                     |
-| SA_SPAC_EventNames      | Contains a list of SharePoint event names, their IDs, and a description of each event. |
+The
+[SP_ResolveActivity Job](/docs/accessanalyzer/12.0/admin/jobs/instantjobs/sp_resolveactivity.md)
+links each activity row to the matching resource or trustee from the SharePoint Access scan data.
+It fills in the resource and trustee IDs in the SA_SPAC_ActivityEvents, SA_SPAC_ActivityResources,
+SA_SPAC_ActivitySiteCollections, SA_SPAC_ActivityTrustees, SA_SPAC_ActivityWebApplications, and
+SA_SPAC_GroupMembershipChanges tables. Rows imported after the job's last run have `NULL` IDs until
+you run the job again.
+
+| Tables                          | Details                                                                                                                                                      |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| SA_SPAC_ActivityDates           | Contains a list of all dates of activities collected during scans.                                                                                           |
+| SA_SPAC_ActivityEvents          | Contains all of the logged activity events. Each row holds the ResourceID and TrusteeID of the matching resource and trustee after the event is resolved.    |
+| SA_SPAC_ActivityResources       | Contains the resources referenced by activity. Each row holds the ID of the matching resource in SA_SPAA_Resources after the resource is resolved.            |
+| SA_SPAC_ActivitySiteCollections | Contains the site collections referenced by activity. Each row holds the ID of the matching resource in SA_SPAA_Resources after the site collection is resolved. |
+| SA_SPAC_ActivitySources         | Contains a list of all sources of activity collected during scans.                                                                                           |
+| SA_SPAC_ActivityTrustees        | Contains the trustees referenced by activity. Each row holds the ID of the matching trustee in SA_SPAA_Trustees after the trustee is resolved.                |
+| SA_SPAC_ActivityWebApplications | Contains the web applications referenced by activity. Each row holds the ID of the matching resource in SA_SPAA_Resources after the web application is resolved. |
+| SA_SPAC_EventNames              | Contains a list of SharePoint event names, their IDs, and a description of each event.                                                                       |
+| SA_SPAC_GroupMembershipChanges  | Contains the group membership changes recorded in activity events. Each row holds the IDs of the matching group and member trustees in SA_SPAA_Trustees after they are resolved. |
 
 Views are the recommended way for Access Analyzer users to obtain the information gathered by the
 SPAA Data Collector. They contain additional information for building queries. The following

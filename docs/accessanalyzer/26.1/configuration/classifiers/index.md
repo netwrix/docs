@@ -64,10 +64,10 @@ Select rows to apply **Edit labels** to several classifiers at once.
 
 | Classifier | Actions |
 |---|---|
-| Built-in | **Open** shows it read-only in the builder. **Edit (makes your copy)** creates your copy, or **Open your copy** opens the copy you already made. **Edit labels**. |
+| Built-in | **Open** shows it read-only in the builder. **Edit a copy** creates your copy, or **Open your copy** opens the copy you already made. **Edit labels**. |
 | Your copy or custom | **Edit**, **Try it**, **Edit labels**, **Export**, and **Delete**. Your copy of a built-in also has **Restore the built-in**. |
 
-![Actions menu for a built-in classifier with Open, Edit (makes your copy), and Edit labels](/images/accessanalyzer/26.1/classifiers/classifier-actions.webp)
+![Actions menu for a built-in classifier with Open, Edit a copy, and Edit labels](/images/accessanalyzer/26.1/classifiers/classifier-actions.webp)
 
 **Try it** tests a saved classifier on sample text; see [Test a classifier](build-a-classifier.md#test-a-classifier). It stays unavailable for about two minutes after a save, until scans can run the new version. **Export** downloads the classifier as a JSON file that **Import** on another installation accepts. An import file can be up to 2 MB and hold up to 50 classifiers.
 
@@ -83,7 +83,7 @@ A scan that selects classifiers by label picks up any classifier you publish lat
 
 The rules of a built-in classifier are read-only. When you open one, a banner reads "This classifier ships with the product, so its rules are read-only". With Microsoft Information Protection (MIP) labeling on, you can still choose the MIP label each severity of a built-in classifier applies; see [Apply labels with classifiers](../mip-labels/apply-labels-with-classifiers.md#built-in-classifiers).
 
-To change a built-in classifier, open its **Actions** menu and click **Edit (makes your copy)**, or click **Edit (makes your copy)** in the builder. Access Analyzer creates a copy with the same rules, marked **Your copy**, and a message confirms that the copy now runs in place of the built-in classifier. Scans that select the built-in classifier run your copy instead, with no change to the scans. To go back to the shipped version, click **Restore the built-in** in the copy's **Actions** menu; this deletes your copy.
+To change a built-in classifier, open its **Actions** menu and click **Edit a copy**, or click **Edit a copy** in the builder. Access Analyzer creates a copy with the same rules, marked **Your copy**, and a message confirms that the copy now runs in place of the built-in classifier. Scans that select the built-in classifier run your copy instead, with no change to the scans. To go back to the shipped version, click **Restore the built-in** in the copy's **Actions** menu; this deletes your copy.
 
 Custom classifiers are yours to create, test, edit, and delete. See [Build a classifier](build-a-classifier.md).
 
