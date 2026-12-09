@@ -14,7 +14,7 @@ the resource and trustee IDs on activity events and group membership changes.
 Run this job after you import both the SharePoint Access and SharePoint Activity scan results, and
 again after each later import of either one. Also run it whenever SharePoint activity data doesn't
 link to the resources and trustees from the SharePoint Access scans, for example when you imported
-activity before the access scan data. The symptom is empty resource or trustee IDs in the
+activity before the access scan data. The symptom is `NULL` resource or trustee IDs in the
 SA_SPAC_ActivityEvents and SA_SPAC_GroupMembershipChanges tables.
 
 The job is available through the Instant Job Library under the SharePoint library. See the
@@ -94,7 +94,7 @@ Each row has the following columns:
 | --- | --- |
 | Stage | The resolution stage |
 | Resolved | The number of rows this run resolved for the stage |
-| Unresolved | The number of rows still unresolved after the run. A value of `-1` means the job couldn't count the unresolved rows for that stage. The job logs a warning with the cause. Check the **Jobs** > **SP_ResolveActivity** > **Status** > **Messages** table, fix the cause, and then run the job again |
+| Unresolved | The number of rows still unresolved after the run. A value of `-1` means the job couldn't count the unresolved rows for that stage |
 | Status | **Success**, **Failed**, **Aborted**, or **Skipped** |
 
 The **Stage** column shows one of the following stages, in the order they run:
@@ -118,9 +118,9 @@ The **Status** values mean the following:
 - **Skipped** – The stage didn't run, either because you haven't imported the host's most recent
   SharePoint Access scan results or because an earlier stage failed
 
-If a stage reports **Failed**, the job logs the errors and warnings. To review them, select the
-**Jobs** > **SP_ResolveActivity** > **Status** > **Messages** table, or select the
-**SP_ResolveActivity** job in the Jobs tree and click **View Log**. See the
+If **Unresolved** shows `-1` or a stage reports **Failed**, the job logs the cause. To review the
+errors and warnings, select the **Jobs** > **SP_ResolveActivity** > **Status** > **Messages**
+table, or select the **SP_ResolveActivity** job in the Jobs tree and click **View Log**. See the
 [Status](/docs/accessanalyzer/12.0/admin/jobs/job/status.md) and
 [Jobs](/docs/accessanalyzer/12.0/admin/jobs/job/overview.md) topics for more information. After
 you fix the cause, run the job again.

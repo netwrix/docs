@@ -115,13 +115,13 @@ The tables and their associated views are:
 | SA_SPAC_EventNames              | Contains a list of SharePoint event names, their IDs, and a description of each event.                                                                       |
 | SA_SPAC_GroupMembershipChanges  | Contains the group membership changes recorded in activity events. Each row holds the IDs of the matching group and member trustees in SA_SPAA_Trustees after they are resolved. |
 
-Resolving links each activity row to the matching resource or trustee from the SharePoint Access
-scan data. The
+The
 [SP_ResolveActivity Job](/docs/accessanalyzer/12.0/admin/jobs/instantjobs/sp_resolveactivity.md)
-fills in the resource and trustee IDs in the SA_SPAC_ActivityEvents, SA_SPAC_ActivityResources,
+links each activity row to the matching resource or trustee from the SharePoint Access scan data.
+It fills in the resource and trustee IDs in the SA_SPAC_ActivityEvents, SA_SPAC_ActivityResources,
 SA_SPAC_ActivitySiteCollections, SA_SPAC_ActivityTrustees, SA_SPAC_ActivityWebApplications, and
-SA_SPAC_GroupMembershipChanges tables when it resolves the activity. Rows imported after the job's
-last run have `NULL` IDs until you run the job again.
+SA_SPAC_GroupMembershipChanges tables. Rows imported after the job's last run have `NULL` IDs until
+you run the job again.
 
 Views are the recommended way for Access Analyzer users to obtain the information gathered by the
 SPAA Data Collector. They contain additional information for building queries. The following
