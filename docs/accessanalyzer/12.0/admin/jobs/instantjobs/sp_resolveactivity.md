@@ -48,12 +48,13 @@ Runtime Details:
   4-SPSEEK_BulkImport Job, or the 6-SPAC_BulkImport Job
 - History Retention – Not supported. Turn it off
 - Multi-console Support – Not supported
-- Additional Notes – The job doesn't run any analysis or action tasks. It only runs the
-  Resolve SharePoint Activity Resources query task
+- Additional Notes – The job runs only the Resolve SharePoint Activity Resources query task, with
+  no analysis or action tasks
 
 :::note
-The job resolves activity only after you import the host's most recent SharePoint Access scan
-results. If you haven't, the job reports every stage as **Skipped** and changes nothing. This
+The job resolves activity only after the results of the host's latest SharePoint Access scan are
+imported into the Access Analyzer database. If the latest scan's results haven't been imported, the
+job reports every stage as **Skipped** and changes nothing. This
 protects against linking activity to the wrong resources and trustees. To fix this, run the
 5-SPAA_BulkImport Job or the 4-SPSEEK_BulkImport Job for the host, and then run this job again. If
 the host has no scan data, run the 2-SPAA_SystemScans Job or the 1-SPSEEK_SystemScans Job first,
@@ -85,8 +86,18 @@ The job writes one row for each resolution stage to the **DEFAULT** table under 
 **Results** node. Each stage name is the database table, or table and column, that the stage
 updates. See the
 [Standard Reference Tables & Views for the SPAA Data Collector](/docs/accessanalyzer/12.0/admin/datacollector/spaa/standardtables.md)
-topic for more information on the SharePoint activity tables. The stages run in the following
-order:
+topic for more information on the SharePoint activity tables.
+
+Each row has the following columns:
+
+| Column | Description |
+| --- | --- |
+| Stage | The resolution stage |
+| Resolved | The number of rows this run resolved for the stage |
+| Unresolved | The number of rows still unresolved after the run. A value of `-1` means the job couldn't count the unresolved rows for that stage. The job logs a warning with the cause. Check the **Jobs** > **SP_ResolveActivity** > **Status** > **Messages** table, fix the cause, and then run the job again |
+| Status | **Success**, **Failed**, **Aborted**, or **Skipped** |
+
+The **Stage** column shows one of the following stages, in the order they run:
 
 | Stage | What it resolves |
 | --- | --- |
@@ -99,20 +110,10 @@ order:
 | SA_SPAC_GroupMembershipChanges.GroupTrusteeID | Group trustee IDs on group membership changes, set from the resolved activity trustees |
 | SA_SPAC_GroupMembershipChanges.MemberTrusteeID | Member trustee IDs on group membership changes, set from the resolved activity trustees |
 
-Each row has the following columns:
-
-| Column | Description |
-| --- | --- |
-| Stage | The resolution stage |
-| Resolved | The number of rows this run resolved for the stage |
-| Unresolved | The number of rows still unresolved after the run. A value of `-1` means the job couldn't count the unresolved rows for that stage. The job logs a warning with the cause. Check the **Jobs** > **SP_ResolveActivity** > **Status** > **Messages** table, fix the cause, and then run the job again |
-| Status | **Success**, **Failed**, **Aborted**, or **Skipped** |
-
 The **Status** values mean the following:
 
 - **Success** – The stage finished. Check **Unresolved** for rows the job couldn't match
-- **Failed** – The stage stopped with an error. Review the errors in the **Messages** table or the
-  job log
+- **Failed** – The stage stopped with an error
 - **Aborted** – You canceled the job
 - **Skipped** – The stage didn't run, either because you haven't imported the host's most recent
   SharePoint Access scan results or because an earlier stage failed
