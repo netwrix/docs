@@ -76,6 +76,10 @@ Host Mapping is only required for multi-role cluster setups. See topic [Windows 
 
 3. Enable host mapping on the *Activity Settings* tab of the FSAC System Scan query configuraton. See topic [FSAA: Activity Settings](https://docs.netwrix.com/docs/accessanalyzer/12_0/admin/datacollector/fsaa/activitysettings) for additional information.
 
+:: note
+Host mapping is only supported with Applet mode.
+::
+
 ### Least Privilege Permission Model for Windows Clusters
 
 If a least privilege model is required by the organization, then the credential must have READ access on the following registry keys:
