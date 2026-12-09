@@ -6,7 +6,7 @@ sidebar_position: 212
 
 # Set-PPESsprMailText
 
-The **Set-PPESsprMailText** cmdlet sets the Entra SSPR email subject or text for a policy language. An empty value clears the language override.
+The **Set-PPESsprMailText** cmdlet sets the Microsoft Entra self-service password reset (SSPR) email subject or text for a policy language. An empty value clears the language override.
 
 **SYNTAX**
 

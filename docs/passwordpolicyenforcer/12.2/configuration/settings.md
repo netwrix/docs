@@ -89,7 +89,7 @@ To limit who receives the email, you must follow the Active Directory hierarchy 
 This tab's settings only affect users who attempt to change a password from within a Microsoft Entra ID tenant in a hybrid environment. Active Directory shares the actual messages. You must install the Windows notifications components in the PPE Server and PPE Client installer respectively to use this functionality.
 :::
 
-Enable Windows Notifications in the **Windows Notifications** tab so that tenant users see a popup notification listing the reasons why PPE refused their password change. You can customize this message via the **Messages** tab of the policy and the **Rejection reason** within. Provide the tenant ID, the application ID, the HTTPS port (8443 by default), the published API HTTPS URL, and the client's DNS domain. Optionally, click **Advanced settings** to define dedicated connector IP addresses.
+Enable Windows Notifications in the **Windows Notifications** tab so that tenant users see a popup notification listing the reasons PPE refused their password change. You can customize this message via the **Messages** tab of the policy and the **Rejection reason** within. Provide the tenant ID, the application ID, the HTTPS port (8443 by default), the published API HTTPS URL, and the client's DNS domain. Optionally, click **Advanced settings** to define dedicated connector IP addresses.
 
 You can export both the connection file and the discovery profile and save them to the hard drive.
 

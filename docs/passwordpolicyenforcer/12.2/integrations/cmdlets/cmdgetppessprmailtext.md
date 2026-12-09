@@ -6,7 +6,7 @@ sidebar_position: 142
 
 # Get-PPESsprMailText
 
-The **Get-PPESsprMailText** cmdlet gets the Entra SSPR email subject and text for a policy language.
+The **Get-PPESsprMailText** cmdlet gets the Microsoft Entra self-service password reset (SSPR) email subject and text for a policy language.
 
 **SYNTAX**
 

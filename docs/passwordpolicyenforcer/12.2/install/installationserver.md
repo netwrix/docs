@@ -41,7 +41,7 @@ msiexec /i Netwrix_PPE_Server_12.2.0.53_x64.msi ADDLOCAL=FeatureServerPPE /q
 
 The ADDLOCAL argument tells msiexec which components to install. `ADDLOCAL=FeatureServerPPE,FeatureConsole,FeaturePPEMailerServer` installs all the server components.
 
-In order to utilize the Windows notifications functionality, it is necessary to install the designated components on both the Server and Client end:
+To use the Windows notifications functionality, install the designated components on both the Server and Client end:
 
 * Server:
    * `msiexec /i Netwrix_PPE_Server_12.2.0.53_x64.msi ADDLOCAL=FeatureWindowsNotifications /q`
