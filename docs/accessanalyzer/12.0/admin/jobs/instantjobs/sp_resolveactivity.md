@@ -15,8 +15,17 @@ Run this job after you import both the SharePoint Access and SharePoint Activity
 again after each later import of either one. Also run it whenever SharePoint activity data doesn't
 link to the resources and trustees from the SharePoint Access scans, for example when you imported
 activity before the access scan data. The symptom is `NULL` resource or trustee IDs in the
-SA_SPAC_ActivityEvents and SA_SPAC_GroupMembershipChanges tables. To check, query the
-SA_SPAC_ActivityEvents table for rows where ResourceID or TrusteeID is `NULL`.
+SA_SPAC_ActivityEvents and SA_SPAC_GroupMembershipChanges tables. To check, run the following
+queries against the Access Analyzer database in SQL Server Management Studio. They count the rows
+with `NULL` IDs in each table:
+
+```sql
+SELECT COUNT(*) FROM SA_SPAC_ActivityEvents
+WHERE ResourceID IS NULL OR TrusteeID IS NULL;
+
+SELECT COUNT(*) FROM SA_SPAC_GroupMembershipChanges
+WHERE GroupTrusteeID IS NULL OR MemberTrusteeID IS NULL;
+```
 
 The job is available through the Instant Job Library under the SharePoint library. See the
 [Instant Job Wizard](/docs/accessanalyzer/12.0/admin/jobs/instantjobs/overview.md) topic for
@@ -39,7 +48,7 @@ Runtime Details:
        [6-SPAC_BulkImport Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/6-spac_bulkimport.md)
 
   The 5-SPAA_BulkImport and 6-SPAC_BulkImport Jobs use the **Bulk Import Access Scan Results** and
-  **Bulk Import SharePoint Activity Scan Results** categories of the SharePoint Access Analyzer
+  **Bulk Import SharePoint Activity Scan Results** categories of the SharePoint Access Auditing
   (SPAA) Data Collector. See the
   [SPAA: Category](/docs/accessanalyzer/12.0/admin/datacollector/spaa/category.md) topic for more
   information.
@@ -55,8 +64,9 @@ Runtime Details:
 :::note
 The job resolves activity only after the results of the host's latest SharePoint Access scan are
 imported into the Access Analyzer database. If the latest scan's results haven't been imported, the
-job reports every stage as **Skipped** and changes nothing. This
-protects against linking activity to the wrong resources and trustees. To fix this, run the
+job reports every stage as **Skipped** and changes nothing. Skipping the stages prevents the job from
+linking activity to the wrong resources and trustees. The job checks each target host separately, so
+a host with a missing import is skipped without affecting the other hosts. To fix this, run the
 5-SPAA_BulkImport Job or the 4-SPSEEK_BulkImport Job for the host, and then run this job again. If
 the host has no scan data, run the 2-SPAA_SystemScans Job or the 1-SPSEEK_SystemScans Job first,
 and then the matching bulk import job.
@@ -83,8 +93,8 @@ Don't modify the query. It comes preconfigured for this job.
 
 ## Output of the SP_ResolveActivity Job
 
-The job writes one row for each resolution stage to the **DEFAULT** table under the job's
-**Results** node. Each stage name is the database table, or table and column, that the stage
+The job writes one row for each resolution stage for each target host to the **DEFAULT** table under
+the job's **Results** node. Each stage name is the database table, or table and column, that the stage
 updates. See the
 [Standard Reference Tables & Views for the SPAA Data Collector](/docs/accessanalyzer/12.0/admin/datacollector/spaa/standardtables.md)
 topic for more information on the SharePoint activity tables.

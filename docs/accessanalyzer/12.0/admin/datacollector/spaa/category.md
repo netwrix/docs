@@ -1,6 +1,6 @@
 ---
 title: "SPAA: Category"
-description: "Choose a query category on the SPAA Data Collector Category page: SharePoint access, sensitive content, and activity scans, bulk imports, and maintenance tasks."
+description: "Choose a query category in the Access Analyzer SPAA Data Collector: SharePoint access, sensitive content, and activity scans, bulk imports, and maintenance."
 sidebar_position: 30
 ---
 
