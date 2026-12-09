@@ -15,7 +15,8 @@ Run this job after you import both the SharePoint Access and SharePoint Activity
 again after each later import of either one. Also run it whenever SharePoint activity data doesn't
 link to the resources and trustees from the SharePoint Access scans, for example when you imported
 activity before the access scan data. The symptom is `NULL` resource or trustee IDs in the
-SA_SPAC_ActivityEvents and SA_SPAC_GroupMembershipChanges tables.
+SA_SPAC_ActivityEvents and SA_SPAC_GroupMembershipChanges tables. To check, query the
+SA_SPAC_ActivityEvents table for rows where ResourceID or TrusteeID is `NULL`.
 
 The job is available through the Instant Job Library under the SharePoint library. See the
 [Instant Job Wizard](/docs/accessanalyzer/12.0/admin/jobs/instantjobs/overview.md) topic for
@@ -23,7 +24,7 @@ instructions to add this instant job into the Jobs tree.
 
 Runtime Details:
 
-- Dependencies – Run the following jobs, in this order, before running this job:
+- Dependencies – Run the following jobs before running this job:
     1. The
        [2-SPAA_SystemScans Job](/docs/accessanalyzer/12.0/solutions/sharepoint/collection/2-spaa_systemscans.md)
        or the
