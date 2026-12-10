@@ -17,5 +17,6 @@ export { default as NIMRoleMining } from './3728.md';
 export { default as NIMServerInstall } from './3729.md';
 export { default as NIMAgentInstall } from './3730.md';
 export { default as NIMAdminConnectors } from './3731.md';
+export { default as NIMGovReview } from './3732.md';
 export { default as NIMDemo } from './5720.md';
 export { default as NIMAdditional } from './additional.md';
