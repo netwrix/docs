@@ -8,6 +8,10 @@ import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
 :::warning
+Upgrading from 1.3.0 or earlier replaces scans with each source's own discovery and classification, and every source collects again in full afterwards. Read [Upgrade from 1.3.0 or earlier](#upgrade-from-130-or-earlier) first.
+:::
+
+:::warning
 To upgrade to 1.2.0 from an earlier release, you must run `dspm-installer upgrade` on the server, whatever your install type. The **Settings** page, automatic updates, and `dspmctl` can't make this upgrade. See [Upgrade to 1.2.0](#upgrade-to-120).
 :::
 
@@ -19,7 +23,7 @@ How you upgrade Access Analyzer depends on how you installed it.
 | **Air-gapped** | You download the new media on a connected machine, copy it to the server, and run `dspm-installer upgrade --bundle-dir`. |
 | **Registry** (a connected install made before media installs, or with `DSPM_MEDIA_INSTALL=false`) | ArgoCD pulls new releases from the Netwrix registry. You tell it which version to run with `dspmctl`. [Convert a registry install](convert-or-connect-an-install.md) to downloaded media to upgrade the same way as any connected install. |
 
-Pick the tab that matches your install. You upgrade only the server: deployed agents run the new release's connectors from their next scan. See [Agents and upgrades](../configuration/agents/index.md#agents-and-upgrades).
+Pick the tab that matches your install. You upgrade only the server: deployed agents run the new release's connectors from their next run. See [Agents and upgrades](../configuration/agents/index.md#agents-and-upgrades).
 
 The installer installs `dspmctl` at `/usr/local/bin/dspmctl`. It's a small shell wrapper that runs `kubectl exec` into the `dspmctl` pod in the `argocd` namespace. The `dspmctl` program in that pod changes the ArgoCD applications through the Kubernetes API, with its own service account. It doesn't sign in to ArgoCD, and you don't need the `argocd` command-line interface (CLI) on the host.
 
@@ -87,6 +91,38 @@ An install on a release earlier than 1.2.0 can upgrade to 1.2.0, or to any later
 These commands upgrade to the newest stable release. To upgrade to a specific release, add `--target-revision <version>` to the connected or registry command.
 
 After the install runs 1.2.0 or later, every upgrade method on this page works.
+
+## Upgrade From 1.3.0 or Earlier
+
+Releases up to 1.3.0 collect through scans. Later releases have no scans: each source owns its discovery and, for File Server and SharePoint Online sources, its classification, and both run continuously. See [Discovery and classification](../admin/discovery-and-classification/index.md). The upgrade turns your scans into settings on the sources they reached, so there's nothing to re-create. The upgrade itself runs as on this page.
+
+{/* TODO: name the release that removes scans when it has a version number. */}
+
+### What the Upgrade Does With Your Scans
+
+- **Sources.** Every source gets discovery, with automatic runs on. A File Server or SharePoint Online source gets classification too, with automatic runs on where a Classification scan reached the source and off where none did.
+- **Which sources a scan reached.** A scan reached the sources it listed, or, for a scan that targeted labels, the sources that carried all of its labels at the time of the upgrade. Labels stay on the sources, for organizing and filtering only.
+- **Settings.** A source that one scan reached keeps that scan's settings, including its overrides for the source. A source that several scans of the same kind reached gets the settings they agree on, with their include lists merged, as long as each of them listed shares or site collections to include and they agree on the other scope settings. Otherwise the source gets the type's default settings, which cover every share or site collection. Review those sources after the upgrade: their first discovery run starts at that scope.
+- **Classifiers and agent.** A source's classification keeps the classifier selection of the newest Classification scan that ran on it, and the source keeps the agent label of the newest scan that ran on it with one.
+- **Differential classification.** **Differential scan** for File Server and SharePoint Online classification now defaults to on, also where a scan's settings didn't set it. Turn it off on a source's **Classification** step where every run must read every file.
+- **Schedules.** Scan schedules don't carry over. Every process collects continuously, with a refresh interval of 5 days and no blackout schedule. Set these on each source's **Schedule** step; see [Schedule and data freshness](../admin/discovery-and-classification/schedule-and-freshness.md).
+- **Suppression rules.** A rule that applied to one scan applies to every source that scan reached.
+- **Runs.** Earlier runs stay on the History page under their source. Runs still in progress at the upgrade end as **Cancelled**.
+
+### After the Upgrade
+
+- **Every source collects again in full.** The first discovery run of each source reads the whole source, and its first classification run reads every qualifying file. Until a source's first discovery run under the new release completes, some reports show less than before.
+- **Classification waits.** Each source's classification starts after its first discovery run under the new release has ended. Findings from before the upgrade stay visible meanwhile.
+- **Reports during the first runs.** Dashboards and reports keep each source's earlier data until the source's first report refresh after its first discovery run. Some report data is missing until a particular source has collected again:
+  - Entra ID users, groups, and role assignments, and the Entra ID cards of the identity dashboards, are empty until the Entra ID source completes its first discovery run. The Home page's user count leaves out cloud-only Entra ID users until then.
+  - SharePoint Online guest access, and users' Entra ID details in SharePoint reports, wait for the Entra ID source. The members of SharePoint and Entra ID groups wait for both the SharePoint Online and the Entra ID source.
+  - Active Directory group creation dates, and foreign principals by trusted domain, wait for the Active Directory source.
+  - File Server open access results don't count Pre-Windows 2000 Compatible Access as holding Everyone or Authenticated Users until the Active Directory source has collected again.
+- **The first report refresh takes longer.** Each file server rebuilds its report data in full once.
+- **Capacity.** Every source starts its first runs at the upgrade, so the server is busier than usual until they finish. The refresh interval decides which sources go first; see [How the interval sets the order](../admin/discovery-and-classification/schedule-and-freshness.md#how-the-interval-sets-the-order).
+- **Bookmarks and integrations.** Links to the old Scans and Scan executions pages open the Sources and History pages. Scripts that call the scans API (`/api/v1/scans`), or filter runs by the Access scan or Identity sync type, must change.
+
+To return to a release with scans, see [Roll back to 1.3.0 or earlier](roll-back-to-a-previous-version.md#roll-back-to-130-or-earlier).
 
 ## Choose an Upgrade Command
 

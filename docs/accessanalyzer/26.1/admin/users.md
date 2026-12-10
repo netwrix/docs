@@ -10,9 +10,11 @@ Access Analyzer has exactly three roles. Every user holds one of them, and there
 
 | Role | What it can do |
 |---|---|
-| **Admin** | Everything. Only Admins can change **Application** settings, feature flags, sources, scans, sensitive data patterns, agents, service accounts, backups, and enrollment tokens, and only Admins can open the **System logs** tab. |
-| **User admin** | User management only: the **Users** tab, the **Single sign-on** card on the **System** tab, and the identity provider setup flow. A User admin can't grant the Admin role and can't edit, deactivate, delete, or reset the password of an existing Admin. User admins have no access to dashboards, sources, or scans, and land on **Settings > Users** after signing in. |
-| **Viewer** | Read-only access across the product, including the **Application** and **Feature flags** tabs. Viewers can stop, pause, and resume scan executions. They can't see the **Users**, **System**, or **System logs** tabs, and can't open **Sensitive data patterns**. |
+| **Admin** | Everything. Only Admins can change **Application** settings, feature flags, sources with their discovery and classification settings, sensitive data patterns, agents, service accounts, backups, and enrollment tokens. Only Admins can turn automatic runs on or off, start, pause, resume, or stop runs, turn **Pause all sources** on or off, read a run's logs, and open the **System logs** tab. |
+| **User admin** | User management only: the **Users** tab, the **Single sign-on** card on the **System** tab, and the identity provider setup flow. A User admin can't grant the Admin role and can't edit, deactivate, delete, or reset the password of an existing Admin. User admins have no access to dashboards, sources, or runs, and land on **Settings > Users** after signing in. |
+| **Viewer** | Read-only access across the product, including the **Application** and **Feature flags** tabs. Viewers see the Sources and History pages and can open a run's page, but its **Logs** tab shows **Logs available to administrators only**, and they can't start, pause, resume, or stop runs. They can't see the **Users**, **System**, or **System logs** tabs, and can't open **Sensitive data patterns**. |
+
+[Who can do what](discovery-and-classification/index.md#who-can-do-what) lists what each role can do with sources' processes and runs.
 
 If someone opens a page their role doesn't allow, Access Analyzer redirects them away without an error message.
 

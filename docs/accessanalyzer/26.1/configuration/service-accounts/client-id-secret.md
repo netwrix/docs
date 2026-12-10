@@ -8,7 +8,7 @@ A Client ID/secret account holds the application (client) ID and a client secret
 
 ## When to Use It
 
-Use a Client ID/secret account for Entra ID sources. It's the only type that works for them; the source form doesn't stop you from picking another type, but a scan that uses one fails when it runs.
+Use a Client ID/secret account for Entra ID sources. It's the only type that works for them; the source page doesn't stop you from picking another type, but the source's runs fail with one.
 
 SharePoint Online sources don't use this type. They authenticate with a certificate; see [Client ID and certificate](client-id-certificate.md).
 
@@ -37,7 +37,7 @@ You don't enter the tenant ID on this account. It belongs to the Entra ID source
 
 ![Add service account dialog with Client ID/secret selected](/images/accessanalyzer/26.1/service-accounts/add-client-id-secret.webp)
 
-Next, select this account in **Service account** on the Entra ID source and click **Test connection**. [Scan Entra ID](../../getting-started/guides/entra-id.md) walks through the whole setup, from app registration to first scan.
+Next, select this account in **Service account** on the Entra ID source and click **Test connection**. [Scan Entra ID](../../getting-started/guides/entra-id.md) walks through the whole setup, from app registration to the first discovery run.
 
 ## Rotate the Client Secret
 
@@ -47,7 +47,7 @@ When you create a new secret on the app registration, update the account before 
 2. In **Client secret**, paste the new value. The field starts empty.
 3. Click **Save changes**.
 
-If scans already use this account, the **Confirm service account update** dialog lists them before the change goes through. When you continue, running executions restart with the new secret. [Service accounts](index.md#the-confirm-service-account-update-dialog) explains what the dialog does.
+If sources already use this account, the **Update service account?** dialog lists them before the change goes through. [The Update Service Account dialog](index.md#the-update-service-account-dialog) explains what it says.
 
 ## Fields
 

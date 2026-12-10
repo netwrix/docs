@@ -8,7 +8,7 @@ A vehicle identification number (VIN) has 17 characters, and in North America th
 
 ## Before you start
 
-Sign in to Access Analyzer with the Admin role. You don't need a source or a scan, because the builder tests the values you enter. For every builder setting, see [Checksums](../checksums.md#create-a-checksum).
+Sign in to Access Analyzer with the Admin role. You don't need a source or a classification run, because the builder tests the values you enter. For every builder setting, see [Checksums](../checksums.md#create-a-checksum).
 
 ## How the VIN check digit works
 

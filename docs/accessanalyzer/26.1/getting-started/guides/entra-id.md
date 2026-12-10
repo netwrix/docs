@@ -1,16 +1,16 @@
 ---
 title: Scan Entra ID
-description: Register an application for Access Analyzer, add the tenant as an Entra ID source, run an Identity sync, and open the Entra ID identity reports.
+description: Register an application for Access Analyzer, add the tenant as an Entra ID source, let its discovery run, and open the Entra ID identity reports.
 sidebar_position: 3
 ---
 
-Connect a Microsoft Entra ID tenant to Access Analyzer and run an Identity sync. The sync reads the tenant's users, groups (including dynamic membership rules), directory roles, and memberships. The results appear in the **Entra Users** and **Entra Groups** reports, and they let SharePoint Online scans of the same tenant calculate effective permissions.
+Connect a Microsoft Entra ID tenant to Access Analyzer as a source. Its discovery reads the tenant's users, groups (including dynamic membership rules), directory roles, and memberships, and starts on its own after you add the source. The results appear in the **Entra Users** and **Entra Groups** reports, and they let Access Analyzer calculate effective permissions for SharePoint Online sources of the same tenant.
 
 Access Analyzer signs in to the tenant as an application, not as a user, so the first job is an app registration with a client secret.
 
 ## Before You Start
 
-**In Entra ID.** You need an administrator who can create an app registration and grant admin consent for its permissions. The registration needs Microsoft Graph application permissions that let Access Analyzer read users, groups, and directory roles; the sync never writes to the directory. When you add the source, **Test connection** checks that the app has the permissions it needs.
+**In Entra ID.** You need an administrator who can create an app registration and grant admin consent for its permissions. The registration needs Microsoft Graph application permissions that let Access Analyzer read users, groups, and directory roles; discovery never writes to the directory. When you add the source, **Test connection** checks that the app has the permissions it needs.
 
 **The network.** The Access Analyzer server needs outbound HTTPS (TCP 443) to the Microsoft sign-in and Microsoft Graph endpoints for your tenant's cloud.
 
@@ -42,7 +42,7 @@ Entra ID sources use a **Client ID/secret** service account. The tenant isn't pa
 3. In **Service account type**, select **Client ID/secret**.
 4. In **Client (application) ID**, paste the **Application (client) ID** from the registration.
 5. In **Client secret**, paste the secret value.
-6. Click **Add account**.
+6. Click **Add service account**.
 
 ![Add service account drawer with the Client ID/secret type selected](/images/accessanalyzer/26.1/service-accounts/add-client-id-secret.webp)
 
@@ -50,45 +50,51 @@ The [Client ID and secret](../../configuration/service-accounts/client-id-secret
 
 ## 3. Add the Source
 
-1. Go to **Configuration > Sources** and click **Add source**.
+The **Add source** page has three steps for an Entra ID source: **Connection**, **Discovery**, and **Schedule**. Click **Next** to move from one step to the next. Access Analyzer saves nothing until you click **Add source** on the last step.
+
+### Connection
+
+1. Go to **Discovery > Sources** and click **Add source**.
 2. In **Source type**, select **Entra ID**.
-3. Under **Details**, enter a **Name**, such as the tenant's primary domain.
+3. Under **Details**, enter a **Name**, such as the tenant's primary domain, for example `contoso.onmicrosoft.com`.
 4. Under **Connection**, in **Tenant ID**, paste the **Directory (tenant) ID**.
 5. In **Azure cloud**, leave **Azure (Commercial)** selected. If the tenant is in a government or China cloud, select **Azure Government (GCC)**, **Azure Government (GCC High)**, **Azure Government (DoD)**, or **Azure China (21Vianet)** instead.
 6. Under **Access**, in **Service account**, select the account you created in the previous section.
 7. Click **Test connection**. Access Analyzer signs in as the application and validates its permissions. Success shows a **Connection successful** message; failure shows a **Connection failed** alert with the reason.
-8. Click **Add source**.
+8. Click **Next**.
 
-![Add source drawer for an Entra ID source](/images/accessanalyzer/26.1/sources/add-entra-id.webp)
+![Connection step of the Add source page for an Entra ID source](/images/accessanalyzer/26.1/sources/add-entra-id.webp)
 
-Field details are on the [Entra ID](../../configuration/sources/entra-id.md) source page.
+If a deployed agent carries a label, the step also shows **Agent**. Leave it at **Any agent** unless some agents can't reach Microsoft Graph; see [Agent](../../admin/discovery-and-classification/settings.md#agent). Field details are on the [Entra ID](../../configuration/sources/entra-id.md) source page.
 
-## 4. Create the Identity Sync
+### Discovery
 
-Click **Next** to move from one step to the next.
+1. On the **Discovery** step, leave **Workers** at 8. Entra ID has no differential mode: every run reads the whole tenant.
+2. Click **Next**.
 
-1. Go to **Configuration > Scans** and click **Create scan**.
-2. On the **Type** step, select **Identity sync**.
+[Entra ID discovery settings](../../admin/discovery-and-classification/settings.md#entra-id-discovery-settings) describes the setting.
 
-   ![Create scan Type step with the Access, Sensitive data, and Identity sync cards](/images/accessanalyzer/26.1/scans/create-scan-1-type.webp)
+### Schedule
 
-3. On the **Target** step, keep **Specific sources** and select the tenant's checkbox.
-4. On the **Configure** step, click **Next**. Entra ID syncs have no settings to change.
-5. On the **Schedule** step, select **On a schedule**.
-6. Keep the default **Daily** at 02:00.
-7. Leave the agent set to **System agent**.
-8. On the **Review** step, enter a **Name** such as `contoso.onmicrosoft.com - identity sync`.
-9. Click **Create & run now**.
+There's no start time or frequency to pick. With automatic discovery on, discovery starts its next run as soon as its previous run and that run's report refresh have finished.
 
-## 5. Watch the Execution
+1. On the **Schedule** step, leave **Enable automatic discovery** on. It's on for a new source.
+2. In **Refresh at least every**, keep 5 days or lower it, for example to 1 day, so that the group memberships the SharePoint reports rely on stay current even when the server is busy with other sources.
+3. Click **Add source**.
 
-Go to **Configuration > Scan executions** and find the new scan in the list. The list refreshes on its own; the status moves from **Pending** through **Running** to **Completed**, and **Progress** shows how many directory objects the sync read.
+Access Analyzer saves the source and returns to the Sources page. [Schedule and data freshness](../../admin/discovery-and-classification/schedule-and-freshness.md) explains the refresh interval and blackout schedules.
 
-![Scan executions list](/images/accessanalyzer/26.1/scans/executions-list.webp)
+## 4. Follow the First Run
 
-If the status is **Failed**, open the row's actions menu and click **View logs**, then check the **Detailed logs** tab. A sign-in error points at the client ID, secret, or tenant ID; a permission error means the app registration is missing a Graph permission or its admin consent. [Scan executions](../../admin/scans/scan-executions.md) lists every status.
+There's nothing to create or start. With **Enable automatic discovery** on, discovery of the tenant starts on its own.
 
-## 6. Check the Reports
+Click the source's row on the Sources page to follow the run on its **Discovery** card, or go to **Discovery > History** and find the row for the source. The list refreshes on its own; the status moves from **Pending** through **Running** and **Post-processing** to **Completed**, and **Progress** shows how many directory objects discovery read.
+
+![History page listing discovery and classification runs with their job type, source type, status, progress, and duration](/images/accessanalyzer/26.1/discovery/history.webp)
+
+If the status is **Failed**, click the run's row, click **Open full view**, and check the **Logs** tab. A sign-in error points at the client ID, secret, or tenant ID; a permission error means the app registration is missing a Graph permission or its admin consent. After you fix the cause, click **Run now** on the source's **Discovery** card to run again right away. [Run history](../../admin/discovery-and-classification/history.md) lists every status.
+
+## 5. Check the Reports
 
 Go to **Reports > Identity** and open the **Entra ID** tab.
 
@@ -99,6 +105,6 @@ Go to **Reports > Identity** and open the **Entra ID** tab.
 | **Entra Users** | User accounts with multi-factor authentication (MFA) status, licenses, and sign-in activity |
 | **Entra Groups** | Groups with their membership, type, and assigned licenses |
 
-Neither report has filters; open one and click **Refresh** to load the latest sync. Entra ID data has no dashboard of its own, and the Active Directory dashboard covers on-premises domains only.
+Neither report has filters; open one and click **Refresh** to load the latest discovery results. Entra ID data has no dashboard of its own, and the Active Directory dashboard covers on-premises domains only.
 
-If you plan to scan SharePoint Online, do it after this sync has completed at least once. The [Scan SharePoint Online](./sharepoint-online.md) guide explains how the two fit together. [Identity reports](../../admin/dashboards-reports/reports/identity.md) describes each report's columns.
+If you plan to add SharePoint Online, do it after this source's first discovery run has completed. The [Scan SharePoint Online](./sharepoint-online.md) guide explains how the two fit together. [Identity reports](../../admin/dashboards-reports/reports/identity.md) describes each report's columns.

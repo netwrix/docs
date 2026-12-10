@@ -10,7 +10,7 @@ You build classifiers in the classifier builder. It opens when you click **New c
 
 ## Parts of a classifier
 
-The builder lays a classifier out from top to bottom in the order the scan evaluates it:
+The builder lays a classifier out from top to bottom in the order classification evaluates it:
 
 ![Classifier builder for a new classifier with Run if, Detectors, Severity variables, and Severities](/images/accessanalyzer/26.1/classifiers/builder-new.webp)
 
@@ -19,7 +19,7 @@ The builder lays a classifier out from top to bottom in the order the scan evalu
 | **Run if** | Optional conditions about the file, built from **File**, **CEL expression**, and **Group** conditions. When they're false, the classifier doesn't run on the file. |
 | **Detectors** | What the classifier looks for. A detector either finds values that match a pattern, narrowed by filters, or asks System One a question about the file. |
 | **Severity variables** | Optional conditions you name once and reuse in any severity rule. |
-| **Severities** | Rules under **Critical**, **High**, **Medium**, and **Low**. The scan reports the highest severity whose rule matches; if no rule matches, the classifier reports nothing. |
+| **Severities** | Rules under **Critical**, **High**, **Medium**, and **Low**. Classification reports the highest severity whose rule matches; if no rule matches, the classifier reports nothing. |
 
 ### The builder toolbar
 
@@ -62,8 +62,8 @@ If something is missing, the builder highlights it and reports **Fix the highlig
 |---|---|---|
 | Name | Yes | Up to 120 characters. |
 | **Description** | No | Up to 2,000 characters. |
-| **Regulations** | No | The regulations the classifier supports. They drive the **Regulation** filter on the **Classifiers** tab and in the scan wizard. |
-| **Labels** | No | Key and value pairs. Scans set to **Classifiers matching labels** run the classifiers that carry their labels. |
+| **Regulations** | No | The regulations the classifier supports. They drive the **Regulation** filter on the **Classifiers** tab and on a source's **Classification** step. |
+| **Labels** | No | Key and value pairs. Sources set to **Classifiers matching labels** run the classifiers that carry their labels. |
 
 ## Detectors
 
@@ -159,7 +159,7 @@ A severity variable is a named condition you define once under **Severity variab
 
 ## Test a classifier
 
-The **Test** panel runs the classifier you're editing on sample text with the same engine a scan uses, before you save.
+The **Test** panel runs the classifier you're editing on sample text with the same engine classification uses, before you save.
 
 1. Click **Test** at the right edge of the builder.
 2. Optionally, enter a file path, such as `/HR/onboarding/new-hires.txt`. Conditions that read the file name or folder path use it.

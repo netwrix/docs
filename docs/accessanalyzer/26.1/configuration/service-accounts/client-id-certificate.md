@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 A Client ID/certificate account holds the application (client) ID and tenant ID of an app registration in Microsoft Entra ID, plus a certificate whose private key proves the application's identity. SharePoint Online sources use this type; they don't accept a client secret. The form labels this type **Client ID/certificate**.
 
-Access Analyzer holds the private key, and the app registration holds the matching public certificate. Both halves must be in place before a scan can authenticate, so update the app registration whenever you change the certificate here.
+Access Analyzer holds the private key, and the app registration holds the matching public certificate. Both halves must be in place before discovery or classification can authenticate, so update the app registration whenever you change the certificate here.
 
 ## Certificate Options
 
@@ -78,7 +78,7 @@ Validation runs when you leave a field. An ID that isn't a GUID shows **Client (
 13. Upload the file you downloaded.
 14. Compare the thumbprint Entra shows with the one you copied. If you need it again, open the account with **Actions > Edit**; the **Certificate** section shows it.
 
-Until the public certificate is on the app registration, scans that use this account can't authenticate.
+Until the public certificate is on the app registration, runs that use this account can't authenticate.
 
 If certificate generation fails, the panel reads **Certificate generation failed** and shows the reason. The account exists but has no certificate. Click **Try again**, or click **Close** and add a certificate later by editing the account (see [Manage the certificate](#manage-the-certificate)).
 
@@ -103,7 +103,7 @@ If the upload fails, the panel reads **Certificate upload failed** with the reas
 </TabItem>
 </Tabs>
 
-Then create or edit the SharePoint Online source, select this account in **Service account**, and click **Test connection**. For the source settings, see [SharePoint Online source](../sources/microsoft-365.md); for the whole path from app registration to first scan, see [Scan SharePoint Online](../../getting-started/guides/sharepoint-online.md).
+Then create or edit the SharePoint Online source, select this account in **Service account**, and click **Test connection**. For the source settings, see [SharePoint Online source](../sources/microsoft-365.md); for the whole path from app registration to the first discovery run, see [Scan SharePoint Online](../../getting-started/guides/sharepoint-online.md).
 
 ## Manage the Certificate
 
@@ -112,10 +112,10 @@ Open the account with **Actions > Edit**. The **Certificate** section shows the 
 | Button | What it does |
 |---|---|
 | **Download** | Downloads the public certificate as `<account-name>-certificate.pem`, where the account name appears in lowercase with hyphens between words. Use it when you need to register the certificate on another app registration or no longer have the earlier download. |
-| **Regenerate** | Creates a new self-signed certificate and private key, discarding the old ones. The **Regenerate certificate** dialog warns that scans using this account fail until you upload the new public certificate to the app registration. After you confirm, download the new certificate and upload it under **Certificates & secrets**. |
-| **Replace** | Lets you upload a different combined `.pem` file that meets the [requirements for an uploaded PEM file](#requirements-for-an-uploaded-pem-file). Click **Upload and replace**, then confirm in the **Replace certificate** dialog. Scans fail unless the app registration already has the new certificate. |
+| **Regenerate** | Creates a new self-signed certificate and private key, discarding the old ones. The **Regenerate certificate?** dialog warns that runs that authenticate with this account fail until you upload the new public certificate to the app registration. After you confirm, download the new certificate and upload it under **Certificates & secrets**. |
+| **Replace** | Lets you upload a different combined `.pem` file that meets the [requirements for an uploaded PEM file](#requirements-for-an-uploaded-pem-file). Click **Upload and replace**, then confirm in the **Replace certificate?** dialog. Runs fail unless the app registration already has the new certificate. |
 
-If the account has no certificate, for example because generation failed when you created it, the section shows **Generate certificate** and **Upload certificate** buttons together with the warning **No certificate is attached to this account. Scans can't authenticate until you add one.**
+If the account has no certificate, for example because generation failed when you created it, the section shows **Generate certificate** and **Upload certificate** buttons together with the warning **No certificate is attached to this account**, which adds "Discovery and classification can't authenticate until you add one."
 
 ## Renew the Certificate Before It Expires
 
@@ -127,4 +127,4 @@ A generated certificate is valid for one year from the day you create it. The **
 4. Click **Download**.
 5. Upload the new certificate to the app registration under **Certificates & secrets**.
 
-Scans that use the account fail between step 3 and step 5, so complete all the steps without a break. If you uploaded your own certificate, use **Replace** with the renewed file from your certificate authority instead.
+Runs that use the account fail between step 3 and step 5, so complete all the steps without a break. If you uploaded your own certificate, use **Replace** with the renewed file from your certificate authority instead.

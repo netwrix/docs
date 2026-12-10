@@ -7,7 +7,7 @@ sidebar_position: 4
 An SSH username/key account is a Linux username and an SSH private key.
 
 :::note
-Agent deployment doesn't use SSH accounts. You deploy an agent by running a command on the agent host, as [Deploy an agent](../agents/deploy-agent.md) describes. Scans never use SSH accounts either.
+Agent deployment doesn't use SSH accounts. You deploy an agent by running a command on the agent host, as [Deploy an agent](../agents/deploy-agent.md) describes. Discovery and classification never use SSH accounts either.
 :::
 
 ## Key Formats

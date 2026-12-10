@@ -7,7 +7,7 @@ sidebar_position: 4.1
 If an upgrade causes problems, you can move Access Analyzer back to an earlier release. There's no dedicated `down` or `downgrade` command. A rollback re-points ArgoCD at the older release, using the same mechanism as an upgrade.
 
 :::warning
-A rollback changes your database schema. The database setup job (`db-seeds`) runs the newer release's stored down migrations against both Postgres and ClickHouse, and those migrations can drop columns and tables. The backup in [Before you roll back](#before-you-roll-back) covers Postgres only, so ClickHouse (scan results and reporting data) has no backup. Read that section first.
+A rollback changes your database schema. The database setup job (`db-seeds`) runs the newer release's stored down migrations against both Postgres and ClickHouse, and those migrations can drop columns and tables. The backup in [Before you roll back](#before-you-roll-back) covers Postgres only, so ClickHouse (collected data and reporting data) has no backup. Read that section first.
 :::
 
 ## Before You Roll Back
@@ -20,8 +20,27 @@ A rollback changes your database schema. The database setup job (`db-seeds`) run
    sudo kubectl get jobs -n access-analyzer -w
    ```
 
-   This backs up Postgres only. It doesn't include ClickHouse (scan results and reporting data), and a rollback can change the ClickHouse schema too.
+   This backs up Postgres only. It doesn't include ClickHouse (collected data and reporting data), and a rollback can change the ClickHouse schema too.
 3. **Note the version you're rolling back to**, for example `{{previousAppVersion}}`.
+
+## Roll Back to 1.3.0 or Earlier
+
+Releases up to 1.3.0 collect through scans, and later releases run discovery and classification per source. Neither release can continue the other's runs, so prepare before you roll back across that change:
+
+1. Go to **Discovery > Sources**, and turn on **Pause all sources**. Every run in progress pauses where it is, and no run starts.
+2. Go to **Discovery > History**, and wait until no run shows **Running**, **Post-processing**, **Pausing**, **Resuming**, or **Stopping**. Leave the paused runs paused: the rollback cancels every unfinished run.
+3. Roll back as this page describes.
+
+After the rollback, Access Analyzer rebuilds scans from your sources:
+
+- Each source gets scans of its own: an Access scan for a File Server or SharePoint Online source, or an Identity sync for an Active Directory or Entra ID source, and a Classification scan for a File Server or SharePoint Online source, even one whose classification was off. Each scan targets that source alone, with the source's settings, classifier selection, and agent label.
+- Several scans of one source, label-targeted scans, schedules, and blackout schedules don't come back.
+- No scan runs on a schedule. Each scan's schedule is set to daily at 02:00 UTC and turned off. On the Scans page, run each source's Access scan or Identity sync, then its Classification scan, and turn schedules on where you want them.
+- Runs stay, under the scan rebuilt for their source. Unfinished runs end as **Cancelled**.
+- The first run of each scan collects in full.
+- A source's suppression rules apply to its Classification scan.
+
+If you upgrade again later, **Pause all sources** is still on after the upgrade: turn it off at the top of the Sources page. Sources keep the settings, classifier selection, blackout schedules, and agent label they had before the rollback, so changes made to their scans while rolled back don't carry over. A source added while rolled back gets its settings from its scans, as in [Upgrade from 1.3.0 or earlier](upgrade-to-a-new-version.md#upgrade-from-130-or-earlier).
 
 ## Choose a Method
 

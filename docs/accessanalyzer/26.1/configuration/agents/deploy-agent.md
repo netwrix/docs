@@ -47,22 +47,22 @@ For example, an arm64 host can't join a server that runs from offline media on a
 
 ### Agent Sizing
 
-Preflight fails on a host with less than 4 CPU cores, 4 GB of memory, or 5 GB of free disk. An Access scan of a File Server source reserves 2 cores on its own, and the operating system and k3s need the rest. The more CPU and memory you give an agent, the more scans it runs at once.
+Preflight fails on a host with less than 4 CPU cores, 4 GB of memory, or 5 GB of free disk. Discovery of a File Server source reserves 2 cores on its own, and the operating system and k3s need the rest. The more CPU and memory you give an agent, the more runs it takes at once.
 
-A scan creates one execution for each source, and each execution reserves CPU and memory on the agent that runs it. The agent starts an execution only when it has that much unreserved. An execution that doesn't fit waits until a running one finishes. The reservations don't change with the size of the agent or the size of the server.
+Each run reserves CPU and memory on the agent that runs it. An agent starts a run only when it has that much unreserved. A run that doesn't fit on any agent it can use waits until a running one finishes. The reservations don't change with the size of the agent or the size of the server.
 
-| Scan execution | Reserves | Runs at once on a 4-core, 4 GB agent |
+| Run | Reserves | Runs at once on a 4-core, 4 GB agent |
 |---|---|---|
-| Access scan of a File Server source | 2 cores and 1 GB | 2 |
-| Access scan of a SharePoint Online source | 1 core and 768 MB | 4 |
-| Identity sync of an Active Directory or Entra ID source | 0.5 cores and 512 MB | 7 |
-| Sensitive data scan of a File Server or SharePoint Online source | About 0.5 cores and 250 MB | 8 |
+| Discovery of a File Server source | 2 cores and 1 GB | 2 |
+| Discovery of a SharePoint Online source | 1 core and 768 MB | 4 |
+| Discovery of an Active Directory or Entra ID source | 0.5 cores and 512 MB | 7 |
+| Classification of a File Server or SharePoint Online source | About 0.5 cores and 250 MB | 8 |
 
-Scans need more CPU than memory. Every execution in the table reserves 1 GB of memory or less for each core it reserves. To run more, add cores, and give the agent about 1 GB of memory for each core, never less than the 4 GB minimum. More memory than that doesn't let the agent run more scans.
+Runs need more CPU than memory. Every run in the table reserves 1 GB of memory or less for each core it reserves. To run more, add cores, and give the agent about 1 GB of memory for each core, never less than the 4 GB minimum. More memory than that doesn't let the agent take more runs.
 
-The agent's disk holds the scan components and the logs of the executions it runs. Scan results don't stay on the agent, because every execution sends them to the server.
+The agent's disk holds the scan components and the logs of the runs it takes. Results don't stay on the agent, because every run sends them to the server.
 
-More agents or larger agents don't raise the server's capacity. The server still receives and stores the results of every scan, so the server's [size](../../requirements/index.md#size) still decides how much data the installation supports.
+More agents or larger agents don't raise the server's capacity. The server still receives and stores the results of every run, so the server's [size](../../requirements/index.md#size) still decides how much data the installation supports.
 
 ### Network Paths
 
@@ -110,14 +110,14 @@ The host needs TCP 443 to these hosts:
 </TabItem>
 </Tabs>
 
-Scans add outbound connections of their own, in every install mode. A scan that runs on the agent connects from the agent host to the systems it scans, so the host needs the same access to them that the server does. For example, an agent that scans SharePoint Online needs TCP 443 to `login.microsoftonline.com`, `graph.microsoft.com`, and `*.sharepoint.com`. [Requirements](../../requirements/index.md#outbound) lists the hosts and ports for each source type. **Test connection** always runs on the server, so a passing test doesn't show that the agent host can reach the source.
+Discovery and classification add outbound connections of their own, in every install mode. A run on the agent connects from the agent host to the systems it collects from, so the host needs the same access to them that the server does. For example, an agent that runs SharePoint Online discovery needs TCP 443 to `login.microsoftonline.com`, `graph.microsoft.com`, and `*.sharepoint.com`. [Requirements](../../requirements/index.md#outbound) lists the hosts and ports for each source type. A source's **Test connection** runs where the source's **Agent** field points. With a label selected, a passing test shows that an agent with that label can reach the source. With **Any agent**, the test runs on any agent, so a pass doesn't show that every agent can reach the source.
 
 ## Generate the Command
 
 1. Go to **Configuration > Agents**.
 2. Click **Add agent**.
 3. In **Name**, enter a name for the agent, such as `Production Agent`.
-4. Under **Labels**, add at least one label, such as `env=production` or `region=us-east`. Labels are how scans find this agent; see [Agent labels and scan routing](agent-labels.md).
+4. Optionally, under **Labels**, add labels, such as `env=production` or `region=us-east`. An agent needs labels only when a source must be pinned to it; see [Agent labels and source routing](agent-labels.md).
 5. Click **Generate command**. The panel reads **Generating install command…** and then shows the command under **Install command**.
 6. Click the **Copy install command** icon. A notification reads `Command copied to clipboard`.
 
@@ -134,7 +134,7 @@ The panel quotes the name for the shell and adds one `--label` for each label. R
 | Field | What to enter | Rules |
 |---|---|---|
 | **Name** | A display name, for example `Production Agent` | Required; up to 255 characters |
-| **Labels** | One or more `key=value` pairs | At least one required; Access Analyzer lowercases keys and values and replaces spaces with hyphens. Access Analyzer reserves the keys `name` and `default`. |
+| **Labels** | `key=value` pairs, for example `region=eu` | Optional; Access Analyzer lowercases keys and values and replaces spaces with hyphens. Access Analyzer reserves the keys `name` and `default`. |
 
 If you close the panel with unsaved changes, Access Analyzer asks you to confirm. After you generate the command, closing the panel needs no confirmation.
 
@@ -217,7 +217,7 @@ If the command stops at a preflight warning, it asks whether to continue. Add `-
 4. Checks that the server's certificate covers the address that the host joins. See [The certificate doesn't cover the join address](#the-certificate-doesnt-cover-the-join-address).
 5. On a server that runs from offline media, either downloads or unpacks the media, and stops if the media's k3s is newer than the server's.
 6. Opens the host firewall if firewalld or ufw is active.
-7. Checks the bundle's time again, then joins the installation as a k3s agent. The new node carries the label and taint `dspm.netwrix.com/agent=true`, so only scan work runs on it.
+7. Checks the bundle's time again, then joins the installation as a k3s agent. The new node carries the label and taint `dspm.netwrix.com/agent=true`, so only discovery and classification work runs on it.
 8. Sets the name and labels you chose on its own node, and prints `✓ Agent node "<name>" registered as <registration-ID>`.
 
 Joining takes up to about five minutes. When the command finishes, close the panel. The agent appears in the list on the Agents page and shows **Healthy** and a **Last Heartbeat** after it reports to the server. See [Agents](index.md) for the list columns.
@@ -302,12 +302,14 @@ A server installed before the installer added the hostname to the server's certi
 
 1. Go to **Configuration > Agents**.
 2. In the agent's **Actions** menu, click **Edit**.
-3. Change the **Name** or the **Labels**. A deployed agent must keep at least one label.
+3. Change the **Name** or the **Labels**, for example add `region=eu`.
 4. Click **Save changes**.
 
 **Test connection** sends a short test task through the agent and confirms it runs. Use it to confirm that a deployed agent can accept work. Success shows **Connection successful**; a failure shows the server's message.
 
-You can't rename or relabel the System agent, listed as **Default Agent**; opening **Edit** on it shows **Name** and **Labels** locked.
+You can rename and relabel the System agent, listed as **Default Agent**, in the same way. Give it a label to pin sources that only the server can reach.
+
+A source pinned to a label that you remove from its last agent keeps the label, and its runs fail until an agent carries the label again. See [Runs with no matching agent](agent-labels.md#when-no-agent-matches).
 
 ## Remove an Agent
 
@@ -319,8 +321,8 @@ A notification reads `Agent "<name>" deleted`, and the agent leaves the list.
 
 Removal takes the agent out of Access Analyzer. The server doesn't connect to the host again, and the agent software stays installed there until you remove it yourself.
 
-You can't remove an agent while a scan is running on it; the attempt fails with **Failed to delete agent**. Wait for the execution to finish, or stop it from [Scan executions](../../admin/scans/scan-executions.md), then try again.
+You can't remove an agent while a run is in progress on it; the dialog shows "Agent node `<id>` still runs pods. Wait for the runs on it to finish or stop them, then delete it again." Wait for the run to finish, or click **Stop run** in the source's dialog, as [Pause, resume, or stop a run](../../admin/discovery-and-classification/index.md#pause-resume-or-stop-a-run) describes, then try again.
 
-Scans whose agent label pointed at the removed agent keep that label. Their next execution waits until another agent with matching labels is available, as [Agent labels and scan routing](agent-labels.md#when-no-agent-matches) describes. Edit those scans, or deploy a replacement agent with the same labels, before their next scheduled run.
+Sources pinned to a label that only the removed agent carried keep the label, and their runs fail until another agent carries it, as [Runs with no matching agent](agent-labels.md#when-no-agent-matches) describes. Edit those sources' **Agent** field, or deploy a replacement agent with the same labels.
 
-The System agent has no **Delete** action.
+The System agent's **Delete** item is unavailable and reads "Hosts the platform and can't be removed".

@@ -10,7 +10,7 @@ A Username/password account is a domain or local account and its password. It's 
 
 Use a Username/password account for:
 
-- **File Server sources.** Access Analyzer signs in to the SMB server with the username and password, enumerates the shares, walks the folders, and reads their permissions. Classification scans also read file contents.
+- **File Server sources.** Access Analyzer signs in to the SMB server with the username and password, enumerates the shares, walks the folders, and reads their permissions. Classification also reads file contents.
 - **Active Directory sources.** Access Analyzer binds to a domain controller over the Lightweight Directory Access Protocol (LDAP) and reads users, groups, and organizational units.
 
 One account can serve many sources. Create separate accounts when sources live in different domains, or when you want to rotate their passwords independently.
@@ -19,7 +19,7 @@ One account can serve many sources. Create separate accounts when sources live i
 
 Grant the account only the access it needs to read what you want to scan.
 
-On a file server, the account needs **Read** access to every share and folder you want to scan: **List folder / Read data**, **Read attributes**, and **Read permissions**. The scan records an error for folders the account can't read and moves on. Adding the account to the server's **Backup Operators** or **Administrators** group lets it read folders it otherwise couldn't open. For the full list of permissions, see [SMB file servers](../sources/smb-file-servers.md).
+On a file server, the account needs **Read** access to every share and folder you want to scan: **List folder / Read data**, **Read attributes**, and **Read permissions**. Discovery records an error for folders the account can't read and moves on. Adding the account to the server's **Backup Operators** or **Administrators** group lets it read folders it otherwise couldn't open. For the full list of permissions, see [SMB file servers](../sources/smb-file-servers.md).
 
 In Active Directory, a regular domain user with the default read access to the domain is enough to read users, groups, and organizational units. See [Active Directory](../sources/active-directory.md).
 
@@ -35,7 +35,7 @@ In Active Directory, a regular domain user with the default read access to the d
 
 ![Add service account dialog with Username/password selected](/images/accessanalyzer/26.1/service-accounts/add-username-password.webp)
 
-The account appears in the list with **Account Type** set to Username/password. To use it, select it in the source's **Service account** field and click **Test connection** on the source to confirm that the credentials work. [SMB file servers](../sources/smb-file-servers.md) and [Active Directory](../sources/active-directory.md) cover the source settings. For the whole path from account to first scan, follow [Scan SMB file servers](../../getting-started/guides/smb-file-servers.md) or [Scan Active Directory](../../getting-started/guides/active-directory.md).
+The account appears in the list with **Account Type** set to Username/password. To use it, select it in the source's **Service account** field and click **Test connection** on the source to confirm that the credentials work. [SMB file servers](../sources/smb-file-servers.md) and [Active Directory](../sources/active-directory.md) cover the source settings. For the whole path from account to the first discovery run, follow [Scan SMB file servers](../../getting-started/guides/smb-file-servers.md) or [Scan Active Directory](../../getting-started/guides/active-directory.md).
 
 ## Change the Password
 
@@ -47,7 +47,7 @@ When you rotate the password in your directory, update it in Access Analyzer:
 
 The **Password** field opens empty because Access Analyzer never shows the stored password. **Username** keeps its stored value, so change it only if the account itself has changed. To change **Name** or **Username** without touching the password, leave **Password** empty.
 
-If scans already use this account, the **Confirm service account update** dialog lists them. Confirming restarts any running scan executions with the new password. [Service accounts](index.md#the-confirm-service-account-update-dialog) explains what the dialog does.
+If sources already use this account, the **Update service account?** dialog lists them before the change goes through. [The Update Service Account dialog](index.md#the-update-service-account-dialog) explains what it says.
 
 ## Fields
 
@@ -72,5 +72,5 @@ There's no separate domain field. If you need to specify a domain, put it in the
 
 Which form to use depends on the source type:
 
-- **File Server sources**: use `DOMAIN\username`. Access scans accept all three forms, and a bare name takes its domain from the source's **Domain** setting. Classification scans recognize the domain only in the `DOMAIN\username` form.
+- **File Server sources**: use `DOMAIN\username`. Discovery accepts all three forms, and a bare name takes its domain from the source's **Domain** setting. Classification recognizes the domain only in the `DOMAIN\username` form.
 - **Active Directory sources**: enter the account name on its own. The source's **Domain** setting supplies the domain.

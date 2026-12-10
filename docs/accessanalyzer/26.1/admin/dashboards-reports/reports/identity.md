@@ -28,11 +28,11 @@ Switching tabs clears the selected chip. Click a row to open the report; **Back 
 | [Entra Users](#entra-users) | Entra ID | Users |
 | [Entra Groups](#entra-groups) | Entra ID | Groups |
 
-An Identity sync populates all three: one on an Active Directory source for AD Users, one on an Entra ID source for the other two. [Scan types](../../scans/scan-types.md) explains the Identity sync; [Active Directory](../../../configuration/sources/active-directory.md) and [Entra ID](../../../configuration/sources/entra-id.md) explain the sources.
+Discovery populates all three: discovery of an Active Directory source for AD Users, and of an Entra ID source for the other two. [Discovery and classification settings](../../discovery-and-classification/settings.md#discovery) explains what discovery collects; [Active Directory](../../../configuration/sources/active-directory.md#discovery) and [Entra ID](../../../configuration/sources/entra-id.md#discovery) explain the sources.
 
 ## AD Users
 
-One row per user account in your synced domains, with columns covering identity, contact details, password state, logon history, and delegation. The filters at the top narrow the rows.
+One row per user account in your discovered domains, with columns covering identity, contact details, password state, logon history, and delegation. The filters at the top narrow the rows.
 
 ![AD Users report](/images/accessanalyzer/26.1/dashboards-reports/report-ad-users.webp)
 
@@ -44,10 +44,10 @@ Every filter is optional, and all but **Distinguished Name** let you pick severa
 | **Last Modified** | **Last 7 days**, **Last 30 days**, **Last 90 days**, **Last year**, **More than 1 year ago** |
 | **Created** | **Last 7 days**, **Last 30 days**, **Last 90 days**, **Last year**, **More than 1 year ago** |
 | **Days Since Last Logon** | **0–30 days**, **31–90 days**, **91–180 days**, **181–365 days**, **Over 365 days**, **Never logged on** |
-| **Domain** | The synced domains |
-| **SAM Account Name** | The account names found in the sync |
+| **Domain** | The discovered domains |
+| **SAM Account Name** | The account names that discovery found |
 | **Distinguished Name** | Free text; matches any account whose distinguished name contains it, ignoring case |
-| **Department** | The department values found in the sync |
+| **Department** | The department values that discovery found |
 
 **SAM Account Name** is the Security Account Manager (SAM) name: the short logon name, without the domain. **Distinguished Name** is the quickest way to scope to an organizational unit: type part of its distinguished name, such as `OU=Finance`, and every account whose distinguished name contains that text matches.
 

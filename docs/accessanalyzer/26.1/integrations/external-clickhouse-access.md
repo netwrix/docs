@@ -4,7 +4,7 @@ description: Open the Access Analyzer analytics store (ClickHouse) ports so an e
 sidebar_position: 2
 ---
 
-Access Analyzer keeps scan results in an analytics store, a ClickHouse database that backs the dashboards and reports. By default it accepts connections only from inside the Access Analyzer server. To query it from an external tool, such as a business intelligence (BI) platform, open its ports with the `dspmctl` command on the server.
+Access Analyzer keeps the data that discovery and classification collect in an analytics store, a ClickHouse database that backs the dashboards and reports. By default it accepts connections only from inside the Access Analyzer server. To query it from an external tool, such as a business intelligence (BI) platform, open its ports with the `dspmctl` command on the server.
 
 Opening access exposes two of the analytics store's ports, each on a node port that you choose or Kubernetes assigns:
 
@@ -13,7 +13,7 @@ Opening access exposes two of the analytics store's ports, each on a node port t
 | 9000 | TCP | ClickHouse native protocol. |
 | 8123 | TCP | ClickHouse HTTP interface. |
 
-Access Analyzer doesn't expose ClickHouse's metrics port, 9363. External queries run on the same analytics store that serves scan ingestion and the reports, so heavy external load competes with the product.
+Access Analyzer doesn't expose ClickHouse's metrics port, 9363. External queries run on the same analytics store that ingests discovery and classification data and serves the reports, so heavy external load competes with the product.
 
 :::warning
 These ports are unencrypted. Credentials and query results cross the network in clear text. Restrict access to a trusted network, or put a TLS-terminating proxy in front of the ports.
@@ -78,7 +78,7 @@ The installer doesn't save these settings. If you run the installer again on thi
 
 Opening access creates a dedicated analytics store user, `access_analyzer_external`, with a generated password. The user has read-only access to the `access_analyzer`, `access_analyzer_sample`, `access_analyzer_landing`, and `access_analyzer_reporting` databases, with the same per-query memory limits as the user Access Analyzer's own reports use. It can run at most four queries at once, and Access Analyzer caps its total memory across them. Clients can't override these limits.
 
-Scan results from File Server, Active Directory, Entra ID, and SharePoint Online sources are in `access_analyzer_landing`, which holds the collected data, and `access_analyzer_reporting`, which holds the tables the reports read.
+Discovery and classification results from File Server, Active Directory, Entra ID, and SharePoint Online sources are in `access_analyzer_landing`, which holds the collected data, and `access_analyzer_reporting`, which holds the tables the reports read.
 
 Give external tools only this user. Don't share the analytics store's administrator credentials: the exposed port reaches the administrator like any other user, so its password is the only thing protecting it.
 

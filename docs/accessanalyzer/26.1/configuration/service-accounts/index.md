@@ -3,7 +3,7 @@ title: Service Accounts
 description: Store the credentials Access Analyzer uses to read your sources and deploy agents, and manage them from one page.
 ---
 
-A service account is a saved credential that Access Analyzer uses on your behalf: a Windows account that can read a file server, an app registration that can query Entra ID or SharePoint Online, or an SSH username and key. You create the account once, attach it to the sources that need it, and every scan of those sources authenticates with it. Rotate a password in one place and every source that uses it picks up the change.
+A service account is a saved credential that Access Analyzer uses on your behalf: a Windows account that can read a file server, an app registration that can query Entra ID or SharePoint Online, or an SSH username and key. You create the account once, attach it to the sources that need it, and the discovery and classification of those sources authenticate with it. Rotate a password in one place and every source that uses it picks up the change.
 
 Service accounts that read a source need read-only permissions. Access Analyzer collects metadata and permissions from your systems; it doesn't need to change anything there. The exception is the SSH username/key account used to deploy an agent: Access Analyzer signs in with it to install the agent software, so that user needs passwordless `sudo` on the target machine. See [Deploy an agent](../agents/deploy-agent.md).
 
@@ -42,7 +42,7 @@ For example, a File Server source pointing at `fs01.corp.example.com` needs a Us
 
 :::warning
 
-The **Service account** list on a source shows every account, whatever its type. Use the type from the preceding table for the source you're configuring. Access Analyzer doesn't reject a mismatched account when you save the source; the scan fails when it runs.
+The **Service account** list on a source shows every account, whatever its type. Use the type from the preceding table for the source you're configuring. Access Analyzer doesn't reject a mismatched account when you save the source; the source's runs fail.
 
 :::
 
@@ -50,7 +50,7 @@ The **Service account** list on a source shows every account, whatever its type.
 
 Access Analyzer treats passwords, client secrets, SSH private keys, and certificate private keys as write-only. After you save an account, Access Analyzer never displays the value again, in the list or in the edit form. When you edit an account, the secret fields are empty. Leave a field empty to keep the stored value, or enter a new value to replace it.
 
-Access Analyzer keeps secret values in a secret store on the server, separate from the product database, which holds only a reference to each one. Scans receive the reference and resolve it when they run. For certificate accounts, you can download only the public certificate, never the private key.
+Access Analyzer keeps secret values in a secret store on the server, separate from the product database, which holds only a reference to each one. Each run receives the reference and resolves it when it starts. For certificate accounts, you can download only the public certificate, never the private key.
 
 If you bulk-add sources with a CSV file, the file names the service account to attach and never contains credentials. See [Import sources from a CSV file](../sources/import-sources.md).
 
@@ -77,15 +77,11 @@ If you change the type after you've started filling in fields, the **Confirm ser
 
 ![Edit service account dialog](/images/accessanalyzer/26.1/service-accounts/edit.webp)
 
-### The Confirm Service Account Update Dialog
+### The Update Service Account Dialog
 
-If any scan or Identity sync uses the account, the **Confirm service account update** dialog opens before Access Analyzer saves the change. It lists the affected scans and syncs by name (the first five, with a count of the rest) and spells out what happens when you continue:
+If any source uses the account, the **Update service account?** dialog opens before Access Analyzer saves the change. It lists the sources that use the account under **Affected sources**, the first five by name and then a count of the rest, and says that they use the new credentials from then on. When discovery or classification runs of those sources are in progress, the dialog also counts them, and says that the update stops them and starts the stopped runs again afterward.
 
-- Access Analyzer stops any running executions of those scans and syncs.
-- It reconfigures the scans and syncs with the new credentials.
-- It restarts the stopped executions. A scheduled execution restarts right away and then continues on its normal schedule. A manually started execution restarts once; after that, you run it manually as before.
-
-Click **Yes, update service account** to continue, or **Cancel** to leave the account as it was. To follow the restarted executions, see [Scan executions](../../admin/scans/scan-executions.md).
+Click **Update service account** to continue, or **Cancel** to leave the account as it was. To follow the runs of an affected source, go to **Discovery > History** and select the source in the **Source** filter. See [Run history](../../admin/discovery-and-classification/history.md#the-history-page).
 
 ## Delete a Service Account
 
@@ -101,6 +97,6 @@ You can't delete an account that's attached to a source. Access Analyzer refuses
 
 To remove such an account:
 
-1. Go to **Configuration > Sources**. The **Service account** column shows which account each source uses.
+1. Go to **Discovery > Sources**. The **Service account** column shows which account each source uses.
 2. For each source that uses the account, change **Service account** to another account or to **None**. See [Sources](../sources/index.md).
 3. Delete the account.

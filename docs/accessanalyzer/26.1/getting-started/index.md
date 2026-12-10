@@ -9,7 +9,7 @@ slug: /
 
 Netwrix Access Analyzer is a self-hosted web application that you install on a Linux server you own. It scans your file servers and cloud storage platforms, and shows where sensitive data is stored and who can reach it. It belongs to the data security posture management (DSPM) category of products. [Key concepts](key-concepts.md) defines the terms used throughout.
 
-![Access Analyzer Home page with the navigation sidebar and getting-started content](/images/accessanalyzer/26.1/overview/home.webp)
+![Access Analyzer Home page with the navigation sidebar, the Discovery summary tiles, System resources, and the Discovery and classification card](/images/accessanalyzer/26.1/overview/home.webp)
 
 ## What It Does
 
@@ -17,26 +17,26 @@ Netwrix Access Analyzer is a self-hosted web application that you install on a L
 
 Access Analyzer collects permissions and inventory from SMB file servers (the **File Server** source type), Active Directory, Entra ID, and SharePoint Online. Each connected system is a source, and most will connect with a [service account](../configuration/service-accounts/index.md). [Sources](../configuration/sources/index.md) covers each type.
 
-### Scans and Agents
+### Discovery, Classification, and Agents
 
-A scan defines:
-1. what to collect
-2. from which sources
-3. and when
+Each source collects its own data through two processes:
 
-An Access Scan inventories shares, folders, files (and their metadata), and sites with their permissions. Sensitive Data Scans read each file's content, so they take longer. An Identity Sync pulls users, groups, and memberships from a directory service. Scans can run on demand or on a schedule. Every scan runs on an Agent: the System agent built into the server, or agents you deploy on other Linux hosts and pick with labels. See [Scans](../admin/scans/index.md) and [Agents](../configuration/agents/index.md) for what they are and how to use them.
+1. **Discovery** runs on every source. It inventories shares, folders, files (and their metadata), and sites with their permissions, or pulls users, groups, and memberships from a directory service.
+2. **Classification** runs on File Server and SharePoint Online sources. It reads each file's content, so it takes longer, and it starts after the source's first discovery run.
+
+You choose what each process collects when you add the source. There's no scan to create and no start time to pick: with automatic runs on, the default, each process starts its next run as soon as the previous one has finished. When the server can't run every source at once, the refresh interval you set decides which sources go first. Runs happen on agents: the System agent built into the Access Analyzer server and any agents you deploy on other Linux hosts. A source can be pinned to agents by label. See [Discovery and classification](../admin/discovery-and-classification/index.md) and [Agents](../configuration/agents/index.md) for what they are and how to use them.
 
 ### Sensitive Data
 
-Classifiers find sensitive data in file content and rate each finding **Critical**, **High**, **Medium**, or **Low**. Access Analyzer ships built-in classifiers, and you can copy them or build your own from patterns, word lists, and checksums. A scan records which classifiers reported a file and why, but never the matched text. See [Classifiers](../configuration/classifiers/index.md).
+Classifiers find sensitive data in file content and rate each finding **Critical**, **High**, **Medium**, or **Low**. Access Analyzer ships built-in classifiers, and you can copy them or build your own from patterns, word lists, and checksums. Classification records which classifiers reported a file and why, but never the matched text. See [Classifiers](../configuration/classifiers/index.md).
 
 ### Dashboards and Reports
 
-Two dashboards, Data security and Active Directory, summarize what your scans have found. Reports under **Data**, **Identity**, and **Compliance** each answer one question, such as which folders have broken permission inheritance or which files contain sensitive data. See [Dashboards and reports](../admin/dashboards-reports/index.md).
+Two dashboards, Data security and Active Directory, summarize what discovery and classification have found. Reports under **Data**, **Identity**, and **Compliance** each answer one question, such as which folders have broken permission inheritance or which files contain sensitive data. See [Dashboards and reports](../admin/dashboards-reports/index.md).
 
 ### Activity Data
 
-Scans show _who_ can reach _what_ data. To see who used that access, you can connect [Netwrix Activity Monitor](../integrations/netwrix-activity-monitor.md), which streams the events it records on file servers, SharePoint Online, Microsoft 365 Copilot, and other systems to Access Analyzer. They fill the **Activity** tab of the Data security dashboard and the Activity Investigation report. See [Integrations](../integrations/index.md).
+Discovery shows _who_ can reach _what_ data. To see who used that access, you can connect [Netwrix Activity Monitor](../integrations/netwrix-activity-monitor.md), which streams the events it records on file servers, SharePoint Online, Microsoft 365 Copilot, and other systems to Access Analyzer. They fill the **Activity** tab of the Data security dashboard and the Activity Investigation report. See [Integrations](../integrations/index.md).
 
 ### Users and Sign-in
 

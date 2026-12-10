@@ -28,7 +28,7 @@ sequenceDiagram
     end
 ```
 
-Once Access Analyzer accepts the token, each side remembers the other's certificate, and the agent never needs the token again. From then on the agent sends events as they happen, and Access Analyzer stores them alongside its scan results.
+Once Access Analyzer accepts the token, each side remembers the other's certificate, and the agent never needs the token again. From then on the agent sends events as they happen, and Access Analyzer stores them alongside the data that discovery and classification collect.
 
 The Activity Monitor output sends three kinds of events: File System, SharePoint Online, and Microsoft 365 Copilot.
 

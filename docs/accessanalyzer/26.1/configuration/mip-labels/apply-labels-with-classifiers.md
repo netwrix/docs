@@ -4,7 +4,7 @@ description: Choose the MIP label each classifier severity applies, and control 
 sidebar_position: 2
 ---
 
-A classifier decides which Microsoft Information Protection (MIP) sensitivity label a file gets. For each severity in a classifier, you can choose one label. When a Classification scan finds data at that severity, Access Analyzer applies the label to the file. This works for built-in classifiers and for your own.
+A classifier decides which Microsoft Information Protection (MIP) sensitivity label a file gets. For each severity in a classifier, you can choose one label. When classification finds data at that severity, Access Analyzer applies the label to the file. This works for built-in classifiers and for your own.
 
 ## Before you begin
 
@@ -23,11 +23,11 @@ The following steps make the built-in **Credit Cards** classifier apply a label 
 5. Optionally, change the second list, which decides what happens when a file already has a more sensitive label. See [Files that already have a label](#files-that-already-have-a-label).
 6. Click **Save changes**.
 
-A message confirms the save. The next Classification scan that runs the classifier applies the label.
+A message confirms the save. The next classification run that runs the classifier applies the label to the files it reads. With **Differential scan** on, the default, a run reads only the files that changed since classification last read them, so a file it already classified gets the label when classification reads it again, such as after the file changes or on a run with **Differential scan** off. See [Discovery and classification settings](../../admin/discovery-and-classification/settings.md#file-server-classification-settings).
 
-The **MIP label** list appears only on a severity that has a rule, and only in **Visual** mode. It offers **No label** and every synced label that scans can apply. To stop applying a label, select **No label** and save.
+The **MIP label** list appears only on a severity that has a rule, and only in **Visual** mode. It offers **No label** and every synced label that classification can apply. To stop applying a label, select **No label** and save.
 
-If a label you chose earlier is no longer usable, the list shows it as **`<name>` (no longer available)** or **A label that is no longer synced**. Scans skip that choice until you sync the label again or pick another one.
+If a label you chose earlier is no longer usable, the list shows it as **`<name>` (no longer available)** or **A label that is no longer synced**. Classification skips that choice until you sync the label again or pick another one.
 
 ### Built-in classifiers
 
@@ -114,4 +114,10 @@ With **Microsoft Graph**, a dry run still checks each file the way **Upload a la
 
 ## Review what was labeled
 
-Open the scan execution, and then click the **MIP labels** tab. It lists each file a label was chosen for, the label, and what happened. See [MIP labels tab](../../admin/scans/scan-executions.md#mip-labels-tab).
+Each classification run's page has a **MIP labels** tab.
+
+1. Go to **Discovery > History**.
+2. In **Job type**, select **Classify**, and then click the run's row.
+3. Click **Open full view**, and then click the **MIP labels** tab.
+
+The tab lists each file a label was chosen for, the label, and what happened. It opens on the files that would be encrypted; for example, select **Got a label that does not encrypt** in **Files that** to see the files that got a label that doesn't encrypt. See [MIP labels tab](../../admin/discovery-and-classification/history.md#mip-labels-tab).
