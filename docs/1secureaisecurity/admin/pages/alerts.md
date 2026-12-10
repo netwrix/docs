@@ -8,7 +8,7 @@ sidebar_position: 8
 
 The Alerts page lists what happened in your environment, newest first. You read each alert, see whether it relates to an issue, and mark it as seen.
 
-The page is titled **Alerts and activity** and has two tabs. **Alerts** lists the alerts. **Activity** lists what every agent and machine identity did as the platforms reported it, newest first. The **Activity** tab hides sign ins made by 1Secure's own scans. The switch **Show 1Secure's own sign ins** under the table shows them, beside how many are hidden.
+The page is titled **Alerts and activity** and has two tabs. **Alerts** lists the alerts. **Activity** lists what every agent and machine identity did as the platforms reported it, newest first. The **Activity** tab hides sign ins made by 1Secure's own scans. The switch **Show 1Secure's own sign ins** under the table shows them, beside how many are hidden. **Change what we alert on**, beside the tabs, opens the **Alerts** tab of [Settings](/docs/1secureaisecurity/admin/settings.md), where you choose which alerts are raised.
 
 ![Alerts tab with the New alerts and Since you last looked cards, the By group tiles, the New, Seen, and All tabs, the Platform, Group, and Severity filters, and the Severity, Subject, Owner, Alert, Time, and Status columns](/images/1secureaisecurity/pages/alerts-page.webp)
 

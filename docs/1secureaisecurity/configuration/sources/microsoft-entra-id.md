@@ -47,7 +47,7 @@ An administrator invited into the tenant as a guest, such as a partner who manag
 2. In **Tenant domain or ID**, enter one of the tenant's domains, such as contoso.onmicrosoft.com, or its tenant ID.
 3. Click **Sign in with Microsoft** and sign in with your own account.
 
-The source keeps the tenant when it connects. A reconnect, and every other Microsoft source of the organization, then signs in to that tenant without asking again. The account still needs the Global Administrator or Privileged Role Administrator role in that tenant.
+The source keeps the tenant when it connects. A reconnect, and every other Microsoft source of the organization, then signs in to that tenant without asking again. The account still needs the Global Administrator role in that tenant.
 
 ## Create the app registration in Microsoft Entra
 
@@ -82,7 +82,7 @@ The same registration connects Azure AI Foundry, Azure RBAC, Copilot Studio, Age
 8. Click **Connect**. The dialog shows "Saved. Testing the connection." and then the result of the test.
 9. Click **Done**.
 
-If Microsoft refused the test, or the test of a Microsoft source that reads with this registration, because of permissions that **Connect with Microsoft** grants, a line before **Done** says so, for example "This registration is missing 3 permissions that Connect with Microsoft grants in one step.", with **Connect with Microsoft**. If your sign-in for it was refused because you aren't an administrator, the line says "Needs a Global Administrator. Ask a Global Administrator to sign in to 1Secure and connect Microsoft here."
+If Microsoft refused the test, or the test of a Microsoft source that reads with this registration, because of permissions that **Connect with Microsoft** grants, a line before **Done** says so, for example "This registration is missing 3 permissions that Connect with Microsoft grants in one step.", with **Connect with Microsoft**. If your sign-in for it was refused because you aren't an administrator, the line says "Needs a Global Administrator or Privileged Role Administrator. Ask one to sign in to 1Secure and connect Microsoft here."
 
 Select the Microsoft Entra ID row to see the source.
 
@@ -113,9 +113,9 @@ The test signs in as the registration, reads one service principal from the dire
 * The tenant's user consent, app registration, and admin consent workflow settings. Their issues appear on **Microsoft tenant settings**, the tenant itself, rather than on any application. It has no owner and no page to open.
 * Copilot and agent activity from the Microsoft Purview unified audit log.
 
-A scan after the first reads the application permissions and the consent and registration audit only for what changed. It reads the directory audit from a day before where its last complete read ended, reads the permissions again for the service principals that audit names and for some of the rest in turn, and keeps everything else from that last read. If the last complete read is too old, the scan reads them whole again. The service principals, app registrations, and people are read whole at every scan.
+A scan after the first reads the application permissions and the consent and registration audit only for what changed. It reads the directory audit from a day before where its last complete read ended, reads the permissions again for the service principals that audit names and for some of the rest in turn over later scans, and keeps everything else from that last read. If the last complete read is too old, the scan reads them whole again. The service principals, app registrations, and people are read whole at every scan.
 
-An owner added to or removed from an application or service principal usually shows after the next scan, after the directory audit log names it. Where AI Security can't read that log, the change can take up to 7 days to show, and so can a sponsor change on an agent identity. Starting a scan doesn't make it show sooner.
+An owner added to or removed from an application or service principal usually shows after the next scan, after the directory audit log names it. Where AI Security can't read that log, the change shows later, as does a sponsor change on an agent identity. Starting a scan doesn't make it show sooner.
 
 A source's first scan reads the sign-ins and change audits of the last 3 days, or of the Activity window set under **Settings**. Each later scan reads on from where the scan before it stopped. A source not scanned for more than 14 days catches up on the last 14 days only, or on the Activity window if it is longer, and older activity isn't read.
 
@@ -147,7 +147,7 @@ The activity read also needs Microsoft Purview Audit (Standard) on the tenant. W
 | `AuditLog.Read.All` | Sign-in activity, consent history, and who added a secret or certificate, where sign-in data also needs Microsoft Entra ID P1. | Stale agent and usage signals are missing, and a credential added names nobody. |
 | `AuditLogsQuery.Read.All` | The unified audit log for Copilot and agent activity. | Activity records for Agent 365, Copilot Studio, and SharePoint agents are missing. |
 | `RoleManagement.Read.Directory` | Directory role assignments, such as Global Administrator held by an application or agent identity. | Directory roles read as unknown, never as none, and the scan doesn't raise the privileged role finding. |
-| `Reports.Read.All` | The Microsoft 365 Copilot usage report: who used Copilot, in which app, and on which day. The test names it where it's missing. | People's Copilot use doesn't reach the **Activity** tab, and the scan names `Reports.Read.All`. |
+| `Reports.Read.All` | The Microsoft 365 Copilot usage report: who used Copilot, in which app, and on which day. The test names it where it's missing. | People's Copilot use doesn't reach the **Activity** tab, and where Microsoft refuses the read, the scan names `Reports.Read.All`. Where Microsoft doesn't serve the report, the scan says so and names no permission. |
 
 The first two reads are the service principal list and the delegated permission grants, and a scan can't run without them. The test makes both reads. If Microsoft refuses the service principal list, the scan says: "In the Microsoft Entra admin center, open App registrations, the 1Secure registration, then API permissions, and add Application.Read.All as an application permission and grant admin consent." If Microsoft refuses the delegated grants, it says: "Microsoft refused the list of delegated permission grants: grant DelegatedPermissionGrant.Read.All with admin consent, then scan again." Grant at least `Application.Read.All`, `User.Read.All`, `DelegatedPermissionGrant.Read.All`, and `Organization.Read.All`, and grant the rest of the table's permissions so the scan skips no read.
 
@@ -182,6 +182,7 @@ A scan that reads to the end lists what it couldn't read as skipped items, and i
 |--------------|---------------|------------|
 | "Succeeded", with a line among the skipped items that says what wasn't read and what to do, for example "In the Microsoft Entra admin center, open App registrations, the 1Secure registration, then API permissions, and add Policy.Read.All as an application permission and grant admin consent." | AI Security read the directory and a grant was missing. The line says what it didn't read and names the permission the app registration lacks. | Add the permission the line names, and check that every permission in the table under [Permissions](#permissions) shows "Granted" under **API permissions**. |
 | "Succeeded", with "Sign ins by people and agents, because this directory has no Microsoft Entra ID P1." among the skipped items | Microsoft refused the sign-in log because the directory has no Microsoft Entra ID P1. The app registration already holds the permission. The scan says: "Add Microsoft Entra ID P1 to this directory, because no permission is missing." | Add Microsoft Entra ID P1 to the directory. |
+| "Succeeded", with "Read [n] of [n] parts of the directory before the time limit." among the skipped items, and "The next scan carries on from there." | A large directory is read in parts, and the scan's time ran out before every part was read. What was read is kept, and nothing is removed for being missing. | Nothing. The next scan reads only the parts left. |
 | "Part of Microsoft Entra ID wasn't read. If it repeats, send the support details to Netwrix." | "Partly scanned": AI Security didn't read part of the source, and no line says what. | Scan again. If it repeats, click **Show support details**, then **Copy**, and contact Netwrix Support with the text. |
 | "Microsoft Entra ID refused the read." | "Failed": Microsoft refused the service principal list or the delegated grants. For the delegated grants the source says: "To fix: Microsoft refused the list of delegated permission grants: grant DelegatedPermissionGrant.Read.All with admin consent, then scan again." | Grant `Application.Read.All`, `User.Read.All`, and `DelegatedPermissionGrant.Read.All` with admin consent. |
 

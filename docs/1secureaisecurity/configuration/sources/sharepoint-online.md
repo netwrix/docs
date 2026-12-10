@@ -82,14 +82,14 @@ A scan of SharePoint Online that finds agents using a site 1Secure has no access
 
 Tick the sites to decide, then use one of these actions:
 
-* **Approve selected** gives 1Secure full control on each site you ticked, up to 25 at a time, through one Microsoft sign-in. It tries first with the Microsoft session your browser holds, and opens a small Microsoft sign-in window where Microsoft must ask something. Microsoft asks you to accept two delegated Microsoft Graph permissions for the 1Secure registration: Sites.Read.All, to find the site among those your account can see, and Sites.FullControl.All, which is the permission Microsoft requires to grant an app access to a site. Both need an administrator who can consent for the directory. AI Security never keeps the token. The tab then says the sites were approved and that the next scan reads them, and names any site that wasn't approved with why.
+* **Approve selected** gives 1Secure full control on each site you ticked, through one Microsoft sign-in. With more sites ticked than one sign-in approves, the button is off and says "Approve up to 25 sites at a time." It tries first with the Microsoft session your browser holds, and opens a small Microsoft sign-in window where Microsoft must ask something. Microsoft asks you to accept two delegated Microsoft Graph permissions for the 1Secure registration: Sites.Read.All, to find the site among those your account can see, and Sites.FullControl.All, which is the permission Microsoft requires to grant an app access to a site. Both need an administrator who can consent for the directory. AI Security never keeps the token. The tab then says the sites were approved and that the next scan reads them, and names any site that wasn't approved with why.
 * **Ignore selected** stops asking about those sites. An ignored site stays under **Ignored**, and **Reopen** under its name puts it back to awaiting approval.
 
 :::warning
 The test and the scan try the root site's permission list first, and where Microsoft refuses it no site's grants are read, the approved sites included. Approve the root site first, where it's listed on the **Sites** tab, or choose All sites.
 :::
 
-If the Microsoft window closes without an answer, as it does when an account that can't consent sees "Approval required" and closes it, the card says "The Microsoft sign in window closed before it finished." and "Ask a Global Administrator or Privileged Role Administrator to select Let 1Secure do it." On **Approve selected**, the tab says only "The Microsoft sign in window closed before it finished." Ask an administrator who can consent for the directory to approve the site.
+If the Microsoft window closes without an answer, as it does when an account that can't consent sees "Approval required" and closes it, the card says "The Microsoft sign in window closed before it finished." and "Ask a Global Administrator to select Let 1Secure do it." On **Approve selected**, the tab says only "The Microsoft sign in window closed before it finished." Ask an administrator who can consent for the directory to approve the site.
 
 A delegated permission acts only where the account itself can. Microsoft grants on a site only where the account that signed in has full control of it, as the site's owners have. Where it doesn't, Microsoft refuses that site, and the tab says it wasn't approved and to ask an owner of the site to approve it. Delegated Sites.Selected can't do this: it reaches only sites you already granted the app, so it can neither list the others nor make the first grant.
 
@@ -113,7 +113,7 @@ A SharePoint Administrator can also remove it with PnP PowerShell's Revoke-PnPAz
 * The owners of group-connected sites, where the usage report names none.
 * The directory identity behind each application a site grant names. Where Microsoft doesn't answer that lookup for an application, the scan treats its grants as without Application.Read.All for this scan, still reads the other sites, and says so once.
 
-Microsoft doesn't publish the site usage report in the GCC High, DoD, or 21Vianet clouds, so no permission closes that gap there. By default Microsoft 365 conceals site names in its usage reports. The scan reads that as expected: those sites have no owner or file count from the report, and nothing needs changing.
+Microsoft doesn't publish the site usage report in the GCC High, DoD, or 21Vianet clouds, so no permission closes that gap there. By default Microsoft 365 conceals site names in its usage reports. The scan reads that as expected: those sites have no owner or file count from the report, and nothing needs changing. A report too large to read in one answer, or one its download address refuses, is recorded as not read, so no site has an owner, file count or last activity from it that scan. Where Microsoft slows the scanner down or doesn't answer, the scan says so among the things skipped.
 
 ### Sensitivity labels
 

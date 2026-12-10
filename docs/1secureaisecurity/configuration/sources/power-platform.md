@@ -63,26 +63,26 @@ The Get started wizard doesn't ask for any of these. Grant them on the **Sources
 
 ### What adding the application users does
 
-AI Security adds its app as an application user in each environment you ticked, with your own access. It gives the app the built-in Agent Viewer role for Copilot Studio and the 1Secure Flow Reader role for flows. 1Secure Flow Reader has Read at Organization depth on Process, Connection Reference, Connector, User, and Flow Run, and on Agent (`bot`) and Team, which say who each agent is shared with, and on Agent component (`botcomponent`), which holds each agent's instructions, knowledge, and tools. Where the environment doesn't have the role, AI Security creates it in the root business unit, which gives it to every business unit.
+AI Security adds its app as an application user in each environment you ticked, with your own access. It gives the app one role, 1Secure Flow Reader, for Copilot Studio and flows. It has Read at Organization depth on Process, Connection Reference, Connector, User, and Flow Run, and on Agent (`bot`) and Team, which say who each agent is shared with, and on Agent component (`botcomponent`), which holds each agent's instructions, knowledge, and tools. Where the environment doesn't have the role, AI Security creates it in the root business unit, which gives it to every business unit.
 
-An environment where the app is already an application user keeps it, is turned back on where it was disabled, and gets any of the two roles it lacks. Where it holds a 1Secure Flow Reader role, that role gets the eight Read privileges again, so a role made earlier gains Agent, Agent component, and Team.
+An environment where the app is already an application user keeps it, is turned back on where it was disabled, and gets the role where it lacks it. Where it holds a 1Secure Flow Reader role, that role gets the eight Read privileges again, so a role made earlier gains Agent, Agent component, and Team.
 
 Only a System Administrator of an environment can add an application user there. This applies to a Power Platform administrator too, which is why the card asks you to use **Add me** first.
 
-Where Dataverse refuses your account because it isn't a System Administrator of an environment, AI Security adds itself there with the same sign-in, which a Power Platform administrator or Global Administrator can do without a role in the environment. Microsoft gives an application user made this way the System Administrator role, and AI Security can't remove that role from itself, so it keeps it. AI Security then gives it Agent Viewer and the 1Secure Flow Reader role where Dataverse accepts them. The environment counts as added, and the card names it among the environments AI Security was added to. The list of rights, as [What 1Secure can do in your environment](/docs/1secureaisecurity/getting-started/what-1secure-can-do-in-your-environment.md) describes, marks that System Administrator role "You can trim this". To trim it:
+Where Dataverse refuses your account because it isn't a System Administrator of an environment, AI Security adds itself there with the same sign-in, which a Power Platform administrator or Global Administrator can do without a role in the environment. Microsoft gives an application user made this way the System Administrator role, and AI Security can't remove that role from itself, so it keeps it. AI Security then gives it the 1Secure Flow Reader role where Dataverse accepts it. The environment counts as added, and the card names it among the environments AI Security was added to. The list of rights, as [What 1Secure can do in your environment](/docs/1secureaisecurity/getting-started/what-1secure-can-do-in-your-environment.md) describes, marks that System Administrator role "You can trim this". To trim it:
 
 1. In the Power Platform admin center, open **Environments**, and select the environment.
 2. Open **Settings**, **Users + permissions**, **Application users**.
 3. Select 1Secure, and choose **Edit security roles**.
-4. Clear System Administrator, and keep Agent Viewer and 1Secure Flow Reader.
+4. Clear System Administrator, and keep 1Secure Flow Reader. An environment added earlier may also hold Agent Viewer, which AI Security no longer gives or uses. Clear it in the same place.
 
-Where Microsoft refuses that too, AI Security skips the environment, and the card names it with why. Where Dataverse didn't accept the 1Secure Flow Reader role, the card says "flow runs not read. Needs Organization Read on Flow Run." for that environment.
+Where Microsoft refuses that too, AI Security skips the environment, and the card names it with why. Where the 1Secure Flow Reader role didn't get Read on Flow Run, the card says "flow runs not read. Needs Organization Read on Flow Run." for that environment.
 
-While you sign in, AI Security asks Microsoft for your access to each environment listed. It keeps that access sealed for fifteen minutes, for the environments you select, and never stores it. The Microsoft Entra ID source records who added the app, when, in which environments, and which it skipped.
+While you sign in, AI Security asks Microsoft for your access to each environment listed. It keeps that access sealed, for the environments you select, and never stores it. The Microsoft Entra ID source records who added the app, when, in which environments, and which it skipped.
 
 For an environment made later, or one where your account isn't a System Administrator, do steps 2 to 6 of "Create the application user in Power Platform" by hand. Where a scan says it didn't read the flow runs of an environment, add Organization Read on Flow Run to a role of the application user there.
 
-If the Microsoft window closes without an answer, the card says "The Microsoft sign in window closed before it finished." and "Ask a Global Administrator or Privileged Role Administrator to select Finish Power Platform setup."
+If the Microsoft window closes without an answer, the card says "The Microsoft sign in window closed before it finished." and "Ask a Global Administrator to select Finish Power Platform setup."
 
 :::info
 To undo the management application registration, run `Remove-PowerAppManagementApp` with the app's application ID.
@@ -121,7 +121,7 @@ A scan of this source reads every Microsoft source the three values unlock, incl
 
 * Every cloud flow in each environment: name, state, owner, who it runs as, trigger, and when it was created and changed.
 * The connectors each flow uses and the stored connections behind them, and the outbound HTTP calls in its definition, with each address cut to its scheme and host.
-* The co-owners of each flow, the people and teams it's shared with who can edit, share, assign, or delete it, for a set number of flows per scan, the same flows each scan. Past that, the scan lists who else can edit or share the rest among the skipped items, and those flows keep the co-owners an earlier scan read. AI Security doesn't keep people a flow is shared with to run only.
+* The co-owners of each flow, the people and teams it's shared with who can edit, share, assign, or delete it. For flows it doesn't ask about in a scan, it lists who else can edit or share them among the skipped items, and those flows keep the co-owners an earlier scan read. AI Security doesn't keep people a flow is shared with to run only.
 * Each owner's name, address, directory object ID, and whether the account is disabled, so the scan finds a live flow owned by a departed user.
 * Who last changed each flow. AI Security keeps this apart from the creator and the owner.
 * The runs since the last scan, as status and times, so the scan can tell an unused flow from an active one. The first scan reads the runs of the last 3 days, or of the Activity window the organization chose under **Settings**.
@@ -147,7 +147,7 @@ Where Microsoft refuses the sharing read, each flow reports its primary owner on
 * Run inputs or outputs. AI Security reads runs as status and times. On an environment with very many runs, a scan may read only part of them, and says so.
 * AI Security never writes, and never starts, stops, or edits a flow.
 * AI Security sends a Dataverse token only to an address on .dynamics.com. The scan skips and reports a discovered environment on any other address.
-* Every Dataverse read draws from your tenant's pooled daily allowance of Power Platform requests, which your own flows and apps share. A scan keeps its share of that allowance small, and stops there, keeping what it read.
+* Every Dataverse read counts toward your tenant's daily allowance of Power Platform requests, which your own flows and apps share. Microsoft doesn't enforce that allowance today.
 
 ## Permissions
 

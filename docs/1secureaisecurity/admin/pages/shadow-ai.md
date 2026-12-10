@@ -36,6 +36,8 @@ The page doesn't list Microsoft's own apps. An app is Microsoft's when one of Mi
 
 Select a row to open its drawer. It shows how the tool was found, its access in your environment, and its related issues, with **Approve** and **Not approved**. **Export audit trail**, in the drawer's **More actions** menu, downloads a CSV file with every entry its **Activity** tab lists, newest first, with the reason a reviewer gave.
 
+Where 1Secure tested the vendor's service, the drawer's details say whether it offers post-quantum key exchange: **Offered (hybrid ML-KEM-768)**, **Not offered**, or **Not offered, TLS 1.2 only**. This is a plain fact about the vendor, not a risk. Hover it to see the host tested and the date. It covers encryption in transit to that host only, not sign in, certificates, stored data, or your own network path.
+
 ## Approve a tool
 
 1. In the drawer, click **Approve**.
