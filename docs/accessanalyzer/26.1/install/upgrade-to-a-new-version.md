@@ -111,7 +111,7 @@ Releases up to 1.3.0 collect through scans. Later releases have no scans: each s
 
 ### After the Upgrade
 
-- **Every source collects again in full.** The first discovery run of each source reads the whole source, and its first classification run reads every qualifying file. Until a source's first discovery run under the new release completes, some reports show less than before.
+- **Every source collects again in full.** The first discovery run of each source reads the whole source. Until a source's first discovery run under the new release completes, some reports show less than before.
 - **Classification waits.** Each source's classification starts after its first discovery run under the new release has ended. Findings from before the upgrade stay visible meanwhile.
 - **Reports during the first runs.** Dashboards and reports keep each source's earlier data until the source's first report refresh after its first discovery run. Some report data is missing until a particular source has collected again:
   - Entra ID users, groups, and role assignments, and the Entra ID cards of the identity dashboards, are empty until the Entra ID source completes its first discovery run. The Home page's user count leaves out cloud-only Entra ID users until then.

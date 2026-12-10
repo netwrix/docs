@@ -25,7 +25,7 @@ A label that doesn't encrypt is applied on the next classification run, with no 
 :::
 
 :::note
-Label writes aren't held by [Pause all sources](../../admin/discovery-and-classification/index.md#pause-all-sources) or by a source's [blackout schedule](../../admin/discovery-and-classification/schedule-and-freshness.md#blackout-schedules). The writes that a classification run queued, and the encryption you start from the **MIP labels** tab, go on through both. Turning MIP labeling off is the only way to stop them: a waiting write that finds labeling off ends without writing the label, and doesn't resume when you turn labeling back on.
+Neither [Pause all sources](../../admin/discovery-and-classification/index.md#pause-all-sources) nor a source's [blackout schedule](../../admin/discovery-and-classification/schedule-and-freshness.md#blackout-schedules) holds label writes. The writes that a classification run queued, and the encryption you start from the **MIP labels** tab, go on through both. Turning MIP labeling off is the only way to stop them: a waiting write that finds labeling off ends without writing the label, and doesn't resume when you turn labeling back on.
 :::
 
 ## Supported sources and file types

@@ -17,7 +17,7 @@ When you create the account, the **Certificate** section offers two choices.
 
 | Option | What happens | Choose it when |
 |---|---|---|
-| **Generate for me** (default) | Access Analyzer creates a self-signed certificate with a 2048-bit RSA key when you click **Add account**. It's valid for one year. You download the public certificate and upload it to the app registration. | You want the quickest path and your organization accepts self-signed certificates for app authentication. |
+| **Generate for me** (default) | Access Analyzer creates a self-signed certificate with a 2048-bit RSA key when you click **Add service account**. It's valid for one year. You download the public certificate and upload it to the app registration. | You want the quickest path and your organization accepts self-signed certificates for app authentication. |
 | **Upload my own** | You provide one `.pem` file containing the certificate and its unencrypted private key. | Your organization issues certificates from its own certificate authority, or the app registration already has the certificate. |
 
 Whichever you choose, Access Analyzer keeps the private key. You can't download it, and Access Analyzer discards it when you regenerate or replace the certificate.
@@ -39,7 +39,7 @@ The form checks the file before you can continue and shows one of these messages
 | **No private key found in the file. Upload a combined PEM containing both the certificate and its private key.** | The file has no key block. |
 | **The private key is encrypted. Upload a PEM with an unencrypted private key.** | The key is passphrase-protected. |
 
-The form can't detect every problem. An EC key, a key that doesn't match the certificate, or an expired certificate fails after you click **Add account**, and the panel reads **Certificate upload failed** with the reason. If your certificate and key are in separate files, combine them into one file first.
+The form can't detect every problem. An EC key, a key that doesn't match the certificate, or an expired certificate fails after you click **Add service account**, and the panel reads **Certificate upload failed** with the reason. If your certificate and key are in separate files, combine them into one file first.
 
 ## Fields
 
@@ -66,7 +66,7 @@ Validation runs when you leave a field. An ID that isn't a GUID shows **Client (
 4. In **Service account type**, select **Client ID/certificate**.
 5. In **Client (application) ID** and **Tenant ID**, paste the values from the app registration.
 6. Under **Certificate**, leave **Generate for me** selected.
-7. Click **Add account**.
+7. Click **Add service account**.
 
    Access Analyzer creates the account and then the certificate. The panel moves to a certificate step headed **Account created and certificate generated**, showing the certificate's thumbprint and **Expires** followed by the date.
 
@@ -92,7 +92,7 @@ If certificate generation fails, the panel reads **Certificate generation failed
 5. In **Client (application) ID** and **Tenant ID**, paste the values from the app registration.
 6. Under **Certificate**, select **Upload my own**.
 7. Add your combined `.pem` file in the **Upload a combined PEM file** area.
-8. Click **Add account**.
+8. Click **Add service account**.
 
 Access Analyzer creates the account and uploads the certificate. On success, the message **Service account created** appears with the detail **Certificate uploaded**, and the panel closes.
 

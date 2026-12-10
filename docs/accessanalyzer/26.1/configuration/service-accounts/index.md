@@ -64,7 +64,7 @@ If you bulk-add sources with a CSV file, the file names the service account to a
    ![Service account type dropdown listing the four account types](/images/accessanalyzer/26.1/service-accounts/add-type-menu.webp)
 
 5. Fill in the fields for that type, as described in [Username and password](username-password.md), [Client ID and secret](client-id-secret.md), [Client ID and certificate](client-id-certificate.md), or [SSH username and key](ssh-key.md).
-6. Click **Add account**.
+6. Click **Add service account**.
 
 If you change the type after you've started filling in fields, the **Confirm service account type change** dialog warns that the change clears the values you entered. After you save the account, you can't change its type; create a new account instead.
 

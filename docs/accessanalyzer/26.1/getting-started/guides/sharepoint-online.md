@@ -113,7 +113,7 @@ Access Analyzer saves the source and returns to the Sources page. [Schedule and 
 
 There's no scan to create or start. With **Enable automatic discovery** on, discovery of the tenant starts on its own, and classification starts after the first discovery run that ends without failing. A first discovery run of a large tenant takes a while.
 
-Click the source's row on the Sources page to follow the run on its **Discovery** card, or go to **Discovery > History**. The list refreshes on its own, and the **Progress** column grows as discovery reads the tenant, about every 5 minutes. For example, select the tenant in the **Source** filter and **Discover** in the **Job type** filter to list only its discovery runs.
+Click the source's row on the Sources page to follow the run on its **Discovery** card, or go to **Discovery > History**. The list refreshes on its own, and discovery updates the **Progress** column about every 5 minutes as it reads the tenant. For example, select the tenant in the **Source** filter and **Discover** in the **Job type** filter to list only its discovery runs.
 
 ![History page listing discovery and classification runs with their job type, source type, status, progress, and duration](/images/accessanalyzer/26.1/discovery/history.webp)
 

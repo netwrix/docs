@@ -30,7 +30,7 @@ Access Analyzer doesn't support passphrase-protected keys, and the form has no f
 4. In **Service account type**, select **SSH username/key**.
 5. In **SSH username**, enter the Linux username.
 6. In **SSH key**, paste the private key.
-7. Click **Add account**.
+7. Click **Add service account**.
 
 ![Add service account dialog with SSH username/key selected](/images/accessanalyzer/26.1/service-accounts/add-ssh-username-key.webp)
 

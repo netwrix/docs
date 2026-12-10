@@ -33,7 +33,7 @@ You don't enter the tenant ID on this account. It belongs to the Entra ID source
 4. In **Service account type**, select **Client ID/secret**.
 5. In **Client (application) ID**, paste the app registration's application ID.
 6. In **Client secret**, paste the secret's value.
-7. Click **Add account**.
+7. Click **Add service account**.
 
 ![Add service account dialog with Client ID/secret selected](/images/accessanalyzer/26.1/service-accounts/add-client-id-secret.webp)
 

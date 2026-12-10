@@ -69,7 +69,7 @@ To add many sources at once, use [Import sources from a CSV file](import-sources
 
 For example, to stop classifying a file server's `Archive` share, open the source, click **Edit source**, go to the **Classification** step, enter `Archive` in **Exclude shares**, and click **Save changes**.
 
-![Discovery step of the Edit source page for a File Server source](/images/accessanalyzer/26.1/discovery/discovery-step-file-server.webp)
+![Discovery step of the source page for a File Server source](/images/accessanalyzer/26.1/discovery/discovery-step-file-server.webp)
 
 Changing the field that identifies the system, such as **Host**, **Domain** (Active Directory), **Tenant ID**, or **SharePoint domain**, shows the warning **Data collected so far won't follow this change**. Data already collected stays with the old target, and later discovery and classification runs store data under the new one. If you only want a different display name, change **Name** instead.
 

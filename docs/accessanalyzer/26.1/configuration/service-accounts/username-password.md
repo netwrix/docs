@@ -31,7 +31,7 @@ In Active Directory, a regular domain user with the default read access to the d
 4. In **Service account type**, leave **Username/password** selected.
 5. In **Username**, enter the account, for example `CORP\svc-accessanalyzer`. See [Username format](#username-format).
 6. In **Password**, enter the password.
-7. Click **Add account**.
+7. Click **Add service account**.
 
 ![Add service account dialog with Username/password selected](/images/accessanalyzer/26.1/service-accounts/add-username-password.webp)
 
