@@ -32,7 +32,7 @@ When a connection uses TLS, it uses TLS 1.2 or later. On port 389, Access Analyz
 On port 389, if StartTLS and DIGEST-MD5 both fail, Access Analyzer falls back to a simple bind without encryption, which sends the password in cleartext. To rule out the fallback, use port 636.
 :::
 
-With **Collect group policy settings** on, the default, discovery also reads each group policy object's settings from the SYSVOL share of the domain controller in **Host**, over SMB on the port in **SMB port** (TCP 445 by default), with NTLMv2 and the source's username and password. If discovery can't reach that port, the run doesn't fail: discovery records the group policy objects as not read, with the reason.
+With **Collect group policy settings** on, the default, discovery also reads each group policy object's settings from the SYSVOL share of the domain controller in **Host**, over SMB on the port in **SMB port** (TCP 445 by default), with NT LAN Manager version 2 (NTLMv2) and the source's username and password. If discovery can't reach that port, the run doesn't fail: discovery records the group policy objects as not read, with the reason.
 
 :::note
 

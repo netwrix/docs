@@ -63,7 +63,7 @@ To add many sources at once, use [Import sources from a CSV file](import-sources
 
 1. Go to **Discovery > Sources**.
 2. Click the source's row to open its dialog.
-3. Click **Edit source**. The page opens on the **Connection** step, and every step can be opened from the step bar.
+3. Click **Edit source**. The page opens on the **Connection** step, and you can open every step from the step bar.
 4. Change what you need. **Source type** is locked: to move a system to a different type, add a new source.
 5. Click **Save changes**.
 
