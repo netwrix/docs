@@ -15,7 +15,7 @@ or OAuth use their identity provider's password rules instead.
 
 | Type | Applies to | Can be switched off |
 |---|---|---|
-| Default | Any user who doesn't fall under another type or whose type is switched off, and the organization-wide password rules | No |
+| Default | Any user who doesn't fall under another type or whose type is switched off. Default implements the organization-wide password rules. | No |
 | Agent | Users who hold the `AgentPoll` permission. The Agent policy always matches Default and is read-only. | No |
 | Personal | Everyday user accounts | Yes |
 | Service | Accounts used by integrations, such as IT Service Management (ITSM) | Yes |
