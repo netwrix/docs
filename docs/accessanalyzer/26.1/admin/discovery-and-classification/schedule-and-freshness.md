@@ -37,6 +37,8 @@ A run that gives up its capacity this way doesn't fail. It waits for capacity ag
 
 A process that has never collected counts as due, so a new source's first discovery runs before sources that still have time. Time inside a blackout window doesn't count as time the process can run.
 
+A process whose newest run failed retries with the lowest priority, on spare capacity only, until a run succeeds. A source that keeps failing, for example because its credentials are wrong, then can't take capacity from healthy sources. Its **Overdue** and **Behind** warnings still show, and the wait between its retries doesn't change.
+
 For example, a large file server with a 2-day interval and a small one with a 7-day interval share a busy server. As the large server's data nears 2 days old, its next discovery run goes ahead of the small server's, even though the small server's run was waiting first.
 
 A shorter interval asks for more frequent runs, but it can't make a run finish sooner or add capacity. If a source keeps missing its interval, lengthen the interval or add capacity: [change the deployment size](../../install/change-the-deployment-size.md), or [deploy an agent](../../configuration/agents/deploy-agent.md).

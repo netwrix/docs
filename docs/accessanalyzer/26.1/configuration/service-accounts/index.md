@@ -79,7 +79,9 @@ If you change the type after you've started filling in fields, the **Confirm ser
 
 ### The Update Service Account Dialog
 
-If any source uses the account, the **Update service account?** dialog opens before Access Analyzer saves the change. It lists the sources that use the account under **Affected sources**, the first five by name and then a count of the rest, and says that they use the new credentials from then on. When discovery or classification runs of those sources are in progress, the dialog also counts them, and says that the update stops them and starts the stopped runs again afterward.
+If any source uses the account, the **Update service account?** dialog opens before Access Analyzer saves the change. It lists the sources that use the account under **Affected sources**, the first five by name and then a count of the rest, and says that each one uses the new credentials from its next run. When discovery or classification runs of those sources are in progress, the dialog also counts them and says that they finish with the credentials they started with. The update doesn't stop or restart any run.
+
+For example, after you rotate the password of the account that three file servers use, a discovery run already in progress on one of them finishes with the old password, and that source's next run signs in with the new one.
 
 Click **Update service account** to continue, or **Cancel** to leave the account as it was. To follow the runs of an affected source, go to **Discovery > History** and select the source in the **Source** filter. See [Run history](../../admin/discovery-and-classification/history.md#the-history-page).
 

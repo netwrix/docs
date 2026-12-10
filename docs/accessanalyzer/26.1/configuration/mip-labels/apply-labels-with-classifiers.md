@@ -23,7 +23,7 @@ The following steps make the built-in **Credit Cards** classifier apply a label 
 5. Optionally, change the second list, which decides what happens when a file already has a more sensitive label. See [Files that already have a label](#files-that-already-have-a-label).
 6. Click **Save changes**.
 
-A message confirms the save. The next classification run that uses the classifier applies the label to the files it reads. With **Differential scan** on, the default, a run reads only files that changed since classification last read them, so a file it already classified gets the label only when classification reads it again: after the file changes, or on a run with **Differential scan** off. See [Discovery and classification settings](../../admin/discovery-and-classification/settings.md#file-server-classification-settings).
+A message confirms the save. The next classification run that uses the classifier applies the label to the files it reads. While MIP labeling is on, saving a change to a classifier's labels makes each source's next classification run read every file once, even with **Differential scan** on, so files that haven't changed get the label too. The runs after that are differential again. See [When classification reads every file again](index.md#when-classification-reads-every-file-again). See [Discovery and classification settings](../../admin/discovery-and-classification/settings.md#file-server-classification-settings).
 
 The **MIP label** list appears only on a severity that has a rule, and only in **Visual** mode. It offers **No label** and every synced label that classification can apply. To stop applying a label, select **No label** and save.
 

@@ -91,7 +91,7 @@ A dry run runs every check, including whether the label's protection template is
 
 For example, after a dry run with 42 matching files, the tab reads **42 files would be encrypted with Highly Confidential. This was a dry run: no file was encrypted.**
 
-The dry run lists only the files the run reads. With **Differential scan** on, the default, a run reads only the files that changed since classification last read them, so a run with **Differential scan** off previews the files classification already read. See [Discovery and classification settings](../../admin/discovery-and-classification/settings.md#file-server-classification-settings).
+The dry run lists only the files the run reads. While MIP labeling is on, changing the mode makes each source's next classification run read every file once, even with **Differential scan** on, so that run previews every file. See [When classification reads every file again](index.md#when-classification-reads-every-file-again). See [Discovery and classification settings](../../admin/discovery-and-classification/settings.md#file-server-classification-settings).
 
 Encrypting from the tab works while the mode is **Dry run** or **Apply**, and it leaves the mode as it is. [MIP labels tab](../../admin/discovery-and-classification/history.md#mip-labels-tab) describes every outcome the tab lists.
 

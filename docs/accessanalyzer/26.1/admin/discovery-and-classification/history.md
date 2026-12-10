@@ -32,6 +32,8 @@ Click a run's row to open its dialog. The dialog shows the run's status, type, s
 
 Each run lists its steps with a status, a duration, and start and end times. A discovery run has two: **Discovery**, which collects the data, and **Report refresh**, which brings it into the dashboards and reports. A run shows **Post-processing** while its report refresh runs.
 
+When another run of the same source already has a report refresh going, a run's **Report refresh** step joins it instead of starting its own, and ends the way that refresh ends. The run fails if the joined refresh fails, or if it hasn't finished within 6 hours.
+
 ### What Counts as an Object
 
 An object is one item the run counted. What counts depends on the process and the source type.
@@ -135,6 +137,8 @@ Three settings on the **Classification** card of **Settings > Application** cont
 | **Decision traces** | On | When off, the run records findings without a decision view. |
 | **Runs that keep their file list** | 3 | How many of a source's latest classification runs keep their file lists, from 1 to 20. |
 | **Days to keep file lists** | 90 | How long a run keeps its file list, from 7 to 90 days. |
+
+These settings don't apply to a source's newest completed full classification pass, or to any run after it: those runs keep their file lists and findings until they're 90 days old. A differential run lists only the files it read, so the full pass holds the findings of every file that hasn't changed since.
 
 When a run's file list is removed, its totals stay, and the **Files** tab reports **This run's file list was removed**.
 

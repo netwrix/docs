@@ -29,7 +29,7 @@ flowchart LR
 
 A few rules shape when the next run starts:
 
-- **After a failure.** A process waits 1 minute before it starts again after a failed run. The wait doubles with each failure in a row, up to 1 hour, and returns to none after a run that doesn't fail.
+- **After a failure.** A process waits 1 minute before it starts again after a failed run. The wait doubles with each failure in a row, up to 1 hour, and returns to none after a run that doesn't fail. Until a run succeeds, its retries use spare capacity only.
 - **Classification waits for discovery.** A source's classification starts only after one of its discovery runs has ended without failing, because classification picks its files from what discovery found. On a new source, the first classification run starts after the first discovery run.
 - **Capacity.** When the server can't run every process at once, the processes whose data is closest to the end of its refresh interval go first. See [Data freshness](schedule-and-freshness.md#data-freshness).
 - **Blackout windows.** A process with a blackout schedule starts no automatic run inside its windows, and a run in progress pauses for the window. See [Blackout schedules](schedule-and-freshness.md#blackout-schedules).

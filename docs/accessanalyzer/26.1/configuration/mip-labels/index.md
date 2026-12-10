@@ -28,6 +28,19 @@ A label that doesn't encrypt is applied on the next classification run, with no 
 Neither [Pause all sources](../../admin/discovery-and-classification/index.md#pause-all-sources) nor a source's [blackout schedule](../../admin/discovery-and-classification/schedule-and-freshness.md#blackout-schedules) holds label writes. The writes that a classification run queued, and the encryption you start from the **MIP labels** tab, go on through both. Turning MIP labeling off is the only way to stop them: a waiting write that finds labeling off ends without writing the label, and doesn't resume when you turn labeling back on.
 :::
 
+### When classification reads every file again
+
+With **Differential scan** on, the default, classification reads only the files that changed since it last read them, so on its own it would never label a file that hasn't changed. While MIP labeling is on with an authenticated Purview account, a change to what labeling writes makes each source's next classification run read every file once:
+
+- Turning MIP labeling on.
+- Changing whether a label replaces the label a file already has, or the mode for labels that encrypt.
+- Changing the labels a classifier chooses for its severities.
+- A label sync that changes a label's priority, or whether a label is active, can be applied, or protects files.
+
+On a SharePoint Online source, that run downloads every document again. The run after it is differential again. Turning MIP labeling off doesn't force such a run, and neither does an upgrade.
+
+For example, after you add the **Confidential** label to the High severity of a classifier, each source's next classification run reads every file and labels the ones that classifier finds at High, including files that haven't changed in years.
+
 ## Supported sources and file types
 
 Access Analyzer applies labels on **File Server** and **SharePoint Online** sources. Other source types have no classification, so they get no labels.
