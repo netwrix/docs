@@ -28,7 +28,7 @@ Connect Okta so AI Security can read one Okta org's app integrations, their assi
 4. On the **General** tab, in **Client Credentials**, click **Edit**. **Client authentication** is set to **Client secret**. Select **Public key / Private key**.
 5. In the **Public keys** section, **Configuration** shows **Save keys in Okta** selected. Keep it, and click **Add key**.
 6. Choose 2048-bit or 4096-bit (Recommended). Either works. Click **Generate new key**.
-7. Copy the private key into your password manager. Okta shows it once. AI Security accepts it as the JWK or as the PEM. Click **Done**.
+7. Copy the private key into your password manager. Okta shows it once. AI Security accepts it as a JSON Web Key (JWK) or in Privacy-Enhanced Mail (PEM) format. Click **Done**.
 8. Click **Save**.
 9. Under **General Settings**, click **Edit**, clear **Require Demonstrating Proof of Possession (DPoP) header in token requests**, and click **Save**. Okta selects it by default on a new app, and AI Security doesn't send that header yet.
 10. Note the **Client ID** on the **General** tab.

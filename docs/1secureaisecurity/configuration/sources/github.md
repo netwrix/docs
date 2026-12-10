@@ -37,7 +37,7 @@ Connect GitHub so AI Security can read one organization's non-human access: inst
 | Organization permissions | **Self-hosted runners** | Read-only | Self-hosted runners. Required. |
 | Organization permissions | **Personal access tokens** | Read-only | Fine-grained personal access tokens with access to the organization, and their repositories. Required. |
 | Organization permissions | **GitHub Copilot Business** | Read-only | Copilot seats and settings. Optional: without it, Copilot seats are unknown. |
-| Organization permissions | **Organization Copilot metrics** | Read-only | The custom agents, MCP servers, and skills Copilot used, from the usage report. Optional: without it, they are unknown. |
+| Organization permissions | **Organization Copilot metrics** | Read-only | The custom agents, Model Context Protocol (MCP) servers, and skills Copilot used, from the usage report. Optional: without it, they are unknown. |
 | Repository permissions | **Metadata** | Read-only | The repositories the GitHub App is installed on. Required. |
 | Repository permissions | **Administration** | Read-only | Deploy keys on those repositories. Required. |
 | Repository permissions | **Actions** | Read-only | Workflow runs on those repositories. Required. |
@@ -49,7 +49,7 @@ Connect GitHub so AI Security can read one organization's non-human access: inst
 2. Click **New key**. GitHub downloads the private key as a `.pem` file.
 3. Keep the file in your password manager. 1Secure needs its whole contents.
 
-The App ID is shown on the same settings page. Note it.
+The same settings page shows the App ID. Note it.
 
 ### Install the GitHub App on the organization
 
@@ -76,13 +76,13 @@ The App ID is shown on the same settings page. Note it.
 GitHub documents two reads for a classic personal access token only. GitHub's list of what a GitHub App can call doesn't include them:
 
 * The organization audit log, which gives what GitHub Apps, tokens, and the Actions identity did, who installed each GitHub App, and who changed a coding agent's MCP servers. With a GitHub App, these agents show last used dates and no runs, the GitHub Apps name no installer, and those changes name nobody.
-* The classic personal access tokens and SSH keys authorized under SAML single sign-on. With a GitHub App they are unknown, never none.
+* The classic personal access tokens and SSH keys authorized under Security Assertion Markup Language (SAML) single sign-on. With a GitHub App they are unknown, never none.
 
 A GitHub App reads what a classic token can't: the fine-grained personal access tokens with access to the organization, which GitHub lists only to a GitHub App.
 
 ## Connect with a personal access token (classic)
 
-The token acts as you, so use a token from a dedicated account if you can, so that nobody's daily work shares its API rate limit.
+The token acts as you. If you can, use a token from a dedicated account so that nobody's daily work shares its API rate limit.
 
 ### Create the token in GitHub
 
