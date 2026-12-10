@@ -20,6 +20,8 @@ Only an organization administrator can start a scan. Anyone else sees "Only an o
    - A tile is white with **Skipped** where you skipped its permission.
    - A tile is dim where the platform isn't connected, with **No access** or **Needs a license** under its name where its test failed. Hover a tile marked **No access** or **Needs a license** to see why 1Secure won't scan it.
 
+   Where a platform you chose has nothing to read, the step says the scan leaves it out, for example "The scan leaves out Power Platform, as there's nothing to read."
+
    Where a source won't be scanned, the heading says how many will, for example "4 of 6 sources will be scanned", with how many 1Secure is checking beside it, for example "Checking 2 sources".
 2. Where a source is still to connect, read the rows under **Still to connect**. Each row says what is missing and what stays unread. A platform not connected shows **Connect** and the platform's name, for example **Connect Microsoft**. A source whose test failed shows **Fix it**.
 3. Where you skipped a Microsoft permission or a platform, click the link that counts them, for example **2 skipped**, last on the step. A permission's row names it and what granting it adds, for example "Adds the agents built in Copilot Studio to the scan.", with **Grant now**, which opens that permission's card in a window over the step. A platform's row names it, with **Connect** and the platform's name.

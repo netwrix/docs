@@ -35,7 +35,7 @@ Two words in the status table need a definition. A source's activity is the even
 | Running | The scan is reading its sources. A scan also reads **Running** while 1Secure retries a source by itself, or is due to, because the platform slowed the read down. Its time counts from the first start. |
 | First results in, reading activity | The first results are in, and a source's activity is still being read. |
 | Succeeded | Every source was read to the end, even where a source skipped something it couldn't read or had nothing to read. |
-| Partly scanned | At least one source finished, and at least one failed or wasn't started, or a source's read stopped short. A scan with automatic retries reads this only after the retries are spent, stopped, or taken over with something still unread. |
+| Partly scanned | At least one source finished, and at least one failed or wasn't started, or a source's read stopped short. A scan with automatic retries reads this only after the retries are spent, stopped, or taken over with something still unread. Beside the status, the scan names each source that failed, for example "Not read: GitHub". |
 | Failed | No source finished. |
 | Stopped | Someone stopped the scan. |
 | Not run, scanning is disabled | Scanning isn't turned on, so no scan runs. 1Secure recorded the request. |

@@ -46,7 +46,11 @@ A rule the scanner doesn't evaluate can't be changed, and hovering its controls 
 
 ## Alerts tab
 
-The **Alerts** tab lists all AI Security alerts, what triggers each one, and whether this organization receives it. Alerts are grouped as **Agent change**, **Data access**, **Governance**, **Identity lifecycle**, and **Runtime**.
+The **Alerts** tab lists all AI Security alerts, what triggers each one, and whether this organization receives it. Alerts are grouped as **Agent change**, **Data access**, **Governance**, **Identity lifecycle**, and **Runtime**. **Change what we alert on**, on the **Alerts** page, opens this tab.
+
+**Action** sets what happens to an alert. **Off** turns it off. **Log** raises it and lists it on the **Alerts** page.
+
+**Severity** shows the severity the alert is raised at, marked "(default)", or **Varies (default)** where the severity depends on what each alert finds. Choose another severity to raise every alert of that kind at it from the next scan on.
 
 **Roll up** is the period in which repeat alerts of one kind about the same item are combined into one alert. For example, with a roll up of 24 hours, repeats of one kind of alert about the same agent within 24 hours arrive as one alert. An alert raised from an issue shows **Once per issue**, its only choice: AI Security sends it once for each issue.
 
@@ -54,8 +58,9 @@ The **Alerts** tab lists all AI Security alerts, what triggers each one, and whe
 
 1. Select the **Alerts** tab.
 2. Find the alert's row.
-3. Turn the **Enabled** switch on or off to choose whether this organization receives the alert.
-4. In **Roll up**, choose the period.
+3. In **Action**, choose **Off** or **Log**.
+4. In **Severity**, choose a severity, or the one marked "(default)".
+5. In **Roll up**, choose the period.
 
 Each change saves on its own. If a change can't be saved, the row says "This alert couldn't be saved."
 
