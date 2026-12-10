@@ -20,6 +20,12 @@ binaries to use with any Agentless FIM.
 
 ![SystemSettingsAdvanced](/images/changetracker/admin/settings/systemsettingsadvanced.webp)
 
+## User Password Policy
+
+User Password Settings sets password rules for each type of Hub user. See
+[User Password Policy](/docs/changetracker/admin/settingstab/systemsettings/passwordpolicy.md) for
+the policy types, settings, and expiration behavior.
+
 ## Single Sign-On (OIDC)
 
 Change Tracker supports single sign-on through any OpenID Connect (OIDC) identity provider. See
