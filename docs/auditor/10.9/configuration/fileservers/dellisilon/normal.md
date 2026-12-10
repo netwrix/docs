@@ -117,6 +117,12 @@ your cluster.
 | Failed read attempts                                                                     |                                                                                                          |
 | `isi zone zones modify zone1    --audit-failure= create,read`                            | `isi audit settings modify --zone=zone1    --audit-failure=create,read, open`                            |
 
+:::note
+To monitor the same cluster with the Dell PowerScale item that gets data from Netwrix Activity Monitor,
+enable more audit event types on the cluster. See
+[Use with the Dell Isilon/PowerScale item](/docs/auditor/10.9/configuration/fileservers/activitymonitor/dellpowerscale.md#use-with-the-dell-isilonpowerscale-item).
+:::
+
 **Step 7 –** Create the _"netwrix_audit"_ role in your access zone (for example, "zone1") and add
 the required privileges to this role:
 

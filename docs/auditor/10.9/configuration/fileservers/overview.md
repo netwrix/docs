@@ -22,6 +22,7 @@ by Auditor on these supported storage systems.:
 
 - [Dell Data Storage](/docs/auditor/10.9/configuration/fileservers/delldatastorage/overview.md)
 - [Dell Isilon/PowerScale](/docs/auditor/10.9/configuration/fileservers/dellisilon/overview.md)
+- [Dell PowerStore, Dell PowerScale, and Hitachi through Netwrix Activity Monitor](/docs/auditor/10.9/configuration/fileservers/activitymonitor/overview.md)
 - [NetApp Data ONTAP](/docs/auditor/10.9/configuration/fileservers/netappcmode/overview.md)
 - [Nutanix](/docs/auditor/10.9/configuration/fileservers/nutanix/overview.md)
 - [Qumulo](/docs/auditor/10.9/configuration/fileservers/qumulo/overview.md)
@@ -33,6 +34,8 @@ by Auditor on these supported storage systems.:
 State-in-time data collection is supported for files, folders, and shares on Windows-based file
 servers, Dell, and NetApp storage systems, and Nutanix File Servers. Remember to select the
 corresponding option in the data source settings within the monitoring plan.
+
+Auditor doesn't collect state-in-time data for the Dell PowerStore, Dell PowerScale, and Hitachi items that get data from Netwrix Activity Monitor.
 
 ## Sensitive Data
 

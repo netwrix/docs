@@ -94,6 +94,15 @@ Netwrix Auditor supports only CIFS configuration.
 See the [Dell Isilon/PowerScale](/docs/auditor/10.9/configuration/fileservers/dellisilon/overview.md) topic for
 additional information.
 
+#### Dell PowerStore, Dell PowerScale, and Hitachi through Netwrix Activity Monitor
+
+The supported device versions are those that Netwrix Activity Monitor supports. See the
+[Activity Monitor requirements](/docs/activitymonitor/10.2/requirements/activityagent/activityagent.md)
+topic for details. Required Activity Monitor version: {/* TODO: Q2 minimum Activity Monitor version */}
+
+See the [Netwrix Activity Monitor Items](/docs/auditor/10.9/configuration/fileservers/activitymonitor/overview.md)
+topic for additional information.
+
 #### NetApp Data ONTAP
 
 Auditor supports monitoring the following device versions:

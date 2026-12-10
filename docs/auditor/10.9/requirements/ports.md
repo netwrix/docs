@@ -50,6 +50,7 @@ Server and on your target servers.
 - [AD FS Ports](/docs/auditor/10.9/configuration/activedirectoryfederatedservices/ports.md)
 - [Microsoft Entra ID Ports](/docs/auditor/10.9/configuration/microsoft365/microsoftentraid/ports.md)
 - [Dell Data Storage Ports](/docs/auditor/10.9/configuration/fileservers/delldatastorage/ports.md)
+- [Netwrix Activity Monitor Items Ports](/docs/auditor/10.9/configuration/fileservers/activitymonitor/ports.md)
 - [Exchange Ports](/docs/auditor/10.9/configuration/exchange/ports.md)
 - [Exchange Online Ports](/docs/auditor/10.9/configuration/microsoft365/exchangeonline/ports.md)
 - [Group Policy Ports](/docs/auditor/10.9/configuration/grouppolicy/ports.md)
@@ -88,6 +89,7 @@ Server resides (target), allow inbound connections to local 135 TCP port.
 | Dynamic: 49152 -65535               | TCP      | Computers where Netwrix Auditor Server and Netwrix Auditor client are installed | Netwrix Auditor Server | Netwrix Auditor internal components interaction. Allow C:\Program Files (x86)\Netwrix Auditor\Audit Core\NwCoreSvc.exe to use the port.                 |
 | For Managed Service Providers: 443 | TCP      | Netwrix Auditor Server                                                          | Netwrix Partner Portal | Reporting on active MSP licenses                                                                                                                        |
 | - 80 for http - 443 for https      | TCP      | SSRS                                                                            | Netwrix Auditor Server | Reports. If your environment is configured differently, check with your DBA or review the SSRS settings through the Configuration Manager. |
+| 4507                               | TCP      | Servers with Activity Monitor agents                                            | Netwrix Auditor Server | Getting file activity from Activity Monitor agents. See [Netwrix Activity Monitor Items Ports](/docs/auditor/10.9/configuration/fileservers/activitymonitor/ports.md). |
 
 In most environments, Auditor creates the rules automatically and you don't need to open more ports
 to ensure successful data collection.
