@@ -44,7 +44,7 @@ Change Tracker checks the types in the order Admin, Service, Agent, Personal. A 
 type that applies to them and that is switched on. If none applies, the user gets the Default
 policy. A user in several roles therefore gets the strictest policy.
 
-Built-in roles carry their marker permission automatically:
+Built-in roles are read-only and carry their marker permission automatically:
 
 | Built-in role | Policy type |
 |---|---|
@@ -52,8 +52,8 @@ Built-in roles carry their marker permission automatically:
 | Itsm | Service |
 | User, ChangeApprover, LicenseUpdater, ReportAdmin, UserAdmin | Personal |
 
-Change Tracker reapplies the marker permissions of built-in roles at every sign-in, so you can't
-change them.
+Change Tracker reapplies the marker permissions of built-in roles at every sign-in, so the roles
+are read-only and you can't change their policy.
 
 To set the policy of a custom role, see [Set the password policy of a role](#set-the-password-policy-of-a-role).
 
