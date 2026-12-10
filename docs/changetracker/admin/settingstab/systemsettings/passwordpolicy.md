@@ -26,8 +26,8 @@ pre-populated until you save your own.
 
 ### How a user gets a policy type
 
-A user's policy type comes from the roles they hold. Each role should carry only one marker
-permission that selects a type:
+A user's policy type comes from the roles they hold. Each role can carry marker
+permissions that select a type:
 
 | Marker permission | Policy type |
 |---|---|
@@ -36,11 +36,9 @@ permission that selects a type:
 | `AgentPoll` | Agent |
 | `PasswordPolicyPersonal` | Personal |
 
-A role should carry only one of the `PasswordPolicyAdmin`, `PasswordPolicyService`, and
-`PasswordPolicyPersonal` markers. Change Tracker rejects an attempt to add or update a role that
-carries more than one. Earlier versions allowed several, so a role saved in an earlier version can
-still carry more than one. Such a role applies the highest in the order below, and the others have
-no effect.
+A role can carry more than one of the `PasswordPolicyAdmin`, `PasswordPolicyService`, and
+`PasswordPolicyPersonal` markers. Only the highest in the order below applies. To keep the result
+clear, give each custom role no more than one marker.
 
 Change Tracker checks the types in the order Admin, Service, Agent, Personal. A user gets the first
 type that applies to them and that is switched on. If none applies, the user gets the Default
@@ -57,8 +55,7 @@ Built-in roles carry their marker permission automatically:
 Change Tracker reapplies the marker permissions of built-in roles at every sign-in, so you can't
 change them.
 
-A role carries at most one of the Admin, Service, and Personal markers. To set the policy of a
-custom role, see [Set the password policy of a role](#set-the-password-policy-of-a-role).
+To set the policy of a custom role, see [Set the password policy of a role](#set-the-password-policy-of-a-role).
 
 ## Edit the password policies
 
@@ -124,24 +121,20 @@ You need the `RolesManage` permission to edit a custom role. Built-in roles are 
 1. Select **Settings** > **Users**.
 1. Select the **Roles** tab.
 1. Click **Edit** on the custom role.
-1. In the **Password Policy** column, select **Default**, **Personal**, **Service**, or **Admin**.
+1. In the **Permissions** list, select the marker permission for the policy type:
+   `PasswordPolicyAdmin`, `PasswordPolicyService`, or `PasswordPolicyPersonal`.
 1. Click **Update**.
 
-Change Tracker stores the choice as the matching marker permission on the role and removes the other
-two. **Default** removes all three. The marker permissions don't appear in the **Permissions** list,
-so the **Password Policy** dropdown is the only way to set them. Change Tracker rejects a role that
-carries more than one marker.
+To leave a custom role on the Default policy, select none of the marker permissions.
 
 :::note
-The **Agent** policy isn't in the list. It's read-only and applies to users who hold the `AgentPoll`
-permission.
+The **Agent** policy has no marker permission of its own. It applies to users who hold the
+`AgentPoll` permission.
 :::
 
 ## View the policy assigned to a user or role
 
-Select **Settings** > **Users**. The **Password Policy** column on the Users grid shows the policy
-type each user resolves to and is read-only. On the Roles grid, the column shows the policy chosen
-for the role. When that policy type is switched off, the cell also shows the policy that applies, for
-example "Admin (applies as Default: Admin is off in Settings)".
-
-To change the policy a user gets, change the policy of the roles the user holds.
+Select **Settings** > **Users**. The **Password Policy** column on the Users grid and the Roles
+grid shows the policy type each user or role resolves to. The column is read-only. A policy type
+that is switched off doesn't apply, so users who hold its marker permission show the next type that
+applies, or Default.
