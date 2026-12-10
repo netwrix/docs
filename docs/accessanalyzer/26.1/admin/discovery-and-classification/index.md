@@ -3,7 +3,7 @@ title: Discovery and Classification
 description: Each source runs discovery and, for file servers and SharePoint Online, classification on its own. Learn how runs start and how to run, pause, or stop them.
 ---
 
-Every source collects its data through two processes. **Discovery** collects the source's objects and permissions, or its identities, and runs on every source type. **Classification** reads the source's files for sensitive data, and runs on File Server and SharePoint Online sources. Each time a process collects, it makes one run. A run ends with a report refresh, and that refresh is what brings the run's data into the dashboards and reports.
+Every source collects its data through two processes. **Discovery** collects the source's objects and permissions, or its identities, and runs on every source type. **Classification** reads the source's files for sensitive data, and runs on File Server and SharePoint Online sources. Each time a process collects, it makes one run. A run ends with a report refresh, which brings the run's data into the dashboards and reports.
 
 | Source type | Discovery collects | Classification |
 |---|---|---|
