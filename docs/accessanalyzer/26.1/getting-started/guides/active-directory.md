@@ -100,7 +100,7 @@ There's nothing to create or start. With **Enable automatic discovery** on, disc
 
 Click the source's row on the Sources page to follow the run on its **Discovery** card, or go to **Discovery > History** and find the row for the source. The list refreshes on its own and shows the run's **Status** and, under **Progress**, how many users, groups, computers, and managed service accounts it read.
 
-![History page listing discovery and classification runs with their job type, source type, status, progress, and duration](/images/accessanalyzer/26.1/discovery/history.webp)
+![History page listing discovery runs of several sources with their job type, source type, status, progress, duration, and start time](/images/accessanalyzer/26.1/discovery/history.webp)
 
 When collection finishes, the run moves to **Post-processing** while its **Report refresh** step brings the data into the dashboards and reports. Click the run's row to see its two steps, **Discovery** and **Report refresh**. The run reaches **Completed** when the report refresh is done.
 

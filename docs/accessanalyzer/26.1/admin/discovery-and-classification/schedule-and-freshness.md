@@ -49,7 +49,7 @@ The Sources page has a **Freshness** column and a **Freshness** filter:
 |---|---|
 | **Fresh** | Every process with automatic runs on has data within its interval and keeps up with it. |
 | **Overdue** | The data of at least one process is older than its interval. |
-| **Behind** | At least one process keeps finishing past its interval: its newest three runs each reached the reports late, or its runs take longer than the interval itself. |
+| **Behind** | At least one process keeps finishing past its interval: its newest three runs each reached the reports late, or its runs take longer than the interval itself. Runs from before the process was last turned on, or from before an upgrade, don't count as late. |
 | — | Both processes are off. |
 
 **Overdue** takes precedence over **Behind**. The **Freshness** filter offers **Overdue** and **Behind**.

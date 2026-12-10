@@ -128,7 +128,7 @@ On the Sources page, click the source's row to open its dialog. The **Discovery*
 
 To see every run in one list, go to **Discovery > History**. The list refreshes on its own. A discovery run shows **Discover** in the **Job type** column, and a classification run shows **Classify**. The status moves from **Pending** to **Running**, shows **Post-processing** while the run's report refresh brings its data into the dashboards and reports, and ends at **Completed** or **Failed**. If the server is busy with other sources, a run can wait as **Queued · #2** first. The **Progress** and **Duration** columns fill in as the run works.
 
-![History page listing discovery and classification runs with their job type, source type, status, progress, and duration](/images/accessanalyzer/26.1/discovery/history.webp)
+![History page listing discovery runs of several sources with their job type, source type, status, progress, duration, and start time](/images/accessanalyzer/26.1/discovery/history.webp)
 
 For example, to list only this server's runs, select it in the **Source** filter. Click a run's row to see its steps and logs, and click **Open full view** to open the run page.
 

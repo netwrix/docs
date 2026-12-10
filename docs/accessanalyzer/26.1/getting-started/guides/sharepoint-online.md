@@ -115,7 +115,7 @@ There's no scan to create or start. With **Enable automatic discovery** on, disc
 
 Click the source's row on the Sources page to follow the run on its **Discovery** card, or go to **Discovery > History**. The list refreshes on its own, and discovery updates the **Progress** column about every 5 minutes as it reads the tenant. For example, select the tenant in the **Source** filter and **Discover** in the **Job type** filter to list only its discovery runs.
 
-![History page listing discovery and classification runs with their job type, source type, status, progress, and duration](/images/accessanalyzer/26.1/discovery/history.webp)
+![History page listing discovery runs of several sources with their job type, source type, status, progress, duration, and start time](/images/accessanalyzer/26.1/discovery/history.webp)
 
 If the status is **Failed**, click the run's row, click **Open full view**, and check the **Logs** tab. A sign-in error points at the certificate or the app registration. After you fix the cause, click **Run now** on the source's **Discovery** card to run again right away. [Run history](../../admin/discovery-and-classification/history.md) lists every status.
 

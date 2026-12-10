@@ -56,7 +56,7 @@ A dash means the source type has no such process: Active Directory and Entra ID 
 
 Click a source's row to open its dialog. The header shows the source's name, type, and connection. A card for each process follows, then **Recent runs**, which lists the source's newest 10 runs with **View all runs**, and **Details**, which lists the source's settings, including each process's freshness window and blackout schedule and the agent the source runs on.
 
-![Discovery card in the source dialog with the automatic switch, the running state, the current run, data freshness, and the Run now, Pause run, and Stop run buttons](/images/accessanalyzer/26.1/discovery/source-dialog-process.webp)
+![Source dialog of a SharePoint Online source with its Discovery card, showing the automatic switch, the current run, data freshness, and the Run now, Pause run, and Stop run buttons, and the Classification card with a Falling behind alert](/images/accessanalyzer/26.1/discovery/source-dialog.webp)
 
 Each process card shows:
 

@@ -9,7 +9,7 @@ slug: /
 
 Netwrix Access Analyzer is a self-hosted web application that you install on a Linux server you own. It scans your file servers and cloud storage platforms, and shows where sensitive data is stored and who can reach it. It belongs to the data security posture management (DSPM) category of products. [Key concepts](key-concepts.md) defines the terms used throughout.
 
-![Access Analyzer Home page with the navigation sidebar, the Discovery summary tiles, System resources, and the Discovery and classification card](/images/accessanalyzer/26.1/overview/home.webp)
+![Access Analyzer Home page with the navigation sidebar, the Discovery summary tiles, System resources, and the Discovery and classification card with its running, queued, and paused counts and a source falling behind](/images/accessanalyzer/26.1/overview/home.webp)
 
 ## What It Does
 

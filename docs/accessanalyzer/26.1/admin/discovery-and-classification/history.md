@@ -10,7 +10,7 @@ A run is one pass of one process (discovery or classification) over one source. 
 
 Go to **Discovery > History**. The page lists every run, newest first, and refreshes itself while runs are in progress, so a running run's status, progress, and duration update without a reload. The [source dialog](index.md#the-source-dialog) lists a source's newest runs, and its **View all runs** link opens History filtered to that source.
 
-![History page listing discovery and classification runs with their job type, source type, status, progress, and duration](/images/accessanalyzer/26.1/discovery/history.webp)
+![History page listing discovery runs of several sources with their job type, source type, status, progress, duration, and start time](/images/accessanalyzer/26.1/discovery/history.webp)
 
 | Column | What it shows |
 |---|---|
@@ -85,7 +85,7 @@ There's no retry for a run. While automatic runs are on, the process starts its 
 
 **Open full view** in the run dialog, and **View run** in the source dialog, open the run page. Its title names the process and the source, such as **Discovery of Finance file server**, and **Back to history** returns to the History page.
 
-![The Discovery and Report refresh steps of a completed discovery run, above the Logs and Performance tabs](/images/accessanalyzer/26.1/discovery/run-page.webp)
+![Run page of a completed discovery run with its status, type, source, start time, duration, and object count, the Discovery and Report refresh steps, and the Logs and Performance tabs](/images/accessanalyzer/26.1/discovery/run-page.webp)
 
 The page shows the same facts and steps as the run dialog. Click a step to show its own logs and performance. The tabs are:
 

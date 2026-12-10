@@ -7,7 +7,7 @@ Sources are the systems that Access Analyzer connects to and collects from. Each
 
 Manage sources at **Discovery > Sources**. Users with the Viewer role see the same list and source details without the add, import, edit, delete, and run controls; see [Users and roles](../../admin/users.md).
 
-![Top of the Sources page with the Pause all sources switch, the Type, Service account, Labels, and Freshness filters, Import CSV, Add source, and the column headers](/images/accessanalyzer/26.1/sources/list.webp)
+![Sources page listing file server, SharePoint Online, Active Directory, and Entra ID sources with their Discovery, Classification, and Freshness badges, and the Pause all sources switch](/images/accessanalyzer/26.1/sources/list.webp)
 
 ## Source Types
 
@@ -87,7 +87,7 @@ Deleting can't be undone. Access Analyzer stops the source's discovery and class
 
 Select rows with the checkboxes to open the bulk action bar. It shows the number of selected rows, such as **1 selected**, a **Clear** link, and three actions. The selection survives paging but clears when you change the search, filters, or sort order.
 
-![Top of the Sources page with one row selected, showing 1 selected, Clear, and the Attach service account, Update labels, and Delete buttons](/images/accessanalyzer/26.1/sources/list-row-selected.webp)
+![Sources page with one row selected and the bulk action bar showing 1 selected, Clear, Attach service account, Update labels, and Delete](/images/accessanalyzer/26.1/sources/list-row-selected.webp)
 
 - **Attach service account** assigns one service account to the selected sources in one step. See [Attach a service account to several sources](#attach-a-service-account-to-several-sources).
 - **Update labels** edits, removes, or adds labels on every selected source in one list. See [Labels](labels.md#update-labels-on-several-sources).
