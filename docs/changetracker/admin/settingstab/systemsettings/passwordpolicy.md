@@ -26,7 +26,7 @@ pre-populated until you save your own.
 
 ### How a user gets a policy type
 
-A user's policy type comes from the roles they hold. Each role carries an optional marker
+A user's policy type comes from the roles they hold. Each role carries at most one marker
 permission that selects a type:
 
 | Marker permission | Policy type |
@@ -35,6 +35,11 @@ permission that selects a type:
 | `PasswordPolicyService` | Service |
 | `AgentPoll` | Agent |
 | `PasswordPolicyPersonal` | Personal |
+
+A role can carry only one of the `PasswordPolicyAdmin`, `PasswordPolicyService`, and
+`PasswordPolicyPersonal` markers. Change Tracker rejects an attempt to add or update a role that
+carries more than one. A role that already carries several, for example one saved before this
+restriction, applies the highest in the order below, and the others have no effect.
 
 Change Tracker checks the types in the order Admin, Service, Agent, Personal. A user gets the first
 type that applies to them and that is switched on. If none applies, the user gets the Default
