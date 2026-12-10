@@ -19,8 +19,8 @@ It gives the same evidence as [Microsoft Defender for Endpoint](/docs/1secureais
 
 ## Create the API client in CrowdStrike Falcon
 
-1. Select **Support and resources > Resources and tools > API clients and keys**.
-2. Click **Add new API client**.
+1. Select **Support and resources > Client Management > API clients**.
+2. Click **Create API client**.
 3. Enter a name, for example "1Secure AI Security".
 4. Grant Read on **Hosts**, **Falcon Discover**, and **Zero Trust Assessment**, and Read and Write on **NGSIEM**.
 5. Grant no other Write scope, unless you turn on the account read. The account read needs three real time response scopes, described in [Read which account each AI tool signed in with](#read-which-account-each-ai-tool-signed-in-with).
@@ -179,7 +179,7 @@ Running a script is a real time response administrator command, so the option ne
 
 ### Turn on the account read
 
-1. In the Falcon console, select **Support and resources > Resources and tools > API clients and keys**, and add the three real time response scopes in the table that follows these steps to the API client.
+1. In the Falcon console, select **Support and resources > Client Management > API clients**, and add the three real time response scopes in the table that follows these steps to the API client.
 2. In each platform's response policy, under **Host setup and management > Response policies**, turn on **Real time response** and **Custom scripts** for the host groups to read.
 3. In AI Security, select the CrowdStrike Falcon row on **Sources**, and turn on **Collect the account each AI tool signed in with**.
 4. Read the statement. To also list each host read and its outcome, select **Also list each device**.
@@ -230,4 +230,4 @@ A scan that reads to the end lists what it couldn't read as skipped items, and i
 
 * AI Security stores the three values encrypted when you click **Connect** and never shows them again.
 * AI Security sends the secret only to the token endpoint of the cloud the base URL names, and the token only to that same host. The base URL must be a crowdstrike.com or crowdstrike.mil address over https.
-* To revoke access, delete the API client, or reset its secret, under **API clients and keys**. To stop the account read alone, turn its switch off and remove the three real time response scopes.
+* To revoke access, delete the API client, or reset its secret, under **Client Management > API clients**. To stop the account read alone, turn its switch off and remove the three real time response scopes.

@@ -8,7 +8,7 @@ sidebar_position: 7
 
 The Sources page lists the platforms you connect and the scans that read them. Use it to connect a platform, test a connection, start a scan, and see what each source still needs.
 
-![Sources page with the Connected, Not detected yet, Not visible, and Needs attention cards, the status filters, and the platform rows with Scan now](/images/1secureaisecurity/pages/sources-page.webp)
+![Sources and scans page with the Sources and Scans tabs, the Connected, Shadow AI signals, and Needs attention cards, the search box and status filters, and the platform rows with Scan now](/images/1secureaisecurity/pages/sources-page.webp)
 
 ## Sources tab
 

@@ -47,8 +47,7 @@ The Purview audit log and Security Copilot read with this registration too. Secu
 |-------|------|----------|--------------------------|------------|
 | AI Reader | Entra directory role | Read-only | Lists Copilot Studio and Agent Builder agents and their environments. | The Copilot Studio test fails and nothing is read. |
 | Application user in each environment | Dataverse application user | Read-only | Lets 1Secure sign in to each environment's Dataverse. The user can do only what its roles allow. | Flows are listed from the tenant inventory only, and agents' reach reads as unknown. |
-| Agent Viewer | Dataverse security role | Read-only | Reads the agents' knowledge sources. | Reach reads as unknown. |
-| 1Secure Flow Reader | Dataverse security role that 1Secure creates, with Read on flows, connection references, connectors, users, agents, teams, and flow runs | Read-only | Reads flows, their connectors, owners, and run history, and who each agent is shared with. | Run history and sharing aren't read, and unused flows can't be told apart. |
+| 1Secure Flow Reader | Dataverse security role that 1Secure creates, with Read on flows, connection references, connectors, users, agents, teams, and flow runs | Read-only | Reads flows, their connectors, owners, and run history, and each agent's knowledge and who it's shared with. | Agent knowledge, run history, and sharing aren't read, and unused flows can't be told apart. |
 | System Administrator on the application user | Dataverse security role | Read via a privileged right | Nothing. Microsoft's admin API leaves it in place, as [The privileged rights](#the-privileged-rights) explains. | Nothing. You can trim it. |
 | Power Platform management application | Power Platform tenant registration | Read via a privileged right | Lists every environment and its Dataverse address, and reads the data policies and tenant isolation at every scan. | Policies come only from the dated copy, and new environments aren't found. |
 | Power Platform policy copy | A one-time read with your sign-in; nothing is held | Read-only | Reads the data policies and tenant isolation once, and keeps them with the date. | Data policies and tenant isolation read as unknown. |
@@ -86,7 +85,7 @@ Azure RBAC, Azure AI Foundry, Logic Apps, and Bot Service read with these rights
 
 Each of these is used for a read. What Microsoft lets the right do is wider than that read, and Microsoft offers no narrower right that makes the same read.
 
-- **System Administrator on the application user.** Microsoft lets it read and change everything in the environment's Dataverse. 1Secure doesn't use it for any read. Where the administrator who adds 1Secure to an environment isn't a System Administrator there, 1Secure adds itself through the Power Platform admin API, which always makes the application user with System Administrator and takes no other role. 1Secure then gives it Agent Viewer and 1Secure Flow Reader, which carry every read, and can't remove a role from itself. You can trim it with nothing lost.
+- **System Administrator on the application user.** Microsoft lets it read and change everything in the environment's Dataverse. 1Secure doesn't use it for any read. Where the administrator who adds 1Secure to an environment isn't a System Administrator there, 1Secure adds itself through the Power Platform admin API, which always makes the application user with System Administrator and takes no other role. 1Secure then gives it 1Secure Flow Reader, which carries every read, and can't remove a role from itself. You can trim it with nothing lost.
 - **Power Platform management application.** Microsoft gives the registration the same rights as a Power Platform tenant administrator, and they can't be narrowed. It is the only way an app lists every environment and reads the data policies at every scan, because no directory role opens the environment list to an app.
 - **Sites.Selected with full control on each approved site.** Microsoft lets full control read and change the site's content and permissions. Reading a site's own permissions needs full control on that site, and Microsoft offers no read role for that list.
 - **Sites.FullControl.All.** Microsoft lets it read and change the content and permissions of every site. Microsoft accepts no other application permission for reading a site's permissions, so Selected sites is the narrower choice, one site at a time.
@@ -94,21 +93,22 @@ Each of these is used for a read. What Microsoft lets the right do is wider than
 
 ## Rights you can remove
 
-Two rights can go with nothing lost. Two can go with the loss of what they read. The steps follow each right.
+Three rights can go with nothing lost. Two can go with the loss of what they read. The steps follow each right.
 
-1. **System Administrator on the application user: nothing lost.** Agent Viewer and 1Secure Flow Reader carry every read. Repeat these steps in each environment the product names as added through the admin API.
+1. **System Administrator on the application user: nothing lost.** 1Secure Flow Reader carries every read. Repeat these steps in each environment the product names as added through the admin API.
    1. In the Power Platform admin center, open **Environments** and the environment.
    2. Open **Settings > Users + permissions > Application users**, and select 1Secure.
-   3. Select **Edit security roles**, clear System Administrator, keep Agent Viewer and 1Secure Flow Reader, and click **Save**.
+   3. Select **Edit security roles**, clear System Administrator, keep 1Secure Flow Reader, and click **Save**.
 2. **The delegated permissions on the enterprise application: nothing lost.** 1Secure keeps no token from them, as [Your sign-in](#your-sign-in) says. The next **Let 1Secure do it** asks you to consent again.
    1. In the Microsoft Entra admin center, open **Entra ID > Enterprise apps**, then the 1Secure application, "Netwrix 1Secure AI Security". A connection test of a Microsoft source also shows it, as "Tested as the app" and the name.
 
    2. Open **Permissions**, and revoke only the rows of type **Delegated**.
    3. Keep every row of type **Application**.
-3. **Sites.FullControl.All: site permissions go unread.** Site permissions are read at every scan. After you remove it, the next SharePoint test warns that they are unreadable, and they are read only on sites granted one at a time with Selected sites, as [SharePoint Online](/docs/1secureaisecurity/configuration/sources/sharepoint-online.md) describes. It isn't one of the eighteen permissions of the consent, which are the Graph application permissions in the tables on this page other than Sites.FullControl.All, so a new consent doesn't add it back. It is added again only when you choose **All sites** for SharePoint.
+3. **Agent Viewer on the application user: nothing lost.** 1Secure no longer gives this role, and it reads only the agents 1Secure owns, which is none. An environment added earlier may still hold it. To remove it, follow step 1 and clear Agent Viewer instead.
+4. **Sites.FullControl.All: site permissions go unread.** Site permissions are read at every scan. After you remove it, the next SharePoint test warns that they are unreadable, and they are read only on sites granted one at a time with Selected sites, as [SharePoint Online](/docs/1secureaisecurity/configuration/sources/sharepoint-online.md) describes. It isn't one of the eighteen permissions of the consent, which are the Graph application permissions in the tables on this page other than Sites.FullControl.All, so a new consent doesn't add it back. It is added again only when you choose **All sites** for SharePoint.
    1. In the Microsoft Entra admin center, open **Entra ID > Enterprise apps**, then the 1Secure application.
    2. Open **Permissions**, select the **Application** row Sites.FullControl.All, and click **Revoke permission**.
-4. **Power Platform management application: policies and new environments go unread.** Read the Power Platform policies once from the **Power Platform policies** card first, so a dated copy exists. After you remove the application, the policies aren't refreshed and new environments aren't found. Sign in to PowerShell as a Power Platform administrator with the Power Platform administration module, and run the following commands.
+5. **Power Platform management application: policies and new environments go unread.** Read the Power Platform policies once from the **Power Platform policies** card first, so a dated copy exists. After you remove the application, the policies aren't refreshed and new environments aren't found. Sign in to PowerShell as a Power Platform administrator with the Power Platform administration module, and run the following commands.
 
    ```powershell
    Add-PowerAppsAccount
@@ -116,7 +116,7 @@ Two rights can go with nothing lost. Two can go with the loss of what they read.
    Remove-PowerAppManagementApp -ApplicationId <the application (client) ID of the Netwrix application>
    ```
 
-You can't remove Reader, Foundry User, AI Reader, Agent Viewer, 1Secure Flow Reader, or any Graph read permission without breaking the reads they serve. You can narrow Foundry User to fewer Foundry accounts.
+You can't remove Reader, Foundry User, AI Reader, 1Secure Flow Reader, or any Graph read permission without breaking the reads they serve. You can narrow Foundry User to fewer Foundry accounts.
 
 ## Your sign-in
 

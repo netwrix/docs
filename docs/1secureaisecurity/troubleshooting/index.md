@@ -26,7 +26,7 @@ A test reads the first thing a scan reads, with the stored credential. Its outco
 |--------------|---------------|------------|
 | The credential works. | The credential works and reaches what the scan reads first. | Nothing. Read any warning on the card as well. |
 | [platform] refused part of the read. Grant the permissions below and test again. | Part of what the scan reads was refused. The test lists each missing permission under the sentence. Where it has none to list, the sentence reads "The credential works, but [platform] refused part of what the scan reads." | Grant each listed permission, or the one the connector page names for this platform, then test again. |
-| Agent details not read. Use **Grant with my sign in** on the Power Platform line. | The test read the Copilot Studio agents, and an environment doesn't admit the app as an application user. | On the Power Platform line of the **Sources** page, select **Grant with my sign in**, or use **Let 1Secure do it** on the "Power Platform application users" card in the Microsoft Copilot Studio drawer. |
+| Agent details not read. Grant 1Secure access to the environment on the Power Platform line. | The test read the Copilot Studio agents, and an environment doesn't admit the app as an application user. | On the Power Platform line of the **Sources** page, grant 1Secure access to the environment, or use **Let 1Secure do it** on the "Power Platform application users" card in the Microsoft Copilot Studio drawer. |
 | Your tenant consented to an older permission list. Reconnect with Microsoft to grant the rest. | The source is connected with Microsoft, and the registration asks for a permission your tenant has not consented to, for example one added since you connected. The permissions are named under it. | Open the Microsoft Entra ID source, click **Sign in with Microsoft** again and accept the permissions, then test again. |
 | The app registration doesn't ask for a permission this platform needs. | The source is connected with Microsoft, and a permission a platform needs wasn't granted by the consent, because the registration doesn't ask for it. The line under it says "The registration doesn't ask for [permissions]. Its owner adds them with admin consent." Signing in again grants nothing more, so no **Reconnect** is offered. | Ask the registration's owner to add the permissions it names, then test again. |
 | No credential is stored for this source. | No credential is stored for this source. | Open the source, click **Edit** and enter its settings. |
@@ -80,16 +80,16 @@ These sentences appear when you come back from the first Microsoft sign-in of **
 
 | What you see | What to do |
 |--------------|------------|
-| Microsoft didn't grant the permissions, so nothing was connected. If you canceled, sign in with Microsoft again. If Microsoft said an administrator must approve, a Global Administrator or Privileged Role Administrator must sign in. | Sign in again, as a Global Administrator or Privileged Role Administrator. |
+| Microsoft didn't grant the permissions, so nothing was connected. If you canceled, sign in with Microsoft again. If Microsoft said an administrator must approve, a Global Administrator or Privileged Role Administrator must sign in. | Sign in again, as a Global Administrator. |
 | Nothing connected because this tenant has no Defender for Endpoint. Use an app registration without it. | Click **Use an app registration instead** and connect your own app registration with the Microsoft Graph permissions only. Microsoft's own answer is under **Technical details**. |
-| Nothing connected. Ask a Global Administrator or Privileged Role Administrator to grant this. | Ask a Global Administrator of your directory to sign in to 1Secure and connect Microsoft. A technician of a service provider who signs in through delegated administration can't connect yet. |
+| Nothing connected. Ask a Global Administrator or Privileged Role Administrator to grant this. | Ask a Global Administrator or Privileged Role Administrator of your directory to sign in to 1Secure and connect Microsoft. A technician of a service provider who signs in through delegated administration can't connect yet. |
 | Request sent to your administrators. Return to Sources once approved. | Wait for an administrator to approve, then open **Sources**. |
 | The app is disabled. Ask an administrator to set Enabled for users to sign in. | Ask an administrator to turn the app back on, then sign in again. |
 | "Nothing connected because of a fault on our side. Send the Technical details to Netwrix Support." | Contact Netwrix Support with the **Technical details**. |
 | Nothing connected because you aren't assigned to the app. Ask an administrator to assign you. | Ask an administrator to assign you to the app, or to sign in themselves. |
 | Conditional Access blocked the sign in. Ask your administrator which device or place is allowed. | Sign in again from a device or location the policy allows. |
 | Nothing connected because a needed service is missing. Use an app registration without it. | Click **Use an app registration instead** and leave out the permissions of the service **Technical details** names. |
-| Nothing connected because your tenant blocks user consent. Ask a Global Administrator or Privileged Role Administrator. | Ask a Global Administrator of your directory to sign in to 1Secure and connect Microsoft. |
+| Nothing connected: your tenant blocks user consent. Ask a Global Administrator or Privileged Role Administrator. | Ask a Global Administrator or Privileged Role Administrator of your directory to sign in to 1Secure and connect Microsoft. |
 | Nothing connected: this tenant has no [service]. Connect with an app registration instead. | Click **Use an app registration instead** and leave out that service's permissions. Microsoft refused the sign-in because the tenant doesn't have the service the page names: Dynamics 365, Power Apps, or Azure Service Management. |
 | Nothing connected. 1Secure connects to the worldwide Microsoft cloud only. | The account belongs to another Microsoft cloud, such as a government or China cloud. Sign in with an account of the worldwide cloud. |
 | Nothing connected because your account isn't in this tenant. Guests enter the tenant domain first. | Sign in with an account of the directory you mean to connect. A guest account types the tenant's domain first. |
@@ -112,7 +112,7 @@ These sentences appear when you come back from the first Microsoft sign-in of **
 | Not connected because sign in started in another tab. Sign in with Microsoft again from Sources. | Start again in one browser tab. |
 | Consent was revoked in Microsoft. Sign in with Microsoft again. | Open Microsoft Entra ID on **Sources** and click **Sign in with Microsoft** again. |
 | Your browser blocked the sign in window. Allow pop-ups for this site, then try again. | Allow pop-ups for this site, then try again. |
-| The account that consented doesn't hold a role approved for it. Sign in as a Global Administrator or Privileged Role Administrator and try again. | Sign in as a Global Administrator or Privileged Role Administrator, with the role active rather than only eligible. |
+| The account that consented doesn't hold a role approved for it. Sign in as a Global Administrator or Privileged Role Administrator and try again. | Sign in as a Global Administrator, with the role active rather than only eligible. |
 | The 1Secure registration doesn't hold RoleManagement.Read.Directory in this directory, so the roles of the account that consented couldn't be read and the consent wasn't recorded. Start again from Sources in a few minutes. | Wait a few minutes, then start again from **Sources**. |
 | Microsoft Graph didn't answer the read of the roles of the account that consented, so the consent wasn't recorded. Start again from Sources in a few minutes. | Wait a few minutes, then start again from **Sources**. |
 | Microsoft's sign in answer didn't name the account, so the consent wasn't recorded. Start again from Sources. | Start again from **Sources**. |
@@ -125,7 +125,7 @@ These sentences appear when you come back from the first Microsoft sign-in of **
 
 Where Microsoft didn't sign the administrator in, the sentence can name Microsoft's error code in brackets. The page also shows Microsoft's own answer under **Technical details**. A refusal with a code that has no sentence of its own keeps the general sentence and adds "Microsoft error code: [code]" after it.
 
-Where an administrator's approval is needed, because you aren't an administrator or the tenant blocks people from consenting to apps, a Global Administrator of your directory signs in to 1Secure and connects Microsoft. A technician of a service provider who signs in through delegated administration can't connect yet, so your own Global Administrator connects.
+Where an administrator's approval is needed, because you aren't an administrator or the tenant blocks people from consenting to apps, a Global Administrator or Privileged Role Administrator of your directory signs in to 1Secure and connects Microsoft. A technician of a service provider who signs in through delegated administration can't connect yet, so your own Global Administrator or Privileged Role Administrator connects.
 
 ### Microsoft Entra AI Reader role
 
@@ -149,13 +149,14 @@ These sentences appear when 1Secure assigns Reader on your subscriptions and Fou
 |--------------|------------|
 | The administrator didn't accept the permission, so Azure Reader wasn't granted. Everything else keeps working. | Grant again and accept the permission. |
 | Microsoft returned no sign in, so Azure Reader wasn't granted. Start again from Sources. | Start again from **Sources**. |
-| A subscription: your account isn't Owner or User Access Administrator here, so it was skipped. | Sign in with an account that holds Owner or User Access Administrator on that subscription. |
+| A subscription: your account isn't Owner, User Access Administrator, or Role Based Access Control Administrator here, so it was skipped. | Sign in with an account that holds Owner, User Access Administrator, or Role Based Access Control Administrator on that subscription. |
 | A subscription: Azure didn't accept the assignment, so it was skipped. Try again. | Grant again and select that subscription. If it fails again, contact Netwrix Support. |
-| A project: your account isn't Owner or User Access Administrator on this project, so Foundry User wasn't assigned. | Ask an owner of the project to assign Foundry User, as steps 9 to 11 of [Azure AI Foundry](/docs/1secureaisecurity/configuration/sources/azure-ai-foundry.md) describe. |
+| A project: your account isn't Owner, User Access Administrator, or Role Based Access Control Administrator on this project, so Foundry User wasn't assigned. | Ask an owner of the project to assign Foundry User, as steps 9 to 11 of [Azure AI Foundry](/docs/1secureaisecurity/configuration/sources/azure-ai-foundry.md) describe. |
+| A subscription or a project: sign in with multifactor authentication, then grant again. | Azure refused the assignment because the sign-in had no multifactor authentication. Click **Grant again**, and complete the multifactor prompt Microsoft shows. |
 | A project: Azure didn't accept the Foundry User assignment, so it was skipped. Try again. | Grant again and select that project. If it fails again, contact Netwrix Support. |
 | Your account sees no Azure subscriptions in this directory. | Sign in with an account that can see the subscriptions to cover. |
 | Your account sees no Azure subscriptions in this directory, so Azure Reader wasn't granted. | Sign in with an account that can see the subscriptions to cover. |
-| Azure Reader wasn't granted: your account isn't Owner or User Access Administrator on any subscription it sees. Sign in with one that is. | Sign in with an account that holds Owner or User Access Administrator on the subscriptions. |
+| Azure Reader wasn't granted: your account isn't Owner, User Access Administrator, or Role Based Access Control Administrator on any subscription it sees. Sign in with one that is. | Sign in with an account that holds Owner, User Access Administrator, or Role Based Access Control Administrator on the subscriptions. |
 | Azure didn't accept the Reader assignments, so Azure Reader wasn't granted. Try again in a few minutes. | Try again in a few minutes. |
 | Microsoft Graph didn't let 1Secure read its app in this directory, so Azure Reader wasn't granted. Select Sign in with Microsoft for this directory again, then try again. | Open Microsoft Entra ID on **Sources**, click **Sign in with Microsoft** again, then try again. |
 | Microsoft didn't let 1Secure sign in to the directory ([error]), so Azure Reader wasn't granted. Select Sign in with Microsoft for this directory again, then try again. | Open Microsoft Entra ID on **Sources**, click **Sign in with Microsoft** again, then try again. |
@@ -236,9 +237,9 @@ These sentences can appear on any permission's line or card.
 
 | What you see | What to do |
 |--------------|------------|
-| The Microsoft sign in window closed before it finished. Ask a Global Administrator or Privileged Role Administrator to select [button]. | Ask a Global Administrator or Privileged Role Administrator to click the button the sentence names, **Let 1Secure do it** or **Finish Power Platform setup**. |
+| The Microsoft sign in window closed before it finished. Ask a Global Administrator to select [button]. | Ask a Global Administrator to click the button the sentence names, **Let 1Secure do it** or **Finish Power Platform setup**. |
 | The grant was made, and Microsoft takes a few minutes to apply it, so it isn't recorded yet. Select Test again shortly. | Wait a few minutes, then click **Test again**. |
-| Microsoft can take minutes to apply a role. You can continue while 1Secure checks. | Wait, or carry on. 1Secure tests again by itself for a few minutes. This shows on a permission's line of the **Connect Microsoft** step while the granted role applies, and the line reads **Applying**. |
+| Microsoft can take minutes to apply a role. You can continue while 1Secure checks. | Wait, or continue. 1Secure tests the sources it opens again for a short while. This shows on a permission's line of the **Connect Microsoft** step while the granted role applies, and the line reads **Applying**. |
 | Entra ID isn't connected with a Microsoft sign in here, so there is nothing to finish. | The Microsoft sign in isn't offered here. Grant the permission yourself, as **Do it yourself** on the card describes. |
 
 On a permission's line or card, a sentence from [First sign-in](#first-sign-in) that ends "so nothing was connected" ends instead with that permission's ending:
@@ -434,6 +435,7 @@ A platform that refuses a read with no pair of its own names who refused and wha
 | Which apps hold a grant on each SharePoint site. | Approve the site on the Sites tab of the SharePoint Online source, or choose All sites on the SharePoint site permissions card. |
 | The app grants on SharePoint sites, because Microsoft didn't answer. | Scan again, and check the Microsoft 365 service health dashboard if it keeps failing. |
 | The app grants on the remaining SharePoint sites, because Microsoft stopped answering partway. | Wait for the next scan, which reads them again. |
+| The rest of the app grants on some SharePoint sites, because those sites hold more grants than the scanner reads in one scan, so the issues already found on those sites aren't closed. | None. |
 | App grants and sharing on 2 SharePoint sites, because SharePoint refused the scanner. The count is the scan's own. | Check these sites aren't locked in the SharePoint admin center. |
 | App grants and sharing on 2 SharePoint sites, because 1Secure has no access there. The count is the scan's own. | Approve these sites on the Sites tab of the SharePoint Online source, or choose All sites on the SharePoint site permissions card. |
 | The app grants on the SharePoint sites that refused the scanner. | Check in SharePoint that those sites aren't locked or restricted. |
@@ -501,10 +503,16 @@ The fix is the same for each: wait for the next scan, which reads the same days 
 | The name of the role with the id [id], because its role definition was deleted or is out of the scanner's reach. | Check Access control (IAM) on the subscription for role assignments whose role shows as unknown, and remove them if the role was deleted. |
 | The name of a role that role assignments hold, because its role definition was deleted or is out of the scanner's reach. | The same as the previous row. Several such roles are one entry, and its details count them and name their ids. |
 | Some Logic Apps workflows or their run history. | Give the app registration the Reader role on each subscription that holds Logic Apps. |
+| Some Logic Apps workflows or their run history, because Azure answered with an error or didn't answer. | Wait for the next scan, which reads it again. |
+| Some Logic Apps workflows or their run history, because Azure asked the scanner to slow down. | Wait for the next scan, which reads it again. |
+| Some Logic Apps workflows or their run history, because Azure answered with an error the scanner didn't expect. | Scan again, and if it fails again, send the support details to Netwrix Support. |
 | Who changed the Logic Apps agent workflows in a subscription, from the activity log. | Give the app registration the Reader or Monitoring Reader role on the subscription. |
 | Some Azure Bot Service bots or their channels. | Give the app registration the Reader role on each subscription that holds bots. |
+| Some Azure Bot Service bots or their channels, because Azure answered with an error or didn't answer. | Wait for the next scan, which reads it again. |
+| Some Azure Bot Service bots or their channels, because Azure asked the scanner to slow down. | Wait for the next scan, which reads it again. |
+| Some Azure Bot Service bots or their channels, because Azure answered with an error the scanner didn't expect. | Scan again, and if it fails again, send the support details to Netwrix Support. |
 | Who changed the Azure Bot Service bots, their channels and connections in a subscription, from the activity log. | Give the app registration the Reader or Monitoring Reader role on the subscription. |
-| The tenant's Power Platform data policies and cross tenant isolation setting. | On the Power Platform application user line of Connect Microsoft, select **Grant with my sign in**, or make the 1Secure registration a Power Platform management application yourself. |
+| The tenant's Power Platform data policies and cross tenant isolation setting. | On the Power Platform application user line of Connect Microsoft, grant the access, or make the 1Secure registration a Power Platform management application yourself. |
 | The cloud flows in an environment whose address isn't a Microsoft address the scanner trusts. | If this environment is in a sovereign Microsoft cloud, send the support details to Netwrix Support. |
 | The list of Power Platform environments, so only those named in the source's settings are read. | Make the 1Secure registration a Power Platform management application, or name each environment in the source's settings. |
 | The cloud flows in an environment where the scanner isn't an application user. | Add the app registration as an application user in each environment with a role that reads flows. Environments that refused alike are one entry, and the line names each after what wasn't read, for example "2 environments refused the scanner: a and b." |
@@ -518,20 +526,20 @@ The fix is the same for each: wait for the next scan, which reads the same days 
 | Who owns each cloud flow, so owners show as Dataverse identifiers. | Give the 1Secure registration user Read on the User table in each environment. |
 | Cloud flow run history in an environment, so no flow there is reported as unused. | Give the 1Secure registration user Read on the Flow Run table, or turn on run history in Dataverse for the environment. |
 | Who else can edit or share each cloud flow, so each flow shows only its primary owner. | Scan again, and if it happens again, send the support details to Netwrix Support. |
-| Who else can edit or share the cloud flows past the number a scan asks about. | None. |
+| Who else can edit or share the cloud flows past a scan's limit, so those keep what an earlier scan read. | None. |
 | An environment's Dataverse address or the tenant isolation setting, which shows as unknown. | Scan again, and if it happens again, send the support details to Netwrix Support. |
 | The Copilot Studio agents in this tenant, because the 1Secure registration doesn't hold the AI Reader role. | In the Microsoft Entra admin center, open Roles and administrators, then AI Reader, and assign the role to the 1Secure registration. |
 | Part of the Copilot Studio inventory, because a query answered unexpectedly. | Scan again, and if it happens again, send the support details to Netwrix Support. |
 | [count] more [Copilot Studio agents, Power Platform environments or Power Automate flows], past the most one scan lists. The count is the scan's own, and reads More where Microsoft gave none. | Scan again, and if it happens again, send the support details to Netwrix Support. |
-| The knowledge sources of the Copilot Studio agents in a Power Platform environment. | On the Power Platform line of the Sources page, select **Grant with my sign in**. |
-| The instructions, knowledge, and tools of the Copilot Studio agents in an environment, because 1Secure can't read them there. | On the Power Platform line of the Sources page, select **Grant with my sign in** again. |
+| The knowledge sources of the Copilot Studio agents in a Power Platform environment. | On the Power Platform line of the Sources page, grant 1Secure access to the environment. |
+| The instructions, knowledge, and tools of the Copilot Studio agents in an environment, because 1Secure can't read them there. | On the Power Platform line of the Sources page, grant 1Secure access to the environment again. |
 | Copilot Studio agents, because Copilot Studio isn't set up on the tenant. | Nothing to do unless you use Copilot Studio. Then grant Power Platform access and test again. |
-| Who the owners and creators of the Copilot Studio agents in an environment are in the directory. | Give the 1Secure registration user in that environment Read on the User table. |
-| Who the Copilot Studio agents in an environment are shared with. | Give the 1Secure registration user in that environment Read on the Agent table (bot), at Business Unit level or deeper. |
-| Who the Copilot Studio agents in an environment are shared with, because the security role of the 1Secure registration user there lacks a privilege the read needs. | On the Power Platform line of the Sources page, select **Grant with my sign in** again. |
-| Which Microsoft 365 group or Teams team stands behind each Copilot Studio agent shared with a team in an environment. | Give the 1Secure registration user in that environment Read on the Team table. |
+| Who the owners and creators of the Copilot Studio agents in an environment are in the directory. | On the Power Platform line of the Sources page, grant 1Secure access to the environment again. |
+| Who the Copilot Studio agents in an environment are shared with. | On the Power Platform line of the Sources page, grant 1Secure access to the environment again. |
+| Who the Copilot Studio agents in an environment are shared with, because the security role of the 1Secure registration user there lacks a privilege the read needs. | On the Power Platform line of the Sources page, grant 1Secure access to the environment again. |
+| Which Microsoft 365 group or Teams team stands behind each Copilot Studio agent shared with a team in an environment. | On the Power Platform line of the Sources page, grant 1Secure access to the environment again. |
 | The names and member counts of the Microsoft 365 groups and Teams teams Copilot Studio agents are shared with, because the app registration lacks GroupMember.Read.All. | In the Microsoft Entra admin center, open App registrations, the 1Secure registration, then API permissions, and add GroupMember.Read.All as an application permission and grant admin consent. Group.Read.All covers this read too. |
-| Who the Copilot Studio agents in an environment are shared with, past the number a scan asks about. | None. |
+| Who the Copilot Studio agents past a scan's limit are shared with, so those keep what an earlier scan read. | None. |
 | The environment of some Copilot Studio agents, so those with no knowledge source show unknown reach. | Make the 1Secure registration a Power Platform management application so the environment is named. |
 | The AI tools on your machines, because Defender refused the read. | Check that Defender for Endpoint is licensed and onboarded, and that ThreatHunting.Read.All is granted. |
 | The AI tools on devices, because Defender for Endpoint isn't licensed or onboarded. | To see the AI tools on devices, onboard them to Microsoft Defender for Endpoint. |
@@ -609,7 +617,7 @@ The fix is the same for each: wait for the next scan, which reads the same days 
 | When each Okta API token and service app was last used, because this scan skipped the System Log. | None. |
 | The people and groups assigned to each Okta app, because this scan skipped assignments. | None. |
 | The Okta app, user, or API token [item]. | Check that app, user, or API token in Okta, then scan again. |
-| The members of this GitHub organization, so its agents and owners aren't listed. | Connect a classic personal access token with read:org owned by an organization owner. |
+| The members of this GitHub organization, so its agents and owners aren't listed. | Connect a classic personal access token owned by an organization owner. |
 | Part of this GitHub organization, because GitHub slowed the scanner down. | Wait for the next scan, which reads it again. |
 | One GitHub read, because GitHub retired the API version the scanner uses. | Send the support details to Netwrix Support, because 1Secure needs an update. |
 | The organization's default repository permission and two factor requirement. | Grant the token admin:org. |
@@ -623,7 +631,7 @@ The fix is the same for each: wait for the next scan, which reads the same days 
 | The Copilot seats in this GitHub organization. | Grant read:org or manage_billing:copilot to a token owned by an organization owner. |
 | The Copilot seats in this GitHub organization, because GitHub answered as if it had no Copilot subscription. | Confirm the organization has Copilot Business or Enterprise and the token belongs to an organization owner with read:org. |
 | The Copilot agents that ran in this GitHub organization. | Turn on Copilot Metrics API access in the organization's Copilot policies, and grant the token manage_billing:copilot or read:org. |
-| What each GitHub App, token, and Actions identity did in this organization, who installed each App, and who changed a coding agent's MCP servers. | Grant read:audit_log to a token owned by an organization owner on GitHub Enterprise Cloud. |
+| What each GitHub App, token, and Actions identity did in this organization, who installed each GitHub App, and who changed a coding agent's MCP servers. | Grant read:audit_log to a token owned by an organization owner on GitHub Enterprise Cloud. |
 | Who changed the MCP servers of a repository's Copilot coding agent in this organization. | Grant read:audit_log to a token owned by an organization owner on GitHub Enterprise Cloud. |
 | Who installed each GitHub App in this organization. | Grant read:audit_log to a token owned by an organization owner on GitHub Enterprise Cloud. |
 | The workflow runs in this organization's repositories. | Grant the token the repo scope. |
@@ -712,26 +720,35 @@ The fix is the same for each: wait for the next scan, which reads the same days 
 | The organization's API keys, so no key, who made it or which workspace it reaches is listed. | Use an Admin API key that can read the organization's API keys, created by an organization admin in the Claude Console. |
 | The organization's members. | Use an Admin API key that can read members, created by an organization admin in the Claude Console. |
 | Who administers each Anthropic workspace. | Use an Admin API key that can read workspace members, created by an organization admin in the Claude Console. |
-| Anything from this OpenAI organization, because its key couldn't read the Administration API. | Save an Admin key, created by an organization owner under Settings, API keys, Admin keys, in the source's settings. |
+| Anything from this OpenAI organization, because its key couldn't read the Administration API. | Save an Admin key, created by an organization owner under Settings, Organization, Admin keys, in the source's settings. |
 | Anything from this OpenAI organization, because its Admin key sees no projects. | Check that the Admin key in the source's settings belongs to the organization you meant to scan. |
 | The API keys and service accounts of the OpenAI project [project]. | Scan again, and check that the Admin key can read that project if it happens again. |
 | The agents, sandboxes, and vaults of OpenAI projects with no project key. | Create a key with the api.agents.read permission in each project and add it to the project keys in the source's settings. |
 | The agents, sandboxes, and vaults of the OpenAI project [project], whose key was refused. | Give that project's key the api.agents.read permission. |
 | OpenAI agents, sandboxes, and vaults, because the Agents API is off for this organization. | Ask OpenAI to turn on the Agents API for the organization. |
 | The agents, sandboxes, and vaults of the OpenAI project [project], which answered with an error. | Scan again, and if it happens again, send the support details to Netwrix Support. |
+| The OpenAI project [project], because OpenAI asked the scanner to slow down. | Wait for the next scan, which reads it again. |
+| The people and Admin keys of this OpenAI organization, because OpenAI asked the scanner to slow down. | Wait for the next scan, which reads them again. |
+| The latest network settings of some OpenAI sandboxes, because OpenAI asked the scanner to slow down. | Wait for the next scan, which reads them again. |
+| Who created each OpenAI key, because OpenAI asked the scanner to slow down. | Wait for the next scan, which reads it again. |
 | The OpenAI sandbox or credential vault [item], which an agent used, though the agent is still listed. | Confirm the project key holds the api.agents.read permission, then scan again. |
 | Who created each OpenAI key, from the organization's audit log. | Turn on audit logging for the organization and give the Admin key permission to read the audit log. |
 | Anything from this Mistral workspace, because its API key couldn't read the list of agents. | Create an API key in Mistral Studio under the workspace to read, then save it in the source's settings. |
 | Anything from this ChatGPT Enterprise workspace, because its Compliance API key couldn't read the workspace's users. | Have a workspace owner issue a Compliance API key in the ChatGPT admin console, then save it with the workspace id in the source's settings. |
 | The users of this ChatGPT Enterprise workspace, because its Compliance API key couldn't read them. | Issue the workspace's Compliance API key again in the ChatGPT admin console with access to users, then save it in the source's settings. |
 | The GPTs in this ChatGPT Enterprise workspace, because its Compliance API key couldn't read them. | Issue the workspace's Compliance API key again in the ChatGPT admin console with access to GPTs, then save it in the source's settings. |
+| The custom GPTs in this ChatGPT Enterprise workspace, because OpenAI didn't return them and may have retired them, so they're kept until OpenAI confirms. | None. |
+| OpenAI has retired custom GPTs, so this workspace's GPTs are shown as last read. | None. |
+| The GPTs in this ChatGPT Enterprise workspace, because OpenAI answered the scanner's request for them with an error, so they're kept from an earlier scan. | Scan again later, and if it happens again, send the support details to Netwrix Support. |
 | The projects in this ChatGPT Enterprise workspace, because its Compliance API key couldn't read them. | Issue the workspace's Compliance API key again in the ChatGPT admin console with access to projects, then save it in the source's settings. |
+| The projects in this ChatGPT Enterprise workspace, because OpenAI answered the scanner's request for them with an error, so they're kept from an earlier scan. | Scan again later, and if it happens again, send the support details to Netwrix Support. |
 | The Codex environments in this ChatGPT Enterprise workspace, because its Compliance API key couldn't read them. | Issue the workspace's Compliance API key again in the ChatGPT admin console with access to Codex, then save it in the source's settings. |
+| The Codex environments in this ChatGPT Enterprise workspace, because OpenAI answered the scanner's request for them with an error, so they're kept from an earlier scan. | Scan again later, and if it happens again, send the support details to Netwrix Support. |
 | A full list of this n8n instance's credentials, which n8n doesn't publish, so it is built from the workflows and audit. | None. |
 
 ### Refused SharePoint sites
 
-When SharePoint refuses some sites, the source counts them in one thing skipped, and its **Export** lists each site once under it with what SharePoint answered. Where the read stopped short instead, **Details** under the source's lines lists them too.
+When SharePoint refuses some sites, the source counts them in one thing skipped, and its **Export** lists each site once under it with what SharePoint answered. Where the read stopped short instead, **Details** under the source's lines lists them too. A very long list is cut short, and its last line says how many more sites weren't read and aren't listed.
 
 | What a site answered | What it means | What to do |
 |----------------------|---------------|------------|
