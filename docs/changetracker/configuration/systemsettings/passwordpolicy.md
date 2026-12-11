@@ -37,7 +37,7 @@ permissions that select a type:
 | `PasswordPolicyPersonal` | Personal |
 
 A role can carry more than one of the `PasswordPolicyAdmin`, `PasswordPolicyService`, and
-`PasswordPolicyPersonal` markers. Only the highest in the order below applies. To keep the result
+`PasswordPolicyPersonal` markers. Only the highest in the following order applies. To keep the result
 clear, give each custom role no more than one marker.
 
 Change Tracker checks the types in the order Admin, Service, Agent, Personal. A user gets the first
@@ -84,7 +84,7 @@ off, use the switch in its row. Default and Agent are always on, and their switc
 The **Rejects sequences** setting rejects a password that contains:
 
 - Three or more identical characters in a row, such as `aaa`
-- Four or more consecutive letters or numbers, ascending or descending, such as `abcd` or `4321`
+- Four or more consecutive letters or numbers in ascending or descending order, such as `abcd` or `4321`
 - Four or more adjacent keys on one keyboard row, such as `qwer` or `asdf`
 
 ### Initial values
