@@ -38,7 +38,7 @@ Go to **Configuration > Agents**.
 | Column | Meaning |
 |---|---|
 | **Name / IP** | The agent's name, with its hostname or IP address underneath |
-| **Labels** | The `key=value` labels that sources can be pinned to |
+| **Labels** | The `key=value` labels that you can pin sources to |
 | **Health Status** | Whether the agent is reporting normally; see [Health status](#health-status) |
 | **Last Heartbeat** | When the agent last reported in to the server; a dash means the agent hasn't reported yet |
 | **Last Updated** | When the agent's record last changed |

@@ -117,7 +117,7 @@ Discovery and classification add outbound connections of their own, in every ins
 1. Go to **Configuration > Agents**.
 2. Click **Add agent**.
 3. In **Name**, enter a name for the agent, such as `Production Agent`.
-4. Optionally, under **Labels**, add labels, such as `env=production` or `region=us-east`. An agent needs labels only when a source must be pinned to it; see [Agent labels and source routing](agent-labels.md).
+4. Optionally, under **Labels**, add labels, such as `env=production` or `region=us-east`. An agent needs labels only when you must pin a source to it; see [Agent labels and source routing](agent-labels.md).
 5. Click **Generate command**. The panel reads **Generating install command…** and then shows the command under **Install command**.
 6. Click the **Copy install command** icon. A notification reads `Command copied to clipboard`.
 
