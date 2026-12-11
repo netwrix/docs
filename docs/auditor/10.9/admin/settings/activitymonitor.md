@@ -20,8 +20,8 @@ The **Netwrix Activity Monitor Integration** page contains the following element
 
 | Element | Description |
 | --- | --- |
-| **Server address in SERVER[:PORT] format:** | Address that Activity Monitor agents use to connect to the Auditor Server. The default port is 4507 (TCP, TLS). Click the copy icon to copy the address. |
-| **Enrollment code:** | One-time code that an agent uses to enroll. The code is masked. Click the copy icon to copy it. |
+| **Server address in SERVER[:PORT] format** | Address that Activity Monitor agents use to connect to the Auditor Server. The default port is 4507 (TCP, TLS). Click the copy icon to copy the address. |
+| **Enrollment code** | One-time code that an agent uses to enroll. The code is masked. Click the copy icon to copy it. |
 | **Generate enrollment code** | Creates a new enrollment code. The state text next to the button, for example **Not generated**, shows the status of the code. An expiration timer shows the time that remains before the code expires. |
 | **Copy connection string** | Copies the server address and the enrollment code as one string. |
 | **Open NAM Console** | Opens the Netwrix Activity Monitor console installed on the Auditor computer. |
@@ -55,7 +55,7 @@ time** to verify the connection.
 
 For example, if the Auditor Server is `auditor01.corp.local` and uses the default port, the server
 address is `auditor01.corp.local:4507`. For the firewall rule, see
-[Netwrix Activity Monitor Items Ports](/docs/auditor/10.9/configuration/fileservers/activitymonitor/ports.md).
+[Netwrix Activity Monitor Items](/docs/auditor/10.9/configuration/fileservers/activitymonitor/overview.md#ports).
 {/* TODO: Q4 can the port be changed in the UI */}
 
 ## Remove an agent
