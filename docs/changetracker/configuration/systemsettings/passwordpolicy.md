@@ -1,7 +1,7 @@
 ---
 title: "User Password Policy"
-description: "Configure the Default, Agent, Personal, Service, and Admin password policies for Change Tracker Hub users in on-premises deployments"
-sidebar_position: 10
+description: "Set password rules, expiration, and role-based policy types (Default, Personal, Service, Admin) for Change Tracker Hub users in on-premises deployments"
+sidebar_position: 60
 ---
 
 # User Password Policy
@@ -21,8 +21,8 @@ or OAuth use their identity provider's password rules instead.
 | Service | Accounts used by integrations, such as IT Service Management (ITSM) | Yes |
 | Admin | Administrator accounts | Yes |
 
-Personal, Service, and Admin policies apply only while they are switched on. Their values are
-pre-populated until you save your own.
+Personal, Service, and Admin policies apply only while they are switched on. Until you save your
+own values, they use the defaults in [Initial values](#initial-values).
 
 ### How a user gets a policy type
 
@@ -42,7 +42,8 @@ clear, give each custom role no more than one marker.
 
 Change Tracker checks the types in the order Admin, Service, Agent, Personal. A user gets the first
 type that applies to them and that is switched on. If none applies, the user gets the Default
-policy. A user in several roles therefore gets the strictest policy.
+policy. A user in several roles therefore gets the type that comes first in this order, even if another
+type has stricter settings.
 
 Built-in roles are read-only and carry their marker permission automatically:
 
@@ -62,7 +63,7 @@ To set the policy of a custom role, see [Set the password policy of a role](#set
 You need the `ConfigManage` permission to change a policy. Users without it can view the table.
 
 1. Select **Settings** > **System Settings**.
-1. Go to **User Password Settings**.
+1. Scroll to the **User Password Settings** section.
 1. Edit the values in the row for the policy type.
 1. Click **Save** on that row. Click **Cancel** to discard your edits.
 
@@ -91,14 +92,18 @@ The **Rejects sequences** setting rejects a password that contains:
 
 | Type | Length | Mixed case | Numeric | Punctuation | Rejects sequences | Expiration | Warn |
 |---|---|---|---|---|---|---|---|
+| Default | 8 | On | On | Off | Off | 0 | 14 |
 | Personal | 12 | On | On | Off | Off | 90 | 14 |
 | Service | 16 | On | On | On | Off | 365 | 30 |
 | Admin | 14 | On | On | On | On | 0 | 14 |
 
+The Agent policy always uses the Default values.
+
 ## Password expiration
 
 Only the Personal, Service, and Admin policies expire passwords, and only while the policy is
-switched on. The following accounts never expire:
+switched on. The Expiration and Warn values in the Default row have no effect. The following
+accounts never expire:
 
 - The root administrator
 - Users who sign in through AD, SSO, or OAuth
@@ -110,8 +115,10 @@ continuing.
 
 :::note
 A password that an administrator resets is temporary and must be changed within a time limit. The
-`security:auth:tempPasswordExpiresIn` setting in `appsettings.json` controls the limit. The limit
-appears under the policy table.
+limit is 12 hours by default. To change it, edit the `security:auth:tempPasswordExpiresIn` setting
+in `Configs\appsettings.json` in the Hub installation folder, for example `1.00:00:00` for one day.
+The format is `days.hours:minutes:seconds`. The minimum is one minute. The current limit appears
+under the policy table.
 :::
 
 ## Set the password policy of a role

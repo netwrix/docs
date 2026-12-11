@@ -22,7 +22,7 @@ binaries to use with any Agentless FIM.
 
 ## User Password Policy
 
-User Password Settings sets password rules for each type of Hub user. See
+The **User Password Settings** section sets password rules for each type of Hub user. See
 [User Password Policy](/docs/changetracker/configuration/systemsettings/passwordpolicy.md) for
 the policy types, settings, and expiration behavior.
 
