@@ -98,7 +98,7 @@ The **Rejects sequences** setting rejects a password that contains:
 | Service | 16 | On | On | On | Off | 365 | 30 |
 | Admin | 14 | On | On | On | On | 0 | 14 |
 
-The Agent row is read-only and is defined by the [Agent policy](#agent-policy).
+The Agent row is read-only. The [Agent policy](#agent-policy) defines its values.
 
 ### Agent policy
 
