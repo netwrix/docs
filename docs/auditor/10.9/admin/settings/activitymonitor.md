@@ -41,7 +41,7 @@ Complete the following steps in Auditor, and then in Activity Monitor.
 
 **Step 3 –** Click **Generate enrollment code**.
 
-**Step 4 –** Click **Copy connection string**. Alternatively, copy **Server address in SERVER[:PORT] format:** and **Enrollment code:** separately.
+**Step 4 –** Click **Copy connection string**. Alternatively, copy **Server address in SERVER[:PORT] format** and **Enrollment code** separately.
 
 :::note
 The enrollment code is valid for 60 minutes. A new code invalidates the previous one. Auditor shows
