@@ -57,7 +57,7 @@ OR
 
 ![966_1_image-202612110853-791x614](/images/policypak/integration/966_1_image-202612110853-791x614.webp)
 
-The fix is to delete the PFX from `%programdata%\PolicyPak\Backup\certificate-backup.pfx`.
+To fix the error, delete the PFX from `%programdata%\PolicyPak\Backup\certificate-backup.pfx`.
 
 :::note
 
