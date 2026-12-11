@@ -102,7 +102,9 @@ The Agent row is read-only and is defined by the [Agent policy](#agent-policy).
 
 ### Agent policy
 
-The Agent policy isn't configurable. Change Tracker builds it from the Default row each time:
+The Agent policy isn't configurable, and Change Tracker doesn't store it. It calculates the policy
+from the Default row when it needs it, so a change to the Default row applies to Agent immediately.
+The Agent policy has these values:
 
 | Setting | Agent value |
 |---|---|
