@@ -124,8 +124,8 @@ accounts never expire:
 - Users who sign in through AD, SSO, or OAuth
 - Users whose policy has Expiration set to `0`
 
-During the warning period, Change Tracker shows the user a message at sign-in that states when the
-password expires. When a password expires, the user must change it at the next sign-in before
+During the warning period, Change Tracker shows the user a message at sign-in. The message states
+when the password expires. When a password expires, the user must change it at the next sign-in before
 continuing.
 
 :::note
