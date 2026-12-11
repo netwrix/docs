@@ -23,9 +23,9 @@ A rollback changes your database schema. The database setup job (`db-seeds`) run
    This backs up Postgres only. It doesn't include ClickHouse (collected data and reporting data), and a rollback can change the ClickHouse schema too.
 3. **Note the version you're rolling back to**, for example `{{previousAppVersion}}`.
 
-## Roll Back to a Release With Scans
+## Roll Back to a Release Earlier Than 1.4.0
 
-Earlier releases collect through scans, and newer releases run discovery and classification per source. Neither release can continue the other's runs, so prepare before you roll back across that change:
+Releases earlier than 1.4.0 collect through scans, and 1.4.0 and later releases run discovery and classification per source. Neither release can continue the other's runs, so prepare before you roll back across that change:
 
 1. Go to **Discovery > Sources**, and turn on **Pause all sources**. Every run in progress pauses where it is, and no run starts.
 2. Go to **Discovery > History**, and wait until no run shows **Running**, **Post-processing**, **Pausing**, **Resuming**, or **Stopping**. Leave the paused runs paused: the rollback cancels every unfinished run.
@@ -41,7 +41,7 @@ After the rollback, Access Analyzer rebuilds scans from your sources:
 - The first run of each scan collects in full.
 - A source's suppression rules apply to its Classification scan.
 
-If you upgrade again later, **Pause all sources** is still on after the upgrade: turn it off at the top of the Sources page. Sources keep the settings, classifier selection, blackout schedules, and agent label they had before the rollback, so changes made to their scans while rolled back don't carry over. A source added while rolled back gets its settings from its scans, as in [Upgrade from a release with scans](upgrade-to-a-new-version.md#upgrade-from-a-release-with-scans).
+If you upgrade again later, **Pause all sources** is still on after the upgrade: turn it off at the top of the Sources page. Sources keep the settings, classifier selection, blackout schedules, and agent label they had before the rollback, so changes made to their scans while rolled back don't carry over. A source added while rolled back gets its settings from its scans, as in [Upgrade to 1.4.0](upgrade-to-a-new-version.md#upgrade-to-140).
 
 ## Choose a Method
 

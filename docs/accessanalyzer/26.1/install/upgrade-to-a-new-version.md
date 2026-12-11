@@ -8,7 +8,7 @@ import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
 :::warning
-Upgrading from a release with scans replaces them with each source's own discovery and classification, and every source collects again in full afterwards. Read [Upgrade from a release with scans](#upgrade-from-a-release-with-scans) first.
+Upgrading to 1.4.0 from an earlier release replaces its scans with each source's own discovery and classification, and every source collects again in full afterwards. Read [Upgrade to 1.4.0](#upgrade-to-140) first.
 :::
 
 :::warning
@@ -92,11 +92,9 @@ These commands upgrade to the newest stable release. To upgrade to a specific re
 
 After the install runs 1.2.0 or later, every upgrade method on this page works.
 
-## Upgrade From a Release With Scans
+## Upgrade to 1.4.0
 
-Earlier releases collect through scans. Newer releases have no scans: each source owns its discovery and, for File Server and SharePoint Online sources, its classification, and both run continuously. See [Discovery and classification](../admin/discovery-and-classification/index.md). The upgrade turns your scans into settings on the sources they reached, so there's nothing to re-create. The upgrade itself runs as on this page.
-
-{/* TODO: name the release that removes scans, and the last release with scans, when the version numbers are settled. */}
+Releases earlier than 1.4.0 collect through scans. 1.4.0 and later releases have no scans: each source owns its discovery and, for File Server and SharePoint Online sources, its classification, and both run continuously. See [Discovery and classification](../admin/discovery-and-classification/index.md). The upgrade turns your scans into settings on the sources they reached, so there's nothing to re-create. The upgrade itself runs as on this page.
 
 ### What the Upgrade Does With Your Scans
 
@@ -123,7 +121,7 @@ Earlier releases collect through scans. Newer releases have no scans: each sourc
 - **Capacity.** Every source starts its first runs at the upgrade, so the server is busier than usual until they finish. The refresh interval decides which sources go first; see [How the interval sets the order](../admin/discovery-and-classification/schedule-and-freshness.md#how-the-interval-sets-the-order).
 - **Bookmarks and integrations.** Links to the old Scans and Scan executions pages open the Sources and History pages. Scripts that call the scans API (`/api/v1/scans`), or filter runs by the Access scan or Identity sync type, must change.
 
-To return to a release with scans, see [Roll back to a release with scans](roll-back-to-a-previous-version.md#roll-back-to-a-release-with-scans).
+To return to a release earlier than 1.4.0, see [Roll back to a release earlier than 1.4.0](roll-back-to-a-previous-version.md#roll-back-to-a-release-earlier-than-140).
 
 ## Choose an Upgrade Command
 

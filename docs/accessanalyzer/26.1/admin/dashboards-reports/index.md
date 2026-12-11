@@ -39,7 +39,7 @@ Nothing on these pages updates on its own, and Access Analyzer caches dashboard 
 Every dashboard and report appears in the interface from the first sign-in, even when there's no data behind it. Until the matching source's first discovery run has completed, or its first classification run for sensitive data, tiles show zero or **No results!**, and charts and tables show **No results!**. The table shows which process, or which event feed, populates each dashboard and group of reports. [Discovery and classification](../discovery-and-classification/index.md) explains both processes and which source types each applies to, and [Discovery and classification settings](../discovery-and-classification/settings.md) explains what each one collects.
 
 :::note
-After an upgrade from a release with scans, every source collects in full again, and some reports are incomplete until each source's first discovery run under the new release completes. See [Upgrade from a release with scans](../../install/upgrade-to-a-new-version.md#upgrade-from-a-release-with-scans).
+After an upgrade to 1.4.0 from an earlier release, every source collects in full again, and some reports are incomplete until each source's first discovery run under the new release completes. See [Upgrade to 1.4.0](../../install/upgrade-to-a-new-version.md#upgrade-to-140).
 :::
 
 | To populate | You need |
