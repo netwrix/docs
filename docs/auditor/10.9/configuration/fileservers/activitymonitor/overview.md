@@ -28,6 +28,24 @@ Auditor Server. Auditor stores them as activity records.
 | Dell PowerScale | Dell PowerScale (Isilon) | [Dell PowerScale](/docs/auditor/10.9/configuration/fileservers/activitymonitor/dellpowerscale.md) | [Dell Isilon/PowerScale activity](/docs/activitymonitor/10.2/requirements/activityagent/nas-device-configuration/isilon-powerscale-aac/isilon-activity.md) |
 | Hitachi | Hitachi storage system | [Hitachi](/docs/auditor/10.9/configuration/fileservers/activitymonitor/hitachi.md) | [Hitachi activity](/docs/activitymonitor/10.2/requirements/activityagent/nas-device-configuration/hitachi-aac/hitachi-activity.md) |
 
+## Prerequisites
+
+Before you add an item to a monitoring plan, make sure that:
+
+- Netwrix Activity Monitor and its agent are deployed. See
+  [Deploy a single agent](/docs/activitymonitor/10.2/admin/agents/single.md). Activity Monitor
+  version: {/* TODO: Q2 minimum Activity Monitor version with the Auditor output */}
+- The device is configured for Activity Monitor. See the device pages in the
+  [Supported items](#supported-items) table.
+- The device is added as a monitored host in Activity Monitor. See
+  [Add a monitored host](/docs/activitymonitor/10.2/admin/monitoredhosts/add/overview.md).
+- The agent is connected to Auditor. See
+  [Netwrix Activity Monitor](/docs/auditor/10.9/admin/settings/activitymonitor.md).
+- The agent can reach the Auditor Server. See
+  [Ports](#ports).
+- A monitoring plan with the File Servers data source exists. See
+  [File Servers](/docs/auditor/10.9/configuration/monitoring-plans/fileservers/overview.md).
+
 ## Ports
 
 Review the port that Netwrix Auditor Server requires to get file activity from Netwrix Activity Monitor
@@ -52,24 +70,6 @@ Service TCP Port 4507 Access** on the Auditor Server. If you use another firewal
 
 For the ports between the device and the agent, see
 [Activity Agent ports](/docs/activitymonitor/10.2/requirements/activityagent/activityagentports.md).
-
-## Prerequisites
-
-Before you add an item to a monitoring plan, make sure that:
-
-- Netwrix Activity Monitor and its agent are deployed. See
-  [Deploy a single agent](/docs/activitymonitor/10.2/admin/agents/single.md). Activity Monitor
-  version: {/* TODO: Q2 minimum Activity Monitor version with the Auditor output */}
-- The device is configured for Activity Monitor. See the device pages in the
-  [Supported items](#supported-items) table.
-- The device is added as a monitored host in Activity Monitor. See
-  [Add a monitored host](/docs/activitymonitor/10.2/admin/monitoredhosts/add/overview.md).
-- The agent is connected to Auditor. See
-  [Netwrix Activity Monitor](/docs/auditor/10.9/admin/settings/activitymonitor.md).
-- The agent can reach the Auditor Server. See
-  [Ports](#ports).
-- A monitoring plan with the File Servers data source exists. See
-  [File Servers](/docs/auditor/10.9/configuration/monitoring-plans/fileservers/overview.md).
 
 ## Configure monitoring
 
