@@ -16,7 +16,7 @@ or OAuth use their identity provider's password rules instead.
 | Type | Applies to | Can be switched off |
 |---|---|---|
 | Default | Any user who doesn't fall under another type or whose type is switched off. Default implements the organization-wide password rules. | No |
-| Agent | Users who hold the `AgentPoll` permission. The Agent policy always matches Default and is read-only. | No |
+| Agent | Users who hold the `AgentPoll` permission. The Agent policy is derived from Default and is read-only. See [Agent policy](#agent-policy). | No |
 | Personal | Everyday user accounts | Yes |
 | Service | Accounts used by integrations, such as IT Service Management (ITSM) | Yes |
 | Admin | Administrator accounts | Yes |
@@ -93,11 +93,25 @@ The **Rejects sequences** setting rejects a password that contains:
 | Type | Length | Mixed case | Numeric | Punctuation | Rejects sequences | Expiration | Warn |
 |---|---|---|---|---|---|---|---|
 | Default | 8 | On | On | Off | Off | 0 | 14 |
+| Agent | 12 | On | On | Off | Off | 0 | 0 |
 | Personal | 12 | On | On | Off | Off | 90 | 14 |
 | Service | 16 | On | On | On | Off | 365 | 30 |
 | Admin | 14 | On | On | On | On | 0 | 14 |
 
-The Agent policy always uses the Default values.
+The Agent row shows the values that result from the Default row, as described in
+[Agent policy](#agent-policy). You can't edit it.
+
+### Agent policy
+
+The Agent policy isn't configurable. Change Tracker builds it from the Default row each time:
+
+| Setting | Agent value |
+|---|---|
+| Length | The greater of the Default length and 12 |
+| Mixed case, Numeric, and Punctuation | The same as Default |
+| Rejects sequences | Off |
+| Expiration | 0 (never expires) |
+| Warn | 0 |
 
 ## Password expiration
 
