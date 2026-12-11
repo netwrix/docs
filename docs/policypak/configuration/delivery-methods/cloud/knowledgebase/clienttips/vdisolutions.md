@@ -44,6 +44,27 @@ only. For more information on using JOINTOKEN to automatically assign computers
 in PPC please see this video:
 [PolicyPak Cloud: Automatically Join Groups with JOINTOKEN](/docs/policypak/configuration/delivery-methods/cloud/videos/upkeepanddailyuse/jointoken.md)
 
+:::note
+
+:::
+
+If you encounter this error:
+
+"It's impossible to restore customer certificate from backup.
+Registration failed: System.ArgumentException: It's impossible to restore customer certificate from backup."
+
+OR
+
+![966_1_image-202612110853-791x614](/images/policypak/integration/966_1_image-202612110853-791x614.webp)
+
+To fix the error, delete the PFX from `%programdata%\PolicyPak\Backup\certificate-backup.pfx`.
+
+:::note
+
+:::
+
+The PFX will be recreated when sysprep runs.
+
 **Step 5 –** Next, create an empty text file named `logoff.bat` under the same folder where we saved
 the PPC Client MSI earlier (`C:\PPC Client`). Edit `logoff.bat` using notepad and add the line
 below:
