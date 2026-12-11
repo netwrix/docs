@@ -1,6 +1,6 @@
 ---
 title: "Exchange Administrator Audit Logging Settings"
-description: "Exchange Administrator Audit Logging Settings"
+description: "Set the Exchange Administrator Audit Logging settings for on-premises servers so Netwrix Auditor can report who made changes, using automatic or manual steps."
 sidebar_position: 20
 ---
 

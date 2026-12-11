@@ -1,6 +1,6 @@
 ---
 title: "Operational Settings"
-description: "Operational Settings"
+description: "Edit ITSMSettings.xml to set the Auditor Server connection, ticket flood limits, and reopening of closed tickets for the ConnectWise Manage Integration Service."
 sidebar_position: 50
 ---
 

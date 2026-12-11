@@ -1,6 +1,6 @@
 ---
 title: "Create Entra ID app for Modern Authentication"
-description: "Create Entra ID app for Modern Authentication"
+description: "Netwrix Data Classification: prepare a certificate, register an Azure AD app, grant permissions, and get the Tenant ID for Modern authentication."
 sidebar_position: 10
 ---
 

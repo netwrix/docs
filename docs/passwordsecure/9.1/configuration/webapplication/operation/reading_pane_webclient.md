@@ -1,6 +1,6 @@
 ---
 title: "Reading pane"
-description: "Reading pane"
+description: "See how the Password Secure Web Application reading pane compares with the client and what its header shows, such as record tags and password masking."
 sidebar_position: 60
 ---
 

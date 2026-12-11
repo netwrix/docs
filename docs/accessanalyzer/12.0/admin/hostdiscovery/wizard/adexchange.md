@@ -1,6 +1,6 @@
 ---
 title: "Query an Active Directory Server (Discover Exchange servers)"
-description: "Query an Active Directory Server (Discover Exchange servers)"
+description: "Create an Access Analyzer Host Discovery query that scans Active Directory for Exchange servers, with steps for credentials, options, and inventory."
 sidebar_position: 30
 ---
 
@@ -33,7 +33,7 @@ Directory server (Discover Exchange servers)** option. Click **Next**.
     - Credentials in this connection profile – Use the dropdown list to select a Connection Profile
       from those preconfigured at the global level (**Settings** > **Connection**)
 
-    See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional information on
+    See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional information on
     Connection Profiles.
 
 Click **Next** to continue.
@@ -89,7 +89,7 @@ the discovery query.
     - Credentials in this connection profile – Use the dropdown list to select a Connection Profile
       from those preconfigured at the global level (**Settings** > **Connection**)
 
-    See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional information on
+    See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional information on
     Connection Profiles.
 
 Click **Next** to continue.
@@ -125,4 +125,4 @@ If **Refresh inventory every time the host discovery query completes** is enable
 page, Access Analyzer also queries each discovered Exchange server for inventory data (including Exchange role
 and version), which requires local administrator rights (or explicitly delegated Remote Registry
 and WMI access, including the Exchange WMI provider) on that host. See the
-[Host Inventory](/docs/accessanalyzer/12.0/admin/settings/hostinventory.md) topic for details.
+[Host Inventory](/docs/accessanalyzer/12.0/configuration/host-inventory.md) topic for details.

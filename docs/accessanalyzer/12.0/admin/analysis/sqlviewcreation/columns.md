@@ -1,6 +1,6 @@
 ---
 title: "SQLViewCreations: Columns"
-description: "SQLViewCreations: Columns"
+description: "Choose which columns appear in a resulting table or view in Access Analyzer, and set group operations, data labels, and order-by options for each column."
 sidebar_position: 40
 ---
 

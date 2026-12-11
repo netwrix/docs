@@ -1,6 +1,6 @@
 ---
 title: "EWSPublicFolder: Filter"
-description: "EWSPublicFolder: Filter"
+description: "Filter Access Analyzer scans by including or excluding folders and attachments, use wildcards, and limit message and attachment size, with a 20000 KB default."
 sidebar_position: 50
 ---
 

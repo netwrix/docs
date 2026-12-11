@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the Open Access Job Group"
-description: "Recommended Configurations for the Open Access Job Group"
+description: "Set up the Open Access job group in Access Analyzer with a connection profile, All Windows Servers hosts, and a daily schedule."
 sidebar_position: 10
 ---
 

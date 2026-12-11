@@ -1,6 +1,6 @@
 ---
 title: "Migrate Document"
-description: "Migrate Document"
+description: "Copy or move documents between content sources in Data Classification, with options to create stub files, mark the source read-only, and redact."
 sidebar_position: 20
 ---
 

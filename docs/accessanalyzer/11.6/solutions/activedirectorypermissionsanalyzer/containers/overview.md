@@ -1,6 +1,6 @@
 ---
 title: "7.Containers Job Group"
-description: "7.Containers Job Group"
+description: "Access Analyzer 7.Containers Job Group reports Active Directory permissions on container objects, including the AdminSDHolder container."
 sidebar_position: 90
 ---
 

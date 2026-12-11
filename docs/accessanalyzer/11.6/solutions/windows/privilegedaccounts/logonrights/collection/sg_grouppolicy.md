@@ -1,6 +1,6 @@
 ---
 title: "SG_GroupPolicy Job"
-description: "SG_GroupPolicy Job"
+description: "Learn how the Access Analyzer SG_GroupPolicy job collects policy assignments from targeted servers, including log on locally, batch job, and service rights."
 sidebar_position: 10
 ---
 

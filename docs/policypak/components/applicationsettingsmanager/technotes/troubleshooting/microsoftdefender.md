@@ -1,6 +1,6 @@
 ---
 title: "Why does Microsoft 365 Defender report suspicious encoded content in PolicyPak Application Settings Manager values?"
-description: "Why does Microsoft 365 Defender report suspicious encoded content in PolicyPak Application Settings Manager values?"
+description: "Learn why Microsoft Defender flags the PolicyPak XmlReport registry value as T1001 Data Obfuscation, and why this high severity alert can be ignored."
 sidebar_position: 200
 ---
 

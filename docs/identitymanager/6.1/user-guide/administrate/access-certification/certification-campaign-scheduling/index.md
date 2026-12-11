@@ -1,6 +1,6 @@
 ---
 title: "Schedule a Certification Campaign"
-description: "Schedule a Certification Campaign"
+description: "Create and schedule an access certification campaign in Identity Manager, setting its scope with filters for reviewers and items to review."
 sidebar_position: 10
 ---
 

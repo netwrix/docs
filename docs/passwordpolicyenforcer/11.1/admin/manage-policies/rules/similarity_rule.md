@@ -1,6 +1,6 @@
 ---
 title: "Similarity Rule"
-description: "Similarity Rule"
+description: "Configure the Password Policy Enforcer Similarity rule to reject passwords like a user's current password, display name, or logon name, with tolerance settings."
 sidebar_position: 110
 ---
 

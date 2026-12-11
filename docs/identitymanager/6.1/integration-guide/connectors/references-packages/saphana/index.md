@@ -1,6 +1,6 @@
 ---
 title: "SAP S/4 HANA"
-description: "SAP S/4 HANA"
+description: "The SAP S/4 HANA package in Identity Manager manages users and roles; review its identifier, export, fulfill, and publisher details."
 sidebar_position: 340
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Mobile Apps"
-description: "Mobile Apps"
+description: "Check the minimum and recommended iOS, iPadOS, and Android versions for the Password Secure mobile apps, which run only on unjailbroken, unrooted devices."
 sidebar_position: 50
 ---
 

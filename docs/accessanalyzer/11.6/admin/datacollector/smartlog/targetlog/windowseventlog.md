@@ -1,6 +1,6 @@
 ---
 title: "SMARTLog: Target Log for Windows Event Log Type"
-description: "SMARTLog: Target Log for Windows Event Log Type"
+description: "Use the Target Log wizard page in Access Analyzer SMARTLog to select the Windows Event Log to collect, with one targeted log per query task."
 sidebar_position: 10
 ---
 

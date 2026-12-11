@@ -1,6 +1,6 @@
 ---
 title: "Element Transformations"
-description: "Element Transformations"
+description: "Learn how to transform a misread element, such as a numeric edit box, to a trackbar, up/down box, label, or text box in PolicyPak DesignStudio."
 sidebar_position: 30
 ---
 

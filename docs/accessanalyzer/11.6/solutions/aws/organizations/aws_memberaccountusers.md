@@ -1,6 +1,6 @@
 ---
 title: "AWS_MemberAccountUsers Job"
-description: "AWS_MemberAccountUsers Job"
+description: "Use the Access Analyzer AWS_MemberAccountUsers job to find users outside the master AWS account, with analysis tasks, summary tables, and a report."
 sidebar_position: 20
 ---
 

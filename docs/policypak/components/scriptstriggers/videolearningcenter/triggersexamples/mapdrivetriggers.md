@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Scripts + Triggers: Map a printer or drive when a process runs and un-map it when closed."
-description: "PolicyPak Scripts + Triggers: Map a printer or drive when a process runs and un-map it when closed."
+description: "Learn how to use Netwrix PolicyPak Scripts and Triggers to map a printer when Acrobat Reader starts and remove it when the process closes."
 sidebar_position: 20
 ---
 # PolicyPak Scripts + Triggers: Map a printer or drive when a process runs and un-map it when closed.

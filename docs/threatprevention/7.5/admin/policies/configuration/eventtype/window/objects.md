@@ -1,6 +1,6 @@
 ---
 title: "Select Active Directory Objects Window"
-description: "Select Active Directory Objects Window"
+description: "Select Active Directory objects in Threat Prevention by choosing an Agent, clicking Connect, and checking items in the domain tree to add to a filter."
 sidebar_position: 60
 ---
 

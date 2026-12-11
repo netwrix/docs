@@ -1,6 +1,6 @@
 ---
 title: "Firefox Remove Specific Elements from about:preferences panel"
-description: "Firefox Remove Specific Elements from about:preferences panel"
+description: "Learn how PolicyPak lets you remove individual elements, such as Play DRM content or Use a master password, from the Firefox about:preferences panel."
 sidebar_position: 80
 ---
 # Firefox Remove Specific Elements from about:preferences panel

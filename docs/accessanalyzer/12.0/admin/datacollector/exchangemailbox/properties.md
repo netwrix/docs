@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMailbox: Properties"
-description: "ExchangeMailbox: Properties"
+description: "Choose which properties Access Analyzer gathers using Select All, Clear All, and Reset All, and add or delete message class filters."
 sidebar_position: 30
 ---
 

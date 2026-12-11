@@ -1,6 +1,6 @@
 ---
 title: "ActiveDirectory: Summary"
-description: "ActiveDirectory: Summary"
+description: "Review the summary of a configured query in the Access Analyzer Active Directory Data Collector Wizard, then click Finish to save changes or Cancel to close."
 sidebar_position: 50
 ---
 

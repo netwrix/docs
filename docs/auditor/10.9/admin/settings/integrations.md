@@ -1,6 +1,6 @@
 ---
 title: "Integrations"
-description: "Integrations"
+description: "Learn how the Netwrix Auditor Integration API uses REST API endpoints to bring data in and out, and how to adjust port settings under Settings → Integrations."
 sidebar_position: 60
 ---
 
@@ -24,7 +24,7 @@ integrations.
 Netwrix recommends adding a special data source to your monitoring plan—Netwrix API.
 
 In Netwrix Auditor 9.0, Netwrix has updated API schemas. See the
-[Compatibility Notice](/docs/auditor/10.9/api/compatibility.md) topic for additional information.
+[Compatibility Notice](/docs/auditor/10.9/integrations/api/compatibility.md) topic for additional information.
 
 For more information about Integration API capabilities, see the
-[Integration API](/docs/auditor/10.9/api/overview.md) topic.
+[Integration API](/docs/auditor/10.9/integrations/api/overview.md) topic.

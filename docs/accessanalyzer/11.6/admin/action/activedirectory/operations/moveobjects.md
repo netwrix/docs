@@ -1,6 +1,6 @@
 ---
 title: "Move Objects"
-description: "Move Objects"
+description: "Use the Move Objects page in the Access Analyzer Active Directory Action Module Wizard to choose the OU for moved objects and create the target OU if missing."
 sidebar_position: 90
 ---
 

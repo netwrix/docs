@@ -1,6 +1,6 @@
 ---
 title: "Merging and Reducing Existing GPOs"
-description: "Merging and Reducing Existing GPOs"
+description: "Use the Netwrix PolicyPak Group Policy Merge Utility to reduce the number of GPOs and export ADM/ADMX settings for PolicyPak Cloud or an MDM service."
 sidebar_position: 60
 ---
 
@@ -15,7 +15,7 @@ settings (known as REG.POL settings), and then specify a target GPO, to create a
 
 :::note
 See the
-[Reduce GPOs (and/or export them for use with PolicyPak Cloud or with MDM)](/docs/policypak/deliverymethods/grouppolicy/videos/tipsandtricks/exportgpos.md)
+[Reduce GPOs (and/or export them for use with PolicyPak Cloud or with MDM)](/docs/policypak/configuration/delivery-methods/grouppolicy/videos/tipsandtricks/exportgpos.md)
 topic for more information.
 :::
 

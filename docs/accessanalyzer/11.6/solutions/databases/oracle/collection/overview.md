@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "Use Access Analyzer to collect Oracle database instances, permissions, sensitive data, user activity, and default password users."
 sidebar_position: 20
 ---
 

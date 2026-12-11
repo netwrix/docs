@@ -1,6 +1,6 @@
 ---
 title: "Microsoft SQL Server Solution"
-description: "Microsoft SQL Server Solution"
+description: "Use Access Analyzer audit jobs and reports to review Microsoft SQL Server users and roles, activity, permissions, configuration, and sensitive data."
 sidebar_position: 70
 ---
 
@@ -21,7 +21,7 @@ security assessment for Microsoft SQL Server.
 **Requirements, Permissions, and Ports**
 
 See the
-[Target SQL Server Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/requirements/databases/sql/sql.md)
+[Target SQL Server Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/solutions/databases/requirements/sql/sql.md)
 topic for additional information.
 
 **Sensitive Data Discovery Considerations**

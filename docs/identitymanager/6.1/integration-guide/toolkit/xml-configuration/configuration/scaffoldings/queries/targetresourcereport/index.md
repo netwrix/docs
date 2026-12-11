@@ -1,6 +1,6 @@
 ---
 title: "TargetResourceReport"
-description: "TargetResourceReport"
+description: "Learn how the Identity Manager TargetResourceReport scaffolding creates a ReportQuery with a default Query on an entity type, and see the XML it generates."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "CommandLineUtility Data Collector"
-description: "CommandLineUtility Data Collector"
+description: "Remotely execute a Microsoft native or third-party command line utility and capture its output as Enterprise Auditor data using the wizard."
 sidebar_position: 90
 ---
 

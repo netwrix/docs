@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Threat Manager Configuration Window"
-description: "Netwrix Threat Manager Configuration Window"
+description: "Configure the Threat Prevention integration with Threat Manager: set the Event Sink URI and App Token, enable SSL, and set up Honey Token and Forged PAC tabs."
 sidebar_position: 80
 ---
 

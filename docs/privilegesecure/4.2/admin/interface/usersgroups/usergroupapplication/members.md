@@ -1,6 +1,6 @@
 ---
 title: "Members Tab"
-description: "Members Tab"
+description: "See the members of a selected group in Privilege Secure, search them, and review each member's name, SID, email, and last login."
 sidebar_position: 30
 ---
 

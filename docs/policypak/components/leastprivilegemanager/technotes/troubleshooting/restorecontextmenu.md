@@ -1,6 +1,6 @@
 ---
 title: "Restore Windows 11 Specific Right-Click Context Menu"
-description: "Restore Windows 11 Specific Right-Click Context Menu"
+description: "Restore the Windows 11 right-click context menu for PolicyPak Least Privilege Manager with PowerShell scripts for domain-joined and non-domain-joined machines."
 sidebar_position: 10
 ---
 

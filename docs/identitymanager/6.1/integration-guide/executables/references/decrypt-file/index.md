@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Decrypt-File"
-description: "Usercube-Decrypt-File"
+description: "Use the Usercube decrypt tool to decrypt files and save the result to an output file or OutPutConsole for use in Powershell scripts or programs."
 sidebar_position: 70
 ---
 

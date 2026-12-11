@@ -1,6 +1,6 @@
 ---
 title: "How can I change the behavior of \"Run as Admin\" with Least Privilege Manager and how has it changed from previous versions?"
-description: "How can I change the behavior of \"Run as Admin\" with Least Privilege Manager and how has it changed from previous versions?"
+description: "Learn how to change Run as Administrator behavior in Netwrix PolicyPak Least Privilege Manager with ADMX settings, and what changed starting in CSE 3425."
 sidebar_position: 50
 ---
 
@@ -21,7 +21,7 @@ request normally handled by **Run As Administrator** requests.
 Starting in PolicyPak CSE 3425, you can modify the Run As Administrator behavior
 depending on the goal you would like to accomplish. You can use PolicyPak ADMX
 settings to control it. Use this reference to get familiar with the PolicyPak ADMX
-first: [Troubleshooting with ADMX files](/docs/policypak/misc/videos/troubleshooting/admxfiles.md)
+first: [Troubleshooting with ADMX files](/docs/policypak/troubleshooting/videos/admxfiles.md)
 
 ![862_1_image-20230228200619-1_950x319](/images/policypak/leastprivilege/862_1_image-20230228200619-1_950x319.webp)
 

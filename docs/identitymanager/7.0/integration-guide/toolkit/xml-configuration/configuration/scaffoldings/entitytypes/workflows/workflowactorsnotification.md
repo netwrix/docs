@@ -1,6 +1,6 @@
 ---
 title: "WorkflowActorsNotification"
-description: " "
+description: "Set the optional Workflow property to give the workflow identifier used for scaffolding in Identity Manager, and review the generated XML."
 sidebar_position: 5
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Languages"
-description: "Languages"
+description: "Specify configuration strings in multiple languages in Identity Manager using _L1 to _L8 attribute suffixes and Language elements with culture codes."
 sidebar_position: 50
 ---
 

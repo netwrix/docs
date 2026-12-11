@@ -1,6 +1,6 @@
 ---
 title: "Client configuration"
-description: "Client configuration"
+description: "Review Password Secure client configuration: minimum and recommended OS, CPU, RAM, disk, .NET Framework, and RDP version, plus required ports 11011 and 11016."
 sidebar_position: 30
 ---
 

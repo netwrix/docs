@@ -1,6 +1,6 @@
 ---
 title: "File Associations Manager Helper Tool"
-description: "File Associations Manager Helper Tool"
+description: "Use the Netwrix PolicyPak File Associations Manager Helper Tool to export an XML file and associate files with a program not on your management station."
 sidebar_position: 40
 ---
 # File Associations Manager Helper Tool

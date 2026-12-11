@@ -1,6 +1,6 @@
 ---
 title: "Maintenance and Troubleshooting"
-description: "Maintenance and Troubleshooting"
+description: "Check Netwrix Auditor add-on for Splunk health by searching the _internal index for service logs, errors, POST requests, and checkpoint updates."
 sidebar_position: 40
 ---
 

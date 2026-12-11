@@ -1,6 +1,6 @@
 ---
 title: "Setting Up Application Configuration Data"
-description: "Setting Up Application Configuration Data"
+description: "Choose a project type in the PolicyPak Capture Wizard, including Registry, INI file, XML file, JSON, and Mozilla-specific config file."
 sidebar_position: 40
 ---
 

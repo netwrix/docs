@@ -1,6 +1,6 @@
 ---
 title: "Member Changes Report"
-description: "Member Changes Report"
+description: "Review membership changes to an audited group in Access Information Center, including trustee details, change type, and scan time for the selected date range."
 sidebar_position: 50
 ---
 

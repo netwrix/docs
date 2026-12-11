@@ -1,6 +1,6 @@
 ---
 title: "0. Collection Job Group"
-description: "0. Collection Job Group"
+description: "Learn how the Access Analyzer 0.Collection Job Group processes and analyzes message tracking logs on Exchange servers, and which jobs it includes."
 sidebar_position: 20
 ---
 

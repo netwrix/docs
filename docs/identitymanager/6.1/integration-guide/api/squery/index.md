@@ -1,6 +1,6 @@
 ---
 title: "API query grammar"
-description: "API query grammar"
+description: "Learn the Usercube query language for GET calls, including the squery parameter, operators, select, where, order by, and historization filters."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the Applications Job Group"
-description: "Recommended Configurations for the Applications Job Group"
+description: "Learn the recommended Access Analyzer configuration for the Applications job group: targeted hosts, scheduling, and the steps to run jobs and review reports."
 sidebar_position: 10
 ---
 

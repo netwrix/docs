@@ -1,6 +1,6 @@
 ---
 title: "Azure Information Protection Target Requirements"
-description: "Azure Information Protection Target Requirements"
+description: "Learn the prerequisites for Access Analyzer to scan Azure Information Protection labels, including the service principal, Super User, and FSAA settings."
 sidebar_position: 10
 ---
 
@@ -141,7 +141,7 @@ Complete two configurations before the initial scan so Access Analyzer can scan 
 
 ### **Azure Connection Profile**
 
-To collect tags for files protected with Azure Information Protection, you must configure an Azure connection profile in Access Analyzer before an FSAA scan runs. See the [Global Settings](https://docs.netwrix.com/docs/accessanalyzer/12_0/admin/settings/overview) topic for additional information on how to set up a connection profile at the global level.
+To collect tags for files protected with Azure Information Protection, you must configure an Azure connection profile in Access Analyzer before an FSAA scan runs. See the [Global Settings](https://docs.netwrix.com/docs/accessanalyzer/12_0/configuration/overview) topic for additional information on how to set up a connection profile at the global level.
 
 
 1. In Access Analyzer, add a credential for an Azure Active Directory account type to the existing Connection Profile used for File System scanning. Supply the Client ID field with the **AppID** and the Key field with the **Secret Value** created upon creation of the new service principal.

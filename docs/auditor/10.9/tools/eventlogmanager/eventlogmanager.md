@@ -1,6 +1,6 @@
 ---
 title: "Event Log Manager"
-description: "Event Log Manager"
+description: "Use Netwrix Auditor Event Log Manager to consolidate and archive event logs, create monitoring plans, and set up alerts on critical events."
 sidebar_position: 20
 ---
 
@@ -96,7 +96,7 @@ choose whether to import the list once, or to update it on every data collection
 settings. Netwrix Auditor Event Log Manager synchronizes Audit Database and reports settings with
 the default Audit Database configuration from Netwrix Auditor Server. If this option is disabled,
 contact your Netwrix Auditor Global administrator and ensure that these settings are properly
-configured in Netwrix Auditor Server. Refer to [Audit Database](/docs/auditor/10.9/admin/settings/auditdatabase.md)
+configured in Netwrix Auditor Server. Refer to [Audit Database](/docs/auditor/10.9/configuration/audit-database.md)
 for detailed instructions on how to configure the Audit Database settings.
 
 **Step 8 –** Complete the following fields:
@@ -184,7 +184,7 @@ Server resides.
 
 **Step 4 –** Navigate to the Audit Database tab and select Write event descriptions to Audit
 Database if you want to see the exact error or warning text. Ensure that Audit Database settings
-are configured properly, follow the [Audit Database](/docs/auditor/10.9/admin/settings/auditdatabase.md)
+are configured properly, follow the [Audit Database](/docs/auditor/10.9/configuration/audit-database.md)
 
 **Step 5 –** Click Configure next to Audit archiving filters and select the Netwrix Auditor System
 Health Log filter in the Inclusive Filters list.

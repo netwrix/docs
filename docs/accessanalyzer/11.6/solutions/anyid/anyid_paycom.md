@@ -1,6 +1,6 @@
 ---
 title: "AnyID_Paycom Job"
-description: "AnyID_Paycom Job"
+description: "Learn how to configure and run the AnyID_Paycom job in Enterprise Auditor to import a Paycom CSV file of employee data and review the Paycom Imports report."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Log Files Tab"
-description: "Log Files Tab"
+description: "Change activity log settings in Activity Monitor, including log file path, retention period, and headers, for domains and hosts on the output Properties window."
 sidebar_position: 40
 ---
 

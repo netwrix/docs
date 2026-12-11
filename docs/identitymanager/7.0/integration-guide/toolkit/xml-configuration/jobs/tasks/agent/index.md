@@ -1,6 +1,6 @@
 ---
 title: "Agent"
-description: "Agent"
+description: "Find Usercube agent tasks to run exports, fulfill provisioning orders, invoke APIs, run SQL commands, and prepare synchronization."
 sidebar_position: 10
 ---
 

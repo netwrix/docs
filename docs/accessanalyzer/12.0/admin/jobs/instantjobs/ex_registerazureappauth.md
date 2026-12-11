@@ -1,6 +1,6 @@
 ---
 title: "EX_RegisterAzureAppAuth Job"
-description: "EX_RegisterAzureAppAuth Job"
+description: "Learn how to run the EX_RegisterAzureAppAuth job in Access Analyzer to register a Microsoft Entra ID application and set permissions for Exchange Online scans."
 sidebar_position: 20
 ---
 
@@ -96,6 +96,6 @@ Analyzer Console and enter a password to use this Connection Profile.
 
 :::tip
 Remember, the required rights and roles for Exchange Online still need to be configured. See the
-[Target Exchange Online Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/requirements/exchange/exchangeonline/exchangeonline.md)
+[Target Exchange Online Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/solutions/exchange/requirements/exchangeonline/exchangeonline.md)
 topic for additional information.
 :::

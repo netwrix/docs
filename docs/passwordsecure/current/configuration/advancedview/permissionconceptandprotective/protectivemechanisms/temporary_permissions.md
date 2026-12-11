@@ -1,6 +1,6 @@
 ---
 title: "Temporary permissions"
-description: "Temporary permissions"
+description: "Learn how to grant time-limited permissions to roles in Password Secure, set start and end dates, and read the color status of each temporary permission."
 sidebar_position: 20
 ---
 

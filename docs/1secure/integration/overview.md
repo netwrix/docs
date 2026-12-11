@@ -1,6 +1,6 @@
 ---
 title: "Third-party Systems"
-description: "Third-party Systems"
+description: "Learn how Netwrix 1Secure integrates with ConnectWise and ServiceNow for service tickets, and SharePoint Online for delivering report subscriptions."
 sidebar_position: 60
 ---
 

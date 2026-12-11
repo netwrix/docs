@@ -1,6 +1,6 @@
 ---
 title: "Start Screen & Taskbar Manager"
-description: "Start Screen & Taskbar Manager"
+description: "Learn how Netwrix PolicyPak Start Screen & Taskbar Manager places tiles in Start Menu groups and pins or removes Taskbar applications on Windows 10."
 sidebar_position: 30
 ---
 
@@ -8,7 +8,7 @@ sidebar_position: 30
 
 :::note
 Before reading this section, please ensure you have read
-[Installation Quick Start](/docs/policypak/gettingstarted/overviewinstall/overviewinstall.md), which will help you
+[Installation Quick Start](/docs/policypak/install/overviewinstall.md), which will help you
 learn to do the following:
 :::
 
@@ -19,7 +19,7 @@ learn to do the following:
 - Set up a common OU structure
 
 Optionally, if you don't want to use Group Policy, read the section in Appendix A: Advanced Concepts
-on Group Policy and non-Group Policy methods (MEMCM, KACE, and MDM service or PolicyPak Cloud) ([Using PolicyPak with MDM and UEM Tools](/docs/policypak/gettingstarted/mdmmanual/uemtools/uemtools.md)) to
+on Group Policy and non-Group Policy methods (MEMCM, KACE, and MDM service or PolicyPak Cloud) ([Using PolicyPak with MDM and UEM Tools](/docs/policypak/configuration/delivery-methods/mdm/manual/uemtools/uemtools.md)) to
 deploy your directives.
 
 Netwrix PolicyPak Start Screen & Taskbar Manager enables you to

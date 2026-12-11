@@ -1,6 +1,6 @@
 ---
 title: "Mailbox: Delegate Rights"
-description: "Mailbox: Delegate Rights"
+description: "Specify folder permissions for selected delegates in Access Analyzer, choosing a rights level for Calendar, Tasks, Inbox, and Contacts folders."
 sidebar_position: 120
 ---
 

@@ -1,12 +1,12 @@
 ---
 title: "Finder"
-description: "Finder"
+description: "Search for standard and customized objects found by the scanner in Strongpoint for Salesforce, then export the results to an XLS file for analysis in Excel."
 sidebar_position: 20
 ---
 
 # Finder
 
-Platform Governance for Salesforce's **Finder** searches and finds standard and customized objects
+Strongpoint for Salesforce's **Finder** searches and finds standard and customized objects
 created by the scanner.
 
 To use the Finder:

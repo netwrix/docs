@@ -1,6 +1,6 @@
 ---
 title: "Workflow Actions"
-description: "Workflow Actions"
+description: "Learn which Data Classification workflow actions run on documents when rules trigger, including Email Alert, Migration, and source-specific actions."
 sidebar_position: 30
 ---
 

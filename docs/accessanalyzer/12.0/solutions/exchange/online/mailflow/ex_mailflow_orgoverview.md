@@ -1,6 +1,6 @@
 ---
 title: "EX_Mailflow_OrgOverview Job"
-description: "EX_Mailflow_OrgOverview Job"
+description: "Use the Access Analyzer EX_Mailflow_OrgOverview job to review overall organization mail traffic for the last 30 days and adjust the number of days shown."
 sidebar_position: 50
 ---
 

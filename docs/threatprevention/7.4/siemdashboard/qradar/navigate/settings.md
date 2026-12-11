@@ -1,6 +1,6 @@
 ---
 title: "Settings"
-description: "Settings"
+description: "Save the QRadar SEC token in the Active Directory App for QRadar and add honey accounts to monitor in Netwrix Threat Prevention."
 sidebar_position: 110
 ---
 

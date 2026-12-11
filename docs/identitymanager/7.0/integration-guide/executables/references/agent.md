@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Agent"
-description: "Usercube-Agent"
+description: "Learn how to run the Usercube-Agent on a separate server instance, set the --urls argument to listen on ports, and check the log output at startup."
 sidebar_position: 10
 ---
 

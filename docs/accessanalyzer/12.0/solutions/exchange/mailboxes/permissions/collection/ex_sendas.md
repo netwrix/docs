@@ -1,6 +1,6 @@
 ---
 title: "EX_SendAs Job"
-description: "EX_SendAs Job"
+description: "Learn how the Access Analyzer EX_SendAs job uses the ExchangePS Data Collector to collect Active Directory rights applied to Exchange mailboxes."
 sidebar_position: 40
 ---
 
@@ -27,7 +27,7 @@ The following query is included in the EX_SendAs Job:
     :::note
     The ExchangePS Data Collector is capable of targeting Exchange Online as well as
     Exchange on-premises environments. See the
-    [Exchange PowerShell Permissions](/docs/accessanalyzer/12.0/requirements/exchange/support/powershell.md)
+    [Exchange PowerShell Permissions](/docs/accessanalyzer/12.0/solutions/exchange/requirements/support/powershell.md)
     topic for credential requirements.
     :::
 

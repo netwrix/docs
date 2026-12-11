@@ -1,6 +1,6 @@
 ---
 title: "Connect-PPE"
-description: "Connect-PPE"
+description: "Use the Connect-PPE cmdlet to connect to a Password Policy Enforcer (PPE) Server, either locally or on a named domain controller, with syntax and an example."
 sidebar_position: 10
 ---
 

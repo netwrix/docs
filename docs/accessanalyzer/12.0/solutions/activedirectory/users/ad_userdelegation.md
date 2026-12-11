@@ -1,6 +1,6 @@
 ---
 title: "AD_UserDelegation Job"
-description: "AD_UserDelegation Job"
+description: "Find user accounts trusted for Kerberos delegation in Access Analyzer and see which are sensitive, constrained, or unconstrained."
 sidebar_position: 100
 ---
 

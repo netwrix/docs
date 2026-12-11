@@ -1,6 +1,6 @@
 ---
 title: "Synology"
-description: "Synology"
+description: "Configure audit for Synology NAS in Netwrix Auditor, automatically through a monitoring plan or manually, and review monitored objects and actions."
 sidebar_position: 60
 ---
 

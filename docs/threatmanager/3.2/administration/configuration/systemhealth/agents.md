@@ -1,6 +1,6 @@
 ---
 title: "Agents"
-description: "Agents"
+description: "See which Threat Prevention agents have sent events to Threat Manager, troubleshoot agent connectivity, and decommission agents from the agent list."
 sidebar_position: 30
 ---
 

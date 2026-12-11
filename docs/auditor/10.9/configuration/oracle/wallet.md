@@ -1,6 +1,6 @@
 ---
 title: "Create and Configure Oracle Wallet"
-description: "Create and Configure Oracle Wallet"
+description: "Create an Oracle Wallet, install Oracle Instant Client, configure HTTP proxy connections, and update an existing client for Netwrix Auditor."
 sidebar_position: 50
 ---
 
@@ -147,4 +147,4 @@ Do the following:
 See also:
 
 - For information about using Oracle Wallet with monitoring plans, see the
-  [Oracle monitoring plan documentation](/docs/auditor/10.9/admin/monitoringplans/oracle/overview.md).
+  [Oracle monitoring plan documentation](/docs/auditor/10.9/configuration/monitoring-plans/oracle/overview.md).

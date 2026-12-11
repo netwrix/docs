@@ -1,6 +1,6 @@
 ---
 title: "NetApp Tab"
-description: "NetApp Tab"
+description: "Modify the NetApp device monitored in Activity Monitor, including the protocol, connection validation, and HTTPS trusted server certificate options."
 sidebar_position: 100
 ---
 

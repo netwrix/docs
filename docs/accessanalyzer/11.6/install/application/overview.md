@@ -1,6 +1,6 @@
 ---
 title: "Installation & Configuration Overview"
-description: "Installation & Configuration Overview"
+description: "Find Enterprise Auditor installation and initial Console configuration steps, plus the binaries, license key, database security, and Web Console setup."
 sidebar_position: 10
 ---
 

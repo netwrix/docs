@@ -1,6 +1,6 @@
 ---
 title: "Types of Clues"
-description: "Types of Clues"
+description: "Learn how Data Classification clue types work, including standard, case-sensitive, phrasematch, metadata, phonetic, and regex clues."
 sidebar_position: 10
 ---
 

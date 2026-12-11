@@ -1,6 +1,6 @@
 ---
 title: "Nutanix"
-description: "Nutanix"
+description: "Add a Nutanix Files host to Activity Monitor, choose the operations to monitor, and send activity to a log file or Syslog server."
 sidebar_position: 100
 ---
 

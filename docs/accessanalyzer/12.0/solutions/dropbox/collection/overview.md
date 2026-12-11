@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "Learn how the Access Analyzer Dropbox 0.Collection job group scans a Dropbox site, imports the data with bulk import jobs, and which jobs to run."
 sidebar_position: 20
 ---
 

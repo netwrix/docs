@@ -1,6 +1,6 @@
 ---
 title: "File Activity Monitor App for QRadar"
-description: "File Activity Monitor App for QRadar"
+description: "Learn how the Stealthbits File Activity Monitor App for QRadar dashboards work, including user and host searches and table card search, sort, and export."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Migration guide"
-description: "Migration guide"
+description: "Move Password Secure API logins to the new authentication required from server version 9.0, with C# and JavaScript code examples."
 sidebar_position: 10
 ---
 

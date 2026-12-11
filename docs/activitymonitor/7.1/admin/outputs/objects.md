@@ -1,6 +1,6 @@
 ---
 title: "Objects Tab"
-description: "Objects Tab"
+description: "Change which SQL Server objects Activity Monitor watches for a host by using the Objects tab on the output Properties window, then save or discard changes."
 sidebar_position: 50
 ---
 

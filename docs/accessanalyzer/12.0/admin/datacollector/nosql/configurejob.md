@@ -1,6 +1,6 @@
 ---
 title: "NoSQL Custom Connection Profile & Host List"
-description: "NoSQL Custom Connection Profile & Host List"
+description: "Set up a custom connection profile with Active Directory or SQL credentials and a host list of MongoDB servers for the NoSQL Data Collector in Access Analyzer."
 sidebar_position: 10
 ---
 
@@ -25,10 +25,10 @@ For an Active Directory account, set the following on the User Credentials windo
 - Password Storage – Choose the option for credential password storage:
 
     - Application – Uses the configured Profile Security setting as selected at the **Settings** >
-      **Application** node. See the [Application](/docs/accessanalyzer/12.0/admin/settings/application/overview.md) topic for
+      **Application** node. See the [Application](/docs/accessanalyzer/12.0/configuration/application/overview.md) topic for
       additional information.
     - CyberArk – Uses the CyberArk Enterprise Password Vault. See the
-      [CyberArk Integration](/docs/accessanalyzer/12.0/admin/settings/connection/cyberarkintegration.md) topic for additional
+      [CyberArk Integration](/docs/accessanalyzer/12.0/integrations/cyberark.md) topic for additional
       information. The password fields don't apply for CyberArk password storage.
 
 - Password – Enter the password
@@ -41,13 +41,13 @@ For a SQL account, set the following on the User Credentials window:
 - Select Account Type – SQL Authentication
 - User name – Enter user name
 - Password Storage – Application (Uses the configured Profile Security setting as selected at the
-  **Settings** > **Application** node. See the [Application](/docs/accessanalyzer/12.0/admin/settings/application/overview.md)
+  **Settings** > **Application** node. See the [Application](/docs/accessanalyzer/12.0/configuration/application/overview.md)
   topic for additional information.)
 - Password – Enter the password
 - Confirm – Re-enter the password
 
-See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) and
-[Application](/docs/accessanalyzer/12.0/admin/settings/application/overview.md) topics for additional information.
+See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) and
+[Application](/docs/accessanalyzer/12.0/configuration/application/overview.md) topics for additional information.
 
 ## Host List
 

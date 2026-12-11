@@ -1,6 +1,6 @@
 ---
 title: "Why doesn't PolicyPak Browser Router routes take effect the first time I log on to Windows 8.1 or Windows 10?"
-description: "Why doesn't PolicyPak Browser Router routes take effect the first time I log on to Windows 8.1 or Windows 10?"
+description: "Learn why Netwrix PolicyPak Browser Router rules and Default Browser settings can take two logons or one logon plus a GPupdate to take effect."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Network Proxy Tab"
-description: "Network Proxy Tab"
+description: "Configure the proxy server Activity Monitor uses to reach Microsoft Entra ID and Office 365, including credentials and a bypass list for local addresses."
 sidebar_position: 140
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Manage Alerts"
-description: "Manage Alerts"
+description: "Learn how to enable, modify, duplicate, remove, and find predefined alerts in Netwrix Auditor, and set alert recipients and risk scores."
 sidebar_position: 30
 ---
 

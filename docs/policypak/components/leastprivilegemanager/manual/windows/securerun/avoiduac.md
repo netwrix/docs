@@ -1,6 +1,6 @@
 ---
 title: "Creating Rules to Avoid UAC Prompts and Other Dialogs"
-description: "Creating Rules to Avoid UAC Prompts and Other Dialogs"
+description: "Learn how to create Allow and Log, Elevate, or Deny rules in SecureRun, including Combo rules, to stop pop-ups from background application updates."
 sidebar_position: 20
 ---
 

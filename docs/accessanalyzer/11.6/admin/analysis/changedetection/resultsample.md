@@ -1,6 +1,6 @@
 ---
 title: "Change Detection: Result Sample"
-description: "Change Detection: Result Sample"
+description: "Use the Result Sample page in the Access Analyzer Change Detection wizard to preview results based on your earlier selections with Show Preview."
 sidebar_position: 70
 ---
 

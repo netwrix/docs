@@ -1,6 +1,6 @@
 ---
 title: "PowerShell Action: Summary"
-description: "PowerShell Action: Summary"
+description: "Review configured options on the Summary page of the Access Analyzer PowerShell Action Module Wizard, then click Finish to save or Cancel to exit."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Navigate the Threat Hunting App for Splunk"
-description: "Navigate the Threat Hunting App for Splunk"
+description: "Filter threats by Timeframe, Threat Type, Day of Week, and Time of Day in the Netwrix Threat Hunting App for Splunk."
 sidebar_position: 10
 ---
 

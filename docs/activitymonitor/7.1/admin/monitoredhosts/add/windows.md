@@ -1,6 +1,6 @@
 ---
 title: "Windows"
-description: "Windows"
+description: "Add a Windows file server host to Activity Monitor, choose protocols and operations to monitor, and send activity to a log file or Syslog server."
 sidebar_position: 160
 ---
 

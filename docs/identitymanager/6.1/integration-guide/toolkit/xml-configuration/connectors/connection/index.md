@@ -1,6 +1,6 @@
 ---
 title: "Connection"
-description: "Connection"
+description: "Set up a Usercube connection between a connector and package, and filter rows, edit dates, or merge columns in export files."
 sidebar_position: 20
 ---
 

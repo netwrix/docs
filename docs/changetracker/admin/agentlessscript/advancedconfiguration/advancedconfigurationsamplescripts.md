@@ -1,6 +1,6 @@
 ---
 title: "Sample Scripts:"
-description: "Sample Scripts:"
+description: "Find sample Main Script and Logon Script examples for Change Tracker Agentless Trackers, plus how to debug scripts with the Proxy Agent Script Console."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Visibility"
-description: "Visibility"
+description: "Learn how Netwrix Password Secure visibility works with read permissions, filters, and tags, and how to build independent departments within one database."
 sidebar_position: 10
 ---
 

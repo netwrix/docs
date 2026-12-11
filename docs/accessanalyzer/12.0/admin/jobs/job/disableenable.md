@@ -1,6 +1,6 @@
 ---
 title: "Disable or Enable a Job"
-description: "Disable or Enable a Job"
+description: "Learn how to disable or enable a job or job group from the Jobs tree in Access Analyzer so disabled jobs don't run with the parent job group."
 sidebar_position: 60
 ---
 
@@ -12,7 +12,7 @@ Individual jobs can be disabled or enabled at the job group or job level. Disabl
 execute when the parent job group is run.
 
 If the role based access feature is enabled, the ability to enable and disable jobs is limited by
-the assigned role. See the [Role Based Access](/docs/accessanalyzer/12.0/admin/settings/access/rolebased/overview.md) topic
+the assigned role. See the [Role Based Access](/docs/accessanalyzer/12.0/configuration/role-based-access/overview.md) topic
 for additional information.
 
 ## Disable a Job

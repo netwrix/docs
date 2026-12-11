@@ -1,6 +1,6 @@
 ---
 title: "Job Properties"
-description: "Job Properties"
+description: "Learn how to open the Job Properties window in Access Analyzer and configure a job's settings individually or by inheriting them from parent job groups."
 sidebar_position: 40
 ---
 

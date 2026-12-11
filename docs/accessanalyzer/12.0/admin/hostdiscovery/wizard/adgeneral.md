@@ -1,6 +1,6 @@
 ---
 title: "Query an Active Directory Server (General)"
-description: "Query an Active Directory Server (General)"
+description: "Create a Host Discovery query in Access Analyzer that scans a domain controller or specified server for computer objects, scoped to containers or hosts."
 sidebar_position: 20
 ---
 
@@ -33,7 +33,7 @@ Directory server (General)** option. Click **Next**.
     - Credentials in this connection profile – Use the dropdown list to select a Connection Profile
       from those preconfigured at the global level (**Settings** > **Connection**)
 
-    See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional information on
+    See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional information on
     Connection Profiles.
 
 Click **Next** to continue.
@@ -114,7 +114,7 @@ the discovery query.
     - Credentials in this connection profile – Use the dropdown list to select a Connection Profile
       from those preconfigured at the global level (**Settings** > **Connection**)
 
-    See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional information on
+    See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional information on
     Connection Profiles.
 
 Click **Next** to continue.
@@ -149,4 +149,4 @@ If **Refresh inventory every time the host discovery query completes** is enable
 page, Access Analyzer also queries each discovered computer for inventory data, which requires local
 administrator rights (or explicitly delegated Remote Registry and WMI access) on that host in
 addition to the Active Directory read access described earlier. See the
-[Host Inventory](/docs/accessanalyzer/12.0/admin/settings/hostinventory.md) topic for details.
+[Host Inventory](/docs/accessanalyzer/12.0/configuration/host-inventory.md) topic for details.

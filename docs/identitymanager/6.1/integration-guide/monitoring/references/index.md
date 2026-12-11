@@ -1,6 +1,6 @@
 ---
 title: "References: Logs"
-description: "References: Logs"
+description: "Look up Usercube logs meant for SIEMs like QRadar, including event IDs, log levels, and arguments for workflow and entity events."
 sidebar_position: 20
 ---
 

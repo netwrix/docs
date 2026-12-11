@@ -1,6 +1,6 @@
 ---
 title: "Changes Tab"
-description: "Changes Tab"
+description: "Set event filters on the Changes tab in Activity Monitor to include or exclude Active Directory attributes, classes, contexts, hosts, servers, and users."
 sidebar_position: 20
 ---
 

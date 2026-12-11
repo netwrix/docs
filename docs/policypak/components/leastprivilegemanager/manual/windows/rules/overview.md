@@ -1,6 +1,6 @@
 ---
 title: "Rules"
-description: "Rules"
+description: "Learn how PolicyPak Least Privilege Manager rules elevate or block executables, MSIs, scripts, and more, with Quick Start examples for Standard Users."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Baseline Tab"
-description: "Baseline Tab"
+description: "Learn how to create a Baseline Policy in Change Tracker with the Actions button and Baseline Wizard, then add, edit, and remove rules in the policy."
 sidebar_position: 10
 ---
 

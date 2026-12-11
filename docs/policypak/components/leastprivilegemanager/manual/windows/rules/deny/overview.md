@@ -1,6 +1,6 @@
 ---
 title: "Denying Applications (Standard, UWP, and DLLs)"
-description: "Denying Applications (Standard, UWP, and DLLs)"
+description: "Learn how to block EXE files, UWP applications, scripts, JAR files, and MSIs from launching with PolicyPak, also called Blacklisting."
 sidebar_position: 80
 ---
 

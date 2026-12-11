@@ -1,6 +1,6 @@
 ---
 title: "Tag manager"
-description: "Tag manager"
+description: "Use the Password Secure tag manager to view, edit, and delete tags, assign colours, and check how often each tag is used so you can remove unneeded ones."
 sidebar_position: 60
 ---
 

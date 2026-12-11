@@ -1,6 +1,6 @@
 ---
 title: "Synchronize Data"
-description: "Synchronize Data"
+description: "Launch data synchronization in Usercube to export, prepare, and load managed system data, then verify entity types in the logs and the UI."
 sidebar_position: 60
 ---
 

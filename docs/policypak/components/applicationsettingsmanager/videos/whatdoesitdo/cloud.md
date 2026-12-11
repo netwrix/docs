@@ -1,6 +1,6 @@
 ---
 title: "What is PolicyPak Application Manager (Cloud Edition)"
-description: "What is PolicyPak Application Manager (Cloud Edition)"
+description: "Watch a demonstration of Netwrix PolicyPak Application Manager and the Cloud Edition managing Firefox, Java, and Chrome settings."
 sidebar_position: 60
 ---
 # What is PolicyPak Application Manager (Cloud Edition)

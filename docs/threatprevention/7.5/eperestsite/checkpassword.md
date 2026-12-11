@@ -1,6 +1,6 @@
 ---
 title: "Check Password"
-description: "Check Password APIs"
+description: "Use the Threat Prevention EPE REST APIs to check a candidate password against EPE rules with Basic, Digest, or Bearer authentication."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Getting Started"
-description: "Getting Started"
+description: "Follow the Netwrix Activity Monitor workflow to meet requirements, install the application, deploy agents, configure monitoring, and search activity event data."
 sidebar_position: 10
 ---
 

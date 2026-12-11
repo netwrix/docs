@@ -1,6 +1,6 @@
 ---
 title: "Version History"
-description: "Version History"
+description: "Browse previously released Password Secure versions from 9.0.0.30423 to 9.2.6.33415 and open the changelog for each one."
 sidebar_position: 30
 ---
 

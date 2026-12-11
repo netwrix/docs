@@ -1,6 +1,6 @@
 ---
 title: "View Query"
-description: "View Query"
+description: "Use the View Query option in Access Analyzer to open the Host Discovery Queries pane, with a link to the Host Discovery Queries topic for more information."
 sidebar_position: 140
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SystemInfo: File Types"
-description: "SystemInfo: File Types"
+description: "Enable file type counting and add filename masks in Access Analyzer to generate a size property and a count property for each mask."
 sidebar_position: 70
 ---
 

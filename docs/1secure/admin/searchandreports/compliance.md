@@ -1,6 +1,6 @@
 ---
 title: "Compliance Reports"
-description: "Compliance Reports"
+description: "Review 1Secure reports on Active Directory, Microsoft Entra ID, and SharePoint Online configuration to prove compliance to auditors."
 sidebar_position: 20
 ---
 

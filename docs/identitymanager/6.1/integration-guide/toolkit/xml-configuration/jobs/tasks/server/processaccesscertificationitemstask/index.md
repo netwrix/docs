@@ -1,6 +1,6 @@
 ---
 title: "ProcessAccessCertificationItemsTask"
-description: "ProcessAccessCertificationItemsTask"
+description: "Launch deprovisioning of declined entitlement assignments for AccessCertificationItems in the PendingProcessing state in Identity Manager."
 sidebar_position: 130
 ---
 

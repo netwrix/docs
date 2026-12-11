@@ -1,6 +1,6 @@
 ---
 title: "Email Templates"
-description: "Email Templates"
+description: "Customize the HTML notification email templates in Access Information Center, including substitution tokens, subject lines, and the Templates folder."
 sidebar_position: 40
 ---
 

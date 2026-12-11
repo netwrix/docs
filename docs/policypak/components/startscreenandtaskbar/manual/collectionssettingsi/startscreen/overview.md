@@ -1,6 +1,6 @@
 ---
 title: "Start Screen Manager Settings"
-description: "Start Screen Manager Settings"
+description: "Set PolicyPak Start Screen Manager collection layout modes and sizes, apply Item-Level Targeting, and configure group options such as Action and Update Mode."
 sidebar_position: 10
 ---
 

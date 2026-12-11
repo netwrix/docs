@@ -1,6 +1,6 @@
 ---
 title: "SMARTLog: Collection Method"
-description: "SMARTLog: Collection Method"
+description: "Choose how the Access Analyzer SMARTLog data collector collects events: network query, server side applet, or local log copy."
 sidebar_position: 60
 ---
 

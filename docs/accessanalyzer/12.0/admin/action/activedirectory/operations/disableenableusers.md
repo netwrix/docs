@@ -1,6 +1,6 @@
 ---
 title: "Disable/Enable Users"
-description: "Disable/Enable Users"
+description: "Use the Disable/Enable Users page of the Active Directory Action Module Wizard in Access Analyzer to choose whether to enable or disable target users."
 sidebar_position: 60
 ---
 

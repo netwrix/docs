@@ -1,6 +1,6 @@
 ---
 title: "SendMail Action Module"
-description: "SendMail Action Module"
+description: "Use the SendMail Action Module in Enterprise Auditor to send dynamic and static content from selected audit data to targeted audiences by email."
 sidebar_position: 80
 ---
 

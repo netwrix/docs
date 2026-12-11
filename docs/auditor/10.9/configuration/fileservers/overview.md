@@ -1,6 +1,6 @@
 ---
 title: "File Servers"
-description: "File Servers"
+description: "Learn how Netwrix Auditor monitors operations with files and folders on supported file servers, collects state-in-time data, and tracks attributes."
 sidebar_position: 40
 ---
 

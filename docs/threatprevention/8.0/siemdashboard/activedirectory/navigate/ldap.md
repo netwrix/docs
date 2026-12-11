@@ -1,6 +1,6 @@
 ---
 title: "LDAP Dashboard"
-description: "LDAP Dashboard"
+description: "Review the Threat Prevention LDAP dashboard cards for top client IPs, top perpetrators, and change events from non-trivial LDAP queries over the last 24 hours."
 sidebar_position: 50
 ---
 

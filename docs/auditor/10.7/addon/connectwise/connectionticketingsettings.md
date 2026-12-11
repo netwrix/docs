@@ -1,6 +1,6 @@
 ---
 title: "Connection and Ticketing Settings"
-description: "Connection and Ticketing Settings"
+description: "Adjust ConnectWise ticket fields, related ticket handling, and ticket reopening in ConnectWiseSettings.xml for Auditor alerts, using manual settings."
 sidebar_position: 40
 ---
 

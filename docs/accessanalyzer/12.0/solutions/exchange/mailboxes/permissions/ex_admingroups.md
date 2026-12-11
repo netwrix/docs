@@ -1,6 +1,6 @@
 ---
 title: "EX_AdminGroups Job"
-description: "EX_AdminGroups Job"
+description: "Use the Access Analyzer EX_AdminGroups job to see direct and effective membership of Exchange Administrative groups, rank groups by size, and run a report."
 sidebar_position: 20
 ---
 

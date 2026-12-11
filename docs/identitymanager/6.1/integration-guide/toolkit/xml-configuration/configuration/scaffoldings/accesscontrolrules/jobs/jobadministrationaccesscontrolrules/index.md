@@ -1,6 +1,6 @@
 ---
 title: "JobAdministrationAccessControlRules"
-description: "JobAdministrationAccessControlRules"
+description: "Use JobAdministrationAccessControlRules in Identity Manager to scaffold access to the job administration page for a profile, with an example and generated XML."
 sidebar_position: 20
 ---
 

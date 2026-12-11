@@ -1,6 +1,6 @@
 ---
 title: "Testing Policies"
-description: "Testing Policies"
+description: "Test Password Policy Enforcer policies by simulating a password change, run a bulk password test, and review the results and event log."
 sidebar_position: 70
 ---
 

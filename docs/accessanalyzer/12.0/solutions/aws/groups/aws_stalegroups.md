@@ -1,6 +1,6 @@
 ---
 title: "AWS_StaleGroups Job"
-description: "AWS_StaleGroups Job"
+description: "Use the Access Analyzer AWS_StaleGroups job to highlight AWS groups with stale members and configure the days without log in to consider an account stale."
 sidebar_position: 30
 ---
 

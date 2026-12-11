@@ -1,6 +1,6 @@
 ---
 title: "Exchange Lockdown Considerations"
-description: "Exchange Lockdown Considerations"
+description: "Learn how to test Exchange Lockdown policies in Threat Prevention, and how to block Outlook delegation changes with an Active Directory Lockdown policy."
 sidebar_position: 40
 ---
 

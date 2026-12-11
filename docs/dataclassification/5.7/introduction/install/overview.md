@@ -1,6 +1,6 @@
 ---
 title: "Install Netwrix Data Classification"
-description: "Install Netwrix Data Classification"
+description: "Follow the setup wizard to install Netwrix Data Classification, including the SQL Server database, license, Administration Web Application, and services steps."
 sidebar_position: 40
 ---
 

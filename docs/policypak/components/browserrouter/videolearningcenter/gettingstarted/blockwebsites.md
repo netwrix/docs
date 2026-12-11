@@ -1,6 +1,6 @@
 ---
 title: "Block web sites from opening in all browsers."
-description: "Block web sites from opening in all browsers."
+description: "Use PP Browser Router to stop users from opening unwanted web sites and block those sites in all browsers."
 sidebar_position: 30
 ---
 # Block web sites from opening in all browsers.

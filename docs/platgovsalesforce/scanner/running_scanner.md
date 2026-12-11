@@ -1,6 +1,6 @@
 ---
 title: Manual Scanners
-description: "Manual Scanners"
+description: "Run on demand scans in Strongpoint for Salesforce for selected Metadata types or the whole environment, and track scanner jobs with a custom Apex Jobs view."
 sidebar_position: 20
 ---
 
@@ -11,7 +11,7 @@ When the initial scan is complete, you can run additional on demand scans as req
 When you add or change a specific customization, you can choose to run an on demand scan of only the
 Metadata type of the affected customization, instead of scanning the entire environment. This type
 of scan reduces the run time. For example if you change a Report, pick reports as the Metadata type
-and Platform Governance for Salesforce only scans reports.
+and Strongpoint for Salesforce only scans reports.
 
 :::note
 The scanner is only available to Administrators.
@@ -33,6 +33,8 @@ To run the scanner:
 6. From the Netwrix Dashboard: click **Configuration and Stats** in the **Resources** section, or
    open **Settings** > **Configuration and Stats**.
 
+## Creating a Custom View for Scanners
+
 You can create your own Salesforce view for the scanners:
 
     1. Open Salesforce **Setup**.
@@ -46,4 +48,4 @@ You can create your own Salesforce view for the scanners:
     8. Click **Save**. You can now see the status of all of the Strongpoint jobs.
       ![Viewing running Strongpoint jobs](/images/platgovsalesforce/installing_strongpoint/scanner_view2.webp)
 
-**Next Step:** [Validate the Data ](/docs/platgovsalesforce/installingstrongpoint/validating_data.md)
+**Next Step:** [Validate the Data ](/docs/platgovsalesforce/configuration/validating_data.md)

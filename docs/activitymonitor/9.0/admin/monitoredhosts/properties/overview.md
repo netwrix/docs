@@ -1,6 +1,6 @@
 ---
 title: "Host Properties Window"
-description: "Host Properties Window"
+description: "Open the Properties window for a host in Activity Monitor to change its settings, and see which tabs appear for each type of host, such as NetApp or SQL Server."
 sidebar_position: 20
 ---
 

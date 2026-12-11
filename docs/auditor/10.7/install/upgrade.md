@@ -1,6 +1,6 @@
 ---
 title: "Upgrade to the Latest Version"
-description: "Upgrade to the Latest Version"
+description: "Learn how to upgrade Netwrix Auditor to 10.7, including supported versions, backup steps before you start, known issues, and the setup procedure."
 sidebar_position: 80
 ---
 

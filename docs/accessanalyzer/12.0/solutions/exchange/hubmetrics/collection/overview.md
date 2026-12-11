@@ -1,6 +1,6 @@
 ---
 title: "0. Collection Job Group"
-description: "0. Collection Job Group"
+description: "See how Access Analyzer jobs process Exchange message tracking logs, check applet health, and collect user to user traffic per day."
 sidebar_position: 20
 ---
 

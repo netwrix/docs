@@ -1,6 +1,6 @@
 ---
 title: "Infer Single Roles with a Composite Role"
-description: "Infer Single Roles with a Composite Role"
+description: "Learn how to assign several single roles through one composite role in Identity Manager by creating a dimension, a composite role, and single role rules."
 sidebar_position: 70
 ---
 

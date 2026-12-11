@@ -1,6 +1,6 @@
 ---
 title: "History Node"
-description: "History Node"
+description: "Set data retention and log retention periods for an Access Analyzer job group, or have it inherit the default setting and apply it to child jobs and sub-groups."
 sidebar_position: 20
 ---
 
@@ -12,7 +12,7 @@ assigned for the job group.
 ![Job Group History Settings](/images/accessanalyzer/12.0/admin/jobs/group/history.webp)
 
 By default, Access Analyzer sets all job groups to inherit the **Use Default Setting** option from
-the global level (**Settings** > **History**) or a parent job group. See the [History](/docs/accessanalyzer/12.0/admin/settings/history.md)
+the global level (**Settings** > **History**) or a parent job group. See the [History](/docs/accessanalyzer/12.0/configuration/history.md)
 topic for additional information.
 
 :::warning

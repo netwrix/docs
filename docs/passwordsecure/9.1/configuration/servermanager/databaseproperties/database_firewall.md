@@ -1,6 +1,6 @@
 ---
 title: "Database firewall"
-description: "Database firewall"
+description: "Set up the Password Secure database firewall with a whitelist policy and rules by IP address, computer name, or Windows user to allow or block access."
 sidebar_position: 30
 ---
 

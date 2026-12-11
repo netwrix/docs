@@ -1,6 +1,6 @@
 ---
 title: "FS_NotifyOwners Job"
-description: "FS_NotifyOwners Job"
+description: "Configure the Access Analyzer SendMail action to notify share owners about pending cleanup, and customize the CC, subject, and email text."
 sidebar_position: 10
 ---
 

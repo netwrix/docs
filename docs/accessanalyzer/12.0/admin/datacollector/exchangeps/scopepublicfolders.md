@@ -1,6 +1,6 @@
 ---
 title: "ExchangePS: Scope by Public Folders"
-description: "ExchangePS: Scope by Public Folders"
+description: "Choose which public folders to search in Access Analyzer by picking folders or a table, and set whether to return children or direct children only."
 sidebar_position: 60
 ---
 

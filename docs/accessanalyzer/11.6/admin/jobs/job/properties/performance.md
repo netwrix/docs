@@ -1,6 +1,6 @@
 ---
 title: "Performance Tab"
-description: "Performance Tab"
+description: "Adjust Enterprise Auditor job settings for concurrent worker threads, skipping hosts that don't respond to PING, and PING timeout."
 sidebar_position: 20
 ---
 

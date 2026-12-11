@@ -1,6 +1,6 @@
 ---
 title: "ADActivity: Category"
-description: "ADActivity: Category"
+description: "Choose how the Access Analyzer ADActivity Data Collector gets activity: import from a Netwrix Activity Monitor archive or a network share, or remove tables."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "6. Distribution Lists Job Group"
-description: "6. Distribution Lists Job Group"
+description: "Use the Access Analyzer Distribution Lists job group to see direct and effective membership and find potentially stale distribution lists."
 sidebar_position: 70
 ---
 

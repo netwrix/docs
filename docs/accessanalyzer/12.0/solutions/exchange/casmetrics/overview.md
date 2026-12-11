@@ -1,6 +1,6 @@
 ---
 title: "2.CAS Metrics Job Group"
-description: "2.CAS Metrics Job Group"
+description: "Use Access Analyzer to parse IIS Logs and report on remote connections through Outlook Web Access, ActiveSync, and Outlook Anywhere."
 sidebar_position: 30
 ---
 

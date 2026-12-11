@@ -1,12 +1,12 @@
 ---
 title: "Dependency Relationship Diagram"
-description: "Dependency Relationship Diagram"
+description: "Use the Dependency Relationship Diagram in Strongpoint for Salesforce to view objects, customizations, Apex Code, reports, and workflows and their dependencies."
 sidebar_position: 10
 ---
 
 # Dependency Relationship Diagram
 
-Platform Governance for Salesforce's Dependency Relationship Diagram (DRD) displays objects,
+Strongpoint for Salesforce's Dependency Relationship Diagram (DRD) displays objects,
 customizations, and their relationships and dependencies including scripts, reports, and workflows in
 a graphical diagram.
 

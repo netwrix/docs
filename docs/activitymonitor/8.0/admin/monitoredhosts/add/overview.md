@@ -1,6 +1,6 @@
 ---
 title: "Add New Host Window"
-description: "Add New Host Window"
+description: "Learn how to open the Add New Host window in Activity Monitor and configure a host to monitor with a deployed Activity Agent, with links for each host type."
 sidebar_position: 10
 ---
 

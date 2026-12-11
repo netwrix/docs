@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "Permissions Report"
+description: "View instance permissions for each trustee in Access Information Center, with trustee details, SQL rights, and allow and deny masks."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Start Agent"
-description: "Start Agent"
+description: "Learn how to start a stopped Agent on a server in Threat Prevention so it monitors and captures events again, using the Agents interface."
 sidebar_position: 10
 ---
 

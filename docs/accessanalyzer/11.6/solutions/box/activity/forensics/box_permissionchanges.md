@@ -1,6 +1,6 @@
 ---
 title: "Box_PermissionChanges Job"
-description: "Box_PermissionChanges Job"
+description: "Review Box permission changes from the past 30 days in Access Analyzer, with a line chart and a details table of resources where permission changes succeeded."
 sidebar_position: 50
 ---
 

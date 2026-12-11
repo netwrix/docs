@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Edge"
-description: "Microsoft Edge"
+description: "Install the Netwrix Password Secure add-on for Microsoft Edge directly from the official Store, or find the add-on link in the Web Application page footer."
 sidebar_position: 20
 ---
 

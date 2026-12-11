@@ -1,6 +1,6 @@
 ---
 title: "ACL Lockdown for Registry Based Applications"
-description: "ACL Lockdown for Registry Based Applications"
+description: "Learn how Netwrix PolicyPak takes ownership of part of the registry to prevent users and other applications from modifying your settings."
 sidebar_position: 30
 ---
 # ACL Lockdown for Registry Based Applications

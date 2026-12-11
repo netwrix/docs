@@ -1,6 +1,6 @@
 ---
 title: "Customize Search Bars"
-description: "Customize Search Bars"
+description: "Customize a search bar in Identity Manager by adding a SearchBar tag with criteria, setting default filters, and linking menu items to workflows."
 sidebar_position: 40
 ---
 

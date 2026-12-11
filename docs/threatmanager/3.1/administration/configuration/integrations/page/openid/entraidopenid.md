@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Configuration"
-description: "Microsoft Entra ID Configuration"
+description: "Register an app in Microsoft Entra ID and configure OpenID Connect with PKCE in Threat Manager, then troubleshoot token claim errors if sign-in fails."
 sidebar_position: 10
 ---
 

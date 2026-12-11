@@ -1,6 +1,6 @@
 ---
 title: "Package Installation Policy"
-description: "Package Installation Policy"
+description: "Learn how PolicyPak Least Priv Manager for Macs handles a standard user installing a .PKG file, such as Skype for Business prompting for admin credentials."
 sidebar_position: 20
 ---
 

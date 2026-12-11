@@ -1,6 +1,6 @@
 ---
 title: "Privileged Accounts Job Group"
-description: "Privileged Accounts Job Group"
+description: "Review domain administrator actions and service account activity in Access Analyzer to identify potential abuses or unused accounts."
 sidebar_position: 80
 ---
 

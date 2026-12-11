@@ -1,6 +1,6 @@
 ---
 title: "Customers module"
-description: "Customers module"
+description: "Learn how to create, deactivate, reactivate, and delete test and billed customers in the Customers module of Netwrix Password Secure."
 sidebar_position: 10
 ---
 

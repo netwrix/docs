@@ -1,6 +1,6 @@
 ---
 title: "Windows"
-description: "Windows"
+description: "Add a Windows host to Activity Monitor and choose which protocols and operations to monitor, then send activity to a log file or Syslog server."
 sidebar_position: 160
 ---
 

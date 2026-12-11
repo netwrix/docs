@@ -1,6 +1,6 @@
 ---
 title: "FSAA: Activity Settings"
-description: "FSAA: Activity Settings"
+description: "Configure File System Activity Auditor scan filters, log parsing thread limits, scan limits, and host mapping queries in Access Analyzer."
 sidebar_position: 50
 ---
 

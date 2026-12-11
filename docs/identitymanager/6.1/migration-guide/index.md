@@ -1,6 +1,6 @@
 ---
 title: "Migration Guide"
-description: "Migration Guide"
+description: "Follow step-by-step procedures to upgrade the Usercube server for a minor migration, or find guides for migrating from older versions."
 sidebar_position: 50
 ---
 

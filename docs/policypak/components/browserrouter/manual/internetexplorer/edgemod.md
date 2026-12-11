@@ -1,6 +1,6 @@
 ---
 title: "Internet Explorer in Edge Mode"
-description: "Internet Explorer in Edge Mode"
+description: "Use PolicyPak Browser Router to open intranet sites that need IE as tabs in the Edge browser instead of a separate IE session."
 sidebar_position: 10
 ---
 

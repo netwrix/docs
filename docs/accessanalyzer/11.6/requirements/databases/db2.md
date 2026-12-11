@@ -1,6 +1,6 @@
 ---
 title: "Target Db2 Requirements, Permissions, and Ports"
-description: "Target Db2 Requirements, Permissions, and Ports"
+description: "Review the client and driver requirements, permissions, and firewall ports needed to scan DB2LUW 11+ Db2 databases with Enterprise Auditor for Databases."
 sidebar_position: 10
 ---
 

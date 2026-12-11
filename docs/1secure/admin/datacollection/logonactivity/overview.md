@@ -1,6 +1,6 @@
 ---
 title: "Logon Activity Auditing"
-description: "Logon Activity Auditing"
+description: "Learn which domain account Netwrix 1Secure needs for logon activity data collection, and how network traffic compression changes the requirements."
 sidebar_position: 70
 ---
 

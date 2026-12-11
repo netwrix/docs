@@ -1,6 +1,6 @@
 ---
 title: "Clean Up Overview"
-description: "Clean Up Overview"
+description: "Learn how Strongpoint for Salesforce clean up tools help Administrators find unused customizations, fix missing help text and owners, and track clean up status."
 sidebar_position: 90
 ---
 
@@ -19,7 +19,7 @@ Clean up involves some or all of the following steps:
 
 ## Clean Up Tools
 
-Platform Governance for Salesforce provides a series of built-in Clean Up Tools to enable Administrators to clean up their account in
+Strongpoint for Salesforce provides a series of built-in Clean Up Tools to enable Administrators to clean up their account in
 an organized and efficient manner. There are many types of clean up, but they generally follow the
 same steps:
 
@@ -96,12 +96,12 @@ requests as appropriate.
 ### Manage the Change or Clean Up
 
 You can find more information about how to use the Change Request under
-[Managing Change](/docs/platgovsalesforce/changemanagement/change_management_overview.md). After the appropriate
+[Managing Change](/docs/platgovsalesforce/change-enablement/change_management_overview.md). After the appropriate
 investigations are conducted and approvals are obtained the customization can be changed as
 appropriate based on company policies and procedures.
 
 Some of the items being changed, such as the description or owner, can be direct list edited or bulk
-edited like any other Salesforce data directly in a Platform Governance for Salesforce view such as
+edited like any other Salesforce data directly in a Strongpoint for Salesforce view such as
 **Unused Fields**.
 
 ### Run the Scanner

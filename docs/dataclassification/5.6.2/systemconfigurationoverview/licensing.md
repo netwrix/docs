@@ -1,6 +1,6 @@
 ---
 title: "Licensing"
-description: "Licensing"
+description: "Learn how licenses in Data Classification control available Sources, Tagging Write Back, and Features, and how to add or update a license."
 sidebar_position: 5
 ---
 

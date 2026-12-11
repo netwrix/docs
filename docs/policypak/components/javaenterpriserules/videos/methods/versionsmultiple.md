@@ -1,6 +1,6 @@
 ---
 title: "Deploying Multiple Versions of Java to the Same Endpoint Using PolicyPak and PDQ Deploy"
-description: "Deploying Multiple Versions of Java to the Same Endpoint Using PolicyPak and PDQ Deploy"
+description: "Watch how to deploy multiple versions of Java with PDQ Deploy, then use Netwrix PolicyPak Java Rules Manager to map a website to a specific Java version."
 sidebar_position: 20
 ---
 # Deploying Multiple Versions of Java to the Same Endpoint Using PolicyPak and PDQ Deploy

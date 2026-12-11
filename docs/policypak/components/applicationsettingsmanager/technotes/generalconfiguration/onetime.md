@@ -1,6 +1,6 @@
 ---
 title: "Can I deploy the Application Manager settings I've configured as a one-time only deployment like Group Policy Preferences does?"
-description: "Can I deploy the Application Manager settings I've configured as a one-time only deployment like Group Policy Preferences does?"
+description: "Learn how Netwrix PolicyPak application settings can be deployed: always reapply, apply once in the background, or apply once and ignore GPupdate /force."
 sidebar_position: 180
 ---
 

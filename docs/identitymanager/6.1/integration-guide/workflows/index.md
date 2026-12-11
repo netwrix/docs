@@ -1,6 +1,6 @@
 ---
 title: "Workflows"
-description: "Workflows"
+description: "Learn how Usercube workflows model business processes, and how activities, forms, permissions, menu items, and aspects make up a workflow."
 sidebar_position: 140
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the Unix Job Group"
-description: "Recommended Configurations for the Unix Job Group"
+description: "Learn the recommended Access Analyzer settings for the Unix job group, including host list, root Connection Profile, schedule, and history retention."
 sidebar_position: 10
 ---
 
@@ -28,7 +28,7 @@ Assignment** node. Select the UNIX servers host list created previously.
 Set a Connection Profile on the Unix job group with root permissions for Unix/Linux.
 
 If the Root permission is unavailable, you can use a least privileged model instead. See the
-[Least Privilege Model](/docs/accessanalyzer/12.0/requirements/unix/target.md#least-privilege-model) topic for
+[Least Privilege Model](/docs/accessanalyzer/12.0/solutions/unix/requirements/target.md#least-privilege-model) topic for
 permissions needed to target the supported platforms for data collection.
 
 **Schedule Frequency**

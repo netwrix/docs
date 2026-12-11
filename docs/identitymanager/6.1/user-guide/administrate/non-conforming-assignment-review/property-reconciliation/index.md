@@ -1,6 +1,6 @@
 ---
 title: "Reconcile a Property"
-description: "Reconcile a Property"
+description: "Review unreconciled properties in Usercube by approving, declining, or postponing proposed values, then trigger provisioning."
 sidebar_position: 20
 ---
 

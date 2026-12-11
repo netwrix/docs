@@ -1,6 +1,6 @@
 ---
 title: "Notification Tab"
-description: "Notification Tab"
+description: "Configure job-level email notifications in Access Analyzer by inheriting global settings or entering custom recipients for a single job."
 sidebar_position: 30
 ---
 

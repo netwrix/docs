@@ -1,6 +1,6 @@
 ---
 title: "Templates"
-description: "Templates"
+description: "Browse the Identity Manager scaffolding templates that create access control rules, profiles, workflows, views, and reports for a given entity and profile."
 sidebar_position: 50
 ---
 

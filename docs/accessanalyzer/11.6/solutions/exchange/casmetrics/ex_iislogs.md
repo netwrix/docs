@@ -1,6 +1,6 @@
 ---
 title: "0.Collection > EX_IISLogs Job"
-description: "0.Collection > EX_IISLogs Job"
+description: "Use the Enterprise Auditor EX_IISLogs job to collect IIS log data for ActiveSync, Outlook Web Access, and Outlook Anywhere reports."
 sidebar_position: 20
 ---
 

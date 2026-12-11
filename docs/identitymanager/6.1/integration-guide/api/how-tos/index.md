@@ -1,6 +1,6 @@
 ---
 title: "How-Tos"
-description: "How-Tos"
+description: "Follow step-by-step guides for using Usercube's API, including how to configure Postman so you can request Usercube's API."
 sidebar_position: 60
 ---
 

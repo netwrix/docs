@@ -1,6 +1,6 @@
 ---
 title: "EX_Delegates Job"
-description: "EX_Delegates Job"
+description: "Learn how the Access Analyzer EX_Delegates job uses the ExchangePS Data Collector to collect delegates applied to each mailbox, and how to scope it."
 sidebar_position: 10
 ---
 

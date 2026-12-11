@@ -1,6 +1,6 @@
 ---
 title: "Restrict the Assignment"
-description: "Restrict the Assignment"
+description: "Use filters on dimensions and roles to restrict assignment of a role or resource type in Identity Manager with a TypeRule or NavigationRule."
 sidebar_position: 10
 ---
 

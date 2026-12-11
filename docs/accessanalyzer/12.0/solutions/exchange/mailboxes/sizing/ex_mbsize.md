@@ -1,6 +1,6 @@
 ---
 title: "0.Collection > EX_MBSize Job"
-description: "0.Collection > EX_MBSize Job"
+description: "Learn how the Access Analyzer EX_MBSize job uses the ExchangePS Data Collector to collect mailbox sizes and counts from Exchange environments."
 sidebar_position: 10
 ---
 
@@ -31,7 +31,7 @@ The following query is included in the EX_MBSize Job:
     :::note
     The ExchangePS Data Collector is capable of targeting Exchange Online as well as
     Exchange on-premises environments. See the
-    [Exchange PowerShell Permissions](/docs/accessanalyzer/12.0/requirements/exchange/support/powershell.md)
+    [Exchange PowerShell Permissions](/docs/accessanalyzer/12.0/solutions/exchange/requirements/support/powershell.md)
     topic for credential requirements.
 
     :::

@@ -1,6 +1,6 @@
 ---
 title: "Web"
-description: "Web"
+description: "Learn how Password Policy Enforcer/Web lets users change their Windows domain password from a web browser, and download a 30-day trial."
 sidebar_position: 40
 ---
 

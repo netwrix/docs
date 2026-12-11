@@ -1,6 +1,6 @@
 ---
 title: "What to Send Technical Support if You're Having an Issue with the Client"
-description: "What to Send Technical Support if You're Having an Issue with the Client"
+description: "Find what to send PolicyPak technical support for a client issue, including pXML files, KB article details, and screenshots or a video."
 sidebar_position: 20
 ---
 

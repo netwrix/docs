@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "Learn how Access Analyzer collects summary information from targeted MongoDB Servers, including configuration settings and sensitive data."
 sidebar_position: 20
 ---
 

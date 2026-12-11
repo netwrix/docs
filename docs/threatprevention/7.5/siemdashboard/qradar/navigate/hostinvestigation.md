@@ -1,6 +1,6 @@
 ---
 title: "Host Investigation Dashboard"
-description: "Host Investigation Dashboard"
+description: "Investigate a host in Threat Prevention by searching its IP address to see total events, users, activity timeline, latest events, and related QRadar offenses."
 sidebar_position: 90
 ---
 

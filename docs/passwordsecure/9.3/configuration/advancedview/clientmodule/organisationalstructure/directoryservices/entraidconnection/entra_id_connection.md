@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID connection"
-description: "Microsoft Entra ID connection"
+description: "Connect Microsoft Entra ID to Netwrix Password Secure to bring in users and roles from Azure, using SCIM provisioning and Open ID Connect login."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Investigations Interface"
-description: "Investigations Interface"
+description: "Use the Threat Manager Investigations interface to filter available data, save investigations, run them later, and save an investigation as a threat."
 sidebar_position: 40
 ---
 

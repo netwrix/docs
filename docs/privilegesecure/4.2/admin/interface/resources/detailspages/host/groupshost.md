@@ -1,6 +1,6 @@
 ---
 title: "Groups Tab for Host"
-description: "Groups Tab for Host"
+description: "View the local groups on a selected host resource in Privilege Secure, including each group name and its member accounts, and sort or resize the table columns."
 sidebar_position: 50
 ---
 

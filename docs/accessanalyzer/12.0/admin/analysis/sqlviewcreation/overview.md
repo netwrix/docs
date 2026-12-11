@@ -1,6 +1,6 @@
 ---
 title: "SQLViewCreation Analysis Module"
-description: "SQLViewCreation Analysis Module"
+description: "Use the SQLViewCreation analysis module in Access Analyzer to create views or tables for actions and reports, and learn the wizard pages."
 sidebar_position: 60
 ---
 

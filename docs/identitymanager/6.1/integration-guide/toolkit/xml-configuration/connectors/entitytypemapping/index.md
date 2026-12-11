@@ -1,6 +1,6 @@
 ---
 title: "EntityTypeMapping"
-description: "EntityTypeMapping"
+description: "Learn how an Identity Manager entity type mapping links entity type properties to source columns, the connector, and the CSV file, plus its threshold settings."
 sidebar_position: 70
 ---
 

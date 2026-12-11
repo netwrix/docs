@@ -1,6 +1,6 @@
 ---
 title: "App Tokens Page"
-description: "App Tokens Page"
+description: "Generate, view, and copy app tokens on the Threat Manager App Tokens page to send Active Directory activity data and sensitive file lists to Threat Manager."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Define Parameters"
-description: "Define Parameters"
+description: "Define connection parameters for the Netwrix Auditor add-on, including Auditor Server host, user name, and password, before running or scheduling it."
 sidebar_position: 10
 ---
 

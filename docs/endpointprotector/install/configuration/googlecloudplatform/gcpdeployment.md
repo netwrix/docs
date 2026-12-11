@@ -1,13 +1,13 @@
 ---
 title: "Launching on Google Cloud Platform"
-description: "Launching on Google Cloud Platform"
+description: "Create an Endpoint Protector VM instance on Google Cloud Platform, configure the boot disk and firewall, request a static IP, and open TCP port 64848."
 sidebar_position: 10
 ---
 
 # Launching on Google Cloud Platform
 
-After the Endpoint Protector Image becomes accessible in the Google Cloud Platform images list,
-proceed to create a new Virtual Machine Instance:
+After the Endpoint Protector Image appears in the Google Cloud Platform images list, create a new
+Virtual Machine Instance:
 
 **Step 1 –** In the Google Cloud Platform Console, go to the VM Instances page and click Create
 instance.
@@ -31,10 +31,14 @@ click Create.
 
 ## Requesting a Static IP
 
-You will need to request a static IP so the Endpoint Protector Clients can communicate with the same
+Request a static IP so the Endpoint Protector Clients can communicate with the same
 IP Address in case of an instance restart.
 
 Without a Static IP (Elastic IP), the instance will assign a new IP address every time it restarts, and you must reinstall the Endpoint Protector Clients.
+
+:::tip
+A static IP keeps the address stable when the instance restarts, but not when you migrate to a new instance. Create a DNS record for a fully qualified domain name (FQDN) that points to the static IP, and configure clients and integrations with the FQDN. See [Use an FQDN Instead of an IP Address](/docs/endpointprotector/install/overview#use-an-fqdn-instead-of-an-ip-address).
+:::
 
 To request a Static IP, go to IP addresses and select the External IP addresses tab.
 

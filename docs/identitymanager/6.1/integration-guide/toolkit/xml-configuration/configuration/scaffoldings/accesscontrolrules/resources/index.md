@@ -1,6 +1,6 @@
 ---
 title: "Resources"
-description: "Resources"
+description: "Find Identity Manager scaffoldings that generate access control rules to query, view, and browse the history of resources for a profile."
 sidebar_position: 70
 ---
 

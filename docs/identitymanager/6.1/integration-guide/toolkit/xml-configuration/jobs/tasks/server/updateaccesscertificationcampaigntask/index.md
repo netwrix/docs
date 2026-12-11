@@ -1,6 +1,6 @@
 ---
 title: "UpdateAccessCertificationCampaignTask"
-description: "UpdateAccessCertificationCampaignTask"
+description: "Identity Manager task that starts or stops access certification campaigns by StartDate and EndDate and computes the items to certify."
 sidebar_position: 230
 ---
 

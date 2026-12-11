@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configuration for the File System Solution"
-description: "Recommended Configuration for the File System Solution"
+description: "Learn the recommended Access Analyzer File System Solution setup: host lists, Connection Profile, schedule frequency, run order, and query configuration."
 sidebar_position: 10
 ---
 
@@ -13,7 +13,7 @@ level. After you assign these to the job, you can run it manually or schedule it
 :::tip
 Remember, the scan mode you select affects the credential permissions required for the scan and
 host lists. See the
-[File System Scan Options](/docs/accessanalyzer/12.0/requirements/filesystem/scanoptions/scanoptions.md) topic for
+[File System Scan Options](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/scanoptions/scanoptions.md) topic for
 additional information.
 :::
 
@@ -55,7 +55,7 @@ Windows File Server Cluster (name of the cluster) of interest when running a sca
 File System Cluster. Within the Access Analyzer Master Host Table, there
 should be a host entry for the cluster as well as for each node. Additionally, each of these host
 entries must have the name of the cluster in the WinCluster column in the host inventory data. You
-may need to update this manually. See the [Host Inventory](/docs/accessanalyzer/12.0/admin/settings/hostinventory.md)
+may need to update this manually. See the [Host Inventory](/docs/accessanalyzer/12.0/configuration/host-inventory.md)
 topic for additional information.
 
 :::note
@@ -86,8 +86,8 @@ the values in the table for OSType:
 
 The FSAA Data Collector requires permissions based on the platform being targeted for data
 collection and the scan mode selected. See the
-[File System Scan Options](/docs/accessanalyzer/12.0/requirements/filesystem/scanoptions/scanoptions.md) topic and the
-[File System Supported Platforms](/docs/accessanalyzer/12.0/requirements/filesystem/filesystems/filesystems.md) topic for necessary
+[File System Scan Options](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/scanoptions/scanoptions.md) topic and the
+[File System Supported Platforms](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/filesystems/filesystems.md) topic for necessary
 permissions for the supported target platforms. See the
 [Netwrix Activity Monitor Documentation](https://helpcenter.netwrix.com/category/activitymonitor)
 for the necessary permission for collecting activity data. Then create a custom Connection Profile
@@ -107,7 +107,7 @@ Enter them in the exact same case as generated.
 :::
 
 
-See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional information.
+See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional information.
 
 **Schedule Frequency**
 
@@ -152,7 +152,7 @@ This solution can be run with the default query configuration. However, the most
 customizations include:
 
 - Use proxy scanning architecture, see the
-  [File System Data Collection Configuration for Proxy as a Service](/docs/accessanalyzer/12.0/install/filesystemproxy/configuredatacollector.md)
+  [File System Data Collection Configuration for Proxy as a Service](/docs/accessanalyzer/12.0/solutions/filesystem/filesystemproxy/configuredatacollector.md)
   topic for instructions
 - Default Scoping Options page > File Properties tab, optionally configure the following:
 
@@ -193,8 +193,8 @@ customizations include:
 - Scan Server Selection page, set the type of mode the scans will run on
 
     - The mode configured must align with the provisioning of the credential and environment. See
-      the [File System Scan Options](/docs/accessanalyzer/12.0/requirements/filesystem/scanoptions/scanoptions.md) topic
-      and the [File System Supported Platforms](/docs/accessanalyzer/12.0/requirements/filesystem/filesystems/filesystems.md) topic for
+      the [File System Scan Options](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/scanoptions/scanoptions.md) topic
+      and the [File System Supported Platforms](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/filesystems/filesystems.md) topic for
       additional information.
     - Local Mode – All of the data collection processing is conducted by the Access Analyzer Console
       server across the network

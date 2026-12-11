@@ -1,6 +1,6 @@
 ---
 title: "Clean Up Overview"
-description: "Clean Up Overview"
+description: "Use Strongpoint for NetSuite clean up tools to find unused customizations, track clean-up status, and create change requests."
 sidebar_position: 50
 ---
 
@@ -22,7 +22,7 @@ Clean up involves some or all of the following steps:
 
 ### Clean Up Tools
 
-Platform Governance for NetSuite has a series of built in Clean Up Tools to enable Administrators to
+Strongpoint for NetSuite has a series of built in Clean Up Tools to enable Administrators to
 clean up their NetSuite account in an organized and efficient manner. The tools can be accessed from
 **Strongpoint**> **Clean Up** or from **Strongpoint** > **Strongpoint Overview**.
 
@@ -134,7 +134,7 @@ For Clean Up, create new change requests and assign them to the customizations. 
 
 ### Manage the Change or Clean Up as Appropriate
 
-See [Change Management](/docs/platgovnetsuite/changemanagement/change_management_overview.md) for information about creating and managing change requests. After the appropriate investigations are conducted and approvals are obtained, the customization can be changed based on company policies and procedures.
+See [Change Management](/docs/platgovnetsuite/change-management/change_management_overview.md) for information about creating and managing change requests. After the appropriate investigations are conducted and approvals are obtained, the customization can be changed based on company policies and procedures.
 
 Some of the items being changed, such as the description or owner, can be direct list edited or bulk
 edited like any other NetSuite data directly in a view such as Unused Fields.

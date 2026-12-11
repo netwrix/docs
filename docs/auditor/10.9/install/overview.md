@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Install Netwrix Auditor with a full or client installation, set up Core Services, and use advanced options such as silent mode and Group Policy."
 sidebar_position: 40
 ---
 

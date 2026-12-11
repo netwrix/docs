@@ -1,6 +1,6 @@
 ---
 title: "AWS: Criteria"
-description: "AWS: Criteria"
+description: "Choose global or custom criteria for discovering sensitive data during an AWS scan in Access Analyzer, including system and user criteria."
 sidebar_position: 50
 ---
 
@@ -24,5 +24,5 @@ The table contains the following types of criteria:
 
 You create user-defined criteria in the Criteria Editor, accessed through the **Global Settings** >
 **Sensitive Data** node. See the
-[Sensitive Data Discovery](/docs/accessanalyzer/12.0/sensitivedatadiscovery/overview.md) topic for additional
+[Sensitive Data Discovery](/docs/accessanalyzer/12.0/sensitive-data-discovery/overview.md) topic for additional
 information.

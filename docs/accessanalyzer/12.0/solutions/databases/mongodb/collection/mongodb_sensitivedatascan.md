@@ -1,6 +1,6 @@
 ---
 title: "MongoDB_SensitiveDataScan Job"
-description: "MongoDB_SensitiveDataScan Job"
+description: "Learn how the MongoDB_SensitiveDataScan Job in Access Analyzer finds sensitive data in MongoDB databases and how to configure its query connections."
 sidebar_position: 20
 ---
 
@@ -57,7 +57,7 @@ page.
 **Step 7 –** To modify criteria, navigate to the
 [NoSQL: Criteria](/docs/accessanalyzer/12.0/admin/datacollector/nosql/criteria.md) page. By default, the Sensitive
 Data Scan job scans for criteria in the Global Criteria settings. See the
-[Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitivedatadiscovery/criteriaeditor/overview.md)
+[Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitive-data-discovery/criteriaeditor/overview.md)
 topic for additional information.
 
 :::note

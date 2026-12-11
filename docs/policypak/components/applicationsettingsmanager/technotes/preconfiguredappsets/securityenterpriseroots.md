@@ -1,6 +1,6 @@
 ---
 title: "Can I use Security.enterprise_roots.enabled as an alternate method for FF + Certificates?"
-description: "Can I use Security.enterprise_roots.enabled as an alternate method for FF + Certificates?"
+description: "Use Netwrix PolicyPak to deliver Security.enterprise_roots.enabled for Firefox, plus its downsides and two ways to enable it."
 sidebar_position: 180
 ---
 

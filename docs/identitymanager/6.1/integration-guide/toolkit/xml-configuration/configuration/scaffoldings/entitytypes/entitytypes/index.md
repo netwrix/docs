@@ -1,6 +1,6 @@
 ---
 title: "Entity Types"
-description: "Entity Types"
+description: "Browse the Identity Manager entity type scaffoldings that generate connector mappings, display names, display tables, menu items, search bars, and report menus."
 sidebar_position: 10
 ---
 

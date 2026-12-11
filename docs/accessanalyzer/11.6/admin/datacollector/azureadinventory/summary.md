@@ -1,6 +1,6 @@
 ---
 title: "AzureADInventory: Summary"
-description: "AzureADInventory: Summary"
+description: "Review the configuration settings on the Summary page of the Entra ID Inventory DC Wizard in Access Analyzer, then click Finish to save or Cancel to close."
 sidebar_position: 70
 ---
 

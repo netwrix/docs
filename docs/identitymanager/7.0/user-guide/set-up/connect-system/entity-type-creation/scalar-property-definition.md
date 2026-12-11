@@ -1,6 +1,6 @@
 ---
 title: "Define **scalar** Properties"
-description: "Define **scalar** Properties"
+description: "Define scalar properties for an entity type in Identity Manager: map source columns, set formats, and configure advanced settings such as History Precision."
 sidebar_position: 20
 ---
 

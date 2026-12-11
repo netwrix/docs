@@ -1,6 +1,6 @@
 ---
 title: "Running Clean Up Reports"
-description: "Running Clean Up Reports"
+description: "Run Strongpoint clean up reports to find unused fields, scripts, and reports, customizations with inactive owners, and fields missing help text."
 sidebar_position: 10
 ---
 

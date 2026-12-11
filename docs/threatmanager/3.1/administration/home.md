@@ -1,6 +1,6 @@
 ---
 title: "Home Page"
-description: "Home Page"
+description: "Use the Threat Manager Home page to review threats from the past 24 hours, including active users, active hosts, audit events, and notable users and computers."
 sidebar_position: 10
 ---
 

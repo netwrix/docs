@@ -1,6 +1,6 @@
 ---
 title: "RSA Encryption"
-description: "RSA Encryption"
+description: "Learn how Identity Manager protects sensitive data with RSA encryption, using tools to encrypt values or files and the encrypted appsettings file."
 sidebar_position: 20
 ---
 

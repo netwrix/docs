@@ -1,6 +1,6 @@
 ---
 title: "Box Solution"
-description: "Box Solution"
+description: "Use the Access Analyzer Box solution to review access rights, policies, activities, and content, and expand group membership in Box for Business."
 sidebar_position: 80
 ---
 
@@ -16,7 +16,7 @@ assets residing in Box.
 
 **Requirements, Permissions, and Ports**
 
-See the [Target Box Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/requirements/box/target.md) topic
+See the [Target Box Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/solutions/box/requirements/target.md) topic
 for additional information.
 
 **Location**

@@ -1,6 +1,6 @@
 ---
 title: "Notifications"
-description: "Notifications"
+description: "Learn how Identity Manager sends notification emails when an action is expected or a job ends with an error, using native or custom notifications."
 sidebar_position: 130
 ---
 

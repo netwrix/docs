@@ -1,6 +1,6 @@
 ---
 title: "Logon Activity Ports"
-description: "Logon Activity Ports"
+description: "Review the protocols and ports Netwrix Auditor needs for Logon Activity monitoring, and configure Windows Firewall inbound rules on domain controllers."
 sidebar_position: 10
 ---
 

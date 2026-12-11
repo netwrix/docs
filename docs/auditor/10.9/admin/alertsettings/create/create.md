@@ -1,6 +1,6 @@
 ---
 title: "Create Alerts"
-description: "Create Alerts"
+description: "Create a custom alert in Auditor by setting recipients, filters, thresholds, and a risk score, and learn which roles are required to add or change alerts."
 sidebar_position: 20
 ---
 
@@ -13,7 +13,7 @@ To set up a response action, this account must also be a member of the local _Ad
 on Auditor Server.
 
 See the
-[Role-Based Access and Delegation](/docs/auditor/10.9/admin/monitoringplans/delegation.md)
+[Role-Based Access and Delegation](/docs/auditor/10.9/configuration/monitoring-plans/delegation.md)
 topic for additional information.
 
 ## Create a Custom Alert

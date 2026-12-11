@@ -1,6 +1,6 @@
 ---
 title: "InvokeAspectsTask"
-description: "InvokeAspectsTask"
+description: "Learn how the InvokeAspectsTask in Identity Manager calls a specific api in Usercube, with its required and optional properties such as Agent and OpenIdClient."
 sidebar_position: 60
 ---
 

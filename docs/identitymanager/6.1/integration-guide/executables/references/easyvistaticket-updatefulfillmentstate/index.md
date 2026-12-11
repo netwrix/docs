@@ -1,6 +1,6 @@
 ---
 title: "Usercube-EasyVistaTicket-UpdateFulfillmentState"
-description: "Usercube-EasyVistaTicket-UpdateFulfillmentState"
+description: "Set the fulfillment state of assigned resource types in Usercube for closed or canceled EasyVista tickets, using a connector or resource types."
 sidebar_position: 90
 ---
 

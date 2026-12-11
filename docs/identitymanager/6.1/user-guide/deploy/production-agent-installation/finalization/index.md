@@ -1,6 +1,6 @@
 ---
 title: "Finalize the Installation"
-description: "Finalize the Installation"
+description: "Finish the production agent setup for Usercube: install the Windows hosting bundle for ASP.Net Runtime and adjust the configuration if you use a proxy."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Path Filtering Tab"
-description: "Path Filtering Tab"
+description: "Change which file paths Activity Monitor includes or excludes for an output, test a path against the filter list, and set filters by host type."
 sidebar_position: 70
 ---
 

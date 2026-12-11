@@ -1,6 +1,6 @@
 ---
 title: "Removing AppLock™ GUIDs"
-description: "Removing AppLock™ GUIDs"
+description: "Learn how to remove AppLock™ GUIDs from a Netwrix PolicyPak project for applications like Firefox and Acrobat Reader that don't honor AppLock™."
 sidebar_position: 80
 ---
 

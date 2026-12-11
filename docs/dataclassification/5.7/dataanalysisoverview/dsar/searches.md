@@ -1,6 +1,6 @@
 ---
 title: "Manage Search Requests"
-description: "Manage Search Requests"
+description: "Filter Data Classification DSAR search requests by status or owner, sort them by column, cancel pending searches, and reuse a previous search as a template."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Box_FirstTimeFolderAccess Job"
-description: "Box_FirstTimeFolderAccess Job"
+description: "See how the Access Analyzer Box_FirstTimeFolderAccess job flags a user's first activity on a folder or file in 30 days, plus its tasks and report."
 sidebar_position: 20
 ---
 

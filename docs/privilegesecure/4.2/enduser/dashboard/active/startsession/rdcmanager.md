@@ -1,6 +1,6 @@
 ---
 title: "Configure DirectConnect for Remote Desktop Connection"
-description: "Configure DirectConnect for Remote Desktop Connection"
+description: "Build a DirectConnect connection string for the Netwrix Privilege Secure proxy and set it up in PuTTY, MobaXterm, Remote Desktop Connection, and RDC Manager."
 sidebar_position: 10
 ---
 

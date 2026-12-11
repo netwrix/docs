@@ -1,6 +1,6 @@
 ---
 title: "Are there any additional steps required to integrate PolicyPak Software with XenAPP applications?"
-description: "Are there any additional steps required to integrate PolicyPak Software with XenAPP applications?"
+description: "Learn the steps to use PolicyPak Software with XenAPP: license the XenAPP server like any other computer, then apply GPO settings to the user or the server."
 sidebar_position: 50
 ---
 

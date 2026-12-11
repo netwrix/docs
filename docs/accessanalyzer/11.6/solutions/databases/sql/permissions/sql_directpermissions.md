@@ -1,6 +1,6 @@
 ---
 title: "SQL_DirectPermissions Job"
-description: "SQL_DirectPermissions Job"
+description: "Use the Access Analyzer SQL_DirectPermissions Job to review permissions granted to users at the schema, database, and server level, with preconfigured reports."
 sidebar_position: 20
 ---
 

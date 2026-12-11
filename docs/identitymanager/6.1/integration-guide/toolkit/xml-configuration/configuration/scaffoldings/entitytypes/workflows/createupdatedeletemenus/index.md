@@ -1,6 +1,6 @@
 ---
 title: "CreateUpdateDeleteMenus"
-description: "CreateUpdateDeleteMenus"
+description: "Create creation, update, and delete menus for an entity in Identity Manager, and see the required workflow names and the EntityType property."
 sidebar_position: 10
 ---
 

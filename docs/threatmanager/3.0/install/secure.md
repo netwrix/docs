@@ -1,6 +1,6 @@
 ---
 title: "Secure the Threat Manager Console"
-description: "Secure the Threat Manager Console"
+description: "Set up HTTPS for the Netwrix Threat Manager console by importing an SSL certificate and adding its thumbprint and port to the Web Service configuration files."
 sidebar_position: 40
 ---
 

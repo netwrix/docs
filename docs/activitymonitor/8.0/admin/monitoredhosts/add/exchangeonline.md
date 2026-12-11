@@ -1,6 +1,6 @@
 ---
 title: "Exchange Online"
-description: "Exchange Online"
+description: "Add an Exchange Online host to Activity Monitor: choose an Agent, enter Azure AD / Entra ID connection details, and set where to log activity."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "I see the PolicyPak Browser Router Chrome Extension is being installed, but it's not active. What can I do?"
-description: "I see the PolicyPak Browser Router Chrome Extension is being installed, but it's not active. What can I do?"
+description: "Fix the Netwrix PolicyPak Browser Router extension for Chrome when it is installed but not active by renaming extension folders and relaunching Chrome."
 sidebar_position: 130
 ---
 

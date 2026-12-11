@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Target Actions"
-description: "Active Directory Target Actions"
+description: "Threat Manager actions for Active Directory: change group membership, disable accounts, reset passwords, and revert permission changes."
 sidebar_position: 10
 ---
 

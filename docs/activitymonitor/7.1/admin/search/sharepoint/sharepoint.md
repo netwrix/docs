@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Search Query"
-description: "SharePoint Search Query"
+description: "Search SharePoint activity recorded to a File output in Activity Monitor, and scope results with General, Audit, Delete, Search, and Permissions filters."
 sidebar_position: 60
 ---
 

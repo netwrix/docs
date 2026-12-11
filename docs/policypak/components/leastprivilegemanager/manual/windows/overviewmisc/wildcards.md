@@ -1,6 +1,6 @@
 ---
 title: "Using Wildcards with Least Privilege Manager and Certificates"
-description: "Using Wildcards with Least Privilege Manager and Certificates"
+description: "Learn how to use wildcards in certificate matching with PolicyPak Least Privilege Manager by selecting Advanced Mode and Allow wildcards in Common Name."
 sidebar_position: 60
 ---
 

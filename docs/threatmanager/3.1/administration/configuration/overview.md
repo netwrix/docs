@@ -1,6 +1,6 @@
 ---
 title: "Configuration Menu"
-description: "Configuration Menu"
+description: "Use the gear icon in Threat Manager to configure threat detection, threat response, integrations, policies, and system settings."
 sidebar_position: 20
 ---
 

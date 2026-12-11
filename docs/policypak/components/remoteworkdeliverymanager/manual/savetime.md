@@ -1,6 +1,6 @@
 ---
 title: "Save Time and Effort with PolicyPak File Delivery Manager"
-description: "Save Time and Effort with PolicyPak File Delivery Manager"
+description: "Learn how PolicyPak Remote Work Delivery Manager deploys files to endpoints using Group Policy, PolicyPak Cloud, or an MDM solution."
 sidebar_position: 20
 ---
 

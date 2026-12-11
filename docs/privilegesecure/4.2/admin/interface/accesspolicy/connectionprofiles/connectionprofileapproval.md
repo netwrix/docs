@@ -1,6 +1,6 @@
 ---
 title: "Add Approval Workflow"
-description: "Add Approval Workflow"
+description: "Add a tiered approval workflow to a Privilege Secure Connection Profile with up to three Approval Tiers, approvers, and escalation."
 sidebar_position: 20
 ---
 

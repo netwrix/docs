@@ -1,6 +1,6 @@
 ---
 title: "Operations Job Group"
-description: "Operations Job Group"
+description: "Use the Access Analyzer Operations Job Group to report on probable machine owners, domain controller traffic, and authentication protocols in Active Directory."
 sidebar_position: 70
 ---
 

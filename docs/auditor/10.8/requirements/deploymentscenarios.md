@@ -1,6 +1,6 @@
 ---
 title: "Sample Deployment Scenarios"
-description: "Sample Deployment Scenarios"
+description: "Find Netwrix Auditor hardware and SQL Server recommendations for small, regular, large, and extra-large environments, sized by users and activity records."
 sidebar_position: 110
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "EasyVistaResourceTypeMapping"
-description: "EasyVistaResourceTypeMapping"
+description: "Configure a resource type mapping in Identity Manager with the same identifier as the resource type, plus its connection and ticket recipient."
 sidebar_position: 20
 ---
 

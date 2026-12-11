@@ -1,6 +1,6 @@
 ---
 title: "Resource Reviews Overview"
-description: "Resource Reviews Overview"
+description: "Learn how Review Administrators and Owners use Resource Reviews in the Access Information Center to review access, membership, permissions, and sensitive data."
 sidebar_position: 60
 ---
 

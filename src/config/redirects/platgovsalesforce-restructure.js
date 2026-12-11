@@ -1,0 +1,73 @@
+// Redirects for the Strongpoint for Salesforce (platgovsalesforce) restructure
+// into the standard documentation zones. Each entry maps an old address to the
+// page's new location. platgovsalesforce is a single-version product, so
+// addresses carry no version segment.
+
+const PREFIX = '/docs/platgovsalesforce';
+
+// old path (relative to the product) -> new path
+const MOVED_PAGES = {
+  'release_7_0': 'release-notes/whats-new',
+  'changemanagement/approving_change_request': 'change-enablement/approving_change_request',
+  'changemanagement/change_and_approval_policy': 'change-enablement/change_and_approval_policy',
+  'changemanagement/change_log_delegate_user': 'change-enablement/change_log_delegate_user',
+  'changemanagement/change_log_reportfolder_dashboardfolder': 'change-enablement/change_log_reportfolder_dashboardfolder',
+  'changemanagement/change_management_overview': 'change-enablement/change_management_overview',
+  'changemanagement/change_management_reports': 'change-enablement/change_management_reports',
+  'changemanagement/completing_change_request': 'change-enablement/completing_change_request',
+  'changemanagement/creating_change_request': 'change-enablement/creating_change_request',
+  'changemanagement/datatracking/data_tracking_change_logs': 'change-enablement/datatracking/data_tracking_change_logs',
+  'changemanagement/datatracking/data_tracking_troubleshooting': 'change-enablement/datatracking/data_tracking_troubleshooting',
+  'changemanagement/datatracking/enhanced_cpq_support': 'change-enablement/datatracking/enhanced_cpq_support',
+  'changemanagement/datatracking/non_triggerable_objects': 'change-enablement/datatracking/non_triggerable_objects',
+  'changemanagement/datatracking/set_up_data_tracking': 'change-enablement/datatracking/set_up_data_tracking',
+  'changemanagement/documented_metadata_types': 'change-enablement/documented_metadata_types',
+  'changemanagement/policy_inheritance': 'change-enablement/policy_inheritance',
+  'changemanagement/resolving_noncompliant_changes': 'change-enablement/resolving_noncompliant_changes',
+  'changemanagement/setting_up_policies': 'change-enablement/setting_up_policies',
+  'changemanagement/using_change_logs': 'change-enablement/using_change_logs',
+  'faq': 'getting-started/faq',
+  'installingstrongpoint/config_and_stats': 'configuration/config_and_stats',
+  'installingstrongpoint/features_by_license_type': 'requirements/features-by-license-type',
+  'installingstrongpoint/installing_strongpoint': 'install',
+  'installingstrongpoint/license_manager': 'install/license-manager',
+  'installingstrongpoint/minimum_user_permissions': 'requirements/minimum-user-permissions',
+  'installingstrongpoint/named_credential': 'configuration/named_credential',
+  'installingstrongpoint/platform_governor': 'configuration/platform_governor',
+  'installingstrongpoint/running_scanner': 'scanner/running_scanner',
+  'installingstrongpoint/sandbox_dev_orgs': 'requirements/sandbox-and-dev-orgs',
+  'installingstrongpoint/setting_access_permission': 'configuration/setting_access_permission',
+  'installingstrongpoint/setting_up_initial_scan': 'install/initial-scan',
+  'installingstrongpoint/using_getting_started_wizard': 'configuration/using_getting_started_wizard',
+  'installingstrongpoint/validating_data': 'configuration/validating_data',
+  'navigate_strongpoint': 'getting-started/navigate',
+  'releasemanagement/deployment_logs': 'release-management/deployment_logs',
+  'releasemanagement/deployments': 'release-management/deployments',
+  'releasemanagement/multiple_env_deployment_tracking': 'release-management/multiple_env_deployment_tracking',
+  'releasemanagement/multiple_environments': 'release-management/multiple_environments',
+  'releasemanagement/release_management_overview': 'release-management/release_management_overview',
+  'releasemanagement/rollback': 'release-management/rollback',
+  'reports/deployment_logs_environment_compare': 'release-management/deployment-log-reports/deployment_logs_environment_compare',
+  'reports/deployment_logs_failures': 'release-management/deployment-log-reports/deployment_logs_failures',
+  'reports/deployment_logs_pending_approval': 'release-management/deployment-log-reports/deployment_logs_pending_approval',
+  'reports/deployment_logs_rollback': 'release-management/deployment-log-reports/deployment_logs_rollback',
+  'reports/deployment_logs_success': 'release-management/deployment-log-reports/deployment_logs_success',
+  'reports/reports_overview': 'admin/reports_overview',
+  'scanner/scanner_troubleshooting_guide': 'troubleshooting/scanner_troubleshooting_guide',
+  'settings/credentials': 'configuration/credentials',
+  'settings/settings_overview': 'configuration/settings_overview',
+  'techdebt/tech_debt_auto_documentation': 'tech-debt/tech_debt_auto_documentation',
+  'techdebt/tech_debt_change_monitoring': 'tech-debt/tech_debt_change_monitoring',
+  'techdebt/tech_debt_managing_orgs': 'tech-debt/tech_debt_managing_orgs',
+  'techdebt/tech_debt_org_change_enablement': 'tech-debt/tech_debt_org_change_enablement',
+  'techdebt/tech_debt_org_clean_up': 'tech-debt/tech_debt_org_clean_up',
+  'techdebt/tech_debt_org_clean_up_example': 'tech-debt/tech_debt_org_clean_up_example',
+  'techdebt/tech_debt_org_ongoing_monitoring': 'tech-debt/tech_debt_org_ongoing_monitoring',
+  'techdebt/tech_debt_org_specific_clean_up_approaches': 'tech-debt/tech_debt_org_specific_clean_up_approaches',
+  'techdebt/tech_debt_overview': 'tech-debt/tech_debt_overview',
+  'what_does_strongpoint_document': 'getting-started/what-is-documented',
+};
+
+export const platgovsalesforceRestructureRedirects = Object.entries(MOVED_PAGES).map(
+  ([oldPath, newPath]) => ({ from: `${PREFIX}/${oldPath}`, to: `${PREFIX}/${newPath}` }),
+);

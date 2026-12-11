@@ -1,6 +1,6 @@
 ---
 title: "Connection Tab"
-description: "Connection Tab"
+description: "Configure App Registration settings for Microsoft Entra ID, Exchange Online, and SharePoint Online hosts in the Activity Monitor host Properties window."
 sidebar_position: 20
 ---
 

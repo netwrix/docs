@@ -1,6 +1,6 @@
 ---
 title: "Ports"
-description: "Ports"
+description: "Find the firewall ports Privilege Secure needs for domain controllers, proxies, SSH clients, RDP clients, and Windows and Linux target hosts."
 sidebar_position: 50
 ---
 

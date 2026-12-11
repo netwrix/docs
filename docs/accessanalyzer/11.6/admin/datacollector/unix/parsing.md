@@ -1,6 +1,6 @@
 ---
 title: "Unix: Parsing"
-description: "Unix: Parsing"
+description: "Configure the Access Analyzer Unix Data Collector Parsing page to set the columns, delimiter, and delimiter type used to parse remote command output."
 sidebar_position: 40
 ---
 

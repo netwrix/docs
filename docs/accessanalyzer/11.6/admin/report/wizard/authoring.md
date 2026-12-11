@@ -1,6 +1,6 @@
 ---
 title: "Authoring Page"
-description: "Authoring Page"
+description: "Set the report name, title, author, tags, and description, and choose whether to publish to the Web Console in Enterprise Auditor."
 sidebar_position: 10
 ---
 

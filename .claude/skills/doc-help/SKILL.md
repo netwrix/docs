@@ -1,6 +1,6 @@
 ---
 name: doc-help
-description: "Interactive writing assistant for Netwrix documentation. Use when a writer wants hands-on, conversational help: brainstorming structure, drafting a section, editing existing content, incorporating external documents (e.g., .docx files) into existing markdown files, or understanding a style or Vale rule. For fully autonomous tasks (write this entire doc, fix all Vale errors end-to-end), use the tech-writer agent instead."
+description: "Interactive help with Netwrix documentation already in progress or already written. Use whenever the user wants to review, edit, tighten, restructure, or improve an existing doc, section, or paragraph ('review this page', 'does this read well', 'make this clearer', 'how should I structure this', 'fix this section'); asks why Vale or Dale flagged something or what a style rule means; wants to brainstorm or outline before writing; wants a section drafted with their input; or wants an external document (.docx) merged into an existing markdown file. Applies to any file under docs/ or any pasted doc text. When the user hands over source material to write from (a PR, a GitHub issue, Jira ticket, or Azure DevOps item, specs, notes, a detailed prompt), use doc-draft instead. To rewrite whole existing pages into doc-draft's style without changing their content, use doc-restyle."
 argument-hint: "[topic, file path, content to edit, or question]"
 ---
 
@@ -13,7 +13,7 @@ Read `docs/CLAUDE.md` before starting any session. It contains the Netwrix style
 ## Trigger Conditions
 
 - User invokes `/doc-help` with or without arguments
-- User asks for help writing, editing, or reviewing Netwrix documentation
+- User asks for interactive help writing, editing, or reviewing Netwrix documentation, with no source material to draft from
 - User asks to incorporate, merge, or integrate content from an external document (e.g., `.docx`) into an existing markdown file
 - User has a question about a style rule, Vale error, or Netwrix writing convention
 
@@ -81,7 +81,7 @@ For each section, in order:
 Continue iterating until they are satisfied, then move to the next section.
 
 **Always:**
-- Provide an example for every concept introduced
+- Give every procedure an example. For a concept, add one only if it helps the reader; if one would help and you can't confirm it, ask the writer or leave `{/* TODO: add an example */}`
 - Anticipate the question the reader is about to ask and answer it inline
 - Write for the newer user without condescending to the experienced one
 
@@ -109,10 +109,12 @@ Re-read the full document and check for:
 - Flow and consistency across sections
 - Redundancy or contradictions
 - Any sentence that doesn't earn its place
+- Style check: before you hand back, run `npm run quality:check -- --table` (Vale, Dale, and the AI-isms check on what changed since `origin/dev`) and fix what it flags without changing any fact. `.claude/references/lint-rules.md` lists the rules.
+- Readability: write plainly the first time, and do not shorten sentences at the cost of a fact, condition, or qualifier. `npm run quality:readability -- <file>` is an optional report; run it only if the writer asks, and report the numbers without revising to meet them. The AI-isms check runs later at commit, so avoid filler, promotional wording, and stock AI phrasing as you write.
 
 Provide a short summary of any final suggestions. Ask if the writer wants to refine anything or if the doc is ready.
 
-**If the task has grown large enough to hand off entirely**, suggest: "This is substantial enough to give to the tech-writer agent — it can draft the remaining sections and run Vale end-to-end without needing your input at each step."
+**If the task has grown large enough to hand off entirely**, suggest: "This is substantial enough to give to the doc-draft skill — it can draft the remaining sections and lint them end-to-end without needing your input at each step."
 
 ---
 
@@ -134,6 +136,7 @@ Read the full document before suggesting any changes. Identify issues in order o
 2. **Clarity** — Are there sentences that are hard to parse? Concepts introduced without examples?
 3. **Voice** — Passive constructions, first person, impersonal phrases, condescending language?
 4. **Surface** — Word choice, wordiness, Vale violations?
+5. **Findability** — Does the `description` say what the reader can do or learn (70 to 160 characters, not the title)? Does the H1 match `title`? Does the opening sentence name the subject and task in the words a searcher would type? Do images have alt text? The standard is `.claude/references/seo-guide.md`. Run `npm run quality:check -- --file <path> --no-model --no-lint --table` to see the `seo:` findings. To draft a description, run `node scripts/seo/describe.mjs --file <path> --dry-run`, read the proposal against the page, and offer it; run it without `--dry-run` once the writer agrees. For `seo:intro-missing` or `seo:intro-topic`, propose an opening sentence (or two) that says what the page covers in the words of its H1, using only facts the page already states; show it as a before and after, and add it above the first subheading or replace a lead-in that says nothing ("Consider the following:", a bare step). For `seo:duplicate-title`, read the page and the page it matches, and suggest a title that names what is specific to this one; titles are linked from sidebars and other pages, so check `grep -rn` for the old title in `docs/` before you change it, and never change a `slug` or a heading anchor. After an edit, run `node scripts/doc-restyle/integrity.mjs <file>` to confirm no number, code, link, or warning was lost. Titles, headings, and body text change only when the writer approves, and only to label or introduce the page more clearly, never to change what it says. Also run this pass when the writer asks to improve SEO or findability.
 
 ### Step 3: Report findings
 
@@ -206,6 +209,6 @@ If they say yes, transition to the Editing workflow starting at Step 2.
 
 **If the writer edits the file directly between sessions:** Read the updated file before continuing. Note what changed and incorporate their preferences going forward.
 
-**If a task grows large:** Suggest the tech-writer agent rather than attempting to do everything in a single interactive session.
+**If a task grows large:** Suggest the doc-draft skill rather than attempting to do everything in a single interactive session.
 
 **If a Vale rule is unclear or seems wrong:** Say so. Explain the edge case and ask whether the rule should be reported to the vale-rule-writer agent for review.

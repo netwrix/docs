@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Teams Auditing"
-description: "Permissions for Teams Auditing"
+description: "Learn which permissions Auditor needs to audit Microsoft Teams, and choose between basic authentication and modern authentication with a Microsoft Entra ID app."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Character Pattern Rule"
-description: "Character Pattern Rule"
+description: "Configure the Character Pattern rule in Password Policy Enforcer to reject passwords with patterns like abcde, plus tolerance settings."
 sidebar_position: 140
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Network Traffic Compression"
-description: "Network Traffic Compression"
+description: "Learn how Auditor network traffic compression reduces bandwidth use in multi-site deployments and which data sources support it, including Active Directory."
 sidebar_position: 40
 ---
 

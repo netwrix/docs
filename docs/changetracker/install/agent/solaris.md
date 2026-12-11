@@ -1,6 +1,6 @@
 ---
 title: "Installing Express Agent for Solaris (SPARC and Intel)"
-description: "Installing Express Agent for Solaris (SPARC and Intel)"
+description: "Install the Change Tracker Express Agent on Solaris SPARC and Intel with pkgadd, run the configuration script, and start the service or script the setup."
 sidebar_position: 40
 ---
 

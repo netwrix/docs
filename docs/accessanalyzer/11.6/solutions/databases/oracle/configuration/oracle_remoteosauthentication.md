@@ -1,6 +1,6 @@
 ---
 title: "Oracle_RemoteOSAuthentication Job"
-description: "Oracle_RemoteOSAuthentication Job"
+description: "Use the Access Analyzer Oracle_RemoteOSAuthentication job to find Oracle database instances with remote OS authentication enabled and review a summary report."
 sidebar_position: 50
 ---
 

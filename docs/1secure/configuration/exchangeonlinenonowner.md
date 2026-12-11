@@ -1,6 +1,6 @@
 ---
 title: "Settings for Non-Owner Mailbox Access Audit: Using Application"
-description: "Settings for Non-Owner Mailbox Access Audit: Using Application"
+description: "Set up a Microsoft Entra ID app with Exchange.ManageAsApp permissions and roles, then use PowerShell to enable non-owner mailbox access auditing in 1Secure."
 sidebar_position: 70
 ---
 

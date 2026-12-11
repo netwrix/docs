@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Monitoring Scope"
-description: "Microsoft Entra ID Monitoring Scope"
+description: "Edit the text files in the Azure AD Auditing folder to exclude users and attributes from the Microsoft Entra ID monitoring scope in Netwrix Auditor."
 sidebar_position: 10
 ---
 

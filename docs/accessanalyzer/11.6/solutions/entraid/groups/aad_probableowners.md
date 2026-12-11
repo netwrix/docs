@@ -1,6 +1,6 @@
 ---
 title: "AAD_ProbableOwners Job"
-description: "AAD_ProbableOwners Job"
+description: "Use the Access Analyzer AAD_ProbableOwners Job to find potential owners for Microsoft Entra ID Groups and run automated membership reviews."
 sidebar_position: 70
 ---
 

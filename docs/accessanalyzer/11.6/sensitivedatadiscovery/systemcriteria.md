@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Data System Criteria"
-description: "Sensitive Data System Criteria"
+description: "Review the default Sensitive Data System Criteria in Access Analyzer, including each criterion's metadata, category, and whether it uses validation."
 sidebar_position: 30
 ---
 

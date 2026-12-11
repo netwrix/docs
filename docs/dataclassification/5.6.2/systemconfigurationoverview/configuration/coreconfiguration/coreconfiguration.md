@@ -1,6 +1,6 @@
 ---
 title: "Core Configuration"
-description: "Core Configuration"
+description: "Review Data Classification core configuration settings, see which values differ from defaults, and start the product tour, run Cleaner, or reset the cache."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "2-AD_Changes Job"
-description: "2-AD_Changes Job"
+description: "Track Active Directory changes in Access Analyzer since the last Active Directory Inventory Job Group run, and set up email notifications."
 sidebar_position: 30
 ---
 
@@ -134,7 +134,7 @@ following pre-configured reports:
 
 To send email notifications, properly configure the **Settings** >
 **Notification** node. See the
-[Notification](/docs/accessanalyzer/12.0/admin/settings/notification.md) topic for instructions on enabling the Access
+[Notification](/docs/accessanalyzer/12.0/configuration/notification.md) topic for instructions on enabling the Access
 Analyzer Console to send email notifications. Once email notifications have been enabled, the
 individual notification analysis tasks can be configured and enabled. To configure
 a notification analysis task, complete the following steps.

@@ -1,6 +1,6 @@
 ---
 title: "Active Dashboard"
-description: "Active Dashboard"
+description: "View all active sessions in Privilege Secure, create an Activity Session, end selected sessions, and lock or unlock activity from the Active dashboard."
 sidebar_position: 10
 ---
 

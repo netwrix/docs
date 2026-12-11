@@ -1,6 +1,6 @@
 ---
 title: "SP_SiteCollectionPerms Job"
-description: "SP_SiteCollectionPerms Job"
+description: "See how the Access Analyzer SP_SiteCollectionPerms job shows direct permissions at the root of SharePoint site collections, with its analysis tasks and report."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Antivirus Exclusions"
-description: "Antivirus Exclusions"
+description: "Review the recommended antivirus exclusions for Access Analyzer, including the console server, target hosts, proxy servers, and Access Information Center files."
 sidebar_position: 10
 ---
 

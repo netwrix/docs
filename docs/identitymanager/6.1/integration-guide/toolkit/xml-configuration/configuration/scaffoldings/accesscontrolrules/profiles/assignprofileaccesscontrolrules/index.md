@@ -1,6 +1,6 @@
 ---
 title: "AssignProfileAccessControlRules"
-description: "AssignProfileAccessControlRules"
+description: "Give a profile the rights to create, update, delete, and query assigned profiles from the Assigned Profiles screen in Identity Manager."
 sidebar_position: 10
 ---
 

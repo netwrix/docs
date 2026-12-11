@@ -1,6 +1,6 @@
 ---
 title: "Panzura"
-description: "Panzura"
+description: "Add a Panzura host in Activity Monitor: pick an agent, set the protocol, choose operations to monitor, and send activity to a log file or Syslog server."
 sidebar_position: 110
 ---
 

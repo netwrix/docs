@@ -1,6 +1,6 @@
 ---
 title: "Console Backup"
-description: "Console Backup"
+description: "Back up the Activity Monitor console by saving the Agents.ini configuration file, the FileMonitor.lic license file, and passwords."
 sidebar_position: 30
 ---
 

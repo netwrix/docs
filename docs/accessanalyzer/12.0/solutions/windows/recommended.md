@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the Windows Solution"
-description: "Recommended Configurations for the Windows Solution"
+description: "Review the Access Analyzer Windows Solution dependencies, target hosts, Connection Profile, history retention, and notes on custom SQL views for reports."
 sidebar_position: 10
 ---
 
@@ -22,7 +22,7 @@ See individual sub-groups and jobs for host list designations.
 The Connection Profile used for this job needs to have local administrator privileges. By default,
 this job group's Connection Profile is set to **Use Default Profile (Inherit from the parent group,
 if any, or the global Default setting)**. See the
-[Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional information.
+[Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional information.
 
 **History Retention**
 

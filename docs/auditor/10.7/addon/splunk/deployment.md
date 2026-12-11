@@ -1,6 +1,6 @@
 ---
 title: "Deployment Procedure"
-description: "Deployment Procedure"
+description: "Install and configure the Netwrix Auditor add-on for Splunk: set up Integration API access, create an index and data input, and upgrade from the old version."
 sidebar_position: 10
 ---
 

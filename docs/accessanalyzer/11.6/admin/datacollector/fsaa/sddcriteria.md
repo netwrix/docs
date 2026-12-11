@@ -1,6 +1,6 @@
 ---
 title: "FSAA: SDD Criteria Settings"
-description: "FSAA: SDD Criteria Settings"
+description: "Choose which sensitive data criteria a Sensitive Data Scan checks for in Access Analyzer, using global settings or selected System Criteria and User Criteria."
 sidebar_position: 120
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Resources Tab for Resource Based Access Policies"
-description: "Resources Tab for Resource Based Access Policies"
+description: "Use the Resources tab in Privilege Secure to add or remove resources and resource groups for an access policy, and to search, filter, and refresh the table."
 sidebar_position: 30
 ---
 

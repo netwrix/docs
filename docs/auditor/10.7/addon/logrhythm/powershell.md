@@ -1,6 +1,6 @@
 ---
 title: "Run the Add-On with PowerShell"
-description: "Run the Add-On with PowerShell"
+description: "Run the add-on in Windows PowerShell with Netwrix Auditor script parameters, and learn how timestamps and filters affect which Activity Records are exported."
 sidebar_position: 30
 ---
 

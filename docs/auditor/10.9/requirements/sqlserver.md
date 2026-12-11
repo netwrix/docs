@@ -1,6 +1,6 @@
 ---
 title: "Requirements for SQL Server to Store Audit Data"
-description: "Requirements for SQL Server to Store Audit Data"
+description: "Check which SQL Server versions and editions Netwrix Auditor supports for storing audit data, including Express limits, Reporting Services, and AlwaysOn."
 sidebar_position: 40
 ---
 
@@ -23,13 +23,13 @@ Edition with SQL Server 2025, or remain on SQL Server Express 2022 or earlier. S
 
 | Version                                                                      | Edition                                                                                                                                                                                                                                                       |
 | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| SQL Server 2025                                                              | - Standard or Enterprise Edition<br/>**NOTE:** SQL Server 2025 supports Express Edition, but that edition doesn't include Power BI Report Server (PBIRS) or any built-in reporting services. Reporting functionality isn't available with SQL Server 2025 Express. If you require reporting, use Standard or Enterprise Edition with SQL Server 2025, or remain on [SQL Server 2022 Express](https://www.microsoft.com/en-us/download/details.aspx?id=104781) with [SQL Server Reporting Services 2022](https://www.microsoft.com/en-us/download/details.aspx?id=104502). Using SSRS 2022 (or earlier) with SQL Server 2025 Express isn't an officially supported configuration and may break if Microsoft introduces incompatible changes in a future update. |
-| SQL Server 2022                                                              | - Standard or Enterprise Edition - [Express Edition](https://www.microsoft.com/en-us/download/details.aspx?id=104781) with [Reporting Services](https://www.microsoft.com/en-us/download/details.aspx?id=104502) (for evaluation, PoC, and small environments) |
-| SQL Server 2019 (on-premises Windows version) cumulative update 10 and above | - Standard or Enterprise Edition - [Express Edition](https://www.microsoft.com/en-us/download/details.aspx?id=101064) with [Reporting Services](https://www.microsoft.com/en-us/download/details.aspx?id=100122) (for evaluation, PoC, and small environments)                  |
-| SQL Server 2017                                                              | - Standard or Enterprise Edition - [Express Edition](https://www.microsoft.com/en-us/download/details.aspx?id=55994) with [Reporting Services](https://www.microsoft.com/en-us/download/details.aspx?id=55252) (for evaluation, PoC, and small environments)                  |
-| SQL Server 2016                                                              | - Standard or Enterprise Edition - [Express Edition with Advanced Services (SP2)](https://www.microsoft.com/en-us/download/details.aspx?id=56840) (for evaluation, PoC, and small environments)                                                                |
-| SQL Server 2014                                                              | - Standard or Enterprise Edition - [Express Edition with Advanced Services](https://www.microsoft.com/en-us/download/details.aspx?id=42299) (for evaluation, PoC, and small environments)                                                                      |
-| SQL Server 2012                                                              | - Standard or Enterprise Edition - [Express Edition with Advanced Services](https://www.microsoft.com/en-us/download/details.aspx?id=56042) (for evaluation, PoC, and small environments)                                                                       |
+| SQL Server 2025                                                              | Standard or Enterprise Edition<br/>**NOTE:** SQL Server 2025 supports Express Edition, but that edition doesn't include Power BI Report Server (PBIRS) or any built-in reporting services. Reporting functionality isn't available with SQL Server 2025 Express. If you require reporting, use Standard or Enterprise Edition with SQL Server 2025, or remain on [SQL Server 2022 Express](https://www.microsoft.com/en-us/download/details.aspx?id=104781) with [SQL Server Reporting Services 2022](https://www.microsoft.com/en-us/download/details.aspx?id=104502). Using SSRS 2022 (or earlier) with SQL Server 2025 Express isn't an officially supported configuration and may break if Microsoft introduces incompatible changes in a future update. |
+| SQL Server 2022                                                              | Standard or Enterprise Edition<br/>[Express Edition](https://www.microsoft.com/en-us/download/details.aspx?id=104781) with [Reporting Services](https://www.microsoft.com/en-us/download/details.aspx?id=104502) (for evaluation, PoC, and small environments) |
+| SQL Server 2019 (on-premises Windows version) cumulative update 10 and above | Standard or Enterprise Edition<br/>[Express Edition](https://www.microsoft.com/en-us/download/details.aspx?id=101064) with [Reporting Services](https://www.microsoft.com/en-us/download/details.aspx?id=100122) (for evaluation, PoC, and small environments)                  |
+| SQL Server 2017                                                              | Standard or Enterprise Edition<br/>[Express Edition](https://www.microsoft.com/en-us/download/details.aspx?id=55994) with [Reporting Services](https://www.microsoft.com/en-us/download/details.aspx?id=55252) (for evaluation, PoC, and small environments)                  |
+| SQL Server 2016                                                              | Standard or Enterprise Edition<br/>[Express Edition with Advanced Services (SP2)](https://www.microsoft.com/en-us/download/details.aspx?id=56840) (for evaluation, PoC, and small environments)                                                                |
+| SQL Server 2014                                                              | Standard or Enterprise Edition<br/>[Express Edition with Advanced Services](https://www.microsoft.com/en-us/download/details.aspx?id=42299) (for evaluation, PoC, and small environments)                                                                      |
+| SQL Server 2012                                                              | Standard or Enterprise Edition<br/>[Express Edition with Advanced Services](https://www.microsoft.com/en-us/download/details.aspx?id=56042) (for evaluation, PoC, and small environments)                                                                       |
 
 **NOTE:** Netwrix supports SQL Express only for small environments. It might cause performance
 issues in medium and large environments.
@@ -61,7 +61,7 @@ versions should be 2012 R2 or later).
 - Netwrix Auditor prompts you to configure the default SQL Server instance when you create the first
   monitoring plan; also, you can specify it in Netwrix Auditor settings.
 - You can configure Netwrix Auditor to use an existing instance of SQL Server, or deploy a new
-  instance, as described in the [Create a New Monitoring Plan](/docs/auditor/10.9/admin/monitoringplans/create.md)
+  instance, as described in the [Create a New Monitoring Plan](/docs/auditor/10.9/configuration/monitoring-plans/create.md)
   topic.
 
 For evaluation and PoC projects you can deploy Microsoft SQL Server 2016 SP2 Express Edition with
@@ -169,7 +169,7 @@ Specify the data drive for storing the SQL Server databases (the default is the 
     2. dbcreator server-level role
 
     You can specify this account when you configure the
-    [Audit Database](/docs/auditor/10.9/admin/settings/auditdatabase.md) settings.
+    [Audit Database](/docs/auditor/10.9/configuration/audit-database.md) settings.
 
 ## Database Sizing
 

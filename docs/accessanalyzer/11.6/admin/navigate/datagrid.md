@@ -1,6 +1,6 @@
 ---
 title: "Data Grid Functionality"
-description: "Data Grid Functionality"
+description: "Learn how to sort, group, and filter Enterprise Auditor data grids, use the right-click menu, and add footer summations such as Sum and Average."
 sidebar_position: 50
 ---
 

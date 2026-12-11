@@ -1,6 +1,6 @@
 ---
 title: "Write Activity Records"
-description: "Write Activity Records"
+description: "Send a POST request to write Activity Records to the Audit Database and Long-Term Archive in Netwrix Auditor, in JSON or XML format."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Load the PowerShell Module"
-description: "Load the PowerShell Module"
+description: "Import the Netwrix Threat Prevention PowerShell module and connect to the Enterprise Manager with Connect-SIEnterpriseManager."
 sidebar_position: 10
 ---
 

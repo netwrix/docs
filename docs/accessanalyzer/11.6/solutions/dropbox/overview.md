@@ -1,6 +1,6 @@
 ---
 title: "Dropbox Solution"
-description: "Dropbox Solution"
+description: "Use Enterprise Auditor to audit Dropbox for Business: effective access, sharing, group membership, content, and sensitive data discovery."
 sidebar_position: 100
 ---
 

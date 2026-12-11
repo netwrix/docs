@@ -1,6 +1,6 @@
 ---
 title: "Best Practices and Troubleshooting"
-description: "Best Practices and Troubleshooting"
+description: "Follow Threat Prevention best practices for scoping policies, database maintenance, analytics, and blocking, and find troubleshooting FAQs."
 sidebar_position: 60
 ---
 

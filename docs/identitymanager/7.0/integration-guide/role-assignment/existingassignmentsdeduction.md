@@ -1,6 +1,6 @@
 ---
 title: "Existing Assignments"
-description: "Existing Assignments"
+description: "Learn how Identity Manager's Compute Role Model task deduces existing assignments from synchronized data, with use cases for groups and roles."
 sidebar_position: 100
 ---
 

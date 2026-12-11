@@ -1,6 +1,6 @@
 ---
 title: "Add Credential Groups"
-description: "Add Credential Groups"
+description: "Learn how to add a credential group in the Privilege Secure Console, enter a name and description, and add credentials to the new group."
 sidebar_position: 10
 ---
 

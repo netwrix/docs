@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Export-Excel"
-description: "Usercube-Export-Excel"
+description: "Learn how to use Usercube-Export-Excel to export XLSX files to CSV, with examples for skipping lines, regex file names, trimming values, and ignoring sheets."
 sidebar_position: 140
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Installing the Flashlight Bundle"
-description: "Installing the Flashlight Bundle"
+description: "Install the Flashlight by Strongpoint bundle into your NetSuite account using Suite Bundler, then confirm the install and set up a licensed user."
 sidebar_position: 10
 ---
 

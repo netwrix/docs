@@ -1,6 +1,6 @@
 ---
 title: "Application Permissions for Entra ID Sync"
-description: "Application Permissions for Entra ID Sync"
+description: "Review the Microsoft Entra ID permissions the Threat Manager credential needs for Entra ID Sync, including the four new agent identity permissions in 3.3."
 sidebar_position: 20
 ---
 
@@ -8,7 +8,7 @@ sidebar_position: 20
 
 The credential Threat Manager uses for Microsoft Entra ID Sync requires the following permissions.
 See the
-[Active Directory Sync Page](/docs/threatmanager/3.3/administration/configuration/integrations/activedirectorysync.md)
+[Entra ID Sync Page](/docs/threatmanager/3.3/configuration/integrations/entraidsync.md)
 topic for additional information about syncing the configured Microsoft Entra ID tenants in Threat
 Manager.
 

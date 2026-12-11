@@ -1,6 +1,6 @@
 ---
 title: "SMARTLog Data Collector"
-description: "SMARTLog Data Collector"
+description: "Learn how the Access Analyzer SMARTLog Data Collector searches Windows Event Logs and Exchange IIS logs, plus its protocols, ports, and permissions."
 sidebar_position: 350
 ---
 
@@ -25,6 +25,7 @@ information:
 - Log
 - Remote Event
 - RPC
+- NTLM (server-side applet only)
 
 **Ports**
 
@@ -38,7 +39,7 @@ information:
 - Member of the local Administrators group
 
 See the
-[Exchange Remote Connections Permissions](/docs/accessanalyzer/12.0/requirements/exchange/support/remoteconnections.md)
+[Exchange Remote Connections Permissions](/docs/accessanalyzer/12.0/solutions/exchange/requirements/support/remoteconnections.md)
 topic for additional information related to permissions required for targeting Exchange servers.
 
 ## SMARTLog Query Configuration

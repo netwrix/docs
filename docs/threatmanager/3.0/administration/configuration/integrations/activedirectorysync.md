@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Sync Page"
-description: "Active Directory Sync Page"
+description: "Add, view, and modify Active Directory Sync policies in Threat Manager, including the Credential Profile, SSL setting, ticket age values, and sync history."
 sidebar_position: 10
 ---
 

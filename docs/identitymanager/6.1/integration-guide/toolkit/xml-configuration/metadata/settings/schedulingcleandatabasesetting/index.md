@@ -1,6 +1,6 @@
 ---
 title: "SchedulingCleanDataBaseSetting"
-description: "SchedulingCleanDataBaseSetting"
+description: "Override the default value of the Task CleanDataBase in Identity Manager by setting the CronTabExpression, Identifier, and Timeout properties."
 sidebar_position: 90
 ---
 

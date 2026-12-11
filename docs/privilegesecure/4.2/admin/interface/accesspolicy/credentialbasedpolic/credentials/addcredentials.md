@@ -1,6 +1,6 @@
 ---
 title: "Add Credentials Window"
-description: "Add Credentials Window"
+description: "Learn how to add onboarded credentials and credential groups to an access policy in Netwrix Privilege Secure using search, filters, and the Add button."
 sidebar_position: 10
 ---
 

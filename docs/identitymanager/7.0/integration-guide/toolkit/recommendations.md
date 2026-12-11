@@ -1,6 +1,6 @@
 ---
 title: "Recommendations"
-description: "Recommendations"
+description: "Netwrix Identity Manager configuration recommendations: Visual Studio Code editor and extensions, version control, and file hierarchy."
 sidebar_position: 10
 ---
 

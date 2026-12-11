@@ -1,6 +1,6 @@
 ---
 title: "Perform a Simulation"
-description: "Perform a Simulation"
+description: "Run a simulation in Identity Manager to preview role and rule changes in a policy, review the reports, and then apply or cancel the changes."
 sidebar_position: 90
 ---
 

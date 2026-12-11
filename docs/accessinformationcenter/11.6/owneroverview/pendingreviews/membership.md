@@ -1,6 +1,6 @@
 ---
 title: "Perform a Membership Review"
-description: "Perform a Membership Review"
+description: "Perform a Membership review in Access Information Center: recommend removing trustees from a group, add notes, and submit to the Review Administrator."
 sidebar_position: 20
 ---
 

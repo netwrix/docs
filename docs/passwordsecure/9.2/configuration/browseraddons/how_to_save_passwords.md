@@ -1,6 +1,6 @@
 ---
 title: "How to save passwords"
-description: "How to save passwords"
+description: "Learn how to save new and changed passwords in Netwrix Password Secure with the browser add-on, including creating records and updating known access data."
 sidebar_position: 20
 ---
 

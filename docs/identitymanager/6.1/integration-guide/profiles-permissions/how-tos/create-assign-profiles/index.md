@@ -1,6 +1,6 @@
 ---
 title: "Create and Assign Profiles"
-description: "Create and Assign Profiles"
+description: "Learn how to create a profile in the XML configuration and assign profiles automatically with ProfileRuleContext and ProfileRule in Usercube."
 sidebar_position: 10
 ---
 

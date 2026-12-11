@@ -1,6 +1,6 @@
 ---
 title: "Configure Jobs"
-description: "Configure Jobs"
+description: "Learn how to define permissions for creating and using jobs in Identity Manager, including the scaffoldings that automatically create jobs in the configuration."
 sidebar_position: 40
 ---
 

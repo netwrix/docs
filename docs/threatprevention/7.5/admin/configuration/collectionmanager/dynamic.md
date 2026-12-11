@@ -1,6 +1,6 @@
 ---
 title: "Dynamic Collections"
-description: "Dynamic Collections"
+description: "Use database tables for dynamic collections in Threat Prevention. See the location, naming prefix, and column requirements for each collection category."
 sidebar_position: 20
 ---
 

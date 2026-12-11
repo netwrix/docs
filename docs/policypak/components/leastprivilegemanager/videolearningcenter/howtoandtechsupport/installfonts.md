@@ -1,6 +1,6 @@
 ---
 title: "Enable end-users to install their own fonts"
-description: "Enable end-users to install their own fonts"
+description: "Learn how Netwrix PolicyPak lets end users install their own Windows fonts by running the font viewer with elevated rights, shown in a video."
 sidebar_position: 20
 ---
 # Enable end-users to install their own fonts

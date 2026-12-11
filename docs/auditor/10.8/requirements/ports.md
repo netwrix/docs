@@ -1,6 +1,6 @@
 ---
 title: "Protocols and Ports Required"
-description: "Protocols and Ports Required"
+description: "Find the protocols and ports Auditor needs opened for inbound and outbound connections, and how to create Windows Firewall or third-party firewall rules."
 sidebar_position: 80
 ---
 

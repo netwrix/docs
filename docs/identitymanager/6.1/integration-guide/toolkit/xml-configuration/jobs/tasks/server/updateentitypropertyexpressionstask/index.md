@@ -1,6 +1,6 @@
 ---
 title: "UpdateEntityPropertyExpressionsTask"
-description: "UpdateEntityPropertyExpressionsTask"
+description: "Configure an Identity Manager task that calculates expressions for all entities or a list of entities and inserts the values in the database."
 sidebar_position: 250
 ---
 

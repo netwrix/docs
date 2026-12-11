@@ -1,6 +1,6 @@
 ---
 title: "Service Accounts Page"
-description: "Service Accounts Page"
+description: "View, add, edit, and delete service accounts required by Privilege Secure services, including platform, domain, and authentication method."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Activity Report"
-description: "Activity Report"
+description: "Review the Access Information Center Activity report at the Databases node to see logged database activity, trustee details, operations, and access results."
 sidebar_position: 10
 ---
 

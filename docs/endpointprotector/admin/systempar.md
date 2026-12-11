@@ -1,13 +1,13 @@
 ---
 title: "System Parameters"
-description: "System Parameters"
+description: "Manage device types, notifications, advanced scanning exceptions, access rights, and logged events in Endpoint Protector system parameters."
 sidebar_position: 150
 ---
 
 
 # System Parameters
 
-## Device Types and Notiﬁcations
+## Device Types and Notifications
 
 From this section you can view and manage device types and notiﬁcations, view and enable default
 notiﬁcations and their translations, and deﬁne custom notiﬁcations for Content Aware Protection
@@ -15,7 +15,7 @@ policies and Device Control User Remediation.
 
 ![Manage device types and notiﬁcations](devicetypesnotif.webp)
 
-### List of Device Types and Notiﬁcations
+### List of Device Types and Notifications
 
 On the List of Device Types and Notiﬁcations, you can view the Device Types available in the system
 along with their availability for each operating system and whether the Content Aware Protection
@@ -37,7 +37,7 @@ individually for computers or groups, from their speciﬁc Settings sections.
 
 ![Enable/disable a message from the list of Default Notiﬁcations or edit the custom notiﬁcations translations](listdefaultnotif.webp)
 
-### Custom Content Aware Protection Notiﬁcations
+### Custom Content Aware Protection Notifications
 
 With Endpoint Protector, you can create informative notifications that users see when a Content
 Aware Policy blocks or reports a file. These notifications provide context about the triggered
@@ -143,7 +143,7 @@ detection rules with independent AND/OR logic.
 
 To configure contextual detection for a Content Aware Protection policy, go to
 **Content Aware Protection** > **Content Aware Policy** > edit a policy > **Contextual Detection**
-tab. For eDiscovery policies, see [eDiscovery policies and scans](ed_module/edpolicies.md).
+tab. For eDiscovery policies, see [eDiscovery policies and scans](../configuration/ed_module/edpolicies.md).
 :::
 
 ## Advanced Scanning Detection
@@ -183,12 +183,11 @@ Actions column.
 
 ### Events Types and Descriptions
 
-This subsection displays a comprehensive list of events that administrators use to
+This subsection lists the events that administrators use to
 manage and monitor their data protection policies. Events include EasyLock deployment, printer activity, user information updates,
 transfer limits, external repository uploads, content remediation, forced uninstall attempts, device
 remediation sessions, certificate management, unplanned client terminations, artifact receipts, and
-deep packet inspection (DPI) bypassed traffic. These events provide granular insight into system activities, helping
-organizations maintain robust security and compliance measures.
+deep packet inspection (DPI) bypassed traffic. These events record system activity for security and compliance monitoring.
 
 For a detailed view of all events and their descriptions, see the following table.
 
@@ -308,7 +307,7 @@ Remediation for Device Control.
 
 ![User Remediation Settings](userremediationsettings.webp)
 
-### Justiﬁcations List
+### Justifications List
 
 In this section, you can view, add, edit, export, and remove justiﬁcations. The justiﬁcation
 represents the reason the end-user selects to justify the threat or device remediation.
@@ -318,7 +317,7 @@ can add a maximum of 10 justiﬁcations. By default, Endpoint Protector already 
 justiﬁcations, but ensure that at least one justiﬁcation stays enabled at all times.
 
 To enable and enforce the end-user to view User Remediation pop-up notiﬁcations, manage the option
-from Device Control, Global Settings, [Device Control](/docs/endpointprotector/admin/dc_module/dcmodule.md).
+from Device Control, Global Settings, [Device Control](/docs/endpointprotector/configuration/dc_module/dcmodule.md).
 
 ![Justiﬁcations List](justflist.webp)
 
@@ -340,12 +339,12 @@ section, click **Create**, ﬁll in the mandatory ﬁelds and **Save**.
 ![Custom Device Control User Remediation Notiﬁcations](customdcuserremediationnotif.webp)
 
 **Step 3 –** Enable the **User Remediation Pop-up** setting from the
-[Device Control](/docs/endpointprotector/admin/dc_module/dcmodule.md) topic and then select the **customized notiﬁcation**
+[Device Control](/docs/endpointprotector/configuration/dc_module/dcmodule.md) topic and then select the **customized notiﬁcation**
 from the User Remediation Notiﬁcation Template dropdown list;
 
 ![User Remediation Pop-up](userremediationpopup.webp)
 
-**Step 4 –** Navigate to [Device Control](/docs/endpointprotector/admin/dc_module/dcmodule.md), Device Types section and
+**Step 4 –** Navigate to [Device Control](/docs/endpointprotector/configuration/dc_module/dcmodule.md), Device Types section and
 enable **User Remediation** for devices with limited access – devices that have full access
 permission can't beneﬁt from the User Remediation feature.
 

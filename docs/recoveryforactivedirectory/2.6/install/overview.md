@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Learn which Recovery for Active Directory components and services are installed, find the installation topics, and see how licensing and software download work."
 sidebar_position: 30
 ---
 

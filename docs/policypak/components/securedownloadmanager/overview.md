@@ -29,7 +29,7 @@ Secure Download Manager is supported for **Google Chrome**, **Microsoft Edge**, 
 ## Before You Begin
 
 Before reading this section, ensure you have read the
-[Installation Quick Start](/docs/policypak/gettingstarted/overviewinstall/overviewinstall.md)
+[Installation Quick Start](/docs/policypak/install/overviewinstall.md)
 topics, which cover:
 
 - Installing the Admin MSI on your GPMC machine
@@ -46,7 +46,7 @@ You can deliver Secure Download Manager policies using any standard PolicyPak de
 - **PolicyPak Cloud** — manage domain-joined and non-domain-joined machines from the cloud
 
 For details on non-Group Policy delivery, see the
-[MDM & UEM Tools](/docs/policypak/gettingstarted/mdmmanual/overview.md) topics.
+[MDM & UEM Tools](/docs/policypak/configuration/delivery-methods/mdm/manual/overview.md) topics.
 
 ## In This Section
 

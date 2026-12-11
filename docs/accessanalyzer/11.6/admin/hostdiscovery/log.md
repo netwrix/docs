@@ -1,6 +1,6 @@
 ---
 title: "Discovery Log"
-description: "Discovery Log"
+description: "View Access Analyzer host discovery logs, filter transactions by log date and query name, and review the date, kind, source, host name, and message columns."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Connect-PPE"
-description: "Connect-PPE"
+description: "Learn how the Connect-PPE cmdlet connects to the PPE Server, using the -Local switch or the -Domain parameter to name a domain controller."
 sidebar_position: 10
 ---
 

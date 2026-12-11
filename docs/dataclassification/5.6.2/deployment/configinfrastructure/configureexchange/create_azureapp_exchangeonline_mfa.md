@@ -1,6 +1,6 @@
 ---
 title: "Create Azure AD app for Modern Authentication"
-description: "Create Azure AD app for Modern Authentication"
+description: "Create and register an Azure AD app for Modern Authentication in Netwrix Data Classification, with a certificate, permissions, admin consent, and Tenant ID."
 sidebar_position: 10
 ---
 

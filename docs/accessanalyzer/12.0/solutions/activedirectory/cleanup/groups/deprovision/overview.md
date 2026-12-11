@@ -1,6 +1,6 @@
 ---
 title: "1.Deprovision Job Group"
-description: "1.Deprovision Job Group"
+description: "Learn how the Access Analyzer 1. Deprovision Groups Job Group automates deprovisioning of stale groups and tracks the progress of its actions."
 sidebar_position: 10
 ---
 

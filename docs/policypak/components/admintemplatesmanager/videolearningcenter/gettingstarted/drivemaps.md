@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Preferences: Drive Maps (Consolidate GPOs and also deploy them via PP Cloud and your MDM service)"
-description: "PolicyPak Preferences: Drive Maps (Consolidate GPOs and also deploy them via PP Cloud and your MDM service)"
+description: "Learn how Netwrix PolicyPak compresses Drive Maps settings from too many GPOs into fewer GPOs, so you have less GPOs and get faster logins."
 sidebar_position: 20
 ---
 # PolicyPak Preferences: Drive Maps (Consolidate GPOs and also deploy them via PP Cloud and your MDM service)

@@ -34,6 +34,7 @@ body:
         - Customer Portal & Training Guide
         - Data Classification 5.6.2
         - Data Classification 5.7
+        - Data Classification 5.8
         - Directory Manager 11.0
         - Directory Manager 11.1
         - Endpoint Policy Manager
@@ -51,7 +52,7 @@ body:
         - Password Secure 9.2
         - Password Secure 9.3
         - PingCastle
-        - Platform Governance for NetSuite
+        - Strongpoint for NetSuite
         - Platform Governance Flashlight for NetSuite
         - Platform Governance Flashlight for Salesforce
         - Privilege Secure 4.1

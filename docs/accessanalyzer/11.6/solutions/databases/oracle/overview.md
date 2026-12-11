@@ -1,6 +1,6 @@
 ---
 title: "Oracle Solution"
-description: "Oracle Solution"
+description: "Use Enterprise Auditor to find Oracle databases and report on users and roles, permissions, configuration, activity, and sensitive data."
 sidebar_position: 40
 ---
 

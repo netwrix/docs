@@ -1,6 +1,6 @@
 ---
 title: "Helper Tool"
-description: "Helper Tool"
+description: "Use the PolicyPak Software Package Manager Helper tool to find which AppX packages can be removed, copy publisher names, and export details to XML."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "State–In–Time Reports"
-description: "State–In–Time Reports"
+description: "Generate Auditor state-in-time reports from daily configuration snapshots to see your environment at a specific moment, and set baselines for Windows Server."
 sidebar_position: 60
 ---
 
@@ -28,7 +28,7 @@ This functionality is available for the following data sources:
 
 To provide data for state-in-time reports, remember to select the **Collect data for state-in-time
 reports** option when you configure a monitoring plan for the selected data source. See the
-[Settings for Data Collection](/docs/auditor/10.9/admin/monitoringplans/create.md#settings-for-data-collection)
+[Settings for Data Collection](/docs/auditor/10.9/configuration/monitoring-plans/create.md#settings-for-data-collection)
 topic for additional information.
 
 The state-in-time reports are available under the Reports node. Depending on the data source,

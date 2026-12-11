@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Review Access Analyzer requirements for the Console server, SQL Server, and Access Information Center, including supported Windows Server versions."
 sidebar_position: 20
 ---
 
@@ -40,7 +40,7 @@ Installing the application requires the following servers and applications:
   in remote or firewalled sites to increase scan capacity in large environments. You can implement
   this feature through either an applet or a service: the applet deploys as part of the data
   collection process, and you install the service before data collection. See
-  the [Proxy Mode as a Service](/docs/accessanalyzer/12.0/requirements/filesystem/scanoptions/scanoptions.md#proxy-mode-as-a-service) topic
+  the [Proxy Mode as a Service](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/scanoptions/scanoptions.md#proxy-mode-as-a-service) topic
   for server requirements.
 
 **SharePoint Solution-Specific Components**
@@ -48,7 +48,7 @@ Installing the application requires the following servers and applications:
 - Access Analyzer SharePoint Agent Server – For agent-based scans, you can install this application
   on the SharePoint application server that hosts the “Central Administration” component of the
   targeted farms to auditing permissions, content, and sensitive data for SharePoint On-Premise.
-  See the [SharePoint Scan Options](/docs/accessanalyzer/12.0/requirements/sharepoint/scanoptions/scanoptions.md) topic for server
+  See the [SharePoint Scan Options](/docs/accessanalyzer/12.0/solutions/sharepoint/requirements/scanoptions/scanoptions.md) topic for server
   requirements.
 
 **Activity Event Data Considerations**
@@ -84,18 +84,18 @@ Additionally the server must meet these requirements:
 These depend on the size of the target environment. See the following topics for additional
 information:
 
-- [Active Directory Solution Requirements on the Access Analyzer Console](/docs/accessanalyzer/12.0/requirements/activedirectory/activedirectory.md#active-directory-solution-requirements-on-the-access-analyzer-console)
-- [Active Directory Permissions Analyzer Solution Requirements on the Access Analyzer Console](/docs/accessanalyzer/12.0/requirements/activedirectorypermissionsanalyzer/activedirectorypermissionsanalyzer.md#active-directory-permissions-analyzer-solution-requirements-on-the-access-analyzer-console)
-- [AWS Solution Requirements on the Access Analyzer Console](/docs/accessanalyzer/12.0/requirements/aws/aws.md#aws-solution-requirements-on-the-access-analyzer-console)
-- [Box Solution Requirements on the Access Analyzer Console](/docs/accessanalyzer/12.0/requirements/box/box.md#box-solution-requirements-on-the-access-analyzer-console)
-- [Databases Solution Requirements on the Access Analyzer Console](/docs/accessanalyzer/12.0/requirements/databases/databases.md#databases-solution-requirements-on-the-access-analyzer-console)
-- [Dropbox Solution Requirements on the Access Analyzer Console](/docs/accessanalyzer/12.0/requirements/dropbox/dropbox.md#dropbox-solution-requirements-on-the-access-analyzer-console)
-- [Entra ID Solution Requirements on the Access Analyzer Console](/docs/accessanalyzer/12.0/requirements/entraid/entraid.md#entra-id-solution-requirements-on-the-access-analyzer-console)
-- [Exchange Solution Requirements on the Access Analyzer Console](/docs/accessanalyzer/12.0/requirements/exchange/exchange.md#exchange-solution-requirements-on-the-access-analyzer-console)
-- [File System Solution Requirements on the Access Analyzer Console ](/docs/accessanalyzer/12.0/requirements/filesystem/filesystem.md#file-system-solution-requirements-on-the-access-analyzer-console)
-- [SharePoint Solution Requirements on the Access Analyzer Console](/docs/accessanalyzer/12.0/requirements/sharepoint/sharepoint.md#sharepoint-solution-requirements-on-the-access-analyzer-console)
-- [Unix Solution Requirements on the Access Analyzer Console](/docs/accessanalyzer/12.0/requirements/unix/unix.md#unix-solution-requirements-on-the-access-analyzer-console)
-- [Windows Solution Requirements on the Access Analyzer Console](/docs/accessanalyzer/12.0/requirements/windows/windows.md#windows-solution-requirements-on-the-access-analyzer-console)
+- [Active Directory Solution Requirements on the Access Analyzer Console](/docs/accessanalyzer/12.0/solutions/activedirectory/requirements/activedirectory.md#active-directory-solution-requirements-on-the-access-analyzer-console)
+- [Active Directory Permissions Analyzer Solution Requirements on the Access Analyzer Console](/docs/accessanalyzer/12.0/solutions/activedirectorypermissionsanalyzer/requirements/activedirectorypermissionsanalyzer.md#active-directory-permissions-analyzer-solution-requirements-on-the-access-analyzer-console)
+- [AWS Solution Requirements on the Access Analyzer Console](/docs/accessanalyzer/12.0/solutions/aws/requirements/aws.md#aws-solution-requirements-on-the-access-analyzer-console)
+- [Box Solution Requirements on the Access Analyzer Console](/docs/accessanalyzer/12.0/solutions/box/requirements/box.md#box-solution-requirements-on-the-access-analyzer-console)
+- [Databases Solution Requirements on the Access Analyzer Console](/docs/accessanalyzer/12.0/solutions/databases/requirements/databases.md#databases-solution-requirements-on-the-access-analyzer-console)
+- [Dropbox Solution Requirements on the Access Analyzer Console](/docs/accessanalyzer/12.0/solutions/dropbox/requirements/dropbox.md#dropbox-solution-requirements-on-the-access-analyzer-console)
+- [Entra ID Solution Requirements on the Access Analyzer Console](/docs/accessanalyzer/12.0/solutions/entraid/requirements/entraid.md#entra-id-solution-requirements-on-the-access-analyzer-console)
+- [Exchange Solution Requirements on the Access Analyzer Console](/docs/accessanalyzer/12.0/solutions/exchange/requirements/exchange.md#exchange-solution-requirements-on-the-access-analyzer-console)
+- [File System Solution Requirements on the Access Analyzer Console ](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/filesystem.md#file-system-solution-requirements-on-the-access-analyzer-console)
+- [SharePoint Solution Requirements on the Access Analyzer Console](/docs/accessanalyzer/12.0/solutions/sharepoint/requirements/sharepoint.md#sharepoint-solution-requirements-on-the-access-analyzer-console)
+- [Unix Solution Requirements on the Access Analyzer Console](/docs/accessanalyzer/12.0/solutions/unix/requirements/unix.md#unix-solution-requirements-on-the-access-analyzer-console)
+- [Windows Solution Requirements on the Access Analyzer Console](/docs/accessanalyzer/12.0/solutions/windows/requirements/windows.md#windows-solution-requirements-on-the-access-analyzer-console)
 
 **Additional Server Requirements**
 
@@ -150,17 +150,17 @@ Additionally the server must meet this requirement:
 These depend on the size of the target environment. See the following topics for additional
 information:
 
-- [Active Directory Solution Requirements on the SQL Server](/docs/accessanalyzer/12.0/requirements/activedirectory/activedirectory.md#active-directory-solution-requirements-on-the-sql-server)
-- [Active Directory Permissions Analyzer Solution Requirements on the SQL Server](/docs/accessanalyzer/12.0/requirements/activedirectorypermissionsanalyzer/activedirectorypermissionsanalyzer.md#active-directory-permissions-analyzer-solution-requirements-on-the-sql-server)
-- [AWS Solution Requirements on the SQL Server](/docs/accessanalyzer/12.0/requirements/aws/aws.md#aws-solution-requirements-on-the-sql-server)
-- [Box Solution Requirements on the SQL Server](/docs/accessanalyzer/12.0/requirements/box/box.md#box-solution-requirements-on-the-sql-server)
-- [Databases Solution Requirements on the SQL Server](/docs/accessanalyzer/12.0/requirements/databases/databases.md#databases-solution-requirements-on-the-sql-server)
-- [Entra ID Solution Requirements on the SQL Server](/docs/accessanalyzer/12.0/requirements/entraid/entraid.md#entra-id-solution-requirements-on-the-sql-server)
-- [Exchange Solution Requirements on the SQL Server](/docs/accessanalyzer/12.0/requirements/exchange/exchange.md#exchange-solution-requirements-on-the-sql-server)
-- [File System Solution Requirements on the SQL Server](/docs/accessanalyzer/12.0/requirements/filesystem/filesystem.md#file-system-solution-requirements-on-the-sql-server)
-- [SharePoint Solution Requirements on the SQL Server](/docs/accessanalyzer/12.0/requirements/sharepoint/sharepoint.md#sharepoint-solution-requirements-on-the-sql-server)
-- [Unix Solution Requirements on the SQL Server](/docs/accessanalyzer/12.0/requirements/unix/unix.md#unix-solution-requirements-on-the-sql-server)
-- [Windows Solution Requirements on the SQL Server](/docs/accessanalyzer/12.0/requirements/windows/windows.md#windows-solution-requirements-on-the-sql-server)
+- [Active Directory Solution Requirements on the SQL Server](/docs/accessanalyzer/12.0/solutions/activedirectory/requirements/activedirectory.md#active-directory-solution-requirements-on-the-sql-server)
+- [Active Directory Permissions Analyzer Solution Requirements on the SQL Server](/docs/accessanalyzer/12.0/solutions/activedirectorypermissionsanalyzer/requirements/activedirectorypermissionsanalyzer.md#active-directory-permissions-analyzer-solution-requirements-on-the-sql-server)
+- [AWS Solution Requirements on the SQL Server](/docs/accessanalyzer/12.0/solutions/aws/requirements/aws.md#aws-solution-requirements-on-the-sql-server)
+- [Box Solution Requirements on the SQL Server](/docs/accessanalyzer/12.0/solutions/box/requirements/box.md#box-solution-requirements-on-the-sql-server)
+- [Databases Solution Requirements on the SQL Server](/docs/accessanalyzer/12.0/solutions/databases/requirements/databases.md#databases-solution-requirements-on-the-sql-server)
+- [Entra ID Solution Requirements on the SQL Server](/docs/accessanalyzer/12.0/solutions/entraid/requirements/entraid.md#entra-id-solution-requirements-on-the-sql-server)
+- [Exchange Solution Requirements on the SQL Server](/docs/accessanalyzer/12.0/solutions/exchange/requirements/exchange.md#exchange-solution-requirements-on-the-sql-server)
+- [File System Solution Requirements on the SQL Server](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/filesystem.md#file-system-solution-requirements-on-the-sql-server)
+- [SharePoint Solution Requirements on the SQL Server](/docs/accessanalyzer/12.0/solutions/sharepoint/requirements/sharepoint.md#sharepoint-solution-requirements-on-the-sql-server)
+- [Unix Solution Requirements on the SQL Server](/docs/accessanalyzer/12.0/solutions/unix/requirements/unix.md#unix-solution-requirements-on-the-sql-server)
+- [Windows Solution Requirements on the SQL Server](/docs/accessanalyzer/12.0/solutions/windows/requirements/windows.md#windows-solution-requirements-on-the-sql-server)
 
 **Additional Server Requirements**
 
@@ -203,3 +203,20 @@ section contains special considerations for virtualized environments.
 
     - When the server requirements call for separate disks, use separate data stores on the VM
       host machine.
+
+## Solution Requirements
+
+This section covers the base product. The target hosts, permissions, ports, and scan options for each solution are in that solution's own Requirements section:
+
+- [Active Directory Solution](/docs/accessanalyzer/12.0/solutions/activedirectory/requirements/activedirectory.md)
+- [Active Directory Permissions Analyzer Solution](/docs/accessanalyzer/12.0/solutions/activedirectorypermissionsanalyzer/requirements/activedirectorypermissionsanalyzer.md)
+- [Amazon Web Services (AWS) Solution](/docs/accessanalyzer/12.0/solutions/aws/requirements/aws.md)
+- [Box Solution](/docs/accessanalyzer/12.0/solutions/box/requirements/box.md)
+- [Databases Solution](/docs/accessanalyzer/12.0/solutions/databases/requirements/databases.md)
+- [Dropbox Solution](/docs/accessanalyzer/12.0/solutions/dropbox/requirements/dropbox.md)
+- [Entra ID Solution](/docs/accessanalyzer/12.0/solutions/entraid/requirements/entraid.md)
+- [Exchange Solution](/docs/accessanalyzer/12.0/solutions/exchange/requirements/exchange.md)
+- [File System Solution](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/filesystem.md)
+- [SharePoint Solution](/docs/accessanalyzer/12.0/solutions/sharepoint/requirements/sharepoint.md)
+- [Unix Solution](/docs/accessanalyzer/12.0/solutions/unix/requirements/unix.md)
+- [Windows Solution](/docs/accessanalyzer/12.0/solutions/windows/requirements/windows.md)

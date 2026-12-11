@@ -1,6 +1,6 @@
 ---
 title: "Build Efficient Jobs"
-description: "Build Efficient Jobs"
+description: "Follow three rules for Usercube jobs: use scaffoldings, compute only what is necessary, and wait for recurring tasks to avoid SaaS errors."
 sidebar_position: 10
 ---
 

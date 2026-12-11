@@ -1,6 +1,6 @@
 ---
 title: "Job Groups"
-description: "Job Groups"
+description: "Learn how to create job groups in Access Analyzer, use the description page shortcuts, and view inherited settings such as connection profile and storage."
 sidebar_position: 10
 ---
 

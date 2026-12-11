@@ -1,6 +1,6 @@
 ---
 title: "How do I turn AppLock off or on based upon the CSE version I'm using?"
-description: "How do I turn AppLock off or on based upon the CSE version I'm using?"
+description: "Learn how to turn PolicyPak AppLock off or on for Win32 applications, depending on your CSE version, using the ADMX setting that was renamed in newer versions."
 sidebar_position: 160
 ---
 
@@ -54,7 +54,7 @@ gone through a rename and a state change.
 
 Before continuing, please get familiar with how to use the PolicyPak ADMX settings and
 also how to update them:
-[Troubleshooting with ADMX files](/docs/policypak/misc/videos/troubleshooting/admxfiles.md)
+[Troubleshooting with ADMX files](/docs/policypak/troubleshooting/videos/admxfiles.md)
 
 If you're using an older set of ADMX settings, you will find a setting named "Disable PolicyPak AppLock" (which exists on both User and Computer Side):
 

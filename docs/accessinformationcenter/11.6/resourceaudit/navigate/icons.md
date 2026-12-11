@@ -1,6 +1,6 @@
 ---
 title: "AIC Icons"
-description: "AIC Icons"
+description: "Look up the Netwrix Access Information Center icons for resource types such as File System, SharePoint, and Active Directory, and for trustee types."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configuring your Account"
-description: "Configuring your Account"
+description: "Set Number of Rows in List Segments to 1000 in your NetSuite preferences so Strongpoint for NetSuite Flashlight can document your account."
 sidebar_position: 30
 ---
 

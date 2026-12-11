@@ -1,6 +1,6 @@
 ---
 title: ".Entra ID Inventory Solution"
-description: ".Entra ID Inventory Solution"
+description: "Use the .Entra ID Inventory Solution in Access Analyzer to inventory Microsoft Entra ID users, groups, and roles and find toxic conditions like nested groups."
 sidebar_position: 20
 ---
 
@@ -24,7 +24,7 @@ effective role permissions.
 
 **Requirements, Permissions, and Ports**
 
-See the [Microsoft Entra ID Tenant Target Requirements](/docs/accessanalyzer/12.0/requirements/entraid/entraid/overview.md) topic
+See the [Microsoft Entra ID Tenant Target Requirements](/docs/accessanalyzer/12.0/solutions/entraid/requirements/entraid/overview.md) topic
 for additional information.
 
 **Location**

@@ -1,6 +1,6 @@
 ---
 title: "How to Implement a New System"
-description: "How to Implement a New System"
+description: "Connect a new system to Usercube, synchronize its data, and choose between going straight to production or building the role model first."
 sidebar_position: 30
 ---
 

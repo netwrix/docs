@@ -1,6 +1,6 @@
 ---
 title: "Clean Up Scripts with Default IDs"
-description: "Clean Up Scripts with Default IDs"
+description: "Find scripts that still use default IDs in Strongpoint for NetSuite, change the Script ID, and track the change in a change request."
 sidebar_position: 30
 ---
 

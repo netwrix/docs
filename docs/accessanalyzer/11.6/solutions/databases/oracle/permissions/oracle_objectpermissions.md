@@ -1,6 +1,6 @@
 ---
 title: "Oracle_ObjectPermissions Job"
-description: "Oracle_ObjectPermissions Job"
+description: "Use the Access Analyzer Oracle_ObjectPermissions job to review user and role permissions on database objects in targeted Oracle database servers."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "EPE Rest Site Install"
-description: "EPE Rest Site Install"
+description: "Install the EPE Rest Site for Threat Prevention on an IIS server so third-party applications can check candidate passwords against EPE rules."
 sidebar_position: 70
 ---
 

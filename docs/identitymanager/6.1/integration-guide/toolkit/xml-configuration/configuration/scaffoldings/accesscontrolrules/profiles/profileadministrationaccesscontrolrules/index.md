@@ -1,6 +1,6 @@
 ---
 title: "ProfileAdministrationAccessControlRules"
-description: "ProfileAdministrationAccessControlRules"
+description: "Give a profile the rights to create, update, and delete profiles in Identity Manager, with an XML example and the Profile property."
 sidebar_position: 30
 ---
 

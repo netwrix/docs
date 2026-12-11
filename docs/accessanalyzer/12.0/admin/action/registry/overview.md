@@ -1,6 +1,6 @@
 ---
 title: "Registry Action Module"
-description: "Registry Action Module"
+description: "Use the Registry action module in Access Analyzer to make bulk changes to the Windows Registry on target hosts with the Registry Action Module Wizard."
 sidebar_position: 70
 ---
 

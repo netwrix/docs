@@ -1,6 +1,6 @@
 ---
 title: "Denying UWP Applications"
-description: "Denying UWP Applications"
+description: "Learn how PolicyPak blocks UWP applications, from all UWP apps or Microsoft Store apps to specific apps by Package Name and Publisher."
 sidebar_position: 20
 ---
 

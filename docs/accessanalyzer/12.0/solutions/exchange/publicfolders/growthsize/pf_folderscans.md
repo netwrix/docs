@@ -1,6 +1,6 @@
 ---
 title: "Collection > PF_FolderScans Job"
-description: "Collection > PF_FolderScans Job"
+description: "Learn how the Access Analyzer PF_FolderScans job uses the ExchangePS Data Collector to collect public folder size and message counts."
 sidebar_position: 10
 ---
 

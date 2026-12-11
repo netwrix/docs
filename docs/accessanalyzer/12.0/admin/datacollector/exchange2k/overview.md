@@ -1,6 +1,6 @@
 ---
 title: "Exchange2K Data Collector"
-description: "Exchange2K Data Collector"
+description: "Learn how the Access Analyzer Exchange2K Data Collector extracts configuration details from Exchange 2003 and later, with its protocols, ports, and permissions."
 sidebar_position: 170
 ---
 
@@ -8,7 +8,7 @@ sidebar_position: 170
 
 The Exchange2K Data Collector extracts configuration details from Exchange organizations for
 versions 2003 and later. This is a MAPI-based data collector which requires you to enable and
-configure the **Settings** > **Exchange** node. See the [Exchange](/docs/accessanalyzer/12.0/admin/settings/exchange.md) topic
+configure the **Settings** > **Exchange** node. See the [Exchange](/docs/accessanalyzer/12.0/configuration/exchange.md) topic
 for additional information.
 
 Access Analyzer preconfigures the Exchange2K Data Collector within the Exchange Solution. Both this

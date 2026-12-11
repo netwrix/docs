@@ -1,6 +1,6 @@
 ---
 title: "ADInventory: Options"
-description: "ADInventory: Options"
+description: "Configure ADInventory scans in Enterprise Auditor with SSL, SID history, differential scanning, and change tracking options."
 sidebar_position: 50
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "Server API"
+description: "Browse the Identity Manager Server API resources, including AccessCertification, Connectors, Job, Report, Resource, Universes, and Workflows."
 sidebar_position: 3
 ---
 

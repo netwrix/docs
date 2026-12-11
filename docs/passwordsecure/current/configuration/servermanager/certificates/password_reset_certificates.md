@@ -1,6 +1,6 @@
 ---
 title: "Password Reset certificates"
-description: "Password Reset certificates"
+description: "Learn how Netwrix Password Secure creates a certificate for each Password Reset, how expiry dates are handled, and why to transfer it when moving the database."
 sidebar_position: 50
 ---
 

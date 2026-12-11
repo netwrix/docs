@@ -1,6 +1,6 @@
 ---
 title: "Unix Data Collector"
-description: "Unix Data Collector"
+description: "Learn how the Unix Data Collector in Enterprise Auditor gathers host, software, and logical volume inventory from UNIX and Linux over SSH."
 sidebar_position: 380
 ---
 

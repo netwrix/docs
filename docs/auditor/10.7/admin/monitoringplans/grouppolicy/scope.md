@@ -1,6 +1,6 @@
 ---
 title: "Group Policy Monitoring Scope"
-description: "Group Policy Monitoring Scope"
+description: "Exclude GPO names, GPO settings, and user names from the Group Policy monitoring scope in Netwrix Auditor by editing the omit list text files."
 sidebar_position: 10
 ---
 

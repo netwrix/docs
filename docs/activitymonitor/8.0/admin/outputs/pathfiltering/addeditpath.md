@@ -1,6 +1,6 @@
 ---
 title: "Add or Edit Path Window"
-description: "Add or Edit Path Window"
+description: "Add or edit a path in Activity Monitor to include or exclude it during collection, with notes on NAS device hosts and wildcard characters."
 sidebar_position: 10
 ---
 

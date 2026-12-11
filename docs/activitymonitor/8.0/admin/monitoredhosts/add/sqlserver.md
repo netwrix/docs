@@ -1,6 +1,6 @@
 ---
 title: "SQL Server"
-description: "SQL Server"
+description: "Learn how to add an MS SQL Server host to Netwrix Activity Monitor, set up the logon trigger, and send activity to a log file or Syslog server."
 sidebar_position: 150
 ---
 

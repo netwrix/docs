@@ -1,10 +1,11 @@
 ---
 title: Approval Process - Zendesk Integration
+description: "Learn how Strongpoint for Salesforce – Zendesk Integration handles Change Request approval in Zendesk, in Salesforce, or with no approval needed."
 ---
 
 # Overview
 
-Platform Governance for Salesforce – Zendesk Integration supports three types of approval processes. These processes control how Change Requests (CRs) are approved, either within Zendesk or Salesforce. The approval type is configured in the app settings in Zendesk and determines the user actions available.
+Strongpoint for Salesforce – Zendesk Integration supports three types of approval processes. These processes control how Change Requests (CRs) are approved, either within Zendesk or Salesforce. The approval type is configured in the app settings in Zendesk and determines the user actions available.
 
 # Approval Process Types
 

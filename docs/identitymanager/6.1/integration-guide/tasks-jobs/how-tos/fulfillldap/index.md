@@ -1,6 +1,6 @@
 ---
 title: "Configure the Fulfill Task for a Connector"
-description: "Configure the Fulfill Task for a Connector"
+description: "Configure the fulfill task for an LDAP connector in Usercube, from the ResourceTypeMapping and connection information to the job."
 sidebar_position: 70
 ---
 

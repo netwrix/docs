@@ -1,6 +1,6 @@
 ---
 title: "Statuses"
-description: "Statuses"
+description: "Learn how Netwrix 1Secure assigns statuses to sources, agents, and connectors so you can monitor their state, and when New changes to Healthy."
 sidebar_position: 80
 ---
 
@@ -13,9 +13,8 @@ statuses to each:
 ![statuses_chart](/images/1secure/admin/statuses_chart.webp)
 
 :::note
-The New status changes to Healthy status when the agent finishes collection from the
-environment. The time frame for a change may be within a minute up to several hours depending on the
-environment size.
+The New status changes to Healthy when the first batch of data arrives from the
+environment without error.
 :::
 
 

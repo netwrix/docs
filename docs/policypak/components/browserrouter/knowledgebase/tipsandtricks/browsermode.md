@@ -1,6 +1,6 @@
 ---
 title: "How to Configure Browser Router to use IE Document Modes in Edge IE TAB"
-description: "How to Configure Browser Router to use IE Document Modes in Edge IE TAB"
+description: "Learn how to configure Browser Router to open a site in the required IE Document Mode in an Edge IE Tab, using a collection, GPUPDATE, and a policy setting."
 sidebar_position: 80
 ---
 

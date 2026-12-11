@@ -1,6 +1,6 @@
 ---
 title: "Audit Configuration Assistant"
-description: "Audit Configuration Assistant"
+description: "Use the Netwrix Auditor Audit Configuration Assistant to assess audit settings for Active Directory and Logon Activity, then apply the required settings."
 sidebar_position: 10
 ---
 
@@ -76,10 +76,10 @@ takes you to the **Welcome** step.
 
 Alternatively, you can launch this utility by clicking the corresponding link:
 
-- From [Create a New Monitoring Plan](/docs/auditor/10.9/admin/monitoringplans/create.md) for Active Directory data
+- From [Create a New Monitoring Plan](/docs/auditor/10.9/configuration/monitoring-plans/create.md) for Active Directory data
   source.
-- From the [Active Directory](/docs/auditor/10.9/admin/monitoringplans/activedirectory/overview.md) within the plan.
-- From the [Logon Activity](/docs/auditor/10.9/admin/monitoringplans/logonactivity/overview.md) source properties.
+- From the [Active Directory](/docs/auditor/10.9/configuration/monitoring-plans/activedirectory/overview.md) within the plan.
+- From the [Logon Activity](/docs/auditor/10.9/configuration/monitoring-plans/logonactivity/overview.md) source properties.
 
 ## Start Assessment
 

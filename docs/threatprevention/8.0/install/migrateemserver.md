@@ -1,6 +1,6 @@
 ---
 title: "Migrate the Enterprise Manager Server"
-description: "Migrate the Enterprise Manager Server"
+description: "Move the Threat Prevention Enterprise Manager to a new server with default certificates: copy certificate files, migrate secret.dpapi, and update Agents."
 sidebar_position: 100
 ---
 

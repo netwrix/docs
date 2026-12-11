@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMetrics: Category"
-description: "ExchangeMetrics: Category"
+description: "In Access Analyzer, choose which Exchange Metrics information to retrieve, such as Server Volume, User Statistics, or Delivery Time queries."
 sidebar_position: 10
 ---
 

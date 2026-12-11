@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Data Discovery Add-On Installation"
-description: "Sensitive Data Discovery Add-On Installation"
+description: "Install or upgrade the Sensitive Data Discovery Add-On for Enterprise Auditor and see which Windows Server and SharePoint platforms it supports."
 sidebar_position: 40
 ---
 

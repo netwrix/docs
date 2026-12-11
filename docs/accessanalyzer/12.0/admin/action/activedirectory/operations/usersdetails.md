@@ -1,6 +1,6 @@
 ---
 title: "Users Details"
-description: "Users Details"
+description: "Use the Users Details page in the Access Analyzer Active Directory Action Module Wizard to select and edit user attributes when running the action."
 sidebar_position: 110
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Permission Changes Dashboard"
-description: "Permission Changes Dashboard"
+description: "Use the Permission Changes dashboard in Netwrix Activity Monitor App for Splunk to view a timeline, top users, and latest events for permission changes."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How to fix the Chrome / Edge Chromium launch issues?"
-description: "How to fix the Chrome / Edge Chromium launch issues?"
+description: "Fix Chrome and Edge startup crashes caused by both V2 and V3 manifests of the PolicyPak Browser Router extension, using folder removal or Scripts Manager."
 sidebar_position: 250
 ---
 

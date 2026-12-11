@@ -1,6 +1,6 @@
 ---
 title: "Configure Core Audit for Qumulo File Servers"
-description: "Configure Core Audit for Qumulo File Servers"
+description: "Set up Qumulo file servers for Netwrix Auditor by entering the Remote Syslog Address and default port 514 in the Web UI."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Search Results"
-description: "SQL Server Search Results"
+description: "Read Activity Monitor SQL Server search results, including event columns such as User, IP Address, and SQL, and filter, sort, or export the data."
 sidebar_position: 10
 ---
 

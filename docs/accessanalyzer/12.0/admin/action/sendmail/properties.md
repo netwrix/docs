@@ -1,6 +1,6 @@
 ---
 title: "SendMail Action: Properties"
-description: "SendMail Action: Properties"
+description: "Set up SendMail action recipients in Access Analyzer: choose the recipient column and type, add carbon copy (CC) addresses, and combine messages."
 sidebar_position: 10
 ---
 

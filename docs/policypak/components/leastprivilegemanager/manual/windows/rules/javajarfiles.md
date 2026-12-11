@@ -1,6 +1,6 @@
 ---
 title: "Elevating Java JAR Files"
-description: "Elevating Java JAR Files"
+description: "Learn how to use PolicyPak Least Privilege Manager to elevate a Java JAR file or block it from running to prevent attacks over email or USB flash drives."
 sidebar_position: 50
 ---
 

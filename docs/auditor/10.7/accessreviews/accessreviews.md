@@ -1,6 +1,6 @@
 ---
 title: "Access Reviews"
-description: "Access Reviews"
+description: "Set up Netwrix Auditor Access Reviews so business owners can review resource and group access and recommend changes for supported data sources."
 sidebar_position: 100
 ---
 

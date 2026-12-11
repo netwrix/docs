@@ -1,6 +1,6 @@
 ---
 title: "Windows File Server Activity Auditing Configuration"
-description: "Windows File Server Activity Auditing Configuration"
+description: "Set up credentials, permissions, host lists, and host mapping so Netwrix Access Analyzer can collect Windows file server activity from clusters."
 sidebar_position: 20
 ---
 
@@ -75,6 +75,10 @@ Host Mapping is only required for multi-role cluster setups. See topic [Windows 
 ![Host Mapping Table Example](/images/accessanalyzer/12.0/requirements/target/config/HostMapping2.webp)
 
 3. Enable host mapping on the *Activity Settings* tab of the FSAC System Scan query configuraton. See topic [FSAA: Activity Settings](https://docs.netwrix.com/docs/accessanalyzer/11_6/admin/datacollector/fsaa/activitysettings) for additional information.
+
+:: note
+Host mapping is only supported with Applet mode.
+::
 
 ### Least Privilege Permission Model for Windows Clusters
 

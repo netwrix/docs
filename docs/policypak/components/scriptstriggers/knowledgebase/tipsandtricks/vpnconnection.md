@@ -1,6 +1,6 @@
 ---
 title: "How does PolicyPak Scripts & Triggers know when the VPN connection is made or lost?"
-description: "How does PolicyPak Scripts & Triggers know when the VPN connection is made or lost?"
+description: "Learn how Netwrix PolicyPak Scripts & Triggers detects VPN connect and disconnect for Microsoft VPN, OpenVPN, Cisco VPN, and Fortinet VPN."
 sidebar_position: 120
 ---
 

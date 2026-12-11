@@ -1,6 +1,6 @@
 ---
 title: "Activity Statistics Report"
-description: "Activity Statistics Report"
+description: "See per-user activity on NFS Exports shares and subfolders in Access Information Center, with Active Users Trend and Traffic Trend graphs."
 sidebar_position: 30
 ---
 

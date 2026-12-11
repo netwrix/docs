@@ -1,6 +1,6 @@
 ---
 title: "OData"
-description: "OData"
+description: "Configure the Identity Manager OData connector to export entity sets to CSV files, with connection settings, XML mapping requirements, and output details."
 sidebar_position: 160
 ---
 

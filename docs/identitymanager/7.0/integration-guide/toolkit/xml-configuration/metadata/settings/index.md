@@ -1,6 +1,6 @@
 ---
 title: "Settings"
-description: "Settings"
+description: "Browse Identity Manager settings for app display, custom links, Dashboard item numbers, password tests, task delegation, and database cleanup scheduling."
 sidebar_position: 10
 ---
 

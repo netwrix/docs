@@ -1,6 +1,6 @@
 ---
 title: "Box Data Collector"
-description: "Box Data Collector"
+description: "Learn how the Box Data Collector in Enterprise Auditor audits access, group membership, and content in a Box enterprise, including its wizard pages."
 sidebar_position: 80
 ---
 

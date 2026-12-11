@@ -1,6 +1,6 @@
 ---
 title: "Cleanup Job Group"
-description: "Cleanup Job Group"
+description: "Use the Access Analyzer Active Directory Cleanup Job Group to find stale and unused users, computers, and groups and deprovision them."
 sidebar_position: 70
 ---
 

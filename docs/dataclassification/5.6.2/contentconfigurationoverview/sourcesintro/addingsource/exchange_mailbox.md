@@ -1,6 +1,6 @@
 ---
 title: "Exchange Mailbox"
-description: "Exchange Mailbox"
+description: "Add an Exchange Mailbox source in Netwrix Data Classification to crawl and classify a single mailbox, with Modern or Basic authentication settings."
 sidebar_position: 40
 ---
 

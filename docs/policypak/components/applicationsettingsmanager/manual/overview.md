@@ -1,6 +1,6 @@
 ---
 title: "Application Settings Manager"
-description: "Application Settings Manager"
+description: "Learn how Netwrix PolicyPak Application Settings Manager helps you configure, manage, lock down, and remediate desktop applications using preconfigured AppSets."
 sidebar_position: 10
 ---
 
@@ -8,7 +8,7 @@ sidebar_position: 10
 
 Quick Start with Preconfigured AppSets
 
-Before reading this section, please ensure you have read the [Installation and Quick Start](/docs/policypak/gettingstarted/overviewinstall/overviewinstall.md), which
+Before reading this section, ensure you have read the [Installation and Quick Start](/docs/policypak/install/overviewinstall.md), which
 will help you learn to do the following:
 
 - Install the Admin MSI on your GPMC machine

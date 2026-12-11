@@ -1,6 +1,6 @@
 ---
 title: "Resources"
-description: "Resources"
+description: "Learn how Identity Manager stores managed systems' data and identities as resources in the Resource Repository, and the ways resources can be added to it."
 sidebar_position: 20
 ---
 

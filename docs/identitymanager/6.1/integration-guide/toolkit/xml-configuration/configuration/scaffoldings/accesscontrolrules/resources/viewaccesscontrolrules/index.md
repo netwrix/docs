@@ -1,6 +1,6 @@
 ---
 title: "ViewAccessControlRules"
-description: "ViewAccessControlRules"
+description: "Generate the permissions that let a profile view an entity type's resources in Identity Manager, with an example and the generated XML."
 sidebar_position: 40
 ---
 

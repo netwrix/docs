@@ -1,6 +1,6 @@
 ---
 title: "Installing User Access Review"
-description: "Installing User Access Review"
+description: "Install the Strongpoint UAR bundle in NetSuite, license new and existing users with UAR roles, and add the UAR Center tab to custom roles."
 sidebar_position: 10
 ---
 
@@ -38,7 +38,7 @@ for the UAR App or Licensing Existing Users for UAR.
 ## Licensing New Users for the UAR App
 
 This procedure is used to add a UAR license to an existing NetSuite user who isn't licensed for
-Platform Governance for NetSuite.
+Strongpoint for NetSuite.
 
 1. Open **Strongpoint** > **Strongpoint Support** > **License Manager**.
 2. Click **View**.

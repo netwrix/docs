@@ -1,6 +1,6 @@
 ---
 title: "Use Tagging"
-description: "Use Tagging"
+description: "Learn how Netwrix Data Classification tagging writes classification attributes back to content files, and the steps to enable it for your content sources."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Securing the Secret Key When Using the Group Policy Method"
-description: "Securing the Secret Key When Using the Group Policy Method"
+description: "Learn how to secure the Admin Approval secret key in a GPO by removing Authenticated Users read access and limiting it to a computer group in PolicyPak."
 sidebar_position: 20
 ---
 

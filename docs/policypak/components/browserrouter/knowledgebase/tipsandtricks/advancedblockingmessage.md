@@ -1,6 +1,6 @@
 ---
 title: "Which variables can I use in the Browser Router Advanced Blocking Message?"
-description: "Which variables can I use in the Browser Router Advanced Blocking Message?"
+description: "Learn which context variables and environment variables you can use in the PolicyPak Browser Router advanced block message, with a sample template."
 sidebar_position: 10
 ---
 

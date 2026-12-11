@@ -1,6 +1,6 @@
 ---
 title: "Exchange Remote Connections Permissions"
-description: "Exchange Remote Connections Permissions"
+description: "Find the permissions and user rights Access Analyzer needs to collect Exchange remote connection data from IIS Logs on Client Access Service servers."
 sidebar_position: 20
 ---
 

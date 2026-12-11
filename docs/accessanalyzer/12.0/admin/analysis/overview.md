@@ -1,7 +1,7 @@
 ---
 title: "Analysis Modules"
-description: "Analysis Modules"
-sidebar_position: 90
+description: "Learn how Access Analyzer analysis modules work, assign them to a job, set Analysis Properties, and run analysis tasks in order or manually."
+sidebar_position: 80
 ---
 
 # Analysis Modules

@@ -1,6 +1,6 @@
 ---
 title: "Configure Advanced Audit Policies"
-description: "Configure Advanced Audit Policies"
+description: "Configure advanced audit policies in Auditor on Windows Server 2016 and above to limit tracked events and stop the AuditArchive and Security log from filling."
 sidebar_position: 40
 ---
 

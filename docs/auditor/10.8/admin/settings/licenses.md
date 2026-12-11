@@ -1,6 +1,6 @@
 ---
 title: "Licenses"
-description: "Licenses"
+description: "Review your license status, update licenses, and upload a new license file in Netwrix Auditor using the Licenses tab, with notes for Managed Service Providers."
 sidebar_position: 90
 ---
 

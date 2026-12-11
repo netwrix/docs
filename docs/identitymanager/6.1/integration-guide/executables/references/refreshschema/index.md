@@ -1,6 +1,6 @@
 ---
 title: "Usercube-RefreshSchema"
-description: "Usercube-RefreshSchema"
+description: "Update the schemas of a Usercube connection by running the executable with the connection ID, API URL, client ID, and API secret arguments."
 sidebar_position: 330
 ---
 

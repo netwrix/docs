@@ -1,6 +1,6 @@
 ---
 title: "Using the Grays Wizard"
-description: "Using the Grays Wizard"
+description: "Learn how to use the Grays Wizard in a PolicyPak AppSet to set which items are grayed out when a checkbox or radio button is checked or unchecked."
 sidebar_position: 140
 ---
 

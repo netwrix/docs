@@ -1,6 +1,6 @@
 ---
 title: "Policies Interface"
-description: "Policies Interface"
+description: "Use the Threat Prevention Policies interface to view policy state, name, and path, sort columns, and enable, disable, export, or remove policies."
 sidebar_position: 80
 ---
 

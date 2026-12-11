@@ -1,6 +1,6 @@
 ---
 title: "Internet Explorer: Why does IE fail to launch after I apply ACL lockdown or all of the IE AppSet STIG settings?"
-description: "Internet Explorer: Why does IE fail to launch after I apply ACL lockdown or all of the IE AppSet STIG settings?"
+description: "Find out why Internet Explorer will not launch after ACL lockdown or the IE AppSet STIG settings in PolicyPak, and which setting to unlock so IE opens."
 sidebar_position: 370
 ---
 

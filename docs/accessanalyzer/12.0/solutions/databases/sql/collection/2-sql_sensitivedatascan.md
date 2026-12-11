@@ -1,6 +1,6 @@
 ---
 title: "2-SQL_SensitiveDataScan Job"
-description: "2-SQL_SensitiveDataScan Job"
+description: "Learn how the Access Analyzer 2-SQL_SensitiveDataScan job finds sensitive data in SQL Server instances and databases, and how to configure its query."
 sidebar_position: 30
 ---
 
@@ -12,9 +12,9 @@ databases based on a pre-defined or user defined search criteria.
 **Special Dependency**
 
 - Sensitive Data Discovery Add-On installed on the Access Analyzer Console server
-    - See the [Installation & Configuration Overview](/docs/accessanalyzer/12.0/install/application/overview.md)
+    - See the [Installation & Configuration Overview](/docs/accessanalyzer/12.0/install/overview.md)
       topic for installation information.
-    - See the [Sensitive Data Discovery](/docs/accessanalyzer/12.0/sensitivedatadiscovery/overview.md) topic for
+    - See the [Sensitive Data Discovery](/docs/accessanalyzer/12.0/sensitive-data-discovery/overview.md) topic for
       additional information.
 
 Though the job is visible within the console, it requires an additional installer package before
@@ -75,7 +75,7 @@ System Criteria have been selected:
 - Password
 
     Add or remove criteria if needed. See the
-    [Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitivedatadiscovery/criteriaeditor/overview.md)
+    [Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitive-data-discovery/criteriaeditor/overview.md)
     topic for additional information.
 
 ![Filter Page](/images/accessanalyzer/12.0/solutions/databases/sql/collection/2sqlsensitivedatascanfilterpage.webp)

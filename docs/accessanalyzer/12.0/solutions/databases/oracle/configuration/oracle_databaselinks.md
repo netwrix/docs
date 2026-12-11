@@ -1,6 +1,6 @@
 ---
 title: "Oracle_DatabaseLinks Job"
-description: "Oracle_DatabaseLinks Job"
+description: "Review Database Links where an Oracle Server can execute remote commands using the Access Analyzer Oracle_DatabaseLinks job."
 sidebar_position: 10
 ---
 

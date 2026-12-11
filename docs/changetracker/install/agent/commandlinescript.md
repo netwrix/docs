@@ -1,6 +1,6 @@
 ---
 title: "Scripted/Command Line Use of Gen 7 Agent EXE Installer"
-description: "Scripted/Command Line Use of Gen 7 Agent EXE Installer"
+description: "Install the Gen 7 Agent silently from the command line in Change Tracker, using a HubDetails.xml file or individual arguments such as HUBURL and HUBUSER."
 sidebar_position: 20
 ---
 
@@ -53,4 +53,4 @@ These parameters aren't case sensitive.
 
 
 For more information on the **HubDetails.xml** nodes and settings, see the
-[First Run – HubDetails.xml File](/docs/changetracker/admin/settingstab/devicegroups.md) topic.
+[First Run – HubDetails.xml File](/docs/changetracker/configuration/devicegroups.md) topic.

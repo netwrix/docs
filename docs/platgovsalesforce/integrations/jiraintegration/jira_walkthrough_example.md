@@ -1,13 +1,13 @@
 ---
 title: "Jira Walkthrough Example"
-description: "Jira Walkthrough Example"
+description: "Follow an example of using the Strongpoint for Salesforce Jira integration to create a ticket, add customizations, assess risk, and complete a change request."
 sidebar_position: 20
 ---
 
 # Jira Walkthrough Example
 
 This walkthrough is one example based on a test account. You must
-[install and configure](/docs/platgovsalesforce/integrations/jiraintegration/jira_integration.md) the Platform Governance for Salesforce Jira
+[install and configure](/docs/platgovsalesforce/integrations/jiraintegration/jira_integration.md) the Strongpoint for Salesforce Jira
 integration, including setting up the **[Jira Statuses](/docs/platgovsalesforce/integrations/jiraintegration/jira_integration.md)** before using this
 walkthrough.
 
@@ -154,7 +154,7 @@ This procedure adds a new Customization.
 
 ### Create the Change Request
 
-The Platform Governance for Salesforce Jira integration automatically creates your Change Requests
+The Strongpoint for Salesforce Jira integration automatically creates your Change Requests
 when you add a Customization. To set up or update the status mapping, refer to setting
 up the **[Jira Statuses](/docs/platgovsalesforce/integrations/jiraintegration/jira_integration.md)** procedure.
 

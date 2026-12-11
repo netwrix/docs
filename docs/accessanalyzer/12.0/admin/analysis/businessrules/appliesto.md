@@ -1,6 +1,6 @@
 ---
 title: "Applies To Tab"
-description: "Applies To Tab"
+description: "Use the Applies To tab in Access Analyzer to set the scope of analysis rules by choosing source data, a time window, and which hosts to query."
 sidebar_position: 30
 ---
 

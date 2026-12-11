@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Monitoring Scope"
-description: "Microsoft Entra ID Monitoring Scope"
+description: "Exclude users, object classes, and attributes from Microsoft Entra ID monitoring in Netwrix Auditor by editing text files."
 sidebar_position: 10
 ---
 

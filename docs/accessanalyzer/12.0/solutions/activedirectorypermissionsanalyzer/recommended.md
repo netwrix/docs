@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for AD Permissions Analyzer Solution"
-description: "Recommended Configurations for AD Permissions Analyzer Solution"
+description: "Review the dependencies, targeted hosts, Connection Profile, schedule, and workflow for the Active Directory Permissions Analyzer solution in Access Analyzer."
 sidebar_position: 10
 ---
 
@@ -43,7 +43,7 @@ Assign a Connection Profile at the **Active Directory Permissions Analyzer** > *
 **Settings** > **Connection** node with local Administrator privileges on the target host, or Domain
 Administrator privileges if the target host is a domain controller.
 
-See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional information.
+See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional information.
 
 **Schedule Frequency**
 

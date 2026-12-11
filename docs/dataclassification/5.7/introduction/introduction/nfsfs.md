@@ -1,6 +1,6 @@
 ---
 title: "Configure NFS File Share for Crawling"
-description: "Configure NFS File Share for Crawling"
+description: "Enable Client for NFS on Windows Server 2012 or later or Windows 10 so Netwrix Data Classification can crawl NFS file shares, and review the requirements."
 sidebar_position: 40
 ---
 

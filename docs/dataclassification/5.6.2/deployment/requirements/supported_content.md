@@ -1,6 +1,6 @@
 ---
 title: "Supported Content Types"
-description: "Supported Content Types"
+description: "Review the content types and default file extensions that Data Classification supports, and find where to see the full list under Config."
 sidebar_position: 40
 ---
 

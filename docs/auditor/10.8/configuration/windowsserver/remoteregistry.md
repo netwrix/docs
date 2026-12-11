@@ -1,6 +1,6 @@
 ---
 title: "Enable Remote Registry and Windows Management Instrumentation Services"
-description: "Enable Remote Registry and Windows Management Instrumentation Services"
+description: "Learn how to enable the Remote Registry and Windows Management Instrumentation services in the Services console by setting the Startup type to Automatic."
 sidebar_position: 20
 ---
 
@@ -21,6 +21,6 @@ set to _Automatic_ and click **Start**.
 **Step 4 –** In the Services window, ensure that the Remote Registry service has the _Running_
 status on Windows Server 2012 and above.
 
-**NOTE:** The Remote Registry service should be enabled on the target server.
+**NOTE:** You must enable the Remote Registry service on the target server.
 
-5. Locate the Windows Management Instrumentation service and repeat these steps.
+**Step 5 –** Locate the Windows Management Instrumentation service and repeat these steps.

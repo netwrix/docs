@@ -1,6 +1,6 @@
 ---
 title: "Step 3. Specify Conditions for Processing"
-description: "Step 3. Specify Conditions for Processing"
+description: "Set workflow conditions in Data Classification: process any document, any classified document, or a specific classification using taxonomy term filters."
 sidebar_position: 30
 ---
 

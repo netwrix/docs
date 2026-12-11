@@ -1,6 +1,6 @@
 ---
 title: "Users Dashboard"
-description: "Users Dashboard"
+description: "Review session information for onboarded users and groups in Privilege Secure, and search, filter, add, remove, or refresh accounts from the Users table."
 sidebar_position: 50
 ---
 

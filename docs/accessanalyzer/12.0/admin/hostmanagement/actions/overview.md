@@ -1,6 +1,6 @@
 ---
 title: "Host Management Activities"
-description: "Host Management Activities"
+description: "Learn how to use the Activities pane in Access Analyzer to add, edit, refresh, schedule, and export hosts and manage host lists."
 sidebar_position: 30
 ---
 

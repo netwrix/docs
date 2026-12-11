@@ -1,6 +1,6 @@
 ---
 title: "Netwrix PolicyPak can manage Netwrix Password Secure"
-description: "Netwrix PolicyPak can manage Netwrix Password Secure"
+description: "Find out on this page how Netwrix PolicyPak can manage Netwrix Password Secure."
 sidebar_position: 10
 ---
 # Netwrix PolicyPak can manage Netwrix Password Secure

@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Password Secure administration: view users connected to the database, check locked users and login attempts, and set default password rules."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ServiceNow Action: Description"
-description: "ServiceNow Action: Description"
+description: "Write an incident's short description and comments, insert source table fields, and save a template in the Access Analyzer ServiceNow Action."
 sidebar_position: 30
 ---
 

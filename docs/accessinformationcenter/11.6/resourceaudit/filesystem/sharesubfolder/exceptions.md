@@ -1,6 +1,6 @@
 ---
 title: "Exceptions Report"
-description: "Exceptions Report"
+description: "Review the Access Information Center Exceptions report to see trustees causing exceptions, such as open shares, on a share or subfolder."
 sidebar_position: 40
 ---
 

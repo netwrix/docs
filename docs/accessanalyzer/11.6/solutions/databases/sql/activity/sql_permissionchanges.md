@@ -1,6 +1,6 @@
 ---
 title: "SQL_PermissionChanges Job"
-description: "SQL_PermissionChanges Job"
+description: "Learn how the Access Analyzer SQL_PermissionChanges Job reports permission changes on database objects with sensitive data, plus its analysis tasks and report."
 sidebar_position: 30
 ---
 

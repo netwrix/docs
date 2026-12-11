@@ -1,6 +1,6 @@
 ---
 title: "Scheduled Dashboard"
-description: "Scheduled Dashboard"
+description: "Use the Privilege Secure Scheduled Dashboard to view scheduled sessions, check their status, search the table, create a session, end sessions, and refresh."
 sidebar_position: 20
 ---
 

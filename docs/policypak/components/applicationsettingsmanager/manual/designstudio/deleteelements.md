@@ -1,6 +1,6 @@
 ---
 title: "Deleting Stray Elements"
-description: "Deleting Stray Elements"
+description: "Use the Hierarchy tab in PolicyPak to find stray or unnamed elements within a tab, such as an unused graphic, and delete them with a right-click."
 sidebar_position: 100
 ---
 

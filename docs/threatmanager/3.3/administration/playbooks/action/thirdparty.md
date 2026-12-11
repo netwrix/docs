@@ -1,6 +1,6 @@
 ---
 title: "Third-Party Applications Target Actions"
-description: "Third-Party Applications Target Actions"
+description: "Learn how Threat Manager actions target third-party applications, with settings for ServiceNow, Duo, Microsoft Teams, Slack, Twilio, VirusTotal, and Forescout."
 sidebar_position: 50
 ---
 
@@ -78,7 +78,7 @@ This action uses RADIUS profiles to authenticate user activity.
 ## Send Syslog
 
 This action sends a Syslog message to a server. This action uses the current SIEM settings,
-specified on the [Integrations Interface](/docs/threatmanager/3.3/administration/configuration/integrations/overview.md), to send the
+specified on the [Integrations Interface](/docs/threatmanager/3.3/configuration/integrations/overview.md), to send the
 threat information via Syslog.
 
 ![sendsyslog](/images/threatmanager/3.0/administration/playbooks/action/sendsyslog.webp)

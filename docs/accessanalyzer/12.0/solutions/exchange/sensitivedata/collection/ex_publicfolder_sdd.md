@@ -1,6 +1,6 @@
 ---
 title: "EX_PublicFolder_SDD Job"
-description: "EX_PublicFolder_SDD Job"
+description: "Learn how the EX_PublicFolder_SDD job in Access Analyzer finds sensitive data in Exchange public folders and how to configure its query, criteria, and filters."
 sidebar_position: 20
 ---
 
@@ -70,7 +70,7 @@ See the [EWSPublicFolder: Critieria](/docs/accessanalyzer/12.0/admin/datacollec
 topic for additional information.
 
 - (Optional) To create custom criteria, see the
-  [Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitivedatadiscovery/criteriaeditor/overview.md)
+  [Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitive-data-discovery/criteriaeditor/overview.md)
   topic for additional information
 
 ![EWS Public Folder Data Collector Wizard Filter Settings page](/images/accessanalyzer/12.0/solutions/exchange/sensitivedata/collection/publicfolderfiltersettings.webp)

@@ -1,6 +1,6 @@
 ---
 title: "File System Threats"
-description: "File System Threats"
+description: "Learn which File System threats Threat Manager monitors, including High Risk Permissions, NTDS.dit File Access, Ransomware, and Unusual Processes."
 sidebar_position: 30
 ---
 

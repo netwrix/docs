@@ -1,6 +1,6 @@
 ---
 title: "Usercube-**export**-Configuration"
-description: "Usercube-**export**-Configuration"
+description: "Export Identity Manager configuration from the database to XML files, including elements created via the UI, translations, and scaffoldings."
 sidebar_position: 110
 ---
 

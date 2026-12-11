@@ -1,6 +1,6 @@
 ---
 title: "Knowledge Base"
-description: "Knowledge Base"
+description: "Browse PolicyPak Knowledge Base articles on GPO Export Manager, Admin Templates Manager, Preferences Manager, and Security Settings Manager."
 sidebar_position: 10
 pagination_prev: null
 pagination_next: null

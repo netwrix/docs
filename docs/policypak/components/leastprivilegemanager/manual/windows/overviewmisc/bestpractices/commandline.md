@@ -1,6 +1,6 @@
 ---
 title: "Creating and Using Command Line Rules"
-description: "Creating and Using Command Line Rules"
+description: "Create a PolicyPak Least Privilege Manager Combo rule with Path and command-line argument conditions so standard users can run commands with elevated rights."
 sidebar_position: 40
 ---
 

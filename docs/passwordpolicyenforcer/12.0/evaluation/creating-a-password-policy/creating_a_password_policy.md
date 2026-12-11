@@ -1,6 +1,6 @@
 ---
 title: "Create a Password Policy"
-description: "Create a Password Policy"
+description: "Learn how to create your first Password Policy Enforcer password policy in the Configuration Console, name it, pick a policy template, and make it the default."
 sidebar_position: 30
 ---
 

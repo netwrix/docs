@@ -1,6 +1,6 @@
 ---
 title: "Configure Windows Firewall Inbound Connection Rules"
-description: "Configure Windows Firewall Inbound Connection Rules"
+description: "Manually enable the three Remote Event Log Management inbound rules in Windows Firewall on each domain controller when Netwrix 1Secure can't create them."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "License Manager Window"
-description: "License Manager Window"
+description: "Open the Netwrix Threat Prevention License Manager window to see your licensed modules, the event types for each, and the Enterprise license expiration date."
 sidebar_position: 30
 ---
 

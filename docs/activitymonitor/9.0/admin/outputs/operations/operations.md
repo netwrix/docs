@@ -1,6 +1,6 @@
 ---
 title: "Operations Tab"
-description: "Operations Tab"
+description: "Edit the Operations tab on an Activity Monitor output Properties window to scope monitoring by file, directory, and other operations for each host type."
 sidebar_position: 60
 ---
 

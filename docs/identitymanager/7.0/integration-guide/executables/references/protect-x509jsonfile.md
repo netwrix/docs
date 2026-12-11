@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Protect-X509JsonFile"
-description: "Usercube-Protect-X509JsonFile"
+description: "Use the Usercube-Protect-X509JsonFile tool to encrypt a whole JSON file with sensitive connection data using RSA Encryption, with examples and arguments."
 sidebar_position: 310
 ---
 

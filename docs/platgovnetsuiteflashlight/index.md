@@ -1,6 +1,6 @@
 ---
 title: "Welcome"
-description: "Welcome"
+description: "Learn how Flashlight automatically documents your NetSuite account so you can reduce risk, save time, and make faster decisions about customizations."
 sidebar_label: "Netwrix Platform Governance Flashlight for NetSuite"
 sidebar_position: 1
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Administrator Overview"
-description: "Administrator Overview"
+description: "Find how Access Reviews administrators use the Configuration interface, including first launch, navigation, login, and troubleshooting."
 sidebar_position: 20
 ---
 

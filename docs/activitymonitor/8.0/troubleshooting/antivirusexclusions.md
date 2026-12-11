@@ -1,6 +1,6 @@
 ---
 title: "Antivirus Exclusions"
-description: "Antivirus Exclusions"
+description: "Find which Activity Monitor directories and binary files to add to antivirus exclusions to avoid performance degradation of the Activity Agent."
 sidebar_position: 30
 ---
 

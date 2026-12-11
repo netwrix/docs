@@ -1,6 +1,6 @@
 ---
 title: "Add New Microsoft Entra ID Tenant"
-description: "Add New Microsoft Entra ID Tenant"
+description: "Add a Microsoft Entra ID tenant as a resource in Netwrix Privilege Secure by entering the tenant ID, logon URL, and email domain, then saving."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Special Features & Functions"
-description: "Special Features & Functions"
+description: "Learn Access Analyzer special features for jobs: view XML, open Explore Folder, publish reports to the Web Console, track changes, and export jobs to ZIP."
 sidebar_position: 40
 ---
 

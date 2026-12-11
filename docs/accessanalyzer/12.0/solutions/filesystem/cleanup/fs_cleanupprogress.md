@@ -1,6 +1,6 @@
 ---
 title: "FS_CleanupProgress Job"
-description: "FS_CleanupProgress Job"
+description: "Learn how the Access Analyzer FS_CleanupProgress job summarizes cleanup progress and the storage reclaimed on each host, with its analysis task and report."
 sidebar_position: 50
 ---
 

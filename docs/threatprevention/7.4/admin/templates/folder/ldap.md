@@ -1,6 +1,6 @@
 ---
 title: "LDAP Folder Templates"
-description: "LDAP Folder Templates"
+description: "Review the Threat Prevention LDAP folder templates that detect LDAP queries targeting sensitive accounts, containers, groups, and Service Principal Names."
 sidebar_position: 35
 ---
 

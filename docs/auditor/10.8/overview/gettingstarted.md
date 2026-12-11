@@ -1,6 +1,6 @@
 ---
 title: "Getting Started"
-description: "Getting Started"
+description: "Plan a Netwrix Auditor deployment, install it, configure monitoring plans, collect data, and use search, reports, alerts, and health monitoring."
 sidebar_position: 10
 ---
 

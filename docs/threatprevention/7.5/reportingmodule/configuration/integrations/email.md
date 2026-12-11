@@ -1,6 +1,6 @@
 ---
 title: "Email"
-description: "Email Page"
+description: "Configure Threat Prevention email notifications by setting the mail server, port, TLS, sender address, and recipients, then send a test email."
 sidebar_position: 40
 ---
 

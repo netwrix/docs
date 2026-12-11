@@ -1,6 +1,6 @@
 ---
 title: "Administrative Templates Manager"
-description: "Administrative Templates Manager"
+description: "Learn how PolicyPak Admin Templates Manager lets you assemble Admin Template settings into collections, set Item-Level Targeting, and deliver policies."
 sidebar_position: 10
 ---
 
@@ -8,7 +8,7 @@ sidebar_position: 10
 
 :::note
 Before reading this section, please see the
-[Installation Quick Start](/docs/policypak/gettingstarted/overviewinstall/overviewinstall.md) topic  for more
+[Installation Quick Start](/docs/policypak/install/overviewinstall.md) topic  for more
 information on the following:
 :::
 
@@ -19,7 +19,7 @@ information on the following:
 - Set up a common OU structure
 
 Optionally, if you don't want to use Group Policy, see the
-[Using PolicyPak with MDM and UEM Tools](/docs/policypak/gettingstarted/mdmmanual/uemtools/uemtools.md) topic for more
+[Using PolicyPak with MDM and UEM Tools](/docs/policypak/configuration/delivery-methods/mdm/manual/uemtools/uemtools.md) topic for more
 information.
 
 PolicyPak Admin Templates Manager enables administrators to harness the existing power
@@ -50,7 +50,7 @@ PolicyPak Admin Templates Manager enables you to perform the following functions
 - Search for policies that match certain words in their titles or help text
 - Export policies or collections as XML files (available with PolicyPak Exporter and
   PolicyPak Cloud). See the
-  [Using PolicyPak with MDM and UEM Tools](/docs/policypak/gettingstarted/mdmmanual/uemtools/uemtools.md) topic for more
+  [Using PolicyPak with MDM and UEM Tools](/docs/policypak/configuration/delivery-methods/mdm/manual/uemtools/uemtools.md) topic for more
   information on using PolicyPak with MDM and UEM Tools.
 
 The basic way to use PolicyPak Admin Templates Manager is as follows:

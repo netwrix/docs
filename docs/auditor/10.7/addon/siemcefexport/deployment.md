@@ -1,6 +1,6 @@
 ---
 title: "deployment"
-description: "deployment"
+description: "Choose an execution scenario for the Netwrix Risk Insights add-on, running on the Auditor Server or remotely, with current or explicit credentials."
 sidebar_position: 20
 ---
 

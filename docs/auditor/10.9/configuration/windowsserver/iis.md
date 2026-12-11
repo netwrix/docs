@@ -1,14 +1,13 @@
 ---
 title: "Internet Information Services (IIS)"
-description: "Internet Information Services (IIS)"
+description: "Learn how to enable the Remote Registry service and set the IIS-Configuration Operational log size and retention method so Auditor can process IIS events."
 sidebar_position: 100
 ---
 
 # Internet Information Services (IIS)
 
 To be able to process Internet Information Services (IIS) events, you must enable the Remote
-Registry service on the target computers. See [Windows Server](/docs/auditor/10.9/configuration/windowsserver/overview.md)
-for more information.
+Registry service on the target computers. See [Enable Remote Registry](/docs/auditor/10.9/configuration/windowsserver/remoteregistry.md) for more information.
 
 To configure the Operational log size and retention method
 

@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for Entra ID Job Group"
-description: "Recommended Configurations for Entra ID Job Group"
+description: "Learn how to configure the Entra ID Job Group in Access Analyzer, including host list assignment, connection profile, dependencies, schedule, and workflow."
 sidebar_position: 10
 ---
 

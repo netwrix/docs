@@ -1,6 +1,6 @@
 ---
 title: "NIS: Category"
-description: "NIS: Category"
+description: "Choose between the Scan NIS Users and Groups and Custom NIS Scan categories on the Category page of the NIS Data Collector in Access Analyzer."
 sidebar_position: 30
 ---
 

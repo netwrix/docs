@@ -1,6 +1,6 @@
 ---
 title: "EWSMailbox: Options"
-description: "EWSMailbox: Options"
+description: "Set EWSMailbox scan options in Access Analyzer: ignore certificate errors, scan archives and recoverable items, and pick an authentication type."
 sidebar_position: 20
 ---
 

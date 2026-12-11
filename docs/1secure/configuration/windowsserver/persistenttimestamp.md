@@ -1,6 +1,6 @@
 ---
 title: "Configure Enable Persistent Time Stamp Policy"
-description: "Configure Enable Persistent Time Stamp Policy"
+description: "Enable the Persistent Time Stamp policy on target servers to track shutdowns, using the Local Group Policy Editor or Group Policy Management for a whole domain."
 sidebar_position: 90
 ---
 

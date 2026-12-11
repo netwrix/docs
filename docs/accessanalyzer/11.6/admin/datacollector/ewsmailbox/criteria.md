@@ -1,6 +1,6 @@
 ---
 title: "EWSMailbox: Criteria"
-description: "EWSMailbox: Criteria"
+description: "Choose which sensitive data criteria the Access Analyzer EWSMailbox scan uses, with global settings or your own selections of system and user criteria."
 sidebar_position: 60
 ---
 

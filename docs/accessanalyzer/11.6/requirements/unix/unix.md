@@ -1,6 +1,6 @@
 ---
 title: "Unix Solution"
-description: "Unix Solution"
+description: "Review Netwrix Enterprise Auditor Unix Solution requirements for RAM, CPU cores, and disk space on the Console server and SQL Server by environment size."
 sidebar_position: 110
 ---
 

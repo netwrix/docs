@@ -1,6 +1,6 @@
 ---
 title: "Create and update .RDP files for end-users using PolicyPak Cloud Edition"
-description: "Create and update .RDP files for end-users using PolicyPak Cloud Edition"
+description: "Learn how PolicyPak RDP Manager delivers .RDP files to end users through PolicyPak Cloud Edition and keeps connections set the way you define them."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Registered Extensions Versus Custom Application Mappings"
-description: "Registered Extensions Versus Custom Application Mappings"
+description: "Learn when to use the Registered Extension or Custom Application action type in PolicyPak File Associations Manager to map file extensions to programs."
 sidebar_position: 40
 ---
 

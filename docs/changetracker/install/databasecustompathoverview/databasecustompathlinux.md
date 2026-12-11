@@ -1,6 +1,6 @@
 ---
 title: "Linux"
-description: "Linux"
+description: "Find where Netwrix Change Tracker stores its database on Linux, the free space it needs, and how to move the storage path."
 sidebar_position: 10
 ---
 

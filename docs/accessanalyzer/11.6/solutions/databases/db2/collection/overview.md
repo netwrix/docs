@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "The Access Analyzer Db2 Solution Set collection group gathers summary data, permissions, and configuration settings from targeted Db2 database servers."
 sidebar_position: 20
 ---
 

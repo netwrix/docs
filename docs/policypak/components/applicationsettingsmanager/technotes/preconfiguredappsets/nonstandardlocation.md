@@ -1,6 +1,6 @@
 ---
 title: "Firefox: Is PolicyPak compatible with Firefox when installed to non-standard (and portable) locations?"
-description: "Firefox: Is PolicyPak compatible with Firefox when installed to non-standard (and portable) locations?"
+description: "Learn how Netwrix PolicyPak Application Manager delivers Firefox settings and UI Lockdown depending on where Firefox is installed or run from."
 sidebar_position: 210
 ---
 

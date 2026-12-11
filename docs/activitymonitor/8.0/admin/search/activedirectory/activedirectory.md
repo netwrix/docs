@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Search Query"
-description: "Active Directory Search Query"
+description: "Find Active Directory events in Activity Monitor using General, Object Changes, LSASS Guardian, LDAP Queries, and Authentication filters."
 sidebar_position: 10
 ---
 

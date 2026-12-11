@@ -1,6 +1,6 @@
 ---
 title: "Protection Policies Page"
-description: "Protection Policies Page"
+description: "Use the Privilege Secure Protection Policies page to create policies that monitor local groups and remove members not on the allowed list."
 sidebar_position: 30
 ---
 

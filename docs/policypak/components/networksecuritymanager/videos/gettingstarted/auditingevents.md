@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Network Security Manager - Auditing Events"
-description: "PolicyPak Network Security Manager - Auditing Events"
+description: "Learn how to turn on eventing in PolicyPak Network Security Manager, set per Process and then per activity, by watching this video walkthrough."
 sidebar_position: 50
 ---
 

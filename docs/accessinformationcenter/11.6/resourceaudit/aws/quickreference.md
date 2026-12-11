@@ -1,6 +1,6 @@
 ---
 title: "Amazon (AWS) Reports Quick Reference Guide"
-description: "Amazon (AWS) Reports Quick Reference Guide"
+description: "Find the Amazon (AWS) reports available in Access Information Center for selections in the Resources pane at the Amazon, Organization, and Bucket levels."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Remove Redundant Assignments"
-description: "Remove Redundant Assignments"
+description: "Use Usercube to analyze and remove redundant manual assignments of roles and resource types that an assignment rule also assigns, then verify the result."
 sidebar_position: 30
 ---
 

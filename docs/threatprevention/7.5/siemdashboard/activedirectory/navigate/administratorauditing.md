@@ -1,6 +1,6 @@
 ---
 title: "Administrator Auditing Dashboard"
-description: "Administrator Auditing Dashboard"
+description: "Learn how the Threat Prevention Administrator Auditing dashboard shows top client IPs, most active administrators, and group changes, and which policy feeds it."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Jobs"
-description: "Jobs"
+description: "Learn how Enterprise Auditor jobs run data collection, analysis, actions, and reports, and how to track progress, view results, and manage inherited settings."
 sidebar_position: 20
 ---
 

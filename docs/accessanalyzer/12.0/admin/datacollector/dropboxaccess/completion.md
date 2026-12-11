@@ -1,6 +1,6 @@
 ---
 title: "DropboxAccess: Summary (Completion)"
-description: "DropboxAccess: Summary (Completion)"
+description: "Review the configuration summary in the Dropbox Access Auditor Data Collector Wizard in Access Analyzer and click Finish to save changes."
 sidebar_position: 80
 ---
 

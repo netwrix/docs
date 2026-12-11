@@ -1,6 +1,6 @@
 ---
 title: "Recover Objects"
-description: "Recover Objects"
+description: "Restore deleted Active Directory objects from the Identity Recovery Recycle Bin, with steps for the Object Restore wizard, naming conflicts, and user options."
 sidebar_position: 20
 ---
 

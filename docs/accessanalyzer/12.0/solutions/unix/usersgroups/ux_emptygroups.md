@@ -1,6 +1,6 @@
 ---
 title: "UX_EmptyGroups Job"
-description: "UX_EmptyGroups Job"
+description: "Use the UX_EmptyGroups job in Access Analyzer to find empty groups in a Unix or Linux environment and flag them for consolidation or cleanup."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "NoSQL Data Collector"
-description: "NoSQL Data Collector"
+description: "Learn how the Access Analyzer NoSQL Data Collector reports on MongoDB cluster configuration, user permissions, and sensitive data, and runs custom queries."
 sidebar_position: 280
 ---
 

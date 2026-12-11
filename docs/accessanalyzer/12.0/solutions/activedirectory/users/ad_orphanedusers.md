@@ -1,6 +1,6 @@
 ---
 title: "AD_OrphanedUsers Job"
-description: "AD_OrphanedUsers Job"
+description: "Use the Access Analyzer AD_OrphanedUsers job to find users whose managers are stale or disabled, then review the analysis tasks and Orphaned Users report."
 sidebar_position: 40
 ---
 

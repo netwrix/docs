@@ -1,6 +1,6 @@
 ---
 title: "Top Navigation"
-description: "Top Navigation"
+description: "Learn what the Access Analyzer Menu Bar and Button Bar offer, from creating, running, and scheduling jobs to managing queries and reports."
 sidebar_position: 10
 ---
 
@@ -120,14 +120,14 @@ The Menu Bar options are:
 - Schedules
     - Schedule – Opens the selected object’s Schedule window to create a new scheduled action. The
       Access Analyzer Console is redirected to the Schedules node. See the
-      [Schedule](/docs/accessanalyzer/12.0/admin/settings/schedule.md) topic for additional information.
+      [Schedule](/docs/accessanalyzer/12.0/configuration/schedule.md) topic for additional information.
     - Delete – Delete the selected scheduled task from the Scheduled Actions view of the Schedules
       node
     - Properties – Opens the selected scheduled task’s Schedule window. See the
-      [Schedule](/docs/accessanalyzer/12.0/admin/settings/schedule.md) topic for additional information.
+      [Schedule](/docs/accessanalyzer/12.0/configuration/schedule.md) topic for additional information.
 - Tools
     - Libraries – Opens the Add Query from Library window to add a query to the selected job’s Query
-      Selection view. See the [Schedule](/docs/accessanalyzer/12.0/admin/settings/schedule.md) topic for additional information.
+      Selection view. See the [Schedule](/docs/accessanalyzer/12.0/configuration/schedule.md) topic for additional information.
     - Options – Redirects the Access Analyzer Console to the Settings node
 - Help
     - Content – Opens Access Analyzer help documentation

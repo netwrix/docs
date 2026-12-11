@@ -1,6 +1,6 @@
 ---
 title: "SCIM"
-description: "SCIM"
+description: "Configure the Usercube SCIM connector to export and fulfill entities from a SCIM compliant application, including Salesforce, Slack, and CyberArk."
 sidebar_position: 250
 ---
 

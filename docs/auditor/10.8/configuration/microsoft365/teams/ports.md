@@ -1,6 +1,6 @@
 ---
 title: "Teams Ports"
-description: "Teams Ports"
+description: "Review the protocols and ports, including TCP 80 and 443, that Netwrix Auditor for Microsoft Teams needs for outbound connections from Netwrix Auditor Server."
 sidebar_position: 10
 ---
 

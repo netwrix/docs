@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Software Package Manager PLUS Least Privilege Manager: Block any unwanted store apps !"
-description: "PolicyPak Software Package Manager PLUS Least Privilege Manager: Block any unwanted store apps !"
+description: "Learn how to deliver Windows Store apps with Netwrix PolicyPak Software Package Manager, deny all UWP apps, then allow only specific publishers."
 sidebar_position: 30
 ---
 # PolicyPak Software Package Manager PLUS Least Privilege Manager: Block any unwanted store apps !

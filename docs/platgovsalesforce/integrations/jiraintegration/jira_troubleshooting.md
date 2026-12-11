@@ -1,6 +1,6 @@
 ---
 title: "Jira Integration Troubleshooting"
-description: "Jira Integration Troubleshooting"
+description: "Fix Strongpoint for Salesforce Jira integration errors with credentials, status mapping, connected app key, consumer secret, and redirect URL."
 sidebar_position: 50
 ---
 
@@ -17,7 +17,7 @@ _>_ **Jira Configuration** _>_ **Credentials**
 
 Solution:
 
-See [Credentials](/docs/platgovsalesforce/installingstrongpoint/config_and_stats.md#credentials) for
+See [Credentials](/docs/platgovsalesforce/configuration/config_and_stats.md#credentials) for
 information on entering your credentials.
 
 ## Error with Mapping Jira Statuses
@@ -29,7 +29,7 @@ _>_ **Jira Configuration** _->_ **Status Mapping**
 
 Solution:
 
-See [Status Mapping](/docs/platgovsalesforce/installingstrongpoint/config_and_stats.md#status-mapping) for
+See [Status Mapping](/docs/platgovsalesforce/configuration/config_and_stats.md#status-mapping) for
 information on mapping your statuses.
 
 ## Error with Salesforce Credentials
@@ -63,7 +63,7 @@ Verify the Consumers Secret from the Connected App.
 
 Solution:
 
-See [Credentials](/docs/platgovsalesforce/installingstrongpoint/config_and_stats.md#credentials) for
+See [Credentials](/docs/platgovsalesforce/configuration/config_and_stats.md#credentials) for
 information on entering your credentials
 
 ## URL Errors

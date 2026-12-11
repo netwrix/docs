@@ -1,6 +1,6 @@
 ---
 title: "What is PPBREdgePackage and When is it used?"
-description: "What is PPBREdgePackage and When is it used?"
+description: "Learn when Netwrix PolicyPak installs PPBREdgePackage for Browser Router policies in Edge Legacy, and how to verify the Chromium Extension on Edge Chromium."
 sidebar_position: 110
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "WorkflowUpdateRecordEntityForm"
-description: "WorkflowUpdateRecordEntityForm"
+description: "Learn how to use the WorkflowUpdateRecordEntityForm element in Identity Manager to display a form that selects an existing record and updates it."
 sidebar_position: 80
 ---
 

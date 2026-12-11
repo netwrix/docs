@@ -1,6 +1,6 @@
 ---
 title: "General settings"
-description: "General settings"
+description: "Set the colour scheme, language, minimised start, minimise on closing, and Windows startup options in the Netwrix Password Secure client for each user."
 sidebar_position: 30
 ---
 

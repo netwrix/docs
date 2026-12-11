@@ -1,6 +1,6 @@
 ---
 title: "Configure Empty FPolicy"
-description: "Configure Empty FPolicy"
+description: "Create the security role, login, external engine, event, policy, and scope, then enable an empty FPolicy for Enterprise Auditor FSAA scans."
 sidebar_position: 10
 ---
 

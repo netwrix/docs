@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Procedure"
-description: "Upgrade Procedure"
+description: "Learn how to upgrade Netwrix Privilege Secure by running the installer over the previous version, with notes on PostgreSQL, Microsoft SQL, and restarts."
 sidebar_position: 50
 ---
 

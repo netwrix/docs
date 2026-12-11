@@ -1,6 +1,6 @@
 ---
 title: "Entra ID Target Actions"
-description: "Entra ID Target Actions"
+description: "Configure Threat Manager actions for Entra ID to change group membership, flag confirmed compromised users, disable users, and reset passwords."
 sidebar_position: 20
 ---
 
