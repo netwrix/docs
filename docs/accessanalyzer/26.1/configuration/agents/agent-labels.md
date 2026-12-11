@@ -1,16 +1,16 @@
 ---
-title: Agent Labels and Scan Routing
-description: How agent labels route each scan execution to an agent, and what happens when no agent carries the label.
+title: Agent Labels and Source Routing
+description: How agent labels and a source's Agent field decide where its discovery, classification, and connection tests run, and what happens when no agent matches.
 sidebar_position: 2
 ---
 
-Labels are how you tell a scan where to run. Each deployed agent carries one or more `key=value` labels. A scan names a label, and its executions run on an agent that carries it. Leave the label out and the scan runs on the System agent.
+Labels are how you tell a source where to run. An agent can carry one or more `key=value` labels. A source's **Agent** field names one label, and the source's discovery runs, classification runs, and connection tests then run on an agent that carries it. Leave the field on **Any agent** and they run on any agent, the System agent included.
 
-Agent labels are separate from the labels you put on sources. Source labels group sources and pick scan targets; agent labels pick the machine that does the scanning. They don't interact, and they follow different rules. [Labels](../sources/labels.md) describes source labels.
+Agent labels are separate from the labels you put on sources. Source labels group and filter sources; agent labels pick the machine that does the work. They don't interact, and they follow different rules. [Labels](../sources/labels.md) describes source labels.
 
 ## Agent Labels
 
-You add labels when you [deploy an agent](deploy-agent.md) and change them later with **Edit**. A deployed agent must have at least one label. The System agent has no labels you can edit, so its **Labels** column on the Agents page is empty.
+You add labels when you [deploy an agent](deploy-agent.md) and change them later with **Edit**. Labels are optional: an agent needs them only when a source must run on it. The System agent, listed as **Default Agent** on the Agents page, can carry labels too, so you can keep a source on the Access Analyzer server.
 
 The **Labels** field's hint reads "Keys and values are lowercased; spaces become hyphens." Access Analyzer trims surrounding spaces, lowercases the key and the value, and turns each run of spaces inside them into a single hyphen. Enter `Data Center` as the key and `US East` as the value, and the stored label is `data-center=us-east`.
 
@@ -23,57 +23,55 @@ After that clean-up, the key and the value must fit these rules.
 
 Avoid two keys. Access Analyzer reserves `name`, and `default` marks the System agent internally. Common choices are `region`, `environment`, and `network`, but any keys that make sense for you are fine.
 
-Pick labels around how you'll route scans, not around how the hosts are built. `region=us-east` and `network=dmz` describe what a scan needs; `cpu=16` doesn't. The **Search agents…** field on the Agents page finds agents by label key, label value, or `key:value`, so a consistent scheme helps there too.
+Pick labels around which sources each agent can reach, not around how the hosts are built. `region=us-east` and `network=dmz` describe what a source needs; `cpu=16` doesn't. The **Search agents…** field on the Agents page finds agents by label key, label value, or `key:value`, and the **Labels** filter lists the agents that carry a label, so a consistent scheme helps there too.
 
-## Agent Selection
+## Pin a Source to Agents
 
-You select a scan's agent when you create it, in the **Agent** field on the **Schedule** step. The dropdown has two groups: **System**, holding the single option **System agent**, and **Agent labels**, listing every `key=value` your agents carry. Select one label. Any agent that carries it can run the scan.
+The **Agent** field is on the **Connection** step of the source page, after the service account fields. It appears once an agent carries a label. It offers **Any agent** and every `key=value` label your agents carry. Select one label, and any agent that carries it can run the source.
 
-![Agent location options](/images/accessanalyzer/26.1/scans/create-scan-4-schedule-agent-menu.webp)
+1. Go to **Discovery > Sources**.
+2. Click the source's row, and then click **Edit source**. For a new source, click **Add source** instead.
+3. On the **Connection** step, in **Agent**, select a label, such as `region=us-east`.
+4. Click **Test connection**. The test runs on an agent with the label, so a pass shows that such an agent can reach the source.
+5. Click **Save changes**. For a new source, click **Next** through the remaining steps, and then click **Add source**.
 
-A scan with several sources can send one of them elsewhere. On the **Configure** step:
+For example, pin a file server in a segmented network to `network=dmz`, so that only the agent deployed in that network reads its shares.
 
-1. Expand the source type's section (for example **File Server**).
-2. Click **Add source override**.
-3. In **Source to override**, select the source.
-4. In the override's **Agent** field, select a label.
+Pin a source only when some agents can't reach it. A source on **Any agent** can run on whichever agent has room, which spreads the work across them. To keep a source on the Access Analyzer server, give the System agent a label on the Agents page, and select that label in the source's **Agent** field.
 
-Click **Remove override** to undo it. The override applies to that source only; the scan's other sources keep the scan-level choice.
-
-When an execution starts, Access Analyzer picks the agent for each source in this order:
+When a run starts, Access Analyzer picks its agent this way:
 
 ```mermaid
 flowchart TD
-    A[Execution starts for a source] --> B{Source has an agent override?}
-    B -- Yes --> C[Use the override label]
-    B -- No --> D{Scan has an agent label?}
-    D -- Yes --> E[Use the scan-level label]
-    D -- No --> F[Run on the System agent]
-    C --> G{An online agent carries the label?}
-    E --> G
-    G -- Yes --> H[Execution runs on that agent]
-    G -- No --> I[Execution waits]
+    A[A run of the source starts] --> B{Source's Agent field names a label?}
+    B -- No --> C[Run on any agent]
+    B -- Yes --> D{An agent carries the label?}
+    D -- No --> E[Run fails]
+    D -- Yes --> F{One of those agents is online?}
+    F -- Yes --> G[Run on that agent]
+    F -- No --> H[Run waits for one to come back online]
 ```
 
-Two details matter here. First, matching is exact: the agent must carry both the key and the value of the label you picked. An agent labeled `region=us-west` doesn't qualify for `region=us-east`, and an agent with only `env=production` doesn't either. Second, an agent that shows **Offline** on the Agents page can't run scans, so a match on labels alone isn't enough; the agent must be online.
+Matching is exact: the agent must carry both the key and the value of the label you picked. An agent labeled `region=us-west` doesn't qualify for `region=us-east`, and an agent with only `env=production` doesn't either.
 
-Access Analyzer decides routing each time an execution starts, not when you save the scan. Relabeling an agent, or changing a scan's **Agent** field, takes effect from the next execution.
+Access Analyzer decides where a run goes each time the run starts, not when you save the source. Relabeling an agent, or changing a source's **Agent** field, takes effect from the next run. A run in progress keeps its agent.
 
-The **Agent** column on the Scans page shows where each scan runs: **System** for scans with no label, otherwise the label.
+The source's dialog lists the pin under **Details**, as **Agent**: **Any agent**, or the label. See [The source dialog](../../admin/discovery-and-classification/index.md#the-source-dialog).
 
-## Executions With No Matching Agent {#when-no-agent-matches}
+## Runs With No Matching Agent {#when-no-agent-matches}
 
-The **Agent** dropdown only offers labels that agents carry, but nothing checks again later. If you delete or relabel the only agent with a scan's label, the scan keeps that label and its schedule fires as normal. Access Analyzer creates the execution, but no scanning happens and the execution doesn't fail immediately. It waits for an agent that carries the label to come online: a new agent you deploy, an offline agent that comes back, or an existing agent you relabel. If no matching agent comes online within about two hours, Access Analyzer marks the execution **Failed**, and the scan's next scheduled execution tries again.
+The **Agent** field offers only labels that agents carry, but nothing checks again later. If you delete the only agent with a source's label, or remove the label from it, the source keeps the label. Its next run fails shortly after it starts, because no agent can take it. With automatic runs on, the process tries again after a wait that starts at 1 minute and doubles with each failure in a row, up to 1 hour, and the source's **Discovery** or **Classification** column shows **Failing**. See [How runs start](../../admin/discovery-and-classification/index.md#how-runs-start).
 
-The same wait happens when the only matching agent goes offline.
+When an agent carries the label but shows **Offline** on the Agents page, the run doesn't fail. It stays queued until that agent, or another agent with the label, comes back online.
 
-If an execution shows **Running** but makes no progress:
+If a pinned source's runs fail or wait this way:
 
 1. Go to **Configuration > Agents**.
-2. Check for a **Healthy** agent whose **Labels** include the scan's label.
-3. If there isn't one, deploy an agent with that label, bring the offline agent back online, or edit the scan and select a label that an online agent carries.
+2. In **Search agents…**, enter the source's label as `key:value`, such as `region:us-east`.
+3. If no agent is listed, deploy an agent with that label, or edit an agent and add the label. If the listed agents show **Offline**, bring one back online.
+4. Or edit the source, and in **Agent**, select a label that a **Healthy** agent carries, or **Any agent**.
 
-Editing the scan fixes its next execution only; the execution that's already waiting still needs a matching agent to come online. The Home page's **Needs attention** panel lists offline agents with a **Check agents** link, the quickest way to spot an agent that has gone offline. [Scan executions](../../admin/scans/scan-executions.md) lists every execution and its status.
+A changed pin applies from the next run. A run that's already waiting for an offline agent keeps waiting for it; click **Stop run** on the source's dialog to end it, and the next run uses the new pin. See [Pause, resume, or stop a run](../../admin/discovery-and-classification/index.md#pause-resume-or-stop-a-run). The Home page's **Needs attention** panel lists offline agents, and [Run history](../../admin/discovery-and-classification/history.md) lists every run and its status.
 
 ## Example
 
@@ -81,19 +79,19 @@ Suppose you run the Access Analyzer server in your main data center and have two
 
 | Agent | Labels |
 |---|---|
-| **Default Agent** (the System agent) | none |
+| **Default Agent** (the System agent) | `site=hq` |
 | `agent-east` | `env=production`, `region=us-east` |
 | `agent-west` | `env=production`, `region=us-west` |
 
-You configure four scans.
+You set the **Agent** field on four sources.
 
-| Scan | Agent field | Override | Where it runs |
-|---|---|---|---|
-| HR shares | **System agent** | none | On the server, because you set no label |
-| East finance shares | `region=us-east` | none | On `agent-east`, the only agent with that label |
-| All production shares | `env=production` | none | On either `agent-east` or `agent-west`, since both carry the label |
-| Regional archives | `region=us-east` | `fs-west-01` set to `region=us-west` | On `agent-east` for every source except `fs-west-01`, which runs on `agent-west` |
+| Source | Agent field | Where its runs go |
+|---|---|---|
+| HR file server | **Any agent** | On any of the three agents |
+| HQ domain | `site=hq` | On the server, because only the System agent carries that label |
+| East finance file server | `region=us-east` | On `agent-east`, the only agent with that label |
+| Production SharePoint | `env=production` | On either `agent-east` or `agent-west`, since both carry the label |
 
-If `agent-west` goes offline, "All production shares" keeps running on `agent-east`, while the `fs-west-01` override in "Regional archives" waits for `agent-west` to report **Healthy** again, or fails after about two hours.
+If `agent-west` goes offline, new runs of "Production SharePoint" go to `agent-east`, and new runs of "HR file server" go to `agent-east` or the server.
 
-Later you delete `agent-east` to rebuild it. "East finance shares" and the `region=us-east` sources of "Regional archives" keep their label, so their next executions wait, while "All production shares" continues on `agent-west`. The waiting executions start as soon as you deploy the rebuilt agent with `region=us-east` again; if that takes longer than about two hours, Access Analyzer marks them **Failed** and the next scheduled executions try again.
+Later you delete `agent-east` to rebuild it. "East finance file server" keeps its label, so its runs fail, and the source tries again after each failure, waiting longer each time, up to 1 hour. "Production SharePoint" continues on `agent-west`. After you deploy the rebuilt agent with `region=us-east` again, the next attempt of "East finance file server" runs on it.

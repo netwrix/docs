@@ -1,15 +1,15 @@
 ---
 title: Dashboards and Reports
-description: Dashboards summarize what your scans have found, reports answer one question in depth, and both open in the same viewer with filters, drill-down, and a Refresh button.
+description: Dashboards summarize what discovery and classification found, reports answer one question in depth, and both open in one viewer with filters and drill-down.
 ---
 
-Everything a scan collects ends up in one of two places. Dashboards give you the wide view: a page of counts, charts, and a detail table for a whole area of your environment. Reports answer one question at a time, with filters tuned to that question. Both open in the same viewer and behave the same way once they're on screen.
+Everything that discovery and classification collect ends up in one of two places. Dashboards give you the wide view: a page of counts, charts, and a detail table for a whole area of your environment. Reports answer one question at a time, with filters tuned to that question. Both open in the same viewer and behave the same way once they're on screen.
 
 ## Dashboards and Reports Compared
 
 There are two dashboards, listed under **Dashboards** in the sidebar:
 
-- [Data security dashboard](dashboards/data-security.md) covers File Server and SharePoint Online sources: what your scans have covered, where they found sensitive data, how many permissions they analyzed, and, on its **Activity** tab, which users did what.
+- [Data security dashboard](dashboards/data-security.md) covers File Server and SharePoint Online sources: what discovery has covered, where classification found sensitive data, how many permissions Access Analyzer analyzed, and, on its **Activity** tab, which users did what.
 - [Active Directory dashboard](dashboards/active-directory.md) covers your domains: users, groups, memberships, privileged accounts, and a catalog of detected risks.
 
 Reports live under **Reports**, on three pages. **Data** lists 11 reports on file servers and SharePoint Online, **Identity** lists three on Active Directory and Entra ID users and groups, and **Compliance** shows eight of the Data reports again, grouped by regulatory framework. Two of the Data entries, both named Share Audit, open the same report. Each report has a description under its name in the list, and all but the two Entra ID reports have filters of their own once open.
@@ -32,25 +32,29 @@ If the content fails to load, the page shows **Dashboard error** and **Unable to
 
 ## Data Freshness
 
-Nothing on these pages updates on its own, and Access Analyzer caches dashboard results, so a scan that finished a moment ago may not appear on a dashboard yet. After a scan completes, click **Refresh** to reload the page's data. If a dashboard's figures haven't changed after a refresh, the cached results may not have expired yet; wait and refresh again later.
+Nothing on these pages updates on its own, and Access Analyzer caches dashboard results. A run's data reaches the dashboards and reports when the run's report refresh finishes, so a run that's still refreshing its reports, or that finished a moment ago, may not appear on a dashboard yet. After a run completes, click **Refresh** to reload the page's data. If a dashboard's figures haven't changed after a refresh, the cached results may not have expired yet; wait and refresh again later.
 
 ## What Each Dashboard and Report Needs
 
-Every dashboard and report appears in the interface from the first sign-in, even when there's no data behind it. Until the right scan has run, tiles show zero or **No results!**, and charts and tables show **No results!**. The table shows which scan, or which event feed, populates each dashboard and group of reports. [Scan types](../scans/scan-types.md) explains the Access scan, Classification scan, and Identity sync; [Sources](../../configuration/sources/index.md) explains which source types each applies to.
+Every dashboard and report appears in the interface from the first sign-in, even when there's no data behind it. Until the matching source's first discovery run has completed, or its first classification run for sensitive data, tiles show zero or **No results!**, and charts and tables show **No results!**. The table shows which process, or which event feed, populates each dashboard and group of reports. [Discovery and classification](../discovery-and-classification/index.md) explains both processes and which source types each applies to, and [Discovery and classification settings](../discovery-and-classification/settings.md) explains what each one collects.
+
+:::note
+After an upgrade to 1.4.0 from an earlier release, every source collects in full again, and some reports are incomplete until each source's first discovery run under the new release completes. See [Upgrade to 1.4.0](../../install/upgrade-to-a-new-version.md#upgrade-to-140).
+:::
 
 | To populate | You need |
 |---|---|
-| Data security dashboard, **Scan Overview** tab | An Access scan on your File Server or SharePoint Online sources, plus a Classification scan for the sensitive data tiles and charts |
+| Data security dashboard, **Scan Overview** tab | Discovery of your File Server or SharePoint Online sources, plus classification for the sensitive data tiles and charts |
 | Data security dashboard, **Activity** tab | Netwrix Activity Monitor sending events to Access Analyzer |
-| Active Directory dashboard | An Identity sync on an Active Directory source |
-| File system permission reports: Broken Inheritance, High Risk ACLs, Open Access, Share Audit | An Access scan on a File Server source, plus a Classification scan for the Open Access cards that show sensitive files and exposed patterns |
-| File system sensitive data reports: Sensitive Data Overview, the Share Audit **Sensitive Data** tab | A Classification scan on a File Server source |
+| Active Directory dashboard | Discovery of an Active Directory source |
+| File system permission reports: Broken Inheritance, High Risk ACLs, Open Access, Share Audit | Discovery of a File Server source, plus classification for the Open Access cards that show sensitive files and exposed patterns |
+| File system sensitive data reports: Sensitive Data Overview, the Share Audit **Sensitive Data** tab | Classification of a File Server source |
 | File system activity: Activity Investigation, the Share Audit **Activity** tab | Netwrix Activity Monitor sending events to Access Analyzer |
-| SharePoint permission and sharing reports: Shared Links, High-Risk ACLs, Open Access | An Access scan on a SharePoint Online source, plus a Classification scan for the cards that count links or files with sensitive data |
-| SharePoint Sensitive Data Overview | A Classification scan on a SharePoint Online source |
-| AD Users | An Identity sync on an Active Directory source |
-| Entra Users, Entra Groups | An Identity sync on an Entra ID source |
+| SharePoint permission and sharing reports: Shared Links, High-Risk ACLs, Open Access | Discovery of a SharePoint Online source, plus classification for the cards that count links or files with sensitive data |
+| SharePoint Sensitive Data Overview | Classification of a SharePoint Online source |
+| AD Users | Discovery of an Active Directory source |
+| Entra Users, Entra Groups | Discovery of an Entra ID source |
 
-For the file system permission reports, an Identity sync on the matching Active Directory source turns identifiers into names and expands group membership. The Share Audit **Overview** tab also draws on two other feeds: its Matches card needs a Classification scan, and its Probable Owner card needs Netwrix Activity Monitor events. On the Share Audit **Sensitive Data** tab, the Users by Activity on Sensitive Files card also needs Netwrix Activity Monitor events.
+For the file system permission reports, discovery of the matching Active Directory source turns identifiers into names and expands group membership. The Share Audit **Overview** tab also draws on two other feeds: its Matches card needs classification, and its Probable Owner card needs Netwrix Activity Monitor events. On the Share Audit **Sensitive Data** tab, the Users by Activity on Sensitive Files card also needs Netwrix Activity Monitor events.
 
-Activity data doesn't come from a scan. It arrives from Netwrix Activity Monitor, which watches file servers, SharePoint Online, and Microsoft 365 Copilot and streams events to Access Analyzer. [Netwrix Activity Monitor](../../integrations/netwrix-activity-monitor.md) covers the connection.
+Activity data doesn't come from discovery or classification. It arrives from Netwrix Activity Monitor, which watches file servers, SharePoint Online, and Microsoft 365 Copilot and streams events to Access Analyzer. [Netwrix Activity Monitor](../../integrations/netwrix-activity-monitor.md) covers the connection.

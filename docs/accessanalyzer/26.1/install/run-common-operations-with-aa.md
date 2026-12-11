@@ -30,7 +30,7 @@ The installer adds `aa` to the server when it installs Access Analyzer, and each
 | Pick services to restart from a list | `aa restart` |
 | Open a shell in a service | `aa sh <service>` |
 | Run one command in a service | `aa sh <service> -- <command>` |
-| List connector scan and sync jobs | `aa scans` |
+| List connector discovery and classification jobs | `aa scans` |
 | Run any `kubectl` command in the Access Analyzer namespace | `aa k <kubectl arguments>` |
 | Show or follow a service's logs | `aa logs <service>` |
 | Write a support bundle | `aa export-logs` |
@@ -110,19 +110,19 @@ aa sh clickhouse
 
 - To run one command instead of a shell, put it after `--`, for example `aa sh postgres -- df -h`. Without `--`, `aa sh` reads the extra words as more service names and stops with an error.
 - In a pod with more than one container, the shell opens in the main container. Pick another one with `-c <container>`.
-- To reach a pod that isn't a Deployment or StatefulSet, such as a scan job, pass its type and name, for example `aa sh pod/<pod-name>`.
+- To reach a pod that isn't a Deployment or StatefulSet, such as a connector job, pass its type and name, for example `aa sh pod/<pod-name>`.
 
 The Access Analyzer application services, such as `core-api` and `connector-api`, run in minimal images that contain no shell, so `aa sh` fails for them with `executable file not found`. Read their logs with `aa logs` instead.
 
-## List Scan Jobs
+## List Connector Jobs
 
-Each scan and sync that a connector runs is a Kubernetes job. `aa scans` lists these jobs, oldest first, with the connector, job type, and how the run was started.
+Connectors run discovery and classification as Kubernetes jobs. `aa scans` lists these jobs, oldest first, with the connector, job type, and how the run was started.
 
 ```bash
 aa scans
 ```
 
-Add `-w` to keep the list open and print each change as jobs start and finish. Press **Ctrl+C** to stop. When no scan has run recently, the command prints `No resources found in access-analyzer namespace.`
+Add `-w` to keep the list open and print each change as jobs start and finish. Press **Ctrl+C** to stop. When no run has started recently, the command prints `No resources found in access-analyzer namespace.`
 
 ## Run Any kubectl Command
 

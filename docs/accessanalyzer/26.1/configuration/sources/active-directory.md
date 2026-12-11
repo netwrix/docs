@@ -1,12 +1,12 @@
 ---
 title: Active Directory
-description: Add an Active Directory source to sync a domain's users, groups, computers, managed service accounts, and memberships over LDAP or LDAPS.
+description: Add an Active Directory source to collect a domain's users, groups, computers, managed service accounts, and memberships over LDAP or LDAPS.
 sidebar_position: 2
 ---
 
-An **Active Directory** source points Access Analyzer at one Active Directory domain. Identity syncs read the domain's users, groups, computers, managed service accounts, and direct group memberships over the Lightweight Directory Access Protocol (LDAP), along with the organizational unit each object sits in, and store them for the [Identity reports](../../admin/dashboards-reports/reports/identity.md) and the [Active Directory dashboard](../../admin/dashboards-reports/dashboards/active-directory.md).
+An **Active Directory** source points Access Analyzer at one Active Directory domain. Discovery reads the domain's users, groups, computers, managed service accounts, and direct group memberships over the Lightweight Directory Access Protocol (LDAP), along with the organizational unit each object sits in, and stores them for the [Identity reports](../../admin/dashboards-reports/reports/identity.md) and the [Active Directory dashboard](../../admin/dashboards-reports/dashboards/active-directory.md). With its default settings, discovery also reads the permissions on directory objects, the forest's topology and policy data, and the settings of each group policy object; see [Discovery](#discovery).
 
-An Active Directory source also completes your file server data. Access scans of File Server sources record who has access as security identifiers (SIDs); syncing the domain those accounts belong to turns the SIDs into names in the reports. See [SMB file servers](smb-file-servers.md).
+An Active Directory source also completes your file server data. Discovery of File Server sources records who has access as security identifiers (SIDs); discovery of the domain those accounts belong to turns the SIDs into names in the reports. See [SMB file servers](smb-file-servers.md).
 
 One source covers one domain. Access Analyzer reads the domain partition of the domain controller you point it at; it doesn't follow trusts or query the Global Catalog. For a forest with several domains, add one source per domain.
 
@@ -20,11 +20,13 @@ Active Directory sources use a [Username and password](../service-accounts/usern
 
 | Right | Why |
 |---|---|
-| **Read** access to the directory tree (the default access Active Directory grants Authenticated Users) | Identity syncs walk the domain's organizational units and containers and read user, group, computer, group Managed Service Account (gMSA), and standalone Managed Service Account (sMSA) objects and their attributes over LDAP. |
-| **Read** on delegated Managed Service Account (dMSA) objects, granted at the domain root for descendant objects of the `msDS-DelegatedManagedServiceAccount` class | Unlike other objects, dMSAs grant Authenticated Users no access by default, so the sync can't see them without this grant. dMSAs need a domain controller running Windows Server 2025; in a domain without them, skip this grant. See [Grant read access to dMSAs](#grant-read-access-to-dmsas). |
-| **List Contents** and **Read Property** on the Deleted Objects container | Differential syncs read the Deleted Objects container to find objects deleted since the previous sync, including deleted dMSAs. Without these rights, a differential sync logs a warning and doesn't detect deletions; the next full sync still removes deleted objects from the data. Syncs with **Differential Scan** turned off don't need these rights. See [Grant read access to the Deleted Objects container](#grant-read-access-to-the-deleted-objects-container). |
+| **Read** access to the directory tree (the default access Active Directory grants Authenticated Users) | Discovery walks the domain's organizational units and containers and reads user, group, computer, group Managed Service Account (gMSA), and standalone Managed Service Account (sMSA) objects and their attributes over LDAP. With **Collect permissions** on, it also reads each object's security descriptor. |
+| **Read** on delegated Managed Service Account (dMSA) objects, granted at the domain root for descendant objects of the `msDS-DelegatedManagedServiceAccount` class | Unlike other objects, dMSAs grant Authenticated Users no access by default, so discovery can't see them without this grant. dMSAs need a domain controller running Windows Server 2025; in a domain without them, skip this grant. See [Grant read access to dMSAs](#grant-read-access-to-dmsas). |
+| **List Contents** and **Read Property** on the Deleted Objects container | Differential discovery runs read the Deleted Objects container to find objects deleted since the previous run, including deleted dMSAs. Without these rights, a differential run logs a warning and doesn't detect deletions; the next full run still removes deleted objects from the data. Discovery with **Differential Scan** turned off doesn't need these rights. See [Grant read access to the Deleted Objects container](#grant-read-access-to-the-deleted-objects-container). |
+| **Read** access to the configuration partition | With **Collect topology** on, discovery reads the forest's sites, subnets, site links, domain controllers, certificate templates, and certification authorities from the configuration partition. |
+| **Read** access to the SYSVOL share and to each group policy object's folder in it | With **Collect group policy settings** on, discovery reads each group policy object's settings from the SYSVOL share of the domain controller over SMB; see [Network](#network). |
 
-The sync only reads. Apart from the rights in the table, a regular domain user needs no delegation. Don't add the account to Domain Admins or another privileged group.
+Discovery only reads. Apart from the rights in the table, a regular domain user needs no delegation. Don't add the account to Domain Admins or another privileged group.
 
 #### Grant Read Access to dMSAs
 
@@ -51,7 +53,7 @@ The equivalent `dsacls` command, for a domain `corp.example.com` with NetBIOS na
 dsacls "DC=corp,DC=example,DC=com" /I:S /G "CORP\svc-access-analyzer:GR;;msDS-DelegatedManagedServiceAccount"
 ```
 
-Without the grant, dMSAs are missing from the data. Group memberships that include a dMSA point to an account the sync didn't store, and the user or computer account that a dMSA replaced shows only the dMSA's identifier in its `supersededById` attribute (see [dMSA migration links](#dmsa-migration-links)). gMSAs and sMSAs aren't affected.
+Without the grant, dMSAs are missing from the data. Group memberships that include a dMSA point to an account that discovery didn't store, and the user or computer account that a dMSA replaced shows only the dMSA's identifier in its `supersededById` attribute (see [dMSA migration links](#dmsa-migration-links)). gMSAs and sMSAs aren't affected.
 
 The grant lets the account read dMSA objects, not their passwords. The dMSA class denies everyone read access to the managed password, and Access Analyzer never requests it.
 
@@ -70,7 +72,7 @@ When you create the service account, enter the plain username without a domain p
 
 ### Network
 
-The agent that runs the sync connects to the domain controller on the port you enter in **Port**:
+The agent that runs the source's discovery connects to the domain controller on the port you enter in **Port**:
 
 | Port | Protocol | What happens |
 |---|---|---|
@@ -85,37 +87,47 @@ Access Analyzer validates the domain controller's certificate on LDAPS and Start
 On port 389, when StartTLS and DIGEST-MD5 both fail, Access Analyzer falls back to a simple bind without encryption. The service account's password and the directory data then cross the network in cleartext. To rule out the fallback, connect on port 636.
 :::
 
-You choose the agent that runs the sync when you create the scan; see [Agents](../agents/index.md).
+While **Collect group policy settings** is on, discovery also connects to the domain controller named in **Host** on TCP port 445, or the port you enter in **SMB port**, to read group policy settings from the SYSVOL share. It signs in with NT LAN Manager version 2 (NTLMv2) and the service account's username and password, and doesn't use Kerberos. When it can't reach the port or sign in, discovery records the group policy objects as not read, with the reason, and the run doesn't fail.
+
+Any agent can run the source's discovery unless you pin the source to an agent label in the **Agent** field of the **Connection** step. Pin a label only when some agents can't reach the domain controller; see [Agent](../../admin/discovery-and-classification/settings.md#agent).
 
 ## Add an Active Directory Source
 
-1. Go to **Configuration > Sources**.
-2. Click **Add source**.
+1. Go to **Discovery > Sources**.
+2. Click **Add source**. The **Add source** page opens on its **Connection** step.
 3. In **Source type**, select **Active Directory**.
 4. Under **Details**, enter a **Name** and, optionally, a **Description** and **Labels**; see [Labels](labels.md).
 5. Under **Connection**, fill in the fields in the following table.
 6. Under **Access**, in **Service account**, select the account you set up for this domain.
-7. Click **Test connection** and wait for **Connection successful**.
-8. Click **Add source**.
+7. If the step shows **Agent**, keep **Any agent** unless only some agents can reach the domain controller.
+8. Click **Test connection** and wait for **Connection successful**.
+9. Click **Next**, and review the collection and worker settings on the **Discovery** step; see [Discovery](#discovery).
+10. Click **Next**. On the **Schedule** step, keep **Enable automatic discovery** on so that the source keeps collecting, and set **Refresh at least every**; see [Schedule and data freshness](../../admin/discovery-and-classification/schedule-and-freshness.md).
+11. Click **Add source**.
 
-![Add source dialog with Active Directory selected](/images/accessanalyzer/26.1/sources/add-active-directory.webp)
+For example, for the domain `corp.example.com` and its domain controller `dc01.corp.example.com`, enter `Corp domain` as the **Name**, `dc01.corp.example.com` as the **Host**, and `corp.example.com` as the **Domain**. Leave **Port** at 389 and **SMB port** at 445, and select the service account for `svc-access-analyzer`.
+
+![Connection step of the Add source page with Active Directory selected](/images/accessanalyzer/26.1/sources/add-active-directory.webp)
 
 | Field | Required | What to enter | Default |
 |---|---|---|---|
 | **Host** | Yes | The hostname or IP address of a domain controller, for example `dc01.example.com`. Use the FQDN when connecting on port 389. | None |
 | **Port** | Yes | The LDAP port, 1 to 65535: 389 for LDAP, or 636 for LDAPS. | 389 |
+| **SMB port** | No | The SMB port of the domain controller, 1 to 65535. Discovery uses it only to read group policy settings from the SYSVOL share while **Collect group policy settings** is on. **Test connection** doesn't check it. | 445 |
 | **Domain** | Yes | The DNS name of the Active Directory domain, for example `corp.example.com`. Access Analyzer uses it to sign in when the username doesn't include a domain, and to build the search base if the domain controller doesn't report one. | None |
 | **Enforce strict SSL validation** | No | Select to validate the domain controller's certificate on LDAPS and StartTLS connections. Leave clear to accept any certificate, such as a self-signed one. | Clear |
 
+With **Enable automatic discovery** on, the new source needs no further action: its first discovery run is queued when you click **Add source**.
+
 :::note
 
-Changing **Host** or **Domain** on an existing source shows the warning **Existing scan data won't follow this change**. Data already synced stays with the previous host and domain. To rename the source, change **Name** instead.
+Changing **Host** or **Domain** on an existing source shows the warning **Data collected so far won't follow this change**. Data already collected stays with the previous host and domain. To rename the source, change **Name** instead.
 
 :::
 
 ## What Test Connection Checks
 
-**Test connection** connects to the domain controller on the selected port and binds with the service account's credentials, using the same sequence of sign-in methods as a real sync. It doesn't read any objects, so a successful test doesn't confirm the account's read access, its read access to dMSAs, or its rights on the Deleted Objects container. The button becomes available after you've entered **Host**, **Port**, and **Domain** and selected a service account.
+**Test connection** connects to the domain controller on the selected port and binds with the service account's credentials, using the same sequence of sign-in methods as discovery. It doesn't read any objects, so a successful test doesn't confirm the account's read access, its read access to dMSAs, its rights on the Deleted Objects container, or its access to the SYSVOL share. The button becomes available after you've entered **Host**, **Port**, and **Domain** and selected a service account.
 
 Success shows the message **Connection successful**. Failure shows **Connection failed** with the reason. These failures are common:
 
@@ -123,46 +135,53 @@ Success shows the message **Connection successful**. Failure shows **Connection 
 - On port 636, a message that starts with `LDAPS/TLS handshake` means the TLS connection failed before sign-in. If it says the server responded but not with TLS, the port isn't an LDAPS port. If it says the handshake didn't complete, the connection reset during the handshake: a TLS-inspecting proxy or endpoint security agent between the agent and the domain controller can cause this, as can a domain controller that doesn't offer LDAPS or, with **Enforce strict SSL validation** selected, a certificate that doesn't validate. Exempt the domain controller from TLS inspection, check that it offers LDAPS on 636 with a valid certificate, clear **Enforce strict SSL validation**, or connect on port 389 instead.
 - On port 636, a message that starts with `Authentication failed` means the domain controller rejected the credentials. Check the service account's username and password.
 
-## Sync Options
+## Discovery
 
-| Option | Default | Effect |
+You set these on the source's **Discovery** step. [Active Directory discovery settings](../../admin/discovery-and-classification/settings.md#active-directory-discovery-settings) lists them with the other source types' settings.
+
+| Setting | Default | Effect |
 |---|---|---|
-| **Differential Scan** | On | Reads only the users, groups, computers, managed service accounts, and organizational units that changed since the previous sync. Turn it off to read the whole domain on every run. |
+| **Differential Scan** | On | Reads only the directory objects that changed since the previous run, based on the domain controller's update sequence number (USN). Topology data and group policy settings are still read on every run. Turn it off to read the whole domain on every run. See [Differential and full syncs](#differential-and-full-syncs). |
+| **Collect permissions** | On | Reads the security descriptor of every user, group, computer, managed service account, organizational unit, container, and the domain head, so the permission reports can show who holds which rights on which object. Objects whose descriptor discovery can't read are counted and logged. |
+| **Collect topology** | On | Reads the forest topology and policy data that the domain reports use: sites, subnets, site links, domain controllers, trusts, group policy objects and their links, and certificate templates and certification authorities. The service account needs read access to the configuration partition. |
+| **Collect group policy settings** | On | Reads the settings of each group policy object from the SYSVOL share of the domain controller, over TCP port 445 or the **SMB port**. Needs **Collect topology** on. |
 | **Workers** | 16 | The number of concurrent workers, from 1 to 16. Each worker opens its own LDAP connection to the domain controller. Lower the value to reduce the load on the domain controller. |
-
-See [Scan types](../../admin/scans/scan-types.md) for how these options appear when you create a scan.
 
 ### Differential and Full Syncs
 
-With **Differential Scan** turned on, the first sync reads the whole domain and saves the domain controller's highest committed update sequence number (USN). Each later sync reads only the users, groups, computers, managed service accounts, and organizational units whose USN changed since the previous sync. When an organizational unit changes, for example because someone renamed or moved it, the sync reads every object under it again so that their paths stay current.
+With **Differential Scan** turned on, the first discovery run reads the whole domain and saves the domain controller's highest committed update sequence number (USN). Each later run reads only the users, groups, computers, managed service accounts, and organizational units whose USN changed since the previous run. When an organizational unit changes, for example because someone renamed or moved it, the run reads every object under it again so that their paths stay current. With **Collect topology** on, a differential run still reads the topology and policy data in full, apart from the schema, which it reads only when its version has changed. With **Collect group policy settings** on, every run reads the settings of the group policy objects that **Collect topology** finds.
 
-A sync reads the whole domain even with **Differential Scan** turned on in these cases:
+A discovery run reads the whole domain even with **Differential Scan** turned on in these cases:
 
-- No earlier sync of the source saved its state, as on the first sync.
-- A different domain controller answers than on the previous sync, for example after you change **Host** to another domain controller.
+- No earlier run of the source saved its state, as on the first run.
+- A different domain controller answers than on the previous run, for example after you change **Host** to another domain controller.
 - The domain controller's highest committed USN is lower than the saved one, for example after you restore the domain controller from a backup.
 - The domain controller doesn't report its highest committed USN.
+- **Collect permissions**, **Collect topology**, or **Collect group policy settings** is on but hasn't completed a run yet, as on the first run after you turn one on.
+- An Access Analyzer upgrade changed the data discovery writes.
 
-When a sync finishes with errors, Access Analyzer keeps the previous USN, so the next differential sync reads the same changes again.
+When a discovery run finishes with errors, Access Analyzer keeps the previous USN, so the next differential run reads the same changes again.
 
-A differential sync marks users, groups, computers, and managed service accounts as deleted when it can read the Deleted Objects container; see [Service account](#service-account). It doesn't remove memberships that ended since the previous sync. Ended memberships, and objects whose deletion a differential sync couldn't see, stay in the data until the next full sync that completes without errors. To run a full sync, turn off **Differential Scan** on the scan.
+A differential run marks users, groups, computers, and managed service accounts as deleted when it can read the Deleted Objects container; see [Service account](#service-account). It doesn't remove memberships that ended since the previous run. Ended memberships, and objects whose deletion a differential run couldn't see, stay in the data until the next full run that completes without errors. To run a full discovery, turn off **Differential Scan** on the source's **Discovery** step. While automatic discovery is on, saving that change restarts a run in progress; see [Change settings while a run is in progress](../../admin/discovery-and-classification/index.md#change-settings-while-a-run-is-in-progress).
 
 ## Collected Attributes
 
-The sync finds objects by walking the domain's organizational units and containers. It doesn't store organizational units as separate objects; instead, each object records the path of the organizational unit or container that holds it. The sync reads these objects:
+Discovery finds objects by walking the domain's organizational units and containers, and each object records the path of the organizational unit or container that holds it. The tables in this section cover these objects:
 
 - **Users:** objects of the `user` class in the `person` category.
 - **Groups:** objects of the `group` class.
 - **Computers:** objects in the `computer` category, including domain controllers.
-- **Managed service accounts:** objects of the `msDS-GroupManagedServiceAccount` (gMSA), `msDS-ManagedServiceAccount` (sMSA), and `msDS-DelegatedManagedServiceAccount` (dMSA) classes. The sync reads dMSAs only when the service account has read access to them; see [Grant read access to dMSAs](#grant-read-access-to-dmsas).
+- **Managed service accounts:** objects of the `msDS-GroupManagedServiceAccount` (gMSA), `msDS-ManagedServiceAccount` (sMSA), and `msDS-DelegatedManagedServiceAccount` (dMSA) classes. Discovery reads dMSAs only when the service account has read access to them; see [Grant read access to dMSAs](#grant-read-access-to-dmsas).
 
-It doesn't read contacts, Group Policy objects, or password hashes. It never requests the managed password attributes of service accounts (`msDS-ManagedPassword`, `msDS-ManagedPasswordId`, and `msDS-ManagedPasswordPreviousId`) or the list of accounts allowed to retrieve a gMSA's password (`msDS-GroupMSAMembership`).
+Discovery also stores contacts, organizational units and containers, fine-grained password policies, and the domain's identity and default policy settings. With the **Collect permissions**, **Collect topology**, and **Collect group policy settings** settings on, it stores the security descriptors, the topology and policy objects, and the group policy settings that [Discovery](#discovery) describes. This section doesn't list the attributes of these objects.
 
-Each sync records direct group memberships only, read from each group's `member` attribute, including groups with more members than one LDAP response returns. Membership in an account's primary group, usually Domain Users for a user and Domain Computers for a computer, isn't part of that attribute, so the sync records it only as the account's `primaryGroupId`. After each sync, a **Refresh CDM report tables** step rebuilds the report tables and expands nested groups into effective memberships. CDM stands for common data model, the shared format Access Analyzer stores every source's data in.
+Discovery doesn't read password hashes. It never requests the managed password attributes of service accounts (`msDS-ManagedPassword`, `msDS-ManagedPasswordId`, and `msDS-ManagedPasswordPreviousId`) or the list of accounts allowed to retrieve a gMSA's password (`msDS-GroupMSAMembership`).
 
-The following tables are a reference list of what an Identity sync reads from Active Directory and stores. The **Attribute** column shows the name Access Analyzer stores the value under, and **Source** shows the LDAP attribute it comes from. Access Analyzer stores times in Coordinated Universal Time (UTC) and leaves an attribute empty when Active Directory has no value for it. Access Analyzer stores some values as JavaScript Object Notation (JSON) list text, for example `["HTTP/web01", "HTTP/web01.corp.example.com"]`; their descriptions say JSON list.
+Each discovery run records direct group memberships only, read from each group's `member` attribute, including groups with more members than one LDAP response returns. Membership in an account's primary group, usually Domain Users for a user and Domain Computers for a computer, isn't part of that attribute, so discovery records it only as the account's `primaryGroupId`. After each discovery run, its report refresh rebuilds the report tables and expands nested groups into effective memberships.
 
-Each record also carries identifiers and timestamps that Access Analyzer uses to track which source and sync wrote it and whether the object was deleted; they aren't listed.
+The following tables are a reference list of what discovery reads from Active Directory and stores. The **Attribute** column shows the name Access Analyzer stores the value under, and **Source** shows the LDAP attribute it comes from. Access Analyzer stores times in Coordinated Universal Time (UTC) and leaves an attribute empty when Active Directory has no value for it. Access Analyzer stores some values as JavaScript Object Notation (JSON) list text, for example `["HTTP/web01", "HTTP/web01.corp.example.com"]`; their descriptions say JSON list.
+
+Each record also carries identifiers and timestamps that Access Analyzer uses to track which source and run wrote it and whether the object was deleted; they aren't listed.
 
 ### All Objects
 
@@ -171,7 +190,7 @@ Users, groups, computers, and managed service accounts all carry these attribute
 | Attribute | Source | Description |
 |---|---|---|
 | `name` | `displayName` for users and `name` for groups, falling back to `sAMAccountName`. For computers and managed service accounts, `sAMAccountName` without its trailing `$`, falling back to the common name | The name reports show for the object, for example `Jane Roe` for a user or `WS01` for a computer. |
-| `sourceSystemId` | `objectSid` | The security identifier (SID), for example `S-1-5-21-1004336348-1177238915-682003330-1104`. File Server scans record permissions by SID, and reports match the two to show names. When an object has no readable SID, Access Analyzer stores its distinguished name instead. |
+| `sourceSystemId` | `objectSid` | The security identifier (SID), for example `S-1-5-21-1004336348-1177238915-682003330-1104`. File Server discovery records permissions by SID, and reports match the two to show names. When an object has no readable SID, Access Analyzer stores its distinguished name instead. |
 | `objectGuid` | `objectGUID` | The object's GUID, which stays the same when someone renames or moves the object. |
 | `adSamAccountName` | `sAMAccountName` | The pre-Windows 2000 logon name, for example `jane.roe` for a user or `WS01$` for a computer. For a user without one, Access Analyzer stores the common name. |
 | `description` | `description` | The object's description. |
@@ -286,7 +305,7 @@ Managed service accounts are accounts that Active Directory manages the password
 
 ### dMSA Migration Links
 
-On Windows Server 2025, an administrator can migrate an existing user or computer service account to a dMSA. Active Directory then links the two accounts, and the sync stores both sides of the link: on the dMSA, which account it replaced, and on the replaced account, which dMSA replaced it.
+On Windows Server 2025, an administrator can migrate an existing user or computer service account to a dMSA. Active Directory then links the two accounts, and discovery stores both sides of the link: on the dMSA, which account it replaced, and on the replaced account, which dMSA replaced it.
 
 | Attribute | Stored on | Source | Description |
 |---|---|---|---|

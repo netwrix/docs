@@ -1,6 +1,6 @@
 ---
 title: Application Settings
-description: Deployment-wide defaults for the Home page, Classification scans, and the audit log on the Settings > Application tab, with each setting's default, range, and effect.
+description: Deployment-wide defaults for the Home page, classification, and the audit log on the Settings > Application tab, with each setting's default, range, and effect.
 sidebar_position: 1
 ---
 
@@ -67,18 +67,18 @@ When a number or list value differs from the shipped default, a reset icon appea
 
 | Setting | Default | Range | What it affects |
 |---|---|---|---|
-| **Needs attention retention (days)** | 30 | 0–90 | Days a failed scan, or a scan that completed with errors, stays on the Home page's **Needs attention** card after its latest run started. Set 0 to keep it until someone dismisses it or the scan runs again. |
+| **Keep failed runs on the Home page for** | 30 | 0–90 | Days a source's failed discovery or classification stays on the Home page's **Discovery and classification** card after its newest failed run started. It leaves sooner when someone dismisses it or a run of it completes. Set 0 to keep it until then. |
 
 ## File Server Scanning and SharePoint Scanning
 
-These two cards decide which files a Classification scan downloads and classifies: **File server scanning** for File Server sources and **SharePoint scanning** for SharePoint Online sources. Each card holds the same four settings, and each card's settings apply only to its own source type.
+These two cards decide which files classification downloads and classifies: **File server scanning** for File Server sources and **SharePoint scanning** for SharePoint Online sources. Each card holds the same four settings, and each card's settings apply only to its own source type.
 
 | Setting | Default | Range | What it affects |
 |---|---|---|---|
-| **Use include list** | On | — | While on, scans classify only the file types on **Include list** and ignore **Exclude list**. Turn it off to classify every file type except those on **Exclude list**. |
-| **Include list** | 134 extensions; see the default list | — | File types to classify while **Use include list** is on. If you clear the list, scans use **Exclude list** instead, the same as when the switch is off. |
+| **Use include list** | On | — | While on, classification reads only the file types on **Include list** and ignores **Exclude list**. Turn it off to classify every file type except those on **Exclude list**. |
+| **Include list** | 134 extensions; see the default list | — | File types to classify while **Use include list** is on. If you clear the list, classification uses **Exclude list** instead, the same as when the switch is off. |
 | **Exclude list** | 69 extensions on **File server scanning**, 74 on **SharePoint scanning**; see the default lists | — | File types to skip while **Use include list** is off. An empty list excludes nothing. |
-| **Maximum file size (MB)** | 10 | 1–100 | Largest file to classify, in megabytes, where 1 MB is 1,000,000 bytes. Scans skip larger files. They also skip empty files. |
+| **Maximum file size (MB)** | 10 | 1–100 | Largest file to classify, in megabytes, where 1 MB is 1,000,000 bytes. Classification skips larger files. It also skips empty files. |
 
 Extension matching ignores case. Because **Use include list** is on by default, a fresh installation classifies only the file types on the include list, and the exclude lists take effect only after you turn the switch off or clear the include list.
 
@@ -129,17 +129,17 @@ Everything in the File Server list, plus:
 
 ## Classification
 
-These defaults apply to every Classification scan.
+These defaults apply to every classification run.
 
 | Setting | Default | Range | What it affects |
 |---|---|---|---|
-| **Classification workers** | 15 | 1–50 | Default number of concurrent classification workers per scan. Applies when a Classification scan doesn't set its own **Workers** value. |
+| **Classification workers** | 15 | 1–50 | Default number of concurrent classification workers per classification run. Applies when a source's classification **Workers** field is empty. |
 | **Report known test values** | Off | — | Reports matches on publicly documented test values, such as vendor test card numbers, test Social Security numbers, and Amazon Web Services (AWS) documentation keys, instead of suppressing them. Turn it on to evaluate Access Analyzer against synthetic data. Expect more false positives while it's on, because these values also appear in real documentation and sample files. |
-| **Decision traces** | On | — | Records a decision trace for every sensitive data finding, so the **Files** tab of a scan execution can show why Access Analyzer marked a file sensitive: the rule, the evidence, and the confidence. Turn it off to stop recording findings and traces; the per-file record and live progress stay on. |
-| **Runs that keep their file list** | 3 | 1–20 | How many of each scan's most recent runs keep their file list and findings on the **Files** tab. Older runs keep only their totals. A scan's newest completed run keeps its list for 90 days. |
-| **Days to keep file lists** | 90 | 7–90 | Runs that finished more than this many days ago lose their file list and findings, even if they're among the most recent runs. A scan's newest completed run keeps its list until it's 90 days old. Changes to this setting apply within a day. |
+| **Decision traces** | On | — | Records a decision trace for every sensitive data finding, so the **Files** tab of a classification run can show why Access Analyzer marked a file sensitive: the rule, the evidence, and the confidence. Turn it off to stop recording findings and traces; the per-file record and live progress stay on. |
+| **Runs that keep their file list** | 3 | 1–20 | How many of each source's most recent classification runs keep their file list and findings on the **Files** tab. Older runs keep only their totals. A source's newest completed full classification pass, and every run after it, keep their lists for 90 days. |
+| **Days to keep file lists** | 90 | 7–90 | Runs that finished more than this many days ago lose their file list and findings, even if they're among the most recent runs. A source's newest completed full classification pass, and every run after it, keep their lists until they're 90 days old. Changes to this setting apply within a day. |
 
-A Classification scan on a File Server source has its own **Workers** field (1–20), which shows 3 by default. If you leave it at 3, the scan uses **Classification workers**. If you change it, the scan saves your value and uses it instead of the global default. Classification scans on SharePoint Online sources have no **Workers** field and always use **Classification workers**. See [Scan types](../../admin/scans/scan-types.md).
+The **Classification** step of a File Server or SharePoint Online source has its own **Workers** field (1–50), which is empty by default. While it's empty, the source's classification runs use **Classification workers**. Enter a number to use it for that source instead. For example, enter 5 on a SharePoint Online source whose service accounts SharePoint throttles, and leave the field empty on every other source. See [File Server classification settings](../../admin/discovery-and-classification/settings.md#file-server-classification-settings) and [SharePoint Online classification settings](../../admin/discovery-and-classification/settings.md#sharepoint-online-classification-settings).
 
 ## Audit Log
 
@@ -172,4 +172,4 @@ If the button is disabled and the panel shows **NAM listener certificate is not 
 
 ## When Changes Take Effect
 
-You don't need to restart anything. Services pick up new values within 5 minutes. File server scanning, SharePoint scanning, and Classification settings apply to Classification scans that start after the services pick up the new value; a running scan keeps the values it started with. Netwrix Activity Monitor settings apply to connections opened after the change; Activity Monitor agents already connected keep their current session.
+You don't need to restart anything. Services pick up new values within 5 minutes. File server scanning, SharePoint scanning, and Classification settings apply to classification runs that start after the services pick up the new value; a run already in progress keeps the values it started with. Netwrix Activity Monitor settings apply to connections opened after the change; Activity Monitor agents already connected keep their current session.

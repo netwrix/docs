@@ -1,6 +1,6 @@
 // Redirects for the Access Analyzer 26.1 docs.
 //
-// Two generations of old addresses map onto the current pages:
+// Three generations of old addresses map onto the current pages:
 // 1. The pre-reorganization 26.1 layout. The pages moved into the standard
 //    documentation zones (getting-started/, requirements/, configuration/,
 //    admin/, ...) and the version root kept its address. The product's
@@ -8,6 +8,9 @@
 //    until the webapp points at the new ones.
 // 2. The `2601` version folder that preceded 26.1. Older bookmarks and the
 //    help link of older product builds still point at those paths.
+// 3. The admin/scans pages, which became admin/discovery-and-classification
+//    when scans were replaced by each source's own discovery and
+//    classification. They sit in MOVED_PAGES.
 // Every old page maps somewhere, in its versioned and its unversioned form.
 
 const VERSION_PREFIX = '/docs/accessanalyzer/26_1';
@@ -37,10 +40,10 @@ const MOVED_PAGES = {
   'install/tls-certificate-requirements':            'requirements/tls-certificate-requirements',
   'key-concepts':                                    'getting-started/key-concepts',
   'known-limitations':                               'getting-started/known-limitations',
-  'scans':                                           'admin/scans',
-  'scans/scan-executions':                           'admin/scans/scan-executions',
-  'scans/scan-types':                                'admin/scans/scan-types',
-  'scans/schedules':                                 'admin/scans/schedules',
+  'scans':                                           'admin/discovery-and-classification',
+  'scans/scan-executions':                           'admin/discovery-and-classification/history',
+  'scans/scan-types':                                'admin/discovery-and-classification/settings',
+  'scans/schedules':                                 'admin/discovery-and-classification/schedule-and-freshness',
   'sensitive-data-patterns':                         'configuration/classifiers',
   'sensitive-data-patterns/built-in-patterns':       'configuration/classifiers',
   'sensitive-data-patterns/custom-patterns':         'configuration/classifiers/patterns',
@@ -71,6 +74,11 @@ const MOVED_PAGES = {
   'sources/smb-file-servers':                        'configuration/sources/smb-file-servers',
   'whats-new':                                       'release-notes',
   'guides/microsoft-365':                            'getting-started/guides/sharepoint-online',
+  // The Scans section, which became per-source discovery and classification.
+  'admin/scans':                                     'admin/discovery-and-classification',
+  'admin/scans/scan-executions':                     'admin/discovery-and-classification/history',
+  'admin/scans/scan-types':                          'admin/discovery-and-classification/settings',
+  'admin/scans/schedules':                           'admin/discovery-and-classification/schedule-and-freshness',
 };
 
 // Page of the old `2601` folder -> current path (no leading slash; '' is the version root).
@@ -133,8 +141,8 @@ const LEGACY_PAGES = {
   'configurations/service-accounts/client-id-certificate':   'configuration/service-accounts/client-id-certificate',
   'configurations/service-accounts/ssh-username-key':        'configuration/service-accounts/ssh-key',
   'configurations/source-groups/source-groups':              'configuration/sources/labels',
-  'configurations/source-groups/scans':                      'admin/scans',
-  'configurations/source-groups/scan-executions':            'admin/scans/scan-executions',
+  'configurations/source-groups/scans':                      'admin/discovery-and-classification',
+  'configurations/source-groups/scan-executions':            'admin/discovery-and-classification/history',
   'configurations/source-groups/scanners/overview':          'configuration/agents',
   'configurations/source-groups/scanners/requirements':      'configuration/agents',
   'configurations/source-groups/scanners/deploy-scanner':    'configuration/agents/deploy-agent',
@@ -147,7 +155,7 @@ const LEGACY_PAGES = {
 // Section index pages (index.md) are served with a trailing slash.
 const SECTION_INDEXES = new Set([
   'admin/dashboards-reports',
-  'admin/scans',
+  'admin/discovery-and-classification',
   'configuration/agents',
   'configuration/classifiers',
   'configuration/service-accounts',

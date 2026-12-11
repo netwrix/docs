@@ -4,7 +4,7 @@ description: Add a SharePoint Online source to scan the sites, documents, sharin
 sidebar_position: 4
 ---
 
-A **SharePoint Online** source points Access Analyzer at the SharePoint Online service of one Microsoft 365 tenant. Access scans crawl the tenant's site collections, including OneDrive personal sites, and record sites, lists, libraries, folders, documents, sharing settings, sharing links, permissions, and SharePoint groups. Classification scans open the documents and look for sensitive data patterns.
+A **SharePoint Online** source points Access Analyzer at the SharePoint Online service of one Microsoft 365 tenant. Discovery crawls the tenant's site collections, including OneDrive personal sites, and records sites, lists, libraries, folders, documents, sharing settings, sharing links, permissions, and SharePoint groups. Classification opens the documents and looks for sensitive data patterns.
 
 Authentication uses an app registration with a certificate rather than a client secret, so the setup has one extra step: you upload the service account's public certificate to the app registration in the Microsoft Entra admin center.
 
@@ -14,16 +14,16 @@ For an end-to-end walkthrough, see [Scan SharePoint Online](../../getting-starte
 
 ### App Registration
 
-In the Microsoft Entra admin center, register an application in the tenant that owns the SharePoint Online sites. The scan uses the OAuth 2.0 client credentials flow, so no user signs in. On the app registration:
+In the Microsoft Entra admin center, register an application in the tenant that owns the SharePoint Online sites. Access Analyzer uses the OAuth 2.0 client credentials flow, so no user signs in. On the app registration:
 
 1. Copy the **Application (client) ID** and the **Directory (tenant) ID** from **Overview**.
 2. Under **API permissions**, add the following application permissions:
 
    | API | Permission | Description |
    |---|---|---|
-   | Microsoft Graph | `Sites.Read.All` | Read items in all site collections; scans use it to find the tenant's root site and list every site collection |
-   | Microsoft Graph | `Directory.Read.All` | Read directory data; scans use it to read the guest access setting for Microsoft 365 groups and to check whether a group-connected site belongs to a team in Microsoft Teams |
-   | SharePoint | `Sites.FullControl.All` | Full control of all site collections; SharePoint Online has no read-only application permission that includes permission entries, so scans need this permission to read the tenant's sharing settings and the permissions on every site collection |
+   | Microsoft Graph | `Sites.Read.All` | Read items in all site collections; discovery uses it to find the tenant's root site and list every site collection |
+   | Microsoft Graph | `Directory.Read.All` | Read directory data; discovery uses it to read the guest access setting for Microsoft 365 groups and to check whether a group-connected site belongs to a team in Microsoft Teams |
+   | SharePoint | `Sites.FullControl.All` | Full control of all site collections; SharePoint Online has no read-only application permission that includes permission entries, so discovery needs this permission to read the tenant's sharing settings and the permissions on every site collection |
 
 3. Grant admin consent for the tenant.
 4. Leave **Certificates & secrets** for later: you upload the certificate after creating the service account in Access Analyzer.
@@ -34,7 +34,7 @@ Registering the application and granting admin consent requires a user account w
 
 ### Service Account
 
-SharePoint Online sources use a [Client ID and certificate](../service-accounts/client-id-certificate.md) service account. It carries the **Client (application) ID**, the **Tenant ID**, and a certificate. The tenant ID belongs to the service account, not the source; the source records only the SharePoint domain and the cloud. Under **Certificate**, choose one of two options:
+SharePoint Online sources use a [Client ID and certificate](../service-accounts/client-id-certificate.md) service account, or several; see [Several service accounts](#several-service-accounts). It carries the **Client (application) ID**, the **Tenant ID**, and a certificate. The tenant ID belongs to the service account, not the source; the source records only the SharePoint domain and the cloud. Under **Certificate**, choose one of two options:
 
 - **Generate for me** (default). Access Analyzer generates a self-signed RSA-2048 certificate, valid for one year, when you save the account. Click **Download certificate (.pem)** on the confirmation step.
 - **Upload my own**. Provide a single `.pem` file, up to 1 MB, containing the certificate and its unencrypted private key. Access Analyzer doesn't accept `.pfx` files or password-protected keys.
@@ -45,15 +45,21 @@ After you save the account, upload the public certificate to the app registratio
 2. Go to **Certificates & secrets**.
 3. Upload the public certificate.
 
-Scans can't authenticate until the certificate is on the app registration. Repeat the upload whenever you regenerate or replace the certificate.
+Discovery and classification can't authenticate until the certificate is on the app registration. Repeat the upload whenever you regenerate or replace the certificate.
 
-### Entra ID Sync for Names and Group Members
+#### Several Service Accounts
 
-Access scans record a Microsoft Entra ID user or group that holds a permission by its object ID only. They don't read the account's name or a group's members. That information comes from an [Entra ID](entra-id.md) source for the same tenant: after a SharePoint Online scan, the **Refresh CDM report tables** step rebuilds the reports and expands Entra ID groups using the memberships the most recent Entra ID sync recorded. CDM stands for common data model, the shared format Access Analyzer stores every source's data in. Without one, the reports can't show names for Entra ID users and groups or expand Entra ID group membership. Add an Entra ID source for the tenant and sync it before your first SharePoint Online scan.
+A SharePoint Online source takes up to 16 service accounts under **Service accounts**, all of the Client ID and certificate type and all for app registrations in the same tenant. Each app registration has its own SharePoint request budget, and requests rotate across the accounts, so more accounts let the source run more workers before SharePoint throttles it. Set up each additional app registration and service account the same way as the first. With 3 workers per account, up to 8 accounts is the safe maximum on a tenant with up to 1,000 licenses; beyond 8, runs get no faster and SharePoint returns steady server-busy (503) errors. Larger tenants have higher limits.
+
+If SharePoint rejects one account's credentials during a run, the run continues with the other accounts.
+
+### Entra ID Source for Names and Group Members
+
+Discovery records a Microsoft Entra ID user or group that holds a permission by its object ID only. It doesn't read the account's name or a group's members. That information comes from an [Entra ID](entra-id.md) source for the same tenant: the report refresh at the end of each SharePoint Online discovery run expands Entra ID groups using the memberships that the most recent discovery of the Entra ID source collected. Without one, the reports can't show names for Entra ID users and groups or expand Entra ID group membership. Add an Entra ID source for the tenant, and let its first discovery run complete before you add the SharePoint Online source.
 
 ### Network
 
-The agent that runs the scan needs outbound HTTPS access to Microsoft's sign-in service, to Microsoft Graph, and to three SharePoint hosts of the tenant: the one you enter in **SharePoint domain**, its OneDrive counterpart, and its SharePoint admin counterpart, for example `contoso.sharepoint.com`, `contoso-my.sharepoint.com`, and `contoso-admin.sharepoint.com`. The admin host serves the tenant's sharing settings and site collection properties.
+The agent that runs the source's discovery and classification needs outbound HTTPS access to Microsoft's sign-in service, to Microsoft Graph, and to three SharePoint hosts of the tenant: the one you enter in **SharePoint domain**, its OneDrive counterpart, and its SharePoint admin counterpart, for example `contoso.sharepoint.com`, `contoso-my.sharepoint.com`, and `contoso-admin.sharepoint.com`. The admin host serves the tenant's sharing settings and site collection properties.
 
 The sign-in and Graph hosts depend on the **Azure cloud** you select:
 
@@ -64,35 +70,43 @@ The sign-in and Graph hosts depend on the **Azure cloud** you select:
 | **Azure Government (DoD)** | `login.microsoftonline.us` | `dod-graph.microsoft.us` | `sharepoint-mil.us` |
 | **Azure China (21Vianet)** | `login.chinacloudapi.cn` | `microsoftgraph.chinacloudapi.cn` | `sharepoint.cn` |
 
-You choose the agent in the scan's **Agent** field; see [Agents](../agents/index.md).
+Any agent can run the source's discovery and classification unless you pin the source to an agent label in the **Agent** field of the **Connection** step. Pin a label only when some agents can't reach these hosts; see [Agent](../../admin/discovery-and-classification/settings.md#agent).
 
 ## Add a SharePoint Online Source
 
-1. Go to **Configuration > Sources**.
-2. Click **Add source**.
+1. Go to **Discovery > Sources**.
+2. Click **Add source**. The **Add source** page opens on its **Connection** step.
 3. In **Source type**, select **SharePoint Online**.
 4. Under **Details**, enter a **Name**.
 5. Add a **Description** and **Labels** if you want them; see [Labels](labels.md).
 6. Under **Connection**, enter the **SharePoint domain**.
 7. If the tenant isn't in the commercial cloud, change **Azure cloud**.
-8. Under **Access**, select the service account you created.
-9. Click **Test connection** and wait for **Connection successful**.
-10. Click **Add source**.
+8. Under **Access**, in **Service accounts**, select the service account you created, and any more accounts for the same tenant; see [Several service accounts](#several-service-accounts).
+9. If the step shows **Agent**, keep **Any agent** unless only some agents can reach the tenant.
+10. Click **Test connection** and wait for **Connection successful**.
+11. Click **Next**, and review the URL scope and worker settings on the **Discovery** step; see [Discovery](#discovery).
+12. Click **Next**, and choose the classifiers and settings on the **Classification** step; see [Classification](#classification).
+13. Click **Next**. On the **Schedule** step, keep **Enable automatic discovery** and **Enable automatic classification** on so that the source keeps collecting, and set **Refresh at least every**; see [Schedule and data freshness](../../admin/discovery-and-classification/schedule-and-freshness.md).
+14. Click **Add source**.
 
-![Add source dialog with SharePoint Online selected](/images/accessanalyzer/26.1/sources/add-sharepoint-online.webp)
+For example, for the tenant whose root site is `https://contoso.sharepoint.com`, enter `Contoso SharePoint` as the **Name** and `contoso.sharepoint.com` as the **SharePoint domain**, leave **Azure cloud** at **Azure (Commercial)**, and select the service account that holds the certificate of the Contoso app registration.
+
+![Connection step of the Add source page with SharePoint Online selected](/images/accessanalyzer/26.1/sources/add-sharepoint-online.webp)
 
 The **Connection** fields:
 
 | Field | Required | What to enter | Default |
 |---|---|---|---|
-| **SharePoint domain** | Yes | The host of the tenant's root SharePoint site, for example `contoso.sharepoint.com`. Enter the root host, not the OneDrive (`-my`) or admin (`-admin`) host. It must belong to the tenant of the service account's app registration. | None |
+| **SharePoint domain** | Yes | The host of the tenant's root SharePoint site, for example `contoso.sharepoint.com`. Enter the root host, not the OneDrive (`-my`) or admin (`-admin`) host. It must belong to the tenant of the service accounts' app registrations. | None |
 | **Azure cloud** | No | The Azure cloud environment that hosts the tenant: **Azure (Commercial)**, **Azure Government (GCC)**, **Azure Government (GCC High)**, **Azure Government (DoD)**, or **Azure China (21Vianet)**. | Azure (Commercial) |
 
-Changing **SharePoint domain** on an existing source shows the warning **Existing scan data won't follow this change**: data already collected stays with the old domain. To rename the source, change **Name** instead.
+With **Enable automatic discovery** on, the new source needs no further action: its first discovery run is queued when you click **Add source**. With **Enable automatic classification** on, classification follows once a discovery run of the source has ended without failing.
+
+Changing **SharePoint domain** on an existing source shows the warning **Data collected so far won't follow this change**: data already collected stays with the old domain. To rename the source, change **Name** instead.
 
 ## Test Connection
 
-**Test connection** signs in to the tenant with the service account's client ID and certificate. The button becomes available after you enter a **SharePoint domain** and select a service account. The test runs these checks in order and stops at the first one that fails:
+**Test connection** signs in to the tenant with each service account's client ID and certificate. The button becomes available after you enter a **SharePoint domain** and select a service account. With several service accounts, the test checks every account, even after one fails, and fails when an account belongs to a different tenant than the others; the reason names each account that failed. For each account, the test runs these checks in order and stops at the first one that fails:
 
 <!-- vale off -->
 | Check | Message when it fails |
@@ -108,20 +122,20 @@ The permissions check also accepts a broader permission in place of each one: `D
 
 Success shows the message **Connection successful**. Failure shows an alert titled **Connection failed** with the reason. When signing in fails, the reason starts with **Authentication failed:** and includes the error from the Microsoft identity platform.
 
-## Access Scans
+## Discovery
 
-Access scans crawl everything within the scope you set on the scan, on every run; there is no differential mode for this source type. [Collected attributes](#collected-attributes) lists every value they store.
+Discovery collects everything within the URL scope you set on the source's **Discovery** step. With **Differential scan** on, the default, a run after the first collects only what changed since the last successful run, read from the SharePoint change log: new, changed, moved, and deleted objects, and every permission, group membership, and sharing link change. Discovery runs in full the first time, when its scope settings change, when the last successful run is more than 50 days old (SharePoint keeps about 60 days of changes), and when its saved state is missing. A site collection it hasn't collected before is collected in full. Turn **Differential scan** off to collect everything on every run. [Collected attributes](#collected-attributes) lists every value discovery stores.
 
-Access scans skip some content on every run, whatever the scope:
+Discovery skips some content on every run, whatever the scope:
 
-- Archived site collections, the content type hub, and the root site of the OneDrive host. For the SharePoint admin site collection, the scan records the site collection and its permissions but not its contents.
-- The permissions and contents of a site collection locked with **No access**. The scan records the site collection itself, with its URL, type, lock state, and sharing settings, so reports can show that it exists and is locked.
+- Archived site collections, the content type hub, and the root site of the OneDrive host. For the SharePoint admin site collection, discovery records the site collection and its permissions but not its contents.
+- The permissions and contents of a site collection locked with **No access**. Discovery records the site collection itself, with its URL, type, lock state, and sharing settings, so reports can show that it exists and is locked.
 - Lists and libraries with no items, the hidden **Sharing Links** list, and system lists and libraries such as **Site Pages**, **Site Assets**, **Style Library**, **Preservation Hold Library**, and anything under `_catalogs` or `_layouts`.
 
 <details>
 <summary>Built-in exclusion patterns for sites, lists, folders, and documents</summary>
 
-The scan skips every object whose URL matches one of these patterns. The `*` wildcard matches any run of characters.
+Discovery skips every object whose URL matches one of these patterns, whatever **Include hidden items** is set to. The `*` wildcard matches any run of characters.
 
 - `*/_catalogs*`
 - `*/_layouts*`
@@ -146,44 +160,56 @@ The scan skips every object whose URL matches one of these patterns. The `*` wil
 
 </details>
 
-The scan's options control the scope:
+While **Include hidden items** is off, the default, discovery also leaves out what SharePoint hides or uses to run its sites, so the results show user content and real exposure. It skips system site collections such as the search center and the app catalog. From the following content, it records only the items whose permissions differ from their list's and the items that carry a sharing link:
 
-| Option | Default | Effect |
+- Hidden lists and system lists
+- Page and template files, such as `.aspx` and `.master` files
+- Rows of lists other than document libraries
+
+**Include hidden object URLs** collects specific hidden items in full, such as one hidden list, without turning on **Include hidden items**.
+
+The source's discovery settings control the scope:
+
+| Setting | Default | Effect |
 |---|---|---|
-| **Workers** | 3, or 24 with service prioritization | Concurrent workers, from 1 to 64. Each worker sends its own SharePoint requests. Keep 3 for an app registration with the regular SharePoint Online request limits. When the app registration has [service prioritization in SharePoint](https://learn.microsoft.com/en-us/sharepoint/sharepoint-prioritization) enabled, set **Workers** to 24 yourself, because the form always fills in 3. |
-| **Include site collections** | **Scan all URLs** | Select **Include specific site collections** and enter exact site collection URLs, such as `https://contoso.sharepoint.com/sites/marketing`, to scan only those. The form doesn't accept wildcards here. Matching ignores case and a trailing slash. |
-| **Exclude site collections** | Empty | Site collections to skip. Supports the `*` wildcard. |
-| **Exclude URLs** | Empty | URL patterns for subsites, lists, libraries, folders, documents, and list items to skip within the scanned site collections. Supports the `*` wildcard. A pattern matches the whole URL, ignoring case, so a pattern without a wildcard matches only the object at exactly that URL. To skip a library or folder and everything in it, end the pattern with `/*`, for example `https://contoso.sharepoint.com/sites/hr/Shared Documents/*`. |
-| **Collect OneDrive** | On | Include OneDrive personal sites when **Include site collections** is set to **Scan all URLs**. When you list specific site collections, the scan covers exactly those, including any OneDrive URL you list, and this option has no effect. |
+| **Workers** | 3 | Concurrent workers, from 1 to 32. Each worker sends its own SharePoint requests. The best value is 3 times the number of service accounts the source uses, because each service account has its own SharePoint request budget. Give a service account whose app registration has [service prioritization in SharePoint](https://learn.microsoft.com/en-us/sharepoint/sharepoint-prioritization) 24 workers. |
+| **Differential scan** | On | Collects only what changed since the last successful run, read from the SharePoint change log. Turn it off to collect everything on every run. |
+| **Include site collections** | **Include all site collections** | Under **URL scope**. Select **Include specific site collections** and enter exact site collection URLs, such as `https://contoso.sharepoint.com/sites/marketing`, to collect only those. Wildcards aren't accepted here. Matching ignores case and a trailing slash. |
+| **Exclude site collections** | Empty | Site collections to skip. Supports the `*` wildcard, for example `*.sharepoint.com/sites/archive`. |
+| **Exclude URLs** | Empty | URL patterns for subsites, lists, libraries, folders, documents, and list items to skip within the collected site collections. Supports the `*` wildcard. A pattern matches the whole URL, ignoring case, so a pattern without a wildcard matches only the object at exactly that URL. To skip a library or folder and everything in it, end the pattern with `/*`, for example `https://contoso.sharepoint.com/sites/hr/Shared Documents/*`. |
+| **Collect OneDrive** | On | Includes OneDrive personal sites while **Include site collections** is set to **Include all site collections**. When you list specific site collections, discovery covers exactly those, including any OneDrive URL you list, and this setting has no effect. |
+| **Include hidden items** | Off | Also collects what SharePoint hides or uses to run its sites, such as system site collections, hidden lists, system lists, and page and template files. |
+| **Include hidden object URLs** | Empty | URL patterns of hidden items to collect in full even while **Include hidden items** is off, such as one hidden list or system site collection. Supports the `*` wildcard. A pattern also covers everything under the URL it names. |
 
-Exclude rules take precedence over include rules: the scan skips a site collection that matches both.
+Exclude rules take precedence over include rules: discovery skips a site collection that matches both. Every setting except **Workers** and **Differential scan** changes what discovery collects, so while automatic discovery is on, saving a change to one restarts a run in progress. [SharePoint Online discovery settings](../../admin/discovery-and-classification/settings.md#sharepoint-online-discovery-settings) lists the same settings with the other source types'.
 
-More workers finish sooner but use up the app's SharePoint request budget faster. When SharePoint or Microsoft Graph throttles a request, every worker pauses for the time the service asks for, or for an increasing delay when it doesn't say. Access Analyzer retries a request that fails with a temporary server error after an increasing delay, up to six attempts in total. Beyond 3, or 24 with service prioritization, raise **Workers** only while scans run without throttling.
+More workers finish sooner but use up each service account's SharePoint request budget faster. When SharePoint or Microsoft Graph throttles a request, the service account that sent it pauses for the time the service asks for, or for an increasing delay when it doesn't say. With one service account, every worker pauses; with several, the request moves to another service account that isn't paused. Access Analyzer retries a request that fails with a temporary server error after an increasing delay, up to six attempts in total. Beyond 3 workers for each service account, or 24 for one with service prioritization, raise **Workers** only while discovery runs without throttling.
 
 Service prioritization in SharePoint is a Microsoft 365 pay-as-you-go service that raises an app's SharePoint resource limits to between 2 and 10 times the regular limits, so SharePoint throttles the app after every other app in the tenant. A SharePoint Administrator or Global Administrator enables it for the app registration's **Application (client) ID**, in the Microsoft 365 admin center or with SharePoint Online PowerShell, after connecting a billing policy backed by an Azure subscription. Microsoft bills the app's requests above the regular limits. Access Analyzer doesn't detect whether an app is prioritized, so set **Workers** yourself. See [Service prioritization in SharePoint](https://learn.microsoft.com/en-us/sharepoint/sharepoint-prioritization) for the prerequisites, pricing, and setup steps.
 
-See [Scan types](../../admin/scans/scan-types.md) for how these options appear when you create a scan.
+## Classification
 
-## Sensitive Data Scans
+Classification reads the contents of the documents that discovery found and runs the [classifiers](../classifiers/index.md) chosen on the source's **Classification** step against them. It starts only after a discovery run of the source has ended without failing; on a new source, the first classification run follows the first discovery run. Its settings narrow which documents it reads:
 
-Classification scans read the contents of the documents an Access scan found and run the [classifiers](../classifiers/index.md) the scan selects against them. Their options narrow which documents they read:
-
-| Option | Default | Effect |
+| Setting | Default | Effect |
 |---|---|---|
-| **Include site collections** | Empty (all) | Site collection URLs whose documents to read. Supports the `*` wildcard. A pattern can name the site collection itself or the documents under it. |
-| **Exclude site collections** | Empty | Site collections whose documents to skip. Supports the `*` wildcard and matches the same way as **Include site collections**. |
-| **Exclude object URLs** | Empty | Document URL patterns to skip. Supports the `*` wildcard; a pattern without a wildcard matches only the document at exactly that URL. |
-| **Differential scan** | Off | Read only documents whose content changed since this scan last classified them. Access Analyzer compares the content hash that SharePoint keeps for each file. |
+| **Workers** | Empty | Documents downloaded and classified at once, from 1 to 50. Leave it empty to use **Classification workers** on the **Classification** card of **Settings > Application**. More workers can finish sooner but draw more on each service account's SharePoint request budget, so SharePoint may throttle the run. |
+| **Include site collections** | **Include all site collections** | Under **URL scope**. Select **Include specific site collections** and enter exact site collection URLs to classify only their documents. Wildcards aren't accepted here. |
+| **Exclude site collections** | Empty | Site collections whose documents to skip. Supports the `*` wildcard. |
+| **Exclude URLs** | Empty | URL patterns for sites, lists, folders, and documents to skip. Supports the `*` wildcard; a pattern without a wildcard matches only the object at exactly that URL. |
+| **Differential scan** | On | Reads only documents whose content changed since classification last read them. Access Analyzer compares the content hash that SharePoint keeps for each file. |
 
-The scan skips empty documents, and the **SharePoint scanning** card in [Application settings](../settings/application.md#file-server-scanning-and-sharepoint-scanning) decides which other documents it reads. It skips documents larger than **Maximum file size (MB)** (10 MB by default). While **Use include list** is on, the default, it reads only documents whose extension is on **Include list**; with the switch off, or with an empty include list, it skips documents whose extension is on **Exclude list**. When the tenant throttles requests, the scan backs off and retries.
+With **Differential scan** on, the first classification run of a source still reads every qualifying document, because classification hasn't read anything yet. Later runs read only what changed. See [SharePoint Online classification settings](../../admin/discovery-and-classification/settings.md#sharepoint-online-classification-settings) for how these settings appear on the step.
+
+Classification skips empty documents, and the **SharePoint scanning** card in [Application settings](../settings/application.md#file-server-scanning-and-sharepoint-scanning) decides which other documents it reads. It skips documents larger than **Maximum file size (MB)** (10 MB by default). While **Use include list** is on, the default, it reads only documents whose extension is on **Include list**; with the switch off, or with an empty include list, it skips documents whose extension is on **Exclude list**. When the tenant throttles requests, classification backs off and retries.
 
 The collected data drives the [Data security dashboard](../../admin/dashboards-reports/dashboards/data-security.md) and the SharePoint [Data reports](../../admin/dashboards-reports/reports/data.md).
 
 ## Collected Attributes
 
-This section is a reference list of what an Access scan reads from SharePoint Online and stores. The **Attribute** column shows the name Access Analyzer stores the value under, and **Source** shows the SharePoint or Microsoft Graph property it comes from. Dates are in Coordinated Universal Time (UTC), and a date is empty when SharePoint reports none or reports a value before 1900 or after 2299.
+This section is a reference list of what discovery reads from SharePoint Online and stores. The **Attribute** column shows the name Access Analyzer stores the value under, and **Source** shows the SharePoint or Microsoft Graph property it comes from. Dates are in Coordinated Universal Time (UTC), and a date is empty when SharePoint reports none or reports a value before 1900 or after 2299.
 
-Each record also carries identifiers, links to its parent object, path segments, and timestamps that Access Analyzer uses to track the object across scans and rebuild its URL; they aren't listed.
+Each record also carries identifiers, links to its parent object, path segments, and timestamps that Access Analyzer uses to track the object across runs and rebuild its URL; they aren't listed.
 
 ### Tenant
 
@@ -217,7 +243,7 @@ One record per site collection in scope. Sharing and script settings come from t
 | `spoWebId` | `Web.Id` | ID of the site collection's root site, a GUID. |
 | `spoCollectionType` | Derived from Graph `isPersonalSite`, the URL, and the Microsoft 365 group | Kind of site collection: `Personal` for a OneDrive personal site, `Team` for a site connected to a team in Microsoft Teams, `Admin` for the SharePoint admin site, or `Default` for every other site, including communication sites and group-connected sites without a team. |
 | `externalSharingPolicy` | `SharingCapability` (site properties) | External sharing level of this site collection, with the same values as the tenant's `spoSharingCapabilities`. |
-| `accessBlocked` | `LockState` (site properties) | `true` when the site collection is locked with **No access**. The scan records such a site collection without its permissions or contents. |
+| `accessBlocked` | `LockState` (site properties) | `true` when the site collection is locked with **No access**. Discovery records such a site collection without its permissions or contents. |
 | `writesBlocked` | `Site.ReadOnly`, or the **No access** lock | `true` when the site collection is read-only, including when it's locked with **No access**. |
 | `spoLockStatus` | Derived from `Site.ReadOnly` and `LockState` (site properties) | Lock state of the site collection: `NoLocked`, `ReadOnly` when it's read-only, `AddContentPrevented` when it's locked against new content (`NoAdditions`), or `NoAccess` when it's locked with **No access**. |
 | `spoDenyAddAndCustomizePages` | `DenyAddAndCustomizePages` | Custom script setting: `Enabled` means users can't add custom scripts, `Disabled` means they can, and `Unknown` means SharePoint didn't report it. |
@@ -253,7 +279,7 @@ One record per list or library that holds at least one item. Access Analyzer rec
 
 ### Folders, Documents, and List Items
 
-One record per item in a scanned list or library. Access Analyzer classifies each item by the name of its content type: a document when the name is `Document`, `Documento`, `Dokument`, `Asset Portal Document`, or `Know-How Collection`, a folder when it's `Folder`, `Cartella`, or `Ordner`, and a list item otherwise.
+One record per item in a collected list or library. Access Analyzer classifies each item by the name of its content type: a document when the name is `Document`, `Documento`, `Dokument`, `Asset Portal Document`, or `Know-How Collection`, a folder when it's `Folder`, `Cartella`, or `Ordner`, and a list item otherwise.
 
 | Attribute | Source | Description |
 |---|---|---|
@@ -261,7 +287,7 @@ One record per item in a scanned list or library. Access Analyzer classifies eac
 | `sourceSystemId` | Derived from `FileRef` | Full URL of the item. |
 | `createdDate` | `Created` | When the file, folder, or list item was created in SharePoint. |
 | `modifiedDate` | `Modified` | When the file, folder, or list item was last changed. |
-| `spoDocumentId` | `UniqueId` | Unique ID of a document, a GUID. Classification scans use it to download the file. Folders and list items don't carry it. |
+| `spoDocumentId` | `UniqueId` | Unique ID of a document, a GUID. Classification uses it to download the file. Folders and list items don't carry it. |
 
 ### Permission Sets and Sharing Links
 
@@ -302,7 +328,7 @@ One record per principal on each permission set. For a role assignment set, a pr
 
 ### Principals
 
-Access scans record SharePoint groups, claim-based groups such as **Everyone**, and users that Entra ID doesn't manage, such as guests invited by email. Entra ID users and groups appear in permissions and memberships by object ID only; an [Entra ID](entra-id.md) source records their details.
+Discovery records SharePoint groups, claim-based groups such as **Everyone**, and users that Entra ID doesn't manage, such as guests invited by email. Entra ID users and groups appear in permissions and memberships by object ID only; an [Entra ID](entra-id.md) source records their details.
 
 | Attribute | Source | Description |
 |---|---|---|
@@ -326,6 +352,6 @@ One record per member of each SharePoint group, and per site collection administ
 | `memberId` | `Group.Users`, or `IsSiteAdmin` site users | The member: an Entra ID user or group (by object ID) or a user that Entra ID doesn't manage. |
 | `memberSet` | Derived from the member's login name | `Owners` when the member is the owners of a Microsoft 365 group, otherwise `Members`. |
 
-### Sensitive Data Scan Attributes
+### Classification Attributes
 
-Classification scans locate each document by the `spoDocumentId` and URL the Access scan stored. For each document they read, they also record SharePoint's content hash for the file (`vti_streamhash`), which a **Differential scan** compares to tell whether the document changed.
+Classification locates each document by the `spoDocumentId` and URL that discovery stored. For each document it reads, it also records SharePoint's content hash for the file (`vti_streamhash`), which classification compares while **Differential scan** is on to tell whether the document changed.

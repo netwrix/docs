@@ -1,9 +1,9 @@
 ---
 title: Classifiers
-description: How Access Analyzer uses classifiers, patterns, lists, and checksums to find sensitive data during Classification scans, and where you manage them.
+description: How Access Analyzer uses classifiers, patterns, lists, and checksums to find sensitive data during classification, and where you manage them.
 ---
 
-A classifier decides whether a file holds one kind of sensitive data, such as credit card numbers, a national ID, or your own employee badge numbers, and how severe the finding is. When a Classification scan reads a file, it extracts the text and runs every classifier the scan selects against it. Each classifier that fires records a finding on the file with a severity of **Critical**, **High**, **Medium**, or **Low**.
+A classifier decides whether a file holds one kind of sensitive data, such as credit card numbers, a national ID, or your own employee badge numbers, and how severe the finding is. When classification reads a file, it extracts the text and runs every classifier the source selects against it. Each classifier that fires records a finding on the file with a severity of **Critical**, **High**, **Medium**, or **Low**.
 
 A classifier is built from smaller parts, all managed on the Classifiers page:
 
@@ -53,7 +53,7 @@ The table has these columns:
 | **Type** | **Built-in** for classifiers that ship with the product, **Your copy** for an edited copy of a built-in, or **Custom**. |
 | **Regulations** | Up to three regulations the classifier supports, then a **+N** chip for the rest. |
 | **Labels** | Key and value labels you attached to the classifier. |
-| **Published** | A switch that controls whether scans can run the classifier. |
+| **Published** | A switch that controls whether classification can run the classifier. |
 | **Actions** | The row menu. See [Row actions](#row-actions). |
 
 The per-country IBAN (International Bank Account Number) classifiers share one row, **Bank account numbers (IBAN)**, and its **Published** switch shows on only when every country's classifier is published.
@@ -69,51 +69,52 @@ Select rows to apply **Edit labels** to several classifiers at once.
 
 ![Actions menu for a built-in classifier with Open, Edit a copy, and Edit labels](/images/accessanalyzer/26.1/classifiers/classifier-actions.webp)
 
-**Try it** tests a saved classifier on sample text; see [Test a classifier](build-a-classifier.md#test-a-classifier). It stays unavailable for about two minutes after a save, until scans can run the new version. **Export** downloads the classifier as a JSON file that **Import** on another installation accepts. An import file can be up to 2 MB and hold up to 50 classifiers.
+**Try it** tests a saved classifier on sample text; see [Test a classifier](build-a-classifier.md#test-a-classifier). It stays unavailable for about two minutes after a save, until classification can run the new version. **Export** downloads the classifier as a JSON file that **Import** on another installation accepts. An import file can be up to 2 MB and hold up to 50 classifiers.
 
-When you delete a classifier, scans stop running it from their next run. Findings it already recorded stay, and a warning lists the scans that used it.
+When you delete a classifier, classification stops running it from the next run. Findings it already recorded stay. A warning names the sources that pick the classifier by name or by label, such as "1 source stops classifying with it from the next run: Finance file server.", and adds "Classification of a source left with no classifiers fails until you choose one."
 
 ## Published and unpublished classifiers
 
-Only published classifiers are offered to scans, and only published classifiers run. A classifier you build is published when you save it, so there's no separate publish step. Turn a classifier's **Published** switch off to stop scans from running it without deleting it, for example while you rework a custom classifier, or when a built-in classifier finds data your organization doesn't track. The switch saves as soon as you change it, and a message confirms it: **`<name>` is published** or **`<name>` is unpublished**. When unpublishing affects scans, a warning names the scans that stop running the classifier from their next run.
+Only published classifiers are offered on a source's **Classification** step, and only published classifiers run. A classifier you build is published when you save it, so there's no separate publish step. Turn a classifier's **Published** switch off to stop classification from running it without deleting it, for example while you rework a custom classifier, or when a built-in classifier finds data your organization doesn't track. The switch saves as soon as you change it, and a message confirms it: **`<name>` is published** or **`<name>` is unpublished**. When unpublishing affects sources that pick the classifier by name or by label, a warning names the sources, which stop running the classifier from their next run.
 
-A scan that selects classifiers by label picks up any classifier you publish later that carries those labels, and drops any classifier you unpublish. A scan that lists specific classifiers runs only the ones in its list. See [How a scan picks its classifiers](#how-a-scan-picks-its-classifiers).
+A source set to **All published classifiers** picks up any classifier you publish later, and a source set to **Classifiers matching labels** picks up one that carries its labels. Both drop any classifier you unpublish. A source set to **Specific classifiers** runs only the ones in its list. See [How a source picks its classifiers](#how-a-source-picks-its-classifiers).
 
 ## Built-in and custom classifiers
 
 The rules of a built-in classifier are read-only. When you open one, a banner reads "This classifier ships with the product, so its rules are read-only". With Microsoft Information Protection (MIP) labeling on, you can still choose the MIP label each severity of a built-in classifier applies; see [Apply labels with classifiers](../mip-labels/apply-labels-with-classifiers.md#built-in-classifiers).
 
-To change a built-in classifier, open its **Actions** menu and click **Edit a copy**, or click **Edit a copy** in the builder. Access Analyzer creates a copy with the same rules, marked **Your copy**, and a message confirms that the copy now runs in place of the built-in classifier. Scans that select the built-in classifier run your copy instead, with no change to the scans. To go back to the shipped version, click **Restore the built-in** in the copy's **Actions** menu; this deletes your copy.
+To change a built-in classifier, open its **Actions** menu and click **Edit a copy**, or click **Edit a copy** in the builder. Access Analyzer creates a copy with the same rules, marked **Your copy**, and a message confirms that the copy now runs in place of the built-in classifier. Sources that select the built-in classifier run your copy instead, with no change to the sources. To go back to the shipped version, click **Restore the built-in** in the copy's **Actions** menu; this deletes your copy.
 
 Custom classifiers are yours to create, test, edit, and delete. See [Build a classifier](build-a-classifier.md).
 
-## How a scan picks its classifiers
+## How a source picks its classifiers
 
-A Classification scan chooses its classifiers on the **Classifiers** step of the **Create scan** wizard, under **Which classifiers should this scan run?**:
+Each File Server and SharePoint Online source chooses its classifiers on the **Classification** step of the source page, under **Classifiers**:
 
-- **Specific classifiers** runs exactly the classifiers you select. The list stays fixed until you edit the scan.
-- **Classifiers matching labels** runs every published classifier that has all of the labels you pick. Access Analyzer evaluates the labels each time the scan runs, so a classifier you label or publish later runs automatically.
+- **All published classifiers**, the default for a new source, runs every published classifier, including ones published later.
+- **Specific classifiers** runs exactly the classifiers you select. The list stays fixed until you edit the source.
+- **Classifiers matching labels** runs every published classifier that has all of the labels you enter under **Classifier labels**. Access Analyzer evaluates the labels each time a run starts, so a classifier you label or publish later runs automatically.
 
-![Create scan wizard on the Classifiers step with Specific classifiers selected](/images/accessanalyzer/26.1/classifiers/scan-classifiers.webp)
+![Classification step of the Add source page with the three classifier choices and the File Server classification settings](/images/accessanalyzer/26.1/discovery/classification-step.webp)
 
-There is no default set: every Classification scan names its classifiers, either directly or by label. The step lists only published classifiers. Use **Search classifiers** and the regulation filter to narrow the list. With **Classifiers matching labels**, the step shows how many classifiers match today; you can save a scan whose labels match nothing yet, and it runs whatever published classifiers match when it starts. For the other wizard steps, see [Scans](../../admin/scans/index.md).
+The step lists only published classifiers. With **Specific classifiers**, use **Search classifiers…** and the regulation filter to narrow the list. With **Classifiers matching labels**, the step lists the classifiers that match today; you can save labels that match nothing yet, and a run uses whatever published classifiers match when it starts. For the other settings on the step, see [Discovery and classification settings](../../admin/discovery-and-classification/settings.md#classifiers).
 
 :::note
-Access Analyzer converts pattern groups from earlier versions into classifiers automatically. Each group becomes a custom classifier with the group's name, the group's patterns get a `group=<name>` label, and scans that selected the group run the new classifier.
+Access Analyzer converts pattern groups from earlier versions into classifiers automatically. Each group becomes a custom classifier with the group's name, the group's patterns get a `group=<name>` label, and a source whose classification selected the group runs the new classifier.
 :::
 
-## What a scan classifies
+## What classification reads {#what-a-scan-classifies}
 
-A Classification scan extracts text from Excel workbooks, Word documents, Portable Document Format (PDF) files, plain text files, images, and scanned PDFs. It can't read encrypted Office documents.
+Classification extracts text from Excel workbooks, Word documents, Portable Document Format (PDF) files, plain text files, images, and scanned PDFs. It can't read encrypted Office documents.
 
-The scan skips files above the size limit. The default limit is 10 MB for both File Server and SharePoint Online sources, adjustable between 1 and 100 MB. Each source type also has an include list of file types to classify, used by default, and an exclude list of media, binaries, fonts, and similar files, used when the include list is off or empty. These settings are on the **File server scanning** and **SharePoint scanning** cards of [Application settings](../settings/application.md#file-server-scanning-and-sharepoint-scanning).
+Classification skips files above the size limit. The default limit is 10 MB for both File Server and SharePoint Online sources, adjustable between 1 and 100 MB. Each source type also has an include list of file types to classify, used by default, and an exclude list of media, binaries, fonts, and similar files, used when the include list is off or empty. These settings are on the **File server scanning** and **SharePoint scanning** cards of [Application settings](../settings/application.md#file-server-scanning-and-sharepoint-scanning).
 
 ## Where findings appear
 
-Each execution of a Classification scan lists the files it read on its **Files** tab, with the outcome, severity, and classifiers for every file with findings. Each finding opens a decision view that explains how the classifier reached its verdict. See [Scan executions](../../admin/scans/scan-executions.md#files-tab).
+Each classification run lists the files it read on its **Files** tab, with the outcome, severity, and classifiers for every file with findings. Each finding opens a decision view that explains how the classifier reached its verdict. See [Files tab](../../admin/discovery-and-classification/history.md#files-tab).
 
 Findings never store the matched values. The decision view shows each match and up to 24 characters around it masked: digits appear as `#`, letters as `x`, and punctuation as `*`, so you can see the shape of the evidence without the data itself. Only the pattern's own fixed text, such as the `AKIA` prefix of an AWS access key, stays readable.
 
-When a classifier has a MIP label for the severity it found, Access Analyzer also applies that label to the file. The execution's **MIP labels** tab lists those files. See [MIP labels](../mip-labels/index.md).
+When a classifier has a MIP label for the severity it found, Access Analyzer also applies that label to the file. The run's **MIP labels** tab lists those files. See [MIP labels](../mip-labels/index.md).
 
 The **Sensitive Data Overview** reports and the [Data security dashboard](../../admin/dashboards-reports/dashboards/data-security.md) summarize findings across your sources. See [Dashboards and reports](../../admin/dashboards-reports/index.md).

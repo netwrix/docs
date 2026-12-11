@@ -7,7 +7,7 @@ sidebar_position: 4
 An SSH username/key account is a Linux username and an SSH private key.
 
 :::note
-Agent deployment doesn't use SSH accounts. You deploy an agent by running a command on the agent host, as [Deploy an agent](../agents/deploy-agent.md) describes. Scans never use SSH accounts either.
+Agent deployment doesn't use SSH accounts. You deploy an agent by running a command on the agent host, as [Deploy an agent](../agents/deploy-agent.md) describes. Discovery and classification never use SSH accounts either.
 :::
 
 ## Key Formats
@@ -30,7 +30,7 @@ Access Analyzer doesn't support passphrase-protected keys, and the form has no f
 4. In **Service account type**, select **SSH username/key**.
 5. In **SSH username**, enter the Linux username.
 6. In **SSH key**, paste the private key.
-7. Click **Add account**.
+7. Click **Add service account**.
 
 ![Add service account dialog with SSH username/key selected](/images/accessanalyzer/26.1/service-accounts/add-ssh-username-key.webp)
 

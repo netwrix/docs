@@ -64,6 +64,6 @@ The checksum builder describes a rule in three steps: clean up the value, add up
 
 The **Check it** panel shows **Passes** or the reason a value fails, with a table of each digit, its weight, the product, and the folded value, and the total and remainder underneath. For example, with weights `1, 2` from the last character, repeated, and the digits of each product added, `79927398713` totals 70, and 70 divided by 10 leaves nothing over, so it passes.
 
-**Create checksum** stays unavailable until the rule agrees with every example; until then, the builder reports how many examples disagree. When you save, the scan engine checks every example again and refuses the save if any disagrees, so a rule can't reach a scan until it behaves the way its examples say. A message confirms the save: **Checksum "`<name>`" created**.
+**Create checksum** stays unavailable until the rule agrees with every example; until then, the builder reports how many examples disagree. When you save, the classification engine checks every example again and refuses the save if any disagrees, so a rule can't reach classification until it behaves the way its examples say. A message confirms the save: **Checksum "`<name>`" created**.
 
 To change a built-in checksum, click **Duplicate** and edit the copy.

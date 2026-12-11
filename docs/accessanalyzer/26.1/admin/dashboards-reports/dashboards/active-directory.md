@@ -4,7 +4,7 @@ description: A single-page summary of your Active Directory domains with user, g
 sidebar_position: 2
 ---
 
-The Active Directory dashboard summarizes what an Identity sync collected from your domains. The top row counts domains, users, and groups. Below it, a **Users** section and a **Groups** section pair headline numbers with a breakdown of the risks found in each, and an **All Risks** section at the bottom lists every detected risk with its level and the object it concerns.
+The Active Directory dashboard summarizes what discovery collected from your domains. The top row counts domains, users, and groups. Below it, a **Users** section and a **Groups** section pair headline numbers with a breakdown of the risks found in each, and an **All Risks** section at the bottom lists every detected risk with its level and the object it concerns.
 
 Open it from **Dashboards > Active Directory**. Users with the Admin or Viewer role can see it. [Dashboards and reports](../index.md) explains the **Refresh** button, how to drill into a chart, and how fresh the numbers are.
 
@@ -12,7 +12,7 @@ Open it from **Dashboards > Active Directory**. Users with the Admin or Viewer r
 
 ## Where the Data Comes From
 
-Every card reads from an Identity sync on an Active Directory source. The dashboard needs no Access scan or Classification scan, and no card depends on Netwrix Activity Monitor. Until the first Identity sync completes, the tiles show zero and the charts show **No results!**. [Scan types](../../scans/scan-types.md) explains how to run one; [Active Directory](../../../configuration/sources/active-directory.md) explains the source itself.
+Every card reads from discovery of an Active Directory source. The dashboard needs no File Server or SharePoint Online data, and no card depends on Netwrix Activity Monitor. Until the source's first discovery run completes, the tiles show zero and the charts show **No results!**. [Discovery and classification](../../discovery-and-classification/index.md) explains how runs start; [Active Directory](../../../configuration/sources/active-directory.md#discovery) explains the source itself.
 
 ## Filter
 
@@ -20,7 +20,7 @@ The dashboard has one filter and no tabs.
 
 | Filter | What it does |
 |---|---|
-| **Domain** | Restricts every card to one domain, chosen from the synced domains |
+| **Domain** | Restricts every card to one domain, chosen from the discovered domains |
 
 Leave **Domain** empty to see all domains together. Because every card responds to it, the filter is the quickest way to look at one domain at a time.
 
@@ -28,7 +28,7 @@ Leave **Domain** empty to see all domains together. Because every card responds 
 
 | Card | What it shows | How to read it |
 |---|---|---|
-| **Domains** | The number of distinct domains synced | Each synced domain counts once |
+| **Domains** | The number of distinct domains discovered | Each discovered domain counts once |
 | **Users** | The number of user objects | Includes disabled accounts |
 | **Enabled Users** | The number of users whose account status is Enabled | The difference between this and **Users** is the number of disabled accounts |
 | **Groups** | The number of groups | Security groups and distribution lists together |

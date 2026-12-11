@@ -71,7 +71,7 @@ A message confirms how many labels synced, such as **Synced 12 labels**, and the
 | Column | What it shows |
 |---|---|
 | **Label** | The label's color and name. A sublabel shows as **`<parent>` / `<sublabel>`**. |
-| **Scans can apply it** | **Yes**, or **No, it is not for files**. A label that has sublabels, or whose scope in Purview doesn't include files, can't be applied. |
+| **Classification can apply it** | **Yes**, or **No, it is not for files**. A label that has sublabels, or whose scope in Purview doesn't include files, can't be applied. |
 | **Encrypts files** | **Yes** with a lock icon when the label encrypts the files it's applied to, otherwise **No**. |
 
 You can't edit labels here. Sync again after you add, rename, or remove a label in Purview, because classifiers offer only the labels from the last sync. If a sync fails, the section reports **The last sync failed** with the reason, and keeps the labels from the previous sync.
@@ -89,7 +89,7 @@ Replace the certificate before the date in **Certificate expires**.
 1. Under **Purview account**, click **Disconnect**.
 2. In **Disconnect the Purview account?**, click **Disconnect account**.
 
-Disconnecting deletes the stored certificate and the synced labels. MIP labeling stays on, but scans can't read or apply labels until you authenticate again. The labels you chose in classifiers stay. After you authenticate again, click **Sync labels** before the next scan, because scans apply only labels that are synced.
+Disconnecting deletes the stored certificate and the synced labels. MIP labeling stays on, but classification can't read or apply labels until you authenticate again. The labels you chose in classifiers stay. After you authenticate again, click **Sync labels** before the next classification run, because classification applies only labels that are synced.
 
 ## Troubleshooting
 

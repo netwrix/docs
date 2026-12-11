@@ -24,7 +24,7 @@ The classifier reports **Medium** when the detector finds a VIN. It reports **Hi
 - Sign in to Access Analyzer with the Admin role.
 - Build the `VIN check digit` checksum in [Build a VIN checksum](build-a-vin-checksum.md). Confirm that it appears on the **Checksums** tab.
 
-You don't need a source or a scan, because the **Test** panel runs the classifier on text you paste. For every setting in the builder, see [Build a classifier](../build-a-classifier.md).
+You don't need a source or a classification run, because the **Test** panel runs the classifier on text you paste. For every setting in the builder, see [Build a classifier](../build-a-classifier.md).
 
 ## Create the VIN pattern
 
@@ -86,7 +86,7 @@ A message confirms the save: **List "VIN labels" created**.
 
 ## Create the classifier
 
-The classifier builder lays the classifier out from top to bottom in the order a scan evaluates it. For what each section does, see [Parts of a classifier](../build-a-classifier.md#parts-of-a-classifier).
+The classifier builder lays the classifier out from top to bottom in the order classification evaluates it. For what each section does, see [Parts of a classifier](../build-a-classifier.md#parts-of-a-classifier).
 
 ### Name the classifier
 
@@ -155,7 +155,7 @@ Every detector in a classifier that reads the **VIN** pattern must use the same 
 
 ## Test the classifier
 
-The **Test** panel runs the classifier you're editing on sample text with the same engine a scan uses. All the VINs in these samples are made up.
+The **Test** panel runs the classifier you're editing on sample text with the same engine classification uses. All the VINs in these samples are made up.
 
 1. Click **Test** at the right edge of the builder. The **Try it on a sample** panel opens.
 2. Leave the file path and the status flags empty.
@@ -228,7 +228,7 @@ A message confirms the save: **North American VIN saved — scans use it within 
 
 ![Classifiers tab listing North American VIN with Published switched on](/images/accessanalyzer/26.1/tutorials/vin-classifier-saved.webp)
 
-Access Analyzer publishes a new classifier when you save it, so you don't publish it separately. To stop scans from running it later, turn the **Published** switch off. See [Published and unpublished classifiers](../index.md#published-and-unpublished-classifiers).
+Access Analyzer publishes a new classifier when you save it, so you don't publish it separately. To stop classification from running it later, turn the **Published** switch off. See [Published and unpublished classifiers](../index.md#published-and-unpublished-classifiers).
 
 The classifier now uses the `VIN check digit` checksum. On the **Checksums** tab, **Used by** shows **1** for that checksum, and you can't delete the checksum until you take it out of the classifier.
 
@@ -243,6 +243,6 @@ The classifier now uses the `VIN check digit` checksum. On the **Checksums** tab
 
 ## Next steps
 
-- To run the classifier, select it on the **Classifiers** step of the **Create scan** wizard. See [How a scan picks its classifiers](../index.md#how-a-scan-picks-its-classifiers).
-- To recognize more labels, add words to the **VIN labels** list. A change to a list applies from the next scan. See [Edit or delete a list](../lists.md#edit-or-delete-a-list).
+- To run the classifier on your files, check that the source's **Classification** step selects it: **All published classifiers**, the default, already does, and with **Specific classifiers** you select it. Then click **Run now** on the **Classification** card of the source's dialog, and read the findings on the run's **Files** tab. See [How a source picks its classifiers](../index.md#how-a-source-picks-its-classifiers) and [Files tab](../../../admin/discovery-and-classification/history.md#files-tab).
+- To recognize more labels, add words to the **VIN labels** list. A change to a list applies from the next classification run. See [Edit or delete a list](../lists.md#edit-or-delete-a-list).
 - To learn what the other detectors, filters, and conditions do, see [Build a classifier](../build-a-classifier.md).
