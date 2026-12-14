@@ -193,7 +193,7 @@ Classification reads the contents of the documents that discovery found and runs
 
 | Setting | Default | Effect |
 |---|---|---|
-| **Workers** | Empty | Documents downloaded and classified at once, from 1 to 50. Leave it empty to use **Classification workers** under **Limits** on **Settings > Classification > General**. More workers can finish sooner but draw more on each service account's SharePoint request budget, so SharePoint may throttle the run. |
+| **Workers** | Empty | Documents downloaded and classified at once, from 1 to 50. Leave it empty to use **Classification workers** under **Limits > Advanced** on **Settings > Classification > General**. More workers can finish sooner but draw more on each service account's SharePoint request budget, so SharePoint may throttle the run. |
 | **Include site collections** | **Include all site collections** | Under **URL scope**. Select **Include specific site collections** and enter exact site collection URLs to classify only their documents. Wildcards aren't accepted here. |
 | **Exclude site collections** | Empty | Site collections whose documents to skip. Supports the `*` wildcard. |
 | **Exclude URLs** | Empty | URL patterns for sites, lists, folders, and documents to skip. Supports the `*` wildcard; a pattern without a wildcard matches only the object at exactly that URL. |

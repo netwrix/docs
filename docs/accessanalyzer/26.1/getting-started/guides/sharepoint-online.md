@@ -86,7 +86,7 @@ To narrow discovery later, click **Edit source** in the source's dialog and open
 Classification downloads documents from discovery's inventory and runs classifiers against them. By default it classifies only the file types on **Include list** and skips documents larger than 10 MB; both settings are on **Settings > Classification > Files** with **SharePoint** selected in **Source type**; see [Classification settings](../../configuration/settings/application.md#file-server-scanning-and-sharepoint-scanning).
 
 1. On the **Classification** step, under **Classifiers**, select **Specific classifiers** and select the classifiers to run, such as **Credit Cards**. To run every published classifier that has certain labels instead, select **Classifiers matching labels** and enter them under **Classifier labels**.
-2. Leave the SharePoint Online settings at their defaults: **Workers** empty, which uses **Classification workers** from **Settings > Classification > General**, **Include all site collections**, and **Differential scan** on.
+2. Leave the SharePoint Online settings at their defaults: **Workers** empty, which uses **Classification workers** under **Limits > Advanced** on **Settings > Classification > General**, **Include all site collections**, and **Differential scan** on.
 3. Click **Next**.
 
 :::note

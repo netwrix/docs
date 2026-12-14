@@ -115,7 +115,7 @@ The step has no setting for Microsoft Information Protection (MIP) sensitivity l
 
 | Setting | Default | Meaning |
 |---|---|---|
-| **Workers** | Empty | Files downloaded and classified at once, from 1 to 50. Leave it empty to use **Classification workers** under **Limits** on **Settings > Classification > General**. The run lowers the count to what its memory holds. |
+| **Workers** | Empty | Files downloaded and classified at once, from 1 to 50. Leave it empty to use **Classification workers** under **Limits > Advanced** on **Settings > Classification > General**. The run lowers the count to what its memory holds. |
 | **Include shares** | Empty | Share names to classify, matched ignoring case. When the list has entries, classification reads only those shares and ignores the other share settings. Leave it empty to classify every share discovery collected. |
 | **Exclude shares** | Empty | Share names to skip, matched ignoring case. Classification ignores this list when **Include shares** lists shares. |
 | **Exclude system shares** | On | Skips the same system shares as the discovery setting, such as `ADMIN$` and `C$`. Ignored when **Include shares** lists shares. |
@@ -126,7 +126,7 @@ The step has no setting for Microsoft Information Protection (MIP) sensitivity l
 
 | Setting | Default | Meaning |
 |---|---|---|
-| **Workers** | Empty | Documents downloaded and classified at once, from 1 to 50. Leave it empty to use **Classification workers** under **Limits** on **Settings > Classification > General**. More workers can finish sooner but draw more on each service account's SharePoint request budget, so SharePoint may throttle the run. |
+| **Workers** | Empty | Documents downloaded and classified at once, from 1 to 50. Leave it empty to use **Classification workers** under **Limits > Advanced** on **Settings > Classification > General**. More workers can finish sooner but draw more on each service account's SharePoint request budget, so SharePoint may throttle the run. |
 | **Include site collections** | **Include all site collections** | Under **URL scope**. Select **Include specific site collections** and enter exact site collection URLs to classify only their documents. Wildcards aren't accepted here. |
 | **Exclude site collections** | Empty | Site collections whose documents to skip. Supports the `*` wildcard. |
 | **Exclude URLs** | Empty | URL patterns for sites, lists, folders, and documents to skip. Supports the `*` wildcard; a pattern without a wildcard matches only the object at exactly that URL. |

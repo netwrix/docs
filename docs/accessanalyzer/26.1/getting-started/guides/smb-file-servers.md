@@ -92,7 +92,7 @@ Classification runs classifiers against the files in discovery's inventory. By d
 
 1. On the **Classification** step, under **Classifiers**, select **Specific classifiers**. The default, **All published classifiers**, runs every published classifier, including ones published later.
 2. Select the classifiers to run, such as **Credit Cards**, **ABA Routing Number**, and **AWS Connection Strings**. To find every classifier for a regulation, pick it in the regulation filter first.
-3. Leave the File Server settings at their defaults: **Workers** empty, which uses **Classification workers** from **Settings > Classification > General**, **Differential scan** on, so that runs after the first read only the files that changed, and **Exclude system shares** on.
+3. Leave the File Server settings at their defaults: **Workers** empty, which uses **Classification workers** under **Limits > Advanced** on **Settings > Classification > General**, **Differential scan** on, so that runs after the first read only the files that changed, and **Exclude system shares** on.
 4. Click **Next**.
 
 ![Classification step of the Add source page with the three classifier choices and the File Server classification settings](/images/accessanalyzer/26.1/discovery/classification-step.webp)
