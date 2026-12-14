@@ -1,6 +1,6 @@
 ---
 title: "Installation and Configuration"
-description: "Installation and Configuration"
+description: "Install, deploy, and configure the Netwrix Directory Manager Credential Provider on Windows computers, including Group Policy and Intune deployment."
 sidebar_position: 1
 ---
 
@@ -29,7 +29,7 @@ The Netwrix Directory Manager Credential Provider, formerly known as Netwrix Gro
 ### What This Documentation Covers
 
 - Step-by-step installation and configuration for first-time users
-- Upgrade procedure (uninstall old version, install new version)
+- Upgrade procedure (back up configuration, install the new bundle)
 - Detailed configuration reference for all available settings
 - Common scenarios with example configurations
 - Troubleshooting guide for resolving common issues
@@ -39,19 +39,21 @@ The Netwrix Directory Manager Credential Provider, formerly known as Netwrix Gro
 
 - **Windows 10 or Windows 11** (64-bit)
 - **Administrator access** to the target machine
-- **Visual C++ 2022 Redistributable** (x64) - included in installer
+- **Visual C++ 2026 Redistributable** (x64) - included in installer
 - **Network access** to your password reset portal (HTTPS recommended)
-- **Minimum 500 MB** free disk space for installation
+- **Minimum 700 MB** free disk space for installation
 
 ### Upgrade Policy
 
-**Important:** This product doesn't support in-place upgrades. To upgrade to a newer version:
-1. Uninstall the current version (see [Rollback Instructions](#rollback-instructions))
-2. Restart the computer
-3. Install the new version following the [First-Time Setup Guide](#first-time-setup-guide)
-4. Apply your configuration settings
+To upgrade the Credential Provider:
 
-Your configuration settings in CPSettings.xml or Group Policy will be preserved during uninstall and can be reused with the new version.
+1. Back up the installed `CPSettings.xml`.
+2. Copy the backed-up `CPSettings.xml` into the same folder as the new `PasswordCenterClientBundle.exe`.
+3. Run the new bundle and restart the computer.
+
+To upgrade many computers, use the [PowerShell startup script](#1-deploy-with-the-powershell-startup-script) or the Intune supersedence in [Step 1B](#step-1b-enterprise-deployment-via-microsoft-intune).
+
+Your configuration settings in Group Policy are preserved and apply to the new version.
 
 ---
 
@@ -70,7 +72,7 @@ Understanding these terms will help you configure the credential provider effect
 | **Tile** | The visual element on the Windows login screen representing a credential provider or user account. |
 | **Filter** | A mechanism to control which other credential providers appear on the login screen when the Netwrix credential provider is active. |
 | **Registry** | Windows database that stores system and application configuration settings. |
-| **MSI** | Microsoft Installer package - The installation file format for Windows applications. |
+| **Installer Bundle** |  Executable Installer package - The installation file format for Windows applications. |
 
 ### Common CLSIDs Referenced in Filters
 
@@ -88,13 +90,13 @@ These are Windows built-in credential provider CLSIDs that you may want to filte
 
 ## First-Time Setup Guide
 
-This section provides a complete step-by-step walkthrough for installing and configuring the Netwrix GroupID Credential Provider for the first time.
+This section provides a complete step-by-step walkthrough for installing and configuring the Netwrix Directory Manager Credential Provider for the first time.
 
 ### Quick Start Checklist
 
 **Essential steps to install and configure:**
 
-1. [ ] Install the MSI package (PasswordCenterClientSetup64.msi)
+1. [ ] Install the Executable package (PasswordCenterClientBundle.exe)
 2. [ ] Configure password reset URLs in CPSettings.xml
 3. [ ] Restart the machine
 4. [ ] Verify the credential provider appears on login screen
@@ -115,14 +117,14 @@ This method is suitable for single computers or small deployments where centrali
    - Verify the file is digitally signed by Netwrix
 
 2. **Run the Installer**
-   - Navigate to the folder where you have copied the MSI package
-   - Right-click the MSI file and select "Run as administrator"
+   - Navigate to the folder where you have copied the Bundle package
+   - Right-click the Installer Bundle file and select "Run as administrator"
 
 
 3. **Installation Complete**
    - The installer will copy all necessary files
    - Register the credential provider with Windows
-   - Install Visual C++ 2022 Redistributable if not already present
+   - Install Visual C++ 2026 Redistributable if not already present
    - **Important**: A system reboot is required to activate the credential provider
 
 4. **Reboot the System**
@@ -137,8 +139,8 @@ C:\Program Files\Imanami\Password Center Client (x64)\
 
 **Installed Files**:
 - `Imanami.PasswordCenter.Credential64.dll` - Core credential provider
-- `GroupIDBrowser.exe` - Browser launcher
-- `WebBrowser.exe` - CEF-based browser
+- `DirectoryManagerBrowser.exe` - Browser launcher
+- `NDMBrowser.exe` - CEF-based browser
 - `CPSettings.xml` - Configuration file (see Step 2)
 - Additional CEF runtime files and resources
 
@@ -168,7 +170,7 @@ Open `CPSettings.xml` in a text editor (as administrator) and modify these value
 
 1. **Forgot Password Link Text**:
    ```xml
-   <ForgotPasswordText value="Forgot Password?" />
+   <ForgetPasswordText value="Forgot Password?" />
    ```
    Customize the text that appears on the Windows logon screen for the password reset option.
 
@@ -206,245 +208,107 @@ For complete configuration options, see [Configure Required Settings](#step-3-co
 
 ---
 
-### Step 1A: Enterprise Deployment via Group Policy Software Installation
+### Step 1A: Enterprise Deployment via Group Policy
 
-For organizations managing multiple computers in an Active Directory environment, deploying via Group Policy Software Installation provides centralized management and automated deployment.
+For organizations managing multiple computers in an Active Directory environment, deploying with a Group Policy PowerShell startup script provides centralized management and automated deployment.
 
 **Prerequisites**:
 - Active Directory domain environment
 - Domain Administrator or delegated GPO management rights
 - Network share accessible by all target computers
-- MSI package (PasswordCenterClientSetup64.msi)
+- Executable Bundle package (PasswordCenterClientBundle.exe)
 
 **Deployment Steps**:
 
-#### 1. Prepare the Installation Package
+#### 1. Deploy with the PowerShell startup script
 
-1. **Create Network Share**:
-   - Create a shared folder accessible by all computers
-   - Example: `\\fileserver\software\CredentialProvider\`
-   - Set share permissions:
-     - Domain Computers: Read
-     - Authenticated Users: Read
-     - Administrators: Full Control
+Use a Group Policy computer startup script to install the Credential Provider. The script keeps the Credential Provider at version 3.1.1 on every domain computer, and it copies your `CPSettings.xml` and logo to each one.
 
-2. **Copy MSI to Network Share**:
-   ```
-   \\fileserver\software\CredentialProvider\PasswordCenterClientSetup64.msi
-   ```
+[Download Deploy-CredentialProvider.ps1](/files/directorymanager/Deploy-CredentialProvider.ps1)
 
-3. **Set NTFS Permissions on Share**:
-   - Right-click the shared folder → Properties → Security
-   - Add "Domain Computers" with Read permissions
-   - Add "Authenticated Users" with Read permissions
-   - This ensures computers can access the MSI during installation
+**What the script does**
 
-4. **Copy CPSettings.xml to Network Share** (Optional):
-   - Copy the customized `CPSettings.xml` file to the same network share
-   - This file will be referenced by the MSI during installation
-   - Share this file with Read permissions for Domain Computers
+Each time a computer starts, the script checks the installed version:
 
-#### 1A. (Optional) Create MSI Transform File Using Orca
+- **Version 3.1.1 or later is installed**: The script doesn't install or restart. It copies only the files that are missing from the installation folder, so an edited `CPSettings.xml` or logo is never overwritten.
+- **Version 3.1.0, an older version, or no version is installed**: The script uninstalls the old Credential Provider, empties the installation folder, runs `PasswordCenterClientBundle.exe /quiet /norestart`, copies `CPSettings.xml` and `logo.bmp` into the installation folder, and restarts the computer once.
 
-If you need to customize the MSI installation (such as pre-configuring the SOURCEPATH for CPSettings.xml), you can create a Transform (.mst) file using Orca. This is an advanced method for organizations that want to embed configuration settings directly into the deployment package.
+The script writes a restart marker so it never requests a second restart within 24 hours. It logs its activity to `C:\ProgramData\Netwrix\CredentialProviderDeploy\deploy.log`.
 
-**When to Use This Method**:
-- You want to pre-configure the CPSettings.xml source path
-- You need to modify MSI properties before deployment
-- You want a single, reusable deployment package with custom settings
+**Prerequisites**
 
-**Prerequisites**:
-- Orca MSI editor tool (included in Windows SDK)
-- MSI package (PasswordCenterClientSetup64.msi)
+- Active Directory domain and rights to create and link GPOs
+- A network share that Domain Computers can read
 
-**Steps to Create MST Transform File**:
+**Deploy the Credential Provider with the script**
 
-1. **Install Orca**:
-   - Browse to the folder containing the Credential Provider package
-   - Navigate to the `MST Guide` folder (if included with your package)
-   - Run `Orca-x86_en-us.msi` to install Orca
-   - The Orca console will open after installation
+1. Create the share folder and copy these files into it:
 
-   ![Orca console](/images/directorymanager/11.2/portal/user/manage/orca_console.webp)
+   - `PasswordCenterClientBundle.exe`
+   - `CPSettings.xml`
+   - `logo.bmp` (optional, your own logo)
+   - `Deploy-CredentialProvider.ps1`
 
-2. **Open MSI in Orca**:
-   - Launch Orca application
-   - Click **File** → **Open**
-   - Browse to the Credential Provider folder
-   - Select and open `PasswordCenterClientSetup64.msi` 
+   The script looks for the bundle in the folder it runs from. If it can't determine that folder, it falls back to `\\DC1\creds\CPPack`. If your share path differs, change the `$SourcePath` default in the script.
 
-   ![Credential Provider in Orca](/images/directorymanager/11.2/portal/user/manage/cp_loaded.webp)
+   Example: `\\fileserver\software\CredentialProvider\`
 
-3. **Create New Transform**:
-   - From the menu, select **Transform** → **New Transform**
-   - This creates a new transform that will store your customizations
-
-   ![New Transform option](/images/directorymanager/11.2/portal/user/manage/new_transform.webp)
-
-4. **Modify Properties**:
-   - In the left pane, click **Property**
-   - The main window displays a list of MSI properties
-   - Locate the **SOURCEPATH** property in the property list
-
-   ![Property page](/images/directorymanager/11.2/portal/user/manage/property.webp)
-
-5. **Configure Source Path**:
-   - Create a shared folder for configuration files:
-     - Example: `\\fileserver\software\CredentialProvider\Config\`
-     - Copy `CPSettings.xml` to this folder
-     - Share with Everyone group with Read permission
-
-   - In Orca, double-click the **SOURCEPATH** property value
-   - Enter the UNC path to the shared folder: `\\fileserver\software\CredentialProvider\Config\`
-   - Click **OK**
-
-   ![Property path](/images/directorymanager/11.2/portal/user/manage/property_path.webp)
-
-6. **Generate Transform File**:
-   - From the menu, select **Transform** → **Generate Transform**
-
-   ![Generate Transform option](/images/directorymanager/11.2/portal/user/manage/generate_transform.webp)
-
-   - Save the transform file with a descriptive name (e.g., `CustomConfig.mst`)
-   - Save it to the same shared folder as the MSI package:
-     ```
-     \\fileserver\software\CredentialProvider\CustomConfig.mst
-     ```
-
-7. **Close Orca**:
-   - Close the Orca application
-   - Your transform file is now ready for use with GPO deployment
-
-**Files Required in Network Share After This Step**:
-```
-\\fileserver\software\CredentialProvider\
-├── PasswordCenterClientSetup64.msi
-├── CustomConfig.mst                  (your generated transform file)
-└── Config\
-    └── CPSettings.xml                (configuration file)
-```
-
-**Important Notes**:
-- The .mst file must be in the same network share as the MSI
-- The SOURCEPATH must point to a valid network location accessible by Domain Computers
-- Transform files are applied during GPO deployment (see step 3.3 below)
-
-#### 2. Create Group Policy Object
-
-1. **Open Group Policy Management Console (GPMC)**:
-   - On Domain Controller or management workstation
-   - Run: `gpmc.msc`
-   - Or: Start → Administrative Tools → Group Policy Management
+2. Give **Domain Computers** Read permission on both the share and the NTFS folder. The script runs as the computer account (SYSTEM), not as a user.
+3. Open Group Policy Management (`gpmc.msc`) on a domain controller or management workstation.
 
    ![Group Policy Management console](/images/directorymanager/11.2/portal/user/manage/gp_policy.webp)
 
    :::note
-   Group Policy Management console is available if the Group Policy Management feature has been installed.
+   The Group Policy Management console is available if the Group Policy Management feature is installed.
    :::
 
-2. **Create New GPO**:
-   - Navigate to your domain or appropriate Organizational Unit (OU)
-   - Right-click → "Create a GPO in this domain, and Link it here"
+4. Right-click your domain or the OU that contains the target computers, and select **Create a GPO in this domain, and Link it here**. Name it, for example, `Deploy Netwrix Credential Provider`, and click **OK**.
 
    ![Create a GPO in this domain and link it here option](/images/directorymanager/11.2/portal/user/manage/new_gpo.webp)
 
-   - Name: "Deploy Netwrix Credential Provider"
-   - Click "OK"
+   To use an existing GPO, right-click the OU, select **Link an Existing GPO**, and choose the GPO. Make sure the link isn't disabled.
 
-**Or**
+5. Right-click the GPO, select **Edit**, and go to **Computer Configuration** → **Policies** → **Windows Settings** → **Scripts (Startup/Shutdown)** → **Startup**.
+6. On the **PowerShell Scripts** tab, click **Add**, and enter the script path, for example `\\fileserver\software\CredentialProvider\Deploy-CredentialProvider.ps1`. Leave **Script Parameters** blank.
+7. (Optional) If the computers also run other startup scripts, choose the order in the same dialog.
+8. If the execution policy blocks the script, go to **Computer Configuration** → **Administrative Templates** → **Windows Components** → **Windows PowerShell**, enable **Turn on Script Execution**, and select **Allow all scripts**. Alternatively, add the script on the **Scripts** tab and run it through `powershell.exe` with these parameters:
 
-   Right-click the Select **Default Domain Policy** and select **Edit**:
+   ```powershell
+   -NoProfile -ExecutionPolicy Bypass -File "\\fileserver\software\CredentialProvider\Deploy-CredentialProvider.ps1"
+   ```
 
-   ![Edit Default Domain Policy option](/images/directorymanager/11.2/portal/user/manage/edit_gpo.webp)
+9. On a test computer, run `gpupdate /force` and restart. After the restart, check `deploy.log` for the install result and lock the computer (**Win** + **L**) to confirm the Credential Provider appears.
 
-3. **Link GPO to Target OUs** (if not already linked):
-   - Right-click the GPO
-   - Select "Link an Existing GPO"
-   - Choose organizational units containing target computers
-   - Typical targets: Workstations OU, All Computers
+**Script parameters**
 
-#### 3. Configure Software Installation Policy
+To change a default, edit the `param` block in the script. To test without restarting, run the script manually with `-NoRestart`.
 
-1. **Edit the GPO**:
-   - Right-click the newly created GPO
-   - Select "Edit"
-   - Group Policy Management Editor opens
+| Parameter | Default | Description |
+| --- | --- | --- |
+| `SourcePath` | Script folder, or `\\DC1\creds\CPPack` | Folder that holds the bundle and the custom files |
+| `TargetVersion` | `3.1.1.0` | Version the script installs and maintains |
+| `CustomFiles` | `CPSettings.xml`, `logo.bmp` | Files copied into the installation folder. Files not on the share are skipped |
+| `RestartDelaySeconds` | `30` | Seconds before the restart after an install |
+| `NoRestart` | Off | Skips the final restart (for testing) |
+| `LogDir` | `C:\ProgramData\Netwrix\CredentialProviderDeploy` | Folder for the script and installer logs |
 
-2. **Navigate to Software Installation**:
-   - Expand: `Computer Configuration`
-   - Expand: `Policies`
-   - Expand: `Software Settings`
-   - Click: `Software installation`
+Example: install on a test computer without restarting it.
 
-   ![New Package option](/images/directorymanager/11.2/portal/user/manage/software_installation.webp)
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "\\fileserver\software\CredentialProvider\Deploy-CredentialProvider.ps1" -NoRestart
+```
 
-   :::note
-   This documentation describes steps for editing the default policy.
-   :::
+**Files required in the network share**
 
-3. **Add New Package**:
-   - Right-click in the right pane → New → Package
-   - Navigate to the network share: `\\fileserver\software\CredentialProvider\`
-   - Select: `PasswordCenterClientSetup64.msi`
-   - **Important**: Use UNC path, not mapped drive letter
+```
+\\fileserver\software\CredentialProvider\
+├── PasswordCenterClientBundle.exe
+├── CPSettings.xml
+├── logo.bmp                          (optional)
+└── Deploy-CredentialProvider.ps1
+```
 
-   ![Deploy Software](/images/directorymanager/11.2/portal/user/manage/deploy_cp.webp)
-
-4. **Choose Deployment Method**:
-   - Dialog appears: "Deploy Software"
-   - Select: **"Assigned"** (recommended)
-     - Software installs automatically during computer startup
-     - No user interaction required
-     - Installation happens before user login
-   - Alternative: **"Advanced"** for custom options (including MST transforms)
-   - Click "OK"
-
-#### 4. Configure Installation Options (Optional Advanced Settings)
-
-If you selected "Advanced" in step 3.4, configure additional options:
-
-1. **Deployment Tab**:
-   - ☑ Auto-install this application by file extension activation
-   - ☑ Uninstall this application when it falls out of the scope of management
-   - Deployment type: Assigned
-   - Installation user interface options: Basic (default)
-
-2. **Modifications Tab** (For MST Transform Files):
-
-   If you created an MST transform file using Orca (see section 1A above), apply it here:
-
-   - Click the **Modifications** tab
-
-   ![Modifications tab](/images/directorymanager/11.2/portal/user/manage/modification_tab.webp)
-
-   - Click **Add** button
-   - Browse to the network share where you saved the .mst file
-   - Select your transform file (e.g., `CustomConfig.mst`)
-   - Click **Open**
-   - The transform file will appear in the modifications list
-   - Click **OK**
-
-   **Important**:
-   - The .mst file must be accessible via the same UNC path as the MSI
-   - Ensure Domain Computers have Read access to the .mst file
-   - The transform will be applied automatically during installation
-
-   **Verification**:
-   - After adding the modification, you should see the .mst file listed in the Modifications tab
-   - Multiple transforms can be added if needed (processed in order from top to bottom)
-
-3. **Upgrades Tab**:
-   - **Note:** This tab is for MSI supersedence configuration only, NOT for in-place upgrades
-   - Configure only if this MSI package should replace/uninstall a different product
-   - Leave empty for standard deployments (the product doesn't support version upgrades)
-
-4. **Security Tab**:
-   - Verify "Authenticated Users" has "Read" permission
-   - Add "Domain Computers" with "Read" permission if not present
-
-5. **Click "OK"** to save settings
-
-#### 5. Configure Registry Settings via GPO (Configuration)
+#### 2. Configure Registry Settings via GPO (Configuration)
 
 1. **In the same GPO**, configure credential provider settings:
    - Navigate to: `Computer Configuration` → `Preferences` → `Windows Settings` → `Registry`
@@ -470,7 +334,7 @@ If you selected "Advanced" in step 3.4, configure additional options:
    - ☑ Item-level targeting → Targeting button
    - Add conditions (e.g., Computer in Group, Operating System)
 
-#### 6. Test in Pilot Group
+#### 3. Test in Pilot Group
 
 **Before full deployment, test with a small group**:
 
@@ -490,8 +354,8 @@ If you selected "Advanced" in step 3.4, configure additional options:
 
 4. **Verify Installation**:
    - After reboot, check installation:
-   ```cmd
-   wmic product where "name like '%Credential%'" get name,version
+   ```powershell
+   Get-ItemProperty "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*" | Where-Object { $_.DisplayName -like "*Credential Provider*" } | Select-Object DisplayName, DisplayVersion
    ```
    - Verify credential provider appears on login screen
    - Test password reset functionality
@@ -500,7 +364,7 @@ If you selected "Advanced" in step 3.4, configure additional options:
    - Check for installation errors
    - Event Viewer → Applications and Services Logs → Microsoft → Windows → GroupPolicy
 
-#### 7. Deploy to Production
+#### 4. Deploy to Production
 
 1. **Link GPO to Production OUs**:
    - After successful pilot testing
@@ -520,7 +384,7 @@ If you selected "Advanced" in step 3.4, configure additional options:
    - Monitor Windows Event Logs for installation issues
    - Collect feedback from help desk
 
-#### 8. Verify Deployment Status
+#### 5. Verify Deployment Status
 
 **Check GPO Application**:
 ```powershell
@@ -593,10 +457,10 @@ After the GPO is configured and linked, client machines within the scope of the 
    - Should succeed without errors
    - Check from a domain computer account context
 
-4. **Check Event Logs on Client**:
-   - Event Viewer → Application Log
-   - Look for MSI Installer events (Event ID 1033, 1034, 11707, 11708)
-   - Windows Logs → System → Look for Group Policy errors
+4. **Check the script log on the client**:
+   - Open `C:\ProgramData\Netwrix\CredentialProviderDeploy\deploy.log`
+   - Look for lines that start with `ERROR` or `WARNING`
+   - Installer output is in `bundle.log` in the same folder
 
 5. **Force Policy Refresh**:
    ```cmd
@@ -605,18 +469,22 @@ After the GPO is configured and linked, client machines within the scope of the 
 
 **Issue: Installation Fails**
 
-1. **Check MSI Package**:
-   - Verify MSI isn't corrupted
-   - Check digital signature is valid
-   - Test manual installation on one computer
+1. **Check the bundle exit code**:
+   - `deploy.log` records `Bundle exit code`
+   - `0` means success, and `3010` or `1641` means success with a restart pending
+   - Any other code stops the script before it copies files or restarts
 
-2. **Review MSI Log**:
-   - Enable MSI logging via GPO or manually
-   - Check: `C:\Windows\Temp\MSI*.log`
+2. **Check the execution policy**:
+   - If the script doesn't run, see step 8 of the script deployment procedure
 
 3. **Prerequisites Missing**:
-   - Verify Visual C++ 2022 Redistributable installs correctly
-   - May need to deploy VC++ Redist separately first
+   - Verify the Visual C++ Redistributable installs correctly
+   - Review `bundle.log` for details
+
+**Issue: Computer Doesn't Restart Again After a Failed Update**
+
+- The script requests a restart only once every 24 hours.
+- To retry sooner, delete `restart-requested.txt` from `C:\ProgramData\Netwrix\CredentialProviderDeploy`.
 
 ---
 
@@ -629,13 +497,13 @@ For organizations using Microsoft Intune and Entra ID (Azure AD), deploy the cre
 - Global Administrator or Intune Administrator role
 - Windows 10/11 devices enrolled in Intune
 - Devices are Entra ID (Azure AD) joined or hybrid-joined
-- MSI package (PasswordCenterClientSetup64.msi)
+- Bundle package (PasswordCenterClientBundle.exe)
 
 **Deployment Steps**:
 
 #### 1. Prepare the Installation Package
 
-1. **Convert MSI to IntuneWin Format**:
+1. **Convert Bundle to IntuneWin Format**:
 
    Microsoft Intune requires applications to be packaged in `.intunewin` format.
 
@@ -647,21 +515,21 @@ For organizations using Microsoft Intune and Entra ID (Azure AD), deploy the cre
    ```
    C:\IntuneApps\CredentialProvider\
    ```
-   - Copy `PasswordCenterClientSetup64.msi` to this folder
+   - Copy `PasswordCenterClientBundle.exe` to this folder
 
 3. **Run Content Prep Tool**:
    ```cmd
    cd C:\IntuneApps
-   IntuneWinAppUtil.exe -c C:\IntuneApps\CredentialProvider -s PasswordCenterClientSetup64.msi -o C:\IntuneApps\Output
+   IntuneWinAppUtil.exe -c C:\IntuneApps\CredentialProvider -s PasswordCenterClientBundle.exe -o C:\IntuneApps\Output
    ```
 
    Parameters:
-   - `-c`: Source folder containing the MSI
-   - `-s`: Source setup file (MSI filename)
+   - `-c`: Source folder containing the Bundle
+   - `-s`: Source setup file (Bundle filename)
    - `-o`: Output folder for the .intunewin file
 
 4. **Verify Output**:
-   - Output file: `C:\IntuneApps\Output\PasswordCenterClientSetup64.intunewin`
+   - Output file: `C:\IntuneApps\Output\PasswordCenterClientBundle.intunewin`
    - This file is ready for upload to Intune
 
 #### 2. Upload Application to Microsoft Intune
@@ -685,18 +553,18 @@ For organizations using Microsoft Intune and Entra ID (Azure AD), deploy the cre
 
 1. **Select App Package File**:
    - Click: **Select app package file**
-   - Browse and select: `PasswordCenterClientSetup64.intunewin`
+   - Browse and select: `PasswordCenterClientBundle.intunewin`
    - Click: **OK**
 
 2. **Fill in Application Details**:
-   - **Name**: `Netwrix GroupID Credential Provider`
+   - **Name**: `Netwrix Directory Manager Credential Provider`
    - **Description**:
      ```
      Windows Credential Provider for self-service password reset and account unlock.
-     Integrates with Netwrix GroupID Password Center portal.
+     Integrates with the Netwrix Directory Manager portal.
      ```
    - **Publisher**: `Netwrix`
-   - **App Version**: `3.1.0.0`
+   - **App Version**: `3.1.1.0`
    - **Category**: Select **Computer Management** (optional)
    - **Show this as a featured app in the Company Portal**: No (not applicable for device-targeted app)
    - **Information URL**: `https://www.netwrix.com` (optional)
@@ -712,12 +580,12 @@ For organizations using Microsoft Intune and Entra ID (Azure AD), deploy the cre
 
 1. **Install Command**:
    ```cmd
-   msiexec /i "PasswordCenterClientSetup64.msi" /quiet /norestart
+   PasswordCenterClientBundle.exe /quiet /norestart
    ```
 
 2. **Uninstall Command**:
    ```cmd
-   msiexec /x {4C3F32FA-8AAE-41B7-806E-195782B986D5} /quiet /norestart
+   msiexec /x {835DB25B-61E4-484E-BD85-083F05712C14} /quiet /norestart
    ```
 
 3. **Install Behavior**:
@@ -744,7 +612,7 @@ Define which devices can install this application:
    - Or: **Windows 11 22H2** if only deploying to Windows 11
 
 3. **Disk Space Required (MB)**:
-   - Enter: `500` MB (approximate size including CEF components)
+   - Enter: `700` MB (approximate size including CEF components)
 
 4. **Physical Memory Required (MB)**:
    - Leave blank or enter `4096` (4 GB) for modern systems
@@ -767,12 +635,16 @@ Configure how Intune detects if the application is already installed:
 
 2. **Configure Detection Rule**:
    - **Rule type**: **Registry**
-   - **Key path**: `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{4C3F32FA-8AAE-41B7-806E-195782B986D5}`
+   - **Key path**: `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{835DB25B-61E4-484E-BD85-083F05712C14}`
    - **Value name**: `DisplayVersion`
    - **Detection method**: **String comparison**
    - **Operator**: **Equals**
-   - **Value**: `3.1.0.0`
+   - **Value**: `3.1.1.0`
    - **Associated with a 32-bit app on 64-bit clients**: No
+
+:::note
+The product code `{835DB25B-61E4-484E-BD85-083F05712C14}` identifies version 3.1.1.0. A different version has a different product code. To find the code for the version you deploy, install it on a test computer and look under `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall` for the entry named **Netwrix Directory Manager Credential Provider**.
+:::
 
 3. **Alternative Detection Rule** (Registry Key Existence):
    - **Rule type**: **Registry**
@@ -790,27 +662,26 @@ If your app depends on other applications (e.g., Visual C++ Redistributable):
 
 1. **Add Dependencies** (if needed):
    - Click: **+ Add**
-   - Search for "Visual C++ 2022 Redistributable"
+   - Search for "Visual C++ 2026 Redistributable"
    - If not present, add VC++ Redist as separate app first
    - Select appropriate dependency
    - Dependency type: **Auto install**
 
-2. **Or Skip** if dependencies are included in MSI:
-   - The credential provider MSI includes VC++ Redistributable
+2. **Or Skip** if dependencies are included in the bundle:
+   - The credential provider bundle includes the VC++ Redistributable
    - Click: **Next** without adding dependencies
 
 **Step 6: Supersedence**
 
-**Note:** Supersedence is for replacing different products, NOT for upgrading versions of this product.
+The Credential Provider doesn't support in-place upgrades, so an upgrade replaces the old version. For a version upgrade, create the new app as a separate Intune app (with the new product code and version in its detection rule), and make it supersede the old app:
 
-For version upgrades of this credential provider:
-- You must first uninstall the old version
-- Then deploy the new version as a fresh installation
-- See [Upgrade Policy](#upgrade-policy) for details
+1. Click **+ Add**, and select the app for the old version, for example `Netwrix Directory Manager Credential Provider` 3.1.0.
+2. Set **Uninstall previous version** to **Yes**. Intune runs the old app's uninstall command before it installs the new version.
+3. Click **Select**, and then **Next**.
 
-For first-time deployment:
-1. **Skip this step**:
-   - Click: **Next** without adding supersedence
+For first-time deployment, skip this step and click **Next** without adding supersedence.
+
+See [Upgrade Policy](#upgrade-policy) for the upgrade procedure on a single computer.
 
 **Step 7: Assignments**
 
@@ -869,7 +740,7 @@ After deploying the application, configure settings using Configuration Profiles
 
 2. **Basic Information**:
    - Name: `Netwrix Credential Provider Configuration`
-   - Description: `Registry settings for Netwrix GroupID Credential Provider`
+   - Description: `Registry settings for Netwrix Directory Manager Credential Provider`
    - Click: **Next**
 
 3. **Configuration Settings**:
@@ -915,7 +786,7 @@ Repeat for each setting:
 
 1. **Check Application Status**:
    - Navigate to: **Apps** → **All apps**
-   - Click: `Netwrix GroupID Credential Provider`
+   - Click: `Netwrix Directory Manager Credential Provider`
    - Click: **Device install status**
    - View installation progress per device:
      - Installed
@@ -964,7 +835,7 @@ Or use Settings app:
 
 1. **Check Installed Applications**:
    ```powershell
-   Get-WmiObject -Class Win32_Product | Where-Object {$_.Name -like "*Credential*"}
+   Get-ItemProperty "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*" | Where-Object { $_.DisplayName -like "*Credential Provider*" } | Select-Object DisplayName, DisplayVersion
    ```
 
 2. **Verify Registry Configuration**:
@@ -1006,7 +877,7 @@ Or use Settings app:
    - Key files:
      - `IntuneManagementExtension.log`
      - `AgentExecutor.log`
-   - Search for credential provider or MSI filename
+   - Search for the credential provider or the bundle filename
 
 **Issue: Installation Fails**
 
@@ -1017,17 +888,17 @@ Or use Settings app:
 
 2. **Review Return Codes**:
    - Check Intune app installation status
-   - Common MSI return codes:
+   - Common return codes:
      - `0` = Success
      - `1603` = Fatal error during installation
      - `1618` = Another installation is in progress
      - `3010` = Success, reboot required
 
 3. **Test Manual Installation**:
-   - Download MSI to test device
+   - Copy the bundle to the test device
    - Run manually:
      ```cmd
-     msiexec /i PasswordCenterClientSetup64.msi /l*v install.log
+     PasswordCenterClientBundle.exe /quiet /norestart /log install.log
      ```
    - Review `install.log` for errors
 
@@ -1202,14 +1073,14 @@ After saving the configuration and restarting (or locking the screen):
 - [Configure filtering](#credential-provider-filtering) to control which other login options appear
 - [Customize the appearance](#ui-customization) with logos and custom text
 - [Configure proxy settings](#network--proxy-settings) if behind a corporate proxy
-- [Deploy via GPO](#step-1a-enterprise-deployment-via-group-policy-software-installation) for enterprise environments
+- [Deploy via GPO](#step-1a-enterprise-deployment-via-group-policy) for enterprise environments
 - [Enable logging](#logging-and-debugging) for troubleshooting
 
 ---
 
 ## Configuration Methods
 
-The Netwrix GroupID Credential Provider can be configured using three methods, listed in order of precedence:
+The Netwrix Directory Manager Credential Provider can be configured using three methods, listed in order of precedence:
 
 ### 1. Group Policy (Highest Priority)
 
@@ -1233,7 +1104,25 @@ HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Imanami\GroupID\Version 10.0\PasswordCenter
 
 ---
 
-### 2. Local Registry (Medium Priority)
+### 2. CPSettings.xml (Medium Priority)
+
+**File Location**:
+```
+C:\Program Files\Imanami\Password Center Client (x64)\CPSettings.xml
+```
+
+**Use When**:
+- Initial setup and testing
+- Standalone deployments
+- Providing default values during installation
+
+**Precedence**: Settings in CPSettings.xml are used only if not defined in Group Policy. They override the same settings in the local registry.
+
+**⚠️ Note**: This file is installed with the Credential Provider and contains default values. It's the easiest method for first-time configuration.
+
+---
+
+### 3. Local Registry (Lowest Priority)
 
 **Registry Path**:
 ```
@@ -1242,8 +1131,10 @@ HKEY_LOCAL_MACHINE\SOFTWARE\Imanami\GroupID\Version 10.0\PasswordCenterClient\Se
 
 **Use When**:
 - Configuring a single computer
-- Testing settings before GPO deployment
+- Providing fallback values for settings that CPSettings.xml doesn't define
 - Managing standalone computers
+
+**Precedence**: Settings in this key are used only if they aren't defined in Group Policy or in CPSettings.xml. A setting in CPSettings.xml overrides the same setting here.
 
 **How to Configure**:
 1. Open Registry Editor (regedit.exe) as Administrator
@@ -1261,24 +1152,6 @@ Log (REG_SZ) = "true"
 
 ---
 
-### 3. CPSettings.xml (Lowest Priority)
-
-**File Location**:
-```
-C:\Program Files\Imanami\Password Center Client (x64)\CPSettings.xml
-```
-
-**Use When**:
-- Initial setup and testing
-- Standalone deployments
-- Providing default values during installation
-
-**Precedence**: Settings in CPSettings.xml are used only if not defined in Registry or Group Policy.
-
-**⚠️ Note**: This file is installed with the MSI package and contains default values. It's the easiest method for first-time configuration.
-
----
-
 ### Configuration Priority Summary
 
 When the credential provider starts, it reads settings in this order:
@@ -1286,16 +1159,16 @@ When the credential provider starts, it reads settings in this order:
 ```
 1. Group Policy Registry (Policies key)
    ↓ (if not found)
-2. Local Registry (Software key)
+2. CPSettings.xml file
    ↓ (if not found)
-3. CPSettings.xml file
+3. Local Registry (Software key)
    ↓ (if not found)
 4. Hard-coded defaults in the DLL
 ```
 
 **💡 Best Practice**:
-- Use **CPSettings.xml** for initial setup and testing
-- Use **Local Registry** for single-computer deployments
+- Use **CPSettings.xml** for initial setup, testing, and single-computer deployments
+- Use **Local Registry** only for settings that CPSettings.xml doesn't define
 - Use **Group Policy** for enterprise-wide deployments
 
 ---
@@ -1310,12 +1183,14 @@ This section provides detailed information about all available configuration set
 |---------|----------|---------------|-------------|
 | `ResetMyPasswordUrl` | ✅ Yes | (none) | URL for password reset portal |
 | `UnlockMyAccountUrl` | ✅ Yes | (none) | URL for account unlock portal |
-| `WindowTitle` | ❌ No | "Netwrix Directory Manager" | Browser window title |
 | `CPTitle` | ❌ No | "Netwrix Directory Manager" | Tile title on login screen |
 | `ForgetPasswordText` | ❌ No | "Forgot my password?" | Text for reset button |
 | `UnlockAccountText` | ❌ No | "Unlock my account" | Text for unlock button |
 | `Log` | ❌ No | "false" | Enable/disable logging |
 | `DisableAutoFilter` | ❌ No | "false" | Disable automatic filtering |
+| `OtherUserText` | ❌ No | "Other user" | Label for the "Other user" option |
+| `FilterPLAP`, `FilterChangePassword`, `FilterCredUI` | ❌ No | (none) | Providers to hide on the PLAP, change-password, and CredUI screens |
+| `CEFLanguage` | ❌ No | "en" | Embedded browser language |
 
 **⚠️ Important**: You MUST configure both `ResetMyPasswordUrl` and `UnlockMyAccountUrl` for the credential provider to function properly.
 
@@ -1360,18 +1235,6 @@ This section provides detailed information about all available configuration set
 
 ### UI Customization
 
-#### WindowTitle
-- **Type**: String
-- **Required**: No
-- **Default**: "Netwrix Directory Manager"
-- **Description**: Title displayed in the browser window title bar
-- **Example**: `Company Password Reset`
-
-```xml
-<WindowTitle value="Acme Corp Password Reset" />
-```
-
----
 
 #### CPTitle
 - **Type**: String
@@ -1413,6 +1276,18 @@ This section provides detailed information about all available configuration set
 
 ---
 
+#### OtherUserText
+- **Type**: String
+- **Required**: No
+- **Default**: "Other user"
+- **Description**: Label for the "Other user" option, appended to the friendly name of the credential provider
+
+```xml
+<OtherUserText value="Other user" />
+```
+
+---
+
 #### ImageFile
 - **Type**: String (filename)
 - **Required**: No
@@ -1435,20 +1310,6 @@ This section provides detailed information about all available configuration set
 
 ---
 
-#### IconImage
-- **Type**: String (filename)
-- **Required**: No
-- **Default**: "favicon.ico"
-- **Description**: Icon displayed in the browser window and taskbar
-- **Supported Formats**: ICO
-- **Recommended Size**: 32x32 or 64x64 pixels
-- **Location**: Must be in the installation directory
-
-```xml
-<IconImage value="company-icon.ico" />
-```
-
----
 
 ### Credential Provider Filtering
 
@@ -1513,6 +1374,7 @@ DisableAutoFilter = true (Filtering Disabled):
 
 ---
 
+
 #### FilterLogon
 - **Type**: String (semicolon-separated CLSIDs)
 - **Required**: No
@@ -1559,26 +1421,39 @@ You might want to allow Windows Hello Face during logon but not during unlock:
 
 ---
 
-#### AllowedCP
+#### FilterPLAP
 - **Type**: String (semicolon-separated CLSIDs)
 - **Required**: No
-- **Default**: Empty (allow all)
-- **Description**: Whitelist of credential providers to allow (opposite of filtering)
-
-**Usage**: Instead of specifying what to hide (FilterLogon/FilterUnlock), specify what to show.
+- **Default**: (empty)
+- **Description**: Specifies which credential providers to hide on the Pre-Logon Access Provider (PLAP) screen
 
 ```xml
-<AllowedCP value="{60b78e88-ead8-445c-9cfd-0b87f74ea6cd};{c8765b62-7058-4d7f-9421-11a75d623206}" />
+<FilterPLAP value="{D6886603-9D2F-4EB2-B667-1971041FA96B}" />
 ```
 
-This example allows only:
-- Standard password login (`{60b78e88-ead8-445c-9cfd-0b87f74ea6cd}`)
-- Netwrix credential provider (`{c8765b62-7058-4d7f-9421-11a75d623206}`)
+---
 
-**💡 When to Use**:
-- Use `AllowedCP` when you want to explicitly allow specific providers (whitelist approach)
-- Use `FilterLogon/FilterUnlock` when you want to hide specific providers (blacklist approach)
-- Don't use both simultaneously - choose one approach
+#### FilterChangePassword
+- **Type**: String (semicolon-separated CLSIDs)
+- **Required**: No
+- **Default**: (empty)
+- **Description**: Specifies which credential providers to hide on the change-password screen
+
+```xml
+<FilterChangePassword value="{D6886603-9D2F-4EB2-B667-1971041FA96B}" />
+```
+
+---
+
+#### FilterCredUI
+- **Type**: String (semicolon-separated CLSIDs)
+- **Required**: No
+- **Default**: (empty)
+- **Description**: Specifies which credential providers to hide on the CredUI screen (credential prompts inside applications)
+
+```xml
+<FilterCredUI value="{D6886603-9D2F-4EB2-B667-1971041FA96B}" />
+```
 
 ---
 
@@ -1655,8 +1530,6 @@ If your organization uses a proxy server for internet access, configure these se
 <ProxyUserName value="proxyuser" />
 ```
 
-**⚠️ Security Note**: Storing credentials in plain text isn't recommended. Consider using integrated Windows authentication with your proxy server instead.
-
 ---
 
 #### ProxyPassword
@@ -1669,11 +1542,6 @@ If your organization uses a proxy server for internet access, configure these se
 <ProxyPassword value="password123" />
 ```
 
-**⚠️ Security Warning**:
-- This stores the password in **plain text**
-- Readable by anyone with administrator access
-- **Recommended**: Use proxy servers that support Windows integrated authentication instead
-- If you must use a password, ensure proper file permissions on CPSettings.xml
 
 ---
 
@@ -1723,11 +1591,7 @@ C:\Program Files\Imanami\Password Center Client (x64)\log.txt
 - Filtering decisions
 - Errors and exceptions
 
-**⚠️ Privacy Warning**:
-- Log files may contain sensitive information (URLs, usernames)
-- Enable logging only when troubleshooting
-- Delete log files after troubleshooting is complete
-- Restrict access to log files to administrators only
+
 
 **How to Use Logs for Troubleshooting**:
 1. Enable logging: `<Log value="true" />`
@@ -1743,16 +1607,15 @@ C:\Program Files\Imanami\Password Center Client (x64)\log.txt
 #### CEFLogMode
 - **Type**: String
 - **Required**: No
-- **Default**: "Disabled"
+- **Default**: "Error"
 - **Description**: Controls Chromium Embedded Framework logging level
 
 **Supported Values**:
-- `Disabled` (default): No CEF logging
-- `Enabled`: Basic CEF logging
+- `Error` (default): Error logging
 - `Verbose`: Detailed CEF logging (very verbose)
 
 ```xml
-<CEFLogMode value="Enabled" />
+<CEFLogMode value="Debug" />
 ```
 
 **CEF Log Location**:
@@ -1839,6 +1702,19 @@ Setting this to `true` is a **significant security risk**:
 
 ---
 
+#### CEFLanguage
+- **Type**: String (language code)
+- **Required**: No
+- **Default**: "en"
+- **Description**: Language of the embedded browser.
+
+```xml
+<CEFLanguage value="en" />
+```
+
+
+---
+
 ## Common Deployment Scenarios
 
 This section provides ready-to-use configuration examples for typical deployment scenarios.
@@ -1877,7 +1753,7 @@ This section provides ready-to-use configuration examples for typical deployment
 ```
 
 **Deployment Steps**:
-1. Install MSI on each computer
+1. Install Executable Bundle on each computer
 2. Copy company logo as `logo.bmp` to installation directory
 3. Edit CPSettings.xml with settings above
 4. Restart computers
@@ -1920,8 +1796,8 @@ This section provides ready-to-use configuration examples for typical deployment
 | ProxyType | REG_SZ | http |
 | Log | REG_SZ | false |
 
-4. **Deploy MSI**:
-   - Use Group Policy Software Installation or SCCM
+4. **Deploy Bundle**:
+   - Use the [PowerShell startup script](#1-deploy-with-the-powershell-startup-script) or Intune
    - Link GPO to appropriate OUs
    - Force group policy update: `gpupdate /force`
 
@@ -2170,7 +2046,7 @@ This file is created during installation if it exists within the same directory 
 4. End process (will restart automatically)
 5. ⚠️ Use with caution - may log you out
 
-**Note**: Configuration cached from Group Policy or Registry takes precedence over CPSettings.xml.
+**Note**: Settings from Group Policy take precedence over CPSettings.xml. Settings in the local registry don't.
 
 ---
 
@@ -2201,7 +2077,7 @@ This file is created during installation if it exists within the same directory 
 5. **Try Reinstalling**:
    - Uninstall the credential provider
    - Restart the computer
-   - Reinstall the MSI package
+   - Reinstall with `PasswordCenterClientBundle.exe`
    - Restart again
 
 6. **Check Group Policy**:
@@ -2301,38 +2177,25 @@ Many self-service portals automatically detect whether the user needs password r
 
 **Answer**: There are several deployment methods:
 
-**Method 1: Group Policy Software Installation** (Recommended for AD environments)
-1. Copy MSI to network share
-2. Open Group Policy Management
-3. Create/Edit GPO
-4. Navigate to: Computer Configuration → Policies → Software Settings → Software Installation
-5. Right-click → New → Package
-6. Select the MSI file
-7. Choose "Assigned"
-8. Configure settings via Group Policy (see [Scenario 2](#scenario-2-enterprise-with-group-policy))
+**Method 1: Group Policy PowerShell startup script** (Recommended for AD environments)
+1. Copy the bundle, `CPSettings.xml`, `logo.bmp`, and [Deploy-CredentialProvider.ps1](/files/directorymanager/Deploy-CredentialProvider.ps1) to a network share
+2. Give Domain Computers Read access to the share
+3. Add the script as a computer startup script in a GPO linked to the target OU
+4. Configure settings via Group Policy (see [Scenario 2](#scenario-2-enterprise-with-group-policy))
 
-**Method 2: SCCM/Intune**
-1. Import MSI into SCCM/Intune
-2. Create deployment package
-3. Target computer collections
-4. Deploy with automatic installation
+For the full procedure, see [Deploy with the PowerShell startup script](#1-deploy-with-the-powershell-startup-script).
 
-**Method 3: PowerShell Script**
-```powershell
-# Deploy to multiple computers
-$computers = Get-Content "computers.txt"
-$msiPath = "\\server\share\PasswordCenterClientSetup64.msi"
+**Method 2: Intune**
+1. Package `PasswordCenterClientBundle.exe` as an `.intunewin` file
+2. Create a Win32 app with the install, uninstall, and detection rules
+3. Assign it to device groups
 
-foreach ($computer in $computers) {
-    Invoke-Command -ComputerName $computer -ScriptBlock {
-        Start-Process msiexec.exe -ArgumentList "/i $using:msiPath /quiet /norestart" -Wait
-    }
-}
-```
+For the full procedure, see [Step 1B](#step-1b-enterprise-deployment-via-microsoft-intune).
 
-**Method 4: Manual Installation** (Small deployments)
-1. Copy MSI to each computer
-2. Run MSI as administrator on each computer
+
+**Method 3: Manual Installation** (Small deployments)
+1. Copy Bundle to each computer
+2. Run MSBundle as administrator on each computer
 3. Configure CPSettings.xml on each computer
 4. Restart computers
 
@@ -2425,34 +2288,24 @@ Only as a temporary workaround for testing:
 
 #### Q10: Upgrading to a newer version
 
-**Answer**: This product doesn't support in-place upgrades. You must uninstall the old version first.
+**Answer**: Back up your configuration, place `CPSettings.xml` in the same folder as the new bundle, and run the new bundle.
 
 **Upgrade Procedure**:
 
-1. **Backup Current Configuration**:
+1. **Back Up Current Configuration**:
+   - Copy `CPSettings.xml` from `C:\Program Files\Imanami\Password Center Client (x64)\` to a safe location
    - Export registry settings (if using GPO)
-   - Copy CPSettings.xml to a safe location
-   - Document current configuration
 
-2. **Uninstall Current Version**:
-   - Control Panel → Programs and Features
-   - Select "Netwrix GroupID Credential Provider"
-   - Click "Uninstall"
+2. **Copy CPSettings.xml Next to the New Bundle**:
+   - Copy the backed-up `CPSettings.xml` into the same folder as the new `PasswordCenterClientBundle.exe`
+
+3. **Install the New Version**:
+   - Run the new `PasswordCenterClientBundle.exe`
    - Restart the computer
-
-3. **Install New Version**:
-   - Follow the [First-Time Setup Guide](#first-time-setup-guide)
-   - Install the new MSI package
-   - Restart the computer
-
-4. **Restore Configuration**:
-   - Copy your backed-up CPSettings.xml to the installation directory
-   - Or reapply GPO settings
-   - Restart or lock/unlock to verify
 
 **For Enterprise Deployments**:
-- Update the MSI package in your GPO/SCCM deployment
-- Configure the GPO to uninstall old version before installing new version
+- GPO: update `TargetVersion` and the bundle on the share. The startup script uninstalls the old version and installs the new one
+- Intune: add the old app on the **Supersedence** page of the new app, with **Uninstall previous version** set to **Yes**
 - Test with a pilot group before rolling out organization-wide
 
 See [Upgrade Policy](#upgrade-policy) for details.
@@ -2518,7 +2371,7 @@ See [Upgrade Policy](#upgrade-policy) for details.
    - Windows Logs → System
    - Look for winlogon or credential provider errors
 2. Verify DLL exists: `C:\Program Files\Imanami\Password Center Client (x64)\Imanami.PasswordCenter.Credential64.dll`
-3. Check Visual C++ 2022 Redistributable is installed
+3. Check Visual C++ 2026 Redistributable is installed
 4. Reinstall credential provider
 5. Boot in Safe Mode to access system if locked out
 
@@ -2578,8 +2431,8 @@ gpresult /h GPReport.html
 ```
 
 **6. Installation Information**:
-```cmd
-wmic product where "name like '%Credential%'" get name,version
+```powershell
+Get-ItemProperty "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*" | Where-Object { $_.DisplayName -like "*Credential Provider*" } | Select-Object DisplayName, DisplayVersion
 ```
 
 **⚠️ Redact Sensitive Information**: Before sharing with support, remove:
@@ -2646,12 +2499,6 @@ To verify filtering is working correctly:
 - PIN provider should be hidden
 - Other providers should appear
 
-**Step 3: Test AllowedCP**
-```xml
-<AllowedCP value="{60b78e88-ead8-445c-9cfd-0b87f74ea6cd};{c8765b62-7058-4d7f-9421-11a75d623206}" />
-```
-- Lock computer
-- Should see ONLY password and Netwrix provider
 
 ---
 
@@ -2787,7 +2634,7 @@ C:\Program Files\Imanami\Password Center Client (x64)\CPSettings.xml
 
 **✅ DO:**
 - Deploy configuration via Group Policy
-- Use Group Policy Software Installation for MSI deployment
+- Use the Group Policy PowerShell startup script to deploy the bundle
 - Centralize configuration management
 - Prevent local administrators from changing settings
 
@@ -2833,7 +2680,6 @@ C:\Program Files\Imanami\Password Center Client (x64)\CPSettings.xml
 - Anomaly detection
 
 **Credential Provider Protections**:
-- Use `AllowedCP` to limit authentication methods
 - Enable Windows audit policies to log logon attempts
 - Monitor failed login attempts via Event Log
 - Deploy alongside Windows account lockout policies
@@ -2905,64 +2751,46 @@ If the credential provider causes issues or you need to revert changes, follow t
 
 1. Open Control Panel
 2. Programs and Features (or Apps & Features)
-3. Find "Netwrix GroupID Credential Provider"
+3. Find "Netwrix Directory Manager Credential Provider"
 4. Click "Uninstall"
 5. Follow uninstall wizard
 6. Restart computer
 
 **Method 2: Uninstall via Command Line**
 
-```cmd
-wmic product where name="Netwrix GroupID Credential Provider" call uninstall
-```
-
-Or using MSI:
-```cmd
-msiexec /x {4C3F32FA-8AAE-41B7-806E-195782B986D5} /quiet /norestart
-```
-
-**Method 3: Uninstall Silently (for scripts)**
+Run the bundle with the `/uninstall` option:
 
 ```cmd
-msiexec /x "C:\Path\To\PasswordCenterClientSetup64.msi" /quiet /norestart
+PasswordCenterClientBundle.exe /uninstall /quiet /norestart
 ```
 
-**Method 4: Uninstall via Group Policy Object**
+Or remove the Bundle product directly. The product code below is for version 3.1.1.0. Other versions have a different code.
 
-For enterprise environments where the credential provider was deployed via GPO:
+```cmd
+msiexec /x {835DB25B-61E4-484E-BD85-083F05712C14} /quiet /norestart
+```
+
+**Method 3: Uninstall via Group Policy**
+
+For enterprise environments where the credential provider was deployed with the [PowerShell startup script](#1-deploy-with-the-powershell-startup-script):
+
+:::warning
+The script installs version 3.1.1 on every startup when it doesn't find it. Remove the script from the GPO before you uninstall, or the Credential Provider is installed again at the next restart.
+:::
 
 1. **Open Group Policy Management**:
    - Run: `gpmc.msc`
    - Or: Start → Administrative Tools → Group Policy Management
 
-2. **Locate and Edit the GPO**:
-   - Right-click the GPO that contains the credential provider deployment (e.g., "Deploy Netwrix Credential Provider" or "Default Domain Policy")
-   - Select **Edit**
-   - The Group Policy Management Editor opens
+2. **Remove the startup script**:
+   - Right-click the GPO that contains the deployment (for example, "Deploy Netwrix Credential Provider"), and select **Edit**
+   - Go to **Computer Configuration** → **Policies** → **Windows Settings** → **Scripts (Startup/Shutdown)** → **Startup**
+   - On the **PowerShell Scripts** tab, select `Deploy-CredentialProvider.ps1` and click **Remove**
+   - Alternatively, unlink the GPO from the OU
 
-3. **Navigate to Software Installation**:
-   - Expand: `Computer Configuration`
-   - Expand: `Policies`
-   - Expand: `Software Settings`
-   - Click: `Software installation`
-
-4. **Remove the Package**:
-   - Right-click the Credential Provider package
-   - Point to **All Tasks**
-   - Click **Remove**
-
-5. **Select Removal Method**:
-   - In the "Remove Software" dialog box:
-   - Select: **"Immediately uninstall the software from users and computers"**
-   - Click **OK**
-
-6. **Close the Editor**:
-   - Click **Close** to close the Group Policy Object Editor
-
-7. **Client Workstation Removal Process**:
-   - When client workstations restart, the GPO (now without the Credential Provider) is applied
-   - This removes the installed Credential Provider from all client workstations
-   - **Important**: After the software is removed, users must restart the workstation **again** to remove the links from the Windows logon screen
+3. **Uninstall the Credential Provider**:
+   - Run the Method 2 command on each computer, for example through a one-time startup script or remote management tool
+   - Restart each computer **again** after the software is removed, to remove the links from the Windows logon screen
 
 **Force Immediate Removal on Specific Computers**:
 
@@ -2975,7 +2803,7 @@ gpupdate /force /boot
 
 Check if credential provider has been uninstalled:
 ```powershell
-Get-WmiObject -Class Win32_Product | Where-Object {$_.Name -like "*Credential*"}
+Get-ItemProperty "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*" | Where-Object { $_.DisplayName -like "*Credential Provider*" }
 ```
 
 Or check registry:
@@ -2991,7 +2819,7 @@ Check GPO application results:
 ```cmd
 gpresult /h gpreport.html
 ```
-Review the HTML report to verify the software removal policy was applied.
+Review the HTML report to verify the startup script is no longer applied.
 
 
 ---
@@ -3145,7 +2973,7 @@ After rolling back, verify:
 
 ### Getting Help
 
-If you need assistance with the Netwrix GroupID Credential Provider:
+If you need assistance with the Netwrix Directory Manager Credential Provider:
 
 **Before Contacting Support**:
 
@@ -3175,8 +3003,8 @@ If you need assistance with the Netwrix GroupID Credential Provider:
 **When Contacting Support, Provide**:
 
 1. **Product Information**:
-   - Product name: Netwrix GroupID Credential Provider
-   - Version: 3.1.0.0
+   - Product name: Netwrix Directory Manager Credential Provider
+   - Version: 3.1.1.0
    - Installation date
 
 2. **Environment Details**:
@@ -3278,11 +3106,9 @@ HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Imanami\GroupID\Version 10.0\PasswordCenter
 | ForgetPasswordText | Forgot my password? | Reset button text |
 | UnlockAccountText | Unlock my account | Unlock button text |
 | ImageFile | logo.bmp | Logo filename |
-| IconImage | favicon.ico | Icon filename |
 | DisableAutoFilter | false | Enable/disable filtering |
 | FilterLogon | CLSID;CLSID | Logon filter list |
 | FilterUnlock | CLSID;CLSID | Unlock filter list |
-| AllowedCP | CLSID;CLSID | Allowed providers |
 | ProxyServer | proxy.company.com | Proxy server |
 | ProxyPort | 8080 | Proxy port |
 | ProxyType | http | Proxy type |
@@ -3301,6 +3127,7 @@ HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Imanami\GroupID\Version 10.0\PasswordCenter
 | Version | Date | Changes |
 |---------|------|---------|
 | 1.0 | October 15, 2025 | Initial technical documentation release |
+| 1.1 | December 14, 2026 | Updated for Credential Provider 3.1.1.0: installation with `PasswordCenterClientBundle.exe`, PowerShell startup script deployment through Group Policy (replaces the Orca transform and Software Installation steps), Intune detection for 3.1.1.0, configuration priority corrected to Group Policy, `CPSettings.xml`, then local registry, nine settings added to the configuration reference, and new upgrade and rollback procedures |
 
 ---
 
@@ -3323,11 +3150,19 @@ Complete list of common Windows credential provider CLSIDs for filtering:
 | `{D6886603-9D2F-4EB2-B667-1971041FA96B}` | PIN Provider |
 | `{F64945DF-4FA9-4068-A2FB-61AF319EDD33}` | IrisRecognition Provider |
 | `{F8A0B131-5F68-486C-8040-7E8FC3C85BB6}` | Generic Tile Provider |
-| `{c8765b62-7058-4d7f-9421-11a75d623206}` | **Netwrix GroupID Credential Provider** |
+| `{c8765b62-7058-4d7f-9421-11a75d623206}` | **Netwrix Directory Manager Credential Provider** |
 
 ---
 
 ## Document Changelog
+
+### Version 1.1 - December 14, 2026
+- Updated for Credential Provider 3.1.1.0 and the `PasswordCenterClientBundle.exe` installer
+- Added deployment with the `Deploy-CredentialProvider.ps1` Group Policy startup script, and removed the Orca transform and Group Policy Software Installation steps
+- Updated the Intune install, uninstall, and detection settings for 3.1.1.0
+- Corrected the configuration priority order
+- Added `OtherUserText`, `FilterPLAP`, `FilterChangePassword`, `FilterCredUI` and `CEFLanguage` to the configuration reference
+- Simplified the upgrade procedure and updated the uninstall and rollback procedures
 
 ### Version 1.0 - October 15, 2025
 - Initial release
