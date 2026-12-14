@@ -12,13 +12,13 @@ Auditor Server. Auditor stores them as activity records.
 
 ## How it works
 
-1. The device audits file activity.
-2. The device sends events to the Activity Monitor agent. Dell PowerStore and Dell PowerScale send
-   events through the Dell Common Event Enabler (CEE). Hitachi writes audit log files that the agent
-   reads.
-3. The Activity Monitor agent sends the events to the Auditor Server on TCP port 4507.
-4. Auditor saves the events as activity records in the Audit Database.
-5. You review the records in Search.
+1. The Activity Monitor agent collects file activity from the device.
+2. The agent sends the events to the Auditor Server on TCP port 4507.
+3. Auditor saves the events as activity records in the Audit Database.
+4. You review the records in Search.
+
+For how the agent gets events from each device, see the Activity Monitor documentation linked in the
+[Supported items](#supported-items) table.
 
 ## Supported items
 
@@ -30,21 +30,10 @@ Auditor Server. Auditor stores them as activity records.
 
 ## Prerequisites
 
-Before you add an item to a monitoring plan, make sure that:
+Before you configure monitoring, make sure that you have:
 
-- Netwrix Activity Monitor and its agent are deployed. See
-  [Deploy a single agent](/docs/activitymonitor/10.2/admin/agents/single.md). Activity Monitor
-  version: {/* TODO: Q2 minimum Activity Monitor version with the Auditor output */}
-- The device is configured for Activity Monitor. See the device pages in the
-  [Supported items](#supported-items) table.
-- The device is added as a monitored host in Activity Monitor. See
-  [Add a monitored host](/docs/activitymonitor/10.2/admin/monitoredhosts/add/overview.md).
-- The agent is connected to Auditor. See
-  [Netwrix Activity Monitor](/docs/auditor/10.9/admin/settings/activitymonitor.md).
-- The agent can reach the Auditor Server. See
-  [Ports](#ports).
-- A monitoring plan with the File Servers data source exists. See
-  [File Servers](/docs/auditor/10.9/configuration/monitoring-plans/fileservers/overview.md).
+- Netwrix Auditor Server.
+- Netwrix Activity Monitor. Version: {/* TODO: Q2 minimum Activity Monitor version with the Auditor output */}
 
 ## Ports
 
@@ -73,17 +62,29 @@ For the ports between the device and the agent, see
 
 ## Configure monitoring
 
-**Step 1 –** Deploy the Activity Monitor agent.
+### One-time setup (enrollment)
 
-**Step 2 –** Configure the device for Activity Monitor.
+Do this once for each Activity Monitor agent.
 
-**Step 3 –** Add the device as a monitored host in Activity Monitor.
+**Step 1 –** Deploy the Activity Monitor agent. See
+[Deploy a single agent](/docs/activitymonitor/10.2/admin/agents/single.md).
 
-**Step 4 –** Connect the agent to Auditor.
+**Step 2 –** Open the port on the Auditor Server so that the agent can reach it. See [Ports](#ports).
 
-**Step 5 –** Open the port on the Auditor Server.
+**Step 3 –** Connect the agent to Auditor. See
+[Netwrix Activity Monitor](/docs/auditor/10.9/admin/settings/activitymonitor.md).
 
-**Step 6 –** Add the item to a monitoring plan. See
+### Add or change the monitored scope
+
+Repeat these steps each time you extend or reconfigure the scope.
+
+**Step 1 –** Configure the device for Activity Monitor. See the device pages in the
+[Supported items](#supported-items) table.
+
+**Step 2 –** Add the device as a monitored host in Activity Monitor. See
+[Add a monitored host](/docs/activitymonitor/10.2/admin/monitoredhosts/add/overview.md).
+
+**Step 3 –** Add the item to the File Servers data source. See
 [Dell PowerStore, Dell PowerScale, and Hitachi](/docs/auditor/10.9/configuration/monitoring-plans/fileservers/overview.md#dell-powerstore-dell-powerscale-and-hitachi).
 
 ## Reported actions
@@ -108,7 +109,6 @@ which events arrive. {/* TODO: Q9 per-device table of reported actions and faile
 - The item has no Scope tab. Filter events in Activity Monitor.
 - The item has no account.
 - Auditor doesn't configure auditing on the device.
-  {/* TODO: Q12 confirm that Configure audit settings doesn't apply to these items */}
 - Traffic compression isn't used.
 - Auditor doesn't support sending data from these items to Access Review.
 

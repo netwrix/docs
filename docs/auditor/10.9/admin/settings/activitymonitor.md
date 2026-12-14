@@ -72,8 +72,10 @@ agent.
 ## Open the Activity Monitor console
 
 Click **Open NAM Console** to start the Netwrix Activity Monitor console installed on the Auditor
-computer or to bring it to the front. If the console isn't installed on the Auditor computer,
-Auditor displays the message "The Netwrix Activity Monitor console was not found on this computer."
+computer or to bring it to the front.
+
+The console doesn't have to be installed on the Auditor computer. If Activity Monitor is installed
+on another computer, open its console there yourself.
 
 To configure the devices and the agents, see
 [Netwrix Activity Monitor Items](/docs/auditor/10.9/configuration/fileservers/activitymonitor/overview.md).
