@@ -48,16 +48,23 @@ The enrollment code is valid for 60 minutes. A new code invalidates the previous
 the connection string only once, right after it generates the code. The UI displays this message: "The connection string is shown only once, right after the enrollment code is generated. Generate a new enrollment code to get it."
 :::
 
-**Step 5 –** In the Netwrix Activity Monitor console, add a Netwrix Auditor output for the agent, paste the connection string, and enroll. {/* TODO: Q3 exact console path, window, tab, field, and button names for adding the Auditor output and enrolling */}
+**Step 5 –** In the Netwrix Activity Monitor console, navigate to the **Monitored Hosts & Services** tab and select the agent.
 
-After the agent enrolls, it appears in **Registered agents**. Check **Status** and **Last connection
+**Step 6 –** Add the Netwrix Auditor output in one of the following ways:
+
+- On the toolbar, expand the **Add Output** list and select **Netwrix Auditor**.
+- Right-click the agent and select **Add Netwrix Auditor Output**.
+
+**Step 7 –** In the dialog box that opens, paste the connection string into the **Enrollment code** field. Click the paste button at the end of the field or use the right-click menu.
+
+**Step 8 –** Click **Enroll**, and then click **Add Output**.
+
+The **Netwrix Auditor** output appears in the output list of the selected agent. After the agent enrolls, it appears in **Registered agents**. Check **Status** and **Last connection
 time** to verify the connection.
 
 For example, if the Auditor Server is `auditor01.corp.local` and uses the default port, the server
 address is `auditor01.corp.local:4507`. For the firewall rule, see
 [Netwrix Activity Monitor Items](/docs/auditor/10.9/configuration/fileservers/activitymonitor/overview.md#ports).
-{/* TODO: Q4 can the port be changed in the UI */}
-
 ## Remove an agent
 
 To remove an agent that you no longer use:

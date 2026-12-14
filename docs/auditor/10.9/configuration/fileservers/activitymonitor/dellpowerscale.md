@@ -20,8 +20,8 @@ Configure the cluster and add it to Activity Monitor before you add the item to 
 - [Manually configure auditing in OneFS](/docs/activitymonitor/10.2/requirements/activityagent/nas-device-configuration/isilon-powerscale-aac/manualconfiguration.md)
 - [Add a Dell PowerScale host](/docs/activitymonitor/10.2/admin/monitoredhosts/add/dellpowerscale.md)
 
-The item name in Auditor must match the name that Activity Monitor uses for the cluster (the Storage
-Cluster Name). {/* TODO: Q5 confirm which name to enter: monitored host name, Storage Cluster Name, or IP address */}
+Enter the same name or IP address that you used when you added the host on the **Monitored Hosts & Services** tab
+in Activity Monitor.
 
 To add the item to a monitoring plan, see
 [Dell PowerStore, Dell PowerScale, and Hitachi](/docs/auditor/10.9/configuration/monitoring-plans/fileservers/overview.md#dell-powerstore-dell-powerscale-and-hitachi).
@@ -67,7 +67,9 @@ isi audit settings view --zone=<zone-name>
 isi audit settings modify --zone=<zone-name> --add-audit-success=close_file_modified,close_file_unmodified
 ```
 
-{/* TODO: Q6 verify --add-audit-success on OneFS 8.2 and 9.x, and that it keeps the existing list */}
+For details about the audit settings, see
+the OneFS CLI Administration Guide in the
+[Dell Isilon OneFS documentation](https://www.dell.com/support/product-details/en-us/product/isilon-onefs/resources/manuals).
 
 If the success list lacks other Activity Monitor event types from this section, add them in the same
 way.
@@ -83,9 +85,10 @@ zone that the Dell Isilon/PowerScale item monitors. It removes the failure event
 reports.
 :::
 
-:::note
-If Activity Monitor configures auditing on the cluster automatically, check the audit settings of
-the zone afterwards. {/* TODO: Q7 does the automatic configuration replace the success and failure lists */}
+:::warning
+If Activity Monitor configures auditing on the cluster automatically, it can replace the success and
+failure event lists of the zone. Check the audit settings of the zone afterwards, and add the
+Dell Isilon/PowerScale events with `--add-audit-success` and `--add-audit-failure`.
 :::
 
 ### Add the Dell Isilon/PowerScale events to a cluster that Activity Monitor monitors
@@ -97,4 +100,7 @@ events, see Step 6 in
 [Normal and Enterprise modes](/docs/auditor/10.9/configuration/fileservers/dellisilon/normal.md) or
 [Compliance mode](/docs/auditor/10.9/configuration/fileservers/dellisilon/compliance.md).
 
-{/* TODO: Q8 is the System zone supported for the Dell PowerScale item? The Dell Isilon/PowerScale item doesn't support it. */}
+:::note
+The Dell PowerScale item supports the System access zone, but Dell doesn't recommend using it for
+auditing. Use a dedicated access zone instead, if possible.
+:::

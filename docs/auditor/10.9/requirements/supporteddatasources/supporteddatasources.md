@@ -98,7 +98,7 @@ additional information.
 
 The supported device versions are those that Netwrix Activity Monitor supports. See the
 [Activity Monitor requirements](/docs/activitymonitor/10.2/requirements/activityagent/activityagent.md)
-topic for details. Required Activity Monitor version: {/* TODO: Q2 minimum Activity Monitor version */}
+topic for details. Required Activity Monitor version: 11.0.0.719 or later.
 
 See the [Netwrix Activity Monitor Items](/docs/auditor/10.9/configuration/fileservers/activitymonitor/overview.md)
 topic for additional information.

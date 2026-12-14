@@ -25,5 +25,5 @@ Configure the device and Activity Monitor by following the Activity Monitor docu
 Add the Hitachi item to the File Servers data source. See
 [Dell PowerStore, Dell PowerScale, and Hitachi](/docs/auditor/10.9/configuration/monitoring-plans/fileservers/overview.md#dell-powerstore-dell-powerscale-and-hitachi).
 
-Enter the same name or IP address that Activity Monitor uses for the device.
-{/* TODO: Q5 which name to enter: NAM monitored host name, or any of name and IP */}
+Enter the same name or IP address that you used when you added the host on the **Monitored Hosts & Services** tab
+in Activity Monitor.

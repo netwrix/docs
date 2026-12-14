@@ -33,7 +33,7 @@ For how the agent gets events from each device, see the Activity Monitor documen
 Before you configure monitoring, make sure that you have:
 
 - Netwrix Auditor Server.
-- Netwrix Activity Monitor. Version: {/* TODO: Q2 minimum Activity Monitor version with the Auditor output */}
+- Netwrix Activity Monitor. Version 11.0.0.719 or later.
 
 ## Ports
 
@@ -55,7 +55,12 @@ connections to remote TCP port 4507.
 Port 4507 is the default port for agent connections. The connection uses Transport Layer Security
 (TLS). The Auditor installer adds the inbound Windows Firewall rule **Netwrix Auditor NAM Event
 Service TCP Port 4507 Access** on the Auditor Server. If you use another firewall, allow inbound TCP
-4507 on the Auditor Server. {/* TODO: Q4 can the port be changed? Firewall rule verified on build 10.10.17710 only */}
+4507 on the Auditor Server.
+
+To avoid errors, change the port in the Netwrix Auditor UI, on the **Netwrix Activity Monitor** tab
+in **Settings**, before you generate the enrollment code. Make sure that the new port isn't
+used by another application and isn't blocked by a firewall. If you change the port, allow the new
+port on the Auditor Server instead of 4507.
 
 For the ports between the device and the agent, see
 [Activity Agent ports](/docs/activitymonitor/10.2/requirements/activityagent/activityagentports.md).
@@ -101,8 +106,7 @@ Auditor maps the actions that Activity Monitor reports to the following Auditor 
 | Copy | Copied |
 
 Failed events map to the failed-attempt actions. The device and the Activity Monitor settings define
-which events arrive. {/* TODO: Q9 per-device table of reported actions and failed attempts */}
-
+which events arrive.
 ## Limitations
 
 - Auditor doesn't collect state-in-time data for these items.
@@ -111,5 +115,3 @@ which events arrive. {/* TODO: Q9 per-device table of reported actions and faile
 - Auditor doesn't configure auditing on the device.
 - Traffic compression isn't used.
 - Auditor doesn't support sending data from these items to Access Review.
-
-{/* TODO: Q8 System zone support for the Dell PowerScale item */}
