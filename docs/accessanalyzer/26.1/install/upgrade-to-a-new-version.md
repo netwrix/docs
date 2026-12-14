@@ -8,7 +8,9 @@ import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
 :::warning
-To upgrade to 1.2.0 from an earlier release, you must run `nwxctl upgrade` on the server, whatever your install type. The **Settings** page and automatic updates can't make this upgrade. See [Upgrade to 1.2.0](#upgrade-to-120).
+An install on a release earlier than 1.2.0 can upgrade to 1.4.0 or later only with `nwxctl upgrade` on the server, whatever your install type. An install on 1.2.0 can't upgrade directly to 1.4.0 or later from the **Settings** page or automatically: run `nwxctl upgrade` on the server, or upgrade it to 1.3.0 from the **Settings** page first. See [Upgrade from 1.2.0 or earlier](#upgrade-from-120-or-earlier).
+
+To upgrade from the host on a server that runs 1.3.0 or earlier, use `nwxctl`. `dspm-installer` 1.0.22 and earlier can't upgrade to 1.4.0 or later. `dspm-installer` 1.0.23 can only on a connected `upgrade --download`, where it first switches to `nwxctl`. See [Upgrade from a release with no nwxctl pod](#upgrade-from-a-release-with-no-nwxctl-pod).
 :::
 
 How you upgrade Access Analyzer depends on how you installed it.
@@ -30,12 +32,12 @@ Run `nwxctl` with `sudo`. Only root can read the default kubeconfig at `/etc/ran
 :::note
 On Red Hat Enterprise Linux (RHEL) and similar distributions, `/usr/local/bin` usually isn't on the `PATH`, so `nwxctl` can fail with `command not found`. Run it by its full path instead, for example `sudo /usr/local/bin/nwxctl`.
 
-If you upgraded from the **Settings** page on a server that ran a release before `nwxctl`, the server has no `nwxctl` on its `PATH` yet. Run a command once as root by the binary's installed path, for example `sudo /var/lib/dspm/installer/nwxctl host disk`. That run makes the links in `/usr/local/bin` and prints `nwxctl: /usr/local/bin/nwxctl now runs this binary.`
+Every upgrade to 1.4.0 or later installs `nwxctl` in `/usr/local/bin`, including an upgrade from the **Settings** page or an automatic update. You don't need to install it yourself afterwards.
 :::
 
 ## Download the Latest Installer
 
-Confirm that the host runs a current `nwxctl` before you upgrade. A server that already runs `nwxctl` refreshes the host binary from the cluster before every command, so you don't need to download it. Download the latest binary when you upgrade from a release that doesn't have `nwxctl` yet, or on an air-gapped host.
+Confirm that the host runs a current `nwxctl` before you upgrade. A server that already runs `nwxctl` refreshes the host binary from the cluster before every command, so you don't need to download it. Download the latest binary when you upgrade from a release before 1.4.0, which has no `nwxctl`, or on an air-gapped host.
 
 1. Read your license key into an environment variable.
 
@@ -62,7 +64,7 @@ Confirm that the host runs a current `nwxctl` before you upgrade. A server that 
 
    The `Host binary` row should show `{{installerVersion}}` or later. [Release and installer versions](../release-notes/versions.md) lists the installer for each release.
 
-If the server has no network access, run these commands on a connected machine with the same architecture, then copy `/usr/local/bin/nwxctl` to the same path on the server with `scp` or removable media. On an air-gapped server, you can also take the host binary from extracted release media with `sudo nwxctl self-update --bundle-dir <path-to-media>`.
+If the server has no network access, run these commands on a connected machine with the same architecture, then copy `/usr/local/bin/nwxctl` to the same path on the server with `scp` or removable media. The release media also carries the binary, as `nwxctl-linux-<arch>` at the root of the extracted media. A server that already runs `nwxctl` takes it from there with `sudo nwxctl self-update --bundle-dir <path-to-extracted-media>`. On a server that runs a release before 1.4.0, run the media's binary directly, as [Upgrade from a release with no nwxctl pod](#upgrade-from-a-release-with-no-nwxctl-pod) describes.
 
 ## Check Which Version Is Running
 
@@ -74,38 +76,55 @@ sudo nwxctl version
 
 Compare the `Release` row with the latest release, {{appVersion}}. If they match, Access Analyzer is already up to date. [Release and installer versions](../release-notes/versions.md) lists every release.
 
-## Upgrade to 1.2.0
+## Upgrade From 1.2.0 or Earlier
 
-An install on a release earlier than 1.2.0 can upgrade to 1.2.0, or to any later release, only with `nwxctl upgrade` on the server. This applies to every install type. The **Settings** page and automatic updates can't make this upgrade.
+An install on a release earlier than 1.2.0 can upgrade to 1.4.0 or later only with `nwxctl upgrade` on the server. This applies to every install type: the **Settings** page and automatic updates can't upgrade such an install to 1.2.0 or later. An install on 1.2.0 can't upgrade directly to 1.4.0 or later from the **Settings** page or automatically, because both run `dspm-installer` 1.0.21, which refuses 1.4.0 and later before it changes anything. Run `nwxctl upgrade` on the server, or, on a connected install, upgrade to 1.3.0 from the **Settings** page first, then to 1.4.0 or later with any method on this page.
 
-[Download the latest installer](#download-the-latest-installer) first, then run the command for your install type:
+Run the command for your install type. [Upgrade from a release with no nwxctl pod](#upgrade-from-a-release-with-no-nwxctl-pod) gives the full steps.
 
 | Install | Run |
 |---|---|
-| **Connected** | `sudo nwxctl upgrade` |
-| **Air-gapped** | `sudo nwxctl upgrade --bundle-dir <path-to-archive>`, after you [download the new release](#download-the-new-release) |
+| **Connected** | `sudo nwxctl upgrade`, after you [download the latest installer](#download-the-latest-installer) |
+| **Air-gapped** | `upgrade --bundle-dir` with the `nwxctl-linux-<arch>` binary from the new release's media, after you [download the new release](#download-the-new-release) |
 | **Registry** | `nwxctl` doesn't support it. See the [Registry install](#upgrade) tab. |
 
-These commands upgrade to the newest release the install's version constraint allows. To upgrade to a specific release, add `--to <version>` to the connected command.
+The connected command upgrades to the newest release the install's version constraint allows. To upgrade to a specific release, add `--to <version>`.
 
-After the install runs 1.2.0 or later, every upgrade method on this page works.
+After the install runs 1.2.1 or later, every upgrade method on this page works.
 
 ## Upgrade From a Release With No nwxctl Pod
 
-A cluster that still runs a release with no `nwxctl` pod has no pod to run the upgrade, so the host runs it, as `dspm-installer upgrade` did. This is the same command you use on any other install:
+Releases before 1.4.0, such as 1.3.0, have no `nwxctl` pod. On a cluster that still runs one, no pod can run the upgrade, so the host runs it, as `dspm-installer upgrade` did. Run this upgrade with `nwxctl`. `dspm-installer` 1.0.22 and earlier can't upgrade to 1.4.0 or later. `dspm-installer` 1.0.23 can only on a connected `upgrade --download`, where it first switches to `nwxctl`. A refused upgrade stops before it changes anything.
+
+On a connected install, [download the latest installer](#download-the-latest-installer), then run:
 
 ```bash
 sudo nwxctl upgrade --to <version>
-sudo nwxctl upgrade --bundle-dir <path-to-extracted-media>
 ```
 
-The first command downloads the release. The second reads media you copied to the server. The command needs root. It prints:
+On an air-gapped install, run the `nwxctl` that the new release's media carries. These steps also work on a connected install, from media you copied to the server.
+
+1. [Download the new release](#download-the-new-release) to `/etc/dspm/media` on the server.
+2. Extract the archive.
+
+   ```bash
+   sudo mkdir -p /etc/dspm/media/extracted
+   sudo tar -xzf /etc/dspm/media/dspm-airgap-media-v<version>-<arch>.tar.gz -C /etc/dspm/media/extracted
+   ```
+
+3. Run the upgrade with the media's `nwxctl-linux-<arch>` binary.
+
+   ```bash
+   sudo /etc/dspm/media/extracted/nwxctl-linux-<arch> upgrade --bundle-dir /etc/dspm/media/extracted
+   ```
+
+The command needs root. It prints:
 
 ```text
 This release has no nwxctl pod yet, so the upgrade runs on this host.
 ```
 
-It then waits until the install is healthy and ends with `Upgrade finished in <time>.` The old spelling `dspm-installer upgrade --download --target-revision <version>` is the same command.
+It then waits until the install is healthy and ends with `Upgrade finished in <time>.` The upgrade also installs `nwxctl` in `/usr/local/bin`, so afterwards you run `sudo nwxctl` as on any other install.
 
 Every other `nwxctl` command that runs in the cluster exits with code `10` on such a release until the upgrade is done. Host commands such as `nwxctl preflight` still work.
 
@@ -143,7 +162,7 @@ All three ways to upgrade a connected install run the same upgrade. Only one upg
 
 You need the **Administrator** role.
 
-An install on a release earlier than 1.2.0 can't upgrade to 1.2.0 from this page. [Upgrade it with the installer](#upgrade-to-120) instead.
+An install on a release earlier than 1.2.0 can't upgrade to 1.2.0 or later from this page, and an install on 1.2.0 can't upgrade to 1.4.0 or later from it. [Upgrade it from the server](#upgrade-from-120-or-earlier) instead.
 
 1. Go to **Settings** > **System**.
 2. Select the version and click **Update**. The confirmation says the app downloads the release media and is briefly unavailable.
@@ -166,7 +185,7 @@ If another upgrade is already running, the page says so.
 
 The version poller checks for new releases every 12 hours. When a newer release matches the install's version constraint and Netwrix has published its media, the poller starts the same upgrade the **Settings** page starts.
 
-Automatic updates can't upgrade an install on a release earlier than 1.2.0 to 1.2.0. [Upgrade it with the installer](#upgrade-to-120) instead.
+Automatic updates can't upgrade an install on a release earlier than 1.2.0 to 1.2.0 or later, or an install on 1.2.0 to 1.4.0 or later. [Upgrade it from the server](#upgrade-from-120-or-earlier) instead.
 
 If an upgrade fails partway through deploying, the poller doesn't retry it. `nwxctl upgrade-status` shows the poller's reason and ends with a `Next:` line, `nwxctl upgrade --to <release>`. Fix the cause, then run that command on the host with `sudo`. `nwxctl auto-update` shows whether new releases install themselves and, if they don't, why, such as an install pinned to one release. It also shows whether Argo CD keeps the install matching its release (self-heal), whether the poller checks for releases and when it last checked, and the installed release. `nwxctl auto-update off` turns them off.
 
@@ -355,7 +374,7 @@ A rollback follows database schema changes only where the release allows it, so 
 | `1` | A check failed or the command couldn't do what you asked. The message says what, usually with a `Next:` line. | Read the message, or run `sudo nwxctl doctor`. |
 | `3` | The command needs root. | Run it with `sudo`. |
 | `10` | The install isn't reachable: the Kubernetes API is down, or `--kubeconfig` is wrong. | Run `systemctl status k3s-dspm`. Host commands such as `nwxctl preflight` still work. |
-| `16` | Automated sync is off for `netwrix`, so the upgrade would never apply. Also the exit code when the upgrade Job refuses to run the host's `nwxctl`, for example because it's older than the release needs. | On a connected install, run `sudo nwxctl auto-update on`. On an air-gapped install, run `sudo nwxctl component resume netwrix`. If `nwxctl upgrade-status` names a required installer version, install that `nwxctl` at `/usr/local/bin/nwxctl` (see [Download the Latest Installer](#download-the-latest-installer)), then start the upgrade again. |
+| `16` | Automated sync is off for `netwrix`, so the upgrade would never apply. Also the exit code when the upgrade Job refuses to run the host's `nwxctl`, for example because it's older than the release needs, and when `dspm-installer` 1.0.23 refuses an upgrade to 1.4.0 or later. | On a connected install, run `sudo nwxctl auto-update on`. On an air-gapped install, run `sudo nwxctl component resume netwrix`. If `nwxctl upgrade-status` names a required installer version, install that `nwxctl` at `/usr/local/bin/nwxctl` (see [Download the Latest Installer](#download-the-latest-installer)), then start the upgrade again. If `dspm-installer` refused the upgrade, run it with `nwxctl` instead, as [Upgrade from a release with no nwxctl pod](#upgrade-from-a-release-with-no-nwxctl-pod) describes. |
 | `20` | No release matches, or the release has no media for this architecture. | Check the release number. |
 | `21` | The media was rejected: it's missing, is an archive passed to a connected install, has a bad signature, or is for another architecture. | Run `nwxctl media verify <directory>` and read what it reports. |
 | `40` | The command timed out waiting. | Run `sudo nwxctl upgrade-status --wait` or `sudo nwxctl status --wait` to keep waiting, or [roll back](#roll-back-an-upgrade). |
@@ -371,6 +390,8 @@ A rollback follows database schema changes only where the release allows it, so 
 **The upgrade stops about free space.** Free space on the media volume, or point the media elsewhere with `--tmp-dir`. The check counts media from other releases as free, because the upgrade deletes them, but it deletes nothing unless the check passes.
 
 **The progress bar shows garbled characters.** Run with `--progress ascii`, or set `DSPM_PROGRESS=ascii`.
+
+**`dspm-installer upgrade` stops with exit code `16` and names `dspm-installer 1.3.1-alpha.7 or newer`.** The old installer, `dspm-installer` 1.0.23, can't upgrade to 1.4.0 or later. Nothing changed. The version in the message is a pre-release of `nwxctl`, so any `nwxctl` from 1.4.0 meets it. Run the upgrade with `nwxctl`, as [Upgrade from a release with no nwxctl pod](#upgrade-from-a-release-with-no-nwxctl-pod) describes.
 
 ## Checking the Result
 

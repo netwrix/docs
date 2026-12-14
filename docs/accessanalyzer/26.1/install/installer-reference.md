@@ -375,7 +375,7 @@ Before it changes anything, it checks that the kubeconfig reaches a cluster with
 
 ### Upgrade From a Release With No nwxctl Pod
 
-A cluster that still runs a release with no `nwxctl` pod has no pod to run the upgrade, so the host runs it, as `dspm-installer upgrade` did. `sudo nwxctl upgrade --to <version>` downloads the release, and `sudo nwxctl upgrade --bundle-dir <path>` reads media. The command needs root and prints `This release has no nwxctl pod yet, so the upgrade runs on this host.` It waits until the install is healthy and ends with `Upgrade finished in <time>.` On this path, `--license-key` and `--issuer-mode` reach the installer, and `--download` and `--migrate` are passed on. `dspm-installer upgrade` is the same command. Every other command that runs in the cluster exits with code `10` on such a release until the upgrade is done.
+A cluster that still runs a release with no `nwxctl` pod, 1.3.0 or earlier, has no pod to run the upgrade, so the host runs it, as `dspm-installer upgrade` did. `sudo nwxctl upgrade --to <version>` downloads the release, and `sudo nwxctl upgrade --bundle-dir <path>` reads media. On an air-gapped server with no `nwxctl` yet, run the `nwxctl-linux-<arch>` binary at the root of the extracted media in place of `nwxctl`. The command needs root and prints `This release has no nwxctl pod yet, so the upgrade runs on this host.` It waits until the install is healthy and ends with `Upgrade finished in <time>.` It also installs `nwxctl` in `/usr/local/bin`. On this path, `--license-key` and `--issuer-mode` reach the installer, and `--download` and `--migrate` are passed on. `dspm-installer upgrade` is the same command only when `dspm-installer` is `nwxctl` under its old name. The old `dspm-installer` binary refuses 1.4.0 and later, unless it's version 1.0.23 on a connected `upgrade --download`, which first switches to `nwxctl`. Every other command that runs in the cluster exits with code `10` on such a release until the upgrade is done.
 
 ### Move to an Older Release
 
@@ -511,7 +511,7 @@ For the logs of the Access Analyzer services themselves, and for support bundles
 
 ## Coming from dspm-installer, dspmctl, and aa
 
-From Access Analyzer 1.3.1, `nwxctl` replaces three older tools: `dspm-installer`, `dspmctl`, and `aa`. `dspm-installer` and `dspmctl` still work as old names for the same binary. When you type one, it runs the `nwxctl` command and, on a terminal, prints the new spelling:
+From Access Analyzer 1.4.0, `nwxctl` replaces three older tools: `dspm-installer`, `dspmctl`, and `aa`. Every upgrade to 1.4.0 or later, including an upgrade from the **Settings** page or an automatic update, installs `nwxctl` on the server and links `dspm-installer` and `dspmctl` to it. `dspm-installer` and `dspmctl` still work as old names for the same binary. When you type one, it runs the `nwxctl` command and, on a terminal, prints the new spelling:
 
 ```text
 note: 'dspm-installer install-agent' is now 'nwxctl agent install'
@@ -519,7 +519,9 @@ note: 'dspm-installer install-agent' is now 'nwxctl agent install'
 
 A later release removes the old names, so move scripts to `nwxctl` now. Two defaults change when you move: through the old names, an install without a terminal runs unattended and an upgrade waits until the install is healthy. `nwxctl install` without a terminal stops at the review screen (exit 2) unless you pass `--yes`, and `nwxctl upgrade` returns at once unless you pass `--wait`. The old environment selectors, such as `DSPM_PREFLIGHT`, `DSPM_UNINSTALL`, `DSPM_REPAIR`, `DRY_RUN`, `DSPM_ASSUME_YES`, and `DSPM_FORCE`, work only through the old names. They have no effect on `nwxctl`: `DSPM_UNINSTALL=1 nwxctl install` installs.
 
-`aa` is removed. A host-side install, upgrade, or repair, a refresh of the host binary, or any run of `nwxctl` as root deletes the `/usr/local/bin/aa` link and its Bash completion file. An upgrade started in the web app can't write to `/usr/local/bin`, so on a host upgraded that way from a release before nwxctl, run a command once by the binary's installed path, for example `sudo /var/lib/dspm/installer/nwxctl host disk`. That run makes the `nwxctl`, `dspm-installer`, and `dspmctl` links and says so. The old `aa` ran itself with `sudo` on every command. `nwxctl` doesn't, so run it with `sudo`. Only `nwxctl kubectl` re-runs itself on a terminal.
+The old `dspm-installer` binary, version 1.0.22 or earlier, can't install or upgrade to 1.4.0 or later. Version 1.0.23 can only after it switches to the newest stable installer, `nwxctl`. It switches on a connected `dspm-installer upgrade --download`, and on a connected install started with `--license-key` or `LICENSE_KEY`. On any other run, such as an air-gapped or `--bundle-dir` run, an install whose license key you type at the prompt, or a run whose switch fails, it refuses 1.4.0 and later. A refusal stops before it changes anything. Version 1.0.23 exits with code `16`, except for an air-gapped install (`dspm-installer --airgap`), which exits with code `15`. Its message names `dspm-installer 1.3.1-alpha.7 or newer`. That version is a pre-release of `nwxctl`, so any `nwxctl` from 1.4.0 meets it. If a script or pipeline keeps its own copy of the old binary, replace it with `nwxctl`. From 1.4.0, the `dspm-installer` download from the Netwrix package registry is `nwxctl` under its old name.
+
+`aa` is removed. A host-side install, upgrade, or repair, a refresh of the host binary, or any run of `nwxctl` as root deletes the `/usr/local/bin/aa` link and its Bash completion file. The old `aa` ran itself with `sudo` on every command. `nwxctl` doesn't, so run it with `sudo`. Only `nwxctl kubectl` re-runs itself on a terminal.
 
 ### dspm-installer
 
@@ -553,7 +555,7 @@ A later release removes the old names, so move scripts to `nwxctl` now. Two defa
 | `dspm-installer kubelet-reservation --size large` | `nwxctl host kubelet-reservation --size large` |
 | `dspm-installer completion bash` | `nwxctl completion bash` |
 
-On a cluster that still runs a release with no `nwxctl` pod, `nwxctl upgrade` and `dspm-installer upgrade --download --target-revision <version>` are the same command: the host runs the upgrade. See [Upgrade from a release with no nwxctl pod](#upgrade-from-a-release-with-no-nwxctl-pod).
+On a cluster that still runs a release with no `nwxctl` pod, `nwxctl upgrade` runs the upgrade on the host, as `dspm-installer upgrade --download --target-revision <version>` did. Use `nwxctl` for it: the old `dspm-installer` binary refuses 1.4.0 and later, unless it's version 1.0.23 on a connected `upgrade --download`, which first switches to `nwxctl`. See [Upgrade from a release with no nwxctl pod](#upgrade-from-a-release-with-no-nwxctl-pod).
 
 The other install flags keep their names on `nwxctl install`. `--kubeconfig`, `--argocd-namespace`, and `--tmp-dir` are global flags. The old spellings `--license`, `--admin-email`, `--admin-name`, `--self-signed`, and `--cert-days` still work as aliases.
 

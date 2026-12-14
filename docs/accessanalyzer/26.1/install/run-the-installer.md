@@ -349,6 +349,8 @@ Open `http://<server-address>:8080`, sign in as `admin` with the password you re
 
 **The progress bar shows garbled characters.** Run `nwxctl install` with `--progress ascii`, or set `DSPM_PROGRESS=ascii`.
 
+**The install stops with exit code `16`, or `15` for an air-gapped install, and names `dspm-installer 1.3.1-alpha.7 or newer`.** You ran the old installer, `dspm-installer` 1.0.23, which can't install 1.4.0 or later. Nothing changed. [Download the installer](#download-the-installer), which is `nwxctl`, and run `nwxctl install` as [Run the Installer](#run-the-installer) describes.
+
 ## Install Summary
 
 The installer prints a summary. It contains:
