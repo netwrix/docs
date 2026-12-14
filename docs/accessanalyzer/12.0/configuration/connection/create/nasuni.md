@@ -21,8 +21,6 @@ The 0-FS_Nasuni job needs a credential in its Connection Profile to scan Nasuni 
 Nasuni API key names are case sensitive. Enter them in the exact same case as generated.
 :::
 
-{/* TODO: confirm how the NMC service account relates to the Nasuni API Key Name and Passcode described in the Nasuni Edge Appliance Access & Sensitive Data Auditing Configuration topic */}
-
 ## Add the Credential to the Connection Profile
 
 **Step 1 –** In the Access Analyzer Console, open the Connection Profile assigned to the
@@ -50,5 +48,3 @@ For the other fields, see the
 Connection Profile.
 
 **Step 6 –** Assign the Connection Profile to the 0-FS_Nasuni job.
-
-{/* TODO: add an example of the Domain and User name values, for example for the account CORP\svc-netwrix */}
