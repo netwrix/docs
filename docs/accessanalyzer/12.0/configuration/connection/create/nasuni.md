@@ -40,6 +40,9 @@ The 0-FS_Nasuni job needs a credential in its Connection Profile to scan Nasuni 
   **General CIFS Settings**.
 - Password – Enter the password of the account. Re-enter it in the **Confirm** field.
 
+For example, for the account `CORP\svc-netwrix`, enter `CORP` in **Domain** and `svc-netwrix` in
+**User name**.
+
 For the other fields, see the
 [Active Directory Account for User Credentials](/docs/accessanalyzer/12.0/configuration/connection/create/activedirectory.md) topic.
 
@@ -48,5 +51,3 @@ Connection Profile.
 
 **Step 6 –** Assign the Connection Profile to the 0-FS_Nasuni job. See the
 [Connection Tab](/docs/accessanalyzer/12.0/admin/jobs/job/properties/connection.md) topic.
-
-{/* TODO: add an example of the Domain and User name values, for example for the account CORP\svc-netwrix */}
