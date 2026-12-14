@@ -20,7 +20,7 @@ Labels on sources are separate from labels on agents, which a source's **Agent**
 
 ### A Labeling Scheme That Works
 
-Pick a small set of keys, decide their values up front, and use them on every source. The following scheme answers most of the questions people ask of the Sources page.
+Pick a small set of keys, decide their values in advance, and use them on every source. The following scheme answers most of the questions people ask of the Sources page.
 
 | Key | Example values | Use it for |
 |---|---|---|
