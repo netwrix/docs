@@ -45,7 +45,9 @@ are:
 - [Web Services (JWT) for User Credentials](/docs/accessanalyzer/11.6/admin/settings/connection/create/webservices.md)
 - [Oracle for User Credentials](/docs/accessanalyzer/11.6/admin/settings/connection/create/oracle.md)
 - [Exchange Modern Authentication for User Credentials](/docs/accessanalyzer/11.6/admin/settings/connection/create/exchangemodernauth.md)
-- [Nasuni Scan Credentials](/docs/accessanalyzer/11.6/admin/settings/connection/create/nasuni.md)
+
+To set up the credential for scanning Nasuni Edge Appliances, see the
+[Nasuni Credentials for a Connection Profile](/docs/accessanalyzer/11.6/admin/settings/connection/create/nasuni.md) topic.
 
 See the individual account type sections for information on the fields. Then click OK.
 
