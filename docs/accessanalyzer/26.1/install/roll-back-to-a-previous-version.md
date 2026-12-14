@@ -4,7 +4,7 @@ description: Move Access Analyzer back to an earlier release with the Settings p
 sidebar_position: 4.1
 ---
 
-If an upgrade causes problems, you can move Access Analyzer back to an earlier release. `nwxctl downgrade` does it from the host. A rollback re-points ArgoCD at the older release, using the same mechanism as an upgrade, and leaves automated sync on so self-heal finishes the job.
+If an upgrade causes problems, you can move Access Analyzer back to an earlier release. `nwxctl downgrade` does it from the host. A rollback re-points ArgoCD at the older release, using the same mechanism as an upgrade, and leaves automated sync on so self-heal completes the rollback.
 
 :::warning
 A rollback changes your database schema. The database setup job (`db-seeds`) runs the newer release's stored down migrations against both Postgres and ClickHouse, and those migrations can drop columns and tables. Back up both databases first, as [Before you roll back](#before-you-roll-back) describes. Read that section first.

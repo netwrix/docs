@@ -133,7 +133,7 @@ These flags control the underlying Kubernetes platform, ArgoCD, and Helm chart t
 | `--set` | none | Inline Helm value override in `key=value` form. Repeatable. |
 | `--in-cluster` | `false` | Run as the in-cluster upgrade Job. The app uses this flag. Don't run it on the host. |
 
-Registry mode is gone, so `--use-mirrored-images` is refused. `nwxctl install` also refuses, before it changes anything, a cluster that was installed from the Keygen registry, and a host where an unfinished registry install left `/etc/rancher/k3s/registries.yaml` naming the Keygen registry. Remove the cluster with `nwxctl uninstall` (it deletes all its data, so back up what you need), or delete that file when nothing is installed, then install again. `nwxctl uninstall` replaces the old uninstall flags. See [Uninstall](#uninstall).
+Registry mode is gone, so `nwxctl install` refuses `--use-mirrored-images`. It also refuses, before it changes anything, a cluster that was installed from the Keygen registry, and a host where an unfinished registry install left `/etc/rancher/k3s/registries.yaml` naming the Keygen registry. Remove the cluster with `nwxctl uninstall` (it deletes all its data, so back up what you need), or delete that file when nothing is installed, then install again. `nwxctl uninstall` replaces the old uninstall flags. See [Uninstall](#uninstall).
 
 A custom data directory must be an absolute path to an existing, writable directory. It can't be `/`, can't sit under `/bin`, `/sbin`, `/boot`, `/dev`, `/etc`, `/lib`, `/lib64`, `/proc`, `/root`, `/run`, `/sys`, `/usr`, or `/var/log`, and can't contain quotes, backslashes, dollar signs, or backticks.
 
@@ -472,7 +472,7 @@ sudo nwxctl cert update \
 | `--dry-run` | `false` | Validate the certificate files on the host and print the plan without changing the cluster. Doesn't need cluster access. |
 | `--no-rollback` | `false` | Leave the new certificate in place if verification fails, instead of restoring the previous one automatically. |
 
-If verification fails, `nwxctl cert update` restores the previous certificate from its snapshot unless you passed `--no-rollback`. It exits with a non-zero code. `nwxctl help exit-codes` lists the codes. A snapshot is kept only when the command changed the certificate: `cert update` keeps none when it fails before it writes anything, or when it puts the previous certificate back itself.
+If verification fails, `nwxctl cert update` restores the previous certificate from its snapshot unless you passed `--no-rollback`. It exits with a non-zero code. `nwxctl help exit-codes` lists the codes. The command keeps a snapshot only when it changed the certificate: `cert update` keeps none when it fails before it writes anything, or when it puts the previous certificate back itself.
 
 ## The `cert rollback` Command
 

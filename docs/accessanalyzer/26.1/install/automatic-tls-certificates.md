@@ -58,7 +58,7 @@ sudo --preserve-env=LICENSE_KEY nwxctl install \
 
 - `--issuer-mode acme` turns on automatic issuance.
 - This mode requires `--acme-email`.
-- You don't pass a certificate: the installer creates the temporary bootstrap certificate itself. `--issuer-mode` with `--tls-cert` or `--generate-self-signed-cert` is refused.
+- You don't pass a certificate: the installer creates the temporary bootstrap certificate itself. The installer refuses `--issuer-mode` with `--tls-cert` or `--generate-self-signed-cert`.
 
 Each flag also has an environment variable (`CERT_MANAGER_ISSUER_MODE`, `ACME_EMAIL`, `ACME_SERVER`), listed in the [Installer reference](installer-reference.md).
 

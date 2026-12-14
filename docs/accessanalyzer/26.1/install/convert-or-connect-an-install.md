@@ -53,7 +53,7 @@ sudo nwxctl upgrade --to <version>
 
 Run `nwxctl connect` first. On an air-gapped install, `nwxctl upgrade` without `--bundle-dir` refuses.
 
-`nwxctl connect` refuses two kinds of cluster. It refuses one that's already connected, even under `--dry-run`, using exit code `2` and a message that the install is already hybrid. It also refuses one installed from the registry, because that cluster has to be converted first. See [Registry installs](#registry-installs).
+`nwxctl connect` refuses two kinds of cluster. It refuses one that's already connected, even under `--dry-run`, using exit code `2` and a message that the install is already hybrid. It also refuses one installed from the registry, because you have to convert that cluster first. See [Registry installs](#registry-installs).
 
 :::warning
 Only a reinstall can return a connected install to air-gapped.

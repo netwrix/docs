@@ -254,7 +254,7 @@ The Access Analyzer application services, such as `core-api` and `connector-api`
 
 ## List Scans
 
-`nwxctl scan list` lists the scans, oldest first, with the source, scan type, how the run was started, its state, and its age. Finished scans are included.
+`nwxctl scan list` lists the scans, oldest first, with the source, scan type, how the run was started, its state, and its age. The list includes finished scans.
 
 ```bash
 sudo nwxctl scan list
