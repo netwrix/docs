@@ -35,7 +35,7 @@ topic for additional information.
 
 ### Add the Service Account as an Administrative User on the Nasuni Filer
 
-The account used by Enterprise Auditor scans must also be set as an Administrative User in each filer's
+Also set the account that Enterprise Auditor scans use as an Administrative User in each filer's
 CIFS settings. Use an account on the Nasuni Management Console (NMC) with Admin group access to
 make this change, and repeat these steps for each target filer.
 
