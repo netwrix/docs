@@ -135,7 +135,7 @@ Turning it off resumes the runs it paused, and they pick up where they left off.
 The **Discovery and classification** card on Home sums up every source's processes:
 
 - **Running**, **Queued**, and **Paused** count the runs in each state, split into discovery and classification. **Running** includes runs whose report refresh is still going.
-- **Last run failed** lists each process whose newest run failed, with **Run now** and a dismiss button on each row, and **View failed runs**. A dismissed failure leaves the list for everyone, and a later failure shows again.
+- **Last run failed** lists each process whose newest run failed, with **Run now** and a dismiss button on each row, and **View failed runs**. A dismissed failure leaves the list for everyone, and the process stays off it until one of its runs succeeds and a later run fails again.
 - **Data overdue** and **Falling behind** list the processes behind their refresh interval, with **View overdue sources** and **View sources falling behind**. See [Data freshness](schedule-and-freshness.md#data-freshness).
 
 ## Who Can Do What

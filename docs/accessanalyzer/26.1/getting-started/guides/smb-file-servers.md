@@ -88,11 +88,11 @@ Change these settings later, after you've seen a first run. For example, to coll
 
 ### Classification
 
-Classification runs classifiers against the files in discovery's inventory. By default it classifies only the file types on **Include list** and skips files larger than 10 MB; both settings are on the **File server scanning** card in [Application settings](../../configuration/settings/application.md#file-server-scanning-and-sharepoint-scanning).
+Classification runs classifiers against the files in discovery's inventory. By default it classifies only the file types on **Include list** and skips files larger than 10 MB; both settings are on **Settings > Classification > Files** with **File server** selected in **Source type**; see [Classification settings](../../configuration/settings/application.md#file-server-scanning-and-sharepoint-scanning).
 
 1. On the **Classification** step, under **Classifiers**, select **Specific classifiers**. The default, **All published classifiers**, runs every published classifier, including ones published later.
 2. Select the classifiers to run, such as **Credit Cards**, **ABA Routing Number**, and **AWS Connection Strings**. To find every classifier for a regulation, pick it in the regulation filter first.
-3. Leave the File Server settings at their defaults: **Workers** empty, which uses **Classification workers** from Application settings, **Differential scan** on, so that runs after the first read only the files that changed, and **Exclude system shares** on.
+3. Leave the File Server settings at their defaults: **Workers** empty, which uses **Classification workers** from **Settings > Classification > General**, **Differential scan** on, so that runs after the first read only the files that changed, and **Exclude system shares** on.
 4. Click **Next**.
 
 ![Classification step of the Add source page with the three classifier choices and the File Server classification settings](/images/accessanalyzer/26.1/discovery/classification-step.webp)

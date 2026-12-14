@@ -91,7 +91,7 @@ Select rows with the checkboxes to open the bulk action bar. It shows the number
 
 - **Attach service account** assigns one service account to the selected sources in one step. See [Attach a service account to several sources](#attach-a-service-account-to-several-sources).
 - **Update labels** edits, removes, or adds labels on every selected source in one list. See [Labels](labels.md#update-labels-on-several-sources).
-- **Delete** removes the selected sources. The dialog lists each source and warns: "This can't be undone. Discovery and classification of the sources stop, and their run history is deleted." After you confirm, **Deletion results** shows **Deleted** for each removed source, or the reason it stayed, such as **Run still stopping** or **Source not found**. Sources that stayed remain selected so you can try again.
+- **Delete** removes the selected sources. The dialog lists each source and warns: "This can't be undone. Discovery and classification of the sources stop, and their run history is deleted." After you confirm, if every source is deleted, the dialog closes and a message confirms **N sources deleted**. If any delete fails, **Deletion results** shows **Deleted** for each removed source, or the reason it stayed, such as **Run still stopping** or **Source not found**. Sources that stayed remain selected so you can try again.
 
 ### Attach a Service Account to Several Sources
 

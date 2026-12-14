@@ -130,19 +130,18 @@ The evidence shows each match masked: digits appear as `#`, letters as `x`, and 
 
 ### File list retention
 
-Three settings on the **Classification** card of **Settings > Application** control what the **Files** tab keeps:
+Three settings control what the **Files** tab keeps. **Decision traces** is under **Findings** on **Settings > Classification > General**, and the other two are under **Run file lists** on **Settings > Retention**:
 
 | Setting | Default | Details |
 |---|---|---|
 | **Decision traces** | On | When off, the run records findings without a decision view. |
 | **Runs that keep their file list** | 3 | How many of a source's latest classification runs keep their file lists, from 1 to 20. |
-| **Days to keep file lists** | 90 | How long a run keeps its file list, from 7 to 90 days. |
+| **Keep file lists for** | 90 days | How long a run keeps its file list, from 7 to 90 days. |
 
 These settings don't apply to a source's newest completed full classification pass, or to any run after it: those runs keep their file lists and findings until they're 90 days old. A differential run lists only the files it read, so the full pass holds the findings of every file that hasn't changed since.
 
 When a run's file list is removed, its totals stay, and the **Files** tab reports **This run's file list was removed**.
 
-## MIP labels tab
 ## MIP labels tab
 
 The **MIP labels** tab of a classification run lists the files that a classifier chose a Microsoft Information Protection (MIP) sensitivity label for, and what happened to each one. To open it, go to **Discovery > History**, select **Classify** in **Job type**, click the run's row, click **Open full view**, and then click **MIP labels**. Admins and Viewers can open it. [MIP labels](../../configuration/mip-labels/index.md) explains how a file gets a label.

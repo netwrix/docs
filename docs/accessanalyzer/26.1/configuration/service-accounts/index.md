@@ -40,9 +40,9 @@ Each account has one type. You choose it when you create the account, and it sta
 
 For example, a File Server source pointing at `fs01.corp.example.com` needs a Username/password account for a domain user that can read the shares you want to scan. A SharePoint Online source needs a Client ID/certificate account for an app registration in the same tenant.
 
-:::warning
+:::note
 
-The **Service account** list on a source shows every account, whatever its type. Use the type from the preceding table for the source you're configuring. Access Analyzer doesn't reject a mismatched account when you save the source; the source's runs fail.
+The **Service account** list on a source offers only the accounts whose type suits the source type. A source that already holds an account of the wrong type keeps it in the list and shows **Wrong service account type for `<source type>`**, and **Test connection** stays unavailable until you select an account of the right type.
 
 :::
 

@@ -193,7 +193,7 @@ Classification reads the contents of the documents that discovery found and runs
 
 | Setting | Default | Effect |
 |---|---|---|
-| **Workers** | Empty | Documents downloaded and classified at once, from 1 to 50. Leave it empty to use **Classification workers** on the **Classification** card of **Settings > Application**. More workers can finish sooner but draw more on each service account's SharePoint request budget, so SharePoint may throttle the run. |
+| **Workers** | Empty | Documents downloaded and classified at once, from 1 to 50. Leave it empty to use **Classification workers** under **Limits** on **Settings > Classification > General**. More workers can finish sooner but draw more on each service account's SharePoint request budget, so SharePoint may throttle the run. |
 | **Include site collections** | **Include all site collections** | Under **URL scope**. Select **Include specific site collections** and enter exact site collection URLs to classify only their documents. Wildcards aren't accepted here. |
 | **Exclude site collections** | Empty | Site collections whose documents to skip. Supports the `*` wildcard. |
 | **Exclude URLs** | Empty | URL patterns for sites, lists, folders, and documents to skip. Supports the `*` wildcard; a pattern without a wildcard matches only the object at exactly that URL. |
@@ -201,7 +201,7 @@ Classification reads the contents of the documents that discovery found and runs
 
 With **Differential scan** on, the first classification run of a source still reads every qualifying document, because classification hasn't read anything yet. Later runs read only what changed. See [SharePoint Online classification settings](../../admin/discovery-and-classification/settings.md#sharepoint-online-classification-settings) for how these settings appear on the step.
 
-Classification skips empty documents, and the **SharePoint scanning** card in [Application settings](../settings/application.md#file-server-scanning-and-sharepoint-scanning) decides which other documents it reads. It skips documents larger than **Maximum file size (MB)** (10 MB by default). While **Use include list** is on, the default, it reads only documents whose extension is on **Include list**; with the switch off, or with an empty include list, it skips documents whose extension is on **Exclude list**. When the tenant throttles requests, classification backs off and retries.
+Classification skips empty documents, and the SharePoint settings on **Settings > Classification > Files**, described in [Classification settings](../settings/application.md#file-server-scanning-and-sharepoint-scanning), decide which other documents it reads. It skips documents larger than **Maximum file size** (10 MB by default). While **File type filter** is set to **Include list**, the default, it reads only documents whose extension is on **Include list**; with **Exclude list** selected, or with an empty include list, it skips documents whose extension is on **Exclude list**. When the tenant throttles requests, classification backs off and retries.
 
 The collected data drives the [Data security dashboard](../../admin/dashboards-reports/dashboards/data-security.md) and the SharePoint [Data reports](../../admin/dashboards-reports/reports/data.md).
 

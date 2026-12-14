@@ -88,14 +88,14 @@ Classification opens files, reads their content, and runs [classifiers](../../co
 
 Classification picks its files from the inventory that discovery built, so it starts only after a discovery run of the source has ended. On a new source, the first classification run follows the first discovery run.
 
-It doesn't read every inventoried file. The **File server scanning** and **SharePoint scanning** cards on **Settings > Application**, described in [Application settings](../../configuration/settings/application.md#file-server-scanning-and-sharepoint-scanning), decide which files qualify. Each card has the same four settings:
+It doesn't read every inventoried file. The **Lists and limits** settings on **Settings > Classification > Files**, described in [Classification settings](../../configuration/settings/application.md#file-server-scanning-and-sharepoint-scanning), decide which files qualify. Select **File server** or **SharePoint** in **Source type** to see each source type's settings. Each source type has the same four settings:
 
 | Setting | Default | Meaning |
 |---|---|---|
-| **Use include list** | On | Classify only the file types on **Include list**. Turn it off to classify everything except the file types on **Exclude list**. |
+| **File type filter** | Include list | **Include list** classifies only the file types on **Include list**. **Exclude list** classifies everything except the file types on **Exclude list**. |
 | **Include list** | 134 extensions | Documents, spreadsheets, presentations, email, text, source code, configuration, credential, certificate, key, database, and archive files, such as `.docx`, `.xlsx`, `.pdf`, `.msg`, `.txt`, and `.zip`. If the list is empty, classification uses **Exclude list**. |
-| **Exclude list** | 69 extensions (File server), 74 (SharePoint) | File types skipped while **Use include list** is off: media, images, fonts, disk images, and executables such as `.mp4`, `.jpg`, `.iso`, and `.exe`. The SharePoint list adds web files such as `.aspx` and `.css`. |
-| **Maximum file size (MB)** | 10 | Largest file to classify, from 1 to 100 MB. Classification also skips empty files. |
+| **Exclude list** | 69 extensions (File server), 74 (SharePoint) | File types skipped while **File type filter** is set to **Exclude list**: media, images, fonts, disk images, and executables such as `.mp4`, `.jpg`, `.iso`, and `.exe`. The SharePoint list adds web files such as `.aspx` and `.css`. |
+| **Maximum file size** | 10 MB | Largest file to classify, from 1 to 100 MB. Classification also skips empty files. |
 
 Changes to these settings reach the scanning service within five minutes and apply to runs that start after that. Runs already in progress keep the values they started with.
 
@@ -115,7 +115,7 @@ The step has no setting for Microsoft Information Protection (MIP) sensitivity l
 
 | Setting | Default | Meaning |
 |---|---|---|
-| **Workers** | Empty | Files downloaded and classified at once, from 1 to 50. Leave it empty to use **Classification workers** on the **Classification** card of **Settings > Application**. The run lowers the count to what its memory holds. |
+| **Workers** | Empty | Files downloaded and classified at once, from 1 to 50. Leave it empty to use **Classification workers** under **Limits** on **Settings > Classification > General**. The run lowers the count to what its memory holds. |
 | **Include shares** | Empty | Share names to classify, matched ignoring case. When the list has entries, classification reads only those shares and ignores the other share settings. Leave it empty to classify every share discovery collected. |
 | **Exclude shares** | Empty | Share names to skip, matched ignoring case. Classification ignores this list when **Include shares** lists shares. |
 | **Exclude system shares** | On | Skips the same system shares as the discovery setting, such as `ADMIN$` and `C$`. Ignored when **Include shares** lists shares. |
@@ -126,7 +126,7 @@ The step has no setting for Microsoft Information Protection (MIP) sensitivity l
 
 | Setting | Default | Meaning |
 |---|---|---|
-| **Workers** | Empty | Documents downloaded and classified at once, from 1 to 50. Leave it empty to use **Classification workers** on the **Classification** card of **Settings > Application**. More workers can finish sooner but draw more on each service account's SharePoint request budget, so SharePoint may throttle the run. |
+| **Workers** | Empty | Documents downloaded and classified at once, from 1 to 50. Leave it empty to use **Classification workers** under **Limits** on **Settings > Classification > General**. More workers can finish sooner but draw more on each service account's SharePoint request budget, so SharePoint may throttle the run. |
 | **Include site collections** | **Include all site collections** | Under **URL scope**. Select **Include specific site collections** and enter exact site collection URLs to classify only their documents. Wildcards aren't accepted here. |
 | **Exclude site collections** | Empty | Site collections whose documents to skip. Supports the `*` wildcard. |
 | **Exclude URLs** | Empty | URL patterns for sites, lists, folders, and documents to skip. Supports the `*` wildcard; a pattern without a wildcard matches only the object at exactly that URL. |

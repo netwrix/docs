@@ -67,7 +67,7 @@ For example, to move three file servers from `team=it` to `team=infrastructure`,
 
 A source holds one value per key, so a new or changed label replaces any other value of its key on the sources that have one. The dialog warns with **Some labels are replaced**, and marks the row **Replaced** or **Replaced on N**. A change only to the letter case of a label applies to every source with that label.
 
-You must change, remove, or add at least one label. The dialog refuses an update that would give a source more than 50 labels, or two values of one key, and names the source. After the update, the dialog switches to **Label update results** and lists each source as **Updated** or with the reason it failed.
+You must change, remove, or add at least one label. The dialog refuses an update that would give a source more than 50 labels, or two values of one key, and names the source. When every source updates, the dialog closes and a message confirms **Labels updated on N sources**. If any source fails, the dialog switches to **Label update results** and lists each source as **Updated** or with the reason it failed.
 
 ## Filter the Sources Page by Labels
 

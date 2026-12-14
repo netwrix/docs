@@ -107,7 +107,7 @@ Access Analyzer converts pattern groups from earlier versions into classifiers a
 
 Classification extracts text from Excel workbooks, Word documents, Portable Document Format (PDF) files, plain text files, images, and scanned PDFs. It can't read encrypted Office documents.
 
-Classification skips files above the size limit. The default limit is 10 MB for both File Server and SharePoint Online sources, adjustable between 1 and 100 MB. Each source type also has an include list of file types to classify, used by default, and an exclude list of media, binaries, fonts, and similar files, used when the include list is off or empty. These settings are on the **File server scanning** and **SharePoint scanning** cards of [Application settings](../settings/application.md#file-server-scanning-and-sharepoint-scanning).
+Classification skips files above the size limit. The default limit is 10 MB for both File Server and SharePoint Online sources, adjustable between 1 and 100 MB. Each source type also has an include list of file types to classify, used by default, and an exclude list of media, binaries, fonts, and similar files, used when the include list is off or empty. These settings are on **Settings > Classification > Files**, one set for each source type; see [Classification settings](../settings/application.md#file-server-scanning-and-sharepoint-scanning).
 
 ## Where findings appear
 

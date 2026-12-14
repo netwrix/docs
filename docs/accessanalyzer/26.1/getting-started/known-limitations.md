@@ -26,16 +26,16 @@ Access Analyzer serves the web application only over HTTPS, and the installer ne
 
 ## Agents
 
-1. You can't delete, rename, or label the [System agent](../configuration/agents/index.md), and it shares the server with Access Analyzer itself, so deploy a dedicated agent for large sources.
+1. You can't delete the [System agent](../configuration/agents/index.md), and it shares the server with Access Analyzer itself, so deploy a dedicated agent for large sources.
 2. You can't [remove an agent](../configuration/agents/deploy-agent.md#remove-an-agent) while a discovery or classification run is in progress on it, and removal leaves the agent software on the host until you uninstall it.
-3. A source [pinned to an agent label](../admin/discovery-and-classification/settings.md#agent) never falls back to the System agent. If no online agent carries the label, the source's runs wait for one.
+3. A source [pinned to an agent label](../admin/discovery-and-classification/settings.md#agent) never falls back to the System agent. If no agent carries the label, the source's runs fail and retry with a growing wait; if the agents that carry it are offline, the runs wait for one to come back online.
 4. After a release moves k3s forward, [agents can't join](../configuration/agents/deploy-agent.md#agents-cant-join-after-a-k3s-change) a media install that you set up from an earlier release, because `dspm-installer upgrade` doesn't upgrade k3s. `install-agent` exits with code 16.
 5. While `install-agent` runs, its `--token` value is visible in the host's process list and in `sudo` logs. Run it only on a host where you trust everyone who can see them.
 
 ## Discovery and Classification
 
 1. Each source has one [discovery](../admin/discovery-and-classification/index.md) and, on File Server and SharePoint Online sources, one classification, each with one set of settings kept on the source. To change what a process collects, [edit the source](../configuration/sources/index.md#edit-a-source) and change its **Discovery** or **Classification** step.
-2. A source's [classification](../admin/discovery-and-classification/settings.md#which-files-qualify) starts only after one of its discovery runs has ended without failing, because it works from that inventory, and **Run now** on a classification refuses until then. By default it classifies only the file types on the include list and skips files above 10 MB, both set in [Application settings](../configuration/settings/application.md#file-server-scanning-and-sharepoint-scanning).
+2. A source's [classification](../admin/discovery-and-classification/settings.md#which-files-qualify) starts only after one of its discovery runs has ended without failing, because it works from that inventory, and **Run now** on a classification refuses until then. By default it classifies only the file types on the include list and skips files above 10 MB, both set on **Settings > Classification > Files**; see [Classification settings](../configuration/settings/application.md#file-server-scanning-and-sharepoint-scanning).
 3. **Refresh at least every** is a target, not a guarantee. When capacity is short, Access Analyzer runs the processes nearest the end of their interval first, but how often a source refreshes depends on how long its runs take and how much compute capacity is available. See [Data freshness](../admin/discovery-and-classification/schedule-and-freshness.md#data-freshness).
 4. Access Analyzer deletes [runs](../admin/discovery-and-classification/history.md#retention) that ended as Completed, Failed, Stopped, or Cancelled 90 days after they started, except each process's newest run. A run's logs are on the **Logs** tab of its run page, which only Admins can read. When a failure isn't explained there, look in [System logs](../configuration/settings/system-logs.md).
 

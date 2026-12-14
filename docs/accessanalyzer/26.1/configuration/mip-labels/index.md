@@ -53,7 +53,7 @@ Access Analyzer applies labels on **File Server** and **SharePoint Online** sour
 Access Analyzer identifies an Office file by its content, not by its file extension. These files don't get a label:
 
 - Files in any other format, including the older `.doc`, `.xls`, and `.ppt` formats. The **MIP labels** tab lists them as **Not an Office file**.
-- Files that classification skips because of their size. Classification reads files up to **Maximum file size (MB)**, 10 MB by default, so a larger file gets no label until you raise that limit. See [Application settings](../settings/application.md#file-server-scanning-and-sharepoint-scanning).
+- Files that classification skips because of their size. Classification reads files up to **Maximum file size**, 10 MB by default, so a larger file gets no label until you raise that limit on **Settings > Classification > Files**. See [Classification settings](../settings/application.md#file-server-scanning-and-sharepoint-scanning).
 - Files that are too large for the labeling worker's memory. With the default worker size, that's about 50 MB for a label that doesn't encrypt and about 30 MB for a label that encrypts. The **MIP labels** tab lists them as **Too large to label**.
 - Office files that a password encrypts.
 

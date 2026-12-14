@@ -8,7 +8,7 @@ A Client ID/secret account holds the application (client) ID and a client secret
 
 ## When to Use It
 
-Use a Client ID/secret account for Entra ID sources. It's the only type that works for them; the source page doesn't stop you from picking another type, but the source's runs fail with one.
+Use a Client ID/secret account for Entra ID sources. It's the only type that works for them, so an Entra ID source's **Service account** list offers only accounts of this type.
 
 SharePoint Online sources don't use this type. They authenticate with a certificate; see [Client ID and certificate](client-id-certificate.md).
 
