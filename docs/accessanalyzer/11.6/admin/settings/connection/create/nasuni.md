@@ -1,10 +1,10 @@
 ---
-title: "Nasuni Scan Credentials"
-description: "Set up the Nasuni Management Console permission and the Active Directory credential in a Connection Profile that the 0-FS_Nasuni job uses to scan Nasuni Edge Appliances."
+title: "Nasuni Credentials for a Connection Profile"
+description: "Add the Active Directory Account credential that the 0-FS_Nasuni job uses to scan Nasuni Edge Appliances to a Connection Profile in Netwrix Enterprise Auditor."
 sidebar_position: 120
 ---
 
-# Nasuni Scan Credentials
+# Nasuni Credentials for a Connection Profile
 
 The 0-FS_Nasuni job needs a credential in its Connection Profile to scan Nasuni Edge Appliances. This topic describes how to add the matching credential to the Connection Profile in Netwrix Enterprise Auditor.
 
@@ -35,10 +35,15 @@ Nasuni API key names are case sensitive. Enter them in the exact same case as ge
 
 **Step 4 –** Enter the following values:
 
-- Domain – Enter the domain of the account you set up on the filer. The value must match.
+- Domain – Enter the domain of the service account you set as an Administrative User on the
+  filer. See the [Prerequisites](#prerequisites) section.
 - User name – Enter the user name of the account you set up on the filer. This field is case
-  sensitive and must match the user name entered in the Nasuni permissions exactly.
+  sensitive and must exactly match the user name set as the **Administrative User** in the filer's
+  **General CIFS Settings**.
 - Password – Enter the password of the account. Re-enter it in the **Confirm** field.
+
+For example, for the account `CORP\svc-netwrix`, enter `CORP` in **Domain** and `svc-netwrix` in
+**User name**.
 
 For the other fields, see the
 [Active Directory Account for User Credentials](/docs/accessanalyzer/11.6/admin/settings/connection/create/activedirectory.md) topic.
@@ -46,4 +51,5 @@ For the other fields, see the
 **Step 5 –** Click **OK**, then click **Save** and **OK** to confirm the changes to the
 Connection Profile.
 
-**Step 6 –** Assign the Connection Profile to the 0-FS_Nasuni job.
+**Step 6 –** Assign the Connection Profile to the 0-FS_Nasuni job. See the
+[Connection Tab](/docs/accessanalyzer/11.6/admin/jobs/job/properties/connection.md) topic.
