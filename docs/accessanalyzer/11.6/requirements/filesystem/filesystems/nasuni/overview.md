@@ -33,6 +33,27 @@ topic for additional information.
 :::
 
 
+### Add the Service Account as an Administrative User on the Nasuni Filer
+
+Use an account on the Nasuni Management Console (NMC) with Admin group access. Repeat these steps
+for each target filer.
+
+**Step 1 –** Launch the NMC.
+
+**Step 2 –** Select **Filers** at the top of the page.
+
+**Step 3 –** Select the target host filer.
+
+**Step 4 –** Under **Network**, click the **Private IP Address**.
+
+**Step 5 –** Click **Configuration**, then **General Settings**.
+
+**Step 6 –** Configure the **General CIFS Settings** and set the Netwrix service account as an
+**Administrative User**.
+
+Then add the matching credential to the Connection Profile. See the
+[Nasuni Scan Credentials](/docs/accessanalyzer/11.6/admin/settings/connection/create/nasuni.md) topic.
+
 ## Access & Sensitive Data Auditing Port Requirements
 
 The firewall ports required by Enterprise Auditor for Access Auditing (FSAA) and/or Sensitive Data

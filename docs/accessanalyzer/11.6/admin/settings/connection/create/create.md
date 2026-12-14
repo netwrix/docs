@@ -45,6 +45,7 @@ are:
 - [Web Services (JWT) for User Credentials](/docs/accessanalyzer/11.6/admin/settings/connection/create/webservices.md)
 - [Oracle for User Credentials](/docs/accessanalyzer/11.6/admin/settings/connection/create/oracle.md)
 - [Exchange Modern Authentication for User Credentials](/docs/accessanalyzer/11.6/admin/settings/connection/create/exchangemodernauth.md)
+- [Nasuni Scan Credentials](/docs/accessanalyzer/11.6/admin/settings/connection/create/nasuni.md)
 
 See the individual account type sections for information on the fields. Then click OK.
 
