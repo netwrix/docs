@@ -18,7 +18,7 @@ The 0-FS_Nasuni job needs a credential in its Connection Profile to scan Nasuni 
   [Nasuni Target Requirements](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/filesystems/nasuni/overview.md#add-the-service-account-as-an-administrative-user-on-the-nasuni-filer) topic.
 
 :::note
-Nasuni API key names are case sensitive. Enter them in the exact same case as generated.
+Nasuni API key names are case sensitive. Enter them exactly as generated.
 :::
 
 ## Add the Credential to the Connection Profile
