@@ -158,7 +158,7 @@ sudo nwxctl host resources
 
 ![nwxctl host resources listing CPU and memory per node, then each volume claim with its used space, requested size, and percentage](/images/accessanalyzer/26.1/install/nwxctl-host-resources.webp)
 
-- Volume use is measured on the server, against the size each claim requested. Access Analyzer doesn't stop a volume from growing past its requested size, so a percentage above 100% means the volume uses more than it asked for, not that it's full. How full the disk itself is appears in `nwxctl host disk` and in `nwxctl doctor`.
+- `nwxctl` measures volume use on the server, against the size each claim requested. Access Analyzer doesn't stop a volume from growing past its requested size, so a percentage above 100% means the volume uses more than it asked for, not that it's full. How full the disk itself is appears in `nwxctl host disk` and in `nwxctl doctor`.
 - Add `--no-metrics` to leave out CPU and memory from the Kubernetes metrics service, which is useful when that service doesn't answer.
 
 Two other commands check the host and work when the cluster doesn't. `nwxctl host disk` shows free space on every directory the install writes to, and `--path <directory>` adds one. `nwxctl host ports` checks that the ports the install needs, 80, 443, 6443, 9345, and 10250, are in use or free as expected.
@@ -175,7 +175,7 @@ Add `--all` to list every component with its sync status, health status, whether
 
 ![nwxctl component list --all listing every Argo CD component as Synced and Healthy with its revision](/images/accessanalyzer/26.1/install/nwxctl-component-list.webp)
 
-To sync a component, run `sudo nwxctl component sync <component>`. A child of the `netwrix` component is written `netwrix.webapp`.
+To sync a component, run `sudo nwxctl component sync <component>`. Write a child of the `netwrix` component as `netwrix.webapp`.
 
 ## Check the Status of Access Analyzer
 
@@ -321,7 +321,7 @@ When `nwxctl kubectl` runs in a script, with its output redirected, or with `--n
 
 - The host binary version, and the version of the `nwxctl` pod in the cluster.
 - The newest version available.
-- The Access Analyzer release, and the version each Argo CD application deploys. Applications that differ from the release are named.
+- The Access Analyzer release, and the version each Argo CD application deploys. The output names the applications that differ from the release.
 - For each server in the cluster, the Kubernetes (k3s), operating system, and kernel versions.
 
 ```bash
@@ -380,7 +380,7 @@ The output names the database and describes the query, then shows the result as 
 
 Built-in queries can only read, and the database enforces it: PostgreSQL runs each one in a read-only transaction, and ClickHouse runs it with the `readonly` setting. The database stops a built-in query that runs longer than 60 seconds.
 
-Each built-in query returns a limited number of rows, such as 200 tables or 100 log lines. When a result reaches that limit, the output ends with a line such as `ch-disks stops at 10 rows, so there may be more.` Statement text, errors, and log lines are shortened to 200 or 300 characters.
+Each built-in query returns a limited number of rows, such as 200 tables or 100 log lines. When a result reaches that limit, the output ends with a line such as `ch-disks stops at 10 rows, so there may be more.` The output shortens statement text, errors, and log lines to 200 or 300 characters.
 
 `ch-execution-logs` takes the ID of a scan execution, which is a UUID, for example `sudo nwxctl db query ch-execution-logs 0b7e2c1a-4d5f-4e8a-9c3b-2f1a6d8e7b90`. Give it the ID of the execution that did the work. A parent execution starts child executions and logs little of its own. `pg-scan-failures-recent` and `pg-scan-executions-stuck` show each execution's ID in the `ID` column, and its parent's ID in the `PARENT_EXECUTION_ID` column. The `PROCESS` column says whether the execution was `discovery` or `classification`.
 
