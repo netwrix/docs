@@ -41,7 +41,7 @@ What do you want to do?
 5. Click **Edit** for an attribute to replace it. The **Edit Field** pane is displayed.
 6. In the **Field** dropdown list, select a schema attribute to display on the organizational
    hierarchy chart.
-7. In the **Display Name** box, enter a user-friendly name for the attribute that serves as
+7. In the **Display Name** box, enter a user-friendly name for the attribute to show as
    the attribute name on the chart. The attribute's value is displayed next to this name.
 8. In the **Display Type** dropdown list, select the display type to use for rendering the
    attribute on the organizational hierarchy chart. The display type must match the attribute. For

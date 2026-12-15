@@ -242,7 +242,7 @@ the query (see the **Filter Criteria** tab of the Query Designer). You can:
     - Clear the checkboxes for the attributes that you don't want to display to role members. Use
       the search box to search for your required attributes.
     - You can also clear the **Allow all attributes** checkbox to deny all attributes, then select
-      the checkboxes for the required attributes. At least one attribute must be selected.
+      the checkboxes for the required attributes. Select at least one attribute.
 
 8. For each attribute, you can specify the operators that can be applied to the attribute on the
    **Filter Criteria** tab.

@@ -427,7 +427,7 @@ With ExportMultiValued, one object for each group, in which Member and Additiona
 
 ### System.Collections.Generic.List[Imanami.GroupID.DataTransferObjects.DataContracts.Services.IdentityStoreObject]
 
-With ShouldReturnCollection, the command returns one list of the raw search results. The items aren't the formatted group objects described above: each item has properties such as ObjectName and ObjectType, and its attribute values are under AttributesBusinessObject. Resolved and ExportMultiValued don't apply to this output.
+With ShouldReturnCollection, the command returns one list of the raw search results. The items aren't the formatted group objects that the ExpandoObject and GroupExport outputs return: each item has properties such as ObjectName and ObjectType, and its attribute values are under AttributesBusinessObject. Resolved and ExportMultiValued don't apply to this output.
 
 ### System.String
 

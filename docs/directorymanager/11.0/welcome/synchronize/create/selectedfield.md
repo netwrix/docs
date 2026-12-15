@@ -107,7 +107,7 @@ action to take if the data or object exported from the source doesn't exist at t
     adds them to the group membership.
     :::
 
-6. To select all the fields, select the **All Fields** checkbox below.
+6. To select all the fields, select the **All Fields** checkbox.
 7. Click **Save**.
 
 **See Also**

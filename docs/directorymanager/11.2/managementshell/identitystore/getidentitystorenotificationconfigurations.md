@@ -98,7 +98,7 @@ You can't pipe objects to this cmdlet.
 
 ### Imanami.Groups.Management.Commands.NewCommands.DTOs.IdentityStoreNotificationOptions
 
-One object. All properties are directly on the object; the groups below only describe them.
+One object. All properties are directly on the object; the following groups only describe them.
 
 - Messaging servers: the MessagingServers property, a list of server names.
 - SMTP settings: the SmtpServer, FromEmail, Port, UseSmtpUserAuthentication, UserName, Password, and SslEnabled properties. Port is a nullable integer.
