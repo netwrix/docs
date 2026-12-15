@@ -57,10 +57,9 @@ Port 4507 is the default port for agent connections. The connection uses Transpo
 Service TCP Port 4507 Access** on the Auditor Server. If you use another firewall, allow inbound TCP
 4507 on the Auditor Server.
 
-To avoid errors, change the port in the Netwrix Auditor UI, on the **Netwrix Activity Monitor** tab
-in **Settings**, before you generate the enrollment code. Make sure that the new port isn't
-used by another application and isn't blocked by a firewall. If you change the port, allow the new
-port on the Auditor Server instead of 4507.
+To use another port, change it on the **Netwrix Activity Monitor** tab in **Settings** before you
+generate the enrollment code, and allow the new port on the Auditor Server instead of 4507. See
+[Change the port](/docs/auditor/10.9/admin/settings/activitymonitor.md#change-the-port).
 
 For the ports between the device and the agent, see
 [Activity Agent ports](/docs/activitymonitor/10.2/requirements/activityagent/activityagentports.md).
