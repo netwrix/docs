@@ -16,6 +16,7 @@ information about the product version and your licenses. See the following secti
 - [Investigations](/docs/auditor/10.9/admin/settings/investigations.md)
 - [Notifications](/docs/auditor/10.9/admin/settings/notifications.md)
 - [Integrations](/docs/auditor/10.9/admin/settings/integrations.md)
+- [Netwrix Activity Monitor](/docs/auditor/10.9/admin/settings/activitymonitor.md)
 - [Licenses](/docs/auditor/10.9/install/licenses.md)
 - [About Netwrix Auditor](/docs/auditor/10.9/admin/settings/about.md)
 

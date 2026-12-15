@@ -1,0 +1,10 @@
+{
+  "label": "Netwrix Activity Monitor Items",
+  "position": 80,
+  "collapsed": true,
+  "collapsible": true,
+  "link": {
+    "type": "doc",
+    "id": "overview"
+  }
+}

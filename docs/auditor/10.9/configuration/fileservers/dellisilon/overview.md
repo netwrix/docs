@@ -53,6 +53,12 @@ If your file shares contain symbolic links and you want to collect state-in-time
 shares, the local-to-local, local-to-remote, remote-to-local, and remote-to-remote symbolic link
 evaluations must be enabled on the computer that hosts AuditorServer.
 
+:::note
+To monitor the same cluster with the Dell PowerScale item that gets data from Netwrix Activity Monitor,
+enable more audit event types on the cluster. See
+[Use with the Dell Isilon/PowerScale item](/docs/auditor/10.9/configuration/fileservers/activitymonitor/dellpowerscale.md#use-with-the-dell-isilonpowerscale-item).
+:::
+
 The following table lists actions that can be performed on Dell Isilon/PowerScale:
 
 |                          | File | Folder | Share |
