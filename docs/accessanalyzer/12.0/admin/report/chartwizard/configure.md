@@ -1,6 +1,6 @@
 ---
 title: "Configure"
-description: "Configure"
+description: "Configure chart label columns and data series in the Access Analyzer Chart Configuration wizard, then check the chart preview and source data."
 sidebar_position: 30
 ---
 

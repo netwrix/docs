@@ -1,6 +1,6 @@
 ---
 title: "Compute a Resource Type's Provisioning Arguments"
-description: "Compute a Resource Type's Provisioning Arguments"
+description: "Configure the ArgumentsExpression attribute in Usercube to set the workflow identifier to launch or the record identifier to copy."
 sidebar_position: 20
 ---
 

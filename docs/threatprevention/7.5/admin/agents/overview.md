@@ -1,6 +1,6 @@
 ---
 title: "Agents Interface"
-description: "Agents Interface"
+description: "Use the Threat Prevention Agents interface to view, deploy, and manage Agents on domain controllers, and check status, version, and event queue details."
 sidebar_position: 40
 ---
 

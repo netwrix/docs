@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online Search Query"
-description: "SharePoint Online Search Query"
+description: "Search SharePoint Online activity recorded to a File output in Activity Monitor, using General, User, Location, Item, Sharing, DLP, and Custom filters."
 sidebar_position: 70
 ---
 

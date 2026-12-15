@@ -1,6 +1,6 @@
 ---
 title: "Auditing Page"
-description: "Auditing Page"
+description: "Use the Auditing page in Threat Prevention System Settings to review the Audit History table, filter records by column or time period, and export CSV."
 sidebar_position: 10
 ---
 

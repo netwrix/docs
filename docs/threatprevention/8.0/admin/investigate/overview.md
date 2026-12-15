@@ -1,6 +1,6 @@
 ---
 title: "Investigate Interface"
-description: "Investigate Interface"
+description: "View recent Production or Archive events in Threat Prevention, select LDAP Policies or All Other Policies, and show deleted policies."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How to Install the PolicyPak MacOS Client"
-description: "How to Install the PolicyPak MacOS Client"
+description: "Install the PolicyPak Cloud Client on a Mac, register with PolicyPak Cloud, and learn commands like policypak cloud-sync, license-list, and policy-list."
 sidebar_position: 10
 ---
 

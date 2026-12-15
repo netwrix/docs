@@ -1,6 +1,6 @@
 ---
 title: "Install the Agents"
-description: "Install the Agents"
+description: "Install separate Identity Manager agents as an IIS website, set the agent identity and permissions on its working directory, and name the agent."
 sidebar_position: 40
 ---
 

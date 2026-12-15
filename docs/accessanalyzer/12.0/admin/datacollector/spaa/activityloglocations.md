@@ -1,6 +1,6 @@
 ---
 title: "SPAA: Activity Log Locations"
-description: "SPAA: Activity Log Locations"
+description: "Configure activity log locations manually in Access Analyzer by adding, editing, or removing hosts and setting UNC paths, without remote registry access."
 sidebar_position: 120
 ---
 

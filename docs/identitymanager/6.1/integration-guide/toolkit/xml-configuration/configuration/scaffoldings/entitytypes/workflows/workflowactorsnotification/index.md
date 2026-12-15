@@ -1,6 +1,6 @@
 ---
 title: "WorkflowActorsNotification"
-description: "WorkflowActorsNotification"
+description: "Learn about the optional Workflow property in Identity Manager, view an example, and review the XML configuration the example generates."
 sidebar_position: 50
 ---
 

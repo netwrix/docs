@@ -1,6 +1,6 @@
 ---
 title: "EX_SDDResults Job"
-description: "EX_SDDResults Job"
+description: "Review the Access Analyzer EX_SDDResults job analysis tasks and reports that show sensitive data found in Exchange mailboxes and public folders."
 sidebar_position: 30
 ---
 

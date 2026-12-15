@@ -1,6 +1,6 @@
 ---
 title: "Process Exclusions Tab"
-description: "Process Exclusions Tab"
+description: "Add, edit, or remove Windows processes excluded from monitoring scope for a file server output in Activity Monitor on the Process Exclusions tab."
 sidebar_position: 80
 ---
 

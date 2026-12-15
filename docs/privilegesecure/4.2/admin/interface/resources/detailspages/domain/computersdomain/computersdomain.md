@@ -1,6 +1,6 @@
 ---
 title: "Computers Tab for Domain"
-description: "Computers Tab for Domain"
+description: "Use the Computers tab in Privilege Secure to view domain computer objects, filter by Resource or Not On-boarded, and add or remove NPS managed resources."
 sidebar_position: 30
 ---
 

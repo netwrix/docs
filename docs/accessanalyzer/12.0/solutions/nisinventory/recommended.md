@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configuration for the .NIS Inventory Solution"
-description: "Recommended Configuration for the .NIS Inventory Solution"
+description: "Configure the .NIS Inventory Solution in Access Analyzer: assign the host list and Connection Profile, set the NIS domain query, and schedule the job."
 sidebar_position: 10
 ---
 

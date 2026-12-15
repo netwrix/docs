@@ -1,6 +1,6 @@
 ---
 title: "Overcoming Java Prompts"
-description: "Overcoming Java Prompts"
+description: "See which Java prompts apply in PolicyPak: Type 1 for Firefox and Internet Explorer, Type 2 for Firefox, and Type 3 for Internet Explorer."
 sidebar_position: 50
 ---
 

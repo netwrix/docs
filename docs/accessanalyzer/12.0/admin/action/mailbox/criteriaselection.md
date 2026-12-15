@@ -1,6 +1,6 @@
 ---
 title: "Mailbox: Criteria Selection"
-description: "Mailbox: Criteria Selection"
+description: "Choose saved Exchange Mailbox Data Collector search criteria or define new ones on the Access Analyzer Delete Mailbox Contents wizard page."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Installing Window"
-description: "Installing Window"
+description: "Learn how the Threat Prevention Deploy Agents wizard's Installing window runs the Agent deployment, shows success or failure, and lets you cancel."
 sidebar_position: 40
 ---
 

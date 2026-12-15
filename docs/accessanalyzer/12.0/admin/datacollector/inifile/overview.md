@@ -1,6 +1,6 @@
 ---
 title: "INIFile Data Collector"
-description: "INIFile Data Collector"
+description: "Configure an Access Analyzer task with the INIFile Data Collector to collect log entry information from target hosts, using the INI File Data Collector Wizard."
 sidebar_position: 250
 ---
 

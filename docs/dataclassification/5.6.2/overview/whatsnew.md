@@ -1,6 +1,6 @@
 ---
 title: "What's New in 5.6.2"
-description: "What's New in 5.6.2"
+description: "See new features in Netwrix Data Classification, including PostgreSQL, Windows Server 2022 virtual appliance support, and bulk clue insertion."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "2.Users Job Group"
-description: "2.Users Job Group"
+description: "Use the Access Analyzer 2.Users Job Group to deprovision stale and unused user accounts, then track and report every action the workflow takes."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AD_GroupPermissions Job"
-description: "AD_GroupPermissions Job"
+description: "Use Access Analyzer to report on Active Directory group object permissions and ownership, including non-standard owners, by domain."
 sidebar_position: 20
 ---
 

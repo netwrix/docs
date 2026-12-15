@@ -1,6 +1,6 @@
 ---
 title: "Chart Configuration Wizard"
-description: "Chart Configuration Wizard"
+description: "Use the Chart Configuration wizard in Access Analyzer to configure charts on reports through its Chart Format, Data Source, and Configure pages."
 sidebar_position: 40
 ---
 

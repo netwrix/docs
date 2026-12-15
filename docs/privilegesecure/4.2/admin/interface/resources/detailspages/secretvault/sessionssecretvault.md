@@ -1,6 +1,6 @@
 ---
 title: "Sessions Tab for Secret Vault"
-description: "Sessions Tab for Secret Vault"
+description: "Review Secret Vault resource sessions in Privilege Secure, including requester, login account, activity, status, and session logs."
 sidebar_position: 20
 ---
 

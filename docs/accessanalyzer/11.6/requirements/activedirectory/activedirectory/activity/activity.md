@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Activity Auditing Configuration"
-description: "Active Directory Activity Auditing Configuration"
+description: "Configure Activity Monitor to provide Active Directory domain activity to Enterprise Auditor with an API server, agents, and Connection Profile."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SQL Server"
-description: "SQL Server"
+description: "Export data from a SQL Server database with Identity Manager and review package characteristics such as display name, identifier, and publisher."
 sidebar_position: 350
 ---
 

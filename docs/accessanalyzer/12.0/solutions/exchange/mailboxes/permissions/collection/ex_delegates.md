@@ -1,6 +1,6 @@
 ---
 title: "EX_Delegates Job"
-description: "EX_Delegates Job"
+description: "Learn how the Access Analyzer EX_Delegates job uses the ExchangePS Data Collector to collect delegates applied to each mailbox, and how to scope it."
 sidebar_position: 10
 ---
 
@@ -27,7 +27,7 @@ The following query is included with the EX_Delegates job:
     :::note
     The ExchangePS Data Collector is capable of targeting Exchange Online as well as
     Exchange on-premises environments. See the
-    [Exchange PowerShell Permissions](/docs/accessanalyzer/12.0/requirements/exchange/support/powershell.md)
+    [Exchange PowerShell Permissions](/docs/accessanalyzer/12.0/solutions/exchange/requirements/support/powershell.md)
     topic for credential requirements.
 
     :::

@@ -1,6 +1,6 @@
 ---
 title: "HubDetails.xml File"
-description: "HubDetails.xml File"
+description: "Review the HubDetails.xml settings Change Tracker Agents use to register with the Hub, and find the certificate thumbprint in IIS to add to the file."
 sidebar_position: 100
 ---
 

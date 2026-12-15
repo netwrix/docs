@@ -1,6 +1,6 @@
 ---
 title: "AWS_GroupMembers Job"
-description: "AWS_GroupMembers Job"
+description: "Review AWS IAM group membership, orphaned groups, and stale groups with the Access Analyzer AWS_GroupMembers job, its analysis tasks, and its report."
 sidebar_position: 10
 ---
 

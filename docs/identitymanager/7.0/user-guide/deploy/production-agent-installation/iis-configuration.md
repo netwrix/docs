@@ -1,6 +1,6 @@
 ---
 title: "Configure the Pool and Site"
-description: "Configure the Pool and Site"
+description: "Configure the IIS application pool and site for the Identity Manager production agent, including the SSL certificate and https binding on port 443."
 sidebar_position: 30
 ---
 

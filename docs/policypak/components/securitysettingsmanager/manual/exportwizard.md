@@ -1,6 +1,6 @@
 ---
 title: "Using the PolicyPak Security Settings Manager Export Wizard"
-description: "Using the PolicyPak Security Settings Manager Export Wizard"
+description: "Walk through the PolicyPak Security Settings Manager Export Wizard to export GPO security settings, set Item-Level Targeting, and save an XML file."
 sidebar_position: 20
 ---
 
@@ -47,6 +47,6 @@ location and filename to save your XML file.
 ![about_policypak_security_settings_7](/images/policypak/securitysettings/about_endpointpolicymanager_security_settings_7.webp)
 
 Keep this file handy since you'll use it with PolicyPak Exporter or PolicyPak Cloud. To learn more about how to deliver settings outside of Group Policy, be sure to read
-Appendix A, [Using PolicyPak with MDM and UEM Tools](/docs/policypak/gettingstarted/mdmmanual/uemtools/uemtools.md).
+Appendix A, [Using PolicyPak with MDM and UEM Tools](/docs/policypak/configuration/delivery-methods/mdm/manual/uemtools/uemtools.md).
 
 

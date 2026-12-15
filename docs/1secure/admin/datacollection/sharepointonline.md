@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online Auditing"
-description: "SharePoint Online Auditing"
+description: "Learn how Netwrix 1Secure audits SharePoint Online and OneDrive for Business with modern authentication, including MFA, using a Microsoft Entra ID app."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Automate Role Assignments"
-description: "Automate Role Assignments"
+description: "Create rules in Usercube that automatically assign single roles and composite roles to identities, and verify the results."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure Advanced Audit Policies"
-description: "Configure Advanced Audit Policies"
+description: "Set up advanced audit policies in 1Secure to limit tracked events and keep the AuditArchive and Security event log from overfilling on Windows servers."
 sidebar_position: 40
 ---
 

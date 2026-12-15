@@ -1,6 +1,6 @@
 ---
 title: "Bypassing Internal Item Level Targeting Filters"
-description: "Bypassing Internal Item Level Targeting Filters"
+description: "Use this PolicyPak technique to bypass any Internal Item Level Targeting filters that are in the pre-configured AppSets."
 sidebar_position: 20
 ---
 # Bypassing Internal Item Level Targeting Filters

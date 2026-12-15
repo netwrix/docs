@@ -1,6 +1,6 @@
 ---
 title: "Automatic Rules Generator Tool"
-description: "Automatic Rules Generator Tool"
+description: "Use the PolicyPak LPM Auto Rule Generator Tool to create rules that allow, block, or elevate applications and bypass SecureRun™, then export them to a GPO."
 sidebar_position: 100
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Reconnaissance Folder Templates"
-description: "Reconnaissance Folder Templates"
+description: "Browse Threat Prevention Reconnaissance templates that detect BloodHound, LDAP queries, DPAPI secret reveal, and LAPS configuration recon."
 sidebar_position: 120
 ---
 

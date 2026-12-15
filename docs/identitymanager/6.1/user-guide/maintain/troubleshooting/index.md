@@ -1,6 +1,6 @@
 ---
 title: "Troubleshoot"
-description: "Troubleshoot"
+description: "Troubleshoot Usercube technical issues, including errored exports, blocked provisioning orders, exceeded thresholds, and unexpected entitlements."
 sidebar_position: 20
 ---
 

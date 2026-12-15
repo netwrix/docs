@@ -1,6 +1,6 @@
 ---
 title: "When PolicyPak SecureRun(TM) is turned on, PowerShell won't run. How can I re-enable this?"
-description: "When PolicyPak SecureRun(TM) is turned on, PowerShell won't run. How can I re-enable this?"
+description: "Learn how to let PowerShell run when PolicyPak SecureRun is turned on by using an EXE Policy with the Allow and log rule for PowerShell."
 sidebar_position: 30
 ---
 

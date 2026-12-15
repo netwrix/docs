@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Set general, taxonomy, and Concept Classifier app options in Netwrix Data Classification, such as security trimming and working set mode."
 sidebar_position: 50
 ---
 

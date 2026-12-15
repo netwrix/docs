@@ -14,7 +14,7 @@ This page lists what AI Security doesn't do yet, or does only in part, grouped b
 - **Only an organization administrator can start a scan.** Anyone else sees "Only an organization administrator can start a scan."
 - **File counts aren't read.** How many files each agent can reach shows as unknown, because a scan doesn't count files yet.
 - **Retention is set by Netwrix.** Agent activity is kept for 180 days, trend history for 400 days, and acknowledged alerts for 90 days from the acknowledgment. Open alerts are never removed. The **Settings** page shows these periods, and you can't change them. They may change after the Beta.
-- **An owner change can take up to 7 days to show.** A new or removed owner of an application or service principal usually shows after the next scan. Where 1Secure can't read the Microsoft Entra audit log, it can take up to 7 days. So can a sponsor change on an agent identity. Starting a scan doesn't speed it up.
+- **An owner change can show late.** A new or removed owner of an application or service principal usually shows after the next scan. Where 1Secure can't read the Microsoft Entra audit log, it shows later. So does a sponsor change on an agent identity. Starting a scan doesn't speed it up.
 
 ## Sources
 

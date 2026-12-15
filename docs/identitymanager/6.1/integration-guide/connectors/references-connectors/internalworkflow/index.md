@@ -1,6 +1,6 @@
 ---
 title: "InternalWorkflow"
-description: "InternalWorkflow"
+description: "Set up the Usercube connector that reads provisioning orders and starts workflows for creation, update, and deletion using a JSON file."
 sidebar_position: 90
 ---
 

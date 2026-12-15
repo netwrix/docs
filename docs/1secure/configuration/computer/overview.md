@@ -1,6 +1,6 @@
 ---
 title: "Prepare for Windows File Server Monitoring"
-description: "Prepare for Windows File Server Monitoring"
+description: "Learn the requirements, limitations, audit settings, and protocols to set up before Netwrix 1Secure collects data from Windows file servers."
 sidebar_position: 40
 ---
 

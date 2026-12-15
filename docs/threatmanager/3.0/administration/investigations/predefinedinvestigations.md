@@ -1,6 +1,6 @@
 ---
 title: "Predefined Investigations Page"
-description: "Predefined Investigations Page"
+description: "Browse the built-in saved investigations in Threat Manager for Applications, Computers, Groups, iNetOrgPerson, Roles, and Users, and see their filters."
 sidebar_position: 60
 ---
 

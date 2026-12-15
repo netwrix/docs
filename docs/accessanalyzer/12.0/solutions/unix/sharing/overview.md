@@ -1,6 +1,6 @@
 ---
 title: "3.Sharing Job Group"
-description: "3.Sharing Job Group"
+description: "Use the Access Analyzer 3.Sharing job group to find potentially insecure NFS and Samba share configurations on Unix and Linux hosts, sorted by risk level."
 sidebar_position: 40
 ---
 

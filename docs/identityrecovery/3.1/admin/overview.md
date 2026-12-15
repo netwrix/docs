@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Use Identity Recovery to roll back and recover AD objects, back up and recover a forest, and view the audit log."
 sidebar_position: 50
 ---
 

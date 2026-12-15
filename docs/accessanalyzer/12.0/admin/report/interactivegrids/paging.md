@@ -1,6 +1,6 @@
 ---
 title: "Paging"
-description: "Paging"
+description: "Learn how Access Analyzer paging limits report tables to 10 records per page so you can view, filter, and sort large data sets with arrows."
 sidebar_position: 30
 ---
 

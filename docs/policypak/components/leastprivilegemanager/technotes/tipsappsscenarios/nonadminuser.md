@@ -1,6 +1,6 @@
 ---
 title: "How to Allow a Non-Admin user to manage a specific Service using SC.EXE with Least Privilege Manager"
-description: "How to Allow a Non-Admin user to manage a specific Service using SC.EXE with Least Privilege Manager"
+description: "Let a standard user manage the Remote Registry service with SC.EXE using a Least Privilege Manager Combo rule with Path and Command line."
 sidebar_position: 120
 ---
 

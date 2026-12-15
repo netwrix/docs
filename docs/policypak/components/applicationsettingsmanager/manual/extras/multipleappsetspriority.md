@@ -1,6 +1,6 @@
 ---
 title: "Multiple AppSets and Priority"
-description: "Multiple AppSets and Priority"
+description: "Learn how to use multiple AppSets in one GPO with Item-Level Targeting and set the delivery order with priority mode in PolicyPak Application Settings Manager."
 sidebar_position: 30
 ---
 

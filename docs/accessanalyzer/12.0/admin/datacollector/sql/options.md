@@ -1,6 +1,6 @@
 ---
 title: "SQL: Options"
-description: "SQL: Options"
+description: "Configure the Access Analyzer SQL Data Collector Options page for Server Audits and Sensitive Data, including scan, data, and metadata settings."
 sidebar_position: 30
 ---
 

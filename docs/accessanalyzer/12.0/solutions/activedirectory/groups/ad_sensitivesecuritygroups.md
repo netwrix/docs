@@ -1,6 +1,6 @@
 ---
 title: "AD_SensitiveSecurityGroups Job"
-description: "AD_SensitiveSecurityGroups Job"
+description: "Find Active Directory users with administrative access through Enterprise Admins, Domain Admins, and other groups using Access Analyzer."
 sidebar_position: 100
 ---
 

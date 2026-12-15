@@ -1,6 +1,6 @@
 ---
 title: "Inspecting the XML Files"
-description: "Inspecting the XML Files"
+description: "Check the ssmResults.xml file that Start Screen & Taskbar Manager writes for each user to troubleshoot missing icons on the Start Menu or Taskbar."
 sidebar_position: 20
 ---
 

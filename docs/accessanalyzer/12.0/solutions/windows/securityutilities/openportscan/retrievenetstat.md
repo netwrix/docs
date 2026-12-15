@@ -1,6 +1,6 @@
 ---
 title: "RetrieveNetstat Job"
-description: "RetrieveNetstat Job"
+description: "Use the Access Analyzer RetrieveNetstat job to find open ports and their executables on targeted systems, and review the NETSTAT results table and report."
 sidebar_position: 20
 ---
 

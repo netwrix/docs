@@ -1,6 +1,6 @@
 ---
 title: "File Actions"
-description: "File Actions"
+description: "Add a File action in Netwrix Threat Prevention to write policy event data to an XML or CSV file, and set its name, location, and size limits."
 sidebar_position: 10
 ---
 

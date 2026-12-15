@@ -1,6 +1,6 @@
 ---
 title: "NoSQL: Options"
-description: "NoSQL: Options"
+description: "Set Access Analyzer sensitive data scan options: scan all or a limited number of documents, scan randomly, scan database names, and resume after an error."
 sidebar_position: 30
 ---
 

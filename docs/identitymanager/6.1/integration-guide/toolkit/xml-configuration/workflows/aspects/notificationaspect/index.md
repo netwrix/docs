@@ -1,6 +1,6 @@
 ---
 title: "NotificationAspect"
-description: "NotificationAspect"
+description: "Send a notification email to one or several users in Usercube, with Razor templates, CSS styles, pointcuts, and recipients."
 sidebar_position: 70
 ---
 

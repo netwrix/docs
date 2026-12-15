@@ -1,6 +1,6 @@
 ---
 title: "Using Least Privilege Manager's SecureRun Feature"
-description: "Using Least Privilege Manager's SecureRun Feature"
+description: "Learn how Netwrix PolicyPak SecureRun blocks unknown ransomware and malware by letting only applications owned by SecureRun members run, with an MDM deployment."
 sidebar_position: 5
 ---
 # Using Least Privilege Manager's SecureRun Feature

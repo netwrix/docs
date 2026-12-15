@@ -1,6 +1,6 @@
 ---
 title: "Event Viewer Window"
-description: "Event Viewer Window"
+description: "Learn how to open the Event Viewer window in Threat Prevention to see one event's details and move between events shown in the data grid."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AAD_DisabledUsers Job"
-description: "AAD_DisabledUsers Job"
+description: "Use the Access Analyzer AAD_DisabledUsers Job to find disabled user accounts in Microsoft Entra ID, review its analysis tasks, and read the report."
 sidebar_position: 20
 ---
 

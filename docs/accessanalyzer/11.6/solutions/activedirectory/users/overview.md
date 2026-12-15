@@ -1,6 +1,6 @@
 ---
 title: "2.Users Job Group"
-description: "2.Users Job Group"
+description: "Find weak passwords, stale users, duplicate accounts, Kerberoasting exposure, and large user tokens in Active Directory with Access Analyzer jobs."
 sidebar_position: 20
 ---
 

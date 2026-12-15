@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Learn how Threat Prevention software components, policies, policy templates, analytics, and SQL Server databases work together to monitor events."
 sidebar_position: 40
 ---
 

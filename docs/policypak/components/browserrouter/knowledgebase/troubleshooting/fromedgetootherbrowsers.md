@@ -1,6 +1,6 @@
 ---
 title: "Why doesn't Edge to Other browser support work as expected?"
-description: "Why doesn't Edge to Other browser support work as expected?"
+description: "Learn why Netwrix PolicyPak Edge to Other browser support may not work as expected and that Windows 10 1703 and later is fully supported."
 sidebar_position: 90
 ---
 

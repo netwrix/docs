@@ -1,6 +1,6 @@
 ---
 title: "SG_SecuritySupportProviders Job"
-description: "SG_SecuritySupportProviders Job"
+description: "Learn how the Access Analyzer SG_SecuritySupportProviders job finds security support providers on targeted hosts and highlights potentially malicious ones."
 sidebar_position: 40
 ---
 

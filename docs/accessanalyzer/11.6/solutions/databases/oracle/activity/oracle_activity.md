@@ -1,6 +1,6 @@
 ---
 title: "Oracle_Activity Job"
-description: "Oracle_Activity Job"
+description: "Use the Access Analyzer Oracle_Activity Job to view user activity on Oracle servers and instances, with database and instance summaries and a report."
 sidebar_position: 10
 ---
 

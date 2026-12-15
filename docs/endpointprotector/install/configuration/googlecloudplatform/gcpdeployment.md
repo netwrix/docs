@@ -1,6 +1,6 @@
 ---
 title: "Launching on Google Cloud Platform"
-description: "Launching on Google Cloud Platform"
+description: "Create an Endpoint Protector VM instance on Google Cloud Platform, configure the boot disk and firewall, request a static IP, and open TCP port 64848."
 sidebar_position: 10
 ---
 

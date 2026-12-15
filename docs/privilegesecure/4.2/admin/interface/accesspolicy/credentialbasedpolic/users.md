@@ -1,6 +1,6 @@
 ---
 title: "Users Tab for Credential Based Access Policies"
-description: "Users Tab for Credential Based Access Policies"
+description: "Use the Users tab in Privilege Secure to add, remove, search, and filter the users and groups tied to a credential based access policy."
 sidebar_position: 10
 ---
 

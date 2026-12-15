@@ -1,6 +1,6 @@
 ---
 title: "3-Db2_Configuration Job"
-description: "3-Db2_Configuration Job"
+description: "Learn how the Access Analyzer 3-Db2_Configuration Job uses the SQL Data Collector to return Db2 database sizing and what connection setup it needs."
 sidebar_position: 30
 ---
 

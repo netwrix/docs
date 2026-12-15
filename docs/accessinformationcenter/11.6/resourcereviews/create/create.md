@@ -1,6 +1,6 @@
 ---
 title: "Create Review Wizard"
-description: "Create Review Wizard"
+description: "Use the Create Review wizard in Access Information Center to create Membership, Access, Permissions, or Sensitive Data reviews and select resources."
 sidebar_position: 30
 ---
 

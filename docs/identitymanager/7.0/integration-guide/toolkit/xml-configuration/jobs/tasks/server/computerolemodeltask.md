@@ -4,7 +4,7 @@ description: "The Compute Role Model will calculate the role model of all whose 
 sidebar_position: 4
 ---
 
-This task applies all rules in the role model of all [resource types](/docs/identitymanager/current/integration-guide/toolkit/xml-configuration/provisioning/resourcetype) whose source entity types are specified as child elements of the task.
+This task applies all rules in the role model of all [resource types](/docs/identitymanager/current/integrations/toolkit/xml-configuration/provisioning/resourcetype) whose source entity types are specified as child elements of the task.
 
 ## Behavior Details
 

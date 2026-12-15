@@ -1,6 +1,6 @@
 ---
 title: "Configure Audit Logs on HNAS"
-description: "Configure Audit Logs on HNAS"
+description: "Configure audit logs on HNAS in Hitachi Storage Navigator: enable CIFS/Windows file service, set Mixed security mode, and set the audit policy."
 sidebar_position: 10
 ---
 

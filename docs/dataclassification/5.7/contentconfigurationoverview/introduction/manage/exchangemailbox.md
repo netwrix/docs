@@ -1,6 +1,6 @@
 ---
 title: "Exchange"
-description: "Exchange"
+description: "Exclude folders and emails from Exchange Mailbox (EWS) and (Graph) sources in Data Classification using filters and metadata conditions."
 sidebar_position: 40
 ---
 

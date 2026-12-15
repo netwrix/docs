@@ -8,7 +8,7 @@ sidebar_position: 3
 
 The Agents page lists every AI agent discovered across connected sources. Use it to find an agent, see what it can reach and who owns it, and work through its issues.
 
-![Agents page with the Agents, High risk, Issues, Newly discovered, and Can reach outside the company cards, the Agents list and Agent reach switch, the search box, and the agents table](/images/1secureaisecurity/pages/agents-page.webp)
+![Agents page with the Agents card, the Critical and high risk card, the Issues, New, and Can reach outside the company cards, the Insights, the Agent list and Agent reach switch, the search box, and the agents table](/images/1secureaisecurity/pages/agents-page.webp)
 
 ## Cards
 

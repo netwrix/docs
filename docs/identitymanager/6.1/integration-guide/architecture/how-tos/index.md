@@ -1,6 +1,6 @@
 ---
 title: "How-Tos"
-description: "How-Tos"
+description: "Follow step-by-step guides to set up Usercube's architecture, including how to secure authentication between Usercube's agent and server."
 sidebar_position: 30
 ---
 

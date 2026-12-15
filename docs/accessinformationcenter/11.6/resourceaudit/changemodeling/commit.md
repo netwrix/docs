@@ -1,6 +1,6 @@
 ---
 title: "Commit Modeled Changes"
-description: "Commit Modeled Changes"
+description: "Export modeled group membership changes to CSV or Excel, or commit them to Active Directory automatically in the Access Information Center."
 sidebar_position: 30
 ---
 

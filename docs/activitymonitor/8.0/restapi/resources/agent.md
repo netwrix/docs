@@ -1,6 +1,6 @@
 ---
 title: "Agent"
-description: "Agent"
+description: "Look up Activity Monitor agent attributes, including authentication method, install state, archive, and fpolicy settings."
 sidebar_position: 10
 ---
 

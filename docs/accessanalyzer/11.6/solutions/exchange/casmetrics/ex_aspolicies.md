@@ -1,6 +1,6 @@
 ---
 title: "EX_ASPolicies Job"
-description: "EX_ASPolicies Job"
+description: "See which policies are enabled for which users in Access Analyzer, and learn how to scope the ExchangePS Data Collector for the job."
 sidebar_position: 60
 ---
 

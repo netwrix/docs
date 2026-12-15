@@ -1,6 +1,6 @@
 ---
 title: "Credential Profile Page"
-description: "Credential Profile Page"
+description: "Add, view, edit, and delete Credential Profiles in the Integrations interface of Threat Prevention, including SQL and Windows platform credentials."
 sidebar_position: 30
 ---
 

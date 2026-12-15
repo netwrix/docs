@@ -1,6 +1,6 @@
 ---
 title: "2-AAD_Exceptions Job"
-description: "2-AAD_Exceptions Job"
+description: "Use Access Analyzer to identify large, deeply nested, circular, empty, and single member groups and stale users, and customize thresholds."
 sidebar_position: 30
 ---
 

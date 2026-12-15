@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud: Managing File Assocations"
-description: "PolicyPak Cloud: Managing File Assocations"
+description: "Learn how to use PolicyPak File Associations Manager with PolicyPak Cloud to set PDF, MP4, and MAILTO defaults on machines that aren't domain-joined."
 sidebar_position: 20
 ---
 # PolicyPak Cloud: Managing File Assocations

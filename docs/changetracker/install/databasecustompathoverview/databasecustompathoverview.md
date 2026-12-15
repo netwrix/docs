@@ -1,6 +1,6 @@
 ---
 title: "MongoDB Configuration"
-description: "MongoDB Configuration"
+description: "Review additional MongoDB configuration information for Change Tracker, with links to separate pages for Linux and Windows."
 sidebar_position: 20
 ---
 

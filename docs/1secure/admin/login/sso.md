@@ -1,6 +1,6 @@
 ---
 title: "Single Sign On"
-description: "Single Sign On"
+description: "Learn how to log in to Netwrix 1Secure with SSO and how an MSP configures Microsoft Entra ID or OpenID Connect authentication for tenant users."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SIEM Page"
-description: "SIEM Page"
+description: "Configure the Threat Manager SIEM page to forward threat information to QRadar or Splunk by setting the server, protocol type, port, and template."
 sidebar_position: 80
 ---
 

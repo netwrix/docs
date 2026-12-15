@@ -1,6 +1,6 @@
 ---
 title: "How to use Netwrix Auditor to Report on PolicyPak events"
-description: "How to use Netwrix Auditor to Report on PolicyPak events"
+description: "Set up a Netwrix Auditor monitoring plan to collect PolicyPak events, filter event IDs, configure alerts, and view event log reports for LPM policies."
 sidebar_position: 20
 ---
 
@@ -102,7 +102,7 @@ In the next window, we need to specify the following parameters:
 
 **Step 9 –** Depending on targeted events, in the **Event Fields** tab you may enlist the event IDs
 to capture. See the
-[List of PolicyPak Event Categories and IDs](/docs/policypak/misc/knowledgebase/tipstricksandfaqs/eventcategories.md) topic for
+[List of PolicyPak Event Categories and IDs](/docs/policypak/knowledge-base/general/tipstricksandfaqs/eventcategories.md) topic for
 additional information on event IDs.
 
 For example, here is the list of event IDs related to PolicyPak Least Privilege

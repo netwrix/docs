@@ -1,6 +1,6 @@
 ---
 title: "Agent Information"
-description: "Agent Information"
+description: "Find which Activity Monitor agent to deploy for Active Directory, Linux file servers, SharePoint, and SQL Server, plus what deployment requires."
 sidebar_position: 20
 ---
 

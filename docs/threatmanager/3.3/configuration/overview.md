@@ -1,6 +1,6 @@
 ---
 title: "Configuration Menu"
-description: "Configuration Menu"
+description: "Open the gear icon menu in Threat Manager to reach Threat Detection, Threat Response, Integrations, Policies, System Health, and System Settings."
 sidebar_position: 40
 ---
 

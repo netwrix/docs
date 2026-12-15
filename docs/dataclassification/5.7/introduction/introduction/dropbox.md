@@ -1,6 +1,6 @@
 ---
 title: "Configure Dropbox for Crawling"
-description: "Configure Dropbox for Crawling"
+description: "Create and authorize a custom Dropbox app so Netwrix Data Classification can crawl a Dropbox source, including the required permissions and access token."
 sidebar_position: 20
 ---
 

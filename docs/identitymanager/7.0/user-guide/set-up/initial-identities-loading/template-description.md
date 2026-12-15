@@ -1,6 +1,6 @@
 ---
 title: "Template Description"
-description: "Template Description"
+description: "Learn which tabs, attributes, and required fields the Identity Manager MS Excel template uses to build the identities repository, including User and UserRecord."
 sidebar_position: 30
 ---
 

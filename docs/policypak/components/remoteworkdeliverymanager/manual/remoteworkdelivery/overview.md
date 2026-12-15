@@ -1,6 +1,6 @@
 ---
 title: "Tips, Security, and Troubleshooting"
-description: "Tips, Security, and Troubleshooting"
+description: "Find tips for Netwrix PolicyPak Remote Work Delivery Manager, learn about a security concern, and see ways to troubleshoot it."
 sidebar_position: 80
 ---
 

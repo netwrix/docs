@@ -1,6 +1,6 @@
 ---
 title: "Group Policy Objects Folder Templates"
-description: "Group Policy Objects Folder Templates"
+description: "Browse the Threat Prevention Group Policy Objects folder templates for lockdown, setting changes, creations, deletions, link changes, and GPO applications."
 sidebar_position: 70
 ---
 

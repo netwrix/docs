@@ -1,6 +1,6 @@
 ---
 title: "Why do I get the error \"This app can't run on your PC\" ?"
-description: "Why do I get the error \"This app can't run on your PC\" ?"
+description: "Learn why Netwrix PolicyPak Start Screen & Taskbar Manager gives this error: a 64-bit executable on a 32-bit machine, or a .LNK shortcut."
 sidebar_position: 70
 ---
 

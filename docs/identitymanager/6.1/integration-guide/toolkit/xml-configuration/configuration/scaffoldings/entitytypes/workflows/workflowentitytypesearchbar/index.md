@@ -1,6 +1,6 @@
 ---
 title: "WorkflowEntityTypeSearchBar"
-description: "WorkflowEntityTypeSearchBar"
+description: "Create the search bar of the workflow entity of the starting entity in Identity Manager, with the EntityType property and generated XML example."
 sidebar_position: 90
 ---
 

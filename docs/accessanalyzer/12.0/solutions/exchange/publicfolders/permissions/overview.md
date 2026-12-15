@@ -1,6 +1,6 @@
 ---
 title: "Permissions Job Group"
-description: "Permissions Job Group"
+description: "Learn how the Access Analyzer Permissions job group shows permissions applied to each public folder, with data collection, analyses, and reports."
 sidebar_position: 50
 ---
 

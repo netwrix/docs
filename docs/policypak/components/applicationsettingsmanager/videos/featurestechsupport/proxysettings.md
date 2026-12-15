@@ -1,6 +1,6 @@
 ---
 title: "Manage different proxy settings, even when offline"
-description: "Manage different proxy settings, even when offline"
+description: "Learn how PolicyPak item-level targeting applies one proxy server on a given IP address range and another off it, even when the computer is offline."
 sidebar_position: 70
 ---
 

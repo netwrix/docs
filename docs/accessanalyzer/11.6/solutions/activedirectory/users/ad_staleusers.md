@@ -1,6 +1,6 @@
 ---
 title: "AD_StaleUsers Job"
-description: "AD_StaleUsers Job"
+description: "Use the Access Analyzer AD_StaleUsers job to identify stale users by last log in time or disabled status, so they can be reviewed and cleaned up."
 sidebar_position: 80
 ---
 

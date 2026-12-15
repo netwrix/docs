@@ -1,6 +1,6 @@
 ---
 title: "Password Reset Client"
-description: "Password Reset Client"
+description: "Install, configure, and license the Password Reset client on Windows computers with Group Policy so users can reset passwords or unlock accounts at logon."
 sidebar_position: 90
 ---
 

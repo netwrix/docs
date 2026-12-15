@@ -1,6 +1,6 @@
 ---
 title: "Device Manager Helper Tool"
-description: "Device Manager Helper Tool"
+description: "Watch this PolicyPak demo to enumerate the USB and other devices on a machine and enable quick Device Manager rules."
 sidebar_position: 70
 ---
 

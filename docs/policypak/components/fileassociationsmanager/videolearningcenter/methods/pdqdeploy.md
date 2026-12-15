@@ -1,6 +1,6 @@
 ---
 title: "Setting Default File Associations with PolicyPak and PDQ Deploy"
-description: "Setting Default File Associations with PolicyPak and PDQ Deploy"
+description: "Watch how to use PolicyPak File Associations Manager to set default file associations for Acrobat Reader, VLC Media Player, and Thunderbird."
 sidebar_position: 30
 ---
 # Setting Default File Associations with PolicyPak and PDQ Deploy

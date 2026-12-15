@@ -1,6 +1,6 @@
 ---
 title: "Review Reports and Browse Classified Documents"
-description: "Review Reports and Browse Classified Documents"
+description: "Review the Document Tagging report and browse classified documents in Data Classification, then export results to .csv or .xlsx."
 sidebar_position: 10
 ---
 

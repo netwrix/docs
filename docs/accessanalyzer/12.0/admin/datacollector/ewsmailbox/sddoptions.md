@@ -1,6 +1,6 @@
 ---
 title: "EWSMailbox: SDD Options"
-description: "EWSMailbox: SDD Options"
+description: "Set Sensitive data scan options in the Access Analyzer EWSMailbox wizard, such as storing discovered sensitive data and limiting matches per criteria."
 sidebar_position: 50
 ---
 

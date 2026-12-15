@@ -1,6 +1,6 @@
 ---
 title: "Troubleshoot Connector Jobs"
-description: "Troubleshoot Connector Jobs"
+description: "Understand how Identity Manager synchronization and provisioning tasks run, from export to provisioning, and troubleshoot connector job errors step by step."
 sidebar_position: 30
 ---
 

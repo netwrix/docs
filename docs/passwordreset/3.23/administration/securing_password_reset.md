@@ -1,6 +1,6 @@
 ---
 title: "Securing Password Reset"
-description: "Securing Password Reset"
+description: "Secure Password Reset by installing an SSL certificate on the Web Interface and replacing Domain Admins rights with delegated permissions using dsacls."
 sidebar_position: 70
 ---
 

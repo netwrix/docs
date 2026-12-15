@@ -1,6 +1,6 @@
 ---
 title: "Add Policies for Product Wizard"
-description: "Add Policies for Product Wizard"
+description: "Use the PolicyPak wizard to choose which extensions associate with which applications, for one program in Simple mode or several in Combo mode."
 sidebar_position: 50
 ---
 

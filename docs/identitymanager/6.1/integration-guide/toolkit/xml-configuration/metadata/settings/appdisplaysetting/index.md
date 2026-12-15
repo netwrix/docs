@@ -1,6 +1,6 @@
 ---
 title: "AppDisplaySetting"
-description: "AppDisplaySetting"
+description: "Customize the Netwrix Usercube application display by setting the name, logo, favicon, and colors, or by disabling the dashboard counters."
 sidebar_position: 10
 ---
 

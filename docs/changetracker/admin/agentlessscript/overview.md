@@ -1,6 +1,6 @@
 ---
 title: "Agentless Script Syntax Overview"
-description: "Agentless Script Syntax Overview"
+description: "Find where to learn about predefined script variables and advanced configuration for agentless scripts in Netwrix Change Tracker."
 sidebar_position: 70
 ---
 

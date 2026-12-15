@@ -1,6 +1,6 @@
 ---
 title: "Google Workspace"
-description: "Google Workspace"
+description: "Look up the Identity Manager Google Workspace package, which manages Google Workspace entities, and its export and fulfill details."
 sidebar_position: 130
 ---
 

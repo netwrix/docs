@@ -1,6 +1,6 @@
 ---
 title: "Web Site Platform Policy Configuration"
-description: "Web Site Platform Policy Configuration"
+description: "Learn how to view and edit the Name and Description settings for a Web Site platform policy in Privilege Secure, then save or cancel your changes."
 sidebar_position: 80
 ---
 

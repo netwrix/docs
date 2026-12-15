@@ -1,6 +1,6 @@
 ---
 title: "EWSMailbox: Category"
-description: "EWSMailbox: Category"
+description: "Choose which EWSMailbox information the Access Analyzer scan retrieves: mailbox contents, mailbox permissions, sensitive data, or mailbox search."
 sidebar_position: 10
 ---
 

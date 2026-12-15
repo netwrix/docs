@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the Authentication Job Group"
-description: "Recommended Configurations for the Authentication Job Group"
+description: "Learn the recommended Access Analyzer settings for the Authentication job group, including dependencies, targeted hosts, scheduling, and the workflow to run it."
 sidebar_position: 10
 ---
 

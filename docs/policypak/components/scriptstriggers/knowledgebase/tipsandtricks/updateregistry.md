@@ -1,6 +1,6 @@
 ---
 title: "How do I use Scripts Manager to update the Registry on end-user workstations"
-description: "How do I use Scripts Manager to update the Registry on end-user workstations"
+description: "Learn how to use Netwrix PolicyPak Scripts Manager to run a .REG file and push registry updates to end-user workstations without administrative rights."
 sidebar_position: 60
 ---
 

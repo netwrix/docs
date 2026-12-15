@@ -1,6 +1,6 @@
 ---
 title: "Account Enablement Custom Script"
-description: "Account Enablement Custom Script"
+description: "Use the Threat Prevention Account Enablement custom script to email the specified administrator when an Active Directory account is enabled."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Agents Tab"
-description: "Agents Tab"
+description: "Use the Agents tab in Activity Monitor to deploy, upgrade, edit, and remove activity agents, check server status, and review agent error and warning messages."
 sidebar_position: 10
 ---
 
@@ -17,10 +17,10 @@ Agent Messages box. The button bar provides the following actions:
 - Add Agent – Opens the Add New Agents window to deploy the activity/AD agent to a single server
   or to multiple servers at the same time. The following sections provide additional information:
 
-    - [Single Activity Agent Deployment](/docs/activitymonitor/10.2/admin/agents/single.md)
-    - [Multiple Activity Agents Deployment](/docs/activitymonitor/10.2/admin/agents/multiple.md)
-    - [Active Directory Agent Deployment](/docs/activitymonitor/10.2/admin/agents/activedirectory.md)
-    - [Linux Agent Deployment](/docs/activitymonitor/10.2/admin/agents/linux.md)
+    - [Single Activity Agent Deployment](/docs/activitymonitor/10.2/install/agents/single.md)
+    - [Multiple Activity Agents Deployment](/docs/activitymonitor/10.2/install/agents/multiple.md)
+    - [Active Directory Agent Deployment](/docs/activitymonitor/10.2/install/agents/activedirectory.md)
+    - [Linux Agent Deployment](/docs/activitymonitor/10.2/install/agents/linux.md)
 
 - Remove – Opens the Remove Agents window where users can choose to remove the hosting server
   from the activity agents table or uninstalling the activity agent from the hosting server

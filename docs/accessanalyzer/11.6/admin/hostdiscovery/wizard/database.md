@@ -1,6 +1,6 @@
 ---
 title: "Import From a Database"
-description: "Import From a Database"
+description: "Create a Host Discovery query in Enterprise Auditor that imports host names from a database, choosing the server, table, and column in the wizard."
 sidebar_position: 60
 ---
 

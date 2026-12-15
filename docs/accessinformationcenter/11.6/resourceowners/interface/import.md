@@ -1,6 +1,6 @@
 ---
 title: "Import Owners Wizard"
-description: "Import Owners Wizard"
+description: "Import resources and their owners into the Access Information Center from a CSV file, with the file format, preview checks, and ownership options explained."
 sidebar_position: 20
 ---
 

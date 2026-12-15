@@ -1,6 +1,6 @@
 ---
 title: "PgSQL_SensitiveData Job"
-description: "PgSQL_SensitiveData Job"
+description: "Find sensitive data on targeted PostgreSQL servers with the Access Analyzer PgSQL_SensitiveData job, its analysis tasks, and preconfigured reports."
 sidebar_position: 10
 ---
 

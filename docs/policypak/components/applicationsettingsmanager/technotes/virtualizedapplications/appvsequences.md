@@ -1,6 +1,6 @@
 ---
 title: "Do I need to do anything special to get Application Manager to deploy settings to Microsoft App-V Sequences?"
-description: "Do I need to do anything special to get Application Manager to deploy settings to Microsoft App-V Sequences?"
+description: "Learn whether Netwrix PolicyPak Application Manager needs special steps for App-V sequences, which it treats like installed applications."
 sidebar_position: 10
 ---
 

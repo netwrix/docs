@@ -1,6 +1,6 @@
 ---
 title: "Authorize USB Sticks by VENDOR type"
-description: "Authorize USB Sticks by VENDOR type"
+description: "Use Netwrix PolicyPak Device Manager to restrict device use to trusted vendor IDs only, and give a user or group Full Access to those devices."
 sidebar_position: 30
 ---
 # Authorize USB Sticks by VENDOR type

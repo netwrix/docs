@@ -1,6 +1,6 @@
 ---
 title: "Public Folder: Options"
-description: "Public Folder: Options"
+description: "Use the Access Analyzer Public Folder Action Module Wizard Options page to set the number of threads per server and servers processed in parallel."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Activity Statistics Report"
-description: "Activity Statistics Report"
+description: "Use the Access Information Center Activity Statistics report to view activity events by user on a server, with Active Users Trend and Traffic Trend graphs."
 sidebar_position: 20
 ---
 

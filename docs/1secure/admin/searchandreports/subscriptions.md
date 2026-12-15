@@ -1,6 +1,6 @@
 ---
 title: "Subscriptions"
-description: "Subscriptions"
+description: "Learn how MSPs can schedule 1Secure reports, email them to recipients or upload them to SharePoint Online, and edit or delete subscriptions."
 sidebar_position: 80
 ---
 

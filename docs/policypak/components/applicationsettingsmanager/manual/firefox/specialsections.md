@@ -1,6 +1,6 @@
 ---
 title: "How to Use Special Sections"
-description: "How to Use Special Sections"
+description: "Learn how to use special sections in the PolicyPak Firefox AppSet, including how MODE=REPLACE and MODE=MERGE work and which one is the default."
 sidebar_position: 10
 ---
 

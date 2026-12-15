@@ -1,6 +1,6 @@
 ---
 title: "SendMail Action: Summary"
-description: "SendMail Action: Summary"
+description: "Review the SendMail configuration on the Summary page of the Send Mail Action Module Wizard in Access Analyzer, then click Finish to save or Cancel to discard."
 sidebar_position: 30
 ---
 

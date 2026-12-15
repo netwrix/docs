@@ -1,6 +1,6 @@
 ---
 title: "Security Tab"
-description: "Security Tab"
+description: "Use PolicyPak Application Settings Manager to set security levels for all four zone types and manage site to zone assignments in Internet Explorer."
 sidebar_position: 20
 ---
 

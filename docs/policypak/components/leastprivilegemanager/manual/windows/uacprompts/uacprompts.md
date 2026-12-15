@@ -1,6 +1,6 @@
 ---
 title: "Overcoming Common UAC Prompts with Helper Tools"
-description: "Overcoming Common UAC Prompts with Helper Tools"
+description: "Learn how PolicyPak Least Privilege Manager helper tools let Standard Users avoid UAC prompts when managing network adapters, printers, and software removal."
 sidebar_position: 60
 ---
 

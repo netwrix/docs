@@ -1,6 +1,6 @@
 ---
 title: "LAPS Integration"
-description: "LAPS Integration"
+description: "Learn how to install LAPS in Active Directory and add a LAPS vault connector in Privilege Secure for host scans and local Administrator account tasks."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Apply Filters"
-description: "Apply Filters"
+description: "Learn how to narrow Netwrix 1Secure activity search results with filters, operators, and property changes, and view the details of each activity record."
 sidebar_position: 90
 ---
 

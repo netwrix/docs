@@ -1,6 +1,6 @@
 ---
 title: "Categorize Resources"
-description: "Categorize Resources"
+description: "Learn how Identity Manager categorizes resources by correlating accounts with their owners and classifying them into resource types using rules."
 sidebar_position: 80
 ---
 

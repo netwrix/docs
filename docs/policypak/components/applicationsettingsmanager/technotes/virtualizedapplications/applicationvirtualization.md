@@ -1,6 +1,6 @@
 ---
 title: "Which application virtualization platforms are supported?"
-description: "Which application virtualization platforms are supported?"
+description: "See which application virtualization platforms Netwrix PolicyPak supports, including Microsoft App-V, VMware Thinapp, Citrix XenApp Streaming, and Spoon.Net."
 sidebar_position: 30
 ---
 

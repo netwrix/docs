@@ -1,6 +1,6 @@
 ---
 title: "Group Membership"
-description: "Group Membership"
+description: "Use the Group Membership page in Access Analyzer to add or remove group members, targeting groups by OU or NT style name, using source table values."
 sidebar_position: 80
 ---
 

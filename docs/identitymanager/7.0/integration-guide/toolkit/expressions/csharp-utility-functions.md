@@ -1,6 +1,6 @@
 ---
 title: "C# utility functions"
-description: "C# utility functions"
+description: "Use the BuildUsername and BuildUsernameWithInitials functions in Identity Manager C# expressions to build usernames from names and suffixes."
 sidebar_position: 10
 ---
 

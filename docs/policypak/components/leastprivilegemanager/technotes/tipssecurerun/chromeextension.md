@@ -1,6 +1,6 @@
 ---
 title: "How do I allow a Chrome extension blocked by SecureRun to be installed?"
-description: "How do I allow a Chrome extension blocked by SecureRun to be installed?"
+description: "Create a Combo Rule in a New Executable Policy to let SecureRun allow Chrome extensions such as Adobe Acrobat and Power Automate Desktop."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Using Item Level Targeting"
-description: "Using Item Level Targeting"
+description: "Learn how to use item-level targeting in PolicyPak Application Settings Manager to deliver different WinZip settings to Windows 7 and Windows 10 machines."
 sidebar_position: 10
 ---
 # Using Item Level Targeting

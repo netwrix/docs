@@ -1,6 +1,6 @@
 ---
 title: "Box_GroupMembership Job"
-description: "Box_GroupMembership Job"
+description: "Use the Box_GroupMembership Job in Access Analyzer to view group membership across your Box environment and review the Group Membership report."
 sidebar_position: 60
 ---
 

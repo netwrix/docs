@@ -1,6 +1,6 @@
 ---
 title: "Local Rights Tab"
-description: "Local Rights Tab"
+description: "View the local rights granted to a selected user in Privilege Secure, search the table, and see each group name and the host where it resides."
 sidebar_position: 50
 ---
 

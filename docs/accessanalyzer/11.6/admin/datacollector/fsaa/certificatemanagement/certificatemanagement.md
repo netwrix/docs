@@ -1,6 +1,6 @@
 ---
 title: "FSAA Applet Certificate Management Overview"
-description: "FSAA Applet Certificate Management Overview"
+description: "Choose Automatic, Manual, or Provide Certificate Authority certificate exchange for FSAA Applet HTTPS communication in Enterprise Auditor."
 sidebar_position: 160
 ---
 

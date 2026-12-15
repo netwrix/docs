@@ -1,6 +1,6 @@
 ---
 title: "WorkflowFulfillmentControlRules"
-description: "WorkflowFulfillmentControlRules"
+description: "Use WorkflowFulfillmentControlRules in Identity Manager to generate the execution rights that launch a Fulfillment workflow for a given profile."
 sidebar_position: 150
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Switched Mode"
-description: "Switched Mode"
+description: "Learn how PolicyPak Application Settings Manager Switched mode applies user-based Registry settings on the Computer side to every user who logs on."
 sidebar_position: 70
 ---
 

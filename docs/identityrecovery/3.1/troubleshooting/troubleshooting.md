@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting"
-description: "Troubleshooting"
+description: "Troubleshoot Identity Recovery with diagnostic flow charts for a missing Recycle Bin or rollback menu in ADUC, RSAT registration, and server service issues."
 sidebar_position: 80
 ---
 

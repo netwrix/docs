@@ -1,6 +1,6 @@
 ---
 title: "Password Manager"
-description: "Password Manager"
+description: "Use the Data Classification Password Manager to schedule password changes for service accounts that access external systems and edit or add passwords."
 sidebar_position: 30
 ---
 

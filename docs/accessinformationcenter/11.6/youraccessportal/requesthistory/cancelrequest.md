@@ -1,6 +1,6 @@
 ---
 title: "Cancel Request Window"
-description: "Cancel Request Window"
+description: "Learn how to cancel a pending access request from the Request History page of the Your Access portal in Access Information Center, and what status it shows."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AD_PasswordStatus Job"
-description: "AD_PasswordStatus Job"
+description: "Learn how the Access Analyzer AD_PasswordStatus Job flags user password issues, which analysis tasks it runs, and what its Password Status report shows."
 sidebar_position: 50
 ---
 

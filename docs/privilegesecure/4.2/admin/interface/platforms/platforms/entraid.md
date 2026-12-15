@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Platform Policy Configuration"
-description: "Microsoft Entra ID Platform Policy Configuration"
+description: "Set the built-in account, password complexity, scan schedule, and verification schedule for Microsoft Entra platforms in Netwrix Privilege Secure."
 sidebar_position: 20
 ---
 

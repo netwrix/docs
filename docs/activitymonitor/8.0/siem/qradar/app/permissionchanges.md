@@ -1,6 +1,6 @@
 ---
 title: "Permission Changes Dashboard"
-description: "Permission Changes Dashboard"
+description: "Use the Permission Changes Dashboard for QRadar in Activity Monitor to review permission change events by timeline, top users, and latest events."
 sidebar_position: 30
 ---
 

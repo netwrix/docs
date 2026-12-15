@@ -1,6 +1,6 @@
 ---
 title: "SMARTLog: Collection Method"
-description: "SMARTLog: Collection Method"
+description: "Choose the SMARTLog collection method in Enterprise Auditor: network query, server side applet, or copying the log locally."
 sidebar_position: 60
 ---
 

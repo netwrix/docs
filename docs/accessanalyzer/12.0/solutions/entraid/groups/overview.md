@@ -1,6 +1,6 @@
 ---
 title: "1.Groups Job Group"
-description: "1.Groups Job Group"
+description: "Use Access Analyzer jobs to identify toxic group conditions and synchronization issues within Microsoft Entra ID."
 sidebar_position: 20
 ---
 

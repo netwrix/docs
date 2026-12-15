@@ -1,6 +1,6 @@
 ---
 title: "4.Roles Job Group"
-description: "4.Roles Job Group"
+description: "Review roles in the AWS IAM environment with Access Analyzer, including stale roles not used in more than 60 days and roles never used."
 sidebar_position: 60
 ---
 

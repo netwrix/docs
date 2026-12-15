@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Solution"
-description: "Active Directory Solution"
+description: "Use Enterprise Auditor audit jobs and reports to review Active Directory configuration, effective permissions, and who is making changes."
 sidebar_position: 40
 ---
 

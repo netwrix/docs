@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configuration for the PostgreSQL Solution"
-description: "Recommended Configuration for the PostgreSQL Solution"
+description: "Learn how to configure the PostgreSQL Solution in Access Analyzer, including dependencies, host lists, Connection Profile, schedule frequency, and run order."
 sidebar_position: 10
 ---
 

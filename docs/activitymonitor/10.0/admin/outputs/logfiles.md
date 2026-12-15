@@ -1,6 +1,6 @@
 ---
 title: "Log Files Tab"
-description: "Log Files Tab"
+description: "Change Activity Monitor activity log settings on the Log Files tab, including log file path and retention period, for each domain and host type."
 sidebar_position: 42
 ---
 

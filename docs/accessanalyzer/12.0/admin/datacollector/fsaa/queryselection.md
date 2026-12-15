@@ -1,6 +1,6 @@
 ---
 title: "FSAA: Query Selection"
-description: "FSAA: Query Selection"
+description: "Choose FSAA Data Collector query categories for file system access, activity, sensitive data, DFS, Azure, and maintenance, and use the Maintenance Wizard."
 sidebar_position: 20
 ---
 

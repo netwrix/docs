@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMetrics: Message Sizes"
-description: "ExchangeMetrics: Message Sizes"
+description: "Configure message size frames in Access Analyzer using Start and End limits in MB, or Infinite, to return summary metrics by server."
 sidebar_position: 60
 ---
 

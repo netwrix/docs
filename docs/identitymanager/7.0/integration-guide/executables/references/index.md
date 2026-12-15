@@ -1,6 +1,6 @@
 ---
 title: "References: Executables"
-description: "References: Executables"
+description: "Browse reference pages for Identity Manager executables, such as Usercube-Agent, Usercube-Server, Export-Csv, Deploy-Configuration, and Invoke-Job."
 sidebar_position: 10
 ---
 

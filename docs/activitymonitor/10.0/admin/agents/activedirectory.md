@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Agent Deployment"
-description: "Active Directory Agent Deployment"
+description: "Deploy the Active Directory agent to domain controllers in Activity Monitor, from selecting domains to monitor through installation and the Installed status."
 sidebar_position: 40
 ---
 

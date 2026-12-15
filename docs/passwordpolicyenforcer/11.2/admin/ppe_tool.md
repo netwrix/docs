@@ -1,6 +1,6 @@
 ---
 title: "PPE Tool"
-description: "PPE Tool"
+description: "Learn how to use the PPE Tool to export and import Password Policy Enforcer configurations and create human-readable or HTML reports."
 sidebar_position: 80
 ---
 

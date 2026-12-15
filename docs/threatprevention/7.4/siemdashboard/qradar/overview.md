@@ -1,6 +1,6 @@
 ---
 title: "Active Directory App for QRadar"
-description: "Active Directory App for QRadar"
+description: "Install the Netwrix Active Directory App for QRadar, set up a Syslog log source, and index logs to view Threat Prevention Active Directory events in QRadar."
 sidebar_position: 10
 ---
 

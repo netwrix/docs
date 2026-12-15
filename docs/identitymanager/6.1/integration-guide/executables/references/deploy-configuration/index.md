@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Deploy-Configuration"
-description: "Usercube-Deploy-Configuration"
+description: "Deploy XML configuration files from a folder to Usercube locally with a database connection string or remotely, and see the arguments."
 sidebar_position: 80
 ---
 

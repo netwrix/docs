@@ -1,6 +1,6 @@
 ---
 title: "Classification Reports"
-description: "Classification Reports"
+description: "Review built-in Data Classification reports on classification changes, coverage, clue counts, hit counts, and sensitive documents."
 sidebar_position: 30
 ---
 

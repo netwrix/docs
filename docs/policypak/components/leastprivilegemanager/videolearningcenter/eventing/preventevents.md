@@ -1,6 +1,6 @@
 ---
 title: "Automatically Prevent 6210 and 6215 Events from Known Good Identities"
-description: "Automatically Prevent 6210 and 6215 Events from Known Good Identities"
+description: "Learn how to exempt known good identities, such as a user or group, from generating 6210 and 6215 events in PolicyPak Global Settings before SecureRun is on."
 sidebar_position: 60
 ---
 

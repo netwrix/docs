@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Review recommended server requirements for installing Netwrix Recovery for Active Directory, including the application and SQL servers."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Accounts and Required Permissions"
-description: "Accounts and Required Permissions"
+description: "Find the accounts Netwrix Data Classification uses and the permissions each needs to install, crawl content sources, and apply tagging."
 sidebar_position: 30
 ---
 

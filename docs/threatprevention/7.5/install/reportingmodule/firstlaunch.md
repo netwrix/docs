@@ -1,6 +1,6 @@
 ---
 title: "First Launch"
-description: "First Launch"
+description: "Set the built-in admin password and choose whether to enable MFA when you first open the Netwrix Threat Manager Reporting Module console."
 sidebar_position: 40
 ---
 

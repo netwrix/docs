@@ -1,6 +1,6 @@
 ---
 title: "Use your GPOs with PolicyPak Cloud"
-description: "Use your GPOs with PolicyPak Cloud"
+description: "Upload your exported Group Policy settings to Netwrix PolicyPak Cloud, link them to the All Group or a Company Group, and edit them there."
 sidebar_position: 20
 ---
 # Use your GPOs with PolicyPak Cloud

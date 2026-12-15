@@ -1,6 +1,6 @@
 ---
 title: "Introduction Guide"
-description: "Introduction Guide"
+description: "Get an overview of Usercube's principles, main objectives, and capabilities before using the Integration Guide or the User Guide."
 sidebar_position: 10
 ---
 

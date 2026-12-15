@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "Permissions Report"
+description: "Review the Access Information Center Permissions report to see trustee permissions on a selected SQL database or table, including direct and inherited rights."
 sidebar_position: 20
 ---
 

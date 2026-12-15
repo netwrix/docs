@@ -1,6 +1,6 @@
 ---
 title: "Define **navigation properties**"
-description: "Define **navigation properties**"
+description: "Define navigation properties in Identity Manager to link an entity type to other entity types, map source columns, and set the storage indicator."
 sidebar_position: 40
 ---
 

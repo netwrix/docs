@@ -1,6 +1,6 @@
 ---
 title: "Installing User Access Review"
-description: "Installing User Access Review"
+description: "Install the Strongpoint UAR bundle in NetSuite, license new and existing users with UAR roles, and add the UAR Center tab to custom roles."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Role Definitions"
-description: "Role Definitions"
+description: "Review every Enterprise Auditor role available with Role Based Access, including what each role can do in the Console and Web Console."
 sidebar_position: 10
 ---
 

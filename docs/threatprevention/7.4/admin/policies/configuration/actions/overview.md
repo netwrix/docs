@@ -1,6 +1,6 @@
 ---
 title: "Actions Tab"
-description: "Actions Tab"
+description: "Set how Threat Prevention responds to policy events: send to the Events DB or SIEM, email notifications, or run File, .NET Script, and PowerShell 4.0 actions."
 sidebar_position: 30
 ---
 

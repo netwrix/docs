@@ -1,6 +1,6 @@
 ---
 title: "Google Drive Source"
-description: "Google Drive Source"
+description: "Configure the Google Drive source in Data Classification to crawl and classify content in G-Suite repositories and Google Drive personal accounts."
 sidebar_position: 70
 ---
 

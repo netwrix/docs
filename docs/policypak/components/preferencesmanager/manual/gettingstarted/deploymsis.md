@@ -1,6 +1,6 @@
 ---
 title: "Deploying MSIs to Your Target Machine"
-description: "Deploying MSIs to Your Target Machine"
+description: "Copy the MSI to a target machine and run it to install the Group Policy Preferences XML file, then confirm the shortcut applies using PolicyPak."
 sidebar_position: 20
 ---
 

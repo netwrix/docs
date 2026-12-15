@@ -1,6 +1,6 @@
 ---
 title: "SP_Overview Job"
-description: "SP_Overview Job"
+description: "Use the Access Analyzer SP_Overview job to get a high-level view of the SharePoint environment, including security risks and toxic permissions."
 sidebar_position: 120
 ---
 

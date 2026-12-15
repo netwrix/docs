@@ -1,6 +1,6 @@
 ---
 title: "Denylists and Allowlists"
-description: "Denylists and Allowlists"
+description: "Create Denylists and Allowlists in Endpoint Protector for Content Aware Protection and eDiscovery policies, and check platform and module availability."
 sidebar_position: 60
 ---
 

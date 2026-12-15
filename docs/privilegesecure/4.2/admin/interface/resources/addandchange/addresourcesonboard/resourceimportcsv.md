@@ -1,6 +1,6 @@
 ---
 title: "Create Resource Import CSV File"
-description: "Create Resource Import CSV File"
+description: "Learn how to create a CSV file to import resources into Privilege Secure, including the required columns, a downloadable template, and an example file."
 sidebar_position: 10
 ---
 

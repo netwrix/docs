@@ -1,6 +1,6 @@
 ---
 title: "How to deliver network drive mappings with PowerShell using Scripts Manager"
-description: "How to deliver network drive mappings with PowerShell using Scripts Manager"
+description: "Learn how to map network drives for users with a PowerShell script in Netwrix PolicyPak Scripts Manager, from creating the GPO to testing with gpupdate."
 sidebar_position: 50
 ---
 

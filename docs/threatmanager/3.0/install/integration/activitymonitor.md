@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Activity Monitor Integration"
-description: "Netwrix Activity Monitor Integration"
+description: "Set up Netwrix Activity Monitor to send file system, Active Directory, and Microsoft Entra ID data to Threat Manager, using an app token and Syslog template."
 sidebar_position: 10
 ---
 

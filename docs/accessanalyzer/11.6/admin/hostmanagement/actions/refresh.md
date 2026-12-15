@@ -1,6 +1,6 @@
 ---
 title: "Refresh Hosts"
-description: "Refresh Hosts"
+description: "Learn how to use the Refresh Hosts option in Access Analyzer to manually run the Host Inventory query for all hosts, a host list, or selected hosts."
 sidebar_position: 90
 ---
 

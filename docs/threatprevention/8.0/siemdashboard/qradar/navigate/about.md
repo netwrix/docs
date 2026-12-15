@@ -1,6 +1,6 @@
 ---
 title: "About Dashboard"
-description: "About Dashboard"
+description: "Learn what the Threat Prevention About dashboard shows about the application, including a link to obtain trial licenses of Netwrix software."
 sidebar_position: 100
 ---
 

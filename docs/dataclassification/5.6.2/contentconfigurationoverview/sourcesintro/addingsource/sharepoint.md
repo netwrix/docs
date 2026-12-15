@@ -1,6 +1,6 @@
 ---
 title: "SharePoint"
-description: "SharePoint"
+description: "Add SharePoint site collections to Netwrix Data Classification and crawl them with the same credentials. Supports 2010, 2013, 2016, 2019, and SharePoint Online."
 sidebar_position: 90
 ---
 

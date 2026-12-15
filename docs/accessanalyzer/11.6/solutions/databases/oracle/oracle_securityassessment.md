@@ -1,6 +1,6 @@
 ---
 title: "Oracle_SecurityAssessment Job"
-description: "Oracle_SecurityAssessment Job"
+description: "Learn how Access Analyzer summarizes Oracle security findings into HIGH, MEDIUM, LOW, and NO FINDING categories by severity."
 sidebar_position: 80
 ---
 

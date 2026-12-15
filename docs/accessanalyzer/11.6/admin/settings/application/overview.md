@@ -1,6 +1,6 @@
 ---
 title: "Application"
-description: "Application"
+description: "Configure Enterprise Auditor application settings, including log level, profile security, usage statistics, and cleanup options."
 sidebar_position: 20
 ---
 

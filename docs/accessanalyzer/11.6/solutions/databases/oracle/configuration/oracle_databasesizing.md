@@ -1,6 +1,6 @@
 ---
 title: "Oracle_DatabaseSizing Job"
-description: "Oracle_DatabaseSizing Job"
+description: "Use the Access Analyzer Oracle_DatabaseSizing Job to view tablespace file sizes and overall tablespace sizes, with a Database Sizing report and charts by host."
 sidebar_position: 20
 ---
 

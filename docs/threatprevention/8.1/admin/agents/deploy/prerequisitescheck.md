@@ -1,6 +1,6 @@
 ---
 title: "Prerequisites Check Window"
-description: "Prerequisites Check Window"
+description: "Learn how the Threat Prevention Deploy Agents wizard checks credentials and the .NET Framework version, and what to do when a host shows Success or Failed."
 sidebar_position: 30
 ---
 

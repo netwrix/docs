@@ -1,6 +1,6 @@
 ---
 title: "EWSPublicFolder Data Collector"
-description: "EWSPublicFolder Data Collector"
+description: "Learn how the EWSPublicFolder Data Collector in Enterprise Auditor extracts public folder contents, permissions, and sensitive data, including its wizard pages."
 sidebar_position: 150
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Maximum Age Rule"
-description: "Maximum Age Rule"
+description: "Force regular password changes in Password Policy Enforcer, delay expiry for longer passwords, and choose how expired passwords are handled."
 sidebar_position: 10
 ---
 

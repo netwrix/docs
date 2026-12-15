@@ -1,6 +1,6 @@
 ---
 title: "Evaluate Policy"
-description: "Evaluate Policy"
+description: "Learn how Usercube computes expected assignments, evaluates risks, updates provisioning states, and purges expired assignments."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Preferences: Printers (Consolidate GPOs and also deploy them via PP Cloud and your MDM service)"
-description: "PolicyPak Preferences: Printers (Consolidate GPOs and also deploy them via PP Cloud and your MDM service)"
+description: "See how Netwrix PolicyPak consolidates printer preferences items into fewer GPOs and converts them into an MSI for an MDM service like Intune."
 sidebar_position: 10
 ---
 # PolicyPak Preferences: Printers (Consolidate GPOs and also deploy them via PP Cloud and your MDM service)

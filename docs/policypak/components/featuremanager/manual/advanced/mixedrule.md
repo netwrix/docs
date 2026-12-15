@@ -1,6 +1,6 @@
 ---
 title: "The Mixed Rule Wizard Path"
-description: "The Mixed Rule Wizard Path"
+description: "Learn how the PolicyPak Mixed Rule wizard combines the Install Rule and Uninstall Rule screens with all feature and optional feature screens."
 sidebar_position: 40
 ---
 

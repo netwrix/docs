@@ -1,6 +1,6 @@
 ---
 title: "Does Least Privilege Manager block Macro attacks?"
-description: "Does Least Privilege Manager block Macro attacks?"
+description: "Learn how Netwrix PolicyPak SecureRun in Least Privilege Manager blocks the scripts, EXEs, MSIs, and JARs a Macro attack tries to run."
 sidebar_position: 20
 ---
 

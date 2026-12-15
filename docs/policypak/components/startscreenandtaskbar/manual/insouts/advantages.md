@@ -1,6 +1,6 @@
 ---
 title: "Advantages of Using Start Screen & Taskbar Manager"
-description: "Advantages of Using Start Screen & Taskbar Manager"
+description: "PolicyPak Start Screen & Taskbar Manager adds applications to the Windows 10 Start Screen and Taskbar without rebuilding a workstation."
 sidebar_position: 20
 ---
 

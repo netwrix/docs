@@ -1,6 +1,6 @@
 ---
 title: "PowerShell Action: Execution Options"
-description: "PowerShell Action: Execution Options"
+description: "Configure how Enterprise Auditor runs a PowerShell script: locally, on a remote target server, or with impersonation and local fallback."
 sidebar_position: 20
 ---
 

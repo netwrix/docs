@@ -1,6 +1,6 @@
 ---
 title: "Configure the Customizable Parameters in an Analysis Task"
-description: "Configure the Customizable Parameters in an Analysis Task"
+description: "Learn how to customize the parameters of an analysis task in the Access Analyzer SQL Script Editor, then click Save and Close to finalize the changes."
 sidebar_position: 10
 ---
 

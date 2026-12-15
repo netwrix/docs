@@ -1,6 +1,6 @@
 ---
 title: "Survey: Mail – Message"
-description: "Survey: Mail – Message"
+description: "Set the subject and message text for Access Analyzer survey emails, insert data fields, preview the message, and override SMTP settings."
 sidebar_position: 70
 ---
 

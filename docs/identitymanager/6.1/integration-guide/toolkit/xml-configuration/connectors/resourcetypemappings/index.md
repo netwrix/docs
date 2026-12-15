@@ -1,6 +1,6 @@
 ---
 title: "ResourceTypeMappings"
-description: "ResourceTypeMappings"
+description: "Find Identity Manager XML configuration for resource type mappings, including EasyVista, LDAP, Okta, SCIM, ServiceNow, and SharePoint."
 sidebar_position: 50
 ---
 

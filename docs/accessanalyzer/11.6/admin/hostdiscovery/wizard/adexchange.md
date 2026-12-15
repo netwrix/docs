@@ -1,6 +1,6 @@
 ---
 title: "Query an Active Directory Server (Discover Exchange servers)"
-description: "Query an Active Directory Server (Discover Exchange servers)"
+description: "Create a Host Discovery query in Enterprise Auditor to find Exchange servers in Active Directory, and set credentials, options, and inventory."
 sidebar_position: 30
 ---
 

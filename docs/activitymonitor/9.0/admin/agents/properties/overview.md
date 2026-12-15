@@ -1,6 +1,6 @@
 ---
 title: "Agent Properties Window"
-description: "Agent Properties Window"
+description: "Open an agent's Properties window in Activity Monitor with the Edit button and find the tabs for connection, certificate, archiving, and disk quota settings."
 sidebar_position: 50
 ---
 

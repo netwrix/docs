@@ -1,6 +1,6 @@
 ---
 title: "Authentication Tab"
-description: "Authentication Tab"
+description: "Configure the Activity Monitor Authentication tab to filter authentication events by host, IP address, operation, protocol, server, and user."
 sidebar_position: 30
 ---
 

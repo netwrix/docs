@@ -1,6 +1,6 @@
 ---
 title: "Connection to the Database"
-description: "Connection to the Database"
+description: "Configure how the Usercube server connects to its SQL Server database using ConnectionString, ConnectionStringGovernor, and AzureCredentials."
 sidebar_position: 40
 ---
 

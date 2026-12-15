@@ -1,6 +1,6 @@
 ---
 title: "History"
-description: "History"
+description: "Set global history retention for job data, job logs, messages, and job statistics in Enterprise Auditor, and manage database size."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "We upgraded our DLL files recently after creating a new Pak with Design Studio. After the implementation we would like to revert back to the original Pak. I have a local copy of the former DLL. Can I downgrade to the curre"
-description: "We upgraded our DLL files recently after creating a new Pak with Design Studio. After the implementation we would like to revert back to the original Pak. I have a local copy of the former DLL. Can I downgrade to the curre"
+description: "Learn whether Netwrix PolicyPak can be downgraded from one version to another, and the warning that deleted items in the Pak are dropped."
 sidebar_position: 70
 ---
 

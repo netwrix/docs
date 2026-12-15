@@ -1,6 +1,6 @@
 ---
 title: "SPAA: Summary Page"
-description: "SPAA: Summary Page"
+description: "Review the configuration settings on the Summary page of the Access Analyzer SharePoint Access Auditor Data Collector Wizard, then click Finish to save."
 sidebar_position: 150
 ---
 

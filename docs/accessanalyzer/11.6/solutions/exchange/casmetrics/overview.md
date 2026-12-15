@@ -1,6 +1,6 @@
 ---
 title: "2.CAS Metrics Job Group"
-description: "2.CAS Metrics Job Group"
+description: "See how the CAS Metrics Job Group in Enterprise Auditor reports on Outlook Web Access, ActiveSync, and Outlook Anywhere Access remote connections."
 sidebar_position: 30
 ---
 

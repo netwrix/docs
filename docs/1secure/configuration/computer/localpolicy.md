@@ -1,6 +1,6 @@
 ---
 title: "Configure Local Audit Policies"
-description: "Configure Local Audit Policies"
+description: "Set Success auditing for account management, object access, and policy change in the Local Security Policy snap-in for 1Secure."
 sidebar_position: 30
 ---
 

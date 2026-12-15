@@ -1,6 +1,6 @@
 ---
 title: "SimulationAccessControlRules"
-description: "SimulationAccessControlRules"
+description: "Use the SimulationAccessControlRules scaffolding in Identity Manager to generate rights to configure and launch simulations and add a dashboard shortcut."
 sidebar_position: 70
 ---
 

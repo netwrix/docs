@@ -1,6 +1,6 @@
 ---
 title: "MailSetting"
-description: "MailSetting"
+description: "Set which property holds the email addresses Usercube uses for notifications and the ISO 639-1 language code for server-side task notifications."
 sidebar_position: 60
 ---
 

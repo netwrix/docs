@@ -1,6 +1,6 @@
 ---
 title: "EX_Mailflow_Domain Job"
-description: "EX_Mailflow_Domain Job"
+description: "Learn how the Access Analyzer EX_Mailflow_Domain job shows mail flow by domain over the last 30 days, and how to adjust the number of days shown."
 sidebar_position: 30
 ---
 

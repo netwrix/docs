@@ -1,6 +1,6 @@
 ---
 title: "Compute a **navigation** Property"
-description: "Compute a **navigation** Property"
+description: "Learn how to compute navigation property values in Identity Manager by creating navigation rules and query rules for target resources based on source resources."
 sidebar_position: 30
 ---
 

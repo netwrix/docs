@@ -1,6 +1,6 @@
 ---
 title: "Install Password Policy Enforcer Client"
-description: "Install Password Policy Enforcer Client"
+description: "Install the Password Policy Enforcer client from the MSI package, test it with Change a password, and create Windows Firewall rules or other firewall rules."
 sidebar_position: 30
 ---
 

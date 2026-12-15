@@ -1,6 +1,6 @@
 ---
 title: "Force Install Firefox Extensions (from URL or file)."
-description: "Force Install Firefox Extensions (from URL or file)."
+description: "Learn how PolicyPak force installs or removes Firefox extensions from a URL, file, or HTTPS using MERGE and REPLACE modes, and blocks user installs."
 sidebar_position: 40
 ---
 # Force Install Firefox Extensions (from URL or file)

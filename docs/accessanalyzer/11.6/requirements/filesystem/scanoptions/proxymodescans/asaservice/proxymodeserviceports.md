@@ -1,6 +1,6 @@
 ---
 title: "Proxy Mode as a Service Port Requirements"
-description: "Proxy Mode as a Service Port Requirements"
+description: "Firewall ports Enterprise Auditor needs for FSAA and Sensitive Data Discovery Auditing scans run in proxy mode as a service."
 sidebar_position: 20
 ---
 

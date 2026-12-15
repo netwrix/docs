@@ -1,6 +1,6 @@
 ---
 title: "0-Oracle_Servers Job"
-description: "0-Oracle_Servers Job"
+description: "Learn how the Access Analyzer 0-Oracle_Servers job finds Oracle Database Instances on targeted servers, with its query, log file, and analysis task."
 sidebar_position: 10
 ---
 

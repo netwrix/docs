@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMetrics: Collect Mode"
-description: "ExchangeMetrics: Collect Mode"
+description: "Set the collection mode in Access Analyzer to query summary data only or to process Exchange tracking logs and query summary data."
 sidebar_position: 40
 ---
 

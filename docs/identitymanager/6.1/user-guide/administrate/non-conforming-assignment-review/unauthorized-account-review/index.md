@@ -1,6 +1,6 @@
 ---
 title: "Review an Unauthorized Account"
-description: "Review an Unauthorized Account"
+description: "Remediate unauthorized accounts in Usercube by confirming account deletion or authorizing them on the Resource Reconciliation page."
 sidebar_position: 30
 ---
 

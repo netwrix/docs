@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Change Tracker Documentation"
-description: "Netwrix Change Tracker Documentation"
+description: "Learn how Netwrix Change Tracker monitors system integrity, checks configuration compliance, and flags unplanned changes across servers and network devices."
 sidebar_position: 1
 ---
 

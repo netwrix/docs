@@ -8,7 +8,7 @@ sidebar_position: 40
 
 Before creating a monitoring plan to audit your Cisco Meraki devices, plan for the account that you'll
 use for data collection. See the
-[Data Collecting Account](/docs/auditor/10.9/admin/monitoringplans/dataaccounts.md) topic for additional
+[Data Collecting Account](/docs/auditor/10.9/configuration/monitoring-plans/dataaccounts.md) topic for additional
 information. You will provide this account in the monitoring plan wizard.
 
 The API collects the following changes:

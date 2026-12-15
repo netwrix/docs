@@ -1,6 +1,6 @@
 ---
 title: "Trace Logs"
-description: "Trace Logs"
+description: "Set the trace log level in the Activity Monitor Console and collect Trace Logs from activity agents into a zip file to troubleshoot issues."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Update License Key"
-description: "Update License Key"
+description: "Update the license key for an existing Enterprise Auditor installation to renew an expiring license or add Solutions, without running the full installation."
 sidebar_position: 60
 ---
 

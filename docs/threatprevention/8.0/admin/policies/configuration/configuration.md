@@ -1,6 +1,6 @@
 ---
 title: "Policy Configuration"
-description: "Policy Configuration"
+description: "Configure a Threat Prevention policy using the General, Event Type, and Actions tabs, and see which tabs are required before the policy functions."
 sidebar_position: 20
 ---
 

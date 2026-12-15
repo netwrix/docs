@@ -1,6 +1,6 @@
 ---
 title: "Subscriptions and Exports"
-description: "Subscriptions and Exports Page"
+description: "View scheduled report subscriptions and exports in Threat Prevention, filter the table, and run, edit, duplicate, turn off, or delete them."
 sidebar_position: 80
 ---
 

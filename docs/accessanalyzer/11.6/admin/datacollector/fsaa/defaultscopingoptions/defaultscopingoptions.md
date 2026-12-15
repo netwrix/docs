@@ -1,6 +1,6 @@
 ---
 title: "FSAA: Default Scoping Options"
-description: "FSAA: Default Scoping Options"
+description: "Configure scan settings, file details, and file properties for all resources in Access Analyzer File System Access and Sensitive Data scans."
 sidebar_position: 80
 ---
 

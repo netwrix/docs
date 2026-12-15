@@ -1,6 +1,6 @@
 ---
 title: "CreateAgentSynchroComplete"
-description: "CreateAgentSynchroComplete"
+description: "Generate a synchronization job in complete mode for all connectors in Identity Manager, with its properties, child elements, and example."
 sidebar_position: 30
 ---
 

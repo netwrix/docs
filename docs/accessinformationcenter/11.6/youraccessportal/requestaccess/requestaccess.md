@@ -1,6 +1,6 @@
 ---
 title: "Request Access Wizard"
-description: "Request Access Wizard"
+description: "Learn how to request access to a file system, SharePoint, or group resource in the Access Information Center, add a note, and set temporary access."
 sidebar_position: 10
 ---
 

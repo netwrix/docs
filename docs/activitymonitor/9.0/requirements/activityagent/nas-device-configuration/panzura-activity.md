@@ -1,6 +1,6 @@
 ---
 title: "Panzura CloudFS Monitoring"
-description: "Panzura CloudFS Monitoring"
+description: "Set up Netwrix Activity Monitor to monitor Panzura CloudFS file activity, with steps to enable auditing and configure the agent port and firewall."
 sidebar_position: 110
 ---
 

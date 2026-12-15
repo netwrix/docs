@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Agent Deployment"
-description: "Active Directory Agent Deployment"
+description: "Install AD agents on every domain controller, including read only ones, and choose the port, domains, and settings in Activity Monitor."
 sidebar_position: 40
 ---
 

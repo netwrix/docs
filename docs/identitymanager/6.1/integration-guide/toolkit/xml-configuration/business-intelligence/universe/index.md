@@ -1,6 +1,6 @@
 ---
 title: "Universe"
-description: "Universe"
+description: "Configure a Usercube universe with entity instances and association instances, and choose display names or identifiers for Power BI columns."
 sidebar_position: 10
 ---
 

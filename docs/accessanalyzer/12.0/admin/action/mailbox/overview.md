@@ -1,6 +1,6 @@
 ---
 title: "Mailbox Action Module"
-description: "Mailbox Action Module"
+description: "Use the Access Analyzer Mailbox action module to run bulk operations on Microsoft Exchange mailboxes, including deleting content and changing permissions."
 sidebar_position: 40
 ---
 

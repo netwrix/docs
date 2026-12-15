@@ -1,6 +1,6 @@
 ---
 title: "AppX Policies and Settings"
-description: "AppX Policies and Settings"
+description: "Learn how to create a GPO and use PolicyPak Software Package Manager to deliver a Windows Store (AppX) app to users, then install or remove the package."
 sidebar_position: 10
 ---
 

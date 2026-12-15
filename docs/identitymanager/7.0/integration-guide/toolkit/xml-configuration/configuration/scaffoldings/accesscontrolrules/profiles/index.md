@@ -1,6 +1,6 @@
 ---
 title: "Profiles"
-description: "Profiles"
+description: "Find the Identity Manager access control rules for profiles, including rights to create, update, delete, and query assigned profiles."
 sidebar_position: 10
 ---
 

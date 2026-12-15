@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and WinGet: Overcome UAC prompts when standard users use Windows Package Manager"
-description: "PolicyPak and WinGet: Overcome UAC prompts when standard users use Windows Package Manager"
+description: "Learn how Netwrix PolicyPak lets standard users install apps with winget, the Windows Package Manager, without UAC prompts using Least Privilege Manager rules."
 sidebar_position: 10
 ---
 # PolicyPak and WinGet: Overcome UAC prompts when standard users use Windows Package Manager

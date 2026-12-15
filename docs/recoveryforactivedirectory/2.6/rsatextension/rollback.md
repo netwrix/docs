@@ -1,6 +1,6 @@
 ---
 title: "Object Rollback"
-description: "Object Rollback"
+description: "Learn how to roll back an Active Directory object to a previous Recovery for Active Directory backup state using the Rollback option in the ADUC console."
 sidebar_position: 10
 ---
 

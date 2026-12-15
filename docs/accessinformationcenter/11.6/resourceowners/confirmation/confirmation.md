@@ -1,6 +1,6 @@
 ---
 title: "Ownership Confirmation"
-description: "Ownership Confirmation"
+description: "Learn how the Status column in the Access Information Center Resource Owners interface shows whether owners are waiting, confirmed, or declined."
 sidebar_position: 30
 ---
 

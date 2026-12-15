@@ -1,6 +1,6 @@
 ---
 title: "Connection Tab"
-description: "Connection Tab"
+description: "Edit App Registration settings such as Tenant ID, Client ID, and Client Secret for Microsoft Entra ID hosts in Activity Monitor."
 sidebar_position: 20
 ---
 

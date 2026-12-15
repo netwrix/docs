@@ -1,6 +1,6 @@
 ---
 title: "Universes"
-description: "Universes"
+description: "Use the Identity Manager Universes API to get the PowerBI model, retrieve PowerBI table data, and list or look up policies by identifier or query."
 sidebar_position: 150
 ---
 

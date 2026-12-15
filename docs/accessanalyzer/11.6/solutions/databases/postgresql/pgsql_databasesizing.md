@@ -1,6 +1,6 @@
 ---
 title: "Configuration > PgSQL_DatabaseSizing Job"
-description: "Configuration > PgSQL_DatabaseSizing Job"
+description: "Learn how the Access Analyzer PgSQL_DatabaseSizing job reports PostgreSQL database sizes, with analysis tasks and a Database Sizing report with bar charts."
 sidebar_position: 30
 ---
 

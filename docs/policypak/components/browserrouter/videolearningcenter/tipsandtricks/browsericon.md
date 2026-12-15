@@ -1,6 +1,6 @@
 ---
 title: "Set the links to icons to actually show the default browser."
-description: "Set the links to icons to actually show the default browser."
+description: "Learn how to set the generic icon in PolicyPak Browser Router to your actual default browser icon."
 sidebar_position: 90
 ---
 # Set the links to icons to actually show the default browser.

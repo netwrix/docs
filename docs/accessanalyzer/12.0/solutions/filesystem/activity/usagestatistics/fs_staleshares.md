@@ -1,6 +1,6 @@
 ---
 title: "FS_StaleShares Job"
-description: "FS_StaleShares Job"
+description: "Learn how the Access Analyzer FS_StaleShares job reports on stale shares from targeted file servers, with its analysis tasks and Stale Shares report."
 sidebar_position: 40
 ---
 

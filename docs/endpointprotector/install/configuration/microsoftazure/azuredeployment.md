@@ -1,6 +1,6 @@
 ---
 title: "Launching VM for Azure Deployment"
-description: "Launching VM for Azure Deployment"
+description: "Create an Azure storage account and container and send Netwrix the Blob SAS URL so it can copy the Endpoint Protector Virtual Machine."
 sidebar_position: 10
 ---
 

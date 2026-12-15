@@ -1,6 +1,6 @@
 ---
 title: "SP_RemoveHost Job"
-description: "SP_RemoveHost Job"
+description: "Use the SP_RemoveHost Job in Enterprise Auditor to remove SharePoint hosts and their SharePoint data from the database, with runtime details."
 sidebar_position: 70
 ---
 

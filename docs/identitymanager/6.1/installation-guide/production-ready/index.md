@@ -1,6 +1,6 @@
 ---
 title: "Production-Ready Installation"
-description: "Production-Ready Installation"
+description: "Install Usercube for production: decide on setup choices, get the runtime and database archives ready, and use a Usercube Server running with IIS."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure Local Audit Policies"
-description: "Configure Local Audit Policies"
+description: "Learn how to configure local audit policies in 1Secure with the Local Security Policy snap-in to capture Who and When values for changes on target servers."
 sidebar_position: 40
 ---
 

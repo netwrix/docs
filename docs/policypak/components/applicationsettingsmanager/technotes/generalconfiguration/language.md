@@ -1,6 +1,6 @@
 ---
 title: "Does Application Manager work when the machine is NOT US-English (say, Italian or Russian?)"
-description: "Does Application Manager work when the machine is NOT US-English (say, Italian or Russian?)"
+description: "Find out how Netwrix PolicyPak Application Manager works on Italian or Russian machines, covering English-only software, manuals, and support, plus Paks."
 sidebar_position: 160
 ---
 

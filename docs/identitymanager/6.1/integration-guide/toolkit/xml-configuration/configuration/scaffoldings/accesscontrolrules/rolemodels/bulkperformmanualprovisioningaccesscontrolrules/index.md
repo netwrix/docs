@@ -1,6 +1,6 @@
 ---
 title: "BulkPerformManualProvisioningAccessControlRules"
-description: "BulkPerformManualProvisioningAccessControlRules"
+description: "Assign a profile permission to review multiple manual provisioning items for an entity type in Identity Manager, with XML example."
 sidebar_position: 20
 ---
 

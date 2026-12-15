@@ -1,6 +1,6 @@
 ---
 title: "Reconcile a Role"
-description: "Reconcile a Role"
+description: "Review non-conforming permissions in Identity Manager by approving or declining role suggestions made after synchronization."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Redshift_SensitiveDataPermissions Job"
-description: "Redshift_SensitiveDataPermissions Job"
+description: "See all types of permissions on database objects containing sensitive data across targeted Redshift servers with this Access Analyzer job."
 sidebar_position: 20
 ---
 

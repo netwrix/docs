@@ -1,6 +1,6 @@
 ---
 title: "Best Practices and Miscellaneous Topics"
-description: "Best Practices and Miscellaneous Topics"
+description: "Learn PolicyPak Least Privilege Manager best practices, including Apply to Child Processes, least privilege, avoiding UAC prompts, and Item-Level Targeting."
 sidebar_position: 80
 ---
 

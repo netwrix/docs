@@ -1,6 +1,6 @@
 ---
 title: "Browser Router now with support for MS Edge"
-description: "Browser Router now with support for MS Edge"
+description: "Learn how Netwrix PolicyPak Browser Router routes from Edge to Firefox, Internet Explorer, and Chrome, and the one step to take for it to work."
 sidebar_position: 20
 ---
 # Browser Router now with support for MS Edge

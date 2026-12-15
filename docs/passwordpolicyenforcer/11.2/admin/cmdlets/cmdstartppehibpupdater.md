@@ -1,6 +1,6 @@
 ---
 title: "Start-PPEHibpUpdater"
-description: "Start-PPEHibpUpdater"
+description: "Learn how to use the Start-PPEHibpUpdater cmdlet in Password Policy Enforcer to start a full or incremental update of the Hibp database."
 sidebar_position: 230
 ---
 

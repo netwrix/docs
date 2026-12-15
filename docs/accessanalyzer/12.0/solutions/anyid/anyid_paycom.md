@@ -1,6 +1,6 @@
 ---
 title: "AnyID_Paycom Job"
-description: "AnyID_Paycom Job"
+description: "Learn how to configure and run the AnyID_Paycom job in Access Analyzer to import a Paycom CSV file of employee information and review the Paycom Imports report."
 sidebar_position: 30
 ---
 
@@ -33,7 +33,7 @@ The AnyID_Paycom job doesn't require a connection profile.
 
 **History Retention**
 
-Default Retention Period. See the [History](/docs/accessanalyzer/12.0/admin/settings/history.md) topic for additional
+Default Retention Period. See the [History](/docs/accessanalyzer/12.0/configuration/history.md) topic for additional
 information.
 
 **Multi-Console Support**

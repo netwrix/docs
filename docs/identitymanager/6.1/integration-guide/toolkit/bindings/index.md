@@ -1,6 +1,6 @@
 ---
 title: "Bindings"
-description: "Bindings"
+description: "Learn the Usercube binding syntax for XML attributes, including how to write a property path through the entity model and handle type inheritance."
 sidebar_position: 30
 ---
 

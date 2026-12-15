@@ -1,6 +1,6 @@
 ---
 title: "AAD_UserAttributeCompletion Job"
-description: "AAD_UserAttributeCompletion Job"
+description: "Use the Access Analyzer AAD_UserAttributeCompletion job to see which Microsoft Entra ID user attributes are blank for most objects."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure a Homonym Detection"
-description: "Configure a Homonym Detection"
+description: "Set up homonym detection in Identity Manager to check if a resource already exists, using a homonym entity link, filters, and a workflow form."
 sidebar_position: 60
 ---
 

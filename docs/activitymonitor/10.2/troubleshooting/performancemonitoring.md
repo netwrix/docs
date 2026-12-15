@@ -1,6 +1,6 @@
 ---
 title: "Performance Monitoring"
-description: "Performance Monitoring"
+description: "Review the Activity Monitor performance counters and system-wide counters, such as memory and CPU usage, recommended for diagnosing performance issues."
 sidebar_position: 40
 ---
 

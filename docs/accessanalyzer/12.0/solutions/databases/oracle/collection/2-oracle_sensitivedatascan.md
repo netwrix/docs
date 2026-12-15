@@ -1,6 +1,6 @@
 ---
 title: "2-Oracle_SensitiveDataScan Job"
-description: "2-Oracle_SensitiveDataScan Job"
+description: "Learn how the 2-Oracle_SensitiveDataScan job in Access Analyzer finds sensitive data in Oracle databases and how to configure its query and criteria."
 sidebar_position: 30
 ---
 
@@ -8,7 +8,7 @@ sidebar_position: 30
 
 The 2-Oracle_SensitiveDataScan job discovers sensitive data in Oracle databases across all targeted
 Oracle database servers based on pre-defined or user-defined search criteria. See the
-[Sensitive Data Discovery](/docs/accessanalyzer/12.0/sensitivedatadiscovery/overview.md) topic for additional
+[Sensitive Data Discovery](/docs/accessanalyzer/12.0/sensitive-data-discovery/overview.md) topic for additional
 information.
 
 ## Query for the 2-Oracle_SensitiveDataScan Job

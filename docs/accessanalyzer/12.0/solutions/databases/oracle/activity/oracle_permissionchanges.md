@@ -1,6 +1,6 @@
 ---
 title: "Oracle_PermissionChanges Job"
-description: "Oracle_PermissionChanges Job"
+description: "Access Analyzer audits granting, altering, and revoking of permissions on Oracle database objects and summarizes permission changes by instance."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Plan a Netwrix Privilege Secure installation, with system architecture, single server and remote services setups, and high-availability database options."
 sidebar_position: 30
 ---
 

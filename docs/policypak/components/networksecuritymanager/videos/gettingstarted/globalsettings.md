@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Network Security Manager - Global settings"
-description: "PolicyPak Network Security Manager - Global settings"
+description: "Learn how to set the text of the dialog box users see when PolicyPak Network Security Manager is managing a process, including links to your helpdesk."
 sidebar_position: 40
 ---
 

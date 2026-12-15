@@ -1,6 +1,6 @@
 ---
 title: "BulkReviewProvisioningAccessControlRules"
-description: "BulkReviewProvisioningAccessControlRules"
+description: "Use this Identity Manager scaffolding to let a profile review multiple pending provisioning orders simultaneously for an entity type."
 sidebar_position: 40
 ---
 

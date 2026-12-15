@@ -1,6 +1,6 @@
 ---
 title: "SQL Server"
-description: "SQL Server"
+description: "Add a SQL Server host to Activity Monitor: choose an agent, create the logon trigger, and send activity to a Log File (TSV) or Syslog Server."
 sidebar_position: 150
 ---
 

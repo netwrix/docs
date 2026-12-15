@@ -1,6 +1,6 @@
 ---
 title: "Minimum Age Rule"
-description: "Minimum Age Rule"
+description: "Learn how to enable the Minimum Age rule in Password Policy Enforcer, set how many days users wait before changing passwords, and customize its Reason message."
 sidebar_position: 20
 ---
 

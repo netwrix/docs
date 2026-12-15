@@ -132,7 +132,7 @@ and click Modify to adjust them if necessary.
 | Enforce certificate validation to ensure security       | Select this checkbox if you want to verify security certificate on every email transmission. The option isn't available for auditing User Activity as well Netwrix Auditor tools.                                                                                                            |
 
 You can configure Activity Summary frequency, format, and delivery time for each monitoring plan
-individually. See the [Fine-Tune Your Plan and Edit Settings](/docs/auditor/10.9/admin/monitoringplans/finetune.md) topic
+individually. See the [Fine-Tune Your Plan and Edit Settings](/docs/auditor/10.9/configuration/monitoring-plans/finetune.md) topic
 for more information.
 
 After that, you can specify the recipient who will receive product activity and health summary

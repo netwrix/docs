@@ -1,6 +1,6 @@
 ---
 title: "Enforcing Multiple Policies"
-description: "Enforcing Multiple Policies"
+description: "Learn how to create an additional policy in Password Policy Enforcer, assign it to Active Directory groups, and change its minimum password length."
 sidebar_position: 70
 ---
 

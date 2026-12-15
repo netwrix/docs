@@ -1,6 +1,6 @@
 ---
 title: "2.Users Job Group"
-description: "2.Users Job Group"
+description: "Find disabled, stale, and ungrouped users and review blank user attributes and on-premises Active Directory syncing in Microsoft Entra ID with Access Analyzer."
 sidebar_position: 30
 ---
 

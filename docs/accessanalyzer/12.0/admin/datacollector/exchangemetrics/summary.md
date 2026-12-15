@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMetrics: Summary"
-description: "ExchangeMetrics: Summary"
+description: "Review the configured query on the Summary page of the Exchange Metrics Data Collector Wizard in Access Analyzer, then click Finish to save changes."
 sidebar_position: 90
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Performance Tab"
-description: "Performance Tab"
+description: "Adjust Access Analyzer job performance and runtime with concurrent worker threads, the Skip Hosts that don't respond to PING option, and PING timeout."
 sidebar_position: 20
 ---
 

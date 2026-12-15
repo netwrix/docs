@@ -1,6 +1,6 @@
 ---
 title: "Host Discovery Wizard"
-description: "Host Discovery Wizard"
+description: "Create Access Analyzer host discovery queries that scan an IP network, query Active Directory, or import hosts from a CSV file or database."
 sidebar_position: 30
 ---
 

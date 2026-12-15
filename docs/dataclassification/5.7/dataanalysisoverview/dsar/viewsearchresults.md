@@ -1,6 +1,6 @@
 ---
 title: "View Search Query Results"
-description: "View Search Query Results"
+description: "Learn how to view DSAR search query results in Data Classification, including search details, filtered results, exports to CSV and XLSX, and the audit log."
 sidebar_position: 50
 ---
 

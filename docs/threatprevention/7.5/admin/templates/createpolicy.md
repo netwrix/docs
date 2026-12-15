@@ -1,6 +1,6 @@
 ---
 title: "Use a Template to Create a Policy"
-description: "Use a Template to Create a Policy"
+description: "Learn how to create a Threat Prevention policy from a template, then customize its schedule, event filters, and actions before you enable it."
 sidebar_position: 30
 ---
 

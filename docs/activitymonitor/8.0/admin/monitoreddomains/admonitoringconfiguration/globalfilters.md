@@ -1,6 +1,6 @@
 ---
 title: "Global Filters Tab"
-description: "Global Filters Tab"
+description: "Exclude noise events, AD DNS events, machine account logins, selected hosts, and selected accounts from Activity Monitor event data."
 sidebar_position: 10
 ---
 

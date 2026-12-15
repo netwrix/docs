@@ -1,6 +1,6 @@
 ---
 title: "Data Protection"
-description: "Data Protection"
+description: "Learn how to protect Threat Prevention policy folders by setting View Data and Manage Policies permissions and adding protected Active Directory objects."
 sidebar_position: 10
 ---
 

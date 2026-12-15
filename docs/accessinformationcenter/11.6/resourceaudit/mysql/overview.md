@@ -1,6 +1,6 @@
 ---
 title: "MySQL Reports"
-description: "MySQL Reports"
+description: "Learn how to access MySQL reports in the Access Information Center Resource Audit interface, including Permissions and Sensitive Data Content reports."
 sidebar_position: 90
 ---
 

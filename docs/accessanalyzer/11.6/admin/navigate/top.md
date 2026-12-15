@@ -1,6 +1,6 @@
 ---
 title: "Top Navigation"
-description: "Top Navigation"
+description: "Learn what the Enterprise Auditor Menu Bar and Button Bar options do, including creating, running, scheduling, and deleting jobs, queries, and reports."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PowerShell: Summary"
-description: "PowerShell: Summary"
+description: "Review the settings chosen on earlier pages of the Access Analyzer PowerShell Data Collector Wizard, then click Finish to save them or Cancel to close."
 sidebar_position: 50
 ---
 

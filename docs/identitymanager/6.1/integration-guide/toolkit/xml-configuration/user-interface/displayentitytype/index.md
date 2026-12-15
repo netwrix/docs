@@ -1,6 +1,6 @@
 ---
 title: "DisplayEntityType"
-description: "DisplayEntityType"
+description: "Configure how the Usercube interface displays an entity type, including its color, display priority in administration screen dropdowns, and properties."
 sidebar_position: 20
 ---
 

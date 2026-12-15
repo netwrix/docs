@@ -1,6 +1,6 @@
 ---
 title: "AD_PasswordPolicies Job"
-description: "AD_PasswordPolicies Job"
+description: "Use Enterprise Auditor to find fine-grained domain password policies stored in the Password Settings Container and review them in a report."
 sidebar_position: 50
 ---
 

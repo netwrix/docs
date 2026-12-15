@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Agent Ports"
-description: "SharePoint Agent Ports"
+description: "Firewall ports and protocols Enterprise Auditor needs for Access Auditing and Sensitive Data Discovery Auditing scans in Agent-based mode."
 sidebar_position: 20
 ---
 

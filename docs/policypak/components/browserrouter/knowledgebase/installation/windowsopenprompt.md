@@ -1,6 +1,6 @@
 ---
 title: "Why does Windows 8 and 10 ask me \"How do you want to open this?\" and how do I make it go away?"
-description: "Why does Windows 8 and 10 ask me \"How do you want to open this?\" and how do I make it go away?"
+description: "Learn why Windows 8 and 10 ask how to open a link after installing the Netwrix PolicyPak CSE, and how logging off and on lets Browser Router work."
 sidebar_position: 10
 ---
 

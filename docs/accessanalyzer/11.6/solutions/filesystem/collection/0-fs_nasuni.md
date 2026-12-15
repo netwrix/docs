@@ -1,6 +1,6 @@
 ---
 title: "0-FS_Nasuni Job"
-description: "0-FS_Nasuni Job"
+description: "Add the 0-FS_Nasuni job to the 0.Collection group in Enterprise Auditor to collect system, volume, and share data from Nasuni Edge Appliances."
 sidebar_position: 30
 ---
 

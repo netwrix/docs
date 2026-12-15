@@ -1,6 +1,6 @@
 ---
 title: "Mailbox: Message Actions"
-description: "Mailbox: Message Actions"
+description: "Choose what Access Analyzer does with messages that match your search criteria, such as Delete, Permanent Delete, or Move to Deleted Items folder."
 sidebar_position: 80
 ---
 

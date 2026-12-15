@@ -1,6 +1,6 @@
 ---
 title: "Native Notifications"
-description: "Native Notifications"
+description: "Learn which notifications Usercube sends for password reset, access certification, and role review, and who receives them."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Support Tools"
-description: "Support Tools"
+description: "Create a Configuration Report to send to Netwrix Support, or use the Property Editor to edit Password Policy Enforcer configuration settings."
 sidebar_position: 70
 ---
 

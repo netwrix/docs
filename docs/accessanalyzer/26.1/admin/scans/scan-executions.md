@@ -30,7 +30,7 @@ Some executions run follow-up steps after the main collection. Those rows have a
 
 ![Scan executions status filter options](/images/accessanalyzer/26.1/scans/executions-status-filter.webp)
 
-Click **View details** in an execution's **Actions** menu to open its detail page, with the **Logs**, **Performance**, and, for a Classification scan, **Files** tabs. See [Files tab](#files-tab).
+Click **View details** in an execution's **Actions** menu to open its detail page, with the **Logs** and **Performance** tabs and, for a Classification scan, the **Files** and **MIP labels** tabs. See [Files tab](#files-tab) and [MIP labels tab](#mip-labels-tab).
 
 ### What Counts as an Object
 
@@ -181,7 +181,7 @@ When a run's file list is removed, its totals stay, and the **Files** tab report
 
 ## MIP labels tab
 
-The **MIP labels** tab of a Classification scan's execution lists the files that a classifier chose a Microsoft Information Protection (MIP) sensitivity label for, and what happened to each one. Admins and Viewers can open it. [MIP labels](../../configuration/mip-labels/index.md) explains how a file gets a label.
+The **MIP labels** tab of a Classification scan's execution lists the files that a classifier chose a Microsoft Information Protection (MIP) sensitivity label for, and what happened to each one. To open it, go to **Configuration > Scans**, open the scan's executions, click **View details** in an execution's **Actions** menu, and then click **MIP labels**. Admins and Viewers can open it. [MIP labels](../../configuration/mip-labels/index.md) explains how a file gets a label.
 
 A sentence before the table summarizes the run, such as **42 files would be encrypted with Highly Confidential. This was a dry run: no file was encrypted.** The counts in it are links that filter the table. While Access Analyzer is still labeling, the tab reads **`<N>` files are still being evaluated** and refreshes on its own.
 
@@ -197,9 +197,18 @@ Use **Search paths…** and the two filters to narrow the list:
 | Filter | Options |
 |---|---|
 | **Files from** | **This run**, the default, or **The whole source**. A differential run only looks at new or changed files, so choose **The whole source** to see every file's latest outcome. |
-| **Files that** | **Would be encrypted**, the default, **Were encrypted**, **Kept the label they had**, **Are not Office files**, **Could not be read**, **Could not be checked**, **Got a label that does not encrypt**, **Were skipped, encryption is off**, or **Every file with a label**. |
+| **Files that** | **Would be encrypted**, the default, **Were encrypted**, **Kept the label they had**, **Are not Office files**, **Have a label that cannot be applied**, **Could not be read**, **Could not be checked**, **Were in use**, **Are too large to label**, **Were not written, no safety copy could be kept**, **Got a label that does not encrypt**, **Were skipped, encryption is off**, or **Every file with a label**. |
 
 The tab opens on **Would be encrypted**, so a run that applied only labels that don't encrypt looks empty at first. Select **Got a label that does not encrypt** or **Every file with a label** to see its files.
+
+Four of the **Files that** options list more than one outcome:
+
+| Option | Outcomes it lists |
+|---|---|
+| **Kept the label they had** | **Already had this label**, **Kept a more sensitive label**, **Kept a label this app does not know**, and **Kept, the label would remove protection**. |
+| **Have a label that cannot be applied** | **Label not ready in Microsoft yet**, **Not applied, the label lets users choose permissions**, and **Label no longer synced**. The problem is with the label, so it affects every file the label was chosen for. |
+| **Were in use** | **Left as saved, it changed while being labeled** and **Left as it is, someone has it checked out or open**. |
+| **Could not be read** | **Access denied**, **The file server refused access**, **File not found**, and **Could not be read**. |
 
 ### Label outcomes
 
@@ -214,12 +223,18 @@ The tab opens on **Would be encrypted**, so a run that applied only labels that 
 | **Kept a label this app does not know** | The file has a label that isn't among the synced labels. |
 | **Kept, the label would remove protection** | The file has a label that encrypts, and the chosen label doesn't. |
 | **Not an Office file** | The file isn't a Word, Excel, or PowerPoint file, so no label was applied. |
-| **Left as saved, it changed while being labeled** | Someone saved the file while Access Analyzer was labeling it. The next scan labels it. |
+| **Left as saved, it changed while being labeled** | On a File Server source, someone saved the file while Access Analyzer was labeling it. The next scan labels it. On SharePoint Online, Access Analyzer tries again instead. |
+| **Left as it is, someone has it checked out or open** | On SharePoint Online, the file is checked out to someone, or open with a lock, so SharePoint refused the new version. Their draft isn't changed. A later scan that classifies the file labels it. |
 | **Not checked: Rights Management not ready** | The label encrypts, and encryption isn't ready. See [Check that encryption is ready](../../configuration/mip-labels/labels-that-encrypt.md#check-that-encryption-is-ready). |
-| **Access denied** | Access Analyzer couldn't open or write the file. For a file that's already encrypted, the app registration isn't a super user. |
+| **Access denied** | Azure Rights Management refused the app registration. For a file that's already encrypted, the app registration isn't a super user. |
+| **The file server refused access** | The source's service account can't open or write the file on the file server. |
+| **Too large to label** | The file is larger than the labeling worker has memory for. See [Supported sources and file types](../../configuration/mip-labels/index.md#supported-sources-and-file-types). |
+| **Not written, no safety copy could be kept** | On a File Server source, Access Analyzer keeps a copy of the file on its own storage while it writes the label, and puts the original back if the write is cut short. It couldn't keep the copy, so it left the file alone. |
+| **Label not ready in Microsoft yet** | The label encrypts, and its protection template hasn't reached Azure Rights Management. Microsoft can take up to 24 hours after you create or change the label in Purview. Run the scan again after that. |
+| **Not applied, the label lets users choose permissions** | The label has people choose who can open the file when they apply it. An app can't make that choice, so choose another label in the classifier. |
 | **File not found** | The file was moved or deleted after the scan classified it. |
 | **Label no longer synced** | The chosen label isn't among the synced labels anymore. Sync the labels, or choose another label in the classifier. |
-| **Could not be read** | Labeling failed for another reason, such as a file larger than 256 MiB (about 268 MB) or an Office file that a password encrypts. |
+| **Could not be read** | Labeling failed for another reason, such as an Office file that a password encrypts. |
 
 [Files that already have a label](../../configuration/mip-labels/apply-labels-with-classifiers.md#files-that-already-have-a-label) explains when a label is kept and how to change that.
 

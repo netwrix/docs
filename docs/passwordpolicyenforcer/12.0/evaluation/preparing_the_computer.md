@@ -1,6 +1,6 @@
 ---
 title: "Prepare the Computer"
-description: "Prepare the Computer"
+description: "Prepare a computer to evaluate Password Policy Enforcer: choose a supported Windows version, disable the Windows password policy, and create test accounts."
 sidebar_position: 10
 ---
 

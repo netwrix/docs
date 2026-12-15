@@ -1,6 +1,6 @@
 ---
 title: "How-Tos"
-description: "How-Tos"
+description: "Follow step-by-step guides to connect Power BI to Usercube and analyze Usercube's data in Power BI to generate user-friendly reports."
 sidebar_position: 10
 ---
 

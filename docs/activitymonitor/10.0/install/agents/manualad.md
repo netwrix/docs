@@ -1,6 +1,6 @@
 ---
 title: "Manually Install the AD Module"
-description: "Manually Install the AD Module"
+description: "Install the AD Module on a domain controller using the Threat Prevention Windows Agent setup, then add the AD Agent to the Activity Monitor Console."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AssignedProfile"
-description: ""
+description: "Learn how an assigned profile gives a user a profile and context in Identity Manager, and review its properties such as AccessState, StartDate, and EndDate."
 sidebar_position: 4
 ---
 

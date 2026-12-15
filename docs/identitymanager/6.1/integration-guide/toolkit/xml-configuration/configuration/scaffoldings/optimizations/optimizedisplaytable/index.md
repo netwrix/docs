@@ -1,6 +1,6 @@
 ---
 title: "OptimizeDisplayTable"
-description: "OptimizeDisplayTable"
+description: "Use the OptimizeDisplayTable scaffolding in Identity Manager to replace tile navigation properties with pre-computed scalar properties and speed up SQL queries."
 sidebar_position: 10
 ---
 

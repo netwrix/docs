@@ -1,6 +1,6 @@
 ---
 title: "Notifications Page"
-description: "Notifications Page"
+description: "Configure SMTP server settings, notification options, and weekly reminders for resource owners in the Netwrix Access Information Center."
 sidebar_position: 30
 ---
 

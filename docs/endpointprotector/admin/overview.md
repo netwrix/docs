@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Learn how Netwrix Endpoint Protector's clients, devices, user accounts, and central server fit together before you manage users, devices, and policies."
 sidebar_position: 40
 ---
 

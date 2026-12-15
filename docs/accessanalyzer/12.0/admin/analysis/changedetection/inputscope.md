@@ -1,6 +1,6 @@
 ---
 title: "Change Detection: Input Scope"
-description: "Change Detection: Input Scope"
+description: "Set the input scope of the data source in Access Analyzer: tables from the current job, all Access Analyzer tables, or all database tables."
 sidebar_position: 10
 ---
 

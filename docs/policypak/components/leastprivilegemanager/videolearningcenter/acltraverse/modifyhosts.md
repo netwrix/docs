@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and ACL Traverse: How to give rights to modify HOSTS files and similar"
-description: "PolicyPak and ACL Traverse: How to give rights to modify HOSTS files and similar"
+description: "Learn how PolicyPak lets a particular application read, write, or delete files, such as editing the hosts file, even when the user normally lacks rights."
 sidebar_position: 20
 ---
 # PolicyPak and ACL Traverse: How to give rights to modify HOSTS files and similar

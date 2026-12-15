@@ -1,6 +1,6 @@
 ---
 title: "Global Settings"
-description: "Global Settings"
+description: "Configure Endpoint Protector Global Settings, including Client Mode, Tamper Mode, notifier language, policy refresh, and log sizes, for all entities."
 sidebar_position: 40
 ---
 

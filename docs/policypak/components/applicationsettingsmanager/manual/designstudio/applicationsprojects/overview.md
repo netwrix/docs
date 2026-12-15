@@ -1,6 +1,6 @@
 ---
 title: "Special Applications and Project Types"
-description: "Special Applications and Project Types"
+description: "Read notes on particular types of applications you might want to turn into AppSets in Netwrix PolicyPak DesignStudio projects."
 sidebar_position: 150
 ---
 

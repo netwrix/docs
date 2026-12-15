@@ -1,6 +1,6 @@
 ---
 title: "Content Aware Protection Use Cases"
-description: "Content Aware Protection Use Cases"
+description: "See Endpoint Protector Content Aware Protection use cases for HIPAA compliance and blocking sensitive PII transfers with Block & Report and threshold policies."
 sidebar_position: 30
 ---
 

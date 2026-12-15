@@ -1,6 +1,6 @@
 ---
 title: "AD_CleanupProgress Job"
-description: "AD_CleanupProgress Job"
+description: "Schedule the Access Analyzer AD_CleanupProgress Job daily and review reports tracking Active Directory computer, group, and user exceptions."
 sidebar_position: 50
 ---
 

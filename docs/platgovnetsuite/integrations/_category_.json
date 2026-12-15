@@ -1,10 +1,10 @@
 {
-  "label": "Integrations",
-  "position": 160,
+  "label": "Integrations & API",
+  "position": 170,
   "collapsed": true,
   "collapsible": true,
   "link": {
     "type": "doc",
-    "id": "integrations"
+    "id": "ticketing_integrations"
   }
 }

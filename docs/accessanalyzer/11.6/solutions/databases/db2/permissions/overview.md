@@ -1,6 +1,6 @@
 ---
 title: "Permissions Job Group"
-description: "Permissions Job Group"
+description: "Review direct and effective user and role permissions to database objects on targeted Db2 database servers using Access Analyzer."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Agent"
-description: "Upgrade Agent"
+description: "Learn how to upgrade the Threat Prevention Agent from the Agents interface, including the EDR exclusion for LSASS and the Access Verification steps."
 sidebar_position: 20
 ---
 

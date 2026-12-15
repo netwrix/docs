@@ -1,6 +1,6 @@
 ---
 title: "Application Permissions for Entra ID Sync"
-description: "Application Permissions for Entra ID Sync"
+description: "Review the Microsoft Entra ID permissions the Threat Manager credential needs for Entra ID Sync, including the four new agent identity permissions in 3.3."
 sidebar_position: 20
 ---
 

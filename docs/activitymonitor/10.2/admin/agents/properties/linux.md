@@ -1,6 +1,6 @@
 ---
 title: "Linux Tab"
-description: "Linux Tab"
+description: "Update the service user name set during Linux agent installation in Activity Monitor, test the connection, and save or discard your changes."
 sidebar_position: 110
 ---
 

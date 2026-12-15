@@ -1,6 +1,6 @@
 ---
 title: "Applications Job Group"
-description: "Applications Job Group"
+description: "Use the Access Analyzer Applications job group to identify installed applications, applications set to Run or Run Once, and scheduled tasks on targeted hosts."
 sidebar_position: 20
 ---
 

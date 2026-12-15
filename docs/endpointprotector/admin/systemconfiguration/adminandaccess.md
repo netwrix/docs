@@ -1,6 +1,6 @@
 ---
 title: "Administration and Access Control"
-description: "Administration and Access Control"
+description: "Create and manage system administrators, administrator groups, and departments in Endpoint Protector, and set up Two-Factor Authentication to control access."
 sidebar_position: 10
 ---
 

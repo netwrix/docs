@@ -1,6 +1,6 @@
 ---
 title: "Web Services (JWT) for User Credentials"
-description: "Web Services (JWT) for User Credentials"
+description: "Set up Web Services (JWT) user credentials in Access Analyzer by pasting a StealthDEFEND App Token and choosing the Application password storage setting."
 sidebar_position: 80
 ---
 

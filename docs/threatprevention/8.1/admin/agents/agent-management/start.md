@@ -1,6 +1,6 @@
 ---
 title: "Start Agent"
-description: "Start Agent"
+description: "Use the Agents interface and the Enter Credentials window to restart a stopped Agent on a server so Threat Prevention can monitor and capture events again."
 sidebar_position: 10
 ---
 

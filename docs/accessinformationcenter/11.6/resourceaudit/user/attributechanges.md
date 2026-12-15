@@ -1,6 +1,6 @@
 ---
 title: "Attribute Changes Report"
-description: "Attribute Changes Report"
+description: "View every Active Directory attribute change for an audited user in Access Information Center, with scan time, attribute, old value, and new value."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Bulk Edit"
-description: "Bulk Edit"
+description: "Use Bulk Edit in Data Classification to change several clues in one operation, toggle Mandatory or Is Local for all terms, and preview the score change."
 sidebar_position: 10
 ---
 

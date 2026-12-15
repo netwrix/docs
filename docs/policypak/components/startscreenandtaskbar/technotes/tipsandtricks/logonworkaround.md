@@ -1,6 +1,6 @@
 ---
 title: "How to automatically kill explorer at 1st Logon to Bypass needing to logout and back in for Start Screen Manager to apply"
-description: "How to automatically kill explorer at 1st Logon to Bypass needing to logout and back in for Start Screen Manager to apply"
+description: "Use a Netwrix PolicyPak Scripts and Triggers policy to kill explorer.exe at first logon so Start Screen policies apply on Non-Persistent VDIs."
 sidebar_position: 70
 ---
 

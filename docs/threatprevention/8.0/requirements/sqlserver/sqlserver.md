@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Requirements"
-description: "SQL Server Requirements"
+description: "Check Threat Prevention SQL Server requirements, including supported versions, RAM, CPU, and disk sizing, Simple Recovery Model, and database permissions."
 sidebar_position: 20
 ---
 

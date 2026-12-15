@@ -1,6 +1,6 @@
 ---
 title: "Navigating the Console"
-description: "Navigating the Console"
+description: "Learn how to navigate the Access Analyzer Console using the menu bar, actions bar, Navigation Pane, Results Pane, and Activities Pane."
 sidebar_position: 10
 ---
 

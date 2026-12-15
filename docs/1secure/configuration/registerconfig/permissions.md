@@ -1,6 +1,6 @@
 ---
 title: "Microsoft 365 Permissions"
-description: "Microsoft 365 Permissions"
+description: "See the permissions a registered application needs for 1Secure to audit Microsoft Entra ID, SharePoint Online, and Exchange Online."
 sidebar_position: 10
 ---
 

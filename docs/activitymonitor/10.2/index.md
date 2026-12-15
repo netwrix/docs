@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Activity Monitor v10.2 Documentation"
-description: "Netwrix Activity Monitor v10.2 Documentation"
+description: "Learn how Netwrix Activity Monitor deploys agents for real-time monitoring and sends event data to other Netwrix products for reporting and alerting."
 sidebar_position: 1
 ---
 
@@ -12,4 +12,4 @@ and alerting purposes. The Activity Monitor also provides operational efficienci
 into a wide spectrum of human and machine data interactions with a standardized format that is used
 to gain deeper visibility into activity associated with the access, use, and modification of data.
 
-See the [Getting Started](/docs/activitymonitor/10.2/gettingstarted.md) topic for additional information.
+To learn how the product works, start with the [overview](/docs/activitymonitor/10.2/getting-started/overview.md). To get running quickly, follow the [Getting Started Workflow](/docs/activitymonitor/10.2/getting-started/workflow.md).

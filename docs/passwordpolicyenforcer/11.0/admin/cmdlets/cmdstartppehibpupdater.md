@@ -1,6 +1,6 @@
 ---
 title: "Start-PPEHibpUpdater"
-description: "Start-PPEHibpUpdater"
+description: "Use the Start-PPEHibpUpdater cmdlet in Password Policy Enforcer to run a full or incremental update of the Hibp database from an NTLM hashes file."
 sidebar_position: 230
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "GPO Monitoring Dashboard"
-description: "GPO Monitoring Dashboard"
+description: "Review top Group Policy Objects, changes by domain, and change details recorded by Threat Prevention, with a default timeframe of 24 hours."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Credential Policy Overrides Page"
-description: "Credential Policy Overrides Page"
+description: "View and manage Credential Policy Overrides in Privilege Secure, add credentials, and check password age, verification status, and next change dates."
 sidebar_position: 70
 ---
 

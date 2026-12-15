@@ -1,6 +1,6 @@
 ---
 title: "Effective Access Report"
-description: "Effective Access Report"
+description: "Use the Access Information Center Effective Access report to see every resource an audited user can access and their level of access."
 sidebar_position: 60
 ---
 

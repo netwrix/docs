@@ -1,6 +1,6 @@
 ---
 title: "Managing Application Handlers"
-description: "Managing Application Handlers"
+description: "Learn how Netwrix PolicyPak manages Firefox application handlers, including MODE=REPLACE and MODE=MERGE, hard-coded handlers, and MIME type behavior."
 sidebar_position: 70
 ---
 

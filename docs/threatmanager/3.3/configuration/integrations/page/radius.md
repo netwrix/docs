@@ -1,6 +1,6 @@
 ---
 title: "RADIUS Authentication Provider"
-description: "RADIUS Authentication Provider"
+description: "Configure a RADIUS authentication provider in Threat Manager, including proxy settings, MFA dialog customization, and user and group access assignments."
 sidebar_position: 10
 ---
 

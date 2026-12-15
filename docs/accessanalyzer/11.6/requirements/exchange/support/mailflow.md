@@ -1,6 +1,6 @@
 ---
 title: "Exchange Mail-Flow Permissions"
-description: "Exchange Mail-Flow Permissions"
+description: "Find the permissions and user rights the ExchangeMetrics Data Collector needs to collect Mail-Flow metrics from Exchange servers in Access Analyzer."
 sidebar_position: 10
 ---
 

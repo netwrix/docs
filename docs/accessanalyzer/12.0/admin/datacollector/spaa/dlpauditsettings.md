@@ -1,6 +1,6 @@
 ---
 title: "SPAA: DLP Audit Settings"
-description: "SPAA: DLP Audit Settings"
+description: "Configure sensitive data discovery in Access Analyzer: set scan performance, choose which file types to scan, and decide whether to store match hits."
 sidebar_position: 90
 ---
 

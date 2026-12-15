@@ -1,6 +1,6 @@
 ---
 title: "Login Account Templates"
-description: "Login Account Templates"
+description: "Set the login account for a Privilege Secure Activity with a name or mask, and edit masks with first(), substr(), replace(), and trim()."
 sidebar_position: 10
 ---
 

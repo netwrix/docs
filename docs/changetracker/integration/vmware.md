@@ -1,6 +1,6 @@
 ---
 title: "VMware"
-description: "VMware"
+description: "Set up a proxy agent in Change Tracker to discover ESXi nodes and run CIS compliance reports on vSphere clusters."
 sidebar_position: 50
 ---
 

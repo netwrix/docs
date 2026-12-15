@@ -1,6 +1,6 @@
 ---
 title: "SG_LocalMembership Job"
-description: "SG_LocalMembership Job"
+description: "Learn how the Access Analyzer SG_LocalMembership job collects local group membership from targeted servers using the UsersGroups Data Collector."
 sidebar_position: 20
 ---
 

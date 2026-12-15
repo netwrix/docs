@@ -1,6 +1,6 @@
 ---
 title: "SharePoint"
-description: "SharePoint"
+description: "Configure the Identity Manager SharePoint connector to export sites, folders, groups, and permissions, and to add or remove members of SharePoint groups."
 sidebar_position: 280
 ---
 

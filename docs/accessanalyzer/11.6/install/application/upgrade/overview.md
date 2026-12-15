@@ -1,6 +1,6 @@
 ---
 title: "Enterprise Auditor Console Upgrade"
-description: "Enterprise Auditor Console Upgrade"
+description: "Learn how to upgrade the Enterprise Auditor Console and stock solutions with the Upgrade Wizard, plus SQL Server version and license key considerations."
 sidebar_position: 50
 ---
 

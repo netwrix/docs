@@ -1,6 +1,6 @@
 ---
 title: "Web Request: Header"
-description: "Web Request: Header"
+description: "Use the Header page of the Access Analyzer Web Request Action Module Wizard to enter header values as key value pairs and insert source table fields."
 sidebar_position: 20
 ---
 

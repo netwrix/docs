@@ -1,6 +1,6 @@
 ---
 title: "Select Primary Keys"
-description: "Select Primary Keys"
+description: "Learn how to choose key properties and a mapping key for an entity type in Usercube so each resource is uniquely identified during its lifecycle."
 sidebar_position: 30
 ---
 

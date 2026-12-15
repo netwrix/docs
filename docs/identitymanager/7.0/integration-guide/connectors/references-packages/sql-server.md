@@ -1,6 +1,6 @@
 ---
 title: "SQL Server"
-description: "SQL Server"
+description: "Export data from a SQL Server database with Identity Manager, and check the package's display name, identifier, and incremental mode."
 sidebar_position: 350
 ---
 

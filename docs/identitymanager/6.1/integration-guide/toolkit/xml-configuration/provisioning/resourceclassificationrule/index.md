@@ -1,6 +1,6 @@
 ---
 title: "ResourceClassificationRule"
-description: "ResourceClassificationRule"
+description: "Learn how Usercube classifies resources with a C# expression, with an Active Directory accounts example and the properties of the rule."
 sidebar_position: 110
 ---
 

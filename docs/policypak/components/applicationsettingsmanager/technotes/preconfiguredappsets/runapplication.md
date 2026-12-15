@@ -1,6 +1,6 @@
 ---
 title: "Java: How to disable Java prompt \"Do you want to run this application?\""
-description: "Java: How to disable Java prompt \"Do you want to run this application?\""
+description: "Stop the Java prompt \"Do you want to run this application?\" in PolicyPak by adding the site to the exception list and hiding the warning with protection."
 sidebar_position: 420
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Install Application"
-description: "Install Application"
+description: "Install Netwrix Activity Monitor with the setup wizard: run the MSI, accept the license terms, choose a destination folder, and finish the install."
 sidebar_position: 10
 ---
 

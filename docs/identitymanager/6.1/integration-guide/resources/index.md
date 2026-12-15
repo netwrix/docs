@@ -1,6 +1,6 @@
 ---
 title: "Resources"
-description: "Resources"
+description: "Learn how Usercube stores managed systems' data and identities as resources in the Resource Repository, and the ways to add resources to it."
 sidebar_position: 20
 ---
 

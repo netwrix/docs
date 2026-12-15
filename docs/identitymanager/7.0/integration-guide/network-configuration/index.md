@@ -1,6 +1,6 @@
 ---
 title: "Network Configuration"
-description: "Network Configuration"
+description: "Learn how to write Identity Manager network settings in json configuration files or environment variables, and how to manage several environments."
 sidebar_position: 230
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Changes Tab"
-description: "Changes Tab"
+description: "Set event filters in Activity Monitor to include or exclude attributes, classes, objects, servers, and users from AD change monitoring."
 sidebar_position: 20
 ---
 

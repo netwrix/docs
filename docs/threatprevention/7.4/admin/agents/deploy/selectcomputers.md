@@ -1,6 +1,6 @@
 ---
 title: "Select Computers Window"
-description: "Select Computers Window"
+description: "Use the Threat Prevention Deploy Agents wizard to select computers for Agent deployment by adding a single host, browsing Active Directory, or importing a file."
 sidebar_position: 10
 ---
 

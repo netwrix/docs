@@ -1,6 +1,6 @@
 ---
 title: "Additional Configuration Options"
-description: "Additional Configuration Options"
+description: "Customize Access Information Center with email templates, a timeout parameter, gMSA, and Microsoft Entra ID Single Sign-On."
 sidebar_position: 50
 ---
 

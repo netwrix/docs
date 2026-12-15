@@ -1,6 +1,6 @@
 ---
 title: "User Investigation Dashboard"
-description: "User Investigation Dashboard"
+description: "Learn how to open the User Investigation dashboard in the QRadar app and review a user's file activity, file servers, resources, and destination host offenses."
 sidebar_position: 50
 ---
 

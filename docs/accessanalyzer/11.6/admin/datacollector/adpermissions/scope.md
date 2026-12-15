@@ -1,6 +1,6 @@
 ---
 title: "ADPermissions: Scope"
-description: "ADPermissions: Scope"
+description: "Set the scope of an Active Directory permissions scan in Access Analyzer by selecting built-in object types such as Users or Sites, or a custom filter."
 sidebar_position: 30
 ---
 

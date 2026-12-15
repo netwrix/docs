@@ -1,6 +1,6 @@
 ---
 title: "Adding or Removing AppX Packages"
-description: "Adding or Removing AppX Packages"
+description: "Learn how Software Package Manager uses AppX policies to force installation of Microsoft Store apps or remove unwanted pre-installed AppX packages."
 sidebar_position: 10
 ---
 

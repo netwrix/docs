@@ -1,6 +1,6 @@
 ---
 title: "Deleting a Policy"
-description: "Deleting a Policy"
+description: "Learn how to delete a policy in Password Policy Enforcer by opening the Policies view, clicking Delete Policy, and selecting the policy to remove."
 sidebar_position: 20
 ---
 

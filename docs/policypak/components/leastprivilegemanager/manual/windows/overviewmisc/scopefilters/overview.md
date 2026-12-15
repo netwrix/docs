@@ -1,6 +1,6 @@
 ---
 title: "Understanding Process Scoping & Filters"
-description: "Understanding Process Scoping & Filters"
+description: "Learn where the Scope filter appears in PolicyPak Least Privilege Manager rules and when the Policy Scope option for Processes applies."
 sidebar_position: 30
 ---
 

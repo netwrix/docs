@@ -1,6 +1,6 @@
 ---
 title: "FS_SensitiveDataActivity Job"
-description: "FS_SensitiveDataActivity Job"
+description: "See how Access Analyzer reports abnormally high activity involving sensitive data on targeted file servers with a pre-configured report."
 sidebar_position: 70
 ---
 

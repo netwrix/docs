@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Plan Netwrix Endpoint Protector for deployments over 5,000 endpoints, including virtual and hardware appliance capacity and the factors that affect sizing."
 sidebar_position: 20
 ---
 

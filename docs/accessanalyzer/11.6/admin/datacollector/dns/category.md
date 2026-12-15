@@ -1,6 +1,6 @@
 ---
 title: "DNS: Category"
-description: "DNS: Category"
+description: "Choose DNS Configuration or DNS Record Types query categories in the Access Analyzer DNS Data Collector to collect cache, server, zone, and record data."
 sidebar_position: 10
 ---
 

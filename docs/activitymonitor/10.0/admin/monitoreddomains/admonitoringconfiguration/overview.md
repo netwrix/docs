@@ -1,6 +1,6 @@
 ---
 title: "AD Monitoring Configuration Window"
-description: "AD Monitoring Configuration Window"
+description: "Edit how Activity Monitor tracks AD events after the AD Agent is deployed, using the Global Filters, Changes, and Authentication tabs."
 sidebar_position: 10
 ---
 

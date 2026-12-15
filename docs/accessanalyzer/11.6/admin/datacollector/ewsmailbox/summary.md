@@ -1,6 +1,6 @@
 ---
 title: "EWSMailbox: Summary"
-description: "EWSMailbox: Summary"
+description: "Review a summary of the configured query on the EWS Mailbox Data Collector Wizard Summary page in Access Analyzer, then click Finish to save or Cancel."
 sidebar_position: 100
 ---
 

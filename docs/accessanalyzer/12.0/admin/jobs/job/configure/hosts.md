@@ -1,6 +1,6 @@
 ---
 title: "Hosts Node"
-description: "Hosts Node"
+description: "Assign a preconfigured host list or manually add hosts to target at the job level in Access Analyzer, using the Host Selection pane on the Hosts node."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "5.1.1 to 5.1.7"
-description: "5.1.1 to 5.1.7"
+description: "Follow the ordered steps to migrate a Usercube installation from 5.1.1 or newer to 5.1.7, including the database, appSettings, and configuration."
 sidebar_position: 30
 ---
 

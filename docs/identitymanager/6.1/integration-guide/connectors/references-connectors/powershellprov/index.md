@@ -1,6 +1,6 @@
 ---
 title: "PowerShellProv"
-description: "PowerShellProv"
+description: "Configure the Usercube connector that runs a PowerShell script to create, delete, and update entities in a managed system, and review its prerequisites."
 sidebar_position: 190
 ---
 

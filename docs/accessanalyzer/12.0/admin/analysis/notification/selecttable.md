@@ -1,6 +1,6 @@
 ---
 title: "Notification: Select Table"
-description: "Notification: Select Table"
+description: "Select the table whose data triggers a notification in Access Analyzer, and choose from the Show All Tables and Show All SA Tables options."
 sidebar_position: 20
 ---
 

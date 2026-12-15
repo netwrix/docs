@@ -1,6 +1,6 @@
 ---
 title: "NIS Data Collector"
-description: "NIS Data Collector"
+description: "Learn how the Access Analyzer NIS Data Collector inventories a NIS domain for user and group information, with SID mappings, protocols, ports, and permissions."
 sidebar_position: 270
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "I launched IE and saw \"PPBRAGENTIExIE_01.dll\" or \"PPBRExplorerExtension.dll\" prompted for the user. What should I do?"
-description: "I launched IE and saw \"PPBRAGENTIExIE_01.dll\" or \"PPBRExplorerExtension.dll\" prompted for the user. What should I do?"
+description: "Learn why Internet Explorer prompts users about PPBRAGENTIExIE_01.dll or PPBRExplorerExtension.dll after a PolicyPak CSE install, and how to avoid it."
 sidebar_position: 30
 ---
 

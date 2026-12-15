@@ -1,6 +1,6 @@
 ---
 title: "Create Custom Managed Certificates for Each Agent"
-description: "Create Custom Managed Certificates for Each Agent"
+description: "Run SIAgentCert.exe to create a certificate request, add the signed agent-crt.pem file, and enroll custom certificates for Netwrix Threat Prevention Agents."
 sidebar_position: 10
 ---
 

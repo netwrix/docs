@@ -1,6 +1,6 @@
 ---
 title: "Discovery for Elevated Apps with Local Admins"
-description: "Discovery for Elevated Apps with Local Admins"
+description: "Learn how the Audit applications requiring elevation setting turns on Discovery so you can create a PolicyPak Least Privilege Manager Elevate rule."
 sidebar_position: 10
 ---
 

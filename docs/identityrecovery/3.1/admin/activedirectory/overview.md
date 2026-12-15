@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Page"
-description: "Active Directory Page"
+description: "Browse domain trees, search for objects, roll back changes, and recover deleted objects in Identity Recovery, plus view Threat Prevention audit data."
 sidebar_position: 20
 ---
 

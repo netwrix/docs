@@ -1,6 +1,6 @@
 ---
 title: "Tile"
-description: ""
+description: "Learn how to configure a Tile in Identity Manager to show customizable data in one block, using the picture-text or inline data-icon design and Item properties."
 sidebar_position: 9
 ---
 

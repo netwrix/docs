@@ -1,6 +1,6 @@
 ---
 title: "Scenario 2B: Block Powershell.exe Completely, but Allow Local System to Run a Specific .PS1 Script"
-description: "Scenario 2B: Block Powershell.exe Completely, but Allow Local System to Run a Specific .PS1 Script"
+description: "Learn how to add an ALLOW AND LOG rule with a scope filter set to SYSTEM so PolicyPak lets a specific .PS1 script run while PowerShell stays blocked."
 sidebar_position: 30
 ---
 

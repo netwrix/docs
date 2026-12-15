@@ -1,6 +1,6 @@
 ---
 title: "Domain"
-description: "Domain"
+description: "See the attributes of a domain in Activity Monitor, including NETBIOS name, outputs, master agent, and policies, plus a response example."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Least Privilege Manager - How to create a Self-Elevation policy for local groups of Standalone computers"
-description: "Least Privilege Manager - How to create a Self-Elevation policy for local groups of Standalone computers"
+description: "Learn how to create a Least Privilege Manager Self Elevation policy for a local group on Standalone computers by adding the group's SID as a custom member."
 sidebar_position: 70
 ---
 

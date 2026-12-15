@@ -1,6 +1,6 @@
 ---
 title: "Install the PostgreSQL Database Application"
-description: "Install the PostgreSQL Database Application"
+description: "Install the PostgreSQL database application for Threat Manager on the same or a different server, and optionally tune suggested postgres.conf settings."
 sidebar_position: 10
 ---
 

@@ -12,7 +12,7 @@ sensitivity labels from targeted file servers.
 :::note
 The File System Access Auditing (FSAA) Data Collector collects label data by using the MIP
 File SDK. See the
-[Microsoft Information Protection Target Requirements](/docs/accessanalyzer/12.0/requirements/filesystem/filesystems/microsoftinformationprotection.md)
+[Microsoft Information Protection Target Requirements](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/filesystems/microsoftinformationprotection.md)
 topic for the prerequisites to scan for labels. To apply sensitivity labels to files that
 contain sensitive data, see the
 [FS_MIPLabeling Job](/docs/accessanalyzer/12.0/admin/jobs/instantjobs/fs_miplabeling.md) topic.
@@ -23,7 +23,7 @@ This job replaces the FS_AIPLabels job. When you upgrade Access Analyzer, the FS
 doesn't appear in an existing FileSystem solution unless you select **Full Upgrade** for the
 solution in the Upgrade Wizard. If you use another upgrade option, copy the FS_MIPLabels job from
 the `InstantSolutions` directory to the **FileSystem** > **4.Content** > **Tags** job group. See the
-[Upgrade Wizard](/docs/accessanalyzer/12.0/install/application/upgrade/wizard.md) topic for
+[Upgrade Wizard](/docs/accessanalyzer/12.0/install/upgrade/wizard.md) topic for
 additional information on the upgrade options.
 :::
 

@@ -1,6 +1,6 @@
 ---
 title: "Hierarchy in Configuration Files"
-description: "Hierarchy in Configuration Files"
+description: "Learn how Identity Manager configuration files use a root element and namespace, and how elements match entries in the database."
 sidebar_position: 20
 ---
 

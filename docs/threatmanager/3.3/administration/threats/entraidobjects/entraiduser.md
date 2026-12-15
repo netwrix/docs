@@ -1,6 +1,6 @@
 ---
 title: "User Details Page"
-description: "User Details Page"
+description: "Review a Microsoft Entra ID user's threats, activity, group membership, and role assignments in Threat Manager, and export activity tables to CSV."
 sidebar_position: 10
 ---
 

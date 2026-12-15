@@ -1,6 +1,6 @@
 ---
 title: "Compromised Rule"
-description: "Compromised Rule"
+description: "Enable the Compromised rule in Password Policy Enforcer to reject passwords from prior breaches and set the path to your compromised password hash files."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Redshift_TablePrivileges Job"
-description: "Redshift_TablePrivileges Job"
+description: "Learn how the Access Analyzer Redshift_TablePrivileges job collects Redshift table privileges from targeted servers using the SQL Data Collector query."
 sidebar_position: 30
 ---
 

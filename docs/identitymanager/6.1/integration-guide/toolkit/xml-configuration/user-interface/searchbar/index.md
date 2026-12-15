@@ -1,6 +1,6 @@
 ---
 title: "SearchBar"
-description: "SearchBar"
+description: "Use the SearchBar in Identity Manager to search from a list of properties of an EntityType, and see the properties of its Criterion child element."
 sidebar_position: 80
 ---
 

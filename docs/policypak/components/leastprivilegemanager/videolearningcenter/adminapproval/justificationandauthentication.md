@@ -1,6 +1,6 @@
 ---
 title: "Remember Justification and Authentication"
-description: "Remember Justification and Authentication"
+description: "Set how many runs or hours PolicyPak remembers justification and authentication, so Self-Elevate users re-justify and re-authenticate less or more often."
 sidebar_position: 80
 ---
 

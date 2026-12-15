@@ -1,6 +1,6 @@
 ---
 title: "Integration Connectors Page"
-description: "Integration Connectors Page"
+description: "View and manage Privilege Secure integration connectors for BYOV, CyberArk, HashiCorp, LAPS, and StealthAUDIT, including how to create, search, and delete them."
 sidebar_position: 50
 ---
 

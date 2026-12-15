@@ -1,6 +1,6 @@
 ---
 title: "User Account Control Window"
-description: "User Account Control Window"
+description: "Select userAccountControl flags with Attribute Set and Attribute Clear checkboxes so Threat Prevention creates an event when they change in Active Directory."
 sidebar_position: 150
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ManualProvisioningResourceTypeMapping"
-description: "ManualProvisioningResourceTypeMapping"
+description: "Configure a resource type mapping in Identity Manager with the same identifier as its resource type, plus Connection and TicketSynchroIsNotAvailable."
 sidebar_position: 40
 ---
 

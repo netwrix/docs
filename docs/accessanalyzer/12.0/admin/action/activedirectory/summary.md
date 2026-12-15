@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Action Summary"
-description: "Active Directory Action Summary"
+description: "Review the configured settings on the Summary page of the Active Directory Action Module Wizard in Access Analyzer, then click Finish to save changes."
 sidebar_position: 40
 ---
 

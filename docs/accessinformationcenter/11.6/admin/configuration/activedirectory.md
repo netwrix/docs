@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Page"
-description: "Active Directory Page"
+description: "Configure the Active Directory service account for the Access Information Center, allow multiple domains, and commit group membership changes."
 sidebar_position: 20
 ---
 

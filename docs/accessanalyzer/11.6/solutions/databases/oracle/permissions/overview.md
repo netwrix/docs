@@ -1,6 +1,6 @@
 ---
 title: "3.Permissions Job Group"
-description: "3.Permissions Job Group"
+description: "Review permissions at the instance, database, and object levels across all targeted Oracle database servers with this Access Analyzer job group."
 sidebar_position: 50
 ---
 

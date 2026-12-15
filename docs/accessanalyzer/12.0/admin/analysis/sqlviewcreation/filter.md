@@ -1,6 +1,6 @@
 ---
 title: "SQLViewCreation: Filter"
-description: "SQLViewCreation: Filter"
+description: "Add custom filters with the Filter Builder in Access Analyzer to reduce the data in each column imported to the resulting table or view."
 sidebar_position: 50
 ---
 

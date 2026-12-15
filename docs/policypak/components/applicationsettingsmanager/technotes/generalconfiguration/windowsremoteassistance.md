@@ -1,6 +1,6 @@
 ---
 title: "How-to gain access of a remote computer using built-in Windows Remote Assistance application?"
-description: "How-to gain access of a remote computer using built-in Windows Remote Assistance application?"
+description: "Enable Windows Remote Assistance on remote computers with a Netwrix PolicyPak GPO, then use Scripts Manager to open the firewall and address MSRA.EXE issues."
 sidebar_position: 260
 ---
 

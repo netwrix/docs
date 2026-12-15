@@ -1,6 +1,6 @@
 ---
 title: "Paging"
-description: "Paging"
+description: "Learn how paging in Access Analyzer report tables limits displayed data, uses arrows to move between pages of 10 records, and can't be used with grouping."
 sidebar_position: 30
 ---
 

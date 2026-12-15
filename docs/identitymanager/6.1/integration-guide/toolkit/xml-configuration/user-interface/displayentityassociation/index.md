@@ -1,6 +1,6 @@
 ---
 title: "DisplayEntityAssociation"
-description: "DisplayEntityAssociation"
+description: "Learn how Usercube displays an Entity Association between two properties of the same display entity type, plus the IsHierarchical property."
 sidebar_position: 10
 ---
 

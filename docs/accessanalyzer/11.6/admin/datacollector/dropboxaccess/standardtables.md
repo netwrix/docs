@@ -1,6 +1,6 @@
 ---
 title: "Standard Reference Tables & Views for the DropboxAccess Data Collector"
-description: "Standard Reference Tables & Views for the DropboxAccess Data Collector"
+description: "Look up the tables and views the DropboxAccess Data Collector writes in Enterprise Auditor for Dropbox access and sensitive data discovery."
 sidebar_position: 10
 ---
 

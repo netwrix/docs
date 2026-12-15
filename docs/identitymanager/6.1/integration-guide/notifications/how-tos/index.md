@@ -1,6 +1,6 @@
 ---
 title: "How-Tos"
-description: "How-Tos"
+description: "Follow step-by-step Identity Manager guides to set a template other than the default for native notifications and to set the language for all notifications."
 sidebar_position: 30
 ---
 

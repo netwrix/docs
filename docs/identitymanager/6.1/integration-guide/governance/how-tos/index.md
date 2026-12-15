@@ -1,6 +1,6 @@
 ---
 title: "How-Tos"
-description: "How-Tos"
+description: "Follow step-by-step Identity Manager guides for governance actions, including how a manager can review permissions prolonged by a grace period."
 sidebar_position: 30
 ---
 

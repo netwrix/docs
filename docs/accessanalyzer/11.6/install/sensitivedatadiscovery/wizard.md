@@ -1,6 +1,6 @@
 ---
 title: "Installing the Sensitive Data Discovery Add-On"
-description: "Installing the Sensitive Data Discovery Add-On"
+description: "Install Sensitive Data Discovery for Enterprise Auditor on the Console, File System proxy, or SharePoint server using your license file."
 sidebar_position: 10
 ---
 

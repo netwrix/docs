@@ -1,6 +1,6 @@
 ---
 title: "DropboxAccess: Category"
-description: "DropboxAccess: Category"
+description: "Use the DropboxAccess Data Collector Category page in Access Analyzer to choose Dropbox access scans, sensitive content scans, or bulk imports of scan results."
 sidebar_position: 30
 ---
 

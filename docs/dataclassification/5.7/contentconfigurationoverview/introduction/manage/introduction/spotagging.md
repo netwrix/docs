@@ -1,6 +1,6 @@
 ---
 title: "Configuring Tagging"
-description: "Configuring Tagging"
+description: "Set up tagging for a SharePoint source in Netwrix Data Classification by checking prerequisites and using the SharePoint Tagging wizard to assign Term Sets."
 sidebar_position: 10
 ---
 

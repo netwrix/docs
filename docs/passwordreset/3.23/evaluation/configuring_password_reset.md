@@ -1,6 +1,6 @@
 ---
 title: "Configuring Password Reset"
-description: "Configuring Password Reset"
+description: "Open the Password Reset Configuration Console from the Start menu, change settings on its tabs, and apply them with Apply or OK; F1 opens help."
 sidebar_position: 30
 ---
 

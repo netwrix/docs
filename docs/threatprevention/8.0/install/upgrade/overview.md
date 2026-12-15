@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Procedure"
-description: "Upgrade Procedure"
+description: "Upgrade Threat Prevention on the same machine from StealthINTERCEPT 7.3.7 through 7.5 to 8.0, including the infrastructure, Agents, and database."
 sidebar_position: 110
 ---
 

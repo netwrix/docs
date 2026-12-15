@@ -1,6 +1,6 @@
 ---
 title: "Performance Monitoring"
-description: "Performance Monitoring"
+description: "Find the Activity Monitor performance counters for NetApp, Dell, and Outputs, plus system-wide counters, that help diagnose performance issues."
 sidebar_position: 40
 ---
 

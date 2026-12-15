@@ -1,6 +1,6 @@
 ---
 title: "Use the DesignStudio to import existing registry keys"
-description: "Use the DesignStudio to import existing registry keys"
+description: "Learn how to use the PolicyPak DesignStudio to import .REG files into a checkbox so registry keys are delivered for both checked and unchecked values."
 sidebar_position: 20
 ---
 # Use the DesignStudio to import existing registry keys

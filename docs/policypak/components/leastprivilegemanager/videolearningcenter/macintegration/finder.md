@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak MacOS: Mac Finder Policies"
-description: "PolicyPak MacOS: Mac Finder Policies"
+description: "Use Netwrix PolicyPak to deliver Applications to the /Applications folder and specify which users can add files to what folders."
 sidebar_position: 120
 ---
 

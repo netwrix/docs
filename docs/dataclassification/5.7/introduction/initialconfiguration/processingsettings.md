@@ -1,6 +1,6 @@
 ---
 title: "Processing Settings"
-description: "Processing Settings"
+description: "Choose Data Classification options for text extraction, OCR, default clues, and boosted phrasematch and regex scoring."
 sidebar_position: 20
 ---
 

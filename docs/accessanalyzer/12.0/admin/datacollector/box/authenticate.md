@@ -1,6 +1,6 @@
 ---
 title: "Box: Authenticate"
-description: "Box: Authenticate"
+description: "Connect Access Analyzer to your Box environment by generating an authorization code in the BoxLogin window with Enterprise Admin credentials."
 sidebar_position: 80
 ---
 

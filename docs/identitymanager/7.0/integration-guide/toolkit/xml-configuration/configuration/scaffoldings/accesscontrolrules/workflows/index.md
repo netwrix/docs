@@ -1,6 +1,6 @@
 ---
 title: "Workflows"
-description: "Workflows"
+description: "Find Identity Manager workflow pages for rules that generate execution rights, task page permissions, and workflow supervision page access."
 sidebar_position: 10
 ---
 

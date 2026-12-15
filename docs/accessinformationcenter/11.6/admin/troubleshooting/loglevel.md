@@ -1,6 +1,6 @@
 ---
 title: "Change Log Level"
-description: "Change Log Level"
+description: "Learn how to change the LogLevel value in the Access Information Center config file, from Error (0) to Debug (3), and reset it after troubleshooting."
 sidebar_position: 20
 ---
 

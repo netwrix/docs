@@ -1,6 +1,6 @@
 ---
 title: "DropboxAccess: Select DLP Criteria"
-description: "DropboxAccess: Select DLP Criteria"
+description: "Select system and user criteria for discovering sensitive data in Enterprise Auditor, or open the Criteria Editor to create user-defined criteria."
 sidebar_position: 70
 ---
 

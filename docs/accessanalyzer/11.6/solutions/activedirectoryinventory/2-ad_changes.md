@@ -1,6 +1,6 @@
 ---
 title: "2-AD_Changes Job"
-description: "2-AD_Changes Job"
+description: "Track Active Directory changes since the last run with the Access Analyzer 2-AD_Changes Job, and set up analysis tasks, reports, and email notifications."
 sidebar_position: 30
 ---
 

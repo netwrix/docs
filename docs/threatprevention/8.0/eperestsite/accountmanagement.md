@@ -1,6 +1,6 @@
 ---
 title: "Site Account Management"
-description: "Site Account Management APIs"
+description: "Use Threat Prevention account APIs to list, create, look up by user ID or user name, and delete internal accounts that can access the EPE Rest Service."
 sidebar_position: 10
 ---
 

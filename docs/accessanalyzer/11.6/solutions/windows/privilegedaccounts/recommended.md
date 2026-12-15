@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the Privileged Accounts Job Group"
-description: "Recommended Configurations for the Privileged Accounts Job Group"
+description: "Review Access Analyzer recommended configurations for the Privileged Accounts job group, including dependencies, targeted hosts, schedule, and workflow."
 sidebar_position: 10
 ---
 

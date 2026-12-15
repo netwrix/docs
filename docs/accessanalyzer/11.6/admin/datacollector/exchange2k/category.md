@@ -1,6 +1,6 @@
 ---
 title: "Exchange2K: Category"
-description: "Exchange2K: Category"
+description: "Browse the Access Analyzer Exchange2K Data Collector query categories, such as Exchange Organization, Connectors, Protocols, and Policies."
 sidebar_position: 10
 ---
 

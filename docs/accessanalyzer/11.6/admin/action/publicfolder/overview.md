@@ -1,6 +1,6 @@
 ---
 title: "PublicFolder Action Module"
-description: "PublicFolder Action Module"
+description: "Use the Public Folder action module in Access Analyzer to add, change, or remove Microsoft Exchange public folders and permissions in bulk with a wizard."
 sidebar_position: 60
 ---
 

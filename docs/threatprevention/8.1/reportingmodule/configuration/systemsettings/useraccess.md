@@ -1,6 +1,6 @@
 ---
 title: "User Access"
-description: "User Access Page"
+description: "Assign roles and authentication types to users and groups, and set login page and token expiration in Netwrix Threat Manager Reporting Module."
 sidebar_position: 20
 ---
 

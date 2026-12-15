@@ -1,6 +1,6 @@
 ---
 title: "Execute a Certification Campaign"
-description: "Execute a Certification Campaign"
+description: "Learn how to execute an access certification campaign in Identity Manager: approve, decline, or forward assignments, then monitor progress and apply decisions."
 sidebar_position: 20
 ---
 

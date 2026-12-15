@@ -1,6 +1,6 @@
 ---
 title: "Understanding Browser Router and Internet Explorer"
-description: "Understanding Browser Router and Internet Explorer"
+description: "Learn how PolicyPak Browser Router sets Internet Explorer 11 Enterprise Mode and Document Modes for individual websites and routes sites to Internet Explorer."
 sidebar_position: 80
 ---
 

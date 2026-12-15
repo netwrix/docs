@@ -1,6 +1,6 @@
 ---
 title: "ADInventory: Index Update Options"
-description: "ADInventory: Index Update Options"
+description: "Set the maximum degree of parallelism, reorganization threshold, and rebuilding threshold for SQL Server indexes in Access Analyzer ADInventory."
 sidebar_position: 60
 ---
 

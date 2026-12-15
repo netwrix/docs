@@ -1,6 +1,6 @@
 ---
 title: "Email Tab"
-description: "Email Tab"
+description: "Set up SMTP host details and Message Profiles in Netwrix Threat Prevention, then assign profiles to events and set suppression time for email alerts."
 sidebar_position: 10
 ---
 

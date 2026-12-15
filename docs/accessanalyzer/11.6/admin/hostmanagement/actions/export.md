@@ -1,6 +1,6 @@
 ---
 title: "Export Data"
-description: "Export Data"
+description: "Export the current Host Management data grid view for a host list to an HTML, XML, or CSV file in Access Analyzer, then share the file."
 sidebar_position: 70
 ---
 

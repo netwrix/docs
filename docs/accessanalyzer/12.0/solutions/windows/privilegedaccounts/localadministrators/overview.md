@@ -1,6 +1,6 @@
 ---
 title: "Local Administrators Job Group"
-description: "Local Administrators Job Group"
+description: "Use the Access Analyzer Local Administrators job group to find privileged local admin accounts, assess LAPS policies, and list sessions and logged on users."
 sidebar_position: 20
 ---
 

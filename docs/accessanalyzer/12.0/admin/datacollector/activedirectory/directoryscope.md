@@ -1,6 +1,6 @@
 ---
 title: "ActiveDirectory: Directory Scope"
-description: "ActiveDirectory: Directory Scope"
+description: "Configure the Directory Scope page in the Access Analyzer Active Directory Data Collector wizard to pick a target domain and add or remove OUs to scan."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "For Resource Update (Multi Records)"
-description: "For Resource Update (Multi Records)"
+description: "Learn how to create an Identity Manager workflow that updates an existing resource through several records, with forms, permissions, and menu items."
 sidebar_position: 50
 ---
 

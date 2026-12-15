@@ -1,6 +1,6 @@
 ---
 title: "Silent Installer Option for Proxy"
-description: "Silent Installer Option for Proxy"
+description: "Silently install the Access Analyzer File System Proxy Service with msiexec as LocalSystem or a service account, and resolve duplicate SPN issues."
 sidebar_position: 30
 ---
 

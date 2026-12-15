@@ -1,6 +1,6 @@
 ---
 title: "GetJobLogAdministrationAccessControlRules"
-description: "GetJobLogAdministrationAccessControlRules"
+description: "Learn how this Identity Manager scaffolding creates entity and association instances from a template for a profile, with generated XML."
 sidebar_position: 10
 ---
 

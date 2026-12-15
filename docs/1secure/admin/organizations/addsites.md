@@ -1,6 +1,6 @@
 ---
 title: "Add Sites to an Organization"
-description: "Add Sites to an Organization"
+description: "Add sites to a 1Secure organization for on-prem Active Directory and Computer sources, then view agent status, connection, and update details."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Remove Share Permissions"
-description: "Remove Share Permissions"
+description: "Use the Remove Share Permissions Parameters page in the Access Analyzer File System Action Module Wizard to choose which users or groups lose share permissions."
 sidebar_position: 60
 ---
 

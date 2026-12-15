@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Data Job Group"
-description: "Sensitive Data Job Group"
+description: "Learn where sensitive data exists and who has access to it across targeted MySQL databases with the Access Analyzer Sensitive Data Job Group."
 sidebar_position: 40
 ---
 

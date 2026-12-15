@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Learn how to use the Threat Manager Console, including the navigation header, Home, Threats, and Investigate pages, preview windows, and data grids."
 sidebar_position: 40
 ---
 

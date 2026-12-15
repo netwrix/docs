@@ -1,6 +1,6 @@
 ---
 title: "Audit Logs Page"
-description: "Audit Logs Page"
+description: "View an audit trail of user actions in Identity Recovery, including the action, affected object, account, and event time, and expand any event for details."
 sidebar_position: 70
 ---
 

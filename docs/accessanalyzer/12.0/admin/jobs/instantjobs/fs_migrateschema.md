@@ -1,6 +1,6 @@
 ---
 title: "FS_MigrateSchema Job"
-description: "FS_MigrateSchema Job"
+description: "See how the Access Analyzer instant job migrates the schema to support 64-bit ResourceID's without affecting data, and review its analysis tasks."
 sidebar_position: 40
 ---
 

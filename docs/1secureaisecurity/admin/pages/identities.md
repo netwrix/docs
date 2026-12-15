@@ -47,6 +47,8 @@ The cards count the identities on the tab you are on. Click a card to filter the
 
 Search with "Search by identity, agent or owner".
 
+The **Credential** filter includes **Certificates and keys valid past 2030**: the certificates and keys that expire after 2030 or never expire. In the drawer, such a certificate or key is tagged **Valid past 2030**, and a key shows its **Algorithm** where the platform states it. A secret or a token is never tagged.
+
 ## Identity drawer
 
 Select a row to open the identity's drawer.

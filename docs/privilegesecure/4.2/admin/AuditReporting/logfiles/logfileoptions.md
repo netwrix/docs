@@ -1,6 +1,6 @@
 ---
 title: "Log File Options Pages"
-description: "Log File Options Pages"
+description: "Set the minimum log level, retained file count limit, and file size limit for each Privilege Secure service, including the Action, Email, and Web Services."
 sidebar_position: 10
 ---
 

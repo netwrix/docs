@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Endpoint Protector"
-description: "Netwrix Endpoint Protector"
+description: "Learn how Netwrix Endpoint Protector prevents data loss with Device Control, Content Aware Protection, eDiscovery, and Enforced Encryption, plus support status."
 sidebar_position: 1
 ---
 
@@ -25,7 +25,8 @@ To ensure optimal security, performance, and access to the latest features, Netw
 ### Support Status Overview
 
 - **Current Endpoint Protector (EPP) Server Version (2611)**: Full active support with new features, security updates, and technical assistance
-- **Current EPP Client & Enforced Encryption (EE) Version (2611)**: Full active support with new features, security updates, and technical assistance
+- **Current EPP Client Version (2611 Hotfix 1)**: Full active support with new features, security updates, and technical assistance
+- **Current Enforced Encryption (EE) Client Version (2611)**: Full active support with new features, security updates, and technical assistance
 - **Previous EPP Server Version (2608)**: Still in active support. Plan the upgrade to the new **2611** version to receive the latest security fixes.
 - **Previous versions (2604 and older, including legacy versions 5.9.4.2 and earlier)**: Discontinued support — no new features, security patches, or technical assistance.
 
@@ -39,7 +40,7 @@ To ensure optimal security, performance, and access to the latest features, Netw
 
 ### Stay Protected
 
-For detailed information about the support policies and recommended upgrade paths, visit the **Supportability** section, which includes both [Client Statement](supportability/client-supportability.md) and [Server Statement](supportability/server-supportability.md) guidance.
+For detailed information about the support policies and recommended upgrade paths, visit the **Supportability** section, which includes both [Client Statement](gettingstarted/supportability/client-supportability.md) and [Server Statement](gettingstarted/supportability/server-supportability.md) guidance.
 
 ## Getting Started
 

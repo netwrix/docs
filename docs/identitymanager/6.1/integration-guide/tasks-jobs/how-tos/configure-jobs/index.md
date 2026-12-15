@@ -1,6 +1,6 @@
 ---
 title: "Configure Jobs"
-description: "Configure Jobs"
+description: "Define permissions for creating and using jobs in Usercube with scaffoldings, including Complete and Incremental jobs for connectors and agents."
 sidebar_position: 20
 ---
 

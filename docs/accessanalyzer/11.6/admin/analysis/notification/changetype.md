@@ -1,6 +1,6 @@
 ---
 title: "Notification: Change Type"
-description: "Notification: Change Type"
+description: "Use the Select Change Type page in Access Analyzer to pick notifications for property changes, newly detected items, or removed items."
 sidebar_position: 30
 ---
 

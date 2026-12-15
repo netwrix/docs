@@ -20,14 +20,14 @@ To import audit data with the Archive Data Investigation wizard
 
 **NOTE:** You must be assigned the Global administrator role to import investigation data. To view
 investigation data, you must be assigned the Global administrator or Global reviewer role. See
-[Assign Roles](/docs/auditor/10.9/admin/monitoringplans/delegation.md#assign-roles) topic for more information.
+[Assign Roles](/docs/auditor/10.9/configuration/monitoring-plans/delegation.md#assign-roles) topic for more information.
 
 1. Navigate to Settings → Investigations.
 2. Complete your SQL Server settings.
 
     | Option              | Description                                                                                                                                                                                                                                                                                |
     | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-    | SQL Server Instance | Specify the name of the SQL Server instance to import your audit data to. If you want to run searches and generate reports, select the same SQL Server instance as the one specified on Settings → Audit Database page. See [Audit Database](/docs/auditor/10.9/admin/settings/auditdatabase.md) topic for more information. |
+    | SQL Server Instance | Specify the name of the SQL Server instance to import your audit data to. If you want to run searches and generate reports, select the same SQL Server instance as the one specified on Settings → Audit Database page. See [Audit Database](/docs/auditor/10.9/configuration/audit-database.md) topic for more information. |
     | Database            | Select import database name. By default, Auditor imports data to a specially created Netwrix_ImportDB database, but you can select any other. Don't select databases that already contain data. Selecting such databases leads to data overwrites and loss.                                |
     | Authentication      | Select the authentication type you want to use to connect to the SQL Server instance: - Windows authentication - SQL Server authentication                                                                                                                                                 |
     | User name           | Specify the account to be used to connect to the SQL Server instance. This account must have the **database owner (db_owner)** role and the dbcreator server role.                                                                                                                   |

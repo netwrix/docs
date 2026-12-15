@@ -1,6 +1,6 @@
 ---
 title: "INIFile Data Collector"
-description: "INIFile Data Collector"
+description: "Learn how the INIFile Data Collector in Enterprise Auditor collects log entry information from target hosts, including its protocols, ports, and permissions."
 sidebar_position: 240
 ---
 

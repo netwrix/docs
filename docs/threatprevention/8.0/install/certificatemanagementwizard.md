@@ -1,6 +1,6 @@
 ---
 title: "Certificate Management Wizard"
-description: "Certificate Management Wizard"
+description: "Use the Certificate Management Wizard to create certificate signing requests and install certificates signed by your certificate authority in Threat Prevention."
 sidebar_position: 80
 ---
 

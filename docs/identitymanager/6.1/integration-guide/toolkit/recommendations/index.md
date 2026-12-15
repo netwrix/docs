@@ -1,6 +1,6 @@
 ---
 title: "Recommendations"
-description: "Recommendations"
+description: "Learn the recommended Visual Studio Code extensions, how to configure auto-completion, and how to organize files for Identity Manager configuration."
 sidebar_position: 10
 ---
 

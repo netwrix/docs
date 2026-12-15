@@ -1,6 +1,6 @@
 ---
 title: "NIM Profile"
-description: "NIM Profile"
+description: "Use the NIM Profile connector to export and fulfill profile assignments in Identity Manager, in Local or Remote mode, with a configuration wizard."
 sidebar_position: 110
 ---
 

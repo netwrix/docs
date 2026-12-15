@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak for Mac and Admin Approval"
-description: "PolicyPak for Mac and Admin Approval"
+description: "Learn how to get your shared secret to your Mac with Netwrix PolicyPak Cloud, then use the Windows Admin Approval tool to approve applications."
 sidebar_position: 90
 ---
 # PolicyPak for Mac and Admin Approval

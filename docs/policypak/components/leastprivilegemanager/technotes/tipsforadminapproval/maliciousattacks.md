@@ -1,6 +1,6 @@
 ---
 title: "How to Defend against malicious PowerShell attacks (DLLs)?"
-description: "How to Defend against malicious PowerShell attacks (DLLs)?"
+description: "Learn how to block PowerShell DLLs such as PowerShdll with a Netwrix PolicyPak Least Privilege Manager DLL rule when PowerShell executables are already blocked."
 sidebar_position: 50
 ---
 

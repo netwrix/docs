@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud: Deploy Group Policy Admin template settings over the internet"
-description: "PolicyPak Cloud: Deploy Group Policy Admin template settings over the internet"
+description: "Watch how Netwrix PolicyPak Cloud delivers ADMX settings to domain-joined and nondomain-joined machines over the internet using item level targeting."
 sidebar_position: 20
 ---
 # PolicyPak Cloud: Deploy Group Policy Admin template settings over the internet

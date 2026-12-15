@@ -1,6 +1,6 @@
 ---
 title: "Configure Unique Property Generation"
-description: "Configure Unique Property Generation"
+description: "Set up Usercube to generate unique identifiers, mails, and logins for users who don't have them, then verify with a fictitious employee."
 sidebar_position: 10
 ---
 

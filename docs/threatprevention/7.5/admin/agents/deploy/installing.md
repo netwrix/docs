@@ -1,6 +1,6 @@
 ---
 title: "Installing Window"
-description: "Installing Window"
+description: "Track Agent deployment progress in the Threat Prevention Deploy Agents wizard, read success or failure messages, and cancel pending machines."
 sidebar_position: 40
 ---
 

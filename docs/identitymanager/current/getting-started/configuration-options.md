@@ -1,0 +1,53 @@
+---
+title: "Configuration Options"
+description: "Configure Netwrix Identity Manager through the UI or XML files, and set up the server and agents with JSON files."
+sidebar_position: 60
+---
+
+# Configuration Options
+
+You can configure Identity Manager in several ways.
+
+## Application Configuration
+
+### User Interface
+
+Netwrix Identity Manager (formerly Usercube) strongly recommends that you configure Identity Manager through the UI as much as possible.
+
+### XML files
+
+For advanced users, if the UI isn't enough, you can also configure Identity Manager via XML files. Place these XML files in a `Conf` folder directly inside the working directory.
+
+### Database
+
+Identity Manager stores its application configuration, whether made from the UI or the XML files, in a database. Never modify this database manually.
+
+## Network Configuration
+
+Identity Manager's server and agents are configured via JSON files, mainly `appsettings.json` and `appsettings.agent.json`.
+
+## Next Steps
+
+You can now go further with:
+
+- The [Set Up](../configuration/set-up/index.md) procedures to configure Identity Manager from an empty configuration via the UI,
+following the step-by-step procedures;
+- The [Toolkit for XML Configuration](../integrations/toolkit/index.md) to complete Identity Manager's
+configuration in XML according to your needs;
+- The [Install and Update](../install/index.md) section to install Identity Manager in a
+production environment.
+
+## Learn More
+
+See the [Create a Working Directory](../install/production-ready/working-directory.md) topic for additional information.
+
+See the [Set Up](../configuration/set-up/index.md) topic to learn how to configure Identity Manager from an empty configuration via the UI.
+
+See how to [Export the Configuration](../integrations/toolkit/export-configuration.md) to XML files.
+
+See how to [Deploy the Configuration](../integrations/toolkit/deploy-configuration.md).
+
+See the [XML Configuration Schema](../integrations/toolkit/xml-configuration/index.md) topic for additional information.
+
+See the [Network Configuration](../configuration/network-configuration/index.md) topic for additional information.
+

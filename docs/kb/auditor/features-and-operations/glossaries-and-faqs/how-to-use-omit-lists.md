@@ -33,11 +33,11 @@ Omit lists filter data, so consider each omission carefully. All omit lists incl
 
 ### Active Directory
 
-Active Directory omit lists are found under `\%Netwrix Auditor installation folder%\Active Directory Auditing`. For additional information on Active Directory omit lists, refer to the following documentation article: [Active Directory Monitoring Scope](https://docs.netwrix.com/docs/auditor/10_9/admin/monitoringplans/activedirectory/scope)
+Active Directory omit lists are found under `\%Netwrix Auditor installation folder%\Active Directory Auditing`. For additional information on Active Directory omit lists, refer to the following documentation article: [Active Directory Monitoring Scope](https://docs.netwrix.com/docs/auditor/10_9/configuration/monitoring-plans/activedirectory/scope)
 
 ### Microsoft Entra ID (formerly Azure AD)
 
-Microsoft Entra ID omit lists are found under `\%Netwrix Auditor installation folder%\Azure AD Auditing`. For additional information on Microsoft Entra ID omit lists, refer to the following documentation article: [Entra ID Monitoring Scope](https://docs.netwrix.com/docs/auditor/10_9/admin/monitoringplans/microsoftentraid/scope)
+Microsoft Entra ID omit lists are found under `\%Netwrix Auditor installation folder%\Azure AD Auditing`. For additional information on Microsoft Entra ID omit lists, refer to the following documentation article: [Entra ID Monitoring Scope](https://docs.netwrix.com/docs/auditor/10_9/configuration/monitoring-plans/microsoftentraid/scope)
 
 ### Event Log Manager
 
@@ -45,19 +45,19 @@ Event Log Manager omit lists are found under `\%Netwrix Auditor installation fol
 
 ### Exchange
 
-Exchange omit lists are found under `\%Netwrix Auditor installation folder%\Active Directory Auditing`. For additional information on Exchange omit lists, refer to the following documentation article: [Exchange Monitoring Scope](https://docs.netwrix.com/docs/auditor/10_9/admin/monitoringplans/exchange/scope)
+Exchange omit lists are found under `\%Netwrix Auditor installation folder%\Active Directory Auditing`. For additional information on Exchange omit lists, refer to the following documentation article: [Exchange Monitoring Scope](https://docs.netwrix.com/docs/auditor/10_9/configuration/monitoring-plans/exchange/scope)
 
 ### Exchange Online
 
-Exchange Online omit lists are found under `\%Netwrix Auditor installation folder%\Exchange Online Auditing`. For additional information on Exchange Online omit lists, refer to the following documentation article: [Exchange Online Monitoring Scope](https://docs.netwrix.com/docs/auditor/10_9/admin/monitoringplans/exchangeonline/scope)
+Exchange Online omit lists are found under `\%Netwrix Auditor installation folder%\Exchange Online Auditing`. For additional information on Exchange Online omit lists, refer to the following documentation article: [Exchange Online Monitoring Scope](https://docs.netwrix.com/docs/auditor/10_9/configuration/monitoring-plans/exchangeonline/scope)
 
 ### File Servers
 
-File Servers omit lists are found under `\%Netwrix Auditor installation folder%\File Server Auditing`. For additional information on File Servers omit lists, refer to the following documentation article: [File Server Monitoring Scope](https://docs.netwrix.com/docs/auditor/10_9/admin/monitoringplans/fileservers/scope)
+File Servers omit lists are found under `\%Netwrix Auditor installation folder%\File Server Auditing`. For additional information on File Servers omit lists, refer to the following documentation article: [File Server Monitoring Scope](https://docs.netwrix.com/docs/auditor/10_9/configuration/monitoring-plans/fileservers/scope)
 
 ### Group Policy
 
-Group Policy omit lists are found under `\%Netwrix Auditor installation folder%\Active Directory Auditing`. For additional information on Group Policy omit lists, refer to the following documentation article: [Group Policy Monitoring Scope](https://docs.netwrix.com/docs/auditor/10_9/admin/monitoringplans/grouppolicy/scope)
+Group Policy omit lists are found under `\%Netwrix Auditor installation folder%\Active Directory Auditing`. For additional information on Group Policy omit lists, refer to the following documentation article: [Group Policy Monitoring Scope](https://docs.netwrix.com/docs/auditor/10_9/configuration/monitoring-plans/grouppolicy/scope)
 
 ### Inactive User Tracker
 
@@ -65,11 +65,11 @@ Inactive User Tracker omit lists are found under `\%Working Folder%\Inactive Use
 
 ### Logon Activity
 
-Logon Activity omit lists are found under `\%Working Folder%\NLA\Settings`. For additional information on Logon Activity omit lists, refer to the following documentation article: [Logon Activity Monitoring Scope](https://docs.netwrix.com/docs/auditor/10_9/admin/monitoringplans/logonactivity/scope)
+Logon Activity omit lists are found under `\%Working Folder%\NLA\Settings`. For additional information on Logon Activity omit lists, refer to the following documentation article: [Logon Activity Monitoring Scope](https://docs.netwrix.com/docs/auditor/10_9/configuration/monitoring-plans/logonactivity/scope)
 
 ### Oracle Database
 
-For additional information on Oracle Database omit lists, refer to the following article: [Oracle Monitoring Scope](https://docs.netwrix.com/docs/auditor/10_9/admin/monitoringplans/oracle/scope)
+For additional information on Oracle Database omit lists, refer to the following article: [Oracle Monitoring Scope](https://docs.netwrix.com/docs/auditor/10_9/configuration/monitoring-plans/oracle/scope)
 
 ### Netwrix Password Expiration
 
@@ -77,7 +77,7 @@ Netwrix Password Expiration Notifier omit lists are found under `\%Netwrix Audit
 
 ### SharePoint
 
-SharePoint omit lists are found under `\%Working Folder%\Netwrix Auditor for SharePoint\Configuration\GUID\`. For additional information on SharePoint omit lists, refer to the following article: [SharePoint Monitoring Scope](https://docs.netwrix.com/docs/auditor/10_9/admin/monitoringplans/sharepoint/scope)
+SharePoint omit lists are found under `\%Working Folder%\Netwrix Auditor for SharePoint\Configuration\GUID\`. For additional information on SharePoint omit lists, refer to the following article: [SharePoint Monitoring Scope](https://docs.netwrix.com/docs/auditor/10_9/configuration/monitoring-plans/sharepoint/scope)
 
 ### SharePoint Online
 
@@ -89,8 +89,8 @@ SQL Server omit lists are found under `\%Netwrix Auditor installation folder%\SQ
 
 ### VMWare
 
-VMWare omit lists are found under `\%Netwrix Auditor installation folder%\VMware Auditing`. For additional information on VMWare omit lists, refer to the following article: [VMWare Monitoring Scope](https://docs.netwrix.com/docs/auditor/10_9/admin/monitoringplans/vmware/scope)
+VMWare omit lists are found under `\%Netwrix Auditor installation folder%\VMware Auditing`. For additional information on VMWare omit lists, refer to the following article: [VMWare Monitoring Scope](https://docs.netwrix.com/docs/auditor/10_9/configuration/monitoring-plans/vmware/scope)
 
 ### Windows Server
 
-Windows Server omit lists are found under `\%Netwrix Auditor installation folder%\Windows Server Auditing`. For additional information on Windows Server omit lists, refer to the following documentation article: [Windows Server Monitoring Scope](https://docs.netwrix.com/docs/auditor/10_9/admin/monitoringplans/windows/scope)
+Windows Server omit lists are found under `\%Netwrix Auditor installation folder%\Windows Server Auditing`. For additional information on Windows Server omit lists, refer to the following documentation article: [Windows Server Monitoring Scope](https://docs.netwrix.com/docs/auditor/10_9/configuration/monitoring-plans/windows/scope)

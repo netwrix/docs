@@ -1,6 +1,6 @@
 ---
 title: "Agent Silent Install Option"
-description: "Agent Silent Install Option"
+description: "Install the Threat Prevention Agent silently from the command line with MSI options such as /q and /log, and review all installer properties and examples."
 sidebar_position: 20
 ---
 

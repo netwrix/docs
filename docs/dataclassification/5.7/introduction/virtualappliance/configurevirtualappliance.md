@@ -1,6 +1,6 @@
 ---
 title: "Configure Virtual Appliance"
-description: "Configure Virtual Appliance"
+description: "Configure the Netwrix Data Classification virtual appliance: rename the virtual machine, configure the network, and add a license."
 sidebar_position: 40
 ---
 

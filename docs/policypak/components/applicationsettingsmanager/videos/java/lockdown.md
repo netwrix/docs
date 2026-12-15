@@ -1,6 +1,6 @@
 ---
 title: "Manage and Lock down Java Site List Exceptions"
-description: "Manage and Lock down Java Site List Exceptions"
+description: "Learn how Netwrix PolicyPak populates Java's Site List Exceptions with Group Policy and locks them down so users can't work around your settings."
 sidebar_position: 20
 ---
 # Manage and Lock down Java Site List Exceptions

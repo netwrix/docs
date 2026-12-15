@@ -1,6 +1,6 @@
 ---
 title: "For Microsoft Entra ID"
-description: "For Microsoft Entra ID"
+description: "Build a Microsoft Entra ID connector in Identity Manager by setting up the connection, declaring the connector, and defining entity types and mappings."
 sidebar_position: 10
 ---
 

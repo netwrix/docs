@@ -1,6 +1,6 @@
 ---
 title: "Environment Variables and Shell Folders"
-description: "Environment Variables and Shell Folders"
+description: "Learn how to use environment variables and Shell Folder variables such as %desktop% and %favorites% in Netwrix PolicyPak Application Settings Manager."
 sidebar_position: 60
 ---
 

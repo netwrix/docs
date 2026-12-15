@@ -1,6 +1,6 @@
 ---
 title: "Manually Install the AD Module"
-description: "Manually Install the AD Module"
+description: "Learn how to manually install the AD Module on a domain controller for Activity Monitor, then add the AD Agent to the Console."
 sidebar_position: 30
 ---
 

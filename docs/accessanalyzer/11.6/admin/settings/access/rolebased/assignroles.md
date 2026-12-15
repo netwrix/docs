@@ -1,6 +1,6 @@
 ---
 title: "Assign User to Role Members"
-description: "Assign User to Role Members"
+description: "Assign roles to users or groups in the Enterprise Auditor Console, then edit or delete role members, including the required Administrator role."
 sidebar_position: 50
 ---
 

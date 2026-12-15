@@ -1,6 +1,6 @@
 ---
 title: "Actions Tab"
-description: "Actions Tab"
+description: "Set up Threat Prevention actions that send policy events to the Events DB, a SIEM, or Netwrix Threat Manager, send emails, or run scripts."
 sidebar_position: 30
 ---
 

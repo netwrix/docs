@@ -1,6 +1,6 @@
 ---
 title: "Test Passwords Window"
-description: "Test Passwords Window"
+description: "Test a pending password against the Password Rules filter in Netwrix Threat Prevention to see if it meets complexity requirements, without changing it."
 sidebar_position: 140
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PPLPM: Deny Wins Over Self Elevate (using Java installation as example)"
-description: "PPLPM: Deny Wins Over Self Elevate (using Java installation as example)"
+description: "Learn how to allow Self Elevate but deny specific vendors' software, like Oracle Java, so developers can't install it with PolicyPak."
 sidebar_position: 40
 ---
 

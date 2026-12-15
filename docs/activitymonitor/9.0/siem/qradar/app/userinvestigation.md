@@ -1,6 +1,6 @@
 ---
 title: "User Investigation Dashboard"
-description: "User Investigation Dashboard"
+description: "Search a user in Netwrix Activity Monitor App for QRadar to review file activity, file servers, resources, and destination host offenses over a time interval."
 sidebar_position: 50
 ---
 

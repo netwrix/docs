@@ -1,6 +1,6 @@
 ---
 title: "Lock Session"
-description: "Lock Session"
+description: "Learn how to lock a user session in Privilege Secure from the Active Dashboard or Live Session Viewer when activity looks suspicious, and how to unlock it."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Search Documents by Clue"
-description: "Search Documents by Clue"
+description: "Search documents by class clue in Data Classification: set the clue type and body, add URL or custom filters, and show document movements."
 sidebar_position: 40
 ---
 

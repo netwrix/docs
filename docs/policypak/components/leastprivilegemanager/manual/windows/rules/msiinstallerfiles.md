@@ -1,6 +1,6 @@
 ---
 title: "Elevating MSI Installer Files"
-description: "Elevating MSI Installer Files"
+description: "Learn how to use PolicyPak to elevate an MSI installer with a Windows Installer policy so Standard Users can install applications themselves."
 sidebar_position: 20
 ---
 

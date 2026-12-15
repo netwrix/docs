@@ -1,6 +1,6 @@
 ---
 title: "EX_DBSizing Job"
-description: "EX_DBSizing Job"
+description: "Use the EX_DBSizing Job in Access Analyzer to view current database sizes, 30 day and 7 day growth, and historical sizing, plus its preconfigured reports."
 sidebar_position: 30
 ---
 

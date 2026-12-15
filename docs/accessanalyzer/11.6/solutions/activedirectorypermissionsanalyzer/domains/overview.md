@@ -1,6 +1,6 @@
 ---
 title: "8.Domains Job Group"
-description: "8.Domains Job Group"
+description: "Use the Access Analyzer 8.Domains Job Group to report on Active Directory permissions applied to domain objects in the targeted domains."
 sidebar_position: 100
 ---
 

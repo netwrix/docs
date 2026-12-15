@@ -1,6 +1,6 @@
 ---
 title: "TextSearch: Search Criteria"
-description: "TextSearch: Search Criteria"
+description: "Specify the text to search for across the entire row of each file in Access Analyzer, with options for exact match or advanced criteria."
 sidebar_position: 20
 ---
 

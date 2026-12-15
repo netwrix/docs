@@ -1,6 +1,6 @@
 ---
 title: "SP_TrusteeAudit Job"
-description: "SP_TrusteeAudit Job"
+description: "Review the analysis tasks and Site Collection Access report that show effective and direct access of specified trustees in Access Analyzer."
 sidebar_position: 20
 ---
 

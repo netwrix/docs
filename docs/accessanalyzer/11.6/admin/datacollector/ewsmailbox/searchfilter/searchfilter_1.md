@@ -1,6 +1,6 @@
 ---
 title: "EWSMailbox FW: Search Filter"
-description: "EWSMailbox FW: Search Filter"
+description: "Choose a filter template for the Access Analyzer EWSMailbox search, then edit message classes, date ranges, and attachment conditions."
 sidebar_position: 10
 ---
 

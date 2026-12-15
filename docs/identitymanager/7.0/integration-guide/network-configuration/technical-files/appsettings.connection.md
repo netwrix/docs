@@ -1,6 +1,6 @@
 ---
 title: "appsettings.connection"
-description: "appsettings.connection"
+description: "Learn how Identity Manager stores agent configuration from screens such as the connector screen in appsettings.connection.json, the highest priority source."
 sidebar_position: 10
 ---
 

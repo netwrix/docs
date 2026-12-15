@@ -1,6 +1,6 @@
 ---
 title: "ExchangePS: Scope by Mailboxes"
-description: "ExchangePS: Scope by Mailboxes"
+description: "Define specific mailboxes to search in Enterprise Auditor by retrieving mailboxes from the Exchange Organization, then adding or removing them."
 sidebar_position: 50
 ---
 

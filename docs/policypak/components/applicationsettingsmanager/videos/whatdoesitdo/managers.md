@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Overview Video for Managers"
-description: "PolicyPak Overview Video for Managers"
+description: "Watch a short Netwrix PolicyPak demo for managers on controlling desktop, application, and security settings so that what you set is what users get."
 sidebar_position: 10
 ---
 # PolicyPak Overview Video for Managers

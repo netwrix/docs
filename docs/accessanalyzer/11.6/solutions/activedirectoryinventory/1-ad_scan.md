@@ -1,6 +1,6 @@
 ---
 title: "1-AD_Scan Job"
-description: "1-AD_Scan Job"
+description: "Learn how the Access Analyzer 1-AD_Scan Job collects Active Directory data, and how to enable SSL, add custom attributes, and set up NFS permissions."
 sidebar_position: 20
 ---
 

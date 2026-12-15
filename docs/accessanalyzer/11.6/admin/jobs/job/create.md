@@ -1,6 +1,6 @@
 ---
 title: "Create a New Job"
-description: "Create a New Job"
+description: "Learn how to create a new job in Enterprise Auditor from the Jobs tree, and follow the naming guidelines for unique, descriptive job names."
 sidebar_position: 50
 ---
 

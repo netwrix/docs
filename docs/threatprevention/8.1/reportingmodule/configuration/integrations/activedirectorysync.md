@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Sync"
-description: "Active Directory Sync Page"
+description: "Add, view, and modify Active Directory sync policies in Netwrix Threat Manager, and review sync history for users, groups, and computers by domain."
 sidebar_position: 10
 ---
 

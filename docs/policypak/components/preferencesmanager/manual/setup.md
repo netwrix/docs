@@ -1,6 +1,6 @@
 ---
 title: "Getting Set Up"
-description: "Getting Set Up"
+description: "Review the goals and prerequisites for the Netwrix PolicyPak Preferences Manager Quickstart, including client, management station, and Exporter utility needs."
 sidebar_position: 10
 ---
 

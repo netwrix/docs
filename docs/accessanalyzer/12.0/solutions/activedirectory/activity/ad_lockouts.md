@@ -1,6 +1,6 @@
 ---
 title: "Lockouts > AD_Lockouts Job"
-description: "Lockouts > AD_Lockouts Job"
+description: "Use the Access Analyzer AD_Lockouts job to list all account lockouts and review failed authentications and host information from the past 30 days."
 sidebar_position: 60
 ---
 

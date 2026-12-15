@@ -1,6 +1,6 @@
 ---
 title: "Java: Java Site List Exceptions just stopped working. What can I do to fix this?"
-description: "Java: Java Site List Exceptions just stopped working. What can I do to fix this?"
+description: "Fix a Java Site Exceptions list that stopped working in PolicyPak by deleting the errant zero-byte file Java creates, then running GPupdate to refresh."
 sidebar_position: 460
 ---
 

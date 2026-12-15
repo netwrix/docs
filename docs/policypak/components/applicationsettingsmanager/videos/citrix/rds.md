@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and Microsoft RDS and RemoteApp – Better Together to Manage Applications' settings"
-description: "PolicyPak and Microsoft RDS and RemoteApp – Better Together to Manage Applications' settings"
+description: "Watch how Netwrix PolicyPak manages application settings for applications deployed using Microsoft Remote Desktop Services and RemoteApp."
 sidebar_position: 70
 ---
 # PolicyPak and Microsoft RDS and RemoteApp – Better Together to Manage Applications' settings

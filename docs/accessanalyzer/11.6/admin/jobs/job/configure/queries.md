@@ -1,6 +1,6 @@
 ---
 title: "Queries Node"
-description: "Queries Node"
+description: "Add, modify, and delete queries and native data tables for a job in Enterprise Auditor, and assign host lists and Connection Profiles."
 sidebar_position: 20
 ---
 

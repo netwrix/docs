@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Compute-CorrelationKeys"
-description: "Usercube-Compute-CorrelationKeys"
+description: "Compute the values of all correlation keys in Identity Manager for all entity types or a chosen list, with the database connection string."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Lockdown Event Type"
-description: "Active Directory Lockdown Event Type"
+description: "Learn how the Threat Prevention Active Directory Lockdown event type blocks changes in Active Directory and how to set its event filters and rules."
 sidebar_position: 20
 ---
 

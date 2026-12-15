@@ -1,6 +1,6 @@
 ---
 title: "Using Environment Variables in Paks"
-description: "Using Environment Variables in Paks"
+description: "Learn how to use Windows environment variables in PolicyPak Paks, find available variables in the registry, and use them in item-level targeting."
 sidebar_position: 60
 ---
 # Using Environment Variables in Paks

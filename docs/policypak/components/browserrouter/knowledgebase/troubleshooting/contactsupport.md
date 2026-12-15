@@ -1,6 +1,6 @@
 ---
 title: "What does it mean when PolicyPak Browser Router gives a pop-up saying to contact support to my end-users?"
-description: "What does it mean when PolicyPak Browser Router gives a pop-up saying to contact support to my end-users?"
+description: "Fix the PolicyPak Browser Router support pop-up by updating the Client Side Extension, checking security software, and gathering logs."
 sidebar_position: 120
 ---
 
@@ -32,7 +32,7 @@ Tips:
   [https://community.ivanti.com/docs/DOC-59389](https://community.ivanti.com/docs/DOC-59389)
 - For your AV / other software, see your own vendor's exclusions.
 - PolicyPak AV Exclusions:
-  [How must I configure my Anti-virus or system-level software to work with PolicyPak CSE?](/docs/policypak/upgrademaintenance/antivirussystemsoftware/antivirus.md)
+  [How must I configure my Anti-virus or system-level software to work with PolicyPak CSE?](/docs/policypak/upgrade-maintenance/antivirus-and-system-software/antivirus.md)
 - If you have a FEW or ONE machine showing the issue: FAQ.
 
 **Step 3 –** After that, it could still be a bug. But it would typically appear on MANY machines and
@@ -40,7 +40,7 @@ not just a SINGLE or a FEW machines. That being said, if you would like for us t
 logs, in these cases, we need AT LEAST TWO machines to see a PATTERN in the logs. So be prepared to
 get logs from multiple machines showing the issue so we can do some deeper investigation.
 
-[What must I send to PolicyPak support in order to get the FASTEST support?](/docs/policypak/misc/knowledgebase/troubleshooting/fastsupport.md)
+[What must I send to PolicyPak support to get the FASTEST support?](/docs/policypak/knowledge-base/general/troubleshooting/fastsupport.md)
 
 :::tip
 Remember, We need AT LEAST two machines of logs to check in this case.

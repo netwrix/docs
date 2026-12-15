@@ -1,6 +1,6 @@
 ---
 title: "ADActivity Data Collector"
-description: "ADActivity Data Collector"
+description: "Access Analyzer reads Active Directory activity log files from Netwrix Activity Monitor; see the protocols, ports, and permissions."
 sidebar_position: 30
 ---
 

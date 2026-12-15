@@ -1,6 +1,6 @@
 ---
 title: "Java: How to disable Task tray notification balloon events?"
-description: "Java: How to disable Task tray notification balloon events?"
+description: "Stop the Java system tray icon and its prompts in PolicyPak by changing the Check for Updates Automatically option for Java 7 and Java 8."
 sidebar_position: 440
 ---
 

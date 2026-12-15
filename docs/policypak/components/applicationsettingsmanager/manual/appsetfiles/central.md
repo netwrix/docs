@@ -1,6 +1,6 @@
 ---
 title: "Central Storage for PolicyPak Extension DLLs"
-description: "Central Storage for PolicyPak Extension DLLs"
+description: "Learn how to create a Central Storage for PolicyPak extension DLLs in SYSVOL so PolicyPak Application Settings Manager can use them from any management station."
 sidebar_position: 20
 ---
 

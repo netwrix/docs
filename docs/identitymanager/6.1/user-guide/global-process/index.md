@@ -1,6 +1,6 @@
 ---
 title: "Global Process"
-description: "Global Process"
+description: "Learn how Usercube integration processes follow one another: how to start, maintain the workforce directory, and implement a new system."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Change Detection: Summary"
-description: "Change Detection: Summary"
+description: "Review the Change Detection action configuration on the Summary page in Access Analyzer, then click Finish to save changes or Cancel to close the wizard."
 sidebar_position: 80
 ---
 

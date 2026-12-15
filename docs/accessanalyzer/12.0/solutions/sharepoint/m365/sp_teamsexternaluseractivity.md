@@ -1,6 +1,6 @@
 ---
 title: "SP_TeamsExternalUserActivity Job"
-description: "SP_TeamsExternalUserActivity Job"
+description: "Use the Access Analyzer SP_TeamsExternalUserActivity job to find external user activity in Teams, with date/time, resource, and operation details."
 sidebar_position: 60
 ---
 

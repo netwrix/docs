@@ -1,6 +1,6 @@
 ---
 title: "Credential Profile Page"
-description: "Credential Profile Page"
+description: "Add, view, edit, and delete Credential Profiles in Threat Manager, and stack multiple credentials in one profile for Active Directory Sync and actions."
 sidebar_position: 50
 ---
 

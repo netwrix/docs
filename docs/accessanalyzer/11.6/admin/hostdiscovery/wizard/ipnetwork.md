@@ -1,6 +1,6 @@
 ---
 title: "Scan IP Network"
-description: "Scan IP Network"
+description: "Create a Host Discovery query in Enterprise Auditor that scans a range of IP addresses for active hosts and resolves machine names using DNS."
 sidebar_position: 10
 ---
 

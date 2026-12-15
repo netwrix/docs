@@ -1,6 +1,6 @@
 ---
 title: "AAD_DirectMembership Job"
-description: "AAD_DirectMembership Job"
+description: "Use the Access Analyzer AAD_DirectMembership Job to find Microsoft Entra ID users with no group membership and review them for cleanup."
 sidebar_position: 10
 ---
 

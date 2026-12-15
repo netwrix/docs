@@ -1,6 +1,6 @@
 ---
 title: "Horizontal Movement Attacks"
-description: "Horizontal Movement Attacks Analytic Type"
+description: "Set the Number of Hosts and Interval Duration for the Horizontal Movement Attacks analytic in Threat Prevention, then review incidents in the data grid."
 sidebar_position: 90
 ---
 

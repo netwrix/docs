@@ -1,6 +1,6 @@
 ---
 title: "AD_PasswordExpirationNotification Job"
-description: "AD_PasswordExpirationNotification Job"
+description: "Configure Enterprise Auditor to find Active Directory passwords about to expire and send email notifications to users and a help desk."
 sidebar_position: 10
 ---
 

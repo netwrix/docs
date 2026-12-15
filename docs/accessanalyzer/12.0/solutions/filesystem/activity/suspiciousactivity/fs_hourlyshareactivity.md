@@ -1,6 +1,6 @@
 ---
 title: "FS_HourlyShareActivity Job"
-description: "FS_HourlyShareActivity Job"
+description: "Use the Access Analyzer FS_HourlyShareActivity job to report the highest hourly activity on targeted file servers by share, plus unusual share activity."
 sidebar_position: 30
 ---
 

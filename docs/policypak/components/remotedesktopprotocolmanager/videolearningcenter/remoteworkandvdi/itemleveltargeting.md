@@ -1,6 +1,6 @@
 ---
 title: "Use Item Level Targeting to Deliver Targeted .RDP Files"
-description: "Use Item Level Targeting to Deliver Targeted .RDP Files"
+description: "Learn how Netwrix PolicyPak RDP Manager and Item Level Targeting deliver unique RDP sessions to multiple users, machines, and security groups."
 sidebar_position: 40
 ---
 

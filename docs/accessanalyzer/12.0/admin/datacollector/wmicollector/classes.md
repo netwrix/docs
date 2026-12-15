@@ -1,6 +1,6 @@
 ---
 title: "WMICollector: Classes"
-description: "WMICollector: Classes"
+description: "Select the namespace and class to use as a data source on the WMICollector Classes page in Access Analyzer, or limit the list to Win32 classes only."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "0. Collection Job Group"
-description: "0. Collection Job Group"
+description: "See how the Access Analyzer Collection job group gathers access granted to each mailbox, including Mailbox Rights, Delegation, and Folder Permissions."
 sidebar_position: 10
 ---
 

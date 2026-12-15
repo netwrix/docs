@@ -1,6 +1,6 @@
 ---
 title: "AD_AccessChanges Job"
-description: "AD_AccessChanges Job"
+description: "See how Access Analyzer highlights the type and number of resources with affected access and the groups that caused most access changes."
 sidebar_position: 10
 ---
 

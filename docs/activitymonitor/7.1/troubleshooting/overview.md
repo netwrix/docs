@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting and Maintenance"
-description: "Troubleshooting and Maintenance"
+description: "Learn how to update credential passwords, read trace logs, set antivirus exclusions, monitor performance, and back up Activity Monitor."
 sidebar_position: 50
 ---
 

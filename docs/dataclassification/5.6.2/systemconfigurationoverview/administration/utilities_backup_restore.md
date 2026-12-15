@@ -1,6 +1,6 @@
 ---
 title: "Configuration Backup"
-description: "Configuration Backup"
+description: "Use the Netwrix Data Classification Backup utility to export and import configurations, such as source registrations and workflows, between environments."
 sidebar_position: 20
 ---
 

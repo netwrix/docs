@@ -1,6 +1,6 @@
 ---
 title: "Schema and Configuration Folder Templates"
-description: "Schema and Configuration Folder Templates"
+description: "Browse Threat Prevention templates in the Schema and Configuration folder for schema changes, global catalog servers, naming contexts, and site links."
 sidebar_position: 120
 ---
 

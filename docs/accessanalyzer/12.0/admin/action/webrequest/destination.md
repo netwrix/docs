@@ -1,6 +1,6 @@
 ---
 title: "Web Request: Destination"
-description: "Web Request: Destination"
+description: "Set the Access Analyzer Web Request destination: choose a method, resource URL, and authentication (None, Basic, or JWT), and test the connection."
 sidebar_position: 10
 ---
 

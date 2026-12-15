@@ -1,6 +1,6 @@
 ---
 title: "AD Security Assessment Job"
-description: "AD Security Assessment Job"
+description: "Learn how the Access Analyzer AD_SecurityAssessment job checks Active Directory security best practices and reports findings by severity and category."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Access Certification Page"
-description: "Access Certification Page"
+description: "Create and review access certification tasks in Privilege Secure to audit and remediate user access, and track task status from Setup to Complete."
 sidebar_position: 10
 ---
 

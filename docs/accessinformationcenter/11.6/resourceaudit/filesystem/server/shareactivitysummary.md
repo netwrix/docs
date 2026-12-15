@@ -1,6 +1,6 @@
 ---
 title: "Share Activity Summary Report"
-description: "Share Activity Summary Report"
+description: "Review Access Information Center statistics on reads, writes, manages, and deletes by share on a selected server over a specified date range."
 sidebar_position: 70
 ---
 

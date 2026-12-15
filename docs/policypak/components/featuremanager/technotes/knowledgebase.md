@@ -1,6 +1,6 @@
 ---
 title: "Knowledge Base"
-description: "Knowledge Base"
+description: "Find PolicyPak Feature Manager for Windows Knowledge Base articles, including troubleshooting steps to try when you get error code 0x800f0954."
 sidebar_position: 10
 pagination_prev: null
 pagination_next: null

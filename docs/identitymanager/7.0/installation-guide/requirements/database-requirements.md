@@ -1,6 +1,6 @@
 ---
 title: "Database"
-description: "Database"
+description: "Identity Manager database requirements: storage size, SQL Server 2016 or later, authentication options, required SQL Server roles, and MAXDOP setting."
 sidebar_position: 20
 ---
 

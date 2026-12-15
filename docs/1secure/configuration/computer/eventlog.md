@@ -1,6 +1,6 @@
 ---
 title: "Configure Event Log Size and Retention Settings"
-description: "Configure Event Log Size and Retention Settings"
+description: "Set the Security event log size and retention in Event Viewer on each target server for 1Secure, and check that group policy doesn't override them."
 sidebar_position: 50
 ---
 

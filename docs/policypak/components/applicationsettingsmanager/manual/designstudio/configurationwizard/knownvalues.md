@@ -1,6 +1,6 @@
 ---
 title: "Populating Known Values"
-description: "Populating Known Values"
+description: "Learn how running the Configuration Wizard for an element automatically fills in its known data key, data value, on value, and off value settings."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Software Requirements"
-description: "Software Requirements"
+description: "Check Netwrix Data Classification software requirements: Windows Server, IIS features, .NET Framework, SQL Server, Visual C++ Redistributable, and antivirus."
 sidebar_position: 20
 ---
 

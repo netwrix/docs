@@ -1,6 +1,6 @@
 ---
 title: "Apply Additional Classification"
-description: "Apply Additional Classification"
+description: "Configure a Data Classification workflow action that applies additional classifications to a document or removes all existing ones."
 sidebar_position: 40
 ---
 

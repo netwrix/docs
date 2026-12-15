@@ -1,6 +1,6 @@
 ---
 title: "Multiple Activity Agents Deployment"
-description: "Multiple Activity Agents Deployment"
+description: "Learn how to deploy activity agents to multiple hosts in Activity Monitor by entering host names or IP addresses manually or importing a list from a file."
 sidebar_position: 20
 ---
 

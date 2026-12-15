@@ -1,6 +1,6 @@
 ---
 title: "Usercube-FillBankingDatabase"
-description: "Usercube-FillBankingDatabase"
+description: "Create tables and import sources into the BankingSystem database used by the Banking demo application in Identity Manager, with the required arguments."
 sidebar_position: 160
 ---
 

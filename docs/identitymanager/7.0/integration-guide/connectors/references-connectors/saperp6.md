@@ -1,6 +1,6 @@
 ---
 title: "SAP ERP 6.0 and SAP S4/HANA"
-description: "SAP ERP 6.0 and SAP S4/HANA"
+description: "Set up the Identity Manager connector for SAP ERP 6.0 to export users, roles, and groups and to fulfill users, role memberships, and group memberships."
 sidebar_position: 230
 ---
 

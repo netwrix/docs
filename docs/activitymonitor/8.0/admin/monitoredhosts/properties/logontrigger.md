@@ -1,6 +1,6 @@
 ---
 title: "Logon Trigger Tab"
-description: "Logon Trigger Tab"
+description: "Configure logon triggers for SQL Server activity monitoring in Activity Monitor and use Check Status to confirm the trigger is set up correctly."
 sidebar_position: 70
 ---
 

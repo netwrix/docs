@@ -1,6 +1,6 @@
 ---
 title: "Set up Complete Synchronization"
-description: "Set up Complete Synchronization"
+description: "Build a Synchronization Job in complete mode in Identity Manager, from the Export and Prepare Synchronization tasks to Fulfill and the all-tasks job."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Agent Credential Rotation"
-description: "Agent Credential Rotation"
+description: "Rotate the credentials Change Tracker agents use to authenticate with the Hub after a suspected compromise, using the Windows and Linux update scripts."
 sidebar_position: 30
 ---
 

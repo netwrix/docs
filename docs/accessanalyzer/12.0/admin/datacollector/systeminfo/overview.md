@@ -1,6 +1,6 @@
 ---
 title: "SystemInfo Data Collector"
-description: "SystemInfo Data Collector"
+description: "Learn how the Access Analyzer SystemInfo Data Collector extracts system information by category, including its protocols, ports, permissions, and wizard pages."
 sidebar_position: 370
 ---
 

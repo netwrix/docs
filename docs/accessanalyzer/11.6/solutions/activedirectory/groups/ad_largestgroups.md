@@ -1,6 +1,6 @@
 ---
 title: "AD_LargestGroups Job"
-description: "AD_LargestGroups Job"
+description: "Use the AD_LargestGroups Job in Access Analyzer to find groups with large effective member counts and review them in the Largest Groups report."
 sidebar_position: 70
 ---
 

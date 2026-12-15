@@ -1,6 +1,6 @@
 ---
 title: "Select Access Window"
-description: "Select Access Window"
+description: "Learn how owners in the Access Information Center can approve a pending access request with a different access level and set or remove an expiration date."
 sidebar_position: 20
 ---
 

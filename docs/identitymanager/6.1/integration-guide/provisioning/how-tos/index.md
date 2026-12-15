@@ -1,6 +1,6 @@
 ---
 title: "How-Tos"
-description: "How-Tos"
+description: "Follow step-by-step Identity Manager provisioning guides, including how to configure the ArgumentsExpression attribute to compute provisioning arguments."
 sidebar_position: 20
 ---
 

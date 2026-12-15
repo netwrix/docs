@@ -1,6 +1,6 @@
 ---
 title: "Kill Local Admin Rights (Run applications with Least Privilege)"
-description: "Kill Local Admin Rights (Run applications with Least Privilege)"
+description: "Watch a video on using Netwrix PolicyPak Least Privilege Manager to remove local admin rights and elevate applications only as needed on Windows machines."
 sidebar_position: 10
 ---
 # Kill Local Admin Rights (Run applications with Least Privilege)

@@ -1,6 +1,6 @@
 ---
 title: "New Investigation Page"
-description: "New Investigation Page"
+description: "Run a Threat Manager investigation query with filters and a timeframe, export the report, and save the investigation to run it again later."
 sidebar_position: 30
 ---
 

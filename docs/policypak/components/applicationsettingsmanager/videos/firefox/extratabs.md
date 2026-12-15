@@ -1,6 +1,6 @@
 ---
 title: "Remove Firefox's Extra Tabs at First Launch"
-description: "Remove Firefox's Extra Tabs at First Launch"
+description: "Learn how Netwrix PolicyPak removes the extra tabs Firefox shows at first launch on Windows 7 and Windows 10, and locks the homepage setting."
 sidebar_position: 60
 ---
 # Remove Firefox's Extra Tabs at First Launch

@@ -1,6 +1,6 @@
 ---
 title: "Selected Resources Window"
-description: "Selected Resources Window"
+description: "View each resource and its reviewer in Access Information Center, and remove resources from a review while creating it."
 sidebar_position: 30
 ---
 

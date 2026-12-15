@@ -1,6 +1,6 @@
 ---
 title: "ADPermissions: Category"
-description: "ADPermissions: Category"
+description: "Choose what the Access Analyzer ADPermissions Data Collector retrieves: Active Directory permissions, audits, or removal of tables and views from SQL server."
 sidebar_position: 20
 ---
 

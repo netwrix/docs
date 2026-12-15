@@ -1,6 +1,6 @@
 ---
 title: "Databases Solution"
-description: "Databases Solution"
+description: "Learn the Netwrix Enterprise Auditor requirements for database scans, including RAM, CPU, and disk space for the Console server and SQL Server."
 sidebar_position: 50
 ---
 

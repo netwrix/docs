@@ -1,6 +1,6 @@
 ---
 title: "Agent Properties Window"
-description: "Agent Properties Window"
+description: "Open an agent's Properties window in Activity Monitor with the Edit button on the Agents tab, and see which tabs are available for each agent type."
 sidebar_position: 50
 ---
 

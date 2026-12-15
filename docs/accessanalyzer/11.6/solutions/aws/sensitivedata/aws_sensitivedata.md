@@ -1,6 +1,6 @@
 ---
 title: "AWS_SensitiveData Job"
-description: "AWS_SensitiveData Job"
+description: "Learn how the Access Analyzer AWS_SensitiveData job finds sensitive data in AWS S3 buckets and objects, and review its analysis tasks and reports."
 sidebar_position: 10
 ---
 

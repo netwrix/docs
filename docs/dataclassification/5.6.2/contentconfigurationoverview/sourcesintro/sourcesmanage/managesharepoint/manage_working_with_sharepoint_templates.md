@@ -1,6 +1,6 @@
 ---
 title: "Working with SharePoint templates"
-description: "Working with SharePoint templates"
+description: "Learn how to create SharePoint templates in Netwrix Data Classification to copy one source's tagging configuration to other sources and automate provisioning."
 sidebar_position: 70
 ---
 

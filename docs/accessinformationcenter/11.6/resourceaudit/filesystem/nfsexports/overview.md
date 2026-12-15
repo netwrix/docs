@@ -1,6 +1,6 @@
 ---
 title: "NFS Exports Reports"
-description: "NFS Exports Reports"
+description: "See which reports Access Information Center offers for NFS exports, including Scan Summary, Activity Details, Permissions, and Sensitive Content reports."
 sidebar_position: 80
 ---
 

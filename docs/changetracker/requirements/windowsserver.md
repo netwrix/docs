@@ -1,6 +1,6 @@
 ---
 title: "Hub Installation for Windows"
-description: "Hub Installation for Windows"
+description: "Review the hardware and software requirements for installing the Netwrix Change Tracker hub on Windows, including CPU, RAM, disk, MongoDB, IIS, and Redis."
 sidebar_position: 30
 ---
 

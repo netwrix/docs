@@ -1,6 +1,6 @@
 ---
 title: "TextSearch Data Collector"
-description: "TextSearch Data Collector"
+description: "Learn how the TextSearch Data Collector searches text based log files in Enterprise Auditor, including its protocols, ports, permissions, and wizard pages."
 sidebar_position: 370
 ---
 

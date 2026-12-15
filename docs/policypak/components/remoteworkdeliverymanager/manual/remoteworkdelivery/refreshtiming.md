@@ -1,6 +1,6 @@
 ---
 title: "Understanding Refresh Timing"
-description: "Understanding Refresh Timing"
+description: "Learn when PolicyPak Remote Work Delivery Manager will reprocess and redownload files using the Group Policy method or PolicyPak Cloud."
 sidebar_position: 30
 ---
 

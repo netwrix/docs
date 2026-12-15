@@ -1,6 +1,6 @@
 ---
 title: "Policy Interface"
-description: "Policy Interface"
+description: "Use the Privilege Secure Policy interface to create access policies, investigate activity sessions, and manage users, groups, resources, and credentials."
 sidebar_position: 50
 ---
 

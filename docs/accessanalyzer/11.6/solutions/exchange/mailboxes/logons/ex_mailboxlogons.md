@@ -1,6 +1,6 @@
 ---
 title: "EX_MailboxLogons Job"
-description: "EX_MailboxLogons Job"
+description: "Learn how the EX_MailboxLogons Job in Access Analyzer reports mailbox logon activity in Exchange, with analysis tasks and non-owner logon reports."
 sidebar_position: 20
 ---
 

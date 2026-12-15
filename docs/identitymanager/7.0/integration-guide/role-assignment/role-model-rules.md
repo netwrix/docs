@@ -1,6 +1,6 @@
 ---
 title: "Assignment Policy"
-description: "Assignment Policy"
+description: "Learn how the Identity Manager assignment policy works, including the role model, dimensions, and contexts, and how to write single roles and assignment rules."
 sidebar_position: 30
 ---
 

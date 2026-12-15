@@ -1,6 +1,6 @@
 ---
 title: "AccessControlPermission"
-description: "AccessControlPermission"
+description: "Learn how Usercube access permissions use a filesystem-like structure with inheritance, and see the Identifier and BlockInheritance properties."
 sidebar_position: 10
 ---
 

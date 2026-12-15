@@ -1,6 +1,6 @@
 ---
 title: "Nasuni"
-description: "Nasuni"
+description: "Learn how to add a Nasuni host to Activity Monitor, from choosing an agent and entering API key details to selecting operations and a log file or Syslog output."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Manual Agent Deployment"
-description: "Manual Agent Deployment"
+description: "Install the Netwrix Threat Prevention Agent manually with the Windows Agent Setup wizard, using an enrollment secret and choosing event sources."
 sidebar_position: 10
 ---
 

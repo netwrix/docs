@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Preferences: Registry Items (Consolidate GPOs and also deploy them via PP Cloud and your MDM service)"
-description: "PolicyPak Preferences: Registry Items (Consolidate GPOs and also deploy them via PP Cloud and your MDM service)"
+description: "Learn how PolicyPak Preferences consolidates your existing GPPrefs Registry Items and deploys them through PP Cloud and your MDM service."
 sidebar_position: 30
 ---
 # PolicyPak Preferences: Registry Items (Consolidate GPOs and also deploy them via PP Cloud and your MDM service)

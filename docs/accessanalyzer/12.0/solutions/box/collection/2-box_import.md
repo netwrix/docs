@@ -1,6 +1,6 @@
 ---
 title: "2-Box_Import Job"
-description: "2-Box_Import Job"
+description: "Learn how the 2-Box_Import Job imports data from the Box access and activity scans into the Access Analyzer database for reporting on Box access rights."
 sidebar_position: 10
 ---
 

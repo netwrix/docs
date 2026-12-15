@@ -1,6 +1,6 @@
 ---
 title: "Connections"
-description: "Connections"
+description: "Learn how Identity Manager connections are configured, how connection tables and schema refresh work, and how secured options are handled for connectors."
 sidebar_position: 10
 ---
 

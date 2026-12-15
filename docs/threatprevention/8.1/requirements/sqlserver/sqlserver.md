@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Requirements"
-description: "SQL Server Requirements"
+description: "Review Threat Prevention SQL Server requirements, including supported versions, RAM, CPU, and disk sizing, recovery model, and database permissions."
 sidebar_position: 20
 ---
 

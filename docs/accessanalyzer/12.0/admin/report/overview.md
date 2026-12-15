@@ -1,6 +1,6 @@
 ---
 title: "Reporting"
-description: "Reporting"
+description: "Learn how Access Analyzer reports on collected data as tables, views, graphs, and emails, and how to configure and view generated reports."
 sidebar_position: 110
 ---
 
@@ -25,5 +25,5 @@ to be downloaded as a CSV file, or sent as an email in various forms. See the
 
 The global settings configured under the Settings node are inherited down through the Jobs tree to
 the job unless inheritance is broken in a job group’s Settings node, a job’s Properties window, or
-in the Report Configuration Wizard. See the [Reporting](/docs/accessanalyzer/12.0/admin/settings/reporting.md) topic for
+in the Report Configuration Wizard. See the [Reporting](/docs/accessanalyzer/12.0/configuration/reporting.md) topic for
 additional information.

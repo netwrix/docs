@@ -1,6 +1,6 @@
 ---
 title: "Computer Auditing"
-description: "Computer Auditing"
+description: "Plan the data collection account for a Computer source in 1Secure, including the required policies, Read permissions, and gMSA support."
 sidebar_position: 60
 ---
 

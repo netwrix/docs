@@ -1,6 +1,6 @@
 ---
 title: "8.S3 Sensitive Data Job Group"
-description: "8.S3 Sensitive Data Job Group"
+description: "Learn how the Access Analyzer 8.S3 job group reports on AWS S3 buckets and objects containing sensitive data, and on the permissions assigned to them."
 sidebar_position: 100
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "I am configuring the values for some settings for an application. Many of these settings involve checkmarks which are unchecked by default. How can I tell if an unchecked checkbox is being delivered or not?"
-description: "I am configuring the values for some settings for an application. Many of these settings involve checkmarks which are unchecked by default. How can I tell if an unchecked checkbox is being delivered or not?"
+description: "Learn how Netwrix PolicyPak underlines a setting to show it will deliver the configured value, even for checkboxes unchecked by default."
 sidebar_position: 110
 ---
 

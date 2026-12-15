@@ -1,6 +1,6 @@
 ---
 title: "LDAP Bind Monitoring"
-description: "LDAP Bind Monitoring Event Type"
+description: "Learn how the Threat Prevention LDAP Bind Monitoring event type captures LDAP connections and how to set its filters for protocol, domains, servers, and hosts."
 sidebar_position: 180
 ---
 

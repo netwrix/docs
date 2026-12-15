@@ -1,6 +1,6 @@
 ---
 title: "Notification: Select Table"
-description: "Notification: Select Table"
+description: "Select the table that triggers a notification in Enterprise Auditor, choosing to show all tables, all SA tables, or only job tables."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Exchange2K: Summary"
-description: "Exchange2K: Summary"
+description: "Review the summary of a configured query in the Access Analyzer Exchange 2K+ Data Collector Wizard, then click Finish to save changes or Cancel to close."
 sidebar_position: 60
 ---
 

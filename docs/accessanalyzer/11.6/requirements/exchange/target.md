@@ -1,6 +1,6 @@
 ---
 title: "Target Exchange Servers Requirements, Permissions, and Ports"
-description: "Target Exchange Servers Requirements, Permissions, and Ports"
+description: "Review the Exchange Server versions, permissions, and firewall ports that Access Analyzer needs to scan target Exchange servers with each data collector."
 sidebar_position: 20
 ---
 

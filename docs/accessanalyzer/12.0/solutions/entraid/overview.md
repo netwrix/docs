@@ -1,6 +1,6 @@
 ---
 title: "Entra ID Solution"
-description: "Entra ID Solution"
+description: "Use the Access Analyzer Entra ID Solution audit jobs and reports to find administrative and security concerns with Microsoft Entra ID users and groups."
 sidebar_position: 110
 ---
 
@@ -17,7 +17,7 @@ Microsoft Entra ID users and groups, including syncing with on-premises Active D
 
 **Requirements, Permissions, and Ports**
 
-See the [Microsoft Entra ID Tenant Target Requirements](/docs/accessanalyzer/12.0/requirements/entraid/entraid/overview.md) topic
+See the [Microsoft Entra ID Tenant Target Requirements](/docs/accessanalyzer/12.0/solutions/entraid/requirements/entraid/overview.md) topic
 for additional information.
 
 **Location**

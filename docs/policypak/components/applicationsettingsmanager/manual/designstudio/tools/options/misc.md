@@ -1,6 +1,6 @@
 ---
 title: "Misc Tab"
-description: "Misc Tab"
+description: "Change the PolicyPak DesignStudio Misc tab setting that stops it running more than one copy at a time, useful when copying and pasting between projects."
 sidebar_position: 50
 ---
 

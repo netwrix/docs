@@ -1,6 +1,6 @@
 ---
 title: "Is there a particular naming scheme I need to use when compiling my Paks within Design Studio?"
-description: "Is there a particular naming scheme I need to use when compiling my Paks within Design Studio?"
+description: "Learn the naming rule for compiled Netwrix PolicyPak Paks: names must begin with pp, and removing pp- from the name hides the pak in the MMC."
 sidebar_position: 220
 ---
 

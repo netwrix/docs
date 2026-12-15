@@ -1,6 +1,6 @@
 ---
 title: "Clear/Set SID History"
-description: "Clear/Set SID History"
+description: "Use the Access Analyzer Active Directory action to overwrite, append to, or clear the SID history for targeted objects, using fields from a source table."
 sidebar_position: 10
 ---
 

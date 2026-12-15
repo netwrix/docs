@@ -1,6 +1,6 @@
 ---
 title: "Grouping Data"
-description: "Grouping Data"
+description: "Learn how to use the Group by field in Access Analyzer interactive grid reports to group data by category, and why grouping disables the Filter icon."
 sidebar_position: 10
 ---
 

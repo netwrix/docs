@@ -1,6 +1,6 @@
 ---
 title: "Access Certification"
-description: "Access Certification"
+description: "Configure Usercube access certification campaigns, including reviewer profiles, scope of responsibility, and automatic or forwarded assignments."
 sidebar_position: 20
 ---
 

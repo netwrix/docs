@@ -1,6 +1,6 @@
 ---
 title: "Setting up the PolicyPak Policy"
-description: "Setting up the PolicyPak Policy"
+description: "Set up a PolicyPak credential based policy for Netwrix Privilege Secure: enter the domain and user name, choose Action and Options, and match the server policy."
 sidebar_position: 10
 ---
 

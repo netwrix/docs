@@ -1,6 +1,6 @@
 ---
 title: "PolicyPakStart Screen and PolicyPak Scripts: Specify exact Start Menu experience one time"
-description: "PolicyPakStart Screen and PolicyPak Scripts: Specify exact Start Menu experience one time"
+description: "Use PolicyPak Start Screen and PolicyPak Scripts to dictate the Start Layout one time and let users do whatever they want with the Start Menu."
 sidebar_position: 10
 ---
 # PolicyPakStart Screen and PolicyPak Scripts: Specify exact Start Menu experience one time

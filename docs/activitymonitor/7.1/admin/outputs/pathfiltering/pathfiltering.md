@@ -1,6 +1,6 @@
 ---
 title: "Path Filtering Tab"
-description: "Path Filtering Tab"
+description: "Include or exclude file paths in an Activity Monitor output, reorder path filters, and test whether a path is included or excluded."
 sidebar_position: 70
 ---
 

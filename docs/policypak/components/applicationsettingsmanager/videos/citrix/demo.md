@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak on Citrix: You Gotta Try This"
-description: "PolicyPak on Citrix: You Gotta Try This"
+description: "Watch a Netwrix PolicyPak demo on Citrix covering Application Settings Manager for Firefox and Java, plus Java Rules Manager to map websites to Java versions."
 sidebar_position: 30
 ---
 # PolicyPak on Citrix: You Gotta Try This

@@ -1,6 +1,6 @@
 ---
 title: "LDIF"
-description: "LDIF"
+description: "See how the Usercube LDIF package exports entries from an LDIF file, including its identifier, export DLL, and incremental mode setting."
 sidebar_position: 160
 ---
 

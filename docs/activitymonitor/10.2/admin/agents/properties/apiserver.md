@@ -1,6 +1,6 @@
 ---
 title: "API Server Tab"
-description: "API Server Tab"
+description: "Enable API access, set the port, register applications, and limit remote hosts with an IP whitelist on Netwrix Activity Monitor agents."
 sidebar_position: 40
 ---
 

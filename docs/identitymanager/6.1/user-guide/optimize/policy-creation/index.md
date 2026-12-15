@@ -1,6 +1,6 @@
 ---
 title: "Create a Policy"
-description: "Create a Policy"
+description: "Define a policy in Usercube to organize roles and assignment rules for identities, and set provisioning, simulation, and dimensions."
 sidebar_position: 40
 ---
 

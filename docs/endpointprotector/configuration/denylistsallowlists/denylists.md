@@ -1,6 +1,6 @@
 ---
 title: "Denylists"
-description: "Denylists"
+description: "Add Endpoint Protector denylists for custom content, file names, file locations, scan locations, and regex in policies."
 sidebar_position: 10
 ---
 

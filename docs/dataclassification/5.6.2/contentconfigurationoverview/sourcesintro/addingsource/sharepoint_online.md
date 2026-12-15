@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online"
-description: "SharePoint Online"
+description: "Learn how to add SharePoint Online as a source in Netwrix Data Classification, including credentials, match rules, templates, and detection of OneDrive sites."
 sidebar_position: 100
 ---
 

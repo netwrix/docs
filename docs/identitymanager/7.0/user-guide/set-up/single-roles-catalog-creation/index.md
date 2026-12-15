@@ -1,6 +1,6 @@
 ---
 title: "Create Roles in the Role Catalog"
-description: "Create Roles in the Role Catalog"
+description: "Learn how to create single roles in the Identity Manager role catalog, organize them into categories, and use naming rules to create roles in bulk."
 sidebar_position: 100
 ---
 

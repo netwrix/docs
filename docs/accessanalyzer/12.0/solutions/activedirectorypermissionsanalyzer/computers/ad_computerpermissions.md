@@ -1,6 +1,6 @@
 ---
 title: "AD_ComputerPermissions Job"
-description: "AD_ComputerPermissions Job"
+description: "Use the Access Analyzer AD_ComputerPermissions job to report on Active Directory permissions and ownership of computer objects, including non-standard owners."
 sidebar_position: 10
 ---
 

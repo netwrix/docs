@@ -1,6 +1,6 @@
 ---
 title: "Exchange Lockdown"
-description: "Exchange Lockdown Event Type"
+description: "Configure the Threat Prevention Exchange Lockdown event type to block Exchange changes using event, mailbox object, trustee, and perpetrator filters."
 sidebar_position: 100
 ---
 

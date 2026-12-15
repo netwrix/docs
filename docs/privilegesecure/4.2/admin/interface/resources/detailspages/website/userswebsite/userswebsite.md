@@ -1,6 +1,6 @@
 ---
 title: "Users Tab for Website"
-description: "Users Tab for Website"
+description: "Add, edit, search, and delete manually managed user accounts on a website resource in Privilege Secure, and learn what the Users tab columns show."
 sidebar_position: 20
 ---
 

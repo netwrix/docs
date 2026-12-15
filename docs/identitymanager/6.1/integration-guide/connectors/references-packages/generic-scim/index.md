@@ -1,6 +1,6 @@
 ---
 title: "Generic SCIM"
-description: "Generic SCIM"
+description: "Learn how the Usercube SCIM package manages entities in a SCIM compatible application, with its identifier, export DLL, fulfill DLL, and incremental mode."
 sidebar_position: 110
 ---
 

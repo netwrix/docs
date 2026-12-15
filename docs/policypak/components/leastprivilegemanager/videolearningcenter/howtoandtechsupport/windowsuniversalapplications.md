@@ -1,6 +1,6 @@
 ---
 title: "Manage, block and allow Windows Universal (UWP) applications"
-description: "Manage, block and allow Windows Universal (UWP) applications"
+description: "Learn how Netwrix PolicyPak Least Privilege Manager blocks the Microsoft Store and UWP apps, then allows specific apps or whole publishers like Adobe."
 sidebar_position: 30
 ---
 # Manage, block and allow Windows Universal (UWP) applications

@@ -1,6 +1,6 @@
 ---
 title: "Language Support"
-description: "Language Support"
+description: "Learn how Netwrix Data Classification indexes and classifies documents in any language through Unicode support, including Chinese, Greek, Japanese, and Russian."
 sidebar_position: 5
 ---
 

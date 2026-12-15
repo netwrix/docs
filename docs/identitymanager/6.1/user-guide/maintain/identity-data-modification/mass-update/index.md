@@ -1,6 +1,6 @@
 ---
 title: "Update Identities in Bulk"
-description: "Update Identities in Bulk"
+description: "Learn how to mass update identity data in Usercube by uploading an Excel template in complete or incremental mode and verifying the result."
 sidebar_position: 30
 ---
 

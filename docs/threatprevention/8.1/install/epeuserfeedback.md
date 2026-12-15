@@ -1,6 +1,6 @@
 ---
 title: "EPE User Feedback Module"
-description: "EPE User Feedback Module"
+description: "Learn how to install the optional EPE User Feedback module in Threat Prevention, deploy the Credential Provider, and edit the login screen password text."
 sidebar_position: 60
 ---
 

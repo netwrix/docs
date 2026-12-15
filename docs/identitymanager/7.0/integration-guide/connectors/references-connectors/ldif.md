@@ -1,6 +1,6 @@
 ---
 title: "LDIF"
-description: "LDIF"
+description: "Learn how the Identity Manager LDIF connector exports entries from an LDIF file to a CSV file, and how to set the file path, filter, and attributes."
 sidebar_position: 130
 ---
 

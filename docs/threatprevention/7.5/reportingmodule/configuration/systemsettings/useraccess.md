@@ -1,6 +1,6 @@
 ---
 title: "User Access"
-description: "User Access Page"
+description: "Assign console roles to users and groups in Threat Prevention, set authentication types, and configure the login page and token expiration time."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "FS_EmptyResources Job"
-description: "FS_EmptyResources Job"
+description: "Learn how the Access Analyzer FS_EmptyResources job reports on empty folders and empty shares on targeted file servers, with its analysis tasks and reports."
 sidebar_position: 10
 ---
 

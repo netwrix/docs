@@ -1,6 +1,6 @@
 ---
 title: "4-SPSEEK_BulkImport Job"
-description: "4-SPSEEK_BulkImport Job"
+description: "See how Access Analyzer imports Tier 2 SPDLP database information into SQL Server, with the Bulk Import query and the default analysis tasks."
 sidebar_position: 40
 ---
 

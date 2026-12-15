@@ -1,6 +1,6 @@
 ---
 title: "Layout Page"
-description: "Layout Page"
+description: "Select the number of rows and a layout tile for a report in Enterprise Auditor, and choose which widgets to keep in a smaller layout."
 sidebar_position: 40
 ---
 

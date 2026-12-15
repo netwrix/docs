@@ -1,6 +1,6 @@
 ---
 title: "Activity Templates"
-description: "Activity Templates"
+description: "Learn about the activity templates in Usercube's workflow engine, including Action, Review, and Persist, and their default states and transitions."
 sidebar_position: 10
 ---
 

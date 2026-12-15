@@ -1,6 +1,6 @@
 ---
 title: "Unplugged"
-description: "Unplugged"
+description: "Learn how the Identity Manager Unplugged package manages an unplugged system with a completely custom data model, with package details and identifier."
 sidebar_position: 440
 ---
 

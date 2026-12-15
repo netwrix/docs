@@ -1,6 +1,6 @@
 ---
 title: "Session Logs Window"
-description: "Session Logs Window"
+description: "View Privilege Secure session log details, then search messages, filter by log level or requested date, and export the table as a CSV file."
 sidebar_position: 10
 ---
 

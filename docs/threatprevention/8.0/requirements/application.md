@@ -1,6 +1,6 @@
 ---
 title: "Application Server Requirements"
-description: "Application Server Requirements"
+description: "Check Threat Prevention application server requirements for Enterprise Manager: Windows Server versions, RAM, CPU, disk space, .NET, and permissions."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Password Complexity Page"
-description: "Password Complexity Page"
+description: "Create and configure Privilege Secure password complexity policies, including length, excluded characters, and included characters."
 sidebar_position: 30
 ---
 

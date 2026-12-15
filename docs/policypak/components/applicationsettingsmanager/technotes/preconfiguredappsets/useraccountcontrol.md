@@ -1,6 +1,6 @@
 ---
 title: "Java: How to disable User Account Control prompt for Java Auto Updater?"
-description: "Java: How to disable User Account Control prompt for Java Auto Updater?"
+description: "Stop users from seeing prompts when Java updates automatically by changing the Check for Updates Automatically option in the Java 7 and Java 8 PolicyPak PAKs."
 sidebar_position: 430
 ---
 

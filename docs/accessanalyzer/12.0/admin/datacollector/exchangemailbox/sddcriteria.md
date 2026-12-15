@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMailbox: SDD Criteria"
-description: "ExchangeMailbox: SDD Criteria"
+description: "Choose system and user criteria for sensitive data discovery in Access Analyzer, and store matches in the database to check for false positives."
 sidebar_position: 40
 ---
 
@@ -20,7 +20,7 @@ The table contains the following types of criteria:
 - User Criteria – Lists user-defined criteria
 - Edit – Click this button to access the Criteria Editor where user-defined criteria can be created
   or customized. See the
-  [Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitivedatadiscovery/criteriaeditor/overview.md) topic
+  [Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitive-data-discovery/criteriaeditor/overview.md) topic
   for additional information.
 - Store discovered sensitive data – Stores the potentially sensitive data that matches the selected
   criteria in the Access Analyzer database. Select this checkbox to store a copy of the criteria

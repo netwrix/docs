@@ -1,6 +1,6 @@
 ---
 title: "Password Scanner"
-description: "Password Scanner"
+description: "Configure the Password Policy Enforcer Password Scanner to find compromised, reused, and blank passwords, email users, force changes, and schedule scans."
 sidebar_position: 30
 ---
 
@@ -10,7 +10,7 @@ The Password Scanner identifies weak or unsafe passwords, including compromised,
 or empty ones. It can notify users via email and advise or force them to change their password. 
 You can schedule the check to run at any time to verify existing passwords against security rules.
 
-Password Policy Enforcer (PPE) enforces its [rules](./manage-policies/rules/rules.md) during 
+Password Policy Enforcer (PPE) enforces its [rules](../policies/rules/rules.md) during 
 password changes. This lets PPE block non-compliant passwords, but real-time checking doesn't protect 
 against three scenarios:
 
@@ -25,30 +25,30 @@ executing one or more actions when it finds weak or unsafe passwords (compromise
 or blank hashes).
 
 :::note
-You must configure [Notifications](./settings.md#notifications) before you can use the Password Scanner. 
+You must configure [Notifications](../configuration/settings.md#notifications) before you can use the Password Scanner. 
 If you don't want PPE to send notification emails while you are configuring and testing the scanner, then 
 temporarily configure PPE to **Save emails to a pickup folder** that your mail server doesn't monitor. 
 You can read the content of the emails in the pickup folder with a mail application or text editor.
 
 You must also download the Have I Been Pwned (HIBP) compromised password database before you can use the Password Scanner. The 
-[HIBP Updater](./hibpupdater.md) page explains how to configure and use the database downloader.
+[HIBP Updater](hibpupdater.md) page explains how to configure and use the database downloader.
 
-The Password Scanner only works with [domain policies](../installation/domain_and_local_policies.md).
+The Password Scanner only works with [domain policies](../configuration/domain_and_local_policies.md).
 :::
 
 The Password Scanner is disabled by default. To enable and configure it:
-1. Open the [PPE configuration console](./configconsole.md).
+1. Open the [PPE configuration console](../configuration/configconsole.md).
 2. Click the **Password Scanner** tile on the right.
 
 Click the **Compromised Passwords** tile on the Configuration Console dashboard. This feature is
-only available when you select **domain** with the [Connect To a Configuration](configconsole.md#connect-to-a-configuration)
+only available when you select **domain** with the [Connect To a Configuration](../configuration/configconsole.md#connect-to-a-configuration)
 configuration setting. The Password Scanner is disabled by default, and the schedule
 defaults to **None**.
 
 Click the **Password Scanner** toggle to enable/disable the feature.
 
 - **Compromised Passwords Base**. Enter the path to the database to use when checking for compromised
-  passwords. Netwrix recommends using the [HIBP Updater](./hibpupdater.md) to configure this database.
+  passwords. Netwrix recommends using the [HIBP Updater](hibpupdater.md) to configure this database.
   Click **Browse** to navigate to the folder. Default is **C:\HIBP\DB**, but you can alternatively link a database stored within a Distributed File System (DFS) 
   replication group (details <a href="https://docs.netwrix.com/docs/passwordpolicyenforcer/12_1/admin/hibpupdater#hash-file-replication">here</a>).
 - **Domain Controller (FQDN)**. Enter the fully qualified name of the domain controller that will run the password check or click **Browse** to select it.

@@ -1,6 +1,6 @@
 ---
 title: "MailSetting"
-description: " "
+description: "Set the MailSetting properties in Usercube, including Identifier, LanguageCode, and MailProperty for notification emails, with an example."
 sidebar_position: 6
 ---
 

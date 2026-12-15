@@ -1,6 +1,6 @@
 ---
 title: "Managing Windows 7 File Associations with Group Policy Preferences"
-description: "Managing Windows 7 File Associations with Group Policy Preferences"
+description: "Set Windows 7 file associations with Group Policy Preferences, and see how PolicyPak File Associations Manager fills the Windows 8.1 gap."
 sidebar_position: 10
 ---
 

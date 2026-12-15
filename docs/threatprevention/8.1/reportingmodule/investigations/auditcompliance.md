@@ -1,6 +1,6 @@
 ---
 title: "Audit and Compliance"
-description: "Audit and Compliance Page"
+description: "Find the built-in Threat Prevention investigations for AD changes, AD logins, LDAP searches, and privileged account activity, and the filters each applies."
 sidebar_position: 50
 ---
 

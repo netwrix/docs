@@ -1,6 +1,6 @@
 ---
 title: "File System Action: Environment"
-description: "File System Action: Environment"
+description: "Select and connect to a sample host on the Access Analyzer File System Action Environment page to load remote environment variables for building file paths."
 sidebar_position: 40
 ---
 

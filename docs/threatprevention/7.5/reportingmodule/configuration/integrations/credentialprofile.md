@@ -1,6 +1,6 @@
 ---
 title: "Credential Profile"
-description: "Credential Profile Page"
+description: "Add, view, edit, and delete Credential Profiles for SQL and Windows accounts in the Netwrix Threat Manager Reporting Module."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "System Alerting Window"
-description: "System Alerting Window"
+description: "Configure Netwrix Threat Prevention alerts for email, Windows Event Log, and SIEM, covering Security, Operations, Configuration, Analytics, and Policies types."
 sidebar_position: 100
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Update Account Passwords"
-description: "Update Account Passwords"
+description: "Learn how to update the SQL Server, Recovery, and Domain Controller Backup service account passwords in Identity Recovery when security policies require resets."
 sidebar_position: 10
 ---
 

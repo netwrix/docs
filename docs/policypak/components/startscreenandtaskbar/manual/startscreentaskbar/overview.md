@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting"
-description: "Troubleshooting"
+description: "Troubleshoot Netwrix PolicyPak Start Screen & Taskbar Manager with tips on first-time setup, Group Policy updates, and when policies take effect at logon."
 sidebar_position: 70
 ---
 

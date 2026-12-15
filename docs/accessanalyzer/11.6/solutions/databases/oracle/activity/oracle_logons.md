@@ -1,6 +1,6 @@
 ---
 title: "Oracle_Logons Job"
-description: "Oracle_Logons Job"
+description: "Review failed and successful Oracle logins across targeted database servers with the Access Analyzer Oracle_Logons Job and its Logon Summary report."
 sidebar_position: 20
 ---
 

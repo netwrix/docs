@@ -1,6 +1,6 @@
 ---
 title: "Standard Reference Tables & Views for the FSAA Data Collector"
-description: "Standard Reference Tables & Views for the FSAA Data Collector"
+description: "Look up Access Analyzer FSAA Data Collector standard reference tables, including structure, trustee, and folder content tables, and their views."
 sidebar_position: 10
 ---
 

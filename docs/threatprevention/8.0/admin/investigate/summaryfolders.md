@@ -1,6 +1,6 @@
 ---
 title: "Summary Folders"
-description: "Summary Folders"
+description: "Use the EPE Summary and LDAP Summary folders in Threat Prevention to view consolidated event reports, set a date range, and export to Excel, PDF, or CSV."
 sidebar_position: 20
 ---
 

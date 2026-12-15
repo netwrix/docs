@@ -1,6 +1,6 @@
 ---
 title: "Select Computer Window"
-description: "Select Computer Window"
+description: "Use the Netwrix Threat Prevention Select Computer window to browse or search for computers and add them to the Hosts (from) or Hosts (to) filter."
 sidebar_position: 100
 ---
 

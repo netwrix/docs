@@ -1,6 +1,6 @@
 ---
 title: "First Launch"
-description: "First Launch"
+description: "Launch the Recovery Console and log in to Recovery for Active Directory for the first time using the Administrator Role credentials set during installation."
 sidebar_position: 30
 ---
 

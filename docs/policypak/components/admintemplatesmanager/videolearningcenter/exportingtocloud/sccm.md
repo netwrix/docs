@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Exporter and SCCM: Deploy real GPOs via SCCM"
-description: "PolicyPak Exporter and SCCM: Deploy real GPOs via SCCM"
+description: "Learn how to wrap exported group policy settings into an MSI with PolicyPak Exporter and deploy it using SCCM like any other application."
 sidebar_position: 40
 ---
 # PolicyPak Exporter and SCCM: Deploy real GPOs via SCCM

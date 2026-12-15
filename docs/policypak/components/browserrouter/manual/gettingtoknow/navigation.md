@@ -1,6 +1,6 @@
 ---
 title: "Getting to Know Browser Router"
-description: "Getting to Know Browser Router"
+description: "Create PolicyPak Browser Router collections and policies that route requests to Internet Explorer, Firefox, or Edge, with a default browser."
 sidebar_position: 10
 ---
 

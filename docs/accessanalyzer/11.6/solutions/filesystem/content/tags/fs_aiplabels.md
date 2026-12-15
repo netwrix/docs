@@ -1,6 +1,6 @@
 ---
 title: "FS_AIPLabels Job"
-description: "FS_AIPLabels Job"
+description: "Learn how the Access Analyzer FS_AIPLabels job reports on resources classified by Azure Information Protection labels on targeted file servers."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Advantages of Using Scripts & Triggers Manager"
-description: "Advantages of Using Scripts & Triggers Manager"
+description: "See how PolicyPak Scripts & Triggers Manager lets you deploy scripts with Group Policy, PolicyPak Cloud, or an MDM solution, using Item-Level Targeting."
 sidebar_position: 20
 ---
 

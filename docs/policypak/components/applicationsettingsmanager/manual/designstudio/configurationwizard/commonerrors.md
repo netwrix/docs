@@ -1,6 +1,6 @@
 ---
 title: "Common Errors When Using the Wizard"
-description: "Common Errors When Using the Wizard"
+description: "Learn how to fix common PolicyPak Configuration Wizard errors, including two items selected, unexpected changes, and multiple values controlling one element."
 sidebar_position: 40
 ---
 

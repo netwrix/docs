@@ -1,6 +1,6 @@
 ---
 title: "Identity Management"
-description: "Identity Management"
+description: "Learn how Usercube creates an identity repository, keeps it up-to-date with identities' lifecycles, and handles synchronization and provisioning."
 sidebar_position: 10
 ---
 

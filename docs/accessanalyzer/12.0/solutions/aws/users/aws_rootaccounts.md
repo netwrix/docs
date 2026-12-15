@@ -1,6 +1,6 @@
 ---
 title: "AWS_RootAccounts Job"
-description: "AWS_RootAccounts Job"
+description: "Learn how the AWS_RootAccounts job in Access Analyzer provides details on AWS root accounts and how they conform to recommended security practices."
 sidebar_position: 30
 ---
 

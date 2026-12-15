@@ -1,6 +1,6 @@
 ---
 title: "FS_ShareAudit Job"
-description: "FS_ShareAudit Job"
+description: "Use Access Analyzer to report on targeted file server shares, covering direct permissions, effective access, and broken inheritance."
 sidebar_position: 10
 ---
 

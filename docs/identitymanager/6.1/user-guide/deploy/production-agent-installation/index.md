@@ -1,6 +1,6 @@
 ---
 title: "Install the Production Agent"
-description: "Install the Production Agent"
+description: "Install a production agent for Usercube separate from the server: set up the working directory, configure IIS, set permissions, and verify the install."
 sidebar_position: 20
 ---
 

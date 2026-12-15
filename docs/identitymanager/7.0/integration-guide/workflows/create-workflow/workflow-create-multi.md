@@ -1,6 +1,6 @@
 ---
 title: "For Resource Creation (Multi Records)"
-description: "For Resource Creation (Multi Records)"
+description: "Create a workflow in Identity Manager that adds a new resource with several records, including forms, permissions, menu items, and homonym detection."
 sidebar_position: 20
 ---
 

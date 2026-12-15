@@ -1,6 +1,6 @@
 ---
 title: "How-Tos"
-description: "How-Tos"
+description: "Follow step-by-step procedures to manage Usercube logs, including how to send them to a log management system using the logging configuration."
 sidebar_position: 10
 ---
 

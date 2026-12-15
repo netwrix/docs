@@ -1,6 +1,6 @@
 ---
 title: "Message Template Window"
-description: "Message Template Window"
+description: "Choose a preconfigured Syslog message template or build a custom one with macro variables in Activity Monitor, for monitored domains and hosts."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and Invincea Integration Demo"
-description: "PolicyPak and Invincea Integration Demo"
+description: "Watch a demo of Netwrix PolicyPak managing and locking down Internet Explorer, Firefox, Chrome, and Acrobat Reader settings in the Invincea sandboxed browser."
 sidebar_position: 30
 ---
 # PolicyPak and Invincea Integration Demo

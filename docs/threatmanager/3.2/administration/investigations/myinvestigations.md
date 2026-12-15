@@ -1,6 +1,6 @@
 ---
 title: "My Investigations Page"
-description: "My Investigations Page"
+description: "Use the My Investigations page in Threat Manager to view saved investigations, check Threat and Favorite status, and run, modify, subscribe to, or export them."
 sidebar_position: 70
 ---
 

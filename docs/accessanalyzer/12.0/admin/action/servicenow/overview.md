@@ -1,6 +1,6 @@
 ---
 title: "ServiceNow Action Module"
-description: "ServiceNow Action Module"
+description: "Connect Access Analyzer to ServiceNow and use the ServiceNow Action Module to create incidents from collected data, with dependencies and permissions."
 sidebar_position: 90
 ---
 

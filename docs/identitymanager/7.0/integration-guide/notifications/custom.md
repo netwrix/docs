@@ -1,6 +1,6 @@
 ---
 title: "Custom Notifications"
-description: "Custom Notifications"
+description: "Configure custom notifications in Identity Manager, sent after a workflow activity or on a regular schedule through the Send Notifications Task in a job."
 sidebar_position: 20
 ---
 

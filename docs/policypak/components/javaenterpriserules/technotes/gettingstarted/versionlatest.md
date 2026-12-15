@@ -1,6 +1,6 @@
 ---
 title: "Why is the latest Java version installed being used instead of the version specified by Java Rules Manager?"
-description: "Why is the latest Java version installed being used instead of the version specified by Java Rules Manager?"
+description: "Fix a Netwrix PolicyPak Java Rules Manager rule that is ignored by making its URL match the address URL in Internet Explorer, including case."
 sidebar_position: 70
 ---
 

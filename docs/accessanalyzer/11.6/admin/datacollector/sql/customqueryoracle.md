@@ -1,6 +1,6 @@
 ---
 title: "SQL: Custom Oracle Query"
-description: "SQL: Custom Oracle Query"
+description: "Configure the Custom Oracle Query page in the Access Analyzer SQL Data Collector wizard, including the Convert CDB to DBA option, SQL query, and row limit."
 sidebar_position: 80
 ---
 

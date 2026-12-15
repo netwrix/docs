@@ -1,6 +1,6 @@
 ---
 title: "1.Direct Permissions Job Group"
-description: "1.Direct Permissions Job Group"
+description: "Review how directly applied permissions are set in SharePoint with Access Analyzer, including domain users, empty groups, stale users, and unresolved SIDs."
 sidebar_position: 30
 ---
 

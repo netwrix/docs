@@ -1,6 +1,6 @@
 ---
 title: "How to silently install Firefox ESR, Chrome and WinZip 14.5 using PolicyPak Scripts Manager"
-description: "How to silently install Firefox ESR, Chrome and WinZip 14.5 using PolicyPak Scripts Manager"
+description: "Learn how to use PolicyPak Scripts Manager with PowerShell scripts in a GPO to silently install Firefox ESR, Chrome, and WinZip 14.5 on computers in an OU."
 sidebar_position: 30
 ---
 

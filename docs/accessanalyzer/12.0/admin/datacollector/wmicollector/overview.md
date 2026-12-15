@@ -1,6 +1,6 @@
 ---
 title: "WMICollector Data Collector"
-description: "WMICollector Data Collector"
+description: "See how WMICollector in Access Analyzer identifies WMI class and namespace data, plus its protocols, ports, and permissions."
 sidebar_position: 410
 ---
 

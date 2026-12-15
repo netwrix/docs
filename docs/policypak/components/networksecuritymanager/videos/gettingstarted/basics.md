@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Network Security Manager - The Basics"
-description: "PolicyPak Network Security Manager - The Basics"
+description: "Watch a demo of Netwrix PolicyPak Network Security Manager and learn how to allow specific processes to talk with only specific network and IP devices."
 sidebar_position: 10
 ---
 

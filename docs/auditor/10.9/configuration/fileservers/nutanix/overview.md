@@ -52,7 +52,7 @@ operations in any of the following ways:
 
 - Automatically when creating a monitoring plan. For that, you should select the **Adjust audit
   settings automatically** option in the monitoring plan wizard. See the
-  [Settings for Data Collection](/docs/auditor/10.9/admin/monitoringplans/create.md#settings-for-data-collection)
+  [Settings for Data Collection](/docs/auditor/10.9/configuration/monitoring-plans/create.md#settings-for-data-collection)
   topic for additional information.
 - Manually, as described in the corresponding topics:
     - [Configure Partner Server](/docs/auditor/10.9/configuration/fileservers/nutanix/partnerserver.md)

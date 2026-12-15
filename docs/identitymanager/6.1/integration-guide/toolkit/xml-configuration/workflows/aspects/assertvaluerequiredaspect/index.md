@@ -1,6 +1,6 @@
 ---
 title: "AssertValueRequiredAspect"
-description: "AssertValueRequiredAspect"
+description: "Use AssertValueRequiredAspect in Identity Manager to check that a property has a non-null value, with an example, properties, and PointCut settings."
 sidebar_position: 30
 ---
 

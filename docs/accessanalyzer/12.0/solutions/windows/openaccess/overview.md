@@ -1,6 +1,6 @@
 ---
 title: "Open Access Job Group"
-description: "Open Access Job Group"
+description: "Learn how the Access Analyzer Open Access job group identifies open access in the audited environment and how its SG_OpenFolders job enumerates open folders."
 sidebar_position: 40
 ---
 

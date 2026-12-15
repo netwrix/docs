@@ -1,6 +1,6 @@
 ---
 title: "First and Last Character Rules"
-description: "First and Last Character Rules"
+description: "Configure Password Policy Enforcer First and Last Character rules to reject passwords that begin or end with unacceptable character sets."
 sidebar_position: 120
 ---
 

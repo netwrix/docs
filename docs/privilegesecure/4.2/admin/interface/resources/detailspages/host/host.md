@@ -1,6 +1,6 @@
 ---
 title: "Host Details Page"
-description: "Host Details Page"
+description: "Review host details in Netwrix Privilege Secure, such as OS version, active sessions, service account, ports, and thumbprint mismatch actions."
 sidebar_position: 10
 ---
 

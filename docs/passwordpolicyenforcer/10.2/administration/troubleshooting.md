@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting"
-description: "Troubleshooting"
+description: "Troubleshoot Password Policy Enforcer when policies are enforced for the wrong users, passwords are wrongly accepted or rejected, or no policy appears."
 sidebar_position: 150
 ---
 

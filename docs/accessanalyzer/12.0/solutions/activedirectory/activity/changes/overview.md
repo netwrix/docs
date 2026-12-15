@@ -1,6 +1,6 @@
 ---
 title: "Changes Job Group"
-description: "Changes Job Group"
+description: "Use the Access Analyzer Changes Job Group to audit changes made to Computer, Group, and User objects, including group membership changes."
 sidebar_position: 30
 ---
 

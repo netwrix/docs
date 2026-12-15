@@ -1,6 +1,6 @@
 ---
 title: "Authentication Page"
-description: "Authentication Page"
+description: "Manage MFA, OpenID Connect, and SAML authentication connectors in Privilege Secure, and set a connector as the default or exclusive login."
 sidebar_position: 40
 ---
 

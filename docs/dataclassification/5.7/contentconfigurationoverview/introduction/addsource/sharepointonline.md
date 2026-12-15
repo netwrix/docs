@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online"
-description: "SharePoint Online"
+description: "Configure the collector service in Netwrix Data Classification to detect SharePoint Online sites, set match rules, and choose a detection period."
 sidebar_position: 100
 ---
 

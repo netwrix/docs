@@ -1,6 +1,6 @@
 ---
 title: "Compilation"
-description: "Compilation"
+description: "Use the Compilation tab in PolicyPak to set your project's DLL name, save your work, and compile your AppSet to a standard location or the XML file location."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Risk"
-description: "Risk"
+description: "Learn how a risk is defined in Usercube, including its properties, exemption policy, risk level, risk type, and the rules and rule items that trigger it."
 sidebar_position: 140
 ---
 

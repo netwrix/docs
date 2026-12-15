@@ -1,6 +1,6 @@
 ---
 title: "Java: Using the Pre-configured AppSet for Java, how do I prevent \"Java has discovered application components that could indicate a security concern.\" Pop up?"
-description: "Java: Using the Pre-configured AppSet for Java, how do I prevent \"Java has discovered application components that could indicate a security concern.\" Pop up?"
+description: "Use the PolicyPak pre-configured Java AppSet to stop the Java pop-up about application components that could indicate a security concern."
 sidebar_position: 390
 ---
 

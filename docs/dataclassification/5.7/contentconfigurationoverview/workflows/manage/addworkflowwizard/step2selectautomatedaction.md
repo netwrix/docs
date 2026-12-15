@@ -1,6 +1,6 @@
 ---
 title: "Step 2. Select Action"
-description: "Step 2. Select Action"
+description: "Select an automated action for your content type, such as sending an email alert or updating document metadata, in Data Classification."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Request Entitlement Assignment"
-description: "Request Entitlement Assignment"
+description: "Learn how to view an identity's entitlements in Usercube and send a manual request to add, update, or remove an entitlement from the user directory."
 sidebar_position: 60
 ---
 

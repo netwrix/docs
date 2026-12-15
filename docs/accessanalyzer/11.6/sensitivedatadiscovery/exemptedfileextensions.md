@@ -1,6 +1,6 @@
 ---
 title: "Exempted File Extensions"
-description: "Exempted File Extensions"
+description: "See which file extensions, including .exe, .msi, .bat, .dll, and .iso, Access Analyzer always exempts from Sensitive Data Discovery scans."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Logon Trigger Tab"
-description: "Logon Trigger Tab"
+description: "Run the SQL script to let Activity Monitor get client IP addresses, then use Check Status to confirm the logon trigger is set up on the SQL server."
 sidebar_position: 70
 ---
 

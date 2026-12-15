@@ -1,6 +1,6 @@
 ---
 title: "Create a Resource Type"
-description: "Create a Resource Type"
+description: "Learn how to create a resource type in Identity Manager, from source and target entity types to approval workflow, provisioning, and correlation options."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Role Models"
-description: "Role Models"
+description: "See Identity Manager access control rules that generate permissions for role review, reconciliation, provisioning, and role administration."
 sidebar_position: 10
 ---
 

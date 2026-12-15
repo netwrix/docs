@@ -1,6 +1,6 @@
 ---
 title: "INIFile: Properties"
-description: "INIFile: Properties"
+description: "Use the Access Analyzer INIFile Properties page to collect all INI file contents or matching section and key names, or compare against a master file."
 sidebar_position: 20
 ---
 

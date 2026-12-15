@@ -1,6 +1,6 @@
 ---
 title: "Managing Java Rules"
-description: "Managing Java Rules"
+description: "Learn how PolicyPak Java Rules manages a Rich Internet Application (RIA) by location, by name when signed, or by signing certificate."
 sidebar_position: 10
 ---
 

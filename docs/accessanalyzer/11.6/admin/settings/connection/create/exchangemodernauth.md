@@ -1,6 +1,6 @@
 ---
 title: "Exchange Modern Authentication for User Credentials"
-description: "Exchange Modern Authentication for User Credentials"
+description: "Set the Organization, Email Address, AppID, and Certificate Thumbprint credentials for Exchange Online scans in Enterprise Auditor."
 sidebar_position: 110
 ---
 

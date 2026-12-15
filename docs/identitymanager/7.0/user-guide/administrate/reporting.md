@@ -1,6 +1,6 @@
 ---
 title: "Generate Reports"
-description: "Generate Reports"
+description: "Download predefined reports, add new ones through XML configuration, or create customized reports with the Query module or PowerBI in Identity Manager."
 sidebar_position: 10
 ---
 

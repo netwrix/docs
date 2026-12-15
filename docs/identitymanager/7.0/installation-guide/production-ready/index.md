@@ -1,6 +1,6 @@
 ---
 title: "Production-Ready Installation Guide"
-description: "Production-Ready Installation Guide"
+description: "Install Identity Manager for production with IIS and Windows authentication, including the planning decisions and the runtime and database archives to prepare."
 sidebar_position: 40
 ---
 

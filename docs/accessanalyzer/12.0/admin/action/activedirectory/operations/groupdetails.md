@@ -1,6 +1,6 @@
 ---
 title: "Group Details"
-description: "Group Details"
+description: "Edit group attributes in the Access Analyzer Active Directory Action Module Wizard, and add, remove, or import custom attributes from a domain."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "RSA Encryption"
-description: "RSA Encryption"
+description: "Learn how to protect sensitive Usercube settings with RSA encryption, using the value and file encryption tools and the appsettings.encrypted.json file."
 sidebar_position: 20
 ---
 

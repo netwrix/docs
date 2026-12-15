@@ -1,6 +1,6 @@
 ---
 title: "Selection Windows"
-description: "Selection Windows"
+description: "Learn how to select an Agent and use Browse Mode or Search Mode to pick Active Directory filter values in Threat Prevention event type filters."
 sidebar_position: 220
 ---
 

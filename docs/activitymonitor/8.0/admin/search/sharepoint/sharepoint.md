@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Search Query"
-description: "SharePoint Search Query"
+description: "Search SharePoint activity recorded to a File output in Activity Monitor, set query filters by category, and filter, sort, or export the results."
 sidebar_position: 60
 ---
 

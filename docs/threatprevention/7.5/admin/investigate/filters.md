@@ -1,6 +1,6 @@
 ---
 title: "Investigate Filters"
-description: "Investigate Filters"
+description: "Use the six Investigate filter categories in Threat Prevention to narrow recent events by policy, who, when, where, what, and other criteria."
 sidebar_position: 40
 ---
 

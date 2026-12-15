@@ -1,6 +1,6 @@
 ---
 title: "Instantiating Jobs into the Jobs Tree"
-description: "Instantiating Jobs into the Jobs Tree"
+description: "Learn how to add an external job or job group to the Access Analyzer Jobs tree by placing it in the Jobs directory and using Refresh Tree."
 sidebar_position: 30
 ---
 

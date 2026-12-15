@@ -1,6 +1,6 @@
 ---
 title: "AWS_StaleUsers Job"
-description: "AWS_StaleUsers Job"
+description: "Find AWS users who have not logged in or used an access key in over 60 days, and change the stale threshold, with the Access Analyzer AWS_StaleUsers job."
 sidebar_position: 40
 ---
 

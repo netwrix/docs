@@ -1,6 +1,6 @@
 ---
 title: "How can I make all files in a folder, or all files in all recursive folders Elevated, Blocked, or Allow & Log?"
-description: "How can I make all files in a folder, or all files in all recursive folders Elevated, Blocked, or Allow & Log?"
+description: "Learn two PolicyPak methods to Elevate, Block, or Allow & Log all files in a folder or in recursive folders, using the File or Folder target type."
 sidebar_position: 10
 ---
 

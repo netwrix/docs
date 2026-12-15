@@ -1,6 +1,6 @@
 ---
 title: "Start Pending Modules"
-description: "Start Pending Modules"
+description: "Learn how to exit the Start Pending Modules state in Threat Prevention by starting the Active Directory module on an Agent deployed using Safe Mode."
 sidebar_position: 30
 ---
 

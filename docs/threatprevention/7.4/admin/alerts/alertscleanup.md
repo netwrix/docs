@@ -1,6 +1,6 @@
 ---
 title: "Alerts Cleanup Window"
-description: "Alerts Cleanup Window"
+description: "Clear alert data in Threat Prevention by age or log level, save deleted alerts to a CSV file, and schedule alert cleanups from the Alerts interface."
 sidebar_position: 10
 ---
 

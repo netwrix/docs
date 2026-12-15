@@ -1,6 +1,6 @@
 ---
 title: "Taxonomy Settings"
-description: "Taxonomy Settings"
+description: "Review Data Classification taxonomy settings, including settings levels, labels, and how taxonomies work in multi-user environments."
 sidebar_position: 20
 ---
 

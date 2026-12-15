@@ -1,6 +1,6 @@
 ---
 title: "Job"
-description: "Job"
+description: "Learn how to configure a job in Identity Manager as a succession of tasks, with examples for task overrides and dependent tasks, plus job and step properties."
 sidebar_position: 10
 ---
 

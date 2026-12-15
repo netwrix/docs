@@ -1,6 +1,6 @@
 ---
 title: "Install the Threat Manager Application"
-description: "Install the Threat Manager Application"
+description: "Run the Netwrix Threat Manager Setup wizard to choose the install folder, test the database connection, and create inbound Windows firewall rules."
 sidebar_position: 20
 ---
 

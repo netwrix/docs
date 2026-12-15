@@ -1,6 +1,6 @@
 ---
 title: "SPAA: Test Access"
-description: "SPAA: Test Access"
+description: "Use the Test Access page in Access Analyzer to check access to the remote registry, SQL, and all Web Applications in a SharePoint On-Premises environment."
 sidebar_position: 130
 ---
 

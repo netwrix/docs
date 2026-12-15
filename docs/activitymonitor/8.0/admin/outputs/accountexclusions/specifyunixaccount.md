@@ -1,6 +1,6 @@
 ---
 title: "Specify Unix Account Window"
-description: "Specify Unix Account Window"
+description: "Learn how to add Unix accounts by entering UIDs in the Activity Monitor Specify Unix Account window, separated by a semicolon, a comma, or a space."
 sidebar_position: 40
 ---
 

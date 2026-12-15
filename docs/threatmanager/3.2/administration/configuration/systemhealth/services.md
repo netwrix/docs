@@ -1,6 +1,6 @@
 ---
 title: "Services Page"
-description: "Services Page"
+description: "Use the Threat Manager Services page to check each application server service's host name, type, and online or offline status, and view service details."
 sidebar_position: 40
 ---
 

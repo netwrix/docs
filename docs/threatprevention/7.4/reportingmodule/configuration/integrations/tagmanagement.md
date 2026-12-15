@@ -1,6 +1,6 @@
 ---
 title: "Tag Management Page"
-description: "Tag Management Page"
+description: "Add custom tags, view the list of already defined tags, and apply or remove tags on user, group, file, and computer objects in Threat Prevention."
 sidebar_position: 70
 ---
 

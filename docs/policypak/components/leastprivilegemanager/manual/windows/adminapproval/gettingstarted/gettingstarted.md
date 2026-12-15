@@ -1,6 +1,6 @@
 ---
 title: "Getting Started with Admin Approval"
-description: "Getting Started with Admin Approval"
+description: "Learn how Admin Approval in PolicyPak Least Privilege Manager prompts users to request access, and when it appears instead of the Windows UAC prompt."
 sidebar_position: 10
 ---
 

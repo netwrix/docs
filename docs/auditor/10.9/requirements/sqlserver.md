@@ -61,7 +61,7 @@ versions should be 2012 R2 or later).
 - Netwrix Auditor prompts you to configure the default SQL Server instance when you create the first
   monitoring plan; also, you can specify it in Netwrix Auditor settings.
 - You can configure Netwrix Auditor to use an existing instance of SQL Server, or deploy a new
-  instance, as described in the [Create a New Monitoring Plan](/docs/auditor/10.9/admin/monitoringplans/create.md)
+  instance, as described in the [Create a New Monitoring Plan](/docs/auditor/10.9/configuration/monitoring-plans/create.md)
   topic.
 
 For evaluation and PoC projects you can deploy Microsoft SQL Server 2016 SP2 Express Edition with
@@ -169,7 +169,7 @@ Specify the data drive for storing the SQL Server databases (the default is the 
     2. dbcreator server-level role
 
     You can specify this account when you configure the
-    [Audit Database](/docs/auditor/10.9/admin/settings/auditdatabase.md) settings.
+    [Audit Database](/docs/auditor/10.9/configuration/audit-database.md) settings.
 
 ## Database Sizing
 

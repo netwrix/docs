@@ -1,6 +1,6 @@
 ---
 title: "SQLViewCreation: Export"
-description: "SQLViewCreation: Export"
+description: "Use the Export settings page in Access Analyzer to choose the file format and location for exported data, including Excel, CSV, and ML files."
 sidebar_position: 100
 ---
 

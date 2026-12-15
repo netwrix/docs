@@ -1,6 +1,6 @@
 ---
 title: "1-SPSEEK_SystemScans Job"
-description: "1-SPSEEK_SystemScans Job"
+description: "Learn how the 1-SPSEEK_SystemScans Job in Access Analyzer scans SharePoint for sensitive content and how to configure its query, scan scope, and DLP criteria."
 sidebar_position: 10
 ---
 

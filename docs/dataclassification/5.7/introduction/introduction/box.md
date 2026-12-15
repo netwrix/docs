@@ -1,6 +1,6 @@
 ---
 title: "Configure Box for Crawling"
-description: "Configure Box for Crawling"
+description: "Learn how to create and authorize a custom Box app with OAuth 2.0 JWT so Netwrix Data Classification can crawl your Box source, including prerequisites."
 sidebar_position: 10
 ---
 

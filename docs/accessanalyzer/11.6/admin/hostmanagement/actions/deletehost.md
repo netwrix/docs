@@ -1,6 +1,6 @@
 ---
 title: "Delete Host(s)"
-description: "Delete Host(s)"
+description: "Learn how to delete a host from the master host table or remove it from an individual host list in Enterprise Auditor using the Delete Hosts option."
 sidebar_position: 30
 ---
 

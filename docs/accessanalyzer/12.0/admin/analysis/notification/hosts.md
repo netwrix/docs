@@ -1,6 +1,6 @@
 ---
 title: "Notification: Hosts"
-description: "Notification: Hosts"
+description: "Use the Select Hosts page in Access Analyzer to send notifications for all hosts, only listed hosts, or all hosts except the ones you list."
 sidebar_position: 50
 ---
 

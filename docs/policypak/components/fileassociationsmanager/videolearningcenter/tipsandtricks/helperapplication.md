@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak File Associations Manager: Helper Application"
-description: "PolicyPak File Associations Manager: Helper Application"
+description: "Learn how to use the PolicyPak File Associations Manager Helper to capture an association for an application you can't install, then import the XML file."
 sidebar_position: 60
 ---
 # PolicyPak File Associations Manager: Helper Application

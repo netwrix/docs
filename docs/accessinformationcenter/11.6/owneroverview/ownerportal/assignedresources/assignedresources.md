@@ -1,6 +1,6 @@
 ---
 title: "Assigned Resources"
-description: "Assigned Resources"
+description: "Review assigned resources in the Access Information Center Owner portal, then confirm ownership, add a description, or change access."
 sidebar_position: 10
 ---
 

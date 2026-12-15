@@ -1,6 +1,6 @@
 ---
 title: "First Launch"
-description: "First Launch"
+description: "Launch Threat Prevention for the first time as the Administration Console administrator, then import policy templates and install Agents on servers."
 sidebar_position: 20
 ---
 

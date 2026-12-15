@@ -1,6 +1,6 @@
 ---
 title: "Testing the Application of a Preconfigured AppSet"
-description: "Testing the Application of a Preconfigured AppSet"
+description: "Create and link a GPO, add the PolicyPak for WinZip AppSet in Application Settings Manager, and configure Passwords tab settings to test it on endpoints."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Brute Force Attacks"
-description: "Brute Force Attacks Analytic Type"
+description: "Configure the Threat Prevention Brute Force Attacks analytic to flag repeated failed logins from a single host against another host within a set interval."
 sidebar_position: 40
 ---
 

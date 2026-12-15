@@ -1,6 +1,6 @@
 ---
 title: "Model the Data"
-description: "Model the Data"
+description: "Choose the right connector model for a managed system in Usercube, using the User, User-Group, Account-Profile-Transaction, or Star template."
 sidebar_position: 10
 ---
 

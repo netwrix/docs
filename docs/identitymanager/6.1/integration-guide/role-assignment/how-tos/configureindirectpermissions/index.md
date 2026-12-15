@@ -1,6 +1,6 @@
 ---
 title: "Configure Indirect Permissions"
-description: "Configure Indirect Permissions"
+description: "Add an Indirect Resource Rule in Usercube to set up indirect permissions in Active Directory, Microsoft Entra ID, and SharePoint, then test it."
 sidebar_position: 30
 ---
 

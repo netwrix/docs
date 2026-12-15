@@ -1,6 +1,6 @@
 ---
 title: "Navigation"
-description: "Navigation"
+description: "Learn how to navigate the Threat Prevention Administration Console, including the Menu, Policy Center, and Status Bar, to manage policies, Agents, and alerts."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "LDAP Dashboard"
-description: "LDAP Dashboard"
+description: "Review the top five client IP addresses and top perpetrators for LDAP events, plus non-trivial LDAP queries, in Threat Prevention."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "Sensitive Content Summary Report"
+description: "See in Access Information Center how many MySQL tables on an instance have criteria matches, with a Details table of paths and columns."
 sidebar_position: 20
 ---
 

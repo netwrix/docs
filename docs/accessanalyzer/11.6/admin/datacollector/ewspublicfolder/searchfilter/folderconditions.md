@@ -1,6 +1,6 @@
 ---
 title: "EWSPublicFolder FW: Folder Conditions"
-description: "EWSPublicFolder FW: Folder Conditions"
+description: "Use the Folder Conditions page in the Access Analyzer EWSPublicFolder filter wizard to filter searches by folder type or search terms in the folder name."
 sidebar_position: 20
 ---
 

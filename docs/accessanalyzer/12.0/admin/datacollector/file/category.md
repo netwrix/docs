@@ -1,6 +1,6 @@
 ---
 title: "File: Category"
-description: "File: Category"
+description: "Use the Category page in the Access Analyzer File Search Wizard to choose what a query retrieves: group size, properties, or permissions."
 sidebar_position: 10
 ---
 

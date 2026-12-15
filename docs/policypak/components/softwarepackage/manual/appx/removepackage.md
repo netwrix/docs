@@ -1,6 +1,6 @@
 ---
 title: "Remove Package"
-description: "Remove Package"
+description: "Use the PolicyPak Remove Package function to remove Microsoft Store apps such as Skype by name, then run GPUpdate on the endpoint to apply the change."
 sidebar_position: 30
 ---
 

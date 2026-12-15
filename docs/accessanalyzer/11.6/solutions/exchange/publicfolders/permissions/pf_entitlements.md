@@ -1,6 +1,6 @@
 ---
 title: "PF_Entitlements Job"
-description: "PF_Entitlements Job"
+description: "Review permissions on each Exchange public folder with the Access Analyzer PF_Entitlements job, including stale users and unresolved SIDs."
 sidebar_position: 20
 ---
 

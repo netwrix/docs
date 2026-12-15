@@ -1,6 +1,6 @@
 ---
 title: "DNS Data Collector"
-description: "DNS Data Collector"
+description: "Learn how the Access Analyzer DNS Data Collector gathers DNS configuration and records, plus its RPC protocol, ports, permissions, and wizard pages."
 sidebar_position: 110
 ---
 

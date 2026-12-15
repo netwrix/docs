@@ -1,6 +1,6 @@
 ---
 title: "SharePoint"
-description: "SharePoint"
+description: "Learn how to configure tagging of SharePoint content in Data Classification, exclude a site from processing, and define custom configuration for a subsite."
 sidebar_position: 70
 ---
 

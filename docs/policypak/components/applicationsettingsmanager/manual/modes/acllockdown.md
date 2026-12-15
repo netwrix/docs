@@ -1,6 +1,6 @@
 ---
 title: "ACL Lockdown™ Mode"
-description: "ACL Lockdown™ Mode"
+description: "Learn how PolicyPak Application Settings Manager takes ownership of the Registry or files to prevent users from modifying your settings."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Identity Management"
-description: "Identity Management"
+description: "Learn how Identity Manager creates an identity repository, tracks Joiners, Movers, and Leavers changes, and handles synchronization and provisioning."
 sidebar_position: 10
 ---
 

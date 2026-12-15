@@ -1,6 +1,6 @@
 ---
 title: "Review Non-conforming Assignments"
-description: "Review Non-conforming Assignments"
+description: "Approve or decline Usercube suggestions for non-conforming roles, unreconciled properties, and unauthorized accounts."
 sidebar_position: 40
 ---
 

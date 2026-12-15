@@ -1,6 +1,6 @@
 ---
 title: "5.Sensitive Data Job Group"
-description: "5.Sensitive Data Job Group"
+description: "Use Enterprise Auditor to find where sensitive data exists and who can access it across all targeted SQL and Azure SQL server databases."
 sidebar_position: 80
 ---
 

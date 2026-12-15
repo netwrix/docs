@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "Learn how the Access Analyzer 0.Collection job group collects Active Directory permissions on certificates, computers, groups, organizational units, and users."
 sidebar_position: 20
 ---
 

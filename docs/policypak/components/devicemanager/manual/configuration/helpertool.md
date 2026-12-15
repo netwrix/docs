@@ -1,6 +1,6 @@
 ---
 title: "Device Manager Helper Tool"
-description: "Device Manager Helper Tool"
+description: "Use the PolicyPak Device Manager Helper Tool to gather Instance Paths for connected and non-connected devices and save a device list for policies."
 sidebar_position: 30
 ---
 

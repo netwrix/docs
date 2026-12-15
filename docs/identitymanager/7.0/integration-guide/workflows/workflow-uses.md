@@ -1,6 +1,6 @@
 ---
 title: "Workflow Uses"
-description: "Workflow Uses"
+description: "See how Identity Manager workflows cover onboarding, user modifications, IT resource modifications, and offboarding, with XML configuration examples."
 sidebar_position: 30
 ---
 

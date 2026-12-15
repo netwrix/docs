@@ -1,6 +1,6 @@
 ---
 title: "CustomLink2Setting"
-description: "CustomLink2Setting"
+description: "Learn how Identity Manager displays a given static HTML file at a custom URL address, and which properties the setting requires."
 sidebar_position: 40
 ---
 

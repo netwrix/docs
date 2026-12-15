@@ -1,6 +1,6 @@
 ---
 title: "Risk Management"
-description: "Risk Management"
+description: "Learn how Usercube identifies entitlement assignments that pose a security risk, with risk types, exemption policies, rules, and scores."
 sidebar_position: 40
 ---
 

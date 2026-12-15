@@ -1,6 +1,6 @@
 ---
 title: "Validate Setup"
-description: "Validate Setup"
+description: "Check Dell CEE registry keys and services, and turn on debug logs when the Activity Monitor agent isn't registering events from a Dell device."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Job"
-description: "Job"
+description: "Identity Manager Job API reference for running a job by id with an optional log level override, and for managing jobs, job instances, and job steps."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "System Maintenance"
-description: "System Maintenance"
+description: "Manage Endpoint Protector Server files, exported entities, system snapshots, audit log backups, and external storage on FTP, SFTP, and Samba servers."
 sidebar_position: 130
 ---
 

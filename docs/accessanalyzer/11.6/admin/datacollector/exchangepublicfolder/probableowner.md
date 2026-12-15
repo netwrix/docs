@@ -1,6 +1,6 @@
 ---
 title: "ExchangePublicFolder: Probable Owner"
-description: "ExchangePublicFolder: Probable Owner"
+description: "Choose how Access Analyzer determines a probable owner by folder hierarchy, content count, or content size, and set exclusions and output options."
 sidebar_position: 50
 ---
 

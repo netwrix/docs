@@ -1,6 +1,6 @@
 ---
 title: "Map the Right Website to the Right Browser using your MDM service"
-description: "Map the Right Website to the Right Browser using your MDM service"
+description: "Learn how to create routes in PP Browser Router, export them as XML, wrap them in an MSI, and deploy them to MDM enrolled machines with Netwrix PolicyPak."
 sidebar_position: 10
 ---
 # Map the Right Website to the Right Browser using your MDM service

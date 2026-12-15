@@ -1,6 +1,6 @@
 ---
 title: "LSASS Guardian – Protect Event Type"
-description: "LSASS Guardian – Protect Event Type"
+description: "Learn how Threat Prevention LSASS Guardian Protect prevents processes not white listed from accessing LSASS and how to set its event filters."
 sidebar_position: 200
 ---
 

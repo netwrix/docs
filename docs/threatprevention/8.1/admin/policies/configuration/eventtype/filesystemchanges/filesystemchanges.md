@@ -1,6 +1,6 @@
 ---
 title: "File System Changes"
-description: "File System Changes Event Type"
+description: "Configure the Threat Prevention File System Changes event type to monitor file operations, paths, Agents, perpetrators, and success or failure."
 sidebar_position: 110
 ---
 

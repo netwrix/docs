@@ -15,7 +15,7 @@ _what_, and _when_ and _where_ each change was made.
 To review collected data, you must have the **Global administrator** or **Global reviewer**
 Netwrix Auditor role. Users with the **Reviewer** role on a certain plan or folder have limited
 access to data—only within their delegated scope. See the
-[Role-Based Access and Delegation](/docs/auditor/10.9/admin/monitoringplans/delegation.md) topic for additional
+[Role-Based Access and Delegation](/docs/auditor/10.9/configuration/monitoring-plans/delegation.md) topic for additional
 information.
 
 This functionality is available for the following data sources:

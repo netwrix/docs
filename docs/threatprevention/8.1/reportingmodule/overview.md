@@ -1,6 +1,6 @@
 ---
 title: "Reporting Module"
-description: "Reporting Module"
+description: "Learn how Threat Prevention uses Netwrix Threat Manager to run ad-hoc investigations, save reports, and schedule or subscribe to reports."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Reporting Module Installation"
-description: "Reporting Module Installation"
+description: "Install the Netwrix Threat Manager Reporting Module with the setup launcher, including the PostgreSQL database, antivirus exclusions, and first login."
 sidebar_position: 40
 ---
 

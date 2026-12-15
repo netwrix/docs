@@ -23,9 +23,9 @@ Microsoft Entra ID connects through one sign-in. Through it connect Agent 365, M
 1. On **Sign in and consent**, read the card, "Lets 1Secure read Microsoft Entra ID and your agents' Microsoft platforms." The **Microsoft Entra ID** tile under it lists, under "One sign in also connects", the Microsoft sources you chose.
 2. To see what 1Secure reads, click **What does 1Secure collect?**. 1Secure reads your directory and never changes it.
 
-   ![Connect Microsoft step with See every AI agent in your Microsoft tenant, Sign in with Microsoft, Use an app registration instead, What does 1Secure collect?, and the Microsoft Entra ID tile listing the sources one sign in also connects](/images/1secureaisecurity/getting-started/connect-microsoft-step.webp)
+   ![Connect Microsoft step with Permissions granted, the Permission and Status lines, the Sign in and consent card with Sign in with Microsoft, Use an app registration instead and What does 1Secure collect?, and the Microsoft Entra ID tile listing the sources one sign in also connects](/images/1secureaisecurity/getting-started/connect-microsoft-step.webp)
 
-3. Click **Sign in with Microsoft**. A small window opens, shows "Taking you to Microsoft to sign in." and then the Microsoft sign-in. The page says "Step 1 of 2. Waiting for you to sign in with Microsoft."
+3. Under the button the page says "Sign in as a Global Administrator or Privileged Role Administrator." If you sign in as a guest of another tenant, first click "If you sign in as a guest of another tenant, enter its domain" and enter the tenant's **Tenant domain or ID**, for example `contoso.onmicrosoft.com`. Click **Sign in with Microsoft**. A small window opens, shows "Taking you to Microsoft to sign in." and then the Microsoft sign-in. The page says "Step 1 of 2. Waiting for you to sign in with Microsoft."
 4. In the window, sign in with a Global Administrator or Privileged Role Administrator account of the directory, or pick one you're already signed in with.
 
    Microsoft shows **Permissions requested**, with three permissions that act as you: View your basic profile, Maintain access to data you have given it access to, and Read and write directory RBAC settings. 1Secure uses this access once, to assign the Microsoft Entra AI Reader role, and then drops it. It keeps no token. The window asks nothing for Azure, Power Apps, or Dynamics 365. **Azure Reader roles** and **Power Platform application user** ask in their own window when you grant them.
@@ -53,7 +53,7 @@ Microsoft Entra ID connects through one sign-in. Through it connect Agent 365, M
 13. Read the summary at the foot of the card, for example "12 sources created. 10 read in full, 2 applying. 1Secure keeps checking. You can carry on." Where every source reads, it says "12 sources connected and read."
 14. Click **Continue**.
 
-    ![Connecting window titled Your Microsoft environment is connected, with each Microsoft source checked, how many optional reads are next, and Continue](/images/1secureaisecurity/getting-started/microsoft-connected.webp)
+    ![Connect Microsoft step on Test permissions, with the Permission and Status lines, each Microsoft source reading Connected, 12 sources connected and read, and Continue](/images/1secureaisecurity/getting-started/microsoft-connected.webp)
 
 **Continue** on the card goes on to **Connect other sources**, or to **Start your first scan** when you chose no other platform.
 
@@ -80,8 +80,8 @@ Until Microsoft Entra ID is connected, the footer offers **Skip for now**, which
 | What you see | What to do |
 |--------------|------------|
 | "The Microsoft window closed early, so nothing connected. Sign in again." | Click **Sign in with Microsoft** again. |
-| "Nothing connected. You can sign in with Microsoft again." | Click **Sign in with Microsoft** again. If you aren't a Global Administrator, ask one to sign in to 1Secure and connect Microsoft. |
-| "Nothing connected. Ask a Global Administrator or Privileged Role Administrator to grant this." | Ask a Global Administrator of your directory to sign in to 1Secure and connect Microsoft. A technician of a service provider who signs in through delegated administration can't connect yet. |
+| "Nothing connected. You can sign in with Microsoft again." | Click **Sign in with Microsoft** again. If you aren't a Global Administrator or Privileged Role Administrator, ask one to sign in to 1Secure and connect Microsoft. |
+| "Nothing connected. Ask a Global Administrator or Privileged Role Administrator to grant this." | Ask a Global Administrator or Privileged Role Administrator of your directory to sign in to 1Secure and connect Microsoft. A technician of a service provider who signs in through delegated administration can't connect yet. |
 | "Request sent to your administrators. Return to Sources once approved." | Wait for an administrator to approve, then come back to **Sources**. |
 | "The sign in didn't finish. Select Try again to start it again." | In the small window, click **Try again**. |
 | "Not connected because sign in started in another tab. Sign in with Microsoft again from Sources." | Open **Sources**, open Microsoft Entra ID, and click **Sign in with Microsoft** again. |

@@ -1,6 +1,6 @@
 ---
 title: "Soften Agent"
-description: "Soften Agent"
+description: "Soften a hardened Agent in Threat Prevention so it can be controlled from the local Service Control Manager, using the Agents interface."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Export-EasyVista"
-description: "Usercube-Export-EasyVista"
+description: "Export entities from an EasyVista instance to CSV files with Usercube, using example commands and a list of required and optional arguments."
 sidebar_position: 130
 ---
 

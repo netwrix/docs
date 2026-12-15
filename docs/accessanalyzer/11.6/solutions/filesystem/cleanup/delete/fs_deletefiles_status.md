@@ -1,6 +1,6 @@
 ---
 title: "FS_DeleteFiles_Status Job"
-description: "FS_DeleteFiles_Status Job"
+description: "Use the Access Analyzer FS_DeleteFiles_Status job to report on files deleted from targeted file servers and review the File Deletions report."
 sidebar_position: 20
 ---
 

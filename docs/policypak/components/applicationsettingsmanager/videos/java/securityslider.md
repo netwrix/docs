@@ -1,6 +1,6 @@
 ---
 title: "How to Manage the security slider in Java"
-description: "How to Manage the security slider in Java"
+description: "Learn how PolicyPak delivers the Java security slider setting, such as Very High, and locks it down so users can't work around it or reduce it."
 sidebar_position: 40
 ---
 # How to Manage the security slider in Java

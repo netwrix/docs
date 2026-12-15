@@ -1,6 +1,6 @@
 ---
 title: "Group Managed Service Account (gMSA) Configuration"
-description: "Group Managed Service Account (gMSA) Configuration"
+description: "Set up a gMSA to run the Netwrix Access Information Center service and connect to the database, email server, and Active Directory."
 sidebar_position: 60
 ---
 

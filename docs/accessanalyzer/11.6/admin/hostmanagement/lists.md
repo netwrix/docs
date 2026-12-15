@@ -1,6 +1,6 @@
 ---
 title: "Hosts Lists"
-description: "Hosts Lists"
+description: "Learn how Access Analyzer dynamic and static host lists group hosts for jobs, and how to create custom lists under the Host Management node."
 sidebar_position: 20
 ---
 

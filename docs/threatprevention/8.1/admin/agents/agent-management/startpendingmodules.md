@@ -1,6 +1,6 @@
 ---
 title: "Start Pending Modules"
-description: "Start Pending Modules"
+description: "Learn how to start pending modules in Threat Prevention when an Agent deployed in Safe Mode stops loading the AD Events monitoring module."
 sidebar_position: 30
 ---
 

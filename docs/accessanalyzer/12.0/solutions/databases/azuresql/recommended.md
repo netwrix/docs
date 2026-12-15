@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations"
-description: "Recommended Configurations"
+description: "Review recommended Access Analyzer settings for the Azure SQL 0.Collection Job Group: dependencies, host list, Connection Profile, schedule, and run order."
 sidebar_position: 10
 ---
 
@@ -45,7 +45,7 @@ By default, the 0.Collection Job Group runs against the following dynamic host l
 **Connection Profile**
 
 The SQL Data Collector requires a specific set of permissions. See the
-[AzureSQL Target Least Privilege Model](/docs/accessanalyzer/12.0/requirements/databases/azuresql/azuresql.md)
+[AzureSQL Target Least Privilege Model](/docs/accessanalyzer/12.0/solutions/databases/requirements/azuresql/azuresql.md)
 topic for the required permissions. The account used can be either an Active Directory account with
 database login enabled or a SQL account. After provisioning the account, create a custom
 Connection Profile containing the credentials for the targeted environment. See the
@@ -58,7 +58,7 @@ the global settings level. However, since this may not be the Connection Profile
 permissions for the assigned hosts, click the radio button for the **Select one of the following user
 defined profiles** option and select the appropriate Connection Profile dropdown menu.
 
-See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional
+See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional
 information.
 
 **Schedule Frequency**

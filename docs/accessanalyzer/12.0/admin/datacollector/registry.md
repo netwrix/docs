@@ -1,6 +1,6 @@
 ---
 title: "Registry Data Collector"
-description: "Registry Data Collector"
+description: "Learn how the Access Analyzer Registry Data Collector queries registry keys, key values, and permissions in 32-bit or 64-bit views, with wildcard support."
 sidebar_position: 310
 ---
 

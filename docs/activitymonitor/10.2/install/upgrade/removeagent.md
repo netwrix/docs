@@ -1,6 +1,6 @@
 ---
 title: "Remove Agents"
-description: "Remove Agents"
+description: "Learn how to remove an activity agent from the Agents list in the Activity Monitor Console, or uninstall it from the hosting server and review any errors."
 sidebar_position: 20
 ---
 

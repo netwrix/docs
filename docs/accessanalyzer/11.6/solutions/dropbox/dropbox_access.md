@@ -1,6 +1,6 @@
 ---
 title: "1.Access > Dropbox_Access Job"
-description: "1.Access > Dropbox_Access Job"
+description: "Learn how the Access Analyzer Dropbox_Access job shows effective access in Dropbox, flags inactive access that can be revoked, and produces reports."
 sidebar_position: 30
 ---
 

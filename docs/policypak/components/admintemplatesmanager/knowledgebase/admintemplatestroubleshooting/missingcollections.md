@@ -1,6 +1,6 @@
 ---
 title: "I've created a collection in the Administrative Templates Manager and I've added policies to that collection. However, they are not showing up in the main window."
-description: "I've created a collection in the Administrative Templates Manager and I've added policies to that collection. However, they are not showing up in the main window."
+description: "Fix Netwrix PolicyPak collection policies not showing in the main window by checking the .Net Framework version on a Windows 7 or Windows 8 admin station."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Securing Published Reports Only"
-description: "Securing Published Reports Only"
+description: "Enable Role Based Access in the Enterprise Auditor Console and assign Administrator, Web Administrator, and Report Viewer roles."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Admin Templates Manager: Switched Policies (without Loopback)"
-description: "PolicyPak Admin Templates Manager: Switched Policies (without Loopback)"
+description: "Learn how PolicyPak Admin Templates Manager delivers user side settings on the computer side, so you can block Control Panel without using loopback."
 sidebar_position: 20
 ---
 # PolicyPak Admin Templates Manager: Switched Policies (without Loopback)

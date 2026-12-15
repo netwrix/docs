@@ -1,6 +1,6 @@
 ---
 title: "Target Windows Server and Desktop Requirements, Permissions, and Ports"
-description: "Target Windows Server and Desktop Requirements, Permissions, and Ports"
+description: "Check the Windows versions, WINRM Service, permissions, and firewall ports Enterprise Auditor needs to scan target servers and desktops."
 sidebar_position: 10
 ---
 

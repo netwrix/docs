@@ -8,7 +8,7 @@ Microsoft Information Protection (MIP) sensitivity labels are the labels your or
 MIP labeling adds three things to a Classification scan:
 
 - **Apply labels.** Each classifier can name a label for each severity. When the classifier reports a finding at that severity, Access Analyzer applies the label to the file.
-- **Read labels.** A scan can record the sensitivity label that's already on each file it classifies.
+- **Read labels.** A scan of a File Server source records the sensitivity label that's already on each Office file it classifies. The **Sensitive data** dashboard of the **File servers** reports lists the files with a label. A scan of a SharePoint Online source doesn't record the labels it finds.
 - **Classify protected files.** A scan can open files that a label encrypted and classify their content, once Azure Rights Management accepts the app registration.
 
 MIP labeling is off by default. You need the Admin role to turn it on, change its settings, and choose labels in classifiers.
@@ -26,7 +26,7 @@ A label that doesn't encrypt is applied on the next scan, with no preview. Label
 
 ## Supported sources and file types
 
-Access Analyzer applies labels on **File Server** and **SharePoint Online** sources. Classification scans of other source types don't read or apply labels.
+Access Analyzer applies labels on **File Server** and **SharePoint Online** sources. Classification scans of other source types don't apply labels.
 
 | Source type | Files that get a label | How the label is written |
 |---|---|---|
@@ -36,16 +36,16 @@ Access Analyzer applies labels on **File Server** and **SharePoint Online** sour
 Access Analyzer identifies an Office file by its content, not by its file extension. These files don't get a label:
 
 - Files in any other format, including the older `.doc`, `.xls`, and `.ppt` formats. The **MIP labels** tab lists them as **Not an Office file**.
-- Files larger than 256 MiB (about 268 MB).
+- Files that the scan doesn't classify because of their size. A scan classifies files up to **Maximum file size (MB)**, 10 MB by default, so a larger file gets no label until you raise that limit. See [Application settings](../settings/application.md#file-server-scanning-and-sharepoint-scanning).
+- Files that are too large for the labeling worker's memory. With the default worker size, that's about 50 MB for a label that doesn't encrypt and about 30 MB for a label that encrypts. The **MIP labels** tab lists them as **Too large to label**.
 - Office files that a password encrypts.
-
-{/* TODO: confirm with the product team where a customer sees the labels that "Read MIP labels from files" records */}
 
 ## What you need
 
 - The Admin role in Access Analyzer.
 - An app registration in your Microsoft Entra tenant, with a certificate and the Microsoft Graph permissions that [Connect to Microsoft Purview](connect-to-microsoft-purview.md#before-you-begin) lists.
 - For File Server sources, a service account that can modify the files. Access Analyzer writes each label with the source's own service account.
+- For File Server sources, a network path from the Access Analyzer server to the file server over SMB. The server writes each label itself, also for a source that an agent scans.
 - For labels that encrypt, and to classify protected files, the Azure Rights Management requirements in [Labels that encrypt](labels-that-encrypt.md#requirements).
 
 Access Analyzer connects to one Purview account for the whole installation.

@@ -1,6 +1,6 @@
 ---
 title: "PasswordSecurity Data Collector"
-description: "PasswordSecurity Data Collector"
+description: "Use Enterprise Auditor to compare Active Directory passwords to breached passwords in Netwrix or custom dictionaries and check for misconfigurations."
 sidebar_position: 280
 ---
 

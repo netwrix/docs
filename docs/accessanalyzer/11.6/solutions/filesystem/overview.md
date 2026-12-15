@@ -1,6 +1,6 @@
 ---
 title: "File System Solution"
-description: "File System Solution"
+description: "Audit access, file activity, and sensitive data on Windows, NAS, Unix, and Linux file systems with Enterprise Auditor, and see its job groups."
 sidebar_position: 130
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Generic LDAP"
-description: "Generic LDAP"
+description: "Learn how the Generic LDAP package in Identity Manager manages entries in an LDAP compliant directory, with its identifier, export, and fulfill files."
 sidebar_position: 100
 ---
 

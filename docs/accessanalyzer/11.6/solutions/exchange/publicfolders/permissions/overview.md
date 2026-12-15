@@ -1,6 +1,6 @@
 ---
 title: "Permissions Job Group"
-description: "Permissions Job Group"
+description: "Learn how the Access Analyzer Permissions job group gives visibility into permissions applied to each public folder in the Exchange environment."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Invoke-Job"
-description: "Usercube-Invoke-Job"
+description: "Learn how the Usercube-Invoke-Job tool launches a job on the agent side, how its state machine runs tasks, and which arguments it accepts."
 sidebar_position: 220
 ---
 

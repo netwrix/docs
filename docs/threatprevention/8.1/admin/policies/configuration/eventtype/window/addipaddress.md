@@ -1,6 +1,6 @@
 ---
 title: "Add IP Address Window"
-description: "Add IP Address Window"
+description: "Learn how to enter an IP address to include or exclude in Threat Prevention, which adds it to the IP Addresses (from) or IP Addresses (to) filter."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AD_GroupRights Job"
-description: "AD_GroupRights Job"
+description: "Learn how the Access Analyzer AD_GroupRights job collects group permissions in Active Directory with the ADPermissions Data Collector and its analysis tasks."
 sidebar_position: 50
 ---
 

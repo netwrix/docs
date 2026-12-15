@@ -1,6 +1,6 @@
 ---
 title: "Agent Backup"
-description: "Agent Backup"
+description: "Back up Activity Monitor agent data, including the SBTFileMon.ini file, passwords, the SAMConfig.xml file, and activity log files."
 sidebar_position: 10
 ---
 

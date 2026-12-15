@@ -1,6 +1,6 @@
 ---
 title: "Firefox: How do I use the NTLM passthru (URIS) settings in the Firefox / about:config AppSets?"
-description: "Firefox: How do I use the NTLM passthru (URIS) settings in the Firefox / about:config AppSets?"
+description: "Set the Firefox NTLM passthru settings in Netwrix PolicyPak Application Manager to allow NTLM authentication to specified websites."
 sidebar_position: 140
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Getting the helper tools as desktop shortcuts"
-description: "Getting the helper tools as desktop shortcuts"
+description: "Learn how to use Group Policy Preferences to pin the Netwrix PolicyPak Least Privilege Manager helper tools to the Desktop as shortcuts."
 sidebar_position: 30
 ---
 # Getting the helper tools as desktop shortcuts

@@ -1,6 +1,6 @@
 ---
 title: "Manage IE Privacy tab"
-description: "Manage IE Privacy tab"
+description: "Use Netwrix PolicyPak Application Manager to manage the Internet Explorer Privacy tab, including the cookie slider, Sites, and Pop-up Blocker."
 sidebar_position: 60
 ---
 # Manage IE Privacy tab

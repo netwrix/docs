@@ -1,6 +1,6 @@
 ---
 title: "Upgrade to the Latest Version"
-description: "Upgrade to the Latest Version"
+description: "Learn how to upgrade Netwrix Data Classification to the latest version, including backup steps, supported versions, and tasks to complete after the upgrade."
 sidebar_position: 50
 ---
 

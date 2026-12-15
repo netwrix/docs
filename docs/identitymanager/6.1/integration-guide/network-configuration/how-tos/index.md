@@ -1,6 +1,6 @@
 ---
 title: "How-Tos"
-description: "How-Tos"
+description: "Follow practical step-by-step procedures to configure technical settings, including Okta and OIDC authentication for Usercube."
 sidebar_position: 70
 ---
 

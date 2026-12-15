@@ -1,6 +1,6 @@
 ---
 title: "PowerShell: Sample Server"
-description: "PowerShell: Sample Server"
+description: "Select a server in Access Analyzer to generate result columns, then validate the script results to populate and enable the Results page."
 sidebar_position: 30
 ---
 

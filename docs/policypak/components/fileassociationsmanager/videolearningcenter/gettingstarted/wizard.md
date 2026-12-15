@@ -1,6 +1,6 @@
 ---
 title: "Manage all File Associations with the PPFAM Wizard"
-description: "Manage all File Associations with the PPFAM Wizard"
+description: "Learn how to use the PolicyPak PPFAM Wizard to find all file extensions an application handles, build a collection, and resolve conflicts in Combo Mode."
 sidebar_position: 40
 ---
 # Manage all File Associations with the PPFAM Wizard

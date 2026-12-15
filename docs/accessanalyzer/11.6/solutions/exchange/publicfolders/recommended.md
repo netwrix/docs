@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the 5. Public Folders Job Group"
-description: "Recommended Configurations for the 5. Public Folders Job Group"
+description: "Find the dependencies, targeted hosts, Connection Profile, schedule, and history retention for the Public Folders job group in Enterprise Auditor."
 sidebar_position: 10
 ---
 

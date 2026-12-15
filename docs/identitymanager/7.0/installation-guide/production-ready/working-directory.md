@@ -1,6 +1,6 @@
 ---
 title: "Create a Working Directory"
-description: "Create a Working Directory"
+description: "Learn how to create the Identity Manager working directory for Server and Agent executables, extract the Runtime archive, and add a Temp folder."
 sidebar_position: 10
 ---
 

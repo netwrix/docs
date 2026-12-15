@@ -1,6 +1,6 @@
 ---
 title: "Customizing Message Templates"
-description: "Customizing Message Templates"
+description: "Edit the Password Policy, Rejection Reason, and Generic Rejection message templates for a Password Policy Enforcer policy, including live password messages."
 sidebar_position: 40
 ---
 

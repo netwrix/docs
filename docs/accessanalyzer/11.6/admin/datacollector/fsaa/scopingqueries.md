@@ -1,6 +1,6 @@
 ---
 title: "FSAA: Scoping Queries"
-description: "FSAA: Scoping Queries"
+description: "Configure FSAA Scoping Queries in Access Analyzer to run SQL queries that include or exclude shares and folders in a scan, and migrate scan resource filters."
 sidebar_position: 100
 ---
 

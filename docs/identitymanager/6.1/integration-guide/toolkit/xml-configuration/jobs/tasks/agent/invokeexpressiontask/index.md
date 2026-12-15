@@ -1,6 +1,6 @@
 ---
 title: "InvokeExpressionTask"
-description: "InvokeExpressionTask"
+description: "Use InvokeExpressionTask in Identity Manager to launch a PowerShell script on the agent side, and look up its properties such as Agent and InputPath."
 sidebar_position: 70
 ---
 

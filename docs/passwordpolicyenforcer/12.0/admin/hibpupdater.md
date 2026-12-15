@@ -1,6 +1,6 @@
 ---
 title: "HIBP Updater"
-description: "HIBP Updater"
+description: "Download and process the HIBP database for Password Policy Enforcer, compare deployment locations, and schedule updates with the Scheduler."
 sidebar_position: 45
 ---
 

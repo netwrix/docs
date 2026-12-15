@@ -1,6 +1,6 @@
 ---
 title: "How do I fix \"\">PolicyPak Browser Router Chromium Extension\" was automatically disabled.\" message in Chrome or Edge?"
-description: "How do I fix \"\">PolicyPak Browser Router Chromium Extension\" was automatically disabled.\" message in Chrome or Edge?"
+description: "Fix the Netwrix PolicyPak Browser Router extension being automatically disabled in Chrome or Edge by adding it to the extension installation allow list policy."
 sidebar_position: 180
 ---
 

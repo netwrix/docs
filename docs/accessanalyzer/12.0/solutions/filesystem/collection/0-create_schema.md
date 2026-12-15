@@ -1,6 +1,6 @@
 ---
 title: "0-Create Schema Job"
-description: "0-Create Schema Job"
+description: "Learn how the Access Analyzer Create Schema job creates and updates the schema for tables, views, and functions in the File System Solution."
 sidebar_position: 10
 ---
 

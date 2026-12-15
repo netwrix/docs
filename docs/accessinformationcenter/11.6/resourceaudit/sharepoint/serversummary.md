@@ -1,6 +1,6 @@
 ---
 title: "Server Summary Report"
-description: "Server Summary Report"
+description: "See SharePoint on-premise farms and SharePoint Online instances with version, site collection, site, and exception counts in Access Information Center."
 sidebar_position: 40
 ---
 

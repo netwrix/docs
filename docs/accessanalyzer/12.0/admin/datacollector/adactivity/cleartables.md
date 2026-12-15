@@ -1,6 +1,6 @@
 ---
 title: "Clear ADActivity Tables"
-description: "Clear ADActivity Tables"
+description: "Learn how to clear the ADActivity standard reference tables in Access Analyzer by using the Remove Tables category in the Active Directory Activity DC Wizard."
 sidebar_position: 80
 ---
 

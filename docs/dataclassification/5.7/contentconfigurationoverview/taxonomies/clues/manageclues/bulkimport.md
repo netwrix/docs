@@ -1,6 +1,6 @@
 ---
 title: "Bulk Import"
-description: "Bulk Import"
+description: "Import clues in bulk from an Excel spreadsheet or by manual input in Data Classification, using Type, Clue Text, and Score columns on the Clues tab."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SQL: Criteria"
-description: "SQL: Criteria"
+description: "Configure which sensitive data criteria the SQL data collector scans for in Enterprise Auditor, using global settings or selected system and user criteria."
 sidebar_position: 40
 ---
 

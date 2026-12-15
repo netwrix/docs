@@ -1,6 +1,6 @@
 ---
 title: "Unique Characters Rule"
-description: "Unique Characters Rule"
+description: "Learn how the Password Policy Enforcer Unique Characters rule rejects passwords with too few unique characters, and how to enable it and set the minimum."
 sidebar_position: 170
 ---
 

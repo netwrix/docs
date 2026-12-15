@@ -1,6 +1,6 @@
 ---
 title: "GroupPolicy: Target"
-description: "GroupPolicy: Target"
+description: "In Access Analyzer, select a domain, job credentials, and the .admx policy definitions source in the Group Policy Data Collector Wizard."
 sidebar_position: 20
 ---
 

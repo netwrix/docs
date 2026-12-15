@@ -1,6 +1,6 @@
 ---
 title: "System Health Interface"
-description: "System Health Interface"
+description: "Use the Threat Prevention System Health interface to check the status of application server services, view service details, and see alerts during an outage."
 sidebar_position: 20
 ---
 

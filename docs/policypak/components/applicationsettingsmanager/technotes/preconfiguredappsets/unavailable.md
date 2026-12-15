@@ -1,6 +1,6 @@
 ---
 title: "AppSets: Why are there some areas of the pre-configured AppSet greyed out or not accessable?"
-description: "AppSets: Why are there some areas of the pre-configured AppSet greyed out or not accessable?"
+description: "Learn why some areas of a Netwrix PolicyPak pre-configured AppSet are greyed out or not accessible, and how to request a setting you must have."
 sidebar_position: 500
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Software Package Manager: AppX Manager"
-description: "PolicyPak Software Package Manager: AppX Manager"
+description: "Learn how Netwrix PolicyPak Software Package Manager removes pre-installed Windows 10 apps like Candy Crush and installs Windows Store AppX packages."
 sidebar_position: 10
 ---
 

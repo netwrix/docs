@@ -1,6 +1,6 @@
 ---
 title: "Policy Priorities"
-description: "Policy Priorities"
+description: "Set policy priorities in Password Policy Enforcer to resolve conflicts when more than one policy is assigned to a user, and see how a policy is chosen."
 sidebar_position: 50
 ---
 

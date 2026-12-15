@@ -1,6 +1,6 @@
 ---
 title: "Unity Initial Setup with Unisphere"
-description: "Unity Initial Setup with Unisphere"
+description: "Set up Unity in Unisphere for Activity Monitor: add the CEPA server, enable the required CIFS and NFS events, and turn on events publishing."
 sidebar_position: 20
 ---
 

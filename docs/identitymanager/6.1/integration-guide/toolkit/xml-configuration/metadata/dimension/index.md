@@ -1,6 +1,6 @@
 ---
 title: "Dimension"
-description: "Dimension"
+description: "Define a Dimension in Usercube as an organizational filter for the role model, including hierarchical dimensions and ColumnMapping."
 sidebar_position: 30
 ---
 

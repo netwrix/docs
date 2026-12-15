@@ -1,6 +1,6 @@
 ---
 title: "Tags Node"
-description: "Tags Node"
+description: "Learn how Threat Prevention tags organize templates into folders under the TAGS node, and how a template edit applies wherever you open that template."
 sidebar_position: 100
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Registry: Target Hosts"
-description: "Registry: Target Hosts"
+description: "Use the Target Hosts page in the Access Analyzer Registry Action Module Wizard to select the field that identifies the systems to target."
 sidebar_position: 10
 ---
 

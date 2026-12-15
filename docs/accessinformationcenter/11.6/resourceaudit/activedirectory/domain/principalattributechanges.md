@@ -1,6 +1,6 @@
 ---
 title: "Principal Attribute Changes Report"
-description: "Principal Attribute Changes Report"
+description: "See change events by trustee on a selected domain in Access Information Center, including the attribute changed and its old and new values."
 sidebar_position: 30
 ---
 

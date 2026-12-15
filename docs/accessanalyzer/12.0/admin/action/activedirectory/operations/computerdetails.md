@@ -1,6 +1,6 @@
 ---
 title: "Computer Details"
-description: "Computer Details"
+description: "Select computer attributes to change in the Access Analyzer Active Directory Action Module Wizard, and add, edit, or import custom attributes."
 sidebar_position: 20
 ---
 

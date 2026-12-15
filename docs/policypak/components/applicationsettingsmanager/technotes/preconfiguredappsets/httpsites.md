@@ -1,6 +1,6 @@
 ---
 title: "Internet Explorer: Why don't HTTP sites get added to the Trusted Site list?"
-description: "Internet Explorer: Why don't HTTP sites get added to the Trusted Site list?"
+description: "Learn why Internet Explorer won't add HTTP sites to the Trusted Sites list and how Netwrix PolicyPak un-checks the server verification https settings."
 sidebar_position: 360
 ---
 

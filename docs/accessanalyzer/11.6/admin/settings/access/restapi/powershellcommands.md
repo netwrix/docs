@@ -1,6 +1,6 @@
 ---
 title: "PowerShell Commands for the REST API"
-description: "PowerShell Commands for the REST API"
+description: "Use these Access Analyzer PowerShell examples to retrieve an access token and to retrieve data from a table or view with the REST API."
 sidebar_position: 50
 ---
 

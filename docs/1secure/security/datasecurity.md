@@ -1,6 +1,6 @@
 ---
 title: "Data Security"
-description: "Data Security"
+description: "Learn how Netwrix 1Secure encrypts data at rest with AES 256-bit and in transit over HTTPS, and how long data is kept by default."
 sidebar_position: 40
 ---
 

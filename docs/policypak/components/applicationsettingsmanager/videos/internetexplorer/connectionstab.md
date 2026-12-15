@@ -1,6 +1,6 @@
 ---
 title: "Manage IE Connections tab"
-description: "Manage IE Connections tab"
+description: "Learn how to use Netwrix PolicyPak Application Manager to set LAN Settings and a proxy server on the Connections tab, and lock or hide the controls."
 sidebar_position: 30
 ---
 # Manage IE Connections tab

@@ -1,6 +1,6 @@
 ---
 title: "Provisioning"
-description: "Provisioning"
+description: "Find Identity Manager provisioning pages for Automationrule, Compositerole, Singlerole, Resourcetype, Rolemapping, Policy, and Risk."
 sidebar_position: 10
 ---
 

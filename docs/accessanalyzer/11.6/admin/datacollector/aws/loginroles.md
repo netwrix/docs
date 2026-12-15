@@ -1,6 +1,6 @@
 ---
 title: "AWS: Login Roles"
-description: "AWS: Login Roles"
+description: "Add AWS login roles, import them from a CSV file, and set the maximum session duration so Enterprise Auditor can scan AWS accounts."
 sidebar_position: 20
 ---
 

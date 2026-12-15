@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMetrics Data Collector"
-description: "ExchangeMetrics Data Collector"
+description: "Collect Mail-Flow metrics from Exchange Message Tracking Logs with Access Analyzer, and review the RPC and WMI protocols, ports, and permissions."
 sidebar_position: 180
 ---
 

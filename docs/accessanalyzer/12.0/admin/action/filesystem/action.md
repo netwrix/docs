@@ -1,6 +1,6 @@
 ---
 title: "File System Action: Action"
-description: "File System Action: Action"
+description: "Use the Action page of the Access Analyzer File System Action wizard to define a new action, roll back a prior action, or remove an applet service."
 sidebar_position: 10
 ---
 

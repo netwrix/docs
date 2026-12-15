@@ -1,6 +1,6 @@
 ---
 title: "Add a Storage Profile"
-description: "Add a Storage Profile"
+description: "Create a Storage Profile in Enterprise Auditor by entering the SQL Server name, choosing an authentication mode, and setting the database."
 sidebar_position: 10
 ---
 

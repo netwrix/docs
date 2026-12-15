@@ -1,6 +1,6 @@
 ---
 title: "Enforcement Modes"
-description: "Enforcement Modes"
+description: "Learn how PolicyPak Application Settings Manager enforcement modes control whether settings are reapplied at logon, background refresh, or GPupdate /force."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "CLU: Execution Options"
-description: "CLU: Execution Options"
+description: "Set local or remote execution, output options, ignore error code, and timeout for the command line utility in Enterprise Auditor."
 sidebar_position: 30
 ---
 

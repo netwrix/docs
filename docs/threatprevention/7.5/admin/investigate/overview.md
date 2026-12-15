@@ -1,6 +1,6 @@
 ---
 title: "Investigate Interface"
-description: "Investigate Interface"
+description: "Use the Threat Prevention Investigate interface to view recent Production or Archive events, filter results, and show deleted policies."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Get-PPEPolicyEnabled"
-description: "Get-PPEPolicyEnabled"
+description: "Use the Get-PPEPolicyEnabled cmdlet to check whether a Password Policy Enforcer policy is enabled or disabled by specifying its policy name."
 sidebar_position: 130
 ---
 

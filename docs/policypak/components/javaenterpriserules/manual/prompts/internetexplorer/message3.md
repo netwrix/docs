@@ -1,6 +1,6 @@
 ---
 title: "IE Message 3"
-description: "IE Message 3"
+description: "Stop the Internet Explorer Java prompt about opening outside Protected mode by using Group Policy Preferences to set ElevationPolicy registry values."
 sidebar_position: 30
 ---
 

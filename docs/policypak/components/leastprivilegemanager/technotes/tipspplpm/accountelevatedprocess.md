@@ -1,6 +1,6 @@
 ---
 title: "Which account does an elevated process run within?"
-description: "Which account does an elevated process run within?"
+description: "Learn how Netwrix PolicyPak Least Privilege Manager elevates a process in the context of the actual user the rule applies to, with no temporary admin."
 sidebar_position: 10
 ---
 

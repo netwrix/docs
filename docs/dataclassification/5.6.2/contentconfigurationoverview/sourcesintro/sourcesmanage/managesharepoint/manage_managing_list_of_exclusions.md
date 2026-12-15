@@ -1,6 +1,6 @@
 ---
 title: "Managing List of Exclusions"
-description: "Managing list of exclusions"
+description: "Learn how to exclude SharePoint files and folders from indexing in Data Classification using wildcard filters, URL tests, and metadata conditions."
 sidebar_position: 50
 ---
 

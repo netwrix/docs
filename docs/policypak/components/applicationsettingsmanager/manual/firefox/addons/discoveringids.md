@@ -1,6 +1,6 @@
 ---
 title: "Discovering IDs for Firefox Add-Ons"
-description: "Discovering IDs for Firefox Add-Ons"
+description: "Find Firefox add-on IDs by running a console snippet in developer tools, then add the ID you want in the PolicyPak MMC console."
 sidebar_position: 40
 ---
 

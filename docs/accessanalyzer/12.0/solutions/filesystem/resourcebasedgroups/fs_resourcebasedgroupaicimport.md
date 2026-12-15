@@ -1,6 +1,6 @@
 ---
 title: "FS_ResourceBasedGroupAICImport Job"
-description: "FS_ResourceBasedGroupAICImport Job"
+description: "Run the FS_ResourceBasedGroupsAICImport job in Access Analyzer to import resources and access groups into the Access Information Center and assign ownership."
 sidebar_position: 20
 ---
 

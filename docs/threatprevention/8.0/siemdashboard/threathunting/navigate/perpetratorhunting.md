@@ -1,6 +1,6 @@
 ---
 title: "Perpetrator Hunting"
-description: "Perpetrator Hunting"
+description: "Search for a user by name in Threat Prevention to see their last ten authentications, last twenty Active Directory changes, and File System events."
 sidebar_position: 10
 ---
 

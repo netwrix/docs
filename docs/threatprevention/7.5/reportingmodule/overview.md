@@ -1,6 +1,6 @@
 ---
 title: "Reporting Module"
-description: "Reporting Module"
+description: "Run ad-hoc investigations, save reports, and schedule exports or subscribe to recurring reports in Netwrix Threat Prevention."
 sidebar_position: 70
 ---
 

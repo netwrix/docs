@@ -1,6 +1,6 @@
 ---
 title: "Export Report"
-description: "Export Report"
+description: "Export Threat Prevention investigation results as CSV, PDF, or JSON, send the report by email, or schedule an export to a shared folder."
 sidebar_position: 40
 ---
 

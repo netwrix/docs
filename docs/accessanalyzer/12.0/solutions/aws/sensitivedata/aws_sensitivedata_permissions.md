@@ -1,6 +1,6 @@
 ---
 title: "AWS_SensitiveData_Permissions Job"
-description: "AWS_SensitiveData_Permissions Job"
+description: "See which permissions apply to AWS S3 buckets and objects with sensitive data using the Access Analyzer job's analysis tasks and report."
 sidebar_position: 20
 ---
 

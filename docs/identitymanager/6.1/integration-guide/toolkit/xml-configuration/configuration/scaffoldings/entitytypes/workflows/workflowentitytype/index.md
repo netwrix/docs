@@ -1,6 +1,6 @@
 ---
 title: "WorkflowEntityType"
-description: "WorkflowEntityType"
+description: "Create the source entity for workflows that manipulate a given entity, and its association with the starting entity, in Identity Manager."
 sidebar_position: 60
 ---
 

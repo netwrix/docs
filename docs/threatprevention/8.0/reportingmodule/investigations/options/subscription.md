@@ -1,6 +1,6 @@
 ---
 title: "Add Subscription"
-description: "Add Subscription"
+description: "Set up a Threat Prevention subscription that emails investigation report results to recipients as an attachment, with a chosen frequency and file format."
 sidebar_position: 30
 ---
 

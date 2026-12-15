@@ -1,6 +1,6 @@
 ---
 title: "Managing Windows 10 Start Screen and Taskbar with the In-Box Method"
-description: "Managing Windows 10 Start Screen and Taskbar with the In-Box Method"
+description: "Learn the Microsoft-sanctioned in-box method to set the Windows 10 Start Screen and Taskbar with an exported XML layout and Group Policy, plus its drawbacks."
 sidebar_position: 10
 ---
 

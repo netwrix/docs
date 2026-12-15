@@ -1,6 +1,6 @@
 ---
 title: "Add Resources and Resource Groups Window"
-description: "Add Resources and Resource Groups Window"
+description: "Add onboarded resources and resource groups to an access policy in Privilege Secure by searching, filtering, and moving rows between the window's two tables."
 sidebar_position: 10
 ---
 

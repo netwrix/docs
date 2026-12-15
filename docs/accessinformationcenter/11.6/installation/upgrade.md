@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Procedure"
-description: "Upgrade Procedure"
+description: "Upgrade the Access Information Center by running AccessInformationCenter.msi to keep it compatible with Netwrix Enterprise Auditor."
 sidebar_position: 30
 ---
 

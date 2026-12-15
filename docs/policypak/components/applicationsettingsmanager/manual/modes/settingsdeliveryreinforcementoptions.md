@@ -1,6 +1,6 @@
 ---
 title: "Settings Delivery and Reinforcement Options"
-description: "Settings Delivery and Reinforcement Options"
+description: "Learn how PolicyPak Application Settings Manager reapplies settings online or offline using ppupdate, application launch, and the Reinforcement Timer."
 sidebar_position: 80
 ---
 

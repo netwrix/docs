@@ -1,6 +1,6 @@
 ---
 title: "Default Data Roots"
-description: "Default Data Roots"
+description: "Learn how the Configuration Wizard uses a default data root, a registry key or a file such as INI or XML, and how to change it in PolicyPak projects."
 sidebar_position: 10
 ---
 

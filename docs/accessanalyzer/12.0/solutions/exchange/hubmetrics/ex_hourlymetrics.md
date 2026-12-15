@@ -1,6 +1,6 @@
 ---
 title: "EX_HourlyMetrics Job"
-description: "EX_HourlyMetrics Job"
+description: "Learn how the Access Analyzer EX_HourlyMetrics Job shows hourly mail-flow, with analysis tasks for server and org averages and reports on traffic and volume."
 sidebar_position: 60
 ---
 

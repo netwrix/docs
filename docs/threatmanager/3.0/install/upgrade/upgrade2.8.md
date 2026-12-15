@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Threat Manager from 2.6/2.7 To 2.8"
-description: "Upgrade Threat Manager from 2.6/2.7 To 2.8"
+description: "Upgrade Netwrix Threat Manager from 2.6 or 2.7 to 2.8, migrate PostgreSQL 10 to 14, clean up old dependencies, and replace deprecated app tokens."
 sidebar_position: 10
 ---
 

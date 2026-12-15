@@ -1,6 +1,6 @@
 ---
 title: 'Configure Access this computer from the network Policy'
-description: "Configure Access this computer from the network Policy"
+description: "Use Group Policy Management to give the 1Secure data collection account network access to domain controllers, then replicate the GPO changes."
 sidebar_position: 20
 ---
 **To configure the Access this computer from the network policy:**

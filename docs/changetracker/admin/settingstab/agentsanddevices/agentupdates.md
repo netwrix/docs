@@ -1,6 +1,6 @@
 ---
 title: "Agent Updates"
-description: "Agent Updates"
+description: "Upload a downloaded Change Tracker agent update to the Hub, deploy it to all or selected devices instantly or on a schedule, and confirm it succeeded."
 sidebar_position: 10
 ---
 
@@ -27,7 +27,7 @@ Use the resulting dialog to upload the agent update files.
 ![agentupdateschedule](/images/changetracker/admin/settings/agentupdateschedule.webp)
 
 You can control the deployment schedule for a new update from the Agent Software Updates tab, on a
-per-device-group basis. See the [Device Groups](/docs/changetracker/admin/settingstab/devicegroups.md) topic for additional information.
+per-device-group basis. See the [Device Groups](/docs/changetracker/configuration/devicegroups.md) topic for additional information.
 
 ![devices](/images/changetracker/admin/settings/devices.webp)
 

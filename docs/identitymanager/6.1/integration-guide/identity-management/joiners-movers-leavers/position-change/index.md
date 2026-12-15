@@ -1,6 +1,6 @@
 ---
 title: "Position Change via Records"
-description: "Position Change via Records"
+description: "Learn how Usercube uses records and contexts to update entitlements when a position changes and prevent users from cumulating entitlements."
 sidebar_position: 20
 ---
 

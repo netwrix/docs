@@ -1,6 +1,6 @@
 ---
 title: "Clear SQLite Agent Queue"
-description: "Clear SQLite Agent Queue"
+description: "Learn how to clear the SQLite Agent queue in Threat Prevention to discard pending events when the Agent can't reach the Enterprise Manager."
 sidebar_position: 80
 ---
 

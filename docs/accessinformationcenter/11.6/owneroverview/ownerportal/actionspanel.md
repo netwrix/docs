@@ -1,6 +1,6 @@
 ---
 title: "Actions Panel"
-description: "Actions Panel"
+description: "Use the Actions panel in Access Information Center to open Reviews, Access Requests, and My Access and see pending counts for your resources."
 sidebar_position: 20
 ---
 

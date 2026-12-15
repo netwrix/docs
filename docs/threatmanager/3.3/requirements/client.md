@@ -1,6 +1,6 @@
 ---
 title: "Client Requirements"
-description: "Client Requirements"
+description: "Find the web browsers that Threat Manager supports for accessing its web service locally or remotely: Chrome, Safari, Edge, and Firefox."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "RoleNamingAccessControlRules"
-description: "RoleNamingAccessControlRules"
+description: "Generate the permissions to configure and launch the automatic creation of roles and rules based on naming conventions in Identity Manager."
 sidebar_position: 150
 ---
 

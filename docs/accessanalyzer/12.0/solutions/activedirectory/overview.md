@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Solution"
-description: "Active Directory Solution"
+description: "Use Access Analyzer Active Directory audit jobs and reports for troubleshooting, analyzing effective permissions, and tracking changes."
 sidebar_position: 40
 ---
 
@@ -25,7 +25,7 @@ article for additional information.
 
 **Requirements, Permissions, and Ports**
 
-See the [Active Directory Domain Target Requirements](/docs/accessanalyzer/12.0/requirements/activedirectory/target/overview.md)
+See the [Active Directory Domain Target Requirements](/docs/accessanalyzer/12.0/solutions/activedirectory/requirements/target/overview.md)
 topic for additional information.
 
 **Location**

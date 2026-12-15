@@ -1,6 +1,6 @@
 ---
 title: "System Audit and Support"
-description: "System Audit and Support"
+description: "Run a Password Policy Enforcer audit of domain controllers to check versions, then save a configuration report and export or import PPE settings."
 sidebar_position: 40
 ---
 

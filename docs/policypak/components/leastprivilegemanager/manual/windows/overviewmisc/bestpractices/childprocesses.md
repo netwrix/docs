@@ -1,6 +1,6 @@
 ---
 title: "When to Use \"Apply to Child Processes\""
-description: "When to Use \"Apply to Child Processes\""
+description: "Learn when to leave Apply to Child Processes on in PolicyPak Least Privilege Manager, such as during software installs, and when to avoid it."
 sidebar_position: 60
 ---
 

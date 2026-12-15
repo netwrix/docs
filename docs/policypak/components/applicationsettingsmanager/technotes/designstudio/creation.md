@@ -1,6 +1,6 @@
 ---
 title: "What must I do to prepare for PolicyPak Tech Support to assist me with AppSet creation?"
-description: "What must I do to prepare for PolicyPak Tech Support to assist me with AppSet creation?"
+description: "Prepare a PolicyPak Creation Station for AppSet creation with Netwrix PolicyPak Tech Support by installing the .NET Framework and Visual C++ Express."
 sidebar_position: 20
 ---
 

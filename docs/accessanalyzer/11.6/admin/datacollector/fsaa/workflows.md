@@ -1,6 +1,6 @@
 ---
 title: "Additional FSAA Workflows"
-description: "Additional FSAA Workflows"
+description: "Use the Netwrix Enterprise Auditor FSAA Data Collector to remove scan data, update the proxy service, remove host data, and drop tables and views."
 sidebar_position: 150
 ---
 

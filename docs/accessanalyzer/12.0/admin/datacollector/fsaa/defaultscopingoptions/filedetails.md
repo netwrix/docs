@@ -1,6 +1,6 @@
 ---
 title: "File Details Tab"
-description: "File Details Tab"
+description: "Configure file detail collection in Access Analyzer, including file-level scans, file permissions, metadata tags, and scan filters for size, date, and type."
 sidebar_position: 20
 ---
 

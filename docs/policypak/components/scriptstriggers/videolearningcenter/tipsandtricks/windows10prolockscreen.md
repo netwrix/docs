@@ -1,6 +1,6 @@
 ---
 title: "Replace the Windows 10 PRO Professional Lock screen"
-description: "Replace the Windows 10 PRO Professional Lock screen"
+description: "Learn how PolicyPak Scripts Manager uses a PowerShell script to force the wallpaper you want on Professional, with Item Level Targeting."
 sidebar_position: 20
 ---
 # Replace the Windows 10 PRO Professional Lock screen

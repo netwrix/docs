@@ -1,6 +1,6 @@
 ---
 title: "Workflow Create Entity Form"
-description: "Workflow Create Entity Form"
+description: "Learn how Identity Manager displays a form to create a new resource without a record, with an example form for creating a new site."
 sidebar_position: 30
 ---
 

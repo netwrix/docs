@@ -1,6 +1,6 @@
 ---
 title: "Using the Least Privilege Manager ADMX Settings"
-description: "Using the Least Privilege Manager ADMX Settings"
+description: "Use the PolicyPak Least Privilege Manager ADMX settings to trim the Printer tool and hide or show programs users can remove in the Remove Programs tool."
 sidebar_position: 20
 ---
 

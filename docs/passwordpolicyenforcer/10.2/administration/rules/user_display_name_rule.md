@@ -1,6 +1,6 @@
 ---
 title: "User Display Name Rule"
-description: "User Display Name Rule"
+description: "Set up the Password Policy Enforcer User Display Name rule to reject passwords similar to a display name, using character substitution and tolerance."
 sidebar_position: 100
 ---
 

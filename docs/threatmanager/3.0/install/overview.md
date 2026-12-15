@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Learn how to install Threat Manager, including the setup launcher, PostgreSQL database, application services, antivirus exclusions, and post-installation tasks."
 sidebar_position: 30
 ---
 

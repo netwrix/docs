@@ -1,6 +1,6 @@
 ---
 title: "AD_ComputerDelegation Job"
-description: "AD_ComputerDelegation Job"
+description: "Access Analyzer job that finds computer accounts with unconstrained delegation enabled and reports on computers trusted for delegation."
 sidebar_position: 20
 ---
 

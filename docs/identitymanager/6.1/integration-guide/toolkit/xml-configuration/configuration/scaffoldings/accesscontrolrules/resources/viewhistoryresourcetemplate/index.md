@@ -1,6 +1,6 @@
 ---
 title: "ViewHistoryResourceTemplate"
-description: "ViewHistoryResourceTemplate"
+description: "Learn how Identity Manager generates an access control rule that gives a profile permission to browse the resources history of an entity type."
 sidebar_position: 50
 ---
 

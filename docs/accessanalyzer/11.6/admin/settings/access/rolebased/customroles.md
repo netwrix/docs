@@ -1,6 +1,6 @@
 ---
 title: "Custom Roles"
-description: "Custom Roles"
+description: "Create a custom role in Enterprise Auditor that combines the rights of other defined roles, with examples of default role privileges."
 sidebar_position: 20
 ---
 

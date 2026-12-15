@@ -1,6 +1,6 @@
 ---
 title: "Add Website URL Window"
-description: "Add Website URL Window"
+description: "Add or edit a Website URL for a Microsoft Entra ID or Website resource in Privilege Secure, and choose a match type such as Domain, Exact, or Regex."
 sidebar_position: 10
 ---
 

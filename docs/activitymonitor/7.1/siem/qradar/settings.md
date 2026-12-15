@@ -1,6 +1,6 @@
 ---
 title: "Settings"
-description: "Settings"
+description: "Learn how to open the Settings interface in the Activity Monitor App for QRadar, then paste and save the QRadar SEC token after generating it."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "What happens if I use MDT, or in-box Group Policy or MDM to set OEMDefaultAssociations.XML BEFORE PolicyPak File Associations Manager ?"
-description: "What happens if I use MDT, or in-box Group Policy or MDM to set OEMDefaultAssociations.XML BEFORE PolicyPak File Associations Manager ?"
+description: "Learn why setting file associations in the image or with in-box Group Policy wins over PolicyPak File Associations Manager, and what to remove."
 sidebar_position: 30
 ---
 

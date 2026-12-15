@@ -1,6 +1,6 @@
 ---
 title: "Manage Policies"
-description: "Manage Policies"
+description: "Add, set up, test, copy, rename, delete, and prioritize password policies in Netwrix Password Policy Enforcer, and assign them to users and groups."
 sidebar_position: 20
 ---
 

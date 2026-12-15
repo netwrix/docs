@@ -1,6 +1,6 @@
 ---
 title: "Audit and Compliance Page"
-description: "Audit and Compliance Page"
+description: "Browse the saved Audit and Compliance investigations in Threat Manager, including AD Changes, AD Logins, and Failed Entra ID Logins, and see their filters."
 sidebar_position: 50
 ---
 

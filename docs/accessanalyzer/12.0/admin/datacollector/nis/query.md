@@ -1,6 +1,6 @@
 ---
 title: "NIS: NIS Query"
-description: "NIS: NIS Query"
+description: "Use the NIS Query page in the NIS Data Collector wizard to set and test query regular expressions with a NIS map, pasted data, or a text file."
 sidebar_position: 60
 ---
 

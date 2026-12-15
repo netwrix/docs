@@ -1,6 +1,6 @@
 ---
 title: "Write a PowerShell Script for Synchronization"
-description: "Write a PowerShell Script for Synchronization"
+description: "Learn how to write a PowerShell script used by the PowerShellSync connector in Identity Manager to synchronize data."
 sidebar_position: 70
 ---
 

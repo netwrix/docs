@@ -1,6 +1,6 @@
 ---
 title: "Template Configuration"
-description: "Template Configuration"
+description: "Learn how to configure a Threat Prevention template using the General, Event Type, and Actions tabs, and which tabs a policy needs to function."
 sidebar_position: 10
 ---
 

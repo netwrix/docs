@@ -1,6 +1,6 @@
 ---
 title: "Maintaining Compliance"
-description: "Maintaining Compliance"
+description: "Learn how PolicyPak Preferences Manager refreshes non-compliant Group Policy Preference items on a computer that is off the network, with no domain controller."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ManageSettingAccessControlRule"
-description: "ManageSettingAccessControlRule"
+description: "Generate the access control rule that gives a profile permission to query, create, update, and delete settings from the UM_Settings table in Identity Manager."
 sidebar_position: 10
 ---
 

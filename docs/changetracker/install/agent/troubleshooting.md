@@ -1,6 +1,6 @@
 ---
 title: "Express Agent Troubleshooting"
-description: "Express Agent Troubleshooting"
+description: "Troubleshoot the Netwrix Change Tracker Express Agent on AIX by finding log files, checking dependencies with ldd, and verifying the aha file system."
 sidebar_position: 90
 ---
 

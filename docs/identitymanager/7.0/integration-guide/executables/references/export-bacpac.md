@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Export-Bacpac"
-description: "Usercube-Export-Bacpac"
+description: "Export the Identity Manager database to a bacpac file as a backup, with options to exclude history, job instances, and workflow instances."
 sidebar_position: 10
 ---
 

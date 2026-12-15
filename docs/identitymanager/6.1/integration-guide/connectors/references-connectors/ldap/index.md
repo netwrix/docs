@@ -1,6 +1,6 @@
 ---
 title: "LDAP"
-description: "LDAP"
+description: "Configure the Identity Manager LDAP connector to export and fulfill entries from an LDAP-compliant system, including servers, tables, and connection settings."
 sidebar_position: 120
 ---
 

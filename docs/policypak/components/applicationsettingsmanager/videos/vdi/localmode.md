@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and VMware Horizon View – Local Mode VDI"
-description: "PolicyPak and VMware Horizon View – Local Mode VDI"
+description: "Watch how Netwrix PolicyPak keeps enforcing your required application settings on VMware Horizon View Local Mode desktops, even when the user is offline."
 sidebar_position: 40
 ---
 # PolicyPak and VMware Horizon View – Local Mode VDI

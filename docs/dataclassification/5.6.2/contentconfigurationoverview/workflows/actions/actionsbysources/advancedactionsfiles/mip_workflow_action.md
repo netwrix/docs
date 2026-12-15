@@ -1,6 +1,6 @@
 ---
 title: "Modify MIP Label"
-description: "Modify MIP Label"
+description: "Learn how to apply or remove a MIP label in Netwrix Data Classification using the Add Workflow wizard or the Advanced UI, including label ID and justification."
 sidebar_position: 20
 ---
 

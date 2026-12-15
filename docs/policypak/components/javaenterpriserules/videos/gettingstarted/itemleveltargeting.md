@@ -1,6 +1,6 @@
 ---
 title: "Using item Level Targeting to Specify which version of Java to use"
-description: "Using item Level Targeting to Specify which version of Java to use"
+description: "Use Item Level Targeting in Netwrix PolicyPak Java Rules Manager to run a different version of Java for the same website based on operating system."
 sidebar_position: 40
 ---
 # Using item Level Targeting to Specify which version of Java to use

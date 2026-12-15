@@ -1,6 +1,6 @@
 ---
 title: "Add Account to Policies Window"
-description: "Add Account to Policies Window"
+description: "Add an account to policies in Privilege Secure by selecting from the Available Policies table and moving them to the Policies to Add table."
 sidebar_position: 10
 ---
 

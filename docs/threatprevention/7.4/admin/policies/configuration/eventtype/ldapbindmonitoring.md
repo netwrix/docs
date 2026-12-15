@@ -1,6 +1,6 @@
 ---
 title: "LDAP Bind Monitoring Event Type"
-description: "LDAP Bind Monitoring Event Type"
+description: "Configure Threat Prevention policy filters for LDAP bind events, including Bind Protocol, Domains/Servers, Success, AD Perpetrator, IP Addresses, and Hosts."
 sidebar_position: 180
 ---
 

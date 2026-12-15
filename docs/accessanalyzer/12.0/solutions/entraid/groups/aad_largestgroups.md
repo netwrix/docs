@@ -1,6 +1,6 @@
 ---
 title: "AAD_LargestGroups Job"
-description: "AAD_LargestGroups Job"
+description: "Use the Access Analyzer AAD_LargestGroups job to find Entra ID groups with large effective member counts and review them in the Largest Groups report."
 sidebar_position: 50
 ---
 

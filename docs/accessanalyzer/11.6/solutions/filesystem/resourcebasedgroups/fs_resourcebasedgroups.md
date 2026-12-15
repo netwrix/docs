@@ -1,6 +1,6 @@
 ---
 title: "FS_ResourceBasedGroups Job"
-description: "FS_ResourceBasedGroups Job"
+description: "Model intended changes, create resource based groups in Active Directory, and run File System actions on file servers in Enterprise Auditor."
 sidebar_position: 10
 ---
 

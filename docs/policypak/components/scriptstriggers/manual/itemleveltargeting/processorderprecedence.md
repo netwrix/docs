@@ -1,6 +1,6 @@
 ---
 title: "Understanding Processing Order and Precedence"
-description: "Understanding Processing Order and Precedence"
+description: "Learn how PolicyPak Scripts & Triggers Manager orders collections and policies within a GPO, merges them, and resolves conflicts by precedence."
 sidebar_position: 10
 ---
 

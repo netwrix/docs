@@ -1,6 +1,6 @@
 ---
 title: "Install the EPP Client"
-description: "Install the Netwrix Endpoint Protector Client on Windows, macOS, and Linux endpoints, including install parameters, proxy settings, and certificate-based communication."
+description: "Install the Endpoint Protector Client on Windows, macOS, and Linux, including install parameters, proxy settings, and Increased Communication Security."
 sidebar_position: 10
 ---
 
@@ -21,7 +21,7 @@ large networks.
 When enabling Debug logging, deploying a fresh installation, or during upgrade processes that require a reload of critical drivers/services (such as Deep Packet Inspection (DPI), browser plugins, or Outlook add-ins), restart the operating system. This mandatory first step in troubleshooting ensures that all dependencies initialize properly.
 :::
 
-To see which distributions EPP supports, check the [supportability article](/docs/endpointprotector/supportability/client-supportability.md).
+To see which distributions EPP supports, check the [supportability article](/docs/endpointprotector/gettingstarted/supportability/client-supportability.md).
 
 For Windows and Mac, installing the EPP Client requires minimal input. The
 installation folder and server information come pre-configured, and you can download the EPP Client from
@@ -48,7 +48,7 @@ Netwrix provides optional distributions on the product portal upon request, afte
 - SUSE
 - SLED Linux Enterprise Server
 
-Beyond this list, Netwrix can also build a Client for the latest version of other custom Linux distributions on request, as a **Feature Request (FR)** through Netwrix Support. Netwrix Product Management reviews and prioritizes these requests, which may involve a billable service. For details, see [Linux Clients](/docs/endpointprotector/supportability/client-supportability.md#linux-clients) in the Netwrix Endpoint Protector Agent Support Policy.
+Beyond this list, Netwrix can also build a Client for the latest version of other custom Linux distributions on request, as a **Feature Request (FR)** through Netwrix Support. Netwrix Product Management reviews and prioritizes these requests, which may involve a billable service. For details, see [Linux Clients](/docs/endpointprotector/gettingstarted/supportability/client-supportability.md#linux-clients) in the Netwrix Endpoint Protector Agent Support Policy.
 
 ![EPP Client installer on the endpoint](setupagent.webp)
 
@@ -94,6 +94,7 @@ You can also use the following CLI commands to install Endpoint Protector Client
 - IPV6MAPPING – IPV6 Mapping IPv4 addresses
 - SUPPRESSRD – suppress FileRead/FileDelete events for NS and Removable devices
 - DISABLECAP – disabling loading of CAP drivers (CAP will not work)
+- CERTVALIDATIONPROP – server certificate validation at installation (1 – validate, 0 – skip)
 
 :::note
 Starting with the 2511 Clients release, the install parameters "IPV6MAPPING," "SUPPRESSRD," and "DISABLECAP" will persist during the EPP Client upgrade process.
@@ -144,6 +145,7 @@ Additional CLI commands for Linux in specific mode:
 
 - #EPPCLIENT_SUPRESSRW - suppress FileRead/FileDelete events for NS and Removable devices
 - #EPPCLIENT_DISABLECAP - disabling loading of CAP drivers (CAP will not work)
+- #EPPCLIENT_COMSEC - validate the server certificate (1 – validate, 0 – skip, default 0)
 
 ## Bypass Proxy Settings
 
@@ -164,10 +166,23 @@ then provide the following information:
 
 ## Increased Communication Security
 
-During interactive installation, the installer wizard includes an **Increased Communication Security** checkbox. When you enable it, the EPP Client uses certificate-based authentication during the registration process and for all subsequent communication with the EPP Server.
-This option corresponds to the **Client Registration Certificate** feature configured on the server side. Before enabling it, ensure that you deployed a cryptographic identity signed by the EPP Root CA to the endpoint and that it appears in **Certificate Manager** under *Local Computer → Certificates → Personal*.
+The **Increased Communication Security** option sets whether the EPP Client validates the EPP Server certificate. It sets the starting value of [Server Certificate Validation](/docs/endpointprotector/admin/appliance.md#server-certificate-validation) for the endpoint.
 
+Set the option as follows:
+
+- **Windows and macOS (interactive installer):** select the **Increased Communication Security** checkbox.
+- **Windows (command line):** set the `CERTVALIDATIONPROP` property to `1` to validate the server certificate, or `0` to skip validation.
+- **Linux:** set `EPPCLIENT_COMSEC=1` in the `options.sh` file or as an environment variable. The default is `0`.
+
+Before you turn the option on, ensure that:
+
+- The EPP Server uses a certificate issued by a CA that the endpoint trusts.
+- The Client connects to the server with the FQDN that appears in the certificate.
+
+:::warning
+If the **Client Registration Certificate** feature is on, deploy a client identity to the endpoint before you install the Client. Without it, the Client can't register.
+:::
 
 :::note
-This option requires you to enable and configure the **Client Registration Certificate** feature on the EPP Server ([**Appliance → Server Maintenance → Client Registration Certificate**](/docs/endpointprotector/admin/appliance.md)) before you install the client. Enabling it without the corresponding server-side configuration prevents the client from registering.
+The option has no effect on the **Client Registration Certificate** feature. When the EPP Server requires a client identity at registration, the EPP Client searches the endpoint's certificate store for one automatically. See [Client Registration Certificate](/docs/endpointprotector/admin/appliance.md#client-registration-certificate).
 :::

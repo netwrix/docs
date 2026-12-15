@@ -1,6 +1,6 @@
 ---
 title: "Exchange"
-description: "Exchange"
+description: "Learn how Netwrix Threat Prevention for Exchange audits mailbox access, access rights changes, and message activity, and find its Exchange event types."
 sidebar_position: 30
 ---
 

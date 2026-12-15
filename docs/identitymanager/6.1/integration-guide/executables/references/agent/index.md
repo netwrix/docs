@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Agent"
-description: "Usercube-Agent"
+description: "Run the Usercube Agent on a separate server instance, set the --urls argument for the URLs it listens to, and see the log shown when it starts."
 sidebar_position: 10
 ---
 

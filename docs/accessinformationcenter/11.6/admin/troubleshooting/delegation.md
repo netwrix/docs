@@ -1,6 +1,6 @@
 ---
 title: "Service Account Delegation"
-description: "Service Account Delegation"
+description: "Delegate control of an OU in Active Directory Users and Computers so the Access Information Center service account can read and write group members."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Taking Control of Your Taskbar and Start Menu with PolicyPak and PDQ Deploy"
-description: "Taking Control of Your Taskbar and Start Menu with PolicyPak and PDQ Deploy"
+description: "Watch how to use PDQ Deploy with Netwrix PolicyPak to deploy apps and manage the Windows 10 Start Screen and Taskbar with groups and tiles."
 sidebar_position: 50
 ---
 # Taking Control of Your Taskbar and Start Menu with PolicyPak and PDQ Deploy

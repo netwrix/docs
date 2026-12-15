@@ -1,6 +1,6 @@
 ---
 title: "Group Roles Tab"
-description: "Group Roles Tab"
+description: "Check whether a group has been assigned an application role in Privilege Secure, then add or remove a role, search the table, and refresh the list."
 sidebar_position: 90
 ---
 

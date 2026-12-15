@@ -1,6 +1,6 @@
 ---
 title: "ADInventory Data Collector"
-description: "ADInventory Data Collector"
+description: "See the protocol, ports, and permissions the Enterprise Auditor ADInventory Data Collector needs to catalogue user, group, and computer objects."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "LdapResourceTypeMapping"
-description: "LdapResourceTypeMapping"
+description: "Configure a resource type mapping in Identity Manager using the connection, default object class, RDN attribute, and password reset setting."
 sidebar_position: 30
 ---
 

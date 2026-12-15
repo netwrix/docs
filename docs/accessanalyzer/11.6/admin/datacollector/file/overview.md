@@ -1,6 +1,6 @@
 ---
 title: "File Data Collector"
-description: "File Data Collector"
+description: "Learn how the File Data Collector in Enterprise Auditor finds files and folders on target hosts, with supported protocols, ports, permissions, and wizard pages."
 sidebar_position: 210
 ---
 

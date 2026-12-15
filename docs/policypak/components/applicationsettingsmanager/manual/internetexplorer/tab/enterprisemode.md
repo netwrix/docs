@@ -1,6 +1,6 @@
 ---
 title: "Enterprise Mode"
-description: "Enterprise Mode"
+description: "Learn how PolicyPak Browser Router sets up IE 11 Enterprise Mode lists without downloading extra tools, saving files, or creating multiple GPOs."
 sidebar_position: 110
 ---
 

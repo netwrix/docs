@@ -1,6 +1,6 @@
 ---
 title: "History Rule"
-description: "History Rule"
+description: "Use the Password Policy Enforcer History rule to reject reused passwords by password changes or days, and choose a hash function."
 sidebar_position: 70
 ---
 

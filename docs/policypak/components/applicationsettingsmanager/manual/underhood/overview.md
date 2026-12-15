@@ -1,6 +1,6 @@
 ---
 title: "Reporting and What's Happening \"Under the Hood\""
-description: "Reporting and What's Happening \"Under the Hood\""
+description: "Learn how Netwrix PolicyPak Application Settings Manager reports data and how to troubleshoot PolicyPak Application Settings Manager."
 sidebar_position: 70
 ---
 

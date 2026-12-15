@@ -1,6 +1,6 @@
 ---
 title: "FSAA: Scan Settings"
-description: "FSAA: Scan Settings"
+description: "Set scan protocols, file system scan streaming, and NetApp communication security for FSAA scans in Enterprise Auditor."
 sidebar_position: 60
 ---
 

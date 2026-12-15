@@ -1,6 +1,6 @@
 ---
 title: "Workflows"
-description: "Workflows"
+description: "Browse Identity Manager workflow scaffolding for entity types, including menus, workflows, display tables, search bars, and notifications for an entity."
 sidebar_position: 20
 ---
 

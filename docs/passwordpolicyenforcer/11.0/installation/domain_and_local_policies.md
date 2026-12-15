@@ -1,6 +1,6 @@
 ---
 title: "Domain and Local Policies"
-description: "Domain and Local Policies"
+description: "Learn where to install Netwrix Password Policy Enforcer for domain and local accounts, and how to distribute local settings with Group Policy."
 sidebar_position: 10
 ---
 

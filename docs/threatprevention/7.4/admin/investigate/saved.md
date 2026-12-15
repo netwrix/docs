@@ -1,6 +1,6 @@
 ---
 title: "Saved Investigations"
-description: "Saved Investigations"
+description: "Learn how to save a filtered view in the Threat Prevention Investigate interface and reopen it later from a node in the Navigation pane."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AnyID_EpicClarity Job"
-description: "AnyID_EpicClarity Job"
+description: "Learn how to configure and run the AnyID_EpicClarity job in Access Analyzer to collect MRNs, SSNs, Subscriber IDs, and Account IDs from Epic Clarity."
 sidebar_position: 20
 ---
 
@@ -35,7 +35,7 @@ Read Access to the underlying Clarity Oracle database.
 
 **History Retention**
 
-Default Retention Period. See the [History](/docs/accessanalyzer/12.0/admin/settings/history.md) topic for additional
+Default Retention Period. See the [History](/docs/accessanalyzer/12.0/configuration/history.md) topic for additional
 information.
 
 **Multi-Console Support**

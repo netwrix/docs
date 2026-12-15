@@ -1,6 +1,6 @@
 ---
 title: "Options"
-description: "Options"
+description: "Learn about the options you can configure in PolicyPak DesignStudio and the six tabs: Compilation, UI Capture, AppV, VirtualStore, Java, and Misc."
 sidebar_position: 10
 ---
 

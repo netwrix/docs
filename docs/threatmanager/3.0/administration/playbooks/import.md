@@ -1,6 +1,6 @@
 ---
 title: "Import a Playbook"
-description: "Import a Playbook"
+description: "Learn how to import a playbook from a JSON file into Threat Manager by selecting Import on the Playbooks tab and choosing the file to add to the list."
 sidebar_position: 30
 ---
 

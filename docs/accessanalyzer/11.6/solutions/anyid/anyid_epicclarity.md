@@ -1,6 +1,6 @@
 ---
 title: "AnyID_EpicClarity Job"
-description: "AnyID_EpicClarity Job"
+description: "Learn how to configure and run the AnyID_EpicClarity job in Access Analyzer to collect Epic patient MRNs, SSNs, Subscriber IDs, and Account IDs."
 sidebar_position: 20
 ---
 

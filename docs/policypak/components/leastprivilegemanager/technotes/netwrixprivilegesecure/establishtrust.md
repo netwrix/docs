@@ -1,6 +1,6 @@
 ---
 title: "How to Resolve Could not establish trust relationship for the SSL or TLS Secure Channel error message"
-description: "How to Resolve Could not establish trust relationship for the SSL or TLS Secure Channel error message"
+description: "Fix the SSL/TLS Secure Channel trust error when elevating an app with a Least Privilege Manager SbPAM policy by enabling certificate bypass in PolicyPak."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "EX_MBRights Job"
-description: "EX_MBRights Job"
+description: "Learn how the Access Analyzer EX_MBRights job uses the ExchangePS Data Collector to collect Active Directory data on mailbox rights applied to mailboxes."
 sidebar_position: 20
 ---
 
@@ -27,7 +27,7 @@ The following query is included in the EX_MBRights Job:
     :::note
     The ExchangePS Data Collector is capable of targeting Exchange Online as well as
     Exchange on-premises environments. See the
-    [Exchange PowerShell Permissions](/docs/accessanalyzer/12.0/requirements/exchange/support/powershell.md)
+    [Exchange PowerShell Permissions](/docs/accessanalyzer/12.0/solutions/exchange/requirements/support/powershell.md)
     topic for credential requirements.
 
     :::

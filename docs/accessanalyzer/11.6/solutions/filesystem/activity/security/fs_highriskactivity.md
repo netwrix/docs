@@ -1,6 +1,6 @@
 ---
 title: "FS_HighRiskActivity Job"
-description: "FS_HighRiskActivity Job"
+description: "Learn how the Access Analyzer FS_HighRiskActivity job reports on high risk activity from targeted file servers, with its analysis tasks and report."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Error List"
-description: "Error List"
+description: "Fix PolicyPak compile errors by applying the default fix, and learn when to send your pXML file to technical support for analysis."
 sidebar_position: 50
 ---
 

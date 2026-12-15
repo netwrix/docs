@@ -1,6 +1,6 @@
 ---
 title: "Schedule Wizard"
-description: "Schedule Wizard"
+description: "Configure scheduled tasks for jobs, job groups, Host Discovery queries, and Host Inventory queries in Access Analyzer, including host list and Run As account."
 sidebar_position: 10
 ---
 
@@ -114,7 +114,7 @@ Choose the setting you want from the following options:
 
 Select the Schedule Service account to run this task with on the Run as wizard page. To create or
 edit Schedule Service accounts, go to the **Settings** > **Schedule** node. See the
-[Schedule](/docs/accessanalyzer/12.0/admin/settings/schedule.md) topic for additional information.
+[Schedule](/docs/accessanalyzer/12.0/configuration/schedule.md) topic for additional information.
 
 ![Run as wizard page](/images/accessanalyzer/12.0/admin/schedule/runas.webp)
 

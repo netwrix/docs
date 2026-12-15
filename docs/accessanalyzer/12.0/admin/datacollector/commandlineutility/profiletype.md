@@ -1,6 +1,6 @@
 ---
 title: "CLU: Profile Type"
-description: "CLU: Profile Type"
+description: "Learn how the Access Analyzer Command Line Utility Data Collector Profile Type page lets you select a profile, edit a profile, or create a new profile."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PowerShell Action Module"
-description: "PowerShell Action Module"
+description: "Learn how the Enterprise Auditor PowerShell action module runs PowerShell scripts on the local machine or remote hosts, and how to set it up in the wizard."
 sidebar_position: 50
 ---
 

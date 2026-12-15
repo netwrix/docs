@@ -1,6 +1,6 @@
 ---
 title: "UI Capture Tab"
-description: "UI Capture Tab"
+description: "Learn how the UI Capture tab checkbox in PolicyPak makes captured tabs auto-size to the page and align with other captured tabs, and why to keep it checked."
 sidebar_position: 20
 ---
 

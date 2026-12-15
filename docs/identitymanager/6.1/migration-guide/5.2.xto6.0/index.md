@@ -1,6 +1,6 @@
 ---
 title: "5.2.X to 6.0"
-description: "5.2.X to 6.0"
+description: "Migrate Identity Manager from 5.2.1 or higher to version 6.0 by upgrading the server, the integrated agent, or a remote agent."
 sidebar_position: 10
 ---
 

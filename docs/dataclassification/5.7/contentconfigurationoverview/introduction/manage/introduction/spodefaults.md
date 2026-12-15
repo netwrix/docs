@@ -1,6 +1,6 @@
 ---
 title: "Configuring defaults"
-description: "Configuring defaults"
+description: "Use the Source Defaults tab in Data Classification to set the re-index period, text patterns, tagging, and date, special, and content field mappings."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Content Distribution Map"
-description: "Content Distribution Map"
+description: "Use the Data Classification Content Distribution treemap to group by taxonomy or source, find the highest risk sources, and filter, zoom, and export results."
 sidebar_position: 50
 ---
 

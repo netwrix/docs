@@ -9,7 +9,7 @@ sidebar_position: 14
 ---
 
 :::note
-This article is common to both migration paths — [Migrating from a Legacy 5.x Server to 2611](/docs/endpointprotector/migrationprocedure/migration-legacy-5x) and [Migrating from the Current Image Platform to 2611](/docs/endpointprotector/migrationprocedure/migration-current-image). Complete your server migration first, then follow this article to bring EPP and Enforced Encryption (EE) clients up to the 2608 release.
+This article is common to both migration paths — [Migrating from a Legacy 5.x Server to 2611](/docs/endpointprotector/migrationprocedure/migration-legacy-5x) and [Migrating from a 2509–2604 Server to 2611](/docs/endpointprotector/migrationprocedure/migration-2509-2604-image). Complete your server migration first, then follow this article to bring EPP and Enforced Encryption (EE) clients up to the 2611 release.
 :::
 
 ## Overview
@@ -18,7 +18,7 @@ The 2611 server and its patches don't include client packages by default. You mu
 
 If you are using an external tool to manage your packages, you can ignore this article unless you are a Netwrix Enforced Encryption (EasyLock) customer — in that case, follow the instructions in this article.
 
-Download the Endpoint Protector Clients from the [My Products portal on netwrix.com](https://customer.netwrix.com/sign_in.html?rf=my_products.html), or request them from your account team.
+Download the Endpoint Protector Clients from the [My Products portal on netwrix.com](https://customer.netwrix.com/sign_in.html?rf=my_products.html), or request them from your account team. For the EPP Clients (Windows, macOS, and Linux), download the **2611 Hotfix 1** packages (version 2611.x.2.x). Hotfix 1 applies only to the EPP Client, not to the Enforced Encryption Client or the EPP Server.
 
 :::note
 The EPP Server Client Upgrade feature doesn't support Linux client upgrades — administrators must upgrade Linux clients manually.
@@ -82,8 +82,8 @@ The packages you need to upload depend on your current EPP client population and
 
 | Package | Notes |
 |---|---|
-| EPP Client 2611 (Windows) | Latest — primary target for all endpoints |
-| EPP Client 2611 (macOS) | Latest — primary target for all endpoints |
+| EPP Client 2611 Hotfix 1, 2611.x.2.x (Windows) | Latest — primary target for all endpoints |
+| EPP Client 2611 Hotfix 1, 2611.x.2.x (macOS) | Latest — primary target for all endpoints |
 | EPP Client 5.9.4.3 Hotfix 1 (Windows) | Bridge client — required only for endpoints still below 5.9.4.3 Hotfix 1 |
 | EPP Client 5.9.4.3 Hotfix 1 (macOS) | Bridge client — required only for endpoints still below 5.9.4.3 Hotfix 1 |
 | Checksum file for each client | Required for integrity verification |
@@ -121,7 +121,7 @@ Starting with the Windows 2608 client, Endpoint Protector uses a custom bundled 
 
 ## Obsolete OS Limitations
 
-As defined in the [Client Supportability Statement](/docs/endpointprotector/supportability/client-supportability.md), the latest EPP Client versions don't support obsolete and discontinued operating systems. If you must continue using the EPP Client on an unsupported operating system, use the last available Client version compatible with that operating system. While such Client versions may retain the ability to communicate with the EPP Server, the standard support agreement no longer covers them. Netwrix provides no warranty, guarantee, or obligation for EPP Client functionality on unsupported operating systems. Netwrix provides support in such cases on a best-effort basis only. For example, the last EPP Client version for obsolete operating systems such as Windows XP, Windows 7, and Windows 8 is 5.9.4.0 release one (6.2.4.2000). Maintaining communication between such legacy clients and the latest EPP Server version might require enabling obsolete communication ciphers in the server's configuration. Contact Netwrix Support before making this change.
+As defined in the [Client Supportability Statement](/docs/endpointprotector/gettingstarted/supportability/client-supportability.md), the latest EPP Client versions don't support obsolete and discontinued operating systems. If you must continue using the EPP Client on an unsupported operating system, use the last available Client version compatible with that operating system. Such Client versions may still communicate with the EPP Server, but the standard support agreement no longer covers them. Netwrix provides no warranty, guarantee, or obligation for EPP Client functionality on unsupported operating systems. Netwrix provides support in such cases on a best-effort basis only. For example, the last EPP Client version for obsolete operating systems such as Windows XP, Windows 7, and Windows 8 is 5.9.4.0 release one (6.2.4.2000). Maintaining communication between such legacy clients and the latest EPP Server version might require enabling obsolete communication ciphers in the server's configuration. Contact Netwrix Support before making this change.
 
 ## Deploying Client Upgrades
 

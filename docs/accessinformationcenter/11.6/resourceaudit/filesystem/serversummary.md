@@ -1,6 +1,6 @@
 ---
 title: "Server Summary Report"
-description: "Server Summary Report"
+description: "Review scanned servers in the Access Information Center Server Summary report, including operating system, shares, folders, exceptions, and last scan."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Request Entitlement Assignment"
-description: "Request Entitlement Assignment"
+description: "Send a manual request in Identity Manager to add, update, or remove an identity's entitlements, then verify the change in View Permissions."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Policy APIs"
-description: "Policy APIs"
+description: "Use Threat Prevention PowerShell commands to list, enable, disable, delete, export, and import policies, including edits through XML files."
 sidebar_position: 20
 ---
 

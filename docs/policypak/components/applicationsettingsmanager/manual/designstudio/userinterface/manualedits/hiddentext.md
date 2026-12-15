@@ -1,6 +1,6 @@
 ---
 title: "Hidden Text"
-description: "Hidden Text"
+description: "Fix captured settings in PolicyPak where text isn't fully shown by moving the handles on the element to reveal the rest of the text."
 sidebar_position: 20
 ---
 

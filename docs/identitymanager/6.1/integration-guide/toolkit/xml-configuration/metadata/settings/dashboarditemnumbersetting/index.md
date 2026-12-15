@@ -1,6 +1,6 @@
 ---
 title: "DashboardItemNumberSetting"
-description: "DashboardItemNumberSetting"
+description: "Customize the number of links to display on each Dashboard section in Identity Manager, such as My Tasks and Role Review, with a default of 3."
 sidebar_position: 50
 ---
 

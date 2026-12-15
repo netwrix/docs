@@ -1,6 +1,6 @@
 ---
 title: "File System"
-description: "File System"
+description: "Configure Netwrix Data Classification to crawl and classify Windows folders, SMB (CIFS) shares, NFS shares, and individual files."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Create a Role Manually"
-description: "Create a Role Manually"
+description: "Learn how to create a single role in Usercube, fill in its fields, and add a navigation rule that links the role to entitlements."
 sidebar_position: 30
 ---
 

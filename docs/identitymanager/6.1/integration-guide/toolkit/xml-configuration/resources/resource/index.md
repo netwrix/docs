@@ -1,6 +1,6 @@
 ---
 title: "Resource"
-description: "Resource"
+description: "Define a resource entity directly in the Usercube configuration by specifying its entity type, a unique Id, and property values."
 sidebar_position: 10
 ---
 

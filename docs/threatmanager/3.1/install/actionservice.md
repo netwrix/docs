@@ -1,6 +1,6 @@
 ---
 title: "Optionally Install the Action Service on Additional Servers"
-description: "Optionally Install the Action Service on Additional Servers"
+description: "Install the Threat Manager Action Service on remote servers, register it with the Threat Manager console, and configure a service account to run actions."
 sidebar_position: 30
 ---
 

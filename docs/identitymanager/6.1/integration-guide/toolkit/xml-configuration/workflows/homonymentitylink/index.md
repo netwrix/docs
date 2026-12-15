@@ -1,6 +1,6 @@
 ---
 title: "HomonymEntityLink"
-description: "HomonymEntityLink"
+description: "Configure the homonym workflow in Identity Manager, including FormEntityType, Identifier, and Filter settings used to find homonyms."
 sidebar_position: 30
 ---
 

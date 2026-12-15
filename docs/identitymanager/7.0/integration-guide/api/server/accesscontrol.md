@@ -1,5 +1,6 @@
 ---
 title: "AccessControl"
+description: "Get, create, update, and delete access control entries, filters, and rules in Identity Manager, and get access control permissions."
 sidebar_position: 2
 ---
 

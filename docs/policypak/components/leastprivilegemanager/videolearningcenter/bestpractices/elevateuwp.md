@@ -1,6 +1,6 @@
 ---
 title: "PPLPM Elevating UWP Applications"
-description: "PPLPM Elevating UWP Applications"
+description: "Watch the video on best practices for using PPLPM to elevate UWP applications before you get started."
 sidebar_position: 20
 ---
 

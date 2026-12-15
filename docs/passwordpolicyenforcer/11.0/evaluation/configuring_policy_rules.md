@@ -1,6 +1,6 @@
 ---
 title: "Configure Policy Rules"
-description: "Configure Policy Rules"
+description: "Set up Password Policy Enforcer rules for length, character complexity, similarity to the logon name, and a dictionary of common passwords."
 sidebar_position: 40
 ---
 

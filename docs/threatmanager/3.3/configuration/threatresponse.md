@@ -1,6 +1,6 @@
 ---
 title: "Threat Response Page"
-description: "Threat Response Page"
+description: "Use the Threat Response page in Threat Manager to build playbooks whose steps run preconfigured actions in response to detected threats."
 sidebar_position: 20
 ---
 

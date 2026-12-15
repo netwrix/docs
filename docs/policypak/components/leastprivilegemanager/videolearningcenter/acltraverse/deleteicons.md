@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak: ACL Traverse to enable users to delete icons on desktop"
-description: "PolicyPak: ACL Traverse to enable users to delete icons on desktop"
+description: "Learn how to use ACL Traverse in PolicyPak so users can self-delete pesky icons on their desktop."
 sidebar_position: 10
 ---
 # PolicyPak: ACL Traverse to enable users to delete icons on desktop

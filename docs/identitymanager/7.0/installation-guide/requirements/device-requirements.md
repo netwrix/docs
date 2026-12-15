@@ -1,6 +1,6 @@
 ---
 title: "Integration Device"
-description: "Integration Device"
+description: "Check Identity Manager SaaS integration device requirements: 8 GB of RAM, 20 GB of disk storage, a dual-core CPU, .NET 10.0, and a web browser."
 sidebar_position: 10
 ---
 

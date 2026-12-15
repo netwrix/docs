@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "Permissions Report"
+description: "See which trustees have permissions on an NFS Exports share or subfolder in Access Information Center, and their access level and Direct or Inherited type."
 sidebar_position: 40
 ---
 

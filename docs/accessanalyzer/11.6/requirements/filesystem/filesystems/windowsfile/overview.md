@@ -1,6 +1,6 @@
 ---
 title: "Windows File Server Target Requirements"
-description: "Windows File Server Target Requirements"
+description: "Find permissions, cluster, DFS namespace, and firewall port requirements for running scans on Windows file servers with Netwrix Access Analyzer."
 sidebar_position: 120
 ---
 

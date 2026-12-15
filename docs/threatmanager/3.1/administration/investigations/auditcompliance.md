@@ -1,6 +1,6 @@
 ---
 title: "Audit and Compliance Page"
-description: "Audit and Compliance Page"
+description: "Review the built-in Threat Manager investigations on the Audit and Compliance page, such as AD Logins and LDAP Search, and their default filters."
 sidebar_position: 50
 ---
 

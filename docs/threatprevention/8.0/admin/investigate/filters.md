@@ -1,6 +1,6 @@
 ---
 title: "Investigate Filters"
-description: "Investigate Filters"
+description: "Learn how to apply the Policy, Who, When, Where, What, and Other filters to recent events in the Threat Prevention Investigate interface data grid."
 sidebar_position: 40
 ---
 

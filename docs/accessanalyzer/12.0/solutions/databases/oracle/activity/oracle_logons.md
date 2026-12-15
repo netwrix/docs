@@ -1,6 +1,6 @@
 ---
 title: "Oracle_Logons Job"
-description: "Oracle_Logons Job"
+description: "Use Access Analyzer to view failed and successful Oracle database logins across targeted servers, plus a Logon Summary report of the last 30 days."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "File System Action: Applet Settings"
-description: "File System Action: Applet Settings"
+description: "Use the Applet Settings page in the Access Analyzer File System Action module to choose which machines run an operation, including local or remote servers."
 sidebar_position: 100
 ---
 

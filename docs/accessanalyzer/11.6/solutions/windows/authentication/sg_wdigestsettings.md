@@ -1,6 +1,6 @@
 ---
 title: "SG_WDigestSettings Job"
-description: "SG_WDigestSettings Job"
+description: "Use the Access Analyzer SG_WDigestSettings job to check the UseLogonCredentials key on targeted hosts and find where cleartext passwords are stored in memory."
 sidebar_position: 30
 ---
 

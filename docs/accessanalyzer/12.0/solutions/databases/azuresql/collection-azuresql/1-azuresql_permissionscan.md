@@ -1,6 +1,6 @@
 ---
 title: "1-AzureSQL_PermissionScan Job"
-description: "1-AzureSQL_PermissionScan Job"
+description: "Learn how the Access Analyzer 1-AzureSQL_PermissionScan Job collects Azure SQL instance and database permissions and how to configure its query."
 sidebar_position: 20
 ---
 

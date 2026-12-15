@@ -1,6 +1,6 @@
 ---
 title: "List of Collections Window"
-description: "List of Collections Window"
+description: "Manage collections in Threat Prevention: add, edit, remove, and export them, and view the policies that depend on them."
 sidebar_position: 10
 ---
 

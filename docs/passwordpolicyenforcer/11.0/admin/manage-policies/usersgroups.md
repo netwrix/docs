@@ -1,6 +1,6 @@
 ---
 title: "Assign Policies to Users & Groups"
-description: "Assign Policies to Users & Groups"
+description: "Learn how to assign Password Policy Enforcer domain policies to users, groups, and containers, remove assignments, and resolve policy assignment conflicts."
 sidebar_position: 20
 ---
 

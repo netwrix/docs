@@ -1,6 +1,6 @@
 ---
 title: "Standard Reference Tables & Views For the Box Data Collector"
-description: "Standard Reference Tables & Views For the Box Data Collector"
+description: "Look up the standard reference tables and views the Box Data Collector creates in Enterprise Auditor for users, groups, and files."
 sidebar_position: 10
 ---
 

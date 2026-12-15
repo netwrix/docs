@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Review Threat Manager requirements for the database, application, Action Service, and client servers, plus ports and target environment considerations."
 sidebar_position: 20
 ---
 

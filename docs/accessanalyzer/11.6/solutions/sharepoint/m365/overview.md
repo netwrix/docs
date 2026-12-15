@@ -1,6 +1,6 @@
 ---
 title: "8.M365 Job Group"
-description: "8.M365 Job Group"
+description: "Use the Access Analyzer 8.M365 Job Group to generate summary and detail reports of SharePoint activity on Teams sites, including files, folders, and users."
 sidebar_position: 100
 ---
 

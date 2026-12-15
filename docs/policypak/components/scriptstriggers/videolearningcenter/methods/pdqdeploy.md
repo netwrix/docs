@@ -1,6 +1,6 @@
 ---
 title: "Removing Unwanted Windows Apps Using PolicyPak and PDQ Deploy"
-description: "Removing Unwanted Windows Apps Using PolicyPak and PDQ Deploy"
+description: "Learn how to remove unwanted Windows apps like Candy Crush, Windows Mail, and XBOX apps using Netwrix PolicyPak Scripts Manager after deploying with PDQ Deploy."
 sidebar_position: 20
 ---
 # Removing Unwanted Windows Apps Using PolicyPak and PDQ Deploy

@@ -1,6 +1,6 @@
 ---
 title: "Investigate Filters"
-description: "Investigate Filters"
+description: "Use the Threat Prevention Investigate filters to narrow recent events by Policy, Who, When, Where, What, and Other, then refresh the data grid."
 sidebar_position: 40
 ---
 

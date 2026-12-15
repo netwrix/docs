@@ -1,6 +1,6 @@
 ---
 title: "Firefox: What versions of the PolicyPak CSE support managing certificates in what versions of Firefox?"
-description: "Firefox: What versions of the PolicyPak CSE support managing certificates in what versions of Firefox?"
+description: "See which PolicyPak CSE versions support managing certificates in which Firefox versions, and why the CSE needs an upgrade for newer Firefox releases."
 sidebar_position: 150
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "File Details Tab"
-description: "File Details Tab"
+description: "Use the File Details tab in Access Analyzer to scan file-level details and file permissions, collect file metadata tags, and set scan filters."
 sidebar_position: 20
 ---
 

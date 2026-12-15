@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Upgrade-ConfigurationVersion"
-description: "Usercube-Upgrade-ConfigurationVersion"
+description: "Upgrade your Identity Manager XML configuration files to the latest version with this tool, including its arguments and an example."
 sidebar_position: 370
 ---
 

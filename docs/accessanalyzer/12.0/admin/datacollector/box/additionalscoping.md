@@ -1,6 +1,6 @@
 ---
 title: "Box: Additional Scoping"
-description: "Box: Additional Scoping"
+description: "Use the Box Additional Scoping page in Access Analyzer to limit a Scan Box Permissions scan by depth, from the root level down through each added level."
 sidebar_position: 50
 ---
 

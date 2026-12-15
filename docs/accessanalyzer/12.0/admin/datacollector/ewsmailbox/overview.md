@@ -1,6 +1,6 @@
 ---
 title: "EWSMailbox Data Collector"
-description: "EWSMailbox Data Collector"
+description: "Configure the EWSMailbox Data Collector in Access Analyzer to scan mailbox contents, permissions, and sensitive data, with protocols, ports, and permissions."
 sidebar_position: 150
 ---
 

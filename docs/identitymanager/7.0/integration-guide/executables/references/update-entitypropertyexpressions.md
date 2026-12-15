@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Update-EntityPropertyExpressions"
-description: "Usercube-Update-EntityPropertyExpressions"
+description: "Recompute properties defined by expressions in Usercube, usually to prepare for connector synchronization, for all or listed entity types."
 sidebar_position: 360
 ---
 

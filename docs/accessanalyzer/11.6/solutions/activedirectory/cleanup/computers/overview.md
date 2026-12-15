@@ -1,6 +1,6 @@
 ---
 title: "3.Computers Job Group"
-description: "3.Computers Job Group"
+description: "Use the Access Analyzer 3.Computers Job Group to identify stale computer accounts and run a workflow to safely deprovision them, then track the actions taken."
 sidebar_position: 40
 ---
 

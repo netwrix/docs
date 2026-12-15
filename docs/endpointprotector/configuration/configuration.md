@@ -1,6 +1,6 @@
 ---
 title: "Configuration"
-description: "Configure Netwrix Endpoint Protector after installation: administrators, Device Control, Content Aware Protection, eDiscovery, user remediation, agents, and Enforced Encryption."
+description: "Configure Netwrix Endpoint Protector after installation: administrators, Device Control, Content Aware Protection, eDiscovery, and Enforced Encryption."
 sidebar_position: 1
 ---
 

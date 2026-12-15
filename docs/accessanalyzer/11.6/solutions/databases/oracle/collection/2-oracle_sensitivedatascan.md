@@ -1,6 +1,6 @@
 ---
 title: "2-Oracle_SensitiveDataScan Job"
-description: "2-Oracle_SensitiveDataScan Job"
+description: "Find sensitive data in Oracle databases using Enterprise Auditor, configure the SensitiveDataScan query, and view the analysis tasks."
 sidebar_position: 30
 ---
 

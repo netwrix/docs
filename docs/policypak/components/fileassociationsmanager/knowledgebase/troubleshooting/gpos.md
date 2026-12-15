@@ -1,6 +1,6 @@
 ---
 title: "How does PP File Associations Manager merge between GPOs and/or Collections?"
-description: "How does PP File Associations Manager merge between GPOs and/or Collections?"
+description: "Learn how Netwrix PolicyPak File Associations Manager merges file association settings across GPOs and Collections, and which one wins in a conflict."
 sidebar_position: 20
 ---
 

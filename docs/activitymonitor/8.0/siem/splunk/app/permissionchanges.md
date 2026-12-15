@@ -1,6 +1,6 @@
 ---
 title: "Permission Changes Dashboard"
-description: "Permission Changes Dashboard"
+description: "View permission change events in Splunk with the Activity Monitor dashboard cards for activity timeline, top users, and latest events over a set timeframe."
 sidebar_position: 30
 ---
 

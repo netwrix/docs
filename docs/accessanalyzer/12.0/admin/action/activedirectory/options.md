@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Action Options"
-description: "Active Directory Action Options"
+description: "Use the Active Directory Action Options page in Access Analyzer to select the default domain controller or specify a domain for the action."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Public Folder: Summary"
-description: "Public Folder: Summary"
+description: "Review the action configuration on the Summary page of the Access Analyzer Public Folder Action Module Wizard, then click Finish to save or Cancel."
 sidebar_position: 80
 ---
 

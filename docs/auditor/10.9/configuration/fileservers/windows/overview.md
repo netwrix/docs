@@ -188,7 +188,7 @@ You can apply required audit settings to your Windows file servers in one of the
 
     In this case, the audit settings will be applied automatically, then they will be periodically
     checked and adjusted if necessary. See the
-    [Create a New Monitoring Plan](/docs/auditor/10.9/admin/monitoringplans/create.md) topic for additional
+    [Create a New Monitoring Plan](/docs/auditor/10.9/configuration/monitoring-plans/create.md) topic for additional
     information.
 
 - **Manually.** To configure your Windows File Servers for monitoring manually, perform the
@@ -206,7 +206,7 @@ longer than with manual configuration. However, automatic configuration reduces 
 DFS backlog and replication process overall.
 
 **Step 5 –** Configure Data Collecting Account. See the
-[Data Collecting Account](/docs/auditor/10.9/admin/monitoringplans/dataaccounts.md) topic for additional
+[Data Collecting Account](/docs/auditor/10.9/configuration/monitoring-plans/dataaccounts.md) topic for additional
 information.
 
 **Step 6 –** Configure required protocols and ports. Set up protocols and ports. See the

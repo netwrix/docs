@@ -1,6 +1,6 @@
 ---
 title: "Architecture"
-description: "Architecture"
+description: "Learn how the Usercube server and agent work together, including isolation, one-way command flow, authentication, and multi-agent setups."
 sidebar_position: 220
 ---
 

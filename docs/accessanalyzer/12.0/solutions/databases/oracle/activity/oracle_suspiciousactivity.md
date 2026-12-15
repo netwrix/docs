@@ -1,6 +1,6 @@
 ---
 title: "Oracle_SuspiciousActivity Job"
-description: "Oracle_SuspiciousActivity Job"
+description: "Learn how the Access Analyzer Oracle_SuspiciousActivity job finds suspicious database user activity, with its analysis tasks, result tables, and report."
 sidebar_position: 60
 ---
 

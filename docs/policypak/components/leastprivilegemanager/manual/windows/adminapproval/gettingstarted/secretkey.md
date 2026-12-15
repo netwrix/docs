@@ -1,6 +1,6 @@
 ---
 title: "Creating the Secret Key"
-description: "Creating the Secret Key"
+description: "Create an Admin Approval Policy in PolicyPak Least Privilege Manager, enable Admin Approval, and generate a secret key from a password or at random."
 sidebar_position: 10
 ---
 

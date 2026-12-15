@@ -1,6 +1,6 @@
 ---
 title: "Hitachi"
-description: "Hitachi"
+description: "Add a Hitachi NAS host in Activity Monitor, set log paths and monitored operations, and send activity to a log file or Syslog server."
 sidebar_position: 60
 ---
 

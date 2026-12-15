@@ -1,6 +1,6 @@
 ---
 title: "**synchronize** Data"
-description: "**synchronize** Data"
+description: "Launch synchronization in Identity Manager to read managed systems' data and load it, then verify results and troubleshoot exceeded thresholds."
 sidebar_position: 70
 ---
 

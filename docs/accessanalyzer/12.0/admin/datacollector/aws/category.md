@@ -1,6 +1,6 @@
 ---
 title: "AWS: Category"
-description: "AWS: Category"
+description: "Choose the scan type for an AWS instance in Access Analyzer, such as Collect Org data, Collect IAM data, Collect S3, or Collect SDD data, or run maintenance."
 sidebar_position: 10
 ---
 

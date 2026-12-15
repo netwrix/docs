@@ -1,6 +1,6 @@
 ---
 title: "SP_SharedLinks Job"
-description: "SP_SharedLinks Job"
+description: "Use the SP_SharedLinks Job in Access Analyzer to review SharePoint Online shared links, anonymous sharing, external user sharing, and shared link activity."
 sidebar_position: 30
 ---
 

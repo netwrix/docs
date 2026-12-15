@@ -1,6 +1,6 @@
 ---
 title: "Group Membership Window"
-description: "Group Membership Window"
+description: "Learn how to open the Group Membership window in Access Information Center to see a group's direct membership from the Trustee Name column of a review."
 sidebar_position: 60
 ---
 

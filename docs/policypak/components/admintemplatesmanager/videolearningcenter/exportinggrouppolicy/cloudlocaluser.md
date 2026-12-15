@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud: Use PP Cloud to create a new local user on your endpoints"
-description: "PolicyPak Cloud: Use PP Cloud to create a new local user on your endpoints"
+description: "Learn how to create a new local user on your endpoints with Netwrix PolicyPak Cloud by exporting a Group Policy preference and linking it to computer groups."
 sidebar_position: 20
 ---
 # PolicyPak Cloud: Use PP Cloud to create a new local user on your endpoints

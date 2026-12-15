@@ -1,6 +1,6 @@
 ---
 title: "Elevating Control Panel Applets"
-description: "Elevating Control Panel Applets"
+description: "Learn how to use PolicyPak to let a Standard User run the Device Manager and Optimize Drives Control Panel applets with elevated privileges."
 sidebar_position: 30
 ---
 

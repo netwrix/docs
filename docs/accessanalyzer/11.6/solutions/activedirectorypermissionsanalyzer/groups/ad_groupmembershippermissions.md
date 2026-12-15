@@ -1,6 +1,6 @@
 ---
 title: "AD_GroupMembershipPermissions Job"
-description: "AD_GroupMembershipPermissions Job"
+description: "Use the Access Analyzer AD_GroupMembershipPermissions job to find Active Directory users who can modify group membership, with analysis tasks and a report."
 sidebar_position: 10
 ---
 

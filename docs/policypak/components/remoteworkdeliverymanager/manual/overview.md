@@ -1,13 +1,13 @@
 ---
 title: "Remote Work Delivery Manager"
-description: "Remote Work Delivery Manager"
+description: "Learn how Netwrix PolicyPak Remote Work Delivery Manager copies files from SMB shares or HTTP sources such as OneDrive and Dropbox to Windows desktops."
 sidebar_position: 10
 ---
 
 # Remote Work Delivery Manager
 
 :::note
-Before reading this section, please ensure you have read the [Installation Quick Start](/docs/policypak/gettingstarted/overviewinstall/overviewinstall.md), which will help you
+Before reading this section, ensure you have read the [Installation Quick Start](/docs/policypak/install/overviewinstall.md), which will help you
 learn to do the following:
 :::
 
@@ -18,7 +18,7 @@ learn to do the following:
 - Set up a common OU structure
 
 Optionally, if you don't want to use Group Policy, read the section in Appendix A:
-[Using PolicyPak with MDM and UEM Tools](/docs/policypak/gettingstarted/mdmmanual/uemtools/uemtools.md) to deploy your
+[Using PolicyPak with MDM and UEM Tools](/docs/policypak/configuration/delivery-methods/mdm/manual/uemtools/uemtools.md) to deploy your
 directives.
 
 Netwrix PolicyPak Remote Work Delivery Manager (PPRWDM) enables
@@ -66,7 +66,7 @@ even to non-domain-joined machines over the Internet.
   all PolicyPak products. There isn't anything separate to install, and the PolicyPak CSE must be present in order to accept PolicyPak Remote Work Delivery
   Manager directives via Group Policy, or when using MEMCM, KACE, MDM, or similar utilities.
 - Endpoints — In order to use these, they must be licensed for PolicyPak Remote Work
-  Delivery Manager using one of the licensing methods, which are described in the [Introduction and Basic Concepts](/docs/policypak/gettingstarted/basicconcepts/basicconcepts.md).
+  Delivery Manager using one of the licensing methods, which are described in the [Introduction and Basic Concepts](/docs/policypak/getting-started/basic-concepts/basicconcepts.md).
 - PolicyPak Exporter (optional) — A free utility that lets you take PolicyPak Admin
   Templates Manager and our other products' XML files and wrap them into a portable MSI file for
   deployment using MEMCM, an MDM service, or your own systems management software.

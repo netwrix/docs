@@ -1,6 +1,6 @@
 ---
 title: "MySQL_SensitiveDataScan Job"
-description: "MySQL_SensitiveDataScan Job"
+description: "Configure the Access Analyzer MySQL_SensitiveDataScan Job to discover sensitive data in MySQL databases, set scan criteria, and add connections."
 sidebar_position: 20
 ---
 
@@ -57,7 +57,7 @@ may significantly increase scan time.
 **Step 5 –** To modify criteria, navigate to the
 [SQL: Criteria](/docs/accessanalyzer/12.0/admin/datacollector/sql/criteria.md) page. By default, the Sensitive
 Data Scan job scans for criteria in the Global Criteria settings. See the
-[Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitivedatadiscovery/criteriaeditor/overview.md)
+[Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitive-data-discovery/criteriaeditor/overview.md)
 topic for additional information.
 
 ![Filters Page](/images/accessanalyzer/12.0/solutions/databases/mysql/collection/sensitivedatscan_filterspage.webp)

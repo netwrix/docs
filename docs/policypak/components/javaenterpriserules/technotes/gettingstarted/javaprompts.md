@@ -1,6 +1,6 @@
 ---
 title: "I'm using PolicyPak Java Rules Manager, but I still get Java prompts when visiting a webpage, or attempting to run a Java applet. What can I do?"
-description: "I'm using PolicyPak Java Rules Manager, but I still get Java prompts when visiting a webpage, or attempting to run a Java applet. What can I do?"
+description: "Troubleshoot Java prompts that still appear with PolicyPak Java Rules Manager in Firefox and Internet Explorer, including Java applet messages."
 sidebar_position: 10
 ---
 

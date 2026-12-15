@@ -1,6 +1,6 @@
 ---
 title: "Investigation Reports"
-description: "Investigation Reports"
+description: "Learn what Threat Manager investigation reports show, including Event Details, Events Over Time, and Top Resources for perpetrators and targets."
 sidebar_position: 20
 ---
 

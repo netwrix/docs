@@ -1,6 +1,6 @@
 ---
 title: "GroupPolicy: Options"
-description: "GroupPolicy: Options"
+description: "Set how Access Analyzer returns multi-valued properties and presents policy results on the Options page of the Group Policy Data Collector Wizard."
 sidebar_position: 40
 ---
 

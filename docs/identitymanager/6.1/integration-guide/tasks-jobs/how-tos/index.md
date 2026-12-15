@@ -1,6 +1,6 @@
 ---
 title: "How-Tos"
-description: "How-Tos"
+description: "Learn how to configure jobs, set up complete or incremental synchronization, and troubleshoot connector jobs in Identity Manager."
 sidebar_position: 30
 ---
 

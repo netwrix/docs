@@ -1,6 +1,6 @@
 ---
 title: "GroupPolicy: Policies List"
-description: "GroupPolicy: Policies List"
+description: "Use the Policies List page of the Group Policy Data Collector Wizard in Access Analyzer to select the policies or policy parts to audit from your GPOs."
 sidebar_position: 30
 ---
 

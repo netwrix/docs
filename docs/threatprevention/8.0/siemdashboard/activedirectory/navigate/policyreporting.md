@@ -1,6 +1,6 @@
 ---
 title: "Policy Reporting Dashboard"
-description: "Policy Reporting Dashboard"
+description: "Select an enabled Threat Prevention policy sending events to Splunk and review its activity, top perpetrators, and events by domain."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Suspend/Resume Host Inventory"
-description: "Suspend/Resume Host Inventory"
+description: "Pause an in-progress host inventory in Access Analyzer with Suspend Host Inventory, then use Resume Host Inventory to restart the inventory queries."
 sidebar_position: 150
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Update-EntityPropertyExpressions"
-description: "Usercube-Update-EntityPropertyExpressions"
+description: "Use the Identity Manager tool to recompute values of properties defined by expressions before a connector's synchronization."
 sidebar_position: 360
 ---
 

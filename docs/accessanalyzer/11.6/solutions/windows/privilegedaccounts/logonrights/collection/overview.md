@@ -1,6 +1,6 @@
 ---
 title: "Collection Job Group"
-description: "Collection Job Group"
+description: "See how the Access Analyzer Collection job group gathers group policy settings, local users, and local group membership from Windows servers."
 sidebar_position: 10
 ---
 

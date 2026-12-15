@@ -1,6 +1,6 @@
 ---
 title: "Organize Resources' Datasheets"
-description: "Organize Resources' Datasheets"
+description: "Learn how to create display groups in Usercube to organize how a resource's data appears in the UI instead of the default alphabetic order."
 sidebar_position: 60
 ---
 

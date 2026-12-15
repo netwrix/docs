@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Java Rules Manager: XML Surgery"
-description: "PolicyPak Java Rules Manager: XML Surgery"
+description: "Learn how to edit XML in the PolicyPak Java Rules Manager to tie a specific Java version to java.com when that version is missing from the dropdown."
 sidebar_position: 10
 ---
 # PolicyPak Java Rules Manager: XML Surgery

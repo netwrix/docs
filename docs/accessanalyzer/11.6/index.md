@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Enterprise Auditor v11.6 Documentation"
-description: "Netwrix Enterprise Auditor v11.6 Documentation"
+description: "Learn how Netwrix Enterprise Auditor handles data collection, analysis, remediation, and reporting, and review its instant solutions."
 sidebar_position: 1
 ---
 

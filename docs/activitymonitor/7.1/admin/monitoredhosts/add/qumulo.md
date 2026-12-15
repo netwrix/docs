@@ -1,6 +1,6 @@
 ---
 title: "Qumulo"
-description: "Qumulo"
+description: "Add a Qumulo host to Activity Monitor, choose where to log activity (Log File or Syslog Server), and edit the host's properties afterward."
 sidebar_position: 120
 ---
 

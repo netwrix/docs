@@ -1,6 +1,6 @@
 ---
 title: "Scalability and Performance"
-description: "Scalability and Performance"
+description: "Learn how Netwrix Data Classification environments are sized by number of objects to classify, from proof-of-concept to extra-large, and when to use DQS mode."
 sidebar_position: 30
 ---
 

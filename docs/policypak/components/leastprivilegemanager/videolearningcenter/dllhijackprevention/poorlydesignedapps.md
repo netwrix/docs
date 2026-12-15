@@ -1,6 +1,6 @@
 ---
 title: "DLL Hijack Protection Demo 2: Poorly Designed Apps Protection"
-description: "DLL Hijack Protection Demo 2: Poorly Designed Apps Protection"
+description: "Watch a PolicyPak demo of DLL Hijack Protection blocking and logging a malicious Evil.dll, then create a rule to allow an approved DLL."
 sidebar_position: 20
 ---
 

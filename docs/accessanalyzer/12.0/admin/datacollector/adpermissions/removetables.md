@@ -1,6 +1,6 @@
 ---
 title: "Remove ADPermissions Tables"
-description: "Remove ADPermissions Tables"
+description: "Learn how to clear ADPermissions Data Collector tables in Access Analyzer by creating a job with the Remove Tables category to resolve issues."
 sidebar_position: 80
 ---
 

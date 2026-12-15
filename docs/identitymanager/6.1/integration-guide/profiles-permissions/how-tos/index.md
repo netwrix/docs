@@ -1,6 +1,6 @@
 ---
 title: "How-Tos"
-description: "How-Tos"
+description: "Follow step-by-step guides in Identity Manager to create profiles in the XML configuration, assign them automatically with rules, and restrict users' rights."
 sidebar_position: 20
 ---
 

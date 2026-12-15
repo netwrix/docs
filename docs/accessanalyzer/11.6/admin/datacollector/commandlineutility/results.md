@@ -1,6 +1,6 @@
 ---
 title: "CLU: Results"
-description: "CLU: Results"
+description: "Use the Results page of the Access Analyzer Command Line Utility Data Collector wizard to select which properties return as columns in the results table."
 sidebar_position: 60
 ---
 

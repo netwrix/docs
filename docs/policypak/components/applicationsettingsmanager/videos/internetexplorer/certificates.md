@@ -1,6 +1,6 @@
 ---
 title: "Manage IE Certificates"
-description: "Manage IE Certificates"
+description: "Add or remove certificates on the Content tab in Internet Options with Netwrix PolicyPak Application Manager, using a file location or a thumbprint."
 sidebar_position: 20
 ---
 # Manage IE Certificates

@@ -1,6 +1,6 @@
 ---
 title: "About Dashboard"
-description: "About Dashboard"
+description: "Learn how the About dashboard in the Stealthbits Activity Monitor App for QRadar shows application information and how to obtain a software license."
 sidebar_position: 70
 ---
 

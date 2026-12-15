@@ -1,6 +1,6 @@
 ---
 title: "Change Detection: Options"
-description: "Change Detection: Options"
+description: "Use the Change Detection Options page in Access Analyzer to set how many days results are saved or keep only changes between the last two runs."
 sidebar_position: 60
 ---
 

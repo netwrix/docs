@@ -1,6 +1,6 @@
 ---
 title: "JSON"
-description: "JSON"
+description: "Learn how the Identity Manager JSON connector generates JSON files for each provisioning order; full documentation isn't yet available for this page."
 sidebar_position: 110
 ---
 

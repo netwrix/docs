@@ -1,6 +1,6 @@
 ---
 title: "Nutanix Tab"
-description: "Nutanix Tab"
+description: "Edit a configured Nutanix host in Activity Monitor: set the filer name, REST API credentials, protocol, and trusted server certificate options."
 sidebar_position: 110
 ---
 

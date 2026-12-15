@@ -1,6 +1,6 @@
 ---
 title: "Amazon (AWS) Reports"
-description: "Amazon (AWS) Reports"
+description: "Open Amazon (AWS) Permissions and Sensitive Data Content reports in the Access Information Center Resource Audit interface by expanding the Resources pane."
 sidebar_position: 50
 ---
 

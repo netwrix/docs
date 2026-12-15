@@ -1,6 +1,6 @@
 ---
 title: "Events Database Configuration Window"
-description: "Events Database Configuration Window"
+description: "View NVMonitorData Events database connection settings in Threat Prevention and find where to change credentials or the SQL Server host."
 sidebar_position: 40
 ---
 

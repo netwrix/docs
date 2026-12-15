@@ -1,6 +1,6 @@
 ---
 title: "Configure Node"
-description: "Configure Node"
+description: "Use the Configure node in Access Analyzer to change a job's Host Lists, Queries, Analyses, Actions, and Reports, and open its sub-nodes and shortcuts."
 sidebar_position: 30
 ---
 

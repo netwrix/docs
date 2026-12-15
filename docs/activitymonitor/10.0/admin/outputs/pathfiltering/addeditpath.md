@@ -1,6 +1,6 @@
 ---
 title: "Add or Edit Path Window"
-description: "Add or Edit Path Window"
+description: "Specify a path to filter during collection in Activity Monitor, set the filter type to Included or Excluded, and use wildcard characters."
 sidebar_position: 10
 ---
 

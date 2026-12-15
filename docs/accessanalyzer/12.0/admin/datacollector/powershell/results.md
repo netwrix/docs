@@ -1,6 +1,6 @@
 ---
 title: "PowerShell: Results"
-description: "PowerShell: Results"
+description: "Set the Properties to return and ROWKEY's components for a PowerShell query in the Access Analyzer PowerShell Data Collector Wizard Results page."
 sidebar_position: 40
 ---
 

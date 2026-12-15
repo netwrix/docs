@@ -1,6 +1,6 @@
 ---
 title: "Monitoring"
-description: "Monitoring"
+description: "Learn how MonitoringAdministrationAccessControlRules generates the access control rule that lets a profile query the monitoring screen in Identity Manager."
 sidebar_position: 10
 ---
 

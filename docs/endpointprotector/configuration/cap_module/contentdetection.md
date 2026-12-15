@@ -1,6 +1,6 @@
 ---
 title: "Content Detection, Remediation, and Compliance"
-description: "Content Detection, Remediation, and Compliance"
+description: "Set up Endpoint Protector detection rules, denylists, allowlists, and context filters, plus HIPAA policies and Block and Remediate options."
 sidebar_position: 20
 ---
 

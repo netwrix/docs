@@ -1,6 +1,6 @@
 ---
 title: "Sliders and Spinboxes"
-description: "Sliders and Spinboxes"
+description: "Learn how to configure sliders and spinboxes in PolicyPak DesignStudio, including minimum, step, and maximum values, reverse sliders, and multipliers."
 sidebar_position: 20
 ---
 

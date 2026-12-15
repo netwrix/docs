@@ -1,6 +1,6 @@
 ---
 title: "Deep Packet Inspection"
-description: "Deep Packet Inspection"
+description: "Learn how Endpoint Protector Deep Packet Inspection inspects encrypted web traffic on the endpoint and how to set up DPI certificates, ports, and modes."
 sidebar_position: 40
 ---
 

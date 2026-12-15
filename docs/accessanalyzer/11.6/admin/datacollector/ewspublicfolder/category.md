@@ -1,6 +1,6 @@
 ---
 title: "EWSPublicFolder: Category"
-description: "EWSPublicFolder: Category"
+description: "Choose which EWS public folder data to retrieve in Access Analyzer: folder contents, permissions, sensitive data, or searches for folders and messages."
 sidebar_position: 10
 ---
 

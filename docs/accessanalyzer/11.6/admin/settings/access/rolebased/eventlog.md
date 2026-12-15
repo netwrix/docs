@@ -1,6 +1,6 @@
 ---
 title: "Roles and the Event Log"
-description: "Roles and the Event Log"
+description: "See which Role Based Access activities the Enterprise Auditor Event Log records, including job creations, deletions, executions, and moves."
 sidebar_position: 80
 ---
 

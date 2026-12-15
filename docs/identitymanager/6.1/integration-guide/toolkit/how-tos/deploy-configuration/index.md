@@ -1,6 +1,6 @@
 ---
 title: "Deploy the Configuration"
-description: "Deploy the Configuration"
+description: "Deploy the XML configuration for Usercube locally for on-premise or remotely for SaaS, using the Deploy-Configuration and Login executables."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Additional Configuration"
-description: "Additional Configuration"
+description: "Learn what the optional Graph, Info, Logs, User Edits, and User Suggestions tabs show for taxonomy terms in Data Classification, including change history."
 sidebar_position: 110
 ---
 

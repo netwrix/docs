@@ -1,6 +1,6 @@
 ---
 title: "ServiceNowTicket"
-description: "ServiceNowTicket"
+description: "Configure the Identity Manager ServiceNow ticket connector to open incident and request tickets for manual provisioning in ServiceNow."
 sidebar_position: 270
 ---
 

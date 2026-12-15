@@ -1,6 +1,6 @@
 ---
 title: "Device Manager Admin Approval and Automatic Rules Creation"
-description: "Device Manager Admin Approval and Automatic Rules Creation"
+description: "Learn how to allow or deny specific USB devices when users insert them and automatically create rules from those requests in Device Manager."
 sidebar_position: 80
 ---
 

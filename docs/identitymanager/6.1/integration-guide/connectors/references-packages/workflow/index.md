@@ -1,6 +1,6 @@
 ---
 title: "Workflow"
-description: "Workflow"
+description: "Reference for the Usercube Workflow package, which triggers workflows for each provisioning order, with its identifier and publisher."
 sidebar_position: 470
 ---
 

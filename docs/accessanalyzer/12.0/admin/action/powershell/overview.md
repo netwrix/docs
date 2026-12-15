@@ -1,6 +1,6 @@
 ---
 title: "PowerShell Action Module"
-description: "PowerShell Action Module"
+description: "Use the PowerShell Action Module Wizard in Access Analyzer to define actions that run PowerShell scripts on the local machine or on remote hosts."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SystemInfo: Category"
-description: "SystemInfo: Category"
+description: "See which report categories the Access Analyzer System Info Data Collector Wizard offers, including Computer System, Open Files, and Sessions."
 sidebar_position: 10
 ---
 

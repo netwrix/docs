@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Identify the hardware and software requirements for each Usercube component, including the integration device, database, and server."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configuration Details"
-description: "Configuration Details"
+description: "Find connector configuration details for Netwrix Identity Manager, with links to Connections and Credential Protection and the UI setup recommendation."
 sidebar_position: 10
 ---
 

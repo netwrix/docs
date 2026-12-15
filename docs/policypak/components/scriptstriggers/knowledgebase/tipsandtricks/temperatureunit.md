@@ -1,6 +1,6 @@
 ---
 title: "How-to change Temperature Unit from Fahrenheit to Celsius in Microsoft Outlook Calendar via Group Policy?"
-description: "How-to change Temperature Unit from Fahrenheit to Celsius in Microsoft Outlook Calendar via Group Policy?"
+description: "Learn how to switch the Outlook Calendar weather temperature unit to Celsius with a PowerShell script deployed through PolicyPak Scripts Manager in a GPO."
 sidebar_position: 80
 ---
 

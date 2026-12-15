@@ -1,6 +1,6 @@
 ---
 title: "ConnectionTable"
-description: "ConnectionTable"
+description: "Look up the ConnectionTable properties and its child Column element in Identity Manager, including key type, value type, and value length settings."
 sidebar_position: 30
 ---
 

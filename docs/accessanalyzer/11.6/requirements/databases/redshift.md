@@ -1,6 +1,6 @@
 ---
 title: "Target Redshift Requirements, Permissions, and Ports"
-description: "Target Redshift Requirements, Permissions, and Ports"
+description: "Review the Access Analyzer requirements, permissions, and firewall ports for scanning Amazon AWS Redshift and AWS Redshift Cluster targets."
 sidebar_position: 60
 ---
 

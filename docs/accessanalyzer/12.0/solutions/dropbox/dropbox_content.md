@@ -1,6 +1,6 @@
 ---
 title: "4.Content > Dropbox_Content Job"
-description: "4.Content > Dropbox_Content Job"
+description: "Learn how the Access Analyzer Dropbox_Content job reports on the type, size, and age of Dropbox content and how to set when a file is considered stale."
 sidebar_position: 60
 ---
 

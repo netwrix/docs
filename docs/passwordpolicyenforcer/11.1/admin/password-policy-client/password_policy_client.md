@@ -1,6 +1,6 @@
 ---
 title: "Password Policy Client"
-description: "Password Policy Client"
+description: "Learn how the Password Policy Client in Password Policy Enforcer shows the policy and detailed rejection messages, and why the Similarity Rule needs it."
 sidebar_position: 50
 ---
 

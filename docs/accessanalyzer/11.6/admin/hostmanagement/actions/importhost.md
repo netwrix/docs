@@ -1,6 +1,6 @@
 ---
 title: "Import Hosts Option"
-description: "Import Hosts Option"
+description: "Import hosts from a CSV file or a database into a host list using the Import option in the Host List Wizard in Enterprise Auditor."
 sidebar_position: 20
 ---
 

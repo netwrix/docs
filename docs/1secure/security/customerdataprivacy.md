@@ -1,6 +1,6 @@
 ---
 title: "Customer Data Privacy"
-description: "Customer Data Privacy"
+description: "Learn which Azure region stores your Netwrix 1Secure data based on your signup choice and how multi-region companies can set up tenants."
 sidebar_position: 20
 ---
 

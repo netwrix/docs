@@ -1,6 +1,6 @@
 ---
 title: "AD_CertificateAuthorityRights Job"
-description: "AD_CertificateAuthorityRights Job"
+description: "Use the Access Analyzer AD_CertificateAuthorityRights job to find risky certificate enrollment permissions where users have write or higher access."
 sidebar_position: 10
 ---
 

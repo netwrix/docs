@@ -1,6 +1,6 @@
 ---
 title: "Azure SQL Auditing Configuration"
-description: "Azure SQL Auditing Configuration"
+description: "Create a custom role, register an application, and add role assignments in the Azure portal to configure Azure SQL auditing for Enterprise Auditor."
 sidebar_position: 20
 ---
 

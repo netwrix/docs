@@ -1,6 +1,6 @@
 ---
 title: "Box Data Collector"
-description: "Box Data Collector"
+description: "Learn how the Access Analyzer Box Data Collector audits access, group membership, and content in a Box enterprise, plus its protocols, ports, and permissions."
 sidebar_position: 80
 ---
 

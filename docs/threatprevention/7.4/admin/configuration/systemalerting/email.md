@@ -1,6 +1,6 @@
 ---
 title: "Email Tab"
-description: "Email Tab"
+description: "Configure email alerting in Netwrix Threat Prevention: set SMTP host information, create message profiles, and assign profiles to events and policies."
 sidebar_position: 10
 ---
 

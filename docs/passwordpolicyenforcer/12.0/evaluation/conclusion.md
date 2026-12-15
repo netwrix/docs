@@ -1,6 +1,6 @@
 ---
 title: "Conclusion"
-description: "Conclusion"
+description: "Netwrix Password Policy Enforcer is installed and tested. See what it can do next: enforce password policies, customize client messages, and sync passwords."
 sidebar_position: 80
 ---
 

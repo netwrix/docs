@@ -1,6 +1,6 @@
 ---
 title: "AWS_SensitivePolicies Job"
-description: "AWS_SensitivePolicies Job"
+description: "Review AWS users, groups, and roles with sensitive managed or inline policies, using Access Analyzer analysis tasks, summary tables, and preconfigured reports."
 sidebar_position: 40
 ---
 

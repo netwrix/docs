@@ -1,6 +1,6 @@
 ---
 title: "NoSQL: Criteria"
-description: "NoSQL: Criteria"
+description: "Configure the NoSQL Data Collector Criteria page in Enterprise Auditor to choose global, system, or user-defined criteria for sensitive data scans."
 sidebar_position: 40
 ---
 

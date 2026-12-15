@@ -1,6 +1,6 @@
 ---
 title: "Standard Reference Tables & Views for the NIS Data Collector"
-description: "Standard Reference Tables & Views for the NIS Data Collector"
+description: "Learn which standard reference tables and views the NIS Data Collector in Enterprise Auditor uses to store user and group inventory information."
 sidebar_position: 10
 ---
 

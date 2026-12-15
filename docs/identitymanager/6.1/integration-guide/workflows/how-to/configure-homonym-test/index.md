@@ -1,6 +1,6 @@
 ---
 title: "Configure a Homonym Detection"
-description: "Configure a Homonym Detection"
+description: "Create a homonym entity link, an optional display table, and a workflow form control in Identity Manager to prevent duplicates."
 sidebar_position: 60
 ---
 

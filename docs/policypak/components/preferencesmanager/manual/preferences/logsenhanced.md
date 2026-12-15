@@ -1,6 +1,6 @@
 ---
 title: "Enhanced Client Logging"
-description: "Enhanced Client Logging"
+description: "Learn how PolicyPak technical support may have you enable enhanced client logging and raise the ppService.log level using registry settings."
 sidebar_position: 30
 ---
 

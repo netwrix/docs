@@ -1,6 +1,6 @@
 ---
 title: "PasswordSecurity: Dictionaries"
-description: "PasswordSecurity: Dictionaries"
+description: "Set up Access Analyzer dictionaries: use the Netwrix dictionary, add plaintext or NLTM hash files, and download the HIBP hash list."
 sidebar_position: 30
 ---
 

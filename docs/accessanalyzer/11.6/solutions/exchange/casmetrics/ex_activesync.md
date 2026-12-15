@@ -1,6 +1,6 @@
 ---
 title: "ActiveSync > EX_ActiveSync Job"
-description: "ActiveSync > EX_ActiveSync Job"
+description: "Use the Access Analyzer EX_ActiveSync job to see ActiveSync traffic, with analysis tasks and reports on device types, top servers, top users, and user devices."
 sidebar_position: 30
 ---
 

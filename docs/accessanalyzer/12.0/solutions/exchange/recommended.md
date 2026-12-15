@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the Exchange Solution"
-description: "Recommended Configurations for the Exchange Solution"
+description: "Find recommended settings and schedule frequency for each Exchange Solution job group in Access Analyzer, and how to supply a CAS name."
 sidebar_position: 10
 ---
 

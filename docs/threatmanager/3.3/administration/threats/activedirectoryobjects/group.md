@@ -1,6 +1,6 @@
 ---
 title: "Group Details Page"
-description: "Group Details Page"
+description: "Review an Active Directory group's profile, detected threats, members, and group memberships on the Threat Manager Group Details page."
 sidebar_position: 20
 ---
 

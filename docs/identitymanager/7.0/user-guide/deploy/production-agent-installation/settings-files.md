@@ -1,6 +1,6 @@
 ---
 title: "Configure the Agent's Settings"
-description: "Configure the Agent's Settings"
+description: "Configure the Identity Manager agent's settings in web.config, appsettings.json, and appsettings.agent.json, including certificates, OpenId, and password reset."
 sidebar_position: 10
 ---
 

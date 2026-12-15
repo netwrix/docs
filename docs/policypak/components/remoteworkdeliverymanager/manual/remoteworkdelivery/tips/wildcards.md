@@ -1,6 +1,6 @@
 ---
 title: "About Wildcards"
-description: "About Wildcards"
+description: "Learn how PolicyPak supports the *, ?, and ** wildcards when specifying SMB share sources, with examples for matching files and folders."
 sidebar_position: 10
 ---
 

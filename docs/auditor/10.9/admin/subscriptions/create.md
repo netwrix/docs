@@ -10,7 +10,7 @@ Subscriptions let you receive Netwrix Auditor overview and SSRS reports, search 
 
 ## Prerequisites
 
-You must have the Global administrator or Global reviewer role in the product. For details, see [Role-Based Access and Delegation](/docs/auditor/10.9/admin/monitoringplans/delegation.md).
+You must have the Global administrator or Global reviewer role in the product. For details, see [Role-Based Access and Delegation](/docs/auditor/10.9/configuration/monitoring-plans/delegation.md).
 
 ## Procedure
 

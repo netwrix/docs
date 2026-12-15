@@ -1,6 +1,6 @@
 ---
 title: "Investigate Data Grid"
-description: "Investigate Data Grid"
+description: "Learn how to view events in the Threat Prevention Investigate data grid, choose Production or Archive data, set the event count, and read each column."
 sidebar_position: 30
 ---
 

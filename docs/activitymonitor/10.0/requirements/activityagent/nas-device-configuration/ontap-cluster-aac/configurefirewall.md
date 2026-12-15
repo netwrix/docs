@@ -1,6 +1,6 @@
 ---
 title: "Configure Network"
-description: "Configure Network"
+description: "Set up the network for Activity Monitor ONTAP monitoring, including ONTAP API access on ports 80 and 443, firewall policies, and FPolicy on port 9999."
 sidebar_position: 20
 ---
 

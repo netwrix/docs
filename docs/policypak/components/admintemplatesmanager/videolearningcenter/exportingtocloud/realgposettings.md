@@ -1,6 +1,6 @@
 ---
 title: "Export Real GPO settings for use with PP Cloud or any MDM Service."
-description: "Export Real GPO settings for use with PP Cloud or any MDM Service."
+description: "Use the Export Manager to export Security Settings, Preferences items, and Admin Template settings from a GPO for Netwrix PolicyPak Cloud or MDM."
 sidebar_position: 10
 ---
 # Export Real GPO settings for use with PP Cloud or any MDM Service.

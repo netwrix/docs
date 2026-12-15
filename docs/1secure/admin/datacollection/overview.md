@@ -1,6 +1,6 @@
 ---
 title: "Data Collecting Account"
-description: "Data Collecting Account"
+description: "Learn what the Netwrix 1Secure data collecting account is, which data sources it supports, and how to set it up with a dedicated service account or gMSA."
 sidebar_position: 10
 ---
 

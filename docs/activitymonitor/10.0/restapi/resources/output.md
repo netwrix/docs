@@ -1,6 +1,6 @@
 ---
 title: "Output"
-description: "Output"
+description: "Look up Activity Monitor output attributes for log file, Syslog, and AMQP outputs, including status, stats, and file filter settings."
 sidebar_position: 40
 ---
 

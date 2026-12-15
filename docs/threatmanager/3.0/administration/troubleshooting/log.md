@@ -1,6 +1,6 @@
 ---
 title: "Log Files"
-description: "Log Files"
+description: "Find the Threat Manager log file location and which service log to check for Active Directory, email, licensing, and threat detection issues."
 sidebar_position: 10
 ---
 

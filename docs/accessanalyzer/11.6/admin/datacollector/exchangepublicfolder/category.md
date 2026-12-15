@@ -1,6 +1,6 @@
 ---
 title: "ExchangePublicFolder: Category"
-description: "ExchangePublicFolder: Category"
+description: "Use the Category page in Access Analyzer to select the objects to search from the Contents, Permissions, Ownership, and Replicas query categories."
 sidebar_position: 10
 ---
 

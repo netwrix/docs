@@ -1,6 +1,6 @@
 ---
 title: "Items That Use HKEY_Local_Machine"
-description: "Items That Use HKEY_Local_Machine"
+description: "Learn how PolicyPak Application Settings Manager deploys registry keys to HKEY_Local_Machine, and how to handle the data root warning for service applications."
 sidebar_position: 40
 ---
 

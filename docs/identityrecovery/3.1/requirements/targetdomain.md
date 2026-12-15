@@ -1,6 +1,6 @@
 ---
 title: "Target Domains"
-description: "Target Domains"
+description: "Learn which Windows Server versions Identity Recovery supports for target domains and the service account permissions needed for backup, rollback, and recovery."
 sidebar_position: 40
 ---
 

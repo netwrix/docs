@@ -1,6 +1,6 @@
 ---
 title: "SAS_ExecutionStatistics Job"
-description: "SAS_ExecutionStatistics Job"
+description: "Use the SAS_ExecutionStatistics Job in Access Analyzer to track job and analysis performance history and find tasks with abnormally long run times."
 sidebar_position: 50
 ---
 
@@ -14,7 +14,7 @@ tree. Since this job doesn't require a host to target, select Local host on the 
 Instant Job Wizard.
 
 The job is dependent upon the Job Statistics Retention configuration in the **Settings** >
-**Application** node. See the [Application](/docs/accessanalyzer/12.0/admin/settings/application/overview.md) topic for
+**Application** node. See the [Application](/docs/accessanalyzer/12.0/configuration/application/overview.md) topic for
 additional information.
 
 ![SAS_ExecutionStatistics job in the Jobs tree](/images/accessanalyzer/12.0/admin/jobs/instantjobs/jobstree_4.webp)

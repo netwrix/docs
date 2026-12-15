@@ -21,7 +21,7 @@ Connect n8n so AI Security can read one n8n instance with an API key that the in
 
 1. Open **Settings > n8n API**, and click **Create an API key**.
 2. Give the key a label, for example "Netwrix 1Secure AI Security", and an expiry.
-3. If the dialog offers scopes, select `workflow:list`, `user:list`, `project:list`, `execution:list`, and `securityAudit:generate`, and nothing else.
+3. If the dialog offers scopes, choose **Custom**, not the **Read only** preset. Select `workflow:list`, `user:list`, `project:list`, `execution:list`, and `securityAudit:generate`, and nothing else.
 4. Copy the key from **My API Key**. n8n shows it once.
 
 :::warning
@@ -76,7 +76,7 @@ Select the n8n row to see the source. The security audit that the lines mention 
 | `execution:list` | Runs, as metadata. | Every workflow's usage is unknown. |
 | `securityAudit:generate` | n8n's own audit. | n8n's findings are absent. |
 
-n8n builds with scoped API keys offer scope selection, which is an Enterprise feature. On other builds, the key carries the role of the user who creates it, so create it as the instance owner. A key that a member creates reads workflows and nothing else.
+Scope selection is offered on every plan from n8n 2.14.0. On earlier versions it is an Enterprise feature. Where it isn't offered, the key carries the role of the user who creates it, so create it as the instance owner. A key that a member creates reads workflows and nothing else.
 
 You don't need the `credential:list` scope.
 
@@ -87,7 +87,7 @@ You don't need the `credential:list` scope.
 | "No credential is stored for this source." or "The credential is missing settings this platform needs." | The address or the key isn't stored. | Click **Edit**, and enter both. |
 | "The stored credential can't be used. Enter it again." | The stored credential can't be used. | Click **Edit**, and enter both again. |
 | "The platform refused the credential. It is wrong, expired or revoked." | n8n refused the key: it is wrong, expired, or deleted. | Create a new key, and enter it under **Edit**. |
-| "The credential works, but access was denied. A permission is missing." | n8n accepted the key, and neither the workflow list nor the audit answered. Under **Technical details**, the test says: "Create an n8n API key as the instance owner with the workflow:list, execution:list, user:list, project:list and securityAudit:generate scopes, then save it in the source's settings." | Create the key as the instance owner with the five scopes in step 3 of "Create the API key in n8n". |
+| "The credential works, but access was denied. A permission is missing." | n8n accepted the key, and neither the workflow list nor the audit answered. Under it, the test says: "Create an n8n API key as the instance owner with the workflow:list, execution:list, user:list, project:list and securityAudit:generate scopes, then save it in the source's settings." | Create the key as the instance owner with the five scopes in step 3 of "Create the API key in n8n". |
 | "Access denied because of the platform's plan or license. Changing permissions won't fix it." | The instance answered that its plan doesn't offer the public API, and the audit didn't answer either. | Use a plan that offers the public API. On the hosted service, it isn't available during the free trial. |
 | "The credential works, but n8n refused part of what the scan reads." | The audit answered and n8n refused the workflow list. The test says: "Grant the n8n API key the workflow:list scope." | Add `workflow:list`, or create the key again as the owner. |
 | "A setting is invalid. Addresses must start with https:// on the platform's domain." | The address isn't https, or its name is a local, private, or internal address or resolves to one. | Use the public https address. |

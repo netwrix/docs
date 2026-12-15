@@ -1,6 +1,6 @@
 ---
 title: "SendRoleModelNotificationsTask"
-description: "SendRoleModelNotificationsTask"
+description: "Learn how the Identity Manager task sends a notification to all users with pending roles to review, for roles with a simple approval workflow."
 sidebar_position: 180
 ---
 

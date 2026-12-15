@@ -1,6 +1,6 @@
 ---
 title: "AD_DomainReplication Job"
-description: "AD_DomainReplication Job"
+description: "Learn how the Access Analyzer AD_DomainReplication Job finds Active Directory permissions on domain objects and review its analysis tasks and report."
 sidebar_position: 50
 ---
 
