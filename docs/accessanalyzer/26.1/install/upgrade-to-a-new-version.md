@@ -32,7 +32,7 @@ Run `nwxctl` with `sudo`. Only root can read the default kubeconfig at `/etc/ran
 :::note
 On Red Hat Enterprise Linux (RHEL) and similar distributions, `/usr/local/bin` usually isn't on the `PATH`, so `nwxctl` can fail with `command not found`. Run it by its full path instead, for example `sudo /usr/local/bin/nwxctl`.
 
-Every upgrade to 1.4.0 or later installs `nwxctl` in `/usr/local/bin`, including an upgrade from the **Settings** page or an automatic update. You don't need to install it yourself afterwards.
+Every upgrade to 1.4.0 or later installs `nwxctl` in `/usr/local/bin`, including an upgrade from the **Settings** page or an automatic update. A job named `host-nwxctl` does it at the start of the upgrade: it copies the release's `nwxctl` to `/var/lib/dspm/installer/nwxctl` when that file is missing or older, and links `/usr/local/bin/nwxctl` to it. It never installs an older release. You don't need to install it yourself afterwards. If `nwxctl` is still missing, see [Troubleshooting an Upgrade](#troubleshooting-an-upgrade).
 :::
 
 ## Download the Latest Installer
@@ -126,7 +126,7 @@ This release has no nwxctl pod yet, so the upgrade runs on this host.
 
 It then waits until the install is healthy and ends with `Upgrade finished in <time>.` The upgrade also installs `nwxctl` in `/usr/local/bin`, so afterwards you run `sudo nwxctl` as on any other install.
 
-Every other `nwxctl` command that runs in the cluster exits with code `10` on such a release until the upgrade is done. Host commands such as `nwxctl preflight` still work.
+Every other `nwxctl` command that runs in the cluster exits with code `10` on such a release until the upgrade is done. The message reads `the cluster runs a release from before the nwxctl pod, so this command cannot run on it`. Host commands such as `nwxctl preflight` still work.
 
 ## Choose an Upgrade Command
 
@@ -219,7 +219,7 @@ Check on it with: nwxctl upgrade-status --wait
 The host binary refreshes itself from the cluster once the upgrade is done.
 ```
 
-`nwxctl upgrade-status` shows the latest upgrade as `Idle`, `Running`, `Held`, `Succeeded`, or `Failed`, whoever started it. `nwxctl upgrade-status --wait` follows a running upgrade and exits with its code: `0` on success, `60` when the upgrade is held, and the upgrade's own code on failure. A `Held` upgrade names the reason, such as `automated sync is off for netwrix`, with the command that fixes it.
+`nwxctl upgrade-status` shows the latest upgrade as `Idle`, `Running`, `Held`, `Succeeded`, or `Failed`, whoever started it. `nwxctl upgrade-status --wait` follows a running upgrade and exits with its code: `0` on success, `60` when the upgrade is held or an application's sync failed, and the upgrade's own code on failure. A `Held` upgrade names the reason, such as `automated sync is off for netwrix`, with the command that fixes it.
 
 `nwxctl upgrade` uses the license key the install already holds. It refuses `--license-key`, because a key on the command line is visible in the process list. `nwxctl license show` prints the stored key, masked.
 
@@ -373,12 +373,12 @@ A rollback follows database schema changes only where the release allows it, so 
 | `0` | The cluster runs the new release and every application is Synced and Healthy. | Nothing. |
 | `1` | A check failed or the command couldn't do what you asked. The message says what, usually with a `Next:` line. | Read the message, or run `sudo nwxctl doctor`. |
 | `3` | The command needs root. | Run it with `sudo`. |
-| `10` | The install isn't reachable: the Kubernetes API is down, or `--kubeconfig` is wrong. | Run `systemctl status k3s-dspm`. Host commands such as `nwxctl preflight` still work. |
-| `16` | Automated sync is off for `netwrix`, so the upgrade would never apply. Also the exit code when the upgrade Job refuses to run the host's `nwxctl`, for example because it's older than the release needs, and when `dspm-installer` 1.0.23 refuses an upgrade to 1.4.0 or later. | On a connected install, run `sudo nwxctl auto-update on`. On an air-gapped install, run `sudo nwxctl component resume netwrix`. If `nwxctl upgrade-status` names a required installer version, install that `nwxctl` at `/usr/local/bin/nwxctl` (see [Download the Latest Installer](#download-the-latest-installer)), then start the upgrade again. If `dspm-installer` refused the upgrade, run it with `nwxctl` instead, as [Upgrade from a release with no nwxctl pod](#upgrade-from-a-release-with-no-nwxctl-pod) describes. |
+| `10` | The install isn't reachable: the Kubernetes API is down, or `--kubeconfig` is wrong. | Run `systemctl status k3s-dspm`. Host commands such as `nwxctl preflight` still work. The same code means the cluster runs a release from before the nwxctl pod, such as after a [rollback to 1.3.0](roll-back-to-a-previous-version.md#roll-back-to-a-release-without-the-nwxctl-pod). Run `nwxctl version` to see what it runs, and if an upgrade is running, wait for it to finish. |
+| `16` | Automated sync is off for `netwrix`, so the upgrade would never apply. Also the exit code when the upgrade Job refuses to run the host's `nwxctl`, for example because it's older than the release needs, isn't an ELF executable, or isn't owned by root, and when `dspm-installer` 1.0.23 refuses an upgrade to 1.4.0 or later. | On a connected install, run `sudo nwxctl auto-update on`. On an air-gapped install, run `sudo nwxctl component resume netwrix`. If `nwxctl upgrade-status` names a required installer version, install that `nwxctl` in the home directory with `sudo install -D -m 0755 nwxctl /var/lib/dspm/installer/nwxctl` (see [Download the Latest Installer](#download-the-latest-installer) for where to get the binary), then start the upgrade again. If `dspm-installer` refused the upgrade, run it with `nwxctl` instead, as [Upgrade from a release with no nwxctl pod](#upgrade-from-a-release-with-no-nwxctl-pod) describes. |
 | `20` | No release matches, or the release has no media for this architecture. | Check the release number. |
 | `21` | The media was rejected: it's missing, is an archive passed to a connected install, has a bad signature, or is for another architecture. | Run `nwxctl media verify <directory>` and read what it reports. |
 | `40` | The command timed out waiting. | Run `sudo nwxctl upgrade-status --wait` or `sudo nwxctl status --wait` to keep waiting, or [roll back](#roll-back-an-upgrade). |
-| `60` | The upgrade is held. | Read the `Held:` reason in `nwxctl upgrade-status`. If it says a host upgrade paused automated sync, wait for it if it's still running, and don't resume sync while it runs. If it was interrupted, run `sudo nwxctl upgrade --bundle-dir <path>` again. If it ended without restoring sync, run `sudo nwxctl component resume netwrix`. If it names a database restore, finish the restore first: its output lists the commands that bring the services back, and until then `upgrade`, `downgrade` and `auto-update on` are refused with code `16`. If it says no offline media is published for the release yet, wait for the media. If the upgrade stopped part-way, run the command on the `Next:` line, for example `sudo nwxctl upgrade --to <release>`. |
+| `60` | The upgrade is held, or an application's sync failed after the new release was applied. | If `nwxctl upgrade-status` shows `State: Failed (exit 60)` and a failed `Health checks` row that names an application, run `sudo nwxctl doctor` to see what failed, often the `db-seeds` database migration. Argo CD doesn't retry a failed sync: after you fix the cause, run `sudo nwxctl component sync <application>`, or [roll back](#roll-back-an-upgrade). Otherwise read the `Held:` reason in `nwxctl upgrade-status`. If it says a host upgrade paused automated sync, wait for it if it's still running, and don't resume sync while it runs. If it was interrupted, run `sudo nwxctl upgrade --bundle-dir <path>` again. If it ended without restoring sync, run `sudo nwxctl component resume netwrix`. If it names a database restore, finish the restore first: its output lists the commands that bring the services back, and until then `upgrade`, `downgrade` and `auto-update on` are refused with code `16`. If it says no offline media is published for the release yet, wait for the media. If the upgrade stopped part-way, run the command on the `Next:` line, for example `sudo nwxctl upgrade --to <release>`. |
 | `130` | You interrupted the command with Ctrl+C. | Run the same command again. |
 
 ## Troubleshooting an Upgrade
@@ -392,6 +392,16 @@ A rollback follows database schema changes only where the release allows it, so 
 **The progress bar shows garbled characters.** Run with `--progress ascii`, or set `DSPM_PROGRESS=ascii`.
 
 **`dspm-installer upgrade` stops with exit code `16` and names `dspm-installer 1.3.1-alpha.7 or newer`.** The old installer, `dspm-installer` 1.0.23, can't upgrade to 1.4.0 or later. Nothing changed. The version in the message is a pre-release of `nwxctl`, so any `nwxctl` from 1.4.0 meets it. Run the upgrade with `nwxctl`, as [Upgrade from a release with no nwxctl pod](#upgrade-from-a-release-with-no-nwxctl-pod) describes.
+
+**The host has no `nwxctl` in `/usr/local/bin` after an upgrade.** The `host-nwxctl` job never fails the upgrade. When it can't do something, it logs a warning and the upgrade continues. Read the log:
+
+```bash
+sudo kubectl -n argocd logs job/host-nwxctl
+```
+
+It leaves a path alone when another tool owns it, and it makes no link while `/var/lib/dspm/installer/nwxctl` isn't a root-owned ELF executable that group and others can't write. Fix what the warning names, then run the job again with `sudo nwxctl component sync infra`. Any `nwxctl` command run as root by its full path, such as `sudo /var/lib/dspm/installer/nwxctl host disk`, also makes the missing link. Keep `/var/lib/dspm` and `/var/lib/dspm/installer` as real directories: the job can't see them through a symbolic link.
+
+**The upgrade doesn't get past the `infra` component.** The `host-nwxctl` job has no time limit, so a pod that can't start holds the sync. A missing `/usr/local/bin`, or a `/var/lib/dspm` or `/var/lib/dspm/installer` that exists but isn't a directory, keeps it from starting. Run `sudo kubectl -n argocd describe pod -l app.kubernetes.io/name=host-nwxctl` to see why. Create or move aside what blocks it, and the pod starts on its own.
 
 ## Checking the Result
 

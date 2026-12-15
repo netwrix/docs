@@ -44,6 +44,7 @@ Run all of them on the Access Analyzer server, with `sudo`. They read the cluste
 | `redis` | none |
 | `metabase` | none |
 | `zitadel` | none |
+| `postfix-relay` | none |
 
 A name that matches no service gets `Did you mean ...?` with the closest one.
 
@@ -127,13 +128,13 @@ sudo nwxctl log export core-api -o ./core-api-logs.tar.gz
 
 ![nwxctl log export collecting the logs of every pod into a compressed file, then writing a core-api file](/images/accessanalyzer/26.1/install/nwxctl-log-export.webp)
 
-By default the command names the file `nwx-logs-<date>-<time>.tar.gz` and saves it in the current folder. Use `-o` to choose the path: a file name ending in `.tar.gz`, or a directory, in which the command writes a new `nwx-logs-<date>-<time>.tar.gz`. The file also includes the host log, `/var/log/dspm-installer.log`. The command redacts the logs, and it writes the file with mode `0600`.
+By default the command names the file `nwx-logs-<date>-<time>.tar.gz` and saves it in the current folder. Use `-o` to choose the path: a file name ending in `.tar.gz`, or a directory, in which the command writes a new `nwx-logs-<date>-<time>.tar.gz`. The file also includes the host log, `/var/log/dspm-installer.log`. The command redacts the logs, and it writes the file with mode `0600`. In the mail relay's logs, it also replaces the part of each email address before the `@` with `…`, so `alice@corp.example` reads `…@corp.example`. `nwxctl log view postfix-relay` doesn't mask addresses.
 
 When the `access-analyzer` namespace is included, the file also holds `access-analyzer/_metabase.txt`: Metabase's version, license status and expiry, and the size of its application database. It never holds the license token or an API key.
 
 ## Create a Support Bundle
 
-`nwxctl support bundle` writes one `.tar.gz` file with everything Netwrix Support asks for first: the output of `nwxctl doctor`, the version information, the components, the agents, the certificates, the host checks, the cluster events of the last 24 hours, the scans, and the current and previous logs of the pods that aren't healthy.
+`nwxctl support bundle` writes one `.tar.gz` file with everything Netwrix Support asks for first: the output of `nwxctl doctor`, the version information, the components, the agents, the certificates, the mail server settings, the host checks, the cluster events of the last 24 hours, the scans, and the current and previous logs of the pods that aren't healthy.
 
 ```bash
 sudo nwxctl support bundle
@@ -149,12 +150,14 @@ The bundle holds these files:
 | `components.txt` | `nwxctl component list --all` |
 | `agents.txt` | `nwxctl agent list` |
 | `certs.txt` | `nwxctl cert list` |
+| `mail.txt` | `nwxctl mail show`, without the sign-in username and never the password |
 | `host.txt` | `nwxctl host disk`, `host resources`, and `host ports` |
 | `events-24h.txt` | `nwxctl log events --since 24h`. With `--since`, the file name shows that span, such as `events-2h.txt`. |
 | `scans.txt` | `nwxctl scan list` and `nwxctl scan list --failed` |
-| `logs/` | The current and previous logs of the pods that aren't healthy, and `logs/access-analyzer/_metabase.txt` |
+| `README.txt` | What the bundle holds, when it was taken, and why any file is missing or partial |
+| `logs/` | The current and previous logs of the pods that aren't healthy and always those of the mail relay, and `logs/access-analyzer/_metabase.txt` |
 
-By default the command names the file `nwx-support-<date>-<time>.tar.gz`. Use `-o` to choose the file, which is always a file and never a directory, `--since` to shorten the events window, `--all` to include the platform namespaces, and `-n` to add namespaces. If the command can't read a part, it shows a `✗` or `⚠` with the reason and still writes the bundle, and the command exits with code `0`. It exits with code `1` only when every file failed. The pod that builds the bundle caps it at 256 MiB.
+By default the command names the file `nwx-support-<date>-<time>.tar.gz`. Use `-o` to choose the file, which is always a file and never a directory, `--since` to shorten the events window and limit the logs to that span, `--all` to include the platform namespaces, and `-n` to add namespaces. If the command can't read a part, it shows a `✗` or `⚠` with the reason and still writes the bundle, and the command exits with code `0`. It exits with code `1` only when every file failed. The pod that builds the bundle caps it at 256 MiB.
 
 :::warning
 Pod logs can contain credentials, and `nwxctl` redacts them on a best-effort basis only, so treat the logs and the bundle as sensitive. Send them to Netwrix Support over an encrypted channel, and delete them after Netwrix Support closes the case.

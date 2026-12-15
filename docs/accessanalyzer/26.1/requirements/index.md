@@ -149,6 +149,7 @@ Some features add outbound connections of their own after you configure them.
 | Domain controllers | TCP 636 | You use Active Directory as the identity provider. The connection uses Lightweight Directory Access Protocol (LDAP) over TLS (LDAPS). |
 | Domain controllers | TCP 389 | You scan an Active Directory source. The connection uses LDAP (default port). |
 | File servers | TCP 445 | You scan an SMB file server source (default port). |
+| Your mail server | TCP 587, or the port you set | You set a mail server for product email. Port 587 with STARTTLS is the default, and port 465 is for implicit TLS. See [The `mail` Commands](../install/installer-reference.md#the-mail-commands). |
 
 The rows for sources apply to every host that runs the scan: the server, and any agent that the scan or a source override routes it to with a label. [Agent labels and scan routing](../configuration/agents/agent-labels.md) explains how a scan picks its agent. **Test connection** always runs on the server, so the server needs these hosts too. A passing test shows only that the server can reach the source.
 

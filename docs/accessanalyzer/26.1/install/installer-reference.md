@@ -17,6 +17,9 @@ nwxctl connect [flags]
 nwxctl agent install --server <url> --token <bundle> --name <name> [flags]
 nwxctl cert update [flags]
 nwxctl cert rollback [flags]
+nwxctl mail show|set|unset|test [flags]
+nwxctl backup create|list|restore <target> [flags]
+nwxctl backup schedule show|set [flags]
 nwxctl --help
 nwxctl version
 ```
@@ -33,6 +36,8 @@ Run `nwxctl <command> --help` for what each command and flag does. Every command
 - Connect an air-gapped install that now has internet access: `nwxctl connect`. See [Convert or connect an install](convert-or-connect-an-install.md#connect-an-air-gapped-install).
 - Add an agent on a separate Linux host: `nwxctl agent install`. See [The `agent install` command](#the-agent-install-command).
 - Replace or roll back the TLS certificate: `nwxctl cert update` and `nwxctl cert rollback`. See [Rotate the TLS certificate](rotate-the-tls-certificate.md).
+- Set the mail server Access Analyzer sends email through, or test it: `nwxctl mail`. See [The `mail` commands](#the-mail-commands).
+- Back up, change when backups run and how many are kept, or restore a database: `nwxctl backup`. See [The `backup` commands](#the-backup-commands).
 - Check health, read logs, and run day-to-day checks: see [Run common operations with nwxctl](run-common-operations-with-nwxctl.md) and [View and export logs](view-and-export-logs.md).
 
 ## Flags
@@ -141,6 +146,12 @@ A custom data directory must be an absolute path to an existing, writable direct
 
 `nwxctl uninstall` uninstalls k3s and permanently deletes all Access Analyzer data. It runs on the host and needs root. It asks for confirmation. Pass `--yes` to skip the question. Without `--yes`, `--no-input` stops with exit code `2`. Directories you gave with `--postgres-data-dir` and `--clickhouse-data-dir`, and local backups, stay in place, and the command names them. There's no `--dry-run`.
 
+### Repair
+
+`nwxctl repair` re-runs every install step on a server that already has Access Analyzer, using the answers in `/etc/dspm/installer.yaml`. It runs on the host, needs the Kubernetes API to answer, and keeps the installed release even when the answers file names a newer one. An air-gapped repair needs the media for the installed release. Pass `--accept-warnings` to continue past preflight warnings. Without a terminal, a warning exits with code `2` unless you pass it.
+
+A failed preflight check exits with code `30`. A step that fails exits with code `1`, as does a server with no install, and a cluster that doesn't answer exits with code `10`. Like an install, a repair stops with exit code `1` at the first application whose sync fails, and exits with code `40` when the applications aren't healthy within the wait.
+
 ### Certificate Manager Flags
 
 The installer reads the following flags only when `--issuer-mode` selects the matching mode: the Automatic Certificate Management Environment (ACME) flags apply to `acme`, and the Active Directory Certificate Services (AD CS) flags apply to `adcs`. The same flags exist on `nwxctl cert issuer set`, which changes the mode on a running install. See [Automatic TLS Certificates](automatic-tls-certificates.md) for `acme` and `selfsigned`, and [AD CS TLS Certificates](adcs-tls-certificates.md) for `adcs`.
@@ -168,6 +179,33 @@ cert-manager's certificate signing request carries only Common Name and Organiza
 
 There's no interactive wizard step for `adcs` mode — configure it with flags only.
 
+### Mail Server Flags
+
+Pass these flags to name the mail server Access Analyzer sends email through. Without `--mail-host`, the relay discards all email. The flags match those of `nwxctl mail set`, which changes the mail server on a running install: see [The `mail` commands](#the-mail-commands).
+
+| Flag | Environment variable | Default | Description |
+|---|---|---|---|
+| `--mail-host` | `NWX_MAIL_HOST` | none | The mail server's DNS name or IPv4 address. |
+| `--mail-port` | `NWX_MAIL_PORT` | `587` | The mail server's port. |
+| `--mail-tls` | `NWX_MAIL_TLS` | `starttls` | `starttls`, `implicit` (use with port `465`), or `none`. |
+| `--mail-tls-verify` | `NWX_MAIL_TLS_VERIFY` | `true` | Verify the mail server's certificate. It must stay on when the relay signs in. |
+| `--mail-from` | `NWX_MAIL_FROM` | none | The address Access Analyzer sends email from. Required with `--mail-host`. |
+| `--mail-sender-domains` | `NWX_MAIL_SENDER_DOMAINS` | none | More sender domains the relay accepts, comma-separated. |
+| `--mail-recipient-domains` | `NWX_MAIL_RECIPIENT_DOMAINS` | any domain | The domains email may go to, comma-separated. |
+| `--mail-username` | `NWX_MAIL_USERNAME` | none | The account the relay signs in to the mail server with. |
+| `--mail-password-file` | `NWX_MAIL_PASSWORD_FILE` | none | A file that holds the password. It can't be under `/etc/dspm` or `/var/lib/dspm`. |
+| none | `NWX_MAIL_PASSWORD` | none | The password itself, in place of the file. |
+
+The installer reads the password only when the same run gives the username, through `--mail-username` or `NWX_MAIL_USERNAME`. A password without a username is an error. A username without a password is an error too, with exit code `2`, unless the cluster on this server already stores credentials for that username. The installer stores the password only in the `smtp-relay-credentials` secret, and never saves it or the password file's path in `/etc/dspm/installer.yaml`.
+
+```bash
+sudo nwxctl install ... \
+  --mail-host smtp.corp.example.com \
+  --mail-from access-analyzer@corp.example.com \
+  --mail-username relay-user \
+  --mail-password-file /root/relay.pw
+```
+
 ### Value Checks
 
 The installer rejects bad values before it changes anything on the server.
@@ -184,7 +222,7 @@ The installer rejects bad values before it changes anything on the server.
 
 The installer keeps its answers in `/etc/dspm/installer.yaml`. `--config` names another file. It writes the file itself: after every confirmed prompt in an interactive run, or once after license validation in a flag-driven run. On the first save it prints `Progress saved to /etc/dspm/installer.yaml — future runs will pre-fill these values.` A later run reads the file and asks only for what's still missing, so a canceled install resumes where it stopped.
 
-Keys are the flag names. The installer writes `license-key`, `hostname`, `first-admin-email`, `first-admin-name`, `tls-cert`, `tls-key`, `ca-bundle`, and `cert-manager-issuer-mode`, plus `target-revision` when it's anything other than `1.*`, `storage-dir` when you set one other than `/var/lib`, and `connector-proxies`, which maps each connector to its proxy URL. It keeps any keys you add, and never saves operational flags such as `--accept-warnings`, `--yes`, `--dry-run`, and `--skip-preflight`. You can also write the file by hand before the first run.
+Keys are the flag names. The installer writes `license-key`, `hostname`, `first-admin-email`, `first-admin-name`, `tls-cert`, `tls-key`, `ca-bundle`, and `cert-manager-issuer-mode`, plus `target-revision` when it's anything other than `1.*`, `storage-dir` when you set one other than `/var/lib`, and `connector-proxies`, which maps each connector to its proxy URL. When you name a mail server, it also writes `mail-host`, `mail-port`, `mail-tls`, `mail-tls-verify`, `mail-from`, `mail-sender-domains`, `mail-recipient-domains`, and `mail-username`, and `nwxctl mail set` and `nwxctl mail unset` keep them current. A `mail-password` or `mail-password-file` key is never kept: the installer removes it the next time it saves. It keeps any keys you add, and never saves operational flags such as `--accept-warnings`, `--yes`, `--dry-run`, and `--skip-preflight`. You can also write the file by hand before the first run.
 
 ```yaml title="/etc/dspm/installer.yaml"
 license-key: XXXX-XXXX-XXXX-XXXX-XXXX-V3
@@ -202,6 +240,8 @@ The file holds the license key, so the installer creates it owned by root with m
 
 When the file supplies every required value and the installer runs in a terminal, it shows the review screen and asks **Install?** before it starts. Declining the review exits with code `1` and `error: installation cancelled: review declined`, and the answers file stays. Pass `--yes` to skip the question.
 
+When you run `nwxctl install` again with the same settings on a server that is already installed and healthy, it changes nothing. It exits with code `0` before the preflight checks and prints `DSPM v<version> is already installed on this host and healthy; nothing was changed.`, with the command for each change: `sudo nwxctl upgrade`, `sudo nwxctl cert update`, `sudo nwxctl resize <tier>`, or a re-run with the flag you want changed. To re-apply every step anyway, run `sudo nwxctl repair`. A run that failed partway, or one that follows an edit to `installer.yaml`, is a full install again.
+
 ## Exit Codes
 
 `nwxctl help exit-codes` prints the full table. The numbers are stable across releases, so scripts can branch on them.
@@ -212,22 +252,23 @@ When the file supplies every required value and the installer runs in a terminal
 | 1 | A check failed or the command couldn't do what you asked. The message says what, usually with a `Next:` line. |
 | 2 | Bad usage: an unknown command or flag, a missing argument, or a missing required value without a terminal. Also preflight warnings under `--no-input`, which `--accept-warnings` accepts. |
 | 3 | The command needs root. Run it with `sudo`. |
-| 10 | The cluster isn't reachable: the Kubernetes API is down, or `--kubeconfig` is wrong. Host commands still run. |
+| 10 | The cluster isn't reachable: the Kubernetes API is down, or `--kubeconfig` is wrong. Also a cluster that runs a release from before the nwxctl pod: run `nwxctl version` to see what it runs. Host commands still run. |
 | 16 | Automated sync is off for `netwrix`, so an upgrade would never apply. While a database restore holds automated sync, `nwxctl upgrade`, `nwxctl downgrade` and `nwxctl auto-update on` exit `16` too: finish the restore first, then run the commands it prints. |
 | 20 | No release matches, or the release has no media for this architecture. |
 | 21 | The media was rejected: it's missing, has a bad signature, or is for another architecture. |
 | 30 | Preflight checks failed (`--accept-warnings` covers only warnings). |
 | 40 | The command timed out waiting. |
-| 60 | The upgrade is held. `nwxctl upgrade-status` shows the reason. |
+| 60 | The upgrade is held (`nwxctl upgrade-status` shows the reason), or an application's sync failed after the release was applied (`nwxctl doctor` shows what failed). |
+| 70 | `nwxctl backup restore` refused: a database is in use (add `--force`) or no safety backup can be taken (add `--skip-backup`). |
 | 130 | You interrupted the command. |
 
-The other commands add codes of their own. See [Upgrade exit codes](upgrade-to-a-new-version.md#upgrade-exit-codes) and [The `agent install` command](#the-agent-install-command).
+The other commands add codes of their own. See [Upgrade exit codes](upgrade-to-a-new-version.md#upgrade-exit-codes), [The `agent install` command](#the-agent-install-command), [The `mail` commands](#the-mail-commands), and [The `backup` commands](#the-backup-commands).
 
 ## Preflight Checks
 
 The following checks run before the installer changes anything on the server, in the order the table lists them. Which disk checks run depends on the install: a connected install adds `media-disk`, and setting `--storage-dir` adds `kubelet-disk`. Each ends as a pass (✓), a warning (⚠), or a failure (✗), and a warning or failure gets a `Next:` line that names the fix. Any failure stops the install with exit code `30`; `--accept-warnings` doesn't override it. Any warning stops it too unless you answer **Yes** to **Continue despite these warnings?** or pass `--accept-warnings`. Without a terminal, a warning exits with code `2`.
 
-The table names each check by its internal name, and its Result column says whether a miss is a WARN or a FAIL. `nwxctl preflight` prints a label for each check, such as `CPU`, `Memory`, `Disk`, `Media disk`, `Firewall`, `DNS`, `Time`, `OS`, `cgroups`, `Kernel modules`, `HOME`, `SELinux`, `Antivirus`, and `AD domain`. A connected install also checks `Releases`, and an air-gapped one checks `Bundle` and `Staging`.
+The table names each check by its internal name, and its Result column says whether a miss is a WARN or a FAIL. `nwxctl preflight` prints a label for each check, such as `CPU`, `Memory`, `Disk`, `Media disk`, `Firewall`, `DNS`, `Time`, `OS`, `Cgroups`, `Kernel modules`, `HOME`, `SELinux`, `Antivirus`, and `AD domain`. A connected install also checks `Releases`, and an air-gapped one checks `Bundle` and `Staging`.
 
 The installer compares RAM and disk against their thresholds with a 5% tolerance, so a virtual machine provisioned at exactly the stated figure passes. It compares CPU cores exactly.
 
@@ -395,7 +436,7 @@ An air-gapped install keeps its constraint, because it has no version poller. Se
 sudo nwxctl upgrade-status
 ```
 
-The output shows the steps and a state: `Idle`, `Running`, `Held`, `Succeeded`, or `Failed`. A held upgrade names the reason and the command that fixes it: automated sync is off, a host upgrade has not turned sync back on, a database restore holds sync (`Held:  a database restore paused automated sync for netwrix`; finish the restore first), or an upgrade stopped part-way and the version poller won't retry it (`Next: nwxctl upgrade --to <release>` starts it again). Add `--wait` to follow a running upgrade and exit with its code (60 when it is held), or `-o json` for `from`, `to`, `startedAgo`, `state`, `held`, and `steps`, plus `message` and `requiredInstallerVersion` when the run recorded them.
+The output shows the steps and a state: `Idle`, `Running`, `Held`, `Succeeded`, or `Failed`. A held upgrade names the reason and the command that fixes it: automated sync is off, a host upgrade has not turned sync back on, a database restore holds sync (`Held:  a database restore paused automated sync for netwrix`; finish the restore first), or an upgrade stopped part-way and the version poller won't retry it (`Next: nwxctl upgrade --to <release>` starts it again). Add `--wait` to follow a running upgrade and exit with its code (60 when it is held or an application's sync failed), or `-o json` for `from`, `to`, `startedAgo`, `state`, `held`, and `steps`, plus `message` and `requiredInstallerVersion` when the run recorded them. A run whose application sync failed after the release was applied shows `State: Failed (exit 60)` and a failed `Health checks` row that names the application. Run `sudo nwxctl doctor`.
 
 On an air-gapped install, `sudo nwxctl upgrade --bundle-dir <path>` turns automated sync off while it deploys the release and back on when it's done. While it runs in another session, or after it stopped before turning sync back on, the state is `Held` with this reason:
 
@@ -496,6 +537,100 @@ A rollback that changes nothing keeps no snapshot, so `--latest` still names the
 
 Other certificate commands read and set the issuer: `nwxctl cert show`, `nwxctl cert list`, `nwxctl cert issuer show`, `nwxctl cert issuer set`, and `nwxctl cert renew`.
 
+## The `mail` Commands
+
+From 1.4.0, Access Analyzer sends email through one relay inside the cluster, the `postfix-relay` service. Sign-in and Reporting send their messages to the relay, and the relay passes them on to the mail server you name. Until you set a mail server, the relay accepts the email and discards it, and Reporting sends no email. Name the mail server at install time with the [mail server flags](#mail-server-flags), or afterwards with `nwxctl mail`. Run these commands with `sudo`.
+
+| Command | What it does |
+|---|---|
+| `nwxctl mail show` | Shows the mail server, TLS mode, From address, the sender domains, the recipient domains, the sign-in account, and whether the relay runs with these settings. `-o json` prints the same as JSON. It never shows the password. |
+| `nwxctl mail set` | Sets or changes the mail server. Only the flags you give change. |
+| `nwxctl mail unset` | Removes the mail server, its From address, domains, and stored credentials. The relay discards email again. It takes `--dry-run` and `--timeout`. |
+| `nwxctl mail test --to <address>` | Sends a test message through the relay and follows it until the mail server takes, bounces, or defers it. It changes nothing. |
+
+```bash
+sudo nwxctl mail set --host smtp.corp.example.com --from access-analyzer@corp.example.com
+sudo nwxctl mail test --to admin@corp.example.com
+```
+
+`nwxctl mail set` takes these flags:
+
+| Flag | Default | Description |
+|---|---|---|
+| `--host` | none | The mail server's DNS name or IPv4 address. |
+| `--port` | `587` | The mail server's port. |
+| `--tls` | `starttls` | `starttls`, `implicit` (use with port `465`), or `none`. |
+| `--tls-verify` | `true` | Verify the mail server's certificate. `--tls-verify=false` turns it off, but not when the relay signs in. |
+| `--from` | none | The address Access Analyzer sends email from. Required with `--host`. |
+| `--sender-domains` | none | More sender domains the relay accepts, comma-separated. |
+| `--recipient-domains` | any domain | The domains email may go to, comma-separated. |
+| `--username` | none | The account the relay signs in to the mail server with. |
+| `--password-file` | none | A file that holds the password. With `--username`, the `NWX_MAIL_PASSWORD` environment variable also works. |
+| `--no-credentials` | `false` | Send without signing in, and delete the stored credentials. |
+| `--dry-run` | `false` | Print what would change and change nothing. |
+| `--timeout` | `10m` | How long to wait for the relay to run with the change. |
+
+`--port`, `--tls`, and `--tls-verify` need a mail server: one already set, or `--host` on the same command. `nwxctl` checks every value before it changes anything, and a bad value exits with code `2`. The relay signs in only over a verified TLS connection, so `--tls none` and `--tls-verify=false` are refused when it signs in. It can't verify a certificate for an IP address, so an IPv4 `--host` needs `--tls-verify=false` or `--tls none`, and then takes no credentials. Use the mail server's DNS name to sign in. A username is one line with no colon and no space at either end, and `--no-credentials` can't be combined with `--username` or `--password-file`.
+
+The password never goes in a flag. `nwxctl` reads it from `--password-file`, or from `NWX_MAIL_PASSWORD` when you also give `--username`, and stores it only in the `smtp-relay-credentials` secret. A `--password-file` under `/etc/dspm` or `/var/lib/dspm` is refused with exit code `2`. `--password-file` without `--username` replaces the stored account's password. `--username` without a password keeps the stored one, and fails when none is stored for that username. The credentials step runs on the host and exits with code `1` when it can't keep or use a username or password, before anything changes.
+
+`nwxctl mail set` and `nwxctl mail unset` save the settings in the `netwrix` Argo CD application and wait until the relay runs with them. They exit with code `40` when `--timeout` runs out, and the change stays saved: run the same command again to wait. When automated sync is off for `netwrix`, they save the change, say so, and don't wait. Run `nwxctl component sync netwrix` to apply it. A change also updates the `mail-*` keys in `/etc/dspm/installer.yaml`. If that fails, the command prints a warning and still exits with code `0`.
+
+`nwxctl mail test` exits with code `0` when the mail server takes the message. It exits with code `1` when the relay refuses, drops, or holds the message, when the mail server bounces or defers it, when no mail server is set, or when the relay doesn't run the saved settings yet. It exits with code `40` when the message is still queued after `--timeout` (default `1m`). The relay keeps a queued or deferred message and retries it. To see why a message didn't arrive, run `sudo nwxctl service why postfix-relay` or `sudo nwxctl log view postfix-relay`.
+
+## The `backup` Commands
+
+`nwxctl backup` takes backups of PostgreSQL, ClickHouse, and the k3s datastore, lists them, changes when they run and how many are kept, and restores them. The targets are `postgres`, `clickhouse`, and `k3s`.
+
+| Command | What it does |
+|---|---|
+| `sudo nwxctl backup create <target>` | Takes a backup now and waits for it. `all` takes the three in turn. `--timeout` sets how long to wait (default `30m`). |
+| `sudo nwxctl backup list <target>` | Lists the backups of one target, newest first, as `TIER/ARCHIVE` names. The tiers are `son` (daily), `father` (weekly), and `grandfather` (monthly). `-o json` prints JSON. |
+| `sudo nwxctl backup schedule show` | Shows each target's schedule, whether its backups are on, where they go, how many are kept, its last run, and its next run. `-o json` prints JSON. |
+| `sudo nwxctl backup schedule set` | Changes the schedule, time zone, or retention of every target. |
+| `sudo nwxctl backup restore <target>` | Restores a database, or the k3s datastore, from a backup. |
+
+Backups exist only on a size that deploys the backup CronJobs, and a scheduled run writes nothing while the target's backups are off in **Settings** > **Backups**. Under `backup create all`, a target that has no CronJob or is off in Settings is skipped. Named on its own, it is an error. `backup create` exits with code `1` when a backup failed or none was taken, and `40` when `--timeout` runs out. The job keeps running.
+
+### Change the Schedule
+
+`nwxctl backup schedule set` takes at least one of these flags:
+
+| Flag | Description |
+|---|---|
+| `--cron <expression>` | A cron expression that runs once a day at one fixed time, such as `30 2 * * *`, read in the schedule's time zone. |
+| `--time-zone <zone>` | An IANA time zone name, such as `Europe/Berlin` or `UTC`. The CronJobs are seeded with `UTC`. |
+| `--keep-son <n>` | Daily backups to keep. |
+| `--keep-father <n>` | Weekly backups to keep. |
+| `--keep-grandfather <n>` | Monthly backups to keep. |
+| `--dry-run` | Show the change and change nothing. |
+
+`--cron` must be five fields with one minute, one hour, and `*` for the day of month, month, and day of week. A list, range, step, or `@daily` is refused, because the retention counts one backup per calendar day. `Local` isn't a valid time zone, and each `--keep-*` is a whole number of 1 or more. A bad value exits with code `2` before anything is sent. The first time a target's retention is saved, the counts you leave out are 7 daily, 4 weekly, and 12 monthly. The server also refuses a time that the time zone's clocks skip or repeat within the next year. Choose another time, or `UTC`.
+
+The command saves through the same code as **Settings** > **Backups**, so a change made here shows in the web app and the other way around, and Argo CD doesn't undo it. It exits with code `1` when the server refuses a change, or when it saved the change but couldn't update a target's CronJob. The server tries again every few minutes, and `nwxctl backup schedule show` shows the new schedule when the CronJob has it. A pod from an older release can't reach the server: the command stops with `this install's nwxctl pod can't reach core-api to save backup settings yet`. Upgrade the install, or change the settings in the web app.
+
+### Restore a Backup
+
+`nwxctl backup restore <target>` takes these flags:
+
+| Flag | Default | Description |
+|---|---|---|
+| `--from <tier/archive>` | none | The backup to restore, as `backup list` shows it. For `k3s`, an absolute path to a `.tar.gz` also works. |
+| `--latest` | `false` | Restore the newest backup in `--tier`. |
+| `--tier <tier>` | `son` | `son`, `father`, or `grandfather`. |
+| `--skip-backup` | `false` | Skip the safety backup taken before the restore. `k3s` requires it. |
+| `--backup-timeout` | `30m` | How long to wait for the safety backup. |
+| `--token-file <file>` | this host's token | `k3s` only: the k3s token the backup was taken under. |
+| `--timeout` | `1h` | How long to wait for the restore. |
+| `--force` | `false` | Restore while scans run, and stop them. `postgres` and `clickhouse` only. |
+| `--yes` | `false` | Skip the confirmation prompt. |
+
+Without `--from` or `--latest`, a terminal offers a list to pick from. With `--no-input`, the command exits with code `2` unless you give `--from` or `--latest` and `--yes`.
+
+For `postgres` and `clickhouse`, the command takes a safety backup of the current state, pauses automated sync for `netwrix` and its components, stops the services that write to the databases, restores, and brings them back. It refuses to start while scans run, unless you pass `--force`. If a restore fails after it began dropping databases, or is still running when `--timeout` ends, the services stay stopped and automated sync stays paused. The output lists the commands that finish the cleanup, and until then `nwxctl upgrade`, `nwxctl downgrade`, and `nwxctl auto-update on` exit with code `16`. `k3s` runs on the host, because the cluster is down for it. It takes no safety backup and rejects `--force`.
+
+`backup restore` exits with code `70` when a database is in use without `--force`, when the safety backup can't be taken (add `--skip-backup`), and when a `k3s` restore is missing `--skip-backup`. It exits with code `40` when a wait runs out, and `130` when you interrupt it.
+
 ## Day-to-Day Operations
 
 `nwxctl` also checks service status, opens database shells, restarts services, and runs `kubectl` in the `access-analyzer` namespace. See [Run common operations with nwxctl](run-common-operations-with-nwxctl.md).
@@ -521,7 +656,7 @@ A later release removes the old names, so move scripts to `nwxctl` now. Two defa
 
 The old `dspm-installer` binary, version 1.0.22 or earlier, can't install or upgrade to 1.4.0 or later. Version 1.0.23 can only after it switches to the newest stable installer, `nwxctl`. It switches on a connected `dspm-installer upgrade --download`, and on a connected install started with `--license-key` or `LICENSE_KEY`. On any other run, such as an air-gapped or `--bundle-dir` run, an install whose license key you type at the prompt, or a run whose switch fails, it refuses 1.4.0 and later. A refusal stops before it changes anything. Version 1.0.23 exits with code `16`, except for an air-gapped install (`dspm-installer --airgap`), which exits with code `15`. Its message names `dspm-installer 1.3.1-alpha.7 or newer`. That version is a pre-release of `nwxctl`, so any `nwxctl` from 1.4.0 meets it. If a script or pipeline keeps its own copy of the old binary, replace it with `nwxctl`. From 1.4.0, the `dspm-installer` download from the Netwrix package registry is `nwxctl` under its old name.
 
-`aa` is removed. A host-side install, upgrade, or repair, a refresh of the host binary, or any run of `nwxctl` as root deletes the `/usr/local/bin/aa` link and its Bash completion file. The old `aa` ran itself with `sudo` on every command. `nwxctl` doesn't, so run it with `sudo`. Only `nwxctl kubectl` re-runs itself on a terminal.
+`aa` is removed. A host-side install, upgrade, or repair, a refresh of the host binary, or any run of `nwxctl` as root deletes the `/usr/local/bin/aa` link and its Bash completion file. An upgrade from the **Settings** page or an automatic update removes only the link, and the next run of `nwxctl` as root removes the completion file. The old `aa` ran itself with `sudo` on every command. `nwxctl` doesn't, so run it with `sudo`. Only `nwxctl kubectl` re-runs itself on a terminal.
 
 ### dspm-installer
 

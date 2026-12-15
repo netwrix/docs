@@ -6,7 +6,7 @@ sidebar_position: 5.6
 
 Every Access Analyzer service runs as a pod on the server's Kubernetes cluster. Day-to-day tasks such as checking that the services are up, opening a database shell, or restarting a service would otherwise need `kubectl` commands that name the `access-analyzer` namespace, the pod, the container, and the cluster credentials every time. The `nwxctl` command fills those in for you.
 
-`nwxctl` comes with Access Analyzer 1.4.0 and later. The installer adds `nwxctl` to the server when it installs Access Analyzer, and every upgrade to 1.4.0 or later adds it too, including an upgrade from the **Settings** page or an automatic update. `/usr/local/bin/nwxctl` is a link to the host binary at `/var/lib/dspm/installer/nwxctl`. Before every command, the host binary compares its version with the cluster's and refreshes itself when the cluster is newer, so it always matches the release the server runs. `nwxctl uninstall` removes Access Analyzer from the server.
+`nwxctl` comes with Access Analyzer 1.4.0 and later. The installer adds `nwxctl` to the server when it installs Access Analyzer, and every upgrade to 1.4.0 or later adds it too, including an upgrade from the **Settings** page or an automatic update. `/usr/local/bin/nwxctl` is a link to the host binary at `/var/lib/dspm/installer/nwxctl`. Before every command, the host binary compares its version with the cluster's and refreshes itself when the cluster is newer, so it's never older than the release the server runs. `nwxctl uninstall` removes Access Analyzer from the server.
 
 If you used `aa` on an earlier release, see [Coming from dspm-installer, dspmctl, and aa](installer-reference.md#coming-from-dspm-installer-dspmctl-and-aa). `aa` is gone, and each of its commands has an `nwxctl` form.
 
@@ -50,6 +50,10 @@ If you used `aa` on an earlier release, see [Coming from dspm-installer, dspmctl
 | Show the Access Analyzer, installer, Kubernetes, and operating system versions | `sudo nwxctl version` |
 | Show or follow a service's logs | `sudo nwxctl log view <service>` |
 | Write a support bundle | `sudo nwxctl support bundle` |
+| Show the mail server | `sudo nwxctl mail show` |
+| Set the mail server | `sudo nwxctl mail set --host <host> --from <address>` |
+| Remove the mail server | `sudo nwxctl mail unset` |
+| Send a test message | `sudo nwxctl mail test --to <address>` |
 | Show help for a command | `nwxctl <command> --help` |
 
 ## Pick a Task from the Menu
@@ -78,6 +82,7 @@ Every `nwxctl` command that takes a service accepts these names:
 | `redis` | none |
 | `metabase` | none |
 | `zitadel` | none |
+| `postfix-relay` | none |
 
 When a name doesn't match a service, `nwxctl` suggests the closest one, for example `Did you mean core-api?`.
 
@@ -254,13 +259,13 @@ The Access Analyzer application services, such as `core-api` and `connector-api`
 
 ## List Scans
 
-`nwxctl scan list` lists the scans, oldest first, with the source, scan type, how the run was started, its state, and its age. The list includes finished scans.
+`nwxctl scan list` lists the runs of discovery and classification on your sources, oldest first, with the source, the type (`discovery` or `sensitive-data-scan`), how the run was started (`manual` or `scheduled`), its state, and its age. Each row is a run's Kubernetes Job, so the list shows only runs whose Job the cluster still holds, including finished ones.
 
 ```bash
 sudo nwxctl scan list
 ```
 
-There's no watch mode. Run the command again to see new changes. `nwxctl source list` lists the configured sources with the result of each one's last scan.
+There's no watch mode. Run the command again to see new changes. `nwxctl source list` lists the configured sources with the result of each one's last discovery or classification run.
 
 ### Explain a Scan
 
@@ -273,6 +278,18 @@ sudo nwxctl scan why scan-8e90
 Name a scan from `nwxctl scan list`, or a source or connector such as `corp-ad` to see its newest scan. With no name on a terminal, `nwxctl scan why` lists the scans to pick from. Add `--tail <lines>` for more log lines.
 
 To list only the failed scans, with the reason each one failed, run `sudo nwxctl scan list --failed`.
+
+### Check When a Source Last Wrote Data
+
+`nwxctl source last-write <source>` shows, for each ClickHouse table, when the source's data last arrived. Use it to tell whether discovery or classification is still writing results.
+
+```bash
+sudo nwxctl source last-write corp-ad
+```
+
+The output has one row per table with the table name, the time of the last write in UTC, and the scan that wrote it. A table with no rows for the source doesn't appear. The `SCAN` column reads `-` for data written by this release and shows the start of the scan's ID for older rows. A table that can't be read shows `unavailable`. Add `--table <name>` to check one table.
+
+After an upgrade to 1.4.0, the entities, permissions, permission sets, and ownerships tables have no rows until each source's next discovery.
 
 ## Run Any kubectl Command
 
@@ -347,7 +364,7 @@ The output names the database and describes the query, then shows the result as 
 | `pg-tables` | PostgreSQL | Which tables exist, with estimated rows and size |
 | `ch-tables` | ClickHouse | Which databases and tables exist, with engine, rows, and size |
 | `pg-scan-failures-recent` | PostgreSQL | Which scan executions failed in the last 7 days, and with what error |
-| `pg-scan-executions-stuck` | PostgreSQL | Which scan executions have been active for over an hour |
+| `pg-scan-executions-stuck` | PostgreSQL | Which scan executions have been active for over an hour, not counting paused ones |
 | `pg-river-jobs-by-state` | PostgreSQL | The background job backlog by queue, kind, and state |
 | `pg-river-jobs-failed` | PostgreSQL | Which background jobs are retrying or were discarded, and their last error |
 | `pg-blocked-sessions` | PostgreSQL | Which sessions wait on a lock, and who blocks them |
@@ -359,13 +376,15 @@ The output names the database and describes the query, then shows the result as 
 | `ch-disks` | ClickHouse | How full the data disk is, as ClickHouse sees it |
 | `ch-error-counts-hourly` | ClickHouse | Which services logged errors in the last 24 hours |
 | `ch-execution-logs <scan-execution-id>` | ClickHouse | The log lines of one scan execution from the last 7 days, newest first |
-| `ch-failed-queries` | ClickHouse | Which queries failed in the last day, and why |
+| `ch-failed-queries` | ClickHouse | Which queries failed yesterday and today, and why. Needs **Log queries** turned on |
 
 Built-in queries can only read, and the database enforces it: PostgreSQL runs each one in a read-only transaction, and ClickHouse runs it with the `readonly` setting. The database stops a built-in query that runs longer than 60 seconds.
 
 Each built-in query returns a limited number of rows, such as 200 tables or 100 log lines. When a result reaches that limit, the output ends with a line such as `ch-disks stops at 10 rows, so there may be more.` Statement text, errors, and log lines are shortened to 200 or 300 characters.
 
-`ch-execution-logs` takes the ID of a scan execution, which is a UUID, for example `sudo nwxctl db query ch-execution-logs 0b7e2c1a-4d5f-4e8a-9c3b-2f1a6d8e7b90`. Give it the ID of the execution that did the work. A parent execution starts child executions and logs little of its own. `pg-scan-failures-recent` and `pg-scan-executions-stuck` show each execution's ID in the `ID` column, and its parent's ID in the `PARENT_EXECUTION_ID` column.
+`ch-execution-logs` takes the ID of a scan execution, which is a UUID, for example `sudo nwxctl db query ch-execution-logs 0b7e2c1a-4d5f-4e8a-9c3b-2f1a6d8e7b90`. Give it the ID of the execution that did the work. A parent execution starts child executions and logs little of its own. `pg-scan-failures-recent` and `pg-scan-executions-stuck` show each execution's ID in the `ID` column, and its parent's ID in the `PARENT_EXECUTION_ID` column. The `PROCESS` column says whether the execution was `discovery` or `classification`.
+
+`ch-failed-queries` reads ClickHouse's query log, which Access Analyzer leaves off. With it off, the query returns one row that says `Query logging is off`, so an empty result never means that nothing failed. To turn it on, go to **Settings** > **Retention** and switch on **Log queries** under **Database query logs**. The change reaches ClickHouse within a few minutes, and the query lists only failures from after that. Switch it off when you finish, because the logs take disk space.
 
 `nwxctl` redacts credentials in the result the way it redacts log text, on a best-effort basis only. Statement text, errors, and log lines can still hold file paths and values quoted in SQL statements, so read the output before you share it.
 
@@ -374,6 +393,15 @@ Each built-in query returns a limited number of rows, such as 200 tables or 100 
 `nwxctl log view` and `nwxctl log export` read and collect service logs. For targets, flags, and support bundles, see [View and Export Logs](view-and-export-logs.md).
 
 Each support bundle also includes the output of `nwxctl doctor`, the version information, and the cluster events of the last 24 hours, in `doctor.txt`, `version.txt`, and `events-24h.txt`.
+
+## Set and Test the Mail Server
+
+Access Analyzer sends email through the in-cluster relay `postfix-relay`. Until you set a mail server, the relay discards email. Set the mail server with `nwxctl mail set`, check it with `nwxctl mail test`, and remove it with `nwxctl mail unset`. If a message doesn't arrive, run `sudo nwxctl service why postfix-relay`. For the flags, see [The `mail` Commands](installer-reference.md#the-mail-commands).
+
+```bash
+sudo nwxctl mail set --host smtp.corp.example.com --from access-analyzer@corp.example.com
+sudo nwxctl mail test --to admin@corp.example.com
+```
 
 ## Turn On Tab Completion
 

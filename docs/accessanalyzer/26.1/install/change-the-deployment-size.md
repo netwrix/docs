@@ -52,7 +52,7 @@ Exit code `0` means every component runs the new size. Restart the scans you sto
 1. Checks the server's CPU cores and RAM against the new size. It counts only server nodes that are Ready, not cordoned, and carry no `NoSchedule` or `NoExecute` taint. [Agent](../configuration/agents/index.md) nodes don't count. If the server lacks either, the command names the shortfall and stops without changing anything.
 2. Checks every volume claim. When a volume has to grow, takes a backup first, then grows the claims the storage can grow. See [What Happens to the Volumes](#what-happens-to-the-volumes).
 3. Records the new size and syncs `netwrix`, then waits until every component runs the new size, printing the components it's still waiting for. The wait lasts up to 20 minutes.
-4. Applies the kubelet CPU and memory reservation for the new size on the host. The reservation restarts k3s; the pods keep running.
+4. Applies the kubelet CPU and memory reservation for the new size on the host. The reservation restarts k3s, and the pods keep running. If a crawl or classification is running or queued, the command writes the reservation and doesn't restart k3s. It prints which jobs would be interrupted, and the reservation applies when k3s next starts. To apply it sooner, turn on **Pause all sources** on the Sources page, wait for the crawls and classifications in progress to pause, then run `sudo nwxctl host kubelet-reservation --size <size>` again.
 
 If the server is too small for the new size, the command stops at the first step and changes nothing. In this example, a server with 14 CPU cores and 29.4 GB of RAM refuses the **enterprise** size. It skips the agent node, prints each shortfall, and exits with code `1`:
 

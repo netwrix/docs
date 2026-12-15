@@ -230,10 +230,12 @@ When you run the installer with no flags in a terminal, it asks for each value i
 4. **First Admin Email** and **First Admin Name** - enter the email address of the first administrator, and optionally their full name. The address becomes their username.
 5. **Size** - choose the size tier. See [Size](../requirements/index.md#size).
 6. **Certificate** - choose how the installer gets the certificate: PEM files, a PFX file, a generated self-signed certificate, or ACME or AD CS. The installer asks this unless you set the certificate with flags or in `installer.yaml`. Choose the self-signed certificate and the installer writes a certificate and key for your hostname to `/etc/dspm/tls.crt` and `/etc/dspm/tls.key`, valid for 365 days, and moves any existing pair to `.bak` files. Browsers warn about a self-signed certificate, so use one for evaluation and replace it before production. If you choose PEM files, the installer then asks for **TLS Certificate File**, **TLS Private Key File**, and **CA Bundle File (optional)**. Press Enter to accept `/etc/dspm/tls.crt` and `/etc/dspm/tls.key`, or enter other paths. Fill in the CA bundle only if a private certificate authority issued the certificate. The installer checks that the certificate and key match, that the certificate hasn't expired, and that it covers the hostname you entered.
-7. Check the review screen. It lists the hostname, the license, the first administrator, the size, the mode, the certificate, the storage directory, and whether auto-update is on. The license key shows only its first and last groups, for example `NWX-••••-••••-7F3Q`. An air-gapped install shows `taken from the bundle (not validated online)` instead.
+7. Check the review screen. It lists the hostname, the license, the first administrator, the size, the mode, the certificate, the storage directory, the mail server when you gave one, and whether auto-update is on. The license key shows only its first and last groups, for example `NWX-••••-••••-7F3Q`. An air-gapped install shows `taken from the bundle (not validated online)` instead.
 8. Answer **Yes** to **Install?**. If you answer **No**, the installer exits with code `1` and `error: installation cancelled: review declined`, and installs nothing.
 
 Yes/No prompts submit as soon as you press `y` or `n`, so you don't need to press Enter afterwards.
+
+The wizard doesn't ask for a mail server. Name one with the mail server flags, described in [Mail Server Flags](installer-reference.md#mail-server-flags), or later with `nwxctl mail set`. Until you do, Access Analyzer sends no email.
 
 The recording walks through the prompts for a self-signed certificate, then declines at the review screen.
 
@@ -259,6 +261,8 @@ sudo --preserve-env=LICENSE_KEY nwxctl --no-input install \
 ```
 
 `--accept-warnings` lets the install continue past preflight warnings. Without a terminal the installer can't ask you, so it exits with code `2` on warnings unless you pass this flag. Leave it out the first time if you'd rather see the warnings and decide. `--yes` skips the review screen.
+
+To send product email through your mail server, add `--mail-host` and `--mail-from`, plus any other [mail server flags](installer-reference.md#mail-server-flags). Without `--mail-host`, Access Analyzer sends no email.
 
 `--size` defaults to `medium` when you omit it. Pass `--tls-cert` and `--tls-key` together. Without a terminal there's no default certificate path, so give one certificate source: those two flags, `--tls-pfx`, `--generate-self-signed-cert`, or an `--issuer-mode` other than `none`. Add `--ca-bundle <path>` for a certificate from a private certificate authority.
 
@@ -301,7 +305,7 @@ To run the same checks without installing, use `sudo nwxctl preflight`. It check
 
 A ✗ stops the install with exit code `30`. There's no way to override it: fix the server or choose a smaller size, then run the installer again. Failures cover CPU cores, RAM, the 40 GB disk floor, DNS resolution of the hosts the installer connects to, and the availability of cgroups, a kernel feature the platform depends on.
 
-A ⚠ is a condition the install can continue past, such as less disk than the size recommends, less than about 16 GB free for the install media, no time-sync service, antivirus software that may need exclusions, or a hostname that resolves to an address on this server's networks that the server can't reach (often a stale `/etc/hosts` entry). In a terminal the installer asks **Continue despite these warnings?**; answer **Yes** to continue. Without a terminal, warnings stop the install with exit code `2` unless you pass `--accept-warnings`.
+A ⚠ is a condition the install can continue past, such as less disk than the size recommends, less than about 16 GB free for the install media, less than 10 GB free on the volume that holds `/var/log`, no time-sync service, antivirus software that may need exclusions, or a hostname that resolves to an address on this server's networks that the server can't reach (often a stale `/etc/hosts` entry). In a terminal the installer asks **Continue despite these warnings?**; answer **Yes** to continue. Without a terminal, warnings stop the install with exit code `2` unless you pass `--accept-warnings`.
 
 The full list of checks, thresholds, and messages is in the [Installer reference](installer-reference.md#preflight-checks). The installer also writes the complete result of each run to `/var/log/dspm-preflight.json` (a `--dry-run` doesn't write it).
 
@@ -316,7 +320,7 @@ After the checks and prompts, the installer validates the certificate and hostna
 3. Loads and starts the Access Analyzer services from the media. A live line reads `Starting Access Analyzer (<n> of <total> services running)` and counts up. The installer waits up to 30 minutes for every service to become healthy.
 4. Creates the first administrator account, under `Provisioning first admin user...`.
 
-If the platform or the services don't become ready inside those limits, the installer stops with a non-zero exit code; the [Installer reference](installer-reference.md#exit-codes) lists the codes. If creating the first administrator fails, the installer prints a warning and still finishes. The installer logs everything it does to `/var/log/dspm-installer.log`.
+If the platform or the services don't become ready inside those limits, the installer stops with a non-zero exit code; the [Installer reference](installer-reference.md#exit-codes) lists the codes. If an application's sync fails while the installer waits, the installer stops at once instead of waiting out the 30 minutes. It exits with code `1` and names the application and the error ArgoCD recorded, for example `an application's sync failed: <application>: <message>`. Fix the cause, run `sudo nwxctl component sync <application>`, then run `sudo nwxctl status --wait`. If the applications are still starting when the wait ends, the installer exits with code `40`. If creating the first administrator fails, the installer prints a warning and still finishes. The installer logs everything it does to `/var/log/dspm-installer.log`.
 
 <details>
 <summary>Troubleshooting: check per-service status in ArgoCD</summary>

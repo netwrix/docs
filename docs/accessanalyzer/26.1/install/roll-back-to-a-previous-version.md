@@ -12,14 +12,14 @@ A rollback changes your database schema. The database setup job (`db-seeds`) run
 
 ## Before You Roll Back
 
-1. **Confirm the last upgrade finished cleanly.** If an earlier upgrade failed partway through its database migrations, `db-seeds` treats the schema as dirty and refuses to roll back. Fix that failure first, or contact Netwrix Support.
+1. **Confirm the last upgrade finished cleanly.** If an earlier upgrade failed partway through its database migrations, `db-seeds` treats the schema as dirty and refuses to roll back. Fix that failure first, or contact Netwrix Support. `sudo nwxctl doctor` has a `Migrations` row that fails when the schema is dirty, or when migrations are pending and nothing is syncing, and `sudo nwxctl db migrations` shows the schema version of each database.
 2. **Take a backup.** Back up PostgreSQL, ClickHouse, and the k3s datastore, and wait for the backups to finish:
 
    ```bash
    sudo nwxctl backup create all
    ```
 
-   A rollback can change the ClickHouse schema (scan results and reporting data) as well as the Postgres schema, so both backups matter. `sudo nwxctl backup list postgres` and `sudo nwxctl backup list clickhouse` show the backups you have. Both commands need a size that has backups turned on. On a size where backups are off, such as `micro`, `backup create` exits with code `1` and `no postgres-backup CronJob in access-analyzer (backups are off at this size); nothing to run`, `backup list postgres` exits with code `1` with the same kind of message, and `backup list` without a target exits with code `2` and `which backups is required`.
+   A rollback can change the ClickHouse schema (scan results and reporting data) as well as the Postgres schema, so both backups matter. `sudo nwxctl backup list postgres` and `sudo nwxctl backup list clickhouse` show the backups you have. `backup create all` skips a target that has nothing to run. A target whose backups are off in **Settings** > **Backups** shows `skipped: backups are disabled in Settings > System`, and one on a size with backups off, such as `micro`, shows `skipped: no postgres-backup CronJob (backups are off at this size)`. When it skips every target, it prints `0 backups taken.` and exits with code `1`, so you have no backup. `backup create postgres` on its own exits with code `1` and `no postgres-backup CronJob in access-analyzer (backups are off at this size); nothing to run`. `backup list postgres` exits with code `1` with the same kind of message, and `backup list` without a target exits with code `2` and `which backups is required`.
 3. **Note the version you're rolling back to**, for example `{{previousAppVersion}}`.
 
 ## Choose a Method
@@ -90,6 +90,30 @@ Run these commands on the install host. `nwxctl` needs `sudo` because only root 
    sudo nwxctl status --wait
    ```
 
+## Roll Back to a Release Without the nwxctl Pod
+
+Releases before 1.4.0, such as 1.3.0, run no `nwxctl` pod, so a rollback to one replaces the pod that `nwxctl downgrade` runs in with a release that has none. With `--wait`, `nwxctl` notices this and follows the rollback from the host. It prints:
+
+```text
+The downgrade replaced the nwxctl pod with a release that has none (<image>); following it from this host.
+```
+
+When every application is at the older release and healthy, it prints the following and exits with code `0`:
+
+```text
+Downgrade finished. Access Analyzer is now <release>. This release has no nwxctl pod; check it with: nwxctl version
+```
+
+If the rollback fails, the command exits with the code and message the upgrade job recorded. If it is still running after 30 minutes, it exits with code `40`, and `--timeout` changes the 30 minutes. Without `--wait`, the command returns after it records the rollback and nothing follows it, so check the result with `sudo nwxctl version`.
+
+Afterwards:
+
+- `sudo nwxctl version` is the command that reports the release. `nwxctl status` and `nwxctl upgrade-status` exit with code `10` until you upgrade again, because they run in the pod.
+- Host commands such as `nwxctl preflight` still work, and so does `sudo nwxctl upgrade`, which runs on the host on such a release.
+- The host `nwxctl` stays at the newer release.
+
+Steps 3 and 4 of [Roll back with nwxctl](#roll-back-with-nwxctl) run in the cluster, so they exit with code `10` on such a release. Check the result with `sudo nwxctl version` instead.
+
 ## Find the Previous Version (Air-Gapped)
 
 `nwxctl upgrade` records the version it upgraded from on the root application:
@@ -128,14 +152,16 @@ sudo nwxctl upgrade --bundle-dir /path/to/older-dspm-airgap-media --allow-downgr
 
 ## What a Rollback Doesn't Do
 
-- **It doesn't restore dropped data.** `db-seeds` rolls the Postgres and ClickHouse schemas back to match the older release by running the down migrations that each release stores in the database. Those migrations can drop columns and tables, and the data in them is gone. Data created or changed on the newer release stays. To return to the data as it was before the upgrade, restore a backup taken before you upgraded. Support can help with that.
-- **It doesn't downgrade the host.** It leaves k3s, ArgoCD's own version on connected installs, and the installer binary as they are.
+- **It doesn't restore dropped data.** `db-seeds` rolls the Postgres and ClickHouse schemas back to match the older release by running the down migrations that each release stores in the database. Those migrations can drop columns and tables, and the data in them is gone. Data created or changed on the newer release stays. To return to the data as it was before the upgrade, restore a backup taken before you upgraded: run `sudo nwxctl backup restore postgres --from TIER/ARCHIVE`, and the same with `clickhouse`, naming the archive that `nwxctl backup list` shows. See [The `backup` commands](installer-reference.md#the-backup-commands).
+- **It doesn't downgrade the host.** It leaves k3s, ArgoCD's own version on connected installs, and the installer binary as they are. The host `nwxctl` stays at the newer release: it replaces itself only with a newer one.
 
 ## Troubleshooting
 
 **`nwxctl` says an operation on `netwrix` is already in progress.** ArgoCD is still running an earlier sync, for example one that a canceled `nwxctl component sync` started. Wait for it to finish, then run the step again.
 
 **`db-seeds` fails with "database schema is ahead of this release's newest migration."** The stored down migrations are missing or the chain between the current schema and the older release is broken, so `db-seeds` can't roll back safely. Contact Netwrix Support. Don't edit the schema by hand: the stored down migrations are the source of truth for the rollback, and manual changes break the chain `db-seeds` validates.
+
+**After a rollback to 1.3.0, `nwxctl status` exits with code `10`.** That release has no `nwxctl` pod, so commands that run in the cluster can't run until you upgrade again. Run `sudo nwxctl version` to see what the cluster runs. If the rollback is still running, wait for it to finish.
 
 **The install upgraded itself again after a rollback.** Something turned automatic updates back on with a constraint that includes the newer release, such as `nwxctl auto-update on 1.*`. Run `nwxctl auto-update` to see the constraint the updater follows, set one that excludes the newer release, then check the result with steps 3 and 4.
 
