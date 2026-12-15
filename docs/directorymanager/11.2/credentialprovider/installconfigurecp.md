@@ -90,7 +90,7 @@ These are Windows built-in credential provider CLSIDs that you may want to filte
 
 ## First-Time Setup Guide
 
-This section provides a complete step-by-step walkthrough for installing and configuring the Netwrix Directory Manager Credential Provider for the first time.
+This section walks you through installing and configuring the Netwrix Directory Manager Credential Provider for the first time.
 
 ### Quick Start Checklist
 
@@ -117,7 +117,7 @@ This method is suitable for single computers or small deployments where centrali
    - Verify the file is digitally signed by Netwrix
 
 2. **Run the Installer**
-   - Navigate to the folder where you have copied the Bundle package
+   - Navigate to the folder where you copied the Bundle package
    - Right-click the Installer Bundle file and select "Run as administrator"
 
 
@@ -230,7 +230,7 @@ Use a Group Policy computer startup script to install the Credential Provider. T
 
 Each time a computer starts, the script checks the installed version:
 
-- **Version 3.1.1 or later is installed**: The script doesn't install or restart. It copies only the files that are missing from the installation folder, so an edited `CPSettings.xml` or logo is never overwritten.
+- **Version 3.1.1 or later is installed**: The script doesn't install or restart. It copies only the files that are missing from the installation folder, so it never overwrites an edited `CPSettings.xml` or logo.
 - **Version 3.1.0, an older version, or no version is installed**: The script uninstalls the old Credential Provider, empties the installation folder, runs `PasswordCenterClientBundle.exe /quiet /norestart`, copies `CPSettings.xml` and `logo.bmp` into the installation folder, and restarts the computer once.
 
 The script writes a restart marker so it never requests a second restart within 24 hours. It logs its activity to `C:\ProgramData\Netwrix\CredentialProviderDeploy\deploy.log`.
@@ -266,7 +266,7 @@ The script writes a restart marker so it never requests a second restart within 
 
    ![Create a GPO in this domain and link it here option](/images/directorymanager/11.2/portal/user/manage/new_gpo.webp)
 
-   To use an existing GPO, right-click the OU, select **Link an Existing GPO**, and choose the GPO. Make sure the link isn't disabled.
+   To use an existing GPO, right-click the OU, select **Link an Existing GPO**, and choose the GPO. ensure the link isn't disabled.
 
 5. Right-click the GPO, select **Edit**, and go to **Computer Configuration** → **Policies** → **Windows Settings** → **Scripts (Startup/Shutdown)** → **Startup**.
 6. On the **PowerShell Scripts** tab, click **Add**, and enter the script path, for example `\\fileserver\software\CredentialProvider\Deploy-CredentialProvider.ps1`. Leave **Script Parameters** blank.
@@ -1080,7 +1080,7 @@ After saving the configuration and restarting (or locking the screen):
 
 ## Configuration Methods
 
-The Netwrix Directory Manager Credential Provider can be configured using three methods, listed in order of precedence:
+You can configure the Netwrix Directory Manager Credential Provider with three methods, listed in order of precedence:
 
 ### 1. Group Policy (Highest Priority)
 
@@ -2764,7 +2764,7 @@ Run the bundle with the `/uninstall` option:
 PasswordCenterClientBundle.exe /uninstall /quiet /norestart
 ```
 
-Or remove the Bundle product directly. The product code below is for version 3.1.1.0. Other versions have a different code.
+Or remove the Bundle product directly. The following product code is for version 3.1.1.0. Other versions have a different code.
 
 ```cmd
 msiexec /x {835DB25B-61E4-484E-BD85-083F05712C14} /quiet /norestart
@@ -2775,7 +2775,7 @@ msiexec /x {835DB25B-61E4-484E-BD85-083F05712C14} /quiet /norestart
 For enterprise environments where the credential provider was deployed with the [PowerShell startup script](#1-deploy-with-the-powershell-startup-script):
 
 :::warning
-The script installs version 3.1.1 on every startup when it doesn't find it. Remove the script from the GPO before you uninstall, or the Credential Provider is installed again at the next restart.
+The script installs version 3.1.1 on every startup when it doesn't find it. Remove the script from the GPO before you uninstall, or the script installs the Credential Provider again at the next restart.
 :::
 
 1. **Open Group Policy Management**:
