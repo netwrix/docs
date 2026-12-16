@@ -49,7 +49,7 @@ To upgrade the Credential Provider:
 
 1. Back up the installed `CPSettings.xml`.
 2. Copy the backed-up `CPSettings.xml` into the same folder as the new `PasswordCenterClientBundle.exe`. The installer copies a `CPSettings.xml` that it finds in its own folder into the installation folder.
-3. Run the new bundle and restart the computer.
+3. Run the new bundle and restart the computer. The 3.1.1 bundle removes version 3.1.0 automatically.
 
 To upgrade many computers, use the [PowerShell startup script](#1-deploy-with-the-powershell-startup-script) or the Intune supersedence in [Step 1B](#step-1b-enterprise-deployment-via-microsoft-intune-entra-id).
 
@@ -242,19 +242,18 @@ The script writes a restart marker so it never requests a second restart within 
 
 **Deploy the Credential Provider with the script**
 
-1. Create the share folder and copy these files into it:
+1. Open `Deploy-CredentialProvider.ps1` and change the `$SourcePath` default in the `param` block to your share path, for example `\\fileserver\software\CredentialProvider`. When the script runs as a Group Policy startup script, it can't detect its own folder and uses this default, which is `\\DC1\creds\CPPack`.
+2. Create the share folder and copy these files into it:
 
    - `PasswordCenterClientBundle.exe`
    - `CPSettings.xml`
    - `logo.bmp` (optional, your own logo)
    - `Deploy-CredentialProvider.ps1`
 
-   When the script runs as a Group Policy startup script, it can't detect its own folder and uses the `$SourcePath` default, `\\DC1\creds\CPPack`. Before you copy the script to the share, change `$SourcePath` in the script's `param` block to your share path.
-
    Example: `\\fileserver\software\CredentialProvider\`
 
-2. Give **Domain Computers** Read permission on both the share and the NTFS folder. The script runs as the computer account (SYSTEM), not as a user.
-3. Open Group Policy Management (`gpmc.msc`) on a domain controller or management workstation.
+3. Give **Domain Computers** Read permission on both the share and the NTFS folder. The script runs as the computer account (SYSTEM), not as a user.
+4. Open Group Policy Management (`gpmc.msc`) on a domain controller or management workstation.
 
    ![Group Policy Management console](/images/directorymanager/11.2/portal/user/manage/gp_policy.webp)
 
@@ -262,22 +261,22 @@ The script writes a restart marker so it never requests a second restart within 
    The Group Policy Management console is available if the Group Policy Management feature is installed.
    :::
 
-4. Right-click your domain or the OU that contains the target computers, and select **Create a GPO in this domain, and Link it here**. Name it, for example, `Deploy Netwrix Credential Provider`, and click **OK**.
+5. Right-click your domain or the OU that contains the target computers, and select **Create a GPO in this domain, and Link it here**. Name it, for example, `Deploy Netwrix Credential Provider`, and click **OK**.
 
    ![Create a GPO in this domain and link it here option](/images/directorymanager/11.2/portal/user/manage/new_gpo.webp)
 
-   To use an existing GPO, right-click the OU, select **Link an Existing GPO**, and choose the GPO. ensure the link is enabled.
+   To use an existing GPO, right-click the OU, select **Link an Existing GPO**, and choose the GPO. Make sure the link is enabled.
 
-5. Right-click the GPO, select **Edit**, and go to **Computer Configuration** → **Policies** → **Windows Settings** → **Scripts (Startup/Shutdown)** → **Startup**.
-6. On the **PowerShell Scripts** tab, click **Add**, and enter the script path, for example `\\fileserver\software\CredentialProvider\Deploy-CredentialProvider.ps1`. Leave **Script Parameters** blank.
-7. (Optional) If the computers also run other startup scripts, choose the order in the same dialog.
-8. If the execution policy blocks the script, go to **Computer Configuration** → **Administrative Templates** → **Windows Components** → **Windows PowerShell**, enable **Turn on Script Execution**, and select **Allow all scripts**. Alternatively, add the script on the **Scripts** tab and run it through `powershell.exe` with these parameters:
+6. Right-click the GPO, select **Edit**, and go to **Computer Configuration** → **Policies** → **Windows Settings** → **Scripts (Startup/Shutdown)** → **Startup**.
+7. On the **PowerShell Scripts** tab, click **Add**, and enter the script path, for example `\\fileserver\software\CredentialProvider\Deploy-CredentialProvider.ps1`. Leave **Script Parameters** blank.
+8. (Optional) If the computers also run other startup scripts, choose the order in the same dialog.
+9. If the execution policy blocks the script, go to **Computer Configuration** → **Administrative Templates** → **Windows Components** → **Windows PowerShell**, enable **Turn on Script Execution**, and select **Allow all scripts**. Alternatively, on the **Scripts** tab, click **Add**, enter `powershell.exe` in **Script Name**, and enter the following in **Script Parameters**:
 
-   ```powershell
+   ```text
    -NoProfile -ExecutionPolicy Bypass -File "\\fileserver\software\CredentialProvider\Deploy-CredentialProvider.ps1"
    ```
 
-9. On a test computer, run `gpupdate /force` and restart. After the restart, check `deploy.log` for the install result and lock the computer (**Win** + **L**) to confirm the Credential Provider appears.
+10. On a test computer, run `gpupdate /force` and restart. After the restart, check `deploy.log` for the install result and lock the computer (**Win** + **L**) to confirm the Credential Provider appears.
 
 **Script parameters**
 
@@ -459,7 +458,7 @@ After the GPO is configured and linked, client machines within the scope of the 
 
 4. **Check the script log on the client**:
    - Open `C:\ProgramData\Netwrix\CredentialProviderDeploy\deploy.log`
-   - Look for lines that start with `ERROR` or `WARNING`
+   - Look for entries that contain `ERROR:` or `WARNING:`
    - Installer output is in `bundle.log` in the same folder
 
 5. **Force Policy Refresh**:
@@ -475,7 +474,7 @@ After the GPO is configured and linked, client machines within the scope of the 
    - Any other code stops the script before it copies files or restarts
 
 2. **Check the execution policy**:
-   - If the script doesn't run, see step 8 of the script deployment procedure
+   - If the script doesn't run, see step 9 in [Deploy with the PowerShell startup script](#1-deploy-with-the-powershell-startup-script)
 
 3. **Prerequisites Missing**:
    - Verify the Visual C++ Redistributable installs correctly
@@ -1118,7 +1117,9 @@ C:\Program Files\Imanami\Password Center Client (x64)\CPSettings.xml
 
 **Precedence**: The Credential Provider uses a setting from CPSettings.xml only when Group Policy doesn't define it. A setting in CPSettings.xml overrides the same setting in the local registry.
 
-**⚠️ Note**: This file is installed with the Credential Provider and contains default values. It's the easiest method for first-time configuration.
+:::note
+This file is installed with the Credential Provider and contains default values. It's the easiest method for first-time configuration.
+:::
 
 ---
 
@@ -1190,7 +1191,7 @@ This section provides detailed information about all available configuration set
 | `DisableAutoFilter` | ❌ No | "false" | Disable automatic filtering |
 | `OtherUserText` | ❌ No | "Other user" | Label for the "Other user" option |
 | `FilterPLAP`, `FilterChangePassword`, `FilterCredUI` | ❌ No | (none) | Providers to hide on the PLAP, change-password, and CredUI screens |
-| `CEFLanguage` | ❌ No | "en" | Embedded browser language |
+| `CEFLanguage` | ❌ No | "en" | Embedded browser language (two-letter ISO 639-1 code) |
 
 **⚠️ Important**: You MUST configure both `ResetMyPasswordUrl` and `UnlockMyAccountUrl` for the credential provider to function properly.
 
@@ -1280,7 +1281,7 @@ This section provides detailed information about all available configuration set
 - **Type**: String
 - **Required**: No
 - **Default**: "Other user"
-- **Description**: Label for the "Other user" option, appended to the friendly name of the credential provider
+- **Description**: Label for the option that lets a different user sign in. It appears on the logon screen after the Credential Provider name
 
 ```xml
 <OtherUserText value="Other user" />
@@ -1611,11 +1612,13 @@ C:\Program Files\Imanami\Password Center Client (x64)\log.txt
 - **Description**: Controls Chromium Embedded Framework logging level
 
 **Supported Values**:
-- `Error` (default): Error logging
-- `Verbose`: Detailed CEF logging (very verbose)
+- `Error` (default): Logs errors only
+- `Info`: Logs informational messages and errors
+- `Debug`: Logs debugging detail
+- `Verbose`: Logs everything (very verbose)
 
 ```xml
-<CEFLogMode value="Debug" />
+<CEFLogMode value="Verbose" />
 ```
 
 **CEF Log Location**:
@@ -1627,6 +1630,7 @@ C:\Program Files\Imanami\Password Center Client (x64)\debug.log
 - Enable when troubleshooting browser rendering issues
 - Enable when web pages fail to load
 - Use `Verbose` mode only when specifically requested by support
+- Set the value back to `Error` after troubleshooting
 
 ---
 
@@ -1706,10 +1710,12 @@ Setting this to `true` is a **significant security risk**:
 - **Type**: String (language code)
 - **Required**: No
 - **Default**: "en"
-- **Description**: Language of the embedded browser.
+- **Description**: Language of the embedded browser. Use a two-letter ISO 639-1 language code
+
+**Supported Values**: Two-letter ISO 639-1 codes, for example `en` (English), `fr` (French), `de` (German), and `es` (Spanish)
 
 ```xml
-<CEFLanguage value="en" />
+<CEFLanguage value="fr" />
 ```
 
 
@@ -1900,7 +1906,7 @@ This section provides ready-to-use configuration examples for typical deployment
 ```xml
 <!-- Change these back to secure values -->
 <Log value="false" />
-<CEFLogMode value="Disabled" />
+<CEFLogMode value="Error" />
 <IgnoreCertificateErrors value="false" />
 <DisableAutoFilter value="false" />
 ```
@@ -1939,7 +1945,7 @@ This section provides ready-to-use configuration examples for typical deployment
 
     <!-- Enable Audit Logging -->
     <Log value="true" />
-    <CEFLogMode value="Enabled" />
+    <CEFLogMode value="Verbose" />
 </CPSettings>
 ```
 
@@ -2046,7 +2052,7 @@ This file is created during installation if it exists within the same directory 
 4. End process (will restart automatically)
 5. ⚠️ Use with caution - may log you out
 
-**Note**: Settings from Group Policy take precedence over CPSettings.xml. Settings in the local registry don't.
+**Note**: Group Policy settings override CPSettings.xml, and CPSettings.xml overrides the local registry.
 
 ---
 
@@ -2210,7 +2216,7 @@ For the full procedure, see [Step 1B](#step-1b-enterprise-deployment-via-microso
 Edit CPSettings.xml:
 ```xml
 <Log value="true" />
-<CEFLogMode value="Enabled" />
+<CEFLogMode value="Verbose" />
 ```
 
 **Step 2: Apply Changes**
@@ -2238,7 +2244,7 @@ C:\Program Files\Imanami\Password Center Client (x64)\debug.log (CEF log)
 **Step 6: Disable Logging After Troubleshooting**
 ```xml
 <Log value="false" />
-<CEFLogMode value="Disabled" />
+<CEFLogMode value="Error" />
 ```
 
 **⚠️ Important**:
@@ -2300,7 +2306,7 @@ Only as a temporary workaround for testing:
    - Copy the backed-up `CPSettings.xml` into the same folder as the new `PasswordCenterClientBundle.exe`
 
 3. **Install the New Version**:
-   - Run the new `PasswordCenterClientBundle.exe`
+   - Run the new `PasswordCenterClientBundle.exe`. The 3.1.1 bundle removes version 3.1.0 automatically
    - Restart the computer
 
 **For Enterprise Deployments**:
@@ -2608,7 +2614,7 @@ C:\Program Files\Imanami\Password Center Client (x64)\CPSettings.xml
 **✅ DO:**
 ```xml
 <Log value="false" />
-<CEFLogMode value="Disabled" />
+<CEFLogMode value="Error" />
 ```
 
 **❌ DON'T:**
@@ -2790,7 +2796,7 @@ The script installs version 3.1.1 on every startup when it doesn't find it. Remo
 
 3. **Uninstall the Credential Provider**:
    - Run the Method 2 command on each computer, for example through a one-time startup script or remote management tool
-   - Restart each computer **again** after you remove the software, to remove the links from the Windows logon screen
+   - Restart each computer after you uninstall the software to remove the links from the Windows logon screen
 
 **Force Immediate Removal on Specific Computers**:
 
@@ -3076,7 +3082,7 @@ Complete CPSettings.xml with all available settings:
 
     <!-- Logging -->
     <Log value="false" />
-    <CEFLogMode value="Disabled" />
+    <CEFLogMode value="Error" />
 
     <!-- Advanced Settings -->
     <WebView value="cef" />
@@ -3116,7 +3122,7 @@ HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Imanami\GroupID\Version 10.0\PasswordCenter
 | ProxyUserName | username | Proxy username |
 | ProxyPassword | password | Proxy password |
 | Log | false | Enable logging |
-| CEFLogMode | Disabled | CEF logging |
+| CEFLogMode | Error | CEF logging level (`Error`, `Info`, `Debug`, or `Verbose`) |
 | WebView | cef | Web engine |
 | IgnoreCertificateErrors | false | Certificate validation |
 

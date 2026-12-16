@@ -25,7 +25,7 @@ The Credential Provider package consists of:
 
 | Component     | Description   |
 | ------------- | ------------- |
-| PasswordCenterClientBundle.exe | Installer package |
+| PasswordCenterClientBundle.exe | Installer bundle that installs the Credential Provider and its prerequisites |
 | CPSettings.xml | Configuration file for credential provider settings (optional) |
 | Visual C++ 2026 Redistributable (x64) | Required runtime (included in installer) |
 | logo.bmp | Logo shown on the Credential Provider screen (included in installer) |
