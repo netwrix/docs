@@ -61,7 +61,7 @@ The Configuration Tool creates a self-signed certificate for the Directory Manag
 - Location: `LocalMachine\My`, bound to the Directory Manager IIS site
 
 :::warning
-A self-signed certificate isn't trusted by browsers or other computers, and it expires after one year.
+Browsers and other computers don't trust a self-signed certificate, and it expires after one year.
 Replace it with a CA-issued certificate.
 :::
 
@@ -161,7 +161,7 @@ IIS Manager, select the Directory Manager site, and select **Bindings**.
 Expected results:
 
 - `-tls1_2` must complete the handshake.
-- `-tls1_3` must complete the handshake on Windows Server 2022 and later. On Windows Server 2019 it is expected to fail.
+- `-tls1_3` must complete the handshake on Windows Server 2022 and later. On Windows Server 2019, it fails.
 - `-tls1_1` and `-tls1` must fail. If either completes the handshake, that protocol is still enabled.
 
 :::note
