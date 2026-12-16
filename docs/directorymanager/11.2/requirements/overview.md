@@ -16,7 +16,6 @@ environment.
 - [Database Requirements](/docs/directorymanager/11.2/requirements/database.md)
 - [TLS Recommendations](/docs/directorymanager/11.2/requirements/tlsrecommendations.md)
 
-
 Before installation, the [Preparation Tool](/docs/directorymanager/11.2/install/installer/preparationtool.md) installs the
 required software and Windows features. See the
 [What does the Preparation Tool Install](/docs/directorymanager/11.2/install/installer/whatprepinstall.md) topic for the list

@@ -17,7 +17,7 @@ To secure a Directory Manager server, complete these tasks:
 2. Enable TLS 1.2, and TLS 1.3 where the operating system supports it.
 3. Disable SSL 3.0, TLS 1.0, and TLS 1.1.
 4. Allow Authenticated Encryption with Associated Data (AEAD) cipher suites and disable weak cipher suites.
-5. Choose how users reach the site over HTTPS.
+5. Remove the HTTP binding from the Directory Manager site.
 6. Verify the configuration.
 
 ## How Directory Manager Uses TLS
@@ -36,14 +36,14 @@ Because the TLS version is an operating-system setting, two servers running the 
 build can negotiate different TLS versions if their Windows or Schannel settings differ.
 :::
 
-## Supported Versions
+## Supported Windows Server, IIS, .NET, and TLS Versions
 
 | Component       | Minimum                             | Recommended                                                     | Notes                                                                                                                    |
 | --------------- | ----------------------------------- | --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
 | Windows Server  | 2019                                | 2022 or 2025                                                    | TLS 1.3 is supported only on Windows Server 2022 and later. Windows Server 2019 supports TLS 1.2 as its highest version. |
-| IIS             | IIS 10.0                            | IIS 10.0 on a supported Windows Server                          | The installer prerequisite check installs the required IIS features.                                                     |
+| IIS             | IIS 10.0                            | IIS 10.0 on a supported Windows Server                          | The [Preparation Tool](/docs/directorymanager/11.2/install/installer/preparationtool.md) installs the required IIS features. |
 | TLS protocol    | TLS 1.2                             | TLS 1.2 and TLS 1.3 enabled                                     | Disable SSL 3.0, TLS 1.0, and TLS 1.1 on the server.                                                                     |
-| .NET runtimes   | Installed by the prerequisite check | Current .NET 10 Desktop Runtime and ASP.NET Core Hosting Bundle | Directory Manager runs on .NET 10, and the installer checks for these runtimes.                                          |
+| .NET runtimes   | Installed by the Preparation Tool   | Current .NET 10 Desktop Runtime and ASP.NET Core Hosting Bundle | Directory Manager runs on .NET 10, and the installer checks for these runtimes.                                          |
 | Windows updates | Current cumulative update           | Current cumulative update                                       | Schannel protocol fixes ship through Windows updates.                                                                    |
 
 :::note
@@ -75,7 +75,7 @@ To replace the self-signed certificate with a CA-issued certificate:
 
 1. Request a certificate from your certificate authority (CA) with these properties:
    - An RSA key of at least 2048 bits, signed with SHA-256. Don't use SHA-1.
-   - In the Subject Alternative Name (SAN), every host name used to reach the site: the names that users type, and the server name in the Directory Manager service URLs (by default, the computer name).
+   - In the Subject Alternative Name (SAN), every host name used to reach the site: the names that users type, and the computer name. Browsers are redirected to the computer name to sign in, unless you set a host name for the site in the Configuration Tool.
 
    To check the key size and signature algorithm of the issued certificate, run:
 
@@ -102,7 +102,7 @@ application on the server.
 :::
 
 1. Keep TLS 1.2 enabled. On Windows Server 2022 and later, also keep TLS 1.3 enabled. TLS 1.3 is enabled by default unless a policy disables it.
-2. Test your environment, because older clients and integrations can depend on TLS 1.0 or 1.1.
+2. Before you disable older protocols, list the clients and integrations that connect to this server (for example, scripts, monitoring tools, and older browsers), and confirm that each one supports TLS 1.2. Older clients and integrations can depend on TLS 1.0 or 1.1.
 3. Disable SSL 3.0, TLS 1.0, and TLS 1.1. For each protocol, create a key under `HKLM\SYSTEM\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\<protocol>\Server`, where `<protocol>` is `SSL 3.0`, `TLS 1.0`, or `TLS 1.1`. In each key, set `Enabled` (DWORD) to `0`. For example, to disable TLS 1.0, open PowerShell as an administrator and run:
 
    ```powershell
@@ -111,9 +111,15 @@ application on the server.
    New-ItemProperty -Path $path -Name Enabled -Value 0 -PropertyType DWord -Force
    ```
 
-   Repeat for `SSL 3.0` and `TLS 1.1`. To apply the change to many servers, deploy these registry values with Group Policy Preferences.
+   Repeat for `SSL 3.0` and `TLS 1.1`. The `Server` key covers inbound connections to IIS, including
+   calls from Directory Manager services to the Data Service, because the server that hosts the Data
+   Service refuses the disabled versions. If the Data Service runs on another server, apply these
+   settings on that server too. Setting the same values under `...\Protocols\<protocol>\Client` also
+   stops this server from using these protocols for its own outbound connections to other systems. Test
+   those connections first if you do. To apply the change to many servers, deploy these registry values
+   with Group Policy Preferences.
 4. Restart the server.
-5. After each change, check the Windows System event log for Schannel Event ID 36871. This event can mean
+5. After the server restarts, check the Windows System event log for Schannel Event ID 36871. This event can mean
    that an application on the server requested a protocol version that is no longer enabled. If it appears,
    find that application and update it to support TLS 1.2. Re-enable the older protocol only until that update
    is in place. The event doesn't show remote clients that fail to connect, so test older clients and
@@ -121,36 +127,28 @@ application on the server.
    
 ### Cipher Suites
 
-**Allow:**
+Allow AEAD cipher suites, such as Advanced Encryption Standard Galois/Counter Mode (AES-GCM), or
+ChaCha20-Poly1305 where supported. Disable RC4, 3DES, and export-grade cipher suites. The defaults
+depend on the Windows Server version and on policy, so check each server.
 
-- AEAD cipher suites, such as Advanced Encryption Standard Galois/Counter Mode (AES-GCM), or ChaCha20-Poly1305 where supported.
+To disable weak cipher suites:
 
-**Make sure these are disabled:**
-
-- RC4, 3DES, and export-grade cipher suites. The defaults depend on the Windows Server version and on policy, so check each server.
-
-**How to change them:**
-
-- Use the **SSL Cipher Suite Order** Group Policy setting, or the `Enable-TlsCipherSuite` and `Disable-TlsCipherSuite` PowerShell cmdlets. Restart the server after the change.
-- Use one method per server, either the **SSL Cipher Suite Order** Group Policy setting or the cmdlets, so that the two configurations don't conflict.
-- To find the setting, open **Computer Configuration** > **Administrative Templates** > **Network** > **SSL Configuration Settings**.
-- To check which cipher suites are enabled, run `Get-TlsCipherSuite | Format-Table Name` and look for names that contain `RC4`, `3DES`, or `EXPORT`.
-- To disable a cipher suite, run `Disable-TlsCipherSuite -Name <suite-name>`, for example `Disable-TlsCipherSuite -Name 'TLS_RSA_WITH_3DES_EDE_CBC_SHA'`.
+1. To check which cipher suites are enabled, run `Get-TlsCipherSuite | Format-Table Name` and look for names that contain `RC4`, `3DES`, or `EXPORT`.
+2. Disable each weak suite with `Disable-TlsCipherSuite -Name <suite-name>`, for example `Disable-TlsCipherSuite -Name 'TLS_RSA_WITH_3DES_EDE_CBC_SHA'`. Alternatively, set the order with the **SSL Cipher Suite Order** Group Policy setting under **Computer Configuration** > **Administrative Templates** > **Network** > **SSL Configuration Settings**. Use only one method per server, so that the two configurations don't conflict.
+3. Restart the server.
 
 ## Configure HTTPS Access
 
-The Directory Manager applications redirect HTTP requests to HTTPS and send an HTTP Strict Transport
-Security (HSTS) header. Whichever option you choose, keep the HTTPS binding of the Directory Manager site.
+By default, the Configuration Tool creates two bindings for the Directory Manager site: an HTTPS
+binding on the configured port, and an HTTP binding on a random port. Users and Directory Manager
+services use the HTTPS binding. Remove the HTTP binding so that the site accepts only HTTPS:
 
-If the site has an HTTP binding, choose one option:
+1. In IIS Manager, select the Directory Manager site, and then select **Bindings**.
+2. Select the **http** binding, and then select **Remove**.
+3. Keep the **https** binding.
 
-- **Option A: HTTPS only.** Remove any HTTP binding that users don't need. Users must then type `https` in the address, because nothing redirects them.
-- **Option B: Redirect HTTP to HTTPS.** Keep the HTTP binding so the applications can redirect users. Don't enable **Require SSL** in IIS with this option.
-
-:::note
-With **Require SSL** enabled, IIS rejects HTTP requests with error 403.4 before the application can
-redirect them.
-:::
+The Directory Manager applications send an HTTP Strict Transport Security (HSTS) header, so browsers
+that have opened the site over HTTPS keep using HTTPS.
 
 The default HTTPS port is 4443. If 4443 is in use, the Configuration Tool uses another port, or the
 port you set under **Advanced Options** in the Configuration Tool. To find the port in use, open
@@ -188,9 +186,10 @@ Expected results:
 - `-tls1_3` must complete the handshake on Windows Server 2022 and later. On Windows Server 2019, it fails.
 - `-tls1_1` and `-tls1` must fail. If either completes the handshake, that protocol is still enabled.
 
-A completed handshake prints the server certificate and a line such as `Protocol  : TLSv1.2`. 
-A failed handshake prints an error, such as handshake failure or a connection reset, and no server certificate. The exact
-message varies by OpenSSL version. Press Ctrl+C to close a connection that completes.
+A completed handshake prints the server certificate and a line such as `Protocol  : TLSv1.2`. A
+failed handshake prints an error, such as `handshake failure` or a connection reset, and no server
+certificate. The exact message varies by OpenSSL version. Press Ctrl+C to close a connection that
+completes.
 
 :::note
 The results depend on the OpenSSL build on the computer you test from:
