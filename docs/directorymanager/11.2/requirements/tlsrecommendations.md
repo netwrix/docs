@@ -13,9 +13,9 @@ certificate.
 
 To secure a Directory Manager server, complete these tasks:
 
-1. Enable TLS 1.2, and TLS 1.3 where the operating system supports it.
-2. Disable SSL 3.0, TLS 1.0, and TLS 1.1.
-3. Replace the self-signed web certificate with a CA-issued certificate.
+1. Replace the self-signed web certificate with a CA-issued certificate.
+2. Enable TLS 1.2, and TLS 1.3 where the operating system supports it.
+3. Disable SSL 3.0, TLS 1.0, and TLS 1.1.
 4. Allow Authenticated Encryption with Associated Data (AEAD) cipher suites and disable weak cipher suites.
 5. Choose how users reach the site over HTTPS.
 6. Verify the configuration.
@@ -89,7 +89,7 @@ To replace the self-signed certificate with a CA-issued certificate:
 :::warning
 The Configuration Tool creates a new self-signed certificate whenever it finds no valid
 `Imanami_GroupID_Certificate`, for example after the certificate expires or is deleted. After you run the
-Configuration Tool, check that the HTTPS binding of the site still uses your certificate.
+Configuration Tool, check that the **https** binding of the site still uses your certificate.
 :::
 
 ## Configure Windows Server
@@ -102,9 +102,23 @@ application on the server.
 :::
 
 1. Keep TLS 1.2 enabled. On Windows Server 2022 and later, also keep TLS 1.3 enabled. TLS 1.3 is enabled by default unless a policy disables it.
-2. Test your environment, because older clients and integrations can depend on TLS 1.0 or 1.1. Then disable SSL 3.0, TLS 1.0, and TLS 1.1. For each protocol, create a key under `HKLM\SYSTEM\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\<protocol>\Server`, where `<protocol>` is `SSL 3.0`, `TLS 1.0`, or `TLS 1.1`. In each key, set `Enabled` (DWORD) to `0`. To apply the change to many servers, deploy these registry values with Group Policy Preferences. Restart the server after the change.
-3. After each change, check the Windows System event log for Schannel Event ID 36871. This event usually means that an application requested a protocol version that is no longer enabled.
+2. Test your environment, because older clients and integrations can depend on TLS 1.0 or 1.1.
+3. Disable SSL 3.0, TLS 1.0, and TLS 1.1. For each protocol, create a key under `HKLM\SYSTEM\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\<protocol>\Server`, where `<protocol>` is `SSL 3.0`, `TLS 1.0`, or `TLS 1.1`. In each key, set `Enabled` (DWORD) to `0`. For example, to disable TLS 1.0, open PowerShell as an administrator and run:
 
+   ```powershell
+   $path = 'HKLM:\SYSTEM\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\TLS 1.0\Server'
+   if (-not (Test-Path $path)) { New-Item -Path $path -Force | Out-Null }
+   New-ItemProperty -Path $path -Name Enabled -Value 0 -PropertyType DWord -Force
+   ```
+
+   Repeat for `SSL 3.0` and `TLS 1.1`. To apply the change to many servers, deploy these registry values with Group Policy Preferences.
+4. Restart the server.
+5. After each change, check the Windows System event log for Schannel Event ID 36871. This event can mean
+   that an application on the server requested a protocol version that is no longer enabled. If it appears,
+   find that application and update it to support TLS 1.2. Re-enable the older protocol only until that update
+   is in place. The event doesn't show remote clients that fail to connect, so test older clients and
+   integrations directly.
+   
 ### Cipher Suites
 
 **Allow:**
@@ -113,13 +127,14 @@ application on the server.
 
 **Make sure these are disabled:**
 
-- RC4, 3DES, and export-grade cipher suites. Windows Server 2022 doesn't enable RC4 or export-grade cipher suites by default.
+- RC4, 3DES, and export-grade cipher suites. The defaults depend on the Windows Server version and on policy, so check each server.
 
 **How to change them:**
 
 - Use the **SSL Cipher Suite Order** Group Policy setting, or the `Enable-TlsCipherSuite` and `Disable-TlsCipherSuite` PowerShell cmdlets. Restart the server after the change.
 - To find the setting, open **Computer Configuration** > **Administrative Templates** > **Network** > **SSL Configuration Settings**.
-- To list the cipher suites that are enabled now, run `Get-TlsCipherSuite` in PowerShell.
+- To check which cipher suites are enabled, run `Get-TlsCipherSuite | Format-Table Name` and look for names that contain `RC4`, `3DES`, or `EXPORT`.
+- To disable a cipher suite, run `Disable-TlsCipherSuite -Name <suite-name>`, for example `Disable-TlsCipherSuite -Name 'TLS_RSA_WITH_3DES_EDE_CBC_SHA'`.
 
 ## Configure HTTPS Access
 
