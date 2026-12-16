@@ -90,7 +90,7 @@ These are Windows built-in credential provider CLSIDs that you may want to filte
 
 ## First-Time Setup Guide
 
-This section walks you through installing and configuring the Netwrix Directory Manager Credential Provider for the first time.
+This section describes how to install and configure the Netwrix Directory Manager Credential Provider for the first time.
 
 ### Quick Start Checklist
 
