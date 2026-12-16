@@ -8,7 +8,7 @@ sidebar_position: 70
 
 Directory Manager uses Transport Layer Security (TLS) to encrypt traffic between browsers and the
 Directory Manager web applications and services hosted in IIS. This page describes which TLS versions
-are supported, which Windows Server and IIS settings control them, and how to prepare the web
+Directory Manager supports, which Windows Server and IIS settings control them, and how to prepare the web
 certificate.
 
 To secure a Directory Manager server, complete these tasks:
