@@ -13,6 +13,8 @@ Manager 11.2. The prerequisites may vary depending on your environment.
 - [Microsoft Windows Servers Requirements ](/docs/directorymanager/11.2/requirements/windowsserver.md)
 - [Supported Microsoft Exchange Servers](/docs/directorymanager/11.2/requirements/exchangeservers.md)
 - [Database Requirements](/docs/directorymanager/11.2/requirements/database.md)
+- [TLS Recommendations](/docs/directorymanager/11.2/requirements/tlsrecommendations.md)
+
 
 Before installation, the [Preparation Tool](/docs/directorymanager/11.2/install/installer/preparationtool.md) installs the
 required software and Windows features. See the
