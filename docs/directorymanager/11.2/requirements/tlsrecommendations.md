@@ -1,6 +1,6 @@
 ---
 title: "TLS Recommendations"
-description: "TLS versions, certificates, and Windows Server settings for Directory Manager"
+description: "Enable TLS 1.2 or later, disable older protocols, replace the self-signed web certificate, and verify TLS on Directory Manager servers."
 sidebar_position: 70
 ---
 
@@ -16,7 +16,9 @@ To secure a Directory Manager server, complete these tasks:
 1. Enable TLS 1.2, and TLS 1.3 where the operating system supports it.
 2. Disable SSL 3.0, TLS 1.0, and TLS 1.1.
 3. Replace the self-signed web certificate with a CA-issued certificate.
-4. Verify the configuration.
+4. Allow AEAD cipher suites and disable weak cipher suites.
+5. Choose how users reach the site over HTTPS.
+6. Verify the configuration.
 
 ## How Directory Manager Uses TLS
 
@@ -53,6 +55,10 @@ compliance standard, confirm its TLS requirements with your auditor.
 
 ### Web Certificate
 
+This section covers the certificate for the Directory Manager IIS site. For the certificates used for
+LDAP and authentication, see
+[SSL Certificate for LDAP/Authentication](/docs/directorymanager/11.2/requirements/sslcertificate.md).
+
 The Configuration Tool creates a self-signed certificate for the Directory Manager IIS site:
 
 - Subject: `CN=Imanami_GroupID_Certificate`
@@ -76,13 +82,13 @@ To replace the self-signed certificate with a CA-issued certificate:
    ```powershell
    certutil -dump <certificate file>
    ```
-2. Import the certificate with its private key (for example, a .pfx file) into the **Personal** store of the local computer.
+2. Use `certlm.msc` to import the certificate with its private key (for example, a .pfx file) into **Personal** > **Certificates** of the local computer.
 3. In IIS Manager, edit the **https** binding of the Directory Manager site and select the new certificate.
 4. Record the expiry date, and renew the certificate at least 30 days before it expires.
 
 :::warning
 The Configuration Tool creates a new self-signed certificate whenever it finds no valid
-`Imanami_GroupID_Certificate`, for example after the certificate expires or is deleted. After you run the 
+`Imanami_GroupID_Certificate`, for example after the certificate expires or is deleted. After you run the
 Configuration Tool, check that the HTTPS binding of the site still uses your certificate.
 :::
 
@@ -112,13 +118,13 @@ application on the server.
 **How to change them:**
 
 - Use the **SSL Cipher Suite Order** Group Policy setting, or the `Enable-TlsCipherSuite` and `Disable-TlsCipherSuite` PowerShell cmdlets. Restart the server after the change.
-
+- To find the setting, open **Computer Configuration** > **Administrative Templates** > **Network** > **SSL Configuration Settings**.
+- To list the cipher suites that are enabled now, run `Get-TlsCipherSuite` in PowerShell.
 
 ## Configure HTTPS Access
 
 The Directory Manager applications redirect HTTP requests to HTTPS and send an HTTP Strict Transport
-Security (HSTS) header. With either of the following options, keep the HTTPS binding of the Directory Manager site.
-The default port is 4443. If 4443 is in use, the Configuration Tool uses another port, or the port you set under Advanced Options.
+Security (HSTS) header. Whichever option you choose, keep the HTTPS binding of the Directory Manager site.
 
 If the site has an HTTP binding, choose one option:
 
@@ -129,6 +135,9 @@ If the site has an HTTP binding, choose one option:
 With **Require SSL** enabled, IIS rejects HTTP requests with error 403.4 before the application can
 redirect them.
 :::
+
+The default HTTPS port is 4443. If 4443 is in use, the Configuration Tool uses another port, or the
+port you set under **Advanced Options** in the Configuration Tool.
 
 ## Verify the Configuration
 
@@ -143,8 +152,7 @@ After you complete the configuration, confirm the following on each Directory Ma
 To check which TLS versions a server accepts, run the following from a computer that has OpenSSL
 installed and can reach the server:
 
-
-```powershell
+```bash
 openssl s_client -connect <host>:<port> -tls1_2
 openssl s_client -connect <host>:<port> -tls1_3
 openssl s_client -connect <host>:<port> -tls1_1
@@ -163,6 +171,10 @@ Expected results:
 - `-tls1_2` must complete the handshake.
 - `-tls1_3` must complete the handshake on Windows Server 2022 and later. On Windows Server 2019, it fails.
 - `-tls1_1` and `-tls1` must fail. If either completes the handshake, that protocol is still enabled.
+
+A completed handshake prints the server certificate and a line such as `Protocol  : TLSv1.2`. 
+A failed handshake prints an error, such as handshake failure or a connection reset, and no server certificate. The exact
+message varies by OpenSSL version. Press Ctrl+C to close a connection that completes.
 
 :::note
 The results depend on the OpenSSL build on the computer you test from:
