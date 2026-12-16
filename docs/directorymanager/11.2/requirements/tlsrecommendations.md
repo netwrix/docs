@@ -38,13 +38,13 @@ build can negotiate different TLS versions if their Windows or Schannel settings
 
 ## Supported Windows Server, IIS, .NET, and TLS Versions
 
-| Component       | Minimum                             | Recommended                                                     | Notes                                                                                                                    |
-| --------------- | ----------------------------------- | --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| Windows Server  | 2019                                | 2022 or 2025                                                    | TLS 1.3 is supported only on Windows Server 2022 and later. Windows Server 2019 supports TLS 1.2 as its highest version. |
-| IIS             | IIS 10.0                            | IIS 10.0 on a supported Windows Server                          | The [Preparation Tool](/docs/directorymanager/11.2/install/installer/preparationtool.md) installs the required IIS features. |
-| TLS protocol    | TLS 1.2                             | TLS 1.2 and TLS 1.3 enabled                                     | Disable SSL 3.0, TLS 1.0, and TLS 1.1 on the server.                                                                     |
-| .NET runtimes   | Installed by the Preparation Tool   | Current .NET 10 Desktop Runtime and ASP.NET Core Hosting Bundle | Directory Manager runs on .NET 10, and the installer checks for these runtimes.                                          |
-| Windows updates | Current cumulative update           | Current cumulative update                                       | Schannel protocol fixes ship through Windows updates.                                                                    |
+| Component       | Minimum                                                                                                                                                             | Recommended                                                     | Notes                                                                                                                        |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Windows Server  | 2019                                                                                                                                                                | 2022 or 2025                                                    | Only Windows Server 2022 and later support TLS 1.3. Windows Server 2019 supports TLS 1.2 as its highest version.             |
+| IIS             | IIS 10.0                                                                                                                                                            | IIS 10.0 on a supported Windows Server                          | The [Preparation Tool](/docs/directorymanager/11.2/install/installer/preparationtool.md) installs the required IIS features. |
+| TLS protocol    | TLS 1.2                                                                                                                                                             | TLS 1.2 and TLS 1.3 enabled                                     | Disable SSL 3.0, TLS 1.0, and TLS 1.1 on the server.                                                                         |
+| .NET runtimes   | .NET Desktop Runtime and ASP.NET Core Hosting Bundle 10.0.10, installed by the [Preparation Tool](/docs/directorymanager/11.2/install/installer/whatprepinstall.md) | Current .NET 10 Desktop Runtime and ASP.NET Core Hosting Bundle | Directory Manager runs on .NET 10, and the installer checks for these runtimes.                                              |
+| Windows updates | Current cumulative update                                                                                                                                           | Current cumulative update                                       | Schannel protocol fixes ship through Windows updates.                                                                        |
 
 :::note
 TLS 1.2 is the minimum because TLS 1.0 and TLS 1.1 are deprecated. If your organization follows a
@@ -75,7 +75,7 @@ To replace the self-signed certificate with a CA-issued certificate:
 
 1. Request a certificate from your CA with these properties:
    - An RSA key of at least 2048 bits, signed with SHA-256. Don't use SHA-1.
-   - In the Subject Alternative Name (SAN), every host name used to reach the site: the names that users type, and the computer name. Browsers are redirected to the computer name to sign in, unless you set a host name for the site in the Configuration Tool.
+   - In the Subject Alternative Name (SAN), every host name used to reach the site: the names that users type, and the computer name. Browsers are redirected to the computer name to sign in, unless the site has a host name binding, such as the load balancer's host name. See [Set Up Directory Manager Behind a Load Balancer](/docs/directorymanager/11.2/install/loadbalancer.md).
 
    To check the key size and signature algorithm of the issued certificate, run:
 
@@ -84,7 +84,7 @@ To replace the self-signed certificate with a CA-issued certificate:
    ```
 2. Use `certlm.msc` to import the certificate with its private key (for example, a .pfx file) into **Personal** > **Certificates** of the local computer.
 3. In IIS Manager, edit the **https** binding of the Directory Manager site and select the new certificate.
-4. Record the expiry date, and renew the certificate at least 30 days before it expires.
+4. Record the expiry date. At least 30 days before it expires, renew the certificate, import it, and select the renewed certificate in the **https** binding of the Directory Manager site. IIS keeps using the old certificate until you change the binding.
 
 :::warning
 The Configuration Tool creates a new self-signed certificate whenever it finds no valid
@@ -111,20 +111,16 @@ application on the server.
    New-ItemProperty -Path $path -Name Enabled -Value 0 -PropertyType DWord -Force
    ```
 
-   Repeat for `SSL 3.0` and `TLS 1.1`. The `Server` key covers inbound connections to IIS, including
-   calls from Directory Manager services to the Data Service, because the server that hosts the Data
-   Service refuses the disabled versions. If the Data Service runs on another server, apply these
-   settings on that server too. Setting the same values under `...\Protocols\<protocol>\Client` also
-   stops this server from using these protocols for its own outbound connections to other systems. Test
-   those connections first if you do. To apply the change to many servers, deploy these registry values
-   with Group Policy Preferences.
-4. Restart the server.
-5. After the server restarts, check the Windows System event log for Schannel Event ID 36871. This event can mean
-   that an application on the server requested a protocol version that is no longer enabled. If it appears,
-   find that application and update it to support TLS 1.2. Re-enable the older protocol only until that update
-   is in place. The event doesn't show remote clients that fail to connect, so test older clients and
-   integrations directly.
-   
+   Repeat for `SSL 3.0` and `TLS 1.1`.
+
+:::note
+
+- The `Server` key covers inbound connections to IIS, including calls from Directory Manager services to the Data Service, because the server that hosts the Data Service refuses the disabled versions. If the Data Service runs on another server, apply these settings on that server too.
+- Setting the same values under `...\Protocols\<protocol>\Client` also stops this server from using these protocols for its own outbound connections to other systems. Test those connections first if you do.
+- To apply the change to many servers, deploy these registry values with Group Policy Preferences.
+
+:::
+
 ### Cipher Suites
 
 Allow AEAD cipher suites, such as Advanced Encryption Standard Galois/Counter Mode (AES-GCM), or
@@ -135,7 +131,11 @@ To disable weak cipher suites:
 
 1. To check which cipher suites are enabled, run `Get-TlsCipherSuite | Format-Table Name` and look for names that contain `RC4`, `3DES`, or `EXPORT`.
 2. Disable each weak suite with `Disable-TlsCipherSuite -Name <suite-name>`, for example `Disable-TlsCipherSuite -Name 'TLS_RSA_WITH_3DES_EDE_CBC_SHA'`. Alternatively, set the order with the **SSL Cipher Suite Order** Group Policy setting under **Computer Configuration** > **Administrative Templates** > **Network** > **SSL Configuration Settings**. Use only one method per server, so that the two configurations don't conflict.
-3. Restart the server.
+
+### Restart and Check the Server
+
+1. After you change the protocols and cipher suites, restart the server so that Schannel applies the changes.
+2. After the server restarts, check the Windows System event log for Schannel Event ID 36871. This event can mean that an application on the server requested a protocol version that is no longer enabled. If it appears, find that application and update it to support TLS 1.2. Re-enable the older protocol only until that update is in place. The event doesn't show remote clients that fail to connect, so test older clients and integrations directly.
 
 ## Configure HTTPS Access
 
@@ -161,6 +161,7 @@ After you complete the configuration, confirm the following on each Directory Ma
 - Windows is fully patched. Windows Server 2022 or 2025 is recommended. Windows Server 2019 is supported, but it can't use TLS 1.3.
 - TLS 1.2 is enabled. TLS 1.3 is enabled on Windows Server 2022 and later.
 - SSL 3.0, TLS 1.0, and TLS 1.1 are disabled, and the System event log has no Schannel Event ID 36871 entries.
+- No enabled cipher suite contains RC4, 3DES, or EXPORT in its name. To check, run `Get-TlsCipherSuite | Format-Table Name`.
 - The web certificate is CA-issued, uses SHA-256, and matches the host name. Its expiry date is recorded, and renewal is scheduled.
 - You can sign in to the Admin Center and the Client Portal from another computer, with no certificate warning.
 
