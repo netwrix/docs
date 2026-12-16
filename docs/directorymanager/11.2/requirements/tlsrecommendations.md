@@ -22,10 +22,10 @@ To secure a Directory Manager server, complete these tasks:
 
 ## How Directory Manager Uses TLS
 
-| Area                                                                   | What uses TLS                                              |
-| ---------------------------------------------------------------------- | ---------------------------------------------------------- |
-| Web UI (Admin Center, Client Portal, and Security Token Service (STS)) | HTTPS through IIS, bound to the Directory Manager site     |
-| Directory Manager services                                             | HTTPS calls to the Data Service in IIS (default port 4443) |
+| Area                                                                   | What uses TLS                                                                                                                         |
+| ---------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Web UI (Admin Center, Client Portal, and Security Token Service (STS)) | HTTPS through IIS, bound to the Directory Manager site                                                                                |
+| Directory Manager services                                             | HTTPS calls to the [Data Service](/docs/directorymanager/11.2/admincenter/service/dataservice/overview.md) in IIS (default port 4443) |
 
 Directory Manager doesn't select cipher suites or TLS versions for inbound IIS traffic. The Windows
 host sets the TLS version offered to browsers and clients through its Secure Channel (Schannel)
@@ -59,7 +59,7 @@ This section covers the certificate for the Directory Manager IIS site. For the 
 LDAP and authentication, see
 [SSL Certificate for LDAP/Authentication](/docs/directorymanager/11.2/requirements/sslcertificate.md).
 
-The Configuration Tool creates a self-signed certificate for the Directory Manager IIS site:
+The [Configuration Tool](/docs/directorymanager/11.2/install/configure/configure.md) creates a self-signed certificate for the Directory Manager IIS site:
 
 - Subject: `CN=Imanami_GroupID_Certificate`
 - Validity: 365 days
@@ -132,6 +132,7 @@ application on the server.
 **How to change them:**
 
 - Use the **SSL Cipher Suite Order** Group Policy setting, or the `Enable-TlsCipherSuite` and `Disable-TlsCipherSuite` PowerShell cmdlets. Restart the server after the change.
+- Use one method per server, either the **SSL Cipher Suite Order** Group Policy setting or the cmdlets, so that the two configurations don't conflict.
 - To find the setting, open **Computer Configuration** > **Administrative Templates** > **Network** > **SSL Configuration Settings**.
 - To check which cipher suites are enabled, run `Get-TlsCipherSuite | Format-Table Name` and look for names that contain `RC4`, `3DES`, or `EXPORT`.
 - To disable a cipher suite, run `Disable-TlsCipherSuite -Name <suite-name>`, for example `Disable-TlsCipherSuite -Name 'TLS_RSA_WITH_3DES_EDE_CBC_SHA'`.
@@ -152,7 +153,8 @@ redirect them.
 :::
 
 The default HTTPS port is 4443. If 4443 is in use, the Configuration Tool uses another port, or the
-port you set under **Advanced Options** in the Configuration Tool.
+port you set under **Advanced Options** in the Configuration Tool. To find the port in use, open
+IIS Manager, select the Directory Manager site, and select **Bindings**.
 
 ## Verify the Configuration
 
@@ -176,9 +178,8 @@ openssl s_client -connect <host>:<port> -tls1
 
 :::note
 Replace `<host>` with the host name of the Directory Manager server, and `<port>` with the HTTPS port
-of the Directory Manager site. The default port is 4443. If 4443 was in use during configuration, or
-you set a different port in the Configuration Tool, use that port instead. To find the port, open
-IIS Manager, select the Directory Manager site, and select **Bindings**.
+of the Directory Manager site. To find the port, see
+[Configure HTTPS Access](#configure-https-access).
 :::
 
 Expected results:
