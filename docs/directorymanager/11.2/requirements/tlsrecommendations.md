@@ -17,15 +17,16 @@ To secure a Directory Manager server, complete these tasks:
 2. Enable TLS 1.2, and TLS 1.3 where the operating system supports it.
 3. Disable SSL 3.0, TLS 1.0, and TLS 1.1.
 4. Allow Authenticated Encryption with Associated Data (AEAD) cipher suites and disable weak cipher suites.
-5. Remove the HTTP binding from the Directory Manager site.
-6. Verify the configuration.
+5. Restart the server so that Schannel applies the protocol and cipher suite changes.
+6. Remove the HTTP binding from the Directory Manager site.
+7. Verify the configuration.
 
 ## How Directory Manager Uses TLS
 
 | Area                                                                   | What uses TLS                                                                                                                         |
 | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
 | Web UI (Admin Center, Client Portal, and Security Token Service (STS)) | HTTPS through IIS, bound to the Directory Manager site                                                                                |
-| Directory Manager services                                             | HTTPS calls to the [Data Service](/docs/directorymanager/11.2/admincenter/service/dataservice/overview.md) in IIS (default port 4443) |
+| Directory Manager services                                             | HTTPS calls to the [Data Service](/docs/directorymanager/11.2/admincenter/service/dataservice/overview.md) in IIS (default port 4443; see [Configure HTTPS Access](#configure-https-access) to find the port in use) |
 
 Directory Manager doesn't select cipher suites or TLS versions for inbound IIS traffic. The Windows
 host sets the TLS version offered to browsers and clients through its Secure Channel (Schannel)
@@ -75,7 +76,7 @@ To replace the self-signed certificate with a CA-issued certificate:
 
 1. Request a certificate from your CA with these properties:
    - An RSA key of at least 2048 bits, signed with SHA-256. Don't use SHA-1.
-   - In the Subject Alternative Name (SAN), every host name used to reach the site: the names that users type, and the computer name. Browsers are redirected to the computer name to sign in, unless the site has a host name binding, such as the load balancer's host name. See [Set Up Directory Manager Behind a Load Balancer](/docs/directorymanager/11.2/install/loadbalancer.md).
+   - In the Subject Alternative Name (SAN), every host name used to reach the site. Include both the names that users type and the computer name, because browsers are redirected to the computer name to sign in. If the site has a host name binding, such as a load balancer's host name, browsers are redirected to that name instead. See [Set Up Directory Manager Behind a Load Balancer](/docs/directorymanager/11.2/install/loadbalancer.md).
 
    To check the key size and signature algorithm of the issued certificate, run:
 
@@ -101,7 +102,7 @@ Test protocol changes in a non-production environment first. A change to Schanne
 application on the server.
 :::
 
-1. Keep TLS 1.2 enabled. On Windows Server 2022 and later, also keep TLS 1.3 enabled. TLS 1.3 is enabled by default unless a policy disables it.
+1. Keep TLS 1.2 enabled. On Windows Server 2022 and later, also keep TLS 1.3 enabled. TLS 1.3 is enabled by default unless a policy disables it. To confirm that TLS 1.2 is enabled, run the `-tls1_2` test in [Verify the Configuration](#verify-the-configuration). If it fails, check `...\Protocols\TLS 1.2\Server`: set `Enabled` to `1` and `DisabledByDefault` to `0`, or delete the key so that Windows uses its default, and restart the server.
 2. Before you disable older protocols, list the clients and integrations that connect to this server (for example, scripts, monitoring tools, and older browsers), and confirm that each one supports TLS 1.2. Older clients and integrations can depend on TLS 1.0 or 1.1.
 3. Disable SSL 3.0, TLS 1.0, and TLS 1.1. For each protocol, create a key under `HKLM\SYSTEM\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\<protocol>\Server`, where `<protocol>` is `SSL 3.0`, `TLS 1.0`, or `TLS 1.1`. In each key, set `Enabled` (DWORD) to `0`. For example, to disable TLS 1.0, open PowerShell as an administrator and run:
 
@@ -111,7 +112,7 @@ application on the server.
    New-ItemProperty -Path $path -Name Enabled -Value 0 -PropertyType DWord -Force
    ```
 
-   Repeat for `SSL 3.0` and `TLS 1.1`.
+   Repeat for `SSL 3.0` and `TLS 1.1`. Setting `Enabled` to `0` is enough to disable a protocol. You don't need to set `DisabledByDefault`.
 
 :::note
 
@@ -130,12 +131,13 @@ depend on the Windows Server version and on policy, so check each server.
 To disable weak cipher suites:
 
 1. To check which cipher suites are enabled, run `Get-TlsCipherSuite | Format-Table Name` and look for names that contain `RC4`, `3DES`, or `EXPORT`.
-2. Disable each weak suite with `Disable-TlsCipherSuite -Name <suite-name>`, for example `Disable-TlsCipherSuite -Name 'TLS_RSA_WITH_3DES_EDE_CBC_SHA'`. Alternatively, set the order with the **SSL Cipher Suite Order** Group Policy setting under **Computer Configuration** > **Administrative Templates** > **Network** > **SSL Configuration Settings**. Use only one method per server, so that the two configurations don't conflict.
+2. Disable each weak suite with `Disable-TlsCipherSuite -Name <suite-name>`, for example `Disable-TlsCipherSuite -Name 'TLS_RSA_WITH_3DES_EDE_CBC_SHA'`. Alternatively, enable the **SSL Cipher Suite Order** Group Policy setting under **Computer Configuration** > **Administrative Templates** > **Network** > **SSL Configuration Settings**, and list only the cipher suites to allow. Suites that aren't in the list are disabled. Use only one method per server, so that the two configurations don't conflict.
 
 ### Restart and Check the Server
 
 1. After you change the protocols and cipher suites, restart the server so that Schannel applies the changes.
-2. After the server restarts, check the Windows System event log for Schannel Event ID 36871. This event can mean that an application on the server requested a protocol version that is no longer enabled. If it appears, find that application and update it to support TLS 1.2. Re-enable the older protocol only until that update is in place. The event doesn't show remote clients that fail to connect, so test older clients and integrations directly.
+2. After the server restarts, check the Windows System event log for Schannel Event ID 36871. This event can mean that an application on the server requested a protocol version that is no longer enabled. The event doesn't show remote clients that fail to connect, so test older clients and integrations directly.
+3. If an application needs an older protocol, update it to support TLS 1.2. Until the update is in place, you can re-enable the protocol temporarily: set `Enabled` to `1` in its `Server` key (or its `Client` key for outbound connections), restart the server, and set `Enabled` back to `0` after the update.
 
 ## Configure HTTPS Access
 
