@@ -8,8 +8,6 @@ The latest Access Analyzer release is {{appVersion}}. It ships with `nwxctl` {{i
 
 Access Analyzer 1.4.0 is the first release whose installer is `nwxctl`. For earlier releases, the table lists the `dspm-installer` version. `dspm-installer` 1.0.22 and earlier can't install or upgrade to 1.4.0 or later. `dspm-installer` 1.0.23 can only after it switches to the newest stable installer, `nwxctl`, which it does on a connected `upgrade --download` and on a connected install started with the license key. It refuses 1.4.0 and later on any other run, such as an air-gapped or `--bundle-dir` run. Use `nwxctl` instead, as [Upgrade from a release with no nwxctl pod](../install/upgrade-to-a-new-version.md#upgrade-from-a-release-with-no-nwxctl-pod) describes.
 
-{/* TODO(owner): at the 1.4.0 release, add 1.4.0 to both lists in src/config/releases/accessanalyzer-26.1.js: a release entry with installer '1.4.0', and an installer entry for 1.4.0 with its k3s and argocd versions. nwxctl has the release's own version number. */}
-
 {{releaseTable}}
 
 - **Installer** is the newest stable installer release when the release shipped. On 1.4.0 and later, upgrades from the **Settings** page and automatic updates run the `nwxctl` already on the server. Each release names the oldest `nwxctl` it supports. If the server's copy is older, the upgrade uses the release's own `nwxctl` when it carries one, and stops with exit 16 otherwise.
