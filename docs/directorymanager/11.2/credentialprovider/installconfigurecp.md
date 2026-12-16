@@ -47,9 +47,9 @@ The Netwrix Directory Manager Credential Provider, formerly known as Netwrix Gro
 
 To upgrade the Credential Provider:
 
-1. Back up the installed `CPSettings.xml`.
-2. Copy the backed-up `CPSettings.xml` into the same folder as the new `PasswordCenterClientBundle.exe`. The installer copies a `CPSettings.xml` that it finds in its own folder into the installation folder.
-3. Run the new bundle and restart the computer. The 3.1.1 bundle removes version 3.1.0 automatically.
+1. Back up the installed `CPSettings.xml` and, if you use a custom logo, `logo.bmp`.
+2. Copy the backed-up files into the same folder as the new `PasswordCenterClientBundle.exe`. The installer copies a `CPSettings.xml` that it finds in its own folder into the installation folder.
+3. Run the new bundle and restart the computer. The 3.1.1 bundle removes version 3.1.0 automatically. If an earlier version is installed, uninstall it first (see [Rollback Instructions](#rollback-instructions)) and restart the computer.
 
 To upgrade many computers, use the [PowerShell startup script](#1-deploy-with-the-powershell-startup-script) or the Intune supersedence in [Step 1B](#step-1b-enterprise-deployment-via-microsoft-intune-entra-id).
 
@@ -270,7 +270,7 @@ The script writes a restart marker so it never requests a second restart within 
 6. Right-click the GPO, select **Edit**, and go to **Computer Configuration** → **Policies** → **Windows Settings** → **Scripts (Startup/Shutdown)** → **Startup**.
 7. On the **PowerShell Scripts** tab, click **Add**, and enter the script path, for example `\\fileserver\software\CredentialProvider\Deploy-CredentialProvider.ps1`. Leave **Script Parameters** blank.
 8. (Optional) If the computers also run other startup scripts, choose the order in the same dialog.
-9. If the execution policy blocks the script, go to **Computer Configuration** → **Administrative Templates** → **Windows Components** → **Windows PowerShell**, enable **Turn on Script Execution**, and select **Allow all scripts**. Alternatively, on the **Scripts** tab, click **Add**, enter `powershell.exe` in **Script Name**, and enter the following in **Script Parameters**:
+9. If the execution policy blocks the script, go to **Computer Configuration** → **Administrative Templates** → **Windows Components** → **Windows PowerShell**, enable **Turn on Script Execution**, and select **Allow all scripts**. Alternatively, remove the entry from the **PowerShell Scripts** tab, and on the **Scripts** tab, click **Add**, enter `powershell.exe` in **Script Name**, and enter the following in **Script Parameters**:
 
    ```text
    -NoProfile -ExecutionPolicy Bypass -File "\\fileserver\software\CredentialProvider\Deploy-CredentialProvider.ps1"
@@ -280,12 +280,15 @@ The script writes a restart marker so it never requests a second restart within 
 
 **Script parameters**
 
-To change a default, edit the `param` block in the script. To test without restarting, run the script manually with `-NoRestart`.
+To change a default, edit the `param` block in the script. To test without restarting, run the script from an elevated PowerShell prompt with `-NoRestart`.
 
 | Parameter | Default | Description |
 | --- | --- | --- |
 | `SourcePath` | Script folder, or `\\DC1\creds\CPPack` | Folder that holds the bundle and the custom files |
 | `TargetVersion` | `3.1.1.0` | Version the script installs and maintains |
+| `ProductName` | `Netwrix Directory Manager Credential Provider` | Product name the script uses |
+| `ProductPattern` | `(Netwrix\|GroupID\|Imanami\|Directory Manager).*Credential Provider` | Pattern that matches the uninstall entries of any Credential Provider version, under the old or new name |
+| `InstallDir` | `C:\Program Files\Imanami\Password Center Client (x64)` | Installation folder the script clears and copies files into |
 | `CustomFiles` | `CPSettings.xml`, `logo.bmp` | Files copied into the installation folder. Files not on the share are skipped |
 | `RestartDelaySeconds` | `30` | Seconds before the restart after an install |
 | `NoRestart` | Off | Skips the final restart (for testing) |
@@ -1119,6 +1122,10 @@ C:\Program Files\Imanami\Password Center Client (x64)\CPSettings.xml
 
 :::note
 This file is installed with the Credential Provider and contains default values. It's the easiest method for first-time configuration.
+:::
+
+:::warning
+If a setting is in `CPSettings.xml`, a local registry value for it has no effect. Remove the setting from `CPSettings.xml` to use the registry value.
 :::
 
 ---
@@ -2764,7 +2771,7 @@ If the credential provider causes issues or you need to revert changes, follow t
 
 **Method 2: Uninstall via Command Line**
 
-Run the bundle with the `/uninstall` option:
+Run the bundle with the `/uninstall` option from the folder that contains `PasswordCenterClientBundle.exe` (the same version that's installed):
 
 ```cmd
 PasswordCenterClientBundle.exe /uninstall /quiet /norestart
@@ -3133,7 +3140,7 @@ HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Imanami\GroupID\Version 10.0\PasswordCenter
 | Version | Date | Changes |
 |---------|------|---------|
 | 1.0 | October 15, 2025 | Initial technical documentation release |
-| 1.1 | December 14, 2026 | Updated for Credential Provider 3.1.1.0: installation with `PasswordCenterClientBundle.exe`, PowerShell startup script deployment through Group Policy (replaces the Orca transform and Software Installation steps), Intune detection for 3.1.1.0, configuration priority corrected to Group Policy, `CPSettings.xml`, then local registry, five settings added to the configuration reference, and new upgrade and rollback procedures |
+| 1.1 | December 14, 2026 | Updated for Credential Provider 3.1.1.0. See [Document Changelog](#document-changelog). |
 
 ---
 
@@ -3157,6 +3164,8 @@ Complete list of common Windows credential provider CLSIDs for filtering:
 | `{F64945DF-4FA9-4068-A2FB-61AF319EDD33}` | IrisRecognition Provider |
 | `{F8A0B131-5F68-486C-8040-7E8FC3C85BB6}` | Generic Tile Provider |
 | `{c8765b62-7058-4d7f-9421-11a75d623206}` | **Netwrix Directory Manager Credential Provider** |
+
+The Netwrix CLSID is listed so you can recognize it in logs and under the `Credential Providers` registry key. Don't add it to your own filter lists, or the Credential Provider is hidden from the logon screen.
 
 ---
 

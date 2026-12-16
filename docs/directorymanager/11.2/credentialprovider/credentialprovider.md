@@ -6,7 +6,7 @@ sidebar_position: 70
 
 # Credential Provider
 
-Netwrix Directory Manager Credential Provider (version 3.1.1.0) is a Windows Credential Provider that integrates with Windows login screens to provide self-service password reset and account unlock functionality.
+Netwrix Directory Manager Credential Provider (version 3.1.1.0) is a Windows Credential Provider that adds password reset and account unlock links to the Windows logon screen.
 
 You must install it on each client workstation to make the password reset and account unlock
 features available to all users. It provides links on the Windows logon screen, which route users to
@@ -30,6 +30,8 @@ The Credential Provider package consists of:
 | Visual C++ 2026 Redistributable (x64) | Required runtime (included in installer) |
 | logo.bmp | Logo shown on the Credential Provider screen (included in installer) |
 
+For the files the bundle installs, see [Installation and Configuration](installconfigurecp.md#post-installation-verification).
+
 ## Default Configuration
 
 The credential provider includes the following default settings:
@@ -37,7 +39,7 @@ The credential provider includes the following default settings:
 - **Forgot Password Text**: "Forgot my password?"
 - **Unlock Account Text**: "Unlock my account"
 - **Logging**: Disabled by default
-- **CEF Log Mode**: Disabled
+- **CEF Log Mode**: Error
 - **Web View Engine**: CEF (Chromium Embedded Framework)
 
 ## System Requirements
