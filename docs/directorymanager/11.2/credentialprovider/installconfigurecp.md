@@ -265,7 +265,7 @@ The script writes a restart marker so it never requests a second restart within 
 
    ![Create a GPO in this domain and link it here option](/images/directorymanager/11.2/portal/user/manage/new_gpo.webp)
 
-   To use an existing GPO, right-click the OU, select **Link an Existing GPO**, and choose the GPO. Make sure the link is enabled.
+   To use an existing GPO, right-click the OU, select **Link an Existing GPO**, and choose the GPO. ensure the link is enabled.
 
 6. Right-click the GPO, select **Edit**, and go to **Computer Configuration** → **Policies** → **Windows Settings** → **Scripts (Startup/Shutdown)** → **Startup**.
 7. On the **PowerShell Scripts** tab, click **Add**, and enter the script path, for example `\\fileserver\software\CredentialProvider\Deploy-CredentialProvider.ps1`. Leave **Script Parameters** blank.
