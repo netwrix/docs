@@ -48,7 +48,7 @@ The Netwrix Directory Manager Credential Provider, formerly known as Netwrix Gro
 To upgrade the Credential Provider:
 
 1. Back up the installed `CPSettings.xml`.
-2. Copy the backed-up `CPSettings.xml` into the same folder as the new `PasswordCenterClientBundle.exe`.
+2. Copy the backed-up `CPSettings.xml` into the same folder as the new `PasswordCenterClientBundle.exe`. The installer copies a `CPSettings.xml` that it finds in its own folder into the installation folder.
 3. Run the new bundle and restart the computer.
 
 To upgrade many computers, use the [PowerShell startup script](#1-deploy-with-the-powershell-startup-script) or the Intune supersedence in [Step 1B](#step-1b-enterprise-deployment-via-microsoft-intune-entra-id).
@@ -72,7 +72,7 @@ Understanding these terms will help you configure the credential provider effect
 | **Tile** | The visual element on the Windows login screen representing a credential provider or user account. |
 | **Filter** | A mechanism to control which other credential providers appear on the login screen when the Netwrix credential provider is active. |
 | **Registry** | Windows database that stores system and application configuration settings. |
-| **Installer Bundle** |  Executable Installer package - The installation file format for Windows applications. |
+| **Installer bundle** | The executable installer package (`PasswordCenterClientBundle.exe`) that installs the Credential Provider and its prerequisites. |
 
 ### Common CLSIDs Referenced in Filters
 
@@ -96,7 +96,7 @@ This section walks you through installing and configuring the Netwrix Directory 
 
 **Essential steps to install and configure:**
 
-1. [ ] Install the Executable package (PasswordCenterClientBundle.exe)
+1. [ ] Install the bundle (`PasswordCenterClientBundle.exe`)
 2. [ ] Configure password reset URLs in CPSettings.xml
 3. [ ] Restart the machine
 4. [ ] Verify the credential provider appears on login screen
@@ -117,8 +117,8 @@ This method is suitable for single computers or small deployments where centrali
    - Verify the file is digitally signed by Netwrix
 
 2. **Run the Installer**
-   - Navigate to the folder where you copied the Bundle package
-   - Right-click the Installer Bundle file and select "Run as administrator"
+   - Navigate to the folder where you copied the installer bundle
+   - Right-click `PasswordCenterClientBundle.exe` and select "Run as administrator"
 
 
 3. **Installation Complete**
@@ -216,7 +216,7 @@ For organizations managing multiple computers in an Active Directory environment
 - Active Directory domain environment
 - Domain Administrator or delegated GPO management rights
 - Network share accessible by all target computers
-- Executable Bundle package (PasswordCenterClientBundle.exe)
+- Installer bundle (`PasswordCenterClientBundle.exe`)
 
 **Deployment Steps**:
 
@@ -249,7 +249,7 @@ The script writes a restart marker so it never requests a second restart within 
    - `logo.bmp` (optional, your own logo)
    - `Deploy-CredentialProvider.ps1`
 
-   The script looks for the bundle in the folder it runs from. If it can't determine that folder, it falls back to `\\DC1\creds\CPPack`. If your share path differs, change the `$SourcePath` default in the script.
+   When the script runs as a Group Policy startup script, it can't detect its own folder and uses the `$SourcePath` default, `\\DC1\creds\CPPack`. Before you copy the script to the share, change `$SourcePath` in the script's `param` block to your share path.
 
    Example: `\\fileserver\software\CredentialProvider\`
 
@@ -266,7 +266,7 @@ The script writes a restart marker so it never requests a second restart within 
 
    ![Create a GPO in this domain and link it here option](/images/directorymanager/11.2/portal/user/manage/new_gpo.webp)
 
-   To use an existing GPO, right-click the OU, select **Link an Existing GPO**, and choose the GPO. ensure the link isn't disabled.
+   To use an existing GPO, right-click the OU, select **Link an Existing GPO**, and choose the GPO. Make sure the link is enabled.
 
 5. Right-click the GPO, select **Edit**, and go to **Computer Configuration** → **Policies** → **Windows Settings** → **Scripts (Startup/Shutdown)** → **Startup**.
 6. On the **PowerShell Scripts** tab, click **Add**, and enter the script path, for example `\\fileserver\software\CredentialProvider\Deploy-CredentialProvider.ps1`. Leave **Script Parameters** blank.
@@ -497,13 +497,13 @@ For organizations using Microsoft Intune and Entra ID (Azure AD), deploy the cre
 - Global Administrator or Intune Administrator role
 - Windows 10/11 devices enrolled in Intune
 - Devices are Entra ID (Azure AD) joined or hybrid-joined
-- Bundle package (PasswordCenterClientBundle.exe)
+- Installer bundle (`PasswordCenterClientBundle.exe`)
 
 **Deployment Steps**:
 
 #### 1. Prepare the Installation Package
 
-1. **Convert Bundle to IntuneWin Format**:
+1. **Convert the Bundle to IntuneWin Format**:
 
    Microsoft Intune requires applications to be packaged in `.intunewin` format.
 
@@ -524,8 +524,8 @@ For organizations using Microsoft Intune and Entra ID (Azure AD), deploy the cre
    ```
 
    Parameters:
-   - `-c`: Source folder containing the Bundle
-   - `-s`: Source setup file (Bundle filename)
+   - `-c`: Source folder containing the bundle
+   - `-s`: Source setup file (bundle filename)
    - `-o`: Output folder for the .intunewin file
 
 4. **Verify Output**:
@@ -673,7 +673,7 @@ If your app depends on other applications (e.g., Visual C++ Redistributable):
 
 **Step 6: Supersedence**
 
-The Credential Provider doesn't support in-place upgrades, so an upgrade replaces the old version. For a version upgrade, create the new app as a separate Intune app (with the new product code and version in its detection rule), and make it supersede the old app:
+For a version upgrade, create the new app as a separate Intune app (with the new product code and version in its detection rule), and make it supersede the old app:
 
 1. Click **+ Add**, and select the app for the old version, for example `Netwrix Directory Manager Credential Provider` 3.1.0.
 2. Set **Uninstall previous version** to **Yes**. Intune runs the old app's uninstall command before it installs the new version.
@@ -1753,7 +1753,7 @@ This section provides ready-to-use configuration examples for typical deployment
 ```
 
 **Deployment Steps**:
-1. Install Executable Bundle on each computer
+1. Run `PasswordCenterClientBundle.exe` on each computer
 2. Copy company logo as `logo.bmp` to installation directory
 3. Edit CPSettings.xml with settings above
 4. Restart computers
@@ -1796,7 +1796,7 @@ This section provides ready-to-use configuration examples for typical deployment
 | ProxyType | REG_SZ | http |
 | Log | REG_SZ | false |
 
-4. **Deploy Bundle**:
+4. **Deploy the bundle**:
    - Use the [PowerShell startup script](#1-deploy-with-the-powershell-startup-script) or Intune
    - Link GPO to appropriate OUs
    - Force group policy update: `gpupdate /force`
@@ -2194,8 +2194,8 @@ For the full procedure, see [Step 1B](#step-1b-enterprise-deployment-via-microso
 
 
 **Method 3: Manual Installation** (Small deployments)
-1. Copy Bundle to each computer
-2. Run MSBundle as administrator on each computer
+1. Copy the bundle to each computer
+2. Run `PasswordCenterClientBundle.exe` as administrator on each computer
 3. Configure CPSettings.xml on each computer
 4. Restart computers
 
@@ -2304,7 +2304,7 @@ Only as a temporary workaround for testing:
    - Restart the computer
 
 **For Enterprise Deployments**:
-- GPO: update `TargetVersion` and the bundle on the share. The startup script uninstalls the old version and installs the new one
+- GPO: replace the bundle on the share and set `TargetVersion` in the script's `param` block to the new version. At the next startup, the script uninstalls the old version and installs the new one
 - Intune: add the old app on the **Supersedence** page of the new app, with **Uninstall previous version** set to **Yes**
 - Test with a pilot group before rolling out organization-wide
 
@@ -2764,7 +2764,7 @@ Run the bundle with the `/uninstall` option:
 PasswordCenterClientBundle.exe /uninstall /quiet /norestart
 ```
 
-Or remove the Bundle product directly. The following product code is for version 3.1.1.0. Other versions have a different code.
+Or remove the MSI product directly. The following product code is for version 3.1.1.0. Other versions have a different code.
 
 ```cmd
 msiexec /x {835DB25B-61E4-484E-BD85-083F05712C14} /quiet /norestart
@@ -3127,7 +3127,7 @@ HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Imanami\GroupID\Version 10.0\PasswordCenter
 | Version | Date | Changes |
 |---------|------|---------|
 | 1.0 | October 15, 2025 | Initial technical documentation release |
-| 1.1 | December 14, 2026 | Updated for Credential Provider 3.1.1.0: installation with `PasswordCenterClientBundle.exe`, PowerShell startup script deployment through Group Policy (replaces the Orca transform and Software Installation steps), Intune detection for 3.1.1.0, configuration priority corrected to Group Policy, `CPSettings.xml`, then local registry, nine settings added to the configuration reference, and new upgrade and rollback procedures |
+| 1.1 | December 14, 2026 | Updated for Credential Provider 3.1.1.0: installation with `PasswordCenterClientBundle.exe`, PowerShell startup script deployment through Group Policy (replaces the Orca transform and Software Installation steps), Intune detection for 3.1.1.0, configuration priority corrected to Group Policy, `CPSettings.xml`, then local registry, five settings added to the configuration reference, and new upgrade and rollback procedures |
 
 ---
 

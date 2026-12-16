@@ -1,6 +1,6 @@
 ---
 title: "Credential Provider"
-description: "Credential Provider"
+description: "Overview of the Netwrix Directory Manager Credential Provider 3.1.1.0: package components, default settings, and system requirements."
 sidebar_position: 70
 ---
 
@@ -27,8 +27,8 @@ The Credential Provider package consists of:
 | ------------- | ------------- |
 | PasswordCenterClientBundle.exe | Installer package |
 | CPSettings.xml | Configuration file for credential provider settings (optional) |
-| Visual C++ V14 Redistributable (x64) | Required runtime (included in installer) |
-| logo.bmp | Enhanced logo bitmap (included in installer) |
+| Visual C++ 2026 Redistributable (x64) | Required runtime (included in installer) |
+| logo.bmp | Logo shown on the Credential Provider screen (included in installer) |
 
 ## Default Configuration
 
