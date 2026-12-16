@@ -13,7 +13,7 @@ certificate.
 
 To secure a Directory Manager server, complete these tasks:
 
-1. Replace the self-signed web certificate with a CA-issued certificate.
+1. Replace the self-signed web certificate with a certificate issued by a certificate authority (CA).
 2. Enable TLS 1.2, and TLS 1.3 where the operating system supports it.
 3. Disable SSL 3.0, TLS 1.0, and TLS 1.1.
 4. Allow Authenticated Encryption with Associated Data (AEAD) cipher suites and disable weak cipher suites.
@@ -73,7 +73,7 @@ Replace it with a CA-issued certificate.
 
 To replace the self-signed certificate with a CA-issued certificate:
 
-1. Request a certificate from your certificate authority (CA) with these properties:
+1. Request a certificate from your CA with these properties:
    - An RSA key of at least 2048 bits, signed with SHA-256. Don't use SHA-1.
    - In the Subject Alternative Name (SAN), every host name used to reach the site: the names that users type, and the computer name. Browsers are redirected to the computer name to sign in, unless you set a host name for the site in the Configuration Tool.
 
