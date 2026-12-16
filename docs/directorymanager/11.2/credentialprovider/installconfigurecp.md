@@ -51,7 +51,7 @@ To upgrade the Credential Provider:
 2. Copy the backed-up `CPSettings.xml` into the same folder as the new `PasswordCenterClientBundle.exe`.
 3. Run the new bundle and restart the computer.
 
-To upgrade many computers, use the [PowerShell startup script](#1-deploy-with-the-powershell-startup-script) or the Intune supersedence in [Step 1B](#step-1b-enterprise-deployment-via-microsoft-intune).
+To upgrade many computers, use the [PowerShell startup script](#1-deploy-with-the-powershell-startup-script) or the Intune supersedence in [Step 1B](#step-1b-enterprise-deployment-via-microsoft-intune-entra-id).
 
 Your configuration settings in Group Policy are preserved and apply to the new version.
 
@@ -1116,7 +1116,7 @@ C:\Program Files\Imanami\Password Center Client (x64)\CPSettings.xml
 - Standalone deployments
 - Providing default values during installation
 
-**Precedence**: Settings in CPSettings.xml are used only if not defined in Group Policy. They override the same settings in the local registry.
+**Precedence**: The Credential Provider uses a setting from CPSettings.xml only when Group Policy doesn't define it. A setting in CPSettings.xml overrides the same setting in the local registry.
 
 **⚠️ Note**: This file is installed with the Credential Provider and contains default values. It's the easiest method for first-time configuration.
 
@@ -1134,7 +1134,7 @@ HKEY_LOCAL_MACHINE\SOFTWARE\Imanami\GroupID\Version 10.0\PasswordCenterClient\Se
 - Providing fallback values for settings that CPSettings.xml doesn't define
 - Managing standalone computers
 
-**Precedence**: Settings in this key are used only if they aren't defined in Group Policy or in CPSettings.xml. A setting in CPSettings.xml overrides the same setting here.
+**Precedence**: The Credential Provider uses a setting from this key only when neither Group Policy nor CPSettings.xml defines it.
 
 **How to Configure**:
 1. Open Registry Editor (regedit.exe) as Administrator
@@ -2190,7 +2190,7 @@ For the full procedure, see [Deploy with the PowerShell startup script](#1-deplo
 2. Create a Win32 app with the install, uninstall, and detection rules
 3. Assign it to device groups
 
-For the full procedure, see [Step 1B](#step-1b-enterprise-deployment-via-microsoft-intune).
+For the full procedure, see [Step 1B](#step-1b-enterprise-deployment-via-microsoft-intune-entra-id).
 
 
 **Method 3: Manual Installation** (Small deployments)
