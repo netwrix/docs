@@ -210,7 +210,7 @@ For complete configuration options, see [Configure Required Settings](#step-3-co
 
 ### Step 1A: Enterprise Deployment via Group Policy
 
-For organizations managing multiple computers in an Active Directory environment, deploying with a Group Policy PowerShell startup script provides centralized management and automated deployment.
+To deploy the Credential Provider to multiple computers in an Active Directory environment, use a Group Policy PowerShell startup script. You manage the deployment centrally, and each computer installs or updates the Credential Provider automatically at startup.
 
 **Prerequisites**:
 - Active Directory domain environment
