@@ -16,7 +16,7 @@ To secure a Directory Manager server, complete these tasks:
 1. Enable TLS 1.2, and TLS 1.3 where the operating system supports it.
 2. Disable SSL 3.0, TLS 1.0, and TLS 1.1.
 3. Replace the self-signed web certificate with a CA-issued certificate.
-4. Allow AEAD cipher suites and disable weak cipher suites.
+4. Allow Authenticated Encryption with Associated Data (AEAD) cipher suites and disable weak cipher suites.
 5. Choose how users reach the site over HTTPS.
 6. Verify the configuration.
 
@@ -109,7 +109,7 @@ application on the server.
 
 **Allow:**
 
-- Authenticated Encryption with Associated Data (AEAD) cipher suites, such as Advanced Encryption Standard Galois/Counter Mode (AES-GCM), or ChaCha20-Poly1305 where supported.
+- AEAD cipher suites, such as Advanced Encryption Standard Galois/Counter Mode (AES-GCM), or ChaCha20-Poly1305 where supported.
 
 **Make sure these are disabled:**
 
