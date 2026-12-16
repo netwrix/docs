@@ -108,7 +108,7 @@ If the rollback fails, the command exits with the code and message the upgrade j
 
 Afterwards:
 
-- `sudo nwxctl version` is the command that reports the release. `nwxctl status` and `nwxctl upgrade-status` exit with code `10` until you upgrade again, because they run in the pod.
+- `sudo nwxctl version` reports the release. `nwxctl status` and `nwxctl upgrade-status` exit with code `10` until you upgrade again, because they run in the pod.
 - Host commands such as `nwxctl preflight` still work, and so does `sudo nwxctl upgrade`, which runs on the host on such a release.
 - The host `nwxctl` stays at the newer release.
 
