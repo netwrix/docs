@@ -2772,7 +2772,7 @@ msiexec /x {835DB25B-61E4-484E-BD85-083F05712C14} /quiet /norestart
 
 **Method 3: Uninstall via Group Policy**
 
-For enterprise environments where the credential provider was deployed with the [PowerShell startup script](#1-deploy-with-the-powershell-startup-script):
+For enterprise environments where you deployed the credential provider with the [PowerShell startup script](#1-deploy-with-the-powershell-startup-script):
 
 :::warning
 The script installs version 3.1.1 on every startup when it doesn't find it. Remove the script from the GPO before you uninstall, or the script installs the Credential Provider again at the next restart.
@@ -2790,7 +2790,7 @@ The script installs version 3.1.1 on every startup when it doesn't find it. Remo
 
 3. **Uninstall the Credential Provider**:
    - Run the Method 2 command on each computer, for example through a one-time startup script or remote management tool
-   - Restart each computer **again** after the software is removed, to remove the links from the Windows logon screen
+   - Restart each computer **again** after you remove the software, to remove the links from the Windows logon screen
 
 **Force Immediate Removal on Specific Computers**:
 
