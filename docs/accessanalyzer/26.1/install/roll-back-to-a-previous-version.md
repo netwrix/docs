@@ -104,7 +104,7 @@ When every application is at the older release and healthy, it prints the follow
 Downgrade finished. Access Analyzer is now <release>. This release has no nwxctl pod; check it with: nwxctl version
 ```
 
-If the rollback fails, the command exits with the code and message the upgrade job recorded. If it is still running after 30 minutes, it exits with code `40`, and `--timeout` changes the 30 minutes. Without `--wait`, the command returns after it records the rollback and nothing follows it, so check the result with `sudo nwxctl version`.
+If the rollback fails, the command exits with the code and message the upgrade job recorded. If it's still running after 30 minutes, it exits with code `40` and names each application it still waits for, with Argo CD's message for it. `--timeout` changes the 30 minutes. Without `--wait`, the command returns after it records the rollback and nothing follows it, so check the result with `sudo nwxctl version`.
 
 Afterwards:
 
