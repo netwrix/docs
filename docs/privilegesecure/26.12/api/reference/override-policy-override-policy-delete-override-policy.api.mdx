@@ -1,0 +1,71 @@
+---
+id: override-policy-override-policy-delete-override-policy
+title: "Delete an override policy"
+description: "Deletes one credential override policy. Credentials in the policy are removed from it first, and the policy's password rotation and verification jobs for those credentials are reverted."
+sidebar_label: "Delete an override policy"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVdtu2zgQ/ZUBX7YFfMnFSVu/BZssNsVuEtQuiiI1FpQ4sthKokpSTlxB/94ZUnYSu5uir82DI5JzOTxzZtgKL5dOTG/F9Qqt1QrhxhQ6XYvFQCh0qdW116YSU3GOBXp0YCqE1KLCymtZgNn41cFvBH9uzxzoCny+OQJpESyW5KEgs6YE7SHT1vkByEo9svzDQS2duzNWgTVeMoJgQrl0ptO48dkkDjJjydG4x5hcn4msParRp+pTdYO21M6xm8WvjSbbKZypkgBaU+BIDISp0YbAl4puu0PHf5t1v4xkPN2kGLW0sqQDy5S2oqIFxdKKjjRzWEufi11i53Tvy3MwWWBgl08y3yAWU28bHAiX5lhKMW2FX9ecwHmrqyVZEhul9LTTNJS0Gwi8l2VdsE12JI+TSXoyVKf4ajjJXsvhm+RNOjxQh3iUHctJcpKKbsHZXG0qh44THB0c8L99wH1J76QDFbhQI+D9xKg1aKoApKai4paxViU6J5eBZ9r3VCcOK+u66Ks5/uw4dvu/l+vobyAmP8GTmqZQUBkPCW6ADYJIeiZoP5UNyYW0RzDZUj4nZxGSTvaTXpldW8iJDJ9T1Mtz8iNHh2ljtV8HMSRIqrRnDSlgertgpkkpuWGxRaBBP3wqxrLW49Xh+Km+xq1WneCodrVRWGMLss+9r910PG6pEXw3PT0hlnZV9tE0Fm6sXukClwgzhoYQY8XSUWEc9cK2F89uLoGZqo31wDG5eitptUyKqA5OF5nJZFOw7vp4Pdmj1JR7QP4mJ+DOAKqKVIr05lj86+cAcvkXD4TOWCQRw2Nat5phQkTfKLyORrQTP/7atMnbD/M9fG9n11fwAROYmy/I48I3tqKJlawDK04vqyGNjVQWRayyrjITcmsfOu0K/Z3V9/t3YRmepSnf919ZUTuUJDqmeQ/Du4vZPPDPLr8WbwTXm0FGXbiSuuBybSbxHd1rW2cK8WDgc2uaZR4FTKlHMKObBj8DS+Q22WHmBbH3MqjFIf1wQ8UkXAxj9bfY+jlKhVRpngmRfopI/kFNpON446PT0cGr0TG3W00CKWUYBv0AjdOWUu223C5x7cN0+e3fq17qHu/9uC4kvS/EXZgHbT9HbmnAamb5kH723qopvRDUUrGHb0XbJtLhe1t0HW9/bdDy3Fo8tHwYOEo7/qaplRFwfIb/F+964C/hpy/cD+/Sb8pqHeZO0fCKPr/gOj6q3YKsorwCtnjAHVH7Ry57r8yT2Xt+8c/F/ILM5dMRsjMyQoIfIiLigkVoiq7bAgwiZ4xd9x3T70OP
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete an override policy"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/OverridePolicy/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes one credential override policy. Credentials in the policy are removed from it first, and the policy's password rotation and verification jobs for those credentials are reverted.
+
+Permission required: Admin role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"The ID of the override policy.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The policy was deleted. The body is a confirmation message.","content":{"application/json":{"schema":{"type":"string"}}}},"400":{"description":"The policy could not be deleted, for example because it is not a credential override policy."},"404":{"description":"No override policy has this ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

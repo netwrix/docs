@@ -1,0 +1,71 @@
+---
+id: system-settings-system-settings-get-certificate-list
+title: "List server certificates"
+description: "Returns the unexpired certificates in the Personal store of the local computer certificate store of the server, with friendly name, subject and thumbprint. Use it to pick a certificate for a setting that needs a thumbprint, such as the WinRM or RDP file signing certificate."
+sidebar_label: "List server certificates"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVlFv2zYQ/isEnzbAk9Nu6wC/BWvXtVjTIE4RDGkw0NLZYkOTKnly4hr+7/uOkmMrzoZuwN7mBzui7o533333XTaazSLpybWerhPTUk2J2Xoc3Yx0RamMtmEbvJ7oC+I2+qS4JtV6um9spEqVFNnObWmYkrI+vz2nmII3TiUOkVSY51MXShyVYdm0TPHQcWiXKK4ojtSd5VrNoyVfubXyZkkjldrZJypZGV/Btl3Ommg9F+pDImVZcVCNLW+VGUSfh4iT1BUGN8PKE1UJh/sYEruslenqu7L+4p2C38XLczW3DlnZhRf3g8DFR//Ro9alTQkQqUifW8Fkok6rJaCIwVGhRzo0FI2A+KYCjI9w/qN7fnh8Tfzz/orfbGJEaExE+UBNOrXRggUidUCdtly/924NMytt+txSlIdh865qQm9iCwxj38cAp2H7MjTGuXDXN0EZBCfP8h5xCvWS5qZ1nATpuXEp17erW0/y0Uinsqal0ZON5nUjmc4CoDA+Z5UD9KbbkaZ7s2wcjCS57Y1ES03wiZL4Pz85kZ+niWiUAzxCm8MqJKMyeEba4mqaxvXpjz8l8d8c52diNBlAdCIdnIfMNmlAlCay7bLakfIs9+HBOjGItIC1b50zs4eiAEhH26+y3VPyK8xhb6rKSnXGnR8k2XeCLYutPqCU3spnpH94CtpLcP94MMvQukr5wGpGoI+pCi0REpVttLzOnJyRiR0Z8XgjjQRh6yCMX1DHYXmlx6ax49Wz8ZD244MEkx711O7Y3kYHv5q5SZPxeFOHxNvJix+R/mOS/x7aqM6jXWFgF4QRQ347PSlUrg3MAhV7/SB1ev5GtdCOJkRWElPYszLRCsa513Jdh1NP3D63oiduAUE7SuRXOGXFEglBg8DpJDxd/12C0pibPapTIWmXwyG2D5QQQHQ/a3nGshFOuj9+CXFpJN23V5dH+b2dvj9TVzRTl+GWfK8IEPPZulNgaN13EDDotetabf085Lt7Pp0R30V7f1yLaO1pWUq974w3C+TmWWA+yuHi1fQy4y8u/yxeod7vJBUqsDI2j8Ru+9yhroc+I8TegOsY2kWNX5vk6kJNUWn2CwoshaI8QuYboPdtZkvCxMuK6S+RZoRov+QkVI2ZELUUTergR0T4ZzaBx13Fz18UJz8V32vg2YAgS5PFqBdzUfqd6pbDYRjgttmL2/8b+d9u5H6EmO553DiDvYmeZJ3Z9Dp1jcVhpXvP8DXUKhwM1Aoz24nEtd5sZibRh+i2WznuVrFoWGWTMHC/Iv+yp//lon6y7FtaP/W/xMq4Voy1aNJOEbO0o9xM91xY5y0T2vCB19HWHSyE169EksxQzx7pV46+W8/+MCOAnC3yhALoXQl54nARZPRPGUzSTA==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List server certificates"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/SystemSettings/Certificates"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the unexpired certificates in the Personal store of the local computer certificate store of the server, with friendly name, subject and thumbprint. Use it to pick a certificate for a setting that needs a thumbprint, such as the WinRM or RDP file signing certificate.
+
+Permission required: Admin role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"serverAuthOnly","in":"query","description":"When true, returns only certificates that allow server authentication. Defaults to false.","required":false,"schema":{"type":"boolean","default":false},"example":true}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns a list of certificates.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"friendlyName":{"type":"string","nullable":true},"subject":{"type":"string","nullable":true},"thumbprint":{"type":"string","nullable":true}},"additionalProperties":false,"title":"Certificate"}}}}},"400":{"description":"The certificate store could not be read."}}}
+>
+  
+</StatusCodes>
+
+
+      

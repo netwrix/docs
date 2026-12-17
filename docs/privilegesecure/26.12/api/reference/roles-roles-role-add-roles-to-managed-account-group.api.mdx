@@ -1,0 +1,74 @@
+---
+id: roles-roles-role-add-roles-to-managed-account-group
+title: "Give roles to a group"
+description: "Gives a group one or more roles in a single call. It handles the built-in Administrator and Reviewer roles and custom roles together. Members of the group receive the roles through the group, and custom roles the group already holds are skipped and not counted. The Administrator role can be given only to a group that is backed by a directory group; otherwise that item counts as failed."
+sidebar_label: "Give roles to a group"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "post api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Give roles to a group"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/api/v1/RolesRole/AddRolesToManagedAccountGroup/{managedAccountGroupId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Gives a group one or more roles in a single call. It handles the built-in Administrator and Reviewer roles and custom roles together. Members of the group receive the roles through the group, and custom roles the group already holds are skipped and not counted. The Administrator role can be given only to a group that is backed by a directory group; otherwise that item counts as failed.
+
+Permission required: Administrator role.
+
+Caution: Adding the Administrator role gives the user or group full administrative access to the console.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"managedAccountGroupId","in":"path","description":"The ID of the group (managed account group) on the Users & Groups page.","required":true,"schema":{"type":"string","format":"uuid"},"example":"c6d7e8f9-0a1b-4c2d-8e3f-4a5b6c7d8e9f"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"description":"A JSON array of the roles to add. Send each role with its id and name.\n\n- `id` (string (GUID)): The ID of the role. Required for a custom role, which is matched by ID. Not used for the built-in Administrator and Reviewer roles.\n- `name` (string): The name of the role. Required for the built-in roles, which are matched by this exact name: Administrator or Reviewer. The console sends it for every role.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"description":{"type":"string","nullable":true},"roleTarget":{"enum":[0,1,2],"type":"integer","format":"int32","x-enum-varnames":["AccessPolicies","Credentials","Auditors"],"description":"Integer values: 0 = AccessPolicies, 1 = Credentials, 2 = Auditors.","title":"RoleTarget"},"isDeleted":{"type":"boolean"},"builtInRole":{"type":"boolean"},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"},"allActivities":{"type":"boolean"},"allCredentials":{"type":"boolean"},"allPolicies":{"type":"boolean"},"allResources":{"type":"boolean"},"allUsers":{"type":"boolean"}},"additionalProperties":false,"title":"RolesRole"}}}},"required":true}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns an object with item1, the number of roles added, and item2, the number that failed.","content":{"application/json":{"schema":{"type":"object","additionalProperties":false,"description":"How many role assignments succeeded (item1) and how many failed (item2).","properties":{"item1":{"type":"integer","format":"int32","description":"Number of role assignments that succeeded."},"item2":{"type":"integer","format":"int32","description":"Number of role assignments that failed."}},"title":"RoleAssignmentCounts"}}}},"400":{"description":"The roles could not be added."},"403":{"description":"The signed-in user does not have the required role, or the account has read-only administrator access."},"404":{"description":"The group does not exist."}}}
+>
+  
+</StatusCodes>
+
+
+      

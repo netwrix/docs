@@ -1,0 +1,75 @@
+---
+id: access-certification-denial-access-certification-denial-get-denials-for-user
+title: "List access certification denials for a user"
+description: "Returns the access certification decisions recorded for one managed user account."
+sidebar_label: "List access certification denials for a user"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV21v2zYQ/isEP7WA/BI7aVcB+xA0bZdiS4PYWTGkxkqLZ5uNRGok5cQz9N93R8qxHTuZl8/Lh4SSeG/P3T13WXIvpo6nN/w0y8A59h6sVxOVCa+MZmeglcj5KOESXGZVSW95yq/AV1Y75mfARBTMtgQlZMrhwTELmbESJJsYy4wGVggtpvhcObAkbCrt29/0N30JtlCOpFDor0pZkCk71Qvm1FSDbCkdZMLd30VegQs6v9+M2s4LX7nvKeuyn9mF8QPwCTvC8xUqAudBJqyHj6dlac2cnvr4RNGBDPrei4r8TtkQI7LgSnQdWK6cd/8WIPlAOGhRYFSrgHjCTQk2XD6XCNkz+P4Zv219ar58Ah9P7qOx1xg96i2FRVMeLOVtycku6ido0FDCFSWoFH7GH2eNYjs/Y2YS/N2bB5RZYc9TbytIuMtmUAieLrlflGTJeav0FG9i5IXwZLtSktcJh3tRlDndmfREf3ycnbTkG3jbOp78JFrvxu+yVlceQW/SF8fjk4zXI7IWsXZkoNft0p/9tSY0E9aKBfkvIybtkK74VjkGRekX7G4GOgQYApsJxzSWHUWWGe1BezIhyjJvkO78cGRnuRtoUEyIeijcxnsz/gGZp0xYyrFX0XvE4BCQYjldGrS/OD9MpEnVdUzxHoltxH5rMtsklXJuoUSkMXi8vwbnbmYINxn6oKnzffZR1FQ2g0PcTbiu8lyMqQyogELEXs2VPzTaDIuPPBX5C+2h9AKvDoW7PdBk5A+6CroqsK26yVHSS/pYoI2swtKZhvbbxvo8vmfzQEgvI6BNj9BOv4cv7lvkSWsuLPV3YOioFr896MTzSiEeozYia6986MI9vEKgXJm7QQwYQ9dGHpTXmBiBVs/w11AVcO2zZ8Uk3mt5vBhK2Ej04YXCGwm9CGy3K7hTBKuaPVhgXXYHi6wK+0ABkpBSURpEfrnBHRPkMng2bc0grukn4cf7eJKosOFFhn2fS+Q9z8Y0ztAfmFOhkbCDrLLodBgeYxAW7GmF0yK9GREh42SZGRpY01BrYZCkvCNK1ZkfdZ50rUPk1FnGKVRzMmPnqxFV2Rx1zLwvXdrpLGfG+Tp9c4JRPG6nPzBn7NIiqjm2FRuQr8Cirsj2SOLO5Mj6WgYiO708JzJjpbGekU5qJ2wbRcCHliZzEa6JqHIqrkZfM67amSl2HPkFhcJIZzjeMWuWhjdOnsVzDlJ+RmuEBzRQog+bOD/UCQHCmwFLz/ESvomHj6te+Px1uOPf58GXC/YVxmxoboEWJhqSSOLjRUCFViZamDKR5zHtSk9MsN0U2QX4O6vud2OhfaZZVuIgKbArCOYdH64+DIYBfxL5b/ra7MtqO8LJPhcq9AlTcXLfYVwPeUYV6wt+Zk01neFfnFtous0GGGmQMwwrlgn2CJlXiN7rUC04/iRTfmWEkmGs+jtuYjMQkvYg9IZF+FEjyodqwjqOEffetLtv233ipBILBOcyQdpsYL/itvjUshjbkqAQYfQ+xnK5Xk7+X64PWa6bFvJw7ztlLnDpxZwEnlk2nHWDS56i7B3RmHySUhPerNVps0FjA0fGuOHL5Vg4uLZ5XdNrjNYSbY7WBBPoTSpHZ/lA5E+m9tVVg/1rdtgyvjfM1XqqF4HqMFn4hMdbWKz/EahHeDNWdXAyfiQcSr8htrMIb82ATx+IecQ2bT2iqaB9r0sIX7gRGrGuHzwMjUUO1vU/4a4DoQ==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List access certification denials for a user"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/AccessCertificationDenial/User/{userId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the access certification decisions recorded for one managed user account.
+
+Permission required: Any signed-in user.
+
+Values for `[].status`: 0 = NotSet, 1 = Requested, 2 = Approved, 3 = Denied.
+
+Caution: The response lists access certification decisions for the named account.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"userId","in":"path","description":"The ID of the managed user account.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns an array of denials. The array is empty when the user has none.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"accessPolicyId":{"type":"string","format":"uuid"},"managedUserId":{"type":"string","description":"Managed account ID representing the user who is denied access","format":"uuid"},"resourceId":{"type":"string","format":"uuid","nullable":true},"activityId":{"type":"string","format":"uuid"},"credentialId":{"type":"string","format":"uuid","nullable":true},"denyingTaskId":{"type":"string","format":"uuid"},"status":{"enum":[0,1,2,3],"type":"integer","description":"Integer values: 0 = NotSet, 1 = Requested, 2 = Approved, 3 = Denied.","format":"int32","x-enum-varnames":["NotSet","Requested","Approved","Denied"],"title":"AccessCertificationTaskRowStatus"},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"},"denyingTaskName":{"type":"string","nullable":true},"resourceName":{"type":"string","nullable":true},"credentialName":{"type":"string","nullable":true},"activityName":{"type":"string","nullable":true}},"additionalProperties":false,"title":"AccessCertificationDenial"}}}}},"400":{"description":"The denials could not be retrieved."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,71 @@
+---
+id: managed-resource-managed-resource-get-operating-systems
+title: "List operating systems across resources"
+description: "Returns each distinct operating system value found on your resources, sorted. Resources with no operating system add the labels Website, Secret Vault or Unknown. Use the values to fill an operating system filter."
+sidebar_label: "List operating systems across resources"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVU1v20YQ/SuDPbWASimKmwK6+ZDmA21sWHaMwDGKFTkStyZ3md2lZJXQf8+bpSQ7YlCg6DUXiVxyZt6892bYqahXQc3u1J/a6hUXdMXBtT5ndT9SBYfcmyYaZ9VMXXFsvQ3EOi+pMCEam0dyDXuNyxWFbYhc01pXLdPStbYgZ2mLbOT3ScOIgvORi+xYJ9DGxJKsG2bSRUGxZKr0gqtAt7wIJvKI5px7jvRRtxXqe7qxD9ZtbEY3gVNAghAoOlqaqiJth7nxILLPPtvP9pJ9bUJAk8D5pTWeixmdF7Wx6BFRqBDMyoIbY3uwNQqbpc7lkW5R0UaTa6FpJHhQTzdNtT8inecgI2ZqpPYwnH1XgNBTyv/aHxzv33C8OACfJ9wBSUBm42xgyNap6WQif99XSoB4r7fkloRWkCUIitzZCMgS9wzn+O8gwZ0Kecm1lqu4bRjpUg7EmQTg6bxPqXa7keJHXTcVi5FujS3cJkAlv2ZP08l0itibBShoaXqWTc7U/U5iziYvh9CvIV/P9i9guw3IUDhoaV2kUq97fQ8ykXcVZwlA4Lz1Jm6BoFML1p79OZTB7f0OTm601zVDcfE67nFdOtFgxVHJY3lVjXVjxusX4xMdxt8RIaTuQirX+grBZYxNmI3HXelC3M1e/QplTkfokwzDpTdrU/GKxcitR78pV0bSO7QJaArS9d4/v3wnLFCDsSHJKQKutTd6UfUOkHI9j0sZCNGlz7fXJMtdPQDyFkFkQUnya1HAU0Fcsv03gCBauDxQPRef9BieE360hxAiTKXXcN+/hJP+4nfnay1w399eD/C9n198kIGna/fAMpdiaAi+2CZWxCHij1xXVa+/sUuXapsoNlQfOG68eRz2skTD53ku/fYy1xgFoXmA4er1/DrxLyH/LV9GF4dJxxSutalELtkfgn6Dvo46I8XTC7H0rl2V+DdBSmc0R6cpzhGsSppOmPkJ7P2c3BIYPyYeiogYzpt/+h1Usi4wShpoqKcfGRGf3AQf9x1PX2WT37KXCnw2MEit0z4Qm+DhH9iGgz2KfLl36P244U9p7J7WzY8vyP//guxnK/JjHDeVNlbESguo22+xOyx1I7K+wM/JJsPJYJdhovsVcqe6bqED3/hqt5PjLy37bb8vDxsn7VMEJDul5ffAeEXJBDQxrSYQJ9+M0w/L7vnWffNaRl5/uy9O9kPKfvgC2e2z3ICZ3kgTAKijPYjkaBTCmvoKGnAfaw==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List operating systems across resources"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ManagedResource/OperatingSystems"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns each distinct operating system value found on your resources, sorted. Resources with no operating system add the labels Website, Secret Vault or Unknown. Use the values to fill an operating system filter.
+
+Permission required: Administrator signed in with multifactor authentication, or an application account.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns an array of strings.","content":{"application/json":{"schema":{"type":"array","items":{"type":"string"}},"example":["Windows Server 2022","Ubuntu 24.04"]}}},"403":{"description":"The signed-in user does not have the required role."}}}
+>
+  
+</StatusCodes>
+
+
+      

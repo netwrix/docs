@@ -1,0 +1,73 @@
+---
+id: activity-session-activity-session-get-rdp-file
+title: "Get the RDP connection file for a session"
+description: "Returns the text of a Remote Desktop (.rdp) file that connects the session's owner through the Netwrix Privilege Secure proxy. It works for sessions on Windows and Active Directory resources, and for interactive application launches that use a remote desktop host. The file uses the screen size and display settings from the system settings and is signed when a signing certificate is configured."
+sidebar_label: "Get the RDP connection file for a session"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVttOIzkQ/RWrXxakkHCf3byhncsy0g4IWKEVg1ZOdyXtpWP32O5AJsq/76lyN4EEkOZh32YemLRdLp+6nFNeZFFPQja8yU7yaGYmztUlhWCczW57WUEh96aO/DnMLig23gYVS1KRHqJyY6XVBU1dJPWewl10tdrq+6LeVmNTwajUUeXOWspjOhaS71+CcveWPNa8ayal7H2heO/Ngzr3wFHRhIAkbzyp2ruHeV+dRnXv/F1QY+c7R/Bj1bWxhbsPSttCSRRAYzzudH6uPAXX+JxCT/b5rLGRvE6Guq4rk2uOUFW6sXlJIeFuAnZxXKIr2uhKF2JfXQGtBAibNq7cE1kVzHeSawoT6krPATNGYyfA7N00Wc5DpOlqg61NwMmJpULdl/Ci5Qu7KicfzZjxERshlWMzQUqK/lf71Z6TnxpJA2B+axByMVRntprLRcDm4c9xpp8lX87+rhuOebiKJdcW4VUFrneWdqKZUlc7viG6O0CTzFSEasIzzXBDqYMyj1WG2dOreio4WNgC/mEEU8RGyFWUuF0Nl1hHgad1rOb9rJdhzUs5Tgu03HpT/tMtdN+fKF4U9UcEgLO19npKKC439CKz+ICPFgv89TLDfVzrWGbrzc15aKz51gBpQZbTjujQ4RyO7mB0KcTxLuXZMPqGellA60x1NlxkcV7LvdGjhrBEz011xErTmCJb9jJ60NO6Yhu9N9rPD4rDHToaH+8c6nejnV/z34qdXdob7+uD0WF+hBO3fFuo0e4U+IL93V3+bzMAVCECe+hwX7w/T8VF5pmxjLu1YQdPmn/wb2Avi1fDWOJfLzvc3Xv55jYxyvk2YblrbOSmrVx+R0Wv2+G0UZAd62LX9wYpFfcHrwSmqwrlKBylY+jpZy2dDh++iQ2i04lBd7tjsoGokUuUmjs0de08UojcMdOZdiXld8o3oNGIYElytQhYKE2d9qXVdQeUefcaWGGarmAOjSIWISCXCI5equsXt9F+ih5MYA6ayNIJiKuWTeoE7s+e5qvloNjmOiSRGmtThedFsRAnXXD7eBF7FqGEDvACyzFgCLlGpD35kwZUGt7ccouCeaVj0k4oChl5Kxvo2gxme4M14g7A2sHikZrLjN0z5kTdxlc4W8ZYh+FgsGDZXQ6POT/rvP0bBd0cGclXygUaPrgqhczBnpyfirhzmRX7ZFbMtDd6VCV+8XWpEGPdVFE0RPy1xO3nbroB5A8cUiw53Om6KNBrwsP5WwCZVrerzF4y+RKGp/l95CInJGulhr+TEVbSj4+d0Hy+vtrA9/ny7Iu6ppG6EiVP9QX1RmlcMBF3jJUGTuU2duzkbhNFq16dzzxTT/Kc4/1TWz0BNlAfad7AcPHh8kryz0d+zF9fnXWTAVNkhtblcqFjBf094nqsM1ysDFYvDLQ+ru6rS0Qq55ya8CBSa5nZQva2pVsC8XCO3SVcDOfN9/RaKEEUUExmWkp/mpHSTejjFPH+cX/3Xf+A2V2jQaZaRLadTBhejzL9ZNSKYnMSdEf49UQuVir+81X281X2/7/KWv3h/hoghXhGoaFFpBet0N/gNWG49ffwZ03ssQK5x9/h6i0G1Usye5MtFiOMpL98tVzyMkaR5xlzu1JlmQmoHv/GhBljetIblNi6aBO/rX74WfdipO2itnMZFVXDX/h5R/NnD8zlLYyTMAjktM9aVscnJzfeXc/G56cPLN76ufKvKb14fxEVkikWomXL5SNI6RQGuFz+B7516bw=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get the RDP connection file for a session"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ActivitySession/Rdp/{sessionId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the text of a Remote Desktop (.rdp) file that connects the session's owner through the Netwrix Privilege Secure proxy. It works for sessions on Windows and Active Directory resources, and for interactive application launches that use a remote desktop host. The file uses the screen size and display settings from the system settings and is signed when a signing certificate is configured.
+
+Permission required: Only the user who owns the session.
+
+Caution: The file can hold a one-time connection token that lets whoever has it connect to the session, so handle it as a secret and open it promptly.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"sessionId","in":"path","description":"The unique identifier of the activity session.","required":true,"schema":{"type":"string","format":"uuid"},"example":"a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The contents of the RDP file as text.","content":{"application/json":{"schema":{"type":"string"}}}},"401":{"description":"The session or the account is locked, or the request is not signed in."},"403":{"description":"The caller does not own the session."},"404":{"description":"The session's resource is not on a platform that supports RDP. This check runs before the ownership check, so a caller who does not own the session can also receive 404."},"500":{"description":"No activity session exists with this identifier. The server does not handle this case and fails the request instead of returning 404."}}}
+>
+  
+</StatusCodes>
+
+
+      

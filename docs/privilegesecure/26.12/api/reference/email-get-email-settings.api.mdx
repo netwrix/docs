@@ -1,0 +1,71 @@
+---
+id: email-get-email-settings
+title: "Get email settings by ID"
+description: "Returns the email settings record with the given ID."
+sidebar_label: "Get email settings by ID"
+hide_title: true
+hide_table_of_contents: true
+api: eJy9Vutv2zYQ/1cIfkqA+BHn1RrFsADJOhdYGsQuii01Bko8WWwlUSMpJ56h/313pOT4lcDbhxmGLZH3vt89ltyJmeXDR36bC5Xx6QmXYGOjSqd0wYf8AVxlCstcCgyIhFlwThUzywzE2kj2pFzqr2dqDgUb3XS/Fd+KezC5shaFIN1flTIgh+xa5grfdQbsSBvPdF2W/uC4y0+4LsEIUjySqNpb9OdHcP5h3KhFslIYkYMDQ4YveYEvSK4kXimyuRQu5duOTFDZ6Ibp5HVXyITWWD50poITbuMUaflwyd2iJDXWGWRBykSbXDg8qSpUXZ9weBZ5mRFNMhBn0Xl80ZGXcNU5T96Jzvvofdzpy1MYJGfiPLqIeT0lbbbUhQVLCgb9Pv3tmh1puWDqjRyQ4bEuHBSOJIiyzFTsA9n7bknMctcPHX2H2FE0DYXdqWAEunKIryHmu4RFlWUioiBQ+OqtJBxAb6GQd9qppHFgjSnSiBNRkPrKwiSzr95dVwiAvZc2d+Wv2rrDbEHie23WiRUGeQZmPSR4dDbYx54YnV9LiTm2B6mLEXaYQSWy0QFJ2COg0BIOYQ26hAN5gz8TlcMXF7/JJpGu45CQeHMtMT3/iRm5hZSKEiuy+zXgJSKzWG1OOV9AmxW/XlsBobzffDp7ftoPb2HKP7T10qGDn3Z6w4e1V7rdBWFoBi3sVm8BaE2nWEHLP3Ybk7uxzvk6li7eXW1hg+wrJJif11jIjE1AHOxzg4JD6fdBAXvR4LLTP8XvpN8f+u8f/JXU7yeua8r2+Ws9jfosWMcSTDTILlvvc6JgYAwOiBzDI2bQ5V7S2X5JVs0KkB0cLJgQw6QGywrtWCrm4Ftm29L9nGlkne/KutM7oy0V1HTRIhxqHrwW4soot/BzJwJhwAQIPE6pneNQSjWFfga+s9IcGvKeKFVvftrzoO61OnpLJWuPNTNvJ1llMqRPnSvtsNdbpoimenh54dO0aezvujLs3qg5Rm8GbEx2YSi8rBBMnAeWBq0oZBi09yMKECsRhIxk0tCYC6OohfgGlTZ9UUIiqszjOMjbRPKmIYR4RlXFMF8iIJqG7OItAwkc05dojmk2BRvWY7pqKRQQ3oxi3889EZ6Eh1/aRvPp62THvk/jz3fsK0Rson8A7SK0ziAWooWPCoGHoBOLLAspVkWive6mFd2BezLqedcX7G/sOo7J399EgTDNsVYpzDs2PNyOJz7+xPLv5HXZ53YnwrqYI4AoXQwtJuuf0K9VnlHEC4FLja5maUAvqu6yMXrq+TRDdDLBtiJzhNE79mihZsSUa5VQMrRRf3sjWAoCOxXDwhAshB8lIr9HE+I4eDy47PavumdUayUCJBd+jjfdGDe67TUGszG62Y7b8mWn+X/X0AZ2Dp5dr8yECmsF1eayqelH3LEUeXyKP2FzJjivNtQhDikEeKioR75cRsLCF5PVNR1j5zPUQqYvBejLXypLz3I1Dl8Nx9FD48wxO3Cv3etTcyiKhe8FWUVv+PgDFmGhrqdIFVLuLQwXhNLSrbHsLJwbzfDjLZWl2NrJNmvYS99rDsbOU3iU1vXKOo86MrCu/wFvekje
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get email settings by ID"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/Email/settings/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the email settings record with the given ID.
+
+Permission required: Admin role (or the App role).
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"The ID of the email settings record.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The body is the email settings record.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"description":{"type":"string","nullable":true},"sendNotification":{"type":"boolean"},"useTls":{"type":"boolean"},"useAuth":{"type":"boolean"},"smtpHost":{"type":"string","nullable":true},"smtpPort":{"type":"integer","format":"int32","nullable":true},"fromAddress":{"type":"string","nullable":true},"credentialId":{"type":"string","format":"uuid","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"EmailSettings"},"example":{"id":"00000000-0000-0000-0000-000000000000","name":"<settings-name>","description":"<description>","sendNotification":true,"useTls":true,"useAuth":true,"smtpHost":"smtp.example.com","smtpPort":587,"fromAddress":"<sender@example.com>","credentialId":"00000000-0000-0000-0000-000000000000","nodeId":"00000000-0000-0000-0000-000000000000","createdDateTimeUtc":"2026-01-01T00:00:00Z","modifiedDateTimeUtc":"2026-01-01T00:00:00Z"}}}},"400":{"description":"The request failed. The body is an error message."},"403":{"description":"The signed-in user does not have the required role."},"404":{"description":"No settings record has this ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

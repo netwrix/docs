@@ -1,0 +1,71 @@
+---
+id: siem-template-siem-template-list-names
+title: "List SIEM template names and IDs"
+description: "Returns the ID and name of every SIEM template. Use it to populate a template picker."
+sidebar_label: "List SIEM template names and IDs"
+hide_title: true
+hide_table_of_contents: true
+api: eJzNVN+P0zgQ/ldGfjqkXrqAjpP6VonlruiAFS1CaFkhN5k2ZhPb2E53S9T/nW+cdrfbRUi8XR/S2Jkf33zzzfQq6XVUk0s1n52/oQW3vtGJ1dVIVRzLYHwyzqqJes+pCzZSqplmL0nbiqxumdyKeMNhS9k/7f0L+hCZTKLkyDvfyR3pu8/kTXnNofhsP9sLDq2JEVko8LfOBK4mNK1aY01MQScXKLiGCzVSzjMuYDmrgOgB4C9zw+3d4T+4vgW6CKfA0Tsb8T7p1bOzM/l7WNrUkg5Bb6UWt/zKZYojYl3WdGNSjVLJVLlgnUsWJKWziW2SWNr7xpQZ1vhrlIC9imXNrZa3tPWMFDk+/AwYiEf3Qzp88EGKS2aAaaojG7Bg7Bo2KxdajZyq62CwGylB8zND2zWNXja4S6HjHSx1VRlBqJuLo0Qr3UQeqWSS2CphbGorkLvLv5GKXHbBpC300asl68Bh2qUax6sdFOJ1gEviIALCGe+1k9asOdekxVSNtTfjzdPxcYfGh+5EDpvBv1ddaGBep+TjZDzuaxfTbvLiL7TsVIyfXBfoIpiNaXjNNBeYTEOsghaQKBoUoZrcNpHs9GJGHSTpXUgkMaWLGx2M8JQ5l3SDNla6a4TmfTy+1QDNRenaR0D+hdN+DgKBZIgtioy2vwIo9F7dkzsXsQwYjim+a6sQIkxlM5wHI9wML68Oqnj9cfEI3+v5u7f0kZe0cNcsAyZDzBUtt5mVaNb2T2Op1E0jsCBQu3I590ETnG6CuX1cC8RI07KUet9oq9fAZpPQ/AjD+/P5IvMvLr8Xr6B3h5GPpDfaZFkTEAv6G9R112eEuDdIdXDdusa/iZK6oDkqzX6OIE5M8gkzf4C9J1ktkfHA5tonkWa4YL5nEFSzrhidBhoa6EdE+Gc1QcdDxc9eFGd/F89lRD0E0uq8FIZpVbKbHi7LLKCYk89exlP++vtl879YwntVJr5NY8QxVsrMo9vvJ/4SO9EIIU/xOJ56HIe5h/qHcbtUfb/UkT+EZreT628dyhi2yWE687aBQ6Y+L4pr3srahlp8ymPcdHnJnm7i3fFO+udcxkM/nK2TWcrRDyvbbo9iA2a2yGoB1NEeRO4+EmGkfwARZIOd
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List SIEM template names and IDs"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/SiemTemplate/Names"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the ID and name of every SIEM template. Use it to populate a template picker.
+
+Permission required: Administrator role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array of objects, each with an id and a name.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true}},"additionalProperties":false,"title":"NameAndId"}}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

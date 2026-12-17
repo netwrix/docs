@@ -1,0 +1,77 @@
+---
+id: access-control-policy-access-control-policy-get
+title: "Get an access policy by id"
+description: "Returns one access policy with its settings and the ids of the resources, resource groups, credentials and activities it contains. The managedAccountIds and managedAccountGroupIds lists in the response are always empty; list the policy's accounts and account groups with their own list routes. The policy is returned whether or not it is deleted or disabled."
+sidebar_label: "Get an access policy by id"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get an access policy by id"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/AccessControlPolicy/{accessControlPolicyId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns one access policy with its settings and the ids of the resources, resource groups, credentials and activities it contains. The managedAccountIds and managedAccountGroupIds lists in the response are always empty; list the policy's accounts and account groups with their own list routes. The policy is returned whether or not it is deleted or disabled.
+
+Permission required: Administrator, application, or a custom role with the Access Policies permission on this policy. Multi-factor sign-in is required.
+
+Values for `policyType`: 0 = Resource, 1 = Credential.
+
+Values for `approvalTypeRequired`: 0 = Deny, 1 = Allow, 2 = Workflow, 3 = External.
+
+Caution: In the response, approvalTypeRequired is always 0, notesRequired and ticketRequired are always false, and activityConfiguration and activityConfigurationMaxSessionLength are null, whatever the policy's connection profile. Read the connection profile with its own route.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"accessControlPolicyId","in":"path","description":"The id of the access policy to return.","required":true,"schema":{"type":"string","format":"uuid"},"example":"7c9e6679-7425-40de-944b-e07fc1f90ae7"},{"name":"ignoreStatus","in":"query","description":"When true, the response also leaves out the resource, resource group and credential ids. The policy is returned whatever its deleted or disabled state, with or without this option. The default is false.","required":false,"schema":{"type":"boolean","default":false},"example":false}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The access policy.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","description":"Unique ID of this item.","format":"uuid"},"name":{"type":"string","description":"Name of this policy.","nullable":true},"description":{"type":"string","description":"Human readable description of this policy.","nullable":true},"priority":{"type":"integer","description":"Priority of this policy relative to other matching policies. Note: 0 is the lowest priority.","format":"int32"},"notesRequired":{"type":"boolean","description":"Access policy requires users provide notes when requesting a session."},"ticketRequired":{"type":"boolean","description":"Access policy requires users provide a service ticket number when requesting a session."},"approvalTypeRequired":{"enum":[0,1,2,3],"type":"integer","format":"int32","x-enum-varnames":["Deny","Allow","Workflow","External"],"description":"Integer values: 0 = Deny, 1 = Allow, 2 = Workflow, 3 = External.","title":"ApprovalType"},"policyType":{"enum":[0,1],"type":"integer","format":"int32","x-enum-varnames":["Resource","Credential"],"description":"Integer values: 0 = Resource, 1 = Credential.","title":"PolicyType"},"managedAccountIds":{"type":"array","items":{"type":"string","format":"uuid"},"nullable":true},"managedAccountGroupIds":{"type":"array","items":{"type":"string","format":"uuid"},"nullable":true},"managedResourceIds":{"type":"array","items":{"type":"string","format":"uuid"},"nullable":true},"managedResourceGroupIds":{"type":"array","items":{"type":"string","format":"uuid"},"nullable":true},"credentialIds":{"type":"array","items":{"type":"string","format":"uuid"},"nullable":true},"activityIds":{"type":"array","items":{"type":"string","format":"uuid"},"nullable":true},"activities":{"type":"array","items":{"type":"object","title":"Activity","description":"Object of type Activity. The properties are omitted here to keep the page readable."},"nullable":true},"activityConfiguration":{"type":"string","nullable":true},"activityConfigurationMaxSessionLength":{"type":"integer","format":"int32","nullable":true},"activityConfigurationId":{"type":"string","format":"uuid","nullable":true},"activityGroups":{"type":"array","items":{"type":"object","title":"ActivityGroup","description":"Object of type ActivityGroup. The properties are omitted here to keep the page readable."},"nullable":true},"activityGroupIds":{"type":"array","items":{"type":"string","format":"uuid"},"nullable":true}},"additionalProperties":false,"title":"SimpleAccessControlPolicy"}}}},"400":{"description":"The policy could not be retrieved, for example because no policy has this id."},"401":{"description":"Returned to a custom-role user who is not allowed to work with this policy."},"403":{"description":"The caller is not allowed to view this policy."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,73 @@
+---
+id: protection-policy-protection-policy-delete
+title: "Delete a protection policy"
+description: "Permanently deletes a protection policy and stops scheduled protection for its resources that no other policy covers. The call does not return a body. To mark a policy deleted without removing it, use the status route instead."
+sidebar_label: "Delete a protection policy"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVk1v2zgQ/SsETy3g+CNJ08Y9BdsstsVuGjRZFEVqLGhxZBGRSJWknLiG/vu+oeQ4tY0Cve1hL7ZEz+ebN49ey6gWQU7v5LV3kbJonBXXrjTZSs4GUlPIvKn5VE7lNflKWbKxXAlNJUUKQol661gnR6GsFiG6OoiQFaSbkvRzq9x5YWIQnoJrfIYgsVBRWCdcLMhvomRuST4MxW1BIlNlKbSDqXURjrHxFqnnTq9g4ESl/D2X0nl2tWnxYGLhGrav3NLYBbIORBMI+QgFqtigCBiQMDZEUnr41X613KUJgSv19K0xnvRUXOjKWBOiV9H5kDpUdY1sKrWkssw1NoYU4DfV8OE0VZ5qYRMTRL3BL/lHdY9+KM8BizBVRdqoSOXqLcpEw5Y7nZNorHaWS0aliyKVfnH9figH0iFeSv9e83B25/fP9qQ/eJdwgWetvKrw6Hnya2nxggj1jj3CDqThwdcqFnKXDdxdY823BvBpNGVyg+G5PJW4RwoueAOnnEbf0EAyOyolp2sZVzVXAHwxJliCIpWKOGkao2U7kPSoqrpkG/2GzvOxmhzNj7OTo1N9Skfn+St1dDZ/nb3R5zTOJ0q2M84WamcDBU5wPD7mr/0Oeso8qLChzVBcucQsHllHNRxyEafjyeEg3BiFyA48tWAWcAGpBgJUT2TDyZGxokAaeqwZhD7iyeGITHig2QdUYNhzAnLYA/RLIV+Nx/sh0dH+mtIj4oW0JSgSqbZjRCSECpQ13sRVIsmclCd/0YAJ07sZAwwGFY6pp7e84l/lSNVmtJyMdgk4Wu9TrJWcxy83XGx8iQhFjHWYjkbrwoXYTs+4qV3+fYF4iGtvlqakBYkbLhZIp1i9amD8rqRu27q9SetfOx8Fx2RSLpU3al52NOF0HXq5akomYB+v598wc9VeIX/ASfAOpbFoDeIF3oPVzwoEwIzhBuIbXoWuhudAP20GAyL7jeH3zggn3cPvm3358Pl2r74PNx+vxGeaQyjvyT5RWsxXP3CTKdfN3djcpdwmppW7ovjgzeN+L6zkF1nG/f6lrFqgNogbYN6r4dPlzW3Cn11+Ld5QfNwIHYR3qUzJ48J2peof0NfTnBFia7BVTFCbJVPcoNPk58SCsFViB5kXQO9ld3sRPiDDfRIehvPme7dtBW4K7Kbiy6+DHxHhn9gEHncdH58Nx6+HJ7ySNQgC4WdIe6ntlPjQ5bmL3FqiuwgY/r9//2v3b7+akR7jqC4VbkrMOunXulfCOwklZFZM8LGrhjiaHrhyIQqdCt3J9XquAv3ty7blY9wxnrV4thWtJJnaBH6GEueqDPQTAr341AP6Uvz67X2w3f5Q2VWS0rLhNzze0+rwP4p21j67Od5d/nl5ewl79aPc7chbavNgKkCULNICt+1T5rSQnKxt/wUgnNcw
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete a protection policy"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/ProtectionPolicy/{protectionPolicyId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Permanently deletes a protection policy and stops scheduled protection for its resources that no other policy covers. The call does not return a body. To mark a policy deleted without removing it, use the status route instead.
+
+Permission required: Administrators and application accounts.
+
+Caution: The deletion is permanent and takes effect immediately; it cannot be undone through the API.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"protectionPolicyId","in":"path","description":"The unique identifier of the protection policy.","required":true,"schema":{"type":"string","format":"uuid"},"example":"d8e9f0a1-b2c3-4d4e-9f5a-6b7c8d9e0f1a"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"202":{"description":"The policy was deleted. No body is returned."},"401":{"description":"The request is not signed in, or the sign-in has expired."},"403":{"description":"The caller is not an administrator or application account."},"500":{"description":"No protection policy exists with this identifier."}}}
+>
+  
+</StatusCodes>
+
+
+      

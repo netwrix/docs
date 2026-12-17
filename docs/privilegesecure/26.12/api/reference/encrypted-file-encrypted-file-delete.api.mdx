@@ -1,0 +1,74 @@
+---
+id: encrypted-file-encrypted-file-delete
+title: "Delete encrypted files"
+description: "Deletes the encrypted files whose IDs are listed in the request body and removes them from any access policy that uses them. Every ID is checked first, so if any ID is not found, nothing is deleted. Each deletion is recorded as an event. The server reads the list from the request body of this DELETE request, so the body is required. Some HTTP clients and API tools drop the body of a DELETE request; check that yours sends it."
+sidebar_label: "Delete encrypted files"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVl1v2zYU/SsEn2LAH82Xs3lPXuOuKdY2aFwUQxqstERZXCRSJSk7nuH/vnNJyXbsYNje6wdDou69vPfccw+55l7MHR/d84lO7KryMmVvVCH5Q5en0iVWVV4ZzUf8WhbSS8d8Lpnc2mawdWyZGyfZzbVjwkpWKEeflA62Vn6vpfNsZtIVEzrFQmkWMVDJMmtKrOJLkkjnWGUKlazwTXhWu8aqzyYLaVfYgCnHklwmj2Fr63yXOcNUFkLEz9p4lplap116zJWe02oask8RSSR5fENZ9MXKxNgU8QSy10wupPZ9NkXmTlpsCwORxrKpsJjxUWEmwxqiXU9+n0wn7beQHdkGm7DZ91pZyuPOlJK9nU5vWVIobOkCNuPbG+aNKZCwNdXOFeHFQexfIhARqpWprUPCGpkq3/+qv+pbaUvlHFXZ7jpi47REW6wpJDsxNsQfV1VY6ASv16ImYEYBgNhcamkDH1NlKVMlvCxiLxOhCe+ZDDACLZTGu9xU0gqKc5OCOc+Z9ef2NbxFWsGnKetXlMtH6wPyjTXSsCIAQVkR10K+PfbtJH5RXpadb+zEeUs9P/nt8811p7utvRNLAkcCliGIN01h/WZ/MuQjb2vZ5YnRHn2hXERVgZWhoMFfjhJacwf0S0FPflVJpBiyQBzKw+2tx3zwITO2FIjH61qlfLPpcvkkygqzhul71fx6L/y1P/6wIS8rXWU0ZoM2OcPyEVq73i3lrnl9DueLl+yBLnBZir3hYQ07YpjE1EXKmk5vR2m6R2yaHGvhVGKKxVw2m52+nFwiigKT1UyrU3Md9KJxOn/ZKZr1wF8Ig2WpkdE9Fwu5HUjqYKBzt60AwoKCyMyFUe4ZXbRy0w9tcDKprfKg3f2azyT4bse1z/H6sIEMVsKKEhVbkkm84zk3xOu0pW4lyJoPRKUGi9PBM4IPtgSPcuLCLrUt4JB7X7nRYLCGfPrNaHiJ5hzK7h+YbHZr1QKx5pLdUa6tNMUWgKiOBprmMQw0NAQIQUqtZxST2L0QVolZEUlD20WMM1EXRMkmXkPIfmLKo0TewolpIEHAijS1JNeYpdW/JQh8CcIW4TsampjDPs7bWSFACKlghvdohJX48KadoHdfpkf5vbv7+IF9kTM2NY+SNM/Xlmg1WwVUiD3EHaJebDtN8qed6Ex2w3ieiZ8us+FF7/Lq9Kp3cTk8683Os6R3lvw8PM+GQ5GJIR2QSmcmZK88OfIP0i+tejpGA6PPxvGAey80xqOEslCjjqr4NLmbhg6Sy/+L12cfW9nFPC6EKqjh7TG8BDJbpiDEzsDn1tTzPJ5f2BpnE7AKfobNpYdaHmB7Avw7gW904kB5202oncaqv0MSLMe0YVDpXGWxgYgI/8BHTEKs+GzYf3XVP6fRr0CxUgR5JaJtLx2H941D1NY7sf5xTflxTfnP15RGdbx88oOqEEoTCYM0rxtNv8fZr4iup/h7put4b5QdQhAF9Z6v1zPh5GdbbDa0DADsKh4arf6GQwUOYTTCUfAoYcJfRwL3ppQSmRd1uFQc3jw2+wdQRJrksbk0lSYlLyuWdKHB/4iH21jQBDIIa2teCD2vIRv4HqOSHornWnygvSHX9qqjV3s5ouhgEbQBhXebksKsI2EE/wcTMkHN
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete encrypted files"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/EncryptedFile/Delete"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes the encrypted files whose IDs are listed in the request body and removes them from any access policy that uses them. Every ID is checked first, so if any ID is not found, nothing is deleted. Each deletion is recorded as an event. The server reads the list from the request body of this DELETE request, so the body is required. Some HTTP clients and API tools drop the body of a DELETE request; check that yours sends it.
+
+Permission required: Admin role (or the App role).
+
+Caution: The files are deleted immediately and cannot be recovered.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"description":"An array of file IDs.\n\n- `(array item)` (string (GUID), required): The ID of a file to delete.","required":true,"content":{"application/json":{"schema":{"type":"array","items":{"type":"string","format":"uuid"}},"example":["00000000-0000-0000-0000-000000000000"]}}}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The files were deleted."},"400":{"description":"An ID was not found or the files could not be deleted. The body is an error message."},"401":{"description":"The caller is not signed in."},"403":{"description":"The signed-in user does not have the required role, or the account has read-only access."}}}
+>
+  
+</StatusCodes>
+
+
+      

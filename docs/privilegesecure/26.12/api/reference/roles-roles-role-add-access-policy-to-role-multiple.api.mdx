@@ -1,0 +1,72 @@
+---
+id: roles-roles-role-add-access-policy-to-role-multiple
+title: "Add access policies to a role"
+description: "Adds access policies to the scope of a role. Role members can then change those policies as far as the permissions of the role allow. Policies already in the scope are skipped."
+sidebar_label: "Add access policies to a role"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVk1v4zYQ/SsETwlg2Ym/svEtbbZtFthNEHuxKLLGLiWNbDYSqZKUE1Xwf+8Madle2wjaHuuDLNOc4fDNe49suBMLyydP/FHnYPm8w1OwiZGlk1rxCb9JU8tEkoC1rNS5TCRY5jRzS2A20SUwnTHBDEZ3GeVgBRQxGMsSoWiWYslSqAXgu7awyyEsy4ShL0pVgimktbimpYQ0RCmZyHP90mUP26jcgEhrJtVeBcLg27MsS0i7X9VX9bBNxgz8WUkD6YTdpIVU0jojnDahXt7hGI4DOPMuxc16DL75Jz2+4eZv/Nb9+vVM0+jHKneyzAGjS2FEAQ53iwg2XOEPzEK5MV2HSwKwFG7JD1GdYe13t/s7pWLaYvnEmQo63CZLKASfNNzVJWXG6qVa4MxMm0I4HKkqmfJ1h8OrKKimCY+HySgdw1WUvRPX0TC+SKLr9BKifjYQw3iUjNMr4Ot5WA2s+0mnNS1x0Hb2YXr/CZE1om7LvLvd9uYEIUQawI/Y97MQJh0U59/ZWaianf36+e72vLNtyfmE7WDQCvz8rh+LNbUYu31QBVZAOCVaOVCOqhZliSX4Dvb+sFR6cwybj6d+4AL2H8CJn8Nm+AFbIj3BZ+hfXByD9giuMioQWlWkAi+OA6wQKOTpf9iGxOkLMPv14tCgvyl4eKqk2YlmJbrKU6a0YzG01fj4wel4KxcK0gglV1ncUqoxB0UvxQoCfzdQeSJ3GMprwxFdKZpmGYk20iqvcb19GYbSNssPTy/vfWC7KLxiMAZghIWkMtLVXnsxoAuYmwrFNnmaE79RmEtNqi61dV6s9B/viVL2Vpe9rcp7TRDsurevdU75zaqVdmVyjF06V9pJr9eglbn1ZDxCyA+l/buuDHswciVz7BabUpGIoc8V2I19t97bVOqBunm4I2SxQcYxyknkWAkjRZwHttFyAZxMoPsQdUO+jey7iS6OCvkNgxhZEjUE22yIBMjH+q0CiUvzHbRT4mCoYR/gLSUJEL4xKm8+fhKOhJdfWp5++DI7qs9L+wvEbKafgZyaxIMkiutg7cg64lyCR0DoNwnjcWda71vLe+KDTLwbZeNhNLq6vIqGo3E/igdZEvWT6/EgG49FJsZ0tEmVaV+9dN4rP4F7MfL1GA0UGAtsYB+FEgvcHTIZG3W0i8f305nvIIX8u3xddt+ePugKKyFzanh7tL0gMlumYIrdBLc0ulos8RstEpfusili5eM0W4BrbXOH7Rnif+75ZgEf0rWLUDu1kX/5ItgSVQr+SBYsNBAzYrznIyoh7Lg/7l5cdQekWVJWIbxbbc4+PDFPHg5exYfgNTsL/L/fMzZ6cfDqemUu8GaA8HlTaTbG9ISHgCSgL/GxNSd8n2zvEz/4E9I52MITb5pYWPhs8vWahlEhhkxxvnMR72GptPSOlpiJ3MIbzTh7bM9odvqmcnI77Wmrau9feUW/8PUZ6t2taD3HmYFovqjw589h6WhGKXbBR8fiutNGEBale3Pu/hnwcD8lB4o3l51Cp/6mJl7o2oVPX6j2UHi382MNz5FRFcoV/w85yYfEjx544Hl+VyehwDb5GV6T2KoWGa8xAma9/htSP/bO
+sidebar_class_name: "post api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Add access policies to a role"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/api/v1/RolesRole/{roleId}/AccessPolicy"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Adds access policies to the scope of a role. Role members can then change those policies as far as the permissions of the role allow. Policies already in the scope are skipped.
+
+Permission required: Administrator role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"roleId","in":"path","description":"The ID of the role.","required":true,"schema":{"type":"string","format":"uuid"},"example":"b4c5d6e7-f8a9-4b0c-9d1e-2f3a4b5c6d7e"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"description":"A JSON array of the IDs of the access policies to add.\n\n- `(array item)` (string (GUID), required): The ID of one item. The body is a JSON array of IDs.","content":{"application/json":{"schema":{"type":"array","items":{"type":"string","format":"uuid"}}}},"required":true}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the number of access policies added.","content":{"application/json":{"schema":{"type":"integer","format":"int32"}}}},"400":{"description":"The access policies could not be added."},"403":{"description":"The signed-in user does not have the required role, or the account has read-only administrator access."},"404":{"description":"The role does not exist."}}}
+>
+  
+</StatusCodes>
+
+
+      

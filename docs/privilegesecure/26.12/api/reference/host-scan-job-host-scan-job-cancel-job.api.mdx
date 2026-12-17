@@ -1,0 +1,71 @@
+---
+id: host-scan-job-host-scan-job-cancel-job
+title: "Cancel a host scan job"
+description: "Cancels a host scan job. The call returns as soon as the cancellation is accepted, so check the job status afterward to confirm."
+sidebar_label: "Cancel a host scan job"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVU1v20YQ/SuDPSWARMmuYsG8GbWL2mgdI1IRBI4QLMmhuDW5y+wuJSsC/3tnlpRlSUbQHnshueR8vvdmuBVeLp2IH8XvxnmYpVLDnUnEYiAydKlVtVdGi1j8KnWKpQMJBRs6NvzbJBHMC4RUliVY9I3VZOHAGaP57sM3diwlxwFFn9MUa4/ZgKwgLTB9CmYUC5yXviGL3KNdS5uBJwujc2Wr6Kv+qh/QVso5DmTxe6MsZjFcZZXSYCxc1TVYU2IkBsLUaEPG24xqP2jtG5/4wM9dV9zwQNTSygopNcOxFZoO5FvsrSnWQCgGo5a+EMcIMRC312Dy0M8BSqGRkIqL29UuYm8bHAhHKFRSxFvhNzXndN4qvSTL3NhKenrTNCoT7UDgs6zqkm2m6SVeXEwvh9PJ+YfhZJzh8HIySYY4nubpWX45ljgV7YKzudpoh44TnI/P+XZa+AFLa7mnKeK0k/H4bTfuLTVNmYE2HpKXOOQXhJGYbAP4XJdSkTLWxaYPNzkNd2+OMCuCgEgxt9fkRW4O08Yqvwn0JCgt2quGiIgfF9wocVcYpjvDkmgMjPJXMZK1Gq3ORq+IH20PeG0FR7erHfeNLZl672sXjzrbNr74QCgck/7FNBYerFqpEpcIMy4RoYvVzwaBT6oEqbMgjKuHW2gcQm2sB47JklhJq2RSdiRxug6fXDYl09/H69mPUlOdFBI0zprlUZBZRrQ71uLmZwUSrIzcDtgZC7Gr4TW8L7pkQESvVz53RvSme/htp9a7z/OT+u5mH+/hMyYwN0+o+2WBGSSbgIpTSz2kOeZN0rGtdG5CbuWD4O/Rr616Pu0l59kntVK/f0otl1Sb9gzzSQ2fbmbzgD+7/Ld4EXzcrRSajZVUJdMFVDFXv8ZkzzOF2Bv4wppmWXRCptQRzKjT4GdgiZ726REy7wi990EtDumi/C4Jk2Gs+tHNaIEyQ8tLVkIHP0Uk/6Am0nHX8flFNJ5Gv/DQ1SSQSmqGtF9t3fI73ujHqG0FdeYJgv/dT6BXrcdnPwobiGEIo73tV8OjoNXAgJ3R5dV6oFN8uPhpSrqxfBTbbSId/mXLtuXX3xu0vJIW+ykOOyRTjp9pIeWydPgTVN996vt4D//6H/Jmb/1LqTdhpZQNn+jxCTcnf7J20b5amdc3f9zMb8hUHk780YSHxt7MQqAEi6Dhtn1JGjTJydr2HzMM4Dc=
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Cancel a host scan job"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/HostScanJob/{hostScanJobId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Cancels a host scan job. The call returns as soon as the cancellation is accepted, so check the job status afterward to confirm.
+
+Permission required: Admin or App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"hostScanJobId","in":"path","description":"The ID of the host scan job to cancel.","required":true,"schema":{"type":"string","format":"uuid"},"example":"7c9e6679-7425-40de-944b-e07fc1f90ae7"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"202":{"description":"The cancellation was accepted."},"400":{"description":"The job could not be cancelled. The body explains why."},"404":{"description":"No host scan job has this ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

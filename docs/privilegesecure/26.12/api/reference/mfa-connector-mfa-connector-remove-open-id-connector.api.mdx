@@ -1,0 +1,71 @@
+---
+id: mfa-connector-mfa-connector-remove-open-id-connector
+title: "Delete an OpenID Connect connector"
+description: "Deletes the multi-factor authentication connector with the given connector ID. Use it to remove a OpenID Connect connector you no longer need; it behaves the same as the general connector delete."
+sidebar_label: "Delete an OpenID Connect connector"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVU1vGzcQ/SsETzagT9txYvVk1A7qoI4NS0FQOEIxWs5qiazIDcmVrQj73ztDrixFcgL00ksv0pKcz8c3j2sZYO7l6FHevr8Uv1tjMAvWyWlHKvSZ01XQ1siRvMISA3oRChSLugy6mwNbCqhpywSdAVuKbBNCPOlQRPO5XuLuwc1VT3zyKHQQwQqHC7tEAeKuQnNztalhx35la2GsKK2ZoxMGUf3GvjMsYNlW5GFBIdL3HA06KHcCqFh774v5Yu7RLbT3XKnDb7V2qEbiUi200T44YGtnS+zJjrQVheGebhT1/wM8f9/msF08xA5i+WqLYEdW4KisgI7xXUtDCwqkFR1phrSCUMh9nCfUQW30txoJJ2Hz2NJPoTni011kO4RUiD7JWwe/7+0xBG3m/pib3IAgR8HV2JE+K3ABcrSWYVVxuYQKGZNlbt0CAu3UNbXQdCQ+w6Iq2Ua9w4t8AMPu7CQ77Z6pM+xe5G+gez57m71TFzjIhyCbKWfzlTUePSc4GZzw32H76bri/aAPQnsBWYZVQNUTk81l+wCh9nzoMNTOoBJPxEMmyhaPoqUEMY4rPhsMX8+4k4rh83rO8bRpvU5f90pmXW1E7YmYymJyZ1rGtK/xqqGIHrPa6bCKtJghOHSXNEW0nDJKxJnCMucSEJFJfCr7UOn+ctjfZV//Tqusv9aqkRzYLTd0q11JLkUIlR/1++vC+tCMzt8MBgeU+8vWTtw7vdQlzlGMuTrqLsZKiBOinqoXYFRq7P6GexaVdUFwTKbSEpyGWZkul9Ml1HIgtWAipXgta3qZXRwU8gc5CR4TwbqiFNHFM4lXvyqQEGXQNpiOmcCphl1kX/jMgMiW57xORrSTPt5vWP7h8+Sgvg/ju4/iM87ExH5FsyXebJVEiPjAbMigLNNFa5PbmFuHOCgfMTw5/XzYCw2XuCSSU7+3YGBOtZnAMB/U8HA9nkT82eXfxeuxEiRJo5Fagi75uojmsfon6uvlninE1iAUztZz1nKaD0rdE2PqNPpZUttA2r2HzBGhdxzZ4pF+SKzbJHwZ1unv6a0oEBQNDg0piAQ/RST/yCbicer45Lw3eNs75VGsiCALMAxpq6bpWaJUP9XIfQTXko4CwfG/fNTaKQj4HPpVCfQOEaxRKtatyjxKUhm+gCH97CoNLVlr6G9EDwCNXJrxR7lez8DjJ1c2DW+TlDqWtulWEqIgKe35m4Qth9LjL67l6KHt4lj8x8/hq/C0m2BWUeXKmlf0+RVX6T1vps2Oal9d/3k9uaZz+FF59pQmYvJqaMIzWsRZapqXTHE2OFnT/AOHXFsZ
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete an OpenID Connect connector"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/MfaConnector/Oidc/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes the multi-factor authentication connector with the given connector ID. Use it to remove a OpenID Connect connector you no longer need; it behaves the same as the general connector delete.
+
+Permission required: Administrator role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"The unique ID of the OpenID Connect connector (the connector ID, not the ID of its OpenID Connect settings).","required":true,"schema":{"type":"string","format":"uuid"},"example":"d8e9f0a1-b2c3-4d4e-9f5a-6b7c8d9e0f1a"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"202":{"description":"The delete request is accepted. The same status is returned when no connector has the ID."},"401":{"description":"The request is not signed in."},"403":{"description":"The signed-in user does not have the Administrator role."}}}
+>
+  
+</StatusCodes>
+
+
+      

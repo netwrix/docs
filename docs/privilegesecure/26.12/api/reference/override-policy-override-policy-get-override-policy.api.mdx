@@ -1,0 +1,73 @@
+---
+id: override-policy-override-policy-get-override-policy
+title: "Get an override policy"
+description: "Returns one override policy, including its scan, protect, rotate and verify schedules."
+sidebar_label: "Get an override policy"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVV9tu2zgQ/RWCTy3ga25tBexD0HazKXaTIHFbFKmxpcWxxUYiVZJy4xX07ztDSfFFaZvdPOVFNqmZ4ZnDuankXiwcj675+RKsVRLYhUlVvOLTHpfgYqtyr4zmEb8EX1jtmNHATCucB+EeUzpOC6n0ginvmIuF7rHcGg+x7zH8FR6Y0JKhnpqvUCABWaTgBp/1Z30BNlPO4THMwrdCWZARO5aZwrVJIch8EGkBjs2NZV/8KocvERux39hrlAXtlUh7bIzrS3CmsDEMeI+bHKwg8KcS4e/493e7bpYn4Ld30EAurMjAgyWCSq5xgYaUxFeKGMmFT/guTZME2OkbZubMJx2iCFbrIo+8LaDHiYtM8Kjk5BdacN4ikSiJzmbC405R4KFVj8OtyPKUZOZ7Yn92EB/25RG86B/MX4r+q9mruD+SY9ib74uD2WHMqymd5nKjHTg6YG80op8u4HtgxkZ7ZJbkRZ7jbqBy+NWRUrmBeu3PdU0Rntp4YmZfMQCISUuX4VUNA515iLfaSDh9mGhsASNMvsHHRGXw3sc/VZMo1/coSLqZkWqu/qdyHRMlx1j9E/QC4yEa93Z0q50Q6drWRZqKGV0shUTVGig56CJDXke98ZpUhfeyALsJCbf293Djtk8K/aWwhCuk9TpB8H2bHd3kPq2NsmVIs1/nllc+xOF2zkwIIcLPU+EJ3ANvj8rFVVMRHqJyD2GbJjYM3AVgi7eVka8ToRfrVN9m4zyohRxGO+xepQGjxFkHNhMW8yhTHuOQJYALb9gNQB7qQC4WgMVNSEI9CBzV1fGRfu9YeRqu1/3gkZ5vG3kajtfd75GObxt5Co4jaCGlovNEerHRCuYidfCjYoJ6pHkwOuj2rDOz27JYIhwerhw23/pIB3FhlV+F3j0DRGyPCyrQ11NqjNjYE0ODwQJCh6JeHvGhyNVwOR5uQxmWSlacTNplOw0UNkX5xPvcRcNhmRjnq+joEDvsLsGfsGqyC6uWKsUay64IF7DaVk0s9lqHg06YkIjA44tTVjhyzXpGNqnkYlVXRGhooXRcTctcFCmFS2OvGREGsck6QP5AJUadgeEUhTeCs4Gje1/9DCBdw3TNJoVHVmPY5PQuCIkQ3gw1tK6FcKf+83sb3e8+Tjr43l2dn7GPMGMTcwM0C9LAiQE2WwVWnFroPs6EsUjT+oqVnptwdhNAZ+C/W3Xb9YXGxuM4Jn//EhrDM8PGRjR3MFy+vZoE/knlv9kbsPN24sQEWQoV8hZH44D+O/p1d89oYi3gE2uKRVJHLx49YFfoadAzDKOTCbbDzDNk73mIFgf4UL49hC7DWPVPAIGJKST2dEwMwWr60SLqh2jCOK493jsajF4M9kNPwgDJRBhRmmH3hI7Xu8m2y1q5nhaf3mdCE7gebv0QBxec7JGJkN1lUxWucQJWxNkYH52vhAjLNCZInZHXvCxnwsF7m1YVbX8rwFIJmq4TOJQPqRz9l3dF8IeEPrtsnH3Ofvltca8vzabQq1BFkCBc4d8bWNWfM9UUpepgCdjqFxTfud9Q6XwGbJXRk7eU0GK7Guxkf7B+LxxkLUiE+K6qO3QhXglgVf0LlQsU5A==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get an override policy"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/OverridePolicy/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns one override policy, including its scan, protect, rotate and verify schedules.
+
+Permission required: Admin role.
+
+Values for `type`: 0 = Credential, 1 = Resource.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"The ID of the override policy.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The override policy.","content":{"application/json":{"schema":{"required":["name"],"type":"object","properties":{"id":{"type":"string","format":"uuid"},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"},"name":{"minLength":1,"type":"string"},"description":{"type":"string","nullable":true},"type":{"enum":[0,1],"type":"integer","format":"int32","x-enum-varnames":["Credential","Resource"],"description":"Integer values: 0 = Credential, 1 = Resource.","title":"OverridePolicyType"},"platformId":{"type":"string","format":"uuid"},"scanScheduleId":{"type":"string","format":"uuid","nullable":true},"scanSchedule":{"type":"object","title":"ScheduledChangePolicy","description":"Object of type ScheduledChangePolicy. The properties are omitted here to keep the page readable."},"protectScheduleId":{"type":"string","format":"uuid","nullable":true},"protectSchedule":{"type":"object","title":"ScheduledChangePolicy","description":"Object of type ScheduledChangePolicy. The properties are omitted here to keep the page readable."},"rotateScheduleId":{"type":"string","format":"uuid","nullable":true},"rotateSchedule":{"type":"object","title":"ScheduledChangePolicy","description":"Object of type ScheduledChangePolicy. The properties are omitted here to keep the page readable."},"verifyScheduleId":{"type":"string","format":"uuid","nullable":true},"verifySchedule":{"type":"object","title":"ScheduledChangePolicy","description":"Object of type ScheduledChangePolicy. The properties are omitted here to keep the page readable."}},"additionalProperties":false,"title":"OverridePolicy"}}}},"404":{"description":"No override policy has this ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

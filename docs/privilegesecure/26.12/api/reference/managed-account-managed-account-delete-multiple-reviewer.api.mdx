@@ -1,0 +1,74 @@
+---
+id: managed-account-managed-account-delete-multiple-reviewer
+title: "Remove several users and groups from reviewers"
+description: "Removes the reviewer role from a list of NPS users, groups and collections. The response is a text message with the number removed."
+sidebar_label: "Remove several users and groups from reviewers"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVl1v2zYU/SuEnlJAtpM4cTcDe8jWrku3JkGSrhjaoqGla5utJKok5cQz8t937qUUO3bXfQB724thUpf349xzLrlKgp75ZPw2eaUrPaNcnWSZbaqQvE+TnHzmTB2MrZJxckmlXZBXYU7K0cLQLTnlbEFq6myptCqMD8pO1dnFlWo8OZ+qmbNN7ZWucpXZoqCMffm+uhYfvsaClIGBCnQXVEneIwl1a8Jc4lRNOeEoEjrvv6veVRfkSuM9/GD7c2Mc5WN1kpemUtapk7qWnMT0V100SHiK/RuqggnL62VNN2O1r75Tbb1tuak62Nl7wcmn6hAf4LYwmebsUzXExg8P1aTqCOtfbKaLfpImtiYndqc5MNsC9cPjAB+eUUGBXjVFMHVBly2o8MKVkQ/f23yZjFdbjTiplHZOLxlrBkmwFoxbuINtEYud2WmYgNNTNya/UXs+OFPN1N6L16fPnqQPmD4ZS5NOn3VRuq4yyhKnLz42cFV7pgo0I7fj5ZNBcvADY7fsqysicbmI/cGHTTeMYmbhCSRE7XoN/eCjZwBWic/mVGr+F3ACkAgeOGcClX5j304+okv4UDtuTDAkX9fR4qopoYD99CA9TIfpEZjfHm/rwXlwqNQhbg0PsXHX42O9hXaVLmlTQZ2A0uQLdMLuBpewWhMJC2HRrvJOYxotXv8pfYFLQWvitq5+Rv+Se8Cbb2AbibOJTdPA4B52Os8NO9fFxQbuU114+rMQ507yPWUH7KJjUDIOriHZiONCGni4v7+ri0sKjav+cpiAblEx3VT5F3xra4+pHn0pmTMrbEfhCrKjLljK8tFBFaR5WFYUNaGm2hRIRT1vz4Q5jHyTZUQ55ocPpihUYT19Qc0isQlGxdcmqYDcTyTd4W667MKbWUV5D4NUdJ5b5FHZoOZ60YWNPYlhpdOessZBS+D/KpmQduROmjDH8v09eFxrB3UEoM07aYL/c8uDsbZeZKnZNhno2gwWB4PHlBh0A3HweE4mHNYtotNV0rgCLuYh1H48GKzm8Hw/Hh2jKds6+s02Tl04swDWwOaKc0fZ4iuiCB54vtF4mHLFJxenDIaqrQuKfTJZoHmjJ0VkIoeLcE418mNuRH90p0sk289suZPITzikeG4IG/Ic3JYxuPxagsy292vEr5iTMYdN3B8oyoAwUmKGdTTCTvzzYyfal2+ud/J7eXV+pt7QRF3bT8T3LAsLfZ8sBRUmCtMEM6OINGChXK7vrOexdmnP5qzdjyMkGU71N8fT0VHv+OnB097R8eiwNxlOs95h9u1oOB2N9FSPEi7WVFMrNbUz44zCrTN3uxjxHQ/aMI6RRCXicvt2art8fnUtfeUj/8xfX513tzuEtoBkmQYKSDAqt8DrgT9wsTYIc4y2GesQAkVo3IBAUM5ZNaMA0W4hvoeuPBEWesKPCV0QbrJ15ndJQs1J51CqZtnHtsIjzgtLoY9Y8eGov/+0P2Tts+xKLTON6ffwqkMY2Oti9y0hL4hu3vhtNFfryfn/+/DvXbBRnVzOoC60qbgtMsJW7TR8iyvIcAMPdp4Q2Nh4JG5NRcglDqO3yWo10Z5eu+L+nrehS7eMA7ibXTKgcUAIJDr9RDDBc0Ta2RO9sjkQ4vfV9qV4n3YnWCV1+Krt5uC/OL/ieTNpX7alzfmM07f86sXvOJFHtPCADWRvlRS6mjVAAt+jT3lmPJ54WxNOqureh9VyI0PAIxaiNUCUtqWIdpAunP8B/GKGog==
+sidebar_class_name: "post api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Remove several users and groups from reviewers"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/api/v1/ManagedAccount/Reviewer/DeleteMultiple"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Removes the reviewer role from a list of NPS users, groups and collections. The response is a text message with the number removed.
+
+Permission required: Admin or App role.
+
+Values for `entityType`: 0 = ManagedAccount, 1 = ManagedAccountGroup, 2 = Application, 3 = Collection, 4 = Local.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"description":"An array of the users and groups to remove from the reviewer role.\n\n- `id` (string (GUID), required): The ID of the NPS user or group.\n- `entityType` (integer, required): The kind of entry. See the values of `entityType`.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"entityType":{"enum":[0,1,2,3,4],"type":"integer","format":"int32","x-enum-varnames":["ManagedAccount","ManagedAccountGroup","Application","Collection","Local"],"description":"Integer values: 0 = ManagedAccount, 1 = ManagedAccountGroup, 2 = Application, 3 = Collection, 4 = Local.","title":"ManagedAccountKind"},"id":{"type":"string","format":"uuid"}},"additionalProperties":false,"title":"ManagedAccountOrGroupId"}}}},"required":true}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns a text message with the number of users removed.","content":{"application/json":{"schema":{"type":"string"}}}},"400":{"description":"No entries were removed, or at least one entry failed. Entries that succeeded still lose the reviewer role. The body is a text message with the count."},"403":{"description":"The signed-in user does not have the required role."}}}
+>
+  
+</StatusCodes>
+
+
+      

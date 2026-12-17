@@ -1,0 +1,73 @@
+---
+id: mfa-connector-mfa-connector-get-oidc-connectors
+title: "List OpenID Connect connectors"
+description: "Returns the ID, name and type of each OpenID Connect connector, sorted by name. Use it to find the OpenID Connect connector you want to view or change."
+sidebar_label: "List OpenID Connect connectors"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVduOGkcQ/ZVSP9kShr0ktoSUB5S1HazsRQsbK1qv4mamYNoeuifdPewSxL/nVDew7C1K3sMDzDR1PXXq9EpFPQuqf61OPwzoZ2ctF9F5ddNRJYfCmyYaZ1VfXXJsvQ0UK6bhSYesnjNpW1JcNkxuSqyLis4btsOTbRwqtvE6FJyPXNJkmTy7dBWYTKToaGokCsK+5ExL19Kttsl6YfiWcFZU2s64+8V+sRfs5yYE1Eme/2yN57JPg3JurAnRa4ngXZ1tf9N1y4GmOPsqlX/t05tD+onQ/ZmLlxv3Dh3ksx0g9OpycDK8Gr3ukJinUsvNvx06wtFIz+uu6ijXMHKimGEJ2B6g+sfpVN+/fOR4bspidxDg7Dk0zgbGRFbq6OBAfh7OYQygavQlkL8EWOjSzswE4nkTl2SmZJ1l4jscS6Ewj2yjpNBNU5siVd37FiTPSoWi4rmWJ8EJmbX3egk/E3ke9s7d5Buy4o/GS+/R5OpNuWeDORg7gw2An2vkVG0Lg3VHCRueM7RtXetJjbPoW4ZhNtgZGhQ/Y78fEkfHR2oNW12WRprR9cVeTVNdB0YgEyWsOkPmYTmw5VgiruXTUT8cHD6PuTCLM57WRQpmZkFnY7sqeR0/75XN3hhLbWBPpePsXukFJ84/Q9PUQeCi9SYusZkrNWHt2Q/aWOH1Zo3dbLRH9ZG9rC7e8Vw54duM0yS0mKqebkxvcdjbp11POKckgV9k95VqfQ3rKsYm9Hu9VeVCXPff/gj6PVaB313r6cKbhamBPo2kSnSZYmXSgVUBXWRpkAYvhtI7Ndh/kphCvYX2RoabiCLpMnpT3dYyyE08vtPzBoAUbv6kkF/glDUIsGHcWJwgK7H8pwJlyDf32I6E4bmGfYR3FBNABKlkhvdshJP88GHLu0+fx0/q+zQ6P6PPPKGx+86iS6KeWf/ihhfCikLXdR64sVOXcm/ZyfHWm7unvYh0DYpC+j3VVs9QG5QRMD+p4fL9aJzwF5f/Fq8r2pJlLJBeaJN2EXRP1d+ir92cEeLeIFbetbMKv9gTpO7SCJ0mP0fgJml6hMwroPc6sSUwvnAlbJLIMJw3f6UiqGJdYoE0qqEMPyLCP7EJPM4dH73tHrzrHstKNiDIXCclyxKjfhU5fFEyH6O3utfH/+++f3v3bRYn8l3sNbU2ViaR1GW10aRr3DVGZnaIr31dwmtSJuxnFoRrtVpNdOArX6/Xcgz99cssd1v9SHIIh0SOJGXfGSZK+NzEJDRoWe6uxxfcel80P76XBdYPt//Rtqfo25vQLvdio8xkkfiMUjubIhI/kQii8zeGNTkP
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List OpenID Connect connectors"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/MfaConnector/Oidc"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the ID, name and type of each OpenID Connect connector, sorted by name. Use it to find the OpenID Connect connector you want to view or change.
+
+Permission required: Administrator role.
+
+Values for `type`: -1 = MFANotRequired, 0 = MFAConnector (RADIUS), 1 = OpenIdConnect, 2 = Saml.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The list of OpenID Connect connectors. The list is empty if none exist.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"type":{"type":"integer","format":"int32"}},"additionalProperties":false,"title":"NameIdAndType"}}}}},"401":{"description":"The request is not signed in."},"403":{"description":"The signed-in user does not have the Administrator role."}}}
+>
+  
+</StatusCodes>
+
+
+      

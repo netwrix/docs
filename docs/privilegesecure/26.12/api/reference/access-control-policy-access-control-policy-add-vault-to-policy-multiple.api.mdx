@@ -1,0 +1,74 @@
+---
+id: access-control-policy-access-control-policy-add-vault-to-policy-multiple
+title: "Add secret vaults to an access policy"
+description: "Adds secret vaults to a Credential based access policy and returns the number of vaults added. Vaults already in the policy are counted. Ids that are not secret vaults are skipped."
+sidebar_label: "Add secret vaults to an access policy"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVl1T4zYU/SsaPcFMPvgISfEbpduWndldZmG702GZrmLJiYotuZIMpJn8954r2SSQlLb7XB6CLV9dHZ1z75GWPIiZ59kNP8tz5T07tyY4W7JLW+p8wW97XCqfO10HbQ3P+JmUnnmVOxXYvWjK4FmwTLBzp6QyQYuSTYVXkomUr455mDCSYUrjDOLnipmmmirHbNElEVIqOWC/tG+lU0IumDYxukviFMttYwJFXkjKJEIcNTa8AEWj/k7XNWK/mC/mUrlKe49NAMcfjQbcjJ3JShvtgxPBuhh2LhraaMausWw+F2ammKjrUivPdFUpqUVQZdqPegzKSL+JEFTQW9xMi2TAe9zWCksg74UkCncx/VsabQe7MSkjIdc2DbzDs65LhZS1cKJSQTkSb8kNXpA6wcAqPa5JrVqEOX8pIW1NS+I+Yt3UicB29PAsuEb1uM/nqhI8W/KwqGkR8KXNDJGFdZUIGGkaLfmqx9WjqAhexif5qRqPJ6f9yejopD86kKp/OhpN++pgUuSHxemBUBO+uk2rKR++t3JBS+xC6juo22Unk7h99nVPOCdQMEFV+1/ZXsLI9n76dPHDfu9J8v0MdUPpxLNkgyj31FLFoXTY26sP71lKiFhCQHpXjQ+x0qaKqaoOka0cgqHuCXuskzzqPPzd0waW2+TFrCQPgPp/QSr+XkoSB3xtjVcxw9HBwW7qdjcZs+6pv2okAvpv2YhG+Ey5TcQYOj5qIY/+DlSJfmMPwicKeyA0oYtjCeAeMrK2lja7C9oQ/VtWg2hkQUlH8TaFhfT4SCnaOmOF0CUsgUeIx7sh5qIswVu7nDCAtekTae5o99zntkd7ohwFXIsWxUzAa5wOi9i2UwWfcmcNujS7uaV+QE/PLblE3YTY5vSJD0Wth/eHwx0mMVx2Tb8aXsWtR8vgtJK77/yhcSXSzEOofTYcLufWh1U2PoFIL93hV9s4dun0PXiC+V0RXGo9ypX6BJXiLZShniBqzy4vWONJJRcY5aRyuhdOi2mZKpSWS3QVEVvWYhu0Ig9yW20B+dlSu8HXYsFK6YhX1PLiNYBUfbdrkq+oahOGTaqfipgI4a3F0XsKwkh6+LGr7Lefr7fwRZP4rKbs2t4p055uqMbpIpmVnpk+zi8qpqQ8tdLHtd296czyhh8X4ruTYjzqn0wOJ/3RyfioPz0u8v5Rfjo+LsZjUYgxHcXaFDai1yG67HsVHpx+3GaDGqg9Zt4JI2bYnQkk1NYuPr65uo4K0pT/lm/APnTnGvruHo1Fgndn9gOYeaoUpFgHhLmzzWyO/+gwLD1gV+AqzrNshtZtDXjN7R7434/1BrdCm4duEZLTOv1nBMHm8DT0LfkISwIiI+bHekQnpB0fjQcHk8ExdXGNEqtE9Lf2AMWJu+OYMc/b+iWJy7V5/n8/+pb7UduNATOGdSlwdYE40bKWrQPe4FDSJOMhfna4IEazjcvPphGib5L/3PDlkrj/5MrViobRio58+HZtV9Espfb0DBcuROnVK2rvfewuFuwfblU7t9jdCcwiOmbZ0Bse79Ri8zK3ukVsKu6IL30+Tyj615RkPX3r8F71uhnEWx1ejd08gS4/kelN25tZZSVNceKB7oj4jUhtJCUabBxb8hI10cAh8D2lJOsTz233hc3GTe3kAoLFiGgDEK2jJrY18bJa/QUy3Gt4
+sidebar_class_name: "put api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Add secret vaults to an access policy"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"put"}
+  path={"/api/v1/AccessControlPolicy/{policyId}/SecretVault"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Adds secret vaults to a Credential based access policy and returns the number of vaults added. Vaults already in the policy are counted. Ids that are not secret vaults are skipped.
+
+Permission required: Administrator.
+
+Caution: The change applies immediately and extends the policy to the added vaults.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"policyId","in":"path","description":"The id of the access policy.","required":true,"schema":{"type":"string","format":"uuid"},"example":"7c9e6679-7425-40de-944b-e07fc1f90ae7"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"description":"The ids of the secret vaults to add.\n\n- `(array item)` (string (GUID), required): Id of a secret vault. The body is a JSON array of ids and must not be empty.","content":{"application/json":{"schema":{"type":"array","items":{"type":"string","format":"uuid"}}}},"required":true}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The number of vaults added or already present.","content":{"application/json":{"schema":{"type":"integer","format":"int32"}}}},"400":{"description":"The list was empty, no vault was added (for example the policy is not Credential based or no id is a secret vault), or the request failed."},"403":{"description":"The caller is not an administrator."},"404":{"description":"The access policy was not found."}}}
+>
+  
+</StatusCodes>
+
+
+      

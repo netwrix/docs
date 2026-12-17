@@ -1,0 +1,71 @@
+---
+id: activity-get-by-id-with-policies
+title: "Get an activity and its access policies"
+description: "Returns an activity together with the access policies that use it. Use it to see where an activity applies before you change or delete it."
+sidebar_label: "Get an activity and its access policies"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVttu4zYQ/RVCT7uAL7lv6ze32KZZoBsjziIoskZBi2OLG0nUkpQT1/C/9wwp+ZoGLfrYPDgixbmdOXOoVeLl3CWDx2SYer3QfplMOokil1pdeW3KZJDcka9t6YQshWwOCW/m5DOy4ln7TOAJr1JyTlQm16kmhz3pRe1IaN8TX8J/WAlHJJ5hSHvuZFXlbDSlmcGrpalFmslyTsJYoSgnH/x8Lb+WI7KFdg6pCUvfa21JDcRQFbrUzlvpYWBNTj1xj6ScnpekurpE3GhT1M6LTC5IpKao2LHCXu71DMnAVtYopvQ6lVx9L+kkpiIbFjcKYLQw/XFN/qfljXpA/aOmZhyupJUFnFrGdJWUWMBIK7zSjGUlfZYcAnyjOOJMA04za8CMUTh+W2Uy8LamTuLSjAqZDFaJX1bsHWXrco6TwK6QHjt1jYjrTkIvkmvEjjydnqXn6qJLl7Or7oX8MO3+kP6ouid0OjuT59OL9BIWE47mKlMCLQ5wdnLC//azHZbCTL9R6mPvd9tYWQYLD5nJFXLaqwUnlZBbghwdZk/WyiWDcMCmnriZidJsfWWSGaad0Kqz3cW6rPM8RNrEwSYVVcQyNaUH1lxUoFzscv+b48pWx9DGQrmvMVkdcWkDvnbSax8Q38zTYbdvI3jcaZiK9lwk7DYOsAD7C+2ZoWFgMD1PRFUAtZKYDUtSySm4zr1u693JKaDJzPNUuLdzZbR/BjgYncDmf5D2kcl/rYBbx4tI9DV2pFKaw8t8tIP/TOaOjoHem8Q1/2FWKK1taBSGcUpIyA4x4FhOmOyY1MzwVEPMwvDyq6QvK91fnPZbx/2VVut+LHhn1B3ZRTvntc1hmHlfuUG/v8qM8+vB1SXG5xDG301txcjCcU4AYMwJQqeCrwggOOogYIHEDNRwdBN0tDLWC/bJRF5Iqxmr0FYOF+d0JiFlLAnRXzP/PUjdUSK/wkiwPrHEAmjL84buLt9KkHGdbGEd87zEHHbB3RCNAUkaxeJ1PISd+PBLq1efHu6P8vs0vv0sHmgq7s0TsdbzJQQiTZcBFVZ21vVU5jmnxfo6MyF2w4vP5J+tfjmuBTLZ0Ff8JkvQsIAkMMxHOdx9HN8H/Nnk3/nridv23sAgLKQO1BbImLN/Rl2bPvNduDngM2vqeRbFDaF7YoxKg50RoCkU9ACZd0DvfWCLI/zgmm2CcDOM1X+GJDCAUuGCgW5KEeGHR9gHNoHHseKzq97Jh955FBTnCxl0sbnGrjl8uS/o2rtDsT6EcbWV3f/7t0QzF55efL/KJT4JAHQQj1WjPo+4mDS35BQ/O3fIIHxDHIgQRjHO/mOyWk2loy82X695+3tNllVvspWKIFRKO35WGxX92069u2sQeS/e/j55tab2BiqXQazymld4fKJl/B5aT3AqcjIkFl9wfZXfMTm6pfdk+/oj64bcF50DkQneX00HkIUTYYwAW5tdGAtOcL3+CxQX5W8=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get an activity and its access policies"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/Activity/{id}/AccessPolicies"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns an activity together with the access policies that use it. Use it to see where an activity applies before you change or delete it.
+
+Permission required: Administrator role. The signed-in session must have completed multifactor authentication.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"Identifier of the activity.","required":true,"schema":{"type":"string","format":"uuid"},"example":"a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An object with an activity property holding the activity and a policies property holding an array of access policies. If no activity has this id, activity is null and policies is empty.","content":{"application/json":{"schema":{"type":"object","properties":{"activity":{"type":"object","title":"Activity","description":"Object of type Activity. The properties are omitted here to keep the page readable."},"policies":{"type":"array","items":{"type":"object","title":"AccessControlPolicy","description":"Object of type AccessControlPolicy. The properties are omitted here to keep the page readable."},"nullable":true}},"additionalProperties":false,"title":"ActivityWithPolicies"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

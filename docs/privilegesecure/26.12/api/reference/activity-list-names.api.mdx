@@ -1,0 +1,71 @@
+---
+id: activity-list-names
+title: "List activity names"
+description: "Returns the id and name of every activity that has not been deleted, sorted by name, including credential release and file release activities. Use it to fill pick lists without loading full activity records."
+sidebar_label: "List activity names"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVU1vGzcQ/SsDnlpgKzkpmgK66ZC2CdrEiBwEhWMUo92RljFFbkiubHWh/943XMmS7aJAgR6rg7RLzeebN4+DybxOZnZt5nW2W5t35qYyjaQ62i7b4M3MfJDcR58ot0K2IfYNed4IhRXJVuKO+OAKC87UciIfMi1FPDXiJEtTUQoRv7TcFd+KrK9d31i/pjpKIz5bdhRhzUlKipV1cjoYM1hJE/qId5spBzVx1Nn6lpxNOdGdzW3oM7nAJfKqx/8PxUWpQ2zS5LP/7C8lbmxK6A/HX3uLEmY0bzbWI1DkHCLF4GRCV+g52bWX5jvrKcnos+mT9rkVqsOmKx3izGW7Qjb4cg+s0FLNCuHEVCZ0EsvLmwaIHrH+41ekewc8EkyipC54pDCzwby8uNCfx4OYe+IYeafIh+UXqXOqSLhuS+dA7TgeLiBr3jr4jEo0FnedO1Q0/ZI04GBS3cqG9SnvOkGKEh9+NssmnZ2P6fBHF7UVnYT+a5szGyAH1GGzCnHDyGn6Hgb7ymg1f2foMSBeOpzl2Mseltw0Vitkd3mWaMUuSWWyzWprFLG5bwDlvnwqk6Tuo5J3dj2YpXCUOMcM8HqzB587jnDJEpXpeMdzG3QQayk9sZqaKXd2un0xPU5nepxMkrgdfQfTRwfTNucuzabToQ0p72evfsC4nq7N76GPdBkRyslaaKElgkwl1kgsDCeBZWVkulzzyzfUg90ddoU0pk5wy9EqRgVvTTfyYsXgm2I5xpN7ViJOwMdnhfwCp8PGgppNA6IlpdDunwpUaG9OwC6UKGMN5/A+jFQBUaSKGd5HI5yMDz8dGfH209Wz+t4u3r+jT7Kkq3ArupAqN6NW5MP66fLV7JyWBXL6VSi5j3yQfBft/fNeQESa17X2+xt7XqM2nxXmZzV8eL24Kviry7+LN6H3x+VOxFu2hdIQuFL9Hfp6mDNCnAxyG0O/bvFrk6ae0AKdFr9AICa2+Aky3wC9bwtbkuALInhIosMI0f5ZiqBWuBFMGtXQCD8iwr+wCTweO375anLx4+R7Xc8OBNlwEYRxU43q0kk5/WEPHkE2nLTl/xviP7ghDouU5T5PO8fW62SK2gwHgbqGhFud4Qt8PVzXlRllCss6qsO1GYYlIPkY3X6vx197jGAUvqOYFGGEQ2FK0bVb2ZWLqZYuF9VxfbkPnl4a+3P5/Pm1bjM/loInq1+iH28XvzuLjTKLRSE3Sq0ORRSyIhEU6C8M4AZT
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List activity names"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/Activity/Names"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the id and name of every activity that has not been deleted, sorted by name, including credential release and file release activities. Use it to fill pick lists without loading full activity records.
+
+Permission required: Administrator role. The signed-in session must have completed multifactor authentication.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array of objects, each with an id and a name.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true}},"additionalProperties":false,"title":"NameAndId"}}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

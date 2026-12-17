@@ -1,0 +1,75 @@
+---
+id: website-url-website-uri-get-url
+title: "Get a website URL rule"
+description: "Returns one URL rule of a website by its ID, including its address, match type and timestamps."
+sidebar_label: "Get a website URL rule"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVt9v2zgM/lcEP22A8zvdbgHuoUB7vQ63tmjSKw5dsCk2E2u1LU+S0+SC/O/3UXaaLGmH7YC+7SWWFFKkPpIfuQqcnNlgcBfc0sQqR+Lm+q9gHAYx2ciowimdB4Pgmlxpcit07gWEKVMSeiqkeKjVJkuhnBXnJ6FQeZSWscpn/kTGsSFrQ5FJFyXCLQsSMo+FUxlZJ7PCNj/mH/MrMpmyFuaEoa+lMhQPxHG+FFbNcoobKhelJeNl/5ZpSVZMtRGf/a0jXPp5IBod8bs4TtNQtLE40ZlUeSj48HQhIxeKLpYXNCcTih6WQyeNs7fKJaHoY39NM1qE4gjLP7V1T9t6ATtBGOiCjGSwz2PAvROLT/X6xqhPZ+RuTArpQhqZkSPDkVsFOTbQUjH+UhyuQrok2I/hKCGEh6Pmkm0U2fgG8GDgTElhYKOEMhkMVgFHC6rWGYQTkoABIOCkLGFtHQa0QARTlpl2ZW/Sj44a8Rt62+hPf5ONd5N3UaMdd6g77cn+5CgK1mO2ZgudW7JsoNtu8+fQ04mOkVH2wNdI545yx0qyKFIVedRaXyxrrg5d15MvFDnGzDDGTlV24f2PPK/O7vOfkn7KulPOo1RH8yA4l17QB4cLpBZrCoZi67mQBmWXKecoFglh47S4Jyo8TIWcEYpHxnLCWMGh0qinHM/LNGWZKt6Q84nNkpSXGVKq0QnbYSfshr2wHx4hZvUNCtjPyOy+HUe9Lg4WDdZtzKXhbPSMggrBH1V5YOFrA19fGPhuqwIbXxL4cj0c0s95ZVfMfTG+SAHuBQjl9mHDLMEGIb/5hdLzKOU6/tFaiZCoyOIT/IzQCW5c9F21GHINbhk+GDpWU/W/lKGNhqQYMZle7VDCVKaWnnogdFir2+4fEtWFrjphIpmopAO/ViW7YS/KCrf0pdh/juj8BZEu01jk2okJlzBegLDETe+vpQh17Jae6icECjDHJdJhcDdmOkUfSDQ3jRl5mmPqHwQtWajWvNPavqO1UvE64OvMfNM4SnSTQZA4V9hBq7VKEOX14M0RXN3PrX90acSVUXOVIivEkH0iUd1VPRnEbHVa93bsj6/OuWOLQhsn+E7OHyS+YubxHMzmKkymskw5UPV9dVNpRjo7cIQzUXDxCHTkerZg2lx+z0GO4XiL5JCbROXDLp6PGcSABHUb5H0lhJNq8ccmr97fjg78ez+8vGD6FiN9TzzL8OAEtsZ8xKjwNMOzTCTTtAqvyqfa264z74Lcg1GLw7fwCHIcRfzeDzIH12fogwzzgQ/Xp8ORx59Vfu6+prjcTCLoNnOpfKPASOe9R4PbxhlXbAVcYnQ5w3iXIOthuimGeKnX0wKZiUlxD5lXQO+1zxZL+FFuY4SDoY361zuBLidjcBoKTIoKftwIfZ9NyOPqxd03zfbbZo8LrUCCZNIPA/VcdObNP2xnKl9z+6ittqPFr3H3pcfdutAcLVyrSLnz+Wkl5TBUDHaH8U5xjDv42WHjMBiggaCYK/a4C1aribT4K12v+fhrSYapcrwlG091sbK8jh+Z/tngv7quA/JaPD8yP/mA+lDmS091QBI7LO9pWY3n6zGkqoz2TlV/cBEWbkflYLD9hufPTpl15LeUtUdR/vYn3QFcXsIX4Xr96J0vKnZwvf4PtDuoVA==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get a website URL rule"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/WebsiteUri/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns one URL rule of a website by its ID, including its address, match type and timestamps.
+
+Permission required: Any signed-in user.
+
+Values for `matchType`: -1 = All, 0 = Domain, 1 = Exact, 2 = Never, 3 = StartsWith, 4 = Regex, 5 = Host.
+
+Values for `match`: -1 = All, 0 = Domain, 1 = Exact, 2 = Never, 3 = StartsWith, 4 = Regex, 5 = Host.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"The ID of the URL rule.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The body is the URL rule.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"websiteId":{"type":"string","format":"uuid"},"website":{"type":"object","title":"Website","description":"Object of type Website. The properties are omitted here to keep the page readable."},"uri":{"type":"string","nullable":true},"match":{"enum":[-1,0,1,2,3,4,5],"type":"integer","format":"int32","x-enum-varnames":["All","Domain","Exact","Never","StartsWith","Regex","Host"],"description":"Integer values: -1 = All, 0 = Domain, 1 = Exact, 2 = Never, 3 = StartsWith, 4 = Regex, 5 = Host.","title":"WebsiteUriMatchType"},"matchType":{"enum":[-1,0,1,2,3,4,5],"type":"integer","format":"int32","x-enum-varnames":["All","Domain","Exact","Never","StartsWith","Regex","Host"],"description":"Integer values: -1 = All, 0 = Domain, 1 = Exact, 2 = Never, 3 = StartsWith, 4 = Regex, 5 = Host.","title":"WebsiteUriMatchType"},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"WebsiteUri"}}}},"204":{"description":"No rule has that ID. The body is empty."},"400":{"description":"The rule could not be retrieved."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,72 @@
+---
+id: platform-add-platform-map
+title: "Map an operating system to a platform"
+description: "Associates an operating system name with the platform so resources whose reported operating system contains that name are matched to the platform. Fails if that operating system name is already mapped to any platform; the comparison is not case-sensitive."
+sidebar_label: "Map an operating system to a platform"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVttu2zgQ/RVCTwngWy5NG+9TdrfFpkATI3ZRLNJgS4m0zUYSVZKy4zX073uGlGwncoK0z/tiy/Lc58yZWUeOz2w0vI1GKXdTbbLorhMJaROjCqd0Hg2jC2t1oriTlvGc6UIa7lQ+Y3ZlncxYzjPJlsrNmZtLVtRmmNXMSKtLk0BvOddW4nehjZOibSPRueMqtzDBXbDIjWQZd8kc8k4/st1jH7hKLVPTIL8/JIVwUyO5WMFOUQQzPF9tzPzmjSY6K7hRVuekkWvHEm5l18rcKqcWsvc1/5qPpMmUtagHkvhRKiPFkN2EJ+vNXIhMoTiGXRQFMzqVvagT1YHp/FKgjk2F/7kQonn+xAvIIQBE7KShTqwjCh/ySuAvRR0ouJtHT9sygdcyVz9KpCpk7tRUScP09HGpoNZEHA2dKWUnsqhpxqPhOnKrghxZZ1A8SJIGd3hTlnBedSL5wLMiJRnxTp5PB/yoGx8nJ91TcSq759M3vHsWv03eiXM5mB7xqLoL3qR1v2uxIhfUWQRHj2hCqhJfj/53Szmsn42lqqp24O3893eeo/Ps4/j6igVrvoVd9u0gRlCH39hBeN3Z9PJwyJ63BtQAP20MjpFWcBUTVnf8dTyMaFbi7zJxvcjnYgudW2kp1+PBgL7a+RBQyf8SdhNgF8MSUNqo707KnoB5LrYTuEUFoeBnGxFiJ3AacuNUCB24eA1wtN0nlpdpymPCEzUUYk2sl6+z2ojvC9Mp54G64bGneLn2kn5AoMpGm0ZS4bdJeuLRmXJEVHNpPADupSxC+/mMmsEFpeEbm2shXxl+3dE/8TFRmfzskhfVBOS6DoKkm2lBrfwVZWhzIRSVgaejnW5OeWrltnLXdpeVKj+Cp88htQW9Nt0etMn0kBjS7QA90WUq/LjEskG8L+vp4GS/44SnKXhOaBnYes4Xsh6RMMw1+3obp20bV3o7IWG/hFnanRbK3MqkNMqtPCPHEqgwFyVoeHh7RzQHup5rYvVCWz8lRNHDqM8L1V8c9ZtK9tdKVH1tM8/zVppFQ/KlSSE/d66ww35/jQXpquHZG9T7KXD/xhJlI6MWKpVA35gCkyzYCujFbFsk7cffL6PRJStBFrRuGdkkAlhgyxFq/WSSu1CbKS9TAkxtr2b8HtZiK5C/oBQ4EV0EpEBKluZp9VKABKS7bTnHxDMhht2ibpBMBYnqHUW/gxDehIcPDb4/fpm04vMU/EXGbKLvJW1qV5ocgIhXvipWzfIuljQhKPSYyO9mu6/eb7bdZp5UPtU+unpGrqRbGvXQznZKqz9JqCKfeA6WyGg9oBGtKG/ejye+Q6Tyc/Z67Lq5KDBtCxxB1FCGnCi/JTLfIAEmtgJubnQ5owMNUwrXWF6ohdfTbCZdsy63tTtAfQ89njC7ginXOKF2aaP+9UGAH7nAMIYt6BsEi9D3eAPSQ8bHZ73B296JZ3BAKON+49RXDrhm71lJx9pmUp8Wceeu+P88/eXztB45Jx9cH15xaqJDnpfWNZ/d4lZQ1MsjfOxs1qG/TQOtYbgDm9xG63WM4D6btKroNQbLEH/ebcnHU59Qlp7FZgM929uDm+ZCY68+d/dmVb9EfT0TpiX9wuO9XIVLu7qDVICzjzH88UeIpDsh9a1i64CqOo0GzWzhXpTd3R6j6zHxWFxfy9jypGP4ku52fPogta+M50z/bh2lPJ+VIAX8H2z6Jf+YSZ8wp89qbxnQNS/hJx+da6riJ5kKU1X/Afn58Rs=
+sidebar_class_name: "post api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Map an operating system to a platform"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/api/v1/Platform/{id}/osmap"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Associates an operating system name with the platform so resources whose reported operating system contains that name are matched to the platform. Fails if that operating system name is already mapped to any platform; the comparison is not case-sensitive.
+
+Permission required: Requires the Admin or App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"The unique identifier of the platform.","required":true,"schema":{"type":"string","format":"uuid"},"example":"d8e9f0a1-b2c3-4d4e-9f5a-6b7c8d9e0f1a"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"content":{"application/json":{"schema":{"type":"string"}}},"required":true,"description":"The operating system name as a JSON string.\n\n- `(body)` (string, required): The operating system name to map to the platform. Sent as a bare JSON string, not an object."}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The mapping was created; the response contains the operating system and platform identifier.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"os":{"type":"string","nullable":true},"platformId":{"type":"string","format":"uuid"},"platform":{"type":"object","title":"Platform","description":"Object of type Platform. The properties are omitted here to keep the page readable."},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"OsPlatformMap"}}}},"400":{"description":"The operating system is already mapped (not case-sensitive) or the mapping could not be created."},"403":{"description":"The caller does not have the required role."},"404":{"description":"No platform matches the identifier."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,71 @@
+---
+id: activity-group-activity-group-get
+title: "List all activity groups"
+description: "Returns every activity group, including the activities in each group. Groups marked as deleted are not filtered out."
+sidebar_label: "List all activity groups"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVttuGzcQ/RVin1pAWTkpmgJ6U+PUddDYRiQjKByjoHZHWkZcckNyFauC/r1nuFprdXHlNE/1g7y8zO1w5syskiBnPhncJcMsqIUKS3HhbF0l970kJ585VQVlTTJIPlConfGCFuSWQra3Z3y7J5TJdJ0rMxOhoPZUkceBIJkVzb20Ue5FKd2cciG9yElT4E9HwtggpkoHctiwdUg/mU/mhlypvIcTwtGXWuFsIIZ5qYzywclgnXBWU5r0ElsRNnDzMofDuwH91S6b1QUFCDjylTWeAMAqeXV2xv92ox4aeObkUtjpXsyeLWbWBDKB5WRVaZVF8/3PnoVXic8KKiV/hWVFUBd1QU4FKn1n304+U8YeVY6DYOT4VOWdO4gW+Cb773Jr1JeahMrhh5oqcmIKSEKh/AZzSGCnlPAyqWuoXMNvRxKo/7o8rf8y59hrT6xUBrERbSy0kBwa6SWm1lpONFQHVxOMljZnB/+T1Vb2O8yew+2xKuk2ZKftv2/t5ZASAWKcybfjN12LfPaCzxhSI/H/pN4r3DryQAdO70idUnq+XT1Hd4veG2umalZvS+Z5j5J1xbDSGql73PTJtznqyrG6CCqw2GNR7wrsO3odxdhZ1iOOCqViDKba1ltkIFuqwMldgIJEsGJOVEVGq+SMwD8yZ/fTpON65JPhI+F9S7HvB9VVtXxuUDtC3xvUrkXWpZWZezGh8JXIdIldmvwYIx48sfLnNJW1Dh0EJhaMLU2yOY4d4KnjW3BAW43H7xib0/H0fYr3TlDB8QLXWPgwotiLAHgt9ShIF57FJwxlpBKGLdIJvyM2S+sD3iADe2/h9I2RbUW1J71tf5wsxUI6ZWsvYhd6CD4V19Ge1EJbO68r3NA19WJj9eiUlKfHwzt4N07wPFeNtptOU5pK7Wk/umGTAJ0mibvpUxmerONfL/GU1Y5TfXC3SiaEXHXDOhRY3q8xf1TSgS0RLc8nWOO7sNzZZ7F5V5KvJn1Zqf7iZX/XBCt3i0Z0ldRO42YRQuUH/f6qAObrweuf0fD3I/nT1k7cOGjShOIYsYckGl1NcQFsj9RrHhLr4c0l9ylRWRcE6+S4+WUYzVj2bK6ZLDZ1sPEtpQdZVqi8zJYHjvzOecE9RSAH8BQYVTzju/w3BxnZ+y2uIx4/Gh+66D7mKgPCSMVrXFPxEnaaj9/aPHn3cXzg37vR9ZX4SBMxtnPi0YynwyYtGRWvZuYFOmYmtWa3UMlmaqPtTUpcgVKcejiMhZN+mGUc73tpQFEl1wZgPvDhw9vROOLPIt+mj0tlMyyiuhZSxeTnHs/ef0Vcj+8MFdsLoUB6zYqmKmE6FSNEGuWsQF4KKfaQ+QHo/RizxRN+VGiN8GNYp/5u+mgBGsawg4lYigZ+aIR8zCbkcRPxq9fp2S/pT0xHFRKklLFZNqNH8gcGYgG892l5H7fVdmz9P0z1m2RlhutXWqrI+bGiVxsOuMPwrRinl/jZ5QFUQ1N+d8lqNZGebp1er3kbQ7NbNsTSVmskHgjEp4jEMadlZK+MqhDLGnTKnX1/1l936eniLZeL3K21vdqK2ts5wSw7uuFmvBGzB672Nk7EbIAhlPg/H+7UUw==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List all activity groups"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ActivityGroup"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns every activity group, including the activities in each group. Groups marked as deleted are not filtered out.
+
+Permission required: Administrator role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array of activity groups.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","description":"Unique identifier for this group.","format":"uuid"},"createdBy":{"type":"string","description":"Id of user that created this activity.","format":"uuid","nullable":true},"modifiedBy":{"type":"string","description":"Id of user that modified this activity.","format":"uuid","nullable":true},"modifiedDateTimeUtc":{"type":"string","description":"Modified date time in UTC","format":"date-time"},"name":{"type":"string","description":"Name for this group.","nullable":true},"description":{"type":"string","description":"Description for this group.","nullable":true},"activityConfigurationId":{"type":"string","description":"Id of configuration collection for this group.","format":"uuid","nullable":true},"activityConfiguration":{"type":"object","title":"ActivityConfiguration","description":"Object of type ActivityConfiguration. The properties are omitted here to keep the page readable."},"activityGroupActivities":{"type":"array","items":{"type":"object","title":"ActivityGroupActivity","description":"Object of type ActivityGroupActivity. The properties are omitted here to keep the page readable."},"description":"The links between activities and activity groups.","nullable":true},"isDefault":{"type":"boolean"},"isDeleted":{"type":"boolean"},"isUserModified":{"type":"boolean"},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"latestSessionActualStartUtc":{"type":"string","description":"The date and time of the most recent activity session for this activity, filtered by various contexts. Optional lookup value, not stored.","format":"date-time","nullable":true}},"additionalProperties":false,"description":"A group of activities.","title":"ActivityGroup"}}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

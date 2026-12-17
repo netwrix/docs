@@ -1,0 +1,71 @@
+---
+id: roles-roles-role-get-name-and-ids
+title: "List the names and IDs of all roles"
+description: "Returns the name and ID of every role, sorted by name, including the built-in Auditors role. Use it to fill a role picker or to look up a role ID. Deleted roles are not included, and the Administrator and Reviewer roles are not listed."
+sidebar_label: "List the names and IDs of all roles"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVU1vGzcQ/SsETy2gSk7SpoBuApymCtrEsBwEhWME1HKkZUyRG5IrW1nov/fNrCTLslug9/qwXnHn482bN8NOF7PMenytL6OnrG8G2lKukmuKi0GP9SWVNoWsSk0qmBUpE6yanqu4ULSmtFEJfgOVYypk1XwjRgPlQuVb68JSHOet8+UnF9QEZyWmLF5D9TGTckWVqBbOe2XkWDWuuqWkYuIPPsZb1Tb7b9PzoTonT5yMD7IyCcBi2WUkOxCEnHViVy64XJJBSjm9pLWjO8R+7OphRHb4OXwOF5RWLmfUrhJ9a10iOz4JJND1QMeGcADLqWWeOOIXefLjy1sq78HEJNipzbBOlJsYMiged/rl2Rn/e55pEwAsmQ1THOdfqSpZ3blS8wdnpQ4jLDOIKoZCoXA00zTeVYJo9DVzyE7nqqaV4beyaQhJJDL8XKFVPjrvE+FDk7iu4nqgzh7ZgAA0FDaLmFYGOXXbwmA70IzmOcPQem/mHmcltbSFpbEQABAaf3GUaGF8poEurrCtPhCnt/w30D8/x9cVWtz3sYqtt9LJOY4I2SFNO9Ti+ep5z+yWgSxrss0QhI2IwxFqsyZRz779u34zjExVm1zZYFw6PSfIJ03aUuPnzRaD05gE4IUSzxN+472OrI0lCbOGTfXING60fjE6SGX0SCcAs+4jdLpNHg51KU0ej0ZdHXPZjl//AjJOp/Sv2CZ1kdzaeVqSmjFQ1CixhorrhVAyD9BhOC6mXLlqMLiKY7Ka1iY57pf0ntP13C1M67ndu3h0b1YNOKni6gmQ3+HU7wkeOWsh+8xC3vwbQG7zzQO9MxZtj+GY5IO8mBBmSszwuzfCSf/y216d7z5dPcH3bvbhvfpEc3UVb4lnnGeuX1xlpwrWRGW873vuwiJK7r02qdwld/+0FgyFmlQV1/unCWYJbKEwzU8wXL6ZXQn/7PLf4g3Vh/3WwaJYGyfjhd0n6O9Q16HPCPFgUOoU22WN/y5z6qGaoVLxiwryxEY5YeYHsPejqCUTHq7sk3AzYnLfBYSqyViMjwEa1dOPiPAXNUHHfcUvXw/Pfh2+4oFsIJCVkeXUbw39Bzbr4XrJu/tFRIMm9BN+SmH3sPf+v6D+8YLajUuh+zJqvHGB+Zed0u2W0TUuDcedeoHHYSHh/WglYTD7TXCtu25uMn1Mfrvl428t6O1X3X5xyCqEg6hCdtgtwUSzkJsiG8a3cg+dXlbb44X59g1Prnk89idjLtH3t1rYHMUGTLEQIQPqYAdChIlE2DZ/A8HGGqU=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List the names and IDs of all roles"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/RolesRole/NameAndIds"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the name and ID of every role, sorted by name, including the built-in Auditors role. Use it to fill a role picker or to look up a role ID. Deleted roles are not included, and the Administrator and Reviewer roles are not listed.
+
+Permission required: Administrator role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns an array of objects with an id and a name.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true}},"additionalProperties":false,"title":"NameAndId"}}}}},"400":{"description":"The roles could not be retrieved."},"403":{"description":"The signed-in user does not have the required role."}}}
+>
+  
+</StatusCodes>
+
+
+      

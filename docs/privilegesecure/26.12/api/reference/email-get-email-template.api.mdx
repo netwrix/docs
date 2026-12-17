@@ -1,0 +1,73 @@
+---
+id: email-get-email-template
+title: "Get an email template"
+description: "Returns the email template with the given ID."
+sidebar_label: "Get an email template"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVttu20YQ/ZUFn2xAF9/TCOiDUbuugsY2LLlB4QjNihyJG5NcZncpWxX47z2zpCxZZOO2j32RyOVcz5yZ2VXg5NwGg4fgMpUqCSadICIbGpU7pbNgENyRK0xmhYtJEIsIR2meSEfiSbnYn8/VgjIxvOh9zj5nt2RSZS20haFvhTIUDcR5lCq864TEnjZe6TzP/cG+1/pNJgVZMcPHL97NiJxT2dz23DKnLwNxIH4UV5SRUWFHHOLlJ51lFHKUt0bPVEIdcYTjy23ljjjG0WhpEXMv6AQ6JyNZZRghNS/6xxU5/zCu04JYLo1MyZFhYFZBhheIqwifFGOSSxcHu0CNkdPwQuhZC1Tsew1GMHCmoE5gwxhCwWAVcIYwYJ1BzJAECKl0OCkK+Cw7AT1L2GGZ2ZE8np6Ep93ojN51T2Y/yO776fuwexAd0tHsWJ5MT8OgnLA3m+vMkmUHRwcH/NeMd6qjpVBtxeWIQ505yhyryjxPVOih63+1rL9qJqCnX1EQxs8w0E5V3pFDS5Kvg7nP1Ldigx+HtBVIA5CqIm8ZvYaUZ1TDYFYkiZwyolyLckfxLbsXm7fWcBvWXxF6+A/gGEZsuKqIrfVEYSny6VjKIpxU3/fsfhOit2JoK5pTzlPsHD21UG6J/pqpeVH1SyPCG6/m04cd0arUE8yxDRmENCR0qpxDIjHhxWnxSJR7/uVyTpgYMuKwe1zl2KWbrnwTs1/GH3/dzKYXsCpg3AteIiVr4aq1UJmOqL0+DQqGCBV5XOBnrFK6d+F31SLIdR0EWTfVkZqp/6QMbRlFinOWye1Wn81kYqk5k0BNeKOEu1zuwAP0mUpCZuvm15DBJyMA3NzoIucC84HtbTHk9bgsSw7q5O9GDI89sk7MoENRRYn12GHHxsDXS028peN2S1bNM4q62CM+xEiDUZl2IpYL8gxaT1i/VmpbJ01b13qDQyxt1b9YXh5cS2FhQGQ/+KcExprzAtN+8DDhsYqtEGveHXPyg44XwSDoy1z1F4d9D0x/bdz2VyoqA7ZpFutdUpgECrFzuR30+6tYW1cOzk6B3m7tfteFEbcGbZUQOmPEgQEEb6uCEfPZ8kaVqKHfqLdDhkbk2jjBNrloC2kUc9z3PLurAJnJImFq1fbqDdMLddpsLCgJnrjMCpAPq8UyL5bfC5BpMdnAOeJdUcWwDeoL5xmQoN6J/F4J4aR6+HndCR8+jRvxfRjdXItPNBVj/Uh86eALC1gwXXpUmDZMmlAmSVVjlc20913z+Zrck1HPzVx4fpyHIef7UWYgaIp1yDA3Yri7HI09/qzy7+z1xM36VoKOWIBBXC6BiDn6J+T1UmeY2Ai4GA06jyv6wnVPjJCp19MC9EQr7yCzB/T2PVt82yu3dsLF0Eb96YPAZJYR+kvywKjgh0XoezaBx1XGR2e9g3e9Y+6yHARJpV+c9VXpit1nO1eKXdBWmwvG/+uWWXPa0bPrIwdcGQGSb/xVPTEecKFSDOchfqqLN9TWcwPPAywZtE/Vrw/BajWVlu5NUpZ8jIlqeEJNNu3th0ukLD9H7dtgG++9uxq0ffHWvbU1m/pQZks/YoAq3vD4SMvqplxOeIF7JvnQqg9M/txtqTTula+G7NUld7t8PSp2RoO33hoOQPMSnvxl+RKdJzMHWJZ/Abw4d7g=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get an email template"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/Email/templates/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the email template with the given ID.
+
+Permission required: Admin role (or the App role).
+
+Values for `emailSettings.type`: 0 = Generic, 1 = ConnectionProfile, 2 = EmailSettings, 3 = System.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"The ID of the email template.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The body is the email template.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","description":"Unique ID of this template.","format":"uuid"},"name":{"type":"string","description":"Name for this template.","nullable":true},"description":{"type":"string","description":"Description of this template.","nullable":true},"emailSettingsId":{"type":"string","description":"Id of email settings used for sending email(s).","format":"uuid","nullable":true},"emailSettings":{"type":"object","title":"ActivityConfiguration","description":"Object of type ActivityConfiguration. The properties are omitted here to keep the page readable."},"htmlTemplate":{"type":"string","description":"HTML template used for formatting email message.","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"description":"This model is a template used to send an email to a user or group of users.","title":"EmailTemplate"}}}},"400":{"description":"The request failed. The body is an error message."},"403":{"description":"The signed-in user does not have the required role."},"404":{"description":"No template has this ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

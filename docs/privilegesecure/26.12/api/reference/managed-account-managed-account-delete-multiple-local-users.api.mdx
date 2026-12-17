@@ -1,0 +1,72 @@
+---
+id: managed-account-managed-account-delete-multiple-local-users
+title: "Delete several local users"
+description: "Deletes a list of local users and their sign-in accounts in one call. The response reports how many were deleted and how many failed."
+sidebar_label: "Delete several local users"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVt9v2zYQ/lcIPiWAfyRx42x+85Z2S7E2RpygGNJgpaWTxVYSNZJy4hn+3/cdKTuOjQXd3pYHR6SOx7vv++5OK+nV3MnRvfygKjWnVIyTxDSVlw8dmZJLrK69NpUcyUsqyJMTShTaeWEyUZhEFaJxZLFbpcLnpK1wel51dSVUdOQEnk1FArZFT9zmJCy52lSOH2pjYZGbR1GqaikeyZJIw0VpcLl9kyldUNr7XH2uJmRL7RyigoM/G20pHYlxWvI9VozrWlhTUE92pKnJKg7/KkUCexn+0a43y5jfh6bwui7oN87tjlODH76GnP/JpEs5Wu3hMkaq1qrlS0TE1aUL0XbFl6P4Xnsqj7+II+etrubi6Je7q8vjzjaH41EA5+qSHaldV960mHBOiak8gR/Eoeq60ElIsP/VcTAr6ZKcSsVPflkTwgt34xzf7nb2YxR4kRlbKviTTaNTucZfTJhjkiNvGwobkbLg4ezk5BCGG/KNrZyolXMteZEzEWWwoZ4ZbwHTTlBZe5AL3nyOZdQIoMNSeZEaURkv6IkFF9wI5TZS+A9YmNlXSjwO1pal4XXMJ4a8Y6fhdk52FxxsDc4kkIi3f6dxTPf72cCRqikKNSuohR47Kk0156WKyU7YmSocdaTXnm3lBDm8Q2g38cZI45uTwSFRTAPXKKVcpUFgqUFdM9K5WhCX8VaUbSmxM0dJY7VHBdyv5IyUJTtufI7lwxrNolZWldCo5W6CNZ5zw2VXGxcgV2wr+6rW/cVp/2Xx9V8pPvxbRK8r2dgCPnLvazfq91c5XK9Hw3Pocb9b/W4aKyZWL8DWnMSUg0fewVeUIsTjkNymc4nx5IrREEGg7JMVtlBWMxuBK74u4pkpRMq0RX/0pEqE3UtMeRDIrzgkKkDDzQlUopIcV/jytQCZv4dnyKcs5BjDLvBb9TAgjFQwwzoaYSc+vNvo8v2n24P43k+vP4pPNBO35htxR+UyBvGzZUBl081DZQYdcHXdPDfEtzF3HiGDTP1wng3fdM8vTi+6b86HZ93ZIEu6Z8mPw0E2HKpMDXmu6CozIfpWux/JP1r9dIgG9wUohBGLeilR7UzUQRY3b6e3gUE+8u/89cT1ZkxgjC1QQ0w4Ty3O/xHIbJUCF88GPremmeexceHqnpgCq3DOiDmhVYk9bI+A/3HQmyP8aL+5hOk0Vv8VghA5qRRFqXjURgLhEeeDHlEJMeOzYe/kojfglsEVhiHJkLLQtrMa18AeU2RnUO8jt3puov/HCd8WgKcn368LpSvGI3SJVdtx7jEaNCN3ip+XXQcb/9h3INNY7vdytZopR3e2WK95G8q3y9jjNt0h9EAcCMSFRvWNYCJ/jtB2bzlKNi+aMAT2Z9W6sznB6qz9q7a7vXVyPeWKnrUfJqVJ+YxVj/zRgt+RDF9BQdtsEPZWslDVvAEQeB99hjHzsqfs9ZCQ1WaIVcudCAFPsAgaB0SdNpWgWYQL538DHgWZWQ==
+sidebar_class_name: "post api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete several local users"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/api/v1/ManagedAccount/DeleteMultipleLocalUsers"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes a list of local users and their sign-in accounts in one call. The response reports how many were deleted and how many failed.
+
+Permission required: Admin or App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"description":"An array of local user IDs.\n\n- `(array item)` (string (GUID), required): The ID of a local user to delete.","content":{"application/json":{"schema":{"type":"array","items":{"type":"string","format":"uuid"}}}},"required":true}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns passed and failed counts. The report array is empty for this call. IDs that do not exist count as failed.","content":{"application/json":{"schema":{"type":"object","properties":{"passed":{"type":"integer","format":"int32"},"failed":{"type":"integer","format":"int32"},"report":{"type":"array","items":{"type":"string"},"nullable":true}},"additionalProperties":false,"title":"PassFailReport"}}}},"403":{"description":"The signed-in user does not have the required role."}}}
+>
+  
+</StatusCodes>
+
+
+      

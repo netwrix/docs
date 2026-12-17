@@ -1,0 +1,71 @@
+---
+id: system-settings-system-settings-get-log-file-options
+title: "Get log file options for a service"
+description: "Returns the minimum log level, the number of log files kept and the maximum log file size for one Privilege Secure service."
+sidebar_label: "Get log file options for a service"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVu9v2zYQ/VcIfmoB1U7TrgOEYYA3tF2LLDFiD8WQGgMtnSU2EqmSJ8euof99d6T8Ox2yb9sXW6R45N279x61kagKL9M7OVl7hFpMAFEbmpolMgefOd2gtkam8hawdcYLLEHU2ui6rUVlC1HBEqokTJu2noMTdhFeLHQFXtxDg0KZPMap1S6OXwuvv4FYWIoxIMZOL2myAMoiax29BbfUGQw+m89mDK7W3lMuwsHXVjvIUzHKKRNB4aOmEc5WMJCJtA04xUl/yCntk7r+iuPd8D3glS3e0bE3oVBPGzTKqRoQHAOzkYYGtFGfzDWPEqkZkkZhKU9xmjIQtIhh4Jr7uEQ8OI0IRjxoLG2LwjcqI4AYG56KizkwU41GVelvoYpE+DYrhfJilPF4st3vN+txkqntBMMwdna17scMxRYpmaJrIZE+K6FWMt1IXDehKHQEg+wSCStVNxXP/dRn/IKr+Fl2M97HN4QNeA69vLjgv++zY9ddGyHlTDJrqHbkQNU0lc5CbcMvnqM354nZ+RfIkJvhuJ+o49mxF6fpJ9K0VaXmnD4XSuX0DKXeXjE/nxTjAJU2kDMbfrWtwStdazwI1VRDAY5iibK1wjj16pLx44InxOYQ88saY75PCCQqNC1OgdBX+LTifKlCU3dL55a4r4zs6KXKc83Yqmp8AN1CVZ4IgBpDj08433Uc+fqxxk73FI601l4YiyTCzBaGCs6ZeNz2vtsis22VhzVzoGUqH8iw+evHN2e2+F6OkTaLsCGdsz03txAPhZX2OAhlerYIjesg0TkQIG7UkhzTuxkzlvRbWtZ/AYFFrNRUDklZw+XL4bEJDI/RGG4OpN7JJCh/awatIy7JErHx6XC4KUmDXfrmB0Lu1Af+tK173NLADQRXTprw1LedO47GH0TrQTTWoeA9WThL5TQ3P9CJj4soLlRbYe9KtF+v3kFm67NE2Cd6R3KC2EFi9mxO639KkCkx26M8YX3GHA6x3hGQAZG9vwRChkU0Ex/ebVn/8dP0LL+Pk5tr8QnmYmrvgd2dnYRoNV9HS9SFeUEun6mqiq3XZmHD2T2ZrwHJW1fntTCRRlnG9f6ujCooN4MM81kOt28n04A/h/y7/QbiZnvhkJkvlQ5aFZQxZ/9Ade36TFvsF2DpbFuUkel09EBMqNIQZwWxVihxgswzQu95YIsH+tG4PYSbYV1/X4iSJEe3MF0YSkT4aUeKD2wiHseKL98MLn4cvGJpNkSQWpm9v0q6Fc9cPFSvtpo8RXCzd/j/z5dCT16EFQ7JfelOJzSCwje9Y9zRbaUZt5f0c+waNHH25ZAefiSQfKJe7+RmM1ce/nBV1/H01xYcG9dsL+9gLrn2/Jzv7Pq7ED+77St7Lv5L3xuPAtpPKrMOdla1PKLHe1iffFZ1M1oe6RvwiCtYcQ0exJ59QBwZ/vu3bDHq2J9O/Cjs/mhe1KmwIiiu63ZpBgVxgl33N1IS7IY=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get log file options for a service"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/SystemSettings/LogFileOptions/{serviceName}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the minimum log level, the number of log files kept and the maximum log file size for one Privilege Secure service.
+
+Permission required: Admin or App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"serviceName","in":"path","description":"The name of the service, written without spaces and with the same capitalization, such as ActionService, HostScanService or ProxyService.","required":true,"schema":{"type":"string"},"example":"<service-name>"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the log file options.","content":{"application/json":{"schema":{"type":"object","properties":{"name":{"type":"string","nullable":true},"minimumLogLevel":{"type":"string","nullable":true},"retainedFileCountLimit":{"type":"integer","format":"int32"},"fileSizeLimitBytes":{"type":"integer","format":"int32"},"outputTemplate":{"type":"string","nullable":true},"shared":{"type":"boolean"}},"additionalProperties":false,"title":"LogFileOptions"}}}},"400":{"description":"The service name is not recognized or the options could not be read."},"404":{"description":"The log settings file for this service does not exist."}}}
+>
+  
+</StatusCodes>
+
+
+      

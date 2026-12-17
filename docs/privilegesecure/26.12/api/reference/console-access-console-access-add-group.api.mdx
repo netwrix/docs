@@ -1,0 +1,73 @@
+---
+id: console-access-console-access-add-group
+title: "Give a group console administrator access"
+description: "Grants administrator access to the console to all members of the specified Active Directory group. The call takes no request body."
+sidebar_label: "Give a group console administrator access"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVV1v2zYU/SsEnxLAX0nTtPGb0WyZCyw16hTFkAbDtXhlEZEojaScqIb+++4lpaS20wAb9rgXW5TI+3HOuYdb6WHt5PRWfiiNK3MUsyRB5+TdQCp0idWV16WRU3llwXgnQBXaaOct+NIKCJuFL4XPUCRdCFpCnosCixVaJ8o0fHUVJjrVqCiF1xsUl9piQlEasbZlXY3EDcfgkx7u0QlTCot/1ei8WJWqGX0z38wCbaGdo5LCN4qgpmK2U5PlErg2I6Cqcp0AdyCOZov5MZV2jyZE+gA1v5/GrBmYNXZ5MU2pLqGLApUGj3lDsRQVGQDom/wZELhB6ij23rce+5MDWVZoQzlzRZDuQv5nt+xWM6Wu+BidqsBCgZ6wJKK20tCCTkP8TpEGUjNDFfhM7tM2v+yLeBl1Ljl09twCF9qDK6fe1jiQLsmwADndSt9UnJ0a12ZNO9PSFuDpTV1rJduBxEcoqpz3qPd4kU7gZLg6Td4Mz9QZDi/StzA8X71L3qsLnKQnINs7zuYqah4dJzidTPhvt40IingAF6tFNWCOuS80npqB3CKoRmSghPZRS31YehnUFFTEJZ5Nzg5TXJc/gwgfiWdKrn0WlVyzrkjI80sKR/EcJrXVvgn0rBAs2llNZExv77g94i4rmfCq9oFO/iTHUOnx5mS8Q/s4cOrG2yd2W8nx7aZnv7Y5Hc68r9x0PN5mpfPt9PwtgbZP/R9lbcXC6o3OkcS95CKp+BCrG7ZeyyTvIJHFXNSEV1VaLzgmS2EDVsMqj+RwughdCnXOtHfxOtZHSVkcFPIbHRKs2jCWSlmmklTZvFYgAcvY9dAuWYCxhh8BftIjAyI7nfI6bqI38eHXXqUfv94c1Pdx+elafMWVuGF3INn42hqid9VEuvXaDLUJ1hT51iYtQ27tg9Cv0T9Y/XjYCw1HN93idzCwptpo0gjmgxo+/7K8CfjzkX8WbyQ+9bZC/rwBnTNdgirm6h+oryeeKcTzBp+RwtYsae049UgsqdNwjjwByRHEHjJHhN5xUItDw3PWJ2EySqu/R6vNaBLJ/GjoQET4O99lNZGOY8en56PJu9EbnseKBFKAYUg7c7viOYRu/l6z3H0gt5J2e0Ll/yvrv7myuvny+OjHVQ500xBhwYS2nZPdSnIypvaEfnbcjNbRz+hh+nxf0VhHH7mV2+0KHH6xedvya4LOsovePdtOMD2lHT+Th6aQO3yF86PPHcbH4l9efS823L0E0wRHzGte0eM9NjtXcXvX/uD3iy9sNrDrVHvOFPp7MTxhE3aE2Wvbp2xBEJypbf8GO/1mKg==
+sidebar_class_name: "put api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Give a group console administrator access"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"put"}
+  path={"/api/v1/ConsoleAccess/Groups/{adGroupId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Grants administrator access to the console to all members of the specified Active Directory group. The call takes no request body.
+
+Permission required: Administrator role or an application (API) token.
+
+Caution: The change takes effect immediately and grants console administrator access to every member of the group.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"adGroupId","in":"path","description":"ID of the Active Directory group to grant access to.","required":true,"schema":{"type":"string","format":"uuid"},"example":"d8e9f0a1-b2c3-4d4e-9f5a-6b7c8d9e0f1a"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Access was granted, or the entry already had it. The response has no body."},"404":{"description":"No Active Directory group exists with the supplied ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

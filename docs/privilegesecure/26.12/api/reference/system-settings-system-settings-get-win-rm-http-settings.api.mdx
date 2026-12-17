@@ -1,0 +1,73 @@
+---
+id: system-settings-system-settings-get-win-rm-http-settings
+title: "Get WinRM connection settings"
+description: "Returns whether Privilege Secure connects to Windows computers over WinRM using HTTP or HTTPS, and the thumbprint of the certificate it uses."
+sidebar_label: "Get WinRM connection settings"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVd9v2zYQ/lcOetoAxT/SrgMM9MHAuiYF2gSxu6BIg5W2zhZbiVRJyoln+H/fd6QcO3G2YcAe92BLPPGOd99993GTBbX02egmm6x94JomHII2MN3mWcF+7nQTtDXZKLvi0Drj6a7kULKjS6dXuuIlw2feOqa5NYbnwVOwdK1NYe88bHXTBnae7Ao+MF+9p9bjBDqbTi/Juvic5KRMQYiLX1vPGqdNILuIljm7oBd6rgKTDvBm3/tsPptLdrX2HtmR4++tdlyMaFzU2kjYcdOQsxXHrb+pqmVPC9i/lCE0uyq/jOhkSK/pF16otgo5DbD46PkMe3Ia7hf+fDFeKV2pWcU5nR58uDDVupflmW3YKYHqvABYT9D8Pa0flm85CBT12UEuiOHYN9agvmy0yU4HA3k83wTBJYHpO3fJAR0IbIK4qaapBDK49b968d1kfl5yreQtrBtGNDv7iobBsXGSftDp5EOEZM2mrUGRk2E+yIf5KZjR+aNJ6L9DACBbq5BML05huD8Rr5OVckbVHBnWgYyPHXb7t0N4D6yC7TERz9OptIpN/e86GHSopKrjzmzx8YGWB/j5AMMSrqatUu6j4FreYr8qCi35quryANuFqjw/OWl/ylYcXz7X9inavWs0ZqqtCjI20IzBfFX0suj38i/8EhWfd1/Y1og/AniZYh3WaNUmm7Fy7MZtKLG83aIHjXJopIyyWPIM76UVqi85MkjJ1qyvGt1fDfuP+d6PhWZyhlulCJusdRUchGt+1O9vSuvDdvTqJ5T/tOGfbPuM3KRYPZIaQXyPWX8QkfHluegENdYFkpjSX3BRS5MSx3FcwiuRctTl1uN7VTeQDSjXUSJncCLhswgMOox59aJS679LUPp6u4d3IkOYcjgE+YFTZRqMOKuyTptgSS+/7gbt3fX0KL93k4sPdM0zmtpvLKooYsEFzdYRFa+X5gTqOFdVlXquzcLGsztCfuBw5/T9cS2inOP5XOp9r4xaIjcINGA+yuHqzWQa8ReXfxevRxc7EfWkdsNKyFiyv0NdD31GiP2GUDrbLks8tZejezRBpdHPEuhJip4g8wPQ+zGyxTP+cKt0h0gzrNN/xCSoxHBBaBSyoQQ/IsI/sgk8ThWfvuoNfu69kCFsQJBaRbEVmuAjlL4T6u56lLh+L/mPwNvsFfz/6/YfxDpNS+D70G8qpY3AHyVl02nRDe5ALY0a4u+xHsGQFAlzmYTgJttsZsrzR1dtt2L+3rJbJ6Xb6UZUQjhEUkQJ+8bYkgmPmxAFBmXDcHT3bg/18u0bGVz1eOqfTHmM3n1SZn0QG2nGHZHHSDXvkoi8xEEQmz8B4iZnXA==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get WinRM connection settings"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/SystemSettings/WinRm"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns whether Privilege Secure connects to Windows computers over WinRM using HTTP or HTTPS, and the thumbprint of the certificate it uses.
+
+Permission required: Admin or App role.
+
+Values for `httpSettings`: -1 = Default, 0 = UseHttp, 1 = UseHttpsIfAvailable, 2 = UseHttpsOnly.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the WinRM settings.","content":{"application/json":{"schema":{"type":"object","properties":{"httpSettings":{"enum":[-1,0,1,2],"type":"integer","format":"int32","x-enum-varnames":["Default","UseHttp","UseHttpsIfAvailable","UseHttpsOnly"],"description":"Integer values: -1 = Default, 0 = UseHttp, 1 = UseHttpsIfAvailable, 2 = UseHttpsOnly.","title":"WinRmHttpSettings"},"thumbprint":{"type":"string","nullable":true}},"additionalProperties":false,"title":"WinRmSettings"}}}},"400":{"description":"The settings could not be read."},"404":{"description":"The system settings could not be found."}}}
+>
+  
+</StatusCodes>
+
+
+      

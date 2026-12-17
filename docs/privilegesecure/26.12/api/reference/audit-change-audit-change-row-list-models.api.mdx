@@ -1,0 +1,71 @@
+---
+id: audit-change-audit-change-row-list-models
+title: "List the record types that appear in the change audit"
+description: "Returns the record types (each with a name and a display title) that appear in the change audit log. Use it to fill a filter list before you call the change audit search. The result is wrapped in an object that holds the list in a data array and the number of entries in recordsTotal."
+sidebar_label: "List the record types that appear in the change audit"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVk1vGzcQ/SsDnhJAlRwHTQH3ZCRpm6CJDVtBUDhGQO2OtEy45IbkWlYF/fe+IS17JSVNe+mpOki7q/l88+Zx1yrpRVQnV+q0r02i5412C1bXI1VzrILpkvFOnagLTn1wkVLDFLjyoaa06jjSI9ZVQ0uTGtLkdMukXY3L2sTO6hUlkyw/hp9OpLuOdSDjcpgqpyKd81q/GNO7yITr5GlurEUQ/CQOZE1MNOO5D0wr31Ol8e9BiIjYVTOmaS4x9jaRibQMkrWWpNqRn33iKpVqGm/r0lCOLwZU66RJh4DCpQ350/XtDDX4ObFLwaBlWBYI4tQnbccf3Ad3zqE1MQIs/PelN4HrEzqtW+MQO+jkESFQxti4RQ5+wZ0P+S54y2M1Ur5jmCLGqxqQDwfyMd+U6wu//Pg7or7xNdsINzTbeRcZY1yr46Mj+dmd3nTbJLoYTm/0dXjyNAsUqHOnV6SrvEuAQrLA15oqlzz5FCXVWsWq4VbLlaRA8hIUjrqW7r3T9jxIq8lIyXNtI+/TbbpPs29wJhfY+CW12q3EAgzRIYPZDXIAD3QzqCmPGEYmcRu/Vuuut/B6YIWJYmywcr21embxLIWeNyOV2f4PLDffQeMujtodu9p8G6dIXiAC4zu9AAAb4cXD4AY1GYxvwQFFYaFancqjp8fqILg4DvgP26rJfC2Bfy4cabEssksowK7wxbkCccA8WlTygIt6AYep4HA2329NPiMVueqDSSso0lrNsNEcTvvU4PZ6A1HqdMAooAkiWbjHdeNlWRacp6bFVE10ZyY3Tya7KSY7SxM53JQwa9UH4KOalLp4MpmsGx/T5uTZj9ikfUj+8H2g82BujAWGdCnVMpVYRXmwHRHrfC8fp+evqIeuya6TxBRu3uhgBIVMLklXVnauIVrCmhKPb3XbQRkq3x4U8hucitxCVkAlaEAUyFd/V6CAfP2A8aVsaqlhiPQ9UQQQQSqb4b4Y4Um5+GXLntfvpwf1vb48e0vveUZT/5lFE+X4gM7M8pZSNAv3A3ZalLwwxLi5z7nvmPKW0zKY28Ne5qKjVSX9vtEOTGshRgLzQQ0XLy+nGX9x+XfxxnS21eJI+kabvLxbFVqir/s5i+LcG6Qm+H7RlEVE6jFdotPs5wkcxRGzh8wjoPc4syUyvkzaJpFh+GD+zEVQw7rGFmpUQwV+RIR/ZhN4XDo+fjY++mn8VJa/A0Egig/qpYT+h+f3dw7mfVDXD/L//zvBf/FOcLeLiW/TBOAZJ8PNgrW+k7srHMNGaPAEX3uqOlID0cPqF625Uuv1TEd+F+xmI4+/9BxWRVG30pQVFw6Zd1klP/NKTiSsSpeyhtk+H6X77wCboS7/+lK0Qe8Ky56Q5Ojbg9mtBrFRZrbIq4JSR3dFZOojEfTsL+Zowy8=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List the record types that appear in the change audit"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/AuditChangeRow/ListModels"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the record types (each with a name and a display title) that appear in the change audit log. Use it to fill a filter list before you call the change audit search. The result is wrapped in an object that holds the list in a data array and the number of entries in recordsTotal.
+
+Permission required: Administrator or Auditing and Reporting role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The list of record types, wrapped in an object with data and recordsTotal.","content":{"application/json":{"schema":{"type":"object","additionalProperties":false,"description":"The record types in the change audit log and how many there are.","properties":{"data":{"type":"array","items":{"type":"object","properties":{"name":{"type":"string","nullable":true},"title":{"type":"string","nullable":true}},"additionalProperties":false,"title":"AuditChangeRow"},"description":"The records on this page."},"recordsTotal":{"type":"integer","format":"int32","description":"Total number of matching records; data may hold only one page of them."}},"title":"DataTableOfAuditChangeRow"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,73 @@
+---
+id: mfa-connector-mfa-connector-get-all
+title: "List multi-factor authentication connectors"
+description: "Returns all configured connectors, sorted by name. Use it to see which RADIUS, OpenID Connect and SAML connectors exist and which one is the default or exclusive."
+sidebar_label: "List multi-factor authentication connectors"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVttu20YQ/ZUFnxKAutltCgjog1A7roL4AktuUDhGsyJH4ibkLru7lK0K+veeWVI2JQupW7/2RSKXc98zZ2Ydeblw0fA2On8/Er8YrSnxxkZ3cZSSS6wqvTI6GkbX5CurnZB5LhKj52pRWUr5sdZwsXDGehzNVkLLgrrixpFQXngjHJG4z1SSievRyfhmEovLkvT4ZOtQSJ2Kyej8Y8ueoAfl6i+1qtEw54TPSKQ0l1XuhbGQSvLKqSV1P+vP+opsoZxDyMLSn5VCiEMxSgulYctK2BXW5LXsbzKvyIk5zr48up2uSvoyFJ2B+FmgIhfGXzd2YtGvzx6LJN7U2byNBYuHlNLmayyOcDSRRd6N4siUBOeIapyilDuV/uN8Lp9ezsiP8hwallxptCNczTo66vf5b/dCpqhDzhUy81bV2BvePGnPKrIsc5UE172vjvXWkUsyKiQ/eSQLS9JauYKe8lS41rmZfYVRfCgtJ+BVHY1KWzKoqtILyKCMhYTPqKogsIkjxsAhQV3luZzlOPO2os0ezl4gT5pf20HMDO5UavZqZaoqdxmsufELIj3gQLmTGl+HXSh3usXcYYEdMLEI6apAi3UGcT8exEforUZJ4aIWZNtB4ej4CAcPHdbqLKXlQm47tIVHyLTBiNcdAOKd0fe8kce1T7EM8H8h1P8R4V55rmDURnNIfxPQD7XX3Yk2Kb1ElctvSYKHTvAzVQXd+OS7ainkOh6CrFuYVM3Vf1R2qMXrsqwcXVNhPI2ShJw7g/V7tOYBlEFYpqliZzK/avXnXOaODt8HtDas+EN/cJhOmDIJjAKW1cYLpxYafK50Nwpax4e1arGO0gLhW5EaqtUzuaTA1gf4NyTgKKms8sjvdh3NSFqyo8pneL3bALaltEC+J8vgxzueM8P8uaBASpJFo54sVW856O0kyrbtstZcR5XNIZh5X7phr7fOjPOb4bsfQar7vfG7qay4smqpcvSImHCASDDY6gpOFr3tkEAYSyG3qzGnLUrMPsE2uRnQtIrvNdAlu6sL13BKE1uXHmRRohaJKZ4F8iuUwhTlEYeLxjhwTPSr7wXI93v3VNYJ83wdQ7u4j1jignClghhjKwjhpH54vwXrh0/TZ/F9mFxeiE80E1PzjXjW8nJQz37fQIIBkWBbqO9a6bkJvhtcXpC/t+rheS48jmv0i3Op5QKxac9lfhbD9elkGurPKv/OXpeprJ7I2GiWUoU2BNJD9PfI6/GeYeJJwGfWVIsM/2gRuO6KCTINekYAlkKKvcq8QfXeBrQ4wg/WocYJX4ax6q8QhMhIpugdiWhEXX5YhH5AE3BcZ3z0rtv/qXvM3VgCIIUMA7MetNFH3gUKIEx15jKsJxIukGwz/1tLwn4p108rw/973mv2vKazPD34XplLFdaBQD/rhq9usZIpvtQBz+82Z6Fza6q4jdbrmXR0Y/PNho9BynZVc+CWWQJHQiHAJpDcN4JIxEgvfaAgJM273f4CuGkz6dkpt7bc5YU9HgjWt5uiXrVsI8wgEZCOUOMmiIBcOAId/Q0v20BC
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List multi-factor authentication connectors"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/MfaConnector"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns all configured connectors, sorted by name. Use it to see which RADIUS, OpenID Connect and SAML connectors exist and which one is the default or exclusive.
+
+Permission required: Administrator role.
+
+Values for `connectorType`: -1 = MFANotRequired, 0 = MFAConnector (RADIUS), 1 = OpenIdConnect, 2 = Saml.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The list of connectors.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"description":{"type":"string","nullable":true},"enabled":{"type":"boolean"},"radiusOptionsId":{"type":"string","format":"uuid","nullable":true},"isDefault":{"type":"boolean"},"isExclusive":{"type":"boolean"},"connectorType":{"enum":[-1,0,1,2],"type":"integer","format":"int32","x-enum-varnames":["MFANotRequired","MFAConnector","OpenIdConnect","Saml"],"description":"Integer values: -1 = MFANotRequired, 0 = MFAConnector, 1 = OpenIdConnect, 2 = Saml.","title":"MfaConnectorType"},"openIdOptionsId":{"type":"string","format":"uuid","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"},"samlOptionsId":{"type":"string","format":"uuid","nullable":true},"useRemoteAccessGateway":{"type":"boolean"}},"additionalProperties":false,"title":"MfaConnector"}}}}},"401":{"description":"The request is not signed in."},"403":{"description":"The signed-in user does not have the Administrator role."}}}
+>
+  
+</StatusCodes>
+
+
+      

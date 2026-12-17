@@ -1,0 +1,74 @@
+---
+id: azure-ad-azure-ad-tenant-update
+title: "Update an Entra ID tenant"
+description: "Replaces the settings of an existing Entra ID tenant configuration and returns the updated tenant. The id in the request body must match the tenantId in the URL. Changing the name also renames the tenant's virtual host and website."
+sidebar_label: "Update an Entra ID tenant"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "put api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Update an Entra ID tenant"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"put"}
+  path={"/api/v1/AzureAdTenant/Update/{tenantId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Replaces the settings of an existing Entra ID tenant configuration and returns the updated tenant. The id in the request body must match the tenantId in the URL. Changing the name also renames the tenant's virtual host and website.
+
+Permission required: Administrator or application role.
+
+Caution: The change takes effect immediately.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"tenantId","in":"path","description":"ID of the Entra ID tenant configuration.","required":true,"schema":{"type":"string","format":"uuid"},"example":"a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string"},"description":{"type":"string","nullable":true},"tenantId":{"type":"string"},"logonUrl":{"type":"string"},"emailDomain":{"type":"string"},"associatedDomainId":{"type":"string","format":"uuid","nullable":true},"processGroupMembership":{"type":"boolean"},"managedResourceId":{"type":"string","format":"uuid","nullable":true},"platformId":{"type":"string","format":"uuid"},"serviceAccountId":{"type":"string","format":"uuid","nullable":true},"virtualHostId":{"type":"string","format":"uuid","nullable":true},"virtualWebsiteId":{"type":"string","format":"uuid","nullable":true}},"additionalProperties":false,"required":["id","name","tenantId","emailDomain","logonUrl","platformId"],"title":"AzureAdUpdateRequest"}}},"required":true,"description":"The full tenant configuration to save.\n\n- `id` (string (GUID), required): ID of the tenant configuration. Must match the tenantId in the URL; otherwise the call returns 400.\n- `name` (string, required): Name of the tenant in the console.\n- `description` (string): Description of the tenant.\n- `tenantId` (string, required): The Microsoft Entra directory (tenant) ID.\n- `emailDomain` (string, required): The tenant's email domain, for example the onmicrosoft.com domain.\n- `logonUrl` (string, required): The sign-in URL for the tenant portal.\n- `platformId` (string (GUID), required): ID of the platform the tenant belongs to. Changing it moves the tenant's resource to that platform.\n- `serviceAccountId` (string (GUID)): ID of the service account the product uses to manage the tenant. Leaving it out clears the service account for the tenant.\n- `processGroupMembership` (boolean): Whether group membership is processed for the tenant.\n- `associatedDomainId` (string (GUID)): ID of an associated Active Directory domain.\n- `managedResourceId` (string (GUID)): ID of the resource that represents the tenant. The product sets it. Ignored on update.\n- `virtualHostId` (string (GUID)): ID of the virtual host for the tenant. The product sets it. Ignored on update.\n- `virtualWebsiteId` (string (GUID)): ID of the virtual website for the tenant. The product sets it. Ignored on update."}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The tenant was updated. The body is the updated tenant configuration.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"description":{"type":"string","nullable":true},"tenantId":{"type":"string","nullable":true},"logonUrl":{"type":"string","nullable":true},"emailDomain":{"type":"string","nullable":true},"associatedDomainId":{"type":"string","format":"uuid","nullable":true},"processGroupMembership":{"type":"boolean"},"managedResourceId":{"type":"string","format":"uuid","nullable":true},"platformId":{"type":"string","format":"uuid"},"serviceAccountId":{"type":"string","format":"uuid","nullable":true},"virtualHostId":{"type":"string","format":"uuid","nullable":true},"virtualWebsiteId":{"type":"string","format":"uuid","nullable":true}},"additionalProperties":false,"title":"AzureAd"}}}},"400":{"description":"The tenant could not be updated, for example because the IDs do not match."},"404":{"description":"The tenant was not found."}}}
+>
+  
+</StatusCodes>
+
+
+      

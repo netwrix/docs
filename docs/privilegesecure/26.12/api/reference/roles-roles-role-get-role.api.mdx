@@ -1,0 +1,73 @@
+---
+id: roles-roles-role-get-role
+title: "Get a role"
+description: "Returns one role with its name, description, target and the flags that say whether it covers all activities, credentials, policies, resources or users. It does not return the permissions or the members of the role. Use the other role routes for those."
+sidebar_label: "Get a role"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVttu2zgQ/RWCTy3gW5zb1sA+BJtu1gW2DRxni0VqtJRE22wlUSUpJ67hf98zI/kS2wmyfdmXfZEtamY4c+bMIRcyqImXvTs5sKn2ctSQifaxM0UwNpc9OdChdLkXNtfCwUTcmzAVJniRq0w3xJZ1QwTlJjoIlSciTLUYp4iNfyoIr+bifqqx6uAsYjvTzguVpkLFwcxMMNo3ROx0ovNgVIqXwqYm5mWnvS1drJGFE6WHZ0v0g0gsVnIb8J1y5C0L7TLjPbJhY1rKdBbRZnbMr1RES9x6zW+WM+LCnC0DAo7ZzXrd+pR/yq/X8bDL99IgwZ64SDKTGx+cCrZyZtu/VFrWAb7Q4pDR+NITHfGruIiRv79e13SEtd+2y+2SUZkYhPQt2ZAWpSiCtZ9QG6g7n/lJj89XOtAv7Arl0IiACtHFhaSuwJ72h2NDGmpiocJU7nZ2iPL7l49ggc2qStkLrtQN6eOpzpTsLWSYFxQZZZt8AkvUmamAlbI0iVw2pH5QWZGSTXQSnyZn+rw5/kW9aZ5Enbj5JjnSze74WJ1Ep/FZcq7lckS7+QKtAvGwQbfToZ/D/NvOMbZ5AG5krIoCiDJO7a+ePBb7Kdvoq44DYeUIVeIafUXWLymrQnTfMC/TVEVULyG13IH3BfYbjpC5zssMHew0jhpdIFN7G1Q60W47Lywdd7Hw0CSX5kw5ypBn+DHJYLPFMLyt6LU/5f1qGzFjCv8kY4MJ3P3Bpi5UafylTsHPbbAjCxOV0+eoNGno50zmgwa5TYjJL+kU5ENho0s8hibTtyF+1i2BXTPAkHwzm5ix+Uln6NjFWsYOlwGT7WY8ZbPu3VMGg5UWPmlx61kL9r/S5wTtQstVer01CmNkpB/3j1UGLuR0cmguh/U8QsrLNGEZjjQpsTN6ppOWZMfjw47eTHKdNE3Oar4R8qmaVbK8UqF65DnWyTNJrCPoB+hyi2v1Oi6dCXOWxUgrp91FCR3s3Y1IeqCZU0vSSjxtVBLZk21VmPbsqL3GoL2opHQpKaKbrXS2dCnMpyEUvtduL3BghGXv7BRQ7c7W3+iXuHZgR4oZEzeUFiDgWC1BJUDPPFWxOjcvrvsEDE5AFwTFpOnCnBuSD24tbVfBMVZlSnys49Ua3IpttpfIH3DiU5tORjAB4sun4vy5BIkDow2YN6StVQ7bkK7JRoDI+tRg8rERVqo/v6/G593H4V5+724+vBcfdSSG9pvO61MdHIjmjAqRhigTg+NVh00+trx3Tdz3Otw787BfCx3JlZyJP1WuJsgtDwTzXg6DtzdDxp9c/l28lviwOrJxs5kpw2ovTHUxuUdd6z4jxMYgTHHzmEzxazxt3RI3qJT9rODrlNhB5hXQe81s8RoP3KfqTagZ1pkfnISYapVguhSyERX8iAh/ZhN4XFXcPWt1zlvHNGMFCJIpPrzqa8QVb++qm8bO+bY+hf+/I/5Xd8R66IJ+CO0iVYaPAFamRS1od7ghGer3ER4bYW/IXn1DxGxXYnInF4tIeX3r0uWSlr+X2pF4jjbaw8qXGE//k/W58SQvXg1qOF6Lw5fNg/nXiyqfs+oBL7zh7zc931xslyNYVgTnpKqPBGARttz2roePlP/qLYmQeqxgO4rF0Q+mBLjYgmdyuVxnyDNGCS6X/wDgh5xs
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get a role"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/RolesRole/{roleId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns one role with its name, description, target and the flags that say whether it covers all activities, credentials, policies, resources or users. It does not return the permissions or the members of the role. Use the other role routes for those.
+
+Permission required: Administrator role.
+
+Values for `roleTarget`: 0 = AccessPolicies, 1 = Credentials, 2 = Auditors.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"roleId","in":"path","description":"The ID of the role.","required":true,"schema":{"type":"string","format":"uuid"},"example":"b4c5d6e7-f8a9-4b0c-9d1e-2f3a4b5c6d7e"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the role.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"description":{"type":"string","nullable":true},"roleTarget":{"enum":[0,1,2],"type":"integer","format":"int32","x-enum-varnames":["AccessPolicies","Credentials","Auditors"],"description":"Integer values: 0 = AccessPolicies, 1 = Credentials, 2 = Auditors.","title":"RoleTarget"},"isDeleted":{"type":"boolean"},"builtInRole":{"type":"boolean"},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"},"allActivities":{"type":"boolean"},"allCredentials":{"type":"boolean"},"allPolicies":{"type":"boolean"},"allResources":{"type":"boolean"},"allUsers":{"type":"boolean"}},"additionalProperties":false,"title":"RolesRole"}}}},"400":{"description":"The role could not be retrieved."},"403":{"description":"The signed-in user does not have the required role."},"404":{"description":"The role does not exist."}}}
+>
+  
+</StatusCodes>
+
+
+      

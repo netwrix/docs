@@ -1,0 +1,71 @@
+---
+id: system-settings-system-settings-get-encrypted-file-settings
+title: "Get encrypted file settings"
+description: "Returns the maximum size, in megabytes, of files stored as encrypted files in the secret vault and whether those files are scanned for malware."
+sidebar_label: "Get encrypted file settings"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVV2P2zYQ/CuEnlrA9VfaFPDbFbikCXDJIXYbFJegoKS1xUQiFXLls2P4v3eWtH3+OBfoY19skeIuZ2dnR5uM9SJkk4dsug5MjZoSs7HY+tzLSgqFNy0bZ7NJ9oG48zYorkg1emWarlHBfKeeMlY1tND5min0lJuruakpqMDOU6l0UGQLv24Zi/QGAZIlUOGJ1VJ3NSttS/VYEfY9XrpAu7Pa42ChrZVo53F1/Yi9/if7yc4qE5R3HZMqHc5ax8rTt84gRgPcwv5kbD/rZa4lr6WONyUqOSv177Q+LF8T3+4BvwKGAyW9zFNonQ0ExjbZeDiUv+ssnZaNclMeAVQ4y2RZ4nXb1qaI6AZfgiTZZKGoqNHyxOuWkNblX6hgBLZeamGTINAxzju9mqIfd/lRnME1C/IIBHeN5rT1Ypydd/fuqKPSQm1V19ZOl0B/Wkfs991vffWnrk2pZVsvtLGBY9Fe2wWpkWKnxkMptTFWMmeTEZ7TLdlkPNz2gF7nNSXosalT9PkIfO5cTdg5xyrHrqELJyLJtrhGl6WRSF3fH5E313WgXsaGa7nr+Y4LyJVuWjlyne3R8Got7DvabgXFz8+pZVY9yUIVrqvLqOEcNJIuE3xMSecNrzGkmMlWe90Qkw9pjefKiagXFOWhucJioFszWI4Gp8oeXJN1IL9MGTdZ52skqJjbMBkMNphE3k5e/gL05234y3Ve3XuzRDK0fCo4pRzJ1VdSGlQe0MI426KNm/s3qsNkt86zkpyij6X2RriLgpbrEk1zcQXcssu3a0O/cM0FkN8RpCxoUWg9uo0pDaLh9b8BBLfbz0/sTmXiEoac0D5/0wmTBy0KIcJUPCbajIewkx5e7afr7cfZBb630/fv1EfK1cx9JYvWikVAr/k62WDyKVXouk4tN3bu4t07cb4jfvRmdVmLaP2mKKTeO231AtgsC80XGD7cTmeRfwn5b/n66v3ePmHHS21qadfexB9R16HP4ruHA1zBmhcV/uHSuLqvpqg0xjkFucKiz5j5Aez9GNUSCD+G95dIM5w33yMIVWE28JXAh0WrRD8yIj6qCTpOFY9f9oe/9l/IDLcQSJOsRWSCl/D4a/Z8Tt3myaz/19/AnZCZVjxoaxi2MBOnfbOzjQd8i4xwOMLPqXVg43nzwAilmX3INptcB/rD19utbH/ryO9Maz/issKlqX/Rbb4SjmQiuZajF9SdgLz4Jm6Pre717Qxj8g9flhE7
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get encrypted file settings"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/SystemSettings/EncryptedFileSettings"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the maximum size, in megabytes, of files stored as encrypted files in the secret vault and whether those files are scanned for malware.
+
+This route does not require a sign-in.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the encrypted file settings.","content":{"application/json":{"schema":{"type":"object","properties":{"encryptedFileMaxSizeMb":{"type":"integer","format":"int32","description":"Maximum size of an uploaded encrypted file, in MB. Validated against the range 1 to 20.","minimum":1,"maximum":20},"enableFileMalwareScan":{"type":"boolean","description":"Scan uploaded encrypted files for malware."}},"additionalProperties":false,"title":"EncryptedFileSettings"},"example":{"encryptedFileMaxSizeMb":10,"enableFileMalwareScan":true}}}},"400":{"description":"The settings could not be read."}}}
+>
+  
+</StatusCodes>
+
+
+      

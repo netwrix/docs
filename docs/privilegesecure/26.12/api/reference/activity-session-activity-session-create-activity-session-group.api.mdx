@@ -1,0 +1,74 @@
+---
+id: activity-session-activity-session-create-activity-session-group
+title: "Create a group of activity sessions"
+description: "Creates one or more activity sessions together as a group and queues them to start. All sessions are created for the signed-in user. This is the route the console uses when a user requests a session. Sessions are created one at a time, so if a later request in the array fails, the sessions created before it remain."
+sidebar_label: "Create a group of activity sessions"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "post api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Create a group of activity sessions"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/api/v1/ActivitySession/Group"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Creates one or more activity sessions together as a group and queues them to start. All sessions are created for the signed-in user. This is the route the console uses when a user requests a session. Sessions are created one at a time, so if a later request in the array fails, the sessions created before it remain.
+
+Permission required: Any signed-in user with a managed account.
+
+Values for `customFields[].customFieldDataType`: 0 = Integer, 1 = String, 2 = Options.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"description":"A JSON array with one session request for each session to create. Each item has the same fields as the request to create a single session, except that managedAccountId is ignored.\n\n- `(array item)` (array of objects, required): One session request per item. At least one item is required. Fields: managedResourceId, managedResourceName, credentialId, credentialUsername, credentialDomain, credentialName, activityName, activityId, accessPolicyId, startDateTimeUtc, endDateTimeUtc, note, ticket, encryptedFileId, customFields, runtimeParameterOverrides. See POST /api/v1/ActivitySession for what each field does. Send customFieldDataType inside customFields as a number, see the enum notes.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"createdBy":{"type":"string","format":"uuid","nullable":true},"createdByUserName":{"type":"string","nullable":true},"createdFromAddress":{"type":"string","nullable":true},"activitySessionGroupId":{"type":"string","format":"uuid","nullable":true},"managedAccountId":{"type":"string","format":"uuid"},"managedResourceId":{"type":"string","format":"uuid","nullable":true},"managedResourceName":{"type":"string","nullable":true},"activityId":{"type":"string","format":"uuid"},"accessPolicyId":{"type":"string","format":"uuid","nullable":true},"credentialId":{"type":"string","format":"uuid","nullable":true},"credentialDomain":{"type":"string","nullable":true},"credentialUsername":{"type":"string","nullable":true},"credentialName":{"type":"string","nullable":true},"startDateTimeUtc":{"type":"string","format":"date-time"},"endDateTimeUtc":{"type":"string","format":"date-time","nullable":true},"activityName":{"type":"string","nullable":true},"note":{"type":"string","nullable":true},"ticket":{"type":"string","nullable":true},"customFields":{"type":"array","items":{"type":"object","title":"CustomFieldValue","description":"Object of type CustomFieldValue. The properties are omitted here to keep the page readable."},"nullable":true},"encryptedFileId":{"type":"string","format":"uuid","nullable":true},"encryptedFileName":{"type":"string","nullable":true},"runtimeParameterOverrides":{"type":"array","items":{"type":"object","description":"A value that replaces one action parameter for a single run.","properties":{"actionId":{"type":"string","format":"uuid"},"parameterName":{"type":"string","nullable":true},"value":{"type":"string","nullable":true}},"title":"RuntimeParameterOverride"},"nullable":true}},"additionalProperties":false,"title":"ActivitySessionRequest"}},"example":[{"managedResourceId":"7c9e6679-7425-40de-944b-e07fc1f90ae7","activityId":"7c9e6679-7425-40de-944b-e07fc1f90ae7","note":"<note>","ticket":"<ticket>","accessPolicyId":"3fa85f64-5717-4562-b3fc-2c963f66afa6","startDateTimeUtc":"2024-03-27T01:01:01Z"}]}},"required":true}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"201":{"description":"The group and its sessions were created and queued. The body is the group, with its sessions in activitySessions.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","description":"Unique identifier for this group.","format":"uuid"},"createdBy":{"type":"string","description":"Id of user that created this group.","format":"uuid","nullable":true},"activitySessions":{"type":"array","items":{"type":"object","title":"ActivitySession","description":"Object of type ActivitySession. The properties are omitted here to keep the page readable."},"description":"List of active sessions which belong to this group.","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"description":"A group of activity sessions.","title":"ActivitySessionGroup"}}}},"400":{"description":"The array is empty, the account or resources are locked, a resource, credential or activity could not be found, no access policy grants the user an activity, or a note or ticket the policy requires is missing. The body is the message."},"401":{"description":"The request is not signed in, or the sign-in has expired."},"403":{"description":"The signed-in account is not linked to a managed account."},"404":{"description":"The account for the sessions was not found."}}}
+>
+  
+</StatusCodes>
+
+
+      

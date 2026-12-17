@@ -1,0 +1,75 @@
+---
+id: postgre-sql-postgres-get-database-service-state
+title: "Get the database service status"
+description: "Returns the current state of the PostgreSQL database service on the server that handles the request, as a number."
+sidebar_label: "Get the database service status"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVd9v2zYQ/lcIPrWAYifOL8DAHoKu61JsrRt5K4Y0aGnpbHGVSI2knHiC//d9R0mxEw/D9jLsYX4xebo7Hu/77mMrg1p5Ob2VM+vDylH64Qd5l8icfOZ0HbQ1cipvKDTOeBEKElnjHJkgfFCBhF1G4y5Y5CqohfIkPLm1zuBiogtvyWGpgiiUyUvq8jn6rSEfEqG8UMI01YLc6JP5ZGbkKu09Kog+2lE+FTfdqgu9yiuNj7akGPCzKpFJLK0TX17Ap7bG08svU3EivhFpsHVNeSImcaNcmJHJtVkl4rT//Gg4g+GmMSZuzrF5ZU3QpqFHjwsYZ6rxO8vlYMljLa9Uw72bijnqXHNhuMSypCx4NKTcHLREGX9Prm+xKksYciyMyNCsFYnogjBd0Ugm0tbkFJ9wnQOfXfs/90v/+Q2Fb3so0g6JlBFD7NAawN7KyfEx/z3Fe17s4Otw3gcHKTI0BCTgSFXXpc5iLeNfPYe30mcFVYpXhBiw6ySZJKfJWXKeXCSXoFfY1IRzNLKsyCEhQKtU6EynExgejjj0aK2cURVFhvYQ4uM+fnH7CB52PXJYPYMNln3Mhm1+yPfrrq4OOP+vEwiVBR1K7tAedI2XW/wSefb3IMtsU+bC2CAWTD6FvDH49M+DmXS4svYxBMRTPF3aB/DMAnQ+2ROmX4cN0GjlgpQjd9WEAtu7LZpYKwesAmjMlkRiXVjm54qC5M/sKseq1uP1yXhg6jiNY9BfkQ/hrY9nNK5ERBFC7afjcVsgZDu9OEcDnkP2i22cmDm91iWgEylXOkzYKE4hOOshFXGwonrMrgXaLWrrguCc3HfwTatF2c0GH9c1a6maktnZ56MHVdVQncxWB4V8jyDBnBXQIZXnuKFnmdz8VYGM7N2uvynPT1fDfpfbYW64Idyp6IZ95wRLt/huGKa3H+cH9b1N378TH2kh5vYrsbSytFMuFr0m6ZU5gqoyHTrQtVnaeHZPyXcU7p1+OLwLC+9VlvF9f1RGrVAb3gm0+aCGm9fpPPafQ/5ZvpF4P0gfJGmtdMlwCd09Mve41yPOSLFzCIWzzarAPxiOo0cixU1jnBXgJ+TtWWdeoHsvI1s8ZlToMBzCYFinf49FiAKThbmJAtm1HxkRH9kEHnc3nlyMji9HpzyBNQhSqaiTTBN8hFTHxAdPpx9m4kn72p38/v8y/+de5n5EAz2EcV0qbRjzqGNtr4C3eDM1s+OEn6BeBfkZ29dBqEEnP7eybRm1n1y53bIZoLhNJ7CDWkUBRkCkYhTOrwQXydNThyhruCcMB4/1dl+m37xmuVBPteaZtsTs/Sdcey83yowecXpQatIXEacBB0Hi/gAxSZYQ
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get the database service status"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/Postgres/ServerStatus"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the current state of the PostgreSQL database service on the server that handles the request, as a number.
+
+Permission required: Requires the Admin role.
+
+Values for `(response)`: 1 = Stopped, 2 = StartPending, 3 = StopPending, 4 = Running, 5 = ContinuePending, 6 = PausePending, 7 = Paused.
+
+Caution: The value reflects only the server that answers the call and can change at any time.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The service state as a number.","content":{"application/json":{"schema":{"enum":[1,2,3,4,5,6,7],"type":"integer","format":"int32","x-enum-varnames":["Stopped","StartPending","StopPending","Running","ContinuePending","PausePending","Paused"],"description":"Integer values: 1 = Stopped, 2 = StartPending, 3 = StopPending, 4 = Running, 5 = ContinuePending, 6 = PausePending, 7 = Paused.","title":"ServiceStatus"}}}},"400":{"description":"The service state could not be read."},"403":{"description":"The caller is not an administrator."}}}
+>
+  
+</StatusCodes>
+
+
+      

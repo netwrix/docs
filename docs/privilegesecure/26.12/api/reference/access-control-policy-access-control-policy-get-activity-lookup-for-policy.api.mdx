@@ -1,0 +1,71 @@
+---
+id: access-control-policy-access-control-policy-get-activity-lookup-for-policy
+title: "Look up the activities in an access policy"
+description: "Returns a map of activity ID to activity name for the activities in the access policy, including activities that come from activity groups. A deleted activity appears with the name 'Deleted Activity'."
+sidebar_label: "Look up the activities in an access policy"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVltv2zYY/SsEn1rAt6RujPgt6G0pttZIMhRDYgy09NliI4sqSdnxDP/3nY+U4muDDdjj+pDKFPldznfOodbSq5mTw3t5lSTknHhnCm9NLkYm18lKjlsyJZdYXXptCjmUN+QrWzihxFyVwkyFSrxeaL8S1++FN9ufhZqTmBorfEbNqiYndFGvhHRlSNPCapJXqS5mu1t9prxIDMexZr4NPbOmKl1HXImUcvKUbl+psiRlnVhqn4U8oYwH+b7eeFVvfJCdh+KhGJGda+fQmrD0o9KW0qG4Sue60M5b5VE+wKCWwIMSlSMrlplxJJLKeZTEL1GOKrwL2WoQA3jcQbmNH6HQbr/zjmxJg12K4b1OAfDJOfwZV+vFeu0T+aadX415rMqPxtZja8lSWXTuyfJw15JhQPCYFHlaUvM0S+UzeThiDBJzPRoSl9qAJIfeVtSSLsloruRwLf2q5ARADUPETrQ7Vx4rVaVTuWlJelLzMuc9g+SSLi4Gl+1B//xtu99LqX3Z70/a1BtMk7PpZU/RQG7GnM2VpnDkOMF5r8f//YSNhTCT75T4ejyPtMKipV128q60fr9QeUUHOxgix00mQJkKz9lAJ7QehtP97jjl+rjnmBkHVZpq3qrykeWhMomPsdnwv5bsn+rnDqDnYZZiqnROaUfw0sSkK8FlKR2bJWtBJ9Tr1Iw6MoQ7Ox3O6VlBaRuyC/QFAQvjhcpzs4QeoNilsY+NXo7pGUK/+UehU0MxeKYWFPjT0CXqBBVv9VBH7p+OvFfENjA9QZY4iaOOkspibIHdE2ie7FUFMg/vx0wdUD8zLKcZ+aAGfiW7qtTdxVn3hJq6UULddSORTbcRl+RsdtFIqbI5QmXel27Y7a7BJ78ZXrzFOA+F9IeprBhZBMlpRuKWSwZqIVYcLGbqGBpmZvCP0TVjicatFxyT+bhQVqtJHrnE6SJmU1XlLLA6Xq2vDvzyqJBfcCg6IftYmloGFxpfvVQgE3W8BfqWaR9r2IX7md0MiKwdgX/HTViJDx8bP/j87e6ovs+3X7+IbzQRd+aR2IpZ1aDNZBVQYZ4xyxKwNk5fF1MTcmsfLOUL+aXVT8e9sOvWjvqbKiCWOZTNMB/VcPPh9i7gz0f+XbyO+NpYOPSzgHB5XM1Nt0Rfz3Nmw3ne4DNcZLNad0jdEbfoNJwzAsTFlXOAzCug9zqwxRH+aN8k4WEYq/8KRYiMVApBKr6mI/yIiPOBTeBx7Pj8otMbdN6wEEsQZK6CvdU3BctBwIaOb2/Yz548D5Fcbw30/6+F//5roZabpyffLXNcCDy/4Enr2ubucW1pnvQZ/pywOqxGs8PDcOeL4NnvoPpoM/dyvZ4oR7/bfLPh5R8VWbbc8daVgiem2vEzDHeqckcvMOLVTY3ca/HCd8bJJutFVayCKeIGxy884rLf/bTZjLE3KiDUFl8zDqXfOXh0te9dG58+sEupfYs7sLQQ/WRRQC3sCKIFck2NQYRc4GbzN5KTAqU=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Look up the activities in an access policy"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/AccessControlPolicy/Lookup/{policyId}/Activity"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns a map of activity ID to activity name for the activities in the access policy, including activities that come from activity groups. A deleted activity appears with the name "Deleted Activity".
+
+Permission required: Administrator role, or a user whose custom role grants the Access Policies permission for this access policy.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"policyId","in":"path","description":"ID of the access policy.","required":true,"schema":{"type":"string","format":"uuid"},"example":"7c9e6679-7425-40de-944b-e07fc1f90ae7"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns an object whose keys are activity IDs and whose values are activity names.","content":{"application/json":{"schema":{"type":"object","additionalProperties":{"type":"string"}}}}},"400":{"description":"The lookup failed. The body contains an error message."},"401":{"description":"The signed-in user is not allowed to work with this access policy."},"403":{"description":"The signed-in user does not have the required role or permission."},"404":{"description":"The access policy does not exist."}}}
+>
+  
+</StatusCodes>
+
+
+      

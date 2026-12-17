@@ -1,0 +1,73 @@
+---
+id: action-template-action-template-delete-template
+title: "Delete an action template"
+description: "Deletes the action template with the given ID and its parameters. If the template is one half of a start/end pair, the paired template is deleted too."
+sidebar_label: "Delete an action template"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVdtu2zgQ/RWCTy3gW9I0bfRmNFmsi900qL0oFqmxGEsji6hEqiTlxGvo33eGlO9FFwX62JdEpOdyeM7wcCM9LJ1MHuU49cpoMcOqLsGjnPdkhi61quZ9mchbLNGjE75AATHYd8HiSfki/LBUK9RicitAZ0J5J2qwUFGedQMxyUPMLks5YTSKAspcmFyAcB6sHyKl1qBsL0TzF2ZHSVlAQnvGDD7rz/oBbaWcY0QWvzYcn4iP8SviHWeV0sJYMa5rYU2JIe8dNHyMRMwOUPUOoJ90zmmb0AbUvUMgqqowUxRTrkN2ClobLxZIeJw3oUphTbOMJI0fJgPZk6ZGCwxgkhG9J/z/E9e7ZWR/p05P7okl9TZS04KqbMFSyZ5ULFsNvpCnWpJA5kQMb7rjMLQtjTLxtsGedGmBFchkI/265j7OW6WXFJkbW4GnnaZRmWx7Ep+BKnJM9hZv8hFc9BeX6av+VXaF/Zv8NfSvF2/St9kNjvILkO2cu7naaIeOG1yOLvnfMd7Zydh0xA+CcguTrXmTfvfrAWO4Gl2d17g3+xIsoi8oZ3JLCZThMG2s8uvA5QLBoh03RFzyOGeERHRhWKXYONDPv8oh1Gq4uhgeqzXc7HVoJVe3q61QjS0pr/C+dslwuCmM821y/Xo0OhPpb9NY8WDVSpW4RDFliChirXjylFijYQ4z1w2WaBzdGWO94Jqs5QqsgkUZ2eV2kZocmpJ16+p1sg1SU50B+Z2SBA8Y3yDIMtLL8fysvweQaGXmtsROeYIihkN6dwPFhMhu0Hgdg2gnfvy2HbP3n2Zn+N5PP9yLT7gQM/MF2QN8YzXducU6sOLUUvfp+qdQllFtpXMTeisfJvUe/ZNVz+dnydky0pTP+ydoWBI27ZnmMwwf76azwD+n/Fi9gfiwdQInYAWqZLkEIWb0T3Sunc5UYh+wtxQaZPYUMaWThjwjlujJUE+YeUHsvQzT4jCY3LYJi2Gs+jeAEAVChqQ0oRGRfqpI+WGaaI7jiS+vB6M3g1d832oakAo0U9r5ULQranX6VJwSt5F0OE8s/Hphfv4L090tj89+SB3oPSCxggFtOgN7lGRgLOsF/Tk2MdpIDp4TusvRPB7lZrMAh3/Zsm15+2uDlo1zvvea4HSZcvxNtplD6fA7wr/oqMxeiv97mb55pG4T9Dr4Xdnwij6/4Pr4TWzn7YGZ3979cTe7ozg49qIT7wmH+WYLIiJEhNvVtvuOvOZmbfsftpc+Zg==
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete an action template"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/ActionTemplate/{templateId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes the action template with the given ID and its parameters. If the template is one half of a start/end pair, the paired template is deleted too.
+
+Permission required: Requires the Admin or App role.
+
+Caution: The template, and its paired template if it has one, is deleted immediately and cannot be restored through the API.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"templateId","in":"path","description":"ID of the template to delete.","required":true,"schema":{"type":"string","format":"uuid"},"example":"d8e9f0a1-b2c3-4d4e-9f5a-6b7c8d9e0f1a"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"202":{"description":"The template is deleted. The body is empty."},"404":{"description":"No template has this ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

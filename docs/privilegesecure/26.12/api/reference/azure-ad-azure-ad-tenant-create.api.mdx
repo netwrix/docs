@@ -1,0 +1,74 @@
+---
+id: azure-ad-azure-ad-tenant-create
+title: "Create an Entra ID tenant"
+description: "Creates an Entra ID tenant configuration and returns it with its new ID. Creating the tenant also adds a virtual host, a resource and a website that represent it, so you can manage the tenant like other resources. If any of these cannot be created, everything created so far is removed and the call returns 400."
+sidebar_label: "Create an Entra ID tenant"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "post api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Create an Entra ID tenant"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/api/v1/AzureAdTenant/Create"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Creates an Entra ID tenant configuration and returns it with its new ID. Creating the tenant also adds a virtual host, a resource and a website that represent it, so you can manage the tenant like other resources. If any of these cannot be created, everything created so far is removed and the call returns 400.
+
+Permission required: Administrator or application role.
+
+Caution: The tenant is created immediately.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string"},"description":{"type":"string","nullable":true},"tenantId":{"type":"string"},"logonUrl":{"type":"string"},"emailDomain":{"type":"string"},"associatedDomainId":{"type":"string","format":"uuid","nullable":true},"processGroupMembership":{"type":"boolean"},"managedResourceId":{"type":"string","format":"uuid","nullable":true},"platformId":{"type":"string","format":"uuid"},"serviceAccountId":{"type":"string","format":"uuid","nullable":true},"virtualHostId":{"type":"string","format":"uuid","nullable":true},"virtualWebsiteId":{"type":"string","format":"uuid","nullable":true}},"additionalProperties":false,"required":["name","tenantId","emailDomain","logonUrl"],"title":"AzureAdCreateRequest"},"example":{"serviceAccountId":"e0f1a2b3-c4d5-4e6f-8a7b-8c9d0e1f2a3b","name":"<tenant name>","emailDomain":"<tenant domain>","logonUrl":"https://portal.azure.com","platformId":"e0f1a2b3-c4d5-4e6f-8a7b-8c9d0e1f2a3b","tenantId":"7c9e6679-7425-40de-944b-e07fc1f90ae7"}}},"required":true,"description":"The tenant to create.\n\n- `id` (string (GUID)): ID of the tenant configuration. Leave out on create.\n- `name` (string, required): Name of the tenant in the console.\n- `description` (string): Description of the tenant. Not saved on create. Set it with an update.\n- `tenantId` (string, required): The Microsoft Entra directory (tenant) ID.\n- `emailDomain` (string, required): The tenant's email domain, for example the onmicrosoft.com domain. Required: the create fails without it.\n- `logonUrl` (string, required): The sign-in URL for the tenant portal.\n- `platformId` (string (GUID)): ID of the platform the tenant belongs to. Not used on create: a new tenant always uses the Entra ID platform. You can change it later with an update.\n- `serviceAccountId` (string (GUID)): ID of the service account the product uses to manage the tenant. Can be left out; set it so the product has an account to manage the tenant with.\n- `processGroupMembership` (boolean): Whether group membership is processed for the tenant. Not saved on create. Set it with an update.\n- `associatedDomainId` (string (GUID)): ID of an associated Active Directory domain.\n- `managedResourceId` (string (GUID)): ID of the resource that represents the tenant. The product sets it.\n- `virtualHostId` (string (GUID)): ID of the virtual host for the tenant. The product sets it.\n- `virtualWebsiteId` (string (GUID)): ID of the virtual website for the tenant. The product sets it."}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The tenant was created. The body is the new tenant configuration.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"description":{"type":"string","nullable":true},"tenantId":{"type":"string","nullable":true},"logonUrl":{"type":"string","nullable":true},"emailDomain":{"type":"string","nullable":true},"associatedDomainId":{"type":"string","format":"uuid","nullable":true},"processGroupMembership":{"type":"boolean"},"managedResourceId":{"type":"string","format":"uuid","nullable":true},"platformId":{"type":"string","format":"uuid"},"serviceAccountId":{"type":"string","format":"uuid","nullable":true},"virtualHostId":{"type":"string","format":"uuid","nullable":true},"virtualWebsiteId":{"type":"string","format":"uuid","nullable":true}},"additionalProperties":false,"title":"AzureAd"}}}},"400":{"description":"The tenant could not be created. The body is an error message as a JSON string."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,75 @@
+---
+id: action-queue-action-queue-get-by-status
+title: "List action queues with a given status"
+description: "Returns action queues that have the given status, oldest change first, with paging. Use it to find queues that are running, failed or waiting."
+sidebar_label: "List action queues with a given status"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List action queues with a given status"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ActionQueue/ByStatus/{status}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns action queues that have the given status, oldest change first, with paging. Use it to find queues that are running, failed or waiting.
+
+Permission required: Requires the Admin, Auditing and Reporting, or App role.
+
+Values for `status`: -4 = Paused, -3 = Scheduled, -2 = Unknown, -1 = Pending, 0 = Queued, 1 = Running, 2 = Complete, 3 = Failed, 4 = Cancelled, 5 = CompletedWithErrors, 6 = CompletedNotRun.
+
+Values for `failureReason`: 0 = NoError, 1 = UnknownError, 2 = SystemError, 3 = ActionServiceUnavailable, 4 = ActionTimeout, 5 = AccessDenied, 6 = UserAlreadyMemberofGroup, 7 = UserNotMemberofGroup, 8 = InvalidGroupName, 9 = InvalidUserName, 10 = InvalidHostName, 11 = FailedToConnect.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"status","in":"path","description":"Status to match, sent as a number. See the values below.","required":true,"schema":{"enum":[-4,-3,-2,-1,0,1,2,3,4,5,6],"type":"integer","format":"int32","x-enum-varnames":["Paused","Scheduled","Unknown","Pending","Queued","Running","Complete","Failed","Cancelled","CompletedWithErrors","CompletedNotRun"],"description":"Integer values: -4 = Paused, -3 = Scheduled, -2 = Unknown, -1 = Pending, 0 = Queued, 1 = Running, 2 = Complete, 3 = Failed, 4 = Cancelled, 5 = CompletedWithErrors, 6 = CompletedNotRun.","title":"ActionStatus"}},{"name":"allQueues","in":"query","description":"When true (default), includes all queues. When false, includes only queues started by a scheduled job.","required":false,"schema":{"type":"boolean","default":true},"example":true},{"name":"skip","in":"query","description":"Number of items to skip before returning results. Default is 0.","required":false,"schema":{"type":"integer","format":"int32","default":0},"example":0},{"name":"take","in":"query","description":"Maximum number of items to return. Default is 10.","required":false,"schema":{"type":"integer","format":"int32","default":10},"example":10}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array of action queues.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","description":"Unique ID of this action queue.","format":"uuid"},"actionJobId":{"type":"string","description":"Action Job that created this ActionQueue","format":"uuid","nullable":true},"runUserId":{"type":"string","description":"Id associated with the logged in user which created this action queue.","format":"uuid","nullable":true},"timeCreated":{"type":"string","description":"When this action queue was created.","format":"date-time"},"timeStarted":{"type":"string","description":"When this action queue started execution.","format":"date-time"},"timeFinished":{"type":"string","description":"When this action queue finished execution.","format":"date-time"},"heartBeatDateTimeUtc":{"type":"string","description":"Date and time in UTC of the last update to the queue. It changes when an action in the queue is updated.","format":"date-time"},"status":{"enum":[-4,-3,-2,-1,0,1,2,3,4,5,6],"type":"integer","format":"int32","x-enum-varnames":["Paused","Scheduled","Unknown","Pending","Queued","Running","Complete","Failed","Cancelled","CompletedWithErrors","CompletedNotRun"],"description":"Integer values: -4 = Paused, -3 = Scheduled, -2 = Unknown, -1 = Pending, 0 = Queued, 1 = Running, 2 = Complete, 3 = Failed, 4 = Cancelled, 5 = CompletedWithErrors, 6 = CompletedNotRun.","title":"ActionStatus"},"statusDescription":{"type":"string","description":"Human readable description of the action queue status.","nullable":true},"failureReason":{"enum":[0,1,2,3,4,5,6,7,8,9,10,11],"type":"integer","format":"int32","x-enum-varnames":["NoError","UnknownError","SystemError","ActionServiceUnavailable","ActionTimeout","AccessDenied","UserAlreadyMemberofGroup","UserNotMemberofGroup","InvalidGroupName","InvalidUserName","InvalidHostName","FailedToConnect"],"description":"Integer values: 0 = NoError, 1 = UnknownError, 2 = SystemError, 3 = ActionServiceUnavailable, 4 = ActionTimeout, 5 = AccessDenied, 6 = UserAlreadyMemberofGroup, 7 = UserNotMemberofGroup, 8 = InvalidGroupName, 9 = InvalidUserName, 10 = InvalidHostName, 11 = FailedToConnect.","title":"ActionFailureReason"},"actionGroupId":{"type":"string","description":"Id of action group associated with this action queue.","format":"uuid"},"actionGroup":{"type":"object","title":"ActionGroup","description":"Object of type ActionGroup. The properties are omitted here to keep the page readable."},"actionQueueAction":{"type":"array","items":{"type":"object","title":"ActionQueueAction","description":"Object of type ActionQueueAction. The properties are omitted here to keep the page readable."},"description":"List of action queue action associate with this action queue.","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"},"managedResourceId":{"type":"string","description":"Id associated with the target resource for this action queue.","format":"uuid","nullable":true}},"additionalProperties":false,"description":"A queue of the actions in an action group, which can be scheduled for execution. The queue is ordered by the execution order of each action, lowest first.","title":"ActionQueue"}}}}},"400":{"description":"The request failed; the body holds the error text."}}}
+>
+  
+</StatusCodes>
+
+
+      

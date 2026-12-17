@@ -1,0 +1,71 @@
+---
+id: access-control-policy-access-control-policy-remove-managed-group-account-from-all-policies
+title: "Remove a managed account group from all access policies"
+description: "Intended to remove a managed account group from the access policies that include it. The policies are looked up by treating the ID as a managed account ID, so for a group ID the lookup normally finds no policies; the call then returns 202 with an empty array and changes nothing. Use the other delete route for a managed account."
+sidebar_label: "Remove a managed account group from all access policies"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Remove a managed account group from all access policies"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/AccessControlPolicy/ManagedGroupAccount/{managedAccountId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Intended to remove a managed account group from the access policies that include it. The policies are looked up by treating the ID as a managed account ID, so for a group ID the lookup normally finds no policies; the call then returns 202 with an empty array and changes nothing. Use the other delete route for a managed account.
+
+Permission required: Administrator role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"managedAccountId","in":"path","description":"ID of the managed account group to remove from access policies.","required":true,"schema":{"type":"string","format":"uuid"},"example":"c6d7e8f9-0a1b-4c2d-8e3f-4a5b6c7d8e9f"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"202":{"description":"The call finished. The body lists the access policies that were found, which is normally an empty array for a group ID.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","description":"Unique ID of this item.","format":"uuid"},"name":{"type":"string","description":"Name of this policy.","nullable":true},"description":{"type":"string","description":"Human readable description of this policy.","nullable":true},"priority":{"type":"integer","description":"Priority of this policy relative to other matching policies. Note: 0 is the lowest priority.","format":"int32"},"notesRequired":{"type":"boolean","description":"Access policy requires users provide notes when requesting a session."},"ticketRequired":{"type":"boolean","description":"Access policy requires users provide a service ticket number when requesting a session."},"approvalTypeRequired":{"enum":[0,1,2,3],"type":"integer","format":"int32","x-enum-varnames":["Deny","Allow","Workflow","External"],"description":"Integer values: 0 = Deny, 1 = Allow, 2 = Workflow, 3 = External.","title":"ApprovalType"},"policyType":{"enum":[0,1],"type":"integer","format":"int32","x-enum-varnames":["Resource","Credential"],"description":"Integer values: 0 = Resource, 1 = Credential.","title":"PolicyType"},"managedAccountIds":{"type":"array","items":{"type":"string","format":"uuid"},"nullable":true},"managedAccountGroupIds":{"type":"array","items":{"type":"string","format":"uuid"},"nullable":true},"managedResourceIds":{"type":"array","items":{"type":"string","format":"uuid"},"nullable":true},"managedResourceGroupIds":{"type":"array","items":{"type":"string","format":"uuid"},"nullable":true},"credentialIds":{"type":"array","items":{"type":"string","format":"uuid"},"nullable":true},"activityIds":{"type":"array","items":{"type":"string","format":"uuid"},"nullable":true},"activities":{"type":"array","items":{"type":"object","title":"Activity","description":"Object of type Activity. The properties are omitted here to keep the page readable."},"nullable":true},"activityConfiguration":{"type":"string","nullable":true},"activityConfigurationMaxSessionLength":{"type":"integer","format":"int32","nullable":true},"activityConfigurationId":{"type":"string","format":"uuid","nullable":true},"activityGroups":{"type":"array","items":{"type":"object","title":"ActivityGroup","description":"Object of type ActivityGroup. The properties are omitted here to keep the page readable."},"nullable":true},"activityGroupIds":{"type":"array","items":{"type":"string","format":"uuid"},"nullable":true}},"additionalProperties":false,"title":"SimpleAccessControlPolicy"}}}}},"400":{"description":"No managed account group has this ID, or the call failed."},"403":{"description":"The signed-in user does not have the required role or permission."}}}
+>
+  
+</StatusCodes>
+
+
+      

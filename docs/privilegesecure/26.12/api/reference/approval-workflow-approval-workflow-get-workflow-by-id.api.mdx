@@ -1,0 +1,73 @@
+---
+id: approval-workflow-approval-workflow-get-workflow-by-id
+title: "Get an approval workflow by ID"
+description: "Returns one approval workflow with its tiers, approvers and approver groups."
+sidebar_label: "Get an approval workflow by ID"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVltv2zYU/isEnxLAt6ROsgrog9t0mYs1CWKnwZAaKy0eW2wkUiMpJ57h/75zKN+lLNjrgMCRKJ7bd77zkQvuxdTx6JH38tyamUjZg7FPk9Q881GDS3CxVblXRvOI34EvrHbMaGBivf15tZ09K58w5R3zCqxrrHbgIxNabt7Y1Joid63v+ru+BZsp59A5s/BXoSzIiPVkprRy3gpvLMM/tExVLHzYZlIIpt9EWoBjE/z+Ax1PLQQ/w3kO7Ag3goiTkMjxj4h12Ac2wACgvRJpg53g+yej48JaXGrxBjc52BChL7HOChR/rlc2C1fg188f52jU4LmwIgOP9SKaC67xBV0p+qQIvFz4hB8i2r9kZsJ8UoMnpbVGhUfeFtDgLk4gEzxacI+Foj3CpPQUdyIQmfC4UhQYctng8CKyPKU94258Js/hojn5RbxvdseduPlenkDzdPJOdMdn8bm8AL4cUTSXG+3AUYDTTof+7ac7fC3R2GiPUJLFTrvaPx2ZLap5m/FPiD2hZgl6bFQIiqnX1Lafw71W2EmmJHVzgh0OJPCJcnsZVQDJjKTt8uP87Rh9SW0pHJBj4VlsQXiQ7bWPt8I1uC7SVIwJf+rcTvhLdDRUGdz7+O08vq7jSbRCOmdYt2b3w0+7Eelbk75RleKAqEMVCLkJJKwVc6Kkh8zVNcQrH1hzyHhyVMnvJlgFCtPg1dm0GJFm22YmLDCTKY94sgTwxRv2BJCHKcjFFFALhCTsWlTQfsDfURgo3IaENOJH7rhVB7k2Evq1jKqQY9XgN5pTBzlhLqWi/ER6u8PmiUgdHObf0zXCWVJMaDbG6UIZm2pimGGC4VhpBJiUD40mijB5vUWYDKXTfW1ySU0A8ZsIdCQDut1Ot7r32mxzS4Qr8+tftkKxDlA2lZ8HkRsDdtP2ClS26HFEGoIKmBjS0CmE8SbRi3hb5Ko9O2kfZtxeKLnk5NTO1sJZ2BQtEu9zF7Xbi8Q4v4zOz7CoQzD/MIVlt1bNsBykzYAyA1b6KmmH+Dk8McIBRPTq3fZpqllurGfkk+CcCauIN2EcKFyJyEQUKfV65W+lp63YZJVEfkMjRoIfjisp6TAils7/LUHq1miL54AkssxhF9UNCQkQvjoBgqqHTbhSPvy6puaXh2Elvy+Dm2v2AGM2NE9AZy0d48ix8TygQoxroq7EIk3LJis9MSH2imnX4J+teqnWQtLbi2Oq96vQOLwZqjLBXMnh7vNgGPAnk//mr8Vu1sczyscM2UvtIiWk7J+xrk2f0cV2g0/wqjFNSrHG0C02wEqDnWHITxywA2SOEL3jwBYH+KP8Ogg1w1j1d3kLSVCg8GjA0RCshB89on1gE/K4rPj0vNW5aL2jMcuRIJkIR+HqXnBF4evEAHvSvzxEb7E9YP/Hl7AV0z28+HaeCrw1IXRBDhYrIXnE800RyCf4U5G/Bo9QzXGmyiF+5IvFWDi4t+lyScsY25JujbYzHxRHKkfPsl6zd7E/ulshdMzeuLnV1rI+g/U8yA6Ch2/4+ATz8qq4HOGukl0hs/IDDUTud0wqV6w95b36TAog9uXjQC6C99p0ELOwIwzEcrnJLhCcElwu/wFkQUCj
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get an approval workflow by ID"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ApprovalWorkflow/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns one approval workflow with its tiers, approvers and approver groups.
+
+Permission required: Administrator or application role.
+
+Values for `progressionType (on each tier)`: 0 = Sequential, 1 = Concurrent.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"ID of the approval workflow.","required":true,"schema":{"type":"string","format":"uuid"},"example":"b4c5d6e7-f8a9-4b0c-9d1e-2f3a4b5c6d7e"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The approval workflow.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","description":"Unique identifier for this workflow.","format":"uuid"},"modifiedBy":{"type":"string","description":"Id of user that created/modified this workflow.","format":"uuid","nullable":true},"modifiedDateTimeUtc":{"type":"string","description":"Modified date time in UTC","format":"date-time"},"approvalWorkflowTiers":{"type":"array","items":{"type":"object","title":"ApprovalWorkflowTier","description":"Object of type ApprovalWorkflowTier. The properties are omitted here to keep the page readable."},"description":"List of approval tier(s).","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"description":"An approval workflow that can be assigned to a connection profile.","title":"ApprovalWorkflow"}}}},"400":{"description":"The request failed."},"404":{"description":"No workflow has that ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

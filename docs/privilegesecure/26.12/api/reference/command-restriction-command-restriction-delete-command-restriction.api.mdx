@@ -1,0 +1,73 @@
+---
+id: command-restriction-command-restriction-delete-command-restriction
+title: "Delete a command restriction"
+description: "Deletes the command restriction with the given ID, together with its settings. Use it when you no longer need the set of blocked or logged commands."
+sidebar_label: "Delete a command restriction"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVd9v2zYQ/lcOfGoBW3YyN0b8FiQZlmJrg9hFMaTGQEsniYhEqiRlRzX0v++OkpPUdrr1bQ97scUj7/d3322Fl5kTs3txacpS6gTu0HmrYq+MFsuBSNDFVlXhOBNXWKBHBz5HiHsF+6wAG+XzcJmpNWq4uRqANxmSxHZ3yjtw6L3SmYvgk0OSwCant42pQRsojM7osUZMgiF6DCaFVWHiBxIZSy+yjL569y76or/oW7Slco5DsPi1VhaTGVwkpdKKgpOe1Da5gVw61qs4iQTKuvBqmMqYr2VN3rRXseREgtFLktH3DBavZMvnlwmBtAgJdtZVWWKipMeiieDSaI2dUmVNqopQQ+mh7irwnLjFFC3qGMl6c8xrJAbCVGhDnDcJNeVI5/7qZS9FXe8OL8heJa0s6dIyErZC04HsxgdPyd1AKAZCJX0u9tFxc8WtegUbHPeuN2LmbY0D4eIcSylmW+Gbil3ya53Ry9TYUnqS1LVKRDsQ+Ci5bySZxud4djY9H04np++Gk3GCw/PJZDXE8TSNT9LzscSpaJfszVVGO3Ts4HR8yn/fB/xaYzeEk76PUej+zlRAEDVrZZIm4rAm4/G/NxubukhI3cPqCSe9lcnPBcc2UlNrVid9h3FtlW9C91ZIMLQXhGc6LrkQ1NrcMFI6n6HhfCtGslKj9cnoEBSj7bHut4J92fUOKLUtyErufeVmo9E2N863s7N3VJN9aPxpagu3Vq0J+hnCnAPm4WZbUT9g2pkCw1AxhC5ub8J0VMZ6YJsMoLW0Sq6KrqXsritbKmmUGT6dvR4rEaVwEMhvpAQMcKYSmSRUWceobX4UIBWZ67gr85xh28XwsthPKOaCiB7dfO4ekaT7+HWH7fefFwfxvZ9//ACfcQUL84DMZr62muhk1XR0qDI9VAQlWRRd75VOTfCtfBiPD+g3Vj0e5kIjBRdxzPn+IbXMKDbtucwHMdxdzxeh/qzyc/Yi+LjjJqLDtVQFtwsoYo5+Q3k99ZlMPD/wuTV1xrtDOXYdwZwyDXoGaIGAhL3KvKHqvQ1ocRh4eOeEm2Gs+haCgBxlQrRKMyOhKz9ZJP2AJsJxl/HpWTSeRr/wLFYEEAI+l7TnwY44Sf/INO7XbkusqT0V4v9l+V9Zlv1Qenz0o6qQtL6oy4G5tj0P3gviQcbDCf0cXZCzo7uQKKHjoHux3a6kw0+2aFsWf63RMhsvnykrEGaiHH8TF6eycPgD8Ly561vzFv5xrR7NsBdSYQJvFjWf6PMBm9d2e7tsXyyLq+vfrxfXpCG/Z7c9Ngt5HXVGNQkvwry27ZPvMH/srG3/BhSJtAg=
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete a command restriction"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/CommandRestriction/{commandRestrictionId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes the command restriction with the given ID, together with its settings. Use it when you no longer need the set of blocked or logged commands.
+
+Permission required: Administrator who has completed multi-factor authentication.
+
+Caution: The command restriction and its settings are deleted immediately. Connection profiles that use it no longer reference any command restriction.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"commandRestrictionId","in":"path","description":"ID of the command restriction.","required":true,"schema":{"type":"string","format":"uuid"},"example":"7c9e6679-7425-40de-944b-e07fc1f90ae7"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"202":{"description":"The command restriction was deleted. The response has no body."},"400":{"description":"The command restriction could not be deleted."},"404":{"description":"The command restriction was not found."}}}
+>
+  
+</StatusCodes>
+
+
+      

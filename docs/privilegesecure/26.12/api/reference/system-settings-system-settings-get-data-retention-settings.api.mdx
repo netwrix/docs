@@ -1,0 +1,71 @@
+---
+id: system-settings-system-settings-get-data-retention-settings
+title: "Get data retention settings"
+description: "Returns whether each retention rule is on and the number of days set for SIEM records, email records and I/O logs."
+sidebar_label: "Get data retention settings"
+hide_title: true
+hide_table_of_contents: true
+api: eJzNVk2PGkcQ/SulPiUSAXY3cWRuSN44WLF3ZTayrLUVNTMF0/ZM97i7h10y4r/nVQ9gWCBWLlYuMNPUx6tXVa9pVdSLoEb3aroKkSuacozG4uhjT+UcMm/qaJxVI/WWY+NtoIeCY8GeWGcFeY5sxYB8UzKZQHjUNieYkG2qGQzdnHK9ChQ40tx5mk6uX8Mxcz4PPeJKm3L7mlwngxsq3SL0P9gP9pZ9ZUJIGfhLYzznIxrnlbGEUOO6Ju9K7quecjV7LVAmOdA+Keev7n33+pLjCx312y38Xdk95TnUzgYGK626HA7l6zQTUmOOKHsshE0cAZQ5K8fir+u6NFlCN/gUJEirQlagdnmKq5oR1s0+cRbhWHupJZoOAls9K3lquNqh3XOaOZSvrVr3VNg3eQHG98wMoCzYIzg6UOnYHV1dqqMua7tguqDo6OrZL0OpA1ybqqnU6ALP+rF7lh+RswN3LT38Bjo+sPmu8CbuD7f4BjxzYPNd4CGrznMjrrq83ev5XJeBeyqaWEr204Mq1T3qqhaTM0MSfcMnxwLpz7Wu8znVrOfDc3xu8J6iEJnWa6n051OLdIcF2m4MZa4pc7Iu0oyxUTrvK3EMnDXexBU0qlUz1p79uIkFXj+uoVG19rpCTi8ihnc8F04EYMFplbSYqoGuzWB5MThUgcE5CQjsl13EVjW+RIAixjqMBoO2cCGuR2jf8Kj5713j6dabpSkxLZAeAJf6JFafpFYoQsDE7QRyfDuhJjDVzkeSmDIwS+2NsJwGUNJ1vM11U8rgbeJtet/PXHUE5Hc4kQUtIpEYMShaEBVe/RtAkC18bumeijp1GPZJ362EECJMJTNZpWSEk+7ht+2evHp3d4Tv1fTmDb3jGd25zyy6LnLKOc1WiZVgFvYn6Humy7KbAWPnLuXebMQbjg/ePB7XItfLOMuk3tfa6gWw2Sg0H2/q9fQu8S8u/y1en262Vw0urCU2RdpFQCzoH1DXrs8I8dUgFt41iwLfuCaRuk9TVJr8HGFcSdMTZn4Aez+maQmMDxO3SaQZzpu/EwgqsCy4ZzXQUEc/IsI/TRPmuKv48ll/+Gv/SoSjxoBUOimhjAl+xH147ip7Sl379WL73/8n2Axr5Mc4qEttktSnjW430nCPu9kITxf4OJQHHJwWCKxJt5f3qm1nOvCfvlyv5fhLw37VCdF2jZNQwSH1KCnKZ4aJkrGqY9r3shGQR/8R1vty9vJa9kgfLuGTpUvRNz9pu9qLDZjJIo0VoPY2INKYIBF2/x99o3ur
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get data retention settings"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/SystemSettings/DataRetentionSettings"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns whether each retention rule is on and the number of days set for SIEM records, email records and I/O logs.
+
+Permission required: Admin or App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the data retention settings.","content":{"application/json":{"schema":{"type":"object","properties":{"enableSiemRetention":{"type":"boolean"},"siemRetentionDays":{"type":"integer","format":"int32","description":"Range 1 to 3650.","minimum":1,"maximum":3650},"enableEmailRetention":{"type":"boolean"},"emailRetentionDays":{"type":"integer","format":"int32","description":"Range 1 to 3650.","minimum":1,"maximum":3650},"enableIoLogRetention":{"type":"boolean"},"ioLogRetentionDays":{"type":"integer","format":"int32","description":"Range 1 to 3650.","minimum":1,"maximum":3650}},"additionalProperties":false,"title":"DataRetentionSettings"},"example":{"enableSiemRetention":true,"siemRetentionDays":365,"enableEmailRetention":true,"emailRetentionDays":90,"enableIoLogRetention":false,"ioLogRetentionDays":365}}}},"400":{"description":"The settings could not be read."}}}
+>
+  
+</StatusCodes>
+
+
+      

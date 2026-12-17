@@ -1,0 +1,71 @@
+---
+id: azure-ad-azure-ad-tenant-retrieve-all
+title: "List Entra ID tenants"
+description: "Returns all configured Entra ID tenants. The list is empty when none are configured."
+sidebar_label: "List Entra ID tenants"
+hide_title: true
+hide_table_of_contents: true
+api: eJzNVu9v2zYQ/VcIftoAz067rQP8TUCyLsXaBrGLYkiCgpLOFluKVEnKiWr4f987yo5/tsu6LwsCWaaPd8d3795xKaOaBzm+kdmX1pPIzuXdQJYUCq+bqJ2VY3lNsfU2CGWMKJyd6TksS3Fho1fi8lxEssrGMBTTioTRIQodBNVN7MR9RVZYZ0koON9uHt7aW3tFvtYhIIjw9LnVWB+LrKy1hQ+vovMC/6ppjC5UTGbO0FAOpGvIp5XLEvltMv+QXrJymvL5gLS9pgVlxmCLp9A4GwhnXcrnZ2f8sX/MzCJJrzrhZusjPSacYgWOjBX8Fnn3TmKjj4FdLGUoKqoVv8WuIThNHrFPR6rDzrrLP1IR8UPj+TBR94npcscGIGg7h83M+VohpmxbGKwG0qqaThna1hiVG6xF39LqoJBPsO/PfXkyiyNj4+bOvvPmScaARZtzh+fTMlEhuEKrSGW/6XRO+8iccAN4CwrhpXdt85rqnHyodLPjKnfglLKMaq2smlN5TcG1vqDvjWhUZKOnbId5IL/QBWVF4dqvIf+PMRfax1aZP1z4jx7eUx5A1e9ywkUrS81cU+Zqh9YzZQKBWzqyrVx3qVzx30D+cqoXWUnWPZgEBeCYEkISRU4Qi76xy15xcld2rDgR7zVqjRqKW/nOcmoiukfzrWBNt56Ht1KuUhmK1uvYQQmXMieolc/aWOHr3QqC2CiPlotgD6+AKhQrx9ozp9TEik3lSDV6tHg22tOh0b4Ocb17N0vZcu/IKsYmjEejZYXyrcYvfgUghxL8FxgprrxeaEM43oSzJdH76lGAMAUwWShbJiSyq0vRBhKN81GwT1avhfKaYUlaw+F65GeqNVzXtT96UHUDoS1cfZQIU0yw/CRpLkvIamDB7L6VIJf6bovxhEWyz2EX6UfCMSCMVDLjFk1GWOlfft/Q8NX76VF+ryZv3wiwWEzdJ+K5wqMLwyrvEipBz+1P2ooCs2yYCq/tzKXYa3a+oXjv9cPxWcB+gS7l875OQlFjDjDMRzlcX0ymCX/e8u/8DcXbzWjDvF1AMhOLkTFnf49zPdYZLrYGsYLAzSt8ohEQeigmOGna5wQ4KpQ4QOYHoPdjYksgPHTcBOFiOK+/9BO3IlUSKo1sRA8/PGJ/YhN43J/4+Yvh2W/Dn1nPGhAEQsqQ9lNK/skNfHhZOARtuZ2s/8P7xpqYkR7iCPqu07ho+8nX9/4NrgOaMXmGx17/4/uuAqAP+sa7kctlrgJhgK5WvPy5Jd/18rLp0yQ/2JCKkCTjE3UsoeBNE1NDmzZdMw7vIqtdkXp5wY2i9rvsoKuS982lxXY7vpFmski8QaqDdRKJBwiE5v4bx6CS7Q==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List Entra ID tenants"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/AzureAdTenant/RetrieveAll"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns all configured Entra ID tenants. The list is empty when none are configured.
+
+Permission required: Administrator or application role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array of tenant configurations.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"description":{"type":"string","nullable":true},"tenantId":{"type":"string","nullable":true},"logonUrl":{"type":"string","nullable":true},"emailDomain":{"type":"string","nullable":true},"associatedDomainId":{"type":"string","format":"uuid","nullable":true},"processGroupMembership":{"type":"boolean"},"managedResourceId":{"type":"string","format":"uuid","nullable":true},"platformId":{"type":"string","format":"uuid"},"serviceAccountId":{"type":"string","format":"uuid","nullable":true},"virtualHostId":{"type":"string","format":"uuid","nullable":true},"virtualWebsiteId":{"type":"string","format":"uuid","nullable":true}},"additionalProperties":false,"title":"AzureAd"}}}}},"400":{"description":"The tenant list could not be retrieved. The body is the message \"Unable to retrieve Entra ID Tenant list.\""}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,76 @@
+---
+id: approval-workflow-approval-workflow-update-workflow
+title: "Update an approval workflow"
+description: "Saves an approval workflow with its tiers and approvers. The tiers you send replace the stored ones: tiers left out of the request are deleted, and each tier's approvers and approver groups are replaced by the ones you send. If no workflow with the given ID exists, a new one is created."
+sidebar_label: "Update an approval workflow"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "put api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Update an approval workflow"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"put"}
+  path={"/api/v1/ApprovalWorkflow"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Saves an approval workflow with its tiers and approvers. The tiers you send replace the stored ones: tiers left out of the request are deleted, and each tier's approvers and approver groups are replaced by the ones you send. If no workflow with the given ID exists, a new one is created.
+
+Permission required: Administrator or application role.
+
+Values for `progressionType (on each tier)`: 0 = Sequential, 1 = Concurrent.
+
+Caution: The change takes effect immediately, and any tier you leave out of the request is deleted.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"description":"The full workflow as it should be saved.\n\n- `id` (string (GUID)): ID of the workflow to update. If no workflow has this ID, a new workflow is created.\n- `nodeId` (string (GUID)): Server node the record belongs to. Set by the server.\n- `approvalWorkflowTiers` (array of tier objects): The tiers of the workflow in order. Each tier has tierNumber, progressionType (0 Sequential, 1 Concurrent), requiredApprovalCount, escalationTimeout, an optional escalation approver account or group, and its approvers and approver groups. When the workflow already exists, tiers are renumbered 1, 2, 3 in the order of their tierNumber values. Send every tier you want to keep, with its id; a tier without an id is added as a new tier.\n- `modifiedBy` (string (GUID)): User who last changed the workflow. Set by the server.\n- `modifiedDateTimeUtc` (string (date-time)): Time of the last change. Set by the server.\n- `createdDateTimeUtc` (string (date-time)): Time the workflow was created. Set by the server.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","description":"Unique identifier for this workflow.","format":"uuid"},"modifiedBy":{"type":"string","description":"Id of user that created/modified this workflow.","format":"uuid","nullable":true},"modifiedDateTimeUtc":{"type":"string","description":"Modified date time in UTC","format":"date-time"},"approvalWorkflowTiers":{"type":"array","items":{"type":"object","title":"ApprovalWorkflowTier","description":"Object of type ApprovalWorkflowTier. The properties are omitted here to keep the page readable."},"description":"List of approval tier(s).","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"description":"An approval workflow that can be assigned to a connection profile.","title":"ApprovalWorkflow"}}},"required":true}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The saved workflow is returned.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","description":"Unique identifier for this workflow.","format":"uuid"},"modifiedBy":{"type":"string","description":"Id of user that created/modified this workflow.","format":"uuid","nullable":true},"modifiedDateTimeUtc":{"type":"string","description":"Modified date time in UTC","format":"date-time"},"approvalWorkflowTiers":{"type":"array","items":{"type":"object","title":"ApprovalWorkflowTier","description":"Object of type ApprovalWorkflowTier. The properties are omitted here to keep the page readable."},"description":"List of approval tier(s).","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"description":"An approval workflow that can be assigned to a connection profile.","title":"ApprovalWorkflow"}}}},"400":{"description":"The workflow could not be saved; the body holds the reason."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,71 @@
+---
+id: license-license-info-get-licensed-user-count
+title: "Get licensed and used user counts"
+description: "Returns the number of user licenses your license allows and the number of users currently counted against it. Use it to check how many licenses remain."
+sidebar_label: "Get licensed and used user counts"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVV2P2zYQ/CsLPiWA66+7poDfjCJNL0gvh/MFQXEJAlpaW8xJokpS9jmG/3tnSdnn2NcWRd/6YksUd3dmOLvcqqCXXk3u1TuTce1Zfe6pnH3mTBOMrdVE3XJoXe0pFEx1W83ZkV1Q6/FfphhPG9se3kiXpV170nX+TIynrHWO61BuKLNtHTgnvdSm9oFM6NMHJDCBgqWs4OyBCrumStebp1qOK2zvf6o/1TfsKuM9cGL1j9Y4zid0m54S4GleGXy0JfdVT9mGnRZaVzmIdYy/dP9X9cJ+ecOhe82BxP0sCBGIdI2V6mqyVePhUP6+V2lak51/5SzQ2oSCwtp2xP0EfLgakTmV8MAoCiY6QDHZOz7ZCwaQTghkFoIBEcrrpkGCyGbw1QuGrfLQrNLyFDYNA1WChMDGCfdgEoMI6GibQdYlO+xbWFfpkJYuxurUC+9OIb8QmPuDz6C/Cf5lX+16scb4P9UAWd9WUqSzDB1xTmaSUqilc9TFoi5vjngudOkZX/lRV03JR8RHw+EB4OV4t5Mcl8PR+anegZ04i8WdnmobyJtlDUxwoIpRF89HZVAIR5dbTmGFXvGZI2OCy/ME1/agqamTXEIZCPRKm1LPEUxSZW7zTVyuiZ2zjir2Xi9T6h+f82nEJq4Wfdsyj+DmwlLn/5gTST3jMEzYYGRs1Zy1YzdtQ4HXzzuMjkY7XXHA0chKT+G5sNJsS4421LJVDXRjBqvR4KjzBn/ReXhcpWxb1boSwUUIjZ8MBtvC+rCbvBKapx76XebRjTMrU8J0NBPQTClXYinmwhkcptT05kosRY11gSSntNtKOyNix6aRcknPhW5L8W+Xr/NXP7PVGZBfEUQ1JCEICZtikHjp/c3fAYTQouVe6pl0dcJwLPihs0QQUSpuw3vahJX08Mu+3d5+vDvD93b2/po+8pzu7APLFJVZD3vPN1EVMfsPsKu4OZ2/+DHWNkFaSl1zWDvzeM4FtqVplgnf33QN/1TSwZD5DMPt69ld1F9C/l2+Pr3fj/Sj3pCBKejX4HU4Z6R42hAKZ9slxnQBo6N0n2ZgGuMswaqk6USZF1DvZXSL5zim90XkMKwz31KLFmgjtL0GGkryIyPio5vg48R4/Ko//Kl/IU3awCC430RSsQk+ohH23Z+uhFYe4n2bGvdUwO3TtfB/uqw7dwd+DIOmRBaRK46AbTdH7nEJGhF2hJ+jWYK3Z6cJeio18b3abufa8wdX7nayjAnvNmli7Xs+TjQExAON4+eBN3LRw4NNiMOhbAXg2UW8O557b15L0+nvO/akQ2P27hPUO8oNmHFH9CCg9joQ0VMohEHxJwp9ZUY=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get licensed and used user counts"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/LicenseInfo/GetLicensedUserCount"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the number of user licenses your license allows and the number of users currently counted against it. Use it to check how many licenses remain.
+
+Permission required: Requires the Admin role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An object with two numbers: item1 is the number of licenses allowed and item2 is the number in use.","content":{"application/json":{"schema":{"type":"object","properties":{"item1":{"type":"integer","format":"int32","description":"Licenses allowed (the license credits)."},"item2":{"type":"integer","format":"int32","description":"Licenses consumed (current application users)."}},"additionalProperties":false},"example":{"item1":100,"item2":42}}}},"401":{"description":"The request is not signed in."},"403":{"description":"The caller does not have the Admin role."},"404":{"description":"No license information is available. The body is an error message."},"500":{"description":"The counts could not be read. The body is an error message."}}}
+>
+  
+</StatusCodes>
+
+
+      

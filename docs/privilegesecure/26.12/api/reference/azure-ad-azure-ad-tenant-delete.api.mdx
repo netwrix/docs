@@ -1,0 +1,73 @@
+---
+id: azure-ad-azure-ad-tenant-delete
+title: "Delete an Entra ID tenant"
+description: "Deletes the Entra ID tenant configuration with the given ID, along with the resource and website that represent it, and returns the ID of the deleted tenant. Use it to stop managing a tenant."
+sidebar_label: "Delete an Entra ID tenant"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVdtu2zgQ/RWCTy3g2Lk46a7ejNqLTbHbBrWLYpEaBSWOLW4lUiUpJ66hf98ZUrZ8CdLmfYMgoci5njkzs+FeLB1P7vnoR22BjcZ83uMSXGZV5ZXRPOFjKMCDYz4HNtHeCnY7Zh600J5lRi/UsraCZNmD8nkQW6oVaBTrMVEYveweLDhT2wyY0JI9QOqUB3wQHl8qfAS0qXwvPFvwtdXRL3o0i3CSIRrZBtBnnxygBvOGOW8qVgotlgpdiq3EF/1F34EtlXMUo4XvtbIgEzaSpdLKYULeWIa/oqoKlcVUrCkgqL4VNV0kbIbO26yV24WhyhKkEh6KdZ/3uKkgYnErEbktpl/DYSRnQf1rBBSlK2FFiUdLFdhwjR+oFZ2ggR5XhH8lfM6Pi9IB8mxJKKZtxjzxtoYed1kOpeDJhvt1RQ4RAkQMJRfGlsLjTV0ryZseh0dRVgXJiIv0MruSwzO4XtycDcWb9Oy37Hd5dg4Xi0txlQ6za9SYkzdXGe3AkYPL83P6dxj6HpAPYodkPwCcGrkmeH0nczumJDAr/PZkba9Mg38dmdz8ek740+PDn4SVmbqQTBvPUng6PqEZWIucKcE5sUQ+4x17N/3wnkXPfR78DH+aPnlZmFrLHlEQmZyHy65TLGTGSrSHBh1ktVV+HeiSgrBgRzWyI7mfE/bIpdwQ8WTHMHrlA1GpwepicMDDQeThYLMlXMPJg11t+VjbAnVz7yuXDAab3DjfJDfXCN4xG//BUNmdVStVAIIxpTCBRVsROKyfw5YKjU3FHd3dshpbtzLWM7JJRV4Jq0RaRO6Qu4jeQtQFVbC115Kyn5nyJJA/UYlRH4V+lhJRdNQo6+cCJFbMO3CnxKUYwz7EO2oRILxtI/qOQngTD39sCffu8+wkvsCQz5CymfkGuh1xOEbSdUDFqaU+U5ploihixZVemOBb+dCH78E/WPV4mgvynI2yjPL9m2YgxoYMQ5hPYvg4mc4C/qTyMnt99mE74JDvK6EKKhfDiCl6nOddndFEJ+Bza+olrQDsHXTdZ1PMNOgZtgS/7Z0OmVeI3uvAFtwJkvqidULFMFb9iGM6ByHBxu6L8KNF1A9sQh7HjC9v+udv+lfUkhUSBHcEQdqO29gF1NFHk/QYuE03hP7fiS/YiW3beHj0g6oQuNOwDmG2bNr5dI8zXVHFLvDPwYzC7922THaLEZs1Tod7vtmkwsEnWzQNXX+vwdJ0nHfDJIwyqRydcTYuROHgmcq++tiC8Zq9YMc+mWN7KfQ6zLaipi88foP1/ppv5igbiRxijc/Ue5XfUzxZewcTfzz5azKboLg4HFZHwyk4eDIuBDJIhPZrmi5M+qYYm+Y/l0ODhw==
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete an Entra ID tenant"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/AzureAdTenant/Delete/{tenantId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes the Entra ID tenant configuration with the given ID, along with the resource and website that represent it, and returns the ID of the deleted tenant. Use it to stop managing a tenant.
+
+Permission required: Administrator or application role.
+
+Caution: The tenant is deleted immediately.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"tenantId","in":"path","description":"ID of the Entra ID tenant configuration.","required":true,"schema":{"type":"string","format":"uuid"},"example":"a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The tenant was deleted. The body is the tenant ID.","content":{"application/json":{"schema":{"type":"string","format":"uuid"}}}},"400":{"description":"The tenant could not be deleted. The body is an error message as a JSON string."},"404":{"description":"The tenant was not found, or it has no resource record."}}}
+>
+  
+</StatusCodes>
+
+
+      

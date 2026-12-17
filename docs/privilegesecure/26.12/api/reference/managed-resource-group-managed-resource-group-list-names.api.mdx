@@ -1,0 +1,71 @@
+---
+id: managed-resource-group-managed-resource-group-list-names
+title: "List resource group names and IDs"
+description: "Returns the ID and name of each resource group, sorted by name, with the platform IDs for platform groups. Use it to fill a picker or find a group's ID without loading full group details."
+sidebar_label: "List resource group names and IDs"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVk1vGzcQ/SsDXtoC6sofbQooJwFJUwetLcQKgsAxCmpJaRnvLjckV7Yi6L/3DblryZIaoz301IstUZzhzJs3b2Ytglx4MboRf8haLrSid9rb1uWa3jjbNuJ2IJT2uTNNMLYWI/FOh9bVnkKh6eIVyVpRLStNdk5a5gW53n7B9gPy1gW4na3itQHdm1BE46aUYW5dBS+e8GF7EC19Ru+9JhMoWJqbsiRJjcnvtCPcnRu8K9PN7zwHwn5tG6i0Upl6QfMWJvF3UjpIU/rsU/2pnmhXGe+RCyL90hqn1Qg5x08pqbGqDH60JYLFS7Im2TSlySUDQDLPbVuHbRrjpomXMzEQttEuXrtQQOo4on92x/1pOvzd+HAJfDy8NNLhU9CO67IWDBu8AQIcTfVDwBXDlfjSarcSf1cfW5erDkm6LyygjGXKbQ0wYv0M/sBdluKKP3uSju9UiAGRA4fS3muXS6+5kuQ1YH88SuaIoEdSjOayxFXh80JXUozWIqwajt4Hh6KIzUDoB1k1ZTzTbslJbm7Zg29s7ZE/bM5OTvjf07zGpGSQFOQMWKN2uXXKT22QJZlUuLqtZsyOeZ82czMalUA33qkGiaSxekYNOk72zLtQ0WaG3CaPR5wgo6brwFHtkGH42XNo68N07eyzzrlQjWNOBJMS42B2bknnJBfQBF35562NOgR0IDhIichE2+ICAE58ObxYoyEYPDEKrtW4uM36eb9HzJ+i9C9cwIdUyjCSspzspNqRKJgQeXKsYbhXxrW6iBk/JcoUVOjogSZIPG/gIDuWxC6PdlIwKPdCu4PmSnzbEg3p5QWrTefnZeJbJVdU2FKlJrS1jgGwAXMw24UGL52fiWex2O+F3p/X0iXRbcvg2XOP2isEMuVcr+bPALjh1386OT3suQQldMYHbrLaBvJmUUdlyES0Oj9ula79CAFp0eakrE7mhVzq2Ky9ZHTaySF4nbfOhFVUvRkS027chgJfb1kiIImFZV1d6Ngbkn8SQ9mY4fJ0eCzHYa+ovdKw49ah0KIIofGj4XANZQyb0YufITn7KH+EJ5o4szQlyEDXHB4yi74y4iwhCx7hR9GIs2BywflSg5lH7JMLspTOcB1iD/NzCbG5RMUeVTDrZDGD9h4E8huMuiGLeaQUqu25+KtvBch1vd2Ces0SlWLYhfaR8QyI6ISbv6dLOEkffu35+vbD9CC+t9dXl/RBz2hq7zTPVZ5AaeaHjgvMhFyWZaq0qec2vt1x9VKHe2ceDnPhtWCc55xvKnAFFWaYD8fe6+tpxJ9N/pm/jK76uY2ZscSqwOXi4cfR3yOvxzrDxfZCKECyRZEUBk9ndI1Mo50lkBT7yR4y3wO9HyJb4iDFbtM9wsWwznxNO0ahpULTSERDCX54hH1kE3icMj57kZ38kp1zGzYgSCXjKOq2Bd4n9laxfsDjYWxc+wCutzPu/xXvGyte1y68+QyRDRYx4B81Zd1J0g1WBMOVOsWfY7KE4yRMaM+kBzdiveZx+t6Vmw0fp9WO5UoZz2RTxyfBsar9l4vfUTTu9Gp/X13KsuWLcdfrBTEKOyCIbI/JJktu0GbX6mDlejIO3rxmRZJP5WxPvqL3fuuqVzu+AXy8ERsU4Pfhx4bDQ1DRvwBrLZiq
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List resource group names and IDs"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ManagedResourceGroup/Names"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the ID and name of each resource group, sorted by name, with the platform IDs for platform groups. Use it to fill a picker or find a group's ID without loading full group details.
+
+Permission required: Requires the Admin role, or an application account with the App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"filterText","in":"query","description":"Returns only groups whose name contains this text. Group names are compared in lowercase, so send lowercase text.","required":false,"schema":{"type":"string"},"example":"servers"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"A data table. recordsTotal is the number of groups and data lists them, each with id, name, platformId and basePlatformId.","content":{"application/json":{"schema":{"type":"object","properties":{"data":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"platformId":{"type":"string","format":"uuid","nullable":true},"basePlatformId":{"type":"string","format":"uuid","nullable":true}},"additionalProperties":false,"title":"ManagedResourceGroupNameAndId"},"description":"The records on this page.","nullable":true},"recordsTotal":{"type":"integer","description":"Total number of matching records; data may hold only one page of them.","format":"int32"}},"additionalProperties":false,"description":"A page of search results.","title":"DataTableOfManagedResourceGroupNameAndId"}}}},"401":{"description":"The request is not signed in."},"403":{"description":"The signed-in user does not have the required role."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,71 @@
+---
+id: permissions-roles-permission-get-name-and-ids
+title: "List role permissions"
+description: "Returns every permission that can be assigned to a role, with its name, ID and the group it belongs to. Use it to look up permission IDs."
+sidebar_label: "List role permissions"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVdtuGzcQ/ZUBn1pAlZy0TQG9CchNQesYloMgcIyA2h3tMqbIDcmVrS707znDlaW13BbtY/UgLam5nDlzZrZTSVdRTa/VBYe1idF4F9XNSJUci2CahLOaqktObXCReMNhS83BlFKtExXa0ZJJ46pyXFLypCl4yyO6M6kmkyI5vcZx/pK0g0HNVAXfNvgLnta7KsJrTB8iyxUCWO9vCQaDXPOXcfzZfXZHpBT4W2sCl1OalWvjctKxGikPNy3Y5yXQD0r7cgmLeLz48obTOaDNXDkvIzwDxwZ2DE469fzsTH4ec3EF8NbERH41QBclbeFdYpfERzeNNUXGMPkaxbFTsah5reUpbRtGKB2C3sLPJF7Hwb1ffuUi4Y8mSCXJ9HBMObCJKRhXwWblw1ojp2pbGOzgdAAllf2Vi2ut1UuLuxRahktuxr+0hrkuSyOVaXsxALjSNvJIJZPEdsC6BI6ZYbWTz0j98nfEDgilwre2JOdFIug04EB+5VhJgMhFG0zaQrmdWrIOHGZtqnG82UG9jQ7ImTiItHHGc+1FChVnWrWYqoluzGTzbHKiickjQUQOmz5Op9pg4Van1MTpZNLVPqbd9MWvKOZ0YD75NtBFMBtjuWJaCFymPtaYpFJoJSLvYR5mF3NqIf/Gh0QSUwS10cEI9bn9kq5nbaVbKx3fx+N7vW4g/MKvnwB5C6c8fOQDoW/QdxTlbv8JoLTp5kjyQnTbYxhSfVCKECJMZTOceyPc9A+vHwT67uPVE3zvFu/P6SMv6crfsgy0LBrskOU2syIb5ScMdqGt7Ttv3Mrn3HuZnXO6C+b+aS2YC5oVhdT7h3a6AjaXhOYnGC5fLa4y/+Ly3+KN6f3DqomkN9rkSSHjMvo71HXoM0IcDVKNiatq/Jooqce0QKXZzxNEigV6wswPYO/HrJbI+MKW3CeRZvhg/swgqGZdMjoNNNTTj4jwz2qCjvuKn78Yn/02/jlvCwhkrfN+cnkBqN9luckmHU7jKWndcdn9794Oe9kmvk+TxmrjhIc8291+NVxjfxth7Bm+TtYDbgYLAmPSz+W16rqljvwh2N1Orr+1YKNfPw9jnNcTHHKP8ka5ZZgokVWT8rzbNr8YTt8eu+ESe/NK5kg/HsKTocvRH14zbjuIDZjZIssKUEd7EFkmSITZ/w7xOdBA
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List role permissions"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/RolesPermission/NameAndIds"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns every permission that can be assigned to a role, with its name, ID and the group it belongs to. Use it to look up permission IDs.
+
+Permission required: Admin role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The list of permissions.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"permissionName":{"type":"string","nullable":true},"groupName":{"type":"string","nullable":true}},"additionalProperties":false,"title":"PermissionNamesAndId"}}}}},"400":{"description":"The permissions could not be retrieved."}}}
+>
+  
+</StatusCodes>
+
+
+      

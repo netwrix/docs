@@ -1,0 +1,71 @@
+---
+id: registered-service-registered-service-get-node-stats
+title: "Get statistics for a service node"
+description: "Returns current resource statistics for one service node, as reported live by the proxy service."
+sidebar_label: "Get statistics for a service node"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVl1v2zYU/SuEnhLAkfPdVW956LoUWBvEGYohNQZKurLYSqRGUo5dw/9951JS/LliexuwPETy1eX9ODz3kKvIy5mLkufokWbKebKUiwnZucoomo6inFxmVeOV0VECH99a7UTWWkvaC0vOtDYj4bz0WK0yJwpjhdEwdUGENjmNhHRwboz1CF+pOYl0KXxJorFmsRx84y/6i34gWyvnkBAr/mwVCkrEXV4rjQRWemMd4lfLOBpFpiFY4Hqfh+r2O/hjYxos78l/REUTFOwQoZFW1gQPxmAVafxAJJXjk+KOG+nLaB+GJxSucgCgCkXotgitbDecBIvKBRyqXJxo44VW+SlaYgRRYd9/hfJ2VgIn03qKxb0XyolGOgdvbw7REq3OSqln+Cx1zs6cJVQCkGAd/CxlxubbFbduUwEn5cCA0qvX9Oh5QD9KvG1pFLmspFpGySryy4ZRwnYoPYMntryWHpa2BXLrUUQLWTcV+xSX8iq9zm7O8lt6c3Zd/CTP3qZvs7Pz/IIuiyt5nd5k0XrK2VxjtCPHCS7Pz/mxi/qdFtJauWS8TfqVMu9GgmRWihflS1FTPRJZ045EQRIgg3SN6qBp8MIdZUZ7YMChZdNUKgvcGX91HH912GBIx0zwVLste5ed2fMKG39FBVtOuq1Tstvo5KZNAQrwQZk/9Cwqgycc+1aOga7bqpIcL2wPfNHklp9Cq7PdqDBdXXLU5p+6wlfmuWKUZPWw1WwhKwdKeOXDLm8mas1/o+j62AY+lTtCkZkWo8GcTZmj6IvmoGVhTb0hexyFaBfHozFFyfmB+07NeLSUHgmIUJgEWM6UFiX0hxYN07mPeHU8YiarCgPSB5Sg3LbyxAESR9A/5ZdBMVKSluxdC5lInqfMZMhJaViPZhQ4wgqSRGPZqPH8YnygSGMGz41XKl+PXa9KPLmDJLW2wvLS+8Yl4/GqNM6vk9sbALwvS79Di8WDVXNVYT+hgSizkyWysQjdYcJMRWEoGJ67h3vWAsHCLDgmT8lcWsXECpzmdB1ShWwrpkYfrx/xODP1QSG/YJFgKeVtAIEw246ndvmjApk60w24Ex7GroZtiF9Jy4BEvSjx784Jlu7l54HJHz4/HdT3YfLpo/hMqXgy30gfaPJAGuZCt+NKFybkHvhO/sWqxWEvfPjdZRn3+6vUcobacEwC5oMaHt9NngL+vOTfxYvFp+Hcc0LOpQo6ANqH6l/Q1+s+I8TGwZfQ9lmJJ+iN1LGYoNOwzgiQVUixh8wJ0DsNbHHER4wfkvBmGKu+hyJESTLH0GDGpOjgR0SsD2wCj7uOL2/j8zfxVRAgEKSWQXT7ExfH8v4lQu6ci/sArjZq/p+7lvQU9bTw46aSuEig5zDHq14OnnEAKUbnAv8OJAG2IAp4JuEq0ukCpqMbx+dotUqlo99stV6zGSpoWY6mm+kN2pErx+/5q2D/LYQnj31Tp+L/cbs5ukfDua+XQQerln/h9Rstu1vhegqvju4B4O4DT2jjt5Yc3C52zoX371iS5K6e7elXiH60HGx98AgTiu0fqgsTxwWu138BKTMdvQ==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get statistics for a service node"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/RegisteredService/Nodes/{id}/stats"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns current resource statistics for one service node, as reported live by the proxy service.
+
+Permission required: Administrators only.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"The identifier of the service node: the id field (not nid) returned by the list service nodes route. It is passed to the proxy service unchanged and is not the stored service record identifier used by the node properties route.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array of objects, each with mem, cpu, feature, pid and ppid.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"mem":{"type":"number","format":"double"},"cpu":{"type":"number","format":"float"},"feature":{"type":"string","nullable":true},"pid":{"type":"integer","format":"int32"},"ppid":{"type":"integer","format":"int32"}},"additionalProperties":false,"title":"NodeStats"}}}}},"400":{"description":"The statistics could not be retrieved from the proxy."},"401":{"description":"The request is not signed in, or the sign-in has expired."},"403":{"description":"The caller is not an administrator."}}}
+>
+  
+</StatusCodes>
+
+
+      

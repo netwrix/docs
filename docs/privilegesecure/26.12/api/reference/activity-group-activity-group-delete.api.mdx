@@ -1,0 +1,73 @@
+---
+id: activity-group-activity-group-delete
+title: "Delete an activity group"
+description: "Deletes an activity group permanently, together with its activity memberships. The activities in the group are not deleted."
+sidebar_label: "Delete an activity group"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVV1v2zYU/SsEn1rAH4nTOJvejDbbUmxtUHsohtQYaOnKIiKTKkk58Qz9951LSUlsF8UG7HEvtihd3o9zDg/3Mqi1l8mdnKVBb3XYiZ+drSu5HMiMfOp0FbQ1MpHvqKRAXigjVB+65lBRkdsoQyaUu4EIdk2hICcedCiEDv45ekObFTlf6MqPxKKg/otGVm0EdnUJlSNhbBBZLJmNvpgv5hZFtPfoRTj6WmtHWSJm2UYb7YNTwTrhbEkx9q2quekkFmlTao9tG7ul7GW7GCYTqTJcbEWI8MiDguJtQem9eCh0WqDLlLwXlS11yq3WnjCXyLXzoZ0ydk7hGBdOfrwZHwKN5EBatKG4y5sM4B6C/2e/bFct8thTKac2eHRM2F4aLLBXZ/ikmaJKhUIe83aTYVSda1Bi89jqYZvcTI+oTIKraSB9WtBGyWQvw67iGoBYmzUicwvwAt7UNeo2A0mPalOVHHORqx8u8+mb4eXV+dXwzeV0Mlxd5Olwkv44vcinU5WrqWyWXM1X1njyXGByNuG/w56Zt0g+0619RLFiJURG+/2iUB46ESub7UZihsgM8ynoxpKPAkKrTGDPR+ktNofaGS9QdyQbDOAprR3QiJCuCNpzsxo4JndLbhZ4F5Ypyp5Z4K9yrCo93p6PD7ga73XWSE7qtj1NtSsRXoRQ+WQ83hfWhyaZXp6dnVD1h62duHVIV9KaxJw7I9HmakdPMTdUHqXFVM5ub6IeK+uC4JzM5lY5rVZliy+XawHOVV0yc12+jrhRajcnjfyCTYLlJXCsVJY51jDUs/teg0CTAevxnLOG2h5eovokKQZEdlLjdRuEN+3DT73Q3n9enPT3fv7xg/hMK7Gw92Q6TnG0V7uIitdrM4SjpKosW5K1yW2srUPU6gcKD04/ns4CfYtZe2Z/U0at0ZsJDPNJD5+u54uIP2/5d/lG4mN/+qHtrdIl09V74APmeuIZKZ4DQgGNrdlvcCZQeiTmmDTus60BiSNkXgG911EtnvAD2+qKMBnW6b9iE6IglcEfcJyUaOFHRuyPaoKO24kn09HZ1eiCT30FgcBEGdLOhVqTOr0djnHbS8wWAML/V8p/faV0ByvQYxhXpcKVAKai++w707qTMC3m9Bw/B8aFdQJDx/ltDeNO7vcr5el3VzYNv/5ak2OPXD77S3S3THt+hkPm8Ff6DtuvPnUgvxb/5E765jTdS2V20efKmld4vKddexM2y+aFZ7+7/vV6cY3v6tB7jrwmDvLN1AAhRsTT1DRPleLp4GJN8zc15TyE
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete an activity group"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/ActivityGroup/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes an activity group permanently, together with its activity memberships. The activities in the group are not deleted.
+
+Permission required: Administrator role.
+
+Caution: The group is removed permanently and cannot be restored. Check which access policies use it first with the get activity group and access policies route.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"Identifier of the activity group.","required":true,"schema":{"type":"string","format":"uuid"},"example":"3fa85f64-5717-4562-b3fc-2c963f66afa6"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"202":{"description":"The deletion is accepted. The response has no body. An id that does not match a group also returns 202."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,76 @@
+---
+id: managed-account-managed-account-delete-multiple
+title: "Delete several NPS users and groups"
+description: "Deletes a list of NPS users and groups in one call. Users are marked as deleted and lose their sign-in account and console access; groups are removed. Only entries with entityType 0 (user) or 1 (group) are processed, so use the application user and local user delete calls for those kinds."
+sidebar_label: "Delete several NPS users and groups"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV99v2zYQ/lcIPSWAbCd24m4e9uD119KtjRGnK4a2aGiLttlIokZSTjzD//u+O0q2aqdFNmBvfUlCine8u++7j5d15OXcRYP30WuZy7lKxHA6NWXuo49xlCg3tbrw2uTRIHqmUuWVE1Kk2nlhZuLNaCxKpyz28kTMrSkLJ3QuTK7EVKZpW7wNX60SmbS38C6dSNhPwjapcUr4hdJWOD3PWzCW4X7+PDW5M6miPeXcT/UV5M+qzCxV0haXeboSKvdWI7Y77Re00H51vSqUOBFHFOCxMFaciiO2P2b7whryqZJYOENZUBhCFkWqp5Iy5syqIJFMWIbYOTknZnDqF5TBrc4T1/6Qf8hHymbaObK36q9SW5UMxDDJqCpWDItCWCTER/+QaamCl5tdyDcDBP2zqNCowIgR/P7eS8olFl18GO6ijkUPG09NmqppWJ9h/TtlwJc+lSVtD8Q1sj3AjgpTw6OzTCVaepWuYj5TfwhWU5mL3KA2+VwF8IB8O4ojUyjLoVwkIM0eqz59mcOnwKnXZep1kSpYU9GU87+YZBUN1nsMHIId1soVcc8/FL83VZSca0vc6ORGHDlwI5+Lo5dvL54dx1tcjkMRLp7V7mo6E1LssM0+GtiII517hYQPvBADyA8RccW8B4wErdy6PK3WwbV43qSswf1WLAMjCAV3q4uiapLceMHlAt1RIjSFxzVUngZdO58d1WgduelCZZL+8ggZVeOSwU57lbnGvpl8BkfwAa0AzDyCoa+7dMOqzKAOJ/Fp3I178RlUoTKvKgF7pJVJH7Z6XWzct8istZQ2l5lqqkstLnH0AJmx22AyVjsaY8EcPlSlixBGVbv/r3kQAeqSqh2nK1e/Aflog/ImjdoGyjVrU5Y4sME5mSSanMt01Kj7TKZOfe2KS8vxXpADclFzLxp4WyrecAWkMgDYPTk5bJ0r5UubO+Y5sJkQJWdb2fQL6UUhSQ6ZcTOpU1JG5qYE1wtj/a73gKlDeK6N5qmME8M0Vff0NFQC7io//4W0XyFniLFx7qssRFXC7Y88HHJ8RNtU0MIkL9NUTggvhuGx2I6QwwuEdhVuDJCePQQaCUv14lSVZK2ZQByFpofYq3tfo9GO2E3vYTck0Cqh9zW8YwaoE2ALuQwvX82p8D4xU52alhZagP5dRxMFWbLD0i+w/LhBHxbSors9JJh24gh/LwxpfmEcIyfpbNSRhe4sTztfUrpzoPwIaxl8raPSprBceF+4QaezxhvrN4P+OWq03/5/mtKKkdVLlGeuxJhCRrbsK1RrO0OA15TocHTBzz1TmnwSPSFVmqBkoOm6UMWZRHyEefCn7mWGYNtTkx0E8iuMBMkdST14gJZ01CurbwVI4H/cFXpMXRBiaJZ7Sz0qCFWKj2EdDmEn/PGiJvWrd9cH8b0aX74R79REXJtbRcMJ6QHgnqy4KvX0xWMbo0+tebV7jZ+H3Bme5hNxEpQv6s3kD+ez/lnr/Mnpk9bZeb/bmvRm01Z3+mO/N+v35Uz2I0pW5zPDOVXt8Eb5O6vvD2tEr+WQB79KvDPcS/Ad5Hb1fHzNuJLJv/OH+bGeV9BQS3QZ0YCGWKrKHeq15Q9c7A74BRR5vsBvNCKubotxGIFoBpkrqJ/Yq/gRUDlmFjqFH9rXlxDIxuq/w9S5UDKhuZPaO8AKj7BnlqI/QsbdfvvkSbtHLU/dlklWUaLfdlDHNTiPwfWhKX2/hOudQH+f87/P+Y+Z8ytNoieoU6RS50RGFu51Jf3v8dRrou3pwbyHjb0HAMoQdPd9tF5PpFNvbbrZ0DYkyK7CE1PLND9BMOBeYUm6VTiCgZFJ3GJpouOoPD3l+xPHJq4tSBAK/82zzadtdDkmaZ1U/55kJiEbK+/oXxf8HET8HxDLCR3gvXWUynxeIn18Dz55WPhS3PfEnLOqR5F81YgQ5eETLCsoUVylwjKBcOH8HwVOeYU=
+sidebar_class_name: "post api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete several NPS users and groups"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/api/v1/ManagedAccount/DeleteMultiple"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes a list of NPS users and groups in one call. Users are marked as deleted and lose their sign-in account and console access; groups are removed. Only entries with entityType 0 (user) or 1 (group) are processed, so use the application user and local user delete calls for those kinds.
+
+Permission required: Admin or App role.
+
+Values for `entityType`: 0 = ManagedAccount, 1 = ManagedAccountGroup, 2 = Application, 3 = Collection, 4 = Local.
+
+Caution: The users and groups are deleted immediately, and deleted users can no longer sign in.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"description":"An array of the users and groups to delete.\n\n- `id` (string (GUID), required): The ID of the NPS user or group.\n- `entityType` (integer, required): The kind of entry. Use 0 for a user or 1 for a group. Entries with other values are skipped and not counted.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"entityType":{"enum":[0,1,2,3,4],"type":"integer","format":"int32","x-enum-varnames":["ManagedAccount","ManagedAccountGroup","Application","Collection","Local"],"description":"Integer values: 0 = ManagedAccount, 1 = ManagedAccountGroup, 2 = Application, 3 = Collection, 4 = Local.","title":"ManagedAccountKind"},"id":{"type":"string","format":"uuid"}},"additionalProperties":false,"title":"ManagedAccountOrGroupId"}}}},"required":true}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the number of entries that passed and failed, with a report array of messages. IDs that do not exist count as failed.","content":{"application/json":{"schema":{"type":"object","properties":{"passed":{"type":"integer","format":"int32"},"failed":{"type":"integer","format":"int32"},"report":{"type":"array","items":{"type":"string"},"nullable":true}},"additionalProperties":false,"title":"PassFailReport"}}}},"400":{"description":"The delete failed. The body is a text message."},"403":{"description":"The signed-in user does not have the required role."}}}
+>
+  
+</StatusCodes>
+
+
+      

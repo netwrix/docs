@@ -1,0 +1,71 @@
+---
+id: roles-roles-role-get-role-permissions
+title: "List the permissions of a role"
+description: "Returns the permissions currently assigned to a role. Each row repeats the role's id, name and description, and gives the permission in permissionId, permissionName and permissionDescription and its permission group in groupId, groupName and groupDescription."
+sidebar_label: "List the permissions of a role"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVt9v2zYQ/lcIvqwFHDs/nGTVW4BkXYotDWJvxZAaBSWdLbYSqZKUHU/Q/747SpYU2y3s9/lBpije8e677z6y5E4sLA+e+ZNOwfLZgMdgIyNzJ7XiAX8CVxhlmUuA5WAyaS1+sCwqjAHl0jUTOLNQEDOnmWAG3QzZnYgSHK6YgRyEq83p0y+WyXjAlMiACRWz3mYDP7GQS9jejUnVe7tH++7tYeOpm7rtfPovEvfvOVsYXeTk0g/Imx+0jvxbz8fws/qsHjt7A98LaSAO2E2cSSWtM8JpU2fOB1zjXsL5QAk/gvWLf9Ljy3tw9N/5s2iSC4O7OzBUiZITOmhKDtHHgEsqRC5cwrerM0Wc7m+ZnrcAUwSbCHngTAEDbqMEMsGDkrt1Tp4xZKkWuHKuTSYczhSFjHk14PAisjylNeE4uoyv4Ppk/qt4dzIOT6OTd/EZnJzPL8Q4vIyu4mvg1Yx2szmmgeTBDc5PT+lvP4cE1sMYsWYr6RKmFXiKIFy98gwZ5VQvk5ZBljtcn4BqM2SJsEyhNaUaaeWQhrSnyPNURh750VdLG5e7mXvHBKmDzPbmdfgVIkelMFQ/J+t0EJRDUKsLtrtQFWkqQoKTClFtVe+A9X3WHxTJ68Y4co/bI6NrGuigwNoeO9zzceGglYhjSatF+tir4lykFpvASed53bZi14J/S1jxin4DPt5H4Om2+OkijZGDjoXIScCIYAnxkHv7i/32tUieoO4UFhkfa7DeQyKWUHO76dqmjb2v8X5fvg1aD/CCGoQGaGEBdVm6tZeREIQBc1OgbgTPM2pV1JhEkyotwHOdJCXgI5HL0fJs1CIzKmvpqUYdRpycm+VGogqTomXiXG6D0ahMtHVVcHWJ4G1L1D+6MOzRyKVMYQFsQhEiGt5X3ezYw5YSIvElIG4e7wkjlmvjGPmkRl8KI6navi1puxqZuShSolnjr5GvYaSznUB+R6P64EGxRqqgbllSzvXPAiRazDpcJ6QndQx9dFtyEiC8EVwvon4RztSD3zZd8eHTdCe+D5OPD+wThGyqvwEdMySaSIdw7VEh/hB7IpGmdbGlmmu/d8PsB3ArI192c8FmZDdRRPn+KZRYYGzKEcw7MTzdTaYefzI5zt+QfdwcfKj0SyF9c9I5S9GvMK+2zuiiW+AS7PVFgv8o97j1kE0wU2+nGfIU7xRbyLxB9N56tljwx/tmEyqGNvJfHwRLQMTYaHhYCFbDjx7R3rMJeVxnfH41PL0eXnjtRIJkwmtNcwL/gY21c/NBytTXnG30yu40+v/adPS1qekgBy9ulKcC7zxYEi8zZSNUz3jESyreGT5ascJx0N6UenqFXVvLxDMvy1BY+MukVUXT3wswpJCzTlW8psXS0jhuj4wfVvfNU5PMW7b/BrY3mc0VRK29nqUFveHwG6y72141w5U1dX1Q9Ufqttz1zHYuO6/k/f0dyYt4rU1bWuS97w0J4fIrfLchZJsIffdQgFX1H3sBRWA=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List the permissions of a role"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/RolesRole/{roleId}/Permission"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the permissions currently assigned to a role. Each row repeats the role's id, name and description, and gives the permission in permissionId, permissionName and permissionDescription and its permission group in groupId, groupName and groupDescription.
+
+Permission required: Administrator role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"roleId","in":"path","description":"The ID of the role.","required":true,"schema":{"type":"string","format":"uuid"},"example":"b4c5d6e7-f8a9-4b0c-9d1e-2f3a4b5c6d7e"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns an array with one row per permission. The array is empty when the role has none.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"description":{"type":"string","nullable":true},"permissionId":{"type":"string","format":"uuid"},"permissionName":{"type":"string","nullable":true},"permissionDescription":{"type":"string","nullable":true},"groupId":{"type":"string","format":"uuid"},"groupName":{"type":"string","nullable":true},"groupDescription":{"type":"string","nullable":true}},"additionalProperties":false,"title":"RolesRolePermissionView"}}}}},"400":{"description":"The permissions could not be retrieved."},"403":{"description":"The signed-in user does not have the required role."},"404":{"description":"The role does not exist."}}}
+>
+  
+</StatusCodes>
+
+
+      

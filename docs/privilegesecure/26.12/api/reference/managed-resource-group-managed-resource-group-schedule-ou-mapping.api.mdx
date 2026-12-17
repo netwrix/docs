@@ -1,0 +1,71 @@
+---
+id: managed-resource-group-managed-resource-group-schedule-ou-mapping
+title: "Run OU mapping for a resource group"
+description: "Schedules a job that maps the group's OU to its resources. Use it after you enable or change OU mapping to apply it without waiting."
+sidebar_label: "Run OU mapping for a resource group"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVdtu2zgQ/RWCL9sCtpyLk271FqB7SYEmQZygKFKjoMSxxa1Eanlx4hr6950hpcS1jSz2eV9siZo5M3PmzHDDvVg6nj/wT0KLJUh2C84EWwL7w5rQ8vmIS3ClVa1XRvOcz8oKZKjBMcH+MgXzlfCsEa3DJ2BLcvrFset75g1T3jHb47mM3TvAIyYWHixbm8BAi6IGZiwrK6GXQG4I1Sq9JHd8qtfk8ah8ZQL+C+XxW/ZVf9U3YBvlHCaFIf4OyoLMMfn4lHK5kI3Cj6aGEYUQOgKqUlAlTJSlCTphJ/O2jcYZH3HTgo1mlxJLPkzNt/54OE2HAz3X4VMqBNFaYUUDWDQRveEaXxBVSfykiNJW+Irv8nyHKV1+YGYRkxtYTARTikPRPPc2wIg7DNwInm+4X7eE77xN4RfGNsLjSQgYsxtxeBJNW5PN4kScFtPybCzP4d14uvhVjN8X78vxkTyGk8WpmBZnJe/mFM21RjtwFODk6Ij+9vMlPTwKx1xPgswYHRdGYhsdg6b164wymL6GgH2pJdPGswJeoEYM62B96ttCQWCyTVqS0epZidR3EiGaO/CkHZStRRXq0hCOh58zJEewliDgyfepHh9OlRoAzg/xnVpqDK9073V62CuZjVGYweEUSAPJvRIr6Dud+tprMWJN97GuzI4mEMGlYbz8gG7o56AMVvl1FF0BWLe9CKi0/GFOLUVFVobk3QYfRUqf+ES0arI6nhwS9+RZ1JONkt1k0DqnWHY16DvYGoEq71uXTyabyjjf5edn2PJdjX9BbHZj1UrVgNM/o4SRooiVGlOi6JAHHF6ZhvTmkohjrbGeESaNwkpYRc2P4qRwia6FCDXJvsfrpZNh5/cS+ROdGM1lXBRSIrWORm/9WoJIMvE40ExsNCmHbbKf55EI4f2c0nsywpP08PswpR8/3+3l93F2fcU+Q8HuzHegheeDJbUV68gKiYokVYq6Tr1XemFibOXjoF+Bf7Tqab8WGpeLsqR6U8sbwKWINO/lcPvb7C7yTy7/DS9j18NCxflbCVXHvY8ZU/aPULz0GSFeDHyFslvSesYhw9AZm2Gl0c+wJeBVwnaYeYPsvY1qcYA/eHf0QagZxqofaflXICROn6BLLNGPiOgf1YQ6ThWfnGdH77JTmsEWBdIITZT26/s26O0tRHWLnZHcpXDDsUyPfPxfrtFe+bRLJ20t8LJDKuN62PT75oHjviHSj/Hn0M7B4+2rNI+35vPiwfFL8/7AN5tCOLi3ddfRMe5mS5tv/rIe4nKSysV7gucLUTt4pUNvehbkW/Zvd/HBOvtDoddxRdWB3vDxO6zT7d/Nu60tfHNPYy9+3hk7OyJWcBAXq48WcQqQgSFMVDVF6rp/ADvPbCE=
+sidebar_class_name: "put api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Run OU mapping for a resource group"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"put"}
+  path={"/api/v1/ManagedResourceGroup/OuMapping/{id}/Schedule"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Schedules a job that maps the group's OU to its resources. Use it after you enable or change OU mapping to apply it without waiting.
+
+Permission required: Requires the Admin role, or an application account with the App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"The ID of the resource group.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The job was scheduled. The body is empty."},"400":{"description":"The job could not be scheduled, for example OU mapping is not enabled for the group or its OU settings are incomplete. The body is the error text."},"401":{"description":"The request is not signed in."},"403":{"description":"The signed-in user does not have the required role."},"404":{"description":"No resource group has that ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

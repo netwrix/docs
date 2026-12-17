@@ -1,0 +1,73 @@
+---
+id: action-template-action-template-get-parameter
+title: "Get one action template parameter by its ID"
+description: "Returns a single action template parameter, such as its name, type, whether it is required and its default value. The ID in the path is matched against the parameter's own ID, not the template's; to list all parameters of a template, get the template and read its actionTemplateParameter array."
+sidebar_label: "Get one action template parameter by its ID"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get one action template parameter by its ID"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ActionTemplate/parameter/{templateId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns a single action template parameter, such as its name, type, whether it is required and its default value. The ID in the path is matched against the parameter's own ID, not the template's; to list all parameters of a template, get the template and read its actionTemplateParameter array.
+
+Permission required: Requires the Admin or App role.
+
+Values for `type`: 0 = PowerShell, 1 = Integer, 2 = DateTime, 3 = Credential, 4 = SecureString, 5 = String, 6 = KeyValue, 7 = Guid, 8 = HostId, 9 = UserId, 10 = ManagedResourceId, 11 = ManagedAccountId, 12 = UserCredential, 13 = DomainId, 14 = SessionId, 15 = DomainCredential, 16 = DomainConfigurationId, 17 = Boolean, 18 = ReportId.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"templateId","in":"path","description":"ID of the template parameter (not the template).","required":true,"schema":{"type":"string","format":"uuid"},"example":"d8e9f0a1-b2c3-4d4e-9f5a-6b7c8d9e0f1a"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The template parameter.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","description":"Unique ID of this parameter.","format":"uuid"},"name":{"type":"string","description":"Name for this parameter.","nullable":true},"displayName":{"type":"string","description":"Long name for this parameter.","nullable":true},"description":{"type":"string","description":"Human readable description for this parameter.","nullable":true},"sortOrder":{"type":"integer","description":"The order these will appear in lists and reports","format":"int32"},"required":{"type":"boolean","description":"True if parameter is required."},"type":{"enum":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],"type":"integer","format":"int32","x-enum-varnames":["PowerShell","Integer","DateTime","Credential","SecureString","String","KeyValue","Guid","HostId","UserId","ManagedResourceId","ManagedAccountId","UserCredential","DomainId","SessionId","DomainCredential","DomainConfigurationId","Boolean","ReportId"],"description":"Integer values: 0 = PowerShell, 1 = Integer, 2 = DateTime, 3 = Credential, 4 = SecureString, 5 = String, 6 = KeyValue, 7 = Guid, 8 = HostId, 9 = UserId, 10 = ManagedResourceId, 11 = ManagedAccountId, 12 = UserCredential, 13 = DomainId, 14 = SessionId, 15 = DomainCredential, 16 = DomainConfigurationId, 17 = Boolean, 18 = ReportId.","title":"ActionParameterType"},"multiline":{"type":"boolean","description":"True if the console shows the field on several lines."},"defaultValue":{"type":"string","description":"Default value.","nullable":true},"shouldSerialize_ValueSet":{"type":"boolean","description":"Not used.","readOnly":true},"_ValueSet":{"type":"string","nullable":true},"valueSet":{"type":"array","items":{"type":"string"},"nullable":true,"description":"Allowed values (if restricted)."},"limitToValueSet":{"type":"boolean","description":"If true (the default) and a value set is given, the user can only choose a value from that list."},"helperText":{"type":"string","nullable":true},"actionTemplateId":{"type":"string","description":"Id of action template which contains this parameter.","format":"uuid","nullable":true},"actionPackId":{"type":"string","format":"uuid","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"description":"A template for a parameter of an action in an action group.","title":"ActionTemplateParameter"}}}},"404":{"description":"No template parameter has this ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

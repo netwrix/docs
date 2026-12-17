@@ -1,0 +1,73 @@
+---
+id: system-settings-system-settings-get-ad-user-format
+title: "Get the AD user name format"
+description: "Returns the format Privilege Secure uses for user names when people sign in with Active Directory accounts: the SAM account name or the user principal name."
+sidebar_label: "Get the AD user name format"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVe9v2zYQ/VcO+rQBjuykWwsY2AcD/bEUaBvUyYohDVZaulhcJZIlKSea4P997yg5ie1hxT7PH2zxxHt8fHf33GdRrUM2v86WXYjc0JJj1Aahm0lWcii8dlFbk82zjxxbbwLFiunW+kZFuvB6o2teM9KK1jO1gYO8lAdPRjVY3lVsyLF1NVPQa0Pa0J2OFS2KqDdML7XnIlrfkSoK25oY5umM5eLdLpKQCLAST9DOa1Nop+r0Kv9sPpsL9o0OAWTJ87cWqOWcFmWD47ythz2/qbodGX7xHJw1gWlly+7LnGb0Cy1VMx4psBM6RezKmTybZNaxVyLFeQkxDtT6Y1g/LN9wXJRXIPo6CYX03WnQus/OZjP5+a6+KpAi0zYr9kKhsCayiZKqnKt1kfhM/wyS32ehqLhR8sTIQU1nk1NUMXaOAa+Ru2YPmAF8CD07Q+D+RBJONsqniqVu2BMCe6DCcUucD5i0SbJ+V8KoYy1U9qTZ4jPJfvonRS6hRBgkJSDWJRkbacWoryrzTPKC9J2OHTj32YqVZ79oY4XlzRZ0nfIgEdnLpbDGc2WlfmuWojglW7Opcnq6OZ3uF3F6UEE8bwagPmt9jbwqRhfm02lf2RC38+c/4xKHEv1uW388JwNWTnJDVDWgP0mZMtV+cXEuPU7O+kiCKdKhNlqt6qF95LhBrVvV1lLJEY/vVYMxywvbHBH5FUkPc6TKEg0ZyN5S928EpTo3jyovpcMGDk+17nc9JoKIUmkb1sMmRIaH17vGe/vp8ojf2+WH9/SJV3Rpv7KMsEwDl7TqkiriHCcY5ULV9VB6bW5tOnvsqvcc77y+P76LTPuiKOS+75RRa3CDpUDmIw4fXy0vk/6S8t/wcvqwMwgM7UbpWsolXifs73CvhzoD4nFDrLxt1xV+dZCjc1qOHhktoUthAAfK/AD1fkzdEhhfOu4OkWJYr/9KJKjCjGA0k4UM8gMR+amb0MfDjc+e57MX+bMMejo0SKOSk6SZn2dwsQH45aOfj9Z0KF3/aE7/9z+KcRYi38epq5U2Im4yjH40nGvYt5YynOJr33QQ2LMdDN8w7ddZ369U4Ctfb7cS/tay7wZX25lDcj0kpMonn/rKnfgtmtXF5CK4FQJH/x7bp9745pVMp9of7YNRTujjK2W6J9igmXakZgXVyUgiNR8OgqP8DUzF7zs=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get the AD user name format"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/SystemSettings/AdUserFormat"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the format Privilege Secure uses for user names when people sign in with Active Directory accounts: the SAM account name or the user principal name.
+
+Permission required: Admin role.
+
+Values for `response body`: 0 = Samaccountname, 1 = Upn.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the format as a number.","content":{"application/json":{"schema":{"enum":[0,1],"type":"integer","format":"int32","x-enum-varnames":["Samaccountname","Upn"],"description":"Integer values: 0 = Samaccountname, 1 = Upn.","title":"AdUserFormat"}}}},"400":{"description":"The setting could not be read."}}}
+>
+  
+</StatusCodes>
+
+
+      

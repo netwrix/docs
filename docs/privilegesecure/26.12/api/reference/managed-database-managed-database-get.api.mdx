@@ -1,0 +1,73 @@
+---
+id: managed-database-managed-database-get
+title: "Get a managed database"
+description: "Returns the managed database with the given ID, including its server, port and connection options. Use the Retrieve route to also get the resource settings."
+sidebar_label: "Get a managed database"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVttuGzcQ/RWCTwmwuitOKqAPRp24ChrbteQGhSM01HIkMd4l1yRXtiro3ztDri6WlLgN2rcChswlOReemTkzS+7F1PHeLf8gtJiCZGfCi7FwwEcJl+BSqwqvjOY9fg2+tNoxPwOWV7dldZs9KD8LJ1M1B836ZwlTOs1KqfSUKe+YAzsHm7DCWM+Eliw1WkNKupkJJlyd3aAmUoKmrII5MGtKj1uGicwZNgUfji04U9oUUKn3aMDVP+lP+gpsrpwjhRbuS2VB9tipzJVWzlvhjWX4J4oiU6kIdkWamlL7IP2byEpwbIJXPvtFAZ97rNZiP7IbfafNg05YEz+ujPNTC4Nff0kYHQ7us0H1rnb8VB4S1sH1pRVphusurj8s8KTOE24KsMF0XyKg+5D/UW1svs/Bo1AhrMjBg6U4LbnGDxRWEo8UxaUQfsb3gzVEmPpnzEyOhot8WWPEe96WkHCXziAXvLfk9HxUgaAhtngTMcmFx52yRKurhMOjyIuM7kBz0hLtcaeWduWrWhdOJrU34vW49ib9QTahNWmLzpivRmTNFRhicGSg3WzSv0OPj/mJeeJBexLYiV3jiyOp5aHbZvwF04pwswS3V9Emen7kaU9duNHqvtziptwm0+rHYIiReE7pBd7a6Fs/cFevLrNMjAlOCgTqjaVyTPPBVaqmnYsKoZqi6I6zuNVpk7fxypKDLnNMpForaSatpJ10ku4oeVZBwh9rJFmbC0vvDpxR1QYebgsDPzZVEddYEriI9YCLUAyH7NKPltk81OF/UXxe+ZCz6/Ia0pMRmBnqXe/1j2bJ08gfCYM0uVD6O4UD5kgLIAeQllb5xY6asTEZCH2QVe+QpxAJFhHYFAwCR1qJMSt+jcy8tYGcGY3UQ1LY0vmo4yeqlQmVFxyxT1WvU7soPMjjx9rIvwUfXk0tkCsIOgxVDjc+/aYYPg5qHi+SbG4kevldwigtpFSEoMiudthhgt0FtgmyR8MoSKLdr5FWZsxdWbCJUBnIgGq32T28emEOuqXwxDXwiP3J1YN/bpMByPRjEBbsaYn03rsdEYtiG5gZah3TqjPQEW+IQjXmrcae342lkiu+ppPYPEqbocDM+8L1Go0lpf6qd/IKn7afYL8jP7Erq+b4qimwkJpQdfE6o3djgjmMfmjm1GROr/qsxMeFDk86qeiQLhRle+BgMheBmYgyo+hU+qqGUk9NfuDIzyjEdCBR7N5SInU64tPFtxykmI22cA6oSUQfdkHdpA0BwqsWGNI6XMKduHi3Tqb3H4cH/r0fXF6wjzBmQ3MHNHrQlIR1Nl4EVJya6prSLBVZFmOs9MQE21W6XYB/sOrx8C00i5ymKb03hjbHPkgwH/hw/XYwDPiTyD/TV2eX66HEMTHHJKZwIWEE7x/wXZs4o4rtBT/D2Ww6i20NTdfZAF8a5OKgJtgeMi8QvZchWxzgj/JrIxQMY9WfcSibgZDIaAK9YRF+1IjyIZswj+OL2yf15ut6h4ce6Dz2VYK0mo3Og/n9YWIfteV2tPh/tv0X2mssJQ+PvlFk2A4pNoFvlhVR3eIApyiKLRoD9kg24T1sDqOkIolbvlzS/o3NVivaxsHMEi2OtpwSGE0qR2u5YfGvxvjFdYXcS/b8dHz0NdWm0IvAbAgqfuHyDhZxIl+NaJ4ICRyciwdUc4XfETmYY59w+/lbIhnxlKH2GCloP+oOwhZuhJpbrTbehRoiB1ervwDr78NF
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get a managed database"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ManagedDatabase/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the managed database with the given ID, including its server, port and connection options. Use the Retrieve route to also get the resource settings.
+
+Permission required: Administrator or application account.
+
+Values for `type`: -1 = Unknown, 0 = PostgreSQL, 1 = SqlServer, 2 = Sqlite, 3 = Oracle, 4 = MySql.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"The ID of the managed database.","required":true,"schema":{"type":"string","format":"uuid"},"example":"e0f1a2b3-c4d5-4e6f-8a7b-8c9d0e1f2a3b"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The managed database.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","description":"Unique ID of this resource.","format":"uuid"},"name":{"type":"string","description":"Name of this managed resource.","nullable":true},"server":{"type":"string","nullable":true},"port":{"type":"integer","format":"int32"},"type":{"enum":[-1,0,1,2,3,4],"type":"integer","format":"int32","x-enum-varnames":["Unknown","PostgreSQL","SqlServer","Sqlite","Oracle","MySql"],"description":"Integer values: -1 = Unknown, 0 = PostgreSQL, 1 = SqlServer, 2 = Sqlite, 3 = Oracle, 4 = MySql.","title":"DatabaseType"},"hostDatabaseId":{"type":"string","format":"uuid","nullable":true},"domainId":{"type":"string","format":"uuid","nullable":true},"integratedSecurity":{"type":"boolean","description":"For SQL Server databases: true to connect with integrated security."},"trustServerCertificate":{"type":"boolean"},"encrypted":{"type":"boolean"},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"ManagedDatabase"}}}},"400":{"description":"The lookup failed."},"404":{"description":"No database with that ID exists."}}}
+>
+  
+</StatusCodes>
+
+
+      

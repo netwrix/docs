@@ -1,0 +1,73 @@
+---
+id: roles-roles-role-delete-role
+title: "Delete a role"
+description: "Deletes a role. The role no longer appears in role lists, and its members no longer receive the permissions it granted. Use it when a delegated responsibility is no longer needed."
+sidebar_label: "Delete a role"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVV1v2zYU/SsEn1rAH/lwklVvwZJhKbY2iF0UQ2oUlHhtEZVElaSceIb++86lZDuJgwDDXvdiU9L9PPfcw40Maullci/vbEFezgdSk8+cqYOxlUzkFRUUyAslHAxGYpZTPInKisJWS3JC1TUp54Wpui+F8cEPhKq0MMGLksqU8Hnv4CgjsyIREKsmVxrvkQwBglg6VQXSI/HFEz8/5FQht0YVS4UP8PU1bE1qChPWwjyNWxFp+H6rvlW3u7Dw+NkYRzoRl7o0FYpzKljX9cO2v6qGm032vSGqjn2jg7IkbZC6WB90VFjfNaGyjPyz+uVAWrSmOPCNBo4R3u/xl3++d7jyEaa1cqrEo+NJbGSFB7hwKfAdSMODqFXI5cvpcMU3V8IuYhmxI9hsO5ZJcA0NpM9yKpVMNjKsa44MCEy1hOXCulIFvGkao2U7kPSoyrpgm3SSnelzuhguflEfhpP0KBt+0Mc0PFmcqkl6lp3rC5LtnLPFiYA8SHBydMR/h1VGXB/UDtjIJEf9ALcxRGr1esSFTN4MlNmm0HAMIqVdxM7t9HU3b5YV6SE42nhQRVvy0T9XPRG3oMUEAwGC9JO1TcVmHhZKD23FRHhGpG76ffrJG1XvktIjnOEAD09Z48DkOPgUe0TussGkk/s5gwtW5Jb50zUZucJf5VjVZrw6Hu8YNd50fGklB3WrLZkaV8A8D6H2yXi8ya0PbXJ+Bnhfkukv2zhx68zKYNlITLkyABdjdYufYUbcCC8Co3N5e8Nwitq6IDgms2+lnFFp0fGB03WILFRTMNP6eD3RRpktDwr5HU6Cl4CnoLR2vFzg+PqtAoEmA7bFc8qc72p4iupuBRgQ2a9GpHs0wpvu8Nt2MT5+nR3U93H6+ZP4SqmY2R/EAhMaB3KJdB1RYaox0TJVFN2QTbWwMbcJcbc+UXhw5vGwF+yjuOzE5E9VqSVqA/kA80ENd9fTWcSfXf5dvJH4vJUm6PpKmYLHxfLN1T+gr92cEWJvEHJnm2WOfywtUo/EFJ1GPyuWFKDTL5B5B/TeR7Z4itq5TcLDsM78HYsQORaL7xG+ZTr4ERH+kU3gcdfxyfno6GJ0ymtWgyClqhjSXis7Oe1vqZdgbSQaCuj8//vsP9xn/eIEegzjulC4lDCJqC6bXpTuJUSJZ3aMn50w4Zz0Vxn2sxOEe7nZpMrTF1e0Lb/+2ZBjDZzv9SOqlzaez1DAhSo8vTHYd3c9Lu/F67fiq/X3L1W1jspVNPyE4w9a72/gdt4+UeKr6z+uZ9ewUc8V5YWCxPJfDY/Wo0XckbbdZYuc52Rt+w8bWlFn
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete a role"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/RolesRole/{roleId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes a role. The role no longer appears in role lists, and its members no longer receive the permissions it granted. Use it when a delegated responsibility is no longer needed.
+
+Permission required: Administrator role.
+
+Caution: The role is deleted immediately and its members lose the access it granted.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"roleId","in":"path","description":"The ID of the role.","required":true,"schema":{"type":"string","format":"uuid"},"example":"b4c5d6e7-f8a9-4b0c-9d1e-2f3a4b5c6d7e"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The role was deleted. There is no response body."},"400":{"description":"The role could not be deleted."},"403":{"description":"The signed-in user does not have the required role, or the account has read-only administrator access."},"404":{"description":"The role does not exist."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,71 @@
+---
+id: ad-configuration-ad-configuration-get-domain-information
+title: "Get a domain configuration by ID or name"
+description: "Returns the configuration of the Active Directory domain with the given ID or domain name. The path value is either the ID of the domain configuration or the name of the domain."
+sidebar_label: "Get a domain configuration by ID or name"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVm1v2zYQ/isEv6wF/JY0TRt/M5IuS7ElWeyiGFJjoMWzzUYiVZJy4hr677sjZceW1aTtsE8DAsUS7453zz33suJezBzv3/LBGTs1eqpmhRVeGc3HLS7BJVbl4bXPb8AXVjvm58CSbVFmpuHjIPFqAexMWUi8sUsmTSaUZvfKz4PADI81uzhjxq7PtMigw0Z4mAuUWoi0AKYcA9QBG7RIPl5Q6dQuj1JkaFeu80l/0tdgM+UcCVr4UqBrss8GMlNaOY8WUBv/RJ6nKon2rEmhw1vc5BBvuJAYfB2evwdy9/0c/Fm49kJPjc0ihi2eC4uOebAE8oqTl2hNSTxSBCpFzetIPx1x64mQ0dQ6TN73toAWd8kcMsH7K+6XOV2OcSs942WLw4PI8pS+ybdwMu2Jg/bkMHnVPpJH0D6Zvhbt48mb5K08gd70QPByTNZdbrQDRwYPez36t+v86Btuk2/4wYP2pLQFefezI83Vvqtm8hmpRDBaSodX8V6Eby+cFo+w45eiQAEMTwQ+bugY07OlKawVS0qEh8w13eqVD+gMGg3Vs3YV1EJC0A5rVKqovomGCYspzJT3IBkSHpg37A4gD0nNxQyQtkKKCXESQ9JFmtLLOrl0eKXTZXwngUCwfXB2FcuYCqR6Gpj57yE5/VE4Tv9zKEDT8TZVJgZrW2jSTrBCkIlKpBffQaYG/AoHQ5c2G58WOiEURPo7LCBtsr+L1eVeJf/i2KMVlgYzDV64pU4GQerPAgr4yVi0kd+lGnETmKAzfIxUBh988qSaRLm2R0HSzYxUU/VTylTNUqoIx/VWM5iK1MEzlbo718qSrB31jvZb16VpHjFzQVNP+IbRFVxzkBRW+WVo8RNAIttBgX29fzumnon9f25oiMwg9DJq+X3eFbnqLg66tUHSjda7Ox50V0qWnC6yi/UoKSwSi8+9z12/213NjfNl//g1tuQ6u/4yhWXXVi1UClhFQ/IWWLQVqxAvc8heJrSMk/z6giHBWW6sZ2STmvdCWEW0CX2BrosATkWRUrYqe9VM6SQm23PkN1SqphbOXClxmDii/fIpBylh40eMhzQjog/bSG9oRIDwauqFsgxC+CX++HVNrvcfR3v+vR9eXbKPMGEjcwe0MNDCg91osgyoODXTbSKHSNOYeIWzPtxd0e8S/L1VD/uxIKexAyYU7x9CYy/LsPkQzHs+3LwbjgL+pPJj9jrsar2zYDddCBWqnKHH5P09xrXJM5p4FPBza4oZrWi4eOHVHTbESIOeYchZJlgNmReI3svAFgf4UH59CSXDWPW1qhtsybjEYfUIFuFHi6gf2IQ8jhEfHnd6bzqvqEPkSJBMhBldbUrn4frGqsSsxHoMojUcV4+7xv9tca0KwcOD7+YpbSo0rmwYQ7H33OL2pSgHB/io9R8Ccr3fJLWDPs4ALMVY+7d8tZoIBx9sWpb0+UsBllrg+LFVhEYllasGcdWsv5moFzdVpC+fwe6ZFbgRgfWGo5ehl2G68A1/3sEybuTlGKUiZYPf8YCqLPdbKnuL606LP39HbUXs9qRaDwrWG91BRINEqLKy3HgXqoYcLMt/ADmIxR0=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get a domain configuration by ID or name"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/AdConfiguration/domain/configuration/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the configuration of the Active Directory domain with the given ID or domain name. The path value is either the ID of the domain configuration or the name of the domain.
+
+Permission required: Administrator or application role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"ID of the domain configuration, or the name of the domain.","required":true,"schema":{"type":"string"},"example":"d8e9f0a1-b2c3-4d4e-9f5a-6b7c8d9e0f1a"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The domain configuration.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"activeDirectoryDomain":{"type":"array","items":{"type":"object","title":"ActiveDirectoryDomain","description":"Object of type ActiveDirectoryDomain. The properties are omitted here to keep the page readable."},"nullable":true,"readOnly":true},"name":{"type":"string","nullable":true},"controllers":{"type":"array","items":{"type":"object","title":"ActiveDirectoryDC","description":"Object of type ActiveDirectoryDC. The properties are omitted here to keep the page readable."},"nullable":true,"readOnly":true},"enabled":{"type":"boolean"},"credentialId":{"type":"string","format":"uuid","nullable":true},"useSsl":{"type":"boolean"},"functionalLevel":{"type":"string","description":"Name of the domain's functional level","nullable":true},"syncActionQueueId":{"type":"string","format":"uuid","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"ActiveDirectoryDomainConfiguration"}}}},"404":{"description":"No domain configuration has that ID or domain name."}}}
+>
+  
+</StatusCodes>
+
+
+      

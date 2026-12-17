@@ -1,0 +1,71 @@
+---
+id: managed-database-managed-database-get-names-and-ids
+title: "List managed database names and IDs"
+description: "Returns the name and ID of every managed database. Use it to fill pick lists or to look up an ID by name."
+sidebar_label: "List managed database names and IDs"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVV1v2zYU/SsXfNoAT07brQP8ZqBdm2JrgzpFUaTBQEvXFhuKVEnKjSf4v/dcSk4cZSiwxxmGJVH389xzj3uV9DaqxZX6Szu95Ype6KTXOrK6nqmKYxlMm4x3aqHec+qCi5RqJqcbJu0qOn9BfkO847CnZgxRjSEK+hCZTKLkaWOspdaUN2RNTJF8kFPr/Q11LSJJoPU+xy0+u8/ugkNjYkRmCvy1M4GrBS2rxji4B53gj69uW2tKLQWSLkvfuVSomfIth3x4XqHuaWd/jwd3z684vUXeuHTVeRXhHzi23kUGML16enYml4dYXAIDaUSal5rjCEaU9KV3iV0Sr5MC51+iuPYqljU3Wu7SvmUE0yHoPfxM4iaenPv1Fy4TXrRBOkpmKMhUJzYAw7gtbDY+NBo5VdfB4DBTUta/GbrOWr22OEuh4wMsdVUZqVDbi5NEG20jz1QySWyVIJQBUgf5zNSvP8QFs7AVOZ9ozZggkoMjVaHEM3LZBZP2oF2v1qwDh2WXajxeH8C6VgfkShyEl3jGfe1lkFvOYGgxVXPdmvnuyXwyzPnDSUYOuyFQr7pg4Ven1MbFfN7XPqbD4vlvaGPK9E++C3QRzM5Y3jKtpF6mIVZB0iNGHL0dVkD2YXlxTh3I3vqQSGIKD3Y6GEE6T03SDXhtdGdlUGM8vtVNa7koffOokNdwGnZNyF5VIGYUyu1/VKAM6Poe5ZXQbajhFOs7YgggglQ2w/NghJPh5o8jr958vHxU35vVu7f0kdd06W9YNlUUAquGTRZUotm6X4yjUls7jN64jc+5j6zi9C2Y28e9gM60LEvpd5hwg40SmB/V8P7l6jLjLy7/LV5B745KgQXeaZMXg1CxVP8Nfd3NGSHuDVIdfLetcTVRUhe0QqfZzxNYSpomyPwE9H7ObImMH2jimESG4YP5Z9CwmnXFmDSqoQF+RIR/ZhN4PHT89Hlx9nvxTJa8BUEguwLpsO/qT9m+qRI/1KgphP29Yv2PRH6kb+LbNG+tNk7wyDvejxpxBfk1gtwT/Ex0AienSoF9GRb0SvW9vP8Q7OEgx187dD0I0XGfs1DBIQ8rS8sNw0QJv9qUF992Wdin6n84lbNXL2Wh9MNtnGxfjn78m3D7k9goM1tkfqHU2VhE5gsSQQS+AzfQtzg=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List managed database names and IDs"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ManagedDatabase/NamesAndIds"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the name and ID of every managed database. Use it to fill pick lists or to look up an ID by name.
+
+Permission required: Administrator or application account.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The list of names and IDs.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true}},"additionalProperties":false,"title":"NameAndId"}}}}},"400":{"description":"The list could not be retrieved."}}}
+>
+  
+</StatusCodes>
+
+
+      

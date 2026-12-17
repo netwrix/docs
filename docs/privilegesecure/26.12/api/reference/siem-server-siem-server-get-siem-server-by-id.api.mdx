@@ -1,0 +1,71 @@
+---
+id: siem-server-siem-server-get-siem-server-by-id
+title: "Get a SIEM server"
+description: "Returns the settings of one SIEM server."
+sidebar_label: "Get a SIEM server"
+hide_title: true
+hide_table_of_contents: true
+api: eJy1Vm2P2jgQ/iuWP7USBHZLF22+7V339qjU7Wqhqk5bdDLxAG4TO7UdFi7Kf78ZJ0AWaMXd6b4EEs14nnl5nnHJvVg4Hj/x8ej2AxuDXYHl0w6X4BKrcq+M5jF/BF9Y7ZhfAnPgvdILx8ycGQ0sOLrgGH3RX/QD2Ew5h47MwvdCWZAxu5GZ0sxYdpPnzJoUIt7hJgcrKMJIYowWgD/HCrLm7x34/dsvGzTt8FxYkYEHS8hLrvEFD3A7s2CkCHgu/JIfZjPBLEbvCD/l08aPplvMPPa2gA53yRIyweOS+00ewniL6aPl3NhMePxSFEryqsNhLbI8JZthcg1XV8Pr7nBw+bY76EvoXg8Gsy70h/PkYn7dFzDk1ZSiudxoB44CXPb79HMM9gBiYrQH7clW5HmqklDE3ldHDuUxYjP7ComnulkquVd1OAR9TlZ13EkwOzbXRZqKGSVN5ULzuhlnGC6N82cZgqbXNtiZwQkSmtDlxrZPUViZBU5wKw/89OYyJILzMQHskPAwOi93LJg3iUnPwlk4GLv0NMwmh4k6XZxdYInYup6sTgTIxPp2hY3/1ULo+H87TRt5bhkSCgjyHT4o5iefnBmWQBup5upfOaO3kFJRqiJ9aM3uXKQOqemVD2zb6wP6kNfgR0SqZ5klpkgl08azGaBIIQZYgYx4cB0cu96bNgXZs/JLlA7hSUVgrZx3UUDrICms8pugSjMQFuxNgQIUP02J7ChZS0NSt4DARtKmmPdErnqri94+i17ZlrKKbzlYq11hccb40vvcxb1eSTSq4qu3mPKhzv1hCsserFqpFEmB2orotjWIGNUDlcThjDKhZdDCm4cRwzFmxCpGZ5LcrIRVNDlBNLaslTAXRUoNa85rxC9KTHYE5Hd0YiQMtAGwpah6YX1sfgaQejnd13RMqlZjaFd2N0lUEN7IdSBfMMIv9Z/ftvP1/vPkCN/78cd79hlmbGK+Aa0t2nYg2WxTbzy10F1cX4lI07rRSs9NiN1M4D34Z6vWx7nMaeUlCeX7QWixQGzaU5mPMDzejieh/uTyz86L2MftJnVMrIQKRGeImNA/Y167PuMRewO/tKZY0CgrR6EjNsZMg59hOKNMsIPKvMLqvQ7T4gAfym+DUDOMVX8FEGwJQiJPBKJhdfnxRPQP04RzXGd8eRX1h9GbWsWdz0TYXs0yvwvhW6w7LFi5X4P/0/WkGSwPa9/DpaGCkAf2lQ13n3D/KsrpAh8tFerw+MVlZLrddk+8LGfCwSebVhV9/l6AJbmY7mkWSC6Va5Zeo3U/zP3VY5PFa/bTe83JbJqPQm8Cz9OC3vDvN9gcXqiqKe3s0NiAsDahWcx9y/noQvJC+O5uiXziJXMPmBpOPwkMaxcswixW1Q5nmC0CWFV/A+5WsYo=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get a SIEM server"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/SiemServer/{siemServerId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the settings of one SIEM server.
+
+Permission required: Admin or App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"siemServerId","in":"path","description":"The ID of the SIEM server.","required":true,"schema":{"type":"string","format":"uuid"},"example":"7c9e6679-7425-40de-944b-e07fc1f90ae7"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The SIEM server.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"serverType":{"type":"string","nullable":true},"name":{"type":"string","nullable":true},"host":{"type":"string","nullable":true},"enabled":{"type":"boolean"},"port":{"type":"integer","format":"int32"},"siemTemplateId":{"type":"string","format":"uuid"},"protocol":{"type":"string","nullable":true},"useSsl":{"type":"boolean"},"enabledTime":{"type":"string","format":"date-time","nullable":true},"maxEventCreationTime":{"type":"string","format":"date-time","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"SiemServer"}}}},"400":{"description":"The server could not be retrieved."},"404":{"description":"No SIEM server with that ID exists."}}}
+>
+  
+</StatusCodes>
+
+
+      

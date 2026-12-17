@@ -1,0 +1,74 @@
+---
+id: user-token-user-token-signin-form
+title: "Sign in with a form post and get a token"
+description: "Checks a user name and password sent as form fields and returns a token. If the user must give a multi-factor code, send the returned token to the sign-in verification route to finish. This route is outside the /api/v1 path."
+sidebar_label: "Sign in with a form post and get a token"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVl1v2zYU/SuEnhLAH2nXdYD3lGUrmmJNgtpFMSTFSkvXFhuK1EjKjmf4v+9cUrKd2Fkx7GnA8hBT1OX9OPfcQ62zIOc+G91mHz05MbH3ZLLPvawgnztVB2VNNsouSsrvvZCiYSMjKxLSFKKW3i+tK4QnE4T0YmZdJWaKdOGjgaPQOMMHAzseiMuZCCUlN1Xjg5irBXxhrYPqz2QerBO5LajHPotonJxQkXzgf9z1am76yogFOTVTueRMhbNNILaYKaN8ORCTUvl2Fwv8elVQPD+UtRouXqCGUA7uzJ25IVcp76Mb+qNRjoqRuLLbQN1mNL6QDQccIQDFN4RacumcIq52C4zc1uBrazzt2bTVlBIgOGkC9vKcvGccO4x+5P/i7WRyM46uPOBJ6afTnvLGkV4Nsl5ma3IRhcsCHdt183deptUYpSjzBk2CfZv1T7ZYZaN1llsT0EVeyrrWLaLDh/5yuexzX/uN02S4NwUb+bykSvIqrGpCRDv9SnloHTNQTCpt58pgrwOEqVU7TjUABT6dLHZufHDKzLOnDJx0rInkC6ktAm1ZKvRP/GpzqfcMwKKfr9+fX17d3fHmINvs5XAkGBcoUfzO6FgC27bCfNsj+Oa//bqDa+jY+RxvgbGS2veOzszJN6HnyuKw1NKFYXxZyCBPIyv74kuE84s4SZX1tqw9TVT9FxBG9x0Cz0c4jpEYk/Eq8LAvpG4oNqQbisiDl2dn/HMI2hQE5eHdsV7y+KTwTPxnmPvVW3OUqG3TU9NePRc2AoGwxqJLWttlFKBHmO0Neo/hQmiu0szFVFvWy1Y6BmK/DogdplzOEwavzl4cxr/Y8URIDPzSWThFBKrqsOpFKLjrU8mKYhtdxDSnrDMS5aZ0pBGNoYcaU4ncyTns2RyCwSL2bErIKaqKCpCFWx5X6UCHQM6nZ6xLyxJTWx/iaIcST0MfxSXj426RrNcZiIt3ZQi1Hw2H6xJHNqPX3wP0p/Pxm22cuHFqoTTNCXxhZRPJV8oWffZW01ZTz28uozzW1gXBPpkMC+mUnOrEKQ6X0J1JzAz3PvmjB1nVmga5rQ4SeYtD2wmQReFYk+1MrP4uQWbT5x1yY+ZcymFK6KA7bxikLQUZEEYqmuE5GWEnLd50avTu0+Qgv3fj6yvxiaZJ3Xe343T16F7EMOvUTmVmNsZWQXOwKwpLpx4Oa+GJPU930HtpQIeKJQowH+Tw4ZfxJOLPR/6Zv4G47i4qEG8hleZ28Uhx9kvUte0zXOwMQolrfF7iF4RFaEhKO4qYyjlhSMUTZE6A3mm6NvlTQoUuCDfDOvVn+mYoSRYY9SgqCf72Y4XZBB6nil++Hpz9MPgu3iMgSCWjtjBN8HL8WBSiorNVDJ5yiy6f4rh36/7/ifUf+MRqpzfQQxjWWkLtQIcocetWBm+zVgYhBkl9brP1mnX6o9ObDW+jENdKaydW/ARPiYlRN+9pxZxI7OhPOC6b4+bE9re/zza9zgXPXx2eORyvyM2+pt9cj1lxpu1HYQVv2N3z3Nt/4LQ3m78AYARPGA==
+sidebar_class_name: "post api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Sign in with a form post and get a token"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/signin"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Checks a user name and password sent as form fields and returns a token. If the user must give a multi-factor code, send the returned token to the sign-in verification route to finish. This route is outside the /api/v1 path.
+
+Permission required: No sign-in required.
+
+Caution: The request carries a password and the response carries a token that grants access as the user; use HTTPS and store the token securely.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"content":{"application/x-www-form-urlencoded":{"schema":{"type":"object","required":["login","password"],"properties":{"login":{"type":"string","description":"The user name to sign in with. Local user name or DOMAIN\\user."},"password":{"type":"string","format":"password","description":"The password for the user."}}}}},"required":true,"description":"The credentials, sent as form fields (application/x-www-form-urlencoded or multipart/form-data).\n\n- `login` (string, required): The user name to sign in with. Local user name or DOMAIN\\user.\n- `password` (string, required): The password for the user. Sensitive value."}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The body is the token as a string.","content":{"application/json":{"schema":{"type":"string"}}}},"400":{"description":"The user is not allowed to sign in with a password, or licensing blocks sign-in. The body is a message."},"401":{"description":"Credentials are wrong or empty, the database could not be reached, or an unexpected error occurred. The body is a message."}}}
+>
+  
+</StatusCodes>
+
+
+      

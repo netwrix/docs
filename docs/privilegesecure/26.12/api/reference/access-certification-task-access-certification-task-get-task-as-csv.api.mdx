@@ -1,0 +1,71 @@
+---
+id: access-certification-task-access-certification-task-get-task-as-csv
+title: "Export an access certification task as CSV"
+description: "Returns the task details followed by every activity row selected for the task, as comma-separated text. Commas inside values are replaced with spaces, and a pipe character (|) inside a value becomes a comma, which shifts the columns. Use it to export a task for reporting."
+sidebar_label: "Export an access certification task as CSV"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVdtu2zgQ/ZUBnxLAlp1L08ZvRjbbTYFtg9htUaTGgpZGFjcyqZKUL/Xq33eGlOMmsbtY7Ov6wZLI4VzOnDncCC9nTgzuxTBN0Tm4QutVrlLpldEwlu5BTDoiQ5daVfGaGIg79LXVDnyB4MkCMvRSlQ5yU5ZmiRlM14ALtGuQqVcL5ddgzRIclph62s6NfTzcAekgNfO57DqspJVs4HHlE7jiVQdKO5UhLGRZowNpESxWpUzJbql8Aa6id0d+dAYSKlUhpAU5olAWjv463jqQ0QVMkcKxpxi2A8tCpeSmULmPRaWmrOfaJfDRISgP3gCuKmM9nQkFcwGUBK0oPUu+6q/6Fu1cOcegWfxWK4vZAIbZXGkg2ztcKFxSOtaUmIiOMBXaAPFNRoAexP6PuPNkI6y/Rc/PobtyC3LHuM2R6uVWboSmD3LLqZL/jlDctUr6Qjxv5ZiqvfkFTL5r5mOxnOe2FjHwtsaOcGmBcykGG+HXFcdw3hIEZEmQzKWnlbpWmWg6AldyXpVsk73By7wvT7rT0/Sse56dY/cyfyW7F9PX6ZvsEvv5iRTNhKO5ymiHjgOc9vv8OEy9q9GnQBQmkIR3ow/vIWbDiadGe9SePciqKlvsen86drM5WEdDv4443xeaoWpZkBPbMUtEMD3bb+rUTGPWpf7XjhqfGWKcNh4KucCQ/hbalhPB1/l+X3HIth5wpRw1hxN1mNaWxit0fYo0G3ZYU5sH9xPGkyhRGCbYDH1gCW+JnqxUb3HSO8CtHlGqt4ncaQTHsIstsWpbkoPC+8oNer1NYZxvBhevCK7nxPpiagu3loa/xBnCiBMlUIKvBMZhyLSjysPYMh7D2xuGCgLC7JPbuJBWyWkZGcHhIkC5rEvmWuuvpVpC8/wikd/oEPBA8BzKLLM8acT39c8SZB5MdvCOmC0xhx9BfiQPAyLa4eDvaEQr8eXX7Wi8+zx+kV/g7Wecwtg8IIsHEzxKqG9pxCRKZVnGniudmxBb+TBd79EvrVq9rIVFqlWW36WWM8pNe4b5RQ5316NxwJ+P/Dt/CXzYShlN4YIGg9tFkhuyX1Jdj30mFzsDX1hTzwp6KsehExhRpeGcAaLrdqJ3yBwReseBLQ7pj2S5DcLNMFZ9j7JZoMxo3oImRPjJI50PbCIex4pPL5L+6+SMp64igsxlUIVWN69brdd0fYVy0yfCHKaR/JP+PEdys9Od/2/J/35LtuPFdfaoFrrGqF9BgzatmN2Tuivu7An9HRA02om35KC9EGmyo5Tci81mKh1+tGXT8PK3mtrB6rlTnqB7mXL8TlKay9LhT7p+dNfWdQz/dLfura5dlHod1I86QV/0+oDr3Y3eTMgyEj2kFze5/Mr/cOzFxffkTnh7zWIknyrZM+UK3vemRMAFizCbTbPLkL85wab5G0oIlpU=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Export an access certification task as CSV"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/AccessCertificationTask/Csv/{taskId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the task details followed by every activity row selected for the task, as comma-separated text. Commas inside values are replaced with spaces, and a pipe character (|) inside a value becomes a comma, which shifts the columns. Use it to export a task for reporting.
+
+Permission required: Admin or Reviewer role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"taskId","in":"path","description":"The ID of the task to export.","required":true,"schema":{"type":"string","format":"uuid"},"example":"d8e9f0a1-b2c3-4d4e-9f5a-6b7c8d9e0f1a"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the CSV text as a JSON string.","content":{"application/json":{"schema":{"type":"string"}}}},"400":{"description":"The export failed."},"403":{"description":"The signed-in user does not have the required role."},"404":{"description":"The task does not exist."}}}
+>
+  
+</StatusCodes>
+
+
+      

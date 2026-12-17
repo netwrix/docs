@@ -1,0 +1,73 @@
+---
+id: platform-retrieve-name-and-ids-by-type
+title: "List platform names by platform type"
+description: "Returns the name, identifier, base platform identifier and permanent flag of every platform of one type, such as cloud or database, sorted by name."
+sidebar_label: "List platform names by platform type"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVl1v2zYU/SsXfGoBxc7H1gIG9pBu3eZia4MkXTGkwUKLtMVWJlWScuIJ+u87l7Ic2c429GVP60OtULxf5557rhoR5SKIyY24KGWcO78Ut5lQOuTeVNE4KybiUsfa20Cx0GTlUmdklLbRzI32Gc1k0FRtjAdvSFpFlfZLaXFE81IuyM1Jr7RfP97HibOa4rqC21DnBclAeelqRc6TklGyf7xyPmpFs3XKYPTRfrQX8G1CQI7k9ZfaeK0mdNk9dcmeq6XBS1d2Br/JssYbxKW7PoFrBL6b0DF9R+9tqHTOuauMTnDwPaeR0Skef9gkMhKZcChKMjRTBXB62P4ASt6gurfI79yqqQqv1uwdFpX0OIzaM9CN4ApgOUwBlwxDXclYiH38r4sBwBukGFIgJcnWy5n2I7rSOtV8N6hyp0jiLBZeVgUBFL66LYQG8bjCHk4xib7WmQh5oZdSTBqhEQ41HGcn2Sl4wskgQWOjXmgPS44mY3d0doqDhyM2OVpJz1Unog1wxoUEMn57hA/pN+280yoV9nW9iiaWetClhHXb3nKNoXI2cEqNOD0+5p/duOdUmhATQ2efdB4D3ZsI8BCmmwIO0jueql2+c/DcIXMb2bOsqtLkCezxp8DumwGqGxil93LNTIh6GQbnXXjmkeeWRdMlbdTgTgD57GLYgbrGhTbbsO3woq3LUs4YHW4yLu6W8+++n3CxLX9gPXOYP2mBeiakUoYxkOXFoJS5LDHiB73iQZqqV8yJlv9l4pun2rQzHYlklLu6VGRdpJmGNnRzqUYiuTh72kUuyxIkMyHZSUuSxQMEwIg4P0rpB53X3sR1muKZll778xoDO7m5ZUphxAvHmrDQqVs8yxMxlpUZr07GfVljriuMm+FwtoKd+1WvELUvYVnEWIXJeNwULsR28uJblL8/HL+72tOFNytTYkigAshQU+drRKkwsBwdSPRMongxpZolG4pK7JOpivk03MlELA7XgTSXdcn93vjTD3JZQUxztzxI5GcYJfhZt9FnzFfg2Vn/U4Lc2NtHXK94IrochuhuqcSAiI0cJWqlSzjpHn7s6fnmw/VBfm+u3r2lD3pG1+6z5o3BO63bKIxKMAt7BF1kGnTNNnbuUuwNLd/qeO/Nw2EtrLTnec71/iqtXCA3iDNgPsjh8vXVdcKfTb7O34je9WoN1V9JkwavV/J71LXtM1w8XoiFd/WiwC+YjdBYFKg02TkCT7FB9pB5BvSeJ7ZgySgysQ/CzXDe/NmtjEJLxUued1AHPzzCPrEJPO4qPn0xOn45OuPJq0AQiANDulmAv7C87o3ubL276vYxbB5V9f/vkr1d1w1J1A9xDDf4ngDqSUmajRbdYA8Z7s8J/tt+72UiKRJ+JzufJBjMTgluRNNwkPe+bFs+/lIDK1a9R+FIsqVM4Ge1lfS/bd2zDR7qOf3nXzdP4tSvYLtOaogg+AuPn/V6/1OtvcX9jv6p6u4KT2wVB8YHK39nRfz0miVK7urbnp4l708mhn6kG2li23abZ5pATrBt/wKuKxux
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List platform names by platform type"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/Platform/Names/{platformType}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the name, identifier, base platform identifier and permanent flag of every platform of one type, such as cloud or database, sorted by name.
+
+Permission required: Requires the Admin role.
+
+Values for `platformType`: 0 = Unspecified, 1 = Cloud, 2 = Database.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"platformType","in":"path","description":"The platform type, sent as a number. See the `Values for platformType` paragraph in the operation description.","required":true,"schema":{"enum":[0,1,2],"type":"integer","format":"int32","x-enum-varnames":["Unspecified","Cloud","Database"],"description":"Integer values: 0 = Unspecified, 1 = Cloud, 2 = Database.","title":"PlatformType"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"A list of objects with id, name, basePlatformId and permanent.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"basePlatformId":{"type":"string","format":"uuid","nullable":true},"permanent":{"type":"boolean"}},"additionalProperties":false,"title":"PlatformNameIdBase"}}}}},"400":{"description":"The platform names could not be retrieved."},"403":{"description":"The caller is not an administrator."}}}
+>
+  
+</StatusCodes>
+
+
+      

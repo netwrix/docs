@@ -1,0 +1,71 @@
+---
+id: managed-account-managed-account-get-managed-account-by-user-id
+title: "Get an NPS user by host user ID"
+description: "Returns the NPS user that is linked to a host user, including the user's name, account names, email address, last sign-in time, lock state and reviewer flag. Use it when you have a host user ID, for example from a resource scan, and need the NPS user. The policies, resources and activeSessions arrays in the response are always empty and scheduledSessionCount is 0; use the Policies call for the user's policies."
+sidebar_label: "Get an NPS user by host user ID"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV9tu20YQ/ZUFX5oAsuTYjtOoT26Spg5ax7AcBIVjFCvuSNqY3GV2l3JYQf/eM0tSpi5N1CBPRR98ITkzO3PmdnaRBDn1yfAm+V0aOSUlztLUliYkt71EkU+dLoK2JhkmVxRKZ7wIMxIXlyNRenJ4kEFoLzJt7qAcrJBiZn2IX3tCmzQrlTbTqMXvfvDCyJx6QtbnxCffE5RLnQmplCOPx0zChtdTc6CNCJoVMpveCR9kICGNEo7mmu7hwiST075450noIO5nZERlSzGTc+r6Is5f9sTEOkGfZV5kJCbO5hDAcbZ0KQmfStOLlg1xJJ0o++IaT4XNdKrZ11bHR3GZBj2nEdwGTnjlnKy8YLehBNECb+GKw092z58oL0IVVX06I1VmpBrtFxERwHn4Ex8cLVw2x4pUZlmMoANl61P/g/lgLsnlOtrBsZ9K7UgNxZnK4Qq0zopCOJtRP+kltiAnOa3nCondyPyfzXP7+JrC+pufK4DtoNpLCumQvkCOS2iRcC5hsGw/a66bQoZZsllMDOj5S2EnMZpVlti51vdkGFxJvYRBymUyXCShKti8Dw4VBUmAkcvAB5ZaJcte0uQWbyZH8nh8kj49UKf07OBk8qM8eD5+nh4cqid0NDmWJ+OnabK85dPqBHk+4OjwkP98ve7Zz9SaQGgUKMiiQB4iooOPnrUW227b8UdKA4PmGP+g6zPh+T6hNZjuI5rZqTa7ZU2ZZXLMCDG2kFXaF5msLmLi9pD3Mm8a1+yrEjt7L8l8Il9YY4CS3SvWHSbahugox4bkYgyU+135CDrEmkF5ow3hQUCfxLartur2bVSKdQsrYodKMyxWOY6db3MdAlpsRnjAkLwjKmJBFegrdKtUHEWfs7cV0mrafEtMTedeNTa+Fs+G+HePZX1WfktAje6ozHPpvpqfdenvHg5vqd/s1JqX2ErvQvrFklWQOeBVtrOvdm2CjjmNWTMl17WHV8dH7FYtsk/z7p41W3I8ay7xMdWFzPYeDbyfqXvA2GLdSMMuan/VrOvd341VtOd0S5ES5IsRvwaY+6POA8YqPdHfpMzFq5TmMpPZZWeCT2TmaavhmlV5biYWuqx9smu3cD1m1t6VhZhgSpKqS3RsVcU0QIpAn4MAQfIwGmvw5PB4txkmS6SYLkW6oyzq29hQE6GaitR7tWEB0dbJtq0L+8Du1ohdpHqdTc1BeUpLp0MVt/+Y0E/urMS6H97c8nIFNZhZphhTiouPmcAwGchCD+ZPButQDVpaMVjUu26ZsH03b8lF6bBFklkIhR8OBgv2ZDk8fQpYN4fAHxheAgU8B6JTHgJwEgBFWzXA2N0eKEQSxticXZ5HwlVYFwTb5AU/l05zhcd5xMfVYE1kmXFxNPYaztFPbb7lyK+MFi9KJmANt+XZVH3JQa6X2wdoR8wjah+6AK+qlgFJGpYUuyoK4U39zy9tLb95f73l35vR2wvxnsbi2t4Rs0ZmOsj2uIqotPybmWedb831zGc31X5B4d7pz9uxME+tl2OzU3JQJYZ5y4erV6PriD+r/Dt7ffG2JbLolTkaiNPVUu97xLXKM7PvlUCYOVtOZ/iLAsfRfTFCpFHPCpQq+m4DmUdA73FN2Qm/cNFoDuFkWKf/ik5gh0iFtpHcuTX8sAj9WE2o4zrio9P+4bP+cRLpig+5jHyx4c6v+Xjz0IJIRfcOswnf4oGG/n9B++9c0Jre5uk/AD/XcUnGAbhopugNLh2ay+oJfq1PUrzoXNGGzc0BI6WeYTfJYjGWnt65bLnk159KcjzBbx9GXhy4uBvw/2q14/6x8h5dNeE8Fl+42O0MquV/pooTNyv5Cf/eUfVwk1zeQrJuruhZ/ZHnQRE6alvXsLUd9PoVD0C5Pj03pmW0vtMlYBYl4jxYLlcexv5mB5fLvwHgBgCR
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get an NPS user by host user ID"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ManagedAccount/ByUserId/{userId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the NPS user that is linked to a host user, including the user's name, account names, email address, last sign-in time, lock state and reviewer flag. Use it when you have a host user ID, for example from a resource scan, and need the NPS user. The policies, resources and activeSessions arrays in the response are always empty and scheduledSessionCount is 0; use the Policies call for the user's policies.
+
+Permission required: Admin or App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"userId","in":"path","description":"The ID of the host user.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the NPS user.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"userId":{"type":"string","format":"uuid"},"loginId":{"type":"string","nullable":true},"displayName":{"type":"string","nullable":true},"samaccountname":{"type":"string","nullable":true},"email":{"type":"string","nullable":true},"mfaConnectorId":{"type":"string","format":"uuid","nullable":true},"policies":{"type":"array","items":{"type":"object","title":"AccessControlPolicy","description":"Object of type AccessControlPolicy. The properties are omitted here to keep the page readable."},"nullable":true},"resources":{"type":"array","items":{"type":"object","title":"ManagedResource","description":"Object of type ManagedResource. The properties are omitted here to keep the page readable."},"nullable":true},"activeSessions":{"type":"array","items":{"type":"object","title":"SessionSummary","description":"Object of type SessionSummary. The properties are omitted here to keep the page readable."},"nullable":true},"lastLogonDateUtc":{"type":"string","format":"date-time","nullable":true},"scheduledSessionCount":{"type":"integer","format":"int32"},"type":{"type":"string","nullable":true},"sid":{"type":"string","nullable":true},"userPrincipalName":{"type":"string","nullable":true},"locked":{"type":"boolean"},"isReviewer":{"type":"boolean"},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"ManagedAccountInfo"}}}},"400":{"description":"The lookup failed. The body is a text message."},"403":{"description":"The signed-in user does not have the required role."},"404":{"description":"No NPS user is linked to that host user."}}}
+>
+  
+</StatusCodes>
+
+
+      

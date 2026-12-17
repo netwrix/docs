@@ -1,0 +1,71 @@
+---
+id: report-retrieve-tree
+title: "List reports and report folders"
+description: "Returns the folders and reports available to the calling user, including which reports the user has marked as favorites. Use it to build a report browser."
+sidebar_label: "List reports and report folders"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVk1v20YQ/SsLnlpAoZzUTQHddEjbBG1sWAqCwjGKFTkSN17ubnaXklWC/71vdilZlo0CvRa9xCQ1H2/ezLxJX0S5CcXstrghZ30s7iZFTaHyykVlTTHD99h5E0RsSKytrskHIU0tfLLH81YqLVeaRLTJqJJaK7MRXSA/EcpUuqv5fdeoqjm6sSVbiEYG0Up/T7XA01purVeRQik+BRIqctRVpzR+HX3FytsdPMsv5ou5Jt+qEAAVv37rlKd6JuZ1q8xEzJ0T1os50kcGwKhzlfzmraaJ2KnYiLbTUb1ayyrCXHaAZqKqJBMgKts6TZHKYlJYRz59fV8nYjjUn+DHK9rS0hPBxlNw1gQCp33x5uKC/zwldG6EXX2lKubk8siqViEmkPLIEn/izJU1EaA4mHROj+CmXwNH7ItQNdRKfop7R8iRE8DReQYdVcYzZjoxlN7LPexAeRteChBV1HSs9oYMAoylPi3rKtdk14JDiHP7UizR8Uc4QnoStlUxovEN+TQ+90QuTYaTGwIJsubBKothUphOpykrZtF3NDDRiaL/QC34ImueUWukvj5p2FrqQOewE+BhYK/Ll8aLoUXYYHI7bI2xWBjOn6e0TgAuLy5fdkwbiSWIhyA77CSHWNvOsC+cA1UdVnQP0eiLFaF2P8fO4PVugHo46WWLheExu8U7nhvL+7KhNJCSTYupdGq6fT3NNU3HLiD7Njv2Rec17JoYXZhNp31jQxxmb39Eyefd+sN2Xlx7tVWaQPWC8ZHIsXKrsD4B656Wi0ubX7/nUkWSE47JO7aVXnFX0uhwukzRWkIdkGWMRw+SBaGELjwD8iuchEH1TCFaCi0IPET7fwLIvbx7ZHXBq5wxnHJ7HGYmhJlKZnjPRviSH362vpUM98Pn5TN8HxZXH8VnWomlvScWTFZ2jOxqn1gJamNeKZMEPLdambVNuccJ/Ehx59XD81rWrLNVxfX+Lg0GvoVaMc3PMNy8WywT/+zy7+KV4uogwKdnB4gZ/Q51HfuMECd3qfG22zT4qwKnLsUClSY/KzCV0NszZr4De9+naQlYer5CYxJuBu7TX/k2NFhq7AtWRIpMPyLCP00T5jhX/OZtefFT+QPvncOAtDJJNo8JfvyNNf94So9n9XATzunrHy/B/4f58TCPuxHpIU6dlsow2UlA+lFwbnE3FbflNf4Z/6szKZLsYPnytt8Wfb+SgT55PQz8+VtHfp9V7CAOSeXgkDqfdOqe9nzUMawuJhXRXTpG52d6ONXCX97xdsqnq322yin64bSZ/UlswEwWaVgBdTKCSMOHRFCUvwHyVXKM
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List reports and report folders"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/Report/Tree"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the folders and reports available to the calling user, including which reports the user has marked as favorites. Use it to build a report browser.
+
+Permission required: Admin, App or Auditing and Reporting role, with multi-factor authentication complete.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An object with a folders list and a reports list.","content":{"application/json":{"schema":{"type":"object","properties":{"folders":{"type":"array","items":{"type":"object","title":"ReportRenderTree","description":"Object of type ReportRenderTree. The properties are omitted here to keep the page readable."},"nullable":true},"reports":{"type":"array","items":{"type":"object","title":"ReportRenderTree","description":"Object of type ReportRenderTree. The properties are omitted here to keep the page readable."},"nullable":true}},"additionalProperties":false,"title":"ReportTree"}}}},"400":{"description":"The tree could not be retrieved."},"404":{"description":"The user or the tree was not found."}}}
+>
+  
+</StatusCodes>
+
+
+      

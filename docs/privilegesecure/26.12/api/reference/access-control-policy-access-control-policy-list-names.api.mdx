@@ -1,0 +1,71 @@
+---
+id: access-control-policy-access-control-policy-list-names
+title: "List access policy names and IDs"
+description: "Returns the ID and name of each access policy, sorted by name. Deleted policies are left out; disabled ones are included. Users with a custom role see only the access policies the role covers."
+sidebar_label: "List access policy names and IDs"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVWFv2zYQ/SsEP22AJqft1gLep2DpthRba9QpiiENBlo6W2wpUiUpJ5rg/753pJw4jjGg3+cPtkwd7x7fvXscZVSbIOfX8ryqKATxi7PROyMWzuhqkDeFrClUXndROyvn8j3F3tsgYkPi8kIoWwurWhJuLUhVjVA5TZe2FyI4H6kWqyFFleKCDPFCeq8pCOVJGFpH4fr4s6h1UCuD985O77StTF9TXYoPgXwQtzqiiKj6EF0rgJREIJS3ZkiYDutzfl5LUZXbYn/5yX6yC/KtDgEHEp6+9tpTPRfndautDtGr6HzaUgg8KNGjrrhtXKBHVTde2ZjzT9Qt9jW7+/ylLKTDX8XsXdbg7yTNf+fVaXFa+wNg3oK0gByeQudswPN8lM/PzvjndF+UBW1eDdwQt/pMVQxF7kxmzj7u0GEPGWwFCGQj51ddh4iEfPY5cJFRhqqhVvFTHDpC2VQL+3SkNhys59J40Xk+f9QZuq4PYsC1thvErJ1vFWrKvkfArpCM5lSg7Y1hfch59D3tEKnqWjNCZRYHhdbKBCpk1JFjJbN4bmvwv+NPIX88xeAVOsmFA6TSG1DiolhBPITqtIUCZdr54vTOoDeW6h+0zXqpHfJwhkZtKYtwUlpWD5R1qBIGFajqvY4DhnGUK4L4/XkfG/y92WEMO+UBLkLDvFJIPDeOFbWhxLPiUDlTnZ5tn81OCGq2FxPwbXOaUfbeYFcTYxfms9kIlcfd/OVP4Od48P9yvRcLr7fa0IbEktHy7HGuUjAF0E7gs7Ge0lgsLpkMKM1HwTlZYFvlNbcwyYHLZTrXqjesgCkf3am2M1RWrn0C5HdsmjwH41nXntUMtQ//BZA7f/PA8ZJ1nDEcMn2vOCaEmUph+J+DsJIfft0L9s3Hqyf43izfvRUfaSWu3Bdih+HBzB4YJ6GwTCplTG68tmuXau/lSvHW67unZ8Gc7L3mT2XVBthsZJqfYHj/enmV+Oct35avFO/2hgU32SqdJg4+nNDf4lz3fUaKh4DYeNdvGvzqwKVLscRJ0z4noFE46REz34G975NaAuFLx30Rbobz+p8EQjSkakyUAhqR6UdG7E9qgo7ziZ+/LM9elS94RjsIpFXJr7KRSLbSI9/Lk87FLy/CMX/jgw/+f+F984U3zVCkuzjrjNKWm5KMZpxs6hqXi+b2PcPXCavCajYrjGz2iGs5jisV6IM3ux0vf+3JD9kJ95aSnBIbkl6Su32hYbpyu5i8x/Tp0jq+2XaHfvrba55p9dgQjgwgZd9fgXY4yA2YKSJJHFCLCUSSLArBh/4F16BNXA==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List access policy names and IDs"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/AccessControlPolicy/Names"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the ID and name of each access policy, sorted by name. Deleted policies are left out; disabled ones are included. Users with a custom role see only the access policies the role covers.
+
+Permission required: Administrator role, or a user whose custom role grants the Access Policies permission.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns an array of objects, each with an access policy ID and name.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true}},"additionalProperties":false,"title":"NameAndId"}}}}},"400":{"description":"The names could not be retrieved."},"403":{"description":"The signed-in user does not have the required role or permission."}}}
+>
+  
+</StatusCodes>
+
+
+      

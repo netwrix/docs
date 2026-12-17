@@ -1,0 +1,73 @@
+---
+id: managed-account-managed-account-reset-mfa
+title: "Reset multifactor authentication for an NPS user"
+description: "Turns off the user's multifactor authentication settings and clears the stored authentication tokens. Use it when a user loses the device they use for multifactor authentication."
+sidebar_label: "Reset multifactor authentication for an NPS user"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVU1v2zgQ/SsEL9sCjp3vbn0LdrfYFGgaxAmKRRosxtLIJiKJKkk5cQ39931Dym5jJwF634stSjPzZt7MPK50oJnX41v9iWqaca7Ossy2ddB3A52zz5xpgrG1Huvr1tVe2aJQYc6q9ex+86pqy2AKyoJ1ilp8qIPJSDyU5xBMPfOK6lxlJZPz0dPDFjhb1sHec+2H6sazMkE94JuiiKJK6zm55rwwGcvjUj6pAqgvZzD8Wn+tL9lVxnuBcPytNYAeq7O8MjjbkqPNH/CDwVhdA8MxEleB7oHJRcFZUKaqODcUuFzGYoyHVWZdjjIQRzKjNkfWpZ0N9UDbhl3M4DwHb1vE/tuf18crwftUEPwaclRxYCcNWekaB/ibHJ+MdKChMNc7bQH6+Z/oS8zj4nISSZM01vXqcXAtD7TP5lyRHq90WDYS2QeHBsESPFYU8KZtgdYNND9S1ZRiUxzS0fQ4O9nLT/nd3nHxO+29n77P9vbzAz4sjuh4epLp7k7QfGNrdEoADvf35W8308Sub7OMGfQNI+VTmy+FVK6asBwK/vFL/qh0bTjYzKGak1e1Vd7M6j00hBK1A4WRCBvQgky5jUgq8GNQFXuPnvTQR89DS3TOJX7EzC0LaAD4gnuYxHcarBTreDfWhd10SfGj8cGrBxPmCEEB9cERnp6z1pmwjIMwxe6wO8Nw43gnZGNK5laGq2lDHBz5pEfUmNHiYPR0wkZpwj6cjVYm77TEdov1jLWuhOM8hMaPR6PV3PrQjU9PQP/2nP1jW6cunVmAxRmriSQIUmKsRGqG9qPyuCLCx9nledzSxrqgJKYM5YKcoWmZxkTgEkEFYY1lJFO8fv6Gma12EvkbTkp2Q9pLeY7uiiyp5WsJglThbU3rRFYh5fAzuZvNEEJ0vzFyTkZ4kx4+rPfl45frnfw+Tj5fqC88VdciaZiKAOHEVEyXSf76Ic2oLFOvTV3YiG1CXLkLDg/OPO7WInKHpkq9qcUVxE5o3snh6q/JdeRfXH4t3lB9XssX9mOBpZF2rXXuAXVt+owQPwzC3Nl2JmOMvQL0UE1QafSzaob9I7XFzBuw9zZOi2dR1bAGkWZYZ76nm2HOlGNVSLY10Z8uizhNmONU8eHpcP/d8Ei2rsGAVFQLpb2Exg147a4SJqje7OU2nyuNmgPs/78Gf+Ea7HdJFHbUlIQrDM2JgrPqFetWQ7GkjQf4eapaeLHWLTyOcS1hfZNe3OrVakqeb1zZdfL6W8tOlPLuh7xEccuNl2foZEGl51ea+uaqJ+Wtevk+fbae/iXVyyhuZSsnPN7zMt3d3V33k15f3ohg0FO12VKXmPuzcVF3tIj703UbmDg1gtR1/wE+6mY7
+sidebar_class_name: "put api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Reset multifactor authentication for an NPS user"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"put"}
+  path={"/api/v1/ManagedAccount/ResetMFA/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Turns off the user's multifactor authentication settings and clears the stored authentication tokens. Use it when a user loses the device they use for multifactor authentication.
+
+Permission required: Admin role.
+
+Caution: The reset takes effect immediately and is recorded in the audit log.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"The ID of the NPS user.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The reset succeeded. The body is empty."},"400":{"description":"The ID is empty, the user has no sign-in account, or the reset failed. The body is a text message."},"403":{"description":"The signed-in user does not have the required role."},"404":{"description":"No NPS user exists with that ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

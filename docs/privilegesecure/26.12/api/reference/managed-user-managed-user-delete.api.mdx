@@ -1,0 +1,73 @@
+---
+id: managed-user-managed-user-delete
+title: "Stop managing an account, optionally removing its host user"
+description: "Removes the managed user record so the account is no longer managed. It also removes the account's scheduled jobs, marks the host user as not managed, and, for accounts without dependencies, renames the stored credential and removes it from credential access policies. If the account is managed through a resource group, those other steps are skipped, but the managed user record is still removed and the call returns 200. When deleteHostUser is true, the host user record linked to it is also marked as deleted. Returns the id that was passed in."
+sidebar_label: "Stop managing an account, optionally removing its host user"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV11vEzkU/SvWvCxIaVLaAEveqqVoQbuA2iK0KtXKmbmTMZ2xB9uTNkT573uuPZNMkwBlJXiiD2lqX9+vc+5Hl4mXM5dMLpO/pZYzysQ7Rza5GiQZudSq2iujk0lyRpWZkxO+IFG1kg0khaXU2Ew4E65kmppGe6Gc0EaURs8g0soPxUsvZAlJ21PWvvjNCZcWlDUlFH80UzfAM3sdZQrjfLQmWa/vNA6E1PjIje3UOHGjfGEaLzKqSWekU0XQZUnLqrXovLEwkuKDtFeyZC1rn5QXuTXVnes0JedEbUrF2hBHvh1slxJfWNPMCiGhz5nGpiRmOKkHuDGOhME7Cw+odkJa+HKt6poDmcLlL+UW+p1XZdn6mAV/WTiV4dA3VjtxdHg4FO8L0gi9JE9/ImmMJT/3tqHBVipb5aXS1+y44cghGgDi1LMd1+oCdmetGVai2Lz04gYCtXQOokoPP+gP+i3ZSjkHzkD/p0YhiRNxklVKK+etROYFg1XXSKX0QcyUFJ7+IRs+mIiLAm6E0Ly8BiKU55TCt6qiTElP5SLgHpDejtWR51A4Xo4nBBNFtpkUwx+KF+yPXmN5HyCpB0wHCeOn/DaJW2b1FYiKqilZV6g6MKCkHC+1qEuZ0jAZJKYmG1LzMkPd9avy3/aP8P15iArytbSgtodKVPEyYZ7jncpwpbhya+mLZLucLyKKJt8lne/qk53pQEwmgUIJh1fJZLJM/KJmO0BV6RkkUYSV9DhpGtheDRK6lVVdskx+JI+n4/TxQfaEnh6M89/lwbPps/TgMHtER/mxHE8fp3ix9v0upl0cnxqyi51AAuEjvb8Jdo/r21EPxXPKZVMCQdzmULUVfjjaE//UgL9SB7+Cgla0n4D2YIPNTKMDvTb+BSiX3Tu+XqGDMOghMgA4PhwLtQfHzFBslnSL2vsJAV6xOlcb7cixAvjJv3aJd8dN7iFtEQ24N9y0LT7n3IT6uZuurp0NBauammwRTgKfOaLUaI++zZZ7bWb00bH55f0JjJ9BMj483h8Ct6d+jgs5p7YzxITGvpYEHeN7puFbYbeoQefje6UWHa3MgtYpdTnGc7x3lDZW+UXoGFNCH7InDdrE5PKKYUQ7KUy2rsTQZPg2GclajeaPRr1GNFqqbJWwSjvvelBjSwgX3tduMhotuQ5Xkyfs9Da9/0FnFG+tmquSZiTO2S9MxaArIgw8HVK5nnknb19ydJjG1gvWyaDPpVVyWkbesbmYnZavrW/Dlq/D1FQ7jnC3EVyfYT5lmeWJj+pafM1BZsnVJpvnzK3oQz+na6pxQpK2xEJpBSGcxC8vOgK+en+x49+r8zevxXuaigtzTbrtBTx3FnGnAVsOMEWYlxFipXMTbCsfmvBr8jdW3e7GwtvTSdxwIqwVyofTvOPD2en5Rcg/P/k+fUPxphtrGIpzqUqGi+cee3+DuNY4Q8VGoBvDnncCmB6Kc0Qa3hkxw7CXYiszD5C9h4EtjrhsfGeEwTBWfY5rR4HuGfdJKWL6oRHvA5vA4xjx0ZPh4dPhMZdcDYKgujilbRs/96aOBYcG0tsh0MZCxgDFIpYd3/NysB5I26ldbtrWr03716b9a9P+KZt225Y93foRDrGFoc7D7Fq2A+8SO4TijvAIH72hh78mWBLQ++OwuUyWy6l09M6WqxUfx2WOZ2GmHHeyzYb1xcL/savs3mCvabFv357LsmHhsJT/rwB+xK76lQh2NupNBFeb7eA78Xhw1tbVQ3Hff5f2utgeSr3oO7Z2HbvmFaTiQAouxgueobXvPdlZZ++sas9P/zq9OIW4vLt0bC0ZwcBej8DgIBHG6Gq1djCMRfZxtfoPgxBgtA==
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Stop managing an account, optionally removing its host user"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/ManagedUser/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Removes the managed user record so the account is no longer managed. It also removes the account's scheduled jobs, marks the host user as not managed, and, for accounts without dependencies, renames the stored credential and removes it from credential access policies. If the account is managed through a resource group, those other steps are skipped, but the managed user record is still removed and the call returns 200. When deleteHostUser is true, the host user record linked to it is also marked as deleted. Returns the id that was passed in.
+
+Permission required: Administrator or application role.
+
+Caution: This call takes effect immediately, and with deleteHostUser set to true it also deletes the host user record. For an account managed through a resource group, the record is removed but its scheduled jobs and resource group membership are left in place.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"The id of the managed user to remove.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"},{"name":"deleteHostUser","in":"query","description":"When true, also deletes the host user record linked to the managed user. Defaults to false.","required":false,"schema":{"type":"boolean","default":false},"example":false},{"name":"ignoreNotFound","in":"query","description":"When true, returns 200 instead of 404 if the managed user does not exist. Defaults to false.","required":false,"schema":{"type":"boolean","default":false},"example":false}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The managed user was removed, or was not found and ignoreNotFound is true. The body is the id.","content":{"application/json":{"schema":{"type":"string","format":"uuid"}}}},"403":{"description":"The caller does not have the required role."},"404":{"description":"The managed user was not found and ignoreNotFound is false."},"500":{"description":"The managed user could not be removed."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,71 @@
+---
+id: siem-template-siem-template-get-siem-template-by-id
+title: "Get a SIEM template by ID"
+description: "Returns the full SIEM template with the given ID, including its format and escape settings."
+sidebar_label: "Get a SIEM template by ID"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVttu4zYQ/ZUBnxLAl8RJnNZvaZOmXmCzQezFosgaBS2NbO5KpJaknLiG/r0zlHxVduv2rS+yKM/18MwhV8LLmRODZzEa3r2HMWZ5Kj2KSUvE6CKrcq+MFgPxhL6w2oGfIyRFmkKw97U9vCg/D//N1AI1DG9boHSUFrHSM1DeQWJsJj1IHQPFlTmCQ+/pX9f5rD/rR7SZco5ygcVvhbIYD+AmzpRWzlvpjQVrUoQTepEaZJ6nKpJcG8goMoX22xJu8jwYn3ZES5gcbbAbxtTFXpN/jhRmm8U9+t31L0tyaIlcWpmhR8sYrYSmBYVxO4bBTDFEufRzcYjbmAoa3oJJQml7oHF562bFwNsCW8JFc8ykGKyEX+YhlbcEEllWANKXolCxKFsCXyXFYZuLRP50lfQv21fX59fty6t+rz29SKJ2L/q5f5H0+zKRfVFOOJvLjXboOEHv7Ix/muU2ioyM9qg9W+8A3/3i2GXVrNlMv2DkGT3L8HtVJaSyj+mrwrhpqIl1csoNM1TlAdBH2K9b+q3OeITLgjb+2PDRnLgSMVXG5i5Q/Ci3ahp+XTsf5aNNzLw7Bs3IIrUc39JjrDL86KMfusVk1/ZkyL6ZiVWi/pMzecs4Vrw3Mn3coUEiU0c898oH6u6OHHmxX+/sssnLB9PQGlITGix8JYFwHWDirukNUxMvQTkgD7/scCuX3yP7JiqJSBqDNh6mHImawwXGbwXmcZCq1kK0liQpQ+fkjIaFG3AYFVb5ZVCMKUqL9qYgaRg8T3gISU7mhsVohmFGWDUGoitz1V2cd3cB6a72haYUHNwu1mpU2JQ8597nbtDtrubG+XLQv6JWD1XoD1NYeLRqoVKc0YRzhazAHKtqkZpyLLAs0EFEH4dQUMe5sR44JgvBQlrFRAzjzOkqTBNZpLz/dbxamDqRyRqF/E5OwBMOLORxTMg6FsfljwpkYky2uI5Yb6oadtHdEJMBEbWU8royoi/Vy3r8xbtP40Z970YfHuATTmFsviKfRXzqYQzTZUDFqZluKw2RTNNqs5VOTMhdE/oB/YtVr81eaErgJoq43/dSE1kyklSGuVHD091oHPBnl38XrwMf1uedA7mQKugGHcWh+hfqa7PPFGJr4OfWFDOeKpoaSt2BEXUa/AwQT0HCATInhN5pYItDeii/TsKbYaz6qzqc5yhjpJ2maqCCnyKSf2DTWlxFr985u+5c8KDmRJBMBsWtD9v7kH7/ukHbMbw9BG61Paj+t9eVmsIeX32XSqV7BWES5nxVK8UzncGK0Tunx558tsTg4GJCQ1NN6bNYrabS4UebliV//lagZYGabIc6SEqsHL/HG6H+LsInT3Xjp/APd5w3e6o/Sr0MupIWvKLXr7hsXrDKCXlUVApVVkbM/tzvuDcuJ3tye3/H4y73teJAG0L0N0sj/IJFYH9ZbioNbOYCy/JvL4Ll/g==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get a SIEM template by ID"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/SiemTemplate/{siemTemplateId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the full SIEM template with the given ID, including its format and escape settings.
+
+Permission required: Administrator role (or an application account with the App role).
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"siemTemplateId","in":"path","description":"The ID of the SIEM template.","required":true,"schema":{"type":"string","format":"uuid"},"example":"3fa85f64-5717-4562-b3fc-2c963f66afa6"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The SIEM template.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"description":{"type":"string","nullable":true},"templateFormat":{"type":"string","nullable":true},"version":{"type":"string","nullable":true},"charactersToEscape":{"type":"string","nullable":true},"escapeCharacter":{"type":"string","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"SiemTemplate"}}}},"204":{"description":"No template with that ID exists. The response body is empty."},"400":{"description":"The template could not be retrieved. The response body contains the error message."}}}
+>
+  
+</StatusCodes>
+
+
+      

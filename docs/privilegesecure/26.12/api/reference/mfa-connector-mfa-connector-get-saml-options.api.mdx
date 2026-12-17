@@ -1,0 +1,73 @@
+---
+id: mfa-connector-mfa-connector-get-saml-options
+title: "Get SAML settings"
+description: "Returns the SAML settings with the given ID, such as the issuer, logout address, claim and name ID policy. Use it to review or edit a SAML connector."
+sidebar_label: "Get SAML settings"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVttuGzcQ/RVinxJAN8uO4wjog5E4qYL4glhuUDhGQy1HWia7yy3Jla0I++89Q0qWbCmBW7RvfZEtaoYzc+bMGS4SL6cuGVwnp2+PxWtTlpR6Y5ObVqLIpVZXXpsyGSQfyde2dMJnJC6PTz8IR97rcurErfZZOJ7qGZVi+KYlXJ1mQkZj7VxNtiVyMzW1F1IpS861RJpLXQhZKlHKguAmKpPrdN4RVw5eXngjLM003QpjBSmcyBg5XWXZ+Vx+Li/IFoiBLGH+Z60tqYE4VoUutfNWwkxYk1Ow/U3mNTkxwdkX5KPL0byiLwPRE7+IS1kcp6mpS3+GfFpiD2fIxF5YXaa6knk87uP4pJA6P14Vss/OWnWSVmIqQkSkMlSA7AGif5xO5PrLO/KIl58HdB08K2lxvSfLvVgkDAlu0Ao/aYa/kj5LHvdklAXczGS7Ky2G32XmthS6DD+7dbyhEhNNuVp5rgFFiBWIycDbmlqJSzMqZDJYJB5gISpQRQRYAsZCepzUNRJtWgndyaLK2SY9VC/paPKq3ZN74/ZB2lftI9qftA/ki/Fh+lId0atJ0txwNFchI3IcoN/r8Z/tIh+UxkkiY0+lZ2tZVaBNQL371bHLYjtnM/6KAhlnyz3yOgZE2k+pK1J4l2lZ57kcc8kMFkwjy6+sfqp15CBbU1kXaH6vtdfqt/aBzdJdo9Qpwm8khqP9Pg7u2uzUnknLhAlj/JDGsNniMM42CYyvYO/2wA9jWDELM/PvzYjXPlDkvCKMyYd7BABHkIQnAYf+pt9ecyMn3HvacBobTLssw307DX58K4M4VBdBhp7mYBQNn8ah1BLSUG/wMdIFXfn0p24Kdm0PQ/YtjEIZ/8gZ3lBczT2V+cUG+Scyd7TuxqYaNQ279XsH28N4Zta6T3cQ2KClPtMOQtThXA96e7tnmHWF4ADT0njh9LQkBXFaeu3v9opmbWhYDZ4JZSi6Z3JGQbt2KH2o2lFaW+3nQU7HJC3Z4xoaOri+Yd2B1maGRXpKQRZYXgdJV1a6O9vrbmp1l6HpLrRqEr7VzlYaXdscLpn3lRt0u4vMON8MDl9Awx6P0u+mtgIzMtM5RkpccmooLdzVEaOowA6ph3UYqroYcsFYidYLvpMnB2OumX5BujhchGwi65y7vrxvKcKd1BRbifwKp7hugdVyE/MSmP8sQebDzRrQS9bWmMMmrPd0ZECS5doI8xiMcBL/ebsi6ftPo6383l+en4lPNBYj8414n/ObAywZz+MKAxmYCqnM89hlXU5MiL2k8Rn5W6vvtmthmkK6uN5TWcopcis9w7yVw8eTy1HAn13+3n0dcb56ADghZxBAbtdqAd+irvs+44q1gc+sqadZnCOE7kArp3FxGwGC4uHzCJlnQO95YIsjfOBttAzCzTBWfw9JiIykwtTgKSBFhB83wj+wCTyOFfcPO72XnX2ewwoEKWTYocsnCF4qD9fvY8AW62X8/yPxSQswzomnO9+tUF9YVUFMFksdusajRnOL9vCxqUW8q6FG+DOIKzuqwHWyWIyloyubNw0fQ2ktK9/NWjSCZCnt+H91L/8/7OSzj0uYnov/5JW5E4TloSznQe3QBnzDv99oHh/DzQ2sIqlDPfEHnsPKb7hsPQkfKP67ExYe+VC1HqlUuH1nOkA6WIQ5bJr77MJccYJN8xekho3U
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get SAML settings"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/MfaConnector/Saml/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the SAML settings with the given ID, such as the issuer, logout address, claim and name ID policy. Use it to review or edit a SAML connector.
+
+Permission required: Administrator role.
+
+Values for `loginType`: 0 = SamAccountName, 1 = UserPrincipalName, 2 = EmailAddress, 3 = Sid.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"The ID of the SAML settings, as shown in the samlOptionsId field of the connector.","required":true,"schema":{"type":"string","format":"uuid"},"example":"c6d7e8f9-0a1b-4c2d-8e3f-4a5b6c7d8e9f"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The SAML settings.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"issuer":{"type":"string","nullable":true},"logoutUri":{"type":"string","nullable":true},"loginType":{"enum":[0,1,2,3],"type":"integer","format":"int32","x-enum-varnames":["SamAccountName","UserPrincipalName","EmailAddress","Sid"],"description":"Integer values: 0 = SamAccountName, 1 = UserPrincipalName, 2 = EmailAddress, 3 = Sid.","title":"OpenIdLoginType"},"claim":{"type":"string","nullable":true},"checkCertificate":{"type":"boolean"},"certificate":{"type":"string","nullable":true},"nameIdPolicy":{"type":"string","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"SamlOptions"}}}},"204":{"description":"No settings exist for this ID."},"401":{"description":"The request is not signed in."},"403":{"description":"The signed-in user does not have the Administrator role."}}}
+>
+  
+</StatusCodes>
+
+
+      

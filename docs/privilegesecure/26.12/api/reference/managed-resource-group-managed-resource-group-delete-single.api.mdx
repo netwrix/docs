@@ -1,0 +1,71 @@
+---
+id: managed-resource-group-managed-resource-group-delete-single
+title: "Delete a resource group"
+description: "Deletes one resource group by its ID. If the group manages its resources' built-in accounts, those accounts are released from management before the group is removed. The resources themselves are not deleted."
+sidebar_label: "Delete a resource group"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVV1v2zYU/SsEX9YCtpwPJ131FiDZ5mJNg9pDMaTGQIlXFlFJVEnKiSvov+9eUrJb2S3W973YEnU/zz33sOVObCyPH/lbUYkNSPYerG5MCux3o5uarydcgk2Nqp3SFY/5LRTgwDJdATOD7YZsWbJjylm2uI3YImMuH85LH9r6j4OL/YUljSrcVFVMpKluKmcn6KMt7N+ZMJSjAGGxsMzosg9VQuVYApnG74c0iqKXegsyYqv8UJ0lm9JCsYUQstKOSd+GjD5WH6sHMKWyFvtDn8+NMiBjxME/eWd2I0us0+gCJkwbJrDmui5UKgiUoV72pFwezOvaG0d8wnUNxpstJKJ3GuV/+uPhNBwGpJeq2hSAgWphRIkHhsbV8gpfMKCS+EnRYGrhcj6eFuGwuGU6jGM0L6d7GKjOoXMeO9PAhNsUQRM8brnb1ZTJOoOloCXCXgqHJ02D2bsJh2dR1gXZZBfiMpmnV1N5Da+m8+xXMX2dvE6nZ/IcLrJLMU+uUt6tKZutdWXBUoKLszP6O658VO+TsPu5+QknWu5o7FDWbhdRKfPvhQp+LBOqGHsTMmAMztXBs+vDnH+vos8NWEduxCKrNhVOU1W91+Vpr2BGVG8sGCY1BPdcbKEfTAC/Z42PNT+Oda/HkOSC6heOlo536GchbYxyO8+RBJDu5qZBYsSPa8IdCZRrImLAw9OKvvKZqNVsez47xcRZq2THKbbZDvRrTIFeuXO1jWezFvfWdfH1FcI/puDfGIg9GLVF5DfAllQgQuJjhUGkyATsG9dKhvV5WBBQrNbGMYpJ/NwKo0RSBMZQugBPJpqCuNjH66kYpbo8KuQPdGK0Nn6FpUQoLW3G7kcFIqiE2wDrkrYi1PA1uPslIUB4vzz0HozwJDz8NqzOmw+ro/reLN/dsw+QsJX+BCRFrjHELpRV15OIKJSKogizVlWmfW7l/Pbdg3sy6vm4F9xYdpOm1O/bg4AizEc1vL9brjz+5PJz8SL2bpA6lNktLhqNC3fDV/+Efe3njCEOBi5Hjm1IOHGpMHXEltip99NsA44JNkLmBaL30rPFAv4oNyShYWijvgRZzkFI3DbcEMEC/BgR/T2bkMeh44vr6OxVdEk7VyNB8IIhSHt1DRKM/t+u3Ri2lmNrDjH4/3786fuxXxyS3lldCLzKcBJeXdpemx45ahPN7Bx/TukTHsd4E+GaBl145G2bICZ/maLr6Bg125Airg8y4kVMKkvPqIeZKCz8YKov+nblS/bfr9STrfWHotp5USsaesPHT7AL13m37r7S6du7P+9Wd/hdfCs0I2Hx7ZwMjVB4C786XbfP5FeBknXdv2LoePc=
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete a resource group"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/ManagedResourceGroup/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes one resource group by its ID. If the group manages its resources' built-in accounts, those accounts are released from management before the group is removed. The resources themselves are not deleted.
+
+Permission required: Requires the Admin role, or an application account with the App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"The ID of the resource group to delete.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The resource group was deleted. The body is empty."},"400":{"description":"The delete failed. The body is the error text."},"401":{"description":"The request is not signed in."},"403":{"description":"The signed-in user does not have the required role."},"404":{"description":"No resource group has that ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

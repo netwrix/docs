@@ -1,0 +1,73 @@
+---
+id: scheduled-change-policy-scheduled-change-policy-delete
+title: "Delete a schedule"
+description: "Deletes one schedule. Schedules set when recurring jobs run, such as password changes, verification, scans, protection policies and report subscriptions. Use it to remove a schedule you no longer need."
+sidebar_label: "Delete a schedule"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVdtu20YQ/ZXBPiWAbpZlp9GbEbuog9YxbAVB4RjFkjsStyF3mb1IVgX+e2eWlORYStA+9K0vEjncuZ0zc3Yjglx4MX0Q93mBKpao4F0hzQLh1pY6X4vHnlDoc6froK0RU3GJJQb0YA2C75wGsHX34DHAqkADDvPonDYL+NNmHlw0PfAxL0B6qKX3K+sU5CmZ78ESnZ7rXHIWOpdLQ8ba2YA5m6DmcjTFl0ZR6Nq6QNGyXWV+AB89gg4QLH2v7BJB7gqEtY1gLJSWsjkwiGrw2Xw2t+gq7T0ncPg1aodqCheq0gasg4uodOAGOOddyslvzlLH7P1ORk49hVmxxwK0B5UwUqCrCpWWAct1ihHoXC7Lkn6MsQEyhGgUITkQPWFrdKn9a0Uwf4ePP3b21txZW1IoSC2drOjRMakbYeiFgmlFnzSzV8tQiJeUcvnXl2DnqcBdIwRk2whXt4VHTIOL2BN8qpJiuhFhXXMOH5hrOjm3rpKBLDFS3qYn8ElWdcln5mN5mk3ys746xzf9yfwn2X+bvc37I3WC4/mpnGRnuWgeOZuviVP0nGA8GvPfYc1HIB9wwslocuhwY/fnVzoU1KsM3DY+aR88OZKn55nVYZ3Ay1A6dBeREJs+PHJZhGxhmR21x5u/iqGs9XB5MjzKznCjVSM4uFtuiYmuJLcihNpPh8NNYX1opudno9EBOb/b6ODW6aUukcbgniuk1lOsQZq8nJCikdxN2MXtNUTahbQjHJP5W0qnZVa2iHK6FqG5jCVz1cXrqBrktjoo5BdyAh4oXg2pFHHkeWbWPyqQUGXgtrgyPlVbw3N0d0PEgIhuuPi9PUSW9uHn7Wi9/zQ7qO/9/Ycb+IQZzOyXJD8hOkP7k63bsdYL06e95v1rydZmblNuHdJ03mBYOf102MuctSDPud/fpJELqs0Ehvmghrur+1nCn13+XbwBfNgKAIncUuqS6QKqmKtfUV87ninE/kAonI0LHmfaAkpNWkydJj8LCxJjCS+QeUXovU7T4pF+SDK7JEyGdfqvVAQUKBVpJam1hBZ+ikj+aZpojtuOx+eD0ZvBKa9dTQNSScOQdrrTytIzHX4J2EZQU4G6//9i+e8ulm63Aj6FYV1KugeIrCRAm06/HgTpF9N6Qj9HNYzsU1JzWuVWOx7EZpNJjx9d2TRs/hrRsWw+7qUmCZ3Snp9JNOey9PgD/l/ddUC9hn9yIR3tqjNKs06SV0Z+o8cvuG6vweaxeSbjl1e/Xs2u6Lv8VoZeyE5q5GhoAiGdSIvVNLtMaVE4WdP8DbUVQ1U=
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete a schedule"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/ScheduledChangePolicy/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes one schedule. Schedules set when recurring jobs run, such as password changes, verification, scans, protection policies and report subscriptions. Use it to remove a schedule you no longer need.
+
+Permission required: Admin or Auditing and Reporting role.
+
+Caution: The schedule is deleted immediately and the call cannot be undone.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"The ID of the schedule to delete.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"202":{"description":"The schedule is deleted."},"404":{"description":"No schedule with that ID exists."}}}
+>
+  
+</StatusCodes>
+
+
+      

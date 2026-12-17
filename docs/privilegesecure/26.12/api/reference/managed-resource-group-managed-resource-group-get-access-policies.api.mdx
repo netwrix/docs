@@ -1,0 +1,73 @@
+---
+id: managed-resource-group-managed-resource-group-get-access-policies
+title: "List access policies that use a resource group"
+description: "Returns the access policies that reference the resource group. Use it to see what depends on a group before you change or delete it."
+sidebar_label: "List access policies that use a resource group"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVttuGzcQ/RWCTwmgmy9JGiENYCRp6qB1BNtpUDhGQ+2OJCYrckNyZauC/r1nyF1L1iqN+14/yLvc4XDmnJnDWcmgpl4Or+Tvyqgp5eKcvK1cRuKts1UprzsyJ585XQZtjRzKcwqVM16EGQmVZeS9KG2hM028poJwNCFHBh7YxDXupuyuJz54EjqIYIUnEje8IaeSTO6FNUIlMzGmiXUklrYS2UyZKQnrYFdQ4N29T+aTGZGba+8RFM74VmlH+RDBx6cU3Uk+1/hoC+rwdgX3ZYlIFWfCsdvKBHGjwyyZl2U0jt7/UEUFN4hCfI7pLS+XJX0eioH4+Q6ijjjA2yucTCZoVfRkR9qSXDzgNAdY+0H9q15uVtPiWwonEc9RDSe8lcqpOZJ2TNFKGrzAq87xSTMZpQozucvQJZI5fS3sZB8BsG7gksPgKupIn81oruRwJQNyhAMfnDZTWCL9uQpYqSqcue5IulXzsmCbyaE6Gh9nT7r5U3rWPZ78pLrPx8+z7iA/oMPJkToeP8nk+ppP86U1HunggMPBgP/dj/dEFNoHjnennjqCVDZLDOm8Izj9jtja3BEbbrafz2AIvnORWWMoY9ORsxNdxC89wQjFM7UXNC/DEoVIRhhb+xCVr2voDjR4CmCZo9+qov4Xzyms2hgq59SSaQo091vrdvwFATG1jksl6AQM4H0I/qkA2oamKgo1ZmKY0vVORTzAfi9QD9q5QZ3NyVRzlOqgcwDq670ayE3JbeeDpaNDLNx2eUN3oRxnFnWoaQp83XRWW4ZOk1OxiI36474MOsS6HW3CvRf8A/PFHpXnmoNQxWiLwokqPG2OSZ38CkUDSUlnvqagdOHleruPrhL1clD/dff8NH+y4V++SHF3+fVlq/9fbL2+lN/lFl7S652bbSoHbXDkCwantl5frzmR48FBu6Evo+x8Ay+xw4wNwuupgQ5q05Nx19H+XcmsC9lGB0LxLaXtM7VorpOkXUmpk6/jtq8zu6N78FBfT6eve5ECT1nldFhGDsakHLmTCmo6vLpm2YLqziwzM6XYrSy0Q9lXpe4vDvr7BLy/0vm635Jw5LFo9LtyBZzMQij9sN9fzawP6+HTJ5Ha+wn8Cb9i5PQC/OD2u+BgAU/0lfQLrHpgEGUuXl+jUwYNCuaCYJ9c9WgszdUbNYaPS1BNVFVwG9b+6mrsZXbeCuRXbIrCG6/QPHcs0JDq5b8FCIAZwwbiCxbHFMM20HfNxoDI+h7i92SElfTwS6Ma7z5etuJ7d/H+THyksbi0X4lHAZ5OUB/jZUSFC4rLKVNFkXjXZmLj2XWnnlG4cfq2nQvf/YlNkeieQ00Y5lYM528uLiP+vOW/+euJ983A4IVaQCCYLvRJjP4Ged3xDBcbgzBDyU15cEGD4eieuECmcZ8VKFlMUjvIPAJ6j2O1eExbPIPVhzAZ1um/01g0I5Wj89AtSiT44RH7YzWhjlPGh097g2e9oyShPsxVvGVqdfqNb9a9oyHXp9rpzF00V5ur9v9Z8wd3WmqfQLehXxYKEyH4iBqzqgXrCsOKZuYO8LNPtLA8jOPkjm6he5NcXMnVaqw8fXDFes3LkHXHonm9UZeobbn2/JzfXYXfZfVRjVz+WPxoVN2bYTNhmWVUOICHNzx+pWUajnE3IfxYyDG09IEzLMPWltYcd0/3375hsVH3lWpHmaL3veEAtGgRew/ANdHFXkqX5z9G7qX/
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List access policies that use a resource group"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ManagedResourceGroup/{id}/AccessPolicies"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the access policies that reference the resource group. Use it to see what depends on a group before you change or delete it.
+
+Permission required: Requires the Admin role, or an application account with the App role.
+
+Values for `policyType`: 0 = Resource, 1 = Credential.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"The ID of the resource group.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"A list of access policies, each with id, name, description, policyType, policyTypeName and connectionProfileName. The list is empty when no policy uses the group.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"description":{"type":"string","nullable":true},"connectionProfileName":{"type":"string","nullable":true},"policyType":{"enum":[0,1],"type":"integer","format":"int32","x-enum-varnames":["Resource","Credential"],"description":"Integer values: 0 = Resource, 1 = Credential.","title":"PolicyType"},"policyTypeName":{"type":"string","nullable":true}},"additionalProperties":false,"title":"AccessControlPolicyDetails"}},"example":[{"id":"00000000-0000-0000-0000-000000000000","name":"<policy-name>","description":"<description>","connectionProfileName":"<profile-name>","policyType":0,"policyTypeName":"<type-name>"}]}}},"401":{"description":"The request is not signed in."},"403":{"description":"The signed-in user does not have the required role."},"404":{"description":"No resource group has that ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

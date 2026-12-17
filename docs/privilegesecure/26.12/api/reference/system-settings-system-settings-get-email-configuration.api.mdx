@@ -1,0 +1,71 @@
+---
+id: system-settings-system-settings-get-email-configuration
+title: "Get the email configuration"
+description: "Returns the web site URL that Privilege Secure puts in the links it sends in email notifications."
+sidebar_label: "Get the email configuration"
+hide_title: true
+hide_table_of_contents: true
+api: eJzNVdFuGzcQ/BWCTw2gSE6apoDejNZJHbSOYckICscIqLuVjvEdeSGXipWD/r2zPNmWJSVo8pQX3ZHaXS5nZ+Y6zWYR9fhKT1aRqVETYrYOW9cDXVIsgm3ZeqfH+oI4BRcVV6Q+00xFy6QuL/7GhmF1HuzS1rQgVChSINUmjsq6HF5bd4MFq0iuzLvUGFsr59nObWHkhDh87967cwqNjRFrFehTsoHKsTouG6T4oI7bVgVf01APtG8p5MTTEs3tdP+hX98vXxOfyIl/eDe3i9Qnokig2OJoAgKdfn50JI+v37pvutiuIZ1gg8mx5Jq2rTf3GX2MUqDTsaiQKG+8agkl/ewjFYzENsgl2PbH23IrJnJA44iZ+9AY1NYpIWA90IBekL8M9aFwl+razGrscUiEcOdLOv1/lYtAhqn8Ez9T29AlF99MKxH3lBEouY0vMckfSka2KUsrmJn6fAuSuakjDTRblvvoAwNcryX7xaG5TTGvR5PCKtWlUE7NCORCS7SkcqhzhRf7Fc78oYErurWR4zD3HYXqllfQT6dnZAKF48QVltdr6Kc1wTTEFERgWOO98sLWBeXxGwnVI9Pa0fLZ6DFlRwf5Giks+3KdTsIAXTG3cTwadZWPvB6//A1g7Cr3X5/CvkD7WkO1QSpCV8q4MjP9+PxUpQgR+8BKagrPlyZY4VZmqxzXYzY3qZaRburRrWlaSLTwzV4jfyFJOWAiYsbQIb+o/FytvtWgTPn6AeuJyKnvYRvxe64JIIJUDsO6D8JO//LqjoFv3k33+nszeXum3sHbpv6GxIFE+1Sq2SqjEu3CPYUTFaauewJYN/f57A1Hz4g/B3u7f5e5uFdRyH3/Mc4s0JtjgXmvh4uTyTTjLynfV2+o3t6ZYlRmCf7IuO5MWDz7fs4o8RDAVfBpUeFpoxw9VBPcNOd5Ba4qo3aQ+QXoPclsEUcXZ98cIsPwwX7ptVKRKQmTRjeqhx8VkZ/ZBB73N37+cnj0+/BXEWILgjQm26bQBH/Cub/mvbvQdQ9O/LN9rDbcZLrlUVsb6+Syqbfw3gau8O2wAssz/Dy2AmwcMANIotfgle66mYnyRVivZftTorDqHedOstmRkJDnkd3jhhCihUItZ23XSTrc+4Ctt33r9YloxjwW3I7AcvXNX8attmqjzRyRKYRWB5smMiVwEHT+H9tB/PM=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get the email configuration"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/SystemSettings/EmailConfiguration"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the web site URL that Privilege Secure puts in the links it sends in email notifications.
+
+Permission required: Admin or App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the email configuration.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"websiteUrl":{"type":"string","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"EmailConfiguration"}}}},"400":{"description":"The configuration could not be retrieved."},"404":{"description":"No email configuration exists."}}}
+>
+  
+</StatusCodes>
+
+
+      

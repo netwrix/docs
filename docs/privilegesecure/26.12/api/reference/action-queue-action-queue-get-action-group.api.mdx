@@ -1,0 +1,75 @@
+---
+id: action-queue-action-queue-get-action-group
+title: "List the status of all action queues"
+description: "Returns every action queue with its status and the status of each step in it, newest first. Use it to monitor activity and job runs."
+sidebar_label: "List the status of all action queues"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVttuGzcQ/ZXBPrXASvK9gII+CGmSJmhj13YaFInRULsjifYuuSG5slVB/94zpGSvpDRAX4oW6ItEcufGmTNnuMyCmvps+CEbFUFbQ7+03HJ2k2cl+8LpRg6zYXbJoXXGE8/ZLUgl2c8iS/c6zEgHTz6o0HpSpqQw483WTohVMcOWG9IGkjkZvmcfaKKdD3165xmnFCzV1uhgXbQ/12ERbd3aMbnW+P5H89FcsKu19+Ld8edWOy6HdJlWProdlbU2OY3aUgdtptHEJTfWyS4nWB81DTlbcTT4q6paaE5w/ilF/GlIvRP6ni5U67nMqXeMzVUx47Kt4v4I+3fmzth7+OkdiiibMlo/wCZmEHLy4bI1Jn4Qnee2bioOnJNYfKl0NCeunitTcBW3px3B8j1S+8I563xOZ90Pb22A6XiB56qVYgzpGpdHEhprkM/ColCbcqU6SSIKZWjMVCk3ZUIOx61fkF+gNrV/RrgvXbFyqJbko1FTLsVkWwXfz/LMNuyUOHtdAhJdwPyeNmn9ikPavnK2baC3iQo4W2ZHBwfytw2vkSHlnFoIWrbAtQHR+JaLgCxEKHUQx02MrLAmsAliWDVNpYsY5uDWi/Vl5lG9WskqLBqGv+gMelou3jlPfvBBlQIfa1R14eTaQUv0E1V53m2N6y2sW8PbN5C0b3oA/1thNx3by0yXnUh8cAAOZFCJWuFmWdtCYJVnydcP3Rj2tUxbVWpc4Sy4lh+1RJRNW6Pheyd57zjvHeW9w/wgP8yP8uP8JD/Nz9D7a2saSZ2y6waBo+MjHDz0xExvrpxRNUcCSf2Cb4+9gvW6T7Ba9whWqUGwWHcHVhtgY5n6Qs42TdH53umI7mlqh33Wep0uQPPY5P+dvsbdgg5SvXWXXaXqpTq6cK1r/ipWShW4F0QKKuqpN7es7bfDNmq+0h7b0e2b3i3EeVQU/Isl+gu1fuSwp6YAJ4Clah2QGZoxNpgRd4w5IkQv9AR2UqVE3M9Wq9UX49qkbhUFTr7EPok50a4yk2L5nkUPY1suaGarMk0WlopR4Icg3lAKLlqHKQXwL7MxeJPdqA0zbG9WgGKjHFojgIblJM+wnlkhzilLChslotlANXowPxx0Is7EtJsnxWXWugpysxAaPxwMljPrw2p4doqL7Gb5N9s6unAYnRVgDypHfOCmaCvlFjzpMfkeZ/To4nVkfRmPJDYFemhqLTmNlRd3KWMThTkgaEv2+EEJaPuFrfcC+RFKJMQg4xZUigEQyXHxtQClRDdPWZXOrFMM3dw+YlESIpmKYtgnIZykxctNK7x5f70X35ur87f0nsd0be9YXhLyuAHGxov0ctFT08NTpVBVlUqtzcRG32t8veVw7/TD/l1kbo6KQu77szJAaI2xJGnei+HyxdV1zL+o/D17fTrfTGL0yByIlXLJ40qiv8e9HusME08CYYaBPJ3hX3tx3acr3DTqWQIqSdFOZr5B9r6NaPGgQnmlrZ1IMazTf8Qg0JuqBM0qREMp/bAI/Ygm4Djd+Oisf/Bd/1goqQFAahUnl8AEH3/SgMz2sxHZ3xqle7SyfJr7/z9Q/5WD7B9+oK6pQSh60FRKG8Fa5M/lmm8/4H2oBZWH+OlyLpgnUd2HbLkcK8/vXLVayTGCc4tE4RtmjBQPhQj7SNJ3vIhjp+AmRApF0WSw7j5GV91B8OqFUJPa5rUdHovWN2PaLDq2EWaUiJ2KUPN1ELHz4Ah0+iffucAD
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List the status of all action queues"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ActionQueue"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns every action queue with its status and the status of each step in it, newest first. Use it to monitor activity and job runs.
+
+Permission required: Requires the Admin, Auditing and Reporting, or App role.
+
+Values for `status`: -4 = Paused, -3 = Scheduled, -2 = Unknown, -1 = Pending, 0 = Queued, 1 = Running, 2 = Complete, 3 = Failed, 4 = Cancelled, 5 = CompletedWithErrors, 6 = CompletedNotRun.
+
+Caution: The response covers every queue and can be large on busy systems; use Search for paged results.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array of action queue status objects, each with its steps.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","additionalProperties":false,"description":"The status of one action queue and of each of its steps.","properties":{"id":{"type":"string","format":"uuid"},"statusDescription":{"type":"string","nullable":true},"status":{"enum":[-4,-3,-2,-1,0,1,2,3,4,5,6],"type":"integer","format":"int32","x-enum-varnames":["Paused","Scheduled","Unknown","Pending","Queued","Running","Complete","Failed","Cancelled","CompletedWithErrors","CompletedNotRun"],"description":"Integer values: -4 = Paused, -3 = Scheduled, -2 = Unknown, -1 = Pending, 0 = Queued, 1 = Running, 2 = Complete, 3 = Failed, 4 = Cancelled, 5 = CompletedWithErrors, 6 = CompletedNotRun.","title":"ActionStatus"},"startTime":{"type":"string","format":"date-time"},"actionQueueActionStatus":{"type":"array","nullable":true,"items":{"type":"object","title":"ActionQueueActionStatus","description":"Object of type ActionQueueActionStatus. The properties are omitted here to keep the page readable."}}},"title":"ActionQueueStatus"}}}}},"400":{"description":"The request failed; the body holds the error text."}}}
+>
+  
+</StatusCodes>
+
+
+      

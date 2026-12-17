@@ -1,0 +1,71 @@
+---
+id: siem-server-siem-server-get-siem-server-by-enabled-flag
+title: "List SIEM servers by enabled state"
+description: "Returns the SIEM servers that are enabled or disabled, depending on the value in the path."
+sidebar_label: "List SIEM servers by enabled state"
+hide_title: true
+hide_table_of_contents: true
+api: eJzNVt+P2zYM/lcEPbVA6lyvWwv4LdvS7oq1PVxyKIZrMCg2E6u1JVei08sM/+8jZTtxfmzI1pe9JLZMSh8/kh9VS1RrL+MHObuZvhMzcBtwcjGSKfjE6RK1NTKWd4CVM15gBiIY+mDICwqFciDAqGUOqbBOpNqH55FIoQSTarMW1gTfjcorELp9KRVm0SfzydyCK7T3dJRw8LXSDtJYTNKC7Gi7SVkKZ3OI5EjaEpxiTDcpoRpA/mOmoege3wDu337aTltkr3O1ph1K5VQBSNgp6FoaeqGdOvT0XXO4jEwec3DvQaAj+CsC1Yfb80BLK5X79mNPQP+VkfeByZj3GEmfZFAoGdcStyVDWFqKUZlw7EpVObaWzUjCoyrKHLr3Be/lS2s8eHa/vrriv0OsE5Frj8KuDrLFOBJrEAyyiyrLXCeBzvFnz371KSzlnNoyLwiFH6zb5WdIkAl1nBTULRqdDmw8Oso92RAphaIzZVWRAYXUApoHs1NzU+U5E7hjoM3SBYaZ9XiRYZ/wU/7pY2ndcBdNjK2pKwZx0NKL6xAIFdocKD0K4eay2IkwtInNL8JZeZj5/DzMLoa5Pk/O7uCUsD1DtjpzQKEepxsqiJ8dhEr4vt2MTS+lIeEDIf2FfvjMe0wuPJZB21Sv9H9yJm+VpppDVfntoHZD+44kauR45F5ByKdhtx/ONdqcdKzXgMRWeSqMRbEEEjJCARtIo3Cmh6RyGrdBdJZAiukmFYlM/LDgjiZFyixL2hpCT7H+xHKsSj3ePB/vsYw9Kqz8uO5y38i+l1o5qxzViswQSx+PxzW3QxO//JGQH6vZ77Zy4tbpjc6puElFCV8fSiQ4LFIKT7UmlEmDXE9ubwSVo+DuELwny8lGOc1IQvP33bcTsA5b1ClYlNjiBMiv5CS4wVlDKTUkbp6Fa/tPADkniz2rM1atFsOQ211FMCGy09zQRMGIVtqH132dvP04P8H3dvbhvfgISzG3X4AHFE9C0vblNrDi9do8o0GVqDxvU63Nyoazu0p6D/jN6cfTWHhUTJKE432njFoTNoNM8wmGu+lsHvhnl3+3XyQ+9DPTC7VROjRsP4K/UVy7PNMWewPMnK3WGf1rz0dHYkaRBj8rqEqFEkfMPCH2noZq8TT0hcb+EE6GdfrPAEJkoFKgTBMa0dJPO5J/qCaq4zbi65fR1avoRavGHgsVplM3rX/j2XZwDaFk7CYydQgcM1jv597/5i7T1SbCI45pfuig6aGB604AHmhEa6blOf0MBIkqOcgAPcT9IFv0w+9B1vVSebh3edPw8tcKHOvOYt+tQSv60HbS97eMPbnrInkqvu8SdDbk/qJhtkFPiFR6o8cvsB3czJoFj/dQOwF9+5XLvcSB38md5kBd30y5v9WhOByJQdj9LCbiNViEcm+aHcRQvgywaf4CsuDnzg==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List SIEM servers by enabled state"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/SiemServer/status/{enabled}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the SIEM servers that are enabled or disabled, depending on the value in the path.
+
+Permission required: Admin or App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"enabled","in":"path","description":"Use true for enabled servers or false for disabled servers.","required":true,"schema":{"type":"boolean","default":true},"example":true}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"A list of SIEM servers.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"serverType":{"type":"string","nullable":true},"name":{"type":"string","nullable":true},"host":{"type":"string","nullable":true},"enabled":{"type":"boolean"},"port":{"type":"integer","format":"int32"},"siemTemplateId":{"type":"string","format":"uuid"},"protocol":{"type":"string","nullable":true},"useSsl":{"type":"boolean"},"enabledTime":{"type":"string","format":"date-time","nullable":true},"maxEventCreationTime":{"type":"string","format":"date-time","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"SiemServer"}}}}},"400":{"description":"The servers could not be retrieved."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,73 @@
+---
+id: email-delete-email-settings
+title: "Delete the email settings"
+description: "Deletes the email settings record with the given ID and returns the record that was deleted."
+sidebar_label: "Delete the email settings"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVtuO2zYQ/RWCT7uAL3tP4zej3qIbtJtF7CAoNkZBiSOLiUSqJGWva+jfO0PKl7W9gdvXvtiSODeeOXPIFfdi5vjgmd+XQhV82uESXGpV5ZXRfMBHUIAHx3wODMiEOfBe6ZljFlJjJVson4flmZqDZg8jJrTERV9bHf1aQ58LzxbCMRliyt5X/VU/gS2Vc5gMzf6qlQU5YENZKnw3BbAzY0OMYVWFD+fB62dRU30DNsGlTUHCwjo2U2UJUgkPxTLUQzFSURT4o7XxLAFWa2k09HiHmwqsoIAPErcckPgzbjw8j9sEaFkJK0r8bgmzFdf4gh5K4pIiuCrhc76PIRWJsJjsbRSpivX++cDbGjrcpTna8sGK+2VFaZy36IKWmbGl8PilrjF10+HwIsqqIJvsSlwnN+ltV97Bu+5N9pPovk/ep90LeQlX2bW4SW5T3kwpm6uMduAowdXFBf0dlr0pcwFbcHsB9sTIJVOxw2vUt5tJjfagPUUVVVWoNODb/+Yo9Opwbyb5BqknhC11w6tYGG7vlP3HPhwa6rooRELAEKTNXmNOsHeg5aPxKms3sOOUGKSj0JS+djAp3JtrwxpJcXTRlb761Th/Wi1o/GTsrrFCkGdgdyHBT9dXx9wza8qhlNh3d1K6FKmIHVSieDihCUcCaCPhFNeYC0dVjvBnokr47NMfukm063o0JN/SSGzPf3JGbyGlosaK4mmHeJkoHE6gVz4M1WsVaBpyvHlrZGiMwXmWoc/+rAjNwFqUtBK7IGYoPiHS9RvDp2YaZBelEElkmTSow6RduZhDK6xRMYIydlgrlSJNTa3JjNRFyK7RJIJpijnbhDeHCR/NgbJTAJ9j2Q+jXgDLQVpb5ZdB+xJAvbWR289TkhQUxtyQgkY5CHJJq7wvKtWfX/YDjv11mv5KyYZTVDtfC2ptC7TPva/coN9f5TgbzeDuFrHeF9U/TG3Zk1VzRHkGbEylkV5RrAg6SpCjI2Qt/8OnBwKSVThDjGKSTs2FVcTaMBN5O4oSMlEXRJY2XquvvdSUB4XQ/DISIMJfxAEjrV/+qEAi0XQL6JjkMNawC+uGxQQIb0+EICHBCL/Eh1/W3P7wZXJQ34fxx0f2BRI2Md9BtwczciZZBlSIZEQxOhxjl5XOTMjdsv8R/MKql8O94EixYaAV+11opHOJekEwH9Tw6X48CfiTy7+L12Mf16czzs8cCUTtYlgxVb/AfW36jCG2Bj63pp7lkcCYusfGuNPgZ9gMPBNsD5kzRO88sIVUnym/TkLNMFb9HYpgOY4UTiPOhmARfoyI/oFNyOO446u73sW73jWNW4UEKUU4Otr7QrxbHLkN7AO32p6j/4+bWMt3Dy++XxVCxSOURGHViskz3icUQX2JP/HSSnO0wW+AJwpOVhzlZ75aJcLBZ1s0DX1GabYkX9Pt5AfdkcrRs9xI/5ttOPvUgnPOTrzXHd1T+1HoZRChoqY3fPwOy3ihbKZoFbkWKowLNB6V33E5uFy9EuLR/W/3k3s0F3tXkNf6ERIcrQjhCxZhQppmU2BgPNXYNP8AXR86ig==
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete the email settings"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/Email/settings/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes the email settings record with the given ID and returns the record that was deleted.
+
+Permission required: Admin role (or the App role).
+
+Caution: The settings are deleted immediately and the call cannot be undone.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"The ID of the email settings record.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The settings were deleted. The body is the deleted record.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"description":{"type":"string","nullable":true},"sendNotification":{"type":"boolean"},"useTls":{"type":"boolean"},"useAuth":{"type":"boolean"},"smtpHost":{"type":"string","nullable":true},"smtpPort":{"type":"integer","format":"int32","nullable":true},"fromAddress":{"type":"string","nullable":true},"credentialId":{"type":"string","format":"uuid","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"EmailSettings"}}}},"400":{"description":"The request failed. The body is an error message."},"403":{"description":"The signed-in user does not have the required role, or the account has read-only access."},"404":{"description":"No settings record has this ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

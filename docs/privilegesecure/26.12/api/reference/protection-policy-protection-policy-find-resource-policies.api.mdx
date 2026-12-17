@@ -1,0 +1,71 @@
+---
+id: protection-policy-protection-policy-find-resource-policies
+title: "List policies that cover a resource"
+description: "Returns the protection policies that apply to a resource. Policies that contain the resource directly are returned only when they are not deleted or disabled. By default the result also includes policies that reach the resource through a resource group, whatever their status; set directOnly to true to leave those out."
+sidebar_label: "List policies that cover a resource"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV9tu2zgQ/RWCTy3gyLln6z5lsW02xTYx4hRBkQYLWhpbbCVSJSknrqF/3xlS8kVyWndRYF82D7mMycO5nDkzWXAnppYP7vnQaAexk1qxoc5kPOcPPZ6AjY0syMoH/AZcaZRlLgVWrI4XdFwC2YVjoiiyOXOaCWbA6tLEEAXE5ZFYKyek8jjNGZZIg3h4VRiy0kuQMK3Q8piCPxw+U9qxBDJw9LHBe1aMM0gi9vsc7RNRZq5Bpl9FZjWTKs5KDKblqwERp5tuuNTocpquec+maCl66IVwMAND56Vh1glX2tfMgqt9v1YhcGdKoJ8ZiBkBagtMly76pD6pIZhcWktpM/C1xHvJgJ0nuVTSOiOcNpYJlfgsylj4/Io41qVyNuI9rgsw3nqZYEE6Nft7ZakNb6VKbupImiogTiGMyDGFhmq/4Ar/QLxcKDGF5Xl8o8clVb4QLuVtOtxi3kolv2K0MgHl5ERidvRkI6HkdBMpH1BqetzGKeSCDxbczQt6F0OXaoonJ9rkwqGlLGXCqx6HJ5EXGZ0ZH8cnySmc7U1+E6/2jsf78d6r5AD2DidH4nh8Ep8mZ4A3lrGsatIEgY6aeSeKO08u8qtmnQ2kK3an7GaME2TctiDHWiMjlHfAs7Q+uh5lMDwQnC20slgrBDjc36cfm36fIzGMEXNK+JZmJJ/IaawL3V3jU/+zJYBF10OPR9lykNs1ux5/RnRijSH+ORncwgptKeGmlx8CPy7/CLyQlhF4tK3UoW4/ArzCU0ssH6xPvyqzjGQgUKxq3foR6J8lMp/UICEMtvbhLk95fXivlcTuvcSMm5nI1t6UaJqCWQ8ZTUeHFHOn4ewO5Xi+WzqutfAvyNNf/kiIH/KxV5N/yyaPcvUMB7735g7n8YJIEkkFFdlw7dm6V510XmNq9YTkYgV/qSZ6S9i7Qo4kdXZblnlFXz1+vH/Q7exbrzHYNtYxZB7NOyunNA2l6tHIIxEiyx4KUiosg6eCpCfiHvFoO2IssgzluQZEuov1qUOwW2YOQiKmhbg00s39qBgDDmFzXuJAGNw/kFbhHEk1jaMp+LLSrBjwvihkf3bQb4fef7/Jyf6i0wQVpzfNrJlOpcF+4qlzhR30+wscqK4anJ6gKrYb+SMisKGRM5lhz7EROY658lgR82lAVUUd9kOW8ng+vGQlDuhCG8cIk1p8JoykWnti0nMhpbVq175FtWpHsc67ioKXmPJahYlNEtRzS1oy/56DxIqHVbpHpM/Bh/WkL9lOCeH1oPEDxh9CS/jlbdO47+5uO/69G11fsTsYs1v9BdRq3xrPN9hFpAkckNQG9HbN6ytwj0Y+dWNBvWDncUzxhkrnOIIozR0fbt6Mbn3+6crP4UXsulmEcF+aCelbk9UD+hHjWtYZIVYHmu3OSzo+HbERRurvaYb0xbWvlZkXmL2Xni0W8Jt0zSNUDG3kt9AvKc4O7C5sRsFC+hER73s2IY9DxIen0f5ZdER9WiBBkPiU0nph+Qt7sbN10L65WkXbKVysRvz/y/l/v5zXfengyfWLDJNIhfbitahV8R4XMUmUOMBvnaHQ4y1tRMugu5OjRARNuueLxVhY+GCyqiJz2HBJMpvEL+fRs7z5Rfvv1ti/wLy9ieNuVNJBTkrX6OxPuvzipq7OS7bz/yBb/Ws2FbXhWeN3N/PVA14Kre5dDudInQq3htBZtjem5MUbkmOxqeUt7fboW73DivsTXp2qaumsVxtysKr+AabHlkg=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List policies that cover a resource"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ProtectionPolicy/ManagedResource/{managedResourceId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the protection policies that apply to a resource. Policies that contain the resource directly are returned only when they are not deleted or disabled. By default the result also includes policies that reach the resource through a resource group, whatever their status; set directOnly to true to leave those out.
+
+Permission required: Administrators and application accounts.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"managedResourceId","in":"path","description":"The unique identifier of the resource.","required":true,"schema":{"type":"string","format":"uuid"},"example":"b4c5d6e7-f8a9-4b0c-9d1e-2f3a4b5c6d7e"},{"name":"directOnly","in":"query","description":"When true, returns only policies that contain the resource directly.","required":false,"schema":{"type":"boolean","default":false},"example":false}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array of protection policies.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","description":"Unique ID of this item.","format":"uuid"},"name":{"type":"string","description":"Name of this policy.","nullable":true},"description":{"type":"string","description":"Human readable description of this policy.","nullable":true},"groupMonitorInterval":{"type":"integer","format":"int32"},"managedResourceIds":{"type":"array","items":{"type":"string","format":"uuid"},"nullable":true},"managedResourceGroupIds":{"type":"array","items":{"type":"string","format":"uuid"},"nullable":true},"groupMembers":{"type":"array","items":{"type":"object","properties":{"groupName":{"type":"string","nullable":true},"groupMember":{"type":"string","nullable":true}},"additionalProperties":false,"title":"ProtectedGroupMemberInfo"},"nullable":true}},"additionalProperties":false,"title":"SimpleProtectionPolicy"}}}}},"401":{"description":"The request is not signed in, or the sign-in has expired."},"403":{"description":"The caller is not an administrator or application account."}}}
+>
+  
+</StatusCodes>
+
+
+      

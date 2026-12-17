@@ -1,0 +1,71 @@
+---
+id: activity-group-activity-group-list-names
+title: "List activity group names"
+description: "Returns the id and name of every activity group that has not been deleted, sorted by name."
+sidebar_label: "List activity group names"
+hide_title: true
+hide_table_of_contents: true
+api: eJzNVcFu20YQ/ZXBnlJAkZwESQDddEjTBE1iRC6MwjGKETkSNyF3md2lbIXQv/fNUowluSjQW32QuPTszJs37416k3gTzfzGLIpktzbt6G3wXWtuJ6aUWATbJuudmZvPkrrgIqVKyJbEriTHjZBfk2wl7IjHBBtNgDhOVHEk5xOtRByVUkuSckLRB3zTapczTL+4L+5SQmNjRCkK8r2zQco5LcrGOhtT4OQDBV/L1EyMbwUvEPmuBKxT2H+Nx+H0Oy5/RImIa0Fi613E87w3zy8u9Ou0w4UjDoF32pJffZUixQkJFxXd2VSh47FvHnAjaeFdEpc0F7dtbYsMbPY1asLexKKShvUp7VpBiZwf92ySJh69H8rhH23Q9pIdYNryKAY8WLdBzNqHhlHTdB0C9hOjaP4p0HV1zasa71LoZI9ILkurCLm+PCq05jrKxCSbNNYoYwtXgt59/puYKEUXwCp00puVcJCw6FKF4+0eQmk54EqSoELCGc+V1+FsJPfEGmpm3NrZ9tnsZESzcTxRwnZI0Jsu1IivUmrjfDbrKx/Tfv7qJWZ2Lso/fRfoMiBfLRuhpeIUGnJN6QpSxYQihJPnptJdXL6jLgq10CBpTh3jloNVojLpWm4Qx5q7Wnk+5JN7blposPDNIyC/4dLBD4HAMtQWVUe7fwOo/N4+sLtUtQwYjjn+OVclRJnKYTgPQXgzPPw6yuL99dUjfO+Xnz7Stazoyn8T9ZiaefCgshLtxj21jgqua4UFhbq1z7VHUUi6C/b+cS9QIy2KQvv9wI43wOaS0vwIw+c3y6vMv175b/mm9Gl0fSTess26JiBW9Hfo6+eckeIhIFUQ2abCt41aekpLdJrveYI6YeUzZp6AvV+yWqLgw6axiA7DB/sjg6BKuBRMGmhooB8ZcT+rCToeOn7+anrxevpCPdpCIA3nrTDY1ehyOl+a7uCGE+L6hzXz/9nCB00muU+ztmbrtMls3P5g+BusRKt0PMPHielxHmwP8Q9uuzF9v+Iof4R6v9fX3zs0M2yT0Zx52+BCZj7viW+yy78AhbQpu7ju8pI938T745309o26g0+tdWalnH1c2W53lBswc0QWC6BODiDy8FEIjv4bgUOK+g==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List activity group names"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ActivityGroup/Names"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the id and name of every activity group that has not been deleted, sorted by name.
+
+Permission required: Administrator role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array of objects, each with an id and a name.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true}},"additionalProperties":false,"title":"NameAndId"}}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

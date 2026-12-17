@@ -1,0 +1,71 @@
+---
+id: website-get-all-websites
+title: "List all websites"
+description: "Returns every website resource with its name, sign-in address, icon and linked resource ID. Websites that are not real websites (virtual entries) and websites with no linked resource are left out. The URL rules are not filled in; use the URL rule search to get them."
+sidebar_label: "List all websites"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVttuGzcQ/RWCTymgSk7apoD6JKBp6iCNDctGUDhGQe2OtIy55Iacla0I+vee4WotWTIK+71+kPcyl8MzM2d2rdkskh5f6880S5ZJ3wx0SamItmEbvB7rC+I2+qRoSXGl7jozFSmFNhak7ixXynJS3tQ0UMku/I/WK1OWMEkDZYuAO18qZ/0tlTvH09+Haps0Ka4MKxNJ+cAwMa5PlNSrpY3c4gl5jpbSDznaw+uc34ej8BLM0ZxVaHmoLitSVxcfVWwdfPpEc+scfKz/TbWJAGJnpBKZWFSKg1oQy6t6+MV/8ecUa5sSqEGqb62NVI7VpKxx5BgcDfVAh4aiEfJOS9C3PeI/74knzvUHhhmQNsEnXI/X+s3Jifx7zLyAnoVypSwgg8QYzUqF+UMNwuwrFZwkJ0hm8CMxTNM4W2QAo69JAq11KoDfyBWvGkLoHAt+CFOnveddSLxoohyDbQfPlns2CWXwC9jMQ6wNcuq2hcFmoGvjzYLKi20NTp/nJY3zlKFvnTMzh2ccW4KhWRo28Sq6Z1k3zrDkeiYKk1IorOGXwX8irwuL4J8Lso02vaQsbFm8+666ilYfzutZtpU+EWe1s+ymYFfYPAahtowzq4pwg2a/JWryIDSopExiKXiHuU6PwQtnZWklq3Hne+0yNy7REdSeVb2RvwE6/uenO97ZxKoIrSvzjM46FB34fhqobngFUIiTqACJvIKGrfUMQ0tx0nKF25sNtKwxEe3FFEXkcI/rKshcYqqlzY2Y6pFp7Gj5etSLoISNy85pjSKhmLpibtJ4NFpXIfFm/PYXjOwh93/jiOo82qV1BPqmgk2kRGJ1J8CgJuhE1jCheXJ+mrWnCZGVxJRpXppohencApKuY2puWiedt41H96ZuUJsi1EdA/oRTVmQVYq/F0hKr/wIopbnZMToV0egw7PP60JRCiDCVzXDfGeFJd/FHPygfPl8e4fswPfskrakuwy2JlMqOQRvOVpmVfosUxrmuzNbPQ8697apPxHfR3h+fBfOpJkUh5/0ry1ENXRSajzBcvJteZv7F5WXxhuqsF3mM0dLYPBhYJBk99HlXZ4TYGXAVQ7vAVqnQxEg9VFOcNPt1e8aoA2Zegb1u4yXCj+U+iRQjRPs9g8D4mpJQaaBRHf2ICP/cTejj7sRv3g5Pfh3+JMPcoEEg10Jpp7/6o8wd+H5YrYeErXdb5v+Pgpd+FGxnhumeR9hM1uus/nlLdCJ0jc0tar58jZ+9r7Fu/q/1ej0zCTruNht5/K0F852m9XKRNQ8OuReyct0STLS0b8NZV1yb18zhJ8JmXxnfv5N5NY+H/WC4c/R+afnVXmzAzBa5fQF1sAWR2xGJoDH/Auq2ovI=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List all websites"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/Website"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns every website resource with its name, sign-in address, icon and linked resource ID. Websites that are not real websites (virtual entries) and websites with no linked resource are left out. The URL rules are not filled in; use the URL rule search to get them.
+
+Permission required: Admin role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The body is an array of website objects.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"managedResourceId":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"avatarUrl":{"type":"string","nullable":true},"platformId":{"type":"string","format":"uuid"},"associatedResourceId":{"type":"string","format":"uuid","nullable":true},"logonUrl":{"type":"string","nullable":true},"uris":{"type":"array","items":{"type":"object","title":"WebsiteUri","description":"Object of type WebsiteUri. The properties are omitted here to keep the page readable."},"nullable":true}},"additionalProperties":false,"title":"WebsiteResource"}}}}},"204":{"description":"The list could not be read. The body is empty."}}}
+>
+  
+</StatusCodes>
+
+
+      

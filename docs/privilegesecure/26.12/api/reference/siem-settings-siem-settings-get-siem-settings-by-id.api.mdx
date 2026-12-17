@@ -1,0 +1,73 @@
+---
+id: siem-settings-siem-settings-get-siem-settings-by-id
+title: "Get SIEM settings"
+description: "Returns the SIEM settings record with the given ID, including its host, port, transport, enabled state and SIEM template."
+sidebar_label: "Get SIEM settings"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVttu2zgQ/RWCTy3gWy5NUgH7kN1kuy7Q1IidLRapsaXEsc1WIlWScuIK+vedoWRHttPAu4/74gs1Q545PHNGJfdi7nh0z8fD6w9sDN4rjQvTDpfgEqtyr4zmEb8FX1jtmF8AC6GuCWUWEmMle1B+EZ7O1RI0G151mNJJWkgMYso7tjDOd1huLH56K7Srf4IWcQqSOS88MKFlvb2HLE9xpfdZf9YjsJlyDpHgad8LZUFG7FJmSjNj2WWeM2vSOvRPkRbg2AzXvziwS7CTVQ5fIjZgv7C7q1GHHeGPyW+jHu9wk4MVVOBQYolbDPw9VpBt/rwD3/7/6woTOjwXVmTgwRKBJdf4B7dxrcAQpoi/XPgF3yV1gnQNr5iZ/ZRWQrkumUfeFtDhLllAJnhUco+l0YneYgpGYtWZ8LhSFEryqsPhUSCNFJOcyXO4mL3tDsRR3D1NjmX3Ak5m3VPxJj5LzuUFvJ3xakqn4cVoB44OOB4M6Gsf9RZWApkY7UF7ihZ5nqok8Nr/6iil3Mds4q+QeEwUUioKFenI0n14RUfPROrgObq2SULmxHqJ7joKSkMsGjcnuUjwQqUu6Io4XssK41iBRRL0vHVuyZG4Q5h90tZz4bpIU5J1fWUYTuI/KLBph1ZsbFDbQtOh1DGtJwopn4Ntw8Olk+OAD1U4aYodHlaSNvLQ0MQC7iuv8GOiMrjzyYtpEuO6HgMpNzNSzdR/SsZsr3zQc7sd8QE9Oh6c7ov1xrxoV8JTA8Kjct51mDNBJLGRK6YcQ/r8qkeYT3/WB5ttE1OkkmnjWQx4BlYBS8D2rYJWksIqvwouEYOwYC8LtIPofkodhxayMGRAc/DBVegR74tc9ZdH/Xah/XLbXCq+FmLtQIVNMXPhfe6ifr8k0VXR2RsEv9tKf5nCspFVS5WihND1ECE0TdRjVBk2kUPhbTrncjSkjgkGzmhPap2lsIr0GjpnrXEJM1GkdHXNfo0L9RKT7QH5A5MYOSc5OXoB2k9o69VLAOnCp0+8jslcagxtdjeaIkJ445uho0IQrtQ/fl8r7f2nyR6+9+OPN+wTxGxivgGNHxqDOK7iVWDFqbnu4hhKRJrWl630zISzG6HegH+w6nG/FhpRl0lC9X4QWswRm/ZE8x6G2+vxJPBPKf9uvx77uJ5xaIJL9EK6LpzMAf0D1rW5Z9ziKcAvrCnm1CHYB3h0j42x0pBnGOoUbXeHmVfI3uugFgf4gf7aHEKXYaz6EUCwBQgJeNOIhtX0446YH9SEOq4rPj7rDc57J7XnOZ+JMESaAYvDeLundwkrn6bR//O9pdG1h0ffx9NUGA6h+cvGPu5xCiui9Ag/tryyw6OdN5Tpejzd87KMhYM7m1YVLX8vwJJrTZ86PfiMVK6ZUs/N6Tb9r26bul+zw152ni2tWRR6FTwHmcJ/+PMbrPZfuKopzdsgswC2DqLOyH0rfe8tZcuK312TFYhtH9nxjbD7s9CQxhAROqOqNkiD0glgVf0DEtjvGw==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get SIEM settings"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/SiemSettings/{siemSettingsId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the SIEM settings record with the given ID, including its host, port, transport, enabled state and SIEM template.
+
+Permission required: Admin or App role.
+
+Values for `serverType`: 0 = UDP, 1 = TCP.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"siemSettingsId","in":"path","description":"The ID of the SIEM settings record.","required":true,"schema":{"type":"string","format":"uuid"},"example":"c6d7e8f9-0a1b-4c2d-8e3f-4a5b6c7d8e9f"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The SIEM settings.","content":{"application/json":{"schema":{"type":"object","additionalProperties":false,"description":"The SIEM settings of a SIEM server: its connection details and the template it uses.","properties":{"id":{"type":"string","format":"uuid"},"serverType":{"type":"string","nullable":true},"host":{"type":"string","nullable":true},"enabled":{"type":"boolean"},"port":{"type":"integer","format":"int32"},"siemTemplateId":{"type":"string","format":"uuid"},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"title":"SiemSettings"}}}},"204":{"description":"No SIEM settings record with that ID exists, so the body is empty."},"400":{"description":"The settings could not be retrieved."}}}
+>
+  
+</StatusCodes>
+
+
+      

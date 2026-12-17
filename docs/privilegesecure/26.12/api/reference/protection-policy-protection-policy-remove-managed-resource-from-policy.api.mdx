@@ -1,0 +1,71 @@
+---
+id: protection-policy-protection-policy-remove-managed-resource-from-policy
+title: "Remove a resource from a protection policy"
+description: "Removes one resource from a protection policy and reschedules protection for the affected resources. Returns the updated policy."
+sidebar_label: "Remove a resource from a protection policy"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdV9tu2zgQ/RWCTy3ga+Lc/BagaTfFNjXiFMUiNRaUOLLZSqJKUk5cQ/++M5R8iaRcupunfbFlijycOTNzZrzmTswtH9/yidEOQqd0yiY6VuGKzzpcgg2NymiVj/k1JHoJlukUmAGrcxMCi4xOmGDZ7njmjzORStoVLkDmMZ7a2xFpw9wCmIgiXAG5RbM9dg0uN6n17/NMCnpdIva+pd/SCZhEWUsoBn7myoAcs3OZqFRZZ4TTxvqbRZbhGeGvE2Go89TZHu9wnYHxq5cSPWo4/fdupVoonf4kUjEHeV3Z+R6drljq8EwYkYADQzyueYo/EDqrAeF9Ha6Ixky4Ba9ze0PupupnDkxJSJ2KFBimI89Dg1zyZOM+HzuTQ4cT04ng4zV3q4wsQD5UOsedSHciHK7kuZK86HC4F0kW0x55CmfRQAy7wUF42B3JEXTPoiPRPQ5OwlN5BoNoKPDE1qvkIQ//xaltBjmNz0Tyq3kVjMIjeQwn3ehUnHVHwSDsnskhdA+iQzEKjsJjeQK8mNFtNtOpBUsXHAwO6KvpgrdOxOxOWMolyDAne4zeBFqumKola1uwQp06JIDw9zKz/93SJeumlzr4jhiUXIYy1qnSRHS0hYmHFn8pCb98VxKN1ikHSa+NsTKozwFe4a4t1s6lNI9jERDfFKmiduo50D9yTCVkVkjCYHsvX3LV3Og8+6RThfV+icwaDM/enQqX5mD2XcalwwPyuZHBdu+gMEZQSRNj9kVJ1zCthv+BLH31S0r/IQm86DyL/Eg2eZSrR3LgqTtfsB8PCCkVBVTEk71rIxFbrGunnC/VSm9BftjBX6aRbnH7pZBTRTJQF3JeFIQwGgyaRX6ld2oE99hILLtTblFVz1a5etwDDB9TCSw760gOUu2YVfMU1UClHVZ1O1rpqpQtUEbgPiOVqxAP2xFDEceolxUglovY73ME29LlKshRq5fNLv20uwhlIcyNcivf2wIQBsx5jlo/vp2RgmLjW2hqpRJi7IG+HdJb3heZ6i+H/Xoc+utmZyz6tf7aXzfKtOBki1lu2mxusOL5wrnMjvv99UJbV4yPjzC8dan5CxHYxKililEV2JQcwmh4rFLGUZ2tRhWiwYEidT65ZLnFvquNY4RJIrQURlE2+tKh60qGI5HHVKsVXtWEeqFOmpqHh1jq1RRDJyXmnCW1Wz1lIOXtbBeGKXWK0ob9YGzrkQjhVdv0rdBvwpXy4f1GWj5+vWnY93H6+Yp9hYDd6B9A4kyTGOZwsHqQv5SWZW4oKlS6u6q8K3B3Rt03faGB7xw7J/pbRjrBJCOaGzZcX0xvPP905PfweuzzZrjDPr0UyosHVqC3/g792sYZIXYb3AKlZ16lP17dY1P01J/TbA5YeazGzBtk763PFgv4odzmEgqGNupXWZEL7G5YvzQ1sJJ+RMTzPpswj0uPD457g5PeIZVthgmCiU+UVvNWOX3i+Wfn7TqT693M8b8Y3Kv8dnDv+lkscOhEwrwIrCvJucXRShG1Q/xoyH+Hj1tH8pry0L7mkIsFWFb8LV+vA2Hhi4mLgpZR8w1p42wnEF6epLL0LLfd6dHgvLmu6HjLfv9PQCsrm2kgXXnZinP6hY8/YNX+x4QG/Nc3uH3A/xcWN+NRzPBQWV6e7XLfuZ/N9xAao/aDjvXu4s+LmwvcLh5KaE0y/QWtBmIq+B1eFIpia68vcrKxKP4BiwdmHA==
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Remove a resource from a protection policy"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/ProtectionPolicy/{protectionPolicyId}/ManagedResource/{managedResourceId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Removes one resource from a protection policy and reschedules protection for the affected resources. Returns the updated policy.
+
+Permission required: Administrators and application accounts.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"protectionPolicyId","in":"path","description":"The unique identifier of the protection policy.","required":true,"schema":{"type":"string","format":"uuid"},"example":"d8e9f0a1-b2c3-4d4e-9f5a-6b7c8d9e0f1a"},{"name":"managedResourceId","in":"path","description":"The unique identifier of the resource to remove.","required":true,"schema":{"type":"string","format":"uuid"},"example":"b4c5d6e7-f8a9-4b0c-9d1e-2f3a4b5c6d7e"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"202":{"description":"The removal was accepted. The body is the updated protection policy.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","description":"Unique ID of this item.","format":"uuid"},"name":{"type":"string","description":"Name of this policy.","nullable":true},"description":{"type":"string","description":"Human readable description of this policy.","nullable":true},"groupMonitorInterval":{"type":"integer","format":"int32"},"managedResourceIds":{"type":"array","items":{"type":"string","format":"uuid"},"nullable":true},"managedResourceGroupIds":{"type":"array","items":{"type":"string","format":"uuid"},"nullable":true},"groupMembers":{"type":"array","items":{"type":"object","properties":{"groupName":{"type":"string","nullable":true},"groupMember":{"type":"string","nullable":true}},"additionalProperties":false,"title":"ProtectedGroupMemberInfo"},"nullable":true}},"additionalProperties":false,"title":"SimpleProtectionPolicy"}}}},"400":{"description":"No resource exists with this identifier."},"401":{"description":"The request is not signed in, or the sign-in has expired."},"403":{"description":"The caller is not an administrator or application account."},"404":{"description":"No protection policy exists with this identifier."}}}
+>
+  
+</StatusCodes>
+
+
+      

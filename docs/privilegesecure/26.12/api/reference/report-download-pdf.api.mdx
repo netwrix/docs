@@ -1,0 +1,71 @@
+---
+id: report-download-pdf
+title: "Download a report as PDF"
+description: "Runs a saved report and returns its results as a PDF file named Report.pdf."
+sidebar_label: "Download a report as PDF"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVVFv2zgM/iuCnlogcdI27W55C9DtrgNuC5oehqELBtqmY2GO5ElyUl/g/36k5KRt2g13j5eHWJZF8uPHj9ROelg5Ob2Xt1gb6+VyIHN0mVW1V0bLqbxttBMgHGwwFzYcEqB56RtLn5R3tHZNRU/gk/Pr96JQFQoNazKJfpM6L5Kv+queo10r58g3Wf1olMV8Kmb5WumBmNW1MFbMmlx5pVchTDTnN2sqHIit8qVYUzQ1LCDzdBwaX6L2KgNGLDKzriv0mMiBNDXasHuTcybB1bdrs9WVgXyeF3SkBkswPVomYScZMx2NeZLVQComoQZfymNmbq6FKQQF72nhiPuc5NTbBgfSZSWuQU530rc1e3beUjJ0sjB2DZ52mkblshtIfABGTjvFOVykk+xymF/hm+Gk+A2Gb9O32XCcn+F5cQGT9DKT3ZKjudpoh44DnI/H/HiO8Y7QHQpyAnVd9TyNqCCnjDgz2hN9bHr0mbf+Bf5UabCt7Og3kJOfgQgAMtNUudDGi5ReLILHPJHBbPK6WS+4LSmLzQrT6GhxOb74ebYO7UZlKJQTaePahFTkbSsqimfJmswdZo1Vvg1FTxEs2hnpiF6XTCwpojSsmRX6IBL+JEdQq9HmbBSFNHoipNFur5hOsnO72QuqsRVZlt7Xbjoa7UrjfDe9uiSajuX0xTRWzK3aEFMrFAtGiCL6SgSnRqVy1AShL1h2s/mNaByKQBH75HpuwCpIq6gJDhdpKoB6husX/fViS6hbXgD5g4xC83IzQp6Tyhwrvf0VQK7/8pHXBesmYnjK7kFGTIjs24Pf4yHaiYv3e3F9+Hz3At+HxaeP4jOm4s58R90PIpo0aRtYcWqlh4oGAVRVLLbShQmxlQ/99RH91qqHl7kUPH2yjPP9EzSsCJv2TPMLDLfvFneBfzb5b/4S8Wk/lmhcbkBVXC5BiBn9lvI61JlcPB7wpTXNqqQnyZpCJ2JBmQY7I0inNHqPmDkh9k6DWhzSn/L7IFwMY9XfcWKWCDnaOLwj/eSR7IOaSMcx4/OrZPwmueDeq0kga9BMaT8v961AHvZXhONOPOZt9zhu/tcXS69ijw9+VFdAdwTRElp91w+Le5qmigk8o7/+bh3I53fP9HDNUOfEVr2Xu10KDv+yVdfx9o8GLU+p5WNnh7mSK8drmlEFVA5/wfPJbU/HqXjtxno1lX4TdBsmStXwGy2/Y/v0duyWdDbKJ4CKn1nxtX9ieHyvPJuwv7/jDofn4+FoHATnr2IitsKJIPiuO0AMAmZ8XfcPWZIMJQ==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Download a report as PDF"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/Report/DownloadPdf/{reportId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Runs a saved report and returns its results as a PDF file named Report.pdf.
+
+Permission required: Admin, App or Auditing and Reporting role, with multi-factor authentication complete.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"reportId","in":"path","description":"ID of the report.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The PDF file (application/pdf).","content":{"application/pdf":{"schema":{"type":"string","format":"binary"}}}},"400":{"description":"The file could not be created."},"404":{"description":"The report was not found."},"503":{"description":"The PDF service is busy. Retry later."}}}
+>
+  
+</StatusCodes>
+
+
+      

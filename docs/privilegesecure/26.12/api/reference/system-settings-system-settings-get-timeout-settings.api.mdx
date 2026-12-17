@@ -1,0 +1,71 @@
+---
+id: system-settings-system-settings-get-timeout-settings
+title: "Get the console idle timeout"
+description: "Returns the console idle timeout: the minutes of inactivity before the console warns a user that their session is about to time out. If the setting cannot be read, the response returns the default of 10."
+sidebar_label: "Get the console idle timeout"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVF1vEzsQ/SuWn7hS2LRFgJS3PnChSEBFgipUEHJ2J1nDrr3Ys2nDKv+dM3aSpom40n0mDxt/nhmfOXMGzWYZ9eRWT9eRqVVTYrYOS19HuqJYBtux9U5P9EfiPriouCZVehd9Q8pW+LBtyfc8STutdT1TVH6hrDMl25XltZrTwgd6dPXOCJhRfaSADcOya4OKFCMCKovNOWAV+xRBYVyoq0UCiTlLVRrnPANeBTLVKO0Fih1iyOAh4YoWpm9Y0jo/K764L25WI0IAKDY9EhacQD97izyNinbpnlpX6JH2HQUjHFxVYOGIpm95vp++Jp5lOvZEjvQuI/A86IuzM/n7M7eHnILDHaOSCrhjciz3Tdc1tkx5jb9HARl0LGtqjYx43RFg/fw7lYyLXZBXsM0pbMHfZeCD8xbwSwq4gHK1hvPSswu92Yy0qSor4UxzfYC2ME2kESC5EYTjx2/kN9KRyj5ACBAadNWZYFpiCjHPMa69kLuklKzhGpOx6ex4dT5+zPD4lF4IaJWxBt2HBldr5i5OxuOh9pE3kxfPwfmxnD/7PqjrAH02eDMKigxFWIJVqNmBUo2rUmEur69ErarzgZVgSklWJlgzbzKNEi4XN6kNUbZ4dG/arqGi9O1JIm9wSTkjCg8KJEMtqX3W/5WgEPv1gdepVD7nMCcTKFz2wuG+sEKIMJWOYZ4PYSUP/t1V++3N7CS/t9MP79UNzdXM/yC37Sqq1HydWzF3ClqxaYokFOsWPsssa+I98V2w96dvgcjUZVnKe98ZZ5bIzbHQfJLDx1fTWeJfrvw/vEJ92DUwHGVlbCPlksaS7O/wrn2dpfP3B7iGOSxr/MMnELpQU7w03fMKQoVJHDHzBOz9k9QSCR/LuyBSDB/sr5SEquFUsDwj5pfpByLuJzVBx/nFFy+Ks5fFMw0+OwikNanDRSbYhMv80YaPuRseXOOvtfBtFzDd87hrjHVCa7KKYes2tzBUKwU4x+ex42Dh2HPQebnVb/UwzE2kT6HZbGT5Z09h63I7Z5AZwuWyJ5P6QTiiRakdJwtpeknvxNI3h974+tUM3fUb6uW0UQ==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get the console idle timeout"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/SystemSettings/TimeoutSettings"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the console idle timeout: the minutes of inactivity before the console warns a user that their session is about to time out. If the setting cannot be read, the response returns the default of 10.
+
+This route does not require a sign-in.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the idle timeout in minutes.","content":{"application/json":{"schema":{"type":"object","properties":{"timeoutMinutes":{"type":"integer","format":"int32"}},"additionalProperties":false,"title":"TimeoutSettings"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

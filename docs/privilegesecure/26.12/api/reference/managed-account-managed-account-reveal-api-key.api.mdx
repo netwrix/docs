@@ -1,0 +1,73 @@
+---
+id: managed-account-managed-account-reveal-api-key
+title: "Reveal an application user's API key"
+description: "Returns the current API key of an application user as plain text. Use it when you need to configure an application with the key."
+sidebar_label: "Reveal an application user's API key"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVcFu20YQ/ZXBXpoAEmVbttzwJrRp6xRNDMtBEDhCsSKH4jYkl9ldSlYI/ntnlqRsUUra3uuDLFI7M2/evHlbCyfXVoQP4g9ZyDXGMI8iXRVOLEciRhsZVTqlCxGKO3SVKSy4FCGqjMHCwfz2Bj7jDnQCsgBZlpmKJJ+HyqIBaaHMpCrA4aML4L1FUA62KRaw0xUUSPWchkgXiVpXBodJtsqlvh7VCD4Vn4pbNLmyln8z+KVSBuMQ5nFOJbSBeVmC0Rn6oz/JinOEcE/xBm2pCypPpRwBarvo0VN0lKE0HuYIrIbSaIeRI7QjwhQDyiilJBuUGShL3yJtYgLPrVEiWcXUV6bXgRgJXaLx8G9iYm1A65/dc/9453POS/U77ii2lEbm6NDwSGpR0APlyA9iKO1IKJ5IKV0qhmPidm9+5ol4ZIORMMCeORE6U+FI2CjFXIqwFm5Xcj3rjCrWdDLRJpeO3lSVikUzEvgo8zLjM9NE/niVzC7HV9fn1+PLq9nFeDVNovFF9Go2TWYzmciZaJZcraXecoGLszP+921h9SMh5XjNEAgeGWmN4551M/nLcnD9TfQN/Y3E5amCHUU0SMxLtwuEPzg9fdCqdYHxWHWSjjVaKLSDVG7QQ+7pbKXX5ro8nctnIKEqZ/edbmWbL6HZxhRO8RZpv5TbeQ2sSJho5hWNOnxYMqMkkFSzttbovGb4JzGRpZpszieHAps8F9ikHiqpEVzNbHrBVSajVKlzpQ0nkzrV1jXh7IpIHMrso64M3Bq1URmuERYMmcjyuQK/czQ3S4z4/elHSwRAqY0DzsnD3Uij5Cpr1cHlWuISWWWsuy5fJ7sg0vkRkN8oCHhRmFgZx6Q3y+rffQ8gq2P5RPSCNdRieE73XlJMiOgWhZ/bQ/Sm/fJLvyZvPtwf4XuzePcWPuAK7vVnZNtisZNaVjvPCsuLxRXJLGunr4pE+9rK+U17i25r1ONxLwlbXhRxv+3Q886SjzDcvV7ce/455L/lC+Bd72cW5EaqjMfVG9+W+trPmf17f8ClRldrdm/ltR7Agjr1cRpIuCBhwMwLYu+lV4tF+iBD7YrwMLRRX1sXS1HG7dUioaWfMlK8VxPpuO34YhacXQdT3saSBEK6Z0o7P2134tSN9cN+L4cc1k8+9P9N+C9vwm57ONfEd8/j8BZTd671QJaueHDn9HHoXPRicDmGR/cgrXDrGQ+irlfS4nuTNQ2//lKhYf9cPlmMN7hYWf5O7pnIzOJ3hvzirqP1JfzzlXqy0+6lLHbe6LKKn+grq+vEpd4sKaZVt4faHuOFLN2zBEd34MGV8OtrdiB5aF8Du/LZT4IjEv0Jv5BNs8fqF4wBNs3f+i2C1Q==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Reveal an application user's API key"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ManagedAccount/RevealApiKey/{managedAccountId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the current API key of an application user as plain text. Use it when you need to configure an application with the key.
+
+Permission required: Admin or App role.
+
+Caution: The response contains the API key in clear text, so protect it, and each reveal is recorded in the audit log.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"managedAccountId","in":"path","description":"The ID of the application user.","required":true,"schema":{"type":"string","format":"uuid"},"example":"3fa85f64-5717-4562-b3fc-2c963f66afa6"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the API key as text.","content":{"application/json":{"schema":{"type":"string"}}}},"400":{"description":"The ID is empty."},"403":{"description":"The signed-in user does not have the required role."},"404":{"description":"The user or its API key was not found."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,71 @@
+---
+id: managed-resource-managed-resource-get-unspecified-platform-ids
+title: "List resources whose platform is not detected"
+description: "Returns the IDs of scannable resources whose platform has not been determined yet, on either the resource or its host and that have a usable credential. Resources that cannot be host-scanned, such as Microsoft Entra ID, SQL or Oracle resources, are left out. Pass the IDs to the platform detection scan call."
+sidebar_label: "List resources whose platform is not detected"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVU1v20YQ/SuDPTWATClJmwK6GaibOkhi1XIQFI5RrMiRuA25y+wuZSuE/nvfLClZkeICvfVQHShyP2bfvHnztlNRr4Ka3qp32uoVF3TNwbU+Z3U3UgWH3JsmGmfVVF1zbL0NFEumy18CuSWFXFurFxWTH7YFui9dYGoqHZfO11TqQNZFWjBbKjiyr43FORuOI3KW2CCeT0F3Mch5MjEQAkXStsCkjgi0ZtLUhnRe7rlgG42usj3k0C8UTOnAFOAsYeRiRKHNSwKadyb3LrhlpAsbvUYuI5r//lZOvfI6P0xmRNozVYy1ro0ZzXR4zD+69LrPVJLLhatEC2BUVfbJfrIzSTkEmfD8pTVAPqXzAjSYgPMjzg1mJZwYS/egg+q2imapc5nSLQ5BormW0CNBieC6aaphiHSeu9bGTI2Ua9inwcsCBTsu6Z/DwP77NccPNjScm6XhYjYkclkEhAIHjbOBIY5OvZhM5O/7ehA43uuNCGJfQhAkgHJnI9DL5gPI47+CROhUyEuutbzFTcOImQJhn4lch4NxEGXsChMCUCOealtTqO12pPhB103FouHJ8Dv7zmP3U3db2fXj5OVpRjcoZ1+KM5SiDdBl4bjXb5Jfr9K+huRdxVmCEDhvvYkbYOjUgqEZf46y4fNuizZqtNe1KF8aDd94L50UaMVRybQsVWPdmPH6+fioSOMnKwR46z5mp1pfIUQZYxOm43Enwt9OX/2EdI+7+A9EpZk3a1Pximku0JF1ipWRMICaBaQ2dB7T+exSuKDG+UgSUwq71t5II6YiyXE9m0sN6Uq9+nhDbbLc1SdAfpPutiAmSbooIJ3kKZt/Agi6hdEd4XPRT4/hkPa9bIQQYSotw3e/CCP9y687Mb35eHOC78386j195AXduM8srStqR9kXm8SK6ERUkto8qcDYpUtnmyhyVO853nvzcJoLSkjneS759sWu0SJC8wmG64v5TeJftvy7eBld7cwALbrWpkq+CcSC/h557euMEI8LYulduyrxb4IcndEcmaZ9jiBYWPARMz+AvWdJLYHxMHF3iBTDefO1t6mSdYGGggFr6ulHROxPaoKO+4xfvMomP2cvFfhsIJBaJ58QmWDyLQzz6ZvG9I3a2zAXx2R2j2b0/1X237/Khg6O/BDHwGWsSCLZXDc45i2uFCPieY7HkWti5AnfhHv0dnWrum6hA3/w1XYrw19a9pveoXfulhwcG5J0k9F+ZixR0m1NTDZYteneOr7ctoc+//pC7EV/601HXpSi725BuzmIDZhpReo2QB0NIFL34CBY4t8/AWrv
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List resources whose platform is not detected"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ManagedResource/UnspecifiedPlatformIds"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the IDs of scannable resources whose platform has not been determined yet, on either the resource or its host and that have a usable credential. Resources that cannot be host-scanned, such as Microsoft Entra ID, SQL or Oracle resources, are left out. Pass the IDs to the platform detection scan call.
+
+Permission required: Administrator signed in with multifactor authentication, or an application account.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns an array of resource IDs.","content":{"application/json":{"schema":{"type":"array","items":{"type":"string","format":"uuid"}},"example":["00000000-0000-0000-0000-000000000000"]}}},"403":{"description":"The signed-in user does not have the required role."}}}
+>
+  
+</StatusCodes>
+
+
+      

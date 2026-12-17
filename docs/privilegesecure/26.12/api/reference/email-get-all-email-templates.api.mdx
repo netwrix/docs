@@ -1,0 +1,73 @@
+---
+id: email-get-all-email-templates
+title: "List email templates"
+description: "Returns all email templates. Use it to find the ID of a template to use when sending email or when setting up notifications."
+sidebar_label: "List email templates"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVttuGzcQ/RVin2xAkXxpE0BAH4TadR0kthHJDQrHaKjdkZbxLrkhubJVQf/eM7O6WVLtts99kXa5M8OZM2cOOUuiHoeke5ecl9oUyX0rySik3lTROJt0k08Ua2+D0kWhiE1UpLIqdKTQVreBlIkqOjUyNlMxJ3V5ptxI6ZUVf6xh9piTVYFsZux4Ecj55WqMvFpXyrpoRibVvHlof7Ff7A350oSAd+Xpe208ZV3Vy0qDd1eQOkAU3rdXVbJwKF6/6aKmoEb4+FU26zd7hHacVvS1q47UT+qCLHmTttQxXn521lLK+954NzIFtdQJls83nVvqFEv9aUBx7aSVuIq8pHqZASkx/eOCYq8o5HmwBAqmnkKFkvDcnSUnR0f89xzoAYoYumyqDMC2SnuvpwzlNugIljobyUaOoauqWODV+RY40CwJaQ4nfuJiEVpiwc8gSthYd8NvKBkfKs+lRNOkZ7INmxA9Sk+2aXFrzfd62e2YI+dlhpwgcC818kvqGsHmrcTqkl4PegUr6dlOQFsXhR4W8I2+pvmW42txz9Zve9Pdif6MMpf/AI7LbN2qBZ0D0z6Tcp7R/iAc7kL0Wg77mhZNZPOkB9ZOTJyCwSMzrhtG7mR4LW5SPuKovU5txSRckwEkJOVKEyMKycnLMD8QVTJxlR4TZlJnnHabu5zHckX61zH7dfDxw1omVmA1wMS1TJQUArba2yjrMtrfnx0KpkgVdZzhZ2BKuo3pi24Z7N5EGLJv6TLI0n9yhrfOMsM16+JmY85Gugi0jcmAqYndqBAZ2IIH6DOVWB4WquBgg0+etXTsHRQUDeYF0YklQ56pEVKac1Y//J0IscxSiGoEJ8oaTmwIE3mPzVZNkUin+yMFM7aUvYFUS46ZA6Wg8CrXExIKLRVdlLstYAVKaw9i4kiaJUMCA32vjjle7+c4nCrtIRIRBfIKOkMxd6y+YxIh02yadHRlOpPjjhTeiRs6jDwmjfMsqX0B2zzGKnQ7nVnuQpx33/4IXLbb8rurvbrxmJiCQPo+54jyJFYDECQ58HGkF8dg7+ZSjr3K+ag4Jvdjor1h+so483YNbCNdF8yaRTx60siX2qkrd2cGTorFlBsOXuFYCdzy6UsJcsfv18j2+XhoctjEd0VnBoSREjO8N0ZYaR5+WZL8/efBTn7v+9dX6jMN1cA9EJ/YfHlAf4dTQYUJwXRIcZto2m3syMneC6peUXz05mm3FpaGXppyvR+1BfVKnIAM804On877A8GfXf5dvLa6Xh7p4PoE5OF2KWTM2T+irlWfEWJtEHPM3jhvThZs3VZ9VCp+ToGZmNItZA6A3qGwRSYal6jFJtwM582fkgREV2eYHM1a0MCPiPAXNoHHTcUnb9tH79qnPIsVCFJqORObMzf5YECZrUvENmaz9ZXi/wvfCxe+xYREeoodFGssQy4yMltIzx1uZIabc4yf5koNtxXuGMNm7u+S2WyoA936Yj7nZWiunzaatpQJ0Tw4CAdEsR5oKgd+SlUUPUHRfL/bvgTON5Xx4pznVD8f8q2hlujL26KdbsRGmmIhtEWqrUUSQkNsBG35C6TWQiE=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List email templates"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/Email/templates"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns all email templates. Use it to find the ID of a template to use when sending email or when setting up notifications.
+
+Permission required: Admin role (or the App role).
+
+Values for `emailSettings.type`: 0 = Generic, 1 = ConnectionProfile, 2 = EmailSettings, 3 = System.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The body is an array of email templates.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","description":"Unique ID of this template.","format":"uuid"},"name":{"type":"string","description":"Name for this template.","nullable":true},"description":{"type":"string","description":"Description of this template.","nullable":true},"emailSettingsId":{"type":"string","description":"Id of email settings used for sending email(s).","format":"uuid","nullable":true},"emailSettings":{"type":"object","title":"ActivityConfiguration","description":"Object of type ActivityConfiguration. The properties are omitted here to keep the page readable."},"htmlTemplate":{"type":"string","description":"HTML template used for formatting email message.","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"description":"This model is a template used to send an email to a user or group of users.","title":"EmailTemplate"}}}}},"400":{"description":"The request failed. The body is an error message."},"403":{"description":"The signed-in user does not have the required role."}}}
+>
+  
+</StatusCodes>
+
+
+      

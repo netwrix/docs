@@ -1,0 +1,71 @@
+---
+id: system-settings-system-settings-get-rdp-file-options
+title: "Get RDP file options"
+description: "Returns the settings Privilege Secure uses when it builds RDP files: the default and allowed resolutions, multi-monitor, smart sizing and the certificate used to sign the file."
+sidebar_label: "Get RDP file options"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVk1v2zgQ/SsDnbaAY6fdbgv4ZjRpNwWSGLGDYpEGBS2NLbYSqZKUE9fwf983lOLYVrpNr3tJLInz9ebNG66ToBY+Gd4kk5UPXNKEQ9AGr257ScY+dboK2ppkmFxxqJ3xFHIm356isdNLXfCCYZjWjqn27OkuZ0M60KzWRebp6mRMc5zyw2ic8VzVRSBlMlJFYe84I8feFrVE8j0q8VUfldboYF2PfKlcIK9/IGI0Eicpu6DnOlUhxsRLiyMLEz9KsP5n89mM2ZXae7hFhO+1dpwNaZSV2pB1NKoqchZHk15iK3ZK4p9lqPUAjC/N8/bxA4errHqPKJcRHQ8HqKDCLwaY6+TV8bH8+zmAD5CQbRxICqk1gU0QQ1VVhdSGT4OvXqzXiU9zLpX8CquK4c/OvnIaYFg5yT7oJrbOds744JBxctjLa6O/10yotZfMrSsVoiZ1DdONHI39udq25Nf+TtqWPraR4DZWCUR8C5Gpi0LNCvgJrmZEarv/GMnvhFLOqRWsNJD33RQ2hzmMulR6KmYk13nDrR2vMwsiKNOp7NSI9T4lt7WhYwYtiKHgOhJ1Enn6fM977P6J4x2yT/O6nFVAIDyjy547syIRZE4k2nYun8LJ2IzPnkGlswychXd2ZOetOLglnsQBnhWKA2YsvNce3Umty/pP8S51jAyzE6lSl3wd0l9Hf9fYUCa1BVjR9fTdrnP5cCQfJEJpM8n090Kct0bPiiGkzjItpqoY78zlXBWee0nQQTBOJrqsCj4Qkc1G7F8/pR3TfCsVIEddZIAX+srAE1nzkgFptH3dtb2wHbkhvtc+9GO+XoRbhxWWwDqZsXLsRnXI8Xi7wRKolFMlB3ayJfCM37kVjVxw1B4lR5OBqvRg+XKwL5SDjko23PAxVu0KWOYhVH44GKxz68Nm+OYvlH/Ygn9s7bqrpvHVJ8EGA4Op5+16GI3PZC1QZTFc4lMYt1ROC8ejmki4BqsoXdL/xh/fK+lNP7VlJ5G/YUQGeMj6QKNBay+0X/1XgtLX20ecJ6LjTQ67aG9pKIAIUvGY6Ec8hDfNj/cPrPv4adrJ7+Pk8oI+8Yym9hvLzpONA+rOVs1kYvCPsPtSCG/TfG3mNsZueXnB4c7p+24tohujNJV6z5VRC+RmgsDcyeHqdDKN+IvJ7/nr0+XDGvaklkpHSSLdbPU71LXtM1w8Hgi5s/UibxQGofs0kauA2FkCT0nRATJ/AL0XkS2e8Qd3lTaINMM6/SMmQTmrDFKmkA018MMj7CObwOOm4ldv+sdv+3/KAFYgSKnixhSa4CPuCp3xO8Rs/bj7/+fXrJbjge/DoCqUNgJaFIJ1KyU3uPxogfcl/uzLCV4cCArGqpnjm2S9ninP167YbOQ1rjdu1SjWw9hHRYNB7GlUoG+8kosDaFiFqA9FHW8eh7evza7ufTiVuVP7Q3swpNH7wz3GrHZ8I814ItIQqfbaJCKtEAha8S826Q/I
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get RDP file options"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/SystemSettings/RdpFileOptions"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the settings Privilege Secure uses when it builds RDP files: the default and allowed resolutions, multi-monitor, smart sizing and the certificate used to sign the file.
+
+Permission required: Admin or App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the RDP file options.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","description":"Unique Id","format":"uuid"},"defaultResolution":{"type":"string","description":"Default resolution for RDP sessions","nullable":true},"allowedResolutions":{"type":"array","items":{"type":"string"},"description":"Allowed resolutions","nullable":true},"multiMonitor":{"type":"boolean","description":"Enable multi-monitor for RDP connections"},"smartSizing":{"type":"boolean","description":"Enable smart sizing for RDP connections"},"certificateThumbprint":{"type":"string","description":"Use the certificate for signing RDP files","nullable":true},"nodeId":{"type":"string","description":"Identifier of the server node that stores this record.","format":"uuid"},"createdDateTimeUtc":{"type":"string","description":"Created date time UTC","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","description":"Modified date time UTC","format":"date-time"}},"additionalProperties":false,"title":"SimpleRdpFileOptions"}}}},"400":{"description":"The options could not be retrieved."},"404":{"description":"No RDP file options exist."}}}
+>
+  
+</StatusCodes>
+
+
+      

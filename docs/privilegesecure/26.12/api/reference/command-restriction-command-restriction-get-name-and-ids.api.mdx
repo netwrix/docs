@@ -1,0 +1,71 @@
+---
+id: command-restriction-command-restriction-get-name-and-ids
+title: "List command restriction names and IDs"
+description: "Returns the name and ID of every command restriction, sorted by name. Use it to fill a pick list or to find the ID you need for other calls."
+sidebar_label: "List command restriction names and IDs"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVdFuGzcQ/JUFn1pAPjlpmwBCUUBo09RBmxiWg6BwjIK6W+kYU+SF5MlWBf17Z8mTLVtGgT5XD9IdRe7Ozs4OtyrpZVSTK/WzX620a+iCYwqmTsY7dT1SDcc6mC6/TtQFpz64SKllcnrFJCfOfiG/IF5z2FA9RAkPUUYUfUjc0HyTz1T0MTKZRMnTwlhLmjpT35A1MZEPZRkhJAdCb3xPjnF8gf88FgPV2tpYfXaf3TmHlYkRWZDxa28CNxOaNivjECzohCO3radWR0HWWRYcq94mc7LQtfyte4R0ydRasFZqpHzHIb+cNaj4GVr+GtYOl95yeo/apq45ayKCoP7Ou8igdqtenp7Kz2Mqp450CHoj3Pn5F65TpFuT2ly3aTKzmWLhVtftc9QK3Nq7hAIkge46OxQy/hIly1bFuuWVlqe06Rh5c1KcM4lX8WC9YMAfXRAGkinYTXOwRxK7JfagFyuNnKrvsWE3UoL0uY2ut1bPLdZS6HmHnbppjCDU9vwg0ULbyCOVTJK96p5LJUf4TkvvoNKCR50On5NnvvYftQelfjxgLFP6k9pd7yTw98815hL8Zy3WvrfogU80Z7COENB4U2VIkes+mLTJmOasA4cplITX6x2mptMBeRIHGS2847n1gnzJmWItW9VYd2a8fjE+1tP4kZgih3UJtVV9sDjZptTFyXi8bX1Mu8mrH3K9j+v40/eBzoNZG8tLppkgZiqxKpIqIZ3obRliUd30/Ix6zGaHeSWJKfpa62Ckg1kNkq4wttCYIul0iTe0qIJIj4D8hkODlDFvTYN2RFH15t8AgmUhcs/zTGRcMByyfS84IUSYytvwXjZhpTz8utfru0+XR/jezT68p088p0t/w2Ik4nHFr4SVaJbuxLjsOqX5xi18zr1XK6fbYO6OaxHLmta11PuHdnoJbC4JzUcYLt7MLjP/cuS/xavow96xIum1NnngCIgF/S3quu8zQjxsSG3w/VL8xkRJXdEMleZznqBT+PITZr4Be99mtUTGFyx8SCLN8MH8nUFQy7qBS8NzNRX6ERHns5qg41Lxy1fV6evqOzGPDgLBAAilw8j+XubvyPCyjOJw68SnLG4fzPB/cVMN2k98l8ad1cYJmdkgtoPFXOFOMEL7C3wd2wwWD4wG41bm+0ptt3Md+WOwu50sf+3BWHGyvR1kp8OB3OvsTDe8kWsN8uxS9g3b5/vm6aW0O/TDt29kHvXjYX4yvDn6/vZym4PYgJl3ZHkC6mgAkeVWTP4f0/sR/g==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List command restriction names and IDs"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/CommandRestriction/NameAndIds"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the name and ID of every command restriction, sorted by name. Use it to fill a pick list or to find the ID you need for other calls.
+
+Permission required: Administrator who has completed multi-factor authentication.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array of objects with the id and name of each command restriction.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true}},"additionalProperties":false,"title":"NameAndId"}},"example":[{"id":"00000000-0000-0000-0000-000000000000","name":"<restriction name>"}]}}},"400":{"description":"The list could not be retrieved."}}}
+>
+  
+</StatusCodes>
+
+
+      

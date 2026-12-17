@@ -1,0 +1,73 @@
+---
+id: approval-workflow-approval-workflow-get-all-workflows
+title: "List approval workflows"
+description: "Returns all approval workflows, each with its tiers and approvers. Use it to see which approval processes are defined."
+sidebar_label: "List approval workflows"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVl1v2zYU/SsXekoAV066rQMM7MHrui7F2gS1vWBIg5WWri02EqmRlB3P8H/fuZTtOFa6oO8DAseU7sfh4bmHXidBzX0yuEmGde3sQpV0bd3drLTL5LaX5Owzp+ugrUkGyUcOjTOeVFmS2oUvt+G+R6yygpY6FKSDp6DZIdbk21isUpp4xksKljwzLQuNjH0p/MvYe0aWY8p5pg3n6SfzyVyxq7T3gEGO/26043xAw7zSRvvgVLCO8IdCpc5UiGG25Jj6hyobVJzh/Wc0mDuOdcarmukEgRG0YD39PKAz+olGaMAmaFX26Bzr19ZkjXN4lCa9xNbsYoeLHIx0SPtr92T/4C2HYblfepQAgtoabDMZrJOXZ2fy7zHR44KpxM7Izp4gWmBk1gQgktSDXfe/eMlfJz4ruFLyLWCfqKicUyvk6cCVP3hup184C3iBJtgZeIhvdX4QA4a1mSfHapgYDaJI50LWDARGjkOh/R6qIMXDSgFo0jSouukllc0lPP959XyPi1woaDxLYRUoc6wC5/1djefa9RLTlKWalugRXMMH7X9BobGueBKy53G83/XLkQW1VNi3ocn49WFHefdC3sku1ZEOxjIN33IgQQdBnRwLSgp18F3GLOFKytBTOSmJqh6OOc6YrXQAn1QwFhjKO+YanCJOzRmjpnLhLpUNPW74+7E6ZYJO/Gn6FOXG5nzxpKI64tge8DOH8xTlwnmea8GnyqsDNc9U6fkY/9B0B2srMWVoyqTgEnMjCrOkCONmQLAYC5JmWjj5+hEBzEbwfP+12RYPYxA4U6iUpxG8Z7iMDhiKm3UyZZyOGzahwPJ2AyeulVMVhyiiG6zxvbBiQXOO46skNOmrWvcX5/0OIqnvFm32OmlcieAihNoP+v11YX3YDF79ALjHPP1pG0dXTi8AFIoYCUimtlarKFDj4bXR6EU5w6sLGViqrQskNYWphXJaJBGVLu1aXmaqKeUYt/X4XlU1qM1s1QHyG5LIgIJo9HkuNi4CXP0XQDmI2wdqR+KKLYZDgvf6EkKEqRiGdRuEJ+2XX3eqe3c97uB7N7r8QNc8pbG9Y7ml5KqEfKaryIqI6QUsI8Pd2Z63NjMbe29F9IHD0un77l7EVYeZXIz0XhnMZQXDFZo7GD6+GY0j/5LybfVSutxdbHCGBXQpxyUmJ+iX2Nf+nFHiISAUzjbzovVhtE5phJ3GPEuQJmbniJkTsHca1eIZH/gxsG0ih2Gd/qe9vwt4D1xfAQ219KMi8qOaoON2xy9fpWc/pt+Jc9QQSKXi7Scy2XlU9/o8pm39cJn+/wtHXK0dhsD3oV+XShthNzrGemszN7jdtJzDOT46VoOBayf8Jlmvp8rzxJWbjTxGV7dq7WtnCNHekBBPO3rTHa/EUiHQOkTnwObkvjz+lbM5NMG3b2Qi1eNxPhrfWH13+5rVQW3AjBFRoIDa24KIgkMjuMi/pKrrjA==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List approval workflows"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ApprovalWorkflow"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns all approval workflows, each with its tiers and approvers. Use it to see which approval processes are defined.
+
+Permission required: Administrator or application role.
+
+Values for `progressionType (on each tier)`: 0 = Sequential, 1 = Concurrent.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The list of approval workflows.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","description":"Unique identifier for this workflow.","format":"uuid"},"modifiedBy":{"type":"string","description":"Id of user that created/modified this workflow.","format":"uuid","nullable":true},"modifiedDateTimeUtc":{"type":"string","description":"Modified date time in UTC","format":"date-time"},"approvalWorkflowTiers":{"type":"array","items":{"type":"object","title":"ApprovalWorkflowTier","description":"Object of type ApprovalWorkflowTier. The properties are omitted here to keep the page readable."},"description":"List of approval tier(s).","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"description":"An approval workflow that can be assigned to a connection profile.","title":"ApprovalWorkflow"}}}}},"400":{"description":"The request failed."}}}
+>
+  
+</StatusCodes>
+
+
+      

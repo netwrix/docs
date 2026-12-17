@@ -1,0 +1,73 @@
+---
+id: console-access-console-access-remove-group
+title: "Remove console administrator access from a group"
+description: "Removes the specified Active Directory group from the list of groups whose members have administrator access to the console. Use it to revoke access previously granted to a whole group."
+sidebar_label: "Remove console administrator access from a group"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVV1PHDcU/SuWn0CC3YUQEvYNBdoStQkCoqgiqLo7c2fHYmY8sT0L29X8955rz0IWSKo8VuoLjL3X9+Oc4+OVDjT3enqt39nG24rVcZax9/pmR+fsM2faYGyjp/qCa7tgr0LJyrecmcJwjuhgFqxOjOMsWLdUc2e7VhXO1jGyMj4oW6Rtr+5K61nVXM/YeVUSjlJemwZRjnBeUayugo2ns9TTSH3CKRNk2/HC3vI6rsXS2M5XUpiagI4QQ1IHo8Sioy/Nl+acXW28xyRI8LVDt/lUHW9UdnJCOmgUtW1lMpLB1dbx+dk2kt5yEzO9o072p+pK+iupmbMKdAtguCiAgTJ1zbmhwOiJmhz1Em7DLC/PW+CTFwz8EjYCmQCQ0MQ0KrfI0dgwgJaOETZKRN/RcqR3tG3Zxa7PchC2Sehfw3JYJTZ/lfQ42JKjmgM4gRJWusECCSiPvyPZjjYigZZCqZ/q4uxk3ex3tBBJk2rS4hp9PQ2u4x3ts5Jr0tOVDstWigIY08wRCUhqCtjpOpPrfkfzPdVtJTH5Wz4qJrS3O9vPXu0e5Ae8e1S8pt3D2ZvsbX7Ek2KPdH8j1XyLsdlLgf3JRP5tdp/gAIB+aDLfERE8Yl9SDtgHwEeR9XVW/CaUqJnNAT86PJgcPK/wwX4PGL6HDFDbhDLdqk50BwmfnSAd8nnOOmfCMpIyY3LsjjtQML2+kenAWGmF6ZwrkBd5lF/1mFozXuyNNygfRzL9ePVAa6+lhFusae9chcNlCK2fjscrXNXQTw9fA7annP9pO6fOnVmYiqH/S+kT/cdcCaMHteMGRG2cn6kOkLXWBSU5RQwLcoZmVaJHyiX0CuoqIX7IN/A+ymz9rJHfcEiJXOPNzXMnZEKOyx81CGwFvjW6lyLB1MO3GD8oUgDRg1JlnYKwkz5+Wev0/eerZ/29v/z4QX3mmboSA4FyQucaMDxbJsbNvNk1jcqoqhLlpilsrG1ClPoHDnfO3D+fRRxjEO8f1NAcvTVBYH7Ww8Xp5VXEX478XL6R+ri2FJjNgkwldCl0LN3fYa4HnpHiMSCUUNhcVG28lB6pS0waz1k15wCHfoLMFtDbjmrxjD/w+qGIkGGd+Tu5ccmUw+9w70gl+AdrFjVBx2ni/cPR5M3olVzJFgKpqRFIB1dLzvcvdizPF6Vr+hTPlcbRAHD+fxP/C2/icIkD34dxWxHeMagiOt1qsMtrDbsU/ezhz4ZlYp1MEx/Tx9cQ3pHM6lqvVjPy/MlVfS/bXzu0K/b86G3RWXPj5RteXVDl+QeK2roYqNhWP/ewvjjnsEnNMrpt1ckKn7e83Hjf+5v+m+fk5PT306tThNGmET4xvjjZixWASoyIV7vvHwpGxUixvv8HLDmr8A==
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Remove console administrator access from a group"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/ConsoleAccess/Groups/{adGroupId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Removes the specified Active Directory group from the list of groups whose members have administrator access to the console. Use it to revoke access previously granted to a whole group.
+
+Permission required: Administrator role or an application (API) token.
+
+Caution: The change takes effect immediately and removes console administrator access for every member of the group who does not have access another way.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"adGroupId","in":"path","description":"ID of the Active Directory group to remove.","required":true,"schema":{"type":"string","format":"uuid"},"example":"d8e9f0a1-b2c3-4d4e-9f5a-6b7c8d9e0f1a"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Access was removed, or the group had no access. The response has no body."},"404":{"description":"No Active Directory group exists with the supplied ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

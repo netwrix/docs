@@ -1,0 +1,73 @@
+---
+id: managed-account-managed-account-generate-api-key
+title: "Generate a new API key for an application user"
+description: "Creates a new API key for an application user and replaces the existing one. Use it to rotate the key. Retrieve the new key with the Reveal API Key call."
+sidebar_label: "Generate a new API key for an application user"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVdtu2zgQ/RWCTy1gy0mcOFu9Gd1butg2iBMURWosaHFkEZFIlhcnrqF/3xlKdhPb270874ss0ZzbOWdmNjyIpef5Pf9daLEEyaZFYaIOfD7gEnzhlA3KaJ7ztw5EAM8E0/DIptdX7AHWrDSOCc2EtbUqBF1l0QOdSebA1qJAk1ABgyflg9JLZjRk7M4DU4EFw5wJ6DZdQX8Zu4HgFKy6E4pEUR5VqNLBDf4j6hT9NzwvRF1nn/VnfQ2uUd5TeAdfonIgczaVjdIME5xai3FqSFffikhp5uwW/RWV0EuMJR4wTShLKAJTTQNSYVL1OpXxrDYqRQSqMGVjHayUiT7l2EQf2AJYtBJtZcYH3Fhwye5KIoB7CP/Rf28/fwFNt2FqFZaG1lY40UAAR/xsuMYP9NK8sELHA66IHitCxfc5oxKvfmSmTOnuk0QpbtHieXARBtwXFTSC5xse1pbieaRDL/EmMt2IgCcxKsnbAYcn0dia7oxL8cNFOTkfXlyeXg7PLyZnw8W4LIZnxZvJuJxMRCkmvJ1TNG8RRfAU4OzkhH4OM96xLjxb9qjILPG1MHLNFFLV2LDOKIvzv/JCHhCjWjJtEjE7VwPSROig2fM1Pu7Lq6UGOVS9uKVBtZDXSvRC3cLYyazzdX7cV/KACajgWYEmoINCSVOx5LJEWlE8LbrwUESnwjrRvwDhwE0jspzfzwlM1EZlSFg2hiQX+ouPhFWj1enopbpGL9U12uzLqOUUz622aouuRmdVCNbno9GmMj60+eQCwd7X2CcTHbt2aqVqwFaaUdKIWPLVkVYg5QhLaiYCi7qXWsgaFxj5JCGuhFNiUXfSoHAdeqWINYmu99drLitMc5DIr2jEqEsIXSElis2T9NffSxCBJiy3UM9I/l0OzwHfdQMBwvsuoe/uEp50Lz9ve+Tdx9uD/N7NPrxnH2HBbs0D0JwK0aGq2GKdUCGNkcLSTEv8K12aFFuF1GbvITw69XRYCw1hZJLq7WhvUFQE80EONz/NbhP+ZPLv/GXsw3ac4RJYCVUTXQwzpuwfsa4dz+ji24VQOROXNL6x1zB0xmZYabIz2JMBF8oeMq8QvddJLR7wgXuiD0JkGKe+diOsAiFp09BK6uBHj2if1IQ67io+m2Qnl9mYWtKiQFD3BGk/TLdd8c+W2j6aG44VB4Tm/+34X7Zj31IBnsIIocAthhylubPph9k9x2FGbJ7i4+VAw4ODhZkf7Ebs7G6U3PPNZiE83Lm6ben4SwRHg3X+bfKkuSeVp3ccq6WoPXyH8Vc3PZSv2d+v2aO19odCr9P8qyN94SvidWzRt/P22dC/vqMJI16Op71xlCo6GgXRSDdSw7XtLmhqIIrUtn8CfO59Vg==
+sidebar_class_name: "put api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Generate a new API key for an application user"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"put"}
+  path={"/api/v1/ManagedAccount/GenerateApiKey/{managedAccountId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Creates a new API key for an application user and replaces the existing one. Use it to rotate the key. Retrieve the new key with the Reveal API Key call.
+
+Permission required: Admin or App role.
+
+Caution: The change takes effect immediately and applications that use the previous key must be updated.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"managedAccountId","in":"path","description":"The ID of the application user.","required":true,"schema":{"type":"string","format":"uuid"},"example":"3fa85f64-5717-4562-b3fc-2c963f66afa6"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The new key was generated. The body is empty."},"400":{"description":"The key could not be generated, or the ID is empty."},"403":{"description":"The signed-in user does not have the required role."},"404":{"description":"The user or its credential was not found."}}}
+>
+  
+</StatusCodes>
+
+
+      

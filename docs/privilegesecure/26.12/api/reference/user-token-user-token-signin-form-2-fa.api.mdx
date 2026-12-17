@@ -1,0 +1,74 @@
+---
+id: user-token-user-token-signin-form-2-fa
+title: "Complete sign-in with a multi-factor code"
+description: "Finishes a sign-in that requires multi-factor authentication. Send the token from the first sign-in step as a Bearer token and the code as a JSON string; the response is the session token. This route is outside the /api/v1 path."
+sidebar_label: "Complete sign-in with a multi-factor code"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVu9v2zYQ/VcIflkCOHKa/hjgDgPSosVaoG1QpyiGJlgpibbYyKRKUnZdw//73h1lWYmzAhv2ZcCAIJYo8vju3btHbmRU8yAnn+SHoL24dDfayuuRLHUovGmicVZO5EtjTah0EEoEM7cnxopYqSi8/toaj/FFW0dzMlNFdF6oNlbaRlMoWp6JqbYl5msRKbqYebfg15nxIfYBQ9SNULTFM608sKTZqltbuFKnz6+n795itjd2/pQ/AUDjbNDCBH4POgRsnAJk4rLCuHdt5An4DQahaOJYNWa8fCAaFavsyl7ZC+0XJi3uUisn4jwBPWGAffoM7qhRIaycL4UqCt1EXY5uU8GoG+QPsMe8xXOwg/gTwBogL5yNylgmeIg+0Tz3ysbAe4RAJBD4FvV6Ch6cR16gURet1/U6kyPpGu2Z+1clircv7B/0mJ6myMPYl84vzmYKSxrl1UJH7UkLG2nxgqX6W9SW0GCGISF8bbVfy7vymOoIuCL6VotVxah1zxQ4n5EoRO7diqD0QTPmoNQzBcp4nqqDpgR25MsJD41kKCq9UHKykXHdELLcuVory1B4fTd1OwJotWhqvRu4TuF0iM9cuaYQRDb0SY+qaepOp+MvgZLZHO6VtCaHoeUvi5k6oer+KrfbIWAi4S4/lOahLFjMXq2Ggh4xV9024ko+OHv46PGTK8nSORGfj3LkcPxZHO2m7zY+ToLiwH2DkUR+CsN+RHD83cLSeLdEQ/hMvJrxKsjMtTbS6qS0vDV1pFK+Ga5766J43+1O+rWahkdo2LVYqrrlbtu1RSaZpKT2QNyenZ7SzyFRlOG9nXzQ/T3i3kK66YWyFuhyUIFMSnE0IHXU67Bw7saQp6GB8toVN2BxlOJFFdtAIEI0dS2AFSTEREYHr0Pi8i/IW6xMrJC50N4Tv8Ch5iDAwjNUKdwM05MbQbD/VH5bEtqj0wf308aVBy5KHPSbkgq9AmUoYwmZFNiyXiO/ldtVsJutrcprzCGSdqoZie7lXqkgHGWNNSamJt6z0uWecVuwKZm4Zk/J2dbPIUa8XlNfwnAqRxbVuBDZhOibHAc2p2RMALPcuVLra3yuYmzCZDzeVFi1nTx5DCXd7bjfXevFhTdLU2sUYsrmKFKsrOsUG2Ah/flyfvGKMheN81FQTCrVUnlD5LBiabvEfWc4HbasU1ZWuMUBkN+wSJCbEqGqLD05OPSw/hFAqvX1nr0pKSJhGHLYC4QIkZ1HsjfyJIykBzJ5RXBff7w8wMci/qjzdECgsLH1FoXN17c6q1B1nUpKMn2/99MXvSN2MqWDYuYYnYn84a2OK2++HWZLgjtPZ9obZSGaBTRKhThA+f7F9JIrREv+XrxMvNudhpDnUpmaCipMOqRWyLxXAkLsJ8QKV4Z5hV/IGlvjGgMueJ0Tcxx4nQHsuTsCv8esp0AXHpzJ3SZULufNdwYhKjgCWojNLB/cdFhvUHrK+OxJdvpz9pBsk5pjodgbumP5uSPO4748yX4Oz5i7RA7Ovv/vdP+tO13X6xG3p3FTIy5Jgw1x0/nmJ7n3TbhHsqtPcrPJVdAffL3d0nC6wZGbliaw8feXrL+Uyr9+v7s3mRu9vnPl5GsExiS54c6L+fBAetxGnEha+DzBPbmk2Pu1B0fsdrRbcc71/eHc4SF18W5K/pl3t8gF9ddE4gJHF1b8B066erPT0AQe28ha2XkLM8L3FJNcVN128DuOzVl1n3CdGiBEMXkGOw4KumONhQW4CP4nAKzW9A==
+sidebar_class_name: "post api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Complete sign-in with a multi-factor code"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/signin2fa"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Finishes a sign-in that requires multi-factor authentication. Send the token from the first sign-in step as a Bearer token and the code as a JSON string; the response is the session token. This route is outside the /api/v1 path.
+
+Permission required: A first-step sign-in token (password accepted, multi-factor code pending).
+
+Caution: The response contains a session token that grants access as the user; store it securely.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"extension","in":"query","description":"Set to true when the sign-in is for a browser extension. The default is false.","required":false,"schema":{"type":"boolean","default":false},"example":false}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"content":{"application/json":{"schema":{"type":"string"},"example":"<mfa-code>"}},"required":true,"description":"The multi-factor code as a raw JSON string, for example \"123456\".\n\n- `(body)` (string, required): The code from the user's authenticator or multi-factor provider. If the account uses the built-in Multi-factor Not Required connector, any value is accepted."}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The body is the session token as a JSON string. If the sign-in session cannot be found (for example, browser cookies are blocked), the status is still 200 but the body is a JSON object with an error message instead of a token.","content":{"application/json":{"schema":{"type":"string"}}}},"401":{"description":"The code is not valid or was used recently, two-factor is not enabled for the user, or the multi-factor provider rejected it. The body is a message."}}}
+>
+  
+</StatusCodes>
+
+
+      

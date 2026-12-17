@@ -1,0 +1,71 @@
+---
+id: managed-account-managed-account-retrieve-all-reviewers
+title: "List reviewers"
+description: "Returns every NPS user who is a reviewer, including users who are reviewers through a reviewer group, nested group or collection. Deleted users and users with no linked host user are left out. The list is sorted by account name."
+sidebar_label: "List reviewers"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVV1vGzcQ/CsEnxLgKjkfTQG9CUjSOkgcwXIRFI5RUHcrHWMeeSF5ktWD/ntnSZ0sS0GBvscP8pG3XM7Ozs71MqpVkJNb+UlZtaJKTMvSdTbKu0JWFEqv26idlRN5TbHzNghak9+Kq9lcdIG82NRO6CCU8LTWtCFfCG1L01XarlJESCHK0yEiiFh7163qo1NihZ22EJZCBIq0Es6L0hlDJUMYibdkiF/mrMoOTxsda2GdMNre43XtQszY+FJDyyhcF0fipsZK4x3gBuc502IrVK5XWNXQ6Kv9amfkGx0CbgS47532VE3EtGo01s7QSBbSteQVY7qsQMwJc3/v18MSvHkN0qbGXA8EIIen0DobCOT38uXFBf/7MeHKohCvtsIthVt8Axv7knUlnkUUdejF5dvniRauJb86rq4QoSvBOdNPIkw/7RFe4d1zLqt0NhJaDySqbY0uU43jb4Hh9DKUNTWKn+K2JQBMqHBOR2rC0X4GiRetZ6aizkXq6igmgBS7QszS+UbhTtl1CNgVkqH+KNB2xqiFwV70He0QqapKM0JlZkcXLZUJVMioI8dKrm5qK3Rqx3+FfH3x6pxr1kbQK0vVL+hzIrNyFKCqKGq1pkTZIIe9DjhZoLLzOm4xQb1cEATnp12ssbzbYYJa5XF95I5jp5B4rh1rZkWJH8WhcqxaPV6/GD8VznhQi+Rr/Don6WXnDc7UMbZhMh73rPbd5M2vUNDpxP7lOi9mXq+1oRWJOWNFmSlXHgd0PKCWJBqucDq75OJFi/EQnJNlsVZeM/GpiXxdpm+pOsN92+ejB9W0oKV0zRmQP3gikygx0egatB9Yzdv/Asj9untkeM7qyxiOeT7ohAlhplIY1jkIO/nh/SCzD19uzvB9mH++El9oIW7cPfHY8+Ble4h7YbAsSmVMbru2S5fuHkRGceP1w3ktUDf7Atebu9tgwJjmMwzX7+Y3iX8+8v/yjcTnwZDgFmul05zAhhP6Deo69BkpHgMGF441HBFXj8QclaZzTkChsOcTZp6BvWwxgfCj43AJN8N5/U8CIWpSFdsvfxYy/ciI80lN0HGu+OWb0cVvo1c88y0E0qjkMnn85Uc2an/kl0/Y6h+96ud36fG7tB+FSA9x3BqlLXOb/KLfe80tnF1zF17g56nfYOPgOJi7POi3su8XKtCf3ux2vP29A8vZzAZfSGaHA6npyaLuCSGSddrGZCCmS9+L04/K7tgSf3/Hg6meTvXJFKfsw9fHbo9yA2aKSDoF1GIPIukOF8FM/gWaPx0P
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List reviewers"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ManagedAccount/Reviewer"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns every NPS user who is a reviewer, including users who are reviewers through a reviewer group, nested group or collection. Deleted users and users with no linked host user are left out. The list is sorted by account name.
+
+Permission required: Admin role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns an array of objects with id (the NPS user ID) and name (the account name, such as the sAMAccountName).","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true}},"additionalProperties":false,"title":"NameAndId"}}}}},"403":{"description":"The signed-in user does not have the required role."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,71 @@
+---
+id: user-get-dependency-count
+title: "Get the dependency count for a managed user"
+description: "Returns the number of dependencies on the managed account that belongs to the user. Use it to check whether other items rely on the account before you change it."
+sidebar_label: "Get the dependency count for a managed user"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVV1v2zYU/SsEn1rAlp2Ppo3fgqXrUmBpECcohtQoKPHK4iKRKkk50Qz9991LSnZiewX6Pj/IInU/D889XHMvlo7PHvi9A8sXIy7BZVbVXhnNZ/wWfGO1Y74AppsqBctMziTUoCXoTIFjRoevldBiCZKJLDON9rgnPEuhNHqJ7ibYNJgjYZiJKU97WQHZI3sqAD9i4PBUHirHLJTtEHmImEJuLLDWNOgo9JKiJN/0N30DtlLOYcXo96NRFuSMXchKaWYsu6hrZk0JIyY0lsecWuqx0rHAQjhWC+ew8KopvRrnIvPoJBrMrL3KBAGR8BE3NdiwuJKIC6H1/RP4ywGJ9jeqEe1qYUUFHiyhuuYaF2hfGOfJB51HXBGytfAF34X7Dtu9uiSIN3ChzdAUn3nbwIg7xK0SfLbmvq0puvNW6SVaIkCV8LjTNErybsThWVR1STbyA5znU3E0To+zk/GpPIXxef5OjM/S99kHeQ7T/EjwbkHZXG20A0cJjqdT+tuv8jAZEGOHMDOlPSxj8ZnBd0QGo4i6LntEJ387CrXe76V3fdkMbp0c8w5/I376XwURWEw5po0fuDii4ycgI3/wWcrwPQUkCmIGK5AJI+/UyJZRqUIh2wWrwDkMkfCQ8uRwSmISSOJSSC4NxPSFWEHIOxxc4F8f63Q/1rVBjnu16psgTgZyXl2iDzo5yBqrfBsIlYKwYC+Qn7hc0IEh2wpDpFxCJCB94hNRq8nqaEKsm6y3/Osm+5zFD6uBsI0tia/e1242iY7d7Owdwr5L1r9MY9mNVStV4omxOVWJoIRYEVUE1GHnYfAIj4ubK2qR1cZ6RjGJICthlUjLyDdKFwHKBc4jcTvG64mcZKbaK+QPdGI0aHTeQkpksCNmtj8rkPi02GI7Jx7GGl4ivKElAcL70aN1NMKd+PL7wNXPX+/26vs8/3LNvkLK7swjkEaRpiIr0jagMghSJsoyHrjSuQm5lQ+zew3+yarn/V5y0rcso37/DJyvcNQI5r0abj/O7wL+5PJr8RL2ZdA+HI2VUCUdF1NRnZ+wr805Y4itgS+saZYF/uNYYuqEzbHT4GcYchXHbAeZN4je28AWhwylS6JPQodhrPonFMEKEBLnhKSGRfgxIvoHNiGPY8fHZ8n0fXJCU1cjQVATCNJej1G6Q+CNeLW9SBACYnOZ0TzuQrneStr/1+PmeuzHxMOzn9QlqijhHrRk3SvSA+q/ohM6wsd9BHb26l7cFSYcz6gHD3y9ToWDe1t2HW3/aMCSHC628hHESypH7yiGuSgd/OTk3tz2ULxlhy/dgw31m0K3QbjKhlb4+gjt60u+W6B15GkoLBrQaNX+hevejfhKzz99JC0Rr4VoR3hC9INlIWTBIowWwjZUGUaFCuy6fwHOSnM4
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get the dependency count for a managed user"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/User/{hostUserId}/DependencyCount"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the number of dependencies on the managed account that belongs to the user. Use it to check whether other items rely on the account before you change it.
+
+Permission required: Admin or App role, and a sign-in that has passed multi-factor authentication.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"hostUserId","in":"path","description":"The ID of the user.","required":true,"schema":{"type":"string","format":"uuid"},"example":"d8e9f0a1-b2c3-4d4e-9f5a-6b7c8d9e0f1a"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The number of dependencies, as an integer.","content":{"application/json":{"schema":{"type":"integer","format":"int32"}}}},"400":{"description":"The user is not managed, or the count could not be retrieved. The body contains a message."},"403":{"description":"The signed-in user does not have the required role."},"404":{"description":"No active user has that ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

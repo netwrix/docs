@@ -1,0 +1,71 @@
+---
+id: siem-template-siem-template-get-siem-template-attrbutes
+title: "List available SIEM template attributes"
+description: "Returns the names of the event attributes that a SIEM template can include. In a template format, write an attribute name in upper case between percent signs, for example %EVENTTIMEUTC%."
+sidebar_label: "List available SIEM template attributes"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVe9v2zYQ/VcOBAq0gCen3dYB/mYUXudiSYPaXVGkwUBLF5urRKok5UQT/L/vHeUfclIM2Pflg0NK5Lu7d++eOhX1OqjJjVrMZ5e05KoudWR1O1IFh9ybOhpn1UR94Nh4GyhumKyuOJC7Sxveso2kY/Rm1USWExp7Snhxj0e5tmRsXjYFZzS3eH98ded8peOI7r3BDueOWCkQrlFT1+yBEZhWHO+ZLeFBLoGDWdswEhDiBw1IpmezP2ZXy+X8cvZx+eZZ9sV+sdfsKxMCSiHP3xrjuZjQtKiMNSF6HXHbO1x9joVkUNelybWUTjrPXYNA9yZuUsHTuk6HX2RqpBzySOfmBUg64/DPheHquHnLcbifosZEFzA8h9rZgPWkU68uLuTfOflTpOG9boXzc3YC6UAowdh1kHxyZyNoEYhBEeO/guB0KuQbrrSsYlszkBMs7oH6Kgye95BqJ38j9dP3klqCixL0EfgpC7IuojlUe1c0ORcZyftDabRyRUuSnDZ7EbH3IBsVBL3mTEmYwHkDEbSQY6dWrD37aRM32N7uIMhae1Qc2Ytescd644T2NUclr+WoGuvajLcvx0O2xyd5Kgnjtz1Ipxpf4s4mxjpMxuNu40LcTV7/jHofD8Bn13i69mZrSl4zLSRXph6rLxblBRGRtkUvlOs5Nai9dj6SYEqDttobvSr7Zku4ntg73ZRReO/x9lLOclc9SeQ3XOonQ8RaFOA4DWP7bwlKJ29PDC9EB30OQ56P7RdChKl0DPv+EJ70i1/TyOL5u0/LJ/m9W7y/ok+8oqX7yjJvYhxc0KpNrMjA/oCZznVZ9m039s6l2CaWEuwKI+7Nw9NaZMineS71XmoL2VTiAKD5SQ4fZotl4l+u/De8jN4fZhrDtdWmlHaJC0n296jr2GdAnA7EjXfNWizCBAmd0QKVpnuOoFBY3iNmnoO9F0ktgfFj4iGINMN583dvQBvWBdwPc66ppx+IuJ/UBB33Fb96nV38kv2owGcNgVQ6zbvIBC9/lzE9pXpuzWezcUZjd7KT//3/+/6/n5fID3GMcoyVBiRT6faGdAMjNtKql/gZmhK2A+oxnL0b3KiuW6HSj77c7eTxt4Z92zvewTySI+JCUkbysa/cyncCYq5jcpmySfb++BuwG/rm25lMrz4f/UejntAPHwvbDrCRZjqRxIxUR/skkjgRCI7zD2Fn6qM=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List available SIEM template attributes"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/SiemTemplate/attributes"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the names of the event attributes that a SIEM template can include. In a template format, write an attribute name in upper case between percent signs, for example %EVENTTIMEUTC%.
+
+Permission required: Administrator role (or an application account with the App role).
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array of attribute names as strings.","content":{"application/json":{"schema":{"type":"array","items":{"type":"string"}}}}},"400":{"description":"The list could not be produced. The response body contains the error message."}}}
+>
+  
+</StatusCodes>
+
+
+      

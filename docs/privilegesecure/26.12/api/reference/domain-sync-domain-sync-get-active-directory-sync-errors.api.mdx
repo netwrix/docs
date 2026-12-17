@@ -1,0 +1,71 @@
+---
+id: domain-sync-domain-sync-get-active-directory-sync-errors
+title: "List the errors from one Active Directory sync"
+description: "Returns the errors recorded during one Active Directory sync run, newest first, each with a time and a message. Use it to find out why a sync reported errors."
+sidebar_label: "List the errors from one Active Directory sync"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV99PGzkQ/lesfWql/IJSEHlDgvaojoIIqDq16OTsTrIuu/bW9gZyUf73+8bekJAECu093gtJvJ7Zb76Z+WaYJV6OXdL/mhybUiotBlOdJjetJCOXWlV5ZXTSTy7J11Y74XMSZK2xTlhKjc0oE1ltlR4Lo0kcpV5NSBwrPPTGToWDN2Fr3RKa7sh5MVLW+ZYgmebiTvlcSOFVSULqDF9Lck6OqSOuHQnlhTcwwBNTe3GXT3EjOqTKWI9XRyidb/qbviBbKucAF49/1ECQ9cVRViIkawq4vAJ0R/FGWQOKLJwRTnrlRtMQWFkXXrVHkqELWeNIe5VKv+KzxFEnaSWmIhsenGZgZ4W6v+P38PUj+UjIAx98fBIww0clrSzJk2X6Z4nGD/jiAOG0lSjmvZI+T9aTwZGcHgszCqgXFIs3/uG84cl5jg4xOAHcdvqWoS/YSfre1tRKXJpTKZP+LPHTKiDwnE/cHBlbSo+TulZZMm8ldC/LquA7B+kh7e8fHLYP9nbft/d6GbUP9/aGbeodjNKd0WFP0gEsllHdqmoR04+a7HRrULouh2Q5AOWpdJx+Noy5y2gkkSChnOg9jmOETG4LRGlPY7KrkeDo3e6jUHorKL28pV9CaUN7bODc6fX+S6jsbn7D7lxlNGqZHez2evzxGOaRFtJaOWWQoRKaRhEn3He5dOg3lEqLP8KjlSZcnCx6EZhSA3ja83tkVRVNT3S/O37ZbDOa8G4mkvlZOTfD7+gDLn3LDeRVDAHF9aLqY1hXwHnt02cNMumpzQHhUNdFIYfMHlf7wstZjG2blw0DudnCA/SVO30Z6qfMt9HilQ/dtUU1os16OZ4Hy6AEcCWesouFuSQdxUHClMqzhuaEH6jhW6IqCEoFZlDRMmMaOhyDNhm9MNwUhvB6jD+vSxVsS5OpkfolYyY6yxTTIouLlepqGu5nzAZRhps5e9rrvdtsqTA+1FhT1obU1w4KkBlQqY1HQ2HoMXXLeSPQQdxn/DjOGAQW7px9OHo8TfiVjlJMUT8Nk2BIyI89wgDCzxvueIyJ3PCkGVNoH54K/aQrK9Wd7HSXI6cb+7zLPd+dxVEyT9i9nSzmTG0L2ObeV67f7c5y4/y8v/8eMrJeXX+Z2ooLqyaqgDiJAWPkGcq+YklBGBwHy8IR4r84ZWoEj2fBPlk9JtIqLqVQ8vy6SG5QSc5r9NeoXCc15QaQP2AkWKOZVeQZAui46KfPAeRs3iyZHbBIRQyr/D6UFxOSNMrMv+MlnMQvHxZF9+nL1Qa+T4Pzz+ILDcWVuSXdTAOkexj3Ci4bLppUFkVMt9IjE97dlOVn8ndW3W/GglpHV6cc75nUaEwuGaZ5A8PlyeAq8M8mr/PXEeeLdQbSMJEqCKAAYkZ/h7ge8gwXyws+t6Ye5/jErMOrO2KASIOdEahUrCFrzLwBe29DtTjCH2x4zUs4Gcaqf+KylUN80F88pkSkHx5hH6oJdRwj3t3v9A4671g5KhRIKcMwakb5n9h7VrfVkTXl0yvqOpuz5cj7f/VdW32bfvF077tVAeHhBARRmTXC9BVbguJU7eDPUpySZvjyGGtI7zfbLvo0CsPXZDYbSkfXtpjP+TiuYaxbmXJcdcsl6smMvXqV3BrSLU2Xi+tEFjVfCTvtbyP5ybr4DJxmQ13CuVnq6ytZenPZ1Mpb8Xv/UGyFu9gE9XQV7gOrMe3zG9yMzR7Ax4esT5VfMdvYOR+NxI8nLMjysZqvqXfwvhUSyi3cCPo0nz8gDHrDAOfzfwFCYTur
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List the errors from one Active Directory sync"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/DomainSync/errors/sync/{syncId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the errors recorded during one Active Directory sync run, newest first, each with a time and a message. Use it to find out why a sync reported errors.
+
+Permission required: Admin role. The session must also satisfy the multi-factor authentication requirement.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"syncId","in":"path","description":"The ID of the sync run (the ID of a sync statistics entry).","required":true,"schema":{"type":"string","format":"uuid"},"example":"7c9e6679-7425-40de-944b-e07fc1f90ae7"},{"name":"skip","in":"query","description":"The number of items to skip. The default is 0.","required":false,"schema":{"type":"integer","format":"int32"},"example":0},{"name":"take","in":"query","description":"The number of items to return. The default is 1000.","required":false,"schema":{"type":"integer","format":"int32"},"example":1000}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array of sync errors. Each has an ID, an error time and an error message.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"errorTimeUtc":{"type":"string","format":"date-time","nullable":true},"errorMessage":{"type":"string","nullable":true},"activeDirectorySyncStatsId":{"type":"string","format":"uuid"},"activeDirectorySyncStats":{"type":"object","title":"ActiveDirectorySyncStats","description":"Object of type ActiveDirectorySyncStats. The properties are omitted here to keep the page readable."},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"ActiveDirectorySyncStatsError"}}}}},"403":{"description":"The signed-in user does not have the Admin role or has not satisfied the MFA requirement."}}}
+>
+  
+</StatusCodes>
+
+
+      

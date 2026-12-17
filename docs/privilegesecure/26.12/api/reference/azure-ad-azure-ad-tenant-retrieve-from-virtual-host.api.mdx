@@ -1,0 +1,71 @@
+---
+id: azure-ad-azure-ad-tenant-retrieve-from-virtual-host
+title: "Get the Entra ID tenant for a virtual host"
+description: "Returns the Entra ID tenant configuration that is linked to the given virtual host. Use it when you have the virtual host ID and need the tenant it belongs to."
+sidebar_label: "Get the Entra ID tenant for a virtual host"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVttu2zgQ/RWCTy2Q2M6laddvBpJmU6BpkKRbFKlRUNJYYiORKi9OXEP/3hlSiS3L6abdtwUMWZe5nDmcOeSSO5FbPr7hkx/eAJsc8+kOz8CmRtZOasXH/BKcN8oyVwA7Uc4IdnbMHCihHEu1msncG0G2aCEck5aVUt1CxpwOPrmcg2JzaZwXJSu0dQP20QKTjt0V+GWhPSvEHILxuhnlESpjCigYfmyTomMCpVY5YtKDL+qLugBTSWsJg4HvXhrIxmySVVJJi4CdNgx/oq5LmUaoRpcw4Dtc1xDBn2VY6gMJX8PNJLsOCb8iA0bCHN4aXf0TAf6N+NC9FkZU4MAQh0uu8AHDzFc2GHaHS6KxFq7gm9xihXrWL7xLYCyb0D4Ux8fOeNjhNi2gEny85G5RU2asVqocLWfaVMLhG+9lxpsdDveiqkuygdFsT+wnB7vpYfZq9xCOZrtvxOtk9036VzaCvdm+OEh4M6VsttbKgqUE+6MR/XXhX68WpdMJhBVf4CdHTmvED79Z8lz2oevkG6SBU0OL4mTMi+ifU15kvm+ofFmKhOomxpoN/p9hH8s724qiZ1zqXKuPpnyWMZYvy2ON1+chEdbqVAoHWXTajqnLzJYwSG8K1p4a7ev3UCXYu4Ws10IlGmdDKGK1EkrkkF2C1d6k8KcZS+HI6DnuaG7BzGUKkzTV/inm/zVndwT/Q4RPkFjp/qx0WrQsk9RrorxYa+uZKC2Or5MuTGSrNrxpyOVwdNiftHP9qH5dfUXF7UgrbwKFqTfSLYIoJSAMmIlH+RnfTGmwUbEKTXqXQxQx+sSHopbD+d6wo33DJ7RvuOww3PC4bg9C6GkGeOFcbcfD4ZKQNeOjV6ghmwr4GTuLXRg5lyXkwK4IObAYa8BIYFBILHZk2ApIDicXZ8zj/lFr4xjFJLWZCyOJ+aAZlC5SOBO+pPVp47UiOEh11QNChTCSkbBVZBmqnyVxXvwKIC3ZdMX3FYlaxLDO+mPjECG8le0wasEI38Sbtw/t9O7TdQ/fu6sP5wy7kV3rW6B9jnZl7IJkEVixMle7UrFUlGVsAqlmOuRuu+wc3J2R9/1asIsZThvV+z4MfIW6TTT3MFyeXF0H/snl9+IN2IeHrdYyMUfpo+ViUgX0d1jX4zpjiJWBK1Co8gL/sfEx9YBdYaXBTzPsXybYBjMvkL2XoVss4AVPC20SWgxt5I94AihAZIArjWhYpB8jon/oJuzjWPH+0WD0enBAulRjg6AgEqXtPn+K6bediogA0RnLTSaXq+3x/32+ahvfwb0b4j4gw7bi4w4ZdecGjweSON/DS0d78Pnpk9e4q/A4hHHqb/hymQgLuAs3Db3+7sGQEE5XIhEkKpOW7rNHNX5ygV5ctjW/ZL95XttafftSqEXQrdLTE97ewqJ3dmym6BA7NYCONjRctVvz7h2wOip/ekJqIrpStCE9IfpWZEhnsAjD1TSPQMOwEMCm+QnfRUXa
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get the Entra ID tenant for a virtual host"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/AzureAdTenant/RetrieveFromVirtualHost/{virtualHostId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the Entra ID tenant configuration that is linked to the given virtual host. Use it when you have the virtual host ID and need the tenant it belongs to.
+
+Permission required: Administrator or application role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"virtualHostId","in":"path","description":"ID of the virtual host linked to the tenant.","required":true,"schema":{"type":"string","format":"uuid"},"example":"e0f1a2b3-c4d5-4e6f-8a7b-8c9d0e1f2a3b"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The tenant configuration.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"description":{"type":"string","nullable":true},"tenantId":{"type":"string","nullable":true},"logonUrl":{"type":"string","nullable":true},"emailDomain":{"type":"string","nullable":true},"associatedDomainId":{"type":"string","format":"uuid","nullable":true},"processGroupMembership":{"type":"boolean"},"managedResourceId":{"type":"string","format":"uuid","nullable":true},"platformId":{"type":"string","format":"uuid"},"serviceAccountId":{"type":"string","format":"uuid","nullable":true},"virtualHostId":{"type":"string","format":"uuid","nullable":true},"virtualWebsiteId":{"type":"string","format":"uuid","nullable":true}},"additionalProperties":false,"title":"AzureAd"}}}},"404":{"description":"No tenant is linked to that virtual host."}}}
+>
+  
+</StatusCodes>
+
+
+      

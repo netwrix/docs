@@ -1,0 +1,71 @@
+---
+id: console-access-console-access-get-users
+title: "List users with explicit console administrator access"
+description: "Returns the users who have been given administrator access to the console directly, rather than through a group."
+sidebar_label: "List users with explicit console administrator access"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVttuGzcQ/RWCTwngSI6DpoDehDRNHaS2YckICscoqOVol/EuuSG5slVB/94z3JV1RaIaeakfZGl3rmdmzsxCRpUHObiV75wNriQxzDIKQd6dSE0h86aOxlk5kNcUG2+DiAWJJpAP4qFwolAzEhMiK3Izw6fSlbEmRK+i80IlWyK6pJV1HrTxlMVyfiIgVZDHS2Xx4V2TF0KJHF/q3hf7xV6Rr0wICEB4+tZATw/EcMuFZ4vsCr7rujSZ4njFi+HV+Us4vifbkyfS1eTTi3ONVLZT/bv72f36QPGG04OWp1DjHQGfhTw7PeV/26AM4dV7NRdumkBBmJnzOrBPpBvJRlbaiKz/NbDmQoasoErxtzivCbaSIeiZSFXYeO4mXwEXXtSe04imjcfoDRmgYWwOmanzlYJP2TQQWJ5Ijur8ONHS5cYelrVNWapJiWfRNwRZbUJdqvmFqugo+aAqNINrbLTHqgAdUx4lWU0VamiBkjsq1wMmaocCdcgeW49oIluQbeMggohmvGJDrLbdKJdJiduErYgDKj0xxoysa4zGQmNXJkbSAlNCPEb3RHWapVrlhGZTmrPocfX2UkL3usZnz8vpT2XhQV93Nn6Uz474T89FZRH0MqLEBc9KqNMdNVWl/A/rsy3909MpVYifXO7sbyrSTcy+27IaMq+iqejgXIFFdFOS7iJ+xyO2Yc6Ag3Lym/bw6M0Zh9WKHDO8h7lmT4655govM1Or8mhqKF12T5sOJg5srCyHaMI1zQw9IIOD763TdCS7ZSgJ6sWIjwHm8agzwThtpuZZyty8WhtuM1VebTD4VJWB9gZu2JLkuZ066PIf4Kes8SbOsaUXckJoPj9sYoGfd0us6Vp5QB15ZeEJgqVYOF5zOaWtoVhU9lVt+rPX/a1l119tOvybtQYWsvFgXVnEWIdBv78oXIjLwdtfsP52h+YvDLtAwWemRJNhaBAnidZWOzOrla+sTrOBrcx7UtTOR8E2eVHOlDfcEWl+2V27Z6eqKRnMzh49qqrGQGWu2gvkDygJXizpEtDa89WBWZ5/L0DG926N7oj3cRvDJsZPVWZAZDtwVerCJIQn7ZffV7X/+Hm8F9/H0eWF+EwTMeaDBOTApxS4YzJPqAST21fGikyVZS+1jOH6s++uOy4oPnjzuJ8LWq5bJh0HVzg5GOa9GK7fj8YJf1b5b/Z64nJ1P4H7ZljLXC5hbIr+AXk91Rkm1gKrky4WJrDrnhgh06TnBLoTt94OMi+A3svULYHwYeLKCRfDefNPe90VYFccWwrRiBb+9anHfdxmfPa2d/pr741M6z3ESqW7q70/5CdckKs71sRC0COfaHD4lMqBS3YX1MX6yPt/38ddj0d6jH3cdSaRayKCRUcgtzhiDcP7Gh9bJILfLY1gmNrpvZWLxUQFuvHlcsmPvzXk5y07rYY9sRcUUiUT79zTvDum6phYoWzSht+9nZebHPfhPU+b2h7VndFM1lf3gp1v2EaYSSI1H0I96YJIuMARGOJf80yXSQ==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List users with explicit console administrator access"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ConsoleAccess/Users"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the users who have been given administrator access to the console directly, rather than through a group.
+
+Permission required: Administrator role or an application (API) token.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array of user records.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"userId":{"type":"string","format":"uuid"},"loginId":{"type":"string","nullable":true},"displayName":{"type":"string","nullable":true},"samaccountname":{"type":"string","nullable":true},"email":{"type":"string","nullable":true},"mfaConnectorId":{"type":"string","format":"uuid","nullable":true},"policies":{"type":"array","items":{"type":"object","title":"AccessControlPolicy","description":"Object of type AccessControlPolicy. The properties are omitted here to keep the page readable."},"nullable":true},"resources":{"type":"array","items":{"type":"object","title":"ManagedResource","description":"Object of type ManagedResource. The properties are omitted here to keep the page readable."},"nullable":true},"activeSessions":{"type":"array","items":{"type":"object","title":"SessionSummary","description":"Object of type SessionSummary. The properties are omitted here to keep the page readable."},"nullable":true},"lastLogonDateUtc":{"type":"string","format":"date-time","nullable":true},"scheduledSessionCount":{"type":"integer","format":"int32"},"type":{"type":"string","nullable":true},"sid":{"type":"string","nullable":true},"userPrincipalName":{"type":"string","nullable":true},"locked":{"type":"boolean"},"isReviewer":{"type":"boolean"},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"ManagedAccountInfo"}}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

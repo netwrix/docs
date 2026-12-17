@@ -1,0 +1,71 @@
+---
+id: managed-resource-managed-resource-delete-protected-group
+title: "Remove a protected group"
+description: "Removes one protected group from a resource. Use it when the group no longer needs to be tracked."
+sidebar_label: "Remove a protected group"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdld9v2zYQx/+VA59awJad1I0RvwVItqXY2iB2UQypMVDSSSIikSpJ2fEE/e+7o+Q0lYMCfd2LLVHk/fjc946t8DJ3YvUg/pJa5pjCPTrT2ATFdiJSdIlVtVdGi5W4x8rs0IHRCLU1HhNP+3NrmhoyayqQYIfDEXx2CMrDvkANvsBhmzZQGp2jBY2YOvAGYgRvZfKIafRVf9V3aCvlHHkkY98aZTFdwVVaKa0c7fPGglO5JsdKw175Aqqm9CqTCX+SDfnSXiWSY54AL2mQdV0OSyCTxDTaR2IiTI02LN6mlN04/3+Ghef3ayzR490x8d85IbJSSysr+mCZYis0vZC1kC7ZnQjF6GrpCzHmuSEst9dgsgBoTJTQ2ACcQz2iECtvG5wIlxRYSbFqhT/U7I/YKJ3TzszYSnpaaRqVim4i8ElWdcl7lsklXlwsL6fLxfn76WKe4vRysYinOF9myVl2OZe4FN2WvbnaaIeOHZzPz/nvNPQQnSxhLx1TxZpij6D/0p+Hgj5RyWOTHiKOZTF/97qtvqRTKmnjSBypQT7oycAOA50jALCmxGDr/Xz+uq0xSKp3mQZr8RA0xSk6MuEwaazyh1C4GKVFe0UCotctY6CqFoalkYbKh1rzVzGTtZrtzmYjhcx+1MasHUTQCXZld0eJNLYkI4X3tVvNZm1hnO9WF5zPWCF/k124s2qnSswR1hwvwQq2etQJcSYipPI0cLq6u2WEUBvrgW2yenbSKhmXfT3ZXQ8uk9Q5rJ3e3iCUKDHVSSB/0CFgaYeOSlOqsGPhHn4WIDFmjEfKa9ZsH8NL1s8SZiBikDa/95topX/47SjsD182J/F9WH/6CF8who15RJ4cvrE8I+JDoMLyYnElsiz70iudmeBb+dAbH9HvrXo6zYX6Ca5I3ZRvX+6K5gtjPonh/ma9Cfz5yK/Zi+DTcRZRL+2kKrlcPOE4+j3l9VxnMvF9gy9IYXlB/8qx6wjWlGk4ZyBHTxN5ROYN0Xsb1OKQfmhCD064GMaqf/spWaBMqQ+5s6HHTxbpfFAT6bjP+Pwimi+jd9yNNQmkkpqRDhOwvy3o/Kgfx9xaQbl5gvA/vGEGZXt88rO6lHQVEKrQ/u0wSx4EzRKGekY/o3lCKye3zep4sVBj9Z38INo2lg4/27LrePlbg5ZH2vZ744exkyrHzzTQMlk6/EkZ3twPXN7CL9xRryY7LEp9CHOobPiNHh/x8OKW7Lbdi3F7ffPnzeaGNskfB8RoIISkXrVPQMKOIPmue3YXJMzOuu4/1F0d1g==
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Remove a protected group"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/ManagedResource/ProtectedGroup/{groupId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Removes one protected group from a resource. Use it when the group no longer needs to be tracked.
+
+Permission required: Administrator signed in with multifactor authentication, or an application account.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"groupId","in":"path","description":"The ID of the protected group to remove.","required":true,"schema":{"type":"string","format":"uuid"},"example":"7c9e6679-7425-40de-944b-e07fc1f90ae7"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"202":{"description":"The removal was accepted. The response has no body."},"403":{"description":"The signed-in user does not have the required role."},"500":{"description":"The protected group could not be removed."}}}
+>
+  
+</StatusCodes>
+
+
+      

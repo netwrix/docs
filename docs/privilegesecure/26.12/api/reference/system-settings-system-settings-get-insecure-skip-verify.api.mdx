@@ -1,0 +1,71 @@
+---
+id: system-settings-system-settings-get-insecure-skip-verify
+title: "Get the skip certificate verification setting"
+description: "Returns true when every Privilege Secure service is set to skip verification of server certificates on its connections, and false when at least one service verifies them."
+sidebar_label: "Get the skip certificate verification setting"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVNtu20YQ/ZXBPqWAQjnXAnrzQ+o6QBIjcmsUjlGsyJG4NbnL7A5lK4T+vWeW8k0yAvS1eqCWy7meOXMGI3aVzOzSzDdJuKU5iziPq6uJqTiV0XXigjcz85Wljz6RxJ7ppmZPvOa4obPo1q7hFcO37CNT4rh2JZNLOApJoHTtOoKxW7rSajgKy2zGkUqOMt5zInxxkqgM3nOphmlC1le0tE3aJbVCDdsksH1INcZGAKm5Lb75b/6MY+tS0lyRv/cucjWj46p1yB3puOsohoYLMzGh45iLOq3Q5R4Mf4/v968nLKc+5T7naOpPzbtBkMipQ7UMKAfz+uhI/34CH0rILWl+NCvsRT1s1zU7hKb/JHUbTCrRktWTbDpGoEVA4dabLX4T8/a5XOe1QpNLBpZ9U5EPQgsGFLYqjPrlHpxsMPrBLNhGjse91Hi92mL0nY22ZeGo3MA7znVQfFYsRj+rqZnazk3Xr6ZPQZo+i9A47pTz9bGBdy3Spdl0OtQhyXb2/h1a2SfdX6GPzzOMY0HaJ+BLACTTBNOn47NT6kGWLkQhjakYr210dtGM49F0I2ZL2zc47mor+Na2HUhRhvagkN/hRB6Y6OxsVWHgSVm8+VmBOqOrB6znOsqxhseI309WAVGksplOOhvhZjz8FmJrtdyPF+cH9X2cf/lMF7yg83DNynllG1e02GRUklv5l+B+aZtmJIDzy5BzO2k02WeWm+huD3tZ6r6Upfb7yXq7Qm1eFOaDGr5+mJ9n/NXlv8Ur6MvdGiaya+saHRehYq3+Bn3dzxkhHgykjqFf1fiH2iB1QXN0mv0CgatkaQ+ZF0Dvl8yWxHg4uUuiwwjR/RgFqsamQJ0sqqERfkSEf2YTeDx2/Pp9cfRr8cYAzw4EaW1eWaUJPp6o+Cn2qn6PZO6pEu72dB/M4UEX/rfKu6O98K1Mu8Y6rzhmbRh2CnMJSXSK+Cs8nqoMLp7RGWzbuN6XZhgWNvEfsdlu9fp7D8hGMbtTgyx2cMijzsJ0zTAxys5Osmw0vVZ4oMvbx5J48kHX0T7d5b3dzdF3n6zfPIqNMrNFZidKneyKyGxDIkjIv3IFr+A=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get the skip certificate verification setting"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/SystemSettings/InsecureSkipVerify"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns true when every Privilege Secure service is set to skip verification of server certificates on its connections, and false when at least one service verifies them.
+
+Permission required: Admin or App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns true or false.","content":{"application/json":{"schema":{"type":"boolean"}}}},"400":{"description":"The setting could not be read."}}}
+>
+  
+</StatusCodes>
+
+
+      

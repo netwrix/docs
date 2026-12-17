@@ -1,0 +1,71 @@
+---
+id: managed-account-managed-account-list-local-users-name-and-ids
+title: "List local user names and IDs"
+description: "Returns the name and NPS user ID of every local user, which are the users that sign in with a Netwrix Privilege Secure password. Use it to fill a picker or to find a local user's ID."
+sidebar_label: "List local user names and IDs"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVU2P2zYQ/SsEL00B194kbQr4ZiBp6yDdGPEugmCzKGhpbDFLkQxJ2esI/u99Q9obr50E6Lk+yNJoOB9v3jz1MqlVlOMb+beyakW1mFSV62yStwNZU6yC9kk7K8fyHaUu2ChSQ8KqloSytbiczUUXKYjpS+GWgtYUtsK4SplsHohNo6tGqED5HNs4gkoi6pUV2oqNTngvLiltgr4Xs6DX2tCKxJyqDse8inHjQj0U15GETiI5sdTG4IzX1R1Su1BsKEcd5f4poqjhR/vRzii0Oka0IQJ97nSgeiwmdYvsODvxXgRnaCgH0nkKivud1uj4BJJ/9s+Hxzc6pjec7pq7ugQkE1tP64g4gaJ3NhKQ7eWziwv++zaaygKcoLaMnlt8oirFAomuM8CM9FBcAbvipqOg1qctgCXLmAbK6Fp31HrkXipnE2GQSK28N7rKjY0+Rc7fy1g11Cq+S1tPqCjHxzmdqI1H9lIVXvjA8CRdutL1kU9MQdsVfJYutAo5ZdfBYTeQXP+3HG1njFoY2FLoaAdPVdeaK1RmdpRoqUykgUw6sa98QFnu+DeQv148PweX4WJ+Uf0LZpz5WTuKACmJRq0LFw9U2A+fg0WmnE5b7EMvFwRcw6RLDR5vd9gHrwLSJ+DLloHEfeOYKCvK+Ch2lSPl9Wj9dPSYLaMfsAWGdQnayy4YxGhS8nE8GvWNi2k3fvEbKHS6jx9cF87XpcQqjAEDInrLPOKOJ7MpgyG8C0lwTKbJWgXNg8hD5XQFzqXqDM9xH4/uVesBU+Xas0L+wqGiCNgmTBHkj0zn7Y8K5PndfkV8zmwsNRzj/sAbBoSRym54Lk6wlJs/DrR7/f7qrL7X87eX4j0txJW7I5YA3jzMfbHNqDBRmCYYjSk00Hbpcu4D6b6nTUuWj6rifsu0Wywcw3xWw7tX86uMPx/5b/GG4u1BlSAXa6Xz3rB0cvUb9PUwZ9aCB4fUBNetGvxDM5B6KOZ7yYVagrEQyxNkngC9nzNbIuECrd0n4WG4oL/kIkRDqsZGKVQjCvyIiPOZTeBx6fjZi+HF78PnrAEeBGlVVp0iB5KX4UivMntizjx9GU/B679K2f/iI7SnfKL7NPJGacsYZl3o9xpzA0XXjPZTXB7rDAzfVRrsW1nwG9n3CxXpOpjdjs2fO0BWRO2gB1n0cCAPO0vTHcFFMj99ysJhuvzdOP247I6l8c9XvJDq8TafbG+OfvgK2e1RbJSZPTI/UepgX0TmGxJBRP4F2BwIrQ==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List local user names and IDs"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ManagedAccount/ListLocalUsersNameAndIds"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the name and NPS user ID of every local user, which are the users that sign in with a Netwrix Privilege Secure password. Use it to fill a picker or to find a local user's ID.
+
+Permission required: Admin or App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns an array of objects with id and name. The array is empty when there are no local users.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true}},"additionalProperties":false,"title":"NameAndId"}}}}},"403":{"description":"The signed-in user does not have the required role."}}}
+>
+  
+</StatusCodes>
+
+
+      

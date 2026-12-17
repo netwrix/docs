@@ -1,0 +1,71 @@
+---
+id: command-plan-command-plan-get-names
+title: "List command plan names and IDs for a platform"
+description: "Returns the name and ID of each command plan on the platform. Use it to populate a picker or to find a plan ID before calling Get."
+sidebar_label: "List command plan names and IDs for a platform"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVu9v2zYQ/VcIfmoBW3bSNG2MooCxdVmKrTXiFMWQBsNZOllsJFIlKf+Y4f99d6SUynE2rN/nD45E84537717zE56WDo5uZU/maoCnYlZCVreDWSGLrWq9spoOZHX6BurnfAFCg0VCt569bMwuUBIC5G20TVFC6PDPnr2ubFVIj45FMoLb0Rt6oaWKV7UKr1HK4zl9VxRMMRwSrtACkSRQlkqvRSX6JMv+oueoa2Uc1SSsPitURaziZhmldLKeQuecllTIueEui5VCj7spbVE3FBJDmN01TgvClghF16X6DGjtdKrHFLOAg01oH2bIJEDaWq04eUqIzj6YP3ZvoRnqvQDweMoogZLTx4tw7uTjBpFdqBQmoFUDO23Bu1WPgY8YtuHUawL4/AAacfQldQ7V9ghIifeNjiQLi2wAjnZSb+t+WiCiMCknZwNPK00jcrkfiBxA4wCrWSv8SIfw8lwcZq+GJ5lZzi8yF/C8HzxKn2dXeA4PwG5v+PTXG004ckHnI7H/Oewg2mojLswi6+YejeIUlkrX5B8hMqCiCDoKdITApQTWNV+S/3ioZCIMSe00cjtpkZ7oojP7XE9+ur48N1x92AtMMzKY+V667E45ssyx17FlgiY/4JcZPV4o27KEhYMKZOxp52QZYorhHLWOyiH0hFXXvkAP2tnqjMSx75Py22sR47bz/CJr+4ju6Lkm1YqQ5bKkBffEnV7znz2FGHMAIsIiYQcVIlZZKWjWnjceIEbSqdIeutim4QyHaaNVX4b6lwgWLRTmh96vWOl0AwUhqtfYoAZ+Cc5glqNViejS9RabXojNArzE0DgKXJoV90INbakyML72k1Gox2Ng99Pzl+Gng9b+cM0VsysWlEXSxRzrpCnn3PFpkg+jq2CJcgam86uREM91sZ6wTlZYyuwilkMiuDjImg5kFUw2zFfS1NCcB8V8isFRcNkV8kywtLxSGz/rUBClYHrcJ2zlGMNfXQfRMeAyHbe+T1uopX48Eun2fefb47qez//+EF8xoW4MffIrso2T2a42AZUnFrqodLBiCPZSucmnN0pFv3aqs1xLzQqYpqm3O/voGFJtWnPMB/VcP1ufhPw55Afy5eIj50vOwErEi3TJVT0jTX19cAzpfi+wRfWNMuC/pLb0NGJmFOnIc4I0im50iNknhF6z4NaHNIX3WbtIUyGseqveNUUCBldauRTICL8lJHig5pIx7Hj0/Nk/Cp5wQZSk0BI+gxpO7a/sQke3Kf8g2tvXBeAgAdPfIzm7rsx/n9ptwPCvjUKrsWIBxfZtT50S5eHYm5O6OvIi2it70Y0k9EEbuVutwCHn2y53/NyvMPZozLlWGHZg7X/IzvPrls0nosfv+yf7Owet4//w1hB2fDGcGd3dhacmXoJWg1Vx0ger9r3oo4u1gM/v3zHfgKHZvTIfEL27gbW215uQjDsCONFKHblh3GJ99TfSi2meA==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List command plan names and IDs for a platform"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/GennixCommandPlan/NamesAndIds"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the name and ID of each command plan on the platform. Use it to populate a picker or to find a plan ID before calling Get.
+
+Permission required: Administrator role or application role. The session must have completed multifactor authentication.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"platformId","in":"query","description":"ID of the platform whose command plans to list.","required":true,"schema":{"type":"string","format":"uuid"},"example":"d8e9f0a1-b2c3-4d4e-9f5a-6b7c8d9e0f1a"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"A list of objects, each with an id and a name. The list is empty when the platform has none.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true}},"additionalProperties":false,"title":"NameAndId"}},"example":[{"id":"00000000-0000-0000-0000-000000000000","name":"<command-plan-name>"}]}}},"400":{"description":"The request failed. The response text explains why."}}}
+>
+  
+</StatusCodes>
+
+
+      

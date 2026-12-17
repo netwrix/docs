@@ -1,0 +1,73 @@
+---
+id: override-policy-override-policy-get-name-and-ids
+title: "List override policy names and IDs"
+description: "Returns the name and ID of each override policy of the given type, sorted by name. Use it to fill a selection list. The type defaults to credential policies."
+sidebar_label: "List override policy names and IDs"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVttuGzcQ/ZUBn1pA1sVBU0BAH4QkTRW0sWApDQLHaKjdkZYJl9yQXFnqQv/eGVIrraRe0Je+1A+ySc31zJlDNyLItRfjB3G3QedUjjCzWmU78dgTOfrMqSooa8RY3GOonfEQCgQjSwRpcpi+BLsClFkBtg1QxQB8z6ZrtUEDYVdhD7x1AXNY7mKAPrzzCCpAsLBSWoMEjxozzgda+dCHBQVgV8hxJWsdPNtmDnM0QUmdUin0/Y/mo5mhK5X37O3wa63IbAyTvFR0thqjza9S1+hhZR184sCfxjCEH+DFMWQPRnS+R29rl2Ff9ISt0EmuaZoTChcw/daeD8fXGN5SaxOTT3NPzpV0dAzoGONGcNsUhDPTl4ph/Vqj24lLsI+NE4qXwBIEjE4PpCfITF0u0XEb3NSpEaDTKN4dm4GXHRSH3FuLkxivpPbYEz4rsJRi3AikwFTzsDciJsSCx1RwwDU6cqS4pQzp6tktXWxv2OFmIx33GBl1qoW+b4u45tU0BYVNHM0/zyOooLEziYT8givc7x+5J19Z47mGRtwOh/zrPOPEgHRORora5WdinIcnFQpQeSR1IiePIJkpD1hWYQdPBVHZ2CPtALdMUyoqs9SFCZxLVhV9Gxkz+Ow5YdOB9YBkDMwUCFj6zn0qh4njmHdBpTZU3rHxwSmz7g6hrslg3zvQ69rQ1FrLJaMWXI17spR5rrhCqWedRAcStAgfmUzA8g/RA7PaqbCLZF6idOgmdSjo+MjQE9MLy1uyxtiD5K/EQFZqsBkNzgc2ONsTj27TLkntNHkVIVR+PBg0hfVhP37+HU3ykjofiBQwc2qjNFEI5lwdQoqVBkhz8bT7caysRpPZFGrPq+QCcEweHpFWMTwRak6XKBN3hWFM8XAry4pkJLPlVSE/kVMSRdo3wpY46Jldu78rkFF9PGE6Z46kGrrIHqfJgIjDhvI5GdFN+uPHlgxv3i+u6nszv3sL73EJC/sFWR5ZypMSMyperc0NyWQmteayWJpWNuZuqYDhyantdS8sMJMs435/kUauqTYTGOarGu5fzRcRf3b5d/H6cNeKMEneRqrIZqCKufon6us4ZwpxMgiFs/W6oN+0wpS6D3PqNPpZII6SfF4g8w2h921ki0f6oMfpkISHYZ36PRYBBcqcJCsKcIKfIpJ/ZBPxOHV8+7w//L7/jDezIoKUMmrB4Q34mZTjStqjdh4eVn+JYHNSmf/tY3zYhYDbMKi0pBeUwI2C0Rzk5oEEWPEYRvRxLjl00REdWr206w+iaZbS4zun93u+Tk8yS1GuPBPp9D7+5UD+owf7T/v/grvTPxXxGaWjYG1plS0KNPUbaRs7Sz68aVXoeF09Xmey/voVS4s816ULHYrR21fO7DqxCeVoETeNkD4WzmdKRHL4B7V1pIk=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List override policy names and IDs"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/OverridePolicy/NameAndIds"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the name and ID of each override policy of the given type, sorted by name. Use it to fill a selection list. The type defaults to credential policies.
+
+Permission required: Admin role.
+
+Values for `type`: 0 = Credential, 1 = Resource.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"type","in":"query","description":"The type of override policy to list, as a number: 0 for Credential or 1 for Resource. Defaults to 0.","required":false,"schema":{"enum":[0,1],"type":"integer","format":"int32","x-enum-varnames":["Credential","Resource"],"description":"Integer values: 0 = Credential, 1 = Resource.","title":"OverridePolicyType"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array of objects with id and name. The array is empty when no policies exist.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true}},"additionalProperties":false,"title":"NameAndId"}}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

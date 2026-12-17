@@ -1,0 +1,71 @@
+---
+id: report-download-csv
+title: "Download a report as CSV"
+description: "Runs a saved report and returns its results as a CSV file named Report.csv."
+sidebar_label: "Download a report as CSV"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVd9v2zgM/lcEPbWA4/RH2m15C7bdrQO2FU3vhkMXHGibjoU5kifJSbPA//tIyUnbpB1wj5eHWJZF8uPHj9RGepg7Ob6TN9gY6+UskQW63KrGK6PlWN602gkQDpZYCBsOCdC89K2lT8o7Wru2pifwybfTv0WpahQaFmQS/aa5W6bf9Dd9jXahnCPfZPWjVRaLsZgUC6UTMWkaYayYtIXySs9DmGjOb9bUmIiV8pVYUDQ1KCH3dBxaX6H2KgdGLHKzaGr0mMpEmgZt2L0qOJPg6t93ZqVrA8Vbt6QjDViC6dEyCRvJmOlozJOsEqmYhAZ8JfeZuXonTCkoeE8LR9zmJMfetphIl1e4ADneSL9u2LPzlpKhk6WxC/C007aqkF0i8R4YOe2UZ3CejfKLQXGJrwaj8jUM3mRv8sFJcYpn5TmMsotcdjOO5hqjHToOcHZywo+nGG8J3a4gRx7v/ZAqccxQc6M98Raw9fu8fglxR79Ejl4KEgLkpq0LoY0XGb1YBI9FKoPZ6HmzXlArUg6blabV0eLipUC9xWG8OWqudohIDhzmrVV+HcqaIVi0E1IKvc6YOqp5ZVgVc/RBBvxJDqFRw+XpMEpl+Egqw81WE51k53a5lUxra7KsvG/ceDjcVMb5bnzJ+PcF849prbi2aknY5yimjBBF9JUKTo5q4kjmQfksrMn1lWgdipAy++TCLcEqyOpYdQ4XiSqBuoLrFf31ckqpHw6AfCCj0J7cblAUpCPHWl7/DiArYPbA65R1EjE8ZncnGyZE9g3A7/EQ7cTFH1v5f/x6e4Dv4/TLZ/EVM3FrvqPuRw3NkmwdWHFqrgeKWh3qOhZb6dKE2MqHDvqMfmXV/WEuJc+XPOd8P4GGOWHTnmk+wHDzfnob+GeT/+YvFV+2g4cG4hJUzeUShJjRryivXZ3JxcMBX1nTzit6KsehUzGlTIOdIXnT3BV7zBwRe8dBLQ7pT/ltEC6GsepnnIkVQoE2judIP3kk+6Am0nHM+OwyPXmVnnP3NSSQBWimtJ+I21YgD9tLwPFk2edt8zBX/tdXR6/iMBmbGugWIFpCq2/6YXEnaVgwgaf019+eiXx6u4x3Fwl1TmzVO7nZZODwL1t3HW//aNHylJo9dHaYK4VyvKYZVULt8Dc8H930dByL5+6kZ1PpN0Gvw0SpW36j5XdcP77/uhmdjfIJoOJnVnzjHxnuLpAno/XP99za8HQu7M2B4PVZMERTOBGU3nU7bEG5DKzrfgHilv/W
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Download a report as CSV"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/Report/DownloadCsv/{reportId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Runs a saved report and returns its results as a CSV file named Report.csv.
+
+Permission required: Admin, App or Auditing and Reporting role, with multi-factor authentication complete.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"reportId","in":"path","description":"ID of the report.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The CSV file (text/csv).","content":{"text/csv":{"schema":{"type":"string"}}}},"400":{"description":"The file could not be created."},"404":{"description":"The report was not found."},"500":{"description":"The report file could not be generated."}}}
+>
+  
+</StatusCodes>
+
+
+      

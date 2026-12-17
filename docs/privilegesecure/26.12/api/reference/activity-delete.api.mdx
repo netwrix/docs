@@ -1,0 +1,71 @@
+---
+id: activity-delete
+title: "Delete an activity"
+description: "Deletes an activity and removes it from every activity group it belongs to. The activity no longer appears in activity lists, and the deletion is recorded in the event log."
+sidebar_label: "Delete an activity"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVV1v2zYU/SsEn1rAX3GcdPObgWZYii0Nag/FkAYDJV5ZRCVRJSknnqH/vnMpOU7sIMPe92KLH/frnHMvdzKotZfzO7lIg9mYsJX3A6nJp87UwdhKzuVHKiiQF6oSqr+Eby0clXaDfRNE5mwpaENue7iydrap+TChwlZrL4IdiVVOhxuVFXxCTqi6JuXg6lmIwvjgBzFSgJXmLJCQMB6RU+s0ab7PZ4hcBfhaj75V36pbcqXxnu86+tEYR3ouFro0FTw6FawTzhbUJePNuiI9hCNPnU3Z+CBytSGR2rLm0jX2imAypAZb1SBkFUyqOJ2RHEhbk4uLaw249kD+1eGG81o5VeLTMdA7WWGBe0bjyDDAtQq5PEb9WnOQzAAdm8Uq98hwyH1hch5cQwPp05xKJec7GbY1e0elplrLdiDpUXEZ2FNnyTQ917MhXWSXw5n6kAx/Sn/WwwmdZVN1nszSCy3be/bua1sBEHY4nUz572V2L3gEI5Ed0h2me3Og6JnkxGokjVRmk8nrrjpzkSlTnDhhaw4RiXYODJRgSq2RgBd1oVgD9Bj6ALPTADf2kCo9sqrEgwk5HMKr0TCEpae0cSx/ZiiBGMktQDSW94wI6Msts6sPpPKpHKvajDdn4z3r453RrWR/brMnvHEFbuYh1H4+Hu9y60M7v7wAGMek/2kbJ24dPBWEApecFDQafXWwpMAE4n1qi8XttWiAUm1dEOyT1bFRzqik6PjjcB0omYKMWRudv14YI8j8JJFfYSRYqIIVrzXY8KzD7VsJAkjGag/lkjXZ5fAc0CeJMiCyly6vu0vY6T5+sa5UnO6nr6uT/D4tP9+Ir5SIlf1O3OehcehjkWwjKtzV3NOpKoqOX1NlNsY2IfbCDYUHZx5Pa8lQ8CJNud7fVQWZlTxbAPNJDl+ulquIP5v8N38j8Xk/MzBXN5A907UfZw+o64lnuDhcCDmG6rqXLkKPxBKVRjsr1hSEEkfIvAN676NaPOEH47gPwmRYZ/6OSYiclOY5jGxEBz88wj6qCTruKp5ejiYfRufcaTUEUqqKIe3nWTfunr8Sx4jtJKoKKP//R+XfH5W+SXi0jeOUY9TjJNn1s+dOYvYwP2f4WRwwn+NlQRt2fX8nd7tEefrDFW3L2z8aAMpj7TAm4pDSxvM3ZlymCk9vUPfuSw/Ae/H2I/VqCf2mqrZxUBUNr/D5nbbdo9jet8/m7cer365WVzhXL4fH0bCIJbzqGuXHG7Ed2vYpUpQ3B2vbfwBPoCOt
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete an activity"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/Activity/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes an activity and removes it from every activity group it belongs to. The activity no longer appears in activity lists, and the deletion is recorded in the event log.
+
+Permission required: Administrator role. The signed-in session must have completed multifactor authentication.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"Identifier of the activity.","required":true,"schema":{"type":"string"},"example":"a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"202":{"description":"The activity is deleted. The response has no body."},"400":{"description":"The delete failed. The response body is the error message as plain text."},"404":{"description":"No activity exists with this id."}}}
+>
+  
+</StatusCodes>
+
+
+      

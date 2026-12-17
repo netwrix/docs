@@ -1,0 +1,73 @@
+---
+id: registered-service-registered-service-get-all-nodes
+title: "List service nodes"
+description: "Returns the service nodes known to the proxy service, as it reports them at the time of the call."
+sidebar_label: "List service nodes"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVl1vGzcQ/CsLPrXAVbKTNgX0JqRpmqBNjMhFEDhGQd2tdIx55JXkyVIF/ffO8iTryw1c9LF+kE/UcjkczgxvrZKeRzW6UR94bmLiwBVNOCxMyeq2UBXHMpg2Ge/UCDWpCy5SqpliX0TOo4bunL93lHz+qQ1+udoVFKQjmUSBWx9SntuQTrkwmYbJz/Jzqa0dfHaf3RWHxsSIFTHnz84A0YjGVWMc8AWdfIjknV3l4pe6E2wjukaLwLH1LkovR8aVtqt6fIKo5ZAMkGpXkeN078MdVZy0sbGgCOCBgQpAATeyiyaZBQ9UoWSmlkXeVJmCU5r+2A/tRl5zGlv7TphBgx0s0LxWzy4u5N8xr2NHOgS9Ei4ynwWxLmu6N6kmUxXk5CN20y9cpoJqH5PTjVBbLWRbEY9yjnlz+70K+tK7xC7JmrptrSnzVoZfoiy8VrHEcWh5SquWASXjwDyTuIkH4z6vjR/27eVXUx3U4HiMm6PGddbqqcVYCh1vMPDEuu0Wn1S7Y+FJxQ9EPWGr2y6bR9r0ZvkvHY7pOyVXV5WR89H26rG6rxB8PLD5p1YzbSEWlUySWiUS/SmbQG3kr1DfP6ZPMVf2kYXQqfSdhYd8oql4Dph4ATvMgm/29h+o3Ozy8WZibEYrE3OfaOYOHYwryIc+XTDynXFUw428bCUEth2fP95R4oPDriH8rw8TA3NFXVx2waQV4m6tpqwDh3GXany93SDrWh0gJxhZ8hDf8Vx78fycs/C1lKqhbs1wcTk8c72SBcKin75WXbCorlNq42g4XItaN6MXP4De01T95LtAV8EsjOU5I1aAss9XDoMcbDBx9JazvYWd8dUb6pBzkqgkPcXpCx2MSCALRpbriZrpzibRTt+Pl7ppLQ9K35wB+QWTSCwlpwD9ILiiRNLqawBFOLd7bicSKD2GQ4YfJCyECFO5DN/7Ioz0Dz/70GiB+/bj9Rm+t5P37+gjT+na37HcDnIbQTfT1ZFm8k2SD9y4mc9r7+SO3A9meb6XGTY8LkvZ72/a6TmwuSQ0n2H48GpynfmXKf+u34De764SJPUCppPjguoz+nvs6+Gc0WJfkOrgu3mN/1A3lh7QBDvN8zxBm6TphJlvwN63WS24ySq51LaLyGH4YP7KIKhmXcEzsJimnn50xPysJui43/GzF4OLHwfPxX0tBNLofHH0yat+lUA4ehU4ZWy9v4L+n+8PW+EnXqZha7VxwmROh/U2U25wNRvh/BIf57lyW2ztfKPW66mO/Huwm40MI0TDqg+rnftzmGFCPtocRHe8klcMqLFNOSZsl++u07eBzWHkvX4l9tPH3j3xau6+uwnd6qA3YOaKrEZALbYgsrqwECLjb3Ocqus=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List service nodes"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/RegisteredService"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the service nodes known to the proxy service, as it reports them at the time of the call.
+
+Permission required: Administrators only.
+
+Caution: The response can include node properties and network details, so treat it as sensitive.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array of nodes, each with id, nid, subject, hostname, advertise, tags and properties.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","nullable":true},"nid":{"type":"string","nullable":true},"subject":{"type":"string","nullable":true},"hostname":{"type":"string","nullable":true},"advertise":{"type":"array","items":{"type":"string"},"nullable":true},"tags":{"type":"array","items":{"type":"string"},"nullable":true},"properties":{"type":"object","additionalProperties":{"type":"string","nullable":true},"nullable":true}},"additionalProperties":false,"title":"NodeDetail"}}}}},"400":{"description":"The node list could not be retrieved from the proxy."},"401":{"description":"The request is not signed in, or the sign-in has expired."},"403":{"description":"The caller is not an administrator."}}}
+>
+  
+</StatusCodes>
+
+
+      

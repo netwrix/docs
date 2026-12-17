@@ -1,0 +1,71 @@
+---
+id: access-control-policy-access-control-policy-get-roles-for-policy
+title: "List the roles for an access policy"
+description: "Returns the ID and name of each role associated with the access policy."
+sidebar_label: "List the roles for an access policy"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVl1vGjkU/SuWn1qJr6Q0KLxF3babardFIauqStHqMnNh3Az21PZAKJr/vvfaM0AYtuq+Lg8wGPt+nHvOMTvpYenk+EHeJAk6J94Y7a3JxcTkKtnKWUem6BKrCq+MlmN5h7602gmfobj9TYBOhYYVCrMQCEkm6CwKcM4kCjymYqN8FjZDjF+EuL2v+queoF0p5yiusPi9VBbTsbhJV0or5y14Y0O0jqAHEKVDKzaZcSiS0nmziqmWFrSP5dQdhMoVUqpD/AWF8JlyJ1XIjjS0C7i325S6OwvC33G1XqzX3qO/o/zunbE1VB1ZgCUoPFoGdCcZF4oZc1H4jlSMYAE+k6ewEpSEYBsn2thgI8feltiRLslwBXK8k35bcAICS+kl7aQuV+BppSxVKquOxCdYFTnvGSXXeHU1uu6Ohpevu8NBit3r4XDexcFokVwsrgeAI1nNOJsrjHboOMHlYMAf5xkAWoC1sOXCzfwbJt51IgfCzCHO54gj3ExCIKL2HBWKgloM2Pe/OQ69a/cWMjByHlfuaD0mZMwtT9CrWDC1/Su4xMm0N+oyz2HOgDHUFe2ENFVcIeSTo0QLyB1NwisfwP1I4W50SiOu+NWRw3O43dNwGRInElPmBInxYk5LSNlxjWlPhpMX5086tdSYdpWOQiAq83nIc7MhlXkjNsY+NmprEz2EfvVLoVODMXgGawyUbBgYJ0pSOiirjjw8H/lZEYfA+EQCp5N01GFSWuW3QTBzBIv2piR9jB9mzEZSU2ZYmEsMw2bpjGUfCtVfX/TP6LL/XJT9XaO+SnIyu27EWdqcImXeF27c7+/IV3w1vnpNgzuV5hdTWjGxaq1yXKKYcsUEWojVE9wmkdoF2yOiByOa3DKU1Lf1gmMy89dgFXMr8JTTRcgWUOZMzTperdheYlatQn6nQ7XZkiGmqWVsSXzbnxXIlJwdcJ6ywGINx2jvpcCAyNpj+HvcRCvx4V2jpA+f71v1fZh++ig+41zcm0dkT2efINbMtwEVphmTLCHSxuErvTAhd6Mj9Burntq9sH3X1vwnaFhSbdozzK0a7t5O7wP+fOS/xeuJT81dQPJZgwpWIKhirn5Dfe3nTCEOG3xmTbmsZUepe2JKnYZzRhBvyQlPkHlB6L0MbHFIb8o3SXgYxqofoQiRIaSkR6BqRISfItL5wCbicez48qo3GPVesQ4LIsgKgpHWd88fJLQo4WA83Dfb9rEsTyHcHTz6f3fZ1yT3+OT7RQ50HRNqwQl2tbc80LWkGN8LejvjL7TauvbH+xuehBaV/SB3uzk4/MvmVcXL30u0bHKzgxEEG0qV4+d0f6f86yxe3NWwvRQ/+bNwtsPmLtXb4EN5yd/o8RG3x/9PqhntjaQLtcWfGYTCHx1s3dvPjPr9WzYGeO4qJy4Sop8tilALO4JOqmpfY+A9F1hV/wBIaLSX
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List the roles for an access policy"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/AccessControlPolicy/RolesForPolicy/{policyId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the ID and name of each role associated with the access policy.
+
+Permission required: Administrator role, or a user whose custom role grants the Access Policies permission for this access policy.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"policyId","in":"path","description":"ID of the access policy.","required":true,"schema":{"type":"string","format":"uuid"},"example":"7c9e6679-7425-40de-944b-e07fc1f90ae7"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns an array of objects, each with a role ID and name.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true}},"additionalProperties":false,"title":"NameAndId"}}}}},"400":{"description":"The roles could not be retrieved."},"401":{"description":"The signed-in user is not allowed to work with this access policy."},"403":{"description":"The signed-in user does not have the required role or permission."},"404":{"description":"The access policy does not exist."}}}
+>
+  
+</StatusCodes>
+
+
+      

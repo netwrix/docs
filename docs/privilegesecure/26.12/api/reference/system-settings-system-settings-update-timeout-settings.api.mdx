@@ -1,0 +1,74 @@
+---
+id: system-settings-system-settings-update-timeout-settings
+title: "Update the console idle timeout"
+description: "Sets the console idle timeout: the minutes of inactivity before the console warns a user that their session is about to time out. Returns the value that was sent."
+sidebar_label: "Update the console idle timeout"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVltv2zYU/iuEnlpAkZ30MkB7yooOS4G0QeygGNJgpaVjm61EaiRlxxP83/cdUnJ8WYsNexqwF0HiuX/nnI/qEi8XLsnvk8nGearFhLxXGkcPaVKSK6xqvDI6yRNInPBLEoXRzlQkVImHVzWZ1udBUivdenLCzIXSsvBqpfxGzGhuLB2YrqXVTkjROrIQSM9SZYUj5xBNKAhncCu8CREE3jNxS75lO/a0klVL0XQtHQy1zz7pT/qGbK2iE0u/t8pSmYvLEpkJi8hB541suaZcTOFI07p3JpumUsgeMWlFdrPLlrNMhTNIOJxXZjAppBZOLbRoyDRVSFPIuUdRUrilsV40EtZZkiamISs57FXJYB6i/Vv83n3eNaX0NI3Y7lqSJlwSOf+TKTdJ3h01iKvp28E1OLmK5Z6Jz/3xdezPZ/FMaU8Lss9zcf13e4Z61hH7IQh3EYllYszxzsfj8Y8MUUAGcqdK9oBeWqkXhH7E9r0cjzNxNRcVzT3rpbCHEudbMlII6NFOLjC0pAiwjb44rrJLXLGkWvKb3zSEus3sCxUeho1lkD16GKQHNe/p97XDADXW0sejFxfJdpsmsiwVh5PVzZ63uawcpXDpK/Zw3BjY0aOsGxaeBj5/tWXPwzgmubcthQPXANuY28V4fNrR/YEP8AzQ/0dhCji8/KtKp7uVxiTwbGEcw9SkofgZBp4lYbX1IhXGRlCia8xoW5VCG4/BHQaJYzkqWot5BsF1yYykJXvZ+iU+H7YguEZaWRPWlRkQ33hfGl7Ppg1ASVZNRrJRo9X56HBHR6fbCZpYRV9d0toKpkvvG5ePRt3SOL/NX79C7ce8+qtprbix2LsKeIMSkDJXxr6yQFHDBkpdhqovb66Yk0TDBMM+eRxW0io5q2ILOVwEeS7bilvX++vHNCtMfZLILzASWjLbgr/KEvMZaGHzvQS5qQ9PQE946mIO+3DvhooBYaSCGr6jEk7iy8/DpL37OD3J793kw3vxkWZiar6S7ukEOzHbxFkAD5+B5gtZVbH7vAq3T4z59tsrOoa20nMTZXF635NfW/V4WjnWQVwWBaNzLbVcoBLtuSknGd++nUxDt9jkn/nLxIfhwsBduJKq4uaCokOta6Cwmwq4eFLwS2vaxTLyLkJnYsL3E9sZsSBcT+IIx2fA+nmYLVyipVB+CMKtM1b9EZIQS5Il32t8bcdmwSPsw+xh6mPFF6+z8Q/ZC2bEBuNUy8BFPFQQxlvtm/8Qx/B1TxT3/8/Hv/v56LfP06MfNZVUmhsUKKrrWe4el4jiVp7jcch0ODjmOmx8pJj7pOtm0tGdrbZbPsa22U1k04GRAtvCIAxQIMevBJXkTezu2ZSTY3UUheOTy2ybDha8JY3/ru4+i9/cMYnM+p+l2pRsYuWaf6TwzJPwWxZWjBXCWZdUuHZabCHk0WW47w5p7Ii2QlG9SOrNXoJAJ2iEVQNCaV9JWB1kC+d/AkX4Dus=
+sidebar_class_name: "put api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Update the console idle timeout"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"put"}
+  path={"/api/v1/SystemSettings/TimeoutSettings"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Sets the console idle timeout: the minutes of inactivity before the console warns a user that their session is about to time out. Returns the value that was sent.
+
+Permission required: Admin role.
+
+Caution: The new value applies to every console user, so a very low value can sign people out after a short pause.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"description":"The timeout to save.\n\n- `timeoutMinutes` (integer): Minutes of inactivity before the console shows the timeout warning. 0 to 1000; a value outside this range returns 400. If left out, 0 is saved.","content":{"application/json":{"schema":{"type":"object","properties":{"timeoutMinutes":{"type":"integer","format":"int32"}},"additionalProperties":false,"title":"TimeoutSettings"},"example":{"timeoutMinutes":15}}},"required":true}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the saved timeout.","content":{"application/json":{"schema":{"type":"object","properties":{"timeoutMinutes":{"type":"integer","format":"int32"}},"additionalProperties":false,"title":"TimeoutSettings"}}}},"400":{"description":"The value is out of range, the body is missing, or the setting could not be saved."}}}
+>
+  
+</StatusCodes>
+
+
+      

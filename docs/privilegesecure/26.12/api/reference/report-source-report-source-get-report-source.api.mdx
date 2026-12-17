@@ -1,0 +1,71 @@
+---
+id: report-source-report-source-get-report-source
+title: "List report sources"
+description: "Returns the data sources that reports can be built on, such as session activity, along with the columns each one provides. Use a source's ID when saving a report."
+sidebar_label: "List report sources"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVt9v2zYQ/lcIvmwDHDntsg7wm7F2XYItCWoHxZAGAy2dLTYSqZInJ57h/33fUXLj2F2QFntcHhSRvp/f3X2ntWaziHp0rd9R4wOriW9DTvpmoAuKebANW+/0CD9zG1xUXJIqDBsVk6BcGFYhKUeVG6dmpGatrVh5N1CxzUtloooUIwwpk7NdWl4NlKm8W6g7y2WymfuqrWGfDBS8I9UEv7SIIVNXkdTW33dRnb5WdyU5Fc3SwoLpnWcf3Ad3SaG2nadAn1obqBipcVFbhDJuGuWDGreF5aToCtUlLafgKxp04dRtxfZojlAhblpE59jmRoBAmHVTEVOmB9o3FNLtaZEA2sHvr+7UH94S756hGig23gEUPVrrl8fH8u8x3lNgUtkIFOd9glvExXXuHSMqUTNNU/XRDT9G0V3rmJdUG3njVUOwZkIwK+hZpjru3PvZR8oZPwBtZMO2i8gWOzKRAwCCzNyH2sCnblsIbAbamZq+JOjaqjKzCnccWoJgMZsQP0uyS3XMEJi1TFMC3IbpzFsXvyYftixW+6p80Z7eb/GLpCyAizX1hGqmpDwPmCkTSPnaMlOhSsKBvbolalJrN2ZBqKEpJNMsAbefdt/9357hL8nA81LqZP/zHMAK1IfxnErnsAZXr/GY2pquOH+y58T6EUNQfNe+sHP7jcrOF3T6nAaHrCmELLwz1eXOgMxNFWm/Av1sb+RvoE/+baa3tJn7tiqU8yx8GQgh0JKKhOzJ8cmh7rnfowFF96CHLIUZKW8DWBU8vtYzQiXDGLyF480GTN6YgEllCkL0OOO99MJZC0qzb0RUD01jh8sXwz2qihSWneZat6GCYMncxNFwuC595M3o1U/Idb/x/oS6ugzg+orQORMJEMknW13ngcIiODfRsHTY+PJUtWD6lKPYFJ5bmmCla9IEiLsOmLkBRUvlOnt0b4SVM5DzQSC/QUkJUQn3o5xg3ijzsHoqQKnizQOsE6HTLoZdcD83kAAiSCUxnDsh3HQvv27b6uz99CC+s8nFuXpPMzX1tyRbS9YsJnC2SqhEu3BHFnvHVFVXa+vmPvnuu++c+C7Y+8Nc5rLs8lzy/cM4zG+NjSEwH8Tw7s1kmvAXla+zl6mL7RYEgyyNTUOuELFEf4e8PtcZJh4EuAy+Xcjqt1FcZ2qCTJOeV2hLrPU9ZL4Hej+kbomEh+WtEymGD/bvbkGX4CgK8slhVAc/LEI/dRP6uMv45avs+OfsR5m2Bg1Sm8RZ3T7Tv8vafTxs+5CtHzbw/19Gh19G/Vww3fMQSxO7FkAn8lj3bHON7xYrJXmBxyPGwdx1g36t1+uZiXQVqs1Grj+1FFYdg215ITEcFFLRE0XdEkS09GnDiUCqNq3T/a+kzS4Pvn0jg2keT/XeFCfr2+XsVju2EWaSSH2KUAd9EKnv4Ahk8g+sO/7U
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List report sources"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ReportSource"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the data sources that reports can be built on, such as session activity, along with the columns each one provides. Use a source's ID when saving a report.
+
+Permission required: Admin, App or Auditing and Reporting role, with multi-factor authentication complete.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The list of report sources.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"dbSet":{"type":"string","nullable":true},"reportAttributeTemplateJoins":{"type":"array","items":{"type":"object","title":"ReportAttributeTemplateJoin","description":"Object of type ReportAttributeTemplateJoin. The properties are omitted here to keep the page readable."},"nullable":true},"columns":{"type":"array","items":{"type":"object","title":"ReportColumn","description":"Object of type ReportColumn. The properties are omitted here to keep the page readable."},"nullable":true},"dateColumn":{"type":"string","nullable":true},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"},"nodeId":{"type":"string","format":"uuid"}},"additionalProperties":false,"title":"ReportSource"}}}}},"400":{"description":"The sources could not be retrieved."},"404":{"description":"No report sources exist."}}}
+>
+  
+</StatusCodes>
+
+
+      

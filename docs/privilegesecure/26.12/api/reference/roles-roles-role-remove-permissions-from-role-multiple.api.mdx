@@ -1,0 +1,72 @@
+---
+id: roles-roles-role-remove-permissions-from-role-multiple
+title: "Remove permissions from a role"
+description: "Removes permissions from a role. Send the IDs of the permissions to remove. Removing Live Session Viewer also removes Terminate Session and Lock Session, and removing Reporting also removes Admin View Read Only."
+sidebar_label: "Remove permissions from a role"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVtty2zYQ/RUMnuwZUbJ1c8w3t0laZ5LYI8vNdBxNApKghJokWACUrXL0791diKIsqe7luX6gKXB3sXt2zwFq7sTc8vCBT3QmLZ91eCJtbFTplC54yCcy10tpWSlNrqyFRctSo3MmmAGPLruTRcLcQrLrt5bplF53jZ1mhmJ0GcVSxZx9VEsJjmTBflHySRomMttYWjbFAIVwrZWAXT7q+LFZ6NCKaSJOZKmNw7cXca4SCEM7gIVI2E2Rrbpfi6/F7TZDsP29UkYmobdW1hnhtPHl8Q7XUI1ANK4TxANh+kZPfHzz+LTh7HsAB798qjKnykxChFIYkUsnDQJd8wJ+QCSMDyE7XCHOpXALvg/+lGBtUG0SahLmoTOV7HAbL2QueFhztyoxMlQASIBlqk0uHKxUlUr4usPls8gxp5BHw3iUjOVFkL4Rl8EwOouDy+RcBv10IIbRKB4nF5KvZ343ad0POlnhFi8TvGIf7m4+M2GMWDVp/u0cIP4B+37ivZST+el3duKTZic/3V+/Pe1su3IashYFXUiy79JaBCkxZWESXyYBCSBMsS6cLBwmLcoyUzE1sfebxczrQ9TIH9sBG9h/gCb87feCFmwJ5UqK0D87O8RsIl1lEBAooajyCGYfkt6FyuOUdJgq4qxKEJYjn1kkY1FZiYFWLJElEpGYomHFIFj/BQYF5nNpduuFpUF/U/DwWEnTvV7HusoSBnlAjk26XU7eg+PeVs0LmQRAVqjIsEQDedF/IZbSD/8GaGJBhwE/cVXEsFWBZgiLSAINBGfiBY/BBiRjs/3w+PYYtN1UPoMzOICHlXFllFsRcSMpjDRXFTA1fJghOYDVC42yUFaOiI6feE+Uqrc8721Vold7sq97rVBwDG6WjShUJgPPhXOlDXu9eqGtW4fjEaC9Lwq/6sqwW6OWKoNGgR5ChgAgxfLEgJZbLEhslPnq9hphZSiRDGPiXCyFUSLK/KDidh6ZVIBu4dT7eBvB6MY6P0jkZ3BiKGbYDZEkMPrE/NVrCeIYzVpc73D8fA676G6nEQHhG4kj2SIjWPEv75sR/fBlepAfqcIXGbGpfpSo88g75M2KUMGRw4GLRZb5ZiMnJq3cvWvE8oEPUvFmlI6Hweji/CIYjsb9IBqkcdCPL8eDdDwWqRjj2amKVFP2ypHKfpbuyajnQzSAW+yKBpN9EoWYQ3UwxtCogyom7+6m1EF0+XfxuuymObtAJZdCZdhwUBWq/wmQ2U4KhGgN3MLoar6A/6CusDUc8oAV+Wk2l65R3BbbE8D/lObNogop12yC7dRG/UFJsAVQFI961GzfQIgI/jSPwARfcX/cPbvoDpCwJYxYLkioNqemP2//6jqyj17dyt//N5mGU04+u16ZCbh3AMQkPPVGuh7gjFDYjHN4bOUL3sPtbWVHwWDgvXA88LqOhJX3JluvcRk4ZFAzZ63OkMolyuI7KGYK1clXunUyaS4A7Pgt6GgxzVFerEjhsgp/weujXLU3rvUMLP0oUlL+449+62CKIVrngzNz3Wk8kG+le9V294i4vUeJijb3qFwndAkUT3ijgyflqQkJkkNaq3kminkFfIbvPiQKlXgpknuiSEUdRQK6RBZEWuhUAwyREHFZr/8E3xErwQ==
+sidebar_class_name: "put api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Remove permissions from a role"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"put"}
+  path={"/api/v1/RolesRole/{roleId}/Permission"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Removes permissions from a role. Send the IDs of the permissions to remove. Removing Live Session Viewer also removes Terminate Session and Lock Session, and removing Reporting also removes Admin View Read Only.
+
+Permission required: Administrator role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"roleId","in":"path","description":"The ID of the role.","required":true,"schema":{"type":"string","format":"uuid"},"example":"b4c5d6e7-f8a9-4b0c-9d1e-2f3a4b5c6d7e"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"description":"A JSON array of the IDs of the permissions to remove.\n\n- `(array item)` (string (GUID), required): The ID of one item. The body is a JSON array of IDs.","content":{"application/json":{"schema":{"type":"array","items":{"type":"string","format":"uuid"}}}},"required":true}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the number of permissions removed, including permissions removed because they depend on another one.","content":{"application/json":{"schema":{"type":"integer","format":"int32"}}}},"400":{"description":"The permissions could not be removed."},"403":{"description":"The signed-in user does not have the required role, or the account has read-only administrator access."},"404":{"description":"The role does not exist."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,71 @@
+---
+id: activity-session-activity-session-delete
+title: "End an activity session"
+description: "Ends an activity session as soon as possible. A session that is still waiting for approval is cancelled through the approval process, and any other session is marked for cancellation and ended in the background. The call returns once the end is queued, so poll the session to see it finish."
+sidebar_label: "End an activity session"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVl2PGjcU/SuWnxKJhf1OyxtqqJqo3V0FqqjarCozvoC1gz2xPbAEzX/vuZ4ZYGETNVXf2geYGft+33OuvZFRzYLs38tBFs3SxLUYUQjGWfnQkZpC5k0R+bMvh1YHoaxQrWSoJYUKIrj6WTgsTXLqisF2O85VFAYy0eS5WCkTjZ2JqfNCFYV3S5XzbqZsRnlOGvLelbM5nrSTwCODvQ4C0PithcO23/qAgYXyj9Bmu40tFVN0UCCrsWVssjlR2eMMLqzuijG+M4WwPMXS2yAcNJMUVNjq55JK0h0kiNwgx1vbxBxeSZgopsaaMO9+sp/sHfmFqfc9fS6NJ90XA71giehVdD7UORRFbrImxCxDODEVITnmBBsvXXGbMi0D+Z2As/maYzFeuJVtZQPKDmulNnAjLBEaxgGPOSarIrXNFcUuSi7YXlZd2ZEO2ymydxp9P0TGn+1C+/2WcooEvUJ5tcCrZ0RtpMUH9BvDsNWRhoFUqDiXh+jiTpTWoN7CaLLRTA2ydtMaBoeQQ+lRBo61LbLsR19SR4ZsTgsl+xsZ10VyHz3wBkkkulARK2VptKw6kp7UoshZRp1NzrMLfXlCV9Prk0v1ZnLyQ/ajPjmls+m5uphcZlessZeSX5qMbtwKpBhFlbJPuSF+vz5K7ja9AMajrWJqY2DVhCM0jISzz/A1oSmvmsSeBOHnCU9VHr6R8bMMf8pdgE71wAZCAaxQYJXz03N+HPeCw1uB0cAmFZF0Am3Nhq64cWLi9JrjqonDocHf5enpy9balIDzXAvrIpJrUkocbK0l5nkPSC6goWbUmD172SzXgkKqD9sMZmYTzzuiBTVWTsD7OTKhp4Lr1li8eNkiDwPgTjuqTTK79nui6rHAWzwK93m9ddoScGtk7nL994hoYhPe5XF4KPoRD+gJ3oNYmcjzEoHtuANDsBQoKz00EiEnpDz5QQn69e8fGAtg69wxyfWOw7wre6owveVZ74Drvc2WzZXsJB60bC99Dr15jEXo93qbuQux6l9fARGHbPjDlV7cedjNacalQIhcYbbVjGTg0+WUqs11G9y94wGIEeyjYJtMhKXyRuGsSThmd3XJpqrMY8NR2Gso0M3c4iiQX6AkmNLcOaU1mBF45Ky/FSDKypVrCzti9tUx7Jd3S0YuiGxIyt+1EFbql5/bofT+4/govvej2xvxkSZi7B7JbqkmJutn4GbM1t02duqSbxMT628orrx5Os6FsTbI+EQVvykLni0AGy7zUQwfhqNxqj+rfJ89HF3tQYI5slQm53a1x/AKeW37DBM7gd0FAICG664YIdOk58SMwDxxUJlXqN7rhJaQzu3YOuFmOG++1OfsnJQGuXmqibr8sAj9hCbguM74/Lp7+qZ7wTzEdSYulOWSNpN/mE7nIyIelm0jkVpEDf6/N/2H7k0N5SM9xV6RK1wIgKE0FzfNXL2XmKuMtjP8HcxWrPR3dyWMmHqm3cvNZqIC/e7zquLl+orBI1ebwITZXQW+isF/8wLyYpaPtP7avQgwLFkhXT7aof2d8b/60GDitfinF8UXw24WgZv9QHfptN2oHqq9w/Lt8NfheAgx9XzWH8z2lOOLHtDRJJGmV1VtHaZpxM6q6i9VXMhG
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"End an activity session"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/ActivitySession/{sessionId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Ends an activity session as soon as possible. A session that is still waiting for approval is cancelled through the approval process, and any other session is marked for cancellation and ended in the background. The call returns once the end is queued, so poll the session to see it finish.
+
+Permission required: Administrators and application accounts can end any session. Other users can end only their own sessions. An auditor needs the Terminate Session permission for the session.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"sessionId","in":"path","description":"The unique identifier of the activity session to end.","required":true,"schema":{"type":"string","format":"uuid"},"example":"a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"},{"name":"serviceNowEndState","in":"query","description":"Optional ServiceNow end state to store on the session before it is ended.","required":false,"schema":{"type":"string"},"example":"Closed"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"202":{"description":"The end was accepted and queued. No body is returned."},"400":{"description":"The session could not be ended. The body is the error message."},"401":{"description":"The request is not signed in, or the sign-in has expired."},"403":{"description":"The caller does not own the session and is not an administrator, or the auditor does not hold the Terminate Session permission for it."},"404":{"description":"No activity session exists with this identifier."}}}
+>
+  
+</StatusCodes>
+
+
+      

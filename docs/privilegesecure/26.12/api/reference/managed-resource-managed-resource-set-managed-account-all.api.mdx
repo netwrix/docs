@@ -1,0 +1,75 @@
+---
+id: managed-resource-managed-resource-set-managed-account-all
+title: "Set account management for every resource in a group"
+description: "Turns management of the built-in administrator account on or off for every resource in one resource group."
+sidebar_label: "Set account management for every resource in a group"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVtlu4zYU/RWCTzOAlziL0xroQ9A1A2QmiJMOikzQoSXKIiKRKkk58Rj6955LSnZsJ2k7aN/6EocUebdz7uFdcS/mjk9u+YXQYi5TdiWdqW0i+V2Pp9IlVlVeGc0n/Lq22rEynCul9sxkzOeSzWpV+L7STKSl0sp5K7yxTCSJqemUZliZLGMZfuVC2iWzrROGW0bLzXpuTV0NPulP+lLaUjkH1/j6R62sTCfsbMuDU3ONiGHjQfmclXXhVSaS4LxGZNqrRFDwPYpAIMCqKtqtLrzg61dR1NKF+D7H/M7i188TdsC+Yzc67qY9NsKyLVW4+j08wdyEXaMSSS70XEY3sKfKUqZKeFksmTfPpE7VixnzHjeVtCG08xTF3oXj93ZjvZ5K3261sZ4VBaxUwopSemkJ1BXXWMBauX35Z/IJNz2uCNhK+JzvoY3Yzn/oMN4BCKc7UPjE21r2uEtyWQo+WXG/rMgnUFJ6jpMoayk8dupapbzpcfkoyqqgM0eZ+OYkGx/3T05Hp/3jk/Fhf3aUJf3D5NvxUTYei0yMcWMnjzbhV8MfUcXj8b9BUkcEOaArzpsq3kPwdLN8PVmp6xKVPuiN0C9t5kp7OZf2aerYOjrExmOfLvQXwlJGofHW5MLnFtH93juPJtkiMPVVVsKMVz6Ud4czF1vVa5o7SsxVRjuKZMUPDw7oZ58HlL50nj0IxyprEukcHLH4KRpgOb5pw2YmXQ7YpTWzQpYuNqbSqVqotBbFmkeux1yd5AyX0Je1vtfmQW9YRsiwqhCeChiNkO1XMewxYSWOeZipjPVoHqFTlpqw17YmUcF54Ws3ICYev5Sxk94TAWC5SIOBWdfXbeKUKFMInwFHh7q2Bo9eMBi0ioKvHXBMjXTBbC4Wsu2wSDFmTdHZOn4JjqfNuLElH1ETXMVdJ5PaKr8MIjCTqIw9gyRieUewQyFyQzJT1T6IBn3iQ1Gp4WI03KHNcIs3w9XzYtIMIUDdx/ZswykSu+jUqLYF3OTeV24yHK5y43wzGZ8AhF2+/wbTYBFoU4D3bErpECpkK9Y/AetQqYAx1e/s8pxKywh6RjapEdBnSoCJgd7kLhY0E3gqSKKivVaPBokp9wL5BZcY9WrgZJqi9o5EcflagICAqtyBMCW1iDE8hWKtlFQQ3ooKreMh7MR/fupE5N3H67343k0/vGcf5Yxdm3tJHeTxSoNFs2XkOmhHpEtEUURmKJ2Z4LvViPfSP1j1uJ8LvYbAkfK92Lz5KPNeDFc/Tq9D/enKP7M3YB+6Zw+ttBCqILi6t/EBea1xhonNAZ+DdfMcv2hBuB6wKTIN9wybS4+23KnMG1TvbWCLk/ijfOeEwDBWfYljQS5Fiv4kXWKx/LCI+4FN4HHM+HA8ODgdHFGXViAISE8lbR+pKblvh58n09Lz04+ITbxb0xVH3h7X/p+7/uu5q21CLx/9EE8ORgqgGpRq1QrjLYcwEv6jzRO9HpO7nc1QMnlx2ooj2mR7ioFQRGW65avVTDh5Y4umoW08upYU/G4jZEFGU+Xof+h3JgonX6HOm6sWwrfsr+a5Z8vQbgq9DGIKtLDCv/dy+fJUSfPaV4X4785sX53QekC6a568lJc3JL5iW7l3lDqg86wLIBtOBC1qmrXHoC3kqWn+BDNsu9M=
+sidebar_class_name: "put api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Set account management for every resource in a group"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"put"}
+  path={"/api/v1/ManagedResource/ManageAccount/{managedResourceGroupId}/All/{manageAccount}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Turns management of the built-in administrator account on or off for every resource in one resource group.
+
+Permission required: Administrator signed in with multifactor authentication, or an application account.
+
+Values for `manageAccount`: 0 = Unmanaged, 1 = Managed.
+
+Caution: The change applies immediately to every resource in the group.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"managedResourceGroupId","in":"path","description":"The ID of the resource group.","required":true,"schema":{"type":"string","format":"uuid"},"example":"3fa85f64-5717-4562-b3fc-2c963f66afa6"},{"name":"manageAccount","in":"path","description":"1 to manage the built-in administrator accounts or 0 to stop managing them.","required":true,"schema":{"enum":[0,1],"type":"integer","format":"int32","x-enum-varnames":["Unmanaged","Managed"],"description":"Integer values: 0 = Unmanaged, 1 = Managed.","title":"ManagedResourceManageAccount"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The request was processed. The response has no body. Problems with individual resources, such as an unknown resource or a platform with no built-in administrator account, are not reported and do not change the status."},"400":{"description":"The setting could not be applied. The body is a message."},"403":{"description":"The signed-in user does not have the required role."},"404":{"description":"The resource group does not exist."}}}
+>
+  
+</StatusCodes>
+
+
+      

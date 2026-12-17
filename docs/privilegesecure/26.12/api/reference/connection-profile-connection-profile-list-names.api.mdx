@@ -1,0 +1,71 @@
+---
+id: connection-profile-connection-profile-list-names
+title: "List connection profile names and IDs"
+description: "Returns the name and ID of every connection profile that has not been deleted, sorted by name."
+sidebar_label: "List connection profile names and IDs"
+hide_title: true
+hide_table_of_contents: true
+api: eJzNVN+P00YQ/ldG+1SkkBxUUClvEdD2UAsnchVCx6ma2JN4wd41u+vcBSv/e79ZJyQkp0q8kQdnvZ4f33zzzfQm8Sqa6Y154Z2TIlnv6Cr4pa3F3I5MKbEIttVrMzXvJHXBRUqVkONGiF1Jly/JL0nWEjZUHIK0QxDYcqKKIzmfaCHiqJRakpQjij7gnxabHGz80X10VxIaG6MGCPKls0HKKc3KxjobU+Dkw9iMjG8FZxhdlkB1jvzfw9X+5i/4v0GWCPcgsfUu4jztzdOLC/37vtCZIw6BN1qZX3xCqEh3NlW5clvmujMBWjkX1QOFK07cJnFJ43Pb1rbIoCefoibpTSwqaVhPadMK0uac8LNJmnh0P0DAB8RG6ckO0G15ZAN6rFvBZulDw8hpug4G25FRoA8Zuq6ueYE+T1PoZAtLLkurCLm+Okq05DrKyCSb1NYoizNXgvpt/o1MlKILNm0go94shIOEWZcqvN5uoaGWA1ySBNUZ3nGuvDZuJbkmVlMz4dZO1k8mZ62b7NsWJayHIL3pQg2fKqU2TieTvvIxbafPn6GXp5r94LsAXdg1Qq2E5opVaIg1pmv0E12Kvh7ErP2dXV1SF4VayJM0prZyzcEqWZl4TTeIZsldrVzv4sk9Ny16X/jmDMifcNqJJhCYhgqj6mfzfwCV49sDw3NVzIDhmOdvvVVClKlshvfBCDfD4fe9NF6/vz7D93r+9g29lwVd+8+i46ezPoynshLtyj22jgqua4UFlbqlz7n3wpB0F+z9eS1QJM2KQuv9mx2vgM0lpfkMw7tX8+vMv7r8WLwxvd1vhUi8Zpu1TUCs6O9Q17c+I8TBIFXBdyudbBs19ZjmqDT7eYJCiemEmV/A3qOslih42LRPos3wwX7NIKgSLgWdBhoa6EdE+Gc1QcdDxU+fjy9+G/+qc9pCIA3nzTCMrNGl9dBO1c9xt3zjKYn9Ye38NAt7J88k92nS1myd1ptnuN/N/w02pFVmnuBxtgNwN2wBzMIwfDem7xcc5Z9Qb7d6/aVDPcOC2c9qXkBwyI3Ia+OzbHS7QzttykNdd3nvni7n7fGa+uOVDgt/P2knk5Wj77e42xzFBsxskbUDqKMdiKwFJMKA/we/i52c
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List connection profile names and IDs"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ConnectionProfile/Names"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the name and ID of every connection profile that has not been deleted, sorted by name.
+
+Permission required: Administrator.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array of objects with the id and name of each connection profile.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true}},"additionalProperties":false,"title":"NameAndId"}}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

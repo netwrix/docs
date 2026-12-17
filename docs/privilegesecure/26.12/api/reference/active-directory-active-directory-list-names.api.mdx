@@ -1,0 +1,71 @@
+---
+id: active-directory-active-directory-list-names
+title: "List domain IDs with their domain controller names"
+description: "Returns the ID of each Active Directory domain that has a domain controller, with the domain controller name as the name, sorted by that name."
+sidebar_label: "List domain IDs with their domain controller names"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVd9v20YM/leIe9oAz047rAP8ZiDdlmJrgzhDMaTBQEu0da10p/JOTjTB//vIOytx5a3AXucH+3Tmj4/kx0+DibgLZnlnVkW0e4JLy1REz725n5mSQsG2jdY7szQ3FDt2AWJFcHUJfguERQVTRyh9g9aJGUaoMACON4V3kX1dE8/gwcYqRTr7Dxw2BJjz6HkGwXOkEjZ9DqqX8w/ug7smbmwIAg+YPneCoFzCTT5l/1XZSHDPsGpbkPg0NzPjW2LUoq5KKWuK/8988fz8qw3xraQM4ipxW++CnJeDeXlxoT9fdmnlAJmx1/74zUeJEXKxtgR05bGih4o4Vwc2fKUPClevyEVNhW1b2yJhX3wMmm8woaioQT3FviVBkNKLn43UhJP7jEb+aFk7EG2uwpYnNiGydTux2XpuUHKarhODw8womn8ydF1d46aWu8gdHcQSy9IqQqyvTxJtsQ40M9FGtTXa0JUrZQKH9JmZQEXHNvZCxsFsCJl41cVKHu8PwsUWWVwisbJVnuVceZ3fjlJNqKZmga1d7F8sJjNcjPMLxPscYjAd1+JRxdiG5WIxVD7Ew/LVDzLUKfP/8B3DNdu9rWlHsFakBDnWHG5lejKjIOxKE068u76CLhC0wlzQmDrIPbLVVqW2a7rMni12tXb6GI8esWmFqIVvzoD8Ik6ZNUJp6bPQMSjR+q8B1A7fP/d3rXzJGE67/DRZbYh2KpnJczaSm3z4aSTGm/e3Z/jerN+9hfe0gVv/iXQpVTHGzRVAdue+U5JjXSss4ajb+pR7pAXFB7aP57VsdYeLQuv9DR3uBJuL2uYzDDev17ep/+ry3+LN4d0oDSJbe7SJ2ZDEjOBB6nqas4R4NogV+26neibLLKnnsJZKk58H4adI4KQz30j3vk1sCSRfNo5JdBie7V8JBFSEpShBEtHcfoko/olNwuNc8ctX84sf59/rlrZCkAaTLuSFNapeo7hcXYYn4bX8L5ITph0dnhXo//MOOJI90mNctLVk1+4lRRiOWnInamu1zy/ka6IncpMVRfYqL/KdGYYNBvqd68NBrz93xH2WqnHvk5SJQxpqkqBP1Kc3UEFtTAJRd0nBpzJ/OBW8n1/r4uGXWzvZ0hR9fB+4/iS2wEwWiYcCdXYEkXgliUQs/gZ08c+8
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List domain IDs with their domain controller names"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ActiveDirectory/Names"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the ID of each Active Directory domain that has a domain controller, with the domain controller name as the name, sorted by that name.
+
+Permission required: Requires the Admin or App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array of objects with id and name, where name is the domain controller name.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true}},"additionalProperties":false,"title":"NameAndId"}}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

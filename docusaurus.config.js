@@ -20,6 +20,7 @@ import { privilegeSecure42Redirects } from './src/config/redirects/privilegesecu
 import { passwordReset33Redirects } from './src/config/redirects/passwordreset-3.3.js';
 import { platgovnetsuiteRestructureRedirects } from './src/config/redirects/platgovnetsuite-restructure.js';
 import { platgovsalesforceRestructureRedirects } from './src/config/redirects/platgovsalesforce-restructure.js';
+import { privilegeSecure2512Redirects } from './src/config/redirects/privilegesecure-25.12.js';
 import { privilegeSecure2603Redirects } from './src/config/redirects/privilegesecure-26.03.js';
 import { isIndexableSite } from './src/config/indexing.js';
 import { identityRecovery31Redirects } from './src/config/redirects/identityrecovery-3.1.js';
@@ -259,6 +260,7 @@ const config = {
           ...(activeProductIds.includes('platgovsalesforce') ? platgovsalesforceRestructureRedirects : []),
           ...(activeProductIds.includes('platgovnetsuite') ? platgovnetsuiteRestructureRedirects : []),
           ...(activeProductIds.includes('privilegesecure') ? privilegeSecure2603Redirects : []),
+          ...(activeProductIds.includes('privilegesecure') ? privilegeSecure2512Redirects : []),
           ...(activeProductIds.includes('identityrecovery') ? identityRecovery31Redirects : []),
           ...(activeProductIds.includes('dataclassification') ? dataClassification58Redirects : []),
           ...(activeProductIds.includes('endpointprotector') ? endpointProtectorRestructureRedirects : []),
@@ -354,6 +356,28 @@ const config = {
             version: '26.07',
             label: 'Privilege Secure API',
             baseUrl: '/docs/privilegesecure/26_07/api/reference/',
+          },
+        },
+      },
+    ],
+    [
+      'docusaurus-plugin-openapi-docs',
+      {
+        id: 'openapi-privilegesecure-2612',
+        docsPluginId: 'privilegesecure26_12',
+        config: {
+          'privilegesecure-api': {
+            specPath: '.generated/privilegesecure-26.07.json',
+            outputDir: 'docs/privilegesecure/26.12/api/reference',
+            sidebarOptions: {
+              groupPathsBy: 'tag',
+              categoryLinkSource: 'tag',
+              sidebarCollapsed: true,
+            },
+            downloadUrl: '/openapi/privilegesecure-26.07.json',
+            version: '26.12',
+            label: 'Privilege Secure API',
+            baseUrl: '/docs/privilegesecure/26_12/api/reference/',
           },
         },
       },

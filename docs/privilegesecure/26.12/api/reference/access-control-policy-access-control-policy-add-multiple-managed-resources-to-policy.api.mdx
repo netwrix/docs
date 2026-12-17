@@ -1,0 +1,76 @@
+---
+id: access-control-policy-access-control-policy-add-multiple-managed-resources-to-policy
+title: "Add resources or resource groups to an access policy"
+description: "Adds resources or resource groups to a Resource based access policy and returns how many items passed and how many failed. Items already in the policy count as passed. Items whose id is not found are counted as failed."
+sidebar_label: "Add resources or resource groups to an access policy"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "put api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Add resources or resource groups to an access policy"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"put"}
+  path={"/api/v1/AccessControlPolicy/{policyId}/ManagedResource"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Adds resources or resource groups to a Resource based access policy and returns how many items passed and how many failed. Items already in the policy count as passed. Items whose id is not found are counted as failed.
+
+Permission required: Administrator, or a custom role with the [AP] Modify Resources permission on this policy.
+
+Values for `entityType`: 0 = Resource, 1 = ResourceGroup, 2 = SecretVault.
+
+Caution: Adding resources to a policy immediately lets the policy users act on those resources.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"policyId","in":"path","description":"The id of the access policy.","required":true,"schema":{"type":"string","format":"uuid"},"example":"7c9e6679-7425-40de-944b-e07fc1f90ae7"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"description":"The resources or resource groups to add.\n\n- `id` (string (GUID), required): Id of the item.\n- `entityType` (integer (enum), required): Kind of item that the id refers to. 0 = Resource, 1 = ResourceGroup. Items sent as 2 (SecretVault) are not changed by this route and are counted as failed; use the secret vault routes instead.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"entityType":{"enum":[0,1,2],"type":"integer","format":"int32","x-enum-varnames":["Resource","ResourceGroup","SecretVault"],"description":"Integer values: 0 = Resource, 1 = ResourceGroup, 2 = SecretVault.","title":"ManagedResourceOrGroupKind"}},"additionalProperties":false,"title":"ManagedResourceReference"}},"example":[{"id":"7c9e6679-7425-40de-944b-e07fc1f90ae7","entityType":0}]}},"required":true}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The result: passed (number of items changed), failed (number of items not changed) and report (a list of messages, which this route leaves empty).","content":{"application/json":{"schema":{"type":"object","properties":{"passed":{"type":"integer","format":"int32"},"failed":{"type":"integer","format":"int32"},"report":{"type":"array","items":{"type":"string"},"nullable":true}},"additionalProperties":false,"title":"PassFailReport"}}}},"400":{"description":"The list was empty, a listed item does not fit the policy type (the policy is not Resource based), or the change failed. Items processed before the failure stay added."},"401":{"description":"Returned to a custom-role user who is not allowed to work with this policy."},"403":{"description":"The caller is not allowed to change this policy."},"404":{"description":"The access policy was not found."}}}
+>
+  
+</StatusCodes>
+
+
+      

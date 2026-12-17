@@ -1,0 +1,73 @@
+---
+id: system-settings-system-settings-update-ad-user-format
+title: "Set the AD user name format"
+description: "Sets the format Privilege Secure uses for user names when people sign in with Active Directory accounts. Returns the value that was saved."
+sidebar_label: "Set the AD user name format"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVl1v2zYU/SsXfGoBR07SrQME7MFAVywF1gaxvWJIjZWWri2uEsmSlB1P0H/fvaQcx3bQYcBehr3E4sf9Ovfcw3QiyLUX+b2Y7nzABqYYgtK0tRiJEn3hlA3KaJELOvEQKoSVcY0McOvURtW4RrIpWofQevR8yB8OtGxoua1Qg0VjawSv1hqUhq0KFUyKoDYIb5TDIhi3A1kUptXBZ3CHoXU6xdrIukX6onhb6cHLDZbZJ/1J36JrlPeUGjj82pKbModJ2ZB/Z2qMd35l45TSZ1nOV59zuIQfYSqbIRjnOIIr2ptbnYmRMBad5HpvSq74GJLf0/pxObelDDgp51Tu24gJebDSkdOAjkHtBEcgTxydDhXjaGWoxCm4swOuwTCAGYXVZcRAt82SAKUq4oo8ch20PC+ENodK9qCIPLgWR8IXFTZS5J1A8ke5XY6uqMVhZzk/pQM10pFdSiJtvbqmjYcLNrjYSBc7GqlyFJfuUMxzvtwkn6mF/m+hDyrUnMoRnn2/4FK8Ndpz7E5cX17yz3Gop4yJFBmwZL+FoTx0YCNpba2K2N/xH54tu/8sLn0/Et89h8XscWqUB20CL1S5Z49P5AWKVZfxeDlAlgl26XmUVdhF8i5ROnSTlvia3y+4FcTsyvBo2DaRnY/EWFo13lyNj+dj/DTjcccj0AuO4Db76WhdTeZVCNbn43FXGR/6/PX3VNYpaL+Z1p0rTvKVAddMffY0+CCHqZnc3vAcgTUuAPtkMKlbSi7rRCUOl/Bbybbm3g7+8EE2JFhZYZqzRH4moziDjKgsSyKnB7OC3bcS5H4tDuBOmXMph6cQd3vWMSBiGFlep0u0kz7e7qn47uPsLL930w/v4SMuYWa+IGsjTwYNxHKX+k8afEEaWci6Th1XemVi7IFn7zFsnXo4r4VldFIUXO8vUss15aYDw3yWw91P01nEn03+mb8MPuwl2IPcSFVzu/jV4Oy3VNdjn8nF4UKonGnXFf0S6yk0yefw2pCcrjGAhBNkXhB6LyNbPAutCvsg3Azj1J8xCahQljSs9PZISPCTR7KPbCIep4qvX2eXP2SvBOFpiSCNjNoyiD8NRHL85vAyDgJ1Cl13kKv/xXs7ED7gQxjbWtL7SAhGVegGcbkn1VaM9RX9ORYY2jh5fPP4ztKkpdG+F123lB7nru573v7aomNpWxyUIOpQqTx/k7CtZO3xG015cTcU/xL+9Sf7WTCGTal3Ub4IYFrR5xfc7f+v6Bd0L/E0VpOOeLRseGJ09vodCfrtnLVEHgvRifBE788mRDjHG3G0+v4xvzgqnGDf/wVlTJUG
+sidebar_class_name: "put api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Set the AD user name format"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"put"}
+  path={"/api/v1/SystemSettings/AdUserFormat/{adUf}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Sets the format Privilege Secure uses for user names when people sign in with Active Directory accounts. Returns the value that was saved.
+
+Permission required: Admin role.
+
+Values for `adUf`: 0 = Samaccountname, 1 = Upn.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"adUf","in":"path","description":"The format to use. Send the number or the name: 0 or Samaccountname, 1 or Upn.","required":true,"schema":{"enum":[0,1],"type":"integer","format":"int32","x-enum-varnames":["Samaccountname","Upn"],"description":"Integer values: 0 = Samaccountname, 1 = Upn.","title":"AdUserFormat"}}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the saved format.","content":{"application/json":{"schema":{"enum":[0,1],"type":"integer","format":"int32","x-enum-varnames":["Samaccountname","Upn"],"description":"Integer values: 0 = Samaccountname, 1 = Upn.","title":"AdUserFormat"}}}},"400":{"description":"The value is not valid or the setting could not be saved."}}}
+>
+  
+</StatusCodes>
+
+
+      

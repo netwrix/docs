@@ -1,0 +1,73 @@
+---
+id: action-queue-action-queue-delete
+title: "Cancel an action queue"
+description: "Sets the status of the action queue to Cancelled (4). Use it to cancel an action queue that is queued or running."
+sidebar_label: "Cancel an action queue"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVV1v2zYU/SsEnxLAlhPHcTb3yUgyLMWWZrWLokiN4Vq6sohIpEpSTlxD/333UnL8lRUbsMe92CR1P8+5PFxLDwsnR49yHHtltPijwgrlrCMTdLFVJR/KkZygd8JnKJwHXzlh0rCDxukbOwlvxDXoGPMcE3EyOI3EJ4dCef4Qhw8C9IFLBl4o1+wSYaywldZKL6Kv+qt+QFso59jc4rdKWUxG4mOzaqoZJ4XSHTGuEuXJi+InZFAay7sOxxuXpbAmxxDwGipOPhLTbSdxBnrB4XarV0WBiQKP+aoTgnKyGPJcJIZstfHkh/GTeM6QPtljMDJwAnKLkKxEqrRyGSaR7EhTogW2u0sI1l3Q/2w2zfoGc/RI9iVYKGhpmaS11LQhP9iaUpyOVMxRCT6Th8Td3fwdVw0lXNMGXDnytsKOdNRbAXK0ln5VcjrnLeFJlqmxBXg6qSqVyLoj8QWKMmebixR+ukyHg+7l1flVd3A57HfnF2nc7cc/Dy/S4RBSGMp6xtlcabRDxwn6Z33+2695elhtSxUNikO/x1TERQzOzt4O0k5dCopM3wUU5oYIyUyeNAOE1tKQeHzxbaTBcaR7c0ytz6iYuxtyIi+HcWWVXwWG5ggW7bgiLkaPM26Y6MsMs51sSeWvsgel6i3PezvE99Z71NaSo9vlhv7K5uSXeV+6Ua+3zozz9Wh4Sf0f8v7FVFY8WLWk1hcoJlwiARliRWH+YyKBLsbreI8f7kRFF5Zvj+CYPBpLsArmeUMWp2vgSaHKeQzaeO0URLEpjgr5lZwEjy3fRkgSoj/Ix+pHBRKsjNwG2AkPZFPDLryv88mAyHZued8Y0Umz+GUzte8/T4/qez/5cC8+41xMzROy0PjKapKA+arRO7XQXaXD5W/YVjo1IbfyYfDv0T9b9XLcS8ryE8fc7++gYUG1ac8wH9Xw8XYyDfizy7+LF4kPG0UhwVnSpDNdgirm6p+pr1eeKcTWwGfWVIusGWRKHYkJdRr8jFjQLQNxgMwJoXcapsUh/ZCut0mYDGPV91CEyEjySBBZ/kQDP0Uk/zBNNMdNx/1hdHYVXfCdK2lACtAMaatu128+FoeorSV15gmC/5+n/+55ai8UC2KvzIHeFWIoqM66Va1HSarFXJ7Tz45y0W60/yzRBW4U41Gu13Nw+Mnmdc3HVINltZxtBSbIW6Icr0krU8gd/oDwkxbn5FT8kxfuzbbaQ9CrIHR5xTtaPuHq6ImtZ/WOkN/c/nY7vSVT2NehA90JPb2ZhfAIFuFm1fVr0nBTOFld/wVtzlBd
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Cancel an action queue"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/ActionQueue/{actionQueueId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Sets the status of the action queue to Cancelled (4). Use it to cancel an action queue that is queued or running.
+
+Permission required: Requires the Admin, Auditing and Reporting, or App role.
+
+Caution: The status changes to Cancelled immediately, and the call does not check whether the action queue has already finished.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"actionQueueId","in":"path","description":"ID of the action queue to cancel.","required":true,"schema":{"type":"string","format":"uuid"},"example":"3fa85f64-5717-4562-b3fc-2c963f66afa6"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"202":{"description":"The action queue status is set to Cancelled."},"400":{"description":"The cancel failed; the body holds the error text."},"404":{"description":"No action queue has this ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,74 @@
+---
+id: managed-account-managed-account-delete-multiple-application-users
+title: "Delete several application users"
+description: "Deletes a list of application users and their API credentials in one call. The response reports how many were deleted and how many failed."
+sidebar_label: "Delete several application users"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVt9v2zYQ/lcIPSWAfyR24mx+85puc4EmRuygGNJgpaWzxUYiNZKy4xr+33d3lGNF7tpt2OPy4EjU8e677+4+cht5uXTR8CF6L7VcQiJGcWxK7aPHVpSAi60qvDI6GkbXkIEHJ6TIlPPCLIQsikzFkr6L0oHFbzoRPgVlxWgyFrGFBLRXMnNCaWE0iFhmWUfMUhAWXGG0o4fCWO9EatYil3oj1mBBJBwtYY8vXxZSZZB0PuqPegI2V85RaAt/lApDDcUoyTGONRmwzRtZErYhx/sawCfY4FItmspzSJT0kG3YtJahw33Skxt8MPjLm503hVgb+6T0shO1IlOAZfNxgpQ1OP29et+/Bkbfl5lXRQajQ6x7woreKDNw/ieTbKLhtlGPkUboVm6+VgkxvnZMQVt8OglWykN++kmcOG8Rqzj55X58fdp6Ie80sDS+Znf62KM3FUuUZmy0x8oSqJph97MjZNvIxSnkkp78pgDEyhBwH4FwtfUABj8sjM0l+ovKUiXRDv9C9gQtGnpbAi+ElmEPvbOzY07uwJdWU5mFmX+G2Iu18innft6iwgtd5nPMpip4i6tMn3uvPnOpq277F+mG2LixsNQQXgXIDKNmptDrEmw9fVzq96Lm6N0EVFgZJjDAc2UcAw4YItwFZnv/me996lQGmSSKbGU2qWWzwKGGpq+RKKRiX9zgbhiYF8rVyf2LNA6laNg3iuGVzyjDsfYTjFY1y8VZ/7gdqKOdWmpI2qpq48SghGnjRSpXwFH2bRZ0g1N2EJdWeRy6h200B1QIOyp9iq+PO9TFQlqZY/tYEk58x+fU0LwXxnHVJdlGXVmo7uq8+3rqu9+devy3Cr63UWkz9JR6X7hht7tF4fG74eASe7/J/W+mtGJi1Qp5WoKYUgqYPfsKiotd7DDFvQayApKckfwK8knsrqRVcp6FhqVwgdWFRLw0sMEfPMscwXdikx8B+RU3CY0ECWMFNg9OraOab74FkKr4eCB+ShMVMNTpf+luIoSYYjN8D0a4Eh5+3rf8uw+zI3zvprc34gPMxcw8AZ0eJBlY/vmGWaF+oW7hk4q7gcb87qDEb0PudGb2F/KHy8Xgon15dX7Vvrgc9Nrz/iJu9+IfB/3FYCAXckAHqdILw+ir1r0Bv7bq+ZgNnFU6LIix0DU5yg4V6iiLu7fTGVeQtvwzfx1xuz+lUClXOFhUcDqhKf81MvPSKejiYOBTa8pliv9xPjF0R0yRK95nxBI83gwa3J4g/6fcbw54uPdBqJzGqi/hfElBJjiaku4WoYDoEfdzP+IkhIx7g87ZVadPYkdzhhcCopQa7eVygmHQXmbHN5Mmf9uDpv9/sfk7F5tq8Dw8+26RSaWpDqxO20rvHvBsVFSxc/x5rXm48B3VwyEJYvMQbbdz6eDeZrsdLePc2U3Q2b02sQ7jBm4blkmEjODehJK2Z4SVzLOSLx/NI3vX2u+g2Sj8N23r+j65nZKezKv7WG4S2mPlmu5q+DuM+ArIrJIBr22jTOpliXTg9+CTj9XXitZQMM5qf3nSmxpCpIcteMKQolaVCk8MwkXnfwJTaCAn
+sidebar_class_name: "post api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete several application users"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/api/v1/ManagedAccount/DeleteMultipleApplicationUsers"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes a list of application users and their API credentials in one call. The response reports how many were deleted and how many failed.
+
+Permission required: Admin role.
+
+Caution: The users and their API keys are deleted immediately and applications that use those keys stop working.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"description":"An array of application user IDs.\n\n- `(array item)` (string (GUID), required): The ID of an application user to delete.","content":{"application/json":{"schema":{"type":"array","items":{"type":"string","format":"uuid"}}}},"required":true}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns an object with item1, the number deleted, and item2, the number that failed.","content":{"application/json":{"schema":{"type":"object","properties":{"item1":{"type":"integer","format":"int32","description":"Number of items that succeeded."},"item2":{"type":"integer","format":"int32","description":"Number of items that failed."}},"additionalProperties":false,"description":"A pair of counts: item1 is the number of items that succeeded and item2 is the number that failed.","title":"IntPair"}}}},"403":{"description":"The signed-in user does not have the required role."}}}
+>
+  
+</StatusCodes>
+
+
+      

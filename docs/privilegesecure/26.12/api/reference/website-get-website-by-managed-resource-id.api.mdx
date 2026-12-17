@@ -1,0 +1,71 @@
+---
+id: website-get-website-by-managed-resource-id
+title: "Get a website by its resource ID"
+description: "Returns the website that is linked to a given resource. Use it when you have the resource ID rather than the website ID. The body is the website record itself (ID, name, icon, sign-in address, URL rules, virtual flag and timestamps), not the website-and-resource object that the other website routes return."
+sidebar_label: "Get a website by its resource ID"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV9tu20YQ/ZUFn2xAF9txnFp9cuE0dZAmhi8NCscoltyRtDHJZXaXshlB/94zu6QlWYrTBuhbX2yK2p3LmTlnRvPEy4lLRjfJR0qd9pTc9hJFLrO68tqUySi5IF/b0gk/JXEfD+FZeqGdyHV5R0p4I6SY6BmVwpIztc1oIK4dCe3F/RRvG1OLqZxRMNIdEWenwkq8sWyvXHNwdjoQV/icGtWwo9XvLGXGKth2lI/FztlpT5SyoJ7QmSl7wulJ2delkErBk+uJ64t3wtY54XGmra9lLsa5nAhZInJdkPOyqNwurBi/6qiPA/3HYE36mTIfM+dDJgT+GJOpPTmExlgNPpWfynOyhXYOGOLtl1pbUiNxogpEZqw4qSrcyWmQ9BJTEWDAwTMFuNs6/PWGfPv4S/O7LOWE1EUbC871kkpaJO3JcvXmCSOA25q/0ly2CsgmT2vJkAJ1M14vREjKUoUXVPo1tDnALv5k5G1NvcRlUypkMponvqnYq/NWlxOcHBtbSI83dY1IFr2EHoBtzmfGB/JFepi97KsjetU/HP8k+8fpcdbfU/t0MH4hD9OXWbK4ZW+uMqUjxw4O9vb432YW324MjhiN4JEJX5VVless4Dv87Pj+fDOBWFxG1XI1vI7ekcOWJNeDuS71lxqoqm3px6p8z0SHr+iHRubydGyEiTrPZcoQMviwKWfSS3tt8+8bNuEB/d4PJGCahstCF+gnseP0VxLHRw/HR7tbPTlnMi39Wud91+l6jxWxdZ/vNUd2FlXAi6lx4S1qu9KC68huiTU3E1P+I1A+grfEWMC/Cu5Ta+4RgoCT8LnmDzgwIYhciYcQIyL5WcA0minPGwgeXILMFdLbFlBttVsJRlorG+amp8Jt6zyvfeBJW/lrqzci/xAliJHFZbE8GbVy2btCIkNTaI/SiS7dO6IqZMIRowJScbwDbtN1N++0C07upxAoNM6ZY8UC/NkUd2EzToOgg8sqASmwrzKQMpBnCyDa/RHVdyX71MCFLDd7CFeEHgdFlhxr/ugGY0WFSp18rS2dnAoQXaKRAt2M+kaLbjAzg1Ggc4o/V5gB1z579prCuT4PC75bGKXH+ocuM6uU0pGW5ytiM5a5o00qAd9W5BR5qfNu+DEAQKQfGgEcW6WY2+wmOGbXh99SU/AVbqiofLM+d6XAfHRomNAnh3uHm/ffm2ULrG4ELdFjTD1uIWwDmalzFcqacg8CKpoRJJujc5SBNL4J8ywl9LA9qTHERje3PBcw7KaGJyRoGeYff5UMZaWHs/1hm+gwbZZaNZxrtUjYMMtLnJM1S0Qy9b5yo+FwzmqzGB29BDBPwf8TVsS51TOdEwhzydF1UhVBwpRxTBHZ6sjJ+RlrhwAJvGCbrFwzaTXzIJCe3UUEx7LOuTdae+2cHGSm2AjkN1xqB4PtthrmZ/NcgFzx2yWmlzzxYgyryD42LQOStJM9EDMcwpv48GvXym8/Xm3E9/byw3sWI3Fl7sIGyDsQeiBtWuGM+xjLZiy0Lscm+G6b9D35e6sfNnMJNM8yzjeuQAVGBsO8EcPF68urgD9f+Xf2BuJDt4A5no86yBbkrNstlnWGieUBP8XSN5lGEYTrgbhEpuFeHB1SPEFmB+jthm4Jo0f7zgkXw1j9NQQBwZYKA0gy+yL8sIj7oZvQxzHjg6PB3qvBC6ZlhQaBBjCk7Rr4JrjvaIlCYFle3buf4jdfbkz/7/v/9b7fUs7Tgx9WucS2HtaFMBejqt1ga+XxP9vHn+UquKpt+DjCJAPFo6bcJPN5Kh22gXyx4NdYSi1L6e1SgoIAKu34WW0fOauNsHPR5rErfux3w9ZEu32obII45jV/wuMdNfH3y+IWpyIHQsDxC6Zt5VeubOz1azPizWvWKbkuck9ELVjfGg6gDCcCbReLx+gCDTnAxeJv9eJH5g==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get a website by its resource ID"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/Website/byResourceId/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the website that is linked to a given resource. Use it when you have the resource ID rather than the website ID. The body is the website record itself (ID, name, icon, sign-in address, URL rules, virtual flag and timestamps), not the website-and-resource object that the other website routes return.
+
+Permission required: Admin or App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"The ID of the resource that represents the website.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The body is the website record.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","description":"Unique Id","format":"uuid"},"name":{"type":"string","description":"required - name of Website","nullable":true},"avatarUrl":{"type":"string","description":"optional - URL to avatar image (size 96x96)","nullable":true},"associatedResourceId":{"type":"string","description":"The ID of the managed resource that represents the server that hosts this website.","format":"uuid","nullable":true},"logonUrl":{"type":"string","description":"Where to send the browser for the user to get into the site; typically a login page","nullable":true},"uris":{"type":"array","items":{"type":"object","title":"WebsiteUri","description":"Object of type WebsiteUri. The properties are omitted here to keep the page readable."},"description":"List of whole URIs or match patterns that this website incorporates","nullable":true},"isVirtual":{"type":"boolean","description":"True if not a real website Used for AzureAD tenants"},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"description":"This is the detail record for web-type manged resources","title":"Website"}}}},"400":{"description":"The ID is empty. The body is a message."},"404":{"description":"No website is linked to that resource, or it could not be retrieved."}}}
+>
+  
+</StatusCodes>
+
+
+      

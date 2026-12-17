@@ -1,0 +1,73 @@
+---
+id: encrypted-file-encrypted-file-download
+title: "Download an encrypted file"
+description: "Returns the decrypted content of the file with the given ID as a file download. The download is recorded as an event that names the user and the file."
+sidebar_label: "Download an encrypted file"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVdtuGzcQ/RWCL7UBXXxPozehdloHqGPYLoLAMQpqd6QlsiI3JFeyKujfe4bclSzJufS9frDN5VzPnDlcyqAmXg4e5ZXJ3KIKlIt3uiT51JE5+czpKmhr5EDeUaid8SIUJHJqbTNrApkg7DhejOEq5joU8TTRMzLi+lIoL1S6y+3clFblPfFQbE5Ce+Eosy5HSDY2gmYcNhQqCKOmlPLWnhwu83Wu3mfz2dySm2rvUSaCfK21o3wghvlU42yR88C66DCsqvjhMHr9pmrubBALceQrazxxIes+4J+VpOBMz6Ej5oXOCpGhNm5a4daT8TqgSTFTZU2+JzvSVuQUB77OAdo2qH+vj/F02XQPr0o5NBnI8SiWkjuGt+YrzeB/rckt5O5IuHKg+xL7YDcQw77FQw6Cq6kjfVbQVMnBUoZFxSl8cNpMYDm2bqoCvtQ10q46kp7VtCrZZnyiTkdn2Xk3v6A33bPxr6r7dvQ26x7lx3QyPlVno/NMrp44W0LRc4KToyP+s1/xyOaLLZwbDnUYz7BhD9/94uP048xbqnHl3Ftz5iSqqkqdRdj7NgsUuuiL1JTvfqLlkTYK8K7w05Fn36p7TdaxQmUNg9tmmLHOgWigqlcTFBhDHb8eKlNlCSbDz9ggvJ4YMESbxun0dadk1gXv4hrklpJ7oUDAEEmchh1J3sQ62491YxPsheIZoIbrSxjD2lNWOx0WkYIjEJ/csA4Fjk88XfCzsEzqCYVIWb6SfVXp/uy4v0Xt/gtqo9ZZy+valXApQqj8oN9fFtaH1eDiHIjvUvuTrZ24dXqGaBMS91waIIixEvIYv+ftbuVgeHvNwIjKuiA4JnNkppxWozIxktMlOMaqLnnwTbyG6r3MTvcK+QNOiYMYrspzcNzzxi2+VyBT6WkD6D1TMNXwEtY1IxkQ2Swnn5MRvqR/3rU8ff/xYa++9/cfbsRHGokH+4VYAFmlwYHRIqLCpGHKMOPSlLUZ25hbh7jdNxTmTj/v94L1EMMs437/VAacnvL2Aea9Gu6u7h8i/uzy3+L1xIdWMLFEM2wWj4ull6ufo6/1nBFiYxAKZ+tJkQiM1D1xj06jnxUgKN6bHWQOgN5hZAtkBtsW2iQ8DOv0P7EIUZDK+ZHhFyvBj4jwj2wCj1PHJxe9oze9U96xCgSZKsOQNrLdkj+KwvoB4J3bRW65EbH/39efe1+blWGXflXCimcQdWXZSNIjngPN0zrGry1ZwnktTFjPpAePcrkcKU9/uXK14s/prWW5yrVnskHzxqr09J3hHdw1wByKHz/Kr7bwhRbtix+bxSG+qa2CRRVGzZGesbrkwRtVhRde33wLtzT89yuWErWtQzu6E7M0V8osXuQAYtEibhZQa8uPm4JEkL9/ARfVkLU=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Download an encrypted file"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/EncryptedFile/Download"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the decrypted content of the file with the given ID as a file download. The download is recorded as an event that names the user and the file.
+
+Permission required: Admin role (or the App role).
+
+Caution: The response is the file in clear text, which can contain sensitive values.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"query","description":"The ID of the file to download.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The body is the file content, sent with the file's name and content type.","content":{"application/octet-stream":{"schema":{"type":"string","format":"binary"}}}},"400":{"description":"The download failed. The body is an error message."},"401":{"description":"The caller is not signed in."},"403":{"description":"The signed-in user does not have the required role."},"404":{"description":"No file has this ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

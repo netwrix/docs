@@ -1,0 +1,77 @@
+---
+id: connection-profile-connection-profile-get-all
+title: "List connection profiles"
+description: "Returns all connection profiles. Use it to choose a profile when you create or edit an access policy. The list also includes a default connection profile that was deleted, because the default profile is only marked as deleted; check its isDeleted field. Reading a profile that has no approval workflow creates an empty one, and reading a profile that has no approval email template assigns the default template; either way the profile is saved."
+sidebar_label: "List connection profiles"
+hide_title: true
+hide_table_of_contents: true
+api: eJztWVtz2zYW/isYPnVnFNlxut0Zd/qg2G7WbZN4LLmZHdfTQuSRhJoCFACUrNX4v/c7AGnRIi3Fih/jB0sED87lO1dAq8TLsUuOr5MTozWlXhktLqwZqZySm06SkUutmvFycpxcki+sdkLmuUjX9LNI77riypFQXngj0okxeJDVS7GYkBZLU4jUkvQkjBWUgVZqIdOUnBMzk6t02RWDCYlcObzKnRFKp3kBNcAqo5Esct8iWviJ9GIhHWhy8pR1xJBSWTh+Qw8bK2rlhNH5UkylvaVMrLf9CL0pvYUNDkSncVGMFOVZV1ySzJQe12wKUifYro2QM6zOZS4Wxt6OcrMoDXVsIU1nfgmZ1MFTJuyXcaKpVLnw2JwzYtI5NQb6dYuqlz8KUli3wGAZCGqmOjmnrPuH/kNfkJ0qcAFwlj4XylJ2LHrZVGnAbaU3tsN+kQLAgRU4Bl5X/HSRF05YA5ZsAS/3otsu2G0Kds4euAdhv8u8wOoIDP/yyxn9dSwOxU/iHWmyKu2I13hYB10Zcx1xhOUzNrxP3gMk1xFvsNRfOtjaYFxhNYCAy9KkUtAp6WWU0svhjsj5U+mcyPTszpPVMm+yhU5z5ZfQb6TGBaCBipVC1zfdmj19b7EYBZ1rT2OyUdSVZndR9rDIEt8aICh1R3zPUBQq6yadxAC5IOE8Q5I1E/HPBkx/viMPq7DXkpsZ7Qg5vEqODg/543HS9pBg1iIszKg1acEEy560570AFO4M2hz87ZjBKnFIiqnkb2w3WAZ+2KfgEldbN8O/wR0vwBw2eRXVUlmNxgW8ks3ScqXV5wLhmgUH+AniNjV5HpVlHbE8lVAxKYBact9JtJzSbr4fQNXGskRj7V3hSveyMF3kuRyiBB57W9D9BtNdMk/XTyyGc+WxLQ32kd8qIV1MUYwPO687R503N9WLRMUYqsOApTdHWLh7xZtezaVlQEIpL1MMLxuBg7VHyYXnmFnNYl/GrZiHvHiJ5IUwrzybnfTaEoyTmD0bC2f2drkb6vOMEQ7lKpTQcuvuAGpxwtRkCqV+L7nV3r0El0qf4t9ATenKp7sVOOE9HGAZtwaPbeiU4mpwUhfI717xu6Rm3rPEvK/s+mIx3DZDb6oxH8aqV70OXfWp19xsKqntNNpkdN5aUho1Ymsdf05B2xq3JcMGeB/D7lACwE5s2xunnnXZRMnGiDRVnoMZfZ14prolmsXmLscUhggOo26yWZ+SykIMXSqdBF4zaaMmzfhsxmPhvJn+zFPPXiCdrPfvwqRG+rUQtNRsDjRMKabQT0Qj+ibPK5hr7ZLrnUWxq1FuKbsNaXESoayaMEIZHJTj2ZeEawtPbbwaLXuRs3UvyXoq7/rR+N9Ij/1kX6t5tCoZ8TSl3eMO2cT6geq90oUnt6fgTW4nG07eg9d7oxVG4K+MA7qbqbKdoSKawg8mmNEmJs/2ZGizGfrr3fK/xvk2VzfNcZNnb+inUp+m7Y6zlBqb9YpMmXaCGUvrFd6UE8E2Nu3v2sb4l5uH+CSAN+EYgM8qjXgWKg8AXzb9POdEUe8ZNePqxlY798zgTTYvUhViCpxpDw+Uaf2ExxiB3xUtLnAsXTztWCarSOKBcQshxxAGyXw7T3zO6Vy/s6aYPcGs7LQDc0uoDICE7vC4FyQpmNpPNHRoexidZG8ED/e9eUL0JvlbggTqe7Tfp6YZFMF6zDdJvEpvyW+nmddccY6pAmebbN/amprpFIf8S2KU0o0zT7PbN6l3Nf3Gjq/t/U2N90yAWKR+JRxYLILniWDFiDpXKX0wi7LiGbsNoVBLYk9Y0+/AqG3P16LUovZeMHGGZZli3WR+UTvqj2TuaNMw1rk6W4eTuC20DrdffPMXE3Xn0TC5579O8n3bDcfDhSEmvTwTyCgxZNNhDvHVV3IfjE8LG4rA9SoZIknJotxg7rm+uUf1x3yMdoHU5o6BZ3yfGL6OGVO40JBMmhzImTqYvz5oO1czunH7Kiksxodk4v3MHR8crCboxPfHP/wbym+i8z9TWHFhYXGO/BR91pLxYl7R38hk9+ja7eKcD55iZjDRM08GD+1OsYdCwE7Kxp9VB7FSty7dSa6FXaRLQxGeFgS3zHADmGWW7/YQjcttCrJbbtbY9vmiKOpQR/ghwBgQRiqQcUoFIqzELz9XYffLp0FDv1/6Hz8IFFYRijp7t7AacT+M95181/YKR9MUjSQ6XOlRnFfKuPpAfmHVXdMWjsnyLvO91MiaKWnPMDd0uDzrDwL+vOV5/LriY3XLh7ydo1Wzu/gwzdovYNeDn8FiTeAnaHPjSTy3QXRX9GFp2GcEYlNIsYHMd0DvXyFaHOGf8pUQdoax6v/x3mCCyoD5RvLFeoQfHLE/RBPiOFp89EP38D/dN2HKQ4CgyDKk8eot+S3mXONKcRO31fqC8dtPCN9+Qvj2E8LL/4RQFlhPd/4A3lRhTAldaFX2rmscGBTn9uvWe2FU8dg2rpPVaigdXdn8/p6XPxdkl7EpVl0mNE1sCCUkNLxbWobWndLMh3YEIPjKaPPXhPt6a313xmVePu4RGz0hcK8uoMIxruINNQNFqHpQtVMqEaoYBKE1/QM0oCPd
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List connection profiles"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ConnectionProfile"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns all connection profiles. Use it to choose a profile when you create or edit an access policy. The list also includes a default connection profile that was deleted, because the default profile is only marked as deleted; check its isDeleted field. Reading a profile that has no approval workflow creates an empty one, and reading a profile that has no approval email template assigns the default template; either way the profile is saved.
+
+Permission required: Administrator, or a user with the User Plus role and the Access Policies permission.
+
+Values for `type`: 0 = Generic, 1 = ConnectionProfile, 2 = EmailSettings, 3 = System.
+
+Values for `approvalTypeRequired`: 0 = Deny, 1 = Allow, 2 = Workflow, 3 = External.
+
+Values for `activityConfigurationSettings[].type`: 0 = String, 1 = Integer, 2 = UnsignedInteger, 3 = Boolean, 4 = Guid.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array of connection profiles.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","description":"Unique id for this collection.","format":"uuid"},"name":{"type":"string","description":"Name for this collection of configuration settings.","nullable":true},"description":{"type":"string","description":"Description of the collection.","nullable":true},"type":{"enum":[0,1,2,3],"type":"integer","format":"int32","x-enum-varnames":["Generic","ConnectionProfile","EmailSettings","System"],"description":"Integer values: 0 = Generic, 1 = ConnectionProfile, 2 = EmailSettings, 3 = System.","title":"ActivityConfigurationType"},"createdBy":{"type":"string","description":"Id of user that created this collection.","format":"uuid","nullable":true},"modifiedBy":{"type":"string","description":"Id of user that modified this collection.","format":"uuid","nullable":true},"createdDateTimeUtc":{"type":"string","description":"Creation date time in UTC","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","description":"Modified date time in UTC","format":"date-time"},"isDefault":{"type":"boolean"},"isDeleted":{"type":"boolean"},"isUserModified":{"type":"boolean"},"nodeId":{"type":"string","format":"uuid"},"activityConfigurationSettings":{"type":"array","items":{"type":"object","title":"ActivityConfigurationSetting","description":"Object of type ActivityConfigurationSetting. The properties are omitted here to keep the page readable."},"description":"Settings which are part of this collection.","nullable":true},"customFields":{"type":"array","items":{"type":"object","title":"CustomField","description":"Object of type CustomField. The properties are omitted here to keep the page readable."},"nullable":true},"deleteAccount":{"type":"boolean"},"sessionRetryInterval":{"type":"integer","format":"int32","nullable":true},"approvedWorkflowEmailTemplateId":{"type":"string","format":"uuid","nullable":true},"notifyApproversWorkflowEmailTemplateId":{"type":"string","format":"uuid","nullable":true},"maxSessionLength":{"type":"integer","format":"int32","nullable":true},"allowSessionExtension":{"type":"boolean"},"sessionExtensionMinutes":{"type":"integer","format":"int32","nullable":true},"sessionExtensionCount":{"type":"integer","format":"int32","nullable":true},"sessionMonitorInterval":{"type":"integer","format":"int32","nullable":true},"expirationTimeoutThreshold":{"type":"integer","format":"int32","nullable":true},"rdpProxyHost":{"type":"string","nullable":true},"sshProxyHost":{"type":"string","nullable":true},"sshScanDc":{"type":"boolean"},"recordAudio":{"type":"boolean"},"proxyAutoConnect":{"type":"boolean"},"record":{"type":"boolean"},"approvalTypeRequired":{"enum":[0,1,2,3],"type":"integer","format":"int32","x-enum-varnames":["Deny","Allow","Workflow","External"],"description":"Integer values: 0 = Deny, 1 = Allow, 2 = Workflow, 3 = External.","title":"ApprovalType"},"approvalWorkflowId":{"type":"string","format":"uuid","nullable":true},"approvalWorkflowEmailTemplateId":{"type":"string","format":"uuid","nullable":true},"monitorEntireSession":{"type":"boolean"},"allowViewPassword":{"type":"boolean"},"allowPasswordAccess":{"type":"boolean"},"allowAutofillPassword":{"type":"boolean"},"leaveInGroup":{"type":"boolean"},"activityTokenComplexity":{"type":"string","format":"uuid","nullable":true},"clearWebsiteDataAfterStop":{"type":"boolean"},"clearWebsiteDataBeforeStart":{"type":"boolean"},"notesRequired":{"type":"boolean"},"ticketRequired":{"type":"boolean"},"viewPasswordInSeconds":{"type":"integer","format":"int32","nullable":true},"commandRestriction":{"type":"object","title":"CommandRestriction","description":"Object of type CommandRestriction. The properties are omitted here to keep the page readable."},"commandRestrictionId":{"type":"string","format":"uuid","nullable":true},"recordKeystrokes":{"type":"boolean"},"serviceNowConnector":{"type":"object","title":"IntegrationConnector","description":"Object of type IntegrationConnector. The properties are omitted here to keep the page readable."},"serviceNowConnectorId":{"type":"string","format":"uuid","nullable":true}},"additionalProperties":false,"description":"The settings for running an activity.","title":"ActivityConfiguration"}}}}},"400":{"description":"The list could not be retrieved."}}}
+>
+  
+</StatusCodes>
+
+
+      

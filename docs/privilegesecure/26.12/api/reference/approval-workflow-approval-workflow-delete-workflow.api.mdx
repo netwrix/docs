@@ -1,0 +1,71 @@
+---
+id: approval-workflow-approval-workflow-delete-workflow
+title: "Delete an approval workflow"
+description: "Deletes an approval workflow. The workflow is removed immediately; the call also returns 202 when no workflow has that ID."
+sidebar_label: "Delete an approval workflow"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVdtu2zgQ/ZUBn1rAt6S5bL1PBpLFpthtg9qLYJEaBSWOLSIUqZKUHdfQv+8MJTuNHXTbxwKGLI2Gczln5mgrolwGMb4Xk6rybiUN3Dn/sDBuLeY9oTDkXldROyvG4goNRgwgLcid97rzHsCswP0T6AAeS7dCBbosUWkZ0Wx+h0hOuTQGpAmOXGLtbYDT0SmsC7Rg3VOIQgZylxFurgaf7Cd7i77UIVApdO5LrT2qMUxUqa0O0cvoPNCPCjM6lzG5OYMD0ROuQp8sN4q6OGr0886yN7SN7oHoiUp6WZLJM1RbYemBImlFrzQjU8lYiEO4bq7ALVLHR2hBdKBSEq5v144YR19jT4S8wFKK8VbETcWJqD9tl+S5cL6UkSx1TcmbnsBHWVaGfbKz/Fxd4GV/8Zt82z/LRnn/rTrB/unijTzLzvMLdYmimXO2UDkbMHACQp7/nhf+jMk10dCWqnoM8HOK1J4iruZsNPqfaLmrjaIYETLchW2nInNqA4UzKqRHjzI4S1EpbMC89jpuEvYZSo9+UhPg4/s5N0TEFI6ZbeMluvitGMpKD1cnw0N+h1utGsFx/WpHae0NnShirMJ4ONwWLsRmfHFODR3S+q+rPdx6vdIGlwhTLg6hjdVuQU7w0ujRnqjUy+T2BuqAUDkfgWMy6SvptcxMSwOna5FbyNowwV28jt9B7sqjQv6kQ8CjmOZeKSI28MRtvlcgAcqY7SCd8qi1NXwL7H7yGBDRTWSasuRElvbmj908vrubHdX3bvrhPdxhBjP3gLZbdhKEbJNQCXpp+9omOWh51nbhUm4d00i/x7j2+vG4F1oDmOQ59/u3tHJJtdnIMB/V8PF6Okv485GfizeADzvdIMlbSW2YLqCKufo19bXnmUI8OcTCu3pZ0D+JIKUewJQ6TeccLDGChANkXhF6r9O0BKSLjrskTIbz+msrZwVKhcQ0VQMt/BSRzqdpojluOz69GIwuB294HSsakFJahrRTrFbYXhTwQ+i2gtqLhMMvLPzdEEd8jMPKSJJqQiVt+rbTiHtBGsH4ndDlUCfINCaZpXVp9/NebLeZDPiPN03D5i81elal+dM6JzFROvA9adKC2sXvIPvqY9fRa/jhz8WLXXVGaTdJW0zNT3T7gJv2S9XMm2+k8ur6r+vZNb2Xz/f9YL9TNy+GJiSSR5rgptlnShPJyZrmP1gr5dM=
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete an approval workflow"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/ApprovalWorkflow/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes an approval workflow. The workflow is removed immediately; the call also returns 202 when no workflow has that ID.
+
+Permission required: Administrator or application role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"ID of the approval workflow to delete.","required":true,"schema":{"type":"string","format":"uuid"},"example":"b4c5d6e7-f8a9-4b0c-9d1e-2f3a4b5c6d7e"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"202":{"description":"The workflow was deleted, or no workflow had that ID."},"400":{"description":"The workflow could not be deleted; the body holds the reason."}}}
+>
+  
+</StatusCodes>
+
+
+      

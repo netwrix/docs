@@ -1,0 +1,71 @@
+---
+id: managed-resource-managed-resource-delete-group-member
+title: "Remove a member from a protected group"
+description: "Removes one member record from a protected group. Use it to take a user off the allowed or current member list of a protected group."
+sidebar_label: "Remove a member from a protected group"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVdtu2zgQ/RWCTy3gWy5NUr8FSHY3xbYNYhfFIjUKShpZRCRRJSk7rqF/3zOU5Ka2UaDPfZFEinM7c+ZwK71aOjl9lO9VqZaUiAdyprYxycVAJuRiqyuvTSmn8oEKsyInTEmioCIiKyzFxiYitaYQSlTWeIo9nCytqauR+ORIaC+8EV49EU7UDkYmTYXPsMxzs8ZhY0VcW0ul793m2nkcO+LyS/mlvCdbaOeQFOJ/q7WlZCquk0KXMLPKw5/TyxI2uhRr7TNR1LnXqYr5l6oRu/Q6VlzWgKOrUqiqyrstoeLY1KUfyYE0FdmweZcAgH2IvnYbu/UN5eTpb870fagELiplVYFdyyhvZYkFXLWFwutAasa2Uj6T+4DPAdLdDQPBcO1B0WMFcG1oDOfb4yGn3tY0kC7OqFByupV+U3FcAKTLJU6mxhbKY6eudSKbgaRnVVQ5n4kvkku6St8OJ+okGp7Hp8nwis7S4bl6E13El8kVvU1ls+BorjKlI8cBTien/DqsIGSncrFWjqGlCiWMRPuntRcZfpVGRCbZjDiX88nZcV9tX4foa2BSYogNPRysKIDUAyCsySn4ejOZHPfV4Yde50lwEnW5Ij3ZwNIRaKn9JvQtImXJXoM8WC64ejQ1M0yLJHQ9tJr/yrGq9Hh1Mt5jx/i+b2AgyLhlyHjbU6GRHNKueqbUNoezzPvKTcfjbWacb6YXXM4+T/6Df3Fv9UrntCQx47yBVfDVIh0DZgACpicBpuv7O0ZQVMZ6wT6ZPCtltYrytp0crsUtVZgepk7rr+PJKDbFQSL/wEgww8NUJQka7Ji+m18lCKwZzh7tGVO2zeEl5jsGMyCyYzav20PYaT/+6nn97vP8IL93s48fxGeKxNw8EauHry3rRLQJqDC7mFsxlKmlgC5TE2JrH0bjA/m11c+HtWCcxDXIjXrbthcsZ4D5IIeH29k84M8mv+dvJD72eoRRWimdc7tY5Tj7Nera9RkufhzwGQi3zPDWjkOPxAyVBjsjluShs3vIvAJ6rwNbHOEBDe+CcDOM1d9bpcxIJRghHmzRwg+PsA9sAo/bik8vRpPL0RkPYwWCFKpkSDshbC8V2HfjePwq2UdxK1GpByR/5rXUjYKnZz+ucoUbBNgGvdh2IvQoIULchRM89oQIOz9LER/pr6vp7mbCTLYi8Ci320g5+mTzpuHtbzVZVsXFD80IipVox9/QxFTljn7Rs1cPHUKvxe9fcker7zZVuQlKlte8wucTbV5et82ieaHcN7f/3s5vcUr9rDF7mhKKOxoAwIQTYWqaZhcvTAEHa5r/AcCZQ7I=
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Remove a member from a protected group"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/ManagedResource/ProtectedGroup/Member/{memberId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Removes one member record from a protected group. Use it to take a user off the allowed or current member list of a protected group.
+
+Permission required: Administrator signed in with multifactor authentication, or an application account.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"memberId","in":"path","description":"The ID of the protected group member to remove.","required":true,"schema":{"type":"string","format":"uuid"},"example":"c6d7e8f9-0a1b-4c2d-8e3f-4a5b6c7d8e9f"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"202":{"description":"The removal was accepted. The response has no body."},"403":{"description":"The signed-in user does not have the required role."},"500":{"description":"The member could not be removed."}}}
+>
+  
+</StatusCodes>
+
+
+      

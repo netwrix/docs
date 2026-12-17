@@ -1,0 +1,73 @@
+---
+id: siem-server-siem-server-delete
+title: "Delete a SIEM server"
+description: "Deletes a SIEM server so events are no longer sent to it."
+sidebar_label: "Delete a SIEM server"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVdtu2zgQ/ZUBn1rAlp3UjRG9BY0Xm6JNg9qLYpEaBS2NLaISqZKUE6+gf98ZSr4HRfvYF5mi53rmzFEtvFw5ET+K6d3kI0zRrtGKeU+k6BKrSq+MFrG4xRw9OpAQzFwwA2cA16g93VsEbSA3esX3dAfegPLRV/1VP6AtlHMUCSz+qJTFNIabtFAajIWbsgRrcgym72TFGWOYZXiUSjlIQw0pqKLAVEmP+QakTsGTaSLznB5aGw8LhEqnRmMkesKUaCWHvEupjYMev00VFt2x7Y6sS2llQUfLiNRC0wt5uZ0lBekJxYCU0mfiFCUu+u4WzDLUdFg+gdGWzzVtQRCxtxX2hEsyLKSIa+E3ZUjordIrslwaW0hPN1WlUtH0BD7LoszZZpxc49XV+Lo/Hl2+7Y+GKfavR6NFH4fjZXKxvB5KHItmztlcabRDxwkuh0P+OS/7Zawjzjn6FZ/EVHkKHfzH3qNz73tz5PykfEaQSc/o4bNy3pEvOTtMKqv8JkxjgcQye1MR8PHjnFujUWWG55ruB8j/ioEs1WB9MdjPeFAfTrERHJvP7aArm5NX5n3p4sGgzozzTXz1lho/HfG/prLwYNVa5bgiCLhA7PqIAmsTApvovKPmzcMdVA6hNNYDx2QKrKVVcpG3Q+F0LUZLWeU87i5eN+0oMcVZIX+TEzBBeYdkmtKYHTNv87MCCVTGbQvrlInX1nAI7o6HDIjo+MnvrRHdtIe/tux8/2V2Vt/76ad7+IILmJnvyIvvK6tpexebgIpTK90nAeDFbWet9NKE3MoHgt+jf7Lq+byXJYtGknC/H6WWK6qN5IZgPqvh82Q6C/izy+/Fi+DTVjlI3dZS5TwuoIq5+ifqazdnCrE38Jk11YrZTFtEqSOYUqfBz8AKPSnoCTKvCL3XgS0km6RufpuEh2Gs+i8UARnKlFZFsga38FNE8g9sIh63HV9eRcNx9IYXrySCFFIzpJ2OtTJ3rOGnmNWC+vIEwJ8s+h19PT77QZlLEmzCI+x43SnEoyCFYOQu6LFXCXqJj9SelqXdzkdR1wvp8B+bNw1f/6jQsi7N98scpCRVjs+kSkuZO/wJvK8+d7i8hl/8cLzYV3cp9SboSl7xGx2/4+b029XMmwPRvJ18mMwmZCmPt/5ky0NXLyYhRIJF4HHT7HIGXnKypvkf6/7aLA==
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete a SIEM server"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/SiemServer/{siemServerId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes a SIEM server so events are no longer sent to it.
+
+Permission required: Admin or App role.
+
+Caution: The SIEM server is deleted immediately and the call cannot be undone.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"siemServerId","in":"path","description":"The ID of the SIEM server to delete.","required":true,"schema":{"type":"string","format":"uuid"},"example":"7c9e6679-7425-40de-944b-e07fc1f90ae7"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The SIEM server is deleted."},"400":{"description":"The SIEM server could not be deleted."},"404":{"description":"No SIEM server with that ID exists."}}}
+>
+  
+</StatusCodes>
+
+
+      

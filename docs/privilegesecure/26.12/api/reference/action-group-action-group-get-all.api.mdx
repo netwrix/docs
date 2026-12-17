@@ -1,0 +1,73 @@
+---
+id: action-group-action-group-get-all
+title: "List all action groups"
+description: "Returns every action group, each with its actions. An action group is an ordered set of actions that an activity runs before, during or after a session."
+sidebar_label: "List all action groups"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV1tzEzcU/itn9qmdMXYCFGY80we3UBqmQEpCmQ4wRd499gp2pUXSOnE9/u/9jrRO1pcUwtC35sFZac9N37no21UW1Nxn4zfZJA/aGnribNtk7wZZwT53upHNbJy95NA644kX7JakkuxcZAfEKi/pQoeSdPDdOz+kidmSI413hqwr2HFBngPZ2UaaQqmCvJb1QocluRa7U55ZxwMqWqfNHLqkZoHxC3XvoTh8a96aU3a1jkty/KnVMD+mSVFro31wKkDN2YpFPZRMqmkqnasYmexHG3+oqmVPcEfv80rB2qyTeT+mI/qRTh2fJZ8DOsb6anFXXlofrjbuYePEIEyjqgHdx2pilsNskNmGXTR5UgDRPt5/pUV6fsJhUlWQd+wbYMNIzyq7e3Qk/7azIhA7p5bXSCasvbjLLYIwQbR6Rx598KK6ynxecq3kKSwbhrFoCXo6cO17+3b6gfOAF42TEwSdAtJFTwY4I0HZbtW8MvpTy3TySAIMpfZbUUqQALxWiDFrWxhcDzKjav684V/bWkm2VaGmyKwoxdwd9GHaqhKxbBxcy+sdW7d01Xt5C48wPZ+z63mbWpSeMnvuXrJnt+BiSOdiucN8Kd1jbKDWo3e0SW4dw4TnoeCWI8LAxU/LQyfaRvlAfJ32I/yc65pfhfzzwLwu2ewfny6Up87cVoIL7NwJMC7RosPCM1ugyW4KedvXbxbwxYMDAEe62K+dA6eqOw/f6lgSNW2M3nw4Yws+Odgde9WeXNymCYMOcsJufOxF/yLKxXaDIiUpqSWm6/bF0MA0rHVAjqjEOKZg6SNzE+djo+Z8Ve+xtnZyganaH90YljbXku90CXxZR6jriffUTr8egSsLX4TERvrbIvJz6xwm7XbBfLDT7lpzPEPNwuAeMgPSwDHdDjcg9HvLLX89PEn9i7CJov8pMJ/Eg6eLUoMwfBUqAktRaJFV1WnvPpqpyvOu+0mXiht4BvzJrNU5DsJOetPLhIkMZUCVvWAUOl9y3kbZuE8z7XwYHi7DbC1/g+z+0fH+XS24Cj0Ro90w93pu4lSL0N0/undYK4nd0RJ1blvgWVhOFkq14JiJDfFJjCaTKDwCd6BSIHerbMpIpJu0ocTy3Rr8rlEOtyZoirA/rPFcWiEmc46XvRLRbKQaPVocj/qnFNO4oqLiKmtdBbkyhMaPR6NVCSq0Hj/4AXRlNx1/2taBR4HfVYy6OZP4mJKtVHegLF6YmjJFPNXk9EQGPjXWBRKbAvxCOS0lEatf3CXUZqqtZLR29vhS1Q2gyG29f6VDKXEGYZRFAaLlpUiW/xagJPfdNapnQp9SDH1sr/pRABGkopjc91EIO+nhl81N8PT1+V58T89ePKfXPKVz+5GFewj3Rm6ny4iK1INUQ66qKqVam5mNvruafM7hwunL/bMIY5nkuZz3mTLo3lraEzDv85DHZ+cRf1G5nb0hvdgwXTT2QunYwYm1MF3gXFd5holrgVCivObdBQLXQzrDSaOeJVQlaP8OMt8Bve9jtXjGjw4bJ5IM6/TfieWXmFDy1YBoKMEPi9CP1YQ6Tie++2B49HB4T1qxQYGA9QmkiY+mSw94b9PsXdRW16T7/y+mb/DF1PVS4MswaiqljSQnDpxVN6De4NtGSxqP8dMfUmjVNBveZKvVFCz5lavWa9nGCHbLNPM2oyTORCjEOolT7SMv42zPuQlx5lRtvH13P6TW/cn55LH0stoeBDuNH61v7nKz7NlGmFEiljZCHXRBxFKFI8yffwB05nhj
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List all action groups"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ActionGroup"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns every action group, each with its actions. An action group is an ordered set of actions that an activity runs before, during or after a session.
+
+Permission required: Administrator role or the application role.
+
+Values for `classification`: 0 = PreSession, 1 = Session, 2 = PostSession, 3 = Internal, 4 = Any.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array of action groups.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","description":"Unique ID of this action group.","format":"uuid"},"name":{"type":"string","description":"Human readable name for this action group.","nullable":true},"description":{"type":"string","description":"Human readable description for this action group.","nullable":true},"trigger":{"type":"boolean","description":"Reserved. This property is not used in this release."},"createdBy":{"type":"string","format":"uuid","nullable":true},"createdDateTimeUtc":{"type":"string","description":"When this action group was created.","format":"date-time"},"lastModifiedBy":{"type":"string","description":"Logged in user id.","format":"uuid","nullable":true},"modifiedDateTimeUtc":{"type":"string","description":"When this action group was last modified.","format":"date-time"},"nodeId":{"type":"string","format":"uuid"},"action":{"type":"array","items":{"type":"object","title":"Action","description":"Object of type Action. The properties are omitted here to keep the page readable."},"description":"List of actions associated with this action group.","nullable":true},"actionGroupJob":{"type":"array","items":{"type":"object","title":"ActionGroupJob","description":"Object of type ActionGroupJob. The properties are omitted here to keep the page readable."},"description":"Current action group jobs that refer to this action group, if any.","nullable":true},"actionQueue":{"type":"array","items":{"type":"object","title":"ActionQueue","description":"Object of type ActionQueue. The properties are omitted here to keep the page readable."},"description":"Current action queues which refer to this action group, if any.","nullable":true}},"additionalProperties":false,"description":"A group of actions that an action service performs in order, lowest execution order first.","title":"ActionGroup"}}}}},"401":{"description":"The request is not signed in."},"403":{"description":"The signed-in account does not have the required role."}}}
+>
+  
+</StatusCodes>
+
+
+      

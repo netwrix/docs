@@ -1,0 +1,74 @@
+---
+id: roles-roles-role-update-role
+title: "Update a role"
+description: "Replaces the stored values of a role with the values you send, such as its name, description and the flags that cover all activities, credentials, policies, resources or users. Fields you leave out are reset to their defaults (false, or 0 for the target), so send the full role. The ID in the body must match the ID in the path. Use it to rename a role or change its description."
+sidebar_label: "Update a role"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "put api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Update a role"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"put"}
+  path={"/api/v1/RolesRole/{roleId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Replaces the stored values of a role with the values you send, such as its name, description and the flags that cover all activities, credentials, policies, resources or users. Fields you leave out are reset to their defaults (false, or 0 for the target), so send the full role. The ID in the body must match the ID in the path. Use it to rename a role or change its description.
+
+Permission required: Administrator role.
+
+Values for `roleTarget`: 0 = AccessPolicies, 1 = Credentials, 2 = Auditors.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"roleId","in":"path","description":"The ID of the role.","required":true,"schema":{"type":"string","format":"uuid"},"example":"b4c5d6e7-f8a9-4b0c-9d1e-2f3a4b5c6d7e"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"description":"The full role, with the same ID as in the path.\n\n- `id` (string (GUID), required): The ID of the role. It must equal the ID in the path.\n- `name` (string, required): The role name. It must be unique among roles. The comparison ignores case.\n- `description` (string): A description of the role.\n- `roleTarget` (integer): What the role delegates: access policies, credentials, or auditing. Sent as a number; see the `Values for roleTarget` paragraph in the operation description. When omitted it is 0 (AccessPolicies).\n- `allActivities` (boolean): When true, the role covers all activities.\n- `allCredentials` (boolean): When true, the role covers all credentials.\n- `allPolicies` (boolean): When true, the role covers all access policies.\n- `allResources` (boolean): When true, the role covers all resources.\n- `allUsers` (boolean): When true, the role covers all users.\n- `builtInRole` (boolean): Marks a built-in role. Send false for a custom role.\n- `isDeleted` (boolean): Send false.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string"},"description":{"type":"string","nullable":true},"roleTarget":{"enum":[0,1,2],"type":"integer","format":"int32","x-enum-varnames":["AccessPolicies","Credentials","Auditors"],"description":"Integer values: 0 = AccessPolicies, 1 = Credentials, 2 = Auditors.","title":"RoleTarget"},"isDeleted":{"type":"boolean"},"builtInRole":{"type":"boolean"},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"},"allActivities":{"type":"boolean"},"allCredentials":{"type":"boolean"},"allPolicies":{"type":"boolean"},"allResources":{"type":"boolean"},"allUsers":{"type":"boolean"}},"additionalProperties":false,"required":["id","name"],"title":"RolesRoleUpdateRequest"}}},"required":true}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the updated role.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"description":{"type":"string","nullable":true},"roleTarget":{"enum":[0,1,2],"type":"integer","format":"int32","x-enum-varnames":["AccessPolicies","Credentials","Auditors"],"description":"Integer values: 0 = AccessPolicies, 1 = Credentials, 2 = Auditors.","title":"RoleTarget"},"isDeleted":{"type":"boolean"},"builtInRole":{"type":"boolean"},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"},"allActivities":{"type":"boolean"},"allCredentials":{"type":"boolean"},"allPolicies":{"type":"boolean"},"allResources":{"type":"boolean"},"allUsers":{"type":"boolean"}},"additionalProperties":false,"title":"RolesRole"}}}},"400":{"description":"The IDs in the path and body differ, another role already has that name, or the role could not be updated."},"403":{"description":"The signed-in user does not have the required role, or the account has read-only administrator access."},"404":{"description":"The role does not exist."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,73 @@
+---
+id: managed-database-managed-database-delete
+title: "Delete a managed database"
+description: "Deletes the managed database with the given ID together with its resource, its managed users and its host entry. Returns the ID of the deleted database."
+sidebar_label: "Delete a managed database"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVdtu2zgQ/RWCTy3gWy5NW/UpWGexKXbTIHZRFKlRjKWRxa0kqiTl2Cvo33eGlO1EbrsX7OMGQSJRnAvPOXPYSAcrK6N7+RuUsMJETMHBEizKxUAmaGOjKqd0KSM5xRwdWuEyFEW3O+l2iwflMv9lpdZYiuupcHqFtGDCJ+WsMGh1bWIc+LdditqisQLKxK9m2jqBpTPbkbhDV5syFKSEOvVPiW/jUHr0qfxU3qIplLXUKFX5WiuDSSQuk0KVyjoDThtBv1BVuYqBzyMgjnVdOh/9E9S8Fok55+/yDv5FzwIMUkih17QpNbrwHVdGJ3XshCoKTBQ4zLcjOZC6QuN7uU4I3T7+n7uF/XuAn+IqMFDQo2HeGlnSC8Xv2qZkA6mYrwpcJvskzp9g2aeR29rhJyNnahxIG2dYgIwa6bYVVyJAVbminak2BThaqWuVyHYgcQNFlfMenKQncLo8G8bnyYvhOV6kw1fwcjl8Fb9OJniSnsLZUrYLrmYrXVq0XOB0MuF/xx0fZAZ2J4A3/gS7eKGs5+J6ymeIdemIEE72iPPx75YzNn//SPQzkOff7co3IlJQ+VE7DjekiU2VgyIFP2TEuE91fpzqRh+NETgmCTckXkuBFGkxro1yW0/5Ekln5rImfqP7BcNIesg0yyg5qIS/yjFUarw+GffUNA5qGjcH2bSSq5j1Tle1ySk+c66y0XjcsMjb6OIFgdHX1EeaEHFr1JpwWKGYcasoQq6Rnyniw+oc/cQwTJe31zxDotLGCc7JpK3BKFjmQQpcLkCVQp0zI12+TmOjWBdHjfzCg8jz4Ic9SYgNy1Lf/qhBZnlxAHjG2gg9PIZ5LxUGRHZTwe9hE62Eh593Anr7YX7U39vZuxvxAZdirr8gOxX7G43fcutRsWpVDlUpYsjzwLoqU+1rK+fH6gbdg1Gb47OQbsVlHPN5A9MFyZ9hPurh7mo29/hzyD/LNxLvdpZF5rcm2TNdgjrm7h/oXHueKcVhg8uMrlesaxpSKj0SMzqpj9OCLgkBoofMM0LvuVeLRW+yuyJMhjbqj+DhGUJCFwx5AogAP2WkeK8m0nE48enFaPJydMbzV5FAyPMY0s42wxxQfN8K+8A1B1P5/yb8j2/CbrTYM8feMZkr7z9N52P35OOKWT2hPz0vo5X93Rg9ugZpqIOL3Mum4bX3Jm9bXv5ao2EnXRxMx1teoiw/k4+mkNO5v6+AZ3cdts/FX9+o3zxetwjl1ltfXvMbPX7B7dPbvF3Q7qB032TYwMNZuUehR/fck2thevXr1fyKtsNTN+u5ly/wzc4IQb/Dz2fb7hv188Y9tu2faPCSkQ==
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete a managed database"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/ManagedDatabase/Delete/{databaseId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes the managed database with the given ID together with its resource, its managed users and its host entry. Returns the ID of the deleted database.
+
+Permission required: Administrator or application account.
+
+Caution: The database, its resource, its managed users and its host entry are removed from the product immediately.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"databaseId","in":"path","description":"The ID of the managed database.","required":true,"schema":{"type":"string","format":"uuid"},"example":"e0f1a2b3-c4d5-4e6f-8a7b-8c9d0e1f2a3b"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The database was deleted; the response is its ID.","content":{"application/json":{"schema":{"type":"string","format":"uuid"}}}},"400":{"description":"The delete failed; the response text explains why."},"404":{"description":"No database with that ID exists."}}}
+>
+  
+</StatusCodes>
+
+
+      

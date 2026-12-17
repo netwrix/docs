@@ -1,0 +1,73 @@
+---
+id: log-download-zip-get
+title: "Download log files as a zip"
+description: "Packages the server's log files whose activity overlaps a date range into a zip archive and returns it for download. A file is left out only when both its creation time and its last write time fall before the start date, or both fall after the end date. Pass both dates; if you omit the end date, the archive contains no files."
+sidebar_label: "Download log files as a zip"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVttuGzcQ/RViX9oCiiTbjYOqT0Ljpg7axLBUBI1jFNTuSEt4RW5IrmRF8L/3zHB1seym7oPfYsiWlzv3OXOG6yzqWcgGV9nvbpZdd7KCQu5NHY2z2SC70PmNnlFQsSQVyC/IfxdU5WZqaiocL0sXSOk8moWJK+XwvtJ1UFoVOpLy2s5IGRsdTr6YWmmfl2YBDVsoT7HxNigT1dR5VbilrZwuumooxpWBI5pG5Rr82moFZ2TVxMUSKkHlnjRHqaKZJ4N8WukQ1dIbOJfzqa4qNSE4oJRD1D5KcB0Fp2JNZPQ0khcRgikW6KoLHUIS4efwszJTtXKNcnPEvC/akadNcrmzURtkZl0qU/eT/WQvyM9NCByxp8+N8VQM1GX6L9V3WMwNXjrk7lIow6Yw0diZpHdJtfPyxCJi8xfdcAkGarzvXttNCGiZDbCAU1eTl3rpShWEl1XoiFnSeQkdLlNjqoJ7Z2m5tcYF3va+m3WyraHzAgABav5+3Xbuo6nfUIRIrb2eE+rJwFpnFg8QldK/RrUgYRhcnxvyq+wQciPpkJuK2x2KEOwWVhw2d7erzqfSjEhFakECXKml9pVboqWVgQAHvql6NkDDA3WykJc019lgncVVnSL0KC9EAZe5jjhhdy/YVXbXyehWz+uKBY/7x6cv+kf4jPv9gXw+QmKbKnDx34meIYsnpilANDwGitCGlfRrwHDcZr/BmkLgeflM+Z4cjY9PBi9/wgf5XrOPUDsbKLDV436fv+5nObw3922+EiMjecskHYZqTMnL9G/oAGWBBo8DYP129P4dp8bwhjh703VdmVwA2YMnPnpCnhNjNVpyh59O9uPjcUsPFrpqeKKbqkCJI6gE0wuSykTv6KEeTyJXnsBDJohOMDNLoCfbap08rsU9JeZBSmqlXiTO2jQyzT3bePlYxPc4YD9gnmtMAKcaKG9AjiuZywlpT37YxBKP19xODG3peKxn7Rzzq6yna9NbHPUw671NW7jUbI5ZIU154yvIljHWYdDrrbEY4t3glCM9BP5frvHqwmNlVIRpHXFMW4YRKkN/A9OgTADz4MW5arBomAAV22QQLLQ3elIl7LG7VJKpbipucWuvBXE3d/MHgfwGJcUjy3yriwJoDgzR1dcCZNBc7yo5YrClGPbrucUeFyRrZ4+fkxBO0j+/bhD59sP4QXwMd/WBJmrsbsi2CxM4mKwSJwNXL0DyDJzUXmOnTnybKHP7jiJ24e3DXHjhDvOc8/1DW2z4OU8fyvwghsuz0Vjqzyr/z15Xvd/sCoz1AiuH24U5kOiXyGvbZ5jYCcTSu2ZW4hsDBNddNUKmoucUkAmKOKjM96jeD4KWQHIR2DjhZjhvvqSbQonJxYQJyaTywyL0BU3Accr4+LTbf9U94TmrAZC5tlzSltk3u27vDiTm0jzcK916R1Pf7lHf7lGH96iWHyLdxl5dwQkDTkh03RLvFZabYWge4Q9fzwGwPfoFCSXWu8rW64kO9Kev7u74ON03mJQLE3ikdneAf0Xos127Hs3zhlYHN0JZtDiTa9TTw37uS9RXot9d8naxX+/WkuxUtEg4R5qR1Jgm67indXiDubeI35zxWtD3d8rBDhHj7SttV3umgQuREJYENjahC+vBEVbZP8YE1Dk=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Download log files as a zip"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/Log/downloadzip"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Packages the server's log files whose activity overlaps a date range into a zip archive and returns it for download. A file is left out only when both its creation time and its last write time fall before the start date, or both fall after the end date. Pass both dates; if you omit the end date, the archive contains no files.
+
+Permission required: Requires the Admin role or the Auditing and Reporting role.
+
+Caution: The archive can contain sensitive operational details, and each call builds a new archive on the server.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"startDate","in":"query","description":"Start of the date range, as a date and time. If omitted, the range has no lower limit.","required":false,"schema":{"type":"string","format":"date-time"},"example":"2026-01-01T00:00:00Z"},{"name":"endDate","in":"query","description":"End of the date range, as a date and time. Pass it on every call: if omitted, no files match.","required":false,"schema":{"type":"string","format":"date-time"},"example":"2026-01-31T23:59:59Z"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"A zip archive of the matching log files, sent as a file download rather than JSON.","content":{"application/zip":{"schema":{"type":"string","format":"binary"}}}},"400":{"description":"A date value could not be read."},"401":{"description":"The request is not signed in."},"403":{"description":"The caller does not have the required role."},"500":{"description":"The archive could not be built."}}}
+>
+  
+</StatusCodes>
+
+
+      

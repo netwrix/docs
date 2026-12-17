@@ -1,0 +1,71 @@
+---
+id: platform-retrieve-name-and-ids
+title: "List platform names and identifiers"
+description: "Returns the name, identifier, base platform identifier and permanent flag of each platform, sorted by name. Use it to populate platform pickers. The base platform that custom platforms build on is never listed; the includeBaseId flag controls whether the Unspecified platform is listed."
+sidebar_label: "List platform names and identifiers"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVl1vGzcQ/CsLPiXA9eQkbQooTyqQtg5ax4htGIVjBNTdSsf4RF5InmxV0H/vLO8knSynH0BfCvRFH3fL5ezM7JJrFfU8qPGNOq91nDm/ULeZKjkU3jTROKvG6gPH1ttAsWKyesEZmZJtNDPDPqOpDkxNv3jwhrQtqWG/0BaPaFbrObkZsS6qXXhGwfnIJU1XKXNOV0hmIkVHjWtahA1yN6a4Yx9yugSQw21jpSMVbYhusXsYaNqauiRnyQSyvASm2gRs9yaVYmxRtyX/gESnZYevcDZ6Vwe6rxghPsVd2dBwITWVgzpDnyv/aD/ac5RpQgBd5PlLazyXY5rYFQUzt1x+Yyy1gX2uMuVAiRZiT0tQuyX9Ezj2BhDPwMLElqdlQGyjPf5G1AyB1koYwpoD3IgyotGXlv1KPVbuumJL0beQrGa95PD1glwbRR55L4XllNbOdA2an8nTkme6rePz7G+QQjPjJcexUAN/INonZyGeTaL7Xq+Eoy2Hapz2z1QoKl5oNV6ruGqEg6lzKMimghOsPnSTKX7Qi6ZGkNS9uZVsoXE2cJD1L09O5OuQpkmCLeW76WcuIvQHHmDNer9LDVup4JUDZwtg8Q1+SmbdNLUpksKjz0HSr4/ha++1qGUiL8Lgebe9KO/FJ9F0oE05iAkwip0jRsBo7KnaFgGovPPHcaBt61pPd5Rk6rCcv879RIpd+U+IssF7XZZGOND1+aCUXs5ooqTauV9Mf1qKobF2I8u/PXl1LJO4qdB13XnHuphEMFEMh4GRNNw1f55gBC5ab+Iq9c+UtWc/aWOFv7diDTRX5aQP55xY1/JKjXRjRssXoy28keCTfkQLL7fN2PoaoVWMTRiPRuvKhbgZv/4O9nrchL+51tO5N0tT85zpQiAxdbm6FoF9AqhLvpLmmpyfyrzACPSRJKd4bKm9EQmSI2S7jqDe/T22vHd/XrjFEZCfsSgZmhymc1miMYKYfvVnAEWR2z2RF2LlDsOQzp0HhBDVN2zyRArCk+7Hj1tfvbu+PML37uL9GV3zlC7dHdv9cMDhIKzILJVJKhbo1DV25tLevZ/OON5783BcC1SkSVFIvb9qq+fAhiMJNB9h+PD24jLxL0v+Wb6c3m9neyC91CZ1DI6ZhP4ede10Rop9QKy8a+cVvuFqbJ3TBSpN6xzBmKTpETPPwN7z5JbA+MB52W8iYjhvfk8gqGJdyjkMNNTRj4xYn9wEH3cVv3ydn3yfv5IB0sAg6GqhtD9rfhn2VPJOSPvux3h4TOF6Pw3/vzn8mzeHvsMiP8QRsuHYh2RpDK37yXWD08eIuC/wsbvPZaqbX+jibmzcqPVaSLjy9WYjj7vLg0y10gTx5P7k/aq0/9GrxZMk3vHqiXvVUtetxCqZf9vpm04OEJlaK1HWLZZp0MTBqqN7wMF589NbGX/6cHY+mpUp+/bCYFeD3JAvRaRpAAm3FaTuxkYY2X8A1d8pXg==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List platform names and identifiers"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/Platform/Names"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the name, identifier, base platform identifier and permanent flag of each platform, sorted by name. Use it to populate platform pickers. The base platform that custom platforms build on is never listed; the includeBaseId flag controls whether the Unspecified platform is listed.
+
+Permission required: Any signed-in user.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"includeBaseId","in":"query","description":"When true, leaves the Unspecified platform out of the list. When false (the default), the Unspecified platform is listed first. The base platform identifier is returned either way.","required":false,"schema":{"type":"boolean","default":false},"example":true}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"A list of objects with id, name, basePlatformId and permanent.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"basePlatformId":{"type":"string","format":"uuid","nullable":true},"permanent":{"type":"boolean"}},"additionalProperties":false,"title":"PlatformNameIdBase"}}}}},"403":{"description":"The caller is not permitted to list platforms."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,72 @@
+---
+id: roles-roles-role-remove-roles-from-managed-account
+title: "Remove roles from a user"
+description: "Removes one or more roles from a user in a single call. A signed-in administrator cannot remove their own account from the Administrator role; that item counts as failed. The server reads the list from the request body of this DELETE request, so the body is required. Some HTTP clients and API tools drop the body of a DELETE request; check that yours sends it."
+sidebar_label: "Remove roles from a user"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Remove roles from a user"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/RolesRole/RemoveRolesFromManagedAccount/{managedAccountId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Removes one or more roles from a user in a single call. A signed-in administrator cannot remove their own account from the Administrator role; that item counts as failed. The server reads the list from the request body of this DELETE request, so the body is required. Some HTTP clients and API tools drop the body of a DELETE request; check that yours sends it.
+
+Permission required: Administrator role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"managedAccountId","in":"path","description":"The ID of the user (managed account) on the Users & Groups page.","required":true,"schema":{"type":"string","format":"uuid"},"example":"3fa85f64-5717-4562-b3fc-2c963f66afa6"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"description":"A JSON array of the roles to remove. Send each role with its id and name.\n\n- `id` (string (GUID)): The ID of the role. Required for a custom role, which is matched by ID. Not used for the built-in Administrator and Reviewer roles.\n- `name` (string): The name of the role. Required for the built-in roles, which are matched by this exact name: Administrator or Reviewer. The console sends it for every role.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"description":{"type":"string","nullable":true},"roleTarget":{"enum":[0,1,2],"type":"integer","format":"int32","x-enum-varnames":["AccessPolicies","Credentials","Auditors"],"description":"Integer values: 0 = AccessPolicies, 1 = Credentials, 2 = Auditors.","title":"RoleTarget"},"isDeleted":{"type":"boolean"},"builtInRole":{"type":"boolean"},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"},"allActivities":{"type":"boolean"},"allCredentials":{"type":"boolean"},"allPolicies":{"type":"boolean"},"allResources":{"type":"boolean"},"allUsers":{"type":"boolean"}},"additionalProperties":false,"title":"RolesRole"}}}},"required":true}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the number of roles removed (passed), the number that failed, and a message for each item.","content":{"application/json":{"schema":{"type":"object","properties":{"passed":{"type":"integer","format":"int32"},"failed":{"type":"integer","format":"int32"},"report":{"type":"array","items":{"type":"string"},"nullable":true}},"additionalProperties":false,"title":"PassFailReport"}}}},"400":{"description":"The roles could not be removed."},"403":{"description":"The signed-in user does not have the required role, or the account has read-only administrator access."},"404":{"description":"The user does not exist, or the signed-in user's account could not be found."}}}
+>
+  
+</StatusCodes>
+
+
+      

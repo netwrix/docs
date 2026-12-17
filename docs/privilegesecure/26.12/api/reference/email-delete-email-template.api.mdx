@@ -1,0 +1,71 @@
+---
+id: email-delete-email-template
+title: "Delete an email template"
+description: "Deletes the email template with the given ID and returns the template that was deleted."
+sidebar_label: "Delete an email template"
+hide_title: true
+hide_table_of_contents: true
+api: eJzNVm1v2zYQ/iuEPiVAbOe9q78Fc4a5aJOgdlAMqTHQ4sliI5EqSTlxDf333ZGyZVtas+3TvtgSda/PPXfHdeT4wkbDp+g25zKLZieRABsbWTipVTSMRpCBA8tcCgxIhDnIi4w7YC/Spf58IZeg2HjEuBLMgCuNCgpbUZdyx164ZcKbE/2v6qt6AJNLa9EPKn0vpQExZDcil/iuM2BH2ngrN0XhD4770UmkCzCcYhsLjM4H/WeI0T9Pa48oWXDDczw3lN46UviCGlLgJ0mZFdyl0WG6U/SHieikI2Fyvwk0GjpTwklk4xSFouE6cquC7FtnpFqgZKJNzh2elCX6rE4ieOVoh2SSc34xv4yveuIa3vUuk1947/38fdw7FWdwnlzwy/lVHFUz8mYLrSxYcnB+ekp/7XibguwAzOjLXIsVk6EW9Ye9bGKtHChHZnlRZDL2yA6+WbK9bien598gdoStoTo4GSLD/DoA2A/0UcnvZYMtBbUTSAusUK23jN6hFEs8TQ4MqjLL+JzQpjpVB4pv2R01b53htqx7okzAObRmx/8AjrEgw4FfttZjpcX6UDoWlMCT8P3IHrcheiuGrqI56Tz9bmInl9KtftUqkYsytFMrwnuv5tNHO6xTKbCsIQPjBpjOpSOipYAvTrNngMIzsOALwE7ngsLuU5VTlzcd+yZmv08/fWzIvgUrAOO2eLEcrEVXnYVSWkB3fVoUjDFUzGOEP1OZw6OLf6omUK7nUJB0cy1kIv+TMmpzISTlzLOHnT5LeGahPa+QmugNMupzfgAPok9Uwrm8GWUaZfCTYQjcwuiyoALTge3vMGR/lFYVBXX5d+OHRiJYxxLUORw85NgY9LWtibd00W3JyoUC0cP570MUGhmltGMpX4Jn0Gb6+nVwwur9wONYl4rErKdXT6tsRafos3Z42XZ4pxuwSNM3+XjU9xWwEJcG2e43xxyQ1uamxHUxfJrRXMa1kmraP2Go+mVDX6MBL+RgeTbwAA429u1gLUUVkVmz3Oyj0mSokDpX2OFgsE61ddXw+gpRPqzxH7o07MFg+2WAHTSh2BAsbyvAjXPc0sak/es35sOYIGSFNo6RTSrukhtJveBnA7kLmCS8zIiCtb16S/VjnbcbEJUYTWZCHkmK68kSf1Y/C5DoM2sQndBOCTHs4rrtDQIkqvcqvQchPAkPv2065sOXaSu+D5P7O/YF5myqn0HVNxFky3zlUSF6EblinmWhzFIl2vuueX8H7sXI13YuNGduPKHYJ66QyDmuTYK5FcPn28nU408q/85en91vLjfYOUtkEJWLYcQU/Qvmta0zmmgEXIqNvEgDg9F1n00wU6+n2QIctvwBMkeI3rFnix8P0m2cUDG0kT98EDjBucA+5DRYAvxoEfU9m5DHIePz6/7pu/4FNVqBBMm5X7D1dStczXYGUHM/O9jI27vI/+7KWTPTwasboG28PGKqvn3Xdd8/4fVJEihn+BMu0qi26X58HuJKwSYIXfcUrddzbuHRZFVFxzg/DY2aWdOkfkQIaelZdM/+XciOPtfZHLO3brCd2dSHXK38oMhKesPHZ1iFO3M1o3Xt+eBDCx+IwoXbUWndIvem5ej24+30FsX5fs8f9Lh30BkR4uYlPIurahugZyXFWFV/ATg1bBo=
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete an email template"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/Email/templates/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes the email template with the given ID and returns the template that was deleted.
+
+Permission required: Admin role (or the App role).
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"The ID of the email template.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The template was deleted. The body is the deleted template.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","description":"Unique ID of this template.","format":"uuid"},"name":{"type":"string","description":"Name for this template.","nullable":true},"description":{"type":"string","description":"Description of this template.","nullable":true},"emailSettingsId":{"type":"string","description":"Id of email settings used for sending email(s).","format":"uuid","nullable":true},"emailSettings":{"type":"object","title":"ActivityConfiguration","description":"Object of type ActivityConfiguration. The properties are omitted here to keep the page readable."},"htmlTemplate":{"type":"string","description":"HTML template used for formatting email message.","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"description":"This model is a template used to send an email to a user or group of users.","title":"EmailTemplate"}}}},"400":{"description":"The request failed. The body is an error message."},"403":{"description":"The signed-in user does not have the required role, or the account has read-only access."},"404":{"description":"No template has this ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

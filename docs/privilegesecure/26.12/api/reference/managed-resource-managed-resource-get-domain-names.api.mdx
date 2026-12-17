@@ -1,0 +1,71 @@
+---
+id: managed-resource-managed-resource-get-domain-names
+title: "List Active Directory domain resources"
+description: "Returns the name and ID of each resource that is an Active Directory domain. Use the ID to read the full resource with the get-resource call."
+sidebar_label: "List Active Directory domain resources"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVV1vGzcQ/CsEn1JAkZxvQG8CnKYOmsSwbASFYxSru5WOyR15IXmylYP+e2dJSVZPaYE+1w+yjtpdzs7OzvU60iro6a3+QJZWXKorDq7zBeu7kS45FN600Tirp/qKY+dtULFiZalhRbZUF+fKLRVTUSm/y0QARWUCflezIpo1q3PjuYjOb1TpGjJ2rG4Cp0LIjw6pVKbHZVfXj4XuTazS8Yrj08NpQXU9/mK/2Ev2jQkB6JDyvcMd5VTNysZYE6In3KeCWVk0ZWyu1XR1NEsSKIo6VLbRFCT9jZQcWUVtW++OFBWF62wc65F2Lft0eFGCiSFXf+4ODs/vOJ6nRj+Cp4B8gG+dDfg+7fXzszP593N2BYP3tBFa3eIraAsZuykT4cK8ICqcjYAvhY4wT74GqdbrUFTckHyLm5ZRPxVFnonchKPzfAd+aL00GU3GaMqjGLBp7AoxS+cbwp266xCwHWlB87NAiznSosZZ9B1vEUllaQQh1ZdHFy2pDjzS0USJ1ULXzJYgeSt/I/3y7MUpVddQRB7sUwy2C+whKw7KuqgqWmdh7RWhvKtBmBQLXHTexA3k3usFk2c/gwjweLeF2lvyuD6yl33AM75XTsYN9Qk/JKF6Qq2ZrJ9NBiOfnIwcsNa5Vq87XyO1irEN08mkr1yI2+nrV9DBcMn+QDV16c3a1LxiNRfI6DbVGivpHIMPaCmJQRqdXV4IB6p1PiqpKepYkzfCf5qlXJdZXBIWQOaU6/EDNS3YKVxzAuQ3JOU1l8UoSyg4iCY3/wZQxnb3SPRcRJgxHNN9kIsQIkylMDznIJzkL7/u1fb+8/UJvvfzTx/VZ16oa/eNxQBkfTDuxSaxIvoQdSSzSNM3dunS3Xutcbz35uG0F4gcvlVIv3nIDfZMaD7BcPV2fp34l5T/Vm+sPu0tBTu/JpPWRYxK0N+jr8OcUeIxIFbedStxRRgsrh6rOTpNeU5sUpEaMPME7P2S1BIYHybuL5FhOG9+ZLOrYMFYJAIalelHReQnNUHHuePnr8dnb8YvZPVbCKShZDbZBfTvsN1/cvyDqYchi/2jlf2vXzG7nYj8ECdtjQ6E5GQc/c57buH0RsbxDB8D/8HJwIGwh3nxb3XfLyjwja+3Wzn+3rHfZI/b+0TyQCQkESTL+sYI0aLbNiZDqbv0Ghm+a7bHTvnurSwq/X3LB1udqu9fSnZzVBswU0TSLaCOdiCSDnERzOUvkigJQQ==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List Active Directory domain resources"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ManagedResource/GetDomainNames"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the name and ID of each resource that is an Active Directory domain. Use the ID to read the full resource with the get-resource call.
+
+Permission required: Administrator signed in with multifactor authentication, or an application account.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns an array of objects with id and name.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true}},"additionalProperties":false,"title":"NameAndId"}}}}},"403":{"description":"The signed-in user does not have the required role."}}}
+>
+  
+</StatusCodes>
+
+
+      

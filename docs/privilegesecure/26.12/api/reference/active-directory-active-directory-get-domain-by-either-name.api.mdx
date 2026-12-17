@@ -1,0 +1,71 @@
+---
+id: active-directory-active-directory-get-domain-by-either-name
+title: "Get a domain by name"
+description: "Looks up a domain by its fully qualified or NetBIOS name and returns its configuration ID and both names."
+sidebar_label: "Get a domain by name"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVdtu3DYQ/ZUBnxJgu3LSNAGUp3XtuA5a28g6CApnUXCl0YqxlpRJam1V0L93htTe3Use+7JLEcPhmTNnDjvh5cKJ9E5MMq9WCGfKYuaNbcVsJHJ0mVW1V0aLVPxqzL2DpgYJuVlKpWHegvIOiqaqWnhoZKUKhTkYC1foTy+vp6DlEkHqHCz6xmoX4jOjC7VorOTEcHkWAubGlyHcjb/qr/oG7VI5xwEWHxpClafwKa4c+BJhki8JAt01qWuwpsKxGAlTY0x7mRPiw5r+iBvb7wv0Z6GU0/ZcUVJ7RQAoTS0tLTxapqYTDIvSxaqHEMWU1NKX4pCnD/9ChykC/piNQa8LFKm3DY6Ey0pcSpF2wrc1X+y8VXoh+pHAJ7msK94bVuPMLEU/4ySuNtqh43OvT074bx/XhNiaf6PK4ZFqHe7/OfTiMh9B8ZDr0AmNfq6MY2TUKY/acy5Z15XKArfJN8cJu2OgMT8TaLkTXkU4+1cdFzYShbFLSfeIplE5F8pongvURK6cMwPMFQUOaP9DLAXLPFdcgaxudgAWsnJEu1c+MHu2abMTfc/H3jxH5y31sKKRoIEopKowfx/aOjd5C6Wp8qhStJb67/HJj0XI9OY405VZD1Qp+ZRyQSh0gE44zBqrfBuEOEdp0U4aUl16N+O2k0pLw1pfYOCdBZmKRNYqWb1KDvSexNKS05arS7qtoHvBN9nVWvGNrShN6X3t0iTpSuN8n779iXg4VPvvprFwY9WKKFggTBkuQsw1BiaJRORoPIO2wuDeXELjEGpjPXBOVtpKWsW9Co3k6yJNhWwqlsWQb1f0h0B+oUPDgFmgRtNAOJ619p8AcoNnW5KnLOiIYZfqjbSYEDEMKH/HINqJiw9rFX/8cnuE7+P0+gq+4BxuzT3qwRDJHshEmRWnFvoHkkAmqyp2XunChLsHXZKJPFr1dFxLwSaYZVzvb1LLBWHTnmk+wvDpfHob+C+iKX1HvjFcr73VgVyR4rldQIgZ/SPVtekzpdgG+NKaZlFGWdPVY5hSpeGcARItvSYHzLwg9l4GtTikH+XXl3AzjFV/xnejRJkjdZrQQKSfMtL5oCbScaz49dvxybvxjzx7NQlkKYOrDIZ+Ea7fPmY6WvseZ93WBP8XL+CgVHacpK4II5cexrkb3OGOvFwxSa/o58AhaCd6BC2iS9Ai3Xn4aFjidN6JrptLh59t1fe8/dCgZZeabYc5WEmuHK/zjc/+Lb0vhuryl/Ddb+izZQ+bUrfBYaqGv2h5j+3+c97PKDoKKmCOATwDtd85evQG7jnwxTkPvdx3jAOHCNmfhUVshogwA32/QRk0zQD7/i8OOVj/
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get a domain by name"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ActiveDirectory/Domain/ByName/{domainName}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Looks up a domain by its fully qualified or NetBIOS name and returns its configuration ID and both names.
+
+Permission required: Requires the Admin or App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"domainName","in":"path","description":"Fully qualified or NetBIOS name of the domain.","required":true,"schema":{"type":"string"},"example":"example.com"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An object with domainConfigId, fqdn and netbios.","content":{"application/json":{"schema":{"type":"object","properties":{"domainConfigId":{"type":"string","format":"uuid"},"fqdn":{"type":"string","nullable":true},"netbios":{"type":"string","nullable":true}},"additionalProperties":false,"title":"DomainNames"}}}},"400":{"description":"The lookup failed; the body holds the error text."},"404":{"description":"No domain has this name."}}}
+>
+  
+</StatusCodes>
+
+
+      

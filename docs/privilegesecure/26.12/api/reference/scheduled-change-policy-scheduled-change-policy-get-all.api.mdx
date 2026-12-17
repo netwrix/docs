@@ -1,0 +1,73 @@
+---
+id: scheduled-change-policy-scheduled-change-policy-get-all
+title: "List schedules"
+description: "Returns every schedule, including its frequency, interval, run time and a readable description. Schedules set when recurring jobs run, such as password changes, verification, scans, protection policies and report subscriptions."
+sidebar_label: "List schedules"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVm1v2zYQ/isHfdoAxc5L1wEG9sFY31KsTZCkK4Y0WGnpbDGlSI2knGiG//ueo2zHjdMuHTBgH+YPsni6Ox7vnnuOiyyqWchGl9l5UXHZGi7p50rZGdOpM7rosqs8KzkUXjdRO5uNsjOOrbeBeM6+o7Ayy0nbwrSltjPSMdDU8x8t26KTD5H9XJmcfGsp6ppJ2ZIUeValmhimrQ0GtA4kUOBINxVbKBat9+L62k2CuMkptEVFKlCjQrhxvqQihR1yQlx6qgsl7qBXKAth413kQkTUyME0/EsUnhvnI7xNNiGEwQf7wZ6yr3UIYiBH0Z7LEY3LWltynsY4aZSAxMdZ8iEr7wwn61+VabHDFKofN6n4OKJ9+oleudYjogO8PlNdGMcLpCSnQ6zfM38y3YkV+clUVjkdQf7G2VitPuT0RCTatpHDIMsz17BPhz0uUZ4v1PH3jbwXr6QvOY6NgRPPocHRGVhYZIf7+/L3ed3HZHSI5KabmqfdC4TGNoq+ahqzyvvwOojRIhPdWslb7BqGG+W96mCnI9dhS+4m16gPPqBSOFDUfSi63NIJUUAAHeS1Vtgza1soLPPMqpofUrStMQKxbBR9y8t7WH6E/qZ4os22rdEr+/lBfpgf5U/QGysHgvEZ++3QIDo6hOB2T8z25spLkKnXEgLw6a78WOzWHsLtwsuyr/puUx73+9M84e7fwVnUURKTPYikF+s8XUhCkDjUULsy9cFWor+YJynN3cEfVUnVvW3rCZw9zr1xhTIp118DVKki7wlHiUkbi28weCBG60o+fhyCC7Bh5PIZHrLnu1g8Ps7alWC8f2QMa1UKlzmrzOlW602VCfw3RYe5/PIsCEHriCa5XGQTVp79uI0VlldLYLVRHtDHFBD0Y433yglZzTh1vBLVbKgaPZwfDB/eSjbx897FImu9gUUVYxNGw+GiciEuR09/AG/d74zf0AV06vVcG0CDziVSpt7XgC4qJjBYAG8nKo9Yj0+PqQ1MaTCITwE/2ldLaRMpyXY9QU5VaySjK398q+oGI6Bw9U4gr2BEQgEyP5BzMG4QNu2+FqBk+Oouv5Kauo9hO8ubUktCJFNJDeteCZL+5cUaAK/fX+zE9/r85C2IYUIX7lOauTLmMUYmXcpK0DO7h+GHJjKDhBttpy7tvYLIW443Xt/unkWm4Lgo5LxvlFUzxGajpHknhrPn5xcp/2Lybf4GdLKeg5jsc6VTJ+LykaK/wbk2dYaLO4VYedfOKvzrIFvjAoKTJjtHwCfuKfcy8x2y931CS2A8dFxvIsVwXv+ZgqAKtxswMq4oivr0wyPsE5qA4/7Eh08H+z8OjhJjAiC1SmOpH2fZLzJwN9P2frYWd7P3/0vZf+1StmrIyLdx2BilbZonwlqLFd9d4r6kBQsHeDzMeej8nmous8ViogK/82a5FDFi911PpmtmSmQLgwS7RJKfuJN7GzqliYnC0izevaYttyn55XOhBvU5r9zjkeR9fZ+z3ZZvhJk0Uqcg1HwVREI+NgKd/QWCSlHE
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List schedules"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ScheduledChangePolicy"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns every schedule, including its frequency, interval, run time and a readable description. Schedules set when recurring jobs run, such as password changes, verification, scans, protection policies and report subscriptions.
+
+Permission required: Admin or Auditing and Reporting role.
+
+Values for `frequency`: 0 = Hours, 1 = DaysAtTime, 2 = WeeklyOnDaysOfWeek, 3 = MonthlyOnDay, 4 = Minutes.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"A list of schedules.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"description":{"type":"string","nullable":true},"frequency":{"enum":[0,1,2,3,4],"type":"integer","format":"int32","x-enum-varnames":["Hours","DaysAtTime","WeeklyOnDaysOfWeek","MonthlyOnDay","Minutes"],"description":"Integer values: 0 = Hours, 1 = DaysAtTime, 2 = WeeklyOnDaysOfWeek, 3 = MonthlyOnDay, 4 = Minutes.","title":"ScheduledChangePolicyFrequencyType"},"periodValue":{"type":"integer","format":"int32"},"daysOfWeek":{"type":"string","nullable":true},"dayNumber":{"type":"integer","format":"int32"},"localTime":{"type":"string","format":"date-time"},"utcTime":{"type":"string","format":"date-time","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"ScheduledChangePolicy"}}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

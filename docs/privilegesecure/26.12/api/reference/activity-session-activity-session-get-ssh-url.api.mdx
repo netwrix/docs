@@ -1,0 +1,73 @@
+---
+id: activity-session-activity-session-get-ssh-url
+title: "Get the SSH connection URL for a session"
+description: "Returns the SSH URL that the session's owner uses to connect through the Netwrix Privilege Secure proxy. When the session's connection profile uses automatic connect, the URL carries a one-time token in place of the user name."
+sidebar_label: "Get the SSH connection URL for a session"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVl1v2zYU/SsEX9ai/kgcJ930tGDo+oG1CeIUwZAaAy1dW1xkUiUpx57h/75zKcl27LRAX4flwZHo+8Vzzz3XaxnUzMvkXl6mQS90WIkRea+tkeOOzMinTpeBXxN5Q6FyxouQkxiN3onPN3/gWYV44Guvn7ywj4acqHAgghWpNYZStnG2muXR9hOFR6eX4tohY0EzhKO0ciRKZ5ernrjLyRwEbcLghY2m8KozqCrYuQo6bS060ZFLS5Vzmk2ENdQNek6o5wGRNWIUKiVhp9EYgZwwak69L+aLuSY31zGtcPS10o6yRFyZYrWzfcwt39Lv1xh9f0M5eE7qGxzVJjTQMbsKc1tkT+rbu2VdaoS3oOA5Jy2QO1de6LCD1e4X0RHewsJkgAdGioN7Sh3h2WRcPB8DwHkZilVPdqQtySlO+D5Dhw858Fd70L6/pTDy+WdXwLVUDpgFckyftWQAEaKpBOE6UjNrShVyeUilW4bS6K8VCsrIBD3VuFvTD9VW0UIL97YVMgmuoo70aU5zJZO1DKsy5g1Omxksp9YBdJxUlc7kpiNpqeZlwTbqdDJIz7Jhl86nF92hej3p/pz+knVP6HQ6UGeTYXoOjzFn86U1SM8JBicn/O/4Au0M1DDH/B2B9KLJKLzPk36fKfOqvdOr3Prwa+R5MhwOBnw39DIAA06iyrLQaWxI/2/PmdbfvOoGfx05PDl9vrotiiioRjW1lYkcLGz6QFmn/YaxJR+/MTYIr2eGMkxJT8b4Z8/HT1VRoGeZpdoNA/FkHmrn4fPOjdHOm5baB/jAybMWoPDIqgkpR+6yAoeS+zH3BpTLLZN1RiGykL+SfVXq/uK0f0DYPtjaX285uZEc3i1azlYgciLzEEqPRq25N5vk4hwNPyTsn7Zyx3pVx+qJiAcIY9F0HjTG4fL6fRy40rogOCa3eqGcVpOiJhanq+GZqqoIcXhivIY/vdTOjwp5B6coVtw9lWWgqufBWX2vQObKeIfsiBlV17CP75ZgDIhsZozfayOc1A+/txP24e72qL4Po6tP4o4m4jYKmIs7A3Sa1PrJ5OpCgJk9dbu1mdqYW4c4pN9cDjxZl2nK9/2ojJqhNtAZMB/VcPNmdBvxZ5cfi9cTV60iYqoXShfcLl4ZXP0j7rXtM0LsDHbrDVOE1D0xwk2jnxUz1l9xgMwLoPcyssUTPqDLTRJuhnX6n1iEyEllGLOoMTX89WqIbAKP6xsPLnonr3tnPHMlCDJXUTkaSYZob3f23oZh6WIMVDuNhziud8r0/+7/D+7+ZtoDLUMfoGBbgz5REteNrN5jIWkm2ik+DqQVJxBXfCa7lQ+NqUXtXq7XE+UJvxQ2Gz7GhnGs6OOdBkYFzrTnZ+j5VBWevsPAFzdNR16KH/718OxNm0NlVlGYi4rf8PhAqye/YzZjGNdjGEuuv2flKMOe59HqfrKs3r5hqVRPdfZAV2P0Z6sCmNEiKsdmsy0yEoUL3Gz+BV0FHTc=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get the SSH connection URL for a session"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ActivitySession/Ssh/{sessionId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the SSH URL that the session's owner uses to connect through the Netwrix Privilege Secure proxy. When the session's connection profile uses automatic connect, the URL carries a one-time token in place of the user name.
+
+Permission required: Only the user who owns the session.
+
+Caution: When automatic connect is on, the URL holds a one-time connection token that lets whoever has it connect to the session, so handle it as a secret and use it promptly.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"sessionId","in":"path","description":"The unique identifier of the activity session.","required":true,"schema":{"type":"string","format":"uuid"},"example":"a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The SSH URL as a string, for example ssh://user+activity+host@proxy:4422.","content":{"application/json":{"schema":{"type":"string"}}}},"401":{"description":"The activity or the account is locked, or the request is not signed in."},"403":{"description":"The caller does not own the session."},"404":{"description":"The session does not exist."}}}
+>
+  
+</StatusCodes>
+
+
+      

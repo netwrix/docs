@@ -1,0 +1,73 @@
+---
+id: protection-policy-protection-policy-retrieve-name-and-ids
+title: "List protection policy names and identifiers"
+description: "Returns the name and identifier of every protection policy, sorted by name, for use in pickers and lookups. Deleted and disabled policies are included."
+sidebar_label: "List protection policy names and identifiers"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVk1vGzcQ/SsETy2gruykTQHlJLRp66BNhMhFEDhCQe2OtIwpcsMP2aqg/96Z4a60XrkB2h7aAPXBsujh4+PMmzfcy6jWQU5u5My7CGXUzoqZM7rcycVIVhBKrxtalRP5BmLyNohYg7BqA0LZSugKbNQrDV64lYAt+J1oTlgNY41EcD5CJZY73jkSK+dFCiA0hujyFnxgNOPcbWpCIb4HA7SBFisd1NLgFwbTgKGedpYmVVAV7+17OwO/0SHQiR4+Ju2hmohptdFWh+hVdC2+ahqEUExNlaVLNgYG+E4lWpyIa7ycwU0dfhDVp6iMeJky8jHR1R0nCzc5YV0UK20iZkbHQo6ka8Dz0VcVZvMs4b+dVtoFTLjXmNJXmLKpra6qgCiN8vgVUalse0npRDQd2oxhhKZiMR05LOG0LKHhQqTIBLEG1XPmny8derRzvTL3LqtyslImwEiGsoaNkpO9jLuGGCydM6AsH7lSycQ29DCScK82jYHjQp91m9DPi/baOg/zqGIKnwHxBcGFBmUJgQCeXFzQx4ApNoT3akdd7JYfUIeobVBlLe50rLHNWeiUAKJXOhux7wmm11LjD4Gw9udkGZpSFWETeuv5JFK1p+6IOjPUVS8GG1jbNcagZ2wUnilTwgC8Zy7HeaBNxpCq5CT6BAeMVFWliaEys95BbWqjjhQrj20mD/Qzkl9fXJ4nigyCqgOn8gUUBBZP25FAW6Pi0spX6G21CgLuG6pkIRnx6eOIpTKGjCIDKixG37wI9hHrQkjEDFAmr+OO7WAJ6I1+mmKNXxdUevSK2pHhrIETrehfcqwaPd5ejoeeM/4Zz5QE6redxSRvcEcdYxMm4/G+diEeJs++QRUN5f7OJS9mXm+1gTWIOTHDZDBWwdaKwgmo26NrTmdXPAcanA+CMEldW+U11Y+1QMflnLUqb7kVrcqL0m3OiPyEm/KMosxVFeo/kLJ3nyJIZV+c8jknEWcO/awe5UYJkW1jckNyEK7kP37o1Pry7fUZv5fz16/EW1iKa3cLNLNosub+78uHVJGLrO3K8dmdViHeeX1/fhcarOQ6eN9flFVr5GYjpfmMw5sX82vOP235a3iFeN3NMpyrW6W53WiYE/s7vNexzghxCoi1d2ld4ycKHY8uxBxvyvucQH0KJQaZ+QKz9yWrJQC9NmJ3CBXDef17bogaVIXtg92mRE4/IuJ+VhPqON/4ybPi4tviKTVigwLZKDar1tRJ+OcvFxZRGLx0wjCX+5Mh/v9K+oevpLa7ItzHcWMUDlcsF1vQvjWvG5w5mgp7ib+GBoZLbGHYyNk5buR+v1QBfvXmcKDlPKnJ2Dqex0nwp0X923P80dvcwm7wZNsqkyhO0ivjX6d1epP9l3g9fHSdmC1OA4NnHhae3YBLnPdmPr1dZ4+WB5Pyxxfk2Oqh3Q/sndG7143d9bBRbhzBBoaS6y7AhoQH4ZT5AxlrtQA=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List protection policy names and identifiers"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ProtectionPolicy/List"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the name and identifier of every protection policy, sorted by name, for use in pickers and lookups. Deleted and disabled policies are included.
+
+Permission required: Administrators and application accounts.
+
+Caution: The list includes deleted and disabled policies, and the query options do not filter it.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"isDeleted","in":"query","description":"Accepted but not used; the list is not filtered by it.","required":false,"schema":{"type":"boolean","default":false},"example":false},{"name":"isDisabled","in":"query","description":"Accepted but not used; the list is not filtered by it.","required":false,"schema":{"type":"boolean","default":false},"example":false},{"name":"ignoreStatus","in":"query","description":"Accepted but not used; the list is not filtered by it.","required":false,"schema":{"type":"boolean","default":false},"example":false}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array of objects, each with id and name.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true}},"additionalProperties":false,"title":"NameAndId"}}}}},"401":{"description":"The request is not signed in, or the sign-in has expired."},"403":{"description":"The caller is not an administrator or application account."}}}
+>
+  
+</StatusCodes>
+
+
+      

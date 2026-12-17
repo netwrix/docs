@@ -1,0 +1,71 @@
+---
+id: replay-session-replay-session-get-filtered-live-sessions
+title: "List live sessions"
+description: "Returns the sessions that are in progress. Admins see every live session. Other users see their own sessions, plus, when filter is all, the sessions they hold the Live Session Viewer permission for."
+sidebar_label: "List live sessions"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV9tuGzcQ/RWCL20BXZy0TQGlKGAglyaIYyN2GhSWUVC7I4nxLrkhuZJVQf/eM+Su7jFc962tHyTxMsOZMzNnxksZ1MTLwbX8QFWhFuKSvNfWyJuOzMlnTleBlwOch9oZL8KUhE+XeKGCUI6ENqJyduJw0BOnealx6IkEzcgtRKFna6GeOIcKJ2pPLt3BUjth52attyOqosbnfEpGjHURcF97oYqis/8+LcTUFnncfsfPNA6I3zTNIVaRK3XaGVvXG5qhudhsOfpSa0f5INksnC2oI6wTKv4Ucx2mQhmh6lwHu61t7aWjjPjdQ0+fC7vxtAOIsgJqzAQiKu9aUyyEYh3aB6egHXdaZfHwEBe27J/5L87qIujuWGXsjqohZoLOFAdZlLUPYkQis2VVUKCe7EgLBfH0TR6TYDtJ/kjLdvWawqsYK8rZkmbbQ0mlnCqh0HGmLaXBAspSYHGsOb++1MBP7mfdUAIgGkogk9KvRUZkyAZy3/gdgJ4jWIsG9pkqagTT1xlC6MVQQmAoO8gib9fqUtQa8S29+DJiBgh74gWNFUAD2Fa05qyjr4q5WmySALI7KeAZwjbJ5GCMt6kjfTalUsnBUoZFxUggAZAX0fn4Frb4HbnqSLpTHIz1zg3r8xVUk2cNT09O+GsXtSv4USCthB0fmpNZExB0llJVVTTB73/2LLo8NE45pzgwOlDpt/bt6DNlgaPrOEmCTgbp/JhjyL1SsV91jQvwCwmoZzq0yfPmYVLA2brtqyOLMlWGz9LOoRJTF4UaMYTB1dQ+TceV+KBceKECXemSPobsXqty3OsGXIyBMvmj5G5p8SCrC5vd0ldcT2dngFJNHoaBsTk9EPMMdBXocc6VNtdj/UjhJmnPKCjsq2OpF3SItZGIaH1zn0XO432uBlYgdm/3BJfLJoljP7OlDnBagEiIC/+WqIr0UAHhSOAMZ0+uOJ9yNAc8pIqLrUpoar21EEd3bbJHqXVhX6eakSfNX/fIR/snjxbOQ0Xb6uEcaOtF/tzA3OX1L3JTHulWm3bRndXNik3/4V7OyWyNfmRsbCXgWadBsnmCylNWOxgfvR4RkHan6EFY3jCzoUdMLTs0oUgsio9kX1W6P3vS3+k2feY1yRrdrO0rtStwfRpC5Qf9/nJqfVgNnv0Yfd819ndbO3HhAGRBE+6ZMItZknWlfABLep4AlEm99fTiDTdyUVkXBOtkKp0ppzkPIvHxcwmWlsMbfU2ke2irB4b8CiHB/TAOHXnOAxTn6eI+AwElo9WCecmMnWzYhnRdLQyIbLpOJI54CTvpx6u2+N5+ujqw7+3l+XvxiUbiyt6Sadom6mKUmrDXE9PF3MRNM0VYm7GNbzd5/57C3Om7Q19Q8+I0y9jfM2VQVSWaEsN8YMOHl5dXEX8W+Xv6MGy28wvqeqZ0ZEGeVtn6OfxaxxkqNhfC1Nl6MsU3xk483ROX8DTKWYHkxHy4h8y3QO+7mC0enUDo0D7CwbBO/5lGrCmYA9MF5hElEvzQCPmYTcjj5PHTZ72Tn3rfMwlWSJBSxc7cjE3vuMh2uvo+YstNj/9/bP9vju1N6Qe6C32wpo5jQuTHZUOr15j+NGfdE3zsUCvWkVxBMYnTruVyOVKePrpiteLtNKsz5ebac8FsZtuvJuK/YZI/imoc4Db/zERjsRFH9bZBxAYHOGP1R+CSFBNWFbakDibynbb4+iUztNql9z06j9rb0d0stnQjiPFGJCwEsjU9EpCMvf0vJcma6A==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List live sessions"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ReplaySession/live"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the sessions that are in progress. Admins see every live session. Other users see their own sessions, plus, when filter is all, the sessions they hold the Live Session Viewer permission for.
+
+Permission required: Admin role, or a role with an auditor permission. Admins receive every live session; other users, including read-only administrators, receive only their own sessions or the sessions they hold the Live Session Viewer permission for. Multi-factor authentication must be complete.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"filter","in":"query","description":"\"mine\" returns only the caller's own sessions; any other value, such as \"all\", also returns every session the caller can view. Defaults to \"mine\". Admins always receive all live sessions.","required":false,"schema":{"type":"string","default":"mine"},"example":"mine"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The list of live sessions.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"activitySessionId":{"type":"string","format":"uuid"},"record":{"type":"boolean"},"type":{"type":"string","nullable":true},"active":{"type":"boolean"},"startDateTimeUtc":{"type":"string","format":"date-time"},"endDateTimeUtc":{"type":"string","format":"date-time"},"key":{"type":"string","nullable":true},"locked":{"type":"boolean"},"lockedMessage":{"type":"string","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"},"sessionMetadata":{"type":"object","title":"ReplayMetadata","description":"Object of type ReplayMetadata. The properties are omitted here to keep the page readable."}},"additionalProperties":false,"title":"ProxySession"}},"example":[{"id":"00000000-0000-0000-0000-000000000000","activitySessionId":"00000000-0000-0000-0000-000000000000","record":true,"type":"<session-type>","active":true,"locked":false}]}}},"400":{"description":"The list could not be retrieved."}}}
+>
+  
+</StatusCodes>
+
+
+      

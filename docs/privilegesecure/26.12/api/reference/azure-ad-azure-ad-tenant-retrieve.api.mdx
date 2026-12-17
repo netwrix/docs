@@ -1,0 +1,71 @@
+---
+id: azure-ad-azure-ad-tenant-retrieve
+title: "Get an Entra ID tenant"
+description: "Returns the settings of one Entra ID tenant configuration, identified by its ID."
+sidebar_label: "Get an Entra ID tenant"
+hide_title: true
+hide_table_of_contents: true
+api: eJzNVm1v2zgM/iuCPm1A3tqm3c3fArTX64BtRZPDcOiCQbboWJsteZKcNgv834+Unfe2y3ZfDggS2yGphw/Jh15yL2aOR/d89KOywEaXfNrhElxiVemV0Tzid+Arqx3zGTAH3is9c8ykzGhgV9pbwW4umQcttGeJ0amaVVaQb4cpCdqrVIFk8YIp79C091l/1rdgC+UcGjEL3ytlQUZsJAullcOI3liGH1GWuUpCLGZNDj3e4aaEJvqNRGwr1F/CxUhOAowvCNkqmAPal8KKAjxYynLJNd6gXwMXQ3S4ohxL4TO+nzimhWlS2i+mSahWSfDI2wo63CUZFIJHS+4XJR2IWSFvaJkaWwiPT6pKSV53ODyKoszJRpzEp8mZHHbhPL3oDsWbuPtH8lZ2B3CSnoqzeJico8eUTnOl0Q4cHXA6GNDPLvQJgn4OKz7Avzw5bRHc/+rIc3kI3cRfIfFEpSXyvWrORfTHpNcQfmioqzwXMeVNjNV73B9hvy7hMca5mRn9t82PMsb0VX5p8Ps4JMI5kyjhQTZOT2PaZeaJMEhvAs5dW1OV76GIsWUzVW6Fig3OgNDEaiG0mIG8A2cqm8DvnpgLT0bHuKO5AztXCYySxFTPMf/TM+fK+krkfxn3HyN8gtgp/3upU9GkVNRrIr/dautU5A7H1ysfJrJVFV7X5DIcDF+ctAfhmDaepUiP7JCAKc+y8BBVrqkUXiTGyh6vA6FJZZVfBGWKQViwowqFKLqf0pijbGWGVG4GYfxIoyLeF6Xqz0/6O4rXXylef7mai5o3FVspX0XdzzPvSxf1+8sMC1BHF+eoHvu69w8iZbdWzVUOM2BjQknST7F6jBJGCXHYi0xoGfRxdHvDKgesNNYzikk6MxdWEedBLei4hrxUVDlVpo3Xyl8vMcUBEGoSRgISloGUSGLYPIuXAFKxphtuxyRnDYZthtctQ4TwVrDDkAUjfNJc/LlqpHefJgf43o0/fmDYh2xivgFtMlqUza4Ly1LNdFdplog8bwqudGrC2W1/fQD/YNXjYS7YvwznjPJ9H0a9QMUmmg8w3F2NJ4F/cvm1eD32cbVMHRNzFD0qF0PEhP4B81rXGUNsDHyGEjXL8Fc5OrrHxphp8DMMe5UJtsfMK2TvdegWB/iFY9EeQsUwVv1odnwGQgJWGtGwhn6MiP6hm7CPm4xPL3qDN70zUqQSGwSlkChtF/s1Ha/3F/Y+a8vNEvyfvd60Xenh0fdRnlVQ+6pZXI0A3OPWVkTICX7tiADeb734ROsFidPQjN89Xy5j4QAXYV3T4+8VWFKf6WZag1ZI5ehargXxWfZe3bX5vWa/8Lr0ZJbtQ6EXQTzyiu7w8hsstt/Y6inaNp0SsDZ/U3OXfsvx4NVmR1Gvr2iaxa4U7I1+iP4kKGQxWITmrusNRrongHX9Lymx7Fw=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get an Entra ID tenant"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/AzureAdTenant/Retrieve/{tenantId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the settings of one Entra ID tenant configuration, identified by its ID.
+
+Permission required: Administrator or application role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"tenantId","in":"path","description":"ID of the Entra ID tenant configuration.","required":true,"schema":{"type":"string","format":"uuid"},"example":"a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The tenant configuration.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"description":{"type":"string","nullable":true},"tenantId":{"type":"string","nullable":true},"logonUrl":{"type":"string","nullable":true},"emailDomain":{"type":"string","nullable":true},"associatedDomainId":{"type":"string","format":"uuid","nullable":true},"processGroupMembership":{"type":"boolean"},"managedResourceId":{"type":"string","format":"uuid","nullable":true},"platformId":{"type":"string","format":"uuid"},"serviceAccountId":{"type":"string","format":"uuid","nullable":true},"virtualHostId":{"type":"string","format":"uuid","nullable":true},"virtualWebsiteId":{"type":"string","format":"uuid","nullable":true}},"additionalProperties":false,"title":"AzureAd"}}}},"404":{"description":"The tenant was not found, or it has no resource record."}}}
+>
+  
+</StatusCodes>
+
+
+      

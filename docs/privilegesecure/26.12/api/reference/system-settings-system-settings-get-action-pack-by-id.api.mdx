@@ -1,0 +1,71 @@
+---
+id: system-settings-system-settings-get-action-pack-by-id
+title: "Get an action pack"
+description: "Returns one action pack by its ID, including its action templates and timeout override."
+sidebar_label: "Get an action pack"
+hide_title: true
+hide_table_of_contents: true
+api: eJzNVm1v2zYQ/isEP7WAXxIncTZ/85AuS4ElRuyiKFJjoMWTxUYiVZJy4xn677uj5BfZbpasG7AvTkTcHe95+NzLinsxd3zwwMdL5yFjY/BeaTyatrgEF1mVe2U0H/B78IXVjhkNTER0yHIRPbLZkinv2M1ViykdpYVE93BSG2HUPBUe8EBL5lUGpvDMLMBaJaHzWX/WI7CZco6sLXwtlAU5YEOZKc2MZcM8Z9ak0OEtbnKwgsLeSExpL+c/qu/N5zX4YchhhHn+skSXFs+FFRl4sAR6xTV+YCCxMQtGivDmwid8n4RJAoiUmZj5pEEDJbfOnQ+8LaDFXZRAJvhgxf0yp2uct5gYWsbGZsLjSVEoycsWhyeBLJHNWSx+uoj75+2Ly9PL9vlFv9eencVRuxf93D+L+30Riz4vp3Sby4124OiC3skJ/Tn+YkdSjYz2oD35iDxPVRRI7X5x5Lg6zNzMvkDkiT9LT+BVdS0m/xJ0FcuHhrpIUzEj2EQYGqqouv9vDRtAX2CPanMvta0lelcrdMdHIWlzsLsQ8eisRxgjCyhyeYU/EwzwwUfPUiPRrk03kW/1OJO6UHb8hLViSYJEWbtjz+GVD6oZNiPsy/Yu2AfZYgDWtO4wUvX2YZmwwEymPMJhCeCHN+wRIA9CysUcsEqFJM464XX3CWzCGa0r7sdxbUO9CuDG7T9GeoU1o+WPw6zjvApj5fOvA9RGws3LijwzUsXqH1UAMSmlIjwiHe10mFikDvZpojaNPuR1fqztTZrtjkWmSCXTxrMZwcVEYAEy4D0/OT/0vzUN90RQB1U04TohVQdRYZVfhgEyA6TYDgucFYOHKfVlVFpiaDrNITRMGiMD3hW56i5Ou80R1d0i6q52h1DJ6R67WM+pwqYYJPE+d4Nud5UY58tB/wLh76vkkyksG1m1UCn2KpyNmCywKlYlD+yxDsdpNY7xezi6YYVDORjrGcWkAbEQVpESgmzpuoqnWBQpPV4drx5bnchkB4n8hk6MOj/NcHxenFeOxLt8LkF61+mW4jHNoSqHXaI3qiJCeD1o6bsywpPqn1/XWnv/cXKQ3/vx3S37CDM2MY9AiwcNSywT3GeIFafmuo0LSCTStHp3pWMT7q7VeAv+m1VPh1hiWlqiiPD+LjQWWYajlmg+yOH+3XgS+CeX18XrsLv1LoRlvhAqFC6uYCH7b4hr884YYmvgE2uKeVJJGq/usDEiDX6GoWSZYHvMvEH23ga1OMAf5deX0GMYq/4MSWB7ERLwpTEbVtGPEdE/qGk9fnmv3zm57JxR8eUoEGxaRGm9hl3T9Xq3+vYZW203l//HQloL0cOT72JU3BwRWajWVV36D7hhKeLgFH+a5Y8HOy2txQeNPRTroCq8B75azYSDDzYtSzr+WoCl9jPd1mnoElI5+l9uGud3uXtzX8N6y55daY/CW083vQyNIi3oC/99hOX+Ll1O0b5SRsiwMiEx537H+WAHbTTS63dUvaJZ+nulHqIfTQy5CxZBzGW5yTOIkxIsy78AY8GC7Q==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get an action pack"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/SystemSettings/ActionPack/{actionPackId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns one action pack by its ID, including its action templates and timeout override.
+
+Permission required: Admin or App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"actionPackId","in":"path","description":"The ID of the action pack.","required":true,"schema":{"type":"string","format":"uuid"},"example":"3fa85f64-5717-4562-b3fc-2c963f66afa6"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the action pack.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"icon":{"type":"string","nullable":true},"description":{"type":"string","nullable":true},"version":{"type":"string","nullable":true},"timeoutOverride":{"type":"integer","format":"int32"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"actionTemplate":{"type":"array","items":{"type":"object","title":"ActionTemplate","description":"Object of type ActionTemplate. The properties are omitted here to keep the page readable."},"nullable":true},"actionTemplateParameter":{"type":"array","items":{"type":"object","title":"ActionTemplateParameter","description":"Object of type ActionTemplateParameter. The properties are omitted here to keep the page readable."},"nullable":true},"actionTemplateDemand":{"type":"array","items":{"type":"object","title":"ActionTemplateDemand","description":"Object of type ActionTemplateDemand. The properties are omitted here to keep the page readable."},"nullable":true},"nodeId":{"type":"string","format":"uuid"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"ActionPack"}}}},"400":{"description":"The action pack could not be retrieved."},"404":{"description":"No action pack has this ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

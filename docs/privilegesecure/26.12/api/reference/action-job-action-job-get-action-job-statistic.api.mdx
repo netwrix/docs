@@ -1,0 +1,73 @@
+---
+id: action-job-action-job-get-action-job-statistic
+title: "Get job action counts by status"
+description: "Counts job actions by their current status, for actions updated within the number of days you specify. Each entry has a status, a count and the time the figures were produced."
+sidebar_label: "Get job action counts by status"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVm1v2zYQ/isHfWoB2c5bU8DAPgRZ2rXA2jROVwxpsNISbbGRSI2knHiG/vueIyXFibNu/bhh+RCTIu94L889d5vEi6VLplfJSeaV0fTWzJPrNMmly6yq+VMyTU5No72jr2ZOIlxzNF+TL6SylDXWSu3JeeEbl9LC2OFSU+fCy5xulS+UZgHSTTWXlsyCcrF2tDYNuVpmarEe05nICoIuu6ZCOBKDTkEZW0BC50GJV5UMi4VaNlY6upVWUm1N3mQyH3/Wn/W5tJVyjl2y8vdGWZlP6SSvlFbOW+FhpTWlDKZR1ZRejRYwm41voFl7lYkQkMxUdSnhRUo45EdFXZf9KesI7/0iygaGsPdfotlfpjQ6oh/oXDSOpUeH2MyyQuZNGfYH2H/UN9rcauz2+arUudLLlPaw+dDIhu/xwUWjdThgmdPOopRY4yuhgjp+6lToTJZh+2LrYv4JTp5Zayxiebx98M54qB4naWJqaYNLb3Ik/B4Mv8Ulr15LP2xmcBGBVBlEa2FFBW2WcbRJNDZQwenFoWL81MIXyWNQ/WRuqRJ6HYEwF9kNeRMTnVIlhUNmc1pYUxFCxDb2iUym3jYyTRyCWYlkukn8uuY3lfZyKS2uIg+V8PHT4UHSpom8E+x0Mn3ZXrMqVwOh0rH0wd4e/zw070STsFasI0KMlh0yEacOlwCD8BGpnkoY7MO1CH7q8I7ryuRsfWZgnfb80haCJl8dP7fZdSa8zhH0snJb3838q8w8x91y0ryKTkSbeCVRY8jE6CgdHaajg3S0n+6l++lBepgepS/SY7j/d/FKk7sRqxmthOV8BoaIQMbZAGKsOwBj1YEXq4hcLDrYYtUjDssIWP7Wo3XrfAuq218jTneJ6U10gFah+v5VBeeVZzR2pTaL2WsZJk0EyT/AtJW1sdD6I1j2Epz40WdbkuC5GPxBkNl4xOSZtJAWea74bVGebyFpIUonH5v3oOJb/kuTo7393aq5BOS5TCWKQTkULhqDWmoUsoLXQerwaal4bYSyEVlk+9zIqKEQq0j3PQEE2g18LHD9AalzObLMQNvfIvdxiIOT6GHKrwN7zaWw0p7gGrbXTBWgtsIwKS5lqDrmsmkyEbWarPYnQ3wmQ4DcZMOU1ias2q56XmxsCbnC+9pNJ5NNYZxvp8cvwD2PUf2raSydW7UC0JaSZmwfAhR0jYmDBS5x3L36hnhy/oYAemI4EOtkhKF2lZiXkR74uRj4hUBAGB5RX8eLYwTsCYpGGrn+Q6jzHKzpuHWvv2Ug4+P6PqpcgFW0YTu2A0o5IEnH5byPl/AlLl712H376XLHvrez9+/ok5zTpbmR3Oh9YxlrcTgJkGJAZaIsY6qVXpjwdofud9LfWnW36wv38ZMsY39/FlosYRsQiTDv2HBxNrsM8WeR79M3pvd910UPWYFXOF1957iFX0OeoeL+gi+saZYFflFieHpMM3ga5AwBpZiXHkXmGaL3PKDFgfFI+f4RToax6o84zRRS5GDTMHvF8EMj5AOagOPo8cHxeO/l+JCruQZA0MM5pF3bx5CwNSfGdh6mxa4/PQrf5r4t/j9l/venzK7mvbzzk7oUGA4BokCMm45YrzAcKYbbPv4N5MpDx0Cv2EzDdAmWibR2lWw2c+HkR1u2LX9GA7LM59f3LBg4OFeO1/nQ5v4SjM8uunw+p+8fVJ90sx/r9DpwMxKJHZY3ct2Py+017sUiDObGI+aN2m8J7YyPD9rU6zMmSvGQZR+xatD+pEEIZLgReKNtB/sCD7CBbfsn+rLbFA==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get job action counts by status"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ActionJob/Statistics/{days}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Counts job actions by their current status, for actions updated within the number of days you specify. Each entry has a status, a count and the time the figures were produced.
+
+Permission required: Administrator role with multi-factor authentication completed, or the application role.
+
+Values for `status`: -4 = Paused, -3 = Scheduled, -2 = Unknown, -1 = Pending, 0 = Queued, 1 = Running, 2 = Complete, 3 = Failed, 4 = Cancelled, 5 = CompletedWithErrors, 6 = CompletedNotRun.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"days","in":"path","description":"How many days back to count, measured from now.","required":true,"schema":{"type":"integer","format":"int32"},"example":7}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array with one entry per status that has at least one action in the period.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"status":{"enum":[-4,-3,-2,-1,0,1,2,3,4,5,6],"type":"integer","format":"int32","x-enum-varnames":["Paused","Scheduled","Unknown","Pending","Queued","Running","Complete","Failed","Cancelled","CompletedWithErrors","CompletedNotRun"],"description":"Integer values: -4 = Paused, -3 = Scheduled, -2 = Unknown, -1 = Pending, 0 = Queued, 1 = Running, 2 = Complete, 3 = Failed, 4 = Cancelled, 5 = CompletedWithErrors, 6 = CompletedNotRun.","title":"ActionStatus"},"count":{"type":"integer","format":"int32"},"reportedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"ActionJobStatistic"}}}}},"401":{"description":"The request is not signed in."},"403":{"description":"The signed-in account does not have the required role, or an administrator has not completed multi-factor authentication."}}}
+>
+  
+</StatusCodes>
+
+
+      

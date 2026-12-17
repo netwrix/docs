@@ -1,0 +1,73 @@
+---
+id: access-certification-denial-access-certification-denial-delete-denial
+title: "Delete an access certification denial"
+description: "Deletes one denial that an access certification review recorded. Use it to remove a denial you no longer want to apply."
+sidebar_label: "Delete an access certification denial"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVdtuGzcQ/ZUBnxJAN98bvQmRizpoEyNSEBSOUFDLkZbNLrkhuZJVYf+9M+RKtizbbZ+rh9UuOZw5c+bMcCuCXHoxvBOjLEPv4T26oBc6k0FbA2M0WhZi1hEKfeZ0xatiKMZYYEAP1iCoaAMhlwGkAZn8ZAd+HK40rukvs06h6sEXj6ADBEtrpV0hyJ2fja3BWCisWaKDtTTRSlZVsel9M9/MLbpSe5+8/qi1QzWEkSo1fdsCo817WXPYIUzzPT7t6Y1RK9BliUrLgMWGECuCjpDJoqCHMTbAHKE2inLriY6wFbqYxI2ixF9h6Y+0d7DV7iS6WjI7opJOlrTgmPitMPRBrhNOitIRmjmuZMjFU+I5oZsx2EUEvaPetqkx3h0pYhhcjR3hsxxLKYZbETYVx/HBabMky4V1pQy0UtdaiaYj8F6WVcE28/PsQl3iVXfxk3zXPZ8Psu47dYLd08WZPJ9fZJfqCkUz42i+ssaj5wCng1P+O0ac0FExfZRHFVgCvDG3asOVeZTMzThtxYLIwrNCQu2MB3IP6xwNy6M1zqVPwqNTlFFmTUATGAQLpi1C/0/PSLb/ngr6dcT5YPBSNjF2ZutCQauXVlo9EQ+ePX/Q66VB1SWl1p60rSx1EJ/PJTUAU7CrXVKyYBQes9rpsIlKmaN06EY1CWN4N2P+SUa5VVE9DCCKi3dFX1a6vzrpvyjK/nYnuEZwGLfa6bF2BTnIQ6j8sN/f5taHZnh5QXQ8VePvtnZw6/RKF7hEmDBWSjP6aqtI4qBc9m02ur3h5KGyLgD75LKtpNNyXiQRcbhE30LWBdek9deqs5fZ8gjIL3QIuI/AOpBKOW5SapLNawC5zrMHhiesjoThMc97sTAhou2n2CPRiFbSy887CX34Oj3C92Hy6SN8xTlM7Xc0raKpzvNNZIWFwbJgzaeya7OwMbYOsSE/Ylg7fX+cCykX2qH0mzRySdhoYhLNRxg+X0+mkX8+8t/89eDTbgpSB6+kLrhcQIgZ/Zry2teZXDwYhNzZepnTP/U4he7BhDKN5ywske4LeMLMG2LvbVSLR3rQFdEG4WJYp/9KEzdHqaiDeJ5Aop880vmoJtJxyvj0sje46p1xT1YkkFLGKdCO2zSTX7yx1G5YH5C4fRgx/6c7sO2AgPehXxWSrieiNI6JbTtv7mjgaib/hB4vzhzaG+6vOWq91Ot3YrudS49fXNE0vPyjRscDb/YwGuJgUtrzO427BV0M+Ept3nxuaXkL/3xjPptduyjNJg6oouYvev2Om8d3dTMj26TGCDFtj+Il9+jg0W10MLvH179eT6/JXB5OnCcTJgZ4FhfxFy1iDzXNHmbsCcbYNH8Dcw5sww==
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete an access certification denial"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/AccessCertificationDenial/{denialId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes one denial that an access certification review recorded. Use it to remove a denial you no longer want to apply.
+
+Permission required: Admin role.
+
+Caution: The denial is deleted immediately and the call cannot be undone.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"denialId","in":"path","description":"The ID of the denial to delete.","required":true,"schema":{"type":"string","format":"uuid"},"example":"b4c5d6e7-f8a9-4b0c-9d1e-2f3a4b5c6d7e"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"202":{"description":"The delete was accepted. The body is the denial ID. The call also returns 202 when no denial has that ID.","content":{"application/json":{"schema":{"type":"string","format":"uuid"}}}},"400":{"description":"The denial could not be deleted."},"403":{"description":"The signed-in user does not have the required role."}}}
+>
+  
+</StatusCodes>
+
+
+      

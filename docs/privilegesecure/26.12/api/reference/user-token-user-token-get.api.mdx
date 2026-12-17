@@ -1,0 +1,73 @@
+---
+id: user-token-user-token-get
+title: "Renew the current sign-in token"
+description: "Returns a new session token to replace the one in the Authorization header, so a client can keep a session going without signing in again. Send the current token as a Bearer token."
+sidebar_label: "Renew the current sign-in token"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVV1v2zYU/SsEn1rAk5N+DXCfsiHrWmBp0KQoiiQYaOlG4kKRCkk50QT/955L2rESYwEG7HF+sCWZPPfw3HOPRhlVHeTiQn4N5MW5uyErr2ayolB63UXtrFzILxR7b4NQwtKdCBQCnovIi/EtPHVGlSRiQ8JZEtqmy6M+Ns7rvxWjiIZURX4mggNMaTTZKEplxQ1Rhydb0NppW4s7ja19FEHXlu+BqGqlbSHOyFYJvey9Z4zMQjG5X0h5HCI9KS7tpT0l3+qM6+m2156qhTiyQ8Kl6ifA9jh2Wvur6pnnQpwD3FPonA2o4mxE3TBhuDl2o6KovbIR/5Ul/mMOTOwx9nsRovPQBIchcCYzFHImXUc+6fKxgr477f/ky3z1gSIWbpmgR6N8dXDAP4+bw3yXrhqEzvW5RRNRQvRQkGvyWaAYI6iuM7pMBOZ/BYYZZSgbahVfxaEjAOedco3PTL75p9K5VOl6UwnroliyeuBAVSGm1NBq8t550UIrVVMhE+rhc6jYlvoHB2Ajo6+U0dUs301OmsujNFb3qCyZctJbxwHuHuUyeYMtidurNSzeKa9aiuTZ/rjHdeO4G3USvlO8VM5Vp+erw/lDXyQD+1XeNsreG6xqYuzCYj4fGxfievHuLdR6OkTfXe/FqdcrbagmGJndIDJWlgoNCs4QpMoWPzr9yB4SnfNRMCZ3caW8VkuTDcHlsoDXqjeRm5bx6F61naGidO0ekd+xSVicnWVUVeXZvO5aDM8RZBtc7TQ9Y7NkDlNlH7zDgrBSaRnu8yI8yRe/Od8qpvvp2/kev09nn0/EN1rmiYCbOHwI7R0e5ounq1TG5EZre+1SbR0NFzuheOf1/f5ZrnHgozysfygLE7acIJB5j8OX47PzpD9v+Xd4hfi8HW64fqW04XZtQ/EO53roMyB2C2LjXV83+IXtURpZh5OmfU7Ak5jlJ8q8gHovk1sCpyIi5pnkzWmwnEYkuwk+zid+9a44+Ll4zVPZwSCtSqHANkkvgDRrk9jddiFuZuKRfOMua/5/d/zn747NiEW6j3OIpy33LOXQuEmtCwS85u4e4muXXJjfHBgXchyXKtBXb9Zrfnzbkx9yDG7zJcUkNiTpU9TdEJZI9nsXUxCZnnnsvUvW0zD9cMwDrh6nw5M0SOibv5QdJtigmVYk/qA625DIrltfIZR+ACANDtc=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Renew the current sign-in token"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/UserToken"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns a new session token to replace the one in the Authorization header, so a client can keep a session going without signing in again. Send the current token as a Bearer token.
+
+Permission required: Any signed-in user.
+
+Caution: The response contains a session token that grants access as the signed-in user; store it securely.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The body is the new token as a string.","content":{"application/json":{"schema":{"type":"string"}}}},"400":{"description":"The token could not be renewed. The body is an error message."},"401":{"description":"The token is missing or not valid, or no new token could be issued."}}}
+>
+  
+</StatusCodes>
+
+
+      

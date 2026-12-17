@@ -1,0 +1,71 @@
+---
+id: ad-configuration-ad-configuration-get-all-domain-configurations
+title: "List Active Directory domain configurations"
+description: "Returns every configured Active Directory domain, including the service account each domain uses and whether it connects over SSL. Use it to list the domains the product can work with."
+sidebar_label: "List Active Directory domain configurations"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVttuGzcQ/RViX5oCjuSkaAroTbDT1IFrO5GMoHCMgtodaRlzyQ0vslVB/94zpGRLayWNg/aphrHay8xw5syZy7IIcuaLwVUxPBZH1kzVLDoZlDXF9UFRkS+datPjoHhPITrjBc3JLUS5FqZKDMug5iSOlaMyWHyrbCOVORDKlDpWysxEqEl4cnNVkpBlaaMJgmRZr0VF9OSFNJW4rQmyTqjAJxgY9MLiQDEanfbEpSf+EqzQyodkNRvw6b51toolNKURt9bdiFsV6t5H89FckGuU9whEOPoc4Wk1EMOqUQZ2ELB1Av+ybbUqU/jCWU294qCwLWVATipg0EXpz2G1+/yGwlDr4+TUzhcPW458izsC4Mvi5eEh/+xiPEYUKTQ73UBT7lhhl/AmkAmsveVx/5NnE8vClzU1ku/CoiUYlc7JBfRUoMZvvbeTT8AXH4AbogwqO6aqLRmgg/xBZmpdI3FmESMEVgeFTFm/T3oO+SmnBhU0vxjuNdRl33lSY1zYjtir1BPjzIJ1NEI6ErZRIYClYBUxc26I2swWOSOwQVZywqlGSCZqzQ/FILhInC9ZnRu9yM8sIBvaB86u4iqnCAzS5Py/AcnRU+E4+s+hIMOft6kysSgZaVi7RH2BoUrqk28g0x780A9GXu83Po2mZBSkPkUr0vvs72J1hqwlpO7bxQ9ePFgROpnZ44VfmHKYpN5FivSdsRhbfZNqxk0iQce4jFVDl6H8qloFuecBgqzb2EpN1XcpczVXlcpwXGw1g6nUnv6hUnenxir9AToqo1MBfLlaFhMC+9wwhhqP1ytMllY6JCWk8rjCM+5ryw12RqkhSRYt+rJV/fmLfqfJ9nMS+zudseAz3TxbXBbRgRhFHULrB/3+srY+rAavfkbP7bLjDxuduHBqrjShCkbseB5W5HIV4RwP9qX5xBwaXpzwwBKtdUGwTW7Kc+kUpz3VNR+Xm/tURs1or+3RnWxalFhpm0eO/AYlYRJXMYqqCtPCM20XX3OQAb9+gHvEvT/7sA36PQ0YEEYqiXFZJSG8yTe/bsjx9sP4kX9vR+dn4gNNxNjeEM9RXgfQTSaLPN7VzDzneSW17iVOKTO16ew1fc4o3Dp19zgWcBIdrOR4f5cGvahB82CYH/nw/vVonPBnlafZ64nzzShHN5xLlaoUO0ry/hZx3ecZJh4EQu1snNX4VZ6P7okRIk16VoCuQooOMs+A3o+JLZ5wwcKyPoSTYZ36K28YNVoqFhsJb0SGHxahn9gEHueIX77qHf7S+4krvAVBGplmbB5ExSmvCl9YvzqLQxfK5cMa8T/d7NYlEegu9FvNOwcPHpcGSm5AV9ivFGfjBS6dJsR4bjaVsrs45/q/KpbLifR06fRqxa8/R+CbG96mXaSGCIXEhdS5bmiRWm1JbUh9Rce0O3Q3vdV223zzmutV7hZ7p7iT9c0mYhZbtuFmkkj0hasHaycSHXEQeszf8YlHhQ==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List Active Directory domain configurations"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/AdConfiguration/domain/configuration"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns every configured Active Directory domain, including the service account each domain uses and whether it connects over SSL. Use it to list the domains the product can work with.
+
+Permission required: Administrator or application role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The list of domain configurations.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"activeDirectoryDomain":{"type":"array","items":{"type":"object","title":"ActiveDirectoryDomain","description":"Object of type ActiveDirectoryDomain. The properties are omitted here to keep the page readable."},"nullable":true,"readOnly":true},"name":{"type":"string","nullable":true},"controllers":{"type":"array","items":{"type":"object","title":"ActiveDirectoryDC","description":"Object of type ActiveDirectoryDC. The properties are omitted here to keep the page readable."},"nullable":true,"readOnly":true},"enabled":{"type":"boolean"},"credentialId":{"type":"string","format":"uuid","nullable":true},"useSsl":{"type":"boolean"},"functionalLevel":{"type":"string","description":"Name of the domain's functional level","nullable":true},"syncActionQueueId":{"type":"string","format":"uuid","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"ActiveDirectoryDomainConfiguration"}}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

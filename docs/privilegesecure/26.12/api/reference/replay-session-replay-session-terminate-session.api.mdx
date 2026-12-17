@@ -1,0 +1,73 @@
+---
+id: replay-session-replay-session-terminate-session
+title: "End a live session immediately"
+description: "Ends a session that is currently in progress and records the action in the audit log. Use it when an auditor needs to cut off a live session."
+sidebar_label: "End a live session immediately"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVl1v2zYU/SsEX5YAtpzvrt5TsGRYirUNEhdFkQYDLV1bXCVSIyknruH/vnMpyZGdoN323BdbpMj7ce6552olg5p7Ob6TN1QVailuyXttjbwfyIx86nQVeDmWlybzQgnfvBchV0FoL9LaOTKhWAptROXs3OGAUCYTjlLrcCfkJFTKVvhIXNWZDqKw80R88CTw/JCTwaXmjXXCEPFNC/NB2NkMjgu9oM578tl8NtfkSt0E4+jvWjvKxuI8K+HE2YIGAnYUDPhgy7jTxmzSokZqMZIJ2zAqUJe3qJ6szmCAD7VOf/Ki9uTa3LytXUoxAecRv0Ui0UmufD+Tnr2UtwtvBcECDGsn7IPpzPtE3JDKhtYAS8VpaB+cgg0f4WhCUSX1TCbibV0EPZwBX862xhkTdKoi2iVSF1MSqS2rggJF1H7FIbwci1jPXnpClyVlGliwf0SIcI2NBmqTWUO/xNMRggLZ+jaF1BpDsbyJHEiL4KL3qwyc2ebUn82yW22w7yg3kJVySDAAUTByJQ0WsNIGCIsDqZmKlQq53OXn1QWIEkPsM0Xs8Q54+bjcbF1d7DO1UAWOuOOOHAdX00D6NKdSyfFKhmUV3QenzRwnwYdSBezUtc7keiDpUTGy2FGH06P0ODsZ0unsbHiiXk2HP6evs+EBHc6O1PH0JD3FjXv25ivUmjw7ODo44L/tPCa9kjyASwiTECjcnXzveGrrIhNt0eK92ASMQNOMyAOH3UKnvPMXytbyikEgH1o3xy+7SVVRoPiZRe3ZSa4WfTK2mMIeZKFr1MbgyffTZIMzC6ZxxJrXYJmZM9lQTtiBIU9QGx2WkRxTUo7cOSiP5T1jC+bklmmXEdM98onfypGq9GhxONri34jtjlYbcq1HoSOkZFdu0dGwdgWM5CFUfjwardDqYT0+O0U1djn4CaIgrp1e6ILmrCmIl0RjKxERQxSfVUI1EiDOr6+4pURlXRBskym5UE6radGQhN018M0Umj32Q7TXsi9Bez8L5HdcEtw+UQSzLIoy2mP5rQCBMcPYoXzLjdDE0Md60xcMiGz7hdfNIew0D7913fLm4+RZfG9u378TH2kqJvYLsX6H2hlwcbpsJEnPzVCbyLim9NrMbPStQ2y4dxQenH58nguL9nmacr5vlVFzxGYCw/wshpvL20nEn6/8N3uJeN/pHMR+oXTB5erG2wPy2tQZJp4OhNzZep43LQLXibhFpvGeFXMKmFc7yOwBvf3IFs+9pUPnhIthnf7aSH2OycGjiSd0Az8s4n5kE3jcZHx0lhy8So65JysQpFSGIW1VFvNgZ8r2J8IueiuJDAOg+PFl8OPL4F99GbSqEegxjCDDGOSgYZTWVavTdxI6zYQ9xM+WVmPNRcbfuP8x8CTYkK1GJ+/kajVVnj64Yr3mbcw1xwPj/klWo6hn2vMzxsUMyNM36L1303JoX/zfb4wXc283lVlGyS9qXuHxCy23PnrW9+vebLu4/ONycoljaluNd9Q35viiB+ATT0R9AUadw6gX7Gy9/gdXTT/Q
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"End a live session immediately"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/ReplaySession/live/{sessionId}/terminate"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Ends a session that is currently in progress and records the action in the audit log. Use it when an auditor needs to cut off a live session.
+
+Permission required: Admin role, or a custom role that includes the Terminate Session permission for the session's user and resource. Users whose role has an auditor permission can also end their own sessions. Read-only administrators need the same permission. Multi-factor authentication must be complete.
+
+Caution: Ends the session immediately and cannot be undone; the user loses their connection.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"sessionId","in":"path","description":"ID of the live session (the proxy session ID) to end.","required":true,"schema":{"type":"string","format":"uuid"},"example":"a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The session was ended."},"400":{"description":"The session could not be ended, or the recording service rejected the request."},"403":{"description":"The caller does not have permission to end this session."},"404":{"description":"The session was not found or is no longer live."}}}
+>
+  
+</StatusCodes>
+
+
+      

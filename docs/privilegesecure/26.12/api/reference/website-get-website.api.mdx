@@ -1,0 +1,71 @@
+---
+id: website-get-website
+title: "Get a website"
+description: "Returns one website resource by its ID, with its name, sign-in address, icon, platform and linked resource ID. The URL rules are not filled in; use the URL rule search to get them."
+sidebar_label: "Get a website"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVttu2zgQ/RWCTy3g2Lk46dZ9CpBu1sVuEuSCYpEai5E4tthQokpSTryG/n1nKCl2oqRIn/fF1mVInjlz5ozWMsDCy8mt/IqJ1wHlbCAV+tTpMmhbyIm8xFC5wgtboLhvgoRDbyuXokhWQgcvpicDca9DFm8KyHEgvF4UO7oQoBRF+4HQqS0GojQQ5tblAgoljC7uUG12m54MxXWG4ubyT+Eqg16AQ1HYIObaGIrUxSdReRRhK0h4BJdmIlixwMCv8uG34ltxgS7X3lMSdMCPSjtUE3GscsJknTguS+GswaEcSFuiA852qijfloh/TjF0nAxkCY6yCuiYq7XkFClUK3qlmaQSQiafM8epTE+EnUe8LXd8YIdHToKrcCB9SqBBTtYyrEre2AeniwVFMlUQ6ElV0WH1QOID5KXhmPk+HCTj9HBHHeGHnfH8N9j5mHxMd3bVHu7PD2CcHKaynvFpvrSFR88H7O/u8l8faGIV1dJvQxU2+Y5pYMRUu4BF4KVQlkanka/Rd8/r1/0EmpVMnGN2g25OpxzekmQOBSxQXba6mL5tVVOUfmBRGQMJc8ZsUyAsIYC7ceZN0Z1i34gCvLephvBr8F8419iFLd4KsnLabwWCc7BibQbM/UtlCTpEEbUKv3G6p97zGBvVS4vFJrLp0U1hY5PaXAfKWWRIN9SKd4hl1FJJlaQGBMV4h7FOT8EzZ0ppPhXMxZZc5mA89qB2rMq65qXj1/RMjUdqxrwMqwZwJ3AQOfkRoYpgxrvj/voz+9gCGXBLQIgWR76hg0htZVR0pYQzo5rgEhXtRtt5TKkUYRVdIiFjQndckTVMbmfcimQhmWWTIaeKrsKv5AhKPVrujdoMR2utasl7uWVnOBXrQGYhlH4yGq0z60M9OTqk5J+X7W9iR1w4vdQGifkrBsQeyXs1RFAve3K+6MBcoeOLaTTV0rogeE9u+CU4zUWK6uHjGpbmUBkWbbtf60bD1OY9IH/QojgLmLZ2CrCaVj8DyFWdbWi8Yl9pMGyT+ahnJkS2/sn3TRA9aS5+73rsy9frHr4vV+dnrGpxbe+QZwSPOVIwjTRmpZtfKRjT1FYXcxvPbgV5huHe6Yd+LnOeL2nK+f4VnSwn62SaexguP19dR/55ya/tNxTn3dgiTS9Bx56iCdk5+KbOtMUmIGTOVgsalxn1Ah09FFeUaVzXDFAQz5h5R+y9j2rxSD/UAe0hXAzr9L8RBHU+KKRKc4c19NOOtD6qiXTcZLx/NNz9MDzg1itJIOT0TGk7T0/j8fePU/cJWevNEPoffJO0Ag/4EEaEjz4yosvHadDYxi1NYnbt5R79bL5UJjRNqIOalr2V63UCnlzb1DU//lGhY3OabTo8+ovSnq/Vo+u+Sv27yxb4e/Hq982L4LvRVKyivZiK7+jyDlfNp1Q9o6hGRRFT84KFX4atJb3vjyfGevqZOx2e2sQzW4i7vwiH2IoRUfh1/YguCpkB1vV/SJLVlQ==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get a website"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/Website/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns one website resource by its ID, with its name, sign-in address, icon, platform and linked resource ID. The URL rules are not filled in; use the URL rule search to get them.
+
+Permission required: Admin or App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"The ID of the website.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The body is the website object.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"managedResourceId":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"avatarUrl":{"type":"string","nullable":true},"platformId":{"type":"string","format":"uuid"},"associatedResourceId":{"type":"string","format":"uuid","nullable":true},"logonUrl":{"type":"string","nullable":true},"uris":{"type":"array","items":{"type":"object","title":"WebsiteUri","description":"Object of type WebsiteUri. The properties are omitted here to keep the page readable."},"nullable":true}},"additionalProperties":false,"title":"WebsiteResource"}}}},"400":{"description":"The ID is empty. The body is a message."},"404":{"description":"No website has that ID, or it could not be retrieved."}}}
+>
+  
+</StatusCodes>
+
+
+      

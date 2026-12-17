@@ -1,0 +1,79 @@
+---
+id: connection-profile-connection-profile-get
+title: "Get a connection profile"
+description: "Returns the full settings of one connection profile, including its custom fields. Reading a profile that has no approval workflow creates an empty one, and reading a profile that has no approval email template assigns the default template; either way the profile is saved."
+sidebar_label: "Get a connection profile"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get a connection profile"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ConnectionProfile/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the full settings of one connection profile, including its custom fields. Reading a profile that has no approval workflow creates an empty one, and reading a profile that has no approval email template assigns the default template; either way the profile is saved.
+
+Permission required: Administrator.
+
+Values for `type`: 0 = Generic, 1 = ConnectionProfile, 2 = EmailSettings, 3 = System.
+
+Values for `approvalTypeRequired`: 0 = Deny, 1 = Allow, 2 = Workflow, 3 = External.
+
+Values for `activityConfigurationSettings[].type`: 0 = String, 1 = Integer, 2 = UnsignedInteger, 3 = Boolean, 4 = Guid.
+
+Values for `customFields[].customFieldDataType`: 0 = Integer, 1 = String, 2 = Options.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"ID of the connection profile.","required":true,"schema":{"type":"string","format":"uuid"},"example":"e0f1a2b3-c4d5-4e6f-8a7b-8c9d0e1f2a3b"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The connection profile.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","description":"Unique id for this collection.","format":"uuid"},"name":{"type":"string","description":"Name for this collection of configuration settings.","nullable":true},"description":{"type":"string","description":"Description of the collection.","nullable":true},"type":{"enum":[0,1,2,3],"type":"integer","format":"int32","x-enum-varnames":["Generic","ConnectionProfile","EmailSettings","System"],"description":"Integer values: 0 = Generic, 1 = ConnectionProfile, 2 = EmailSettings, 3 = System.","title":"ActivityConfigurationType"},"createdBy":{"type":"string","description":"Id of user that created this collection.","format":"uuid","nullable":true},"modifiedBy":{"type":"string","description":"Id of user that modified this collection.","format":"uuid","nullable":true},"createdDateTimeUtc":{"type":"string","description":"Creation date time in UTC","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","description":"Modified date time in UTC","format":"date-time"},"isDefault":{"type":"boolean"},"isDeleted":{"type":"boolean"},"isUserModified":{"type":"boolean"},"nodeId":{"type":"string","format":"uuid"},"activityConfigurationSettings":{"type":"array","items":{"type":"object","title":"ActivityConfigurationSetting","description":"Object of type ActivityConfigurationSetting. The properties are omitted here to keep the page readable."},"description":"Settings which are part of this collection.","nullable":true},"customFields":{"type":"array","items":{"type":"object","title":"CustomField","description":"Object of type CustomField. The properties are omitted here to keep the page readable."},"nullable":true},"deleteAccount":{"type":"boolean"},"sessionRetryInterval":{"type":"integer","format":"int32","nullable":true},"approvedWorkflowEmailTemplateId":{"type":"string","format":"uuid","nullable":true},"notifyApproversWorkflowEmailTemplateId":{"type":"string","format":"uuid","nullable":true},"maxSessionLength":{"type":"integer","format":"int32","nullable":true},"allowSessionExtension":{"type":"boolean"},"sessionExtensionMinutes":{"type":"integer","format":"int32","nullable":true},"sessionExtensionCount":{"type":"integer","format":"int32","nullable":true},"sessionMonitorInterval":{"type":"integer","format":"int32","nullable":true},"expirationTimeoutThreshold":{"type":"integer","format":"int32","nullable":true},"rdpProxyHost":{"type":"string","nullable":true},"sshProxyHost":{"type":"string","nullable":true},"sshScanDc":{"type":"boolean"},"recordAudio":{"type":"boolean"},"proxyAutoConnect":{"type":"boolean"},"record":{"type":"boolean"},"approvalTypeRequired":{"enum":[0,1,2,3],"type":"integer","format":"int32","x-enum-varnames":["Deny","Allow","Workflow","External"],"description":"Integer values: 0 = Deny, 1 = Allow, 2 = Workflow, 3 = External.","title":"ApprovalType"},"approvalWorkflowId":{"type":"string","format":"uuid","nullable":true},"approvalWorkflowEmailTemplateId":{"type":"string","format":"uuid","nullable":true},"monitorEntireSession":{"type":"boolean"},"allowViewPassword":{"type":"boolean"},"allowPasswordAccess":{"type":"boolean"},"allowAutofillPassword":{"type":"boolean"},"leaveInGroup":{"type":"boolean"},"activityTokenComplexity":{"type":"string","format":"uuid","nullable":true},"clearWebsiteDataAfterStop":{"type":"boolean"},"clearWebsiteDataBeforeStart":{"type":"boolean"},"notesRequired":{"type":"boolean"},"ticketRequired":{"type":"boolean"},"viewPasswordInSeconds":{"type":"integer","format":"int32","nullable":true},"commandRestriction":{"type":"object","title":"CommandRestriction","description":"Object of type CommandRestriction. The properties are omitted here to keep the page readable."},"commandRestrictionId":{"type":"string","format":"uuid","nullable":true},"recordKeystrokes":{"type":"boolean"},"serviceNowConnector":{"type":"object","title":"IntegrationConnector","description":"Object of type IntegrationConnector. The properties are omitted here to keep the page readable."},"serviceNowConnectorId":{"type":"string","format":"uuid","nullable":true}},"additionalProperties":false,"description":"The settings for running an activity.","title":"ActivityConfiguration"}}}},"400":{"description":"The profile could not be retrieved."},"404":{"description":"The connection profile was not found."}}}
+>
+  
+</StatusCodes>
+
+
+      

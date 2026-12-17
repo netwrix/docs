@@ -1,0 +1,73 @@
+---
+id: ip-address-rule-ip-address-rule-get-by-managed-account-id
+title: "List IP address rules for a managed account"
+description: "Returns the IP address rules of one managed account that are either allow rules or deny rules. Make one call for each kind to see them all."
+sidebar_label: "List IP address rules for a managed account"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVlFz2kYQ/is7ekpmBNg4xi0zfaBxmpJpEgacZjqOJzmkFbpYulPuTtgqw3/v7klgQKRx8tCXviAk7a6+/Xb3u10FTixsMLwOxhMYxbFBa2FaZhjchEGMNjKycFKrYBhM0ZVGWXApAhmLxtiQsQWdgFYIuVBigTGIKNKlcmQrHAiDgJLcDIgs03cbFwMxqqq+68JrcYs+RkRGkNBbFFEKt1LF4DRYRP5yziG6H9QHNUGTS2sJGxj8UkqD8ZAyyKXiyKOiAKMz9KZ/iqykD3LMT7JosuQkr6oCPw3hBH6BmRMqFiYO4ZTupkItMIQ+/X0+vpx2gzDQBRrBVIxjIuOArY/jyU7Yjy/R/Vq9rrkY1VSQVxgUwogcHRpmfBUouqFYedtQMuGFcGlwWIUrZv+S+eY6HPDNODdkBENnSgwDGxFrIhiuAkfZUgTrjFQLsiQ+cuHoSVnKOFiHAd6LvMjY5iwRP50ng2ed84vTi86z80G/Mz9Lok4/+nlwlgwGIhED8tim4OuKW+RfSjRVC/oMHVeSYfHV+H46bIlEZHb39W6LjBOodAk6lw6kC3fe+R6rPTDeZ8EHPELDXFN7CLWXN0Nb37C3LbSyaNm+f3LCl/1cRpBJ67gMh6PQBS6RfystYF64Cu5SVKDqAXFRygAjrRwqx5FFUWQy8r3V+2w5/KoNVxgjmFLpMLc7z/X8M0aOe8twhzpZg6aCPqbiDfJjtqrMMjHfshJua3yUwtZYsRmqMqdGPwlPwz6x2nhJSnyBZhcOPTrr04P7Drt0lsJwX3lZ2swlvfVDSVeeyLY8jeuwsPTD/sihdtL5ft8bXw+fE46cXEpXPdcqkYvyYfq/RewR8loz/iNBlI7xMa5kGhkUDuNL+rmSOb5z0b+6xWTXcWTIvrmOZSJ/yLluKclEiWyy05HNFB7lm9zW7Pns2KA1ercdJZIIFr566onMLKbBcjDn8RdxPXxzHVeA90UmJJ1Xd2nV9cgsRqWhenrtnSNJhhmVJLHD6xseehLmVLO2L9DPE6vvMOiJQvaWp709xL22uvdWhyVeB/xJs9yofWkyipc6V9hhr7dKtXXr4eCckj5s5b90aWBiqPkyammYMW6EOladIamHpdkDwYcj3Y8mYyhJNwttHHBMbm4aI8n948ebP1ezm4gy47I18Rrx60Y6bwH5nZyAR5Fp36ic9ir8dYBczpsHtmesZDWGXc63/cSEBI0+e1HxRvSk/vPbpstevb9q4Xs1e/sG3uMcrvQtqu0BAPPKs2LlQnVoH+CNom4BqRLtv9304Rt0d0bet3PhXYEqyfnWlc5JrJnmFobpi9mV559dvi9eF95ulgo6wZZC+nEHQszo7yivbZ0pxIOBS40uFyldaSzo012YUabeTwN1Lwg4YOYJsffUd4tF+uHzs/4IF0Mb+bcHASmNEG9phAZq+iki+ftuoj6uM+4PuicX3TOWioIahPqeKW02gT/44Guth5y+ONxWDqlcPRyK//dls5kNh/eu52WMyfYCsmqE6ZrWBsllOaWffTkNg6PL57B1BtGU1rJwHaxWc2HxncnWa35cL3CsWrG03HMPi9RXS/ZfrndH+bnFam8V9ZsAPQlYjjZi+J1JPZk25X4K39y8j4LarG+q2kW0AdsqyfqGfOox9EhrM1aOwu0EaK2MewfYyxcslWJfZw901Uc/Co5awVt45Vivt1i9EjDA9fofBEneEg==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List IP address rules for a managed account"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/IPAddressRule/ByManagedAccountId/{managedAccountId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the IP address rules of one managed account that are either allow rules or deny rules. Make one call for each kind to see them all.
+
+Permission required: Admin or App role.
+
+Values for `ipAddressRuleType`: 0 = Standard, 1 = Range, 2 = CIDR.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"managedAccountId","in":"path","description":"The ID of the managed account.","required":true,"schema":{"type":"string","format":"uuid"},"example":"3fa85f64-5717-4562-b3fc-2c963f66afa6"},{"name":"allowed","in":"query","description":"Set to true to return allow rules or false to return deny rules. If you omit it, deny rules are returned.","required":false,"schema":{"type":"boolean"},"example":true}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"A list of IP address rules. The list is empty when none match.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"address":{"type":"string","nullable":true},"allowed":{"type":"boolean"},"ipAddressRuleType":{"enum":[0,1,2],"type":"integer","format":"int32","x-enum-varnames":["Standard","Range","CIDR"],"description":"Integer values: 0 = Standard, 1 = Range, 2 = CIDR.","title":"IPAddressRuleType"},"activityConfigurationId":{"type":"string","format":"uuid","nullable":true},"managedAccountId":{"type":"string","format":"uuid","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"IPAddressRule"}}}}},"400":{"description":"The ID is empty or the rules could not be read. The body explains why."}}}
+>
+  
+</StatusCodes>
+
+
+      

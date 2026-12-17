@@ -1,0 +1,71 @@
+---
+id: managed-account-managed-account-delete
+title: "Delete an NPS user"
+description: "Removes an NPS user. The call deletes the user's stored credentials, marks the account as deleted, and removes the user's sign-in identity and console access if they have them. Use it when a person or account no longer needs to use Netwrix Privilege Secure."
+sidebar_label: "Delete an NPS user"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVttu20YQ/ZXBvjQBJMqWbLlVnwTYRR2kjmEpCApHKFbkUFyY5DK7S8mKwH/vzJLUPUH9Xj/QvOzO5cw5Z7URTi6sGD2Lv2QuFxjBOAx1mTsx64gIbWhU4ZTOxUg8YaaXaEHm8PA4gdKiCWCaIIQyTSHCFB19dfSCP/1iwTptKGBIF8ydkqntQCbNS71I1nlA2mZv1KHQEZgmzX4gtci7Kgfl47i1Xxfq3OrUx0FrQcW8Yw2JXCLfZQF8tgjKwSrBHCQUaKzOQZtt5lxDqvMFGsgRI8qoOSE8oFsZ9QqPRi1ViguECYalweBr/jV/RJMpawkRKvRbqai3EYyjTPnI46IAQ0UFoiM0JZQM3X1E4B2h+0/z3D7eegRoVyGNzOjW8Ew2IqcH2p0drKaAHaF4JIV0iTieE4/k/ha0B2Q7Ku6uxpmLa2sXI2dK7AgbEmJSjDbCrQvOaJ1R+YJWxtpk0tGbslSRqDoCX2VWpLxmEMtfr+PhVff65vKme3U97Hfngzjs9sPfhoN4OJSxHIpqxtlsQdNCywn6F33+d1pzXR2siBA804IYUfOr3U6ztTy0uY7Wv/vmPurQQwwJyoh6THRKc5Tg8NVBRrQg1GihdKDyMC2jPVoRRAxEvdEX1gY7rW78hoA/QrKiv464urg437yPQNNNI+rQwbyFo4GAWwZ13FogfMjB+ZCsGoxYNz54pNH62K1CtgRuKOtjXZ3GetA7EuGrss7CSrmkhoGb5sYsS4Sk6Vk7R2nQjEsi5+h5xgwgSieadRDtiM5fRU8Wqre87B3qobc5ZnzF0KJZtsIoTUq7E+cKO+r1Nom2rhoNrwneYzn8rUtzomWoYzX+1ToJuQrjMn6890ZQaOOAY/Jcl9IoOU9rDnO6GqhYlimro4nXiCMIdXZSyJ+0CVjQ3oOiyLBtkUrXPyuQeTPbwTthdtU17IO8JRsD0pKQn+tF9Ka++aMV84cv05P6Pkw+PcAXnMNUvyDbmysNEQjma49Ka8Ls9vXMVR5rn1s57wc/Mk6I2Rprm67nnJGPM8wnNTzdTaYef97ytngBfGodl3SylCrlcZFOffUr6ms7ZwqxW+ASo8sF05n0RakDmFCnfp+GBdIBBUfIvCP03nu2WKSLcm0SHoY26vuBJ7GdQQ0/RaT9nk3E47rj/jC4uAkGrL6CCEK8Z0gb36+Phf0T9xixjaCuHLX//wH91gO6kQwbaq9IJR2oNAPvK5vGnZ4FuRNP65Iuhw5FL0YnpzIJtXaGZ7HZzKXFzyatKn79rUTD3jjbGYm3sUhZvidnjAl9/Mlw3z013byH/3LAn22ueSnztTe0tOQnun3B9bkfGdWs2nPu27uPd9M7Wi0PLefIYnxbZxMRJH6FF1FVbfN6UXCyqvoXysejGw==
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete an NPS user"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/ManagedAccount/{managedAccountId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Removes an NPS user. The call deletes the user's stored credentials, marks the account as deleted, and removes the user's sign-in identity and console access if they have them. Use it when a person or account no longer needs to use Netwrix Privilege Secure.
+
+Permission required: Admin or App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"managedAccountId","in":"path","description":"The ID of the NPS user to delete.","required":true,"schema":{"type":"string","format":"uuid"},"example":"3fa85f64-5717-4562-b3fc-2c963f66afa6"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"202":{"description":"The delete was accepted. The response has no body; the Location header holds a text message that includes the user ID.","headers":{"Location":{"description":"A text message that includes the user ID.","schema":{"type":"string"}}}},"400":{"description":"The user could not be deleted. The body is a text message."},"403":{"description":"The signed-in user does not have the required role."},"404":{"description":"No NPS user exists with that ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

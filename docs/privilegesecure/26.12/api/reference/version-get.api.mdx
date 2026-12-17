@@ -1,0 +1,71 @@
+---
+id: version-get
+title: "Get the server version"
+description: "Returns the version of the running server as a string in the form YY.MM.build, for example 26.07.00123. Use it to check which release you are connected to."
+sidebar_label: "Get the server version"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdld9P2zAQx/+Vk582KUsLaEzqGw+MgcQPUTaEAE1ucm28pnawnZYs6v++OzuhLZUm7XV9aBP74nzvc9+7tsLLmROjR/EDrVNGi+dE5OgyqyrPtyNxi7622oEvEJYxCMw03Npaa6Vn4NDSDkgHEpy3vKR0iJgau4CHh/TyMp3UqswTXgF8lYuqRDg8Todf0uHw4PAohe8OQXnwBrICszmsCpUVYLFESTuNqUFahMxojZnHnALTJ/2kb9AulAuqLL7UymI+gisDTs30J7VZTEUiTIVWclrnOSXWZfzzDD3tWXSV0Q4JRisOh0P+2QVxR/lMTN6A2oURM07h3POODbhIH9GoSskc8NUnYDo+F+Prqx7SqsCIKSsVak8BcxcAcRALpmw9bbAWWVWlyoL6wS/HglrhiNRC8pVvKiSJ8VyxTkSHmNa2IIs1fRLhMKut8g2VvRUTJKz2pPYF3T6vqfyVtHKBnrLjlUTQdWEY2CyAqiSHioGs1GB5MOh9w8eyC1w4tbYlxRTeV240GLSFcX49Ov5MWN/b68HUFm6sWqoSZwhj1oado1Jg5gTBGXKL1HmAdXJzDjVZojLWA5/JpJbSKjkpY/n4dbF+U1mXnsHE8zoqaWYWe0K+0UOgKfNQqjwnQzg2evM3gUz0eUN0zAWJGra5vtWHgTCpEEb3MYhW4sVX6hbJci/u7/b0BePc4wTuzBz1xmeTJlDp/Z7JsmRZiVB6asK7lQ9GuEK/sup1Pxd23EmWcb6XUssZaSMzEuY9Dben47vAnx/5t/NSuO67j9pgKVXJ5ernxIryeqszHbEJ8IU19aygX2ouenUKY8o0PGeAHNm31IbMB6L3MbjFIX3RTOlewsUwVv0OIqBAmfdDK+KnE+n54KbO1H33HHFLVWSQhQyNxzahTZockX2cf8u3Vtih1m7a+H8app2leboNwqBjRqHv225GPNLQUkzzgL62/l9iez6Ktp2Qmu+2XK95+aVG28SR03dzGEn0QChVGCxzpBDB7qp8aPuyZhV703G9PbjOTrmd5G4vvuu9cHq3JXWzdTbJDBHBXSQ16UQEt9CLaAT8AWoXfv0=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get the server version"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/Version"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the version of the running server as a string in the form YY.MM.build, for example 26.07.00123. Use it to check which release you are connected to.
+
+Permission required: No sign-in required.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The body is the version string. It is returned as plain text, or as a JSON string when the client asks for JSON.","content":{"application/json":{"schema":{"type":"string"},"example":"26.07.00123"}}}}}
+>
+  
+</StatusCodes>
+
+
+      

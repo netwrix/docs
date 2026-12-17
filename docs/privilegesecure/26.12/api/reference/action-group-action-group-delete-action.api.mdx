@@ -1,0 +1,71 @@
+---
+id: action-group-action-group-delete-action
+title: "Delete an action from an action group"
+description: "Removes one action from its action group and renumbers the remaining actions. If the action is paired with another action, the paired action is removed too. The request succeeds even if the action no longer exists."
+sidebar_label: "Delete an action from an action group"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVdtu2zgQ/ZUBn1rAlh3n0q3fDDTtpthNg9iLYpEaC0oaWUQlUktSTlxD/74zpOw4cRBs3/si8TLXM2eGW+HlyonpnZhlXhkNn6xpG7EciBxdZlXDh2IqbrE2a3RgNIKMkoU1NSjvdvsVa4LUOVjUbZ2ideBLpF0tlVZ61Qu6BK6KcNMrKgeNVBZzuFe+JAuGLm1/OwiS/f2jgg3x5OCNSWARvPzbovPg2ixDzB3gGknyiSNtoDJ6RbbxQTnvkm/6m75BWyvn+J5tsJ8pzPKaQnbeSm8sWFMh0D+YappKZTLY4/NEDIRp0IaTq5ygOgTyn7iJ6w9Yocd4QlqNtLKmA8vwb4WmDWnHUMnQQCgGvpG+FM+rwQm3WlHGoHLUXhWKkjKHyXJcu3zE1NsWB8JlJdVCTLfCbxp2RglSXUiyMLaWnk7aVuWiGwh8kHVTsUwxkafpWXY+zC/w3fCs+E0O36fvs+E4P8FJcSrP0vNMdEv25hqqLjp2MBlP+Hccdh5AgHvJvMmw8ZgncG0gNfkmFta3VtMhR3E2PnnZyq7apEBsAadWpAJK91qnL2tFsaHS7Nq02kNuMFoo5Rp7tkbM+uJ2ZM9h1lrlN6FMKUqLdtZSVaZ3S86balgaLnxMLVSWb8VINmq0PhkdcKBfj7a7MneC7dv1jgWtrUiz9L5x09FoWxrnu+nF+Xh8xIG/TWvhxqq1qnCFMOcgKcVgK7ZERtVg5nJLcmqzmytoHTWTsR7YJnNkLa2SaRWrxu4idIVsK+ZDb6+nQ5KZ+iiQ30kJmL3cIjLPiQeOubh5LUAClrHbQTtnZsYYDgHeE5UBET2BeR+F6CQuPu7o+/nr4ii+z/Mv1/AVU1iY76j3BIN0E1BhUjAlMllVsd5KFyb4Vj50wDX6e6sejnOhroEZkZjy/VNquaLYiFME81EMt5fzRcCfVX7OXgJfduOFWmYtVcXlIq6H6O8pr32dycSjgC+JcKuS/tQk5DqBOWUa9Ays0IOEZ8i8IfTeBrY4pI/yOydcDGPVjzj1SpQ5j2eKBiL8ZJH0A5uIxzHjyUUyfpeccj82RJBaaoa0H3JxEpKrJ2/J4zY8Jc9B3ApK1BMiv56j15+jvmc8PvhRU1GyXIQwWLb9aLoTNJq4XCf0ORhP+x0tpvuXiPo0DoY7sd2m0uFftuo6PqYcLY/F5eMcCVMsV47XNBQLWTl8pZBvbvsk38L/fNRezK4/lHoTRlrV8o6W33Fz+KZ2y+5gXn+4/ONycUlS8umweTZcQkYvOiA0gkRon67b+wvtwM667j/UJUJO
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete an action from an action group"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/ActionGroup/Action/{actionId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Removes one action from its action group and renumbers the remaining actions. If the action is paired with another action, the paired action is removed too. The request succeeds even if the action no longer exists.
+
+Permission required: Administrator role or the application role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"actionId","in":"path","description":"The unique identifier of the action.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"202":{"description":"The delete was accepted. No body is returned."},"401":{"description":"The request is not signed in."},"403":{"description":"The signed-in account does not have the required role."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,74 @@
+---
+id: website-delete-managed-users
+title: "Delete accounts from a website"
+description: "Deletes several accounts in one call. The response is the number of IDs processed without an error; an ID whose delete fails is skipped and not counted."
+sidebar_label: "Delete accounts from a website"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVstu4zYU/ZULbpoAfuTptJqVO5m2GaBJEDsIiozRoSVKYiORKkk5UQ3/e+8lJduxZwaTTVfNwtGDvI9z7jnUkjmeWRY9sgcxt9IJNuuxRNjYyMpJrVjELkUhnLBgxUIYXgCPY10rZ0Eq0EpAzItiANNcgBG20soKkBYc3qu6nAsDOoWrSwuV0bGwViTwLF2uawdcgTBGm3d0dXUJz7nGzYnPBymXhaVI9klWFe7iKgGlHfjsIhl8Up/UrTCltBYLxeR/19KIJIJxUmJpRhfCr3nPa+ok8iU+hy6pdqqw4i6nHFoVDcS5iJ8wkdMgXqR1oSkqnRsRUrcreMalsg6k64HVWFnToUJtNLpGsLBaDByaSQYwoQc+DQVESFyOr9tyfrBrVAesx3SFQFPNVwni3xLzZ+Dhd654JpJ7K4zFpRU3vMTHhjhcMoU3uKUNi9t7TBKH1CfbJTZ0F2rZIEPXa4rnotAqQ0SorA5hFjlTix6zCEfJWbRkrqkorXVGqgxXptqU3OGTupYJW/WYeOFlVdCa05T/eJ6OzvrnF8cX/bPz0Ul/fprG/ZP4p9FpOhrxlI/YahayCet+1klDKWKNpCtHl7yqChl7gIZ/WWpluV8LN4Y31L4Tpf2OGvFvv8PXeI3h4+TmGnxkQm1DuaWZCVT7kevD54M5Fn74GQ7Wy0NmOPj1/urysLee18NoPWYtE2v0N0GZLy6oy3dzcnRE//YJpbRv1d/Av99THw06Dv7X9IcYvpUUicszYbbRx0enJy38Z0dn+01d6/Vo5pz64oR40GbXLIcSO0NdIFAYx4q4NtI1XhJzgU2YcY0CiB5nNFmol1yTsiptndcQvWNDXsnh4njY6m24XKtoNSS5DVsB1oWTNMuUxyw65dWmwBi5c5WNhsMlYulW0egcadodoz90beDWyAUinAk0BiwWUfaxQlsIq0X38ogTj+PbK6iRm0obBxSTsF9wI/m8CONA6QJ0Kcf6aM5DvFZ4g1iXe4X8hpuAHAO0AZ4kOGB+BptvFUhUzTYQT4jiUMM20GvGCRDWWgXdh0X4JFz80o3Bx4fpXn1ebcgGTPWTIIN3tVE4iPPGo2Jlpvro4/788bzT3N1tbONDZzqP3+c6MzLLVPvqpfNudS3cs5Ev+2jg/MI4Jj1BcOQSdUBE7XVx92Ey9QzSlrfFG8BNdxLgjC9QkkR4d3bheG4mBUNsFrjc6DrLwxGDqfH0Qaz8Pg2ZQOHDDrYHiP+hn7dwcLkuCdGpjfzHFwG54AkaCifFBQIxIu7384hKCB2fjAZHF4NT8ixSWMm9GbRHUxDRxuNSo0uM1mptF70t3///O+Q//w5pNezEixtWBaYiSr3RLVvTfETfl0T+Mf48rDmMtj9AyDvx3457otiCaT2y5XLOrbg3xWpFj1G/hqx7tvE477CJtHSNxp3ywu6eztuTcnDXna3w1m+cL7bcfVKoxvtuUdMdXj6J5tXH1mqGi4NGfMXh/ftQV39KUTb79w7MVa/bQUZQuW+u3T7Gbm8mZJ7z9kup1AntMfyZvtnw19eqPU7eqP2zJSu4ymp0GnwfYpKF8tf2vWPXvqsvooEc+hXeTpDHDhxvDwTMavUvcilFHA==
+sidebar_class_name: "post api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete accounts from a website"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/api/v1/Website/{websiteId}/User/DeleteMultiple"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes several accounts in one call. The response is the number of IDs processed without an error; an ID whose delete fails is skipped and not counted.
+
+Permission required: Admin role.
+
+Caution: The website in the path is only checked to exist. The IDs are not checked against it, so any account ID you send is deleted. Send only IDs of this website's accounts.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"websiteId","in":"path","description":"The ID of the website the accounts belong to.","required":true,"schema":{"type":"string","format":"uuid"},"example":"3fa85f64-5717-4562-b3fc-2c963f66afa6"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"content":{"application/json":{"schema":{"type":"array","items":{"type":"string","format":"uuid"}}}},"required":true,"description":"A JSON array of account IDs to delete.\n\n- `(body)` (array of string (GUID), required): The IDs of the accounts to delete."}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The body is the number of IDs processed without an error. IDs whose delete failed are skipped and not counted.","content":{"application/json":{"schema":{"type":"integer","format":"int32"}}}},"404":{"description":"No website has that ID. The body is a message."}}}
+>
+  
+</StatusCodes>
+
+
+      

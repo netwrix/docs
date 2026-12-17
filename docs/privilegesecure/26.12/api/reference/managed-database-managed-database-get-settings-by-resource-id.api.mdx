@@ -1,0 +1,73 @@
+---
+id: managed-database-managed-database-get-settings-by-resource-id
+title: "Get database settings by resource"
+description: "Returns the database settings for the database resource with the given ID. Use it when you have the resource ID rather than the database ID."
+sidebar_label: "Get database settings by resource"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV21v2zYQ/isEP7WA/O6kq4F98Ja2S7EmWZwsGFJjpaWzzUYmFZJy4hn+77sjZVu2vDXzsG8DgoQiecfjc8fnuSy5ExPLe/f8k1BiAgk7E06MhAU+jHgCNjYyc1Ir3uPX4HKjLHNTYEmxi1lwTqqJZWNtdlcMWJ2bGNiTdFO/NJFzUOz8rM5ucV069jTF74XO2VTMwW/ZGJ2fMSNwhpwKtesZPXxWn9UVmJm0FoNDs8dcGkh6rJ/MpJLWoTEGhD8iy1IZC7oDE3Gsc+W89a8izSGE/cUtMvjSY7UW+57dqgeln1TEmvhxpa2bGBj88nPEaHHwmA7AzMFErB0+pYOIdXB8aUSc4riL408LXKnziOsMjD/6PEEA9yH+vZjYfH8ANyjw/GFxXUCBphHPhBEzcGAoV0uu8AMdmvIWSTnKEDO+n7ibqcdTjw8niAJdA8h7zuQQcRtPYSZ4b8kJG/SBiGJYuBMBmwmHM3kuE76KODyLWZbSnnFbdEbd+KSWnMKbWnf8nai9Hb2Na82kBe1xR3RHJzFfDek0m2llwdIB7WaT/lRDrtQYBRpr5UA5sihltvHVktmyGrcefYXYEYKGkuFkOLSE3DfvGHGVp6kY0R0JHbyzzPpJgj7sIevKboslI2Poh+o78si5NC4X6U9YkUd6yFLhaNOR5ut0HGkeSvaFaIF50dZMG1faKLE0JmhaiganOm2q0kTPhFRHxh4MlhxUPsP3V2tFzagVtaNO1B1G3zw94s81sqzNhSEUPN0WNIOLW47Bjw3BhDGyCw4CteDA80qVmM/DyWzuKe2/4DEnnX/ha6a6oSsjMFP0e/bv6sLDhiQJyQDi3Ei3KLkZaZ2CUBVGe4+sjZdh4RIbpsC7k1fmNEOeUPjwg/hsz0AuCYfUKXzcbF3w8SNxw5joBA6cTzSnYrPIHCSHlnFdJImk6ER6VWKasUgt7EffZ7NCCTYU5/QEvNptxHK9ZaOIqIOORHMEqSbBdbqcmT0puUM3awHB8CjA7l/x7OaEqbBM6SrvRqzQ9lTrhzxjYyFTSDyC3Wa36vRCV8QfQ0cFgmdUZqTxlX/m62yjno1AGDD9HMWrdz8kiUCxm2oSTcTF6x8t8YbIZGPeauzdtlFWy8ZyS+4rvuaToJu5SdHL1LnM9hqNJZXvqnd6gsjs5+g39MCujJzjVSfAfG0SIuSrzgg2rDCL6WdCJR6c/tU5yxE1IiVGPik9+OQllbsXCjouoDUWeUqPovBXSGg91rNKIET4jGjDNzNBdUjKF38XIKV8uMV4QKoYYigjvaljAoQXou/r2m/CmTB4v37DH+9uKvF9HFxesDsYsRv9ANSJUZOIdTtaeFSsnKiaVCwWaRoSL9VY+7OLyr0A92Tkc/Uu1JqhZtJ9Q75nKPwEcyWG63eDG48/mfwzf3V2ue7RLBNzrGxKFzKGj/4J77XJM7rYbnBTo/MJlba0dHSdDfCm3k4zrFkm2B4yrxC9175aLOAvfMnFIZQMbeQfoUedgkiQB/ApChbgR49o76sJ6zjcuH1ab76pd7gXQeuQLAjSoi3ENvJAg44JWT+MfQCX27bq/y7/CHUMr8jBs2tgkyW9XniqWRbEdY/NqqQEtkjFd8kLZ/aa/V6pOx1GBW3c8+WStt+adLWi6cccDLHncMsynuMSaWmcHBafcqpfXReAvmYv+Bfh4C2LSaEWnuwQbPzC4QMsdv8/WQ2pXfC17aMMG+g5Zq5kWunpd7TgwzviH7FLXntk5b0fDAvx8zv8c1ytNlH650UBrlZ/AiIyKxE=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get database settings by resource"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ManagedDatabase/ByResourceId/{resourceId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the database settings for the database resource with the given ID. Use it when you have the resource ID rather than the database ID.
+
+Permission required: Administrator or application account.
+
+Values for `type`: -1 = Unknown, 0 = PostgreSQL, 1 = SqlServer, 2 = Sqlite, 3 = Oracle, 4 = MySql.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"resourceId","in":"path","description":"The ID of the database resource.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The database settings.","content":{"application/json":{"schema":{"type":"object","properties":{"resourceId":{"type":"string","format":"uuid","nullable":true},"ipAddress":{"type":"string","nullable":true},"serviceAccountId":{"type":"string","format":"uuid","nullable":true},"virtualHostId":{"type":"string","format":"uuid","nullable":true},"platformId":{"type":"string","format":"uuid","nullable":true},"databaseId":{"type":"string","format":"uuid","nullable":true},"name":{"type":"string","nullable":true},"server":{"type":"string","nullable":true},"port":{"type":"integer","format":"int32"},"domainId":{"type":"string","format":"uuid","nullable":true},"type":{"enum":[-1,0,1,2,3,4],"type":"integer","format":"int32","x-enum-varnames":["Unknown","PostgreSQL","SqlServer","Sqlite","Oracle","MySql"],"description":"Integer values: -1 = Unknown, 0 = PostgreSQL, 1 = SqlServer, 2 = Sqlite, 3 = Oracle, 4 = MySql.","title":"DatabaseType"},"hostDatabaseId":{"type":"string","format":"uuid","nullable":true},"integratedSecurity":{"type":"boolean","description":"For SQL Server databases: true to connect with integrated security."},"trustServerCertificate":{"type":"boolean"},"encrypted":{"type":"boolean"}},"additionalProperties":false,"description":"A managed database together with the managed resource that it belongs to.","title":"ManagedDatabaseWithResource"}}}},"400":{"description":"The resource has no database settings, or the lookup failed."},"404":{"description":"No resource with that ID exists."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,76 @@
+---
+id: website-update-managed-user
+title: "Update an account of a website"
+description: "Updates a stored account (user name, password, note) of a website. The account to change is identified by the ID in the body; the website ID in the path is only checked to exist. Send the full account: omitted name, user name, comment and managedType values replace the stored ones."
+sidebar_label: "Update an account of a website"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "put api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Update an account of a website"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"put"}
+  path={"/api/v1/Website/{websiteId}/User/{managedUserId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Updates a stored account (user name, password, note) of a website. The account to change is identified by the ID in the body; the website ID in the path is only checked to exist. Send the full account: omitted name, user name, comment and managedType values replace the stored ones.
+
+Permission required: Admin or App role.
+
+Values for `managedType`: 0 = NotManaged, 1 = Manual, 2 = Automatic.
+
+Caution: The request can contain a new password; use HTTPS. The change applies immediately.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"websiteId","in":"path","description":"The ID of the website the account belongs to.","required":true,"schema":{"type":"string","format":"uuid"},"example":"3fa85f64-5717-4562-b3fc-2c963f66afa6"},{"name":"managedUserId","in":"path","description":"The ID of the account to update. Send the same ID in the body; the server uses the body value.","required":true,"schema":{"type":"string","format":"uuid"},"example":"b4c5d6e7-f8a9-4b0c-9d1e-2f3a4b5c6d7e"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"credentialId":{"type":"string","format":"uuid"},"managedResourceId":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"username":{"type":"string","nullable":true},"password":{"type":"string","nullable":true},"managedType":{"enum":[0,1,2],"type":"integer","format":"int32","x-enum-varnames":["NotManaged","Manual","Automatic"],"description":"Integer values: 0 = NotManaged, 1 = Manual, 2 = Automatic.","title":"ManagedUserType"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"comment":{"type":"string","nullable":true}},"additionalProperties":false,"description":"A managed user together with its credential details, for website managed users, who do not have host user records.","required":["id","credentialId","managedResourceId"],"title":"ManagedUserCredentialUserRequest"}}},"required":true,"description":"The account with its changes.\n\n- `id` (string (GUID), required): The ID of the account record. Required. Identifies the account to update.\n- `credentialId` (string (GUID), required): The ID of the underlying credential. Required. Must be the credentialId returned for this account; a mismatch makes the call fail.\n- `managedResourceId` (string (GUID), required): The resource ID of the website the account belongs to. Required. Use the website's managedResourceId.\n- `name` (string): The display name of the account.\n- `username` (string): The user name used to sign in to the website.\n- `password` (string): The password for the account. Sensitive value. Send a new password to change it; leave empty to keep the existing password.\n- `managedType` (integer): How the password is managed. 0 = NotManaged, 1 = Manual, 2 = Automatic. If omitted, it is set to 0 (NotManaged). Send the current value.\n- `createdDateTimeUtc` (string (date-time)): When the account was created, in UTC. Set by the server.\n- `comment` (string): A free-text note about the account."}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The body is the updated account.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"credentialId":{"type":"string","format":"uuid"},"managedResourceId":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"username":{"type":"string","nullable":true},"password":{"type":"string","nullable":true},"managedType":{"enum":[0,1,2],"type":"integer","format":"int32","x-enum-varnames":["NotManaged","Manual","Automatic"],"description":"Integer values: 0 = NotManaged, 1 = Manual, 2 = Automatic.","title":"ManagedUserType"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"comment":{"type":"string","nullable":true}},"additionalProperties":false,"description":"A managed user together with its credential details, for website managed users, who do not have host user records.","title":"ManagedUserCredential"}}}},"404":{"description":"No website has that ID. The body is a message."},"500":{"description":"The resource ID in the body does not belong to a website, no account has the ID in the body, or credentialId does not match the account."}}}
+>
+  
+</StatusCodes>
+
+
+      

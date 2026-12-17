@@ -1,0 +1,76 @@
+---
+id: user-role-user-role-add-roles-for-group
+title: "Add roles to a group"
+description: "Adds the roles in the body to the group and returns the roles that result."
+sidebar_label: "Add roles to a group"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVttu4zYQ/RWCTw7gWxInRlz0wd1Lm0WbDXLposgaDS2NLXYlUUtSTlzD/94zlBQ7dhp00dfNg0NR5GjmzJkzs5JezZ0c3clbR1ZcmZTkpC1jcpHVhdcmlyM5jmMnfELC4rUTOg8PUxMvhTdhPbemLITKY2HJlzbfPu4T5bHtytR3P+ef80uymXYOprH7tdSW4pEYxxnM8oVw5neVlrg6M1bcByv3I9EXP4oLk1NbnPAy3NDOW+WNbYvDsHlFC00PZIORN6rkAEbiBr5EicrnJLz6Ars0m1Hkhc4yirXylC6D75HKEYnKvVDbxoWKInKOY6UF2aXIKJsCLDPbxN6VbWkKwnl88TwGaE94/smrsACO/N+9N/ZnvoQ7hbIqI0+Wc7CSOR5wN5iElbbUjH+hfCJ3k8JBnb995gRn5tLqhU4JoV5TVFqgpZxQIlO5mlO8cbaBXo68LaktXZRQpuRoJf2yYB8QvM7nOIkkZMpjpyx1LNdtSY8qK1I+M4zO6PR0eNYZDo5OOoN+TJ2zwWDaof5wFh3OzvqKhnI9qb5Gzv8EyvAnduglUkDNkXCqRV4yui6ksCPuW8patRTaU3ZwL1o69wgOCW8COAB5ti92ETgFTAgbIjeeXFd8zJFjUKT1jDYHIe1MnVbDnAORqAVhvybJD+Bdi2l3ILQLTCg8cOR7ep4bOMBoRgZu5Z5jU0WR6ijwoPeX4wBX++CGmDi9iMrxPvsKBvTbJ/02/AFk9ck63r30n1f7YhEq5RurYzur+MDxETYeO+xDZ6EskzBIAtvDm2e28NyYYaHw2gcmNBz/FRWSyjX+dikWNlxhckch4qN+f58KTOqXyLDF8dw8iMSksfuO+4u4A+fBv0Fbi+BMQSHibtDFoOIMo9K1apO10Dy44qAYXRnsHb9sz6EEKO5AdkpWu9hAW1FwVQmFDlBToFL2ytZg39aFqZObqLpfnL/FaRx3LGLaL4M6TklZsuMSaji6m7CuQDoTw2pblD6oKb+SPVXo3uKw14DTC2rbW9Wyuu5BiCXbtotGeEub4mLifeFGvd4qMc6vR6cnAHKXAH+Y0u6prKhsVZACTcfcZY1gEMaX54yPKIz1gm0yD5BvraZpVQv8uQqVmUKbZPWt7NVS241MtufIL7gkmDOCW1QcW+5RqJvlaw4yRSYbWK+5QCoftsF9qhcGRNbNgZ+rQ9ipFu8bMn/4dLPn34frjxfiE03FjflCeT0YgArTZUCFucPMiVSaVrnmqr3aNIp3TZu547LU+cwEx2riX5B/sPpxP1CeGcZVw/4tNL0MAsE52HPw6t31TUgOX/k2e2goTbNHU1ignjiXzWT0gKCfSAATmwM+AQXnCf6jmeDTaFaAIdxDCRAGD7EDWwvQVm3KEfcc33yEM2Ws/js4IRJSMSow9PoqN7CI+4FqIHkV8dFptz/sHnMdFmAPhgKGtB46UBTNxGZgZV5PKM8wW20U9/tU+N+mwrqSPD36XpFCZRn9IDerWq/u0Ls05+kQP41mYdnMiKPNOMjChWKo9OJOrlZT5ejWpus1b6N0LCvlZCMvQdxi7XgNnZyp1NErOW1dNVOV+J/z5YthN104XwYFRDbxhOUXWm5NvesJjlaEDu5Xb99UTnZu2Mbm9l7bX7ebG+MwrL16druFXN6yhk3rETUzMV+x6oGHZfwGR03ALOhl2FvJFAQqETreVyZZydRzFd1RzRDUi1Agn+FEKH3ktEEmlDLjsl7/A1Y2q3o=
+sidebar_class_name: "put api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Add roles to a group"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"put"}
+  path={"/api/v1/UserRole/Group/{groupId}/Add"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Adds the roles in the body to the group and returns the roles that result.
+
+Permission required: Admin role.
+
+Values for `roles`: 0 = None, 50 = Administrator, 150 = Reviewer.
+
+Caution: The change takes effect immediately and can grant administrator access to every member of the group.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"groupId","in":"path","description":"The ID of the group in Privilege Secure, as a managed group.","required":true,"schema":{"type":"string","format":"uuid"},"example":"7c9e6679-7425-40de-944b-e07fc1f90ae7"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"description":"A list of role numbers.\n\n- `(array item)` (integer, required): A role number. See the enum notes. Only 50 (Administrator) and 150 (Reviewer) have an effect; 0 (None) is accepted and ignored.","content":{"application/json":{"schema":{"type":"array","items":{"enum":[0,50,150],"type":"integer","description":"Integer values: 0 = None, 50 = Administrator, 150 = Reviewer.","format":"int32","x-enum-varnames":["None","Administrator","Reviewer"],"title":"UserRoleLevel"}}}},"required":true}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The list of role numbers the group now holds.","content":{"application/json":{"schema":{"type":"array","items":{"enum":[0,50,150],"type":"integer","description":"Integer values: 0 = None, 50 = Administrator, 150 = Reviewer.","format":"int32","x-enum-varnames":["None","Administrator","Reviewer"],"title":"UserRoleLevel"}}}}},"400":{"description":"The change failed. The body contains the error message."},"403":{"description":"The signed-in user does not have the required role."},"404":{"description":"No group has that ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

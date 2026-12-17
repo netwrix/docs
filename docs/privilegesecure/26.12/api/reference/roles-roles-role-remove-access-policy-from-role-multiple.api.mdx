@@ -1,0 +1,72 @@
+---
+id: roles-roles-role-remove-access-policy-from-role-multiple
+title: "Remove access policies from a role"
+description: "Removes access policies from the scope of a role. Role members can no longer change those policies through the role."
+sidebar_label: "Remove access policies from a role"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVk1v2zgQ/SsETwlg2Ym/0uiWbtrdFGgbOA6KRWq0lDSyuZVILUk5cQ3/950hLSuxjaC7t81BkSly+ObNm0euuRNzy+MHPtEFWD7r8AxsamTlpFY85hMo9RIsE2kK1rJKFzKV+Ds3umRuAcymugKmcyaYwRBdRoFYCWUCxrJUKKY0K7Sag2HpQuB/XKYttKHcwuh6vvDRfIiv6qu6BVNKaxEEM/B3LQ1kMbvKSqmkdUY4bcJc3uG4Pw7gzJuMAFMe3/yTHt9CAlce/i1tuXqP0OnTx7pwsioAQ1TCiBIcIkYq1lzhDwxFG2DMDpfERCXcgu/TM0XMN9eU/g49zmkQ89iZGjrcpgsoBY/X3K0qiowpSDXHmbk2pXA4Utcy45sOhydREqaYJ8N0lI3hIsrfiMtomJyl0WV2DlE/H4hhMkrH2QXwzSzsBta91dmKtngJ8Ip9uPv8iQljxKqBeXNtm9f9sjqNdBNhvggR+34SVkoH5el3dhKAs5Pf72+uTzu70pzGrGVCK/Dzu34sQVhMooD2gCAIoirVyoFyBFxUFaLwlez9ZQn9+pA5v55KghvYX2AU//br4QdspZUFH6F/dnbI2wRcbZT1JKmaxOw1vkdX4Cr7L4lInI498RwxDg36W8jDY6CmRyqW6rrIsMccS6DF4yMMjkewcq4gi6RitcW0Mo1RaP1CLCHIeEuX13OHYattpaJrRdMob5FFWhUrJl60ZAC33X54fHsK2m4KT7gYF+AKC2ltpFv5FkxAGDBXNfZc/DAjmWN/LjR1eFU737L0ifdEJXvL896u4Xvr0Lab3vOe5xTeLJsGr02BaxfOVTbu9dboR24Tj0fI+X6D/6lrw26NXMoCy8XuCCNS6GMFgWPhLaUkVOZ5urq9IWKxQsYxiknqWAojRVIEwdF2gZtcoAeRekO8bfN3U10eAPkDFzEyJqqHyDJDKkBJrl4DSGKatczekQgDhuf87jRJhPCtXXkL8pNwJLy8b4T64cv0AJ/v7i+QsKn+AWTa1D+ooWQVjgkUHUkuFUURyk2dMWmt611jfA98kIs3o3w8jEYX5xfRcDTuR8kgT6N+ejke5OOxyMWYTiqpcu3RS+cd8xO4RyOfDtnADmNBDeyjUGKO2aGQsVAHWUze3U19BWnJv4vXZZ+bgwjdbilkQQVnmDPl/4jM7JSCIdoJ7fGHLolbd9kdcuXXaTYH1zhny+0J8n/q9WYBH9I1m1A5tZE/PQi2wCbF/hbkvaGAGBHXez1iJ4SM++Pu2UV3QC1bocRK4e1qewKGw/P44R/O+30G160R/h/uDlvhO3hyvaoQeNAjD94d1luHeUA7l8TYOT52LoPv8e568MJoUJehvx/4ep0IC/em2GxoGKVuyNxmrR14M8qkpXe0tlwUFl4h9GTSnLfs+MXjaDrNyalW3oiKmn7h6w9YtZeczQxnBsV4UOHjb2HraEoh2sUHB9ym06wgLir36tznXn57T06SbK8upc78vUs80iUKnx6n9kx41/Jja16gFGpsO/weQpKfiJdetuddPqmjTGCV/AzfW1iphhjfK8TLZvMP4QTT1Q==
+sidebar_class_name: "put api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Remove access policies from a role"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"put"}
+  path={"/api/v1/RolesRole/{roleId}/AccessPolicy"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Removes access policies from the scope of a role. Role members can no longer change those policies through the role.
+
+Permission required: Administrator role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"roleId","in":"path","description":"The ID of the role.","required":true,"schema":{"type":"string","format":"uuid"},"example":"b4c5d6e7-f8a9-4b0c-9d1e-2f3a4b5c6d7e"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"description":"A JSON array of the IDs of the access policies to remove.\n\n- `(array item)` (string (GUID), required): The ID of one item. The body is a JSON array of IDs.","content":{"application/json":{"schema":{"type":"array","items":{"type":"string","format":"uuid"}}}},"required":true}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the number of access policies removed.","content":{"application/json":{"schema":{"type":"integer","format":"int32"}}}},"400":{"description":"The access policies could not be removed."},"403":{"description":"The signed-in user does not have the required role, or the account has read-only administrator access."},"404":{"description":"The role does not exist."}}}
+>
+  
+</StatusCodes>
+
+
+      

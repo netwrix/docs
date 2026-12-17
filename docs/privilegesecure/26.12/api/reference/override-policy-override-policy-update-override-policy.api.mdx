@@ -1,0 +1,74 @@
+---
+id: override-policy-override-policy-update-override-policy
+title: "Update an override policy"
+description: "Replaces the settings of an override policy and returns the updated policy. Send the full policy: the ID in the body must match the ID in the path, and the name must not match another policy. When a schedule ID changes, the policy's existing jobs of that kind move to the new schedule."
+sidebar_label: "Update an override policy"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "put api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Update an override policy"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"put"}
+  path={"/api/v1/OverridePolicy/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Replaces the settings of an override policy and returns the updated policy. Send the full policy: the ID in the body must match the ID in the path, and the name must not match another policy. When a schedule ID changes, the policy's existing jobs of that kind move to the new schedule.
+
+Permission required: Admin role.
+
+Values for `type`: 0 = Credential, 1 = Resource.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"The ID of the override policy.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"description":"The full override policy with your changes.\n\n- `id` (string (GUID), required): The ID of the override policy. Must match the ID in the path.\n- `name` (string, required): The name of the override policy. Must be unique among override policies.\n- `description` (string): A description of the override policy.\n- `type` (integer): The type of the override policy. 0 for Credential, 1 for Resource. See the `Values for type` paragraph in the operation description.\n- `platformId` (string (GUID)): The ID of the platform the policy applies to.\n- `scanScheduleId` (string (GUID) or null): The ID of the schedule that controls scanning.\n- `protectScheduleId` (string (GUID) or null): The ID of the schedule that controls protecting.\n- `rotateScheduleId` (string (GUID) or null): The ID of the schedule that controls rotating passwords.\n- `verifyScheduleId` (string (GUID) or null): The ID of the schedule that controls verifying passwords.\n- `scanSchedule, protectSchedule, rotateSchedule, verifySchedule` (object or null): The full schedule objects that go with the matching schedule IDs. Returned on reads.","content":{"application/json":{"schema":{"required":["name","id"],"type":"object","properties":{"id":{"type":"string","format":"uuid"},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"},"name":{"minLength":1,"type":"string"},"description":{"type":"string","nullable":true},"type":{"enum":[0,1],"type":"integer","format":"int32","x-enum-varnames":["Credential","Resource"],"description":"Integer values: 0 = Credential, 1 = Resource.","title":"OverridePolicyType"},"platformId":{"type":"string","format":"uuid"},"scanScheduleId":{"type":"string","format":"uuid","nullable":true},"scanSchedule":{"type":"object","title":"ScheduledChangePolicy","description":"Object of type ScheduledChangePolicy. The properties are omitted here to keep the page readable."},"protectScheduleId":{"type":"string","format":"uuid","nullable":true},"protectSchedule":{"type":"object","title":"ScheduledChangePolicy","description":"Object of type ScheduledChangePolicy. The properties are omitted here to keep the page readable."},"rotateScheduleId":{"type":"string","format":"uuid","nullable":true},"rotateSchedule":{"type":"object","title":"ScheduledChangePolicy","description":"Object of type ScheduledChangePolicy. The properties are omitted here to keep the page readable."},"verifyScheduleId":{"type":"string","format":"uuid","nullable":true},"verifySchedule":{"type":"object","title":"ScheduledChangePolicy","description":"Object of type ScheduledChangePolicy. The properties are omitted here to keep the page readable."}},"additionalProperties":false,"title":"OverridePolicyUpdateRequest"}}},"required":true}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The updated override policy.","content":{"application/json":{"schema":{"required":["name"],"type":"object","properties":{"id":{"type":"string","format":"uuid"},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"},"name":{"minLength":1,"type":"string"},"description":{"type":"string","nullable":true},"type":{"enum":[0,1],"type":"integer","format":"int32","x-enum-varnames":["Credential","Resource"],"description":"Integer values: 0 = Credential, 1 = Resource.","title":"OverridePolicyType"},"platformId":{"type":"string","format":"uuid"},"scanScheduleId":{"type":"string","format":"uuid","nullable":true},"scanSchedule":{"type":"object","title":"ScheduledChangePolicy","description":"Object of type ScheduledChangePolicy. The properties are omitted here to keep the page readable."},"protectScheduleId":{"type":"string","format":"uuid","nullable":true},"protectSchedule":{"type":"object","title":"ScheduledChangePolicy","description":"Object of type ScheduledChangePolicy. The properties are omitted here to keep the page readable."},"rotateScheduleId":{"type":"string","format":"uuid","nullable":true},"rotateSchedule":{"type":"object","title":"ScheduledChangePolicy","description":"Object of type ScheduledChangePolicy. The properties are omitted here to keep the page readable."},"verifyScheduleId":{"type":"string","format":"uuid","nullable":true},"verifySchedule":{"type":"object","title":"ScheduledChangePolicy","description":"Object of type ScheduledChangePolicy. The properties are omitted here to keep the page readable."}},"additionalProperties":false,"title":"OverridePolicy"}}}},"400":{"description":"The ID in the body does not match the path, the name is already used, or the update failed."},"404":{"description":"No override policy has this ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,74 @@
+---
+id: managed-database-managed-database-update
+title: "Update a managed database"
+description: "Updates the settings of an existing managed database and its resource, and returns the saved settings. The host entry's name and IP address are updated to match. The database ID in the path must match the one in the body."
+sidebar_label: "Update a managed database"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "put api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Update a managed database"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"put"}
+  path={"/api/v1/ManagedDatabase/Update/{databaseId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Updates the settings of an existing managed database and its resource, and returns the saved settings. The host entry's name and IP address are updated to match. The database ID in the path must match the one in the body.
+
+Permission required: Administrator or application account.
+
+Values for `type`: -1 = Unknown, 0 = PostgreSQL, 1 = SqlServer, 2 = Sqlite, 3 = Oracle, 4 = MySql.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"databaseId","in":"path","description":"The ID of the managed database.","required":true,"schema":{"type":"string","format":"uuid"},"example":"e0f1a2b3-c4d5-4e6f-8a7b-8c9d0e1f2a3b"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"content":{"application/json":{"schema":{"type":"object","properties":{"resourceId":{"type":"string","format":"uuid"},"ipAddress":{"type":"string","nullable":true},"serviceAccountId":{"type":"string","format":"uuid","nullable":true},"virtualHostId":{"type":"string","format":"uuid","nullable":true},"platformId":{"type":"string","format":"uuid"},"databaseId":{"type":"string","format":"uuid"},"name":{"type":"string"},"server":{"type":"string"},"port":{"type":"integer","format":"int32"},"domainId":{"type":"string","format":"uuid","nullable":true},"type":{"enum":[-1,0,1,2,3,4],"type":"integer","format":"int32","x-enum-varnames":["Unknown","PostgreSQL","SqlServer","Sqlite","Oracle","MySql"],"description":"Integer values: -1 = Unknown, 0 = PostgreSQL, 1 = SqlServer, 2 = Sqlite, 3 = Oracle, 4 = MySql.","title":"DatabaseType"},"hostDatabaseId":{"type":"string","format":"uuid","nullable":true},"integratedSecurity":{"type":"boolean","description":"For SQL Server databases: true to connect with integrated security."},"trustServerCertificate":{"type":"boolean"},"encrypted":{"type":"boolean"}},"additionalProperties":false,"description":"A managed database together with the managed resource that it belongs to.","required":["databaseId","resourceId","name","server","port","platformId"],"title":"ManagedDatabaseUpdateRequest"}}},"required":true,"description":"The full database settings, including databaseId and resourceId.\n\n- `databaseId` (string (GUID), required): The ID of the database. It must match the ID in the path.\n- `resourceId` (string (GUID), required): The ID of the database resource to update.\n- `name` (string, required): The name of the database as it appears in the console.\n- `server` (string, required): The server name or address that hosts the database.\n- `port` (integer, required): The port the database listens on.\n- `platformId` (string (GUID), required): The ID of the database platform. Must be a SQL Server or Oracle platform, or a custom platform based on one of them; any other platform returns 400. The database type is set from it.\n- `serviceAccountId` (string (GUID)): The ID of the managed account used to connect to the database.\n- `ipAddress` (string): The IP address of the database server.\n- `domainId` (string (GUID)): The ID of the domain used for integrated security.\n- `hostDatabaseId` (string (GUID)): The ID of the database on the host to connect to. Not changed by this route.\n- `integratedSecurity` (boolean): Whether the connection uses integrated security.\n- `trustServerCertificate` (boolean): Whether the server certificate is trusted without validation.\n- `encrypted` (boolean): Whether the connection is encrypted."}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The database was updated; the response holds its settings.","content":{"application/json":{"schema":{"type":"object","properties":{"resourceId":{"type":"string","format":"uuid","nullable":true},"ipAddress":{"type":"string","nullable":true},"serviceAccountId":{"type":"string","format":"uuid","nullable":true},"virtualHostId":{"type":"string","format":"uuid","nullable":true},"platformId":{"type":"string","format":"uuid","nullable":true},"databaseId":{"type":"string","format":"uuid","nullable":true},"name":{"type":"string","nullable":true},"server":{"type":"string","nullable":true},"port":{"type":"integer","format":"int32"},"domainId":{"type":"string","format":"uuid","nullable":true},"type":{"enum":[-1,0,1,2,3,4],"type":"integer","format":"int32","x-enum-varnames":["Unknown","PostgreSQL","SqlServer","Sqlite","Oracle","MySql"],"description":"Integer values: -1 = Unknown, 0 = PostgreSQL, 1 = SqlServer, 2 = Sqlite, 3 = Oracle, 4 = MySql.","title":"DatabaseType"},"hostDatabaseId":{"type":"string","format":"uuid","nullable":true},"integratedSecurity":{"type":"boolean","description":"For SQL Server databases: true to connect with integrated security."},"trustServerCertificate":{"type":"boolean"},"encrypted":{"type":"boolean"}},"additionalProperties":false,"description":"A managed database together with the managed resource that it belongs to.","title":"ManagedDatabaseWithResource"}}}},"400":{"description":"The IDs do not match, the resource or platform is not valid, or the update failed."},"404":{"description":"No database with that ID exists."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,72 @@
+---
+id: activity-group-activity-group-add-activities
+title: "Add activities to a group"
+description: "Adds the listed activities to an activity group. Activities that are already members, and ids that do not match an activity, are skipped. The response is the number of activities added."
+sidebar_label: "Add activities to a group"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVttu4zYQ/RWCTwngS65O6ze3u91mgWaDxMGiyBpdWqRsNpKokpQTreF/7xlSSmx5G2SfmwdHIjnDmTNzzmjNvVg4Pr7nk8TrlfY1+2BNVfJZj0vlEqtLr03Bx3wipWN+qVimnVeSiXheK6waJop2oWYLcjBgk60DS+GZsIqJzCoha5arfK6s68FOMi2bE9KwwniWC58stz32gq170GWp5IBNEYRVrjSFU0zHoIqKHDKTbsclpMT5L8WX4lrZXDuHTGD5T6WtkmM2kbkukIwV3lhmTaYGvMdNqbCAk5eSst5B5a/2tXmT8iVJmJbCilx5JAZA17zAC1xoiS1NEJbCL3kX10upCq9THaOnXDpAwqKNmY+9rVSPu2SpcsHHa+7rku5AErpY4GRqLODDSlXh3k2PqyeRlxmdOU3FT+fp6Kx/fnF80T87H53056dp0j9Jfh6dpqORSMWIb2bxNuX8L0bWdEViCo8Q6VGUZaaTgM7wb0fhr/djEdaKmlL2KndviBF/+xl2eo99vP10xYLnrRrXsXUMFTqUuc++HsRDdPnhV3YQL2UHH+4u3x32not/OGaXMnja6tvGEXb+ox/VE7qF3D2bUF/qRWEs9eU7lakOM2ifXKQ6Q1tgz1S+x5yhOmsbwg+0CI3KAw6xrwNwJ0dH9G8Xi+mr3Q6qOApVo2YLZal5frR+jel2obB0etJU6uzobD+oK9Pp2oiVY4/aL5EsWKopQdg7lVQW5wJF5grp20kFXozvZ9R84M/SEPPKygdK0RYfilIPV8fDHf4N11puhl0SOmVXLQMrm8F46X3pxsPhemmc34xH54C122F/msqyaws3GZJntxQkJCf4iooDGB0kIigWsXRyfckqCFBprGfkk7BeCavFPIvlo+siVKmoMsKx8ddwcpCYfC+Q32HESDkYNAklRUM4KnT9WoBUmtkLtLdU0hjDNsDPFSZAeKMi9B4PYSU+/NaW/ePn6V58gYif1ZxNzYMiNfWVLdDY8zqg4sCGvi5YIrIs1pv67OZFUd63enT/NkGakXamJkSvfRCyK+UfrX7aRwP9iqmTEGJ/iEIskF3hqVB7Wdy8v52GCpLJj/kbsE/thADTVkJnVHAQLuT/CGSeO4WY/XzAL9Gzi4YMuHrAboFVsDNsoTAfWQfbA+B/GPrNKRqTvr2Eymms/haCYEtMVIgB8Z7FAsIj7EM/ggkx45PR4OhicEoaU6LFchHI34wocKg7zyONu8BtTYP/zQdBQxqvnvywzAQmOTAMyrJu5OkewqoJ7WP87EgU3sdh/u+qFJo6isM9X6/nwqk7m202tAyeWJLG2YuWBCWT2tEzhDEVmesOyO2yHNy0M4695dPiu9m1k7yog6ZlFb3h8UHV8YNmM8Op2HghvLjxawyiPyXzF8O9qbPptRbErtK/enZ7JlzfkSDNmw+T3EgyseKRPpHwG2I0AZMgfmFtzTNRLCqwF/vRJcmS2JXEjgSGpL6LAuoVTgSKomYtKIFyhMtm8y9RGOkS
+sidebar_class_name: "put api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Add activities to a group"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"put"}
+  path={"/api/v1/ActivityGroup/{id}/AddActivities"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Adds the listed activities to an activity group. Activities that are already members, and ids that do not match an activity, are skipped. The response is the number of activities added.
+
+Permission required: Administrator role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"Identifier of the activity group.","required":true,"schema":{"type":"string","format":"uuid"},"example":"3fa85f64-5717-4562-b3fc-2c963f66afa6"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"content":{"application/json":{"schema":{"type":"array","items":{"type":"string","format":"uuid"}}}},"required":true,"description":"A JSON array of activity ids to add.\n\n- `(array item)` (string (GUID), required): Id of an activity to add. Ids that do not match an existing activity are ignored. Deleted activities are not filtered out, so their ids are added."}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The number of activities added, as an integer.","content":{"application/json":{"schema":{"type":"integer","format":"int32"}}}},"404":{"description":"No activity group exists with this id."}}}
+>
+  
+</StatusCodes>
+
+
+      

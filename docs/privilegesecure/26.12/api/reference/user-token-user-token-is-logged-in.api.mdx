@@ -1,0 +1,71 @@
+---
+id: user-token-user-token-is-logged-in
+title: "Check that the session token is valid"
+description: "Returns success when the token sent with the request is valid and its multi-factor sign-in is complete. Use it to test a token before making other calls."
+sidebar_label: "Check that the session token is valid"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVO9v2jAQ/VdO/rRJNNDul8Q3NHUb1dZWhaqa2moyyZFYJHZmO9As4n/fnQ20gLRpX/cFbMe+u/fuveuEl7kTw3tx69DC1CxQi8eeyNClVtVeGS2G4gZ9Y7UD16QpOgerAjX4AsHzfXCoPayUL8KZxZ8NOg/KwVKWKgOpM1DeQdWUXp3MZeqNBadyfaI030pNVZfoMQGqgW5SVPAcQW7iz3BuLEIlF0rnYCiJhVSWpUse9IO+Rlsp56jSkFpZzIYw0m1IgRknaQhbInrC1GglYxpnhOoZ8Q9extXYfTV5jtlY032LrjbaIRHUibPBgP/2mZnuSNjCTYDPZiZr+Qir2reJWPfE28HpX54HFDrvAT7VjAKIJm38JqxYUxCHaWOVb6lhnZihtGhHjS9o+7imrtXSyoqYtNxR2tO6MAw1Ry/4M18VfVmr/vK0vwPd3wNNp8sYoRONLelB4X3thv1+Vxjn18P374iJQ4l8N42Fa6uWqsQcYcKFIsRYkZKUmDQlBjmwTkbXY24M1MZ64JjcoaW0Ss7KyDini5zNJWmHsmzi4ZNkySSknKNCvtAj0EQD0yezzLJgzRzaPxVI5DJ/W3onaYFVrOElyZ3wbY0bQpipcI328RKdxMUnYyvJ5V7cTY/qu5hcXcIdzqLySLJsLWr2rA2sbH3B+o49V3puQm7lS052iX5l1dMxFjIJjKJBv0ktc6qNfEk0H9Vwcz6ZBv75yb/FS+BqayIHcilVye0CFefBinDt+kwhni/4wpom5wlBSqfUCUwIaXhngORJZj9g5hWx9zqoheYLT5BtEm6GsepXKAIKlBn5WFI1EOmPjgpqIh1HxGfvk8GH5A0bsSaBVFIzpSwT+vixwHRBoaWPLcA4TfZ9fUhiJwioJ0b+o/m4kbfHJ9+vS6k08xVmQLcZHveChgcze0o/uwFC6xcjhIwUnXsvum4mHd7acr3mYwJu2ziatkYPo+vFpPp8zpaR+3478FcYTZtPUrdhbJQN7yhfuBGqopw9scCWEYUq149k8994BGlw
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Check that the session token is valid"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/UserToken/IsLoggedIn"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns success when the token sent with the request is valid and its multi-factor sign-in is complete. Use it to test a token before making other calls.
+
+Permission required: Any signed-in user.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The token is valid. The body is empty."},"401":{"description":"The token is missing, expired or not valid."}}}
+>
+  
+</StatusCodes>
+
+
+      

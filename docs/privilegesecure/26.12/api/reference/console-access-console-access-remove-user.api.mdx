@@ -1,0 +1,73 @@
+---
+id: console-access-console-access-remove-user
+title: "Remove console administrator access from a user"
+description: "Removes explicit console administrator access from the specified user. Use it to revoke access that was granted to the user directly."
+sidebar_label: "Remove console administrator access from a user"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVV1v2zYU/SsEX5YAjp1PZ/WegibDUmxpELsoitQYrqUriwhFqiTlWDX033cvJTu1HQTdy572Yoky79c5h4crGWDu5ehRvrfGW43iKknQezntyRR94lQZlDVyJB+wsAv0ApelVokKIukCIC2UUT44CNYJiOEic7YQIUfhS0xUpjAVlUfXF588CgoOVjhc2CdcB4QcgngGL+YOTKDttIPjOUqkymESdN3/ar6ae3SF8p66ohTfKvorHYmrrSYc98XNGAEltws8hDi4ur89pMRPaGKm91Dx95GYUKEkBzNHEeCJh8wyKihUUWCqIKCuf3vpRltPW94cvzKaH0DT2KrkVhKrNaXkNihRLWaorZnzlD4orduxPUHTlz1pS3Sx5duUkN9m5u9u2a1aWghVR3ElOCgwoGNGV9LQguILMDDHlAJsZQKl7EnFjJYQcrlL8+21sNlm1l+86KJ5Mg7n9tawy1FwFfakT3IsQI5WMtQlVyQ0lJnTzsy6AgJ9qSqVyqYncQlFqXnPWQa/XmTD86OLy5PLo/OL4enR7CxLjk6Td8OzbDiEDIaymXI1X9LI6LnA6fExP7Z7bqGI6nERjrTHkG8IyyEVxr4otyWpH2lfZ6dNnjfNbFr3udPz4/P9Sne2zYhLYpwqqpC3Kq9YZoTS7TUFU7THpHIq1JGHGYJDd1UR3KPHKc9EJOWWuU1RE1+ROv5XDqBUg8XJYIvkAdPrB6tdIhvJhdxizXflNKXIQyj9aDBY5daHZjS8IMh2Wf5iKyfunVoojST6MXdLU8RcLS4beZs0TkhHh0cXpXVBcE4WwgKcgpluqeFyLWIZVJpJ7/J1nPcTW+w18gcFCdZpPK5p6phIEmD9VoOEMIO4xnjM8mt7+BHpjRoZENmplNftJvrSvvy+1uiHz5O9/j6MP96JzzgTE3YNUkuonCGeZ3XLu5qbI2VEAlq3xCuT2VhbhSjzOwzPTi33Z6Gj0Z1o8VfktUATGOa9Hh5uxpOIP4f8u3x98XFtJeRGC1Ca6RIqmpB4prk2PFOKlw0hJ9+as7aV59J9MaZJY5wVc6QjJHaQOSD0DqNaPNIPnbKuCJNhnfreWnCOkNL5AfbGFv7Oj1lNpON24tNh//iyf8bHsCSBkO4Z0s7OWsf7iesH4lndhXMlKTIQNv/faf/pndYdxoDLMCg10A1E7EbHWnXm9yjJ/FgHJ/SzZYC0jhZIz9HebUZO0FrPo1ytZuDxk9NNw5+/VejYgacvThV9MlWe38l/M9Ae3xDIwUPHxqH4mYvx1Rm7j2Dq6Ji64hW9PmH92uXcTJsf7ofrmz9vJje0G7Y9bcfD4livFiJI4o54SptmUzcqhos1zT8d+oDQ
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Remove console administrator access from a user"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/ConsoleAccess/Users/{managedAccountId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Removes explicit console administrator access from the specified user. Use it to revoke access that was granted to the user directly.
+
+Permission required: Administrator role or an application (API) token.
+
+Caution: The change takes effect immediately; the user loses console administrator access unless a group or collection they belong to still grants it.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"managedAccountId","in":"path","description":"ID of the user's managed account.","required":true,"schema":{"type":"string","format":"uuid"},"example":"3fa85f64-5717-4562-b3fc-2c963f66afa6"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Access was removed, or the user had no explicit access. The response has no body."},"404":{"description":"No user exists with the supplied ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

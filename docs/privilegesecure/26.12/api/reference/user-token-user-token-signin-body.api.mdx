@@ -1,0 +1,74 @@
+---
+id: user-token-user-token-signin-body
+title: "Sign in with a JSON body and get a token"
+description: "Checks a user name and password sent as JSON and returns a token. If the user must give a multi-factor code, send the returned token to the sign-in verification route to finish. This route is outside the /api/v1 path."
+sidebar_label: "Sign in with a JSON body and get a token"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVlFv2zYQ/iuEnlrAsdNu6wBvKJBlHeqiTYzYRTEkwUpLZ4mNRGokZccz/N/3HSnLStwU2J72sDw4FHk83n333UduEy9zl4yvk4+OrJibO9LJ7SDJyKVW1V4ZnYyT84LSOyekaNhIy4qE1JmopXNrYzPhSHshnXg3u7wIK5Z8YzXv8OxxKCZL4QuK+6vGeZGrFZxgXHp1spSpN1akJqMBO8uCcXRCWfSB3zDrVK5PlBYrsmqpUskhCmsaT2yxVFq5YijmhXLtLAb471RGYf9I1mq0eoHgfTG80Td6SrZSzgU39GejLGVjcWG6g/aTwfhcNnzgGAdQWCHkkkprFXG2HSKyy8HVRjvq2bTZFBIgWKk95tKUnGMA9xj9xL/i7Xw+nQVXDvDE8ONuR2ljqdwMk0FiarIBhUmGUh3K+AcP42iGVJT+xWQb2LdRh6/x9lGlOa0UyaKgSpYhJhnLahZfKPUBhBPxuTS50p/FM+et0vmgA+l5RObAEx+BFAByrYC4eG9SWfYMUPdfLz+cTS5ubnhyGNzvcXz6hA7pJRzsYRuKGWmnPHNrJcuGGJ/UaI90OFdZ12VLmdEXxwlvE5cWVEke+U1NgCAmio21ZWg9qsarIeOeWYwr2cGuDeUri1iVWab4QFlOe/6WAJdiLTgpbsB4QM8d2tArX7K/97z2m7HVRC/NuSXp6SqWkQOge1nVbNdFmfzcx5QxLjvYX/fPgOV+/Brh7vohedtQmIgUDii8PD39OmkWoBO32oGjB+pENP5NLTocObLvnzo75IiztYEKlaVZB814wLtebw4CHCplpuhcLIAMtK3t9qHoJwN9QmPKHDwK5784Pv+83yzo0bU1cIoTqKr9ZhDwyKSXC8kiYJoyC2EuWBok0o3hSC0aTfc1iIfYyVrMmRQ9zrrzZEiIKQiB8ujk61suq0VLebIufmNcGC5ybVxgNDQPXyPX1wOAt4o7tkljS6wX3tduPBptC2zbjV/9AOAfXwm/m8aKqVUrVVJO6DsWJBF9xYhRa2dK6qTwbDoJqlYb6wX7ZEKspFVyUUZy8XER4aXEvcD1j/5agg9TUx0F8habOiVBs1mWUrMUm28FyIy6PaA3Y97FGBaEKtqzhoHqaMiAMFLBDN/RCDNxwI0pOdx3n+ZH8YUO+ESLKMqHS22xeXCdoTvLWFJuhquDRr85bu62Kx608UGOFCQixN5qxwX5tVX3x1iwcp7Fq+eD1KBUxdc4ynSUw9Wb2TzUj7f8M39Dcbm/n0DelVQll5vbkrNfA5eOJ3BxMPAFbu+8wH+QHkdD2tt2Rmfn5PfackD2GdB/Hm9LfkEovz+Ei2ms+is+FQqSGeQiqFMsX/tGYTaiD2LGL18NT38cfhfkHQSrZNAnphkWZw+FJcQR+pMPj7EFl49x3B707/8n1X/5SdW2vad7P6pLiaYDD4I2blsNvU56GgolidJ1nWy3LPQfbbnb8TSSsa0275WOv+At0jCI7h1tmBCRGidzPpvN8XzB9NE1uRvsd3Cv1f6btv07YHo5Y3VatO++CszArJVrfhPid5yEx2ToVDYIcxAdqfMGzYz16JP//gY7bEY0
+sidebar_class_name: "post api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Sign in with a JSON body and get a token"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/signinBody"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Checks a user name and password sent as JSON and returns a token. If the user must give a multi-factor code, send the returned token to the sign-in verification route to finish. This route is outside the /api/v1 path.
+
+Permission required: No sign-in required.
+
+Caution: The request carries a password and the response carries a token that grants access as the user; use HTTPS and store the token securely.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"description":"The credentials as a JSON object.\n\n- `login` (string, required): The user name to sign in with. Local user name or DOMAIN\\user.\n- `password` (string, required): The password for the user. Sensitive value.","content":{"application/json":{"schema":{"type":"object","properties":{"login":{"type":"string"},"password":{"type":"string"}},"additionalProperties":false,"required":["login","password"],"title":"LoginFormInfoCreateRequest"},"example":{"login":"<DOMAIN\\user or local user>","password":"<password>"}}},"required":true}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The body is the token as a JSON string.","content":{"application/json":{"schema":{"type":"string"}}}},"400":{"description":"The user is not allowed to sign in with a password, or licensing blocks sign-in. The body is a message."},"401":{"description":"Credentials are wrong or empty, the database could not be reached, or an unexpected error occurred. The body is a message."}}}
+>
+  
+</StatusCodes>
+
+
+      

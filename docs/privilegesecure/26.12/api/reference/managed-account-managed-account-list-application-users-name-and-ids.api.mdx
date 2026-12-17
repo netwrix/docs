@@ -1,0 +1,71 @@
+---
+id: managed-account-managed-account-list-application-users-name-and-ids
+title: "List application user names and IDs"
+description: "Returns the name and NPS user ID of every application user. Use it to fill a picker or to find an application user's ID."
+sidebar_label: "List application user names and IDs"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVU1vGzcQ/SsDXtoCquQkbQroJiBpq6B1hMhBUDhGQe2OtIx3SYbkylYE/fe+ISVbloIGPVaH1S45nI83bx63KulVVONr9ae2esU1TarK9Tapm4GqOVbB+GScVWP1jlMfbKTUMFndMWlb0+VsTn3kQNNX5JbEaw4b0t63ptJyLm8O6X1kMomSo6VpW9LkTXWLUy6UNXjS9uzcdxFuhx/tRzvj0JkYZSPw594Ersc0qTtjxcXEewqu5aEaKOc5ZA/TGjmfFPX3/vvw+YeJafIYFFmGeInSJrae1hHeAkfvbGQgtFXPLy7k7+uoSPoh6I2g4BafuEqR7kxqyNQZKEFsSFfArpiZSNz5tKG7hq1gGmQHyLozGKLUVTmbGG1BAkf7o09RstiqWDXcaXlLG8/IK0fBOZO4i0frJTds+CBQJVNqM/WRTUzB2BVsli50GjFV38NgN1BSxdcMbd+2etFiLYWed7DUdW0kQ93OjgItdRt5oJJJYqsesFY7+Q3UTxcvziEW0KJZWa5/NAURqh1HQJWo0WvOjDzQYk8EcRa56oNJG7B7qxYMdMOkTw0+b3Zgt9cB4RPwlZWBwnvjhDQrzvhoMVUj7c1o/Wz0lDmjbzIHC+vieqv60MJTk5KP49Fo27iYduOXP4NOpzP2l+sDzYJZm5ZXTHOpAMVnX4U94EFEhZlTUvdkNhVIyLuQSHwKWdY6GGlHbq2EK6Audd9KN/f++F53HmBVrjtL5HccKlOO+UIvMQhRqL35twSlizePuM+FkyWHY/Qf2COACFLZDN/FCCvl5dcD+d58uDrL78387SV94AVduVsWUZApRPcXm4yK0EXIUum2LWQwduly7AP1ON0Fc39ey1IEpaqk3tLzDmMnMJ/l8O71/CrjL0f+m78hvT3oFKRjrU2eHjJZCegOdT30WXThwSA1wfWrBv/QD4Qe0hyV5nOOwFso6wky3wO9HzJbIuMBEd4HkWa4YL4UnWlY15grjWyowA+POJ/ZBB6Xip+/HF78MnwhSuBBkE5n7SmioGQkzrQrcyjm+NNX8RTC7aOs/U+ulz11E9+nkW+1sYJFnu/tXjGuoc9GUHuGx1PVwMI3dAPTU8b1Wm23Cx35fWh3O1n+3KP0IlSH6c5ChgO5dVlobhkmStjmU5aBts93wemFsTuWu99ey3jpp7N5MovZ++FmsZsj30gzW2S2IdXBPonMHgSCJPwD6f/ppw==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List application user names and IDs"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ManagedAccount/ListApplicationUsersNameAndIds"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the name and NPS user ID of every application user. Use it to fill a picker or to find an application user's ID.
+
+Permission required: Admin or App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns an array of objects with id and name. The array is empty when there are no application users.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true}},"additionalProperties":false,"title":"NameAndId"}}}}},"403":{"description":"The signed-in user does not have the required role."}}}
+>
+  
+</StatusCodes>
+
+
+      

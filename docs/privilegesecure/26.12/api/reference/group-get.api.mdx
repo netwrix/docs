@@ -1,0 +1,71 @@
+---
+id: group-get
+title: "Get an Active Directory group by ID"
+description: "Returns the Active Directory group with the specified ID."
+sidebar_label: "Get an Active Directory group by ID"
+hide_title: true
+hide_table_of_contents: true
+api: eJzNV1lv2zgQ/iuEnlrAR+Ic3fotgLupAzQJEgfFIjUWlDi22EikSlJOvIb++85Q8hHLdZVssLsvskxxrm8OflwEjk9t0L8Pzo3Os2DcCgTYyMjMSa2CfnADLjfKMhcDO4ucnAEbSAOR02bOpiTDHqWL/XebQSQnEgQbDjrf1Dd1DSaV1qImZuBHjnKiz85EKpW0znDUwYxOgOEvz7JERtz5vbjWCVqBzsD4laFAT7yDf56Dwy8ZNzwFB4ZcXwQK/+AOKfCTJK8z7uJgO5ThgOnJnkDI5NLNoO9MDq3ARjGkPOgvAjfPyAb6LdUUd060SbnDlTxHu0UrgCeeZgntmfT4UXgcnbTFKXxoH09+4+2P4ceofSAOoTc54sfhSRQUY7JmM60sWDLQOzign+c+j9DblXORVg6Uo10bcHW/W9q6qPuqw+8YH8FlCEonS0PobpN4LE95FOlcuRLeuojKk4SHFDKBhSK5VVHM1RQ2LUh0egpm0wQunR6TjWfBNjAgsG7wUy5tDOKyqVsolSV83ng/oiiTRju5ELAfTcEdtJ1Ey7jdZ3KkH2BntCuZcO5gpzVftquq9Q3xWVt3ZxHetUJuDJ9TJzhI7a5ycNL5Oj3bp2+7e668tO8gVMf2yXYYle266Bg32OOpdA5HQwz4x2n2AJD5Zsz4FHA8cEGxdgimRoGvH28VeqnsFXH7x78X9BdIw7dL+P876oHGXvTzv8HE2in7AjwqgZdhUQr9UxzWk2H469l51Ns1HRpPabv7AKjti7Gd15m+0FLZ1xTd55qaXyFcl3jzMhOQIH3YxCHUyDp43bcRCjBJvEHaivDE3LIQQLFKS2lCC2hYpxH6hmIDfIzwZLhzUfMjJNXCU6xXCJfnlaS4eHK9QQkmPLGwf0qgNMn3Do7rHOVSV7igRaQgJVccDlrMav+6ZDkeN6VZqMW8492xEOVGurkncSFgUs1Zjsytfz8meoQML9ZE/aYV6aNPQZdnsjs77Hq/ugspioA0mdmSDeYGD+8gdi6z/W53QWVc9E9PkF5t5/YPnRt2beRMJthm7JbcQRrrdZUlh5TLEkPlSpTM8XrIcgwl08Yx0km8bMaNpOrybUDmSowmPE8oBZW+ih92Ip3WHKGKZ9TAngoLgZBZaof5PgcpJ+M1iLdE/0ofNqFc1QYBElSM1he834Qr5cvvy4q5+Dqq+Xdxe3XJvkLI/IjCjNKlAFsvnJfEX05VWyoW8SQpMyvVRHvbVU1dgns08qkeCxYqTtSI4v3CFTZuigyXYK75cPPpduTxJ5GX6euwq+VVAkfHDNkdpYuhx+T9I8a1yjOqWG9wMdbYNC57H0132C1G6uWw5sExzraQeYfovffVYgEf0i2NUDK0kX+VN5wYhxNgptEbVsKPGlHeVxPWcRlx77Rz8KFzRG2fYYGk3B9m1WXnnMyrn93JMDHDwTaEi/UN4j+911UF6eDJdZGY44FAdwfjKXfZ5Pd4wZGExSE+lgylj9Nz3Koa7D5YLEJu4c4kRUHLP3IwNEjG63700wDJP72L1Zj7KSTvbqpY3rMmV8WdUSwPRzX3cyHJ6R++PsC8vKAWYzpZffq9e+UHqtjMbYjU7nfP5uH5J2pR/ry/t/rZa9/pDgLnd/iKLYqVd74CycGi+Bti95z0
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get an Active Directory group by ID"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/Group/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the Active Directory group with the specified ID.
+
+Permission required: Administrator role or application role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"ID of the Active Directory group.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The group.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"samaccountname":{"type":"string","nullable":true},"usnchanged":{"type":"integer","format":"int64"},"description":{"type":"string","nullable":true},"distinguishedName":{"type":"string","nullable":true},"displayName":{"type":"string","nullable":true},"email":{"type":"string","nullable":true},"added":{"type":"string","format":"date-time"},"groupToken":{"type":"string","format":"byte","nullable":true},"activeDirectoryGroupHostUser":{"type":"array","items":{"type":"object","title":"ActiveDirectoryGroupHostUser","description":"Object of type ActiveDirectoryGroupHostUser. The properties are omitted here to keep the page readable."},"nullable":true},"activeDirectoryGroupGroupGroup":{"type":"array","items":{"type":"object","title":"ActiveDirectoryGroupGroup","description":"Object of type ActiveDirectoryGroupGroup. The properties are omitted here to keep the page readable."},"nullable":true},"activeDirectoryGroupGroupMember":{"type":"array","items":{"type":"object","title":"ActiveDirectoryGroupGroup","description":"Object of type ActiveDirectoryGroupGroup. The properties are omitted here to keep the page readable."},"nullable":true},"activeDirectoryDomainId":{"type":"string","format":"uuid"},"activeDirectoryDomain":{"type":"object","title":"ActiveDirectoryDomain","description":"Object of type ActiveDirectoryDomain. The properties are omitted here to keep the page readable."},"groupTokenId":{"type":"integer","format":"int32","nullable":true},"name":{"type":"string","nullable":true},"sid":{"type":"string","nullable":true},"hostGroupGroupJoins":{"type":"array","items":{"type":"object","title":"HostGroupGroupJoin","description":"Object of type HostGroupGroupJoin. The properties are omitted here to keep the page readable."},"nullable":true},"deleted":{"type":"boolean","description":"True if this group has been deleted."},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"ActiveDirectoryGroup"}}}},"204":{"description":"No group matches the ID, so the response has no body."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,73 @@
+---
+id: access-certification-task-access-certification-task-delete-task
+title: "Delete an access certification task"
+description: "Deletes an access certification task. A task that is already complete cannot be deleted."
+sidebar_label: "Delete an access certification task"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVdtu2zgQ/RWCTy1gW86laaM3o8liU+y2Qe1FsUiNYiyOLCKyqJKUE6+gf98ZUnYSO0mxr/siiRTndubMYSs9LJ1Mb+Qky9A58RGt17nOwGtTiRm4WzkfSIUus7rmPZnKCyzRoxNQCYhW2RMrT1YjMQlv4QvwQtPh0iKojcjMqmZzkUFVGS8WKFTwp0bfq+/VNdqVdo7dWPzZaIsqFRO10rQ2JYYzH6HhOKmYFRiDkP/eidCrFSoNHssNJagoPocqy0fxmkqZCkdyIE2NNuR8paiuFyH4Ef88+RH2IxIBpYGswcKKlpbxbGVFC3LK+ZH3gdQMXQ2+kPt4chlXF8LkIdmImukL4iy3QMjU2wYH0mUFrkCmrfSbmmM4b3W1pJO5sSvwtNM0WsluIPEeGG7aUR/wPB/D0XBxnJ0MT9UpDs/zdzA8W7zPPqhzHOdHILs5R3O1qRw6DnA8PubXYb4xO3EHLnCg5v5xwNPx+HmDbZ92/TeWvptSiT0WRC8nz3txelmhGhIbGodWKEM0ZPsC1hjQ22IV2RJ9nb6S0c4D3mvnyYAsHGaN1X4T2rhAsGgnDfUtvZkzQNTjwjBfYsah8/xXJlDrZH2UvMCWhB8uiZxJ2kiMTnI8u96yprEleSq8r12aJG1hnO/Ss3eE6j5r/jaNFddWr3WJSxRTTpoACr5GYTQyaiOhsBuDyfUVwyZqY71gn0yuNVgNizK2m8NFsHJoSiZS76/n0Yi6d5DI72QkmO3cUlDK8hARmTevJUhAM5ZbqKdM6ZjDY8B3DGdAZM98XsdDtBM/ftvy/tO32UF+n6ZfPotvuBAzc4ssK76xRCKx2ARUmFJMKBaJ2H9d5SbE1j6Mzmf0d1bfH9ZC4yZ60fgTKlhSbpVnmA9y+Ho5nQX82eS/+RuJL1uVollbgy65XYIy5uzvqK5dn8nFwwFfWNMsC3rT1FHokZhSpcHOiCV6AWIPmTeE3tvAFof00H4bhJthrP4nKmJBOk6zx5MvIvzkkewDm4jHseLjs9H4/eiEJ7AmgqygYkh7UYwz8OoFsg9hK6lMT3j8ry6gnt4e731Sl0B3BOEVNKDtVeVGkqowskf0eEFZ6E/QFnpfbDUp7S8eGrI41TeybRfg8C9bdh1v/2zQssbNH0QgSJDSjr9J4XIoHb7Shzdfe4Teil/dYc8W2m9CtQlCVDa8os9b3DzcnN28e6S5F5d/XM4u6Qw8FYg9QQiFPOueQAgnAuW77iEarzlY1/0LmU0h0w==
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete an access certification task"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/AccessCertificationTask/Tasks/Delete/{taskId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes an access certification task. A task that is already complete cannot be deleted.
+
+Permission required: Admin role.
+
+Caution: The task is deleted immediately and the call cannot be undone.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"taskId","in":"path","description":"The ID of the task to delete.","required":true,"schema":{"type":"string","format":"uuid"},"example":"d8e9f0a1-b2c3-4d4e-9f5a-6b7c8d9e0f1a"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"202":{"description":"The delete was accepted."},"400":{"description":"The task is complete or could not be deleted."},"403":{"description":"The signed-in user does not have the required role."},"404":{"description":"The task does not exist."}}}
+>
+  
+</StatusCodes>
+
+
+      

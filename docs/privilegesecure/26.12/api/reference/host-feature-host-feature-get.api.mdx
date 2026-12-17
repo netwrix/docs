@@ -1,0 +1,71 @@
+---
+id: host-feature-host-feature-get
+title: "Get a discovered host feature by ID"
+description: "Returns one feature discovered on a host, with its name, version, description and host ID, and the record of the host it was found on."
+sidebar_label: "Get a discovered host feature by ID"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVttu2zgQ/RWCTy3gSy5Ou/VbgLRZF9gkiFMUi9RY0OLYYiORKkk58Rr6950ZSYlsJ0Xax32xJWo4nDlz5gw3MqplkONb+acLUXwCFUsPctaTGkLiTRGNs3IsrwHXbRDOgljURkKbkLgVeNC4LJRI0UNP3JuYChODsCqHnsDvAV30RMefUFaztZic9fglpiA8JM6jqwW/8WcTxb0KYuFKS2cMvtlv9gp8bgL5xB0/SoPHj8Wpzo01IXoVnRfeZSDwXxVFZhLFR9LaQPakK8DzykRjWt2k/6GX9vkcIhoXymMSEVNAhDaSMsJNRuMnQ6gUKqZyF6rJ2VYODVp0dhuvHEdfQk+GJIVcyfFGxnVBnjEBY5douXA+VxFXyhJPq3oSHlReZGSzOFLH81Fy0tfv4H1/tPhD9T/MPyT9A30IR4tjNZqfJLKa0WmhcDZAoAOODg7obzvSm50Ye8LYJCs1xsAV5G91WSj8xNkINpKfDrLD74GcbfazcfPvkDCMnlCPpg4FE3pNxjXY+4a2zDI1JygIRDRsGPYq2638X2P/SPEzFeHG5PAlJj8NX6NdP6Ih5+A0TF6XbuKxBr95TO60WZjf3ExFfj7GHVpzazIluMVjagLyJUSVZagAHZrv5UabnuNFNJEpTY23d94lW3Er4TZBNgNBjH1ik1CoQi43EYETKVZJRCfuAAruvkItSVSUpooOJFc/w2bu5jp3KAvK0sdMhTgFsL8AHu5SWhsKWGVXHZIvVBZgO79WWauKto1easdWWxNXZlpYF8WcksAoYAW6BqBtbBHhIQp4KDKFdRD36ZqzHB2M9n1fuK1Ox12olqGtpCIlHnBCAZLSm7hmwZsDIuxPS1S58e2MRAXVMHWknMtGIOmTHKrCDFeHw06iw43RlSR/ftXqZ+kzNE5jLMJ4ONxQQNX43QlisVv8v13pxZU3K5MBVnFKQYGofdUgoBgFkvl2epxeTUSJmBTOR0E+iYkr5Q1Vn3WnZaGGhSozKmXjr9HWQeLyvUB4QJAU8TzRGrEPxMn1zwKkIs+eoJySMNYxdAF95BgBIptpwKRkI1ypHz61zPv89WYvvs/TywvxFebixt0BTUQa09gN8zWjEszS9o0VCTZpXV9jF47Pbrh5AfHem4f9XJDw4jRJKN+/lMVeylH7Cea9GK4/Tm8Yf9rya/4G4rKdx9jNK2VYflFWOPp7zOuxzujiySCm3pXLRoTw6IGYYqa8zwmkJt5GdpB5g+i9ZbYEwB+8WTSHUDGcN//W14QU9QKw0hiNqOFHj7if2dQOGnn0bnDwfnBM3VYgQXLF06S5Hpzz8Z3L0VbjYWEmZ7sQbp5m6//nptWwm0RqyBJFcLEEbBrduMV7hCFgD/GnK5I9OcbJMWsnx63cbOYqwBefVRUt/yjBk0LNnlqcBQZxomf9qMAvovzmusnorXj5vvZsBs2ismsWmKykN3y8g3V9N6xmNPKYRxxU/YGoX8TOlr0r1Ja8nn+kXlfbQrEjDOz92XAQLrZg6lfVY3RMZQqwqv4Dto8hbA==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get a discovered host feature by ID"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/HostFeature/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns one feature discovered on a host, with its name, version, description and host ID, and the record of the host it was found on.
+
+Permission required: Administrator role or application role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"ID of the host feature.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The host feature, including its host record.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"version":{"type":"string","nullable":true},"description":{"type":"string","nullable":true},"discoveredDateTimeUtc":{"type":"string","format":"date-time"},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"},"hostId":{"type":"string","description":"Id of host with this installed feature.","format":"uuid"},"host":{"type":"object","title":"Host","description":"Object of type Host. The properties are omitted here to keep the page readable."},"deleted":{"type":"boolean"},"lastSeenUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"HostFeature"}}}},"400":{"description":"The feature could not be retrieved. The response text explains why."},"404":{"description":"No host feature exists with that ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

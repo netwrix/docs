@@ -1,0 +1,72 @@
+---
+id: activity-session-activity-session-deny
+title: "Deny a session that is waiting for approval"
+description: "Records the signed-in user's denial for an activity session that requires approval, and cancels the approval process for it. The session does not start."
+sidebar_label: "Deny a session that is waiting for approval"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVl1v2zYU/SsEX5YAsp3vbn7Ltg5rgcVB4qEYEmOlJcriIosqSdlxBf33nUtKtiOnAYq97iWxSN6vc+85ZM2dWFg+fuDXsVMr5TbsXlqrdMFnEU+kjY0qHX2O+Z2MtUksc5lkVi0KmQxUwSorzQ+WJbJQImepNkwUTHTObHAGG+GYkV8qZaRloiyNXok8wtmExaKIZR78djsM/2LYeofKDdmUgrbOEg0fhXbMOmHc8LF4LG6lWaqw20ZJxmxS5BsmfIZsnWmmEJmVskhUsWgjYYciuD3vqEm5XY5src1Tmuv1kEdcl9IIguNDAkD6kP3dLXTfv8piA6tSGLGUThoCuuYFPmDdxoOniCvCtxQu433Qqe6qUF8qyRQwdipVyFmnAa0ezJRiVz4fO1PJiNs4k0vBxzV3m9LHdQb14yQKXwqHlapSCW8iLp/FsszpjDidn8XnycVAXqZXgwvxbj74Mf4pGZzI0/RMnM8v4ktYzEI0ad3POtlQiJe5T/wPQIheoWPyucyFKgh8Sj5MTITcC8cEtcZiK5fs4/3khoUsfW8H7PNRG4fNEej4MzsK28djduNdO42203SytXLZnvsheoMR8+73/Ea+62297JHDSzcQySMnGGNdOCRGRWEjV7Fv++gfS5XV30S1aZp+C/yCLXWBJpHB2cnJIVTTbcZsjWRDMTIJc09Fh+G1mTaOIbdUUe9oXJdovVjI/5Yzcrz4VlqxyHOMXCaIcz36tIx3GbJrZzB6QaYtVeWzsi5iLde6dqZC5f0qaV8ag5Pb0nx6p6+n17lSrSR4YQKJt7FohYSKCsAIUmPgES6tjCsD9nhSzqUw0lxXoOD4YUajDcZmmmheaus8i2mPj0SpRqvTUY/ro3rL52bU8h66s+pIX5kcxplzpR2PRnUGn8346hKg9xn/l64MuzVwnsuFxPwiSwKUfAWk0GerMbcknlTh9e0HEjlW0nCQTxqGlTBKzPMwcxQuwJeKKndefby/lgLDWC8PEvkdRozEipAUSWJIj6E8m7cSpGma7bC9p5kLOewjvB1BAoS3IkXf4RBWwo/fOon6+Gl6kJ/n8yc5Z1P9JEn3XWWo9/PNi77T/IaGExHudoL1fit3W0lURap9dsr5jRvp1kY9H1ZLU38d+xvqD1FgSJekYmjEQZZ37++nvkNk8n3+hmzS3Tcg/wpcoYbSBUX1rVH5dhLgYnfAZUZXiyzQEqEhgsDC22m2kK7Twh12R8D32M+TJblUrgtC7dJGfQ1ak0mRQAq8moYGwSPs/bxh0kPFZ1fDk3fDc2ItUWcpvPq0tx5Rg4Rs/12ALNdCOZIV/35opaUPZb0TuP/fIlHHICef3chfrAS4l5m61aoHXAOKWnOKPz29wsp4/wXiJQvEDUrxwOt6Lqz80+RNQ8sgjSGhnO2Exctaoiz9hkymIrfyjY4d3bVYHLPvftO8Wmq7KLzUApyKvvDzSW5evK6aGQ6HyfUph/1fQmKDKXnZ2R/cm03UWRA9S/fm2f1b43ZyT5I1b19GS52QjRFreqPhr89Ve6C8PPq1mueiWFTgP/aDTxIu8VI0eyLpq3oVDTTRn/AkRyM7cDxpCZim+Rd7IzHF
+sidebar_class_name: "post api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Deny a session that is waiting for approval"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/api/v1/ActivitySession/{sessionId}/Deny"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Records the signed-in user's denial for an activity session that requires approval, and cancels the approval process for it. The session does not start.
+
+Permission required: Only a user who is a pending approver for the session in its approval workflow.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"sessionId","in":"path","description":"The unique identifier of the activity session.","required":true,"schema":{"type":"string","format":"uuid"},"example":"a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"description":"Optional notes explaining the denial, sent as a single JSON string.\n\n- `(request body)` (string): Notes to record with the denial. Send as a JSON string, for example \"Not approved\".","content":{"application/json":{"schema":{"type":"string"}}},"required":true}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The denial was recorded. The body is a short confirmation message.","content":{"application/json":{"schema":{"type":"string"}}}},"400":{"description":"The caller has no pending approval for this session, the session does not exist, or the request failed. The body is the error message."},"401":{"description":"The request is not signed in, or the sign-in has expired."}}}
+>
+  
+</StatusCodes>
+
+
+      

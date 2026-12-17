@@ -1,0 +1,71 @@
+---
+id: managed-resource-managed-resource-get-protected-groups
+title: "List the protected groups of a resource"
+description: "Returns the protected groups that belong to one resource. System groups are left out unless you ask for them."
+sidebar_label: "List the protected groups of a resource"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdV9tu2zgQ/RVCTy3gyLln67dg282m2CZBnKBYpMGCEscWG4lUScqJ1/C/7wwpObakxMj2rS92zJCHM2fOXLiIHJ/aaHQXfeGKT0Gwa7C6MilE94NIgE2NLJ3UKhpF1+AqoyxzGbDSaAepw/1To6uSFrljCeRaTZnTTCtgpkaK2XhuHRTNVm6A5TBxTFeOVSoHa9lcV4zbBzbRhvCL+Jv6pq7AFNJavB2xflTSgBixU1FIJa0z3OFeK6cKjZCKPUqXsaLKnZzwlP7FKwRSTqac7B8wWlKMl2VeLzGeprpSLo4GkS7B+MVzgZ62ufinXlj9PgN31TBw5r1CjJIbXoADQ3wuIoU/EKvYPIr4g0gSnSV3WdTm+Aa5Pf/I9MSzvGIQ9zUMRCNnKhhENkWaeDRaRG5e0kVIiVRT3IkcFtzhSlVJES0HETzxosxpT3KYHoljONmZ/MY/7Bwmu+nOB7EHO/uTA36YHKXH4gTwxMp46wPXWPyjAjPvmDwGRxEnq+hbqjSvBDC7HvOYkWMCJhwDxKRlE57bllt+qcevROscuPL3+vP11nXHwsI9wdlSKwuWAPZ3d+mrX8WkBWP4nLhuq5kMS7VyKB8CWNPM8LsllEXXTA9GTKHXdm1dJ98RmuRhSGROBtswMj2h2zT1VkmkfKUHpM2bF/fFOARsG+IF7uqCqSrPeUI8UhARjOe5fgSxKfEvUCRg3uKxk86rrhenbdqlP+WNQxjWdyao6JlHX0l0IR1FLgPj9fcAUIYShWmHGcQFuRYTR5sXBkwECc5SDdlCS1oZg5L4tWn5PTjJipqe7bR0K9xWHZ4L8qg+uCpz7DGTadZko90m+da9r1Hdqt/bWG5t/1mCpQ0N8IWitm5IHV/qTqXGojNnKULRPcncp7kWLxDcoac++BE/bmQBty599ZjAfTsON3pqtZAT+b8OU/kQQpILPL9aq3l1fd/097Rde3EKsDqV3mXf0nlHJvGLOYS3L8mAw92DbuGnGIZxYQc1XVkwTGgMptKOZXwGdccN7YgZXQfvqK+JEFY9zeAIkQsPkoSwx54DC1gtpJv7USABVIw5xYEEf95Tn8I5IdM0akzB9waaBUbRkJdyONsbtvQ3XHRSbDlseU43mlkze1QmR7jMudKOhsNFpq1bjo7JlXYA/kZArCpyJnNA3Y7JbOTJYwXdYyO0SAY2TOEpOr06J/ZQn8YxwqR4zLiRpHdf8Oi6wFndr2vb4rpfx6kuOob8iYeY8v0JBzUhDI2FmJDz1wykgN8/kz2mphxsWKd8JVwiJKpHDJ+FfhOuhD/+aOT8+etNx77P48sL9hUSdqMfgAZSGiN8XnpWSFmkqxTbSVCAVBPt766legHu0cinri80856mKfkbAl9Q/UWaOzZcfxrfeP7pyNvwYnbZjLhYv2Zc+hoeqjsWXvRrFWeEeN7gMpTXNAu1GK/GYR499ec0Q/FifraYeYfsvfdqsYAf0jWXUDC0kf+G4TvDVMEU5GgNC/QjIp73akIdB4/3j+Pdk/iAErFEgWAeEKX1dPoXPgP6XyOoG76qF20aF8+z3S/9pqlF7+DJDcuc4wiPLPrKsKgLzh2OtpL43sOPbo8c9b1dWnUHsy+k+120WCTcwq3Jl0taDq8FqkZCWtKS6O8B6+H4ubdEr8MPMF9/yMx4XtGmiOpGU7XeaOW76zpy79nL77VeY5oRUc3XTWmM7NK9vMdDIVO8jWEfJXfp1hA6D5SNFnP2iaoZ3yyFrdLn0Xutw6j6HT65MbKNsT5ZycDl8j/1ObQu
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List the protected groups of a resource"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ManagedResource/{managedResourceId}/ProtectedGroup"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the protected groups that belong to one resource. System groups are left out unless you ask for them.
+
+Permission required: Administrator signed in with multifactor authentication, or an application account.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"managedResourceId","in":"path","description":"The ID of the resource.","required":true,"schema":{"type":"string","format":"uuid"},"example":"b4c5d6e7-f8a9-4b0c-9d1e-2f3a4b5c6d7e"},{"name":"system","in":"query","description":"Set to true to include system groups. The default is false.","required":false,"schema":{"type":"boolean","default":false},"example":false}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns an array of protected groups.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","description":"Unique ID of this group.","format":"uuid"},"name":{"type":"string","description":"Name of this group.","nullable":true},"allowedProtectedGroupMember":{"type":"array","items":{"type":"object","title":"ProtectedGroupMember","description":"Object of type ProtectedGroupMember. The properties are omitted here to keep the page readable."},"description":"Members allowed in this group.","nullable":true},"currentProtectedGroupMember":{"type":"array","items":{"type":"object","title":"ProtectedGroupMember","description":"Object of type ProtectedGroupMember. The properties are omitted here to keep the page readable."},"description":"Current members in this group.","nullable":true},"managedResourceId":{"type":"string","description":"Id of managed resource which protects this group.","format":"uuid"},"managedResource":{"type":"object","title":"ManagedResource","description":"Object of type ManagedResource. The properties are omitted here to keep the page readable."},"isSystem":{"type":"boolean","description":"Protection policy created by"},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"description":"A protected group associated with a managed resource.","title":"ProtectedGroup"}}}}},"403":{"description":"The signed-in user does not have the required role."},"500":{"description":"The groups could not be read."}}}
+>
+  
+</StatusCodes>
+
+
+      

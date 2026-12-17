@@ -1,0 +1,73 @@
+---
+id: approval-workflow-approval-workflow-get-workflow-state
+title: "Get the approval state of a session"
+description: "Returns the overall approval result for an activity session under the given workflow: Pending, Approved or Denied."
+sidebar_label: "Get the approval state of a session"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVt9v20YM/lcIPbWA5d9JGgF7MJCuc4GlQZwtGNJgoCXavkW+U+9OTlzD//vIk+Q4dhagQN+WF0unI/nx40cym8jj3EXJXTQqCmtWmMOtsQ+z3DxG960oI5daVXhldJRE1+RLqx34BYFZkcU8B2zMLLky9zAzFlADpl6tlF+DI+fYGkqdkQ2Wc7UiDY91lASuSGdKz1tQIaAM2MUFaUVZ+6v+qq/ILlXlxNK3UlnKEhhlS6WV8xY935aYRZGrFH24ZnIKpn9iXpILmCQyQyyMdpRAF355jtvjlyZ2C/r8VkePWpEpOE1xOs6YgCOO/m5OdgefyDfPE4+e2EeBFpfkyQrPm0jzC/tSGX9SQmuBfhEdcj2+ADMLqHcMN5QJroaJKPG2pFbk0gUtMUo2kV8X4p6p4eT4Jie/RM8nZckht62InnBZ5HJnOkxPslM6i2cf8DweTrtpfJ71KO7PBjicnqSn2RmxxQ5yXcvxDvm3kuz6LegHKvhpyLE37aeDbBjTyew0HuLZNP6Qnmdxl3qzPg5CYtH2XqJVJXcSoN/tys9LtDf7FDspmaBMjfakvVzfU1bnHyc2mz3QpMsll7Xb6rX6HK/OQbH1nOx+Enw06PPBUywm8QqtsBpar1Yif2xkyI+VBo+bcFy5hlXQ9g9I2SsfuDuUbPNeyXXLf61o+F9MSfXIcZujysVtuDs8vntpdnKFBcrIQA/jCzZgC0dpaVkWoR2mhJbsqOQeSO7upWbcKwsj7TYnH9pHPkUdLFRn1escwu9sVLbtNL3myK6aRittznYL7wuXdDqbhXF+m5yecGqHnP5lSgtXlrWaM7cwEXwEla82SN6sB8dThUdbFpQ9uhpD6QgKYz2IT2GYa6pwmldik3AVLzPkwRjaJ/irVdxOzfIIyG9sBKKLMNKyjOXrpJnWbwGUmt0/szoRbVYY9rnd9ZcQEtV9F6ZAuMQn1cOvjWA/394c4fs8+XIJtzSFG/NAMo9lIfDEnq4DK07Ndaw0pLwZqlIrPTMhdi2+S/KPVj0d5yIzepSmku/vqHHO2LQXmo8wXH+c3AT+xeTH/LXhSzPPHeCKNSzlAkYs6B85r12d2cXzBb+wppwv+Fc5Cd2GCWca7AywSgHhgJl3zN77oBbHvQnKN0GkGMaq79WmWhDKWuQGQajoZ49sH9TEOq4y7p+2u2ftgTRbwQJZYphB9VDmhfNyTYQZJqLBZuweUrh5Hm//x51e94GnJ98pcuRNxsSGYbGph80dD30lJejtZvLzwOGjJCzvauZw51WtfhdtNlN09IfNt1s5rrajTKJMOdERz7QZ5o7eKMe765qO9/D2Gn01iQdaH6zpsCX4LCzDZj79FEyv/VfyKqj6EPV6H08DVjb7Pd+qOiEgqz5I8xZ+z+RoD7/YFZ8+yrTCl6PuYLQF76/C4cqFG6F5uXoNutCMAnC7/Rerf9Rs
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get the approval state of a session"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ApprovalWorkflow/{id}/State"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the overall approval result for an activity session under the given workflow: Pending, Approved or Denied.
+
+Permission required: Administrator or application role.
+
+Values for the response: 0 = Pending, 1 = Approved, 2 = Denied.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"ID of the approval workflow.","required":true,"schema":{"type":"string","format":"uuid"},"example":"b4c5d6e7-f8a9-4b0c-9d1e-2f3a4b5c6d7e"},{"name":"sessionId","in":"query","description":"ID of the activity session.","required":true,"schema":{"type":"string","format":"uuid"},"example":"a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The approval state.","content":{"application/json":{"schema":{"enum":[0,1,2],"type":"integer","format":"int32","x-enum-varnames":["Pending","Approved","Denied"],"description":"Integer values: 0 = Pending, 1 = Approved, 2 = Denied.","title":"ApprovalWorkflowApprovalState"}}}},"400":{"description":"The request failed."},"404":{"description":"No workflow has that ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

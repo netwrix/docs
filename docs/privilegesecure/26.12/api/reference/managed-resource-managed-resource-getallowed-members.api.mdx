@@ -1,0 +1,71 @@
+---
+id: managed-resource-managed-resource-getallowed-members
+title: "List the allowed members of a protected group"
+description: "Returns the members that are allowed to belong to one protected group."
+sidebar_label: "List the allowed members of a protected group"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVV21v2zYQ/iuEPiWA35KmMeJvBtplKdYkiB0UQ2oMtHS22EikSlJxPMP/fXckFduS1mQFBmxfEokmj3fPPXfPaRNZvjTR6CH6zCVfQsLuwKhSxxDNOlECJtaisELJaBTdgS21NMymwHLI56DpmVvGNTCeZWqFx61ic8iUXNKTksAKrSzEFn9aalUWva/yq7wFnQtj0CzT8L0UGpIRGye5kMJYza3SzIilxDNCspWwKcvLzIoFj+knXqIH0oqYk2MdRkuS8aLIwhLjcaxKaXtRJ1IFaLd4lWAI9SD/CAsv75dgQySffYRoouCa52DpZfSwiSS+oCkXDRrtRILAKbhNozpiU0Tq6gNTC4dZHQncXkUfjawuoROZOIWcR6NNZNcF3YJwCLnEnQulc25xpSxFEm07ETzzvMhozzC+gPPz4UV3eHb6vns2SKB7cXY278JguIhPFhcDDsNoO6PbTKGkAUMXnA4G9K89xYSn1nxNrodU9xhF41eFYZAXds1WmAgXm4uIpdwwiUmn0GIlLWaJ7thLTf+boYs2zUidZULTQm721tX8G4JGadCUSyu8+whCC0qH0dxL8b3cZQC99rH02vAsDehrl9pXzYadLVZlmWV8TlmhfAarV29w9Soha7SbiQOrhDV3PzS9brkvkPe2otplYOkbHfBpxMpdpSJOG3544z/vSFtarbCOxbWddf9u3H4HORpgh7s9N3cEcR1J5cJSsaWALxjSI0Dh6xArHvsOT8jhHuU+LrVGrv4LqPleaN4EWasX/1XIhJlqLo0IJR5cnCuVAZfNRljtDViFnpKKgh2tsGnwJMFr52ukOrYnEoZjf8lkbbAfvOEGv/E184XCRrR2tqVKoD3FjdYQY+QIywf8MxU53Nv4h8cS3Ne1uJHO5ioRC/FTh6mKkkRQgDy73et+C54ZqAMwriiH+eZ1rWHcGBULisLrKWd5kEIdpK/3t8TySoj+bMmls8G7pm4Ql7xid1GxXRtLFJAYWBSFJ3AkqsSOaRVI9L5Ng6Z74wXKeJY4K3PPv56DxQDWirBrp8dzQOrqMQ4F+DojnUOxThXJ/RKccJA0j6I+L0T/6aRfk/z+YbD9TRD2bX9cHwQwrKdqCih1hjZTawsz6vc3qTJ2OzqngOqJ+R2vweITTyIDrKIJ+Y5oOVu+ClEqDUKCqps4oMa3V4QhslVbRjYpN09cC6o+p350nUduwXEyIiZ5e2Eq6MUqbzjyKx5i0gmXppLAzBtiy/pHDlLaZzvEJyTb3od93F8ITYBEYY5x5eo24Yp/+KWi+acv04Z/nyY31+wLzNlUPQJNhjSL+Lq1gV/ErhilxdNAyIVydwfaXoNdafHcjAWri43jmOL12c+pFSHMDR/uPk6mDn868s/s9dhNNWtix3niwnV3mmDJ+xXG9ZJnmpdfNtgUCbcMsoFX99gEI3XnFEMGY63WkDlC9I4dWwzgH2GrSygZSos//RScYr1gIVL/Yx5+tIjnHZuQxz7i0/PeYNh7R+VYIEGwLRCkYcj9DedxZ7ka76vCbGsydTA3uxnw//ntEDht4dn2i4zjnE8THRX+JjSVB5xtBcF5gn9qjQVXGgI92n011LoL1pgv6odos5lzA/c6225pGUdYTZ1utusBrgMlwtBz0q4H++Af3QWgjtmrXyStMVcjuly7RpSV9IaPj7De+xLaznCrJ51z0P9KdVLYvXONr4GDln35kRoDP+wqtS7irLf6hNC5Ha5OEL7KRcd7cnC7/QsazjiN
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List the allowed members of a protected group"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ManagedResource/ProtectedGroup/{groupId}/AllowedMembers"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the members that are allowed to belong to one protected group.
+
+Permission required: Administrator signed in with multifactor authentication, or an application account.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"groupId","in":"path","description":"The ID of the protected group.","required":true,"schema":{"type":"string","format":"uuid"},"example":"7c9e6679-7425-40de-944b-e07fc1f90ae7"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns an array of members. The array is empty when the group has none.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","description":"Unique ID of this member.","format":"uuid"},"userName":{"type":"string","description":"UserName of this member.","nullable":true},"userId":{"type":"string","description":"Id of user if this member is a user.","format":"uuid","nullable":true},"allowedProtectedGroupId":{"type":"string","description":"Id of group to which this member is allowed.","format":"uuid","nullable":true},"allowedProtectedGroup":{"type":"object","title":"ProtectedGroup","description":"Object of type ProtectedGroup. The properties are omitted here to keep the page readable."},"currentProtectedGroupId":{"type":"string","description":"Id of group to which this member belongs.","format":"uuid","nullable":true},"currentProtectedGroup":{"type":"object","title":"ProtectedGroup","description":"Object of type ProtectedGroup. The properties are omitted here to keep the page readable."},"isTransient":{"type":"boolean","description":"Transient group membership (was added by a session)"},"isSystem":{"type":"boolean","description":"System group membership (was added by policy)"},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"description":"A member of a protected group associated with a managed resource.","title":"ProtectedGroupMember"}}}}},"403":{"description":"The signed-in user does not have the required role."},"500":{"description":"The members could not be read."}}}
+>
+  
+</StatusCodes>
+
+
+      

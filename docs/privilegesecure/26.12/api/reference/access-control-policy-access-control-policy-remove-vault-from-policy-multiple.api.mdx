@@ -1,0 +1,74 @@
+---
+id: access-control-policy-access-control-policy-remove-vault-from-policy-multiple
+title: "Remove secret vaults from an access policy"
+description: "Removes the listed secret vaults from the access policy. The response is the number of listed secret vaults that exist and were processed. The access policy must be a credential access policy. The server reads the list from the request body of this DELETE request, so the body is required. Some HTTP clients and API tools drop the body of a DELETE request; check that yours sends it."
+sidebar_label: "Remove secret vaults from an access policy"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV9tuGzcQ/RVin2xAF19kqVae3MRpHDSJYSsNCsdoqN1ZifHucktybauC/r1nyF3dYaR9jh8EiZfhzJkzZ8bzyMmJjYZ30UUck7XitS6c0Zm41pmKZ9F9K0rIxkaVTukiGkY3lOtHssJNSWTKOkqEpdiQE4+yypwVqdG535XBYOkNdcQIS4ZsqQtLQgUDRZWPyQid7jflptIJesaWkEUinsiQKI1ms5QEixuPiLzC0TFWBcwkVDgls31+WDKPeNeQTFaRrDw39HdFbEknM3bOTeHvm8vfL0eXzV5LWO3P+jPY5nVl2K1bnZN4NxpdizhT8MF65y+ur4TTOrMiMbpcXYV5uWX7lYinFD+E8Ge6MhYOF/BUuc7X4mtxTSZX1iIfy1eH4iLJVYEojHQakemM/NnXsuLEDWv4kTsg4uQDMkhpSrETKs8pUdJRNnsFD0VVJBovtYRMEu/mVk70bnKFnEhVdKJWpEuCA3jwKgFX9lLqr7BaL9ZrgVV/8BNvkYWw+gG/VJkR7JbSyJwcGabqPCrwA/bD63iqFSnmZindNNom7NWbkMJtQuJgg140dKaiVmSBey6j4Txys5IfAJyqmOBkqk0uHVaqSiXRohXRs8zZtWE0iM+p3x+ctwe9k7N27yih9nmvN27T0SCNj9PzI0mDaHEfXkN2f0XW+YlNLy/E+9tPH4U0RnpOrIMurt543H366MUC8zz2VVBoXwmUl27mmdAW3w6CeeUoP/wmDkJ04uC3z1dvDltLLh0ORcBMbnrxYx5s1E5d5s2zlrK05T2ThdDj76BfJwTHTAfA8RS7m69K1Lx9UGWJ0kIiYtAGNcUAyrLEs55t3e+WUZzvZtA/zfxAzPYHMou/bV74haBb3sLJ0dFu/m7IVabYVrXN0lmTrosG06XCQfzGlRNP0gaAnJOIJWnqrS40AGqdyjIR6wpA/C9IFI5PyKzHjqXTkzr43r7wltyCA157wBvIjGcXZ7QJ0Ut0YEkiDlI+EgoFZwpqCpFT7rONQ5ska7HVXX1RNSjrsh62Dpc3YglYUqkyRsXHcbo/DqsmBSVtVYgKfUAkmoL1qQS1G/nn9HsVZfPlUnBry739ljedXhr2+cVNXEWslVFu5lVsTCC3uaggWsO7e5YISNxUs3ImlEHtvPDxbtSVpeo+Hnf3aGd33sjgonvrofQyGvFj3OWCYlYmg5mpc6UddrvzqbZuMeyfIdfbevknGo64NuoRSE5I3LLHTccMJQ7CWUaG2xrjxa0NUCJu4wTbZFY+SqPkOAslw88FyFLv27D2rVOzoxPrfMeRd5plDErPKUAzMowtGDR7yUEm8f0K51smf/BhHe1lLTAgUS38/Dscwkr48rYpkPdfRjv+ecH+QmMx0g/ErZgVgMt4FtomaMYkY16G5HNF3qyawGXTQu6i01T+cpb2e+2zwfGg3Tvrn7THp2ncPonP+6dpvy9T2edRTBWp9t4r53vPR3JPRj3vosGVV3ffD7KQE0RXOE7UThQ3l7cjn0G+8t/sdcSnpt1jxnlE6XHCBWLm+J+AzJIpMLE64KZGV5NpGKvwNEYmYOXvaTEhrvMtbA+A/6HnGw9C6CTNI5xObdQ/3gkxxTyHioaEShESCIu47/mISggRn/Q7R4POKVdyCYrl0stkPVKEQWTfSIuWtVHf20jOV0L8c0j+OSS/MCTX2uPo2XXLDItMRS/Q81rv79DJFZP2GB97NB+rw7Xhd132oRJBbe+i+XwsLX022WLBy4DNcOO5X4mzbw2JsvwdbSeVmaUXaH1w04yI4oWpem94zThWzHxvyCr+ha8PNFsf5Bf3OBvK2PsWtl8HD9ojNrK6vjPtLFrNDcasdC+eXW+3gVos+/VwnuuEbxn5xP8m4NM7qz0mvpv4tXmUyWJSQQ6xH6yyzsvNHrPVU3xce+FAvvwJr3nIWYOO1zCGZrH4F1I2d5k=
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Remove secret vaults from an access policy"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/AccessControlPolicy/{policyId}/SecretVault"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Removes the listed secret vaults from the access policy. The response is the number of listed secret vaults that exist and were processed. The access policy must be a credential access policy. The server reads the list from the request body of this DELETE request, so the body is required. Some HTTP clients and API tools drop the body of a DELETE request; check that yours sends it.
+
+Permission required: Administrator role.
+
+Caution: The removal takes effect immediately; to undo it, add the secret vaults to the access policy again.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"policyId","in":"path","description":"ID of the access policy.","required":true,"schema":{"type":"string","format":"uuid"},"example":"7c9e6679-7425-40de-944b-e07fc1f90ae7"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={{"description":"A JSON array of secret vault IDs to remove from the access policy. The list must not be empty.\n\n- `(array item)` (string (GUID), required): ID of a secret vault to remove from the access policy. The request body is the array itself, not an object. IDs that match no secret vault are skipped.","content":{"application/json":{"schema":{"type":"array","items":{"type":"string","format":"uuid"}}}},"required":true}}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the number of secret vaults processed. A vault that existed but was not attached to the policy is still counted.","content":{"application/json":{"schema":{"type":"integer","format":"int32"}}}},"400":{"description":"The list is missing or empty, no vaults were removed (for example none of the IDs matched a secret vault, or the access policy is not a credential policy), or the call failed."},"403":{"description":"The signed-in user does not have the required role or permission."},"404":{"description":"The access policy does not exist."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,71 @@
+---
+id: console-access-console-access-get-groups
+title: "List groups with console administrator access"
+description: "Returns the Active Directory groups whose members have administrator access to the console."
+sidebar_label: "List groups with console administrator access"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV11v2zYU/SuEnlogtdN0y4C8GUuXJliToHZQDGlQ0NK1xUYiVZJyohr+7zuXVOLPuk5WDBiWB8Wi7ufhuZeX08TLsUuOrpPfjXamINFLU3IuudlLMnKpVZVXRidHyQfytdVO+JxlvJqQOFaWUm9sI8bW1JUTd7lxJEoqh2SdyCVkZFYqrZy3EoJCBuPCm2AmjS47n/QnfUm2VM7Bl7D0tYbl7Ej0lpQth8dGtJBVVahUcmjiRe/y9CVM3pLuJHuJqciGD6cZol7O6nP72r6dkD8JgUPNkqvwkYDFNDnY3+d/ywD04NZa2Qgz+h4A7B9JedKe9Rei7H5xbGSauDSnUvIv31QEs8Em9JSn0i2sm+EX2MaHynJKXsXQVLYgA2SUHkNmZGwp4TOpawjM9hInS2Btau21LGmTiq6LQg4LrHlbE1Rqp9Nc6jEtelBIZkx20QWWDn9hH0vw7OAgw07iU61cTtn5rmFBqypks7M80FXFTpIyy2g7mpn09MoreIZ42OIB02yrzrDxtNFboMwjYwLx3hnnrxzgfQIdvPJsNelts7davBdBm5nL5sQ23Y4YoDTnpAPpUXWl8p4ykRNeUL23RFUo4UqOCQUrM861wzDtlPj88bNSj8aekXd4/HtJvw/N8f+R9bFBLYY+vEPH2qj7BDxahadhEZX+KQ7zznD649755mBTd9i5S7vNB8CaHE5iP9/pM6O0ew7p3q2Z+RHC6xo/nWYZFeSXWvfQ4FSX67ENoCAUIsuVi2c0phInhkRatFaiC5PRjjxNERvUjvEY4GS48unuR0hpMjVSz1KO55XivGRxuTASjGThaHuXgDb/gTyU1lb5BvPeNBkS9sH2ap/j9WaGga+SFjT0mN14BeGSzw1PUWMKg4hk0aQrK9WdvO4uzVLdx0EKR8gkWpgmtcVJnOTeV+6o250yJ2dHh79iulrdqL9MbcWlVRNVoGZEnwMlEW1F/rTDIqa/LM6gl6eixrRZGesF2+ThayKtYqoETrO7OMaNZF0wnq09updlBXKlplwLhOkruBrDpJllludVcLvZFiADfDOHt88zXoxhEeTHjWZAGKkgxuwNQliJP/542P6zj4O1+M76F+fiIw1F6DcoFJ7KUUfDJqDi1Fi/Ulqksig6gTVKj0zw3RLknPydVffruYB17Zgs3kuNKiwxxjLMazF8eNsfBPxZ5Wn2OuLiYT5HH5hgVOPtEoiYo79DXo/7DBNzAZ+DX+M8FjJcd0QfmQY9I0BPIcUKMi+A3svAFkd4KP/ghDfDWPUt3h5ydBrCTiMaEeGfXyWYxzHjg8PO/m+dN1zDFQhSynAyxaad/Im59vEGpHw+T2HD3WcVzOn8wvCfuWK1NPZ077uYzXEm8PXBhqk7Nolr3H0UI/gaj6VGgfe2VdzstRV6nUynQ+noyhazGS9/rck2sQU9FHRoUVAIuxV6yy01od2lVPlQ+UUdTrbVO9dssZGdvOWKksvluFJ+wfrDOambBdsIM0gEgiHUvTaIAAwcoQv8DTJ7ZRQ=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List groups with console administrator access"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ConsoleAccess/Groups"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the Active Directory groups whose members have administrator access to the console.
+
+Permission required: Administrator role or an application (API) token.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array of Active Directory groups.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"samaccountname":{"type":"string","nullable":true},"usnchanged":{"type":"integer","format":"int64"},"description":{"type":"string","nullable":true},"distinguishedName":{"type":"string","nullable":true},"displayName":{"type":"string","nullable":true},"email":{"type":"string","nullable":true},"added":{"type":"string","format":"date-time"},"groupToken":{"type":"string","format":"byte","nullable":true},"activeDirectoryGroupHostUser":{"type":"array","items":{"type":"object","title":"ActiveDirectoryGroupHostUser","description":"Object of type ActiveDirectoryGroupHostUser. The properties are omitted here to keep the page readable."},"nullable":true},"activeDirectoryGroupGroupGroup":{"type":"array","items":{"type":"object","title":"ActiveDirectoryGroupGroup","description":"Object of type ActiveDirectoryGroupGroup. The properties are omitted here to keep the page readable."},"nullable":true},"activeDirectoryGroupGroupMember":{"type":"array","items":{"type":"object","title":"ActiveDirectoryGroupGroup","description":"Object of type ActiveDirectoryGroupGroup. The properties are omitted here to keep the page readable."},"nullable":true},"activeDirectoryDomainId":{"type":"string","format":"uuid"},"activeDirectoryDomain":{"type":"object","title":"ActiveDirectoryDomain","description":"Object of type ActiveDirectoryDomain. The properties are omitted here to keep the page readable."},"groupTokenId":{"type":"integer","format":"int32","nullable":true},"name":{"type":"string","nullable":true},"sid":{"type":"string","nullable":true},"hostGroupGroupJoins":{"type":"array","items":{"type":"object","title":"HostGroupGroupJoin","description":"Object of type HostGroupGroupJoin. The properties are omitted here to keep the page readable."},"nullable":true},"deleted":{"type":"boolean","description":"True if this group has been deleted."},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"ActiveDirectoryGroup"}}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,71 @@
+---
+id: managed-account-group-managed-account-group-get-group-members
+title: "List members of a managed account group"
+description: "Returns all managed accounts that belong to the given group. Use the Members/Search route instead for large groups that need paging."
+sidebar_label: "List members of a managed account group"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlV99P20gQ/ldWfmql/IJSIvKG2h5H1QIioOpEo9PGnjhb7F13dx1Io/zv983aISHxtTnUt+Mh2OuZ8cw3M9+MF5GXqYsGd9FnqWVKiTiNY1NqL86sKYto1IoScrFVhVdGR4PomnxptRMyy0Req8hKxQk/lV6MKTM6Fd7glkSqZqRFysY64tZROPxM+Zis6w5J2ngq8NCTUNp5komYGCsyaVOqtGqrmvCiQqZKp52v+qu+Ipsr5+CUsPS9VJaSgThNcqWV81Z6GHEq1VBSWjwoPxV5mXk1kTE/kiXc0F7FksNqCT7SQhZFVh+tYupErcgUZMPheQIAGnH6uz6tD6uzM6ou6mhhqZBW5uT5ZnC3iDRuYDGECdutSDHChfTTaBv2G6B2/l6YScBvC/gaXiitoIgG3pbUilw8pVxGg0Xk5wW/C9gAQUgC5Vx6nJSlSqJlK6JHmRcZy/TjEzo+7p+0+0eHb9tHvYTaJ0dH4zb1+pP4YHLSk9SPliN+myuMduT4BYe9Hv/bdTtDQtjxPMDwVCzsbmy0RxpYbwP77jfHyotd76W1cs44ecrdxrkZf6PYM8CWk+VV5RIC2yfy0pE93080MyjAZlldZpkcM4AMPWQT5YpMzi9CkveQdzKvsdH7qgAdle0lmU/kO6M1cfXvE2uDicIgQTWy++bDKx9KCn1BzsEDb012xYbmOyV+GZRCicOKaFDpCK6ndY6FtCRMrrxHL0wJNyCde6IiNAnIgsANMuEoOpy9nZBQwKa08ctiqlv+urbxq3i2xH97LCA2UO2QAie+KKBad1jmubS/zM9z6d8eTiad/2RSo99LT7c+/mnJJpBpe5VTY1+BRZIyo6T2+B232IY5BQ5KyW7aw9GbQ3arEtmneZu5ZkeOueYKD2NVyGxvashMfE+bLxgbk5HU7KJy1zRT9IAIGp9rk9Ce7BYjJcgXI34DMPdHnQnGJGqiXqTMxZskistMZlcbDD6RmaOdhqtn7LmeGOjyH+CnuLTKz8NYHWOrIHuKEY/bEQ8qzNyp4eGdUpgSPGEHUVcWqjs76DbM7u6iHsrL7np6I3Wz1eguLXg3mnpfuEG3u5ga55eD47eYgdtt8xfaXSDlM5WhzNA28JREZavqGkxBh3RhA0lCd5xenQvUiSiM9YJt8qicSau4JkIH8+uqYTuR2GoY4MpePcQ7scl3HPkTSoJHS9h2kgTk57ib5z9zkBEerfEd8kSufNhE+SnPDEhUrx2hDoMQTqqLP1bZ//jlZse/j8PLC/GFxuLG3BNvdbxogj3G84AKb3Nt7HIxNs9OKBrFFcDvruvjgvyDVY+7sfBGWY2TmoVzLB0M844P1x+GNwF/Vvlv9jricrUngv1mGMycLt4+2fsHxPWUZ5hYC/gpKi2d4r9y/OqOGCLSoGcE6lVIsYXMK6D3OlSLI/wov3oJJ8NY9aPaYKfgV9634I2o4IdF6IdqQh1XER8ed3r9zpsoDHjnsVkypPVm+olXt2pvC6UimzfPbRgX68Xu//i9UPeCp0ffxQaoAg0HwljU1HOHdVdxGg7w00A/OB2svwpWDIQ+rBr/LlosxtLRrc2WSz7+XpJl7huteSKwFFZQvk6eqPRf0/TqugbltdjzU6MxytXKoeeBsrKS73B5T/OND53lCKJVeQY3q6fcUYXf0Nv5JHhG5WcfmELkc/7Z4ptgvdEnABgkQkcBxJWLoUPYweXyHwJdRLE=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List members of a managed account group"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ManagedAccountGroup/{groupId}/Members"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns all managed accounts that belong to the given group. Use the Members/Search route instead for large groups that need paging.
+
+Permission required: Administrator signed in with multifactor authentication, or an application account.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"groupId","in":"path","description":"The ID of the managed account group.","required":true,"schema":{"type":"string","format":"uuid"},"example":"7c9e6679-7425-40de-944b-e07fc1f90ae7"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The list of member accounts.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"userId":{"type":"string","format":"uuid"},"loginId":{"type":"string","nullable":true},"displayName":{"type":"string","nullable":true},"samaccountname":{"type":"string","nullable":true},"email":{"type":"string","nullable":true},"mfaConnectorId":{"type":"string","format":"uuid","nullable":true},"policies":{"type":"array","items":{"type":"object","title":"AccessControlPolicy","description":"Object of type AccessControlPolicy. The properties are omitted here to keep the page readable."},"nullable":true},"resources":{"type":"array","items":{"type":"object","title":"ManagedResource","description":"Object of type ManagedResource. The properties are omitted here to keep the page readable."},"nullable":true},"activeSessions":{"type":"array","items":{"type":"object","title":"SessionSummary","description":"Object of type SessionSummary. The properties are omitted here to keep the page readable."},"nullable":true},"lastLogonDateUtc":{"type":"string","format":"date-time","nullable":true},"scheduledSessionCount":{"type":"integer","format":"int32"},"type":{"type":"string","nullable":true},"sid":{"type":"string","nullable":true},"userPrincipalName":{"type":"string","nullable":true},"locked":{"type":"boolean"},"isReviewer":{"type":"boolean"},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"ManagedAccountInfo"}}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

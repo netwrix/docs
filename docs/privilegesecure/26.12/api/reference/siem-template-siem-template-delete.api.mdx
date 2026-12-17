@@ -1,0 +1,71 @@
+---
+id: siem-template-siem-template-delete
+title: "Delete a SIEM template"
+description: "Deletes the SIEM template with the given ID. Use it to remove a template that is no longer needed."
+sidebar_label: "Delete a SIEM template"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVdtu2zgQ/ZUBnxLAl1ydXb8FiBfrYpsGtYtikRqLsTSyiUqkSlJOXEP/vjOUfIldtNjHfXFIZq5nzhxtVMCFV8NnNRmP3sOUijLHQGrWUSn5xOkyaGvUUD1QToE8hCVBNA2tKbzosIzPC70iA+OHHnzyBDpAsOCosCsC3JuHJQbQHoyF3JoFOTBEKaW9L+aLeSJXaO85JXt+q7SjdAj3aaGN9sFhsA6czQnO+IAGsCxznaCUCJgktjJhX859WUbj857qKFuSi3bjlJt50+s/E03F7tL0yR4lOiz46ASdjTJ8YU9/YMuhOkoLOCWGpTpGbMo1jB/AZqeYSUXb/tQwuIo6yidLKlANNyqsy5gqOG0WbJlZV2Dgl6rSqao7il6R44jNdYa/3WaDm+7t3eVd9+Z2cNWdX2dJ9yr5fXCdDQaY4UDVM8nmS2s8eUlwdXEhf07L3c8UPaQRibQnGW9+6cHg5ykPNcCcdq4gJtvUMLfpmu1MQG0aIpFzPMiCvMcFtYluThM92hO2MYcYW3plWnh2ZE9PSeV0WMdpzQkdufuKxzJ8ngkAPMqlldmn+wHLf1UfS91fXfYPWdDfvJ1zrSS+W23JULmcPZchlH7Y72+W1od6OLhlkI5J8LetHDw5vdI5LZgFUiRBE6uBhwHxQmk0aUPbpzFUjFZpXQCJKWRZodM4z5vxSboGpAyrXIjRxmt50UtscVLIn+wEQmKQ1UlTnooXbq5/ViADK9htoZ0IRZsaDgHeMVYAUS2T5d4Y8Utz+GPL43efpyf1vZt8eITPNIep/Uqy/aFyhlKYryMqXi9MVxtIMM+beWuT2Zhbh7gKjxRenH497YXXB+6TRPp9j4aJVhDLBMN8UsPH0WQa8ReX/xavBx+2CuMBV6hzGRdwxVL9C/e1mzOH2BuEpbPVQhjNksipezDhTqOfhQUFVs4jZM4YvfPIFk/8wzLbJpFhWKe/N3K4JExZW3mPERr4OSL7RzYxj5uOrwa9i7vetWxeyQQp0AikrdY1Usj+b7TrGLWNkpVmCP7/H4mWxoFeQ5/rYGlnXOKub1q1eFasFoLgJf8cKgZfh0ffBl6cZlOf1WYzR0+fXF7X8vytIic6NdsvdpSVVHs5s0plmHv6CdBnH9vGz+EXn5kf9tQ+ollHbckrufHxK61Pv3H1rD6Qz4fRX6PpiG3x7e4f7Xrs54dpGItoEdlc17uskZ2SrK7/Beqt8QQ=
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete a SIEM template"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/SiemTemplate/{siemTemplateId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes the SIEM template with the given ID. Use it to remove a template that is no longer needed.
+
+Permission required: Administrator role (or an application account with the App role).
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"siemTemplateId","in":"path","description":"The ID of the SIEM template.","required":true,"schema":{"type":"string","format":"uuid"},"example":"3fa85f64-5717-4562-b3fc-2c963f66afa6"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The template was deleted."},"400":{"description":"The template could not be deleted. The response body contains the error message."},"404":{"description":"No template with that ID exists."}}}
+>
+  
+</StatusCodes>
+
+
+      

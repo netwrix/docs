@@ -1,0 +1,71 @@
+---
+id: protection-policy-protection-policy-get-all
+title: "List protection policies"
+description: "Returns the protection policies. Without options it returns every policy, whatever its deleted or disabled status; set isDeleted or isDisabled to true to return only deleted or only disabled policies."
+sidebar_label: "List protection policies"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV11vGjkU/SuWn7YSC/nY7UrsE1K7WaptikKqaJVGlZm5YdwO9tT2kFDEf99zPQMMDE2TKn1bHoAx1+d+n3tZyqCmXvav5cjZQEnQ1oiRzXWykDcdmZJPnC74VPblBYXSGS9CRqLYihcsrsl3xZUOmS2DsPGGFzoIV9+hOblFJbroiLtMBT6BhBcp5RQoFdaJVHs1yfHdBxVK/6fwFIT2r7YSeFjLBCuCK4k/Ky3CmnzRhKue1/IbOz+YD2ZEbqa9Z/sdfSm1o7QvBulMG+2DU8E6L5RJhSoK3FLRUZUktjTBd2VH2oJcPB2miEwreB+3J/XBGYVBnuNmoZyawULHYV9KgwcgbJyEhOZgfykRMLmfgquMTPS6s4nsjtMbH3Fz7Zfs36rcU0f6JKOZkv2lDIuClU6szUmZqOVWlXmoRVcdSfdqVuS0OWgaWgf0By1tpePnmTo11tE4ltKTjVV5vjERh1Pl0pw8nLh9oGC74jLTXsxUgP1VozjysFbcoTWEsevWeG6nbxjOF0AmzwAnR0f8sevlACXsnFqwD4f6F3oSawKZwHcbld/75Blg2bYw4nFsA81849xOPgGdq91xpwRdmaXThgz6TJtpKxfvjUaSxPAVmxk4nAzOxt1ah8hCpCwBhCBUef4e4DmkNlgVAzGaKfOccyf7nPjV3q3vgf5dzhRTh0oZQzR+fIyqqbNl8dYaDZ4ZIuJurvKGTo2jKbmmyzg6PWGfoVZNKb0gb0uX0DD1j0jHxol2CPdN28M/Y0ufXUnlP80mkQV/tJoiyvk3auAhnY+QxwWVppoTqvJRQ23dq0EHll0zP6VnW/ihubUH3H4s5FhzZ+8PELniV0f+dnTc7uzLSDRoG8/jEjwThAf7gZe06TBPMRPxya/aiExhHN8XTD1dGRFPDyMm4ECe0RUgyl015yPDHpiOgASmp6R0OiziiJuQcuQGZcjweMNchfmXWR6cU4ppVfyT7KlC9+bHvZbrjOfm64lZOvSKzEIofL/XW2bWh1X/5e9gvP0m/RclLEZOz3WOfhJjNgpxiFhM1XARjAmOjaOeYzQYDUXpsd5YFwRjcvvOldOcx1h0rK4KV83ItW3dmpG7iZ212QKXhIk8hKClqasnyeIhAznjN9tQjpl7KxuaAd1UMgdE1kMkDo8ohJPqy1/rpnxzddmy78343bm4oom4tJ/J1DMQ1TNZ7FQOF0SVX80lzrrrmj2ncOf0fdsXcIEYJAn7+zYyywzjhcPcsuHi9fgyxp+vPA2vK96t1zEM7rnSse1Q+9H6O/i1yTMgtgIhQ9NOs4quoborxvA03rMCpSmU2IvML4jei1gtnvCGBbdWwsmwTn+teiHDXEDnoNGUqMIPRNyP1YQ6rjw+edk9+qN7yj1YoEDAvBzSenn5B312aErvx225ndn/L+iNBb3uikD3oVfkCssfwhypY1nzzTVWHM0JOcZbi3PQeVWrX8vlcqI8vXf5asXH1QrJTLS2fEPh38zMU/b2g5Z/psXevwSsDCXLSd54n8GSQ3v5w6Zs/wc8ny0/f+1+yKfdPwxbr262QyCOMNRG7PBYBdVdJqUiNG619uedwXf2mllY7VL4HmVH9PVqZBYNbFRklIikhKpcOxBJBoowOf4DXa+WLg==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List protection policies"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ProtectionPolicy"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the protection policies. Without options it returns every policy, whatever its deleted or disabled status; set isDeleted or isDisabled to true to return only deleted or only disabled policies.
+
+Permission required: Administrators and application accounts.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"isDeleted","in":"query","description":"When true, returns only deleted policies.","required":false,"schema":{"type":"boolean","default":false},"example":false},{"name":"isDisabled","in":"query","description":"When true, returns only disabled policies.","required":false,"schema":{"type":"boolean","default":false},"example":false},{"name":"ignoreStatus","in":"query","description":"When true, returns all policies regardless of deleted or disabled status. This matches the result with no options.","required":false,"schema":{"type":"boolean","default":false},"example":false}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"An array of protection policies.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","description":"Unique ID of this item.","format":"uuid"},"name":{"type":"string","description":"Name of this policy.","nullable":true},"description":{"type":"string","description":"Human readable description of this policy.","nullable":true},"groupMonitorInterval":{"type":"integer","format":"int32"},"managedResourceIds":{"type":"array","items":{"type":"string","format":"uuid"},"nullable":true},"managedResourceGroupIds":{"type":"array","items":{"type":"string","format":"uuid"},"nullable":true},"groupMembers":{"type":"array","items":{"type":"object","properties":{"groupName":{"type":"string","nullable":true},"groupMember":{"type":"string","nullable":true}},"additionalProperties":false,"title":"ProtectedGroupMemberInfo"},"nullable":true}},"additionalProperties":false,"title":"SimpleProtectionPolicy"}}}}},"401":{"description":"The request is not signed in, or the sign-in has expired."},"403":{"description":"The caller is not an administrator or application account."}}}
+>
+  
+</StatusCodes>
+
+
+      

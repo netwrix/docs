@@ -1,0 +1,71 @@
+---
+id: managed-account-managed-account-get-managed-account-by-sid
+title: "Get an NPS user by SID"
+description: "Returns the NPS user whose Windows security identifier (SID) matches the value you supply. Use it to find an NPS user from an Active Directory SID."
+sidebar_label: "Get an NPS user by SID"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVV21P20gQ/iur/QQSJLy1lfKNKz2O6g4iAkInGp029iTZYu+6u+uAL8p/v2fWDiEvLSnqlwMpie2Z2ZlnnnnxVAY18rJzL/9SRo0oFadJYksTZH9PpuQTp4ugrZEdeU2hdMaLMCZx2e2J0pMTj2PrSdxpk9pHLzwlpdOhEjolE/RQQ2Knd3G2K3IVkjHVyhOVlSQqWwpfFkVWtcQtbOggghVDWBLKLA4YOpvzjdMk6AmJM+0oCdZVAmZbX8wX0yWXa+/ho3D0rcTztCNO01wbYZ04LQrhbEYtuSdtQU5xMBcpwlmJ95/men55TmH5zm9VT6ewUiincgrkGLWpNLiANR+facapUGEsV8G7QdzfR8cOIzAcMDs6j0N2gitpT3pAlyvZmcpQFfG04LQZydmepCeVFxnf6+0f7r/bPzrcP6j/8SdnfTbmC2s8edY/wk18vZ5YdiOxJsBRVlDIk04ieO2vnrWm617ZwVfkhiFyDHXQ9ZlAZs3zPTm0DpzAnbKEACLhUy+2E83sSJvNsqbMMjVgQBg6yKbaF5mqLmOatpD3Kld1ws22KkBBZ1tJ5kP10RoTGbxNrBtMFBaJaJBtlJVzqmL2Bcr9pnwEHSJFwGTyHh4ElESXDVVrRL2KSpGRsCI2qLQEk3mRY6EcCZvrEFBNY8IF6viBqIiEKlBCKEyVchQtzt5aSGCoLV3ytpiaIr1ubLwWz4r4L49FxTbVo9iQ3hRQo9sr81y5V/OzLP3Lw8mUD3/akTVnKtBtSH5I2RQy+0HntLGu0C3SMqO08fhjHDILcxq9ZkTupT3cOj5it2qRbYp3c69Zk+Ne08XDRBcq27o1ZDZ5oJcHDCwmizLsovbXNNH0iAg2Pjc2pS27W4KUIF+M+A3A3B51bjA25bnyFmUmb5pqppnKui86+FBlntYKrpmKF2ZoocvaJ5tmC/Mxs/ahLMQQXZLSmqIDm2IMgp8i0FMQOTgBo5GDJwfHm814PTKU7mOux8UgteC3sUGMFfYC5vN8bDYDP9o6Wbd1aRfbxVjx2FMhbhMRg/mQjsN9QCggd1pioHfu+zxNMfnHlteHEcVJx7O+I9uq0O3JYXsZm3ZcGdpTsHIm2bKbzLeG0mFgyHEIhe+021MsUWHWef8OCK7W+9/oUwJcnQC8Edc73ONVgm3VWGJMewSMJSmNMJx2Lzg4UVgXBNvkWT5RTjOZY+vh42pchqrMmAeNvWabaCU2X3PkDygJnom8VoEp6Nqe21D1IweZGv0FqD1eGWofXkL7TFAGRDb7TiygKIQ79Y/f57T9fHez5t/n3tWluKOBuLEPxLsgLzUgw6CKqDB7mDuJyrI605qpy2c3xL6k8Oj003osQ94j4xxsxkeOrYhhXvPh+lPvJuLPKj9nryWu5uspymKCWuF0CXjM3j8iruc8w8RCIIydLUdjfKOccHRL9BBp1LMCJEWJrSCzA/R2I1s84QN7d3MIJ8M6/W90AuNCpagQxUVaww+L0I9sAo/riI/etw4+tI5l3Ex8yFVcDZul+JyPf7HLD+LWvoradLFo/v/fMRoic1drY+/UsfnHap82zeIey7RmDA/xsdwwcGP+ltHhUYbKqUv1Xk6nA+Xp1mWzGd/+VpLjFtVfVHbsK9h2+Xf63LW/i/TOdRPIrvipd5ONAc53HFPFVgPocYWfD1Q170azPsRqSkVH6ydcBUV4obP2nrHUc88/cdmr5Z6x0iOi9Y3+AMIoEatgNnt2L7KaHZzN/gMlsTEy
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get an NPS user by SID"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ManagedAccount/BySid/{sid}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the NPS user whose Windows security identifier (SID) matches the value you supply. Use it to find an NPS user from an Active Directory SID.
+
+Permission required: Admin or App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"sid","in":"path","description":"The security identifier (SID) of the user.","required":true,"schema":{"type":"string"},"example":"S-1-5-21-0-0-0-0000"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the NPS user.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"userId":{"type":"string","format":"uuid"},"loginId":{"type":"string","nullable":true},"displayName":{"type":"string","nullable":true},"samaccountname":{"type":"string","nullable":true},"email":{"type":"string","nullable":true},"mfaConnectorId":{"type":"string","format":"uuid","nullable":true},"policies":{"type":"array","items":{"type":"object","title":"AccessControlPolicy","description":"Object of type AccessControlPolicy. The properties are omitted here to keep the page readable."},"nullable":true},"resources":{"type":"array","items":{"type":"object","title":"ManagedResource","description":"Object of type ManagedResource. The properties are omitted here to keep the page readable."},"nullable":true},"activeSessions":{"type":"array","items":{"type":"object","title":"SessionSummary","description":"Object of type SessionSummary. The properties are omitted here to keep the page readable."},"nullable":true},"lastLogonDateUtc":{"type":"string","format":"date-time","nullable":true},"scheduledSessionCount":{"type":"integer","format":"int32"},"type":{"type":"string","nullable":true},"sid":{"type":"string","nullable":true},"userPrincipalName":{"type":"string","nullable":true},"locked":{"type":"boolean"},"isReviewer":{"type":"boolean"},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"ManagedAccountInfo"}}}},"400":{"description":"The lookup failed. The body is a text message."},"403":{"description":"The signed-in user does not have the required role."},"404":{"description":"No NPS user has that SID."}}}
+>
+  
+</StatusCodes>
+
+
+      

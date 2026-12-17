@@ -1,0 +1,73 @@
+---
+id: managed-account-group-managed-account-group-get-groups
+title: "List managed account groups"
+description: "Returns the managed account groups that are backed by a directory group, with each group's name, type, directory details and reviewer setting, sorted by name. Use this to see which directory groups the product manages."
+sidebar_label: "List managed account groups"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVk1vGzcQ/SsEL00AWbIdNAUE9CDEiasgcQxbblA4RkPtjiTGu+SG5MpWBf33viFXtqKVE7WXXurDesWdGb75ejNLGdTUy/61fK+MmlIuBllmaxPEqbN1JW86MiefOV0FbY3sywsKtTNehBmJslFRjcqUVfiTCkI5EmOV3eLzeCGUyLWjLFi3SFIdcafDTJDKZungJy+MKqkjwqLC81E8p6B04YUyuXA013RHTngKQZtpR3jrQrqCtbviyhPu1wBhIUTibqZxw9blCX3lbF5nofHCdz+ZT+acXKm9h6u462sNtbwvBnmpjfbBKZgQXk8NbtQmeVDWRdATxdaFqmHXBJ0pDlZH8JERqqqK5mgdqXjX76qoyYsJpD6z05/74lD8Kt7ZTBUdcYTXQRb0nE7W4LuyI21FLpoa5kjGzpz92Zw2h+nslNKLhw1HvrLGE9K+lMeHh/zv2ySPEJ4CHgs7eSLJjCWzJsBdVt/wsffFs42l9NmMSsVv7B2sKufUAno6UOk3zu34CxzEB2QE7gWdkOl8QwbRR77ldjVeGf21JjE8YaQx7xEeo0NcSwVwsq5hadWRXCA/tngGqbYxUxeFGhfQC64mGEtGlpJMXaJ7DjtHN+tDqRGWKblNDDh6cYyD+wNWOJgrx2hi38V849NWstudN0xmxTzWzT7FEnRgyHJHQYwYKvyIHg73iPTgJEVDaNR+Ex7tY33Hi7d7rJWBHUEsJ+qVNSaq7YWhCITABRLv3wy4f+c6R0C4g0oqx+T8VubEhzk5B6F0CFrixgdHOFHQnIp2nexAqf1FQzsbCMfWFqRMC+IQt/iGIh7YykFWPGOYSAF5/4qLfNL0y3NOQ45mg8e19jPKz54o1Bay3JZKm71E0Ym62EvSq7Jp9acapq2yu1VbcsbmtDvPrWbNHCHP+QkeI13SVci+q5ZD7iBAkHVLmyO6/1IZmagKtdgzB1BQea45j6o436CviSo8teq3aaE2q/oftOvQTKxcxT+Em7La6bAAeyzlmDBp3QCTBz9vVmCNSjmAR6cwveA33meWp8WUIskqFpU9Vene/Ki34zLJV7h5MrCUtUPhyFkIle/3esuZ9WHVf/kz5sa2f3/Y2olzp+e6AFOJS8ZJItnqCh4qGBmem4GHObfi4HwoaozsCmNcsE2OA9hRc4zjFODr0oCaKIxazkWyR/eqrArqZrZsAfkNSnEhiCM4zzHxIjUsvgeQ43vzGN1LHl8Jw2aMH0qCA8KRimLMCFEIJ+nlzbq63n4ctfC9vfxwJj7SWIzsLfGqwTtVWmM4KswfB1gwwO0FwwIHcf757qZEzijcOX3f9uWRZETKbIkJzWFuYbh4fTmK8WeVf2YPvLpeQ0B3czALp4tXIkZ/B78e8gwTjwJhhvKazhIZ4+quuISnUc8KVCfWxK3IPEP0nsdq8YSHDutLOBnW6b/SWjUjxYNAAY1I4YdF6MdqQh0nj49fdg9/6b7gLq9QIGhBDmliOfmO153du8526JaPm8//6/B/uw43vRjoPvRA2xiGSG4krGVDdNfYTTWXwREeu8gOLZ845loul2Pl6coVqxUfY7N0i8Sha0qKHAuFWG+RHW9pwcyOFqlC5C54wbvu9kK82mTi09fMCepbQtkikGh9vTmbxYZtwIwSsUUAtdOAiCWPi8BjfwOD4NjS
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List managed account groups"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ManagedAccountGroup"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the managed account groups that are backed by a directory group, with each group's name, type, directory details and reviewer setting, sorted by name. Use this to see which directory groups the product manages.
+
+Permission required: Administrator signed in with multifactor authentication, or an application account.
+
+Values for `type`: 0 = Local, 1 = ActiveDirectory.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The list of managed account groups.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","description":"Unique ID of this group.","format":"uuid"},"name":{"type":"string","description":"Name of this group.","nullable":true},"type":{"enum":[0,1],"type":"integer","format":"int32","x-enum-varnames":["Local","ActiveDirectory"],"description":"Integer values: 0 = Local, 1 = ActiveDirectory.","title":"ManagedAccountGroupType"},"groupId":{"type":"string","description":"AD group id if this is an active directory group","format":"uuid","nullable":true},"mfaConnectorId":{"type":"string","description":"Alternate MFA provider for members of this group. Override this at the User level.","format":"uuid","nullable":true},"isReviewer":{"type":"boolean","description":"Is assigned reviewer role (for AccessCertification)"},"distinguishedName":{"type":"string","nullable":true},"domain":{"type":"string","nullable":true},"email":{"type":"string","nullable":true},"samaccountname":{"type":"string","nullable":true},"sid":{"type":"string","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"},"displayName":{"type":"string","nullable":true}},"additionalProperties":false,"description":"A group of managed accounts.","title":"ManagedAccountGroupInfo"}}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

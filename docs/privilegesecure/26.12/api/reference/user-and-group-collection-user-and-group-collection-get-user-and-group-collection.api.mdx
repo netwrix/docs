@@ -1,0 +1,71 @@
+---
+id: user-and-group-collection-user-and-group-collection-get-user-and-group-collection
+title: "Get a user and group collection"
+description: "Returns one user and group collection: its ID, name, description, reviewer flag and timestamps. The member and access policy lists in the response are returned empty; use the Search route to list the members."
+sidebar_label: "Get a user and group collection"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV9lu20YU/ZUBnxJAi1e5VZ+MOnVloLHhBUHhCMWIHEoTkxxmZihbEfjvPfeSWixKjp0ib32RRequ5y7neh54OXZB/z64c8oKmUXi3JoiF7+bJFGh1yYLhq0gUi60OufHfnCtfGEzJ0ymRLFQG7NauFTrC+2dGJy1RCZT1RJrJlrCqqlWj9CMEzlmda9T5bxMc9cRtxMlUpWOassyDJVzIjeJDmci0Q52dSY8pKxyucmcEtLSA4WlIqHS3M9+o9BY6EZJG04E4vN4YdgC/1D5cJ3P2efsStlUO4foYOdroa2K+uI0SuHImgTxcyTC6XHWZufSi4lEVNI5uEyLxOt2LENvEHQB65nXoaRsO0ErMLmy/DCIgN9OqP+hX06ziN+vvT5XfvsvMJ1LC3w98kAV5wGBDRfFVnF4bwWaSphLPwk260q4D86EiRmdnZWlhBYYBX1vC9UKXDhRqQz688DPcgrAeauzMSRjY1PpKaRCR0HZCtQTqpyQzGEsfzmOe0ft45P9k/bRce+gPTqMw/ZB+GvvMO71ZCx7QTkkb1WZHTk42NujP83Qn0cYmsyjCCQq8zypi9H94kh+3gzYjL5AmQC1VC2vK2+I+TVJVbA3BbMiSeSIsiWcyg3EXyFPVVgV8MLodTVprZxRSb1K3bZcvPaM9F3TymbxL1mHiw8joqlRzeUKHZ45k2rv0f8TZXm2HpTKuXtyOaaJlBFl02GInqVGRZXRZZbMlqmOnzfrj+Z6vsXMd5LdovLTs90+oVe85P5LmV+0+Yqiv6T/00HR7rpmhrU0RwYLWGZswERq8LqJDGEcYZ3h4xbccufDF9UiyLWJhEg3NZGO9Q8pQ1tGkSbcZHK1tkpimTj1vVJBnywc7Vpx2M7aVfzWEmAagjkx5gH7OZY6UVFVoZGJZoIWoNSgaRJS1kIcFOtQFK7F0d7hdh9EcSoikmMGiAzqnBliu6mqSbfa/UyMta2jpq2PZm0jM1cyaQ7OOoySU2FhtZ8xa41A0cADvInHIa18UNrEEFmOFS9l4qt+0JW57k73u9vR68530V4ZkEM7XbBkYRNYm3ifu363O58Y58t+7xiwb07I36aw4srqKdAd0y2BqIER26rABs4OQFRXDJ5PrwZ8euTGekE2iY2m0mrqfB5fclfhFUvcDdRSlb2aGjuhSRuB/AklPqWo7mgxSzcRBnf2UoDUT8MV1jdEelUM64gvO5sACWoy58ljIbypvvyx6PeLT7eN+C5uLj+KT2okbs2DylbH2GjGqCwOp1AmSdUAOosN+64n4qPyj1Y/NXPBmInT6gb8S2bo3xS8TjA3Yrj+cHPL+JPK2+x1xOXiRsNam2KYqFyLO/MReS3rDBMrAT9Br40n+IvBhOuOuEGmrGcEehc34wYy74Dee+4Wp/Ch/cIJFcNY/U1WA4PdSAcYohEV/LAIfe4m9HGV8UGvs3fSOaQhzNEgqWTeqI/Ac3a/847bhG++upn+P/HffOLXI+TVk+/mCRYv1YT3zLzeXvc4RDVVbx8fO+/5/s7THYNcbY77YD4fSafubFKW9PproSwt0uFq0fCai7Sj79GSfXbW+911jch78Yb/ArbmvDhashnvvaSgJ3x9ULOX/jEph9Ctmp5jr8RpTnO/Zqhxyz8ji/MPtJjk8622scXY+tYggSpL8JyW5TJmnjsKsCz/BWumUoc=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get a user and group collection"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/UserAndGroupCollection/{userAndGroupCollectionId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns one user and group collection: its ID, name, description, reviewer flag and timestamps. The member and access policy lists in the response are returned empty; use the Search route to list the members.
+
+Permission required: Admin role, and a sign-in that has passed multi-factor authentication.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"userAndGroupCollectionId","in":"path","description":"The ID of the user and group collection.","required":true,"schema":{"type":"string","format":"uuid"},"example":"3fa85f64-5717-4562-b3fc-2c963f66afa6"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The collection.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"name":{"type":"string","nullable":true},"description":{"type":"string","nullable":true},"userCollectionJoin":{"type":"array","items":{"type":"object","title":"UserCollectionJoin","description":"Object of type UserCollectionJoin. The properties are omitted here to keep the page readable."},"nullable":true,"readOnly":true},"groupCollectionJoin":{"type":"array","items":{"type":"object","title":"GroupCollectionJoin","description":"Object of type GroupCollectionJoin. The properties are omitted here to keep the page readable."},"nullable":true,"readOnly":true},"userAndGroupCollectionPolicyJoin":{"type":"array","items":{"type":"object","title":"UserAndGroupCollectionPolicyJoin","description":"Object of type UserAndGroupCollectionPolicyJoin. The properties are omitted here to keep the page readable."},"nullable":true,"readOnly":true},"isReviewer":{"type":"boolean"},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"UserAndGroupCollection"}}}},"400":{"description":"The ID is empty, or the lookup failed. The body contains the error message."},"403":{"description":"The signed-in user does not have the required role."},"404":{"description":"No collection has that ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

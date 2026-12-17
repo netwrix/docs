@@ -1,0 +1,71 @@
+---
+id: ip-address-rule-ip-address-rule-delete
+title: "Delete an IP address rule"
+description: "Deletes one IP address rule from a managed account or an activity configuration."
+sidebar_label: "Delete an IP address rule"
+hide_title: true
+hide_table_of_contents: true
+api: eJzFVVlv20YQ/iuDfUoAXXYVC+abAbuogzYRLBVB4QjFihyKi5C7zB6yFYL/vTNLygdlBMhTXyQutXN8x4wa4eXOieRe3C7hKsssOgd3oUSxGYkMXWpV7ZXRIhHXWKJHB0Yj0GXZX7Z0GXJrKpBQSS13mIFMUxO0B2NBajp5tVf+AKnRudoFKznj5Kv+qpdoK+UcHcHi96AsZgm1USnNsVd1DdaUOBEjYWrs4m4z6mXQ7L+3y/4YT12nFFRLKyt6tIywEZoOFKzqF5cp3UgoxldLX4gh6HVBYK/B5OCLU9jeQBZrcYdHACLxNuBIuLTASoqkEf5Qc13nrdI7upkbW0lPb0JQmWhHAh9lVZd8Z5Fe4sXF4nK8mJ9/GM9nGY4v5/PtGGeLPD3LL2cSF6LdcDVXG+3QcYHz2Tl/nbYeu2N2H6RjVbD2mE245Hw2ezuE0CoHWNUkGGnAsCNWUrTMQBsP2z4vZQKO2JrsAPhYl1JpBw/FgQpQBYdpsCR7pH6L0qK9CkRxcr9hAKRLYVjL7Fkt/lVMZa2m+7PpK02nzUC1VnAFuz9qG2xJsYX3tUum06YwzrfJxQdCOZT0HxMsLC1ZssQdworbROhydYDIp45sR97NIv6r5S0Eh1Ab64Fzstx7aZXclp0AXK6jM5ehZGn7fL2yk9RUJ438QUHAnoxz0vuKnHb4WYNELbN3JHfFJut6eEnxk+eYENF7kc/dJXrTPfx+dOLHL+uT/j6uPn+CL7iFtfmGPKA+WE3TvT1EVpza6TENairLslNc6dzE2spHM39C/2DV4ymWnIeb3Eh4/4oro0LaFkTzSQ93N6t15J9Dfi3fBD4fdwZ5fy9VyXIBdczdPxCuJ50pxfMFX1gTdgV90xxQ6QmsCGmMM7BDT3tuwMw7Yu99dItD+lD+WITFMFb9iE1AgTJDUpq6gY5+ykjx0U3k4w7x+cVktpj8xjNak0FopTKl/erqNhsv1cEqGhLXCALniYX/fXH3RvT46KdxRTCyOK1NP/H3giaeOTijj1dTT+dkuK3J/N203Yum2UqHf9uybfn194CWt83meTjjasiU42faNbksHf6EqXd3PZb38AuL/02E/UupD3FXlIFP9PgND2/8BbWb9sVGvL7582Z9Q5fl62EeDG8E92YdIibeiPZs26ey0W5crG3/A7HGuiY=
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete an IP address rule"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/IPAddressRule/{ipAddressRuleId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes one IP address rule from a managed account or an activity configuration.
+
+Permission required: Admin or App role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"ipAddressRuleId","in":"path","description":"The ID of the IP address rule to delete.","required":true,"schema":{"type":"string","format":"uuid"},"example":"7c9e6679-7425-40de-944b-e07fc1f90ae7"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"202":{"description":"The deletion was accepted."},"400":{"description":"The ID is empty or the rule could not be deleted. The body explains why."}}}
+>
+  
+</StatusCodes>
+
+
+      

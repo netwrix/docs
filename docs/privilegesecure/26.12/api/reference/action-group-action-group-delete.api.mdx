@@ -1,0 +1,71 @@
+---
+id: action-group-action-group-delete
+title: "Delete an action group"
+description: "Deletes an action group and its actions. The request succeeds even if the group no longer exists. The delete fails if an activity or a scheduled job still uses the group."
+sidebar_label: "Delete an action group"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVdtuGzcQ/ZUBnxJAN8uXNHoTELdN0DpGpCIoHKHgLme1bFbkluTKVoX9986QK1mWhAB+7ouWHM31zJnhVgS59GLyIKZ50NbAL842tVj0hEKfO12zUEzEB6wwoAdpQCbFJSvSXYEOvhP6AcxLBIf/NOgD+CbPEZUHXKMBXUCgP5OdsVBZs0QH+KR96AxVjAKF1JVn/S7aWocNWAcSfF6iaipU8LfNwAddVdB4ymvvefDNfDP36Fbae06Tc9EO1QSmaqUNxXIykC9nK2SfbCjrutK5jGWxfCB6wtboouSjovIPwfkrXdI54UL6tXRyRUfHYG6FoQvZyWdV8tMTmrGsZSjFMcBcfmM0AQdaoQm60ASOTZgdQs7J7YoSk+Aa7AmGZSXFZCvCpua4VKU2S9IsrFvJQJKm0Uq0PYFPclVXrFOM5WV2lV/31Q2+618VP8n+++x93h+pCxwXl/Iqu85Fu+BovqbeoucA49GYP6fJd717lEyGHOuAagB3FjKrNqA9NSI0zpCQs7gaXZz3sqMOGRhLDNJLMgFtOqvL81ZJra+ZLrltTABlMXko5RojhjvMug6Tu+vR6Ly7RFFyVKnoI9tVp3pAgEKHIclzSex7BU11oMgU2mPeOFKPXMlQOnTThlgxeVgw4kSk0jLv1DO9+F8xlLUeri+GBxQcbl+QrBXs3a13RGxcRXZlCLWfDIfb0vrQTm649GMG/mkbB/eOyqhwiTDjFAna6CuNZ04s4LHhoWdIp/cfuSyorQvAPpmba+m0zKrEFg6XMC5kUzEPO38dhIPcrk4S+ZWMgAcogqkU8c/zJGx+lCDBysjtgJ3xRKQcDuHdDwgDIrrB4XtSIkk6/Lwbm09f5yf5fZp9voOvmMHcfkezJzZkm4gKk5GpmMuqSt3WprAxtg5x8u4wPDr9dFoLk2tKw0P1/i6NXFJuxGWC+SSHL7ezecSfTV7nbwCfd7uNRnVNu5bbRTMWs3+kuvZ9JhfPCqEkhi1L+tJwUugBzKjSaGdhiYF4f4TMG0LvbWSLx/hO7IJwM6zT/6aVW6JUtOt4cUCCnzySfWQT8ThVPL4ZjN4NLnlwayLIShqGtNuzaQ0fv07HqG0FVRYIgv/jg9YRP+BTGNaVpJeIkIzbYdttlwdB24Uxv6Cfgw1Dt8nLh4wGLU32g9huM+nxD1e1LYsJJ8dbbfG8COIaUtrzmXZaISuPP2jMmy9dgW/hVW/i2fo6oTSbuJmqhm90/I6bk9e5XbQHm/fD7W+381tSlS8Xx9GiiMWdjULARI04Cm27DxqpzcHa9j9ga0s5
+sidebar_class_name: "delete api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Delete an action group"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/api/v1/ActionGroup/{actionGroupId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Deletes an action group and its actions. The request succeeds even if the group no longer exists. The delete fails if an activity or a scheduled job still uses the group.
+
+Permission required: Administrator role or the application role.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"actionGroupId","in":"path","description":"The unique identifier of the action group.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"202":{"description":"The delete was accepted. No body is returned."},"401":{"description":"The request is not signed in."},"403":{"description":"The signed-in account does not have the required role."},"500":{"description":"The group could not be deleted, for example because an activity or a scheduled job still uses it."}}}
+>
+  
+</StatusCodes>
+
+
+      

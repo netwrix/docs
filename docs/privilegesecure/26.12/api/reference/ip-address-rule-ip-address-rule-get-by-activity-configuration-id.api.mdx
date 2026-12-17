@@ -1,0 +1,73 @@
+---
+id: ip-address-rule-ip-address-rule-get-by-activity-configuration-id
+title: "List IP address rules for an activity configuration"
+description: "Returns the IP address rules of one activity configuration that are either allow rules or deny rules. Make one call for each kind to see them all."
+sidebar_label: "List IP address rules for an activity configuration"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVk1z20YM/SsYnpIZSrJlW24104Map6kyTaKRnGY6jidZkaC4MbnL7C5lqxr+9wJLStZn6uTQUy+iSAIg8PDwFsvAiZkN+jfBcASDODZoLYzLDIPbMIjRRkYWTmoV9IMxutIoCy5FIGPRGBsytqAT0ApBRE7OpVtApFUiZ6UR7EwuwoEwCCjJ24DIMn2/8jQQo1rUd214I+7Qh4rICBJ6iyJK4U6qGJwGi8gJ5Byi/VF9VCM0ubSWv2LwaykNxn0qJJeKIw+KAozO0Jv+KbKSPsgxP8uiKZZrvV4U+LkPJ/ALTJxQsTBxCKd0NxZqhiF06e+L4dW4HYSBLrAuahgTJjugfRqONsJ+eoXu18WggeTFJiLkHAaFMCJHh4bxXwaKbiikOGovuQuFcGmw25prbskVN4Gbc7gJnPwKoaDvTIlhYCOCUgT9ZeAIAgpknZFqRpYEUi4cPSlLGQdVGOCDyIuMbc4S8dNF0jtvXVyeXrbOL3rd1vQsiVrd6OfeWdLriUT0yOOxIG42rgv4WqJZ7FUwQcft5bT4ajzXdnmSiMxuvt7kzTCBhS5B59KBdOHGO0+82gPjbRR8wAMwTDVxRqitujm16pa9baGVRcv23ZMTvmzXMoBMWsfd2B2TNnCn/FtpAfOCmnSfogLFjCfAo5QTpL45VI4ji6LIZOQb2PliOfxyP11hjGBIpcPcbjzX0y8YOWaaYdo6WSdNDX1Kx5vMD9mqMsvEdI1KuO7xQQj3Zo3NUJU50f4kPA27hGrjJanwGZrNdOjRWZcePLTYpTUXhnnlJWs1rPTWTypdeUz3pWtYh4W5V4AnTrqTzvN9a6Z9+lzwkSn9V2APgJcLJWYYD6JIl8r9YBClY3yKK5lGBoXD+Ip+rmWO7130TbeY7FqODNk317FM5A8515SSDJTIRhuMbKbwIN7kVrHn+aFBa2RvPUokEax/9dQTmFlMg+VgyuMv4nr4pjpeAD4UmZB0lt2ni7bPzGJUGuqnV+IpkmSYQUlK27+55aEnmU41C/4M/TyxCPeDjihkZ37a2cq4c1TyO8sjrKkCTsDMVydBaTKKnjpX2H6ns0y1dVW/d0EQ7BL7L10aGBkKmhHBYcJVINSx6npJSyxNIgg+P+l+MBpCSSpaaOOAYzLVaagks8kPO3+uxjoRZcZNbOI1UtiOdL6XyO/kBDyY3ISV5mmvyccT5ObePmI/YV2rc9jswJpdDEjQqLWXGG9ET+o/v6049/rD9V5+ryfv3sIHnMK1vkO1Pg5guvCoWDlTLVoZeOmoCSFVov23G1a+RXdv5MN+LbxO0OhyvW/8IOck3QzzXg7jl5Nrjz+7fF+8Nrxb7R10ns2F9MMPUvns76mudZ8pxKOBS40uZyldaUjo022YUKXeTwNxGQTsIPOM0Hvu2WKRfvg0rT/CzdBG/l1vdCkNFC9ylA3U8FNE8vdsIh7XFXd77ZPL9hkLR0EEIaFjSJu94A8+BvcWSS5fqCM7zC6ky8ej8v/1tD606lFx+OA6XuMYe68ny0a1bminkNylU/rZ1tow+Na62j925tEI15pxEyyXU2Hxvcmqih/Xux5LWiwtE/Jx5zrax/9yEzyI1h0utrZWvzTQk4C1aqWU31nUs3HT/Ofw1F39YG6rhU8tNhNb53ykQdUtudYT6/OurVlkCrcRZ2/X3Dr5Xr1kVRXbkrwjwT76wRyJGN7Ci0xVrVP2osEJVtU/tGsEkw==
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"List IP address rules for an activity configuration"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/IPAddressRule/ByActivityConfigurationId/{activityConfigurationId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the IP address rules of one activity configuration that are either allow rules or deny rules. Make one call for each kind to see them all.
+
+Permission required: Admin or App role.
+
+Values for `ipAddressRuleType`: 0 = Standard, 1 = Range, 2 = CIDR.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"activityConfigurationId","in":"path","description":"The ID of the activity configuration.","required":true,"schema":{"type":"string","format":"uuid"},"example":"3fa85f64-5717-4562-b3fc-2c963f66afa6"},{"name":"allowed","in":"query","description":"Set to true to return allow rules or false to return deny rules. If you omit it, deny rules are returned.","required":false,"schema":{"type":"boolean"},"example":true}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"A list of IP address rules. The list is empty when none match.","content":{"application/json":{"schema":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"address":{"type":"string","nullable":true},"allowed":{"type":"boolean"},"ipAddressRuleType":{"enum":[0,1,2],"type":"integer","format":"int32","x-enum-varnames":["Standard","Range","CIDR"],"description":"Integer values: 0 = Standard, 1 = Range, 2 = CIDR.","title":"IPAddressRuleType"},"activityConfigurationId":{"type":"string","format":"uuid","nullable":true},"managedAccountId":{"type":"string","format":"uuid","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"IPAddressRule"}}}}},"400":{"description":"The ID is empty or the rules could not be read. The body explains why."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,71 @@
+---
+id: system-settings-system-settings-get-max-idle-timeout-settings
+title: "Get the idle user period"
+description: "Returns the number of days without sign-in after which Privilege Secure removes a user's account. A value of 0 means the check is off. Application users and console access members are not removed."
+sidebar_label: "Get the idle user period"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVV1v2zYU/SsEX7YBnuwka9b6LcC6LgXaBrW7okiLgZKuLTYUqZKUE8/wf9+5pOwkdjNgz3uxxY/7dc65lxsZ1TLI6bWcrUOkVswoRm2x9WUkawqV113UzsqpfE+x9zaI2JCwfVuSF24harUO4lbHxvVRBL20P2sr1CLi9LbRVSOuvF5pQ0uC66r3JDy1bkVBKNEH8j/go6pcb2MhLsRKmZ7Y7US0pIZgVUPVjdAB+wtc6jqjK8VJJQewt7WonA3OEPuiEGDM+eEI8ayLQ8y6+Gw/23kDVx7pkqgd8sjn33qNu2pXQiFH0nXkU5zLGuUf4PNXXu+Xryi+UXeXtaG5bgne90COpKfQIT8Czht5Opnw39PYavhIlYmQXXAuqC+SjWyp7gEYfw1svpEBGLWKv+K6Izh05VeqIgw7z2VEnYO3OcUP8P4biHtgoOF/SR4WC+dbFfPW2ak8lAHbMUPaqiqC2rh+RHdmldmKnlSkWqiQSirEn8roOlOcmZmMBqP74hewYZGA6pFwXryYiOjE2fmzQsxxDNcrePfE1QVxwofPX+SzVlvd9m2SA+pM3yUZdyuWekXJO5PuRQm11ajBmjVDO9jJ6WQkBzs5RcTtdiRVXWuuW5mrBzgulAk0klFHw9A95l3CjO5U2/HZdxA/OZ1st+z7l+8JIReZaIeme1MneZbcNaouJNsFbiPAjqZFj3bKq5ZQVshrfDeO9bqkRL+KDRZj1enx6mT8WLTjJxWbcWaXG9l7Aw9NjF2YjsebxoW4nZ4/Q/aH0vjken/c79lX5mjfpuCICbm4umS9iM75KNgnE7JSXqvSZMVyuAzTQvWGZTn4GzAuKtceJfIHjIQFLiwhcOh5JkCz639LEOBuv9zDO+OWyjmUBLX6i56h3DcMA8JIpWtY50vYyR+/77ro9cf5UX6vZ+/eio9Uirm7IQtuuQHQKuU6obIbo5UyJnOu7cKl2IPk3lK89fruuBY0r7jIM/CNsmqJ3GxkmI9yeP9yNk/4s8l/81eId7vRiEZeKW2YLkyElP0t6trzzDN1fyE2GLtLtDtPYIQuxAyVJjsnoFcMjwNkfgR6PyW1BMKPjrsgTIbz+u/8DjRoDjS24kclww+PsE9qgo5zxafnxeTX4owbtINAWpVGJ8sEh5jfB9MXJWp00gFum/tR/P97EQfpR7qL484obRnLNB82w6S5xvOkGfUT/DyeNth4Yt6g63KbX8vNplSBPniz3fL2t578MOh2U4FXiJopTwPqhnBFskq7mMYHEMPG0Tu5fTgeX72co7P+AVOVJLY=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get the idle user period"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/SystemSettings/MaxIdleTimeoutSettings"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns the number of days without sign-in after which Privilege Secure removes a user's account. A value of 0 means the check is off. Application users and console access members are not removed.
+
+This route does not require a sign-in.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"Returns the idle user setting.","content":{"application/json":{"schema":{"type":"object","properties":{"maxIdleUserDays":{"type":"integer","format":"int32","description":"Days of inactivity after which a user is treated as idle. Valid values are 0, which turns the feature off, or 90 to 365. The server rejects 1 to 89. The minimum and maximum below give the outer bounds only.","minimum":0,"maximum":365}},"additionalProperties":false,"title":"MaxIdleTimeout"},"example":{"maxIdleUserDays":120}}}},"400":{"description":"The setting could not be read."}}}
+>
+  
+</StatusCodes>
+
+
+      

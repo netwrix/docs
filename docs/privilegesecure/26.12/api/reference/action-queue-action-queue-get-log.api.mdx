@@ -1,0 +1,73 @@
+---
+id: action-queue-action-queue-get-log
+title: "Get one action log entry"
+description: "Returns a single log entry by its ID."
+sidebar_label: "Get one action log entry"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVV9ty2zYQ/RUMn5IZ6mLZSRp1+qCp01SZJnFjp56Oo2kgciUiIQkaAGWrGv17z4KkRYlK0vStLxQIYhe7Z89etAmcXNpgfBNMIqd0Ln4vqaRgFgYx2ciogjeDcfCOXGlyK6SwKl+mJFK9FJQ7sxbztVDOiul5/0P+Ib8gkylrWZWh21IZisfiXbWywiUkJnGm8lBMylg56BIyj3Gg0IbfQqGNmBSFMDolr/APmZaQXGD/o1sX9HEshuIncU7zEqdPsJzmCx2KEVbX0kDzKVYvjNGmH4SBLshIdmIaw422k39VL9X6Jbnf9BLnC2lkRo4Mg7IJcrxATsX4pBiIQrokOERnei70wjv3AAvf3QAQjJ0pKQxslFAmg/EmYEcgZ52BzzgJ7zLpsFOWuGobBnQvsyLlM4uRPJ2fRU968VN61jtb/CB7z+fPo94wPqHR4lSezZ9EwXbGt9lC55YsXzAaDvln38yrtoGhuFMu8aFja0LhVIZnRtbKJfmorIACJNmVSOcOYqxTFkWqIo/p4JNlxZuuZ3r+iSLHeBqOgFOVWXDuiPf7Vr7P1W1JosFUgXRV1Paw7SBWKd0ElJcZQjcMT8JReDprPiB6jpZk2qLYOh1h477HQr0V2INw+2zw9MIn5hZ+mFj48azqJse0Ui1Wnqrfx0+nnA9zRUZw8IrNhT/JO7Jl6lp47Tw4zE2JMHj61UgtpEopDoVaCLnCWs6RTF3PGTUE3Tpw7dtxuU4or+Kxy/07aUVkSDqK9/TH2Omxbr6jptS3b/i1zCSXDRmzwTsqWqsjBY0VY/dN4GvzMvUuVnmGG2vifvvGn0tjoKZhuohkgTpHsVB5k85HL5C70lEFbvoviD2NmdF1iG5Ztnl58DD+kosduncsOJZ8++RqHz607a0X8RkHHaIj0BdcPHbJLKQhoTPl2OaE8OK0+ExUeNgKDlsTxz6bm+uYjmPU8azm0zkeV2DQexd9VWyfajpWC/WfhBnTmFuSzmV60apaC5laOsRr0koCbk3sNd1TVPp4cpjzY5E+mvG4m28/+1LJ5jaCJK2z+kd/11zHa5HoNK56KnE5EY7unUf7bHjWVfVGt2xOpK1Yhrbtfbew3Si39l1vTgivmZRodeObGTcXtMREcwddkq/q3AXHwUAWarA6GbToMoBDg42KtwHrNKumkZYmhUDiXGHHg8Em0dZtx0+fwOdDaP/UpREXRq3gLWh0yYaRqHRVNEQzshgPfI/yE8XFVJQWtMMMIVgnw4xqrph+vu/wdRUiC+mLam1bv+6z/Uhn3XIEIcEdgWcScAMN1nJo118zkIM528F5yY2xsqEN6gMlGZCgngz4vTqEnWrxS0PUV9dXHfteXb59I65pLq70Z+K6ySMa0hEDGaNi1TLvKa5paVrFWHEz47trBr4hd2fUfdcXZvQkitjf1zJHMmdcJAFzt/e8uLzy+LPI9+nri7fNbGZ3baqpvHfw6yHOULE74BKjy2VdJHF1X1zCUy+nBeiJGfUAmUdA77FniyU8lGsu4WBoo/72RqCMyRhdXPKUW8EPjZD3bGo6SjB62h8+659ymhUgCDoWQ1rPiRgjhc6pM7Ec4rbZDVT/39G6pjBXnUGRSozHwMTn+aYuEDcYFhWjd4JHq0jgrZq2xyj5yJYqPW+CzWYuLb036XbL2yh7hgvSbJfNvpbEyvI6Pl6b29g+quGJH4svzOhHnag3Zb72hQQo4Q3Lz7Su/gxsZzyheb54i6oPTPHCtUQ6o/JeKX35gnNa7heEgwLgtR81B1j5E57i2+2DdZ6ybOB2+w+cqbm4
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get one action log entry"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/ActionQueue/Log/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns a single log entry by its ID.
+
+Permission required: Requires the Admin, Auditing and Reporting, or App role.
+
+Values for `type`: 0 = Debug, 1 = Info, 2 = Warn, 3 = Error.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"id","in":"path","description":"ID of the log entry.","required":true,"schema":{"type":"string","format":"uuid"},"example":"f2a3b4c5-d6e7-4f8a-9b9c-0d1e2f3a4b5c"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The log entry, with its type, time, message and version.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","description":"Unique ID of this action log entry.","format":"uuid"},"type":{"enum":[0,1,2,3],"type":"integer","format":"int32","x-enum-varnames":["Debug","Info","Warn","Error"],"description":"Integer values: 0 = Debug, 1 = Info, 2 = Warn, 3 = Error.","title":"ActionLogType"},"hResult":{"type":"integer","description":"Reason the action failed, if available.","format":"int32"},"timestamp":{"type":"string","description":"When this log entry was created.","format":"date-time"},"message":{"type":"string","description":"Human readable message associate with this log entry.","nullable":true},"version":{"type":"string","description":"Current version captured in the log.","nullable":true},"actionQueueActionId":{"type":"string","description":"Id of action queue action associated with this log entry.","format":"uuid"},"actionQueueAction":{"type":"object","title":"ActionQueueAction","description":"Object of type ActionQueueAction. The properties are omitted here to keep the page readable."},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"description":"A log entry for the execution of an action queue action.","title":"ActionLog"}}}},"400":{"description":"The request failed; the body holds the error text."},"404":{"description":"No log entry has this ID."}}}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,73 @@
+---
+id: ip-address-rule-ip-address-rule-get-ip-address-rule
+title: "Get an IP address rule"
+description: "Returns one IP address rule, with its address, whether it allows or denies, its type and the managed account or activity configuration it belongs to."
+sidebar_label: "Get an IP address rule"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVk1v2zgQ/SuETi3gr7hughjYQ9B0sy6waZC4WyxSo6WlscVWIlWSSuIa/u/7hpIdW3a62Z73YkvUzHDmzbxHLiMv5y4a3kajK3GWJJacE9dlRtGkFSXkYqsKr4yOhtE1+dJqJ4wmAWNZG1sYt8S98qlQ3q2XsZKST8liUcgsM/dwtCIhrQgf2dIvChJSJwJmIpdazikRMo5NqT3bytirO+UXIjZ6puallZwIx5tSZvQcEUznk/6kr8jmyjn+aOl7qSwlQ9SSK81hzopCWJNRMP1LZiU5McP6F1XU9XK5YyTzZSh64jdx45GUtElLHOHtWuo56uvj8c3o/LoTtSJTUJXLKAEsDdw+j662wn6+IL+zAPdCWpmTJ8uwLyONF4TZyQaBW5Fi0Avp06jZiTEAG50LMwvQNXrBGa5hiIbeltSKXJxSLqPhMmLQEcF5q/QclkAilx4rZamSaNWK6EHmRcY2J/EpHR+fnLZPBv3X7UEvofbpYDBtU+9kFh/NTnuSTqLVhHdzhdGOHG/Q7/X470DC+2misZ60Z3tZFJmKA6rdr46dlvtZm+lXij1DaLkHXlVbIvHnVFbvfshWl1kmp1w148W2PLG0HXdqMENSc6C9wWEz0mWOfvZaR60+MKm9FAqck91OB0uv+lh4aLNL+05anoBAwfXk4WsYO/zzzO1TcVSFFXdhnJ85tl750NedeQzpc8E12d5sc230DGAPgFdz+ayi8i8G0Sah57jCNLYkPSXn+BmrnD74+KduCezaHobsm5tEzdQvOVcjpRgomV1tTeRMZo6ewBtu7NjvDfZZcmmaJBGphMqlyoHuHcEsWnMtfNFGTE2y6HAhgyd5dy7gT3kBJYXssWKE0GhOliAEyynCyqTagAMKeigyqaD19ylHR3hHcWkxH0GypiQt2bMS0jS8nbAEQM9Sw2o4p8BPVq1h1JWF6t4ddXcQ6C4bUreKOLy9WwtiaTP4pt4XbtjtLlPj/Gp4/Br1NWnwtymtuLIY3Ax0EDecI4kqVlUNFMaBt5tj5uxqJEqgVxjrBcdkYoCCimcvSANvVwE5k2XGLa/j1cLYiU2+l8gfcBJM43Bu1Q2EPC9+liCPwuQR2RtWuyqHbXw3s8iARLWUB0EKRlipHn5fT+i7j+O9/N7dvL8UH2kqxuYb8SnJJzlO2+kioOLUXLdxWsaQvardSs9M2Lue4Uvy91Y97NfCJymIzvX+GWifQ9AZ5r0crt/ejAP+7PLf4nXE+/WRiwvGnVRBKgQy5uzvUdemzwjxaOBTa8p5WjEIW3fEDSoNfkZgUoUUDWReAL2XYVoc4Qd3jXoTboax6kd1B0lBF8gvKChFBT8iwj9ME+a4qrh/3OmddF4xOwsMCGSRIa3P+wveXjcJ30Rt+XhG/n//2hxkFSE8Pfhu0ClGOKjGslaeW9wnFPfiCD/N+9ewedUCCSvW30bL5VQ6+mCz1YqXv5dkWfImjyIRJCpRjp+TjdY/2bQX1zUiL8W/3toO1lUvSr0ISgX48IbHb7Q4cGtcTeBSTWdItLJiQhV+y3/vtrWj4RdvWUHkrvw05CZEP5gbIAwWgVCr1SbVQBBOcLX6Bz5zQEs=
+sidebar_class_name: "get api-method"
+info_path: docs/privilegesecure/26_12/api/reference/netwrix-privilege-secure-for-access-management-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"Get an IP address rule"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/api/v1/IPAddressRule/{ipAddressRuleId}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Returns one IP address rule, with its address, whether it allows or denies, its type and the managed account or activity configuration it belongs to.
+
+Permission required: Admin or App role.
+
+Values for `ipAddressRuleType`: 0 = Standard, 1 = Range, 2 = CIDR.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  parameters={[{"name":"ipAddressRuleId","in":"path","description":"The ID of the IP address rule.","required":true,"schema":{"type":"string","format":"uuid"},"example":"7c9e6679-7425-40de-944b-e07fc1f90ae7"}]}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  responses={{"200":{"description":"The IP address rule.","content":{"application/json":{"schema":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"address":{"type":"string","nullable":true},"allowed":{"type":"boolean"},"ipAddressRuleType":{"enum":[0,1,2],"type":"integer","format":"int32","x-enum-varnames":["Standard","Range","CIDR"],"description":"Integer values: 0 = Standard, 1 = Range, 2 = CIDR.","title":"IPAddressRuleType"},"activityConfigurationId":{"type":"string","format":"uuid","nullable":true},"managedAccountId":{"type":"string","format":"uuid","nullable":true},"nodeId":{"type":"string","format":"uuid"},"createdDateTimeUtc":{"type":"string","format":"date-time"},"modifiedDateTimeUtc":{"type":"string","format":"date-time"}},"additionalProperties":false,"title":"IPAddressRule"}}}},"204":{"description":"No IP address rule has this ID. The response has no body."},"400":{"description":"The ID is empty or the rule could not be read. The body explains why."}}}
+>
+  
+</StatusCodes>
+
+
+      
