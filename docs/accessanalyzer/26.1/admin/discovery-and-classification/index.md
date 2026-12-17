@@ -68,7 +68,7 @@ Each process card shows:
 - A chart of the objects the run saved per minute.
 - **Run now**, **Pause run** or **Resume run**, and **Stop run**.
 
-A run's status badge can say why it waits: **Queued · #2** is second in line to start, **Paused · blackout** is held by a blackout window, **Paused · manual run first** has made room for a manual run, and **Paused · all sources** is held by **Pause all sources**.
+A run's status badge can say why it waits: **Queued** is waiting for capacity to start, **Paused · blackout** is held by a blackout window, **Paused · manual run first** has made room for a manual run, and **Paused · all sources** is held by **Pause all sources**.
 
 The dialog's footer has **Delete source** and **Edit source**. See [Sources](../../configuration/sources/index.md).
 

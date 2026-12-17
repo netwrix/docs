@@ -64,7 +64,7 @@ The dashboards count differently: **Total Objects Scanned** on the [Data securit
 | Status | Meaning |
 |---|---|
 | **Pending** | Created and waiting to start. |
-| **Queued · #N** | Waiting for capacity, Nth in line. See [How the interval sets the order](schedule-and-freshness.md#how-the-interval-sets-the-order). |
+| **Queued** | Waiting for capacity. See [How the interval sets the order](schedule-and-freshness.md#how-the-interval-sets-the-order). |
 | **Running** | Collecting data. |
 | **Pausing** | Pause requested; the run is saving its progress. |
 | **Paused** | Paused by an Admin with **Pause run** or **Pause**. It stays paused until someone resumes or stops it. |

@@ -126,7 +126,7 @@ On the Sources page, click the source's row to open its dialog. The **Discovery*
 
 ![Discovery card in the source dialog with the automatic switch, the running state, the current run, data freshness, and the Run now, Pause run, and Stop run buttons](/images/accessanalyzer/26.1/discovery/source-dialog-process.webp)
 
-To see every run in one list, go to **Discovery > History**. The list refreshes on its own. A discovery run shows **Discover** in the **Job type** column, and a classification run shows **Classify**. The status moves from **Pending** to **Running**, shows **Post-processing** while the run's report refresh brings its data into the dashboards and reports, and ends at **Completed** or **Failed**. If the server is busy with other sources, a run can wait as **Queued · #2** first. The **Progress** and **Duration** columns fill in as the run works.
+To see every run in one list, go to **Discovery > History**. The list refreshes on its own. A discovery run shows **Discover** in the **Job type** column, and a classification run shows **Classify**. The status moves from **Pending** to **Running**, shows **Post-processing** while the run's report refresh brings its data into the dashboards and reports, and ends at **Completed** or **Failed**. If the server is busy with other sources, a run can wait as **Queued** first. The **Progress** and **Duration** columns fill in as the run works.
 
 ![History page listing discovery runs of several sources with their job type, source type, status, progress, duration, and start time](/images/accessanalyzer/26.1/discovery/history.webp)
 
