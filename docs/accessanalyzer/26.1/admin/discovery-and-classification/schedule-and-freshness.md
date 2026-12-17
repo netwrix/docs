@@ -10,7 +10,7 @@ Each process of a source (discovery and classification) has three schedule setti
 
 ## Automatic Runs
 
-**Enable automatic discovery** and **Enable automatic classification** are on for a new source. After an upgrade to 1.4.0 from an earlier release, both are off on every source until you turn them on; see [Upgrade to 1.4.0](../../install/upgrade-to-a-new-version.md#upgrade-to-140). The help text under each switch reads: "When enabled, the system will automatically determine how often to scan the source based on available compute capacity and the desired refresh interval."
+**Enable automatic discovery** and **Enable automatic classification** are on for a new source. The help text under each switch reads: "When enabled, the system will automatically determine how often to scan the source based on available compute capacity and the desired refresh interval."
 
 While a switch is on, the process starts its next run as soon as its previous run and that run's report refresh have finished, as [How runs start](index.md#how-runs-start) describes. While it's off, the process runs only when someone clicks **Run now**, and the **Discovery** and **Classification** steps say so with **Automatic discovery is off** or **Automatic classification is off**.
 
