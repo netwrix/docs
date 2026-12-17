@@ -113,14 +113,14 @@ After the upgrade, nothing runs until you turn it on. For each source:
 
 1. Review its settings on the **Discovery** and **Classification** steps, especially where several scans reached it and it got the type's defaults.
 2. Turn on **Enable automatic discovery** on its **Schedule** step, or in the [source dialog](../admin/discovery-and-classification/index.md#the-source-dialog). To collect once without turning automatic runs on, click **Run now** on its **Discovery** card instead.
-3. For a File Server or SharePoint Online source, turn on **Enable automatic classification** too. You can turn it on together with discovery: classification waits for the source's first discovery run.
+3. For a File Server or SharePoint Online source, turn on **Enable automatic classification** too. Turn it on together with discovery, or after it: classification waits for the source's first discovery run, and with discovery off it doesn't start.
 
 You can turn sources on in batches to spread the first runs out. Turn on every Active Directory source at once, and every Entra ID source at once: the group data they share is rebuilt from the sources with discovery on, as described under [Reports during the first runs](#after-the-upgrade).
 
 ### After the Upgrade
 
 - **Every source collects again in full.** The first discovery run of each source after you turn it on reads the whole source, and its first classification run reads every qualifying file. Until a source's first discovery run under the new release completes, some reports show less than before.
-- **Classification waits.** Each source's classification starts after its first discovery run under the new release has ended, so a source with automatic classification on and discovery off shows **Classification waits for discovery**. Findings from before the upgrade stay visible meanwhile.
+- **Classification waits.** Each source's classification starts after its first discovery run under the new release has ended. A source with automatic classification on and discovery off shows its classification as **Waiting**, and **Run now** on its **Classification** card asks you to run discovery first. Findings from before the upgrade stay visible meanwhile.
 - **Reports during the first runs.** Dashboards and reports keep each source's earlier data until the source's first report refresh after its first discovery run. Some report data is missing until a particular source has collected again:
   - Entra ID users, groups, and role assignments, and the Entra ID cards of the identity dashboards, are empty until the Entra ID source completes its first discovery run. The Home page's user count leaves out cloud-only Entra ID users until then.
   - SharePoint Online guest access, and users' Entra ID details in SharePoint reports, wait for the Entra ID source. The members of SharePoint and Entra ID groups wait for both the SharePoint Online and the Entra ID source.
