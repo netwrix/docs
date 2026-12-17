@@ -42,9 +42,9 @@ lists **Authentication options admin**, **Notification Admin**, **Customer Admin
   permissions of any join token. Admins without this role can only see join tokens they created,
   tokens they have been granted access to, and public tokens they haven't been restricted from.
   Only a token's creator or a Join Token Manager can change a token's permissions.
-- **Customer Admin Manager**: Can create requests to add new company admins and approve or reject
-  requests that other admins create. This role is also required to permanently delete a company
-  admin and, where data destruction is enabled, to use data destruction.
+- **Customer Admin Manager**: Required to delete a company admin and, where data destruction is
+  enabled, to use data destruction. When adding a company admin requires approval, only a Customer
+  Admin Manager can create the request, and another Customer Admin Manager must approve it.
 
 :::note
 You can't delete the last company admin who holds the Notification & Logging Options Admin role or
