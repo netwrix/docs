@@ -1,6 +1,6 @@
 ---
 title: "Deploy and Configure Add-On"
-description: "Deploy and Configure Add-On"
+description: "Deploy and configure the Azure SQL Managed Instance add-on for Netwrix Auditor, including the Entra ID app, storage account, audit setup, and Setup Wizard."
 sidebar_position: 20
 ---
 

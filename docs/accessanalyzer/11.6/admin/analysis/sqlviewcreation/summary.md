@@ -1,6 +1,6 @@
 ---
 title: "SQLViewCreation: Summary"
-description: "SQLViewCreation: Summary"
+description: "Review all settings configured in the Access Analyzer View and Table Creation Analysis Module wizard, then click Finish to save changes or Cancel to close."
 sidebar_position: 110
 ---
 

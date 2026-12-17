@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Start Screen Manager and Special Custom Icons"
-description: "PolicyPak Start Screen Manager and Special Custom Icons"
+description: "Fix custom icons that don't show in Netwrix PolicyPak Start Screen Manager by using Group Policy Preferences file delete on VisualElementsManifest.xml files."
 sidebar_position: 10
 ---
 # PolicyPak Start Screen Manager and Special Custom Icons

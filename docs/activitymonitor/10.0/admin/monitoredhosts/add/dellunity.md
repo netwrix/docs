@@ -1,6 +1,6 @@
 ---
 title: "Dell Unity"
-description: "Dell Unity"
+description: "Add a Dell Unity host to Activity Monitor: choose protocols and operations, then send file activity to a log file or Syslog server."
 sidebar_position: 40
 ---
 

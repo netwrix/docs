@@ -1,6 +1,6 @@
 ---
 title: "Overview"
-description: "Overview"
+description: "Learn about Usercube's server, database, and agents, the data flows between them, and SaaS versus On-Premise setups to choose the right installation."
 sidebar_position: 10
 ---
 

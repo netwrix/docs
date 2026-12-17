@@ -1,6 +1,6 @@
 ---
 title: "Get a Data Source by Type and Name"
-description: "Get a Data Source by Type and Name"
+description: "Use the Directory Manager Data Source API to retrieve a data source by type and name, such as a Text/CSV data source, with a GET request and sample response."
 sidebar_position: 40
 ---
 

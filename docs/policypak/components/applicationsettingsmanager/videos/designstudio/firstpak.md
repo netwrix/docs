@@ -1,6 +1,6 @@
 ---
 title: "Creating Your First Pak using PolicyPak Design Studio"
-description: "Creating Your First Pak using PolicyPak Design Studio"
+description: "Learn how to create your first Pak in Netwrix PolicyPak Design Studio, using a WinZip registry project and the Configuration Wizard, in this how-to video."
 sidebar_position: 10
 ---
 # Creating Your First Pak using PolicyPak Design Studio

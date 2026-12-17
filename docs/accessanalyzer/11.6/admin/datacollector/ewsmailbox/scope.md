@@ -1,6 +1,6 @@
 ---
 title: "EWSMailbox: Scope"
-description: "EWSMailbox: Scope"
+description: "Use the EWSMailbox Scope page in Access Analyzer to have the scan search all mailboxes or only specific mailboxes selected from a list."
 sidebar_position: 30
 ---
 

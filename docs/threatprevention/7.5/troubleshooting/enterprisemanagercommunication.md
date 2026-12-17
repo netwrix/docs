@@ -1,6 +1,6 @@
 ---
 title: "Administration Console and Agent Not Communicating with the Enterprise Manager"
-description: "Administration Console and Agent Not Communicating with the Enterprise Manager"
+description: "Fix the Threat Prevention Administration Console and Agent failing to connect to the Enterprise Manager by using the server DNS name in the config files."
 sidebar_position: 20
 ---
 

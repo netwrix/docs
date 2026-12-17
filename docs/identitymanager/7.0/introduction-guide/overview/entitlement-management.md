@@ -1,6 +1,6 @@
 ---
 title: "Entitlement Management"
-description: "Entitlement Management"
+description: "Learn how Identity Manager models entitlements as roles and uses provisioning, assignment, and categorization rules to assign them to identities."
 sidebar_position: 20
 ---
 

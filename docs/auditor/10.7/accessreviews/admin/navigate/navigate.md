@@ -1,6 +1,6 @@
 ---
 title: "Navigation"
-description: "Navigation"
+description: "Learn how the Access Reviews Console in Auditor organizes its four interfaces and which roles can open the Configuration, Resource Owners, and My Reviews tabs."
 sidebar_position: 20
 ---
 

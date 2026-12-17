@@ -1,6 +1,6 @@
 ---
 title: "Java-Based User Interfaces"
-description: "Java-Based User Interfaces"
+description: "Learn how to capture the UI of Java-based applications in PolicyPak DesignStudio by installing the Java Access Bridge and turning off User Account Control."
 sidebar_position: 10
 ---
 

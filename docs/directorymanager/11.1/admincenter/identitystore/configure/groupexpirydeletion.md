@@ -1,6 +1,6 @@
 ---
 title: "Group Expiry and Deletion"
-description: "Group Expiry and Deletion"
+description: "Learn how Directory Manager expires and deletes groups manually or with the Group Life Cycle schedule, and what happens when you renew or restore them."
 sidebar_position: 40
 ---
 

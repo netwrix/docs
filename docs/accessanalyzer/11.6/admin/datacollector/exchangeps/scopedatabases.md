@@ -1,6 +1,6 @@
 ---
 title: "ExchangePS: Scope by DB"
-description: "ExchangePS: Scope by DB"
+description: "Retrieve the databases in the Exchange Organization, then add or remove them to define which specific databases Enterprise Auditor searches."
 sidebar_position: 40
 ---
 

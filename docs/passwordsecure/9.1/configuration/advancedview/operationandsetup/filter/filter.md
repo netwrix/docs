@@ -1,6 +1,6 @@
 ---
 title: "Filter"
-description: "Filter"
+description: "Learn how to use the Password Secure filter to find stored records by organization, form, content, and tags, and how filter permissions work."
 sidebar_position: 20
 ---
 

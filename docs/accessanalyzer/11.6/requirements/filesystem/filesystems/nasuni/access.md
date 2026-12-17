@@ -1,6 +1,6 @@
 ---
 title: "Nasuni Edge Appliance Access & Sensitive Data Auditing Configuration"
-description: "Nasuni Edge Appliance Access & Sensitive Data Auditing Configuration"
+description: "Generate a Nasuni API Access Key name and passcode for each Nasuni Edge Appliance to use as Enterprise Auditor Connection Profile credentials."
 sidebar_position: 10
 ---
 

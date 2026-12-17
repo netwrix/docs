@@ -1,6 +1,6 @@
 ---
 title: "Okta"
-description: "Okta"
+description: "Set up the Okta connector in Identity Manager to export users, groups, and applications to CSV files and to create, update, and delete Okta entries."
 sidebar_position: 170
 ---
 

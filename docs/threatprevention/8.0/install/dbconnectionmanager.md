@@ -1,6 +1,6 @@
 ---
 title: "DB Connection Manager Wizard"
-description: "DB Connection Manager Wizard"
+description: "Use the Netwrix Threat Prevention DB Connection Manager wizard to update connection settings for the NVMonitorConfig, NVMonitorData, and Archive databases."
 sidebar_position: 90
 ---
 

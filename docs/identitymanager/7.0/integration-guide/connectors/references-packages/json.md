@@ -1,6 +1,6 @@
 ---
 title: "JSON"
-description: "JSON"
+description: "Generate JSON files for each provisioning order in Identity Manager so custom scripts can use them, with package identifier and fulfill details."
 sidebar_position: 150
 ---
 

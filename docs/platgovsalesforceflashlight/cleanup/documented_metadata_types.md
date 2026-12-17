@@ -1,6 +1,6 @@
 ---
 title: "Documented Metadata Types"
-description: "Documented Metadata Types"
+description: "Look up which Salesforce metadata types Platform Governance for Salesforce Flashlight documents, with the category and subcategory for each type."
 sidebar_position: 40
 ---
 

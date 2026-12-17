@@ -1,6 +1,6 @@
 ---
 title: "Activity Records Statistics"
-description: "Activity Records Statistics"
+description: "View Activity Records Statistics in Netwrix Auditor to see records collected per monitoring plan and data source, and change the timeframe from the last 7 days."
 sidebar_position: 10
 ---
 

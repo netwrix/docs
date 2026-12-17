@@ -1,6 +1,6 @@
 ---
 title: "Data Protection"
-description: "Data Protection"
+description: "Protect collected event data in Threat Prevention at the folder level by granting View Data and Manage Policies permissions and adding protected objects."
 sidebar_position: 10
 ---
 

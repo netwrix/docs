@@ -1,6 +1,6 @@
 ---
 title: "3.Group Membership > Dropbox_GroupMembership Job"
-description: "3.Group Membership > Dropbox_GroupMembership Job"
+description: "Learn how the Access Analyzer Dropbox_GroupMembership job analyzes group membership, highlights the largest groups, and produces the Group Membership report."
 sidebar_position: 50
 ---
 

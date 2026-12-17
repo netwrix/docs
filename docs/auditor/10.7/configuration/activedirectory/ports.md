@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Ports"
-description: "Active Directory Ports"
+description: "Review the protocols and ports Netwrix Auditor Server needs to monitor Active Directory, including LDAP, Kerberos, SMB, and DNS, with sources and targets."
 sidebar_position: 10
 ---
 

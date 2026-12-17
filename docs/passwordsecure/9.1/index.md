@@ -1,6 +1,6 @@
 ---
 title: "Why Netwrix Password Secure?"
-description: "Why Netwrix Password Secure?"
+description: "Learn why Netwrix Password Secure suits SMEs, large companies, and global corporations that need to manage passwords, documents, and certificates securely."
 sidebar_position: 1
 ---
 

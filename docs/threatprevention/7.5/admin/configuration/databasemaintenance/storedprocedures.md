@@ -1,6 +1,6 @@
 ---
 title: "Stored Procedures"
-description: "Stored Procedures"
+description: "Look up the stored procedures Threat Prevention uses on its SQL Server databases, when each runs, and which tables it deletes or moves old data from."
 sidebar_position: 40
 ---
 

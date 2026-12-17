@@ -1,6 +1,6 @@
 ---
 title: "Select Active Directory Contexts Window"
-description: "Select Active Directory Contexts Window"
+description: "Use the Select Active Directory Contexts window in Threat Prevention to browse or search the domain tree and add contexts to include or exclude in a filter."
 sidebar_position: 40
 ---
 

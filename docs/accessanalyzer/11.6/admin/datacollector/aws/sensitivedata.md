@@ -1,6 +1,6 @@
 ---
 title: "AWS: Sensitive Data Settings"
-description: "AWS: Sensitive Data Settings"
+description: "Configure sensitive data discovery settings in Enterprise Auditor, including file size limits, file types to scan, and differential scans."
 sidebar_position: 40
 ---
 

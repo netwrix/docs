@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Procedure"
-description: "Upgrade Procedure"
+description: "Learn how to upgrade Threat Manager to the latest version, including Activity Monitor compatibility and the order for stopping Threat Manager services."
 sidebar_position: 70
 ---
 

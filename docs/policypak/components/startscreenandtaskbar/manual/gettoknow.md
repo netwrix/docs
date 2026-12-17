@@ -1,6 +1,6 @@
 ---
 title: "Getting to Know Start Screen & Taskbar Manager"
-description: "Getting to Know Start Screen & Taskbar Manager"
+description: "Learn where PolicyPak Start Screen & Taskbar Manager nodes appear and what policies, collections, and groups do for the Windows 10 Start Menu."
 sidebar_position: 20
 ---
 

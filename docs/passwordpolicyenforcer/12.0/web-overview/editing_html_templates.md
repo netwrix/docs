@@ -1,6 +1,6 @@
 ---
 title: "Edit HTML Templates"
-description: "Edit HTML Templates"
+description: "Edit Password Policy Enforcer Web templates to replace the logo and change page instructions, error messages, the finished message, and colors."
 sidebar_position: 60
 ---
 

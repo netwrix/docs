@@ -1,6 +1,6 @@
 ---
 title: "When Settings Aren't Applying to the Client Machine"
-description: "When Settings Aren't Applying to the Client Machine"
+description: "Find out why PolicyPak Application Settings Manager settings aren't applying to client machines by checking the CSE, GPO links, licensing, and Registry values."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "NoSQL: Category"
-description: "NoSQL: Category"
+description: "Review the Sensitive Data, MongoDB, and NoSQL query categories, and the Sensitive Data Discovery Add-on needed on the Enterprise Auditor Console."
 sidebar_position: 20
 ---
 

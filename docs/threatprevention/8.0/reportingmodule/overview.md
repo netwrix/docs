@@ -1,6 +1,6 @@
 ---
 title: "Reporting Module"
-description: "Reporting Module"
+description: "Use the Threat Prevention Reporting Module to run ad-hoc investigations, save common reports, schedule report exports, and subscribe to recurring reports."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Enterprise Password Enforcer"
-description: "Enterprise Password Enforcer"
+description: "Learn how Threat Prevention blocks breached and well-known passwords, explains failed changes to users, and supports Entra ID writeback."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for AD Cleanup Job Group"
-description: "Recommended Configurations for AD Cleanup Job Group"
+description: "Review Access Analyzer Cleanup Job Group prerequisites, schedule frequency, history retention, and multi-console support."
 sidebar_position: 10
 ---
 

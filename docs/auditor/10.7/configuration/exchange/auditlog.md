@@ -1,6 +1,6 @@
 ---
 title: "Exchange Administrator Audit Logging Settings"
-description: "Exchange Administrator Audit Logging Settings"
+description: "Configure Exchange Administrator Audit Logging settings for Netwrix Auditor, either automatically or manually in the Exchange Management Shell."
 sidebar_position: 20
 ---
 

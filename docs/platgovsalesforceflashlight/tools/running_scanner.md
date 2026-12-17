@@ -1,6 +1,6 @@
 ---
 title: "Running the Scanner"
-description: "Running the Scanner"
+description: "Run on demand scans in Platform Governance for Salesforce Flashlight to scan selected Metadata types or the whole environment, then check the results."
 sidebar_position: 20
 ---
 

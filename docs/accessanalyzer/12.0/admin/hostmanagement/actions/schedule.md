@@ -1,6 +1,6 @@
 ---
 title: "Schedule (Activities Pane Option)"
-description: "Schedule (Activities Pane Option)"
+description: "Use the Schedule option in the Activities pane of Access Analyzer to schedule a host inventory query for all hosts, a host list, or selected hosts."
 sidebar_position: 130
 ---
 

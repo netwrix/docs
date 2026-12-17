@@ -1,6 +1,6 @@
 ---
 title: "Activity Token Complexity Page"
-description: "Activity Token Complexity Page"
+description: "Manage Privilege Secure activity token complexity policies, including length, maximum consecutive characters, and excluded characters."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Java Tab"
-description: "Java Tab"
+description: "Learn how to set up PolicyPak DesignStudio to capture Java-based applications, including installing the Java Access Bridge and turning off user account control."
 sidebar_position: 40
 ---
 

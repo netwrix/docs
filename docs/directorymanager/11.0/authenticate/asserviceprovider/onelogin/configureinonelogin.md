@@ -1,6 +1,6 @@
 ---
 title: "Configure GroupID In OneLogin"
-description: "Configure GroupID In OneLogin"
+description: "Set up GroupID in OneLogin by creating a SAML app for the Wizard portal, adding consumer and audience URLs, defining users, and downloading the metadata file."
 sidebar_position: 20
 ---
 

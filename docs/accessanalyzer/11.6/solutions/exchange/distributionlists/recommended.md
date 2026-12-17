@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the 6. Distribution Lists Job Group"
-description: "Recommended Configurations for the 6. Distribution Lists Job Group"
+description: "Learn the dependencies, daily 5:00 AM schedule, and workflow for the Distribution Lists job group in Access Analyzer."
 sidebar_position: 10
 ---
 

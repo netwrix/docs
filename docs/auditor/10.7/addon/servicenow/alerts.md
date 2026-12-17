@@ -1,6 +1,6 @@
 ---
 title: "Integrate Alerts with Add-On"
-description: "Integrate Alerts with Add-On"
+description: "Use the Netwrix.ITSM.AlertsUploaderTool.exe command-line tool to upload, list, enable, and disable Auditor alert integration with the ServiceNow add-on."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Search Results"
-description: "Microsoft Entra ID Search Results"
+description: "Learn how to read Microsoft Entra ID search results in Activity Monitor, including the event columns, Search Status, and how to filter, sort, and export."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Credential Profile Page"
-description: "Credential Profile Page"
+description: "Learn how to add, view, edit, and delete Credential Profiles in Threat Manager, including SQL and Windows credentials and stacking multiple credentials."
 sidebar_position: 50
 ---
 

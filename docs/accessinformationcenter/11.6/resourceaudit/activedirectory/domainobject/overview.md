@@ -1,6 +1,6 @@
 ---
 title: "Domain Object Level Reports"
-description: "Domain Object Level Reports"
+description: "See which Access Information Center reports appear at the Domain Object level, including Access and Permissions, and which aren't populated."
 sidebar_position: 50
 ---
 

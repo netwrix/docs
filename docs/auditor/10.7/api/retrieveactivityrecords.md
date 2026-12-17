@@ -1,6 +1,6 @@
 ---
 title: "Retrieve Activity Records"
-description: "Retrieve Activity Records"
+description: "Export Activity Records from the Audit Database with GET and POST requests to the Netwrix Auditor API, using a Continuation mark, in JSON or XML format."
 sidebar_position: 40
 ---
 

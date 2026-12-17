@@ -1,6 +1,6 @@
 ---
 title: "PasswordSecurity: Summary"
-description: "PasswordSecurity: Summary"
+description: "Review a summary of the configured query in Access Analyzer, then click Finish to save changes or Cancel to close the Active Directory Data Collector Wizard."
 sidebar_position: 50
 ---
 

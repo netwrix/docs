@@ -1,4 +1,5 @@
 ---
+description: "Review Entra Scanner settings in PingCastle Enterprise, including security headers, rate limiting, scanning workers, HTTP resilience, and audit store."
 sidebar_position: 10
 ---
 # Entra Scanner

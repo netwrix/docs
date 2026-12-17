@@ -1,6 +1,6 @@
 ---
 title: "Create User Objects"
-description: "Create User Objects"
+description: "Learn how GroupID Portal lets you create User, Mailbox, and Contact objects in Active Directory, Microsoft Entra ID, Generic LDAP, and Google Workspace."
 sidebar_position: 10
 ---
 

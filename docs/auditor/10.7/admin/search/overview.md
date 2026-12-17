@@ -1,6 +1,6 @@
 ---
 title: "View and Search Collected Data"
-description: "View and Search Collected Data"
+description: "Use Netwrix Auditor interactive search to browse collected audit data, filter results, and save them as a report, alert, subscription, or export."
 sidebar_position: 40
 ---
 

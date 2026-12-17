@@ -1,6 +1,6 @@
 ---
 title: "Configure GroupID In PingOne"
-description: "Configure GroupID In PingOne"
+description: "Set up GroupID in PingOne by creating a SAML application, downloading the PingOne metadata file, mapping attributes, and configuring users for single sign-on."
 sidebar_position: 20
 ---
 

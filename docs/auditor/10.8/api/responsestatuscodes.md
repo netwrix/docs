@@ -1,6 +1,6 @@
 ---
 title: "Response Status Codes"
-description: "Response Status Codes"
+description: "Look up Netwrix Auditor response status codes, including 200, 400, 401, 404, 405, 413, 500, and 503, for writing and retrieving Activity Records."
 sidebar_position: 100
 ---
 

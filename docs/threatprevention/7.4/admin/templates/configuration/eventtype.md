@@ -1,6 +1,6 @@
 ---
 title: "Event Type Tab"
-description: "Event Type Tab"
+description: "Choose which event types a Threat Prevention policy monitors or blocks in the Event Type tab, then scope it with Include and Exclude event filters."
 sidebar_position: 20
 ---
 

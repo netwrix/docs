@@ -1,6 +1,6 @@
 ---
 title: "Tasks & Jobs"
-description: "Tasks & Jobs"
+description: "Learn how Usercube tasks orchestrate the executable files that perform IGA actions and how jobs organize and schedule those tasks."
 sidebar_position: 190
 ---
 

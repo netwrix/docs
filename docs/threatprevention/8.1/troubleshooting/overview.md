@@ -1,6 +1,6 @@
 ---
 title: "Best Practices and Troubleshooting"
-description: "Best Practices and Troubleshooting"
+description: "Follow Threat Prevention best practices for scoping policies, database maintenance, and analytics, with troubleshooting FAQs on LSASS and queue overflow."
 sidebar_position: 90
 ---
 

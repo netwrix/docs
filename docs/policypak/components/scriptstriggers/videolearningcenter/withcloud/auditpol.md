@@ -1,6 +1,6 @@
 ---
 title: "Using PolicyPak Cloud and Auditpol.exe to enable Advanced Auditing on non-domain joined computers"
-description: "Using PolicyPak Cloud and Auditpol.exe to enable Advanced Auditing on non-domain joined computers"
+description: "Learn how Netwrix PolicyPak Cloud, Scripts Manager, and Auditpol.exe enable advanced auditing on remote computers, whether domain joined or not."
 sidebar_position: 40
 ---
 # Using PolicyPak Cloud and Auditpol.exe to enable Advanced Auditing on non-domain joined computers

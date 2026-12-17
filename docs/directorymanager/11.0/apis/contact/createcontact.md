@@ -1,6 +1,6 @@
 ---
 title: "Create a Contact"
-description: "Create a Contact"
+description: "Create a contact in a specified identity store with the Directory Manager POST API, including its endpoint, sample request, and sample response."
 sidebar_position: 10
 ---
 

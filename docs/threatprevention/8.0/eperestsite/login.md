@@ -1,6 +1,6 @@
 ---
 title: "Log in to EPE REST Service"
-description: "Log in to EPE REST Service APIs"
+description: "Use the Threat Prevention EPE REST Service APIs to log in and log off with Digest or Bearer authentication and get a session hash or access_token."
 sidebar_position: 20
 ---
 

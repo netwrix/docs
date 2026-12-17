@@ -1,6 +1,6 @@
 ---
 title: "Permission Changes Dashboard"
-description: "Permission Changes Dashboard"
+description: "See permission change events in Splunk with Activity Monitor, including a timeline, the top five users, and the latest events."
 sidebar_position: 30
 ---
 

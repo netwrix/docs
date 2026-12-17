@@ -1,6 +1,6 @@
 ---
 title: "Service Accounts > SG_ServiceAccounts Job"
-description: "Service Accounts > SG_ServiceAccounts Job"
+description: "Learn how the Access Analyzer SG_ServiceAccounts job finds domain accounts running services on member servers and shows password age and settings."
 sidebar_position: 40
 ---
 

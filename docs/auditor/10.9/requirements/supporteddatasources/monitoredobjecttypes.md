@@ -1,6 +1,6 @@
 ---
 title: "Monitored Object Types, Actions, and Attributes"
-description: "Monitored Object Types, Actions, and Attributes"
+description: "Find the object types, actions, and attributes Netwrix Auditor monitors for each data source, and compare which actions apply to which data sources."
 sidebar_position: 10
 ---
 

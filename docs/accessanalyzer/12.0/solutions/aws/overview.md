@@ -1,6 +1,6 @@
 ---
 title: "AWS Solution"
-description: "AWS Solution"
+description: "Use Access Analyzer for AWS to audit AWS IAM and S3, showing who has access to your data, who is accessing it, and what sensitive data is stored."
 sidebar_position: 70
 ---
 
@@ -31,7 +31,7 @@ sensitive data.
 **Requirements, Permissions, and Ports**
 
 See the
-[Target Amazon Web Service Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/requirements/aws/target.md)
+[Target Amazon Web Service Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/solutions/aws/requirements/target.md)
 topic for additional information.
 
 **Sensitive Data Discovery Considerations**

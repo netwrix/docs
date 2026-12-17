@@ -1,6 +1,6 @@
 ---
 title: "EX_RegisterAzureAppAuth Job"
-description: "EX_RegisterAzureAppAuth Job"
+description: "Register a Microsoft Entra ID application in Enterprise Auditor to provision permissions and authentication for Exchange Online scans."
 sidebar_position: 20
 ---
 

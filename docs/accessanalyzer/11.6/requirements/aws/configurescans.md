@@ -1,6 +1,6 @@
 ---
 title: "Configure AWS for Scans"
-description: "Configure AWS for Scans"
+description: "Set up AWS roles and managed policies in target and scanning accounts so Enterprise Auditor can scan multiple AWS accounts from one account."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Enterprise Overview Dashboard"
-description: "Enterprise Overview Dashboard"
+description: "Use the Netwrix Auditor Enterprise Overview dashboard to view activity trends by date, user, server, or object type and drill through to detailed reports."
 sidebar_position: 10
 ---
 

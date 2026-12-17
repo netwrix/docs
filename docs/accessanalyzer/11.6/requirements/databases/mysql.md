@@ -1,6 +1,6 @@
 ---
 title: "Target MySQL Requirements, Permissions, and Ports"
-description: "Target MySQL Requirements, Permissions, and Ports"
+description: "Find the requirements, permissions, and firewall ports needed to scan MySQL, Amazon MySQL RDS, and MariaDB targets with Enterprise Auditor."
 sidebar_position: 30
 ---
 

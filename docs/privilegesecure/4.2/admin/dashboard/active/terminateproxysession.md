@@ -1,6 +1,6 @@
 ---
 title: "Terminate Proxy Session Window"
-description: "Terminate Proxy Session Window"
+description: "Learn how to disconnect a live session in Privilege Secure when suspicious or unauthorized activity is observed, and how to lock the user's account."
 sidebar_position: 40
 ---
 

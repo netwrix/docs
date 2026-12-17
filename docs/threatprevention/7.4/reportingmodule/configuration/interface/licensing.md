@@ -1,6 +1,6 @@
 ---
 title: "Licensing Page"
-description: "Licensing Page"
+description: "View license details in Netwrix Threat Prevention System Settings, including customer info, license type, and expiration date, for the Reporting Module."
 sidebar_position: 30
 ---
 

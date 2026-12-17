@@ -1,6 +1,6 @@
 ---
 title: "Integrations Interface"
-description: "Integrations Interface"
+description: "Open the Threat Prevention Integrations interface from the gear icon to configure integrations with Netwrix products and third-party systems."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Set-Mailbox"
-description: "Set-Mailbox"
+description: "Use the Set-Mailbox commandlet in Directory Manager to modify mailbox properties such as city, country, department, and custom attributes with its parameters."
 sidebar_position: 40
 ---
 

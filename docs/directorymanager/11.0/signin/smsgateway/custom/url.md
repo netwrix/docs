@@ -1,6 +1,6 @@
 ---
 title: "ISmsGateway.Url"
-description: "ISmsGateway.Url"
+description: "Use this Directory Manager property to get or set the URL that the SMS gateway provides for sending messages and message parameters."
 sidebar_position: 130
 ---
 

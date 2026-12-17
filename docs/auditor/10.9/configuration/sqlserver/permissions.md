@@ -1,6 +1,6 @@
 ---
 title: "Permissions for SQL Server Auditing"
-description: "Permissions for SQL Server Auditing"
+description: "Find the account requirements for SQL Server auditing in Auditor, including Windows authentication and the System Administrator role, and how to assign it."
 sidebar_position: 20
 ---
 

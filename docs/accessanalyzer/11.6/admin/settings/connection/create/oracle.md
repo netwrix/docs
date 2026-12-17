@@ -1,6 +1,6 @@
 ---
 title: "Oracle for User Credentials"
-description: "Oracle for User Credentials"
+description: "Configure Oracle user credentials in Enterprise Auditor, including domain, user name, password, role, and additional account type."
 sidebar_position: 90
 ---
 

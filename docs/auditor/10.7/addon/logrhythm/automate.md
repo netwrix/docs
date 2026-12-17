@@ -1,6 +1,6 @@
 ---
 title: "Automate Add-On Execution"
-description: "Automate Add-On Execution"
+description: "Learn how to automate add-on execution for Auditor by creating a Task Scheduler task that runs the add-on with PowerShell on a schedule or manually."
 sidebar_position: 40
 ---
 

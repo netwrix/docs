@@ -1,6 +1,6 @@
 ---
 title: "EPE Rest Site Requirements"
-description: "EPE Rest Site Requirements"
+description: "Find the IIS, DotNet, and ASP.NET prerequisites and the SQL Server database needed to install the EPE Rest Site for Threat Prevention."
 sidebar_position: 60
 ---
 

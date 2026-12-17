@@ -1,6 +1,6 @@
 ---
 title: "Define Log On As a Batch Job Policy"
-description: "Define Log On As a Batch Job Policy"
+description: "Learn how to define the Log on as a batch job policy for the Data Processing Account in 1Secure using Local Security Policy or Group Policy Management."
 sidebar_position: 50
 ---
 

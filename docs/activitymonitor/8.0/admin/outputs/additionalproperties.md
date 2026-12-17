@@ -1,6 +1,6 @@
 ---
 title: "Additional Properties Tab"
-description: "Additional Properties Tab"
+description: "Set the Report hostname as value and a Comment for an output in Activity Monitor, and see how each appears in activity log outputs and the Monitored Hosts tab."
 sidebar_position: 20
 ---
 

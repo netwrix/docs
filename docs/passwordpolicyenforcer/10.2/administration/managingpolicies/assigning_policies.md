@@ -1,6 +1,6 @@
 ---
 title: "Assigning Policies"
-description: "Assigning Policies"
+description: "Assign Password Policy Enforcer policies to users, groups, and containers, remove assignments, and learn how policy assignment conflicts are resolved."
 sidebar_position: 40
 ---
 

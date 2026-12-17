@@ -1,6 +1,6 @@
 ---
 title: "Search Users"
-description: "Search Users"
+description: "Search for users in one or all identity stores in Directory Manager Helpdesk, filter by enrollment, and view lock status and password expiration."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Authentication Tab"
-description: "Authentication Tab"
+description: "View an application's client certificate serial number and API key on the Authentication tab in Privilege Secure, and copy, reveal, hide, or regenerate the key."
 sidebar_position: 100
 ---
 

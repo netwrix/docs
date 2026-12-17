@@ -1,6 +1,6 @@
 ---
 title: "Installation Server Manager"
-description: "Installation Server Manager"
+description: "Follow the step-by-step setup wizard to install the Password Secure Server Manager, then log in for the first time and change the initial admin password."
 sidebar_position: 20
 ---
 

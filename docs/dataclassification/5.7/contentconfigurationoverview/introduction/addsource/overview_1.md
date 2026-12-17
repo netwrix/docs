@@ -1,6 +1,6 @@
 ---
 title: "SharePoint"
-description: "SharePoint"
+description: "Add SharePoint site collections to Netwrix Data Classification as a source, set shared credentials, OCR mode, re-index period, and write classifications back."
 sidebar_position: 90
 ---
 

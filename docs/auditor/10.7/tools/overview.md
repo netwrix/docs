@@ -1,6 +1,6 @@
 ---
 title: "Tools"
-description: "Tools"
+description: "Explore Netwrix Auditor tools: Audit Configuration Assistant, Event Log Manager, Inactive User Tracker, Object Restore for Active Directory, and more."
 sidebar_position: 60
 ---
 

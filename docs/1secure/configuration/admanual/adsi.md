@@ -1,6 +1,6 @@
 ---
 title: "Install ADSI Edit"
-description: "Install ADSI Edit"
+description: "Steps to add ADSI Edit to a domain controller on Windows Server 2008 and later, needed to manually configure audit settings for 1Secure."
 sidebar_position: 100
 ---
 

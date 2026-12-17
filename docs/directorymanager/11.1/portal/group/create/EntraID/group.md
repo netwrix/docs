@@ -1,6 +1,6 @@
 ---
 title: "Create Microsoft Entra ID Groups"
-description: "Create Microsoft Entra ID Groups"
+description: "Learn how to create static groups and Smart Groups in a Microsoft Entra ID identity store using the Create Group wizard in the Directory Manager portal."
 sidebar_position: 30
 ---
 

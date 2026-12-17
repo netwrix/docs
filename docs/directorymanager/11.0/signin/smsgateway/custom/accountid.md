@@ -1,6 +1,6 @@
 ---
 title: "ISmsGateway.AccountId"
-description: "ISmsGateway.AccountId"
+description: "Use the ISmsGateway.AccountId property in Directory Manager to get or set the account ID, or another identification number, for connecting to an SMS gateway."
 sidebar_position: 10
 ---
 

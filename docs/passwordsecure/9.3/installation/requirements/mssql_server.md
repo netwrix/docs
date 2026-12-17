@@ -1,6 +1,6 @@
 ---
 title: "MSSQL Server"
-description: "MSSQL Server"
+description: "Check the MS SQL Server version, service user permissions, collation, and port 1433 TCP firewall requirements for Netwrix Password Secure."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Home Page"
-description: "Home Page"
+description: "Review threats detected in the past 24 hours in Threat Manager, including activity graphs, Threats by Severity, Notable Users, and Notable Computers."
 sidebar_position: 10
 ---
 

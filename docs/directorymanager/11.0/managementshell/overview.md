@@ -1,6 +1,6 @@
 ---
 title: "GroupID Management Shell"
-description: "GroupID Management Shell"
+description: "Learn how to connect GroupID Management Shell to an identity store, run PowerShell commands, and set up remoting for Active Directory and Microsoft Entra ID."
 sidebar_position: 100
 ---
 

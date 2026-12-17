@@ -1,6 +1,6 @@
 ---
 title: "Why aren't Taskbar manager policies working as expected on my Windows 10 machine?"
-description: "Why aren't Taskbar manager policies working as expected on my Windows 10 machine?"
+description: "Learn why Netwrix PolicyPak Taskbar Manager policies fail on Windows 10: build 1607 supports only Start Screen policies, so use build 1703 or later."
 sidebar_position: 10
 ---
 

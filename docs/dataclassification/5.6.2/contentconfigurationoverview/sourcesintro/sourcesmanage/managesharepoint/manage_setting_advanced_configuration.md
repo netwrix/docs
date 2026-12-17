@@ -1,6 +1,6 @@
 ---
 title: "Setting Advanced Configuration"
-description: "Setting advanced configuration"
+description: "Use Advanced SharePoint Configuration in Data Classification to choose which site collection content is crawled and to set custom metadata mappings."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Suspicious Activity Job Group"
-description: "Suspicious Activity Job Group"
+description: "See which Access Analyzer jobs report on denied activity, ransomware, modified binaries, and weekend activity events from targeted file servers."
 sidebar_position: 110
 ---
 

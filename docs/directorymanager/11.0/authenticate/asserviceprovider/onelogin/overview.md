@@ -1,6 +1,6 @@
 ---
 title: "SAML Configuration for GroupID using OneLogin"
-description: "SAML Configuration for GroupID using OneLogin"
+description: "Learn how to set up single sign-on in GroupID with OneLogin as the provider: generate the consumer and audience URLs, configure both sides, and sign in."
 sidebar_position: 40
 ---
 

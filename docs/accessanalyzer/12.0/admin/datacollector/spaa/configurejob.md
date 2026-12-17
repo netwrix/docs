@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Custom Connection Profile & Host List"
-description: "SharePoint Custom Connection Profile & Host List"
+description: "Create a custom Connection Profile and host list in Access Analyzer for the SPAA Data Collector to scan SharePoint on-premises farms and SharePoint Online."
 sidebar_position: 20
 ---
 
@@ -36,7 +36,7 @@ Create a Connection Profile and set the following information on the User Creden
 - Confirm – Re-enter the password
 
 After you create the Connection Profile, create the custom host list. See the
-[Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional information.
+[Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional information.
 
 ### SharePoint Farm Host in a Custom Host List
 
@@ -56,7 +56,7 @@ scanning SharePoint Online using Modern Authentication.
 ### SharePoint Online Credential for a Connection Profile using Modern Authentication
 
 The provisioned credential should be an Microsoft Entra ID Application. See the
-[SharePoint Online Access & Sensitive Data Auditing Configuration](/docs/accessanalyzer/12.0/requirements/sharepoint/sharepoint/sharepointonline/access.md)
+[SharePoint Online Access & Sensitive Data Auditing Configuration](/docs/accessanalyzer/12.0/solutions/sharepoint/requirements/sharepoint/sharepointonline/access.md)
 topic for instructions on registering and provisioning the Microsoft Entra ID Application manually
 or via the SP_RegisterAzureAppAuth Instant Job.
 
@@ -66,7 +66,7 @@ Create a Connection Profile and set the following information on the User Creden
 - Client ID – Application (client) ID of the Access Analyzer application registered with Microsoft
   Entra ID
 - Password Storage – Application (Uses the configured Profile Security setting as selected at the
-  **Settings** > **Application** node. See the [Application](/docs/accessanalyzer/12.0/admin/settings/application/overview.md)
+  **Settings** > **Application** node. See the [Application](/docs/accessanalyzer/12.0/configuration/application/overview.md)
   topic for additional information.)
 - Key – The comma delimited string containing the path to the certificate PFX file, certificate
   password, and the Microsoft Entra ID environment identifier (
@@ -96,7 +96,7 @@ Create a Connection Profile and set the following information on the User Creden
 
 
 After you create the Connection Profile, create the custom host list. See the
-[Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional information.
+[Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional information.
 
 ### SharePoint Online Host in a Custom Host List
 

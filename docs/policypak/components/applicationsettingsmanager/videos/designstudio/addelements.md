@@ -1,6 +1,6 @@
 ---
 title: "Using DesignStudio to add elements from an alternate UI"
-description: "Using DesignStudio to add elements from an alternate UI"
+description: "Watch a PolicyPak DesignStudio demo showing how to add a radio button element captured from a different part of the UI to your project."
 sidebar_position: 30
 ---
 # Using DesignStudio to add elements from an alternate UI

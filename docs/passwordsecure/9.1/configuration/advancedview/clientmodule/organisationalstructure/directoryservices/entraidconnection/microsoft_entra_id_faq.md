@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Services FAQ"
-description: "Microsoft Entra ID Services FAQ"
+description: "Learn how Netwrix Password Secure works with Entra ID, including port 11015, nested group support, LDAP migration, and internal servers."
 sidebar_position: 10
 ---
 

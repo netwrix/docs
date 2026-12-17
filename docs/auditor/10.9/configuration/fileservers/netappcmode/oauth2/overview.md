@@ -1,6 +1,6 @@
 ---
 title: "OAuth 2.0 Authentication Overview"
-description: "OAuth 2.0 Authentication Overview"
+description: "Learn how Netwrix Auditor uses OAuth 2.0 to authenticate to the NetApp ONTAP REST API through AD FS or Okta, without storing an account password."
 sidebar_position: 10
 slug: /configuration/fileservers/netappcmode/oauth2/overview
 ---

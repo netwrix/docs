@@ -1,6 +1,6 @@
 ---
 title: "Windows Platform Policy Configuration"
-description: "Windows Platform Policy Configuration"
+description: "Configure Windows platform settings in Netwrix Privilege Secure, including built-in account, password complexity, scan schedule, and reset on mismatch."
 sidebar_position: 90
 ---
 

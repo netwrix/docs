@@ -1,6 +1,6 @@
 ---
 title: "ResetValidFromTask"
-description: "ResetValidFromTask"
+description: "Learn how to initialize historization tables in Identity Manager by setting each entity's first record ValidFrom value to 0001-01-01."
 sidebar_position: 140
 ---
 

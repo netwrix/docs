@@ -1,6 +1,6 @@
 ---
 title: "Query Designer - Storage tab"
-description: "Query Designer - Storage tab"
+description: "Use the Storage tab in Directory Manager Query Designer to filter Messaging System Recipients by server or mailbox store and preview the results."
 sidebar_position: 60
 ---
 

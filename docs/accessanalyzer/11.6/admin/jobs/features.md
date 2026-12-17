@@ -1,6 +1,6 @@
 ---
 title: "Special Features & Functions"
-description: "Special Features & Functions"
+description: "Learn how Enterprise Auditor jobs support View XML, Explore Folder, report publishing, change tracking, and exporting jobs to a ZIP archive."
 sidebar_position: 40
 ---
 

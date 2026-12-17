@@ -1,6 +1,6 @@
 ---
 title: "ExchangePublicFolder: Properties"
-description: "ExchangePublicFolder: Properties"
+description: "Select the properties Access Analyzer gathers, use Select All, Clear All, or Reset All, and add or delete message class filters or load defaults."
 sidebar_position: 30
 ---
 

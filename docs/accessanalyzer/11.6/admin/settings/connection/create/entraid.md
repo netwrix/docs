@@ -1,6 +1,6 @@
 ---
 title: "Azure Active Directory for User Credentials"
-description: "Azure Active Directory for User Credentials"
+description: "Learn which credentials the Azure Active Directory account type needs in Access Analyzer User Credentials: Client ID, Password Storage, and Key."
 sidebar_position: 60
 ---
 

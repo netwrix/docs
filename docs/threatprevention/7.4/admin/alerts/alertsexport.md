@@ -1,6 +1,6 @@
 ---
 title: "Alerts Export Window"
-description: "Alerts Export Window"
+description: "Export alert data from Threat Prevention to a CSV file, using all data, the data grid filters, or a time period set in the From and To boxes."
 sidebar_position: 20
 ---
 

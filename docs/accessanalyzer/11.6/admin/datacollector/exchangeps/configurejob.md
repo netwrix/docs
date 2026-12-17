@@ -1,6 +1,6 @@
 ---
 title: "Exchange Custom Connection Profile & Host List"
-description: "Exchange Custom Connection Profile & Host List"
+description: "Set up the custom Connection Profile and host list that the ExchangePS Data Collector needs in Access Analyzer for Exchange on-premises and Exchange Online."
 sidebar_position: 10
 ---
 

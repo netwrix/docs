@@ -1,6 +1,6 @@
 ---
 title: "Define Parameters"
-description: "Define Parameters"
+description: "Set Auditor Server host, user credentials, monitoring plan, and RADIUS server parameters before you run or schedule the add-on."
 sidebar_position: 10
 ---
 

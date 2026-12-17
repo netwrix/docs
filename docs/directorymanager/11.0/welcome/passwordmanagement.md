@@ -1,6 +1,6 @@
 ---
 title: "Password Management"
-description: "Password Management"
+description: "Learn how helpdesk and users use GroupID to reset passwords and unlock accounts through the GroupID portal, GroupID app, and Credential Provider."
 sidebar_position: 60
 ---
 

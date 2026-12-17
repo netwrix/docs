@@ -1,6 +1,6 @@
 ---
 title: "File System Action: Destination"
-description: "File System Action: Destination"
+description: "Set the destination path for Copy, Move, or Rename operations in Access Analyzer by using Fields, Environment Variables, Target Items, Host, and path type."
 sidebar_position: 70
 ---
 

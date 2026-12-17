@@ -1,6 +1,6 @@
 ---
 title: "Modify User Access"
-description: "Modify User Access"
+description: "Learn how to change a user's assigned rights in Threat Prevention by upgrading a Console Operator to Administrator or downgrading an Administrator."
 sidebar_position: 20
 ---
 

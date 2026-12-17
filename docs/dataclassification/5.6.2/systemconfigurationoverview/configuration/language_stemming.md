@@ -1,6 +1,6 @@
 ---
 title: "Language Stemming"
-description: "Language Stemming"
+description: "Learn how Netwrix Data Classification stemming reduces words to root forms and how to set the stemmer, supported characters, and fuzzy matching."
 sidebar_position: 80
 ---
 

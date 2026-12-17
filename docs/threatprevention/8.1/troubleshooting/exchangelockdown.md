@@ -1,6 +1,6 @@
 ---
 title: "Exchange Lockdown Considerations"
-description: "Exchange Lockdown Considerations"
+description: "Learn how to make Threat Prevention Exchange Lockdown policies block events by clearing existing connections, and how to block Outlook delegation changes."
 sidebar_position: 40
 ---
 

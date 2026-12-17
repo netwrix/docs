@@ -1,6 +1,6 @@
 ---
 title: "Password Policy"
-description: "Directory Manage Password Policy"
+description: "Set a Directory Manager password policy for an identity store or security role, with security question, authentication lockout, and validation settings."
 sidebar_position: 60
 ---
 

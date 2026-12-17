@@ -1,6 +1,6 @@
 ---
 title: "SP_EmptyDomainGroupPerms Job"
-description: "SP_EmptyDomainGroupPerms Job"
+description: "Use the Access Analyzer SP_EmptyDomainGroupPerms Job to find empty security groups with direct permissions so they can be deleted from SharePoint farms."
 sidebar_position: 20
 ---
 

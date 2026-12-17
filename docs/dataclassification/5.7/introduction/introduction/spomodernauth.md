@@ -1,6 +1,6 @@
 ---
 title: "Accessing SharePoint Online Using Modern Authentication"
-description: "Accessing SharePoint Online Using Modern Authentication"
+description: "Set up modern authentication for SharePoint Online in Netwrix Data Classification: prepare a certificate, register an Azure AD app, and grant permissions."
 sidebar_position: 60
 ---
 

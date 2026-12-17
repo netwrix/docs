@@ -1,6 +1,6 @@
 ---
 title: "Select Exchange Objects from Active Directory Window"
-description: "Select Exchange Objects from Active Directory Window"
+description: "Use the Select Exchange Objects from Active Directory window in Threat Prevention to choose users with mailboxes to include or exclude in a filter."
 sidebar_position: 120
 ---
 

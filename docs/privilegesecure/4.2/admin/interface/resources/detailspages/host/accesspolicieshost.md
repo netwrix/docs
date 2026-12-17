@@ -1,6 +1,6 @@
 ---
 title: "Access Policies Tab for Host"
-description: "Access Policies Tab for Host"
+description: "Use the Access Policies tab for a host in Privilege Secure to view policies tied to the selected resource, search the table, refresh it, and sort columns."
 sidebar_position: 20
 ---
 

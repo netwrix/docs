@@ -1,6 +1,6 @@
 ---
 title: "View Responses Window"
-description: "View Responses Window"
+description: "Review owner-recommended changes and notes in the Access Information Center View Responses window, then accept, decline, or defer each change."
 sidebar_position: 60
 ---
 

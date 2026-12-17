@@ -1,6 +1,6 @@
 ---
 title: "Age (Max) Rule"
-description: "Age (Max) Rule"
+description: "Configure the Password Policy Enforcer Maximum Age rule to force regular password changes, set expiry modes, and personalize expiry emails with macros."
 sidebar_position: 10
 ---
 

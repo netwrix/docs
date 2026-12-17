@@ -1,6 +1,6 @@
 ---
 title: "Agent Information"
-description: "Agent Information"
+description: "Learn how Activity Monitor agents monitor local servers or remote hosts, which event sources each mode supports, and what you need to deploy agents."
 sidebar_position: 20
 ---
 

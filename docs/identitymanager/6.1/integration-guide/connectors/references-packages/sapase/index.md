@@ -1,6 +1,6 @@
 ---
 title: "SAP ASE"
-description: "SAP ASE"
+description: "Export data from a SAP ASE database with the Identity Manager package, and review its identifier, export DLL, and provider class and DLL names."
 sidebar_position: 320
 ---
 

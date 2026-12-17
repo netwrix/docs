@@ -1,6 +1,6 @@
 ---
 title: "Set Up the Archive Folder"
-description: "Set Up the Archive Folder"
+description: "Create the Strongpoint Archived Data Files folder in NetSuite and assign its internal ID to the Auto Archive script for Advanced Change Management Clean Up."
 sidebar_position: 60
 ---
 

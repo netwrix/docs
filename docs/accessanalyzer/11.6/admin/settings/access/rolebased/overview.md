@@ -1,6 +1,6 @@
 ---
 title: "Role Based Access"
-description: "Role Based Access"
+description: "Learn how Role Based Access lets Enterprise Auditor users work without local Administrator rights on the console server and secures published reports."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Export CyberArk Data via SCIM"
-description: "Export CyberArk Data via SCIM"
+description: "Set up a SCIM connector in Usercube to export CyberArk data into CSV source files for the Synchronization task and your resource repository."
 sidebar_position: 130
 ---
 

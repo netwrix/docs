@@ -1,6 +1,6 @@
 ---
 title: "Manual Agent Deployment"
-description: "Manual Agent Deployment"
+description: "Install the Threat Prevention Agent manually with the Windows Agent Setup wizard, including the enrollment secret, certificate options, and event sources."
 sidebar_position: 10
 ---
 

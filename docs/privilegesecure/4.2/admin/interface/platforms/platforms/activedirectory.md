@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Platform Policy Configuration"
-description: "Active Directory Platform Policy Configuration"
+description: "Set the built-in account, password complexity, scheduled change, verification schedule, and reset on mismatch for Netwrix Privilege Secure."
 sidebar_position: 10
 ---
 

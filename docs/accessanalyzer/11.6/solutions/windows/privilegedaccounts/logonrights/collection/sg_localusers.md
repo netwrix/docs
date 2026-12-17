@@ -1,6 +1,6 @@
 ---
 title: "SG_LocalUsers Job"
-description: "SG_LocalUsers Job"
+description: "Learn how the Access Analyzer SG_LocalUsers job audits local user accounts from targeted hosts using the UsersGroups Data Collector and its analysis task."
 sidebar_position: 30
 ---
 

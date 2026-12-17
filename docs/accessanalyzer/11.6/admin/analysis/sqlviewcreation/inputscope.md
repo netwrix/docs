@@ -1,6 +1,6 @@
 ---
 title: "SQLViewCreation: Input Scope"
-description: "SQLViewCreation: Input Scope"
+description: "Choose the source data scope in Enterprise Auditor: tables from the current job, all Enterprise Auditor tables, or all tables in the database."
 sidebar_position: 10
 ---
 

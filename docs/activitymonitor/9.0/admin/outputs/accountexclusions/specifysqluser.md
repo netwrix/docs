@@ -1,6 +1,6 @@
 ---
 title: "Specify Sql User Name Window"
-description: "Specify Sql User Name Window"
+description: "Learn how to enter a SQL Server user name in Activity Monitor, add multiple names with a semicolon, comma, or space, and click OK to add them."
 sidebar_position: 30
 ---
 

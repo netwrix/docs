@@ -1,6 +1,6 @@
 ---
 title: "Dropbox Solution"
-description: "Dropbox Solution"
+description: "Review Netwrix Enterprise Auditor requirements for the Dropbox Solution, including RAM, CPU, and disk space for the Console server and SQL Server."
 sidebar_position: 60
 ---
 

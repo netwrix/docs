@@ -1,6 +1,6 @@
 ---
 title: "Dell Data Storage Ports"
-description: "Dell Data Storage Ports"
+description: "Review the Dell Data Storage protocols and ports that Netwrix Auditor for File Servers needs, including TCP 8080 to the Isilon cluster."
 sidebar_position: 10
 ---
 

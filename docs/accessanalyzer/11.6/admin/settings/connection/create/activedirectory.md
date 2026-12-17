@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Account for User Credentials"
-description: "Active Directory Account for User Credentials"
+description: "Learn which fields Access Analyzer needs for an Active Directory Account credential: domain, user name, and password storage options."
 sidebar_position: 10
 ---
 

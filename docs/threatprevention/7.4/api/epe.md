@@ -1,6 +1,6 @@
 ---
 title: "Enterprise Password Enforcer (EPE) APIs"
-description: "Enterprise Password Enforcer (EPE) APIs"
+description: "Use Threat Prevention commands to test passwords against EPE rules and import or export character substitutions and the passwords dictionary."
 sidebar_position: 40
 ---
 

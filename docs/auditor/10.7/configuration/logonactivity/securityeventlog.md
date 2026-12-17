@@ -1,6 +1,6 @@
 ---
 title: "Configure Security Event Log Size and Retention Settings"
-description: "Configure Security Event Log Size and Retention Settings"
+description: "Set the Auditor security event log to 4194240 kilobytes and Overwrite events as needed in Group Policy, then run gpupdate /force to apply it."
 sidebar_position: 40
 ---
 

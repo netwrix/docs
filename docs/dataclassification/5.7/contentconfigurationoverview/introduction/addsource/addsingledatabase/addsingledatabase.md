@@ -1,6 +1,6 @@
 ---
 title: "Add Single Database"
-description: "Add Single Database"
+description: "Configure a database source in Data Classification for Microsoft SQL Server, MySQL, PostgreSQL, or Oracle, including authentication, OCR mode, and source group."
 sidebar_position: 120
 ---
 

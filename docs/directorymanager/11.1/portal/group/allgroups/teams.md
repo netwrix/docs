@@ -1,6 +1,6 @@
 ---
 title: "Teams"
-description: "Teams"
+description: "View all Microsoft Teams groups in Directory Manager, modify the search directory to find teams, and apply Teams Grid Filters to narrow the results."
 sidebar_position: 90
 ---
 

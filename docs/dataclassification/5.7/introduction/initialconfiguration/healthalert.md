@@ -1,6 +1,6 @@
 ---
 title: "Configure Health Alerting"
-description: "Configure Health Alerting"
+description: "Set up health reporting emails in Netwrix Data Classification, including the sender, immediate alert level, and daily health summary."
 sidebar_position: 50
 ---
 

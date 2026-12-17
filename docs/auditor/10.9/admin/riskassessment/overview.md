@@ -1,6 +1,6 @@
 ---
 title: "IT Risk Assessment Overview"
-description: "IT Risk Assessment Overview"
+description: "Use the Netwrix Auditor Risk assessment dashboard to find overly broad access rights, loose password policies, and stale accounts, and set up monitoring plans."
 sidebar_position: 90
 ---
 
@@ -78,7 +78,7 @@ data to the audit database.
 
 Also, all risk metrics and related reports require you to collect state-in-time data.
 You can select the relevant option when creating a new monitoring plan, as described in the
-[Create a New Monitoring Plan](/docs/auditor/10.9/admin/monitoringplans/create.md) section. For the existing plan, see
+[Create a New Monitoring Plan](/docs/auditor/10.9/configuration/monitoring-plans/create.md) section. For the existing plan, see
 the following procedure.
 
 To verify the necessary settings of the existing plan

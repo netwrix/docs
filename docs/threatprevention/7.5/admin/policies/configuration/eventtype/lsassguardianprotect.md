@@ -1,6 +1,6 @@
 ---
 title: "LSASS Guardian – Protect"
-description: "LSASS Guardian – Protect Event Type"
+description: "Configure Threat Prevention policy filters that prevent processes not white listed from Write, Read, and Create Thread access to LSASS."
 sidebar_position: 200
 ---
 

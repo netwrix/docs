@@ -1,6 +1,6 @@
 ---
 title: "Remove Redundant Assignments"
-description: "Remove Redundant Assignments"
+description: "Remove redundant assignments in Identity Manager by analyzing manual roles and resource types, then applying the switch to calculated assignments."
 sidebar_position: 30
 ---
 

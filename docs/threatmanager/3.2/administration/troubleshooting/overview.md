@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting"
-description: "Troubleshooting"
+description: "Find help for issues with Netwrix Threat Manager, including how to work with log files and update passwords, in these troubleshooting topics."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Command Line Interface"
-description: "Command Line Interface"
+description: "Use Password Policy Enforcer command line options to run silent msiexec installs and uninstalls and to send or test email with PPEMail.exe."
 sidebar_position: 70
 ---
 

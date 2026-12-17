@@ -1,6 +1,6 @@
 ---
 title: "Query Designer - Script tab"
-description: "Query Designer - Script tab"
+description: "View the read-only script added for a group in the Query Designer Script tab, load the default script, compile it to check for errors, and preview results."
 sidebar_position: 50
 ---
 

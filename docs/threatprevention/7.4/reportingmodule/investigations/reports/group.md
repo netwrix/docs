@@ -1,6 +1,6 @@
 ---
 title: "Group Details Page"
-description: "Group Details Page"
+description: "See who belongs to a group in Threat Prevention, including direct, all, and nested members, and which groups it is a direct or indirect member of."
 sidebar_position: 10
 ---
 

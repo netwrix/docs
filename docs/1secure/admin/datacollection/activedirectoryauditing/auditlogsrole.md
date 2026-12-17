@@ -1,6 +1,6 @@
 ---
 title: "Assigning Management Roles"
-description: "Assigning Management Roles"
+description: "Grant the 1Secure data collection account the Audit Logs role in Exchange Management Shell when it isn't in a required management group."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Use PolicyPak Cloud to choose which version of Java for what website"
-description: "Use PolicyPak Cloud to choose which version of Java for what website"
+description: "Learn how to use Netwrix PolicyPak Cloud to deliver Java Rules Manager policies that route one Java version to one website and another to a second site."
 sidebar_position: 30
 ---
 # Use PolicyPak Cloud to choose which version of Java for what website

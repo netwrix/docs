@@ -1,6 +1,6 @@
 ---
 title: "How to Allow UiPath Assistant to run when running PowerShell is blocked for all Users"
-description: "How to Allow UiPath Assistant to run when running PowerShell is blocked for all Users"
+description: "Create two PolicyPak LPM Path and Command line Executable Policies so UiPath Assistant keeps working when PowerShell is blocked for all users."
 sidebar_position: 130
 ---
 

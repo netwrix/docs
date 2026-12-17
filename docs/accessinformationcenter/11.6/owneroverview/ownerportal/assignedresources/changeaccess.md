@@ -1,6 +1,6 @@
 ---
 title: "Change Resource Access Wizard"
-description: "Change Resource Access Wizard"
+description: "Use the Change Resource Access wizard in Access Information Center to add, change, or remove user access to a resource, including bulk import from a CSV file."
 sidebar_position: 10
 ---
 

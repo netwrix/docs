@@ -1,6 +1,6 @@
 ---
 title: "SapResourceTypeMapping"
-description: "SapResourceTypeMapping"
+description: "Configure the Connection, DefaultObjectClass, and PasswordResetSetting properties of a resource type mapping in Identity Manager."
 sidebar_position: 60
 ---
 

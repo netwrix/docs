@@ -1,6 +1,6 @@
 ---
 title: "ServiceNow Ticket"
-description: "ServiceNow Ticket"
+description: "Learn how the ServiceNow Ticket package in Identity Manager opens tickets in ServiceNow for manual provisioning, with its identifier and fulfill details."
 sidebar_position: 390
 ---
 

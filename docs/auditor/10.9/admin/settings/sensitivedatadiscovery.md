@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Data Discovery"
-description: "Sensitive Data Discovery"
+description: "Learn how to enable Sensitive Data Discovery in Netwrix Auditor to add Netwrix Data Classification data to reports, alerts, and search, plus requirements."
 sidebar_position: 80
 ---
 

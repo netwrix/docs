@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Agent"
-description: "Upgrade Agent"
+description: "Upgrade a deployed Threat Prevention Agent from the Agents interface, check for a newer version, and verify access, plus EDR exclusion guidance for LSASS."
 sidebar_position: 20
 ---
 

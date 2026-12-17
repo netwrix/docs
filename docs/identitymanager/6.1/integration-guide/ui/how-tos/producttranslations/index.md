@@ -1,6 +1,6 @@
 ---
 title: "Import Product Translations into Usercube"
-description: "Import Product Translations into Usercube"
+description: "Learn how to write a JSON translation file and import product translations into Usercube with the configuration tool's --product-translation argument."
 sidebar_position: 10
 ---
 

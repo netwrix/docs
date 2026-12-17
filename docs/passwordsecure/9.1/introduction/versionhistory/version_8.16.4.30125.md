@@ -1,6 +1,6 @@
 ---
 title: "Version 8.16.4.30125"
-description: "Version 8.16.4.30125"
+description: "Password Secure update adds an object type filter to role and user search, Entra ID role reimport, and several fixes."
 sidebar_position: 110
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Remove Access Window"
-description: "Remove Access Window"
+description: "Remove your existing access to a resource from the Your Access portal in Access Information Center, then find the removal on the Request History page."
 sidebar_position: 30
 ---
 

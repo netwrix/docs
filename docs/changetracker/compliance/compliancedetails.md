@@ -1,6 +1,6 @@
 ---
 title: "Details Tab"
-description: "Details Tab"
+description: "Use the Details tab in Change Tracker to filter compliance report scores, open the full report output, and compare two report runs."
 sidebar_position: 40
 ---
 

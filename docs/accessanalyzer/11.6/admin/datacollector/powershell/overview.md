@@ -1,6 +1,6 @@
 ---
 title: "PowerShell Data Collector"
-description: "PowerShell Data Collector"
+description: "Learn how the Enterprise Auditor PowerShell Data Collector runs PowerShell script queries, and review its protocols, ports, permissions, and wizard pages."
 sidebar_position: 290
 ---
 

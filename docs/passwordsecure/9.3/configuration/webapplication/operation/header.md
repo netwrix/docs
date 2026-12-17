@@ -1,6 +1,6 @@
 ---
 title: "Header"
-description: "Header"
+description: "Learn what the Password Secure header does: the logo returns to the standard view, and you can use quick search, manage modules, see notifications, and log out."
 sidebar_position: 10
 ---
 

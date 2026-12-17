@@ -1,6 +1,6 @@
 ---
 title: "Renew a Group"
-description: "Renew a Group"
+description: "Send a POST request to the Directory Manager API endpoint to renew the group specified in the URL, and see the sample response syntax."
 sidebar_position: 160
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SIEM Integrations"
-description: "SIEM Integrations"
+description: "Learn how Netwrix Activity Monitor apps for Splunk and QRadar help monitor file access and permission changes across Windows and NAS file systems."
 sidebar_position: 70
 ---
 

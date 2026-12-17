@@ -1,6 +1,6 @@
 ---
 title: "Master Key certificates"
-description: "Master Key certificates"
+description: "Learn when Password Secure creates a Master Key certificate for Active Directory access and why it must move with the database."
 sidebar_position: 30
 ---
 

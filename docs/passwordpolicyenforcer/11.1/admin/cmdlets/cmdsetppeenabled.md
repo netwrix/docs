@@ -1,6 +1,6 @@
 ---
 title: "Set-PPEEnabled"
-description: "Set-PPEEnabled"
+description: "Use the Set-PPEEnabled cmdlet in Password Policy Enforcer to enable or disable the PPE Server with the -Enable parameter, set to 1 or 0."
 sidebar_position: 200
 ---
 

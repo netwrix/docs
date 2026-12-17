@@ -1,6 +1,6 @@
 ---
 title: "Uninstalling Flashlight"
-description: "Uninstalling Flashlight"
+description: "Learn how to uninstall the Flashlight app from your Salesforce org by opening App Manager in Setup and deleting it from the installed apps list."
 sidebar_position: 90
 ---
 

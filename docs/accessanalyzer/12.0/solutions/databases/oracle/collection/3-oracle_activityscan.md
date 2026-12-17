@@ -1,6 +1,6 @@
 ---
 title: "3-Oracle_ActivityScan Job"
-description: "3-Oracle_ActivityScan Job"
+description: "Learn how the 3-Oracle_ActivityScan Job captures user activity from targeted Oracle database servers and how to configure the ActivityScan query."
 sidebar_position: 40
 ---
 

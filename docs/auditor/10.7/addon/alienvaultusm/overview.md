@@ -1,6 +1,6 @@
 ---
 title: "AlienVault USM"
-description: "AlienVault USM"
+description: "Learn how Netwrix Auditor Add-on for SIEM sends audit data to AlienVault USM with a PowerShell script, and review the prerequisites before you run it."
 sidebar_position: 10
 ---
 

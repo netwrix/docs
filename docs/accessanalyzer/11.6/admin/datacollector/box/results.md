@@ -1,6 +1,6 @@
 ---
 title: "Box: Results"
-description: "Box: Results"
+description: "Select the properties to gather on the Results page of the Box data collector wizard in Enterprise Auditor, individually, with Select All, or with Clear All."
 sidebar_position: 90
 ---
 

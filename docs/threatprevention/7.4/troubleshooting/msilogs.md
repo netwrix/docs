@@ -1,6 +1,6 @@
 ---
 title: "MSI Installer Logs"
-description: "MSI Installer Logs"
+description: "Find Threat Prevention installer log files, enable Windows Installer logging in the registry, and locate the logs in the Temp folder."
 sidebar_position: 50
 ---
 

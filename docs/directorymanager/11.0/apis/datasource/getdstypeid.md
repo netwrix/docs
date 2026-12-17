@@ -1,6 +1,6 @@
 ---
 title: "Get a Data Source by Type and with ID"
-description: "Get a Data Source by Type and with ID"
+description: "Use the Directory Manager GET API to retrieve a data source by its type and ID, such as an SQL data source with a specific ID, with sample request and response."
 sidebar_position: 50
 ---
 

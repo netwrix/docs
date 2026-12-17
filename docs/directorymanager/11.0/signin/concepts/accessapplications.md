@@ -1,6 +1,6 @@
 ---
 title: "Access your Applications"
-description: "Access your Applications"
+description: "Learn how to open GroupID applications from Admin Center without signing in again, add a third-party application, and enroll your account."
 sidebar_position: 70
 ---
 

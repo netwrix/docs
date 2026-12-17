@@ -1,6 +1,6 @@
 ---
 title: "Admin Center"
-description: "Admin Center"
+description: "Learn how to view Admin Center hosting details, launch the application, view deployment settings, and configure event logging for Directory Manager."
 sidebar_position: 10
 ---
 

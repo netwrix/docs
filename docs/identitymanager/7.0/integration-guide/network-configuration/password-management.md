@@ -1,6 +1,6 @@
 ---
 title: "Password Management"
-description: "Password Management"
+description: "Check which password operations (initialize, change, reset, and unlock) Identity Manager supports for Active Directory and Service Now."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Adding False Positive Exclusion Filters"
-description: "Adding False Positive Exclusion Filters"
+description: "Add a false positive exclusion filter in Enterprise Auditor by entering a file path, choosing a source, and selecting criteria for Sensitive Data reports."
 sidebar_position: 10
 ---
 

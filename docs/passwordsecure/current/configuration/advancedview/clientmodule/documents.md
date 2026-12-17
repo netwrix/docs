@@ -1,6 +1,6 @@
 ---
 title: "Documents"
-description: "Documents"
+description: "Learn how to add documents in Netwrix Password Secure by linking a file or storing it in the database, and how to restore historical versions."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Entitlement"
-description: "Entitlement"
+description: "Learn how to view and update user and group permissions on shared files and folders in GroupID, on a perpetual or temporary basis."
 sidebar_position: 70
 ---
 

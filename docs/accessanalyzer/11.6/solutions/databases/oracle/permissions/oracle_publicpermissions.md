@@ -1,6 +1,6 @@
 ---
 title: "Oracle_PublicPermissions Job"
-description: "Oracle_PublicPermissions Job"
+description: "Use the Oracle_PublicPermissions Job in Access Analyzer to list permissions assigned to the Public profile on targeted Oracle database servers."
 sidebar_position: 30
 ---
 

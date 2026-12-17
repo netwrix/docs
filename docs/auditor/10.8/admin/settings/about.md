@@ -1,6 +1,6 @@
 ---
 title: "About Netwrix Auditor"
-description: "About Netwrix Auditor"
+description: "Review the current Netwrix Auditor version, check for updates now or automatically, and open the Help Center for configuration guidelines and instructions."
 sidebar_position: 100
 ---
 

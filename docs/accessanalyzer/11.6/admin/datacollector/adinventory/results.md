@@ -1,6 +1,6 @@
 ---
 title: "ADInventory: Results"
-description: "ADInventory: Results"
+description: "Select which Active Directory properties Enterprise Auditor gathers on the ADInventory Results page, and find them in the SA_ADInventory_DEFAULT table."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Sources and Connectors"
-description: "Sources and Connectors"
+description: "Add data sources and connectors in Netwrix 1Secure to collect data from Exchange Online, Microsoft Entra ID, and SQL Server."
 sidebar_position: 10
 ---
 

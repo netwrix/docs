@@ -1,6 +1,6 @@
 ---
 title: "AWS_UserPolicies Job"
-description: "AWS_UserPolicies Job"
+description: "Use the AWS_UserPolicies job in Access Analyzer to see user policy assignments, whether direct or through groups, and find duplicated policy assignments."
 sidebar_position: 60
 ---
 

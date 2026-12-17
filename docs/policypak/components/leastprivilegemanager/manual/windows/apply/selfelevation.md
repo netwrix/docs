@@ -1,6 +1,6 @@
 ---
 title: "Self-Elevation Rules"
-description: "Self-Elevation Rules"
+description: "Create PolicyPak Least Privilege Manager self-elevation policies so designated users can run EXE and MSI applications elevated, with justification and auditing."
 sidebar_position: 20
 ---
 

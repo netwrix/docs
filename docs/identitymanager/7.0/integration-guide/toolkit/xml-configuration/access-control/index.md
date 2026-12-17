@@ -1,6 +1,6 @@
 ---
 title: "Access Control"
-description: "Access Control"
+description: "Browse Identity Manager access control topics covering permissions, property groups, rules, profiles, assigned profiles, and OpenID clients."
 sidebar_position: 10
 ---
 

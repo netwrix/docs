@@ -1,6 +1,6 @@
 ---
 title: "Creating the Configuration Profile"
-description: "Creating the Configuration Profile"
+description: "Create a Jamf configuration profile for Endpoint Protector on macOS, with certificate, privacy, system extension, VPN, and notification settings and scope."
 sidebar_position: 10
 ---
 

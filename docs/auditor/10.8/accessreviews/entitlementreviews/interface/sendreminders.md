@@ -1,6 +1,6 @@
 ---
 title: "Send Reminders Window"
-description: "Send Reminders Window"
+description: "Learn how the Auditor Send Reminders window shows the action status after you send immediate reminder emails to the assigned owners of active reviews."
 sidebar_position: 40
 ---
 

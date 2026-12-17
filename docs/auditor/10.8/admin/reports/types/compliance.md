@@ -1,6 +1,6 @@
 ---
 title: "Compliance Reports"
-description: "Compliance Reports"
+description: "Use Auditor out-of-box reports grouped by compliance standards to validate compliance with different standards and regulations."
 sidebar_position: 70
 ---
 

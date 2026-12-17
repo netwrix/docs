@@ -1,6 +1,6 @@
 ---
 title: "Server"
-description: "Server"
+description: "Review Identity Manager server requirements, including the license key, hosting options, service accounts, SSL certificate, SMTP access, and RSA key pairs."
 sidebar_position: 30
 ---
 

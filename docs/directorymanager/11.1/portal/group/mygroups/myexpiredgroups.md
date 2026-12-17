@@ -1,6 +1,6 @@
 ---
 title: "My Expired Groups"
-description: "My Expired Groups"
+description: "View your expired groups in Directory Manager, see the events that occur when a group expires, and include groups where you are an additional owner."
 sidebar_position: 20
 ---
 

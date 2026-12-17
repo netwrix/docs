@@ -1,6 +1,6 @@
 ---
 title: "Password Reset certificates"
-description: "Password Reset certificates"
+description: "Netwrix Password Secure creates a certificate for each Password Reset, which can't be replaced and must move with the database."
 sidebar_position: 50
 ---
 

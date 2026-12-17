@@ -1,6 +1,6 @@
 ---
 title: "Logon Activity"
-description: "Logon Activity"
+description: "Configure audit policies, Security event log size, and firewall rules for Logon Activity in Netwrix Auditor, and review captured actions."
 sidebar_position: 60
 ---
 

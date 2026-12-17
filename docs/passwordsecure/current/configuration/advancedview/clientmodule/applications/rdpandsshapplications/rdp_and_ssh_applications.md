@@ -1,6 +1,6 @@
 ---
 title: "RDP and SSH Applications"
-description: "RDP and SSH Applications"
+description: "Create and start embedded RDP and SSH applications in Netwrix Password Secure, choose a window mode, and sign in with SSH certificates in .ppk format."
 sidebar_position: 20
 ---
 

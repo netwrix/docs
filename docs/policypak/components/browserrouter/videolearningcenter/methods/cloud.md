@@ -1,6 +1,6 @@
 ---
 title: "Use PP Cloud to Manage your browsers and manage your routes to domain joined and non domain joined machines"
-description: "Use PP Cloud to Manage your browsers and manage your routes to domain joined and non domain joined machines"
+description: "Use Netwrix PolicyPak Cloud in-cloud editors to create Browser Router routes and set a default browser for domain-joined and non-domain-joined machines."
 sidebar_position: 20
 ---
 # Use PP Cloud to Manage your browsers and manage your routes to domain joined and non domain joined machines

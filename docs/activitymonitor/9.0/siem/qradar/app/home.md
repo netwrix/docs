@@ -1,6 +1,6 @@
 ---
 title: "Home Dashboard"
-description: "Home Dashboard"
+description: "Learn what the cards on the Netwrix Activity Monitor App for QRadar Home dashboard show, from active users and servers to open offenses and latest events."
 sidebar_position: 10
 ---
 

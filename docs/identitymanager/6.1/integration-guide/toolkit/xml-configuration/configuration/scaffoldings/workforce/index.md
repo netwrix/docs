@@ -1,6 +1,6 @@
 ---
 title: "Workforce"
-description: "Workforce"
+description: "Use the BootstrapModule and WorkforceModule to generate default Usercube settings and a workforce repository for the Workforce Core Solution module."
 sidebar_position: 60
 ---
 

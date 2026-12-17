@@ -1,6 +1,6 @@
 ---
 title: "Repetition Rule"
-description: "Repetition Rule"
+description: "Set up the Repetition rule in Password Policy Enforcer to reject passwords with repeated characters or patterns, and choose a tolerance."
 sidebar_position: 100
 ---
 

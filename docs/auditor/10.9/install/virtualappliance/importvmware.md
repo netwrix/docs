@@ -1,6 +1,6 @@
 ---
 title: "Import Virtual Machine from Image to VMware"
-description: "Import Virtual Machine from Image to VMware"
+description: "Import the Auditor virtual appliance into VMware by deploying an OVF template in vSphere, or deploy it to VMware Cloud on AWS from a Content Library."
 sidebar_position: 10
 ---
 

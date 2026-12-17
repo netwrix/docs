@@ -1,6 +1,6 @@
 ---
 title: "Configure Relaying Party Trust in AD FS"
-description: "Configure Relaying Party Trust in AD FS"
+description: "Set up a relying party trust in AD FS for a Directory Manager client, from the Add Relying Party Trust wizard through the claim rules used for authentication."
 sidebar_position: 20
 ---
 

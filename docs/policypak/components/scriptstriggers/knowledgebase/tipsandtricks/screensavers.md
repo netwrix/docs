@@ -1,6 +1,6 @@
 ---
 title: "How do I user PolicyPak to set the screensaver to a custom slideshow?"
-description: "How do I user PolicyPak to set the screensaver to a custom slideshow?"
+description: "Learn how to use Netwrix PolicyPak Script Manager and Group Policy to copy images to user computers and set the screensaver to a custom slideshow."
 sidebar_position: 160
 ---
 

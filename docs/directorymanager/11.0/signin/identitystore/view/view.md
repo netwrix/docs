@@ -1,6 +1,6 @@
 ---
 title: "Identity Store History"
-description: "Identity Store History"
+description: "View, filter, annotate, and export GroupID identity store history for changes to configurations, workflows, and security roles in Admin Center."
 sidebar_position: 70
 ---
 

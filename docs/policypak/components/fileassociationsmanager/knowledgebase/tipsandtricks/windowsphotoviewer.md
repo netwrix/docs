@@ -1,6 +1,6 @@
 ---
 title: "How can I open images with Windows Photo Viewer?"
-description: "How can I open images with Windows Photo Viewer?"
+description: "Learn how to create a File Associations Manager policy in PolicyPak with the Custom app option so images open in Windows Photo Viewer by default."
 sidebar_position: 30
 ---
 

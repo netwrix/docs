@@ -1,6 +1,6 @@
 ---
 title: "Install and Configure the GroupID App"
-description: "Install and Configure the GroupID App"
+description: "Learn how to install the GroupID app on a smartphone and connect it to the GroupID server by entering the web server URL or scanning a QR code."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How-to resolve the IE-Tab Issues in Edge for PolicyPak Browser Router managed URLs"
-description: "How-to resolve the IE-Tab Issues in Edge for PolicyPak Browser Router managed URLs"
+description: "Fix PolicyPak Browser Router not redirecting URLs to Edge in IE-Tab mode by deleting ppBRsitelist_v2.xml, then running GPUPDATE or using Force update."
 sidebar_position: 290
 ---
 

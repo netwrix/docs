@@ -1,6 +1,6 @@
 ---
 title: "Using Password Policy Enforcer Web"
-description: "Using Password Policy Enforcer Web"
+description: "Learn the default URL for Password Policy Enforcer/Web, how to change a password, and how validation and critical error messages appear."
 sidebar_position: 30
 ---
 

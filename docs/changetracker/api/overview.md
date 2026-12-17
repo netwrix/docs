@@ -1,6 +1,6 @@
 ---
 title: "API"
-description: "Change Tracker API Documentation"
+description: "Use the Netwrix Change Tracker REST API to pull agent data, register agents, manage credentials, and build global reports across regions."
 sidebar_position: 20
 ---
 

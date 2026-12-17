@@ -1,6 +1,6 @@
 ---
 title: "Actions Node"
-description: "Actions Node"
+description: "Use the Actions node in Access Analyzer to add, create, run, and reorder action tasks that act on collected and analyzed data, such as unlocking accounts."
 sidebar_position: 40
 ---
 

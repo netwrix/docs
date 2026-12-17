@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Qumulo Auditing"
-description: "Permissions for Qumulo Auditing"
+description: "Find the Read share, Read NTFS, and Qumulo Cluster permissions the data collecting account needs to audit Qumulo file servers in Auditor."
 sidebar_position: 30
 ---
 

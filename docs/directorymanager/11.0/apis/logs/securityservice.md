@@ -1,6 +1,6 @@
 ---
 title: "Security Service Logs"
-description: "Security Service Logs"
+description: "Use the GroupID Security Service Logs API to fetch Security service logs with a GET request and save the encrypted response as a zip file."
 sidebar_position: 70
 ---
 

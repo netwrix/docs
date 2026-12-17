@@ -1,6 +1,6 @@
 ---
 title: "Microsoft SQL Server Platform Policy Configuration"
-description: "Microsoft SQL Server Platform Policy Configuration"
+description: "Configure the built-in account, password complexity, scan schedule, verification schedule, and Reset on Mismatch for platforms in Netwrix Privilege Secure."
 sidebar_position: 50
 ---
 

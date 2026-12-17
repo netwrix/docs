@@ -1,6 +1,6 @@
 ---
 title: "Architecture"
-description: "Architecture"
+description: "Learn how Usercube works with a server, an agent, and a database, and see the SaaS and on-premises installation types."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Enable Authentication Types"
-description: "Enable Authentication Types"
+description: "Enable authentication types, enrollment, and QR code for an identity store in GroupID so users can enroll and use second factor and multifactor authentication."
 sidebar_position: 20
 ---
 

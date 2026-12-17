@@ -1,6 +1,6 @@
 ---
 title: "Password Policy Enforcer Web"
-description: "Password Policy Enforcer Web"
+description: "Download Password Policy Enforcer Web, which lets users change their Windows domain password from a web browser and can enforce customizable password policies."
 sidebar_position: 60
 ---
 

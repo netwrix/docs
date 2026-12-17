@@ -1,6 +1,6 @@
 ---
 title: "Sign In Using Okta"
-description: "Sign In Using Okta"
+description: "Sign in to the Directory Manager portal Wizard with Okta single sign-on, started from the portal login page (SP-initiated) or from Okta (IdP-initiated)."
 sidebar_position: 40
 ---
 

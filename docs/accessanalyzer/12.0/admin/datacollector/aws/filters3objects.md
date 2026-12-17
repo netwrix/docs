@@ -1,6 +1,6 @@
 ---
 title: "AWS: Filter S3 Objects"
-description: "AWS: Filter S3 Objects"
+description: "Filter which S3 objects the Access Analyzer AWS Data Collector queries for permissions and sensitive data by adding buckets or custom filters."
 sidebar_position: 30
 ---
 

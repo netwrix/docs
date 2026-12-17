@@ -1,6 +1,6 @@
 ---
 title: "Action Service Requirements"
-description: "Action Service Requirements"
+description: "See the Windows Server versions, hardware minimums, and .NET requirements for the Threat Manager Action Service."
 sidebar_position: 40
 ---
 

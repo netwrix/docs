@@ -1,6 +1,6 @@
 ---
 title: "Application server"
-description: "Application server"
+description: "Review Netwrix Password Secure application server requirements, including OS, CPU, RAM, disk space, .NET Framework, service user, PowerShell policy, and ports."
 sidebar_position: 10
 ---
 

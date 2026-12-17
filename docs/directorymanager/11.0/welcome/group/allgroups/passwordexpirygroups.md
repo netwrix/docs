@@ -1,6 +1,6 @@
 ---
 title: "Password Expiry Groups"
-description: "Password Expiry Groups"
+description: "Define the password expiry policy for a Smart Group in Directory Manager that emails users whose passwords are approaching their expiry dates."
 sidebar_position: 80
 ---
 

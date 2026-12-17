@@ -1,6 +1,6 @@
 ---
 title: "Integration with Other Netwrix Products"
-description: "Integration with Other Netwrix Products"
+description: "Find out how Activity Monitor, Threat Prevention, and Access Analyzer can send data to Threat Manager, and which integrations need an app token."
 sidebar_position: 60
 ---
 

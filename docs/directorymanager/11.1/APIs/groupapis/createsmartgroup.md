@@ -1,6 +1,6 @@
 ---
 title: "Create a Smart Group"
-description: "Create a Smart Group"
+description: "Create a Smart Group in the identity store named in the endpoint URL with a POST request, and see the sample request and response syntax."
 sidebar_position: 30
 ---
 

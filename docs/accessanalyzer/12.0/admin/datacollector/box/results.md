@@ -1,6 +1,6 @@
 ---
 title: "Box: Results"
-description: "Box: Results"
+description: "Use the Results page of the Box data collector wizard in Access Analyzer to select properties to gather, with the Select All and Clear All buttons."
 sidebar_position: 90
 ---
 

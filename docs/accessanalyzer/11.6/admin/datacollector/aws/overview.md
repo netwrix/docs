@@ -1,6 +1,6 @@
 ---
 title: "AWS Data Collector"
-description: "AWS Data Collector"
+description: "Learn how the AWS Data Collector gathers IAM users, groups, roles, and policies plus S3 permissions and sensitive data from AWS accounts in Access Analyzer."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Favorites and Links"
-description: "Favorites and Links"
+description: "Use PolicyPak Application Settings Manager to deliver Internet Explorer favorites, create folders, and add or remove links and feeds for users."
 sidebar_position: 70
 ---
 

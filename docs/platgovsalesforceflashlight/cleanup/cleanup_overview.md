@@ -1,6 +1,6 @@
 ---
 title: "Clean Up Overview"
-description: "Clean Up Overview"
+description: "Use Strongpoint clean up tools to find unused customizations, fix setup issues, track clean-up status, and rescan the account."
 sidebar_position: 50
 ---
 

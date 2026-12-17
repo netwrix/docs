@@ -1,6 +1,6 @@
 ---
 title: "Archive Fields"
-description: "Archive Fields"
+description: "Create a change request in Strongpoint for NetSuite to archive unused fields, run Impact Analysis, and download the archived CSV file from your archive folder."
 sidebar_position: 70
 ---
 

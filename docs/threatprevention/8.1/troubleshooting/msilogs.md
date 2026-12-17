@@ -1,6 +1,6 @@
 ---
 title: "MSI Installer Logs"
-description: "MSI Installer Logs"
+description: "Find and enable Windows Installer logging for Threat Prevention, including the registry setting, the log file locations, and the Agent install log files."
 sidebar_position: 50
 ---
 

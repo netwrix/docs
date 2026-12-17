@@ -1,6 +1,6 @@
 ---
 title: "Manage the Global Question Pool"
-description: "Manage the Global Question Pool"
+description: "Add or remove predefined security questions for enrollment and authentication in GroupID, and search the list from the Question Pool tab."
 sidebar_position: 90
 ---
 

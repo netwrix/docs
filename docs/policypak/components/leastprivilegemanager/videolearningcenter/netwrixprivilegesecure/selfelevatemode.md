@@ -1,6 +1,6 @@
 ---
 title: "Least Privilege Manager: NPS Self Elevate Mode (Paid Feature)"
-description: "Least Privilege Manager: NPS Self Elevate Mode (Paid Feature)"
+description: "Learn how PolicyPak combines the Self Elevate feature with the proxy and brokering of the Netwrix Privilege Secure Server in Least Privilege Manager."
 sidebar_position: 30
 ---
 

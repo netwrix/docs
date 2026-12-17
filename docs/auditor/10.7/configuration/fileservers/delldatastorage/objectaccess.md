@@ -1,6 +1,6 @@
 ---
 title: "Configure Audit Object Access Policy"
-description: "Configure Audit Object Access Policy"
+description: "Set Audit object access to Success and Failure on the OU for your Dell Data Storage appliance, then update group policies for Auditor."
 sidebar_position: 30
 ---
 

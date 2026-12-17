@@ -1,6 +1,6 @@
 ---
 title: "EntityTypeSearchBar"
-description: "EntityTypeSearchBar"
+description: "Use the EntityTypeSearchBar element in Identity Manager to create a search bar for an entity without criteria, with the EntityType property and example XML."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "EntityTypeDisplayTargetResourceTable"
-description: "EntityTypeDisplayTargetResourceTable"
+description: "Create a resourcetable displaytable for an entity in Identity Manager scaffolding, with the EntityType property and example XML."
 sidebar_position: 50
 ---
 

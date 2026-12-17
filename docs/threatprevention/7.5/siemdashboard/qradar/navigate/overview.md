@@ -1,6 +1,6 @@
 ---
 title: "Overview Dashboard"
-description: "Overview Dashboard"
+description: "Review Threat Prevention events sent to QRadar from the past three hours, including authentication attacks, AD changes, and active users."
 sidebar_position: 10
 ---
 

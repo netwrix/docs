@@ -1,6 +1,6 @@
 ---
 title: "System Maintenance Period Error"
-description: "System Maintenance Period Error"
+description: "Learn why Strongpoint for NetSuite Flashlight shows a System Maintenance Period error and how to clear it by taking your primary NetSuite web site back online."
 sidebar_position: 30
 ---
 

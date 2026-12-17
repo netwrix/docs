@@ -1,6 +1,6 @@
 ---
 title: "Uninstall Netwrix Auditor"
-description: "Uninstall Netwrix Auditor"
+description: "Remove Netwrix Auditor from Programs and Features, and manually delete the Compression Services and Core Services used for data collection."
 sidebar_position: 90
 ---
 

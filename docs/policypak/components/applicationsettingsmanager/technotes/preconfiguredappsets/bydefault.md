@@ -1,6 +1,6 @@
 ---
 title: "Other: Is \"Internal Item-Level Targeting\" on by default?"
-description: "Other: Is \"Internal Item-Level Targeting\" on by default?"
+description: "Find out whether Internal Item-Level Targeting is on by default in PolicyPak, which build made it default, and where it appears in the MMC."
 sidebar_position: 480
 ---
 

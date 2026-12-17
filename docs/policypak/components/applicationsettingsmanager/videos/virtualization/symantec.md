@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak & Symantec"
-description: "PolicyPak & Symantec"
+description: "Learn how Netwrix PolicyPak manages, locks down, and remediates Symantec Workspace Streaming and Virtualization applications with Group Policy."
 sidebar_position: 50
 ---
 # PolicyPak & Symantec

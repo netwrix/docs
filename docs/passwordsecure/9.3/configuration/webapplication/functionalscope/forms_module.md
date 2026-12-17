@@ -1,6 +1,6 @@
 ---
 title: "Forms module"
-description: "Forms module"
+description: "Learn which functions the Password Secure forms module offers, including Add, Open, Delete, Duplicate, Favourite, Quick view, Permissions, Print, and Export."
 sidebar_position: 50
 ---
 

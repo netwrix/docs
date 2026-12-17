@@ -1,6 +1,6 @@
 ---
 title: "How are wildcards supported when used with IP addresses in the Java Rules Manager MMC console?"
-description: "How are wildcards supported when used with IP addresses in the Java Rules Manager MMC console?"
+description: "See supported and unsupported IP address wildcard syntaxes in PolicyPak Java Rules Manager, plus example rules that will not work."
 sidebar_position: 20
 ---
 

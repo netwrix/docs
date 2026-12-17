@@ -1,6 +1,6 @@
 ---
 title: "Resources Tab for Protection Policies"
-description: "Resources Tab for Protection Policies"
+description: "Add or remove resources for a protection policy in Privilege Secure and view their name, DNS host name, and operating system."
 sidebar_position: 20
 ---
 

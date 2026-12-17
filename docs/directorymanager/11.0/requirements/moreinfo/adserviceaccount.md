@@ -1,6 +1,6 @@
 ---
 title: "Service Account for Active Directory and Exchange"
-description: "Service Account for Active Directory and Exchange"
+description: "Learn how to use an existing account or create a new service account for GroupID, and delegate the Active Directory and Exchange permissions it needs."
 sidebar_position: 10
 ---
 

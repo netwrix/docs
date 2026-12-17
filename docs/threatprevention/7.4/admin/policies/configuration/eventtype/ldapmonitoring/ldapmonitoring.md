@@ -1,6 +1,6 @@
 ---
 title: "LDAP Monitoring Event Type"
-description: "LDAP Monitoring Event Type"
+description: "Configure the Threat Prevention LDAP Monitoring event type, including its LDAP, Runtime, Domains/Servers, Query, Result, and Attributes filters."
 sidebar_position: 160
 ---
 

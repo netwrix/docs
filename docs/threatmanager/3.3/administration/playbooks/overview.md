@@ -1,6 +1,6 @@
 ---
 title: "Playbooks"
-description: "Playbooks"
+description: "Add and configure playbooks in Threat Manager to tie threats to response steps, set follow-up playbooks, and review execution logs and step details."
 sidebar_position: 60
 ---
 

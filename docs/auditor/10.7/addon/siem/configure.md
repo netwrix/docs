@@ -1,6 +1,6 @@
 ---
 title: "Configuration"
-description: "Configuration"
+description: "Set the connection and in-script parameters for the Auditor Activity Records to Event Log add-on, including host, credentials, and EventID generation."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Content Job Group"
-description: "Content Job Group"
+description: "Learn how the Access Analyzer Content job group gives visibility into public folder sizing and content aging through data collection, analysis, and reports."
 sidebar_position: 20
 ---
 

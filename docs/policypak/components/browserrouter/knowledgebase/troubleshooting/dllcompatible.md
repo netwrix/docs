@@ -1,6 +1,6 @@
 ---
 title: "PPBRAgentExeIE_01.DLL error message occurs about Internet Explorer enhanced security. What should I do?"
-description: "PPBRAgentExeIE_01.DLL error message occurs about Internet Explorer enhanced security. What should I do?"
+description: "Fix the PPBRAgentExeIE_01.DLL error in Netwrix PolicyPak Browser Router caused by IE Enhanced Security mode by unchecking two checkboxes and restarting IE."
 sidebar_position: 40
 ---
 

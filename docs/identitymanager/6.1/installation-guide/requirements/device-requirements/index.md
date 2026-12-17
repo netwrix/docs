@@ -1,6 +1,6 @@
 ---
 title: "Integration Device"
-description: "Integration Device"
+description: "Learn the hardware, Windows Server version, software, and administrator account requirements for the Usercube integration device."
 sidebar_position: 10
 ---
 

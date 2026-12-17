@@ -1,6 +1,6 @@
 ---
 title: "Configure IT Infrastructure for Auditing and Monitoring"
-description: "Configure IT Infrastructure for Auditing and Monitoring"
+description: "Learn how to set up native audit settings and Windows services for Netwrix 1Secure, either automatically or manually, to avoid incomplete audit data."
 sidebar_position: 30
 ---
 

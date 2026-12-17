@@ -1,6 +1,6 @@
 ---
 title: "Admin Approval Additional Details"
-description: "Admin Approval Additional Details"
+description: "Learn how PolicyPak Admin Approval lets additional details always be sent with the request code when users request approval through the Email method."
 sidebar_position: 40
 ---
 

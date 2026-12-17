@@ -1,6 +1,6 @@
 ---
 title: "Get My Expiring Groups"
-description: "Get My Expiring Groups"
+description: "Use the Directory Manager GET API to retrieve the expiring groups of the authenticated user, with a sample request and response."
 sidebar_position: 70
 ---
 

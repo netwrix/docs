@@ -1,6 +1,6 @@
 ---
 title: "Configuration Interface Overview"
-description: "Configuration Interface Overview"
+description: "Learn what the Auditor Configuration interface offers Administrators: console access, Active Directory, notifications, database, and diagnostics pages."
 sidebar_position: 30
 ---
 

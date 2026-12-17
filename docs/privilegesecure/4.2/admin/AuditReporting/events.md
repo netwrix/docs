@@ -1,6 +1,6 @@
 ---
 title: "Events Page"
-description: "Events Page"
+description: "View Privilege Secure Console event logs, search the table, and sort columns by status, time, user, Access Policy, or event message."
 sidebar_position: 40
 ---
 

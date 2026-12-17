@@ -1,6 +1,6 @@
 ---
 title: "conceptClassifier App Options"
-description: "conceptClassifier App Options"
+description: "Learn how to view and configure advanced conceptClassifier app options, including Write Mode and manual classification settings for SharePoint documents."
 sidebar_position: 30
 ---
 

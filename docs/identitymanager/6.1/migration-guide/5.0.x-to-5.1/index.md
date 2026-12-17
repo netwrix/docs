@@ -1,6 +1,6 @@
 ---
 title: "5.0.X to 5.1"
-description: "5.0.X to 5.1"
+description: "Upgrade Identity Manager from 5.0.X to 5.1: learn how Jobs become Tasks and what changes in Powershell commands and appsettings."
 sidebar_position: 50
 ---
 

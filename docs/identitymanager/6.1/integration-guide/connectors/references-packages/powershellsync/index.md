@@ -1,6 +1,6 @@
 ---
 title: "PowerShellSync"
-description: "PowerShellSync"
+description: "Use the PowerShellSync package in Identity Manager to fulfill an external system with a custom PowerShell script, with incremental mode support."
 sidebar_position: 280
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Implement Workflows"
-description: "Implement Workflows"
+description: "Learn how to implement workflows in Directory Manager: set the object, event, field, filter, and approver, then view, create, modify, enable, or delete them."
 sidebar_position: 10
 ---
 

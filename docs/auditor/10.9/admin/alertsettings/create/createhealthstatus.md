@@ -1,6 +1,6 @@
 ---
 title: "Create Alerts on Health Status"
-description: "Create Alerts on Health Status"
+description: "Configure Netwrix Auditor alerts for the System Health log by creating a monitoring plan in Event Log Manager and setting event filters and email recipients."
 sidebar_position: 30
 ---
 

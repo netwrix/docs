@@ -1,6 +1,6 @@
 ---
 title: "Ownership Confirmation"
-description: "Ownership Confirmation"
+description: "Learn how Auditor owner confirmation works and what the Status column icons mean: No Status, Waiting, Confirmed, and Declined for assigned resource owners."
 sidebar_position: 20
 ---
 

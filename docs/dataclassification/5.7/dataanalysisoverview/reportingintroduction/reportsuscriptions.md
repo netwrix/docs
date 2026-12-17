@@ -1,6 +1,6 @@
 ---
 title: "Report Subscriptions"
-description: "Report Subscriptions"
+description: "Schedule email delivery of report templates in Netwrix Data Classification, including email group, export format, and run frequency."
 sidebar_position: 90
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Review History Page"
-description: "Review History Page"
+description: "Browse completed review instances in Auditor with response time, reviewer name, and status, and open Review Details for recommended changes."
 sidebar_position: 30
 ---
 

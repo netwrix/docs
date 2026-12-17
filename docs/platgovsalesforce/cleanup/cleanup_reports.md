@@ -1,6 +1,6 @@
 ---
 title: "Running Clean Up Reports"
-description: "Running Clean Up Reports"
+description: "Open the Strongpoint for Salesforce clean up reports to find unused fields, Apex code, and reports, or customizations missing help text."
 sidebar_position: 10
 ---
 

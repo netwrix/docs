@@ -1,6 +1,6 @@
 ---
 title: "Set Options Window"
-description: "Set Options Window"
+description: "Configure Threat Prevention Agent deployment settings, including credentials, Enterprise Manager, modules, DNS host name resolution, and safe mode."
 sidebar_position: 20
 ---
 

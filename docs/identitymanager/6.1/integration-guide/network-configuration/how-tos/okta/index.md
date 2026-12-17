@@ -1,6 +1,6 @@
 ---
 title: "Configure Okta for Usercube Authentication"
-description: "Configure Okta for Usercube Authentication"
+description: "Set up Okta OIDC authentication for Usercube by creating the application, configuring client credentials, and entering the redirect URLs."
 sidebar_position: 10
 ---
 

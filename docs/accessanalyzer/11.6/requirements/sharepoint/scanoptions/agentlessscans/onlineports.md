@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online Ports"
-description: "SharePoint Online Ports"
+description: "See which TCP ports, 80 for HTTP and 443 for HTTPS, Enterprise Auditor uses to communicate with the SharePoint Online environment from its Console server."
 sidebar_position: 40
 ---
 

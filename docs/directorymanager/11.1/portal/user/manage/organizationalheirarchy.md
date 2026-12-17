@@ -1,6 +1,6 @@
 ---
 title: "Organizational Hierarchy"
-description: "Organizational Hierarchy"
+description: "View a user's direct reports as an organizational hierarchy chart in the Directory Manager portal, open profiles, send email, and export to PNG."
 sidebar_position: 20
 ---
 

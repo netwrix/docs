@@ -1,6 +1,6 @@
 ---
 title: "Overview Dashboard"
-description: "Overview Dashboard"
+description: "Learn what the File System Activity Overview dashboard in the Activity Monitor app for Splunk shows, including active users, active servers, and latest events."
 sidebar_position: 10
 ---
 

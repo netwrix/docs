@@ -1,6 +1,6 @@
 ---
 title: "Manage the Notification Queue"
-description: "Manage the Notification Queue"
+description: "Learn how to view, filter, send urgently, and delete queued email notifications in GroupID Admin Center, and see retry status for each notification."
 sidebar_position: 10
 ---
 

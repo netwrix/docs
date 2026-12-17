@@ -1,6 +1,6 @@
 ---
 title: "Add Credential Policy Override"
-description: "Add Credential Policy Override"
+description: "Learn how to add a credential policy override in the Privilege Secure Console, set a scheduled change policy and verification schedule, and add credentials."
 sidebar_position: 10
 ---
 

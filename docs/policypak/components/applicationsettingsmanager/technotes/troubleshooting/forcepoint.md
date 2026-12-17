@@ -1,6 +1,6 @@
 ---
 title: "When I use Forcepoint, Firefox takes 15 minutes to open. How can I fix this?"
-description: "When I use Forcepoint, Firefox takes 15 minutes to open. How can I fix this?"
+description: "Fix Firefox taking 15 minutes to open with Forcepoint by releasing the deadlock with Netwrix PolicyPak Application Manager, using one of two workarounds."
 sidebar_position: 180
 ---
 

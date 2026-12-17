@@ -1,6 +1,6 @@
 ---
 title: "Exchange Online"
-description: "Exchange Online"
+description: "Add an Exchange Online monitoring plan in Netwrix Auditor, choose modern or basic authentication, and collect owner and non-owner mailbox access data."
 sidebar_position: 80
 ---
 

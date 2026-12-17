@@ -1,6 +1,6 @@
 ---
 title: "Exchange2K: Options"
-description: "Exchange2K: Options"
+description: "Configure the Options step of the Access Analyzer Exchange 2K+ Data Collector Wizard to set result formatting, multi-valued properties, and message size units."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Install Password Policy Enforcer manually with the Express option or a software distribution tool. Installation doesn't extend the Active Directory schema."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Version 9.1.0.30996"
-description: "Version 9.1.0.30996"
+description: "Release notes for Netwrix Password Secure 9.1.0.30996: browser extension OTP retrieval and autofill changes, renamed components, and server and API fixes."
 sidebar_position: 40
 ---
 

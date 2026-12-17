@@ -1,6 +1,6 @@
 ---
 title: "Clear ADInventory Tables"
-description: "Clear ADInventory Tables"
+description: "Clear the ADInventory standard reference tables in Enterprise Auditor by running a job with the Remove Tables category task when troubleshooting."
 sidebar_position: 90
 ---
 

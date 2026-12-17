@@ -1,6 +1,6 @@
 ---
 title: "External Sharing Report"
-description: "External Sharing Report"
+description: "See which resources are shared with external users in Access Information Center, including resource name, type, email, access level, and URL."
 sidebar_position: 40
 ---
 

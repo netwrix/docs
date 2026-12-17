@@ -1,6 +1,6 @@
 ---
 title: "Box_WeekendActivity Job"
-description: "Box_WeekendActivity Job"
+description: "Access Analyzer highlights unusual download activity for a user in Box, which could indicate a compromised account or a malicious insider."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Active Directory Auditing"
-description: "Permissions for Active Directory Auditing"
+description: "Learn which account permissions Netwrix Auditor needs for Active Directory data collection, including policies, Deleted Objects access, and Exchange settings."
 sidebar_position: 110
 ---
 

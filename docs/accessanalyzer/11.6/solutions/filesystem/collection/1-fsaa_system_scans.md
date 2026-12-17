@@ -1,6 +1,6 @@
 ---
 title: "1-FSAA System Scans Job"
-description: "1-FSAA System Scans Job"
+description: "Configure the Access Analyzer 1-FSAA System Scans job to collect access information from file servers, including scan settings, scoping options, and queries."
 sidebar_position: 40
 ---
 

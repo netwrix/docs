@@ -1,6 +1,6 @@
 ---
 title: "Integration Guide"
-description: "Integration Guide"
+description: "Learn how integrators configure Usercube to match project needs, including the prior IAM and IGA knowledge and the technical skills the guide expects."
 sidebar_position: 30
 ---
 

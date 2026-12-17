@@ -1,6 +1,6 @@
 ---
 title: "Rename Review Window"
-description: "Rename Review Window"
+description: "Learn how to rename a review in Access Information Center Resource Reviews by selecting it on the Manage Reviews page and editing its name."
 sidebar_position: 20
 ---
 

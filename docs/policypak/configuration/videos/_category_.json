@@ -1,0 +1,9 @@
+{
+  "label": "Deployment Method Videos",
+  "position": 20,
+  "collapsed": true,
+  "collapsible": true,
+  "link": {
+    "type": "generated-index"
+  }
+}

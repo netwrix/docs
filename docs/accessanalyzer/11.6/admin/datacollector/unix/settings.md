@@ -1,6 +1,6 @@
 ---
 title: "Unix: Settings"
-description: "Unix: Settings"
+description: "Configure Unix Data Collector settings in Enterprise Auditor, including timeouts, pre-execution file copy with SCP, and credential selection."
 sidebar_position: 10
 ---
 

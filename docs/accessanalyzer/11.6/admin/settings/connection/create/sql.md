@@ -1,6 +1,6 @@
 ---
 title: "SQL Authentication for User Credentials"
-description: "SQL Authentication for User Credentials"
+description: "Learn how to enter SQL Authentication credentials in the Access Analyzer User Credentials window for SQL, MySQL, and PostgreSQL Connection Profiles."
 sidebar_position: 40
 ---
 

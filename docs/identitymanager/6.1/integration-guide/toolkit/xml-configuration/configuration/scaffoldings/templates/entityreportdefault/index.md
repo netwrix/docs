@@ -1,6 +1,6 @@
 ---
 title: "EntityReportDefault"
-description: "EntityReportDefault"
+description: "Learn how the Identity Manager EntityReportDefault scaffolding creates the ReportQuery, access control rules, and menu items for an EntityType and profile."
 sidebar_position: 40
 ---
 

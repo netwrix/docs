@@ -1,6 +1,6 @@
 ---
 title: "Enable Remote Registry and Windows Management Instrumentation Services"
-description: "Enable Remote Registry and Windows Management Instrumentation Services"
+description: "Set the Startup type to Automatic and start the Remote Registry and Windows Management Instrumentation services on the target server for 1Secure."
 sidebar_position: 80
 ---
 

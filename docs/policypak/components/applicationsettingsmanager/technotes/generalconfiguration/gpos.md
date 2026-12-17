@@ -1,6 +1,6 @@
 ---
 title: "Is there an easy way to back up the GPO's I configured with Application Manager?"
-description: "Is there an easy way to back up the GPO's I configured with Application Manager?"
+description: "Learn how to back up a Netwrix PolicyPak based GPO in Group Policy Management, using Back Up for one GPO or Back Up All for all of your GPOs."
 sidebar_position: 40
 ---
 

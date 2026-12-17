@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Exchange Auditing"
-description: "Permissions for Exchange Auditing"
+description: "Learn which directory and Exchange permissions the Auditor data collection account needs, including management roles, group membership, and registry key access."
 sidebar_position: 60
 ---
 

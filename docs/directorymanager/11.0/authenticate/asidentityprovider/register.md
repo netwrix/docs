@@ -1,6 +1,6 @@
 ---
 title: "Register an Application (Service Provider) in GroupID"
-description: "Register an Application (Service Provider) in GroupID"
+description: "Learn how to register a service provider application in GroupID Authenticate, set claims and advanced options, and copy GroupID metadata for the provider."
 sidebar_position: 10
 ---
 

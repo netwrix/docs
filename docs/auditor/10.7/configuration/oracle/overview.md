@@ -1,6 +1,6 @@
 ---
 title: "Oracle Database"
-description: "Oracle Database"
+description: "Configure audit settings for Oracle Database in Netwrix Auditor, including Unified Auditing, Fine Grained Auditing, and Oracle Wallet, and review object types."
 sidebar_position: 90
 ---
 

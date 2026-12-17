@@ -1,6 +1,6 @@
 ---
 title: "Baseline Policy Wizard"
-description: "Baseline Policy Wizard"
+description: "Create a Change Tracker Baseline Policy with the wizard: define data collection, choose Source and Member devices, gather data, and add rules."
 sidebar_position: 20
 ---
 

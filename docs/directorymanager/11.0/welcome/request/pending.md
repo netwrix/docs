@@ -1,6 +1,6 @@
 ---
 title: "Request Inbox"
-description: "Request Inbox"
+description: "Use the Request Inbox in the GroupID portal to view pending workflow requests, then approve, deny, or filter them as a designated approver."
 sidebar_position: 30
 ---
 

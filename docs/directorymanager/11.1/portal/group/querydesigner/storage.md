@@ -1,6 +1,6 @@
 ---
 title: "Storage tab"
-description: "Query Designer - Storage tab"
+description: "Filter Messaging System Recipients queries in Directory Manager by server or mailbox store, or return all mailboxes, using the Storage tab settings."
 sidebar_position: 60
 ---
 

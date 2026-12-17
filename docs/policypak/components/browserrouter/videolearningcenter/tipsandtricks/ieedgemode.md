@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Browser Router: Internet Explorer in Edge mode"
-description: "PolicyPak Browser Router: Internet Explorer in Edge mode"
+description: "Learn how to use Netwrix PolicyPak Browser Router to open Internet Explorer in Edge mode, which Windows versions work, and the 65 second rule."
 sidebar_position: 80
 ---
 # PolicyPak Browser Router: Internet Explorer in Edge mode

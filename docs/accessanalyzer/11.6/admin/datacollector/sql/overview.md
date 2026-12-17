@@ -1,6 +1,6 @@
 ---
 title: "SQL Data Collector"
-description: "SQL Data Collector"
+description: "Learn the ports and permissions Enterprise Auditor needs to collect data from Db2, MySQL, Oracle, PostgreSQL, Redshift, and SQL Server databases."
 sidebar_position: 350
 ---
 

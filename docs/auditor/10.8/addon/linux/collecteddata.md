@@ -1,6 +1,6 @@
 ---
 title: "Work with Collected Data"
-description: "Work with Collected Data"
+description: "Learn how to search collected data in the Auditor client, filter results to the Netwrix API data source, and expand the list of gathered events."
 sidebar_position: 30
 ---
 

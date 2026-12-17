@@ -1,6 +1,6 @@
 ---
 title: "Configuration"
-description: "Configuration"
+description: "Learn how to configure Identity Manager through the UI, XML files in a Conf folder, and the JSON files that set up the server and agents."
 sidebar_position: 30
 ---
 

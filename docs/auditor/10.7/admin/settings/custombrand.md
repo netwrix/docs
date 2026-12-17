@@ -1,6 +1,6 @@
 ---
 title: "Customize Branding"
-description: "Customize Branding"
+description: "Customize branding in Netwrix Auditor reports, search subscriptions, and exported search results by adding your company logo and title with PowerShell scripts."
 sidebar_position: 110
 ---
 

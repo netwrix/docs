@@ -1,6 +1,6 @@
 ---
 title: "0.Collection > SQL Job Group"
-description: "0.Collection > SQL Job Group"
+description: "See how Access Analyzer collects high level summary information from targeted Microsoft SQL Servers for further analysis and reports."
 sidebar_position: 30
 ---
 

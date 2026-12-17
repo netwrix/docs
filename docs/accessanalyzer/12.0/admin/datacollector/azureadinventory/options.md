@@ -1,6 +1,6 @@
 ---
 title: "AzureADInventory: Options"
-description: "AzureADInventory: Options"
+description: "Choose scan options in Access Analyzer to collect Microsoft Entra ID updates since the last scan, sign-in activity, and directory audit events."
 sidebar_position: 40
 ---
 

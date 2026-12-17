@@ -1,6 +1,6 @@
 ---
 title: "Object Restore for Active Directory"
-description: "Object Restore for Active Directory"
+description: "Restore deleted and modified Active Directory objects with Netwrix Auditor, keep account passwords, and roll back unwanted changes from snapshots or tombstones."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Using Special Policy Types for Internet Explorer"
-description: "Using Special Policy Types for Internet Explorer"
+description: "Learn how PolicyPak Browser Router's two special policies route Intranet and Enterprise sites from Microsoft Edge to Internet Explorer 11."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Permissions for NetApp Auditing"
-description: "Permissions for NetApp Auditing"
+description: "Plan the Netwrix Auditor data collection account for NetApp with the required NTFS permissions, share permissions, and a custom role on SVM."
 sidebar_position: 60
 ---
 

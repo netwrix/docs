@@ -1,6 +1,6 @@
 ---
 title: "Suppress Windows Explorer Activity"
-description: "Suppress Windows Explorer Activity"
+description: "Learn why Windows File Explorer preview reads show up as user activity and which Activity Monitor filtering options reduce that noise."
 sidebar_position: 10
 ---
 

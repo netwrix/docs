@@ -1,6 +1,6 @@
 ---
 title: "Getting Started with Web Policies"
-description: "Getting Started with Web Policies"
+description: "Create a PolicyPak Remote Work Delivery Manager web policy that copies a file from an HTTP source like Dropbox or Amazon S3 using Microsoft BITS."
 sidebar_position: 20
 ---
 

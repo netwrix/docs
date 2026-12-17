@@ -1,6 +1,6 @@
 ---
 title: "Secret Vault Configuration"
-description: "Secret Vault Configuration"
+description: "Learn how to add a Secret Vault in Netwrix Privilege Secure, add an account to it, and create a credential-based access policy for users."
 sidebar_position: 10
 ---
 

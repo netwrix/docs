@@ -1,6 +1,6 @@
 ---
 title: "Configure Advanced Audit Policies"
-description: "Configure Advanced Audit Policies"
+description: "Set up advanced audit policies on domain controllers in 1Secure to collect Logon Activity changes with finer granularity than basic domain audit policies."
 sidebar_position: 10
 ---
 

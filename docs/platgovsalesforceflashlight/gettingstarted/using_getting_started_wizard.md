@@ -1,6 +1,6 @@
 ---
 title: "Using the Getting Started Wizard"
-description: "Using the Getting Started Wizard"
+description: "Learn how to open the Getting Started Wizard in Flashlight for Salesforce and run the scanner to start automated documentation of your org."
 sidebar_position: 20
 ---
 

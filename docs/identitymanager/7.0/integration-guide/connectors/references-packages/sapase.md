@@ -1,6 +1,6 @@
 ---
 title: "SAP ASE"
-description: "SAP ASE"
+description: "Learn how the Identity Manager SAP ASE package exports data from a SAP ASE database, including its identifier, export DLL, and provider details."
 sidebar_position: 320
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SSL connection certificates"
-description: "SSL connection certificates"
+description: "Secure client-server connections in Netwrix Password Secure with SSL certificates: distribute, import, or use your own certificate."
 sidebar_position: 10
 ---
 

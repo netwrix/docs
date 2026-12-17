@@ -1,6 +1,6 @@
 ---
 title: "Service Account Permissions"
-description: "Service Account Permissions"
+description: "Find the service account permissions Directory Manager needs to connect an Active Directory identity store to a domain, including a gMSA option."
 sidebar_position: 70
 ---
 

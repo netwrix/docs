@@ -1,6 +1,6 @@
 ---
 title: "PowerShellSync"
-description: "PowerShellSync"
+description: "Learn how the Identity Manager PowerShellSync package synchronizes an external system with a custom PowerShell script, including export and incremental mode."
 sidebar_position: 280
 ---
 

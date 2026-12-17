@@ -1,6 +1,6 @@
 ---
 title: "DLL Hijack Protection: Handling false positive block prompts after enabling the feature"
-description: "DLL Hijack Protection: Handling false positive block prompts after enabling the feature"
+description: "See how to stop false positive block prompts from apps like OneDrive in PolicyPak by turning a blocked event into a Publisher-based Allow rule."
 sidebar_position: 40
 ---
 

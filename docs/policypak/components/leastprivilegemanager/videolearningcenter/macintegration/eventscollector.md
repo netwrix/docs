@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud +Least Privilege Manager for Mac Events collector"
-description: "PolicyPak Cloud +Least Privilege Manager for Mac Events collector"
+description: "Learn how to send your Mac client details to Netwrix PolicyPak Cloud for storage and processing using the Least Privilege Manager for Mac Events collector."
 sidebar_position: 80
 ---
 # PolicyPak Cloud +Least Privilege Manager for Mac Events collector

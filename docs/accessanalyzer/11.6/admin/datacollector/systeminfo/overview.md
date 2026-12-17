@@ -1,6 +1,6 @@
 ---
 title: "SystemInfo Data Collector"
-description: "SystemInfo Data Collector"
+description: "Review the protocols, ports, and permissions the SystemInfo Data Collector needs in Enterprise Auditor, and the wizard pages that configure it."
 sidebar_position: 360
 ---
 

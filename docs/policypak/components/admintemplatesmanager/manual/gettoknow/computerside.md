@@ -1,6 +1,6 @@
 ---
 title: "Adding a Policy on the Computer Side"
-description: "Adding a Policy on the Computer Side"
+description: "Learn how PolicyPak Admin Templates Manager lets a Computer side policy deliver user-side settings to computers without Group Policy Loopback processing."
 sidebar_position: 30
 ---
 

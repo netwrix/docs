@@ -1,6 +1,6 @@
 ---
 title: "ExchangePS: Category"
-description: "ExchangePS: Category"
+description: "Choose how the ExchangePS Data Collector connects to Exchange or Office 365 and pick a query category, such as Mailbox Information or Public Folder Information."
 sidebar_position: 20
 ---
 

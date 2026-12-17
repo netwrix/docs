@@ -1,6 +1,6 @@
 ---
 title: "General Group functions"
-description: "General Group functions"
+description: "Learn how to search for groups, view properties and managed groups, change a group's security type, and set email delivery restrictions in Directory Manager."
 sidebar_position: 10
 ---
 

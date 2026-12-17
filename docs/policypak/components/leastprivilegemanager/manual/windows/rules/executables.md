@@ -1,6 +1,6 @@
 ---
 title: "Elevating Executables"
-description: "Elevating Executables"
+description: "Create a PolicyPak Least Privilege Manager executable policy with Hash, Path, or Signature rules so Standard Users can run apps like Process Monitor elevated."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Account page"
-description: "Account page"
+description: "Set the container, first name, last name, logon name, and UPN suffix for a user in the Directory Manager Microsoft Entra ID User wizard."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Automate Add-On Execution"
-description: "Automate Add-On Execution"
+description: "Schedule an Auditor add-on to run automatically with Task Scheduler by setting the task name, a daily trigger, and the Powershell.exe action arguments."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Assign Permission To Read the Registry Key"
-description: "Assign Permission To Read the Registry Key"
+description: "Grant an account Read permission on the Security registry key using Registry Editor or Group Policy Management, for Auditor data collection."
 sidebar_position: 50
 ---
 

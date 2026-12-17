@@ -1,6 +1,6 @@
 ---
 title: "Export Activity Records"
-description: "Export Activity Records"
+description: "Export Activity Records from Netwrix Auditor to the Integration event log with PowerShell, apply filters, and schedule a daily task for your SIEM solution."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "System Jobs Page"
-description: "System Jobs Page"
+description: "Configure Threat Manager system jobs to set retention periods for reports, threats, and audit logs, and view job health details."
 sidebar_position: 40
 ---
 

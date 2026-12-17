@@ -1,6 +1,6 @@
 ---
 title: "Set-IdentityStoreRole"
-description: "Set-IdentityStoreRole"
+description: "Use the Set-IdentityStoreRole commandlet in Directory Manager to rename a security role, set its priority, change its scope, and grant or deny permissions."
 sidebar_position: 170
 ---
 

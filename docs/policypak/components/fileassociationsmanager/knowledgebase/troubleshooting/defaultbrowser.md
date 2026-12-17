@@ -1,6 +1,6 @@
 ---
 title: "Can I use PolicyPakBrowser Router and/or PolicyPak File Associations Manager to set the default browser?"
-description: "Can I use PolicyPakBrowser Router and/or PolicyPak File Associations Manager to set the default browser?"
+description: "Find out why PolicyPak Browser Router, not File Associations Manager, should set the default browser, since Browser Router takes over when it has any rules."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Set Up"
-description: "Set Up"
+description: "Set up Usercube: load workforce identities, connect a managed system, synchronize data, categorize resources, create roles, and assign users a profile."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Security Service"
-description: "Security Service"
+description: "Learn how the GroupID Security service provides single sign-on for GroupID clients and authenticates and authorizes users according to their roles."
 sidebar_position: 30
 ---
 

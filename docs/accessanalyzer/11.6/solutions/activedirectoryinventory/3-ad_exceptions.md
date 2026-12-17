@@ -1,6 +1,6 @@
 ---
 title: "3-AD_Exceptions Job"
-description: "3-AD_Exceptions Job"
+description: "Learn how the Access Analyzer 3-AD_Exceptions Job finds large, empty, and stale groups and users in Active Directory, and how to customize its thresholds."
 sidebar_position: 40
 ---
 

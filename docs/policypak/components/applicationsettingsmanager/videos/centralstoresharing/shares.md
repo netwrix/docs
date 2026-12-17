@@ -1,6 +1,6 @@
 ---
 title: "Using Shares to Store Your Paks (Share-Based Storage)"
-description: "Using Shares to Store Your Paks (Share-Based Storage)"
+description: "Learn how to store Pak files on shares in Netwrix PolicyPak, alongside the Local Store and Central Store, using Manage Share-Based Central Stores."
 sidebar_position: 30
 ---
 # Using Shares to Store Your Paks (Share-Based Storage)

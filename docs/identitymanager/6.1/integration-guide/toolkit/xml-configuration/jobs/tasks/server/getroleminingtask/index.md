@@ -1,6 +1,6 @@
 ---
 title: "GetRoleMiningTask"
-description: "GetRoleMiningTask"
+description: "Learn how to apply role mining in Identity Manager, with properties for simulation, all entities, and the entity types the task is applied on."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SG_LSASettings Job"
-description: "SG_LSASettings Job"
+description: "Review LSA settings on targeted hosts in Access Analyzer and see where RunAsPPL, RestrictAnonymous, and ValidateKdcPacSignature aren't set to 1."
 sidebar_position: 20
 ---
 

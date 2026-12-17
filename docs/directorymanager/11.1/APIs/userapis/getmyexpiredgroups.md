@@ -1,6 +1,6 @@
 ---
 title: "Get My Expired Groups"
-description: "Get My Expired Groups"
+description: "Use the Get My Expired Groups API to retrieve the expired groups of the authenticated user with a GET request, and see sample request and response syntax."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "4.Content Job Group"
-description: "4.Content Job Group"
+description: "Learn how the Access Analyzer 4.Content job group reports on file types, file sizing, stale content, and file tags from targeted file servers."
 sidebar_position: 60
 ---
 

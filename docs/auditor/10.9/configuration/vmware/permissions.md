@@ -1,6 +1,6 @@
 ---
 title: "Permissions for VMware Server Auditing"
-description: "Permissions for VMware Server Auditing"
+description: "Find the account permissions Auditor needs to audit VMware hosts, including the SSO Administrators group and the Read-only role."
 sidebar_position: 20
 ---
 
@@ -27,5 +27,5 @@ configuring a corresponding monitored item.
 
 See also:
 
-- [Create a New Monitoring Plan](/docs/auditor/10.9/admin/monitoringplans/create.md) step of the monitoring plan
+- [Create a New Monitoring Plan](/docs/auditor/10.9/configuration/monitoring-plans/create.md) step of the monitoring plan
   wizard

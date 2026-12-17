@@ -1,6 +1,6 @@
 ---
 title: "First Launch"
-description: "First Launch"
+description: "Launch the Recovery Console and log in to Identity Recovery with the Administrator role credentials configured during installation."
 sidebar_position: 30
 ---
 

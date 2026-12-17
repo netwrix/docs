@@ -1,6 +1,6 @@
 ---
 title: "Leave a Group on behalf of another user"
-description: "Leave a Group on behalf of another user"
+description: "Use the Directory Manager API to leave a group on behalf of another user by specifying the identity store, user identity, and membership type."
 sidebar_position: 140
 ---
 

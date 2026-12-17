@@ -1,6 +1,6 @@
 ---
 title: "Unix IDs Tab"
-description: "Unix IDs Tab"
+description: "Configure Activity Monitor to translate Unix IDs (UID) to SIDs for NetApp devices, Dell devices, and Nasuni Edge Appliances using Active Directory."
 sidebar_position: 160
 ---
 

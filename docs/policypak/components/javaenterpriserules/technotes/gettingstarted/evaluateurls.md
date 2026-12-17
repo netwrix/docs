@@ -1,6 +1,6 @@
 ---
 title: "How are URLs evaluated within PolicyPak Java Rules Manager?"
-description: "How are URLs evaluated within PolicyPak Java Rules Manager?"
+description: "Learn how PolicyPak Java Rules Manager matches URLs, including exact HTTP vs HTTPS matching and how a rule for a host applies to its paths."
 sidebar_position: 40
 ---
 

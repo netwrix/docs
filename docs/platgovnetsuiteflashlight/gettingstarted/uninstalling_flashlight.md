@@ -1,6 +1,6 @@
 ---
 title: "Uninstalling Flashlight"
-description: "Uninstalling Flashlight"
+description: "Remove the Flashlight bundle from your NetSuite account by finding it in the installed bundle list under SuiteBundler and choosing Uninstall."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Action Module"
-description: "Active Directory Action Module"
+description: "Make bulk changes to Microsoft Active Directory objects in Enterprise Auditor, such as deleting users or changing group memberships."
 sidebar_position: 20
 ---
 

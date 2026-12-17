@@ -1,6 +1,6 @@
 ---
 title: "CreateAccessCertificationJob"
-description: "CreateAccessCertificationJob"
+description: "Create an access certification job in Identity Manager, with a job identifier, display name, added tasks, and a cron tab schedule."
 sidebar_position: 20
 ---
 

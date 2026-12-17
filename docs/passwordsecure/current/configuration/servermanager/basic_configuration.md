@@ -1,6 +1,6 @@
 ---
 title: "Basic configuration"
-description: "Basic configuration"
+description: "Use Password Secure Server Manager wizard to define the service address, service user, and SQL Server instance, plus expert mode options."
 sidebar_position: 10
 ---
 

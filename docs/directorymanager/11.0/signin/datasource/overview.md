@@ -1,6 +1,6 @@
 ---
 title: "Data Sources"
-description: "Data Sources"
+description: "Learn which providers GroupID supports for data sources and where they are used, including Synchronize jobs, query-based searches, and membership queries."
 sidebar_position: 50
 ---
 

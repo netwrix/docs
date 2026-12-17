@@ -1,6 +1,6 @@
 ---
 title: "Installation Overview"
-description: "Installation Overview"
+description: "See Netwrix Access Information Center prerequisites, permissions, remote server requirements, supported browsers, and version compatibility."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configuration Menu"
-description: "Configuration Menu"
+description: "Use the gear icon in the Threat Prevention console to reach Integrations, System Health, and System Settings, including logs and licensing."
 sidebar_position: 10
 ---
 

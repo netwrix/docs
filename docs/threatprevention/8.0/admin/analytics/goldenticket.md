@@ -1,6 +1,6 @@
 ---
 title: "Golden Ticket"
-description: "Golden Ticket Analytic Type"
+description: "Configure the Golden Tickets analytic in Netwrix Threat Prevention to detect Kerberos tickets that exceed the maximum user ticket lifetime or renewal period."
 sidebar_position: 80
 ---
 

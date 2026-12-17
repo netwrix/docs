@@ -1,6 +1,6 @@
 ---
 title: "Oracle_RoleMembers Job"
-description: "Oracle_RoleMembers Job"
+description: "Use the Access Analyzer Oracle_RoleMembers job to analyze role members across targeted Oracle database servers and review the Role Membership report."
 sidebar_position: 20
 ---
 

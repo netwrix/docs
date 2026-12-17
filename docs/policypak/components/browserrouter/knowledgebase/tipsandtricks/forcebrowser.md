@@ -1,6 +1,6 @@
 ---
 title: "How can I use PolicyPak Browser router to force people to always use the SAME browser?"
-description: "How can I use PolicyPak Browser router to force people to always use the SAME browser?"
+description: "Learn how to use Netwrix PolicyPak Browser Router with Application Settings Manager to set a start page so users always end up in the same browser."
 sidebar_position: 20
 ---
 

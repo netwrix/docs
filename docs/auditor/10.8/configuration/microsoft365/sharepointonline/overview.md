@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online"
-description: "SharePoint Online"
+description: "Configure native audit settings for SharePoint Online in Netwrix Auditor and review the object types and attributes it can collect."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Mailbox: Summary"
-description: "Mailbox: Summary"
+description: "Review the configuration summary on the Mailbox action wizard's Summary page in Access Analyzer, then click Finish to save changes or Cancel to exit."
 sidebar_position: 130
 ---
 

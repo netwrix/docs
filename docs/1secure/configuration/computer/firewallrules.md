@@ -1,6 +1,6 @@
 ---
 title: "Configure Windows Firewall Inbound Connection Rules"
-description: "Configure Windows Firewall Inbound Connection Rules"
+description: "Enable the Windows Firewall inbound rules on each computer audited by 1Secure, either manually in Advanced settings or through a Group Policy GPO."
 sidebar_position: 70
 ---
 

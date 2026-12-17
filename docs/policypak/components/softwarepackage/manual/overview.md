@@ -1,6 +1,6 @@
 ---
 title: "Software Package Manager"
-description: "Software Package Manager"
+description: "Use Netwrix PolicyPak Software Package Manager to deliver or remove Microsoft Store applications (AppX packages), such as Slack, Netflix, or Power BI."
 sidebar_position: 20
 ---
 

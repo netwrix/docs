@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Auditor Operations and Health"
-description: "Netwrix Auditor Operations and Health"
+description: "Learn how to monitor Netwrix Auditor operations, health, and resource usage with the Health Status Dashboard, Self-Audit, Health Summary Email, and Health Log."
 sidebar_position: 110
 ---
 

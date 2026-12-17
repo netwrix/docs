@@ -1,6 +1,6 @@
 ---
 title: "Firefox: How can I prevent both automatic AND manual updates for Firefox?"
-description: "Firefox: How can I prevent both automatic AND manual updates for Firefox?"
+description: "Learn how to use the Firefox Pak for Netwrix PolicyPak to block both automatic and manual Firefox updates with Never check for updates and System wide lockdown."
 sidebar_position: 120
 ---
 

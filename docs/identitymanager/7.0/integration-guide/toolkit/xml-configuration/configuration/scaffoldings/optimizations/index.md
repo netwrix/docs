@@ -1,6 +1,6 @@
 ---
 title: "Optimizations"
-description: "Optimizations"
+description: "Learn how the OptimizeDisplayTable setting in Identity Manager optimizes all elements found in a given displayTable."
 sidebar_position: 10
 ---
 

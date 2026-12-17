@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configuration for the MongoDB Solution"
-description: "Recommended Configuration for the MongoDB Solution"
+description: "Set the host list and Connection Profile for the 0.Collection Job Group in Access Analyzer, then schedule it to run daily or as desired."
 sidebar_position: 10
 ---
 
@@ -39,7 +39,7 @@ since this may not be the Connection Profile with the necessary permissions for 
 click the radio button for the Select one of the following user defined profiles option and select
 the appropriate Connection Profile dropdown menu.
 
-See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional
+See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional
 information.
 
 **Schedule Frequency**

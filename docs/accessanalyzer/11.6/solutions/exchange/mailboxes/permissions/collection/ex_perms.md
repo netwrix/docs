@@ -1,6 +1,6 @@
 ---
 title: "EX_Perms Job"
-description: "EX_Perms Job"
+description: "Learn how the Access Analyzer EX_Perms job uses the EWSMailbox Data Collector to return permissions applied to folders within Exchange mailboxes."
 sidebar_position: 30
 ---
 

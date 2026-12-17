@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Group Policy Auditing"
-description: "Permissions for Group Policy Auditing"
+description: "Learn account requirements and registry key permissions Netwrix Auditor needs for Group Policy auditing, including gMSA and Domain Admins."
 sidebar_position: 30
 ---
 

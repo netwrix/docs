@@ -1,6 +1,6 @@
 ---
 title: "Add a Content Source"
-description: "Add a Content Source"
+description: "Add a content source to the Netwrix Data Classification scope with the Add source wizard, and find setup instructions for each supported source type."
 sidebar_position: 10
 ---
 

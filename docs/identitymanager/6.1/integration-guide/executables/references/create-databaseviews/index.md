@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Create-DatabaseViews"
-description: "Usercube-Create-DatabaseViews"
+description: "Generate SQL views from the entity model in the Usercube database, and see the required arguments, an example command, and log levels."
 sidebar_position: 60
 ---
 

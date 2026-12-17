@@ -1,6 +1,6 @@
 ---
 title: "CreateInitializationJob"
-description: "CreateInitializationJob"
+description: "Use the CreateInitializationJob element in Identity Manager to create the Initialization Job for an agent, with properties, child elements, and example XML."
 sidebar_position: 80
 ---
 

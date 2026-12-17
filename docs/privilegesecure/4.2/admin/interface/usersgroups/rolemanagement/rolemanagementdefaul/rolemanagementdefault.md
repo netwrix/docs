@@ -1,6 +1,6 @@
 ---
 title: "Default Role Details Page"
-description: "Default Role Details Page"
+description: "Review default Privilege Secure roles (Administrator, User, and Reviewer), add or remove accounts, and see what permissions each role grants."
 sidebar_position: 20
 ---
 

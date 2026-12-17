@@ -1,6 +1,6 @@
 ---
 title: "Apache"
-description: "Apache"
+description: "Set up the Password Secure Web Application on an Apache server: enter the document directory, SSL certificate path, and key path, then copy the configuration."
 sidebar_position: 10
 ---
 

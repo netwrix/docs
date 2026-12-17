@@ -1,6 +1,6 @@
 ---
 title: "OpenIdClientAdministrationAccessControlRules"
-description: "OpenIdClientAdministrationAccessControlRules"
+description: "Look up the Profile required property in Identity Manager, a String that holds the identifier of the profile involved in the scaffolding."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Design Settings"
-description: "Design Settings"
+description: "Customize GroupID app design settings for each identity store linked to a Mobile service, such as search, object properties, and permissions."
 sidebar_position: 50
 ---
 

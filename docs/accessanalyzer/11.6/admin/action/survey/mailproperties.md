@@ -1,6 +1,6 @@
 ---
 title: "Survey: Mail – Properties"
-description: "Survey: Mail – Properties"
+description: "Specify email recipients in the Access Analyzer Survey Action Module Wizard: choose the recipient column and type, add CC addresses, and combine messages."
 sidebar_position: 60
 ---
 

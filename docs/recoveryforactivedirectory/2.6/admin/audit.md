@@ -1,6 +1,6 @@
 ---
 title: "Audit Logs Page"
-description: "Audit Logs Page"
+description: "Review the audit trail of user actions in Recovery for Active Directory, including the action, object, account, and event time, and expand an event for details."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Run the Add-On with PowerShell"
-description: "Run the Add-On with PowerShell"
+description: "Learn how to run the Netwrix Auditor Add-on for Amazon Web Services from Windows PowerShell, add script parameters, and confirm the script completed."
 sidebar_position: 30
 ---
 

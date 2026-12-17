@@ -1,6 +1,6 @@
 ---
 title: "Implementing BitLocker through Group Policy Using PolicyPak Scripts Manager and Administrative Templates Manager"
-description: "Implementing BitLocker through Group Policy Using PolicyPak Scripts Manager and Administrative Templates Manager"
+description: "Learn how to deploy BitLocker with Netwrix PolicyPak Scripts Manager and Administrative Templates Manager, with no user action except a reboot."
 sidebar_position: 60
 ---
 # Implementing BitLocker through Group Policy Using PolicyPak Scripts Manager and Administrative Templates Manager

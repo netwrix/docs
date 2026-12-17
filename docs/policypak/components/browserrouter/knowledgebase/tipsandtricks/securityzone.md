@@ -1,6 +1,6 @@
 ---
 title: "Is it possible to prevent all Internet websites, but allow just a few? (Blacklist websites, whitelist some?)"
-description: "Is it possible to prevent all Internet websites, but allow just a few? (Blacklist websites, whitelist some?)"
+description: "Learn how to use Netwrix PolicyPak Browser Router to block the Internet Security Zone and allow only a few websites by ordering your rules."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Add New Host Window"
-description: "Add New Host Window"
+description: "Open the Add New Host window in Activity Monitor to configure a host for monitoring by an Activity Agent, with links to topics for each host type."
 sidebar_position: 10
 ---
 

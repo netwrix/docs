@@ -1,6 +1,6 @@
 ---
 title: "Solutions"
-description: "Solutions"
+description: "Browse the Access Analyzer Instant Job Library for predefined job groups and jobs by solution, such as Active Directory Inventory and Entra ID Inventory."
 sidebar_position: 60
 ---
 

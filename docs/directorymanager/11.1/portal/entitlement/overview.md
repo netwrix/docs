@@ -1,6 +1,6 @@
 ---
 title: "Entitlement"
-description: "Entitlement"
+description: "Learn how Directory Manager Entitlement helps you track permissions assigned to objects on your Active Directory servers and SharePoint sites."
 sidebar_position: 80
 ---
 

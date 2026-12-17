@@ -1,6 +1,6 @@
 ---
 title: "Agent Safe Mode"
-description: "Agent Safe Mode"
+description: "Learn how Threat Prevention Agent Safe Mode handles LSASS DLL version changes, resolve Active (Modules Pending) status, and enable the email alert."
 sidebar_position: 10
 ---
 

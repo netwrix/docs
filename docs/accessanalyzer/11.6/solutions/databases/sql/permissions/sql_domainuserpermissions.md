@@ -1,6 +1,6 @@
 ---
 title: "SQL_DomainUserPermissions Job"
-description: "SQL_DomainUserPermissions Job"
+description: "Use the Access Analyzer SQL_DomainUserPermissions Job to see Active Directory domain users' access to SQL and Azure SQL server objects."
 sidebar_position: 30
 ---
 

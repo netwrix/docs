@@ -1,6 +1,6 @@
 ---
 title: "System"
-description: "System"
+description: "Set Data Classification log level, log targets, file log retention, and max database size, then export the configuration for support."
 sidebar_position: 60
 ---
 

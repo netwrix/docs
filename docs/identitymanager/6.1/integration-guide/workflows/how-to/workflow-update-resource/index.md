@@ -1,6 +1,6 @@
 ---
 title: "For Resource Update (No Record)"
-description: "For Resource Update (No Record)"
+description: "Learn how to create an Identity Manager workflow that updates a resource's properties without records, with forms, permissions, and menu items."
 sidebar_position: 30
 ---
 

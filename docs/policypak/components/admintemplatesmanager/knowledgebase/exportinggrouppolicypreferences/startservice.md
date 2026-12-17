@@ -1,6 +1,6 @@
 ---
 title: "How to enable and start a service using Group Policy Preferences"
-description: "How to enable and start a service using Group Policy Preferences"
+description: "Learn how to enable and start a service on computers with Group Policy Preferences, from setting Startup to Automatic to applying the GPO to the Computer OU."
 sidebar_position: 60
 ---
 

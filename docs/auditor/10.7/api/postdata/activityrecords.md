@@ -1,6 +1,6 @@
 ---
 title: "Activity Records"
-description: "Activity Records"
+description: "Learn the XML and JSON formats of Activity Records in Netwrix Auditor Integration API, and how input and output schemas differ, with output examples."
 sidebar_position: 30
 ---
 

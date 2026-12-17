@@ -1,6 +1,6 @@
 ---
 title: "Stop Agent"
-description: "Stop Agent"
+description: "From the Agents interface, stop the Threat Prevention Agent on a server for troubleshooting, and learn which credentials are needed and what the results mean."
 sidebar_position: 20
 ---
 

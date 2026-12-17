@@ -1,6 +1,6 @@
 ---
 title: "Reconcile a Role"
-description: "Reconcile a Role"
+description: "Approve or decline non-conforming role suggestions in Usercube after synchronization, then trigger provisioning and verify the changes."
 sidebar_position: 10
 ---
 

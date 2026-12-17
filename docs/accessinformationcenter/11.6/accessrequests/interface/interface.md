@@ -1,6 +1,6 @@
 ---
 title: "Access Requests Interface"
-description: "Access Requests Interface"
+description: "Manage the Self-Service Access Requests workflow in Access Information Center: view pending requests, send reminders to owners, and review processed requests."
 sidebar_position: 10
 ---
 

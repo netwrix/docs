@@ -1,6 +1,6 @@
 ---
 title: "Get-User"
-description: "Get-User"
+description: "Use the Get-User commandlet in Directory Manager to retrieve basic information about users that match your criteria, with syntax, parameters, and an example."
 sidebar_position: 10
 ---
 

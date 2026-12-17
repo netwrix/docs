@@ -1,6 +1,6 @@
 ---
 title: "Host Investigation Dashboard"
-description: "Host Investigation Dashboard"
+description: "Learn how to open the Threat Prevention Host Investigation dashboard in QRadar and review a host's events, top users, activity timeline, and related offenses."
 sidebar_position: 90
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Reporting Services"
-description: "SQL Server Reporting Services"
+description: "Configure SQL Server Reporting Services or Power BI Report Server for Netwrix Auditor, including the Content Manager and Browser role assignments."
 sidebar_position: 50
 ---
 

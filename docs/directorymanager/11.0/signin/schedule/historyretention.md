@@ -1,6 +1,6 @@
 ---
 title: "History Retention Schedule"
-description: "History Retention Schedule"
+description: "Learn how the GroupID History Retention schedule moves expired history records to .csv files, and how to update its Scheduler service and triggers."
 sidebar_position: 30
 ---
 

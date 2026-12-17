@@ -1,6 +1,6 @@
 ---
 title: "AWS_Roles Job"
-description: "AWS_Roles Job"
+description: "Learn how the Access Analyzer AWS_Roles job reports on roles in the AWS IAM environment, including its analysis tasks, result tables, and Roles report."
 sidebar_position: 10
 ---
 

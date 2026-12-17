@@ -1,6 +1,6 @@
 ---
 title: "Backup and Recovery"
-description: "Backup and Recovery"
+description: "Back up and restore the Enterprise Auditor Console server, including jobs, connection profiles, global options, and the license key."
 sidebar_position: 30
 ---
 

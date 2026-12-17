@@ -1,6 +1,6 @@
 ---
 title: "Change Share Permissions"
-description: "Change Share Permissions"
+description: "Use the Change Share Permissions Parameters page in the Access Analyzer File System Action Module Wizard to set permission status for users."
 sidebar_position: 40
 ---
 

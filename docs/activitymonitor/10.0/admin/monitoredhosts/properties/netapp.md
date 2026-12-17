@@ -1,6 +1,6 @@
 ---
 title: "NetApp Tab"
-description: "NetApp Tab"
+description: "Change the NetApp device an Activity Monitor host monitors, set the protocol, and manage trusted server certificates and hostname verification for HTTPS."
 sidebar_position: 100
 ---
 

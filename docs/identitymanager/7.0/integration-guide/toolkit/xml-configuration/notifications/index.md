@@ -1,6 +1,6 @@
 ---
 title: "Notifications"
-description: "Notifications"
+description: "See the Notification, Notificationtemplate, and Notifications topics for Identity Manager, listed together on one page."
 sidebar_position: 10
 ---
 

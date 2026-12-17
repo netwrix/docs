@@ -1,6 +1,6 @@
 ---
 title: "Update Identity Data"
-description: "Update Identity Data"
+description: "Modify identity data in Identity Manager for onboarding, offboarding, and position changes, individually, in bulk, or by uploading a file."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "User passwords / logging in to client"
-description: "User passwords / logging in to client"
+description: "Learn how Netwrix Password Secure assigns and changes user passwords for local and AD users, and how each type of user logs in to the client."
 sidebar_position: 10
 ---
 

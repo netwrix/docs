@@ -1,6 +1,6 @@
 ---
 title: "Install Password Policy Enforcer Web"
-description: "Install Password Policy Enforcer Web"
+description: "Install Password Policy Enforcer Web with the Setup Wizard, which configures IIS, and back up customized HTML templates before upgrading."
 sidebar_position: 70
 ---
 

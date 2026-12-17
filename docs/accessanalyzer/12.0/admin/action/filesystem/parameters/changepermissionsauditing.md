@@ -1,6 +1,6 @@
 ---
 title: "Change Permissions and Auditing"
-description: "Change Permissions and Auditing"
+description: "Set the permissions and auditing changes the Access Analyzer File System action applies, including users, groups, and apply-to options for files and folders."
 sidebar_position: 20
 ---
 

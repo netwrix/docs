@@ -1,6 +1,6 @@
 ---
 title: "Add Users"
-description: "Add Users"
+description: "Add an Active Directory user in Netwrix Threat Prevention and assign the Administrator or Console Operator role from the Users and Roles window."
 sidebar_position: 10
 ---
 

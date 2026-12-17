@@ -1,6 +1,6 @@
 ---
 title: "Variables Tab"
-description: "Variables Tab"
+description: "Specify values to substitute in Access Analyzer rule logic at run time, and sort, delete, or view all variables for the current job."
 sidebar_position: 20
 ---
 

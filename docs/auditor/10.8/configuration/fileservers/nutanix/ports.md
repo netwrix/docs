@@ -1,6 +1,6 @@
 ---
 title: "Nutanix Ports"
-description: "Nutanix Ports"
+description: "Learn how to open inbound TCP port 9898 in Windows Firewall and review the ports and protocols Netwrix Auditor needs for monitoring Nutanix Files."
 sidebar_position: 10
 ---
 

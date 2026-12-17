@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Federation Services"
-description: "Active Directory Federation Services"
+description: "Configure an Active Directory Federation Services data source in an Auditor monitoring plan, set logon collection, audit settings, and add federation servers."
 sidebar_position: 50
 ---
 

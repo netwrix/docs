@@ -1,6 +1,6 @@
 ---
 title: "LSASS Guardian – Monitor"
-description: "LSASS Guardian – Monitor Event Type"
+description: "Configure the Threat Prevention LSASS Guardian – Monitor event type, with AD Perpetrator, Domains/Servers, Processes, and Open Process Flags filters."
 sidebar_position: 190
 ---
 

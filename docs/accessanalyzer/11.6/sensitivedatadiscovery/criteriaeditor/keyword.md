@@ -1,6 +1,6 @@
 ---
 title: "Keyword Criteria"
-description: "Keyword Criteria"
+description: "Configure Keyword criteria in Access Analyzer: add, import, or export keywords, set match type and case sensitivity, and choose which file components to search."
 sidebar_position: 30
 ---
 

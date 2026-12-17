@@ -1,6 +1,6 @@
 ---
 title: "Step 4. Enter Name and Review Settings"
-description: "Step 4. Enter Name and Review Settings"
+description: "Name your workflow, review its settings, and choose Enabled or Disabled to control immediate document processing in the Data Classification workflow wizard."
 sidebar_position: 40
 ---
 

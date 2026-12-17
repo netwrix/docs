@@ -1,6 +1,6 @@
 ---
 title: "SG_OpenFolders Job"
-description: "SG_OpenFolders Job"
+description: "Enumerate folders with open access across the audited environment in Access Analyzer, and review the job's analysis tasks and reports."
 sidebar_position: 20
 ---
 

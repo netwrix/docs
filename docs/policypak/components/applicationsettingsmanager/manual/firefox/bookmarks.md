@@ -1,6 +1,6 @@
 ---
 title: "Bookmarks"
-description: "Bookmarks"
+description: "Learn how Netwrix PolicyPak manages Firefox bookmarks in the menu and toolbar, and the format used to add or remove bookmark items in folders."
 sidebar_position: 20
 ---
 

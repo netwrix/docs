@@ -1,6 +1,6 @@
 ---
 title: "Forged PAC"
-description: "Forged PAC Analytic Type"
+description: "Learn how Netwrix Threat Prevention detects Kerberos tickets with a modified PAC, and how to configure the analytic policy, scope groups, and review incidents."
 sidebar_position: 70
 ---
 

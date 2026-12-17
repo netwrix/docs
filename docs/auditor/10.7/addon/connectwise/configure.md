@@ -1,6 +1,6 @@
 ---
 title: "Configure ConnectWise"
-description: "Configure ConnectWise"
+description: "Configure Netwrix Auditor ConnectWise Manage Integration Service: set the connection, service ticket routing, and ticket field mapping."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How do I change the default icon for user-created shortcuts for my default browser?"
-description: "How do I change the default icon for user-created shortcuts for my default browser?"
+description: "Change the default browser icon on user shortcuts in Netwrix PolicyPak Browser Router by editing DefaultIcon registry values with Group Policy Preferences."
 sidebar_position: 90
 ---
 

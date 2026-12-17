@@ -1,6 +1,6 @@
 ---
 title: "Ports Requirements"
-description: "Ports Requirements"
+description: "Review the firewall rules and ports Netwrix Threat Manager needs for data streams, the database, console access, domain controllers, and the Action Service."
 sidebar_position: 50
 ---
 

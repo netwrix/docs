@@ -1,6 +1,6 @@
 ---
 title: "Fulfill Microsoft Exchange via PowerShell"
-description: "Fulfill Microsoft Exchange via PowerShell"
+description: "Set up a PowerShell connector in Usercube to fulfill Microsoft Exchange mailboxes, including agent settings, the connector, and the job."
 sidebar_position: 90
 ---
 

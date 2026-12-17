@@ -1,6 +1,6 @@
 ---
 title: "Install the Netwrix Threat Manager Reporting Module"
-description: "Install the Netwrix Threat Manager Reporting Module"
+description: "Walk through the Netwrix Threat Manager Reporting setup wizard, including install folder, PostgreSQL database connection, and firewall rules."
 sidebar_position: 20
 ---
 

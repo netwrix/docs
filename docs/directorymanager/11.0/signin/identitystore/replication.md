@@ -1,6 +1,6 @@
 ---
 title: "Manage Local Replication Settings"
-description: "Manage Local Replication Settings"
+description: "Choose which object attributes an identity store replicates to Elasticsearch, force run the Replication service, and restore object data in GroupID."
 sidebar_position: 30
 ---
 

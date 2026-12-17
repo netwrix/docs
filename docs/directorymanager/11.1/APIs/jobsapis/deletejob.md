@@ -1,6 +1,6 @@
 ---
 title: "Delete Jobs"
-description: "Delete Jobs"
+description: "Use the Directory Manager API to delete jobs you no longer need, with the jobs specified in the endpoint URL, the DELETE HTTP method, and a sample response."
 sidebar_position: 30
 ---
 

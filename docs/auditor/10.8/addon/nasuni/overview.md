@@ -1,6 +1,6 @@
 ---
 title: "Nasuni"
-description: "Nasuni"
+description: "Learn how the Netwrix Auditor add-on for Nasuni captures Syslog messages and sends activity records to Auditor, plus prerequisites and logging setup."
 sidebar_position: 140
 ---
 

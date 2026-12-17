@@ -1,6 +1,6 @@
 ---
 title: "Role Model"
-description: "Role Model"
+description: "Learn how the Identity Manager role model uses single roles, composite roles, and assignment rules to enforce company entitlement assignment policies."
 sidebar_position: 80
 ---
 

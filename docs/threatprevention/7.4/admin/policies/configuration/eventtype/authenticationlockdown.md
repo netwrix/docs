@@ -1,6 +1,6 @@
 ---
 title: "Authentication Lockdown Event Type"
-description: "Authentication Lockdown Event Type"
+description: "Learn how the Threat Prevention Authentication Lockdown event type blocks Kerberos and NTLM authentication requests and how to set its event filters."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Understanding the Customization Record"
-description: "Understanding the Customization Record"
+description: "Learn how the Strongpoint for Salesforce Lightning customization record shows fields, function buttons, and tabs such as Metadata and DRD."
 sidebar_position: 10
 ---
 

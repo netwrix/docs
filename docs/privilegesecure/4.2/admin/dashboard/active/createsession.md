@@ -1,6 +1,6 @@
 ---
 title: "Create Activity Session"
-description: "Create Activity Session"
+description: "Learn how to create an activity session in Privilege Secure by selecting an activity and resources, adding notes, scheduling, and reviewing the request."
 sidebar_position: 10
 ---
 

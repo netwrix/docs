@@ -1,6 +1,6 @@
 ---
 title: "Health Summary Email"
-description: "Health Summary Email"
+description: "Learn what the Auditor Health Summary email reports on the last 24 hours of operations, license status, and the color indicator for overall product health."
 sidebar_position: 30
 ---
 

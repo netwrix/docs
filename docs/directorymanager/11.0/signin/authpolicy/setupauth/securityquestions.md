@@ -1,6 +1,6 @@
 ---
 title: "Set up Authentication via Security Questions"
-description: "Set up Authentication via Security Questions"
+description: "Set up security questions in GroupID by managing the global and local question pools, enabling them for identity stores, and enforcing them for roles."
 sidebar_position: 10
 ---
 

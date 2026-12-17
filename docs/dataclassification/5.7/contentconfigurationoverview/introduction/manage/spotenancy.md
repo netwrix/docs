@@ -1,6 +1,6 @@
 ---
 title: "Configure the Product to Crawl an Entire SharePoint Online Tenancy"
-description: "Configure the Product to Crawl an Entire SharePoint Online Tenancy"
+description: "Set up Data Classification to crawl an entire SharePoint Online tenancy using the root site collection URL and match rules."
 sidebar_position: 80
 ---
 

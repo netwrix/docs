@@ -1,6 +1,6 @@
 ---
 title: "Manage IE Content tab"
-description: "Manage IE Content tab"
+description: "Learn how to use Netwrix PolicyPak to turn on Content Advisor, set a password, and allow, block, or remove sites on the Internet Explorer Content tab."
 sidebar_position: 40
 ---
 # Manage IE Content tab

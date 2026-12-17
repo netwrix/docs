@@ -1,6 +1,6 @@
 ---
 title: "Anonymous Access Links Report"
-description: "Anonymous Access Links Report"
+description: "See which OneDrive for Business personal sites have access links shared with guest or anonymous users outside the organization in Access Information Center."
 sidebar_position: 10
 ---
 

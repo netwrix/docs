@@ -1,6 +1,6 @@
 ---
 title: "Linux Agent Server Requirements"
-description: "Linux Agent Server Requirements"
+description: "See which operating systems, protocols, and permissions Activity Monitor needs to deploy the Linux agent, and how it handles immutable mode."
 sidebar_position: 30
 ---
 

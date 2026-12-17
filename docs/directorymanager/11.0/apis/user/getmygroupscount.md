@@ -1,6 +1,6 @@
 ---
 title: "Get My Groups Count"
-description: "Get My Groups Count"
+description: "Use the Directory Manager Get My Groups Count API to retrieve the number of groups of the authenticated user, with a GET endpoint and samples."
 sidebar_position: 100
 ---
 

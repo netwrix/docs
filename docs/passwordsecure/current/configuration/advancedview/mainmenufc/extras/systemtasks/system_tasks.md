@@ -1,6 +1,6 @@
 ---
 title: "System tasks"
-description: "System tasks"
+description: "Learn how to automate HTML WebViewer exports, reports, network service scans, and Active Directory synchronization with system tasks in Netwrix Password Secure."
 sidebar_position: 40
 ---
 

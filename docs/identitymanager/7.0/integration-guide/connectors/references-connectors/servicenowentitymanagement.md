@@ -1,6 +1,6 @@
 ---
 title: "ServiceNow"
-description: "ServiceNow"
+description: "Set up the Identity Manager ServiceNow connector to export users, groups, and group memberships to CSV files and to create, update, or delete data."
 sidebar_position: 260
 ---
 

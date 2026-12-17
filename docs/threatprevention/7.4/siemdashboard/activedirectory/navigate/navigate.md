@@ -1,6 +1,6 @@
 ---
 title: "Navigate the Active Directory App for Splunk"
-description: "Navigate the Active Directory App for Splunk"
+description: "Learn how to navigate the Netwrix Active Directory App for Splunk, browse its predefined dashboards, and change the Timeframe interval to refresh card data."
 sidebar_position: 10
 ---
 

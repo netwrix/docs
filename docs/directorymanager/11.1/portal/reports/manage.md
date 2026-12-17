@@ -1,6 +1,6 @@
 ---
 title: "Manage Reports"
-description: "Manage Reports"
+description: "Learn how to run, edit, download as Excel, PDF, or HTML, and delete generated reports from the Reports listing in the Directory Manager portal."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "User Lifecycle Commands"
-description: "User Lifecycle Commands"
+description: "Find Directory Manager Management Shell cmdlets to extend, reinstate, or check the status of a user, and to terminate or transfer direct reports."
 sidebar_position: 160
 ---
 

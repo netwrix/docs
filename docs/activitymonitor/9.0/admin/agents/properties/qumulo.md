@@ -1,6 +1,6 @@
 ---
 title: "Qumulo Tab"
-description: "Qumulo Tab"
+description: "Configure the Qumulo tab in Activity Monitor agent properties: set the TCP syslog port and an IPv4 or IPv6 allowlist of Qumulo nodes allowed to connect."
 sidebar_position: 170
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "What is meant by \"Default Browser\" within PolicyPak Browser router?"
-description: "What is meant by \"Default Browser\" within PolicyPak Browser router?"
+description: "Learn how Default Browser works in Netwrix PolicyPak Browser Router, why Windows 10 shows Browser Router Agent, and what opens for URLs without a route."
 sidebar_position: 40
 ---
 

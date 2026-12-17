@@ -1,6 +1,6 @@
 ---
 title: "FS_DeniedActivity Job"
-description: "FS_DeniedActivity Job"
+description: "Learn how the Access Analyzer FS_DeniedActivity job reports denied activity from targeted file servers, with its analysis task and Denied Activity report."
 sidebar_position: 10
 ---
 

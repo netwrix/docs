@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Identity Manager"
-description: "Netwrix Identity Manager"
+description: "Explore Netwrix Usercube guides for introduction, user configuration, XML integration, production installation, and migration to a new version."
 sidebar_position: 10
 ---
 

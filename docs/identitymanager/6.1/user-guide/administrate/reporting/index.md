@@ -1,6 +1,6 @@
 ---
 title: "Generate Reports"
-description: "Generate Reports"
+description: "Generate Reports in Usercube: download predefined reports, build customized reports with the Query module, or connect to Power BI for audit and governance."
 sidebar_position: 10
 ---
 

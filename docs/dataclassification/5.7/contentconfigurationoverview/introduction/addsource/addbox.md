@@ -1,6 +1,6 @@
 ---
 title: "Box"
-description: "Box"
+description: "Set up crawling and classification of a Box Enterprise account in Data Classification, including JSON import, write classifications, and re-index period."
 sidebar_position: 10
 ---
 

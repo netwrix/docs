@@ -1,6 +1,6 @@
 ---
 title: "Mailbox properties - Auto Reply tab"
-description: "Mailbox properties - Auto Reply tab"
+description: "Configure automatic replies for a mailbox in Directory Manager, including the time period and separate messages for internal and external senders."
 sidebar_position: 20
 ---
 

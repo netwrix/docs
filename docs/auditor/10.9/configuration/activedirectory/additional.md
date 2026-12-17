@@ -1,6 +1,6 @@
 ---
 title: "Additional Configuration to Review Changes Made via Exchange Server"
-description: "Additional Configuration to Review Changes Made via Exchange Server"
+description: "Set up the data collection account to audit and report changes made through an on-premises Exchange server in Active Directory, with Auditor permission steps."
 sidebar_position: 40
 ---
 

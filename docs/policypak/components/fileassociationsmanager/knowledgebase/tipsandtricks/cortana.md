@@ -1,6 +1,6 @@
 ---
 title: "How can I make Cortana and other web searches to use system default browser instead of Microsoft Edge?"
-description: "How can I make Cortana and other web searches to use system default browser instead of Microsoft Edge?"
+description: "Learn how to send Cortana and other web searches to the default browser set through Netwrix PolicyPak instead of Microsoft Edge by installing EdgeDeflector."
 sidebar_position: 10
 ---
 

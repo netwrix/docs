@@ -1,6 +1,6 @@
 ---
 title: "Clean Up Customizations with Inactive Owner"
-description: "Clean Up Customizations with Inactive Owner"
+description: "Find customizations owned by inactive users in Strongpoint for NetSuite and assign a new owner to keep clean up and accountability in place."
 sidebar_position: 20
 ---
 
@@ -8,7 +8,7 @@ sidebar_position: 20
 
 Ownership of the customizations is important for clean up and accountability in the system. Owners
 can become inactive if they quit using the system, or if their licenses have been marked
-[Inactive](/docs/platgovnetsuite/installation/managing_users.md). The report criteria excludes Customization
+[Inactive](/docs/platgovnetsuite/configuration/managing_users.md). The report criteria excludes Customization
 types where owner doesn't apply.
 
 1. Open **Strongpoint** > **Clean Up** > **Inactive Owner**

@@ -1,6 +1,6 @@
 ---
 title: "SQL: Category"
-description: "SQL: Category"
+description: "Choose a query category in the Access Analyzer SQL Data Collector Wizard, including Permissions, Server Audits, Sensitive Data, Oracle, MySQL, and PostgreSQL."
 sidebar_position: 20
 ---
 

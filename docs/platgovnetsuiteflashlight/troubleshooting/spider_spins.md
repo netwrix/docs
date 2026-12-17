@@ -1,6 +1,6 @@
 ---
 title: "Spider Spins and Does Not Finish"
-description: "Spider Spins and Does Not Finish"
+description: "Troubleshoot a Strongpoint for NetSuite Flashlight spider whose gears keep spinning past an hour, caused by a closed tab, a role switch, or an IP Restriction issue."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Adjust Security Event Log Size and Retention"
-description: "Adjust Security Event Log Size and Retention"
+description: "Increase the maximum Security event log size and set retention to Overwrite events as needed in Group Policy so Netwrix Auditor doesn't lose audit data."
 sidebar_position: 80
 ---
 

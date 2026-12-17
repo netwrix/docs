@@ -1,6 +1,6 @@
 ---
 title: "Migrate to Unified Audit"
-description: "Migrate to Unified Audit"
+description: "Migrate Oracle Database to unified auditing for Netwrix Auditor: check the current mode, stop the database and listener, enable the executable, and restart."
 sidebar_position: 30
 ---
 

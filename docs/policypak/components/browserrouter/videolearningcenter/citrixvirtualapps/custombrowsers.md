@@ -1,6 +1,6 @@
 ---
 title: "Browser Router with Custom Browsers"
-description: "Browser Router with Custom Browsers"
+description: "Learn how PolicyPak Browser Router custom routes send users from a built-in browser to an App-V, ThinApp, or Citrix published browser for chosen websites."
 sidebar_position: 20
 ---
 # Browser Router with Custom Browsers

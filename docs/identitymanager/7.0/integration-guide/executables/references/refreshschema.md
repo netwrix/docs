@@ -1,6 +1,6 @@
 ---
 title: "Usercube-RefreshSchema"
-description: "Usercube-RefreshSchema"
+description: "Run Usercube-RefreshSchema to update the schemas of an Identity Manager connection, with an example command and arguments such as connection ID and API URL."
 sidebar_position: 330
 ---
 

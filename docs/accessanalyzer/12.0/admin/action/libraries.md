@@ -1,6 +1,6 @@
 ---
 title: "Action Libraries"
-description: "Action Libraries"
+description: "Load preconfigured PowerShell action tasks from Access Analyzer Action Libraries, or create a custom library to reuse your own action tasks in other jobs."
 sidebar_position: 10
 ---
 

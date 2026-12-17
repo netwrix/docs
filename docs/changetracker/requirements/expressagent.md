@@ -1,6 +1,6 @@
 ---
 title: "Express Agent"
-description: "Express Agent"
+description: "Review the Change Tracker Express agent requirements: a single binary under 10MB that runs on any operating system with zero dependencies."
 sidebar_position: 60
 ---
 

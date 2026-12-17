@@ -1,6 +1,6 @@
 ---
 title: "AccessCertificationCampaignPolicy"
-description: ""
+description: "See the DisplayName_L1 and Identifier properties of the Identity Manager object that defines sets of reviewers for campaigns."
 sidebar_position: 1
 ---
 

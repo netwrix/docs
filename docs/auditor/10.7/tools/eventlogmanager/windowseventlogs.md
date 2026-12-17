@@ -1,6 +1,6 @@
 ---
 title: "Windows Event Logs"
-description: "Windows Event Logs"
+description: "Enable the Remote Registry service on target computers for Windows Event Logs by setting Startup type to Automatic and confirming it is Running."
 sidebar_position: 10
 ---
 

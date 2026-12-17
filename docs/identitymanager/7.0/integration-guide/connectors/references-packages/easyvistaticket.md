@@ -1,6 +1,6 @@
 ---
 title: "EasyVista Ticket"
-description: "EasyVista Ticket"
+description: "Learn how the Identity Manager EasyVista Ticket package creates tickets inside an EasyVista instance, and that it doesn't support incremental synchronization."
 sidebar_position: 80
 ---
 

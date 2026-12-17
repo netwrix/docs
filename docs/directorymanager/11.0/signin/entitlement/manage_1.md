@@ -1,6 +1,6 @@
 ---
 title: "Manage SharePoint Sites"
-description: "Manage SharePoint Sites"
+description: "Add SharePoint sites to an Entra ID identity store in GroupID, replicate entitlement data to Elasticsearch, and exclude sites or document libraries."
 sidebar_position: 20
 ---
 

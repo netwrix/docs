@@ -1,6 +1,6 @@
 ---
 title: "Forensics Job Group"
-description: "Forensics Job Group"
+description: "Find SharePoint deletions, group membership changes, permission changes, and sensitive data activity with Access Analyzer jobs."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "What is the expected behavior after an PolicyPak Script \"ON/APPLY\" script is modified?"
-description: "What is the expected behavior after an PolicyPak Script \"ON/APPLY\" script is modified?"
+description: "Learn what happens in Netwrix PolicyPak Script when you modify an ON/APPLY script: the REVERT script runs first, then the changed script runs."
 sidebar_position: 20
 ---
 

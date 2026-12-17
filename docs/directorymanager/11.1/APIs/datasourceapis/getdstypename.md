@@ -1,6 +1,6 @@
 ---
 title: "Get a Data Source by Enter and Name"
-description: "Get a Data Source by Enter and Name"
+description: "Use the Directory Manager GET API to retrieve a Text/CSV data source by its type and name, with the endpoint, HTTP method, and sample response."
 sidebar_position: 40
 ---
 

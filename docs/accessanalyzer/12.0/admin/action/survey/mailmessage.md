@@ -1,6 +1,6 @@
 ---
 title: "Survey: Mail – Message"
-description: "Survey: Mail – Message"
+description: "Set the subject and body text of a survey email in the Access Analyzer Survey Action Module Wizard, insert data fields, and preview the message."
 sidebar_position: 70
 ---
 

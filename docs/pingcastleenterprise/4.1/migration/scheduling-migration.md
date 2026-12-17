@@ -1,4 +1,5 @@
 ---
+description: "Migrate scheduled scans from PingCastle Enterprise 3.5.1 Task Scheduler tasks to PingCastleSchedulerService, and check the Agent and Domain matches first."
 sidebar_position: 2
 ---
 # Migrating scheduled scans from PingCastle Enterprise 3.5.1

@@ -1,6 +1,6 @@
 ---
 title: "Automate Add-On Execution"
-description: "Automate Add-On Execution"
+description: "Create a daily scheduled task in Task Scheduler to run the Auditor add-on for ArcSight, so audit data is exported and sent to ArcSight Logger."
 sidebar_position: 40
 ---
 

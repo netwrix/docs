@@ -1,6 +1,6 @@
 ---
 title: "Redaction"
-description: "Redaction"
+description: "Configure Data Classification redaction plans, entity groups, and entities to remove NLP, Regex, and custom entities from supported content during migration."
 sidebar_position: 40
 ---
 

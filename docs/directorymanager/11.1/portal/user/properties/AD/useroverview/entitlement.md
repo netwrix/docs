@@ -1,6 +1,6 @@
 ---
 title: "Entitlements tab"
-description: "Object Properties - Entitlements tab"
+description: "Learn how Directory Manager computes effective NTFS permissions on shared files and folders on Active Directory servers and shows them in the portal."
 sidebar_position: 40
 ---
 

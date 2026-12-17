@@ -1,6 +1,6 @@
 ---
 title: "SQL: Settings"
-description: "SQL: Settings"
+description: "Configure how Enterprise Auditor removes data from its database for specific instances, including Permissions, Audits, Sensitive Data, and Orphaned Rows."
 sidebar_position: 60
 ---
 

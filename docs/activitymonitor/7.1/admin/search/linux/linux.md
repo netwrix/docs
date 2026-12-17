@@ -1,6 +1,6 @@
 ---
 title: "Linux Search Query"
-description: "Linux Search Query"
+description: "Search Linux file server and NAS activity recorded to a File output in Activity Monitor, then scope results by time range, file path, host, user, and operation."
 sidebar_position: 30
 ---
 

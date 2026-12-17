@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Policy Templates"
-description: "Upgrade Policy Templates"
+description: "Learn how to upgrade policy templates and import new ones in Threat Prevention using the Import window after an upgrade, including duplicate handling."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SQL_SQLLogins Job"
-description: "SQL_SQLLogins Job"
+description: "Use the Access Analyzer SQL_SQLLogins Job to review successful and failed logins across targeted SQL or Azure SQL servers, with analysis tasks and a report."
 sidebar_position: 50
 ---
 

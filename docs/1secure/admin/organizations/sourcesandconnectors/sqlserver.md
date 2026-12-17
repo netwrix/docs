@@ -1,6 +1,6 @@
 ---
 title: "Add a Source and Connectors for SQL Server"
-description: "Add a Source and Connectors for SQL Server"
+description: "Add a SQL Server data source and SQL Logons connector in Netwrix 1Secure, and choose which accounts to audit, include, or exclude."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Collection APIs"
-description: "Collection APIs"
+description: "Use Threat Prevention PowerShell commands to get, remove, add, modify, export, and import collections, including XML file import and export examples."
 sidebar_position: 30
 ---
 

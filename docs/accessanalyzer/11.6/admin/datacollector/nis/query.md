@@ -1,6 +1,6 @@
 ---
 title: "NIS: NIS Query"
-description: "NIS: NIS Query"
+description: "Configure and test NIS query regular expressions in the Access Analyzer NIS Data Collector Wizard, using a NIS map, pasted data, or a text file."
 sidebar_position: 60
 ---
 

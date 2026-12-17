@@ -1,6 +1,6 @@
 ---
 title: "Organization Dashboard"
-description: "Organization Dashboard"
+description: "Use the 1Secure Organization Dashboard to check an organization's health status, risk level, recent alerts, and logon and change activity trends."
 sidebar_position: 10
 ---
 

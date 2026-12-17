@@ -1,6 +1,6 @@
 ---
 title: "SharePointResourceTypeMapping"
-description: "SharePointResourceTypeMapping"
+description: "Learn that any resource type mapping in Identity Manager must be configured with the same identifier as the related resource type."
 sidebar_position: 90
 ---
 

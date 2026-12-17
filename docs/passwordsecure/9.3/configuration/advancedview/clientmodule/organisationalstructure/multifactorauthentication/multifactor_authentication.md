@@ -1,6 +1,6 @@
 ---
 title: "Multifactor authentication"
-description: "Multifactor authentication"
+description: "Set up multifactor authentication in Password Secure with Google Authenticator, RSA SecurID Token, public key infrastructure, or Yubico One Time Password."
 sidebar_position: 50
 ---
 

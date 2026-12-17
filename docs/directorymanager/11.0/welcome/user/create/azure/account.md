@@ -1,6 +1,6 @@
 ---
 title: "Account page"
-description: "Account page"
+description: "Specify basic account info in Directory Manager, including the container, first name, last name, display name, user logon name, and UPN suffix."
 sidebar_position: 30
 ---
 

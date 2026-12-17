@@ -1,6 +1,6 @@
 ---
 title: "Host Discovery Queries"
-description: "Host Discovery Queries"
+description: "Review the Access Analyzer Host Discovery Queries table, including query state, last count, and snapshot mode, and learn how to show hidden columns."
 sidebar_position: 10
 ---
 

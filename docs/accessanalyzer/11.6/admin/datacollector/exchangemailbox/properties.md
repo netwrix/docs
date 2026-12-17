@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMailbox: Properties"
-description: "ExchangeMailbox: Properties"
+description: "Choose which properties the data collector gathers in Access Analyzer, and add, delete, or restore default message class filters."
 sidebar_position: 30
 ---
 

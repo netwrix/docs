@@ -1,6 +1,6 @@
 ---
 title: "CreateUpdateDeleteTemplate"
-description: "CreateUpdateDeleteTemplate"
+description: "Use the Identity Manager scaffolding to generate create, update, and delete workflows and execution rights for an entity and profile."
 sidebar_position: 30
 ---
 

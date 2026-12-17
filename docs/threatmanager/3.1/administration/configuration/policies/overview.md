@@ -1,6 +1,6 @@
 ---
 title: "Policies Page"
-description: "Policies Page"
+description: "Review Threat Manager policies and their deployment history, and add a Honeytoken policy with a name, description, and enabled setting."
 sidebar_position: 40
 ---
 

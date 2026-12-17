@@ -1,6 +1,6 @@
 ---
 title: "ShortMessage class"
-description: "ShortMessage class"
+description: "Look up the Directory Manager ShortMessage class members, including AccessCode, Message, PhoneNumbers, ReferenceId, and Validate."
 sidebar_position: 150
 ---
 

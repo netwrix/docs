@@ -1,6 +1,6 @@
 ---
 title: "Removing Unwanted Windows Apps Using PolicyPak Scripts & Triggers Manager"
-description: "Removing Unwanted Windows Apps Using PolicyPak Scripts & Triggers Manager"
+description: "Watch a video showing how Netwrix PolicyPak Scripts & Triggers Manager and a preconfigured script remove Candy Crush, Windows Mail, and XBOX apps."
 sidebar_position: 40
 ---
 # Removing Unwanted Windows Apps Using PolicyPak Scripts & Triggers Manager

@@ -1,6 +1,6 @@
 ---
 title: "NetApp Data ONTAP Cluster-Mode Access & Sensitive Data Auditing Configuration"
-description: "NetApp Data ONTAP Cluster-Mode Access & Sensitive Data Auditing Configuration"
+description: "Configure NetApp Data ONTAP Cluster-Mode devices for Enterprise Auditor, including CIFS credentials, HTTPS data LIFs, and NFSv3 export policies."
 sidebar_position: 10
 ---
 

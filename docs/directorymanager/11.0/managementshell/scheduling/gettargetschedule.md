@@ -1,6 +1,6 @@
 ---
 title: "Get-TargetSchedules"
-description: "Get-TargetSchedules"
+description: "Use the Get-TargetSchedules commandlet in Directory Manager to retrieve the scheduled jobs of a group or OU, with syntax and pipeline examples."
 sidebar_position: 20
 ---
 

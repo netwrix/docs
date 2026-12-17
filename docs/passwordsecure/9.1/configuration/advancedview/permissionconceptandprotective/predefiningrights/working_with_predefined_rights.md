@@ -1,6 +1,6 @@
 ---
 title: "Working with predefined rights"
-description: "Working with predefined rights"
+description: "Use predefined rights in Password Secure to create new records, and see how the color table shows read, write, delete, and authorize permissions."
 sidebar_position: 10
 ---
 

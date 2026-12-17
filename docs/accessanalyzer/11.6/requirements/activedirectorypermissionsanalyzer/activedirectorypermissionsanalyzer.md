@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Permissions Analyzer Solution"
-description: "Active Directory Permissions Analyzer Solution"
+description: "See Enterprise Auditor Console and SQL Server RAM, CPU, and disk space requirements for large and small environments."
 sidebar_position: 20
 ---
 

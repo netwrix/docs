@@ -6,7 +6,7 @@ sidebar_position: 1
 
 The built-in classifiers cover regulated identifiers, financial data, and secrets, not identifiers that only your organization uses, such as employee numbers, customer account codes, or project codenames. A custom classifier finds one of those and decides how severe each finding is.
 
-You build classifiers in the classifier builder. It opens when you click **New classifier** on the **Classifiers** tab, when you open a classifier, and when you copy a built-in classifier with **Edit (makes your copy)**. You need the Admin role.
+You build classifiers in the classifier builder. It opens when you click **New classifier** on the **Classifiers** tab, when you open a classifier, and when you copy a built-in classifier with **Edit a copy**. You need the Admin role.
 
 ## Parts of a classifier
 
@@ -183,4 +183,4 @@ The decision tree draws the file, each detector with its match count, and each s
 2. Change the classifier in the builder.
 3. Test it, and then click **Save changes**.
 
-To change a built-in classifier, click **Edit (makes your copy)**. See [Built-in and custom classifiers](index.md#built-in-and-custom-classifiers).
+To change a built-in classifier, click **Edit a copy**. See [Built-in and custom classifiers](index.md#built-in-and-custom-classifiers).

@@ -1,6 +1,6 @@
 ---
 title: "Licensing Page"
-description: "Licensing Page"
+description: "Check whether your Recovery for Active Directory license is valid and when it expires, and import a license key file after the 14-day trial."
 sidebar_position: 60
 ---
 

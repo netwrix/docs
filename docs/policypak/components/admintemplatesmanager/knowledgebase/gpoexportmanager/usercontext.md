@@ -1,6 +1,6 @@
 ---
 title: "Why must some GPPreferences items be run in User Context?"
-description: "Why must some GPPreferences items be run in User Context?"
+description: "Learn why GPPreferences items like Printer must run in User context with Netwrix PolicyPak Cloud or an MDM service, and three ways to fix it."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Language Support"
-description: "Language Support"
+description: "Learn how Netwrix Data Classification handles languages, including Unicode indexing, stemming, suggested clues, and predefined classification rules by language."
 sidebar_position: 20
 ---
 

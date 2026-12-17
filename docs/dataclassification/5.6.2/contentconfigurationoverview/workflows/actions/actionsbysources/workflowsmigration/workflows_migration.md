@@ -1,6 +1,6 @@
 ---
 title: "Migrate Document"
-description: "Migrate Document"
+description: "Copy or move a document between content sources in Data Classification, choose a destination, replicate folder structure, and set read-only options."
 sidebar_position: 20
 ---
 

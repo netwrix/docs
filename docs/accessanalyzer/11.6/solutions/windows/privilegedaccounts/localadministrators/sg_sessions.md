@@ -1,6 +1,6 @@
 ---
 title: "SG_Sessions Job"
-description: "SG_Sessions Job"
+description: "Learn how the Access Analyzer SG_Sessions job lists sessions and logged on users from targeted hosts that could expose hashes to Pass the Hash attacks."
 sidebar_position: 30
 ---
 

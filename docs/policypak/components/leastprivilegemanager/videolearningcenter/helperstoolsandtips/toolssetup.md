@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Least Priv Manager Tools Setup"
-description: "PolicyPak Least Priv Manager Tools Setup"
+description: "Set up Netwrix PolicyPak Least Privilege Manager helper tools with preconfigured XMLs so users skip UAC prompts for Printers and Network Adapters."
 sidebar_position: 20
 ---
 # PolicyPak Least Priv Manager Tools Setup

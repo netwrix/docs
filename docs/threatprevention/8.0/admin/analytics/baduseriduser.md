@@ -1,6 +1,6 @@
 ---
 title: "Bad User ID (by User)"
-description: "Bad User ID (by User) Analytic Type"
+description: "Set up this analytic in Threat Prevention to detect pre-authentication failures using non-existing user IDs and set the day limit."
 sidebar_position: 20
 ---
 

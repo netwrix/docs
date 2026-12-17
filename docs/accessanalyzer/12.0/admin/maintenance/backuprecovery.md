@@ -1,6 +1,6 @@
 ---
 title: "Backup and Recovery"
-description: "Backup and Recovery"
+description: "Back up key files, folders, and scheduled tasks from the Access Analyzer Console server, then restore them on a new server."
 sidebar_position: 30
 ---
 
@@ -100,6 +100,6 @@ Where SA_Node = @OHost;
   **Access**
 - Use the **Add Access**, **Edit Member Role**, and **Delete Member Role** buttons to add, remove,
   and edit roles
-- See the [Role Based Access](/docs/accessanalyzer/12.0/admin/settings/access/rolebased/overview.md) topic for more information
+- See the [Role Based Access](/docs/accessanalyzer/12.0/configuration/role-based-access/overview.md) topic for more information
 
 The Access Analyzer Console Server is now restored.

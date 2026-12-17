@@ -1,6 +1,6 @@
 ---
 title: "EX_ServerMetrics Job"
-description: "EX_ServerMetrics Job"
+description: "Use the Access Analyzer EX_ServerMetrics Job to see sent, received, journaling, transport, and NDR counts and sizes for server mail flow."
 sidebar_position: 80
 ---
 

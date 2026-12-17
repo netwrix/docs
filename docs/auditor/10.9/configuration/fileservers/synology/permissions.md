@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Synology Auditing"
-description: "Permissions for Synology Auditing"
+description: "Learn the account requirements for auditing Synology file servers in Auditor, including Read share and Read NTFS permissions and gMSA support."
 sidebar_position: 30
 ---
 

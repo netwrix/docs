@@ -1,6 +1,6 @@
 ---
 title: "AWS: Criteria"
-description: "AWS: Criteria"
+description: "Select global or custom System and User criteria for finding sensitive data in an AWS scan on the Criteria page of the Access Analyzer data collector wizard."
 sidebar_position: 50
 ---
 

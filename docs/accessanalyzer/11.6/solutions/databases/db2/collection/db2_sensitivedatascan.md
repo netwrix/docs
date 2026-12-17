@@ -1,6 +1,6 @@
 ---
 title: "1-Db2_SensitiveDataScan"
-description: "1-Db2_SensitiveDataScan"
+description: "Set up the Enterprise Auditor job that discovers sensitive data in Db2 databases, including the connection, scan criteria, and filter settings."
 sidebar_position: 10
 ---
 

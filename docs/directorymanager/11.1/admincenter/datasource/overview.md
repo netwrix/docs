@@ -1,6 +1,6 @@
 ---
 title: "Data Sources"
-description: "Data Sources"
+description: "Create Directory Manager data sources and use them in Synchronize jobs, query-based searches, and membership queries."
 sidebar_position: 50
 ---
 

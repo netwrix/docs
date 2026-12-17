@@ -1,6 +1,6 @@
 ---
 title: "Delete Jobs"
-description: "Delete Jobs"
+description: "Use the Directory Manager API to delete jobs specified in the endpoint URL with the DELETE method, and see the sample response syntax."
 sidebar_position: 30
 ---
 

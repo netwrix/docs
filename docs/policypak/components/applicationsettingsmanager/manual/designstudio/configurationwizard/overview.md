@@ -1,6 +1,6 @@
 ---
 title: "Configuring Elements Using the Configuration Wizard"
-description: "Configuring Elements Using the Configuration Wizard"
+description: "Learn how to start the Configuration Wizard in PolicyPak to configure each element of your AppSet after you capture and modify its user interface."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "LSASS Process Terminated"
-description: "LSASS Process Terminated"
+description: "Learn why a Microsoft KB can terminate LSASS and how Threat Prevention responds, and how to enable the LSASS process terminated email alert."
 sidebar_position: 30
 ---
 

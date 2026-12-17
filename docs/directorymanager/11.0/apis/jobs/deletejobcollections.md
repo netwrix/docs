@@ -1,6 +1,6 @@
 ---
 title: "Delete Job Collections"
-description: "Delete Job Collections"
+description: "Use the Directory Manager API to delete job collections named in the endpoint URL, with the DELETE method, endpoint format, and sample response syntax."
 sidebar_position: 40
 ---
 

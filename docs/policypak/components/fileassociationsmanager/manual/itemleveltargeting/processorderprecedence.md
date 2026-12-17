@@ -1,6 +1,6 @@
 ---
 title: "Understanding Processing Order and Precedence"
-description: "Understanding Processing Order and Precedence"
+description: "Learn how PolicyPak File Associations Manager processes collections, merges GPOs, and resolves conflicts and precedence."
 sidebar_position: 10
 ---
 

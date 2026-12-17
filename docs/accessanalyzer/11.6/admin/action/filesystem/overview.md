@@ -1,6 +1,6 @@
 ---
 title: "File System Action Module"
-description: "File System Action Module"
+description: "Use Enterprise Auditor to change Windows file system attributes and permissions, or copy, delete, move, and rename file system contents."
 sidebar_position: 30
 ---
 

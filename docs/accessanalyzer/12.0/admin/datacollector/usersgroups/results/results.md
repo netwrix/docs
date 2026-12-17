@@ -1,6 +1,6 @@
 ---
 title: "UsersGroups: Results"
-description: "UsersGroups: Results"
+description: "Use the Results page of the Access Analyzer Users and Groups Browser wizard to choose a query category: Users, Groups, or Security."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Web Request: Destination"
-description: "Web Request: Destination"
+description: "Configure the Access Analyzer Web Request action destination: choose a method, set the resource URL, select an authentication method, and test the connection."
 sidebar_position: 10
 ---
 

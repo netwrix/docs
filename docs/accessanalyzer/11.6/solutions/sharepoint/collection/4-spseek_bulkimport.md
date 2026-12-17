@@ -1,6 +1,6 @@
 ---
 title: "4-SPSEEK_BulkImport Job"
-description: "4-SPSEEK_BulkImport Job"
+description: "Import Tier 2 SPDLP database information into SQL Server with Enterprise Auditor, and configure the job's query and analysis tasks."
 sidebar_position: 40
 ---
 

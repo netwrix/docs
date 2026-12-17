@@ -1,6 +1,6 @@
 ---
 title: "User rights"
-description: "User rights"
+description: "Learn how to assign user rights in Netwrix Password Secure through personal, role, and global rights, set the security level, and search the rights list."
 sidebar_position: 50
 ---
 

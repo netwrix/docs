@@ -1,6 +1,6 @@
 ---
 title: "Deleting entries"
-description: "Deleting entries"
+description: "Learn how to delete discovered entries in Password Secure by removing the Discovery Service Task or changing its IP range after using the Conversion Wizard."
 sidebar_position: 60
 ---
 

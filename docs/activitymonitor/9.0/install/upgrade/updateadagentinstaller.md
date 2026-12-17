@@ -1,6 +1,6 @@
 ---
 title: "Update AD Module Installer"
-description: "Update AD Module Installer"
+description: "Learn how to update the AD Module installer used by the Activity Monitor Console, using the Threat Prevention Agent package from the Netwrix Customer Portal."
 sidebar_position: 10
 ---
 

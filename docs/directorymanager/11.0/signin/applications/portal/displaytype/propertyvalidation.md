@@ -1,6 +1,6 @@
 ---
 title: "Manage Property Validation Attributes"
-description: "Manage Property Validation Attributes"
+description: "Add, update, or remove the fields users see for profile validation and group owners see for group attestation in the GroupID portal."
 sidebar_position: 110
 ---
 

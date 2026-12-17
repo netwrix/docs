@@ -1,6 +1,6 @@
 ---
 title: "Workflows"
-description: "Workflows"
+description: "Identity Manager scaffoldings generating execution rights, task page permissions, and supervision page access for workflows."
 sidebar_position: 110
 ---
 

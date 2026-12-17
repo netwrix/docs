@@ -1,6 +1,6 @@
 ---
 title: "Unix Solution"
-description: "Unix Solution"
+description: "Learn how the Unix Solution in Enterprise Auditor reports on users and groups, privileged access rights, and NFS and Samba shares for Unix and Linux systems."
 sidebar_position: 150
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Box_FolderMetrics Job"
-description: "Box_FolderMetrics Job"
+description: "Use the Box_FolderMetrics Job in Access Analyzer to review folder size, staleness, and ownership in Box, including the largest and smallest folders."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure Auto Deploy Window"
-description: "Configure Auto Deploy Window"
+description: "Set up automatic Agent deployment to discovered domain controllers in Threat Prevention, including credentials, install location, and Safe Mode options."
 sidebar_position: 20
 ---
 

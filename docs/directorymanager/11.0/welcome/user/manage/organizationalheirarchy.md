@@ -1,6 +1,6 @@
 ---
 title: "Organizational Hierarchy"
-description: "Organizational Hierarchy"
+description: "View a user's organizational hierarchy chart in GroupID portal, see direct reports with email and photo, and export the chart to a PNG file."
 sidebar_position: 20
 ---
 

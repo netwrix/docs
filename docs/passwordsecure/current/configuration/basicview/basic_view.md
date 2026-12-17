@@ -1,6 +1,6 @@
 ---
 title: "The Basic view"
-description: "The Basic view"
+description: "Learn how the Password Secure Basic view gives end users quick access to daily passwords, needs no special permission, and installs with the Web Application."
 sidebar_position: 30
 ---
 

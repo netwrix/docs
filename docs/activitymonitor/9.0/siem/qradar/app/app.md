@@ -1,6 +1,6 @@
 ---
 title: "File Activity Monitor App for QRadar"
-description: "File Activity Monitor App for QRadar"
+description: "Use the Netwrix Activity Monitor App for QRadar dashboards to review file activity, ransomware, and deletions, and to search, sort, and export tables."
 sidebar_position: 10
 ---
 

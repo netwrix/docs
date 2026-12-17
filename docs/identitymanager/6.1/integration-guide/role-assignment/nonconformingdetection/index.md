@@ -1,6 +1,6 @@
 ---
 title: "Non-Conforming Assignments"
-description: "Non-Conforming Assignments"
+description: "Learn how Usercube compares the conforming and existing assignment lists to find non-conforming and missing accounts for review."
 sidebar_position: 90
 ---
 

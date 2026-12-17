@@ -1,6 +1,6 @@
 ---
 title: "Dell Isilon/PowerScale"
-description: "Dell Isilon/PowerScale"
+description: "Learn how to add a Dell Isilon/PowerScale host to Activity Monitor, from choosing an agent to setting protocols, operations, and log or Syslog output."
 sidebar_position: 20
 ---
 

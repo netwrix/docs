@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak File Associations Manager: Use our preconfigured advice"
-description: "PolicyPak File Associations Manager: Use our preconfigured advice"
+description: "Learn how to download and import preconfigured advice in PolicyPak File Associations Manager to associate Adobe Reader and other applications in Windows 10."
 sidebar_position: 50
 ---
 # PolicyPak File Associations Manager: Use our preconfigured advice

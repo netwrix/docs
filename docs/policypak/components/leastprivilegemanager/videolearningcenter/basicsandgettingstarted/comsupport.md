@@ -1,6 +1,6 @@
 ---
 title: "COM Support"
-description: "COM Support"
+description: "See how to overcome COM based UAC prompts in PolicyPak by finding the GUID and using GPOs, PolicyPak Cloud, or an MDM service."
 sidebar_position: 80
 ---
 # COM Support

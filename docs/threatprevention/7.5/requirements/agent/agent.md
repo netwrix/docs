@@ -1,6 +1,6 @@
 ---
 title: "Agent Server Requirements"
-description: "Agent Server Requirements"
+description: "Check Threat Prevention Agent server requirements: supported Windows and Exchange versions, RAM, cores, disk space, .NET Framework, and conflicting products."
 sidebar_position: 30
 ---
 

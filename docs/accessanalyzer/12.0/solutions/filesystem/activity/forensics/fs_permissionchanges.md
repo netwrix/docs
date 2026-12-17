@@ -1,6 +1,6 @@
 ---
 title: "FS_PermissionChanges Job"
-description: "FS_PermissionChanges Job"
+description: "Report on permission change events from targeted file servers with the Access Analyzer FS_PermissionChanges job and its analysis tasks."
 sidebar_position: 20
 ---
 

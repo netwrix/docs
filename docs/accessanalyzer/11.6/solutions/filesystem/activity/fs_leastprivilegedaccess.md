@@ -1,6 +1,6 @@
 ---
 title: "Least Privileged Access > FS_LeastPrivilegedAccess Job"
-description: "Least Privileged Access > FS_LeastPrivilegedAccess Job"
+description: "Use Access Analyzer to find where trustees aren't using their permissions on targeted file servers and get overprovisioning reports."
 sidebar_position: 20
 ---
 

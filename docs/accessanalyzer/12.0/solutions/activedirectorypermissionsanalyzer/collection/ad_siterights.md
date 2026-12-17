@@ -1,6 +1,6 @@
 ---
 title: "AD_SiteRights Job"
-description: "AD_SiteRights Job"
+description: "Learn how the Access Analyzer AD_SiteRights Job collects site permissions in Active Directory with the ADPermissions Data Collector and its analysis tasks."
 sidebar_position: 70
 ---
 

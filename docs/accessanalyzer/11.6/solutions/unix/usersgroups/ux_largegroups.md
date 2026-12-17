@@ -1,6 +1,6 @@
 ---
 title: "UX_LargeGroups Job"
-description: "UX_LargeGroups Job"
+description: "Use the Access Analyzer UX_LargeGroups job to find groups with large member counts, set the size threshold, and review the Large Groups report."
 sidebar_position: 40
 ---
 

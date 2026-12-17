@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud Mac + SUDO Using Wildcard Example"
-description: "PolicyPak Cloud Mac + SUDO Using Wildcard Example"
+description: "Learn how to use the Netwrix PolicyPak Mac client with PolicyPak Cloud to implement SUDO rules with wildcard examples on a Mac."
 sidebar_position: 60
 ---
 # PolicyPak Cloud Mac + SUDO Using Wildcard Example

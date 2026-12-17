@@ -1,6 +1,6 @@
 ---
 title: "Logon Activity Monitoring Scope"
-description: "Logon Activity Monitoring Scope"
+description: "Exclude domain controllers and users from the Logon Activity monitoring scope in Netwrix Auditor by editing the Settings.cfg file for each monitoring plan."
 sidebar_position: 10
 ---
 

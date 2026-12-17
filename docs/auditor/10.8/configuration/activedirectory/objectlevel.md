@@ -1,6 +1,6 @@
 ---
 title: "Configure Object-Level Auditing"
-description: "Configure Object-Level Auditing"
+description: "Configure object-level auditing in Auditor for the Domain, Configuration, and Schema partitions using Active Directory Users and Computers and ADSI Edit."
 sidebar_position: 70
 ---
 

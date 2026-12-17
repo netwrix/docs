@@ -1,6 +1,6 @@
 ---
 title: "Getting to Know Administrative Templates Manager"
-description: "Getting to Know Administrative Templates Manager"
+description: "Learn where to find the PolicyPak Admin Templates Manager editor in the PolicyPak node and use it to create a new policy or collection."
 sidebar_position: 10
 ---
 

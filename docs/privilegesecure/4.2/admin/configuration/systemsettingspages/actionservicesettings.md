@@ -1,6 +1,6 @@
 ---
 title: "Action Service Settings Page"
-description: "Action Service Settings Page"
+description: "Use the Action Service Settings page in Privilege Secure to customize or override the action service timeout limit in minutes."
 sidebar_position: 10
 ---
 

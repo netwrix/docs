@@ -1,6 +1,6 @@
 ---
 title: "Notification: SMTP"
-description: "Notification: SMTP"
+description: "Configure SMTP notification properties in Access Analyzer, including recipients, subject line, email body, embedded HTML report, and SMTP option overrides."
 sidebar_position: 70
 ---
 

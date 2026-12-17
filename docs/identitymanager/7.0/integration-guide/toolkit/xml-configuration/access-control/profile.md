@@ -1,6 +1,6 @@
 ---
 title: "Profile"
-description: ""
+description: "Define a user profile linked to permissions in Identity Manager, with an XML example and the Identifier, DisplayName_L1, and IsComponent properties."
 sidebar_position: 6
 ---
 

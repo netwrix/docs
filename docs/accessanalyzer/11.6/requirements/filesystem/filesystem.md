@@ -1,6 +1,6 @@
 ---
 title: "File System Solution"
-description: "File System Solution"
+description: "Review Netwrix Enterprise Auditor File System solution requirements for the Console server and SQL Server, including RAM, CPU, and disk space."
 sidebar_position: 90
 ---
 

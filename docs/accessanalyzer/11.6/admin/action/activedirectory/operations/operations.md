@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Action Operations"
-description: "Active Directory Action Operations"
+description: "Choose operations for the Access Analyzer Active Directory action, including delete objects, unlock users, and remove all group members, and set their order."
 sidebar_position: 20
 ---
 

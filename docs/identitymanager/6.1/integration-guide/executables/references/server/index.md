@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Server"
-description: "Usercube-Server"
+description: "Learn how to run the main Usercube Server with the --urls argument, set the URLs it listens to, and check the log shown at startup."
 sidebar_position: 350
 ---
 

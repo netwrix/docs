@@ -1,6 +1,6 @@
 ---
 title: "Update a Smart Group"
-description: "Update a Smart Group"
+description: "Use this Directory Manager API to update a Smart Group identified in the endpoint URL by sending a POST request, with sample response syntax."
 sidebar_position: 180
 ---
 

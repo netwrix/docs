@@ -1,6 +1,6 @@
 ---
 title: "I installed Design Studio on a Windows 7 Laptop but there are still some XP and Vista stations in our network. Will the Paks I create work for all three operating system?"
-description: "I installed Design Studio on a Windows 7 Laptop but there are still some XP and Vista stations in our network. Will the Paks I create work for all three operating system?"
+description: "Learn whether Netwrix PolicyPak Paks created in Design Studio on Windows 7 work on XP and Vista, and how to create or re-capture them per operating system."
 sidebar_position: 240
 ---
 

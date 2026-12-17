@@ -1,6 +1,6 @@
 ---
 title: "Custom Role Details Page"
-description: "Custom Role Details Page"
+description: "Learn how to assign permissions to a custom role in Privilege Secure and manage its policies, users, activities, and resources from the role details page."
 sidebar_position: 30
 ---
 

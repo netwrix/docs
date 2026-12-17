@@ -1,6 +1,6 @@
 ---
 title: "Configure Partner Server"
-description: "Configure Partner Server"
+description: "Configure Netwrix Auditor Server as a partner server for Nutanix File Server by sending a JSON request in the REST API Explorer, then verify it in the list."
 sidebar_position: 30
 ---
 

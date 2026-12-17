@@ -1,6 +1,6 @@
 ---
 title: "HowTo: What do I do if I find a problem with a preconfigured AppSet?"
-description: "HowTo: What do I do if I find a problem with a preconfigured AppSet?"
+description: "Learn what to do when a preconfigured AppSet has a problem: update PolicyPak CSE, use the support forums, and fix the definition with PolicyPak DesignStudio."
 sidebar_position: 280
 ---
 

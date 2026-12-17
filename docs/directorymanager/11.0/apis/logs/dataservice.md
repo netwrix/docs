@@ -1,6 +1,6 @@
 ---
 title: "Data Service Logs"
-description: "Data Service Logs"
+description: "Use the Data Service Logs API in Directory Manager to download the GroupID Data service log with a GET request and save the encrypted response as a zip file."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Scheduled Tasks Tab for Host"
-description: "Scheduled Tasks Tab for Host"
+description: "View tasks scheduled to run on a host resource in Privilege Secure, including the run as account and managed status, and search, filter, or refresh the list."
 sidebar_position: 70
 ---
 

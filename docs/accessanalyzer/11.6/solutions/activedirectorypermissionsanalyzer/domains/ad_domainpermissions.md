@@ -1,6 +1,6 @@
 ---
 title: "AD_DomainPermissions Job"
-description: "AD_DomainPermissions Job"
+description: "See how the Access Analyzer AD_DomainPermissions Job reports Active Directory permissions on domain objects, plus its analysis tasks and report."
 sidebar_position: 10
 ---
 

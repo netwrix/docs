@@ -1,6 +1,6 @@
 ---
 title: "Smart Group page"
-description: "Smart Group page"
+description: "Review the default Smart Group query in Directory Manager, change it with the Query Designer, and associate a Smart Group Update scheduled job with the group."
 sidebar_position: 40
 ---
 

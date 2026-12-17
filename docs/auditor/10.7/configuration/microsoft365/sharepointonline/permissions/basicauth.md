@@ -1,6 +1,6 @@
 ---
 title: "Using Basic Authentication with SharePoint Online"
-description: "Using Basic Authentication with SharePoint Online"
+description: "See which roles a Cloud-only account needs for basic authentication in Netwrix Auditor, and how to assign and remove a privileged role."
 sidebar_position: 20
 ---
 

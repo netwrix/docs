@@ -1,6 +1,6 @@
 ---
 title: "3-FSAA Exceptions Job"
-description: "3-FSAA Exceptions Job"
+description: "Learn how the Access Analyzer 3-FSAA Exceptions job finds open resources, disabled users, and stale users with folder access, and which parameters you can edit."
 sidebar_position: 100
 ---
 

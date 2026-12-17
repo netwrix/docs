@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Auditing"
-description: "Active Directory Auditing"
+description: "Learn which account permissions 1Secure needs to collect Active Directory data, using a Domain Admin, non-Domain Admin, or gMSA account."
 sidebar_position: 50
 ---
 

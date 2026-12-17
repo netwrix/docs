@@ -1,6 +1,6 @@
 ---
 title: "How to use Scripts Manager Triggers to Map Network Drives when a VPN is Connected"
-description: "How to use Scripts Manager Triggers to Map Network Drives when a VPN is Connected"
+description: "Set up PolicyPak Scripts & Triggers policies that use a PowerShell script and the VPN connect trigger to map network drives."
 sidebar_position: 50
 ---
 

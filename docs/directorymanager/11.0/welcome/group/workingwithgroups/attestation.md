@@ -1,6 +1,6 @@
 ---
 title: "Attest an Expiring Group"
-description: "Attest an Expiring Group"
+description: "Attest an expiring group in Directory Manager by reviewing attributes, verifying members, and setting each member's status to active or inactive."
 sidebar_position: 20
 ---
 

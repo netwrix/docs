@@ -1,6 +1,6 @@
 ---
 title: "Archive Data"
-description: "Archive Data"
+description: "Set up the archive database for the Move operation in Threat Prevention, and enable maintenance to delete archived data aged beyond a threshold."
 sidebar_position: 20
 ---
 

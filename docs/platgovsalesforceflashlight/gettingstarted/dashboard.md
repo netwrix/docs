@@ -1,6 +1,6 @@
 ---
 title: "Using the Dashboard"
-description: "Using the Dashboard"
+description: "Use the Flashlight dashboard to check scanner status, review recent customization changes, open key tools, and launch the DRD for a Name or API Name."
 sidebar_position: 30
 ---
 

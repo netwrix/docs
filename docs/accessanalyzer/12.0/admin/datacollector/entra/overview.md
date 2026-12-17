@@ -1,6 +1,6 @@
 ---
 title: "Entra Data Collector"
-description: "Entra Data Collector"
+description: "Learn how the Access Analyzer Entra data collector gathers Microsoft Entra roles from a tenant, with its protocols, ports, and required permissions."
 sidebar_position: 130
 ---
 

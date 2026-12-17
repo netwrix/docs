@@ -1,6 +1,6 @@
 ---
 title: "Configure Oracle Database for Auditing"
-description: "Configure Oracle Database for Auditing"
+description: "Configure Oracle Database 12c, 18c, 19c with Unified Auditing or 11g with Standard Auditing so Netwrix Auditor can monitor database changes."
 sidebar_position: 20
 ---
 

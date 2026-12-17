@@ -1,6 +1,6 @@
 ---
 title: "SystemInfo: Summary"
-description: "SystemInfo: Summary"
+description: "Review the configured query summary in the Access Analyzer System Info Data Collector Wizard, then click Finish to save changes or Cancel to close."
 sidebar_position: 90
 ---
 

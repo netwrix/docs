@@ -1,6 +1,6 @@
 ---
 title: "Web Request: Parameters"
-description: "Web Request: Parameters"
+description: "Enter Web Request parameter values in Access Analyzer by inserting fields, adding key value pairs, and creating custom attributes in the editor window."
 sidebar_position: 30
 ---
 

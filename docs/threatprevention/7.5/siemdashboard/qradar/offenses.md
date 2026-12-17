@@ -1,6 +1,6 @@
 ---
 title: "INTERCEPT Offenses in QRadar"
-description: "INTERCEPT Offenses in QRadar"
+description: "See the QRadar offenses the Netwrix Active Directory App generates, such as Golden Tickets and Honey Accounts, and what each one means."
 sidebar_position: 20
 ---
 

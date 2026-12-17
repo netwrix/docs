@@ -1,6 +1,6 @@
 ---
 title: "EPE Rest Site Requirements"
-description: "EPE Rest Site Requirements"
+description: "Check Threat Prevention EPE Rest Site requirements, including IIS, DotNet, and ASP.NET versions, plus the SQL Server instance for local accounts."
 sidebar_position: 60
 ---
 

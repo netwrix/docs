@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Fulfill-Scim"
-description: "Usercube-Fulfill-Scim"
+description: "Create, update, and delete entries in an application using the SCIM API with Usercube, with example commands and argument details."
 sidebar_position: 180
 ---
 

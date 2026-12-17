@@ -1,6 +1,6 @@
 ---
 title: "Password Policy Client"
-description: "Password Policy Client"
+description: "Learn how the Password Policy Client in Password Policy Enforcer shows users the policy and detailed rejection messages when a new password is rejected."
 sidebar_position: 50
 ---
 

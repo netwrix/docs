@@ -1,6 +1,6 @@
 ---
 title: "2.Content Job Group"
-description: "2.Content Job Group"
+description: "Use the Access Analyzer 2.Content Job Group to analyze Box content, find users with the most content, and identify stale files and folders to remove or archive."
 sidebar_position: 40
 ---
 

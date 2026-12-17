@@ -1,6 +1,6 @@
 ---
 title: "Exchange2K: Results"
-description: "Exchange2K: Results"
+description: "Select which properties Access Analyzer gathers on the Results page, using Check All, Uncheck All, Reset Defaults, Expand All, and Collapse All."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Create a Data Source for MS Access"
-description: "Create a Data Source for MS Access"
+description: "Send a POST request to create a data source for an Access database in GroupID, with sample request and response syntax."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Applications"
-description: "Applications"
+description: "Learn how to set up RDP, SSH, SSO, and web applications in Netwrix Password Secure and link them to records for automated, 1-click logins."
 sidebar_position: 80
 ---
 

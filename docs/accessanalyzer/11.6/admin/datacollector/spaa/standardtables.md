@@ -1,6 +1,6 @@
 ---
 title: "Standard Reference Tables & Views for the SPAA Data Collector"
-description: "Standard Reference Tables & Views for the SPAA Data Collector"
+description: "Look up the SPAA Data Collector tables and views in Enterprise Auditor for SharePoint permissions, resources, sharing, and exceptions."
 sidebar_position: 10
 ---
 

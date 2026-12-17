@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Threat Manager from 3.2 to 3.3"
-description: "Upgrade Threat Manager from 3.2 to 3.3"
+description: "Upgrade Netwrix Threat Manager 3.2 to 3.3 by updating PostgreSQL and running the installer, then optionally move to PostgreSQL 18."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Add Oracle Server Source"
-description: "Add Oracle Server Source"
+description: "Learn how to add an Oracle server as a SQL Server source in Data Classification by setting the connection type and entering the server, username, and password."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Action Operations"
-description: "Active Directory Action Operations"
+description: "Select Access Analyzer Active Directory action operations, such as Delete Objects, Create Users, and Unlock Users, and set their order of execution."
 sidebar_position: 20
 ---
 

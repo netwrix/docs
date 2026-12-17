@@ -1,6 +1,6 @@
 ---
 title: "Configuration > Db2_DatabaseSizing Job"
-description: "Configuration > Db2_DatabaseSizing Job"
+description: "Use the Access Analyzer Db2_DatabaseSizing job to see overall Db2 database sizes, with a Database Sizing report of bar charts and a table."
 sidebar_position: 30
 ---
 

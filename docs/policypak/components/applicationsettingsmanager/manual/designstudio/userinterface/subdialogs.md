@@ -1,6 +1,6 @@
 ---
 title: "Capturing Subdialogs"
-description: "Capturing Subdialogs"
+description: "Learn how to capture a subdialog in PolicyPak DesignStudio by double-clicking its button, using the ClickLock subdialog as an example."
 sidebar_position: 40
 ---
 

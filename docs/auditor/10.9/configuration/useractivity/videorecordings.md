@@ -1,6 +1,6 @@
 ---
 title: "Configure Video Recordings Playback Settings"
-description: "Configure Video Recordings Playback Settings"
+description: "Set up Netwrix Auditor video recording playback: folder permissions, codec, Windows features, and Internet Explorer settings for console and direct links."
 sidebar_position: 30
 ---
 

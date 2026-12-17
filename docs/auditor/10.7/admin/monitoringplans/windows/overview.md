@@ -1,6 +1,6 @@
 ---
 title: "Windows Server"
-description: "Windows Server"
+description: "Configure a Windows Server monitoring plan in Auditor to collect activity data and audit changes to services, file shares, and scheduled tasks."
 sidebar_position: 200
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Leave a Group"
-description: "Leave a Group"
+description: "Use the Directory Manager API to leave a group with a POST request, setting the membership type, start date, and end date in the request body."
 sidebar_position: 130
 ---
 

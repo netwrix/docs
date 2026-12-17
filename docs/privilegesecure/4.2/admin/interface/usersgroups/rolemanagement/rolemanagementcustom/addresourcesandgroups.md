@@ -1,6 +1,6 @@
 ---
 title: "Add Resources and Groups Window"
-description: "Add Resources and Groups Window"
+description: "Learn how to add onboarded resources and resource groups to an access policy or custom role in Privilege Secure using the Add Resources window."
 sidebar_position: 40
 ---
 

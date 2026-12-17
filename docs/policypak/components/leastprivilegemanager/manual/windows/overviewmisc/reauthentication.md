@@ -1,6 +1,6 @@
 ---
 title: "Understanding Re-authentication & Justification Text"
-description: "Understanding Re-authentication & Justification Text"
+description: "Learn how PolicyPak Least Privilege Manager rules can require users to re-authenticate and enter justification text, which is logged to the local event log."
 sidebar_position: 20
 ---
 

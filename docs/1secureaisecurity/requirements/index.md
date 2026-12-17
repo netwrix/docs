@@ -13,7 +13,7 @@ Check these roles, licenses, and network limits before you connect your first so
 - **Your role in 1Secure.** Only an organization administrator, a 1Secure user who can administer your organization, can connect sources, start a scan, or change settings. Other users can review issues and Shadow AI.
 - **Your role in Microsoft.** To connect Microsoft sources with one sign-in, sign in as a Global Administrator or Privileged Role Administrator of the directory.
 - **Roles for optional grants.** Some grants need a role of their own, held by whoever signs in for that grant:
-  - Owner or User Access Administrator on each Azure subscription, and on each Azure AI Foundry project, that 1Secure reads.
+  - Owner, User Access Administrator, or Role Based Access Control Administrator on each Azure subscription, and on each Azure AI Foundry project, that 1Secure reads.
   - Power Platform administrator or Global Administrator, to register the Power Platform management application, read the Power Platform policies, or add 1Secure as an application user.
   - System Administrator of each Power Platform environment that 1Secure is added to.
   - An owner of each SharePoint site you approve one at a time.

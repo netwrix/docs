@@ -1,6 +1,6 @@
 ---
 title: "Deliver pre-configured Bookmarks in Chrome"
-description: "Deliver pre-configured Bookmarks in Chrome"
+description: "Learn how to use the Netwrix PolicyPak Application Manager Google Chrome Pak to deliver pre-configured managed bookmarks to your endpoints."
 sidebar_position: 90
 ---
 # Deliver pre-configured Bookmarks in Chrome

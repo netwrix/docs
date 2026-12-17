@@ -1,6 +1,6 @@
 ---
 title: "ResourceApiAdministration"
-description: "ResourceApiAdministration"
+description: "Generate the permissions to create, update, delete, and query resources from a given entity type for a given profile in Identity Manager."
 sidebar_position: 20
 ---
 

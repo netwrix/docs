@@ -1,6 +1,6 @@
 ---
 title: "NIS: NIS Settings"
-description: "NIS: NIS Settings"
+description: "Configure the NIS domain name and an optional sample NIS server, then test the connection in the Enterprise Auditor NIS data collector wizard."
 sidebar_position: 40
 ---
 

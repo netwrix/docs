@@ -1,6 +1,6 @@
 ---
 title: "Manage Alerts"
-description: "Manage Alerts"
+description: "Learn how to enable, modify, duplicate, remove, and find predefined alerts in Auditor, and set recipients, risk scores, and filters for each alert."
 sidebar_position: 30
 ---
 

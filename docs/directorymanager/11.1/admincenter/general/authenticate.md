@@ -1,6 +1,6 @@
 ---
 title: "Authenticate your Identity Store Account"
-description: "Authenticate your Identity Store Account"
+description: "Verify identity store account in Directory Manager with security questions, SMS, email, an authenticator app, YubiKey, or Windows Hello."
 sidebar_position: 20
 ---
 

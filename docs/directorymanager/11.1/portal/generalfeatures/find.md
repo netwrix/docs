@@ -1,6 +1,6 @@
 ---
 title: "Find Dialog Box"
-description: "Find Dialog Box"
+description: "Use the Directory Manager Find dialog box to search User, Group, and Contact objects by display name, wildcards, or Advanced Search attributes."
 sidebar_position: 20
 ---
 

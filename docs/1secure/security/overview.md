@@ -1,6 +1,6 @@
 ---
 title: "Security"
-description: "Security"
+description: "Learn how Netwrix 1Secure protects your data with physical security on Microsoft Entra infrastructure and network security using firewall rules."
 sidebar_position: 70
 ---
 

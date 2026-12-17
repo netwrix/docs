@@ -1,6 +1,6 @@
 ---
 title: "Exchange Monitoring Scope"
-description: "Exchange Monitoring Scope"
+description: "Exclude data from the Exchange monitoring scope in Auditor by editing text files, and exclude users or mailboxes from non-owner mailbox access auditing."
 sidebar_position: 10
 ---
 

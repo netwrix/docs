@@ -1,6 +1,6 @@
 ---
 title: "Output for Monitored Hosts/Services"
-description: "Output for Monitored Hosts/Services"
+description: "Add Access Analyzer 26, File, and Syslog outputs for a monitored host in Netwrix Activity Monitor, including how to generate an enrollment token."
 sidebar_position: 30
 ---
 

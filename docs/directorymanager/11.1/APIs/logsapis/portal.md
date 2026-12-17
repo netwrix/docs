@@ -1,6 +1,6 @@
 ---
 title: "Portal Logs"
-description: "Portal Logs"
+description: "Use the Directory Manager Logs API to download portal logs with a GET request, then save the encrypted response as a zip file to a location you choose."
 sidebar_position: 40
 ---
 

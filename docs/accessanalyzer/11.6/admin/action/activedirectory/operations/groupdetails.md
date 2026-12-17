@@ -1,6 +1,6 @@
 ---
 title: "Group Details"
-description: "Group Details"
+description: "Edit group attributes in Enterprise Auditor and add, remove, or import custom attributes using the Custom Attribute Import Wizard."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "References: Format for the EntityPropertyMapping"
-description: "References: Format for the EntityPropertyMapping"
+description: "Find the formats for entity properties in Active Directory, LDAP, OpenLDAP, and ServiceNow to export and fulfill resources with Usercube."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "EWSMailbox: Results"
-description: "EWSMailbox: Results"
+description: "Use the Access Analyzer EWSMailbox Results page to select which properties to gather for a category, with Select All and Clear All options."
 sidebar_position: 90
 ---
 

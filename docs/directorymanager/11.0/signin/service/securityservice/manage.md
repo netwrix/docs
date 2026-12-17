@@ -1,6 +1,6 @@
 ---
 title: "Manage Security Service Settings"
-description: "Manage Security Service Settings"
+description: "View GroupID Security service details, change a service name, configure file logging, and delete a service on the Security Service tab."
 sidebar_position: 20
 ---
 

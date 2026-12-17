@@ -1,6 +1,6 @@
 ---
 title: "Contact properties - Member Of tab"
-description: "Contact properties - Member Of tab"
+description: "Use the Member Of tab in Directory Manager contact properties to view the groups a contact belongs to, and add or remove the contact from group memberships."
 sidebar_position: 20
 ---
 

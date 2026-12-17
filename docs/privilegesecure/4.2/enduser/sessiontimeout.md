@@ -1,6 +1,6 @@
 ---
 title: "Session Timeout"
-description: "Session Timeout"
+description: "Learn how the Privilege Secure Console logs users out after 10 minutes of inactivity, and click Stay Logged In when the timeout warning displays."
 sidebar_position: 10
 ---
 

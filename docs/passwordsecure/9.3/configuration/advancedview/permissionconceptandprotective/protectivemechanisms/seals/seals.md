@@ -1,6 +1,6 @@
 ---
 title: "Seals"
-description: "Seals"
+description: "Learn how to use the Password Secure seal wizard to protect passwords with a multi-eye principle, set required releases, and save seal templates."
 sidebar_position: 40
 ---
 

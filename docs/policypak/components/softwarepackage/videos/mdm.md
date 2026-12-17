@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Package Manager (AppX Policies): Add or Remove Microsoft Store using your MDM service."
-description: "PolicyPak Package Manager (AppX Policies): Add or Remove Microsoft Store using your MDM service."
+description: "Use Netwrix PolicyPak Package Manager with Intune or any other MDM service to remove Skype and install Slack and Power BI from the Microsoft Store."
 sidebar_position: 10
 ---
 # PolicyPak Package Manager (AppX Policies): Add or Remove Microsoft Store using your MDM service.

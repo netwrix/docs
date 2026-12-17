@@ -1,6 +1,6 @@
 ---
 title: "VBscripting Analysis Module"
-description: "VBscripting Analysis Module"
+description: "Use the VBscripting analysis module in Access Analyzer to open the VBScript Editor, check syntax, and load or save VBS files for an analysis."
 sidebar_position: 70
 ---
 

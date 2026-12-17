@@ -1,4 +1,5 @@
 ---
+description: "Explore the PingCastle Enterprise Infrastructure view: list domains and forests, set domain status, read cartography maps, and query domain events."
 sidebar_position: 3
 sidebar_label: Infrastructure
 ---

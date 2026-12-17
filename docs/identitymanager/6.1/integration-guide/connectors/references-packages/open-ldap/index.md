@@ -1,6 +1,6 @@
 ---
 title: "Open LDAP"
-description: "Open LDAP"
+description: "Learn how the Identity Manager Open LDAP package manages entries in Open LDAP and supports incremental synchronization with the sysrepl mechanism."
 sidebar_position: 230
 ---
 

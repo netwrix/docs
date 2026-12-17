@@ -1,6 +1,6 @@
 ---
 title: "Add Access Certification Task"
-description: "Add Access Certification Task"
+description: "Learn how to create an access certification task in Privilege Secure, assign a reviewer, and add users or groups to the task. Admin Role required."
 sidebar_position: 10
 ---
 

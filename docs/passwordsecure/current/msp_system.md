@@ -1,6 +1,6 @@
 ---
 title: "MSP System"
-description: "MSP System"
+description: "See the minimum Password Secure hardware requirements for Microsoft SQL Server and the Application Server, including CPU, RAM, and HDD."
 sidebar_position: 30
 ---
 

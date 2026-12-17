@@ -1,6 +1,6 @@
 ---
 title: "Data Discovery and Classification Reports"
-description: "Data Discovery and Classification Reports"
+description: "Run Netwrix Auditor Data Discovery and Classification reports to find sensitive files, folders, and SharePoint objects and see who can access them."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AWS_ManagedPolicies Job"
-description: "AWS_ManagedPolicies Job"
+description: "Learn how the Access Analyzer AWS_ManagedPolicies job identifies Amazon managed policies and their user or group assignment, and summarizes usage by AWS Org."
 sidebar_position: 30
 ---
 

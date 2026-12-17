@@ -1,6 +1,6 @@
 ---
 title: "Set up Authentication via Authenticator"
-description: "Set up Authentication via Authenticator"
+description: "Learn how to enable the Authenticator authentication type for an identity store and enforce it for a role in Directory Manager multifactor authentication."
 sidebar_position: 30
 ---
 

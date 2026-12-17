@@ -1,6 +1,6 @@
 ---
 title: "Working with the Database"
-description: "Working with the Database"
+description: "Back up and restore the Password Reset SQL Server Compact database, or move to SQL Server using the Data Copy wizard and configure the connection."
 sidebar_position: 60
 ---
 

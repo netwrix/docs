@@ -1,6 +1,6 @@
 ---
 title: "Start Parameter"
-description: "Start Parameter"
+description: "Define start parameters for SSO applications in Password Secure, use field placeholders, and pass field names such as in the Salamander example."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How do I upgrade Application Manager when I upgrade my DCs / servers?"
-description: "How do I upgrade Application Manager when I upgrade my DCs / servers?"
+description: "Learn why upgrading or decommissioning a DC or server needs no PolicyPak move, since it has an MMC snap-in, GPO data, and a CSE on target systems."
 sidebar_position: 270
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "2-Box_Import Job"
-description: "2-Box_Import Job"
+description: "Import collected Box data into the Enterprise Auditor database to report on access rights, policies, configurations, activities, and content."
 sidebar_position: 30
 ---
 

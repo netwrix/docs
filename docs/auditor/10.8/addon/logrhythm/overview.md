@@ -1,6 +1,6 @@
 ---
 title: "LogRhythm"
-description: "LogRhythm"
+description: "Learn how Netwrix Auditor Add-on for SIEM sends audit data to LogRhythm with a PowerShell script, and review the prerequisites before you run it."
 sidebar_position: 130
 ---
 

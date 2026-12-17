@@ -1,6 +1,6 @@
 ---
 title: "System Permission Tracking"
-description: "System Permission Tracking User Guide"
+description: "Use Strongpoint for Salesforce to detect System Permission changes across Profiles and Permission Sets, schedule scans, and set up notifications."
 sidebar_position: 112
 ---
 

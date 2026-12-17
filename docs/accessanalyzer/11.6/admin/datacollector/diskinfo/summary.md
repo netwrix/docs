@@ -1,6 +1,6 @@
 ---
 title: "DiskInfo: Summary"
-description: "DiskInfo: Summary"
+description: "Review the configured query summary in the Access Analyzer Disk Info Data Collector Wizard, then click Finish to save changes."
 sidebar_position: 30
 ---
 

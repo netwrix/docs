@@ -1,6 +1,6 @@
 ---
 title: "Character Rules"
-description: "Character Rules"
+description: "Configure Password Policy Enforcer Character rules to require or reject certain characters, set positions, embed characters, and define custom character sets."
 sidebar_position: 110
 ---
 

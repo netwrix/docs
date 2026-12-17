@@ -1,6 +1,6 @@
 ---
 title: "Authentication Modes"
-description: "Authentication Modes"
+description: "Choose between SQL Server Authentication and Windows Authentication for the Directory Manager database, and see the roles and permissions each needs."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Clear SQLite Agent Queue"
-description: "Clear SQLite Agent Queue"
+description: "Learn how to clear the SQLite Agent queue in Threat Prevention for diagnostics and troubleshooting, and why pending events are permanently deleted."
 sidebar_position: 80
 ---
 

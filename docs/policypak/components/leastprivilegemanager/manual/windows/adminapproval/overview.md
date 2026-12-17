@@ -1,6 +1,6 @@
 ---
 title: "Admin Approval"
-description: "Admin Approval"
+description: "Learn how PolicyPak Admin Approval lets users request that admins bypass a UAC prompt so they can keep working when offline or without predefined rules."
 sidebar_position: 40
 ---
 

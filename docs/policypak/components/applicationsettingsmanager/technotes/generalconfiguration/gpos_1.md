@@ -1,6 +1,6 @@
 ---
 title: "Can I Export my GPO settings so that they can be used in the future to create similar GPOs?"
-description: "Can I Export my GPO settings so that they can be used in the future to create similar GPOs?"
+description: "Learn how to export and import Netwrix PolicyPak GPOs from the PolicyPak Management screen in the GPO edit console to reuse settings in similar GPOs."
 sidebar_position: 50
 ---
 

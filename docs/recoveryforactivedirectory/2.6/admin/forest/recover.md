@@ -1,6 +1,6 @@
 ---
 title: "Recover a Forest"
-description: "Recover a Forest"
+description: "Learn how to recover a forest in Recovery for Active Directory by building a recovery playbook from domain controller backups and starting the restore."
 sidebar_position: 10
 ---
 

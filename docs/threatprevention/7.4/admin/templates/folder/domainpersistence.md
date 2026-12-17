@@ -1,6 +1,6 @@
 ---
 title: "Domain Persistence Folder Templates"
-description: "Domain Persistence Folder Templates"
+description: "Browse Threat Prevention Domain Persistence templates for AdminSDHolder monitoring, Group Policy Objects security monitoring, and DCShadow detection."
 sidebar_position: 25
 ---
 

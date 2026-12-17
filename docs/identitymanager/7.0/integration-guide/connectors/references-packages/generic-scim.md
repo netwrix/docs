@@ -1,6 +1,6 @@
 ---
 title: "Generic SCIM"
-description: "Generic SCIM"
+description: "Find the Identity Manager package characteristics for managing entities in a SCIM compatible application, including export and fulfill files."
 sidebar_position: 110
 ---
 

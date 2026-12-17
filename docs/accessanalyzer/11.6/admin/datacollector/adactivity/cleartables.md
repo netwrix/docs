@@ -1,6 +1,6 @@
 ---
 title: "Clear ADActivity Tables"
-description: "Clear ADActivity Tables"
+description: "Remove the ADActivity standard reference tables in Enterprise Auditor by running a job with the Remove Tables category task."
 sidebar_position: 80
 ---
 

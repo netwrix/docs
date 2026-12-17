@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak for Microsoft Office 2013 and 2016"
-description: "PolicyPak for Microsoft Office 2013 and 2016"
+description: "Learn how Netwrix PolicyPak delivers, enforces, and remediates Microsoft Office 2013 and 2016 settings for Excel, Word, Outlook, and PowerPoint."
 sidebar_position: 60
 ---
 # PolicyPak for Microsoft Office 2013 and 2016

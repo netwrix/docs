@@ -1,6 +1,6 @@
 ---
 title: "Query Based Advanced Search"
-description: "Query Based Advanced Search"
+description: "Learn how to create, preview, run, modify, and delete saved queries in GroupID portal to search users, mailboxes, contacts, and groups with Query Designer."
 sidebar_position: 40
 ---
 

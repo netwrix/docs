@@ -1,6 +1,6 @@
 ---
 title: "Log Files Tab"
-description: "Log Files Tab"
+description: "Change Activity Monitor log file settings such as log file path and retention period for Active Directory, file server, NAS, Linux, and SharePoint hosts."
 sidebar_position: 40
 ---
 

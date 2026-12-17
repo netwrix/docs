@@ -1,6 +1,6 @@
 ---
 title: "Running Instances Node"
-description: "Running Instances Node"
+description: "Use the Running Instances node in Enterprise Auditor to track running jobs, view details and logs, open the schedule, and stop a job."
 sidebar_position: 50
 ---
 

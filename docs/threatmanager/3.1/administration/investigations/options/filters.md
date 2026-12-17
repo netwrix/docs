@@ -1,6 +1,6 @@
 ---
 title: "Filters Section"
-description: "Filters Section"
+description: "Build a filter statement in Threat Manager investigations by selecting a source, timeframe, attribute, operator, and filter value for report data."
 sidebar_position: 10
 ---
 

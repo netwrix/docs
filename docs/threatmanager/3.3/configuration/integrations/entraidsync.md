@@ -1,6 +1,6 @@
 ---
 title: "Entra ID Sync Page"
-description: "Entra ID Sync Page"
+description: "Add, modify, and review Microsoft Entra ID Sync policies in Threat Manager, including tenant settings, credential profiles, and sync history."
 sidebar_position: 20
 ---
 

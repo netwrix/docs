@@ -1,6 +1,6 @@
 ---
 title: "SMARTLog: Target Log for File Detection Log Type"
-description: "SMARTLog: Target Log for File Detection Log Type"
+description: "Use the SMARTLog Target Log page for the File Change Detection log type in Access Analyzer to pick the exec server and set which log files to process."
 sidebar_position: 20
 ---
 

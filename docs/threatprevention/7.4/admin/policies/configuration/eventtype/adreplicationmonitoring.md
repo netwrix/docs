@@ -1,6 +1,6 @@
 ---
 title: "AD Replication Monitoring Event Type"
-description: "AD Replication Monitoring Event Type"
+description: "Set up Threat Prevention AD Replication Monitoring filters to exclude known domain controllers and flag replication requests from other computers."
 sidebar_position: 40
 ---
 

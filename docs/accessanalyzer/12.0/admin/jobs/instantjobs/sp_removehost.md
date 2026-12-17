@@ -1,6 +1,6 @@
 ---
 title: "SP_RemoveHost Job"
-description: "SP_RemoveHost Job"
+description: "Learn how the SP_RemoveHost Job removes SharePoint hosts from the Access Analyzer database, plus its runtime details and preconfigured analysis tasks."
 sidebar_position: 70
 ---
 

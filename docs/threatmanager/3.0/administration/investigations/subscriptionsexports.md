@@ -1,6 +1,6 @@
 ---
 title: "Subscriptions and Exports Page"
-description: "Subscriptions and Exports Page"
+description: "Review Threat Manager investigation subscriptions and exports, check last run results, and filter, sort, edit, run, turn on or off, or delete them."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Entra ID Solution"
-description: "Entra ID Solution"
+description: "Review Netwrix Enterprise Auditor requirements for the Entra ID solution, including RAM, CPU, and disk space for the console and SQL Server by environment size."
 sidebar_position: 70
 ---
 

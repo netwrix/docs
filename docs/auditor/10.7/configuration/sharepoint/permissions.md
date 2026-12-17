@@ -1,6 +1,6 @@
 ---
 title: "Permissions for SharePoint Auditing"
-description: "Permissions for SharePoint Auditing"
+description: "Find the permissions the data collecting account needs to audit a SharePoint farm in Netwrix Auditor, including the SharePoint_Shell_Access role."
 sidebar_position: 20
 ---
 

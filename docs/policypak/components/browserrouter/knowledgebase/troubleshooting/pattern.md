@@ -1,6 +1,6 @@
 ---
 title: "Browser router doesn't seem to work when I use a pattern, and the URL has multiple redirects."
-description: "Browser router doesn't seem to work when I use a pattern, and the URL has multiple redirects."
+description: "Learn why Netwrix PolicyPak Browser Router patterns fail on URLs in the middle of a redirect chain, and why to match the first or last URL instead."
 sidebar_position: 100
 ---
 

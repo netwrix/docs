@@ -1,6 +1,6 @@
 ---
 title: "SAML Configuration for Directory Manager using OneLogin"
-description: "SAML Configuration for Directory Manager using OneLogin"
+description: "Learn how to set up single sign-on in Directory Manager with OneLogin as the provider, from generating URLs to configuring both sides and signing in."
 sidebar_position: 40
 ---
 

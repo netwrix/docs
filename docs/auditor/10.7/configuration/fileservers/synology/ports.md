@@ -1,6 +1,6 @@
 ---
 title: "Synology Ports"
-description: "Synology Ports"
+description: "Review the protocols and ports required for Netwrix Auditor for Synology, including port 514 over UDP and TCP for getting events from monitored file servers."
 sidebar_position: 20
 ---
 

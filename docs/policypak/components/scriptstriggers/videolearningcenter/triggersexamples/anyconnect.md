@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Scripts and AnyConnect: Run a script after you connect via VPN"
-description: "PolicyPak Scripts and AnyConnect: Run a script after you connect via VPN"
+description: "Learn how to use Netwrix PolicyPak Scripts and Triggers to run one script when Cisco AnyConnect connects and another when the VPN disconnects."
 sidebar_position: 60
 ---
 # PolicyPak Scripts and AnyConnect: Run a script after you connect via VPN

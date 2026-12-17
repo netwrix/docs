@@ -1,6 +1,6 @@
 ---
 title: "Edit Notes Window"
-description: "Edit Notes Window"
+description: "Learn how to add or edit a note on an item in Access Information Center, and see how the user name and date timestamp appear at the start of each note."
 sidebar_position: 20
 ---
 

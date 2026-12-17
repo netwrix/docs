@@ -1,6 +1,6 @@
 ---
 title: "Manage Security Roles"
-description: "Manage Security Roles"
+description: "Change priority, criteria, and permissions for GroupID security roles, or enable, disable, and delete them, from Identity Stores in Admin Center."
 sidebar_position: 20
 ---
 

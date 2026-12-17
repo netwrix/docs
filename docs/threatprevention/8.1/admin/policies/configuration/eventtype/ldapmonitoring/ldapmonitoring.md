@@ -1,6 +1,6 @@
 ---
 title: "LDAP Monitoring"
-description: "LDAP Monitoring Event Type"
+description: "Set up the Threat Prevention LDAP Monitoring event type to track LDAP searches and pings, and narrow events by runtime, domain, perpetrator, and query."
 sidebar_position: 160
 ---
 

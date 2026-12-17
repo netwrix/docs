@@ -1,6 +1,6 @@
 ---
 title: "Edit Review Wizard"
-description: "Edit Review Wizard"
+description: "Edit an active review in Access Information Center: change the notify option, update sensitive data criteria, and modify the resources included in the review."
 sidebar_position: 40
 ---
 

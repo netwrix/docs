@@ -1,6 +1,6 @@
 ---
 title: "SIEM Page"
-description: "SIEM Page"
+description: "Set up Threat Manager to forward threat data to a SIEM such as QRadar or Splunk by choosing a protocol and template, then send a test message."
 sidebar_position: 80
 ---
 

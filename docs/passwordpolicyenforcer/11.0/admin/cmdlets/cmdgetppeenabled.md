@@ -1,6 +1,6 @@
 ---
 title: "Get-PPEEnabled"
-description: "Get-PPEEnabled"
+description: "Use the Get-PPEEnabled cmdlet in Password Policy Enforcer to check whether the PPE Server is enabled or disabled, with syntax and an example."
 sidebar_position: 80
 ---
 

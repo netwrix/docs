@@ -1,6 +1,6 @@
 ---
 title: "Elasticsearch and Replication"
-description: "Elasticsearch and Replication"
+description: "Learn how GroupID uses the Elasticsearch and Replication services, which object attributes replicate, how to set replication options, and where to find logs."
 sidebar_position: 130
 ---
 

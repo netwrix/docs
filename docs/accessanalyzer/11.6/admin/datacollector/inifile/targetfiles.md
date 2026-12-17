@@ -1,6 +1,6 @@
 ---
 title: "INIFile: Target Files"
-description: "INIFile: Target Files"
+description: "Set the location and name of the INI file to collect from in the INIFile Data Collector Wizard, using a fixed path or a registry lookup in Access Analyzer."
 sidebar_position: 10
 ---
 

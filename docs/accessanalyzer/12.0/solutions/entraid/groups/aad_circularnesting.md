@@ -1,6 +1,6 @@
 ---
 title: "AAD_CircularNesting Job"
-description: "AAD_CircularNesting Job"
+description: "Learn how the Access Analyzer AAD_CircularNesting job finds circularly nested groups in Microsoft Entra ID and which analysis tasks and report it provides."
 sidebar_position: 10
 ---
 

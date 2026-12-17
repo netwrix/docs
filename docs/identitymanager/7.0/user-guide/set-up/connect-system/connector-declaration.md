@@ -1,6 +1,6 @@
 ---
 title: "Create the Connector"
-description: "Create the Connector"
+description: "Create a connector in Identity Manager to hold entity types and connections of one managed system, with its identifier, name, and agent."
 sidebar_position: 20
 ---
 

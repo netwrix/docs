@@ -1,6 +1,6 @@
 ---
 title: "Enable Single Sign-On"
-description: "Enable Single Sign-On"
+description: "Enable single sign-on with Windows authentication for the Web Console in Enterprise Auditor and set local intranet settings."
 sidebar_position: 40
 ---
 

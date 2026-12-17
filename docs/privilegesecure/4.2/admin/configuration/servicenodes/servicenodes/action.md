@@ -1,6 +1,6 @@
 ---
 title: "Action Service"
-description: "Action Service"
+description: "View an action service in Privilege Secure, review its action logs and action queue, search by name, and check properties and status."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Are there any caveats about removing the PolicyPak CSE after it is deployed?"
-description: "Are there any caveats about removing the PolicyPak CSE after it is deployed?"
+description: "Learn the caveats of removing the Netwrix PolicyPak CSE, including which users' settings revert, App-V and ThinApp settings, UI lockdown, and ACL Lockdown."
 sidebar_position: 10
 ---
 

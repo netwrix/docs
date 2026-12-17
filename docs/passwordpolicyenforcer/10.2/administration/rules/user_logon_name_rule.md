@@ -1,6 +1,6 @@
 ---
 title: "User Logon Name Rule"
-description: "User Logon Name Rule"
+description: "Reject passwords similar to a user's logon name in Password Policy Enforcer, with options for character substitution and tolerance."
 sidebar_position: 90
 ---
 

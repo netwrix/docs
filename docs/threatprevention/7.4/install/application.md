@@ -1,6 +1,6 @@
 ---
 title: "Application Server Install"
-description: "Application Server Install"
+description: "Install the Threat Prevention server step by step: run the MSI, choose components, set Enterprise Manager ports, and configure SQL Server database login."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Navigation"
-description: "Navigation"
+description: "Learn how the Threat Prevention Administration Console is laid out, including the Menu, Policy Center, and Status Bar, and what each interface does."
 sidebar_position: 10
 ---
 

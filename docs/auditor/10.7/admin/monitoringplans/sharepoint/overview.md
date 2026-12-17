@@ -1,6 +1,6 @@
 ---
 title: "SharePoint"
-description: "SharePoint"
+description: "Configure a data source in Netwrix Auditor to collect activity data, adjust audit settings, and troubleshoot the Timeout Expired error."
 sidebar_position: 150
 ---
 

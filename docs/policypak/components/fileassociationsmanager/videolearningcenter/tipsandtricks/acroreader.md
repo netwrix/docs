@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak File Associations Trick: Acro Reader AND Writer"
-description: "PolicyPak File Associations Trick: Acro Reader AND Writer"
+description: "Learn how to use PolicyPak File Associations Manager with Item Level Targeting to open PDFs in Acrobat Reader on some machines and Acrobat Writer on others."
 sidebar_position: 70
 ---
 # PolicyPak File Associations Trick: Acro Reader AND Writer

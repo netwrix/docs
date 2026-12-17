@@ -1,6 +1,6 @@
 ---
 title: "Activities Tab for Credential Based Access Policies"
-description: "Activities Tab for Credential Based Access Policies"
+description: "Use the Activities tab in Privilege Secure to view the Credential Release activity for a credential based access policy, search, and filter by type."
 sidebar_position: 20
 ---
 

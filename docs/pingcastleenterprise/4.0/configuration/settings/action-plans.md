@@ -1,4 +1,5 @@
 ---
+description: "Configure how PingCastle Enterprise populates action plans, including the default due date in days and editable templates for each risk finding."
 sidebar_position: 8
 ---
 # Action Plans

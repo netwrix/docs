@@ -1,6 +1,6 @@
 ---
 title: "Suppress Windows Explorer Activity"
-description: "Suppress Windows Explorer Activity"
+description: "Learn how Activity Monitor filtering options reduce File Explorer preview reads, including excessive directory traversal and file read activity, in audit data."
 sidebar_position: 10
 ---
 

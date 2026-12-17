@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Privilege Secure"
-description: "Netwrix Privilege Secure"
+description: "Set up the Netwrix Auditor integration with Netwrix Privilege Secure, including requirements, certificate steps, and the data sources that support it."
 sidebar_position: 70
 ---
 

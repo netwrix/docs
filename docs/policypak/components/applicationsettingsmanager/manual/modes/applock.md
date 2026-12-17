@@ -1,6 +1,6 @@
 ---
 title: "AppLock™ Modes"
-description: "AppLock™ Modes"
+description: "PolicyPak Application Settings Manager lets administrators hide, disable, or force display of controls and tabs in a target application."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Job Collection Template"
-description: "Job Collection Template"
+description: "Learn how to create, import, export, rename, delete, and filter job collection templates, and create job collections from them in GroupID Synchronize."
 sidebar_position: 30
 ---
 

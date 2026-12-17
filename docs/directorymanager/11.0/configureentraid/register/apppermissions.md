@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Permissions"
-description: "Microsoft Entra ID Permissions"
+description: "See the role assignments and the Graph API, Office 365 Exchange Online, and SharePoint permissions GroupID needs on its registered app in Microsoft Entra ID."
 sidebar_position: 20
 ---
 

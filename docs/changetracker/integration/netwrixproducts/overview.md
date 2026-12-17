@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Products"
-description: "Netwrix Products"
+description: "Learn how Netwrix Change Tracker integrates with Netwrix Auditor and Netwrix Activity Monitor, including sending event data and file change attribution."
 sidebar_position: 10
 ---
 

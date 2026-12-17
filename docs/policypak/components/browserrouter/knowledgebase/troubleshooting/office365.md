@@ -1,6 +1,6 @@
 ---
 title: "How to set \"Choose which browser opens web links in Office365\" so that Browser Router properly routes web links in Outlook"
-description: "How to set \"Choose which browser opens web links in Office365\" so that Browser Router properly routes web links in Outlook"
+description: "Set the policy to System default browser in Netwrix PolicyPak Cloud or On-Prem so Browser Router properly routes web links in Outlook."
 sidebar_position: 270
 ---
 

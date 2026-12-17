@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak: Overcome ACLs in Registry even as Standard User"
-description: "PolicyPak: Overcome ACLs in Registry even as Standard User"
+description: "Learn how Netwrix PolicyPak ACL Traverse helps applications that need full admin rights or registry access run for a standard user."
 sidebar_position: 40
 ---
 # PolicyPak: Overcome ACLs in Registry even as Standard User

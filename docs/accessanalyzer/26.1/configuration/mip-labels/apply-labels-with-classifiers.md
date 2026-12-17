@@ -54,7 +54,7 @@ Access Analyzer compares the label it chose with the label that's already on the
 |---|---|
 | No label | Applies the label. |
 | The same label | Leaves the file as it is. |
-| A less sensitive label | Replaces it. |
+| A less sensitive label | Replaces it. See [Choose what happens to a replaced label](#choose-what-happens-to-a-replaced-label). |
 | A more sensitive label | Keeps it, unless you choose to replace more sensitive labels. |
 | A label that isn't among the synced labels | Keeps it, unless you choose to replace more sensitive labels. |
 | A label that encrypts, when the chosen label doesn't | Keeps it. Access Analyzer never replaces a label that encrypts with one that doesn't. |
@@ -73,6 +73,26 @@ The second list beside **MIP label** sets the choice for one severity of one cla
 2. Under **Microsoft Information Protection**, turn **Replace a more sensitive label by default** on or off.
 
 The switch is off by default, so a file keeps a label that Purview ranks as more sensitive. It saves as soon as you change it.
+
+### Choose what happens to a replaced label
+
+When Access Analyzer replaces a label, it writes the new label to the file's properties. By default, the label the file had before stays in those properties, marked as not applied. Microsoft 365 reads only the label that's marked as applied, so the file shows the new label alone.
+
+On a SharePoint Online source, Access Analyzer always keeps the replaced label this way. SharePoint can put back a property that a new version of a file no longer has, so a label that Access Analyzer removed could return beside the new one.
+
+On a File Server source, you can remove the replaced label instead:
+
+1. Go to **Settings > Classification**, and then click the **MIP labels** tab.
+2. Under **Replaced labels on file servers**, select an option:
+
+   | Option | What it does |
+   |---|---|
+   | **Keep it, marked as not applied** | The old label stays in the file's properties, switched off. This is the default. |
+   | **Remove it** | The old label is deleted from the file's properties and leaves no trace. |
+
+3. Click **Save**.
+
+A message confirms **File server labels saved**. For example, select **Remove it** when a file must not show which label it had before.
 
 ## Choose how labels are written to SharePoint
 

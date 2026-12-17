@@ -1,6 +1,6 @@
 ---
 title: "Oracle_Users Job"
-description: "Oracle_Users Job"
+description: "Use the Access Analyzer Oracle_Users Job to see all user attributes across databases on targeted Oracle servers, with a report of users by instance."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Dynasties"
-description: "Dynasties"
+description: "View GroupID Dynasties, see whether each is a parent, middle, or leaf Dynasty, and use Dynasties Grid Filters to search them."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Getting Started for End Users"
-description: "Getting Started for End Users"
+description: "Follow this step-by-step guide to set up Netwrix Password Secure, find your username and password in your administrator's email, and log in."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Scenario 3: Running or Elevating Applications or Installers, but Blocking Other Admins from Running Them"
-description: "Scenario 3: Running or Elevating Applications or Installers, but Blocking Other Admins from Running Them"
+description: "Learn how to use PolicyPak Least Privilege Manager to elevate or allow an application or installer for yourself while blocking local admins and domain admins."
 sidebar_position: 40
 ---
 

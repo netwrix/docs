@@ -1,6 +1,6 @@
 ---
 title: "EX_Mailflow_Mailbox Job"
-description: "EX_Mailflow_Mailbox Job"
+description: "Learn how the Access Analyzer EX_Mailflow_Mailbox job reports each user's mail flow, including message count and size by recipient and Message ID."
 sidebar_position: 40
 ---
 

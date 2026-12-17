@@ -1,6 +1,6 @@
 ---
 title: "Configure a Response Action for Alert"
-description: "Configure a Response Action for Alert"
+description: "Set up an Auditor alert response action to run an executable or script, pass parameters, write activity records to a CSV file, and test run it."
 sidebar_position: 40
 ---
 

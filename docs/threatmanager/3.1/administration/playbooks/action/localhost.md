@@ -1,6 +1,6 @@
 ---
 title: "Local Host Target Actions"
-description: "Local Host Target Actions"
+description: "Learn how Threat Manager playbook actions on the local host run PowerShell scripts, send email, stop processes, and end user RDP sessions."
 sidebar_position: 30
 ---
 

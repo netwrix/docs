@@ -1,6 +1,6 @@
 ---
 title: "Connection Node"
-description: "Connection Node"
+description: "Assign a Connection Profile to a job group in Enterprise Auditor, using the system default or a user defined profile."
 sidebar_position: 10
 ---
 

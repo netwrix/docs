@@ -1,6 +1,6 @@
 ---
 title: "Database certificates"
-description: "Database certificates"
+description: "Password Secure database certificate psrDatabaseKey enables encrypted password transfer from client to server; move it with the database."
 sidebar_position: 20
 ---
 

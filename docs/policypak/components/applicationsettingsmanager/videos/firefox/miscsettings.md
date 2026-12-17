@@ -1,6 +1,6 @@
 ---
 title: "Manage Firefox Misc Settings and Buttons Using PolicyPak"
-description: "Manage Firefox Misc Settings and Buttons Using PolicyPak"
+description: "Learn how Netwrix PolicyPak manages Firefox Extras settings, such as preventing private browsing, saving passwords, safe mode, Firefox Sync, and buttons."
 sidebar_position: 90
 ---
 # Manage Firefox Misc Settings and Buttons Using PolicyPak

@@ -1,6 +1,6 @@
 ---
 title: "Navigating the Console"
-description: "Navigating the Console"
+description: "Learn how to navigate the Enterprise Auditor Console using the Top Navigation, Navigation Pane, Results Pane, and Activities Pane, plus Data Grid options."
 sidebar_position: 10
 ---
 

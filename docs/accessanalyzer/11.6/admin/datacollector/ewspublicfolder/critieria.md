@@ -1,6 +1,6 @@
 ---
 title: "EWSPublicFolder: Critieria"
-description: "EWSPublicFolder: Critieria"
+description: "Select sensitive data criteria for a scan in Access Analyzer, using global criterion selection or the selected system and user criteria."
 sidebar_position: 40
 ---
 

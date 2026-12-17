@@ -1,6 +1,6 @@
 ---
 title: "Import"
-description: "Import"
+description: "Use the Netwrix Password Secure import wizard to bring in data from .csv or Keepass (.xml) files, choose organisational units or tags, and map form fields."
 sidebar_position: 70
 ---
 

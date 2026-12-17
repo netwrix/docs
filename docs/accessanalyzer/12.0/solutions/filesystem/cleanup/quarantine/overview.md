@@ -1,6 +1,6 @@
 ---
 title: "3. Quarantine Job Group"
-description: "3. Quarantine Job Group"
+description: "Learn how the Access Analyzer 3. Quarantine job group reports on and quarantines files pending cleanup, and restores inheritance to quarantined files."
 sidebar_position: 30
 ---
 

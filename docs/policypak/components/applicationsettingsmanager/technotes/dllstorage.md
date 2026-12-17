@@ -1,6 +1,6 @@
 ---
 title: "Can I store the DLL extensions in a central location AND locally on the machine I create my Paks on and if so which one is utilized?"
-description: "Can I store the DLL extensions in a central location AND locally on the machine I create my Paks on and if so which one is utilized?"
+description: "Learn how Netwrix PolicyPak lets you store DLL extensions centrally and locally, and how the GPO editor lists both locations so you can pick one to use."
 sidebar_position: 10
 ---
 

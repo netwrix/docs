@@ -1,6 +1,6 @@
 ---
 title: "Additional Properties Tab"
-description: "Additional Properties Tab"
+description: "Add a comment, set the agent's trace level, and enable extended debugging data (ETW) for the Activity Agent or Linux Agent in Activity Monitor."
 sidebar_position: 20
 ---
 

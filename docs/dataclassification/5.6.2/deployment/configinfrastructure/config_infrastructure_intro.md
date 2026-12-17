@@ -1,6 +1,6 @@
 ---
 title: "Configure IT Infrastructure"
-description: "Configure IT Infrastructure"
+description: "Configure native audit settings for successful crawling in Data Classification, with links for Box, Dropbox, Exchange, NFS, Google Drive, and MIP."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "File System Reports Quick Reference Guide"
-description: "File System Reports Quick Reference Guide"
+description: "Look up which File System reports are available in Access Information Center at the File System node, server, local policy, and NFS Exports levels."
 sidebar_position: 10
 ---
 

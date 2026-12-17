@@ -1,6 +1,6 @@
 ---
 title: "Firefox (and Java and Thunderbird): Why can't I seem to find (or perform) UI lockdown for Firefox, Java or Thunderbird ?"
-description: "Firefox (and Java and Thunderbird): Why can't I seem to find (or perform) UI lockdown for Firefox, Java or Thunderbird ?"
+description: "Learn why PolicyPak UI lockdown for Firefox, Thunderbird, and Java only works when a GPO is linked to computers, not to users in OUs."
 sidebar_position: 190
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Manage Group Access"
-description: "Manage Group Access"
+description: "Change a group's security type to Private, Semi-Private, or Public for one group or several at once in Directory Manager Portal."
 sidebar_position: 40
 ---
 

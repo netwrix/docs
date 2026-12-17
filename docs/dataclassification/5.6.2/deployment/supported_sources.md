@@ -1,6 +1,6 @@
 ---
 title: "Supported Data Sources"
-description: "Supported Data Sources"
+description: "Check which systems Netwrix Data Classification can crawl, including File System, SharePoint, Database, Exchange, Box, and Dropbox."
 sidebar_position: 10
 ---
 

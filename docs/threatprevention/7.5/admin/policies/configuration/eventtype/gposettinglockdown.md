@@ -1,6 +1,6 @@
 ---
 title: "GPO Setting Lockdown"
-description: "GPO Setting Lockdown Event Type"
+description: "Use the GPO Setting Lockdown event type in Threat Prevention to block all changes to specified GPOs, and scope the policy with three event filters."
 sidebar_position: 150
 ---
 

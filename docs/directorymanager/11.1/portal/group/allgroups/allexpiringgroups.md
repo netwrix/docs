@@ -1,6 +1,6 @@
 ---
 title: "Expiring Groups"
-description: "Expiring Groups"
+description: "Review groups in the connected identity store that expire in 30 days or less, and learn how the Group Lifecycle job expires them in Directory Manager."
 sidebar_position: 50
 ---
 

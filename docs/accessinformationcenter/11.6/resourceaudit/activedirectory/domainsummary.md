@@ -1,6 +1,6 @@
 ---
 title: "Domain Summary Report"
-description: "Domain Summary Report"
+description: "View the Access Information Center Domain Summary report for scanned domains, with NetBIOS name, user, group, and computer counts, and last scan time."
 sidebar_position: 20
 ---
 

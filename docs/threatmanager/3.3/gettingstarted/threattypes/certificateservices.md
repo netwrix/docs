@@ -1,6 +1,6 @@
 ---
 title: "Certificate Services Threats"
-description: "Certificate Services Threats"
+description: "Threat Manager monitors ESC1 and ESC3 enrollment, certificate template changes, and Certification Authority permission changes in AD CS."
 sidebar_position: 15
 ---
 

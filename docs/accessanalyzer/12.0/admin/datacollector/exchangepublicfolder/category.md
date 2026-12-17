@@ -1,6 +1,6 @@
 ---
 title: "ExchangePublicFolder: Category"
-description: "ExchangePublicFolder: Category"
+description: "Use the Category page of the Access Analyzer ExchangePublicFolder Data Collector to choose Contents, Permissions, Ownership, or Replicas queries."
 sidebar_position: 10
 ---
 

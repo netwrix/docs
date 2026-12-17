@@ -1,6 +1,6 @@
 ---
 title: "Global Settings Page"
-description: "Global Settings Page"
+description: "Configure global RDP session settings in Privilege Secure, including allowed resolutions, certificate thumbprint, WinRM HTTP encryption, and UI idle timeout."
 sidebar_position: 40
 ---
 

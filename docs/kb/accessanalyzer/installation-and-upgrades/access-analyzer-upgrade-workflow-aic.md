@@ -39,7 +39,7 @@ Follow these steps:
    > **IMPORTANT:** Unblock the installer. In **Properties**, select the **Unblock** checkbox and save the changes.
 
 2. To upgrade the AIC application to a newer version, run the `AccessInformationCenter.msi` installer. You do not need to uninstall the existing version.  
-   See the [Install the Access Information Center](https://docs.netwrix.com/docs/accessinformationcenter/12_0/installation/install) topic for additional details.
+   See the [Install the Access Information Center](https://docs.netwrix.com/docs/accessinformationcenter/12_0/install/install) topic for additional details.
 
 3. Hold **Shift**, right-click the latest AIC installer, and select **Copy as path**. In an elevated Command Prompt, paste the path and run it to start the installation.
 

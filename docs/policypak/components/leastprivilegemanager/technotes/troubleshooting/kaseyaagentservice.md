@@ -1,6 +1,6 @@
 ---
 title: "How-to troubleshoot LPM rules for Kaseya Agent Service?"
-description: "How-to troubleshoot LPM rules for Kaseya Agent Service?"
+description: "Fix Netwrix PolicyPak LPM rules not matching the Kaseya Agent service by using Script Manager and PowerShell to make it depend on PolicyPak services."
 sidebar_position: 150
 ---
 

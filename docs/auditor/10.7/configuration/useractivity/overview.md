@@ -1,6 +1,6 @@
 ---
 title: "User Activity"
-description: "User Activity"
+description: "Learn how to configure native audit settings for Netwrix Auditor User Activity monitoring and review the user session actions and run as scenarios it reports."
 sidebar_position: 120
 ---
 

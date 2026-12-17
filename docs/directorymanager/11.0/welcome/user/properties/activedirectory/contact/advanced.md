@@ -1,6 +1,6 @@
 ---
 title: "Contact properties - Advanced tab"
-description: "Contact properties - Advanced tab"
+description: "Set advanced contact settings in Directory Manager, including the home page URL, employee type, employee ID, and administrator notes."
 sidebar_position: 10
 ---
 

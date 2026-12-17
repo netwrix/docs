@@ -1,6 +1,6 @@
 ---
 title: "Connectors"
-description: "Connectors"
+description: "Browse the Identity Manager Connectors reference for Agent, Connection, Connectiontable, Connector, entity mapping, and password reset settings pages."
 sidebar_position: 10
 ---
 

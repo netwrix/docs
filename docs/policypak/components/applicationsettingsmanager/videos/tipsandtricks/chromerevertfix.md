@@ -1,6 +1,6 @@
 ---
 title: "Fix Chrome Revert with PP CSE 1260 or later"
-description: "Fix Chrome Revert with PP CSE 1260 or later"
+description: "Learn how to fix Chrome settings that won't revert in Netwrix PolicyPak Application Manager build 1260 or later by using the Delete the specified keys policy."
 sidebar_position: 60
 ---
 # Fix Chrome Revert with PP CSE 1260 or later

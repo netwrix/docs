@@ -1,6 +1,6 @@
 ---
 title: "Multiple Activity Agents Deployment"
-description: "Multiple Activity Agents Deployment"
+description: "Deploy Activity Monitor activity agents to multiple Windows servers by entering host names or IP addresses manually or importing a list from a file."
 sidebar_position: 20
 ---
 

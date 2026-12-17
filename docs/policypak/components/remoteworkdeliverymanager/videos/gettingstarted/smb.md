@@ -1,6 +1,6 @@
 ---
 title: "Install software with SMB (standard share)"
-description: "Install software with SMB (standard share)"
+description: "Learn how Netwrix PolicyPak Remote Work Delivery Manager deploys software from an SMB share and uninstalls it when the policy no longer applies."
 sidebar_position: 10
 ---
 # Install software with SMB (standard share)

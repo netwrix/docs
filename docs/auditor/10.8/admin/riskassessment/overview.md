@@ -1,6 +1,6 @@
 ---
 title: "IT Risk Assessment Overview"
-description: "IT Risk Assessment Overview"
+description: "Use Netwrix Auditor risk assessment reports to find overly broad access rights, loose password policies, and stale accounts, and set up monitoring plans."
 sidebar_position: 90
 ---
 

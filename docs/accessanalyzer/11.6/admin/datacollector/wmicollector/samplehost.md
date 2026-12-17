@@ -1,6 +1,6 @@
 ---
 title: "WMICollector: Sample Host"
-description: "WMICollector: Sample Host"
+description: "Learn how to use the Sample Host page of the Access Analyzer WMICollector to enter a local or remote sample host that populates namespace and class options."
 sidebar_position: 10
 ---
 

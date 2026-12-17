@@ -1,6 +1,6 @@
 ---
 title: "LDAP Ping Operations Use Case"
-description: "LDAP Ping Operations Use Case"
+description: "Monitor and block anonymous LDAP Ping activity in Threat Prevention, and set the LDAP query filter to detect bruteforce user name searches."
 sidebar_position: 20
 ---
 

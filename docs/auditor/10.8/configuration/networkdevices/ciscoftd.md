@@ -1,6 +1,6 @@
 ---
 title: "Configure Cisco FTD Devices"
-description: "Configure Cisco FTD Devices"
+description: "Configure syslog settings for Cisco FTD devices in Firepower Management Center so Netwrix Auditor can collect audit data."
 sidebar_position: 25
 ---
 

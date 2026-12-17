@@ -1,6 +1,6 @@
 ---
 title: "VBScript Editor"
-description: "VBScript Editor"
+description: "Use the Access Analyzer VBScript Editor to edit small scripts, paste larger scripts, run a syntax check, and load scripts from .vbs files."
 sidebar_position: 30
 ---
 

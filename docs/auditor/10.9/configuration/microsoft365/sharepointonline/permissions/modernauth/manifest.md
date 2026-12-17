@@ -1,6 +1,6 @@
 ---
 title: "Assigning Application Permissions Using Manifest"
-description: "Assigning Application Permissions Using Manifest"
+description: "Assign application permissions to an app registration by editing the requiredResourceAccess property in the manifest for Netwrix Auditor, then save."
 sidebar_position: 10
 ---
 

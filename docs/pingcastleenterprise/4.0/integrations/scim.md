@@ -1,4 +1,5 @@
 ---
+description: "Enable SCIM provisioning and just-in-time provisioning in PingCastle Enterprise, generate a SCIM token, and set SCIM rate limits per minute and per hour."
 sidebar_position: 1
 sidebar_label: SCIM provisioning
 ---

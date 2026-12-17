@@ -1,6 +1,6 @@
 ---
 title: "UX_ParseSudeors Job"
-description: "UX_ParseSudeors Job"
+description: "Learn how the Access Analyzer UX_ParseSudoers job uses the Unix Data Collector and its ParseSudoers query to parse sudoers rights on target hosts."
 sidebar_position: 20
 ---
 

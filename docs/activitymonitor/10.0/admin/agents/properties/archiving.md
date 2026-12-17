@@ -1,6 +1,6 @@
 ---
 title: "Archiving Tab"
-description: "Archiving Tab"
+description: "Enable archiving for an activity agent in Activity Monitor, set a disk quota, and move archived log files to a share on the server or a UNC network path."
 sidebar_position: 6
 ---
 

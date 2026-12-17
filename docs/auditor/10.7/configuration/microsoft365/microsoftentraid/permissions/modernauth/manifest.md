@@ -1,6 +1,6 @@
 ---
 title: "Assign Application Permissions Using Manifest"
-description: "Assign Application Permissions Using Manifest"
+description: "Edit the requiredResourceAccess property in the app manifest to add Microsoft Graph and Office 365 Management APIs permissions for Auditor 10.5."
 sidebar_position: 10
 ---
 

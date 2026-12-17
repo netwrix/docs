@@ -1,6 +1,6 @@
 ---
 title: "Automate Add-On Execution"
-description: "Automate Add-On Execution"
+description: "Create a daily scheduled task in Task Scheduler to run the add-on, so the most recent audit data from Auditor is exported and saved to the event log."
 sidebar_position: 40
 ---
 

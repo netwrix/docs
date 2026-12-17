@@ -1,6 +1,6 @@
 ---
 title: "Getting Started"
-description: "Getting Started"
+description: "Learn where to install Password Policy Enforcer Server, the Configuration Console, Mailer Service, and client, and which files to exclude from AntiVirus checks."
 sidebar_position: 2
 ---
 

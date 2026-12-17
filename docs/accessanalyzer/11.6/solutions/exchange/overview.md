@@ -1,6 +1,6 @@
 ---
 title: "Exchange Solution"
-description: "Exchange Solution"
+description: "Use Enterprise Auditor to audit and report on your Exchange environment to identify risk, understand usage, and decrease bloat."
 sidebar_position: 120
 ---
 

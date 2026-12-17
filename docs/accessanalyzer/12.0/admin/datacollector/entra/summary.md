@@ -1,6 +1,6 @@
 ---
 title: "Entra: Summary"
-description: "Entra: Summary"
+description: "Review your configuration settings on the Summary page of the Entra Data Collector Wizard in Access Analyzer, then click Finish to save or Cancel to close."
 sidebar_position: 30
 ---
 

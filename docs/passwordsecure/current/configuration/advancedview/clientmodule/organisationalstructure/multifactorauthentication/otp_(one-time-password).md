@@ -1,6 +1,6 @@
 ---
 title: "OTP (One-Time-Password)"
-description: "OTP (One-Time-Password)"
+description: "Learn how to set up OTP in Netwrix Password Secure by adding an OTP field to a form and storing the secret, and how to use it in the HTML WebViewer."
 sidebar_position: 20
 ---
 

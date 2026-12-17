@@ -1,6 +1,6 @@
 ---
 title: "Effective Access Report for Entra ID User"
-description: "Effective Access Report for Entra ID User"
+description: "See every resource an Entra ID user can access and the level of access granted, with a Permission Source table, in Access Information Center."
 sidebar_position: 70
 ---
 

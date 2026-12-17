@@ -1,6 +1,6 @@
 ---
 title: "Uninstall Agent"
-description: "Uninstall Agent"
+description: "Learn how to uninstall a Netwrix Threat Prevention Agent with the Uninstall Agent Wizard or manually, so a newer Agent version can be deployed."
 sidebar_position: 30
 ---
 

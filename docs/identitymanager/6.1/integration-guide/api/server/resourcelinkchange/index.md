@@ -1,6 +1,6 @@
 ---
 title: "ResourceLinkChange"
-description: "ResourceLinkChange"
+description: "Return resource link changes for a job instance id in Identity Manager, with page size and change operation type filter options."
 sidebar_position: 140
 ---
 

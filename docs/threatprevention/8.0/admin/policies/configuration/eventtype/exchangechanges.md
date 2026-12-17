@@ -1,6 +1,6 @@
 ---
 title: "Exchange Changes"
-description: "Exchange Changes Event Type"
+description: "Configure the Threat Prevention Exchange Changes event type filters to monitor Exchange events, mailbox objects, trustees, and perpetrators in a policy."
 sidebar_position: 90
 ---
 

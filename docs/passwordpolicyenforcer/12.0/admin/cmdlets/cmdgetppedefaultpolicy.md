@@ -1,6 +1,6 @@
 ---
 title: "Get-PPEDefaultPolicy"
-description: "Get-PPEDefaultPolicy"
+description: "Use the Get-PPEDefaultPolicy cmdlet to report the name of the Password Policy Enforcer default Policy, with syntax, common parameters, and an example."
 sidebar_position: 70
 ---
 

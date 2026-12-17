@@ -1,6 +1,6 @@
 ---
 title: "Applications Tab for Microsoft Entra ID"
-description: "Applications Tab for Microsoft Entra ID"
+description: "Use the Applications tab in Privilege Secure to view applications on a Microsoft Entra ID resource, search the list, refresh it, and sort table columns."
 sidebar_position: 70
 ---
 

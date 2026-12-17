@@ -1,6 +1,6 @@
 ---
 title: "Exceptions Report"
-description: "Exceptions Report"
+description: "Use the Access Information Center Exceptions report at the SharePoint node to find open access and permissions granted to stale or disabled users."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure Removable Storage Media for Monitoring"
-description: "Configure Removable Storage Media for Monitoring"
+description: "Set up Netwrix Auditor to monitor removable storage media on a local or remote server by creating an Event Trace Session object with logman commands."
 sidebar_position: 80
 ---
 

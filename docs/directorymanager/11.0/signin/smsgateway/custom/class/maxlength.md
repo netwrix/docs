@@ -1,6 +1,6 @@
 ---
 title: "ShortMessage.MaxLength"
-description: "ShortMessage.MaxLength"
+description: "Learn how the ShortMessage.MaxLength field in Directory Manager sets the maximum SMS message length at 160, and how longer messages are split and charged."
 sidebar_position: 20
 ---
 

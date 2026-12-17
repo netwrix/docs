@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the Dropbox Solution"
-description: "Recommended Configurations for the Dropbox Solution"
+description: "Learn the recommended Access Analyzer settings for the Dropbox Solution, including host list, Connection Profile, run order, query, and analysis configuration."
 sidebar_position: 10
 ---
 

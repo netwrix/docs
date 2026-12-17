@@ -1,6 +1,6 @@
 ---
 title: "conceptClassifier App Options"
-description: "conceptClassifier App Options"
+description: "Configure advanced Data Classification options, including Write Mode, Manually Classify Cleared Fields, and Ignore Manual Classifications From."
 sidebar_position: 30
 ---
 

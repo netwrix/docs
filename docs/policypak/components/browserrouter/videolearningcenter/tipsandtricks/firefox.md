@@ -1,6 +1,6 @@
 ---
 title: "Use Firefox as default for ALL pages, except some pages"
-description: "Use Firefox as default for ALL pages, except some pages"
+description: "Learn how to use Netwrix PolicyPak Browser Router to open all HTTP and HTTPS traffic in Firefox, with exceptions for Internet Explorer and Chrome."
 sidebar_position: 40
 ---
 # Use Firefox as default for ALL pages, except some pages

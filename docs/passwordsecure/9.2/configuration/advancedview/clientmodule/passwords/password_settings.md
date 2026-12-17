@@ -1,6 +1,6 @@
 ---
 title: "Password settings"
-description: "Password settings"
+description: "Set Password Secure password settings from the Extras ribbon, including default browser, exact domain check, and automatic filling and sending of login masks."
 sidebar_position: 50
 ---
 

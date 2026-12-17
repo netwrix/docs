@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Review the requirements for the server where Netwrix Auditor is installed, plus an architecture overview of its components, data sources, and workflow stages."
 sidebar_position: 20
 ---
 # Requirements

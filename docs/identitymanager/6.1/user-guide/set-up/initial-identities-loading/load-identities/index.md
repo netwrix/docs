@@ -1,6 +1,6 @@
 ---
 title: "Load Identities to Usercube"
-description: "Load Identities to Usercube"
+description: "Load identities into Usercube for the first time by filling in the Excel template, uploading it on the Data Upload page, and verifying the result."
 sidebar_position: 20
 ---
 

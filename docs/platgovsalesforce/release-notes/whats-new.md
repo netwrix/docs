@@ -31,7 +31,7 @@ The Date Last Used (DLU) Scanner includes improved configuration options and per
 
 A proactive monitoring system automatically sends email notifications to designated administrators when the Auto Scanner fails to run according to its configured schedule.
 
-[Auto Scanner Inactivity Alert](/docs/platgovsalesforce/installingstrongpoint/config_and_stats#scanner-inactivity-alert)
+[Auto Scanner Inactivity Alert](/docs/platgovsalesforce/configuration/config_and_stats#scanner-inactivity-alert)
 
 #### Track Specific Permission Assignments
 
@@ -49,7 +49,7 @@ The new Field Tracking capability lets you monitor changes to specific fields ac
 
 The redesigned Change Request system delivers improved performance, an enhanced user interface, and better integration with deployment workflows. The new architecture provides faster processing and more intuitive change management capabilities.
 
-[Creating a Change Request](/docs/platgovsalesforce/changemanagement/creating_change_request)
+[Creating a Change Request](/docs/platgovsalesforce/change-enablement/creating_change_request)
 
 #### Customizations for Public Groups
 

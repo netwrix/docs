@@ -1,6 +1,6 @@
 ---
 title: "Provisioning"
-description: "Provisioning"
+description: "Browse Identity Manager entities that grant, change, or remove user permissions to systems, applications, and databases."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Reports with Video"
-description: "Reports with Video"
+description: "Learn how to play video of user activity in Netwrix Auditor User Activity reports and fix file:// video links that don't appear in SSRS 2019 and later."
 sidebar_position: 30
 ---
 

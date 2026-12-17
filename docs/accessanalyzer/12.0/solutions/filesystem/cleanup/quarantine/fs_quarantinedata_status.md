@@ -1,6 +1,6 @@
 ---
 title: "FS_QuarantineData_Status Job"
-description: "FS_QuarantineData_Status Job"
+description: "Review the Access Analyzer FS_QuarantineData_Status job, its Summarize quarantine actions analysis task, and the File Quarantining report on file quarantining."
 sidebar_position: 20
 ---
 

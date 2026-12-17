@@ -1,6 +1,6 @@
 ---
 title: "Enable Remote Registry and Windows Management Instrumentation Services"
-description: "Enable Remote Registry and Windows Management Instrumentation Services"
+description: "Set the Remote Registry and Windows Management Instrumentation services to Automatic startup and confirm they show Running status in the Services window."
 sidebar_position: 20
 ---
 

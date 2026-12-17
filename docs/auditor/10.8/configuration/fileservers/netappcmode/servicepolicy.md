@@ -1,6 +1,6 @@
 ---
 title: "Configure Service Policy"
-description: "Configure Service Policy"
+description: "Configure an interface service-policy on NetApp ONTAP 9.10.1 and higher so Netwrix Auditor Server can reach the ONTAPI over HTTP/HTTPS."
 sidebar_position: 30
 ---
 

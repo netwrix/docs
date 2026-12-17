@@ -1,6 +1,6 @@
 ---
 title: "ISmsGateway.TestConnection"
-description: "ISmsGateway.TestConnection"
+description: "Test your connection with the SMS gateway in Directory Manager; the method returns True if a connection is established."
 sidebar_position: 100
 ---
 

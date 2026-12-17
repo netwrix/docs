@@ -1,6 +1,6 @@
 ---
 title: "Configure HPE Aruba Devices"
-description: "Configure HPE Aruba Devices"
+description: "Enable Syslog logging and set logging levels on HPE Aruba devices for Netwrix Auditor through the Command Line Interface or Management Console."
 sidebar_position: 70
 ---
 

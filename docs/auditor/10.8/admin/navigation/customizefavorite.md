@@ -1,6 +1,6 @@
 ---
 title: "Customizing Favorite Reports"
-description: "Customizing Favorite Reports"
+description: "Learn how to add or remove favorite reports in Netwrix Auditor with the star icon, and use options such as Restore Default, Refresh, View, and Subscribe."
 sidebar_position: 30
 ---
 

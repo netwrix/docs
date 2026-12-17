@@ -1,6 +1,6 @@
 ---
 title: "Add Password Complexity Policy"
-description: "Add Password Complexity Policy"
+description: "Add a password complexity policy in Privilege Secure by setting the name, length, max consecutive chars, characters to exclude, and included characters."
 sidebar_position: 10
 ---
 

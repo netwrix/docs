@@ -1,6 +1,6 @@
 ---
 title: "File: Summary"
-description: "File: Summary"
+description: "Review the configuration settings on the File Data Collector Wizard Summary page in Access Analyzer, then click Finish to save or Cancel to close."
 sidebar_position: 40
 ---
 

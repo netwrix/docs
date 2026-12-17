@@ -1,6 +1,6 @@
 ---
 title: "Effective Group Membership Event Type"
-description: "Effective Group Membership Event Type"
+description: "Use AD Groups, AD Perpetrator, and Success filters in Threat Prevention to monitor security principals added to or removed from groups."
 sidebar_position: 80
 ---
 

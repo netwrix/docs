@@ -1,6 +1,6 @@
 ---
 title: "Admin Manual"
-description: "Admin Manual"
+description: "Prepare for and run the migration in Netwrix Password Secure: back up certificates, start migration mode, and track progress until every user has logged in."
 sidebar_position: 10
 ---
 

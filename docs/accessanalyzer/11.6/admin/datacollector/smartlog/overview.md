@@ -1,6 +1,6 @@
 ---
 title: "SMARTLog Data Collector"
-description: "SMARTLog Data Collector"
+description: "Learn how the SMARTLog Data Collector in Enterprise Auditor searches Windows Event Logs and Exchange IIS logs, plus its protocols, ports, and permissions."
 sidebar_position: 340
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Export Reports"
-description: "Export Reports"
+description: "Export filtered events from Netwrix Change Tracker, schedule recurring report delivery by email, and set report storage and permission options."
 sidebar_position: 20
 ---
 

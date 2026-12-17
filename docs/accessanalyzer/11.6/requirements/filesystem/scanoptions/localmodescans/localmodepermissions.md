@@ -1,6 +1,6 @@
 ---
 title: "Local Mode Permissions"
-description: "Local Mode Permissions"
+description: "Learn the permissions Access Analyzer needs for File System scans in local mode, including local group membership, WRITE access, and extra RAM for SDD."
 sidebar_position: 10
 ---
 

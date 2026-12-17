@@ -1,6 +1,6 @@
 ---
 title: "FS_HighestHourlyActivity Job"
-description: "FS_HighestHourlyActivity Job"
+description: "See how the Access Analyzer FS_HighestHourlyActivity job reports the highest hourly activity by user on file servers, with its analysis tasks and report."
 sidebar_position: 20
 ---
 

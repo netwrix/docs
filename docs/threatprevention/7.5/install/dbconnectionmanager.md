@@ -1,6 +1,6 @@
 ---
 title: "DB Connection Manager Wizard"
-description: "DB Connection Manager Wizard"
+description: "Update connection strings for NVMonitorConfig, NVMonitorData, and Archive databases in Netwrix Threat Prevention using SIDBConfigMgr.exe."
 sidebar_position: 90
 ---
 

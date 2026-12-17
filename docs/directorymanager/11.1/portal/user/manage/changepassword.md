@@ -1,6 +1,6 @@
 ---
 title: "Change your password"
-description: "Change your password"
+description: "Change your identity store account password in Directory Manager by entering your current password and a new one that meets the password policy."
 sidebar_position: 50
 ---
 

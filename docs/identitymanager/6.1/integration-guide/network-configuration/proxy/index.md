@@ -1,6 +1,6 @@
 ---
 title: "Proxy Server"
-description: "Proxy Server"
+description: "Learn how to configure a Usercube server or agent to use a proxy server with the HTTPS_PROXY and NO_PROXY environment variables, and how to test the setup."
 sidebar_position: 30
 ---
 

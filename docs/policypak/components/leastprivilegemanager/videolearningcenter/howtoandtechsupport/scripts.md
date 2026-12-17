@@ -1,6 +1,6 @@
 ---
 title: "Elevate (or smack down) scripts and Java JAR files"
-description: "Elevate (or smack down) scripts and Java JAR files"
+description: "Watch how Netwrix PolicyPak Least Privilege Manager elevates trusted scripts and Java JAR files and uses SecureRun to block other script types."
 sidebar_position: 10
 ---
 # Elevate (or smack down) scripts and Java JAR files

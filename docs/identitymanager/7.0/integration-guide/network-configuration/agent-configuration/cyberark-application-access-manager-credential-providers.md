@@ -1,6 +1,6 @@
 ---
 title: "CyberArk's AAM Credential Providers"
-description: "CyberArk's AAM Credential Providers"
+description: "Learn how to connect Identity Manager to CyberArk's Application Access Manager (AAM) Credential Providers to stop storing connector credentials in plain text."
 sidebar_position: 50
 ---
 

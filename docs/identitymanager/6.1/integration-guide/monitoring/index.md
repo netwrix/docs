@@ -1,6 +1,6 @@
 ---
 title: "Monitoring"
-description: "Monitoring"
+description: "Configure Usercube logging with Serilog: set log levels, namespaces, filters, and sinks, and route logs to QRadar or Application Insights."
 sidebar_position: 150
 ---
 

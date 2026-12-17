@@ -1,6 +1,6 @@
 ---
 title: "1-SEEK System Scans Job"
-description: "1-SEEK System Scans Job"
+description: "Learn how the Access Analyzer 1-SEEK System Scans job collects sensitive data from file servers and how to configure its File System Scan query."
 sidebar_position: 60
 ---
 
@@ -212,7 +212,7 @@ topic for additional information.
 information.
 
 - _(Optional)_ To create custom criteria, see the
-  [Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitivedatadiscovery/criteriaeditor/overview.md) topic
+  [Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitive-data-discovery/criteriaeditor/overview.md) topic
   for additional information
 
 :::note

@@ -1,6 +1,6 @@
 ---
 title: "Email Configuration Page"
-description: "Email Configuration Page"
+description: "Set the website URL used for emailed links in Privilege Secure emails and notifications from the Email Configuration page under System Settings."
 sidebar_position: 30
 ---
 

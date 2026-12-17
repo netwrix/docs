@@ -1,6 +1,6 @@
 ---
 title: "Using Modern Authentication with MS Teams"
-description: "Using Modern Authentication with MS Teams"
+description: "Set up modern authentication for MS Teams in Netwrix Auditor by registering a Microsoft Entra ID app, granting permissions, and configuring a client secret."
 sidebar_position: 20
 ---
 

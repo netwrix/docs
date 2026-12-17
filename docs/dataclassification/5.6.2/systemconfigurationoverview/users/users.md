@@ -1,6 +1,6 @@
 ---
 title: "Users and Security Settings"
-description: "Users and Security Settings"
+description: "Create and manage Netwrix Data Classification users, manage crawl passwords, and restrict API access with Windows, ADFS, Azure AD, or Forms authentication."
 sidebar_position: 30
 ---
 

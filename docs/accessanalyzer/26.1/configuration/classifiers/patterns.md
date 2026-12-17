@@ -26,7 +26,7 @@ Select rows to act on several patterns at once: **New classifier** opens the bui
 | **Labels** | Key and value labels on the pattern. Detectors can use every pattern with a given label. |
 | **Classifiers** | The classifiers whose detectors use the pattern. |
 | **Description** | What the pattern finds. |
-| **Actions** | For every pattern, **Test pattern** and **Edit labels**. For a built-in pattern, **View pattern** and **Edit (makes your copy)**, or **Open your copy** and **Restore the built-in** after you copy it. For a custom pattern, **Copy regex** (regular expressions only), **Edit**, and **Delete**. |
+| **Actions** | For every pattern, **Test pattern** and **Edit labels**. For a built-in pattern, **View pattern** and **Edit a copy**, or **Open your copy** and **Restore the built-in** after you copy it. For a custom pattern, **Copy regex** (regular expressions only), **Edit**, and **Delete**. |
 
 ## Create a pattern
 
@@ -78,7 +78,7 @@ A checksum checks the whole match, unless the match captures exactly one named g
 
 ## Change a built-in pattern
 
-Built-in patterns are read-only. Click **Edit (makes your copy)** to create your own copy; scans then use your copy wherever a classifier uses the built-in pattern. Click **Restore the built-in** to delete your copy. Scans run the built-in pattern as shipped from their next run, and past findings stay.
+Built-in patterns are read-only. Click **Edit a copy** to create your own copy; scans then use your copy wherever a classifier uses the built-in pattern. Click **Restore the built-in** to delete your copy. Scans run the built-in pattern as shipped from their next run, and past findings stay.
 
 ## Edit or delete a custom pattern
 

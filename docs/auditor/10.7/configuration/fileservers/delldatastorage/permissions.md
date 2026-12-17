@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Dell Data Storage Auditing"
-description: "Permissions for Dell Data Storage Auditing"
+description: "Set up the Auditor data collection account for Dell Data Storage with local Administrators membership and Read access to shared folders."
 sidebar_position: 50
 ---
 

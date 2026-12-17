@@ -1,6 +1,6 @@
 ---
 title: "Create a Smart Group"
-description: "Create a Smart Group"
+description: "Use the Directory Manager API to create a Smart Group in an identity store with a POST request, including the required request syntax and a sample response."
 sidebar_position: 10
 ---
 

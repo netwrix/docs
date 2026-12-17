@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the 2.Users Job Group"
-description: "Recommended Configurations for the 2.Users Job Group"
+description: "Learn the recommended Access Analyzer settings for the 2.Users Job Group, including dependencies, targeted hosts, Connection Profile, schedule, and workflow."
 sidebar_position: 10
 ---
 
@@ -44,7 +44,7 @@ Only the **AD_WeakPasswords** Job requires a Connection Profile. It must be set 
 
 :::note
 The **AD_WeakPassword** Job can be executed with a least privilege credential. See the
-[Active Directory Auditing Configuration](/docs/accessanalyzer/12.0/requirements/activedirectory/target/access.md) topic for
+[Active Directory Auditing Configuration](/docs/accessanalyzer/12.0/solutions/activedirectory/requirements/target/access.md) topic for
 additional information.
 :::
 

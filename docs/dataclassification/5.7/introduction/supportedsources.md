@@ -1,6 +1,6 @@
 ---
 title: "Supported Data Sources"
-description: "Supported Data Sources"
+description: "Check supported versions of systems Netwrix Data Classification can crawl, including File System, SharePoint, databases, and Exchange."
 sidebar_position: 10
 ---
 

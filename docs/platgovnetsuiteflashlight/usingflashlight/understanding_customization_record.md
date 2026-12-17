@@ -1,6 +1,6 @@
 ---
 title: "Understanding the Customization Record"
-description: "Understanding the Customization Record"
+description: "Learn what a Flashlight Customization Record shows about a NetSuite object, including its menu actions, summary fields, and tabs, as kept by the spider."
 sidebar_position: 50
 ---
 

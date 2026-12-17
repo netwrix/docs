@@ -1,6 +1,6 @@
 ---
 title: "Access Policies Tab for Website"
-description: "Access Policies Tab for Website"
+description: "View the access policies tied to a selected website resource in Privilege Secure, search the table, refresh it, and open each policy's details."
 sidebar_position: 40
 ---
 

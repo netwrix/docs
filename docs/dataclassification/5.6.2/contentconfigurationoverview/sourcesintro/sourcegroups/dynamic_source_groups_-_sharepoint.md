@@ -1,6 +1,6 @@
 ---
 title: "Dynamic Source Groups — SharePoint Online"
-description: "Dynamic Source Groups — SharePoint Online"
+description: "Configure SharePoint Online dynamic source groups in Data Classification: set the URL, authentication type, match rules, template, and periods."
 sidebar_position: 40
 ---
 

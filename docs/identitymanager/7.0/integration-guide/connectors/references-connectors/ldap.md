@@ -1,6 +1,6 @@
 ---
 title: "LDAP"
-description: "LDAP"
+description: "Set up the Identity Manager connector to export and fulfill entries in LDAP-compliant systems, including Oracle LDAP and Apache Directory."
 sidebar_position: 120
 ---
 

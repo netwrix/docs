@@ -1,6 +1,6 @@
 ---
 title: "State In Time Risks Reports"
-description: "State In Time Risks Reports"
+description: "Generate 1Secure state-in-time risk reports for Active Directory, Microsoft Entra ID, and SharePoint Online to review permissions and account risks."
 sidebar_position: 30
 ---
 

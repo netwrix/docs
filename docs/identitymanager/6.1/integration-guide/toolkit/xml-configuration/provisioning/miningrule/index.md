@@ -1,6 +1,6 @@
 ---
 title: "MiningRule"
-description: "MiningRule"
+description: "Configure Usercube mining rules to analyze existing assignments and suggest single role rules, with examples and properties."
 sidebar_position: 80
 ---
 

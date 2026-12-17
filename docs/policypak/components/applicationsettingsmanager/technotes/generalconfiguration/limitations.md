@@ -1,6 +1,6 @@
 ---
 title: "How many PolicyPak policies can I create within one Group Policy Object?"
-description: "How many PolicyPak policies can I create within one Group Policy Object?"
+description: "See how many Netwrix PolicyPak policies fit in one Group Policy Object, with maximum sizes of 5MB on Windows 7 and 100MB on Windows 8 and later."
 sidebar_position: 60
 ---
 

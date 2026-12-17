@@ -1,6 +1,6 @@
 ---
 title: "Get Users"
-description: "Get Users"
+description: "Use the Directory Manager API to retrieve information of multiple users from an identity store, with the endpoint, GET method, and sample syntax."
 sidebar_position: 150
 ---
 

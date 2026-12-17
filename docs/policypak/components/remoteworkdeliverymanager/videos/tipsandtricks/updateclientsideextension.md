@@ -1,6 +1,6 @@
 ---
 title: "Using Remote Work Delivery Manager to Update the PolicyPak Client Side Extension"
-description: "Using Remote Work Delivery Manager to Update the PolicyPak Client Side Extension"
+description: "Learn how to use Remote Work Delivery Manager to keep PolicyPak Client Side Extension versions consistent and update all endpoints automatically."
 sidebar_position: 30
 ---
 # Using Remote Work Delivery Manager to Update the PolicyPak Client Side Extension

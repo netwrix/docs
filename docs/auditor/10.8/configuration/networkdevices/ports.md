@@ -1,6 +1,6 @@
 ---
 title: "Network Devices Ports"
-description: "Network Devices Ports"
+description: "Review the protocols and ports Netwrix Auditor for Network Devices needs, including 514 UDP for monitored device events and 443 TCP for Cisco Meraki Dashboard."
 sidebar_position: 10
 ---
 

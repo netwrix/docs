@@ -1,6 +1,6 @@
 ---
 title: "Compatibility Notice"
-description: "Compatibility Notice"
+description: "Review Netwrix Auditor Integration API property changes from 8.0 – 8.5 to 9.0 and above, and update your add-ons and scripts."
 sidebar_position: 130
 ---
 

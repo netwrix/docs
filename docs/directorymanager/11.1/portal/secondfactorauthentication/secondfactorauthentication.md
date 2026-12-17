@@ -1,6 +1,6 @@
 ---
 title: "Second Factor Authentication"
-description: "Second Factor Authentication"
+description: "See how Directory Manager users enroll and authenticate with one of seven types, including SMS, Email, and YubiKey."
 sidebar_position: 40
 ---
 

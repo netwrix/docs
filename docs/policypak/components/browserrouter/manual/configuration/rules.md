@@ -1,6 +1,6 @@
 ---
 title: "Understanding Browser Router Rules"
-description: "Understanding Browser Router Rules"
+description: "Learn how PolicyPak Browser Router matches sites with URL, Wildcard, RegEx, and Internet Security Zone rules, with pattern examples for each type."
 sidebar_position: 30
 ---
 

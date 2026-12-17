@@ -1,6 +1,6 @@
 ---
 title: "Suggestions"
-description: "Suggestions"
+description: "Learn how to generate suggested clues for a term in Data Classification from a whole class, a single clue, or a class document, then add them as clues."
 sidebar_position: 70
 ---
 

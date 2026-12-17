@@ -1,6 +1,6 @@
 ---
 title: "Stop Review Window"
-description: "Stop Review Window"
+description: "Learn how to use the Stop Review window in Auditor to confirm stopping active reviews from the Manage Reviews page of the Entitlement Reviews interface."
 sidebar_position: 50
 ---
 

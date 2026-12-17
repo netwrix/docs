@@ -1,6 +1,6 @@
 ---
 title: "Add a Source and Connectors for Computer"
-description: "Add a Source and Connectors for Computer"
+description: "Learn how to add a Computer data source and File Server Activity connector in Netwrix 1Secure, including site, credentials, and audit settings."
 sidebar_position: 30
 ---
 

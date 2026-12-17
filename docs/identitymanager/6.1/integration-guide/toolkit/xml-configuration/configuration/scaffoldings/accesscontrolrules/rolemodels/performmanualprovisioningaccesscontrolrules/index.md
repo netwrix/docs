@@ -1,6 +1,6 @@
 ---
 title: "PerformManualProvisioningAccessControlRules"
-description: "PerformManualProvisioningAccessControlRules"
+description: "Generate rights to access the manual provisioning pages for an entity type and profile in Identity Manager, with a dashboard shortcut."
 sidebar_position: 70
 ---
 

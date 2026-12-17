@@ -1,6 +1,6 @@
 ---
 title: "Detail Tab"
-description: "Detail Tab"
+description: "Review the detail behind individual Change Tracker report runs, including which devices fall in each selected decile or percentile."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Authentication Job Group"
-description: "Authentication Job Group"
+description: "Use the Access Analyzer Authentication job group to review LSA, security support provider, and WDigest settings on targeted hosts and reduce risk."
 sidebar_position: 30
 ---
 

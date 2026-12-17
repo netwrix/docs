@@ -1,6 +1,6 @@
 ---
 title: "Tools"
-description: "Tools"
+description: "Browse the tools available with Netwrix Auditor, including Event Log Manager, Inactive User Tracker, and Password Expiration Notifier."
 sidebar_position: 60
 ---
 

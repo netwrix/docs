@@ -1,6 +1,6 @@
 ---
 title: "UX_MakeDirectory Job"
-description: "UX_MakeDirectory Job"
+description: "Learn how the Access Analyzer UX_MakeDirectory job uses the Unix Data Collector to create a temporary directory on the target host for the UX_ParseSudoers job."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "I just upgraded my management station to 785. My LOCAL AppSets are now missing. What happened?"
-description: "I just upgraded my management station to 785. My LOCAL AppSets are now missing. What happened?"
+description: "Learn why local AppSets can go missing after upgrading the Netwrix PolicyPak Admin Console to build 785, and how to back up and restore them."
 sidebar_position: 20
 ---
 

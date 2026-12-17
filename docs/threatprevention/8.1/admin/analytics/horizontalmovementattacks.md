@@ -1,6 +1,6 @@
 ---
 title: "Horizontal Movement Attacks"
-description: "Horizontal Movement Attacks Analytic Type"
+description: "Learn how to configure the Horizontal Movement Attacks analytic in Threat Prevention to detect accounts authenticating across many hosts in a set time interval."
 sidebar_position: 90
 ---
 

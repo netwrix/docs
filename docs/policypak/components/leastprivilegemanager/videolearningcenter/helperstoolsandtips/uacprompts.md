@@ -1,6 +1,6 @@
 ---
 title: "Overcome Network Card, Printer, and Remove Programs UAC prompts"
-description: "Overcome Network Card, Printer, and Remove Programs UAC prompts"
+description: "Learn how Netwrix PolicyPak Least Priv Manager lets users manage their own network cards, add printers with drivers, and remove programs without UAC prompts."
 sidebar_position: 10
 ---
 # Overcome Network Card, Printer, and Remove Programs UAC prompts

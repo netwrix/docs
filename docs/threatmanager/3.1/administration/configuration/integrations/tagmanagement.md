@@ -1,6 +1,6 @@
 ---
 title: "Tag Management Page"
-description: "Tag Management Page"
+description: "Use the Threat Manager Tag Management page to view built-in and custom tags, add new tags, and apply tags to or remove tags from objects."
 sidebar_position: 100
 ---
 

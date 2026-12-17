@@ -1,6 +1,6 @@
 ---
 title: "Enable Remote Registry and Windows Management Instrumentation Services"
-description: "Enable Remote Registry and Windows Management Instrumentation Services"
+description: "Learn how to enable the Remote Registry and Windows Management Instrumentation services in the Services console by setting the Startup type to Automatic."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Threat Prevention v7.4 Documentation"
-description: "Netwrix Threat Prevention v7.4 Documentation"
+description: "Learn how Netwrix Threat Prevention protects Active Directory, Exchange, and file systems with active monitoring, real-time alerts, and proactive remediation."
 sidebar_position: 1
 ---
 

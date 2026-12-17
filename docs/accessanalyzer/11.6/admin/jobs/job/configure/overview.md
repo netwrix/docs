@@ -1,6 +1,6 @@
 ---
 title: "Configure Node"
-description: "Configure Node"
+description: "Use the Configure node in Access Analyzer to manage a job's Hosts, Queries, Analysis, Actions, and Reports, and to run the job or view its log."
 sidebar_position: 30
 ---
 

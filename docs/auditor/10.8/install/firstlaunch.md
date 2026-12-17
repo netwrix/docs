@@ -1,6 +1,6 @@
 ---
 title: "First Launch"
-description: "First Launch"
+description: "Learn how to start Netwrix Auditor for the first time, log in with your Windows credentials or other credentials, and switch between Netwrix Auditor Servers."
 sidebar_position: 30
 ---
 

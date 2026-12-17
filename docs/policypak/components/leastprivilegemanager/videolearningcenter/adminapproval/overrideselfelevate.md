@@ -1,6 +1,6 @@
 ---
 title: "Override Self Elevate Context Menu Action"
-description: "Override Self Elevate Context Menu Action"
+description: "Learn how to override a specific rule against a blanket Self Elevate policy in PolicyPak and let Self Elevate win over explicit rules."
 sidebar_position: 100
 ---
 

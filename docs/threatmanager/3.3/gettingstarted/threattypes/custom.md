@@ -1,6 +1,6 @@
 ---
 title: "Custom Threats"
-description: "Custom Threats"
+description: "Learn how to create a custom threat in Threat Manager from an investigation, and set its severity, alerts, playbook response, threshold, and exclusions."
 sidebar_position: 50
 ---
 

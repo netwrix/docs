@@ -1,6 +1,6 @@
 ---
 title: "Access Report"
-description: "Access Report"
+description: "See the level of access trustees have in the Access report at the domain object level in Access Information Center, with a Permission Source table."
 sidebar_position: 10
 ---
 

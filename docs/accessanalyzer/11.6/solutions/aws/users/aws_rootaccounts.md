@@ -1,6 +1,6 @@
 ---
 title: "AWS_RootAccounts Job"
-description: "AWS_RootAccounts Job"
+description: "See how Access Analyzer shows AWS root account credentials and usage, security risks, and a risk summary, plus the Root Account Security report."
 sidebar_position: 30
 ---
 

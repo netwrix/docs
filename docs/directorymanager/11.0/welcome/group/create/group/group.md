@@ -1,6 +1,6 @@
 ---
 title: "Create Active Directory Groups"
-description: "Create Active Directory Groups"
+description: "Learn how to create static groups, Smart Groups, and Password Expiry groups in an Active Directory identity store using the GroupID portal."
 sidebar_position: 20
 ---
 

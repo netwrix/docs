@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Invoke-ServerJob"
-description: "Usercube-Invoke-ServerJob"
+description: "Run Usercube-Invoke-ServerJob.exe to launch an Identity Manager job on the server side only, with arguments to start, stop, or select tasks."
 sidebar_position: 230
 ---
 

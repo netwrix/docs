@@ -1,6 +1,6 @@
 ---
 title: "Step 1: Maintenance Operation"
-description: "Step 1: Maintenance Operation"
+description: "Choose a maintenance operation in Data Classification: Rebuild Index, Re-Collect Index, or Delete Index, and see how each affects the search index and content."
 sidebar_position: 10
 ---
 

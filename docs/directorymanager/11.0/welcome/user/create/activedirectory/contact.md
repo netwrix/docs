@@ -1,6 +1,6 @@
 ---
 title: "Create an AD Contact"
-description: "Create an AD Contact"
+description: "Create a contact in the directory from the GroupID portal using the Create Contact wizard: select a container, enter names, mail-enable it, and finish."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Assigning Permission To Read the Registry Key"
-description: "Assigning Permission To Read the Registry Key"
+description: "Give the 1Secure data collection account Read access to the Security registry key using Registry Editor or Group Policy on domain controllers."
 sidebar_position: 40
 ---
 

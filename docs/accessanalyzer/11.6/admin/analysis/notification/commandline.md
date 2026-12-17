@@ -1,6 +1,6 @@
 ---
 title: "Notification: Command Line"
-description: "Notification: Command Line"
+description: "Set the Application and Arguments for a Command-line Executable notification in Access Analyzer and pass database fields into arguments."
 sidebar_position: 80
 ---
 

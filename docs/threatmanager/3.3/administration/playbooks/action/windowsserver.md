@@ -1,6 +1,6 @@
 ---
 title: "Windows Server Target Actions"
-description: "Windows Server Target Actions"
+description: "Configure Threat Manager actions that target Windows servers: close SMB sessions, create Windows Firewall rules, and disable user Remote Desktop access."
 sidebar_position: 70
 ---
 

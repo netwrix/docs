@@ -1,6 +1,6 @@
 ---
 title: "IT Service Management"
-description: "IT Service Management"
+description: "Sync approved change requests from ServiceNow, BMC Remedy, and other ITSM platforms into Change Tracker to mark planned changes."
 sidebar_position: 30
 ---
 

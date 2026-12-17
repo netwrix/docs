@@ -1,6 +1,6 @@
 ---
 title: "Portal Logs"
-description: "Portal Logs"
+description: "Use the GroupID Logs API in Directory Manager to download portal logs with a GET request and save the encrypted response as a zip file."
 sidebar_position: 40
 ---
 

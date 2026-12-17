@@ -1,6 +1,6 @@
 ---
 title: "Unix: Edit Script"
-description: "Unix: Edit Script"
+description: "Use the Edit Script page in Access Analyzer to customize the shell script in the textbox, then click Next to continue the setup or Back to return."
 sidebar_position: 30
 ---
 

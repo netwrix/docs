@@ -1,6 +1,6 @@
 ---
 title: "ExchangePS: Scope"
-description: "ExchangePS: Scope"
+description: "Set how Access Analyzer scopes queries: no scoping, or by database, mailbox, server, or public folder, plus an option to view the entire forest."
 sidebar_position: 30
 ---
 

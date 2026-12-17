@@ -1,6 +1,6 @@
 ---
 title: "Resource Based Policy Match"
-description: "Resource Based Policy Match"
+description: "Set up a Resource Based Policy Match so Netwrix Privilege Secure runs a matched process, such as MMC dsa.msc, as a domain admin using a Combo rule."
 sidebar_position: 50
 ---
 

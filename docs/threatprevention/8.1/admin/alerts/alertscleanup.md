@@ -1,6 +1,6 @@
 ---
 title: "Alerts Cleanup Window"
-description: "Alerts Cleanup Window"
+description: "Clear alert data in Netwrix Threat Prevention by age or log level, save deleted alerts to a CSV file, and schedule recurring alert cleanups."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Survey Action Module"
-description: "Survey Action Module"
+description: "Use the Access Analyzer Survey action module to build web-based surveys with your own questions and email a survey link to targeted recipients."
 sidebar_position: 100
 ---
 

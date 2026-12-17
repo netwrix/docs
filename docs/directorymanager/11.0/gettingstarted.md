@@ -1,6 +1,6 @@
 ---
 title: "Getting Started"
-description: "Getting Started"
+description: "Learn about GroupID clients, initial Admin Center setup, supported browsers and devices, and supported languages before you start using GroupID."
 sidebar_position: 3
 ---
 

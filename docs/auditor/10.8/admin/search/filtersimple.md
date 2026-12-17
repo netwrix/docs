@@ -1,6 +1,6 @@
 ---
 title: "Use Filters in Simple Mode"
-description: "Use Filters in Simple Mode"
+description: "Learn how to add, modify, and remove Who, Action, What, When, and Where filters in Simple mode, and copy or paste searches in Netwrix Auditor."
 sidebar_position: 10
 ---
 

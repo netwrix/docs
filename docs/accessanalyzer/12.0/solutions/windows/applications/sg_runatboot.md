@@ -1,6 +1,6 @@
 ---
 title: "SG_RunAtBoot Job"
-description: "SG_RunAtBoot Job"
+description: "Learn how the Access Analyzer SG_RunAtBoot job lists applications set to Run or Run Once on targeted hosts, with its queries, analysis tasks, and report."
 sidebar_position: 30
 ---
 

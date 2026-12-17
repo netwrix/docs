@@ -1,6 +1,6 @@
 ---
 title: "Get Metadata of Data Source by Server Type and ID"
-description: "Get Metadata of Data Source by Server Type and ID"
+description: "Retrieve metadata of GroupID data sources by file server type and data source type, including MS Excel, Text/CSV, MS Access, and SQL server."
 sidebar_position: 110
 ---
 

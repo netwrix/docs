@@ -1,6 +1,6 @@
 ---
 title: "Privilege Secure End User Overview"
-description: "Privilege Secure End User Overview"
+description: "Learn how Privilege Secure users register for multi-factor authentication and log in for the first time using the web URL or an authentication connector."
 sidebar_position: 60
 ---
 

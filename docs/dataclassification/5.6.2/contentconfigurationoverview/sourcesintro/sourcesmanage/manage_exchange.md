@@ -1,6 +1,6 @@
 ---
 title: "Exchange Mailbox"
-description: "Exchange Mailbox"
+description: "Configure Exchange Mailbox collection exclusions in Data Classification to skip folders and emails by name, wildcard, or metadata condition."
 sidebar_position: 40
 ---
 

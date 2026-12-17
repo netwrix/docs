@@ -1,6 +1,6 @@
 ---
 title: "Permission concept and protective mechanisms"
-description: "Permission concept and protective mechanisms"
+description: "Learn how Netwrix Password Secure permissions work for users and roles, why role membership matters, and how optional protective mechanisms apply."
 sidebar_position: 40
 ---
 

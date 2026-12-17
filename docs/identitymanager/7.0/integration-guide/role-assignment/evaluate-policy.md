@@ -1,6 +1,6 @@
 ---
 title: "Evaluate Policy"
-description: "Evaluate Policy"
+description: "Learn how the Evaluate Policy algorithm in Identity Manager computes expected assignments, evaluates risks, and manages assignment lifecycle for each resource."
 sidebar_position: 40
 ---
 

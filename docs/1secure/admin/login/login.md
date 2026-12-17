@@ -1,6 +1,6 @@
 ---
 title: "First Log In to 1Secure"
-description: "First Log In to 1Secure"
+description: "Activate your Netwrix 1Secure account from the invitation email, set a password, complete multi-factor authentication, and reset a forgotten password."
 sidebar_position: 10
 ---
 

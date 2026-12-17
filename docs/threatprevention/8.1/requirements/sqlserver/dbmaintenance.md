@@ -1,6 +1,6 @@
 ---
 title: "Database Maintenance Feature Requirements"
-description: "Database Maintenance Feature Requirements"
+description: "Lists the database permissions, archive permissions, and sample grant script for the Threat Prevention Database Maintenance feature."
 sidebar_position: 10
 ---
 

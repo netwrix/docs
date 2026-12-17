@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Agent-Less Ports"
-description: "SharePoint Agent-Less Ports"
+description: "Review the TCP ports Enterprise Auditor needs open to reach SharePoint Online and on-premise SharePoint environments, including SQL Server, LDAP, and HTTPS."
 sidebar_position: 20
 ---
 

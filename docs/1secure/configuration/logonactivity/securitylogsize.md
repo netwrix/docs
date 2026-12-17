@@ -1,6 +1,6 @@
 ---
 title: "Configure Security Event Log Size and Retention Settings"
-description: "Configure Security Event Log Size and Retention Settings"
+description: "Learn how to set the maximum security log size to 4GB and overwrite events as needed in Group Policy Management for 1Secure."
 sidebar_position: 40
 ---
 

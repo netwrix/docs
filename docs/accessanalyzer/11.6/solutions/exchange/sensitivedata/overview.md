@@ -1,6 +1,6 @@
 ---
 title: "7.Sensitive Data Job Group"
-description: "7.Sensitive Data Job Group"
+description: "Learn how the Access Analyzer 7. Sensitive Data job group locates sensitive data in Exchange mailboxes and public folders, and reports on the results."
 sidebar_position: 80
 ---
 

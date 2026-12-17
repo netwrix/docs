@@ -1,6 +1,6 @@
 ---
 title: "Export Logs to a Log Management System"
-description: "Export Logs to a Log Management System"
+description: "Configure Serilog in appsettings.json to send Usercube logs to QRadar, Splunk, or DataDog, using sinks, minimum levels, filters, and sub-loggers."
 sidebar_position: 10
 ---
 

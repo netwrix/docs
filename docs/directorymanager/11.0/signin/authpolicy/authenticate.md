@@ -1,6 +1,6 @@
 ---
 title: "Authenticate with Authentication Types"
-description: "Authenticate with Authentication Types"
+description: "Learn how to authenticate in GroupID with Security Questions, Mobile, Email, Authenticator, YubiKey, or Windows Hello for multifactor authentication."
 sidebar_position: 40
 ---
 

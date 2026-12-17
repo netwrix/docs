@@ -1,6 +1,6 @@
 ---
 title: "Transitioning to the Universal Oracle Java AppSet (7 thru 9)"
-description: "Transitioning to the Universal Oracle Java AppSet (7 thru 9)"
+description: "Learn how to move from many Java AppSets to the universal Oracle Java AppSet for Java 7 through 9 in Netwrix PolicyPak by exporting and importing XML settings."
 sidebar_position: 70
 ---
 # Transitioning to the Universal Oracle Java AppSet (7 thru 9)

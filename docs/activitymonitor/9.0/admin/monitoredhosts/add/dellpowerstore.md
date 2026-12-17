@@ -1,6 +1,6 @@
 ---
 title: "Dell PowerStore"
-description: "Dell PowerStore"
+description: "Learn how to add a Dell PowerStore host to Activity Monitor, choose CIFS or NFS protocols and operations, and send activity to a log file or Syslog server."
 sidebar_position: 30
 ---
 

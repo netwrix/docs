@@ -1,6 +1,6 @@
 ---
 title: "Cleaning Up Customizations"
-description: "Cleaning Up Customizations"
+description: "Set a clean up status and comments on one customization, or create a list view to update many at once, in Strongpoint for Salesforce."
 sidebar_position: 20
 ---
 

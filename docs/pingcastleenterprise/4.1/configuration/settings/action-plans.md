@@ -1,4 +1,5 @@
 ---
+description: "Configure how PingCastle Enterprise populates action plans, including the default due date window for new tasks and editable remediation guidance templates."
 sidebar_position: 8
 ---
 # Action Plans

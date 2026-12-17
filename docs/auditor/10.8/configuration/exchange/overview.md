@@ -1,6 +1,6 @@
 ---
 title: "Exchange"
-description: "Exchange"
+description: "Configure native audit settings for Exchange auditing in Netwrix Auditor, and review monitored object types, non-owner mailbox access, and audited actions."
 sidebar_position: 30
 ---
 

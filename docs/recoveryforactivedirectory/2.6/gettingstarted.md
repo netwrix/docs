@@ -1,6 +1,6 @@
 ---
 title: "Getting Started"
-description: "Getting Started"
+description: "Learn how to install Netwrix Recovery for Active Directory, sign in for the first time, and configure domain backup, forest backup, users, and notifications."
 sidebar_position: 4
 ---
 

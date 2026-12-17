@@ -1,6 +1,6 @@
 ---
 title: "Installation Support"
-description: "Installation Support"
+description: "Learn how to arrange a Netwrix engineer for your Privilege Secure RAG installation by contacting your account manager."
 sidebar_position: 10
 ---
 

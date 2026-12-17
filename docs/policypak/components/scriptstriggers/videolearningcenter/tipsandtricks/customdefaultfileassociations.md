@@ -1,6 +1,6 @@
 ---
 title: "Policy Scripts Manager: Set Custom Default File Associations in Windows 10"
-description: "Policy Scripts Manager: Set Custom Default File Associations in Windows 10"
+description: "Learn how to apply custom default file associations to Windows 10 users with Netwrix PolicyPak Scripts Manager, using PowerShell and an XML file."
 sidebar_position: 30
 ---
 # Policy Scripts Manager: Set Custom Default File Associations in Windows 10

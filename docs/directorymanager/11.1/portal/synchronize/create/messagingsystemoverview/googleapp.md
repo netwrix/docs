@@ -1,6 +1,6 @@
 ---
 title: "Google Workspace Subscription"
-description: "Google Workspace Subscription"
+description: "Learn how Directory Manager Synchronize jobs sync Google Workspace subscriptions for mailbox-enabled users and how to deprovision existing subscriptions."
 sidebar_position: 20
 ---
 

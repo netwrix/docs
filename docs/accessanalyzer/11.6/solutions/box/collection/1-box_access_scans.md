@@ -1,6 +1,6 @@
 ---
 title: "1-Box_Access Scans Job"
-description: "1-Box_Access Scans Job"
+description: "Configure the Access Analyzer 1-Box_Access Scans Job to collect Box access rights, policies, configurations, and content, with scoping and authentication steps."
 sidebar_position: 10
 ---
 

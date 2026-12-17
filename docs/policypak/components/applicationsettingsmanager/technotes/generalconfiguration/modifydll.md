@@ -1,6 +1,6 @@
 ---
 title: "I need to modify the Pak (DLL file) of one of the applications I control with Application Manager. Will I lose my group policy settings after I modify the DLL file"
-description: "I need to modify the Pak (DLL file) of one of the applications I control with Application Manager. Will I lose my group policy settings after I modify the DLL file"
+description: "Learn whether modifying a Pak (DLL file) in PolicyPak Application Manager affects your group policy settings, and when removing an element like a checkbox does."
 sidebar_position: 230
 ---
 

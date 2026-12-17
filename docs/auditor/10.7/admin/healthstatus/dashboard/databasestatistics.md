@@ -1,6 +1,6 @@
 ---
 title: "Database Statistics"
-description: "Database Statistics"
+description: "Use the Database statistics widget in Netwrix Auditor to check database size, activity records, and state, so you can adjust retention before space runs out."
 sidebar_position: 40
 ---
 

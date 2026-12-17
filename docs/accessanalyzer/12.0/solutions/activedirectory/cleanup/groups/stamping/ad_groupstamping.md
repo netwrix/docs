@@ -1,6 +1,6 @@
 ---
 title: "AD_GroupStamping Job"
-description: "AD_GroupStamping Job"
+description: "Learn how the Access Analyzer AD_GroupStamping Job updates the Notes attribute of security groups, and review its analysis tasks, action task, and report."
 sidebar_position: 20
 ---
 

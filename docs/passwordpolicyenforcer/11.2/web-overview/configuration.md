@@ -1,6 +1,6 @@
 ---
 title: "Configuration"
-description: "Configuration"
+description: "Use the Password Policy Enforcer Web Configuration Console to manage the domain list, set up Password Policy Enforcer integration, and install a license key."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Contact APIs"
-description: "Contact APIs"
+description: "Create, get, update, and delete contacts in Directory Manager; the contact object type isn't supported in a Microsoft Entra ID based identity store."
 sidebar_position: 10
 ---
 

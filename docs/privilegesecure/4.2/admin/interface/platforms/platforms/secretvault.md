@@ -1,6 +1,6 @@
 ---
 title: "Secret Vault Platform Policy Configuration"
-description: "Secret Vault Platform Policy Configuration"
+description: "Learn how to view and edit the Name and Description settings for a Secret Vault platform policy in Privilege Secure, then save or cancel your changes."
 sidebar_position: 70
 ---
 

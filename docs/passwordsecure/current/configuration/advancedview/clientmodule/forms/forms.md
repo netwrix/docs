@@ -1,6 +1,6 @@
 ---
 title: "Forms"
-description: "Forms"
+description: "Learn how to create and manage forms in Netwrix Password Secure, set field options and permissions, and configure the info field shown in list view."
 sidebar_position: 60
 ---
 

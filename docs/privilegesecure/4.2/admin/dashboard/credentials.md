@@ -1,6 +1,6 @@
 ---
 title: "Credentials Dashboard"
-description: "Credentials Dashboard"
+description: "Use the Privilege Secure Credentials dashboard to manage service account password rotation, verify credentials, and view password history for accounts."
 sidebar_position: 70
 ---
 

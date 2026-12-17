@@ -1,6 +1,6 @@
 ---
 title: "Working with SharePoint templates"
-description: "Working with SharePoint templates"
+description: "Configure tagging on one source in Netwrix Data Classification, save it as a template, and apply that template to other sources."
 sidebar_position: 80
 ---
 

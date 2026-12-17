@@ -1,6 +1,6 @@
 ---
 title: "Cohesity SmartFiles"
-description: "Add Cohesity SmartFiles"
+description: "Add a Cohesity SmartFiles host to Activity Monitor: specify the API key, set SMB access to the audit logs share, and select the views to monitor."
 sidebar_position: 12
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "INIFile: Summary"
-description: "INIFile: Summary"
+description: "Review the configuration settings on the Access Analyzer INIFile Data Collector Wizard Summary page, then click Finish to save or Cancel to close."
 sidebar_position: 30
 ---
 

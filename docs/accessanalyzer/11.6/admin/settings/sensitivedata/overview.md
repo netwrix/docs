@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Data"
-description: "Sensitive Data"
+description: "Manage sensitive data search criteria and false positive exclusion filters in Access Analyzer, with the Sensitive Data Discovery Add-on."
 sidebar_position: 110
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "How do I elevate installers that are classified as Installers but not Applications? Like Ninite, 7z, or Self-Extract?"
-description: "How do I elevate installers that are classified as Installers but not Applications? Like Ninite, 7z, or Self-Extract?"
+description: "Add keywords with an ADMX setting in Netwrix PolicyPak Least Privilege Manager to set the Ninite installer as an elevated Application Executable."
 sidebar_position: 60
 ---
 
@@ -20,7 +20,7 @@ Default keywords are **Setup**, **Installer**, **Install**, **Upgrade**, **Updat
 
 You can extend this list by enabling the PolicyPak ADMX setting and entering required
 keywords. If you don't know how to enable PolicyPak ADMX settings then see this link:
-[Troubleshooting with ADMX files](/docs/policypak/misc/videos/troubleshooting/admxfiles.md)
+[Troubleshooting with ADMX files](/docs/policypak/troubleshooting/videos/admxfiles.md)
 
 In this example we are going to show you how to set Ninite installer as an elevated Application
 Executable.

@@ -1,6 +1,6 @@
 ---
 title: "PendingAssignedResourceTypesAccessControlRules"
-description: "PendingAssignedResourceTypesAccessControlRules"
+description: "Generate access control rules in Identity Manager that give a profile permission to call the Pending AssignedResourceTypes API."
 sidebar_position: 40
 ---
 

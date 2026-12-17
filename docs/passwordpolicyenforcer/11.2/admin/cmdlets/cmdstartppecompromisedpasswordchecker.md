@@ -1,6 +1,6 @@
 ---
 title: "Start-PPECompromisedPasswordChecker"
-description: "Start-PPECompromisedPasswordChecker"
+description: "Learn the syntax of the Start-PPECompromisedPasswordChecker cmdlet, which runs the Password Policy Enforcer Compromised Password Checker, with an example."
 sidebar_position: 220
 ---
 

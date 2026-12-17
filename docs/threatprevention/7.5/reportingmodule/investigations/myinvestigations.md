@@ -1,6 +1,6 @@
 ---
 title: "My Investigations"
-description: "My Investigations Page"
+description: "View saved investigations in the Threat Prevention My Investigations page, check which are favorites, and run queries, add subscriptions, or export reports."
 sidebar_position: 70
 ---
 

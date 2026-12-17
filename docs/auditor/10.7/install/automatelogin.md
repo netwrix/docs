@@ -1,6 +1,6 @@
 ---
 title: "Automate Sign-in to the Client"
-description: "Automate Sign-in to the Client"
+description: "Create a Netwrix Auditor client shortcut with server name and user name parameters so sign-in only asks for a password when connecting to another server."
 sidebar_position: 40
 ---
 

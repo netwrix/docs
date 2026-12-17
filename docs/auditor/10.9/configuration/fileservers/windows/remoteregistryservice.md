@@ -1,6 +1,6 @@
 ---
 title: "Enable Remote Registry Service"
-description: "Enable Remote Registry Service"
+description: "Enable the Remote Registry service in the Services console by setting Startup type to Automatic and confirming the Running status on the target server."
 sidebar_position: 60
 ---
 

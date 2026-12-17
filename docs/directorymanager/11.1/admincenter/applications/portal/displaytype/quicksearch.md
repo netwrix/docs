@@ -1,6 +1,6 @@
 ---
 title: "Customize Quick Search"
-description: "Customize Quick Search"
+description: "Set which schema attributes, search operator, and object types (user, group, contact) quick search uses in a Directory Manager portal."
 sidebar_position: 30
 ---
 

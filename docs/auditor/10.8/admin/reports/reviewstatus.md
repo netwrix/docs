@@ -1,6 +1,6 @@
 ---
 title: "Interactive Reports for Change Management Workflow"
-description: "Interactive Reports for Change Management Workflow"
+description: "Use Netwrix Auditor interactive reports to track changes, set review statuses such as In Review and Resolved, and comment on changes in your infrastructure."
 sidebar_position: 20
 ---
 

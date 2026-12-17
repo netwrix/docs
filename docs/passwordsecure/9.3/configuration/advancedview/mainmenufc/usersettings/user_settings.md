@@ -1,6 +1,6 @@
 ---
 title: "User settings"
-description: "User settings"
+description: "Learn how to configure Netwrix Password Secure user settings at user, organisational unit, or global level, and how inheritance and security levels work."
 sidebar_position: 40
 ---
 

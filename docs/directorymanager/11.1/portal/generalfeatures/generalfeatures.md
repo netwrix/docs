@@ -1,6 +1,6 @@
 ---
 title: "General Portal Features"
-description: "General Portal Features"
+description: "Learn how Directory Manager portal handles directory search, the Find dialog box, portal settings, user account settings, and toolbars for objects."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting routing between browsers."
-description: "Troubleshooting routing between browsers."
+description: "Troubleshoot Netwrix PolicyPak Browser Router when links don't open in the expected browser, including Internet Explorer, Firefox ESR, and Chrome."
 sidebar_position: 10
 ---
 

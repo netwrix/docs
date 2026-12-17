@@ -1,6 +1,6 @@
 ---
 title: "Extended AppLock™ Logs"
-description: "Extended AppLock™ Logs"
+description: "Turn on extended AppLock™ logging in PolicyPak by setting the ExtendedLogs registry value, and find the separate log file stored for each app."
 sidebar_position: 50
 ---
 

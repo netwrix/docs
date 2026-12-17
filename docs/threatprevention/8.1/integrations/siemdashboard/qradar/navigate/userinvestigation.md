@@ -1,6 +1,6 @@
 ---
 title: "User Investigation Dashboard"
-description: "User Investigation Dashboard"
+description: "Search a user in Threat Prevention for QRadar to review their events, source hosts, destination hosts, and related offenses."
 sidebar_position: 80
 ---
 

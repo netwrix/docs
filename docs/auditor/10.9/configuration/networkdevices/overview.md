@@ -1,6 +1,6 @@
 ---
 title: "Network Devices"
-description: "Network Devices"
+description: "Configure network devices for monitoring in Netwrix Auditor, with steps for Cisco, Fortinet FortiGate, PaloAlto, Juniper, SonicWall, and more."
 sidebar_position: 80
 ---
 

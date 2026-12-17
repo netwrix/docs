@@ -1,6 +1,6 @@
 ---
 title: "PasswordSecurity: Category"
-description: "PasswordSecurity: Category"
+description: "Use the Access Analyzer Password Security Data Collection Wizard Category page to select the WeakPasswordScan, which scans Active Directory for weak passwords."
 sidebar_position: 10
 ---
 

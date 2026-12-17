@@ -1,6 +1,6 @@
 ---
 title: "LDAP Dashboard"
-description: "LDAP Dashboard"
+description: "Review the Threat Prevention LDAP dashboard cards for top users, top source hosts, and LDAP query details, and learn how to search a different timeframe."
 sidebar_position: 60
 ---
 

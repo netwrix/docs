@@ -1,4 +1,5 @@
 ---
+description: "Use the PingCastle Enterprise Infrastructure view to browse domains and forests, set domain status, explore trust cartography, and query domain events."
 sidebar_position: 3
 sidebar_label: Infrastructure
 ---

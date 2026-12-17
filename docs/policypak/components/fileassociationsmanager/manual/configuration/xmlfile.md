@@ -1,6 +1,6 @@
 ---
 title: "Inspecting the FileAssociations.XML File"
-description: "Inspecting the FileAssociations.XML File"
+description: "Check the FileAssociations.XML file in PolicyPak File Associations Manager to see which file extensions are mapped to which applications."
 sidebar_position: 10
 ---
 

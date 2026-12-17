@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Tab"
-description: "Active Directory Tab"
+description: "Configure Activity Monitor agent settings for an Active Directory domain controller, including Harden the Agent, Safe Mode, and DNS Host Name Resolution."
 sidebar_position: 10
 ---
 

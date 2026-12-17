@@ -1,6 +1,6 @@
 ---
 title: "Getting to Know Remote Work Delivery Manager"
-description: "Getting to Know Remote Work Delivery Manager"
+description: "Learn how Netwrix PolicyPak Remote Work Delivery Manager lets you create standard policies, web policies, and collections from the PolicyPak node."
 sidebar_position: 30
 ---
 

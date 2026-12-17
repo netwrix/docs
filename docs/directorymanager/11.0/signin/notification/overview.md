@@ -1,6 +1,6 @@
 ---
 title: "Notifications"
-description: "Notifications"
+description: "Learn how GroupID email notifications work, including SMTP server setup, predefined templates, the email queue, and language settings for recipients."
 sidebar_position: 90
 ---
 

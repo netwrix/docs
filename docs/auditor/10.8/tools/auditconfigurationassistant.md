@@ -1,6 +1,6 @@
 ---
 title: "Audit Configuration Assistant"
-description: "Audit Configuration Assistant"
+description: "Use the Auditor Audit Configuration Assistant to assess Active Directory and Logon Activity audit settings, export results to PDF, and apply required settings."
 sidebar_position: 10
 ---
 

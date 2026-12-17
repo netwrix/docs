@@ -1,6 +1,6 @@
 ---
 title: "Software Requirements"
-description: "Software Requirements"
+description: "Find the operating system, Windows features, IIS, SQL Server, and Visual C++ requirements for installing Netwrix Data Classification."
 sidebar_position: 20
 ---
 

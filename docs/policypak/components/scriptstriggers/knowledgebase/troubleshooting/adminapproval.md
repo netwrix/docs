@@ -1,6 +1,6 @@
 ---
 title: "Upgrading MS Teams to latest version displays prompts for Admin Approval"
-description: "Upgrading MS Teams to latest version displays prompts for Admin Approval"
+description: "Fix Admin Approval prompts when updating Microsoft Teams using workarounds in PolicyPak Least Privilege Manager or PolicyPak Scripts and Triggers."
 sidebar_position: 90
 ---
 

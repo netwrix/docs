@@ -1,6 +1,6 @@
 ---
 title: "AnyID Connectors Solution"
-description: "AnyID Connectors Solution"
+description: "Use the Access Analyzer AnyID Connectors Solution to import identities from CSV, EpicClarity, Paycom, and Salesforce and speed up DSAR responses."
 sidebar_position: 60
 ---
 

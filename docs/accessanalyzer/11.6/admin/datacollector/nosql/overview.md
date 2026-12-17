@@ -1,6 +1,6 @@
 ---
 title: "NoSQL Data Collector"
-description: "NoSQL Data Collector"
+description: "Review MongoDB cluster configuration, find who can access sensitive data, and run custom queries with Enterprise Auditor."
 sidebar_position: 270
 ---
 

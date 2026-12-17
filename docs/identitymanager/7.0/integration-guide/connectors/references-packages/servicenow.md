@@ -1,6 +1,6 @@
 ---
 title: "ServiceNow"
-description: "ServiceNow"
+description: "Learn how the Identity Manager ServiceNow package manages CMDB data, including users and roles, and supports incremental synchronization."
 sidebar_position: 380
 ---
 

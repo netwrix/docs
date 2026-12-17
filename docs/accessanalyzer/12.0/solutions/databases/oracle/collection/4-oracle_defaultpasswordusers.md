@@ -1,6 +1,6 @@
 ---
 title: "4-Oracle_DefaultPasswordUsers Job"
-description: "4-Oracle_DefaultPasswordUsers Job"
+description: "Learn how the Access Analyzer 4-Oracle_DefaultPasswordUsers Job lists database users with default passwords and how to configure its SQL Data Collector query."
 sidebar_position: 50
 ---
 

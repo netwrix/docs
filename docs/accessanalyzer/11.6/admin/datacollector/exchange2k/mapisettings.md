@@ -1,6 +1,6 @@
 ---
 title: "Exchange2K: MAPI Settings"
-description: "Exchange2K: MAPI Settings"
+description: "Enter MAPI settings that connect Enterprise Auditor to target Exchange servers, including a mailbox and client access server, and test the connection."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Delete Request Status"
-description: "Delete Request Status"
+description: "Use the Directory Manager API to delete requests that have had a specified status, such as approved, for more than specified days."
 sidebar_position: 70
 ---
 

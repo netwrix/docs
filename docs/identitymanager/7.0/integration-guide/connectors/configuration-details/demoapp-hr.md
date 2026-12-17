@@ -1,6 +1,6 @@
 ---
 title: "Run the HR Demo Application"
-description: "Run the HR Demo Application"
+description: "Set up and run the HR demo application from the Identity Manager SDK, open it at localhost:5000, and change the port with HR.exe."
 sidebar_position: 50
 ---
 

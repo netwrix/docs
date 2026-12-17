@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting"
-description: "Troubleshooting"
+description: "Troubleshoot Recovery for Active Directory: diagnose a missing Recycle Bin or rollback menu in ADUC, validate RSAT Extension registration, and find log files."
 sidebar_position: 60
 ---
 

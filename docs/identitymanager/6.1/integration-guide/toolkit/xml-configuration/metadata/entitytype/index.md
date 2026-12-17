@@ -1,6 +1,6 @@
 ---
 title: "EntityType"
-description: "EntityType"
+description: "Learn the Usercube entity type properties, including Identifier, LicenseTag, and IsKey, and see how to change the multiplicity of a property."
 sidebar_position: 60
 ---
 

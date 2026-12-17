@@ -1,6 +1,6 @@
 ---
 title: "GPO MERGE TOOL REVERSE"
-description: "GPO MERGE TOOL REVERSE"
+description: "Learn how to reverse Netwrix PolicyPak Settings back into Microsoft settings for computers that don't have the PolicyPak CSE installed."
 sidebar_position: 50
 ---
 # GPO MERGE TOOL REVERSE

@@ -1,6 +1,6 @@
 ---
 title: "Event Tracker Window"
-description: "Event Tracker Window"
+description: "Use the Threat Prevention Event Tracker window to change an event's state between New and Reviewed, add review comments, and filter events by tracking state."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Single Activity Agent Deployment"
-description: "Single Activity Agent Deployment"
+description: "Learn how to deploy the activity agent to a single Windows server in Activity Monitor, from the server name and port to credentials and install path."
 sidebar_position: 10
 ---
 

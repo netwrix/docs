@@ -1,33 +1,33 @@
 ---
 title: "Connector"
-description: ""
+description: "Define a connector in Identity Manager with entity types, associations, and mappings, and see its properties, including thresholds and job settings."
 sidebar_position: 4
 ---
 
-Connectors provide the means by which Identity Manager communicates with managed platforms, applications, and systems. They describe how the data from these systems are mapped to the [entity model](/docs/identitymanager/current/integration-guide/entity-model).
+Connectors provide the means by which Identity Manager communicates with managed platforms, applications, and systems. They describe how the data from these systems are mapped to the [entity model](/docs/identitymanager/current/getting-started/entity-model).
 
 A connector in most case represents an application model. It is composed of entities and associations.
 
 > For example, you can define an HR connector with the following entities: Person, Department, Function, Location, and so on, and with the following associations: Person-Department, Person-Site, Person-Manager(Person), and so on.
 
 A connector is used to synchronize each of its entities and associations in Identity Manager's physical model. A connector is defined with:
-* [entity types](/docs/identitymanager/current/integration-guide/toolkit/xml-configuration/metadata/entitytype);
-* [entity associations](/docs/identitymanager/current/integration-guide/toolkit/xml-configuration/metadata/entityassociation);
-* [entity type mappings](/docs/identitymanager/current/integration-guide/toolkit/xml-configuration/connectors/entitytypemapping) and [entity association mappings](/docs/identitymanager/current/integration-guide/toolkit/xml-configuration/connectors/entityassociationmapping) to link the entity types and associations to the corresponding files and columns containing the exported data from the managed system.
+* [entity types](/docs/identitymanager/current/integrations/toolkit/xml-configuration/metadata/entitytype);
+* [entity associations](/docs/identitymanager/current/integrations/toolkit/xml-configuration/metadata/entityassociation);
+* [entity type mappings](/docs/identitymanager/current/integrations/toolkit/xml-configuration/connectors/entitytypemapping) and [entity association mappings](/docs/identitymanager/current/integrations/toolkit/xml-configuration/connectors/entityassociationmapping) to link the entity types and associations to the corresponding files and columns containing the exported data from the managed system.
 
 
 ## Examples
-The following example creates a `HR` connector on the agent called `Local` previously declared by [an `<Agent>` element](/docs/identitymanager/current/integration-guide/toolkit/xml-configuration/connectors/agent).
+The following example creates a `HR` connector on the agent called `Local` previously declared by [an `<Agent>` element](/docs/identitymanager/current/integrations/toolkit/xml-configuration/connectors/agent).
 
-You create [connections](/docs/identitymanager/current/integration-guide/toolkit/xml-configuration/connectors/connection) to use the connector as a [CSV connector](/docs/identitymanager/current/integration-guide/connectors/references-connectors/csv), which exports HR data into CSV files in Identity Manager's format.
+You create [connections](/docs/identitymanager/current/integrations/toolkit/xml-configuration/connectors/connection) to use the connector as a [CSV connector](/docs/identitymanager/current/configuration/connectors/references-connectors/csv), which exports HR data into CSV files in Identity Manager's format.
 
-The [entity types](/docs/identitymanager/current/integration-guide/toolkit/xml-configuration/metadata/entitytype) model the resources as `HR_Person` or `HR_Organization`, defining properties.
+The [entity types](/docs/identitymanager/current/integrations/toolkit/xml-configuration/metadata/entitytype) model the resources as `HR_Person` or `HR_Organization`, defining properties.
 
-The [entity type mappings](/docs/identitymanager/current/integration-guide/toolkit/xml-configuration/connectors/entitytypemapping) link the entity types to the source files.
+The [entity type mappings](/docs/identitymanager/current/integrations/toolkit/xml-configuration/connectors/entitytypemapping) link the entity types to the source files.
 
-The [entity association](/docs/identitymanager/current/integration-guide/toolkit/xml-configuration/metadata/entityassociation) creates a link between the two entity types.
+The [entity association](/docs/identitymanager/current/integrations/toolkit/xml-configuration/metadata/entityassociation) creates a link between the two entity types.
 
-The [entity association mapping](/docs/identitymanager/current/integration-guide/toolkit/xml-configuration/connectors/entityassociationmapping) links the association to the source files.
+The [entity association mapping](/docs/identitymanager/current/integrations/toolkit/xml-configuration/connectors/entityassociationmapping) links the association to the source files.
 
 ```xml
   <Connector Identifier="HR" DisplayName_L1="HR" Agent="Local" />

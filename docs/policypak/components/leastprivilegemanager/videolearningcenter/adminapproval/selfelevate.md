@@ -1,6 +1,6 @@
 ---
 title: "Changing Double-Click Behavior with Process Interception (Self Elevate / Admin Approval)"
-description: "Changing Double-Click Behavior with Process Interception (Self Elevate / Admin Approval)"
+description: "Learn how to change double-click behavior to Self Elevate instead of UAC prompts or Admin Approval, and decide which behavior you want for PolicyPak."
 sidebar_position: 110
 ---
 

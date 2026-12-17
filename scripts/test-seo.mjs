@@ -934,3 +934,13 @@ test('auditDescription checks an existing description against its page without w
   assert.equal(bad.ok, false);
   assert.match(bad.reason, /WMI/);
 });
+
+test('setDescription refuses a page whose frontmatter has a differently capitalized Description key, instead of adding a second one', () => {
+  const page = `---\nTitle: "Update"\nDescription: "Update"\nSidebar_position: 10\n---\n\n# Update\n`;
+  assert.throws(() => setDescription(page, GOOD), /"Description" with different capitalization/);
+  assert.throws(() => setDescription(page.replace('Description:', 'DESCRIPTION:'), GOOD), /"DESCRIPTION" with different capitalization/);
+  // A lowercase key beside a capitalized one is still replaced in place, and a plain page is unaffected.
+  const both = `---\ntitle: T\ndescription: "Old"\nDescription: "x"\n---\n`;
+  assert.match(setDescription(both, GOOD), /^description: "Create, update/m);
+  assert.match(setDescription('---\ntitle: T\n---\n', GOOD), /description:/);
+});

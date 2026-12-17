@@ -1,6 +1,6 @@
 ---
 title: "Directory Manager as an Identity Provider"
-description: "Directory Manager as an Identity Provider"
+description: "Register a third-party application as a service provider in Directory Manager, set default issuer URL and signing certificate values, and sign in through it."
 sidebar_position: 10
 ---
 

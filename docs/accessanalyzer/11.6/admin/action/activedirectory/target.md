@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Action Target"
-description: "Active Directory Action Target"
+description: "Select the Enterprise Auditor source table fields and field types that identify the target Active Directory objects for an action."
 sidebar_position: 10
 ---
 

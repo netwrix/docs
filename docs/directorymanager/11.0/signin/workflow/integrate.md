@@ -1,6 +1,6 @@
 ---
 title: "Integrate with Power Automate"
-description: "Integrate with Power Automate"
+description: "Learn how to connect a GroupID identity store to Power Automate and link a workflow to a flow so the flow triggers automatically when the workflow runs."
 sidebar_position: 40
 ---
 

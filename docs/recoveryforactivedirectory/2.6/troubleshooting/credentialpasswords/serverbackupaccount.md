@@ -1,6 +1,6 @@
 ---
 title: "Update Domain Controller Backup Account Password"
-description: "Update Domain Controller Backup Account Password"
+description: "Learn how to update the backup account password for a domain controller in Recovery for Active Directory using the Server Backup Configuration wizard."
 sidebar_position: 10
 ---
 

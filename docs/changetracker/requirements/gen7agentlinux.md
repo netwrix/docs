@@ -1,6 +1,6 @@
 ---
 title: "Gen 7 Agent for Linux"
-description: "Gen 7 Agent for Linux"
+description: "Check the Change Tracker Gen 7 agent requirements for Linux devices, including libicu and the optional Sysdig needed to capture who made a change."
 sidebar_position: 50
 ---
 

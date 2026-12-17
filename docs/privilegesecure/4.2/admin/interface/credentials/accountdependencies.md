@@ -1,6 +1,6 @@
 ---
 title: "Account Dependencies Window"
-description: "Account Dependencies Window"
+description: "Use the Account Dependencies window in Privilege Secure to view dependent services and scheduled tasks for a service account and rotate its credentials."
 sidebar_position: 30
 ---
 

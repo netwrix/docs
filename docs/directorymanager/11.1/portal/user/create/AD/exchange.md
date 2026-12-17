@@ -1,6 +1,6 @@
 ---
 title: "Exchange page"
-description: "Exchange page"
+description: "Set an alias, choose a mailbox store, and assign Office 365 subscriptions on the Exchange page of the Create Mailbox wizard in Directory Manager."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "EX_MetricsCollection Job"
-description: "EX_MetricsCollection Job"
+description: "Collect Exchange message tracking logs with Access Analyzer for server, user, and distribution list traffic, and change history retention."
 sidebar_position: 20
 ---
 

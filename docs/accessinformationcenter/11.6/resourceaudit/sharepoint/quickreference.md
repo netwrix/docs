@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Reports Quick Reference Guide"
-description: "SharePoint Reports Quick Reference Guide"
+description: "Find the Access Information Center report you need for SharePoint on-premise farms and SharePoint Online, from node to folder level."
 sidebar_position: 10
 ---
 

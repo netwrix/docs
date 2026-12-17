@@ -1,6 +1,6 @@
 ---
 title: "FS_Deletions Job"
-description: "FS_Deletions Job"
+description: "Learn how the Access Analyzer FS_Deletions job reports file server deletion activity, its default analysis tasks, and how to set up deletion notifications."
 sidebar_position: 10
 ---
 

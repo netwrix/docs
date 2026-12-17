@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Learn how the Directory Manager installer detects and installs required prerequisite software and Windows features, with no manual intervention needed."
 sidebar_position: 30
 ---
 

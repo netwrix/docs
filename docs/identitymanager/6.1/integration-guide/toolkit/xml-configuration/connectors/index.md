@@ -1,6 +1,6 @@
 ---
 title: "Connectors"
-description: "Connectors"
+description: "Find Identity Manager connector pages for Agent, Connection, ConnectionTable, Connector, and PasswordResetSettings."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Create a Data Source for a Text/CSV File"
-description: "Create a Data Source for a Text/CSV File"
+description: "Use the Directory Manager API to create a Text/CSV data source from a .csv or .txt file on a local server or OneDrive, with endpoint, POST method, and samples."
 sidebar_position: 10
 ---
 

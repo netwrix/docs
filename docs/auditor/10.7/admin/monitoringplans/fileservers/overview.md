@@ -1,6 +1,6 @@
 ---
 title: "File Servers"
-description: "File Servers"
+description: "Configure a File Servers data source in an Auditor monitoring plan: choose actions to monitor, set audit settings, and add items for monitoring."
 sidebar_position: 90
 ---
 

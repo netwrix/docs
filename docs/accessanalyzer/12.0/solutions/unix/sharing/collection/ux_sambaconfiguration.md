@@ -1,6 +1,6 @@
 ---
 title: "UX_SambaConfiguration Job"
-description: "UX_SambaConfiguration Job"
+description: "Learn how the UX_SambaConfiguration job in Access Analyzer collects Samba configuration from the smb.conf file to identify risk in Unix and Linux environments."
 sidebar_position: 20
 ---
 

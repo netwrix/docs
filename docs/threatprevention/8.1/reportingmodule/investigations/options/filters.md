@@ -1,6 +1,6 @@
 ---
 title: "Filters Section"
-description: "Filters Section"
+description: "Build filter statements in Threat Prevention investigations by choosing an attribute, operator, and value, and set a preset or custom timeframe for report data."
 sidebar_position: 10
 ---
 

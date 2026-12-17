@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the Exchange Solution"
-description: "Recommended Configurations for the Exchange Solution"
+description: "Find recommended settings and schedule frequency for each Exchange Solution job group, and set a CAS name for the ExchangePS Data Collector."
 sidebar_position: 10
 ---
 

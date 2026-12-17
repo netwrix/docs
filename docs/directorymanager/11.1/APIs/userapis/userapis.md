@@ -1,6 +1,6 @@
 ---
 title: "User APIs"
-description: "User APIs"
+description: "Browse Directory Manager user APIs to create, get, and delete users, create Entra ID users, and retrieve your groups, memberships, and Dynasties."
 sidebar_position: 70
 ---
 

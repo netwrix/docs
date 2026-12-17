@@ -1,6 +1,6 @@
 ---
 title: "Tabs"
-description: "Tabs"
+description: "Learn how to use tabs in the Password Secure mobile app to view all passwords, add organizational unit tabs, close tabs, open settings, and log out."
 sidebar_position: 30
 ---
 

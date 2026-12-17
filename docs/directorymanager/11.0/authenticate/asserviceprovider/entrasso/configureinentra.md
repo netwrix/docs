@@ -1,6 +1,6 @@
 ---
 title: "Configure GroupID in Microsoft Entra ID for SSO"
-description: "Configure GroupID in Microsoft Entra ID for SSO"
+description: "Create and configure a GroupID application in Microsoft Entra Admin Center, assign owners and users, and set up SAML single sign-on for the GroupID portal."
 sidebar_position: 20
 ---
 

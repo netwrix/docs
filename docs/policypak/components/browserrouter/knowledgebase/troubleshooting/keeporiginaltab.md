@@ -1,6 +1,6 @@
 ---
 title: "What is the PPBR \"Keep original tab open when routing / Experimental Feature\" checkbox, and why must I turn it OFF for ALL routes if I'm having trouble with ONE website?"
-description: "What is the PPBR \"Keep original tab open when routing / Experimental Feature\" checkbox, and why must I turn it OFF for ALL routes if I'm having trouble with ONE website?"
+description: "Learn why Netwrix PolicyPak Browser Router support may ask you to uncheck the Keep original tab open experimental flag on every route to fix website problems."
 sidebar_position: 150
 ---
 

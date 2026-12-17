@@ -1,6 +1,6 @@
 ---
 title: "Checking the Event Viewer"
-description: "Checking the Event Viewer"
+description: "Check the Windows Event Viewer for PolicyPak Java Rules Manager Client events, including Event 8021, which shows the XML used to write Java Rules."
 sidebar_position: 40
 ---
 

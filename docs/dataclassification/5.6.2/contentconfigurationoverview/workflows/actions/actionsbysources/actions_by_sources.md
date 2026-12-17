@@ -1,6 +1,6 @@
 ---
 title: "Available Actions"
-description: "Available Actions"
+description: "Find which workflow actions Data Classification offers for Exchange, File System, Google Drive, SharePoint, and SQL content source types."
 sidebar_position: 10
 ---
 

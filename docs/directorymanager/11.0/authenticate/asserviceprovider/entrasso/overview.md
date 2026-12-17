@@ -1,6 +1,6 @@
 ---
 title: "SAML Configuration for GroupID using Microsoft Entra ID SSO"
-description: "SAML Configuration for GroupID using Microsoft Entra ID SSO"
+description: "Learn how to set up single sign-on in GroupID with Microsoft Entra ID as the provider: generate URLs, configure the app in Entra ID, and sign in."
 sidebar_position: 20
 ---
 

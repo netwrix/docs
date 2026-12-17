@@ -1,6 +1,6 @@
 ---
 title: "Drop-down List Display Type"
-description: "Drop-down List Display Type"
+description: "Learn how to create a custom dropdown list display type in Directory Manager, set its values, visibility, and default selection, and see the predefined types."
 sidebar_position: 30
 ---
 

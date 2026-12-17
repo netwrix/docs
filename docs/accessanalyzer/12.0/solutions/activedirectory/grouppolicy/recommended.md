@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the 4.Group Policy Job Group"
-description: "Recommended Configurations for the 4.Group Policy Job Group"
+description: "See the recommended Access Analyzer settings for the 4.Group Policy Job Group: targeted hosts, Connection Profile, schedule, and workflow."
 sidebar_position: 10
 ---
 

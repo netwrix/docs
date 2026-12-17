@@ -1,6 +1,6 @@
 ---
 title: "Reporting"
-description: "Reporting"
+description: "Learn how Enterprise Auditor reports on collected data as tables, views, graphs, and emails, and how to configure and view reports from a job's Reports node."
 sidebar_position: 110
 ---
 

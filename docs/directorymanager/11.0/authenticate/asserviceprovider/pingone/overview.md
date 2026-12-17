@@ -1,6 +1,6 @@
 ---
 title: "SAML Configuration for GroupID using PingOne"
-description: "SAML Configuration for GroupID using PingOne"
+description: "Learn how to set up single sign-on in GroupID with PingOne as the provider: generate the consumer URL and metadata file, configure PingOne, and sign in."
 sidebar_position: 50
 ---
 

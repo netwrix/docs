@@ -1,6 +1,6 @@
 ---
 title: "Source and Destination"
-description: "Select Your Source and Destination"
+description: "Specify the source and destination providers for a Directory Manager job, including containers, tables, and sheets for each provider type."
 sidebar_position: 10
 ---
 

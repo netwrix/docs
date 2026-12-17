@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Databases"
-description: "SQL Server Databases"
+description: "List database and snapshot properties on a SQL Server instance in Netwrix Auditor, including state, size, and last full backup date."
 sidebar_position: 30
 ---
 

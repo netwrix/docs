@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Reports"
-description: "Active Directory Reports"
+description: "Use Active Directory reports in Access Information Center to see object counts across domains, changes to users and groups, and applied permissions."
 sidebar_position: 40
 ---
 

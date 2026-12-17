@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Cloud Agent Requirements"
-description: "Netwrix Cloud Agent Requirements"
+description: "Check the software, hardware, and outbound port 443 requirements for deploying a Netwrix Cloud Agent in Netwrix 1Secure, sized by daily Activity Records."
 sidebar_position: 20
 ---
 

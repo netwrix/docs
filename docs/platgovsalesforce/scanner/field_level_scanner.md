@@ -1,6 +1,6 @@
 ---
 title: "Field Level Security Scanner"
-description: "Field Level Security Scanner"
+description: "Use Strongpoint for Salesforce to see which Profiles, Permission Sets, and Permission Set Groups have read or write access to up to 50 fields."
 sidebar_position: 40
 ---
 

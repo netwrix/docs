@@ -1,6 +1,6 @@
 ---
 title: "Monitoring"
-description: "Monitoring"
+description: "Configure Serilog logging in Identity Manager: set log levels and namespaces, filter logs, and route them to sinks such as Console, File, Splunk, and QRadar."
 sidebar_position: 150
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Enable-DistributionGroup"
-description: "Enable-DistributionGroup"
+description: "Use the Directory Manager Enable-DistributionGroup commandlet to mail-enable a distribution group, with syntax, the Identity parameter, and an example."
 sidebar_position: 20
 ---
 

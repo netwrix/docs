@@ -1,6 +1,6 @@
 ---
 title: "Nasuni Edge Appliance Activity Auditing Configuration"
-description: "Nasuni Edge Appliance Activity Auditing Configuration"
+description: "Generate a Nasuni API Access Key in the Filer Management Interface or Management Console so Activity Monitor can connect to Nasuni Edge Appliances."
 sidebar_position: 70
 ---
 

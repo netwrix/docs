@@ -1,6 +1,6 @@
 ---
 title: "Thresholds"
-description: "Thresholds"
+description: "Learn how Usercube thresholds stop synchronization and provisioning when too many changes occur, and how to set absolute and relative provisioning thresholds."
 sidebar_position: 10
 ---
 

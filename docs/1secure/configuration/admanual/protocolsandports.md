@@ -1,6 +1,6 @@
 ---
 title: "Protocols and Ports Required for Monitoring Active Directory, Exchange, and Group Policy"
-description: "Protocols and Ports Required for Monitoring Active Directory, Exchange, and Group Policy"
+description: "Find the protocols and ports Netwrix Cloud Agent needs to reach domain controllers and Exchange Server, including LDAP, Kerberos, SMB, DNS, and PowerShell."
 sidebar_position: 90
 ---
 

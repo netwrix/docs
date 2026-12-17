@@ -1,6 +1,6 @@
 ---
 title: "References: Packages"
-description: "References: Packages"
+description: "Browse Identity Manager connector packages, such as Active Directory, Microsoft Entra ID, SAP, and ServiceNow, and learn how to get a package dll from nuget."
 sidebar_position: 30
 ---
 

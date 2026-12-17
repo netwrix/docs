@@ -1,6 +1,6 @@
 ---
 title: "3-Oracle_ActivityScan Job"
-description: "3-Oracle_ActivityScan Job"
+description: "Learn how the Access Analyzer 3-Oracle_ActivityScan Job captures user activity from targeted Oracle database servers and how to configure its query."
 sidebar_position: 40
 ---
 

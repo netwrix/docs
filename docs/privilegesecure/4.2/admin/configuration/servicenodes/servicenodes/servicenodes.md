@@ -1,6 +1,6 @@
 ---
 title: "Service Nodes Page"
-description: "Service Nodes Page"
+description: "Configure the services on each installed service node in Privilege Secure, check whether services are online, partial, or offline, and edit service settings."
 sidebar_position: 10
 ---
 

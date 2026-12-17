@@ -1,6 +1,6 @@
 ---
 title: "Bring Your Own Vault (BYOV) Integration"
-description: "Bring Your Own Vault (BYOV) Integration"
+description: "Learn how to add a BYOV connector in Privilege Secure so it integrates with vaults from other vendors, including API URL, App ID, and client certificate."
 sidebar_position: 10
 ---
 

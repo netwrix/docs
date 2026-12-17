@@ -1,6 +1,6 @@
 ---
 title: "Join a Group"
-description: "Join a Group"
+description: "Use the Directory Manager API to join a group by membership type, with the POST endpoint, sample request syntax, and sample response syntax."
 sidebar_position: 110
 ---
 

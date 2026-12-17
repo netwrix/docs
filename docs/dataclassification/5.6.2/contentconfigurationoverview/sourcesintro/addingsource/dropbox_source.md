@@ -1,6 +1,6 @@
 ---
 title: "Dropbox"
-description: "Dropbox"
+description: "Configure the Dropbox source in Netwrix Data Classification to crawl and classify Dropbox content, with an access token, team folder access, and OCR mode."
 sidebar_position: 30
 ---
 

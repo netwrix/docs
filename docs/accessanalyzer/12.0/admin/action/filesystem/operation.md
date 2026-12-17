@@ -1,6 +1,6 @@
 ---
 title: "File System Action: Operation"
-description: "File System Action: Operation"
+description: "Choose an operation for a File System Action in Access Analyzer, such as Copy, Delete, Move, Rename, Change Owner, or Remove permissions, on the Operation page."
 sidebar_position: 20
 ---
 

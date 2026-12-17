@@ -1,6 +1,6 @@
 ---
 title: "Workflow Homonym"
-description: "Workflow Homonym"
+description: "Set up homonym detection in Identity Manager workflows to prevent duplicate resources with entity links, display tables, and form controls."
 sidebar_position: 40
 ---
 

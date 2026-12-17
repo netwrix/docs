@@ -1,6 +1,6 @@
 ---
 title: "System Audit and Support"
-description: "System Audit and Support"
+description: "Run a domain controller audit in Password Policy Enforcer to check versions and health, and use Support Tools to save reports and export or import settings."
 sidebar_position: 40
 ---
 

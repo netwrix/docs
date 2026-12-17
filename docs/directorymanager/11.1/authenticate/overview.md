@@ -1,6 +1,6 @@
 ---
 title: "Authenticate"
-description: "Authenticate"
+description: "Learn how Directory Manager Authenticate provides single sign-on as a service provider with SAML 2.0 identity providers or as an identity provider."
 sidebar_position: 80
 ---
 

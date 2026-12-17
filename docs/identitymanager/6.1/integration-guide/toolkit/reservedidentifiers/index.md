@@ -1,6 +1,6 @@
 ---
 title: "Reserved identifiers"
-description: "Reserved identifiers"
+description: "See the words Identity Manager reserves and forbids as identifiers of an EntityType or EntityProperty, regardless of letter case, such as Id, if, and class."
 sidebar_position: 60
 ---
 

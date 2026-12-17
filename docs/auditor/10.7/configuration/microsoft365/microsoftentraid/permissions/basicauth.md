@@ -1,6 +1,6 @@
 ---
 title: "Using Basic Authentication with Microsoft Entra ID"
-description: "Using Basic Authentication with Microsoft Entra ID"
+description: "Find the roles Auditor requires for initial data collection and for collecting audit data including logons, and how to assign Security Reader."
 sidebar_position: 10
 ---
 

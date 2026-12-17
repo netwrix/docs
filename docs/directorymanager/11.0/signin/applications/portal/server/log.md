@@ -1,6 +1,6 @@
 ---
 title: "Manage Log Settings"
-description: "Manage Log Settings"
+description: "Set file and Windows logging levels, turn logging off, and view log files and Windows logs for a portal deployment instance in Directory Manager."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Set-Contact"
-description: "Set-Contact"
+description: "Modify a contact in the directory with Directory Manager, using parameters such as City, Company, and Department, with an example."
 sidebar_position: 40
 ---
 

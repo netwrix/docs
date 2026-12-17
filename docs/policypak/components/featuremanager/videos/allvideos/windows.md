@@ -1,6 +1,6 @@
 ---
 title: "Feature Manager For Windows"
-description: "Feature Manager For Windows"
+description: "Add or remove Windows Features and Optional Features, such as SMB 1.0, XPS Viewer, and RSAT tools, using Group Policy, Netwrix PolicyPak Cloud, or MDM."
 sidebar_position: 10
 ---
 # Feature Manager For Windows

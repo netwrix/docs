@@ -1,6 +1,6 @@
 ---
 title: "Office 365 Subscription"
-description: "Office 365 Subscription"
+description: "Learn how to sync or deprovision Office 365 subscriptions in a Directory Manager Synchronize job by transforming the LicenseAssignment field."
 sidebar_position: 30
 ---
 

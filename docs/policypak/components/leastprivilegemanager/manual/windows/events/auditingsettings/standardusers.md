@@ -1,6 +1,6 @@
 ---
 title: "Discovery for Elevated Apps with Standard Users"
-description: "Discovery for Elevated Apps with Standard Users"
+description: "Use the Audit applications requiring elevation setting in PolicyPak Least Privilege Manager to find UAC prompts that Standard Users still hit."
 sidebar_position: 20
 ---
 

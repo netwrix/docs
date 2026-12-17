@@ -1,6 +1,6 @@
 ---
 title: "How to Start"
-description: "How to Start"
+description: "Learn how to start with Identity Manager, from installing the development environment to choosing between workforce directory and external system options."
 sidebar_position: 10
 ---
 

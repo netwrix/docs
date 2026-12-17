@@ -1,6 +1,6 @@
 ---
 title: "Agent Safe Mode"
-description: "Agent Safe Mode"
+description: "Learn how Agent Safe Mode in Netwrix Threat Prevention handles LSASS DLL changes, start pending modules, and enable the email alert."
 sidebar_position: 10
 ---
 

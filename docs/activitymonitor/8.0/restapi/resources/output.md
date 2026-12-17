@@ -1,6 +1,6 @@
 ---
 title: "Output"
-description: "Output"
+description: "Look up Activity Monitor Output attributes, including log file, Syslog, and AMQP settings, plus file and SharePoint filters, status, and stats."
 sidebar_position: 40
 ---
 

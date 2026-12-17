@@ -1,6 +1,6 @@
 ---
 title: "SIEM Page"
-description: "SIEM Page"
+description: "Configure the Threat Manager SIEM page to forward threat data to a SIEM server such as QRadar or Splunk using UDP or TCP and LEEF, CEF, or custom templates."
 sidebar_position: 80
 ---
 

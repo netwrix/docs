@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the .Active Directory Inventory Solution"
-description: "Recommended Configurations for the .Active Directory Inventory Solution"
+description: "Configure the .Active Directory Inventory Solution in Access Analyzer: set host lists, a Connection Profile, and schedule frequency."
 sidebar_position: 10
 ---
 

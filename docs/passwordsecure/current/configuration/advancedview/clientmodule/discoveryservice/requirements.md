@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Learn the rights, password, network, and open port requirements for the Netwrix Password Secure Discovery Service and its Network Scan of Active Directory."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Search APIs"
-description: "Search APIs"
+description: "Learn how Directory Manager search APIs find directory objects by a single or multi-valued attribute, and how to search group members."
 sidebar_position: 50
 ---
 

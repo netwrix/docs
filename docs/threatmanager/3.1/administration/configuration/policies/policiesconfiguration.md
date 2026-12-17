@@ -1,6 +1,6 @@
 ---
 title: "Policy Configuration"
-description: "Policy Configuration"
+description: "Configure a Threat Manager Honeytoken policy, deploy Honeytokens to hosts with a PowerShell script or Action Service, and review host status and history."
 sidebar_position: 10
 ---
 

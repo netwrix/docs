@@ -1,6 +1,6 @@
 ---
 title: "File Activity Monitor App for Splunk"
-description: "File Activity Monitor App for Splunk"
+description: "Use Stealthbits predefined Splunk dashboards for File Activity, Ransomware, Permission Changes, and Deletions, and set the time interval."
 sidebar_position: 10
 ---
 

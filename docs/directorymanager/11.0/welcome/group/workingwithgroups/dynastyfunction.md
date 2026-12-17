@@ -1,6 +1,6 @@
 ---
 title: "Dynasties Functions"
-description: "Dynasties Functions"
+description: "Learn how to manage Dynasty attributes and Managerial Dynasty structure, set attribute inheritance, and modify alias and display name templates in GroupID."
 sidebar_position: 100
 ---
 

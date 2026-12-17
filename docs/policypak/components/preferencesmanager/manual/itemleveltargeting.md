@@ -1,6 +1,6 @@
 ---
 title: "Item-Level Targeting"
-description: "Item-Level Targeting"
+description: "Learn how Item-Level Targeting in Netwrix PolicyPak Preferences Manager filters which users and computers receive a Group Policy Preference item."
 sidebar_position: 30
 ---
 
@@ -10,8 +10,8 @@ One of the best features of Microsoft Group Policy Preferences is its Item-Level
 enables you to filter where a particular Group Policy Preference item will take effect.
 
 :::note
-See [Group Policy Preferences: Item Level Targeting](/docs/policypak/archive/itemleveltartgeting.md)
-for a video of Group Policy Preferences and Item-Level targeting
+For a video of Group Policy Preferences and Item-Level targeting, see
+[Group Policy Preferences: Item Level Targeting](https://www.policypak.com/pp-blog/item-level-targeting).
 :::
 
 

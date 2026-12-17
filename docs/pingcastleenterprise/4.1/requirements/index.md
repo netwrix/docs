@@ -1,4 +1,5 @@
 ---
+description: "Check the Windows Server versions, SQL Server editions, IIS dependencies, logon providers, and network ports PingCastle Enterprise needs."
 sidebar_position: 1
 sidebar_label: Requirements
 ---

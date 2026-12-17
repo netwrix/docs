@@ -1,6 +1,6 @@
 ---
 title: "What variables can I use in place for source or destination in Remote Work Delivery Manager?"
-description: "What variables can I use in place for source or destination in Remote Work Delivery Manager?"
+description: "See which variables Netwrix PolicyPak Remote Work Delivery Manager accepts for a source or destination, such as %DesktopDir%, and how to wrap them in %."
 sidebar_position: 40
 ---
 

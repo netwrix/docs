@@ -1,6 +1,6 @@
 ---
 title: "Creating Policy from PolicyPak Cloud Events"
-description: "Creating Policy from PolicyPak Cloud Events"
+description: "Select Event IDs in PolicyPak Cloud Event Collector, view events in the Reports section, and use the wizard to create policies from forwarded events."
 sidebar_position: 50
 ---
 
@@ -28,7 +28,7 @@ select **Edit Group**.
 
 :::note
 You can select the drop-down option to select the Event IDs. See the
-[List of PolicyPak Event Categories and IDs](/docs/policypak/misc/knowledgebase/tipstricksandfaqs/eventcategories.md) topic
+[List of PolicyPak Event Categories and IDs](/docs/policypak/knowledge-base/general/tipstricksandfaqs/eventcategories.md) topic
 for a list of PolicyPak Event IDs.
 :::
 

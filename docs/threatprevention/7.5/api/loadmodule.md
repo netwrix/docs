@@ -1,6 +1,6 @@
 ---
 title: "Load the PowerShell Module"
-description: "Load the PowerShell Module"
+description: "Load the Netwrix Threat Prevention PowerShell module and connect to the Enterprise Manager with Connect-SIEnterpriseManager before each session."
 sidebar_position: 10
 ---
 

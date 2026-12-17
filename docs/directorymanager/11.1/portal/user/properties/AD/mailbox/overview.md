@@ -1,6 +1,6 @@
 ---
 title: "Overview"
-description: "Overview"
+description: "View and manage the properties of Users and Mailbox Users in Active Directory in Directory Manager, including the Limits, Advanced, and Auto Reply tabs."
 sidebar_position: 20
 ---
 

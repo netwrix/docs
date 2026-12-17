@@ -1,6 +1,6 @@
 ---
 title: "DLL Hijack Protection Scenario 3: Protecting Installers"
-description: "DLL Hijack Protection Scenario 3: Protecting Installers"
+description: "See how PolicyPak blocks an installer from an untrusted location in Safe Elevated Mode and how to allow it with a rule or a specific user."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "OpenID Authentication Provider"
-description: "OpenID Authentication Provider"
+description: "Set up an OpenID authentication provider in Threat Manager: configure Authority, Client Id, Login Type, and User Source, and manage Users/Groups access."
 sidebar_position: 20
 ---
 

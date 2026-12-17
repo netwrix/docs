@@ -1,6 +1,6 @@
 ---
 title: "Why does Symantec Endpoint Protection (or SEP for Small business) report that PolicyPak is \"tampering\" ?"
-description: "Why does Symantec Endpoint Protection (or SEP for Small business) report that PolicyPak is \"tampering\" ?"
+description: "Find out why Symantec Endpoint Protection logs PolicyPak as tampering: PPExtensionService.exe looks at every process that starts, by design."
 sidebar_position: 130
 ---
 

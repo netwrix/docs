@@ -1,6 +1,6 @@
 ---
 title: "Install the Development Environment"
-description: "Install the Development Environment"
+description: "Learn how to connect to Usercube's SaaS environment to set up a development environment, verify the installation, and find the on-premise bootstrap option."
 sidebar_position: 10
 ---
 

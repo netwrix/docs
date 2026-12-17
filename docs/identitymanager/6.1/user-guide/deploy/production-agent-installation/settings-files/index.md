@@ -1,6 +1,6 @@
 ---
 title: "Configure the Agent's Settings"
-description: "Configure the Agent's Settings"
+description: "Configure the Usercube agent's web.config, appsettings.json, and appsettings.agent.json files, including certificates, OpenId, and mail settings."
 sidebar_position: 10
 ---
 

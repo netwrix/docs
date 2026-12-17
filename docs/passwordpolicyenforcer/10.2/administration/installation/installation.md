@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Check Netwrix Password Policy Enforcer 10.2 system requirements and learn which installation type to use on domain controllers, servers, and workstations."
 sidebar_position: 20
 ---
 

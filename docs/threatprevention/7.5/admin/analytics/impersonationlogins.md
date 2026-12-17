@@ -1,6 +1,6 @@
 ---
 title: "Impersonation Logins"
-description: "Impersonation Logins Analytic Type"
+description: "Configure the analytic in Threat Prevention to detect multiple authenticated accounts from a single system and review incident data."
 sidebar_position: 100
 ---
 

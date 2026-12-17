@@ -1,6 +1,6 @@
 ---
 title: "Monitoring Scope"
-description: "Monitoring Scope"
+description: "See the object types, actions, and properties Auditor monitors on Nutanix Prism, such as virtual machines, hosts, local users, and authentication configuration."
 sidebar_position: 40
 ---
 

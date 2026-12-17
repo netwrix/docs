@@ -1,6 +1,6 @@
 ---
 title: "DropboxAccess: Scoping"
-description: "DropboxAccess: Scoping"
+description: "Configure the Access Analyzer data collector to scan all Dropbox users or only users listed in a CSV file, and collect file level permissions."
 sidebar_position: 50
 ---
 

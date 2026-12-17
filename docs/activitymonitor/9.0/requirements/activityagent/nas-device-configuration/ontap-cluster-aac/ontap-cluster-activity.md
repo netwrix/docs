@@ -1,6 +1,6 @@
 ---
 title: "NetApp Data ONTAP Cluster-Mode Activity Auditing Configuration"
-description: "NetApp Data ONTAP Cluster-Mode Activity Auditing Configuration"
+description: "Plan and configure Activity Monitor to audit NetApp Data ONTAP Cluster-Mode: provision an account, set up the network, and configure FPolicy for each SVM."
 sidebar_position: 90
 ---
 

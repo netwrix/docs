@@ -1,6 +1,6 @@
 ---
 title: "New-IdentityStore"
-description: "New-IdentityStore"
+description: "Create an Active Directory, Microsoft Entra ID, or Google Workspace identity store in Directory Manager with New-IdentityStore."
 sidebar_position: 130
 ---
 

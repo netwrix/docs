@@ -1,6 +1,6 @@
 ---
 title: "Growth and Size Job Group"
-description: "Growth and Size Job Group"
+description: "Learn how the Access Analyzer Growth and Size job group collects sizing information for each public folder and reports on public folder sizing and growth."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "CLU: Define Fields"
-description: "CLU: Define Fields"
+description: "Define and configure fields for Command Line Utility output in Enterprise Auditor using the Edit Profile and Create a New Profile wizard page."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Planned Change Operation – Closed-Loop Intelligent Planned Change Control"
-description: "Planned Change Operation – Closed-Loop Intelligent Planned Change Control"
+description: "Learn how to acknowledge File Integrity Monitoring events in Change Tracker, assign them to a Planned Change, and create Intelligent Planned Change rules."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Mount / Unmount for USB and .DMG Files"
-description: "Mount / Unmount for USB and .DMG Files"
+description: "Learn how Least Privilege Manager for Mac controls mounting and unmounting of USB devices and DMG files, with options to deny, allow, or elevate."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Register for Microsoft Entra ID"
-description: "Register for Microsoft Entra ID"
+description: "Register Identity Manager as an application in Microsoft Entra ID, get the application ID and client secret, and grant the Directory.Read.All permission."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ADCS Monitoring"
-description: "ADCS Monitoring Event Type"
+description: "Set up the Threat Prevention ADCS Monitoring event type to generate events on certificate requests and scope them with five event filters."
 sidebar_position: 220
 ---
 

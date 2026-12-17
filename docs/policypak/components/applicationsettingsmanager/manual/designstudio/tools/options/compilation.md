@@ -1,6 +1,6 @@
 ---
 title: "Compilation Tab"
-description: "Compilation Tab"
+description: "Set where PolicyPak saves pXML source files and compiled DLLs, and review the Preferred C++ Compiler options, Microsoft Visual C++ 2008 or MinGW."
 sidebar_position: 10
 ---
 

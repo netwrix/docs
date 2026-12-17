@@ -1,6 +1,6 @@
 ---
 title: "Getting Started"
-description: "Getting Started"
+description: "Follow the Netwrix Auditor roadmap from pre-installation and installation to monitoring plans, data collection, alerts, reports, and health monitoring."
 sidebar_position: 10
 ---
 

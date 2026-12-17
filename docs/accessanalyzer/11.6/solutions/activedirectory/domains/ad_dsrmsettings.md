@@ -1,6 +1,6 @@
 ---
 title: "AD_DSRMSettings Job"
-description: "AD_DSRMSettings Job"
+description: "Use the AD_DSRMSettings Job in Access Analyzer to review domain controller DSRMAdminLogonBehavior registry settings and spot a potential security vulnerability."
 sidebar_position: 50
 ---
 

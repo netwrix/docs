@@ -1,6 +1,6 @@
 ---
 title: "Admin Center History"
-description: "Admin Center History"
+description: "See which Admin Center actions GroupID tracks, then view history details, annotate items, use filters, and export to Microsoft Excel, CSV, and XML."
 sidebar_position: 40
 ---
 

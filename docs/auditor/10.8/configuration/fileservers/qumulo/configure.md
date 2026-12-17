@@ -1,6 +1,6 @@
 ---
 title: "Configure Core Audit for Qumulo File Servers"
-description: "Configure Core Audit for Qumulo File Servers"
+description: "Learn how to configure Core Audit on Qumulo file servers in the Web UI by setting the Remote Syslog Address and port number for Netwrix Auditor."
 sidebar_position: 20
 ---
 

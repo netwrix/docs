@@ -1,6 +1,6 @@
 ---
 title: "2. Notify Job Group"
-description: "2. Notify Job Group"
+description: "Use the Access Analyzer 2. Notify job group to notify file server resource owners that data is pending cleanup and to summarize the notifications sent."
 sidebar_position: 20
 ---
 
@@ -11,7 +11,7 @@ servers that data is pending cleanup.
 
 :::note
 The SendMail action module requires configuration of the Notification Settings in the
-Global Settings. See the [Notification](/docs/accessanalyzer/12.0/admin/settings/notification.md) topic for
+Global Settings. See the [Notification](/docs/accessanalyzer/12.0/configuration/notification.md) topic for
 additional information.
 :::
 

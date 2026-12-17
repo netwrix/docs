@@ -1,6 +1,6 @@
 ---
 title: "5.Probable Owner > SP_ProbableOwner Job"
-description: "5.Probable Owner > SP_ProbableOwner Job"
+description: "Use the Access Analyzer SP_ProbableOwner Job to identify probable owners of SharePoint Site Collections and Sites for entitlement reviews."
 sidebar_position: 70
 ---
 

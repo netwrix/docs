@@ -1,6 +1,6 @@
 ---
 title: "Notification Messages Explained"
-description: "Notification Messages Explained"
+description: "Look up what each Netwrix Change Tracker notification type and event message means, including backup, restore, device, and planned change alerts."
 sidebar_position: 10
 ---
 

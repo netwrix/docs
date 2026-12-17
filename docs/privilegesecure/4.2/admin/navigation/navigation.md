@@ -1,6 +1,6 @@
 ---
 title: "Navigation"
-description: "Navigation"
+description: "Learn how to navigate the Privilege Secure Console, including its interfaces, Help link, User Menu, Navigation pane, and the icons used throughout."
 sidebar_position: 20
 ---
 

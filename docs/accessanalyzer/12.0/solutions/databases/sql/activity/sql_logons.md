@@ -1,6 +1,6 @@
 ---
 title: "SQL_Logons Job"
-description: "SQL_Logons Job"
+description: "Access Analyzer SQL_Logons Job shows failed and successful SQL and Azure SQL server logon activity and the Server Logon Details report."
 sidebar_position: 20
 ---
 

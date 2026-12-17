@@ -1,6 +1,6 @@
 ---
 title: "Tree View"
-description: "Group properties - Tree View"
+description: "Use the Directory Manager portal to view a group's hierarchy as a tree, see how member groups nest, and export the graph as a png file."
 sidebar_position: 110
 ---
 

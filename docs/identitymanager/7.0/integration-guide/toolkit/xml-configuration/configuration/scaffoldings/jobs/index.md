@@ -1,6 +1,6 @@
 ---
 title: "Jobs"
-description: "Jobs"
+description: "Browse Identity Manager job references for creating synchronization jobs in complete or incremental mode, access certification jobs, and database cleanup jobs."
 sidebar_position: 10
 ---
 

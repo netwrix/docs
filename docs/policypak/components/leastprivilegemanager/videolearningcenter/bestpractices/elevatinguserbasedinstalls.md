@@ -1,6 +1,6 @@
 ---
 title: "Best Practices for Elevating User-Based Installs"
-description: "Best Practices for Elevating User-Based Installs"
+description: "Learn best practices for letting users self-install MSIs and EXEs with PPLPM, using combo rules with path, signature, and file info instead of broad rights."
 sidebar_position: 10
 ---
 # Best Practices for Elevating User-Based Installs

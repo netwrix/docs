@@ -1,6 +1,6 @@
 ---
 title: "Hiding Preferences Pages and Other Special Elements"
-description: "Hiding Preferences Pages and Other Special Elements"
+description: "Learn how Netwrix PolicyPak hides Firefox elements such as about:config, about:addons, the Australis menu, and Preferences items by using element IDs."
 sidebar_position: 50
 ---
 

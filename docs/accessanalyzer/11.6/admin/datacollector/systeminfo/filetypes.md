@@ -1,6 +1,6 @@
 ---
 title: "SystemInfo: File Types"
-description: "SystemInfo: File Types"
+description: "Enable counting file types and specify filename masks in Enterprise Auditor, which generates a size property and a count property for every mask."
 sidebar_position: 70
 ---
 

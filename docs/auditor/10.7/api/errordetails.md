@@ -1,6 +1,6 @@
 ---
 title: "Error Details"
-description: "Error Details"
+description: "Learn what error details Netwrix Auditor returns in a response body, including Category, Description, and Location, with XML and JSON examples."
 sidebar_position: 110
 ---
 

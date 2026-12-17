@@ -1,6 +1,6 @@
 ---
 title: "Password Reset Options Window"
-description: "Password Reset Options Window"
+description: "Configure Privilege Secure password reset options to rotate the selected account's password when a session starts or ends, then apply the policy."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Run the Add-On with PowerShell"
-description: "Run the Add-On with PowerShell"
+description: "Learn how to run the Auditor add-on for SolarWinds Log and Event Manager in Windows PowerShell, set script parameters, and apply filters to Activity Records."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Export-Csv"
-description: "Usercube-Export-Csv"
+description: "Learn how to use Usercube-Export-Csv in Identity Manager to export CSV files, set a separator, use a regex file name, and choose complete or incremental paths."
 sidebar_position: 120
 ---
 

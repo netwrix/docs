@@ -1,6 +1,6 @@
 ---
 title: "FS_ModifiedBinaries Job"
-description: "FS_ModifiedBinaries Job"
+description: "Use the Access Analyzer FS_ModifiedBinaries job to report on binaries modified on targeted file servers and review the First Time Binary Modifications report."
 sidebar_position: 40
 ---
 

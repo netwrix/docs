@@ -1,6 +1,6 @@
 ---
 title: "Password Enforcement Event Type"
-description: "Password Enforcement Event Type"
+description: "Learn how the Threat Prevention Password Enforcement event type blocks or monitors password changes and how to set its filters and password rules."
 sidebar_position: 210
 ---
 

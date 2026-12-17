@@ -1,6 +1,6 @@
 ---
 title: "Antivirus Exclusions"
-description: "Antivirus Exclusions"
+description: "See the recommended antivirus exclusions for Enterprise Auditor, with the files to exclude on the console server, target hosts, and proxy server."
 sidebar_position: 10
 ---
 

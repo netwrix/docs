@@ -1,6 +1,6 @@
 ---
 title: "Notification"
-description: "Notification"
+description: "Configure a notification in Identity Manager with a Razor template, CSS styles, recipient binding, and reminder interval, plus a worked example."
 sidebar_position: 10
 ---
 

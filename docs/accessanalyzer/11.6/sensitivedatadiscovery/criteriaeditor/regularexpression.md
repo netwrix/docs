@@ -1,6 +1,6 @@
 ---
 title: "Regular Expression (Pattern) Criteria"
-description: "Regular Expression (Pattern) Criteria"
+description: "Set up Regular Expression criteria in Access Analyzer to match text patterns, test expressions, choose validation, and apply them to file components."
 sidebar_position: 20
 ---
 

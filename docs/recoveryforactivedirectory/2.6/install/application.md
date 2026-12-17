@@ -1,6 +1,6 @@
 ---
 title: "Install the Application"
-description: "Install the Application"
+description: "Run the Setup wizard to install Recovery for Active Directory, with license file, SQL Server, service account, and web host settings."
 sidebar_position: 10
 ---
 

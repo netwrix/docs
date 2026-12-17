@@ -1,6 +1,6 @@
 ---
 title: "Display mode"
-description: "Display mode"
+description: "Switch Netwrix Password Secure between standard filter and structure view, which filters by organisational structure, and learn the related user settings."
 sidebar_position: 10
 ---
 

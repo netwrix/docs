@@ -1,6 +1,6 @@
 ---
 title: "ActiveDirectory: Results"
-description: "ActiveDirectory: Results"
+description: "Use the Results page of the Access Analyzer Active Directory Data Collector Wizard to select which Active Directory object properties to gather."
 sidebar_position: 30
 ---
 

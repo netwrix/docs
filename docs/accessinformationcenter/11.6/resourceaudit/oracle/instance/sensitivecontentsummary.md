@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "Sensitive Content Summary Report"
+description: "Use the Sensitive Content Summary report in Access Information Center to see a count of Oracle tables with criteria matches on the selected instance."
 sidebar_position: 20
 ---
 

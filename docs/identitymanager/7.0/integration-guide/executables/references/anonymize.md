@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Anonymize"
-description: "Usercube-Anonymize"
+description: "Learn how to use Usercube-Anonymize to anonymize strings, numbers, emails, and RDN values in a CSV file or SQL database, with command examples and arguments."
 sidebar_position: 20
 ---
 

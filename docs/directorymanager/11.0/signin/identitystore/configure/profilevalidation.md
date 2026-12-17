@@ -1,6 +1,6 @@
 ---
 title: "Configure User Profile Validation"
-description: "Configure User Profile Validation"
+description: "Set up GroupID profile validation: choose a group, set the life cycle period, new user and extension periods, and configure reminder notifications."
 sidebar_position: 110
 ---
 

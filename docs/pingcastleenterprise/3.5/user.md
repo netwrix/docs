@@ -1,4 +1,5 @@
 ---
+description: "Learn how PingCastle Enterprise handles authentication, user roles, and permissions, and how to read the management view and Maturity Assessment."
 sidebar_position: 3
 ---
 # PingCastle Enterprise User Manual

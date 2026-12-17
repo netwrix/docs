@@ -1,6 +1,6 @@
 ---
 title: "New Object Policy"
-description: "New Object Policy"
+description: "Configure the New Object policy in Directory Manager to limit role members to creating objects in their own OU or in specific OUs per object type."
 sidebar_position: 30
 ---
 

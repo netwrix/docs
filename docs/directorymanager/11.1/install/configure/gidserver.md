@@ -1,6 +1,6 @@
 ---
 title: "Configure a New Directory Manager Server with a New or an Existing Database"
-description: "Configure a New Directory Manager Server with a New or an Existing Database"
+description: "Walk through the Configuration Tool to set up Directory Manager with a SQL database, passphrase, license, Elasticsearch, and service accounts."
 sidebar_position: 20
 ---
 

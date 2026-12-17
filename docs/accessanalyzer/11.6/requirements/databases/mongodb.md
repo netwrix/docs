@@ -1,6 +1,6 @@
 ---
 title: "Target MongoDB Requirements, Permissions, and Ports"
-description: "Target MongoDB Requirements, Permissions, and Ports"
+description: "Review the MongoDB versions, permissions, and firewall ports needed for Enterprise Auditor to scan MongoDB 5.0, 6.0, and 7.0 targets for sensitive data."
 sidebar_position: 20
 ---
 

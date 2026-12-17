@@ -1,6 +1,6 @@
 ---
 title: "Subscriptions and Exports Page"
-description: "Subscriptions and Exports Page"
+description: "Use the Threat Prevention Subscriptions and Exports page to review scheduled investigation reports, edit, duplicate, or run them now, and filter the table."
 sidebar_position: 80
 ---
 

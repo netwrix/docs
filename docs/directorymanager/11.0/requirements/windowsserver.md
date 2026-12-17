@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Windows Servers Requirements"
-description: "Microsoft Windows Servers Requirements"
+description: "See which Microsoft Windows Server versions GroupID supports, including the Standard and Datacenter editions of Windows Server 2016, 2019, and 2022."
 sidebar_position: 20
 ---
 

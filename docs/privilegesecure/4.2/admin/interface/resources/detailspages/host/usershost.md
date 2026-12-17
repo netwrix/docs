@@ -1,6 +1,6 @@
 ---
 title: "Users Tab for Host"
-description: "Users Tab for Host"
+description: "Review local users on a host in Privilege Secure, then manage or unmanage accounts, schedule rotation, verify credentials, and view password history."
 sidebar_position: 40
 ---
 

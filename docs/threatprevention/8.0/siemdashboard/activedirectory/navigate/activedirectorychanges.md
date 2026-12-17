@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Changes Dashboard"
-description: "Active Directory Changes Dashboard"
+description: "Review Threat Prevention Active Directory change events by type, status, domain, client IP, and perpetrator over the last 24 hours by default."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "EWSPublicFolder: Options"
-description: "EWSPublicFolder: Options"
+description: "Set Access Analyzer scan options for Exchange Web Services, such as ignoring certificate errors and choosing an authentication type."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Resource Type"
-description: "Resource Type"
+description: "Learn how Usercube resource types group resources and how to set ArgumentsExpression, DependsOn, DiscardManualAssignments, and Correlate Multiple Resources."
 sidebar_position: 130
 ---
 

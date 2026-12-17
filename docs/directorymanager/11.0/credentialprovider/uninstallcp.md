@@ -1,6 +1,6 @@
 ---
 title: "Uninstall GroupID Credential Provider"
-description: "Uninstall GroupID Credential Provider"
+description: "Remove GroupID Credential Provider from client workstations using Windows Control Panel or a Group Policy Object, with steps for removing the software package."
 sidebar_position: 20
 ---
 

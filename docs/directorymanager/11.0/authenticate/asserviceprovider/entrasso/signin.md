@@ -1,6 +1,6 @@
 ---
 title: "Sign In Using Microsoft Entra ID SSO"
-description: "Sign In Using Microsoft Entra ID SSO"
+description: "Learn how to sign in to the GroupID portal using Microsoft Entra ID SSO, with either SP-initiated or IdP-initiated single sign-on from the My Apps portal."
 sidebar_position: 30
 ---
 

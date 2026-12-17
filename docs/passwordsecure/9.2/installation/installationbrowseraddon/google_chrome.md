@@ -1,6 +1,6 @@
 ---
 title: "Google Chrome"
-description: "Google Chrome"
+description: "Learn how to install the Password Secure Add-on for Google Chrome from the Google Store, using a link or the Autofill Add-on context menu."
 sidebar_position: 10
 ---
 

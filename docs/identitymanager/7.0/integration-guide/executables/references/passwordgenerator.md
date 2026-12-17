@@ -1,6 +1,6 @@
 ---
 title: "Usercube-PasswordGenerator"
-description: "Usercube-PasswordGenerator"
+description: "Generate a password in Identity Manager by setting digits, lower case characters, upper case characters, symbols, length, and a strength check."
 sidebar_position: 280
 ---
 

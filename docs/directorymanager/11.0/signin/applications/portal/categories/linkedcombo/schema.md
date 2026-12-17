@@ -1,6 +1,6 @@
 ---
 title: "Linked Combo Type - Schema"
-description: "Linked Combo Type - Schema"
+description: "Define parent-child relationships between fields in the Linked Combo Display Type wizard and map each to a binding expression from the Excel workbook."
 sidebar_position: 20
 ---
 

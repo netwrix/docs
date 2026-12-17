@@ -1,6 +1,6 @@
 ---
 title: "Change Platform Window"
-description: "Change Platform Window"
+description: "Learn how to change the platform type for host resources in Privilege Secure by selecting resources on the Resources page and choosing a platform."
 sidebar_position: 70
 ---
 

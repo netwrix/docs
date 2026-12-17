@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Monitoring Scope"
-description: "SharePoint Monitoring Scope"
+description: "Exclude site collections, web applications, lists, and accounts from Netwrix Auditor SharePoint monitoring by editing omit list text files."
 sidebar_position: 10
 ---
 

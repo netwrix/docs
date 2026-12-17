@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Search Query"
-description: "Active Directory Search Query"
+description: "Search Active Directory activity recorded to a File output in Activity Monitor and scope results with General, Object Changes, and LDAP Queries filters."
 sidebar_position: 10
 ---
 

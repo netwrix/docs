@@ -1,6 +1,6 @@
 ---
 title: "Assign Permission To Read the Registry Key"
-description: "Assign Permission To Read the Registry Key"
+description: "Learn how to give an account Read permission on the Security registry key in Auditor, using the Registry Editor snap-in or the Group Policy Management console."
 sidebar_position: 50
 ---
 

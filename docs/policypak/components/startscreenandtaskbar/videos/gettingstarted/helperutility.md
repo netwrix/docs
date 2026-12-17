@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Start Screen and Taskbar Manager Helper Utility"
-description: "PolicyPak Start Screen and Taskbar Manager Helper Utility"
+description: "Learn how the PolicyPak Start Screen and Taskbar Manager Helper utility exports application IDs so you can pin apps to the Start Menu or Taskbar."
 sidebar_position: 10
 ---
 # PolicyPak Start Screen and Taskbar Manager Helper Utility

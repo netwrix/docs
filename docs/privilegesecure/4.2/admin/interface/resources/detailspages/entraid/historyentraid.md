@@ -1,6 +1,6 @@
 ---
 title: "History Tab for Microsoft Entra ID"
-description: "History Tab for Microsoft Entra ID"
+description: "Use the History tab in Privilege Secure to review session history for a Microsoft Entra ID resource, search events, view session logs, and refresh the table."
 sidebar_position: 60
 ---
 

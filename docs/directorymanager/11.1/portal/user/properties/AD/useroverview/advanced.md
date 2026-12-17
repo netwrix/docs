@@ -1,6 +1,6 @@
 ---
 title: "Advanced tab"
-description: "Object properties - Advanced tab"
+description: "Set advanced user and mailbox properties in Directory Manager, including home page, employee type and ID, address book visibility, and forwarding recipient."
 sidebar_position: 20
 ---
 

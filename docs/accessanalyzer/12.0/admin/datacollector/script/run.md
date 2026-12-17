@@ -1,6 +1,6 @@
 ---
 title: "Run a Stand-Alone Script"
-description: "Run a Stand-Alone Script"
+description: "Learn how to add and run a stand-alone script in Access Analyzer using the Query Properties window and the VBScript Editor, without defining a data source."
 sidebar_position: 10
 ---
 

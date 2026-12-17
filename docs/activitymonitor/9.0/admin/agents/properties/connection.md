@@ -1,6 +1,6 @@
 ---
 title: "Connection Tab"
-description: "Connection Tab"
+description: "Modify the agent host server name and the credentials used for installation and communication on the Connection tab in Activity Monitor."
 sidebar_position: 1
 ---
 

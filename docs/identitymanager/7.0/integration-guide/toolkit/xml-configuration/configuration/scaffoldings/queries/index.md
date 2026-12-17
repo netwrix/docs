@@ -1,6 +1,6 @@
 ---
 title: "Queries"
-description: "Queries"
+description: "Learn about the TargetResourceReport and UniverseDataModel queries in Identity Manager, which create a ReportQuery or entity and association instances."
 sidebar_position: 10
 ---
 

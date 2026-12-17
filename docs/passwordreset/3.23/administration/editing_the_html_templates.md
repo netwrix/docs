@@ -1,6 +1,6 @@
 ---
 title: "Editing the HTML Templates"
-description: "Editing the HTML Templates"
+description: "Edit the Password Reset user interface templates to replace the logo, change error messages, and change font sizes and colors."
 sidebar_position: 80
 ---
 

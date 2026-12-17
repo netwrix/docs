@@ -1,6 +1,6 @@
 ---
 title: "Network Devices"
-description: "Network Devices"
+description: "Set up an Auditor monitoring plan for network devices, including Cisco Meraki Dashboard credentials and authentication and syslog sources with ports."
 sidebar_position: 130
 ---
 

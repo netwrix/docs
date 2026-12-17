@@ -1,6 +1,6 @@
 ---
 title: "Knowledge Base"
-description: "Knowledge Base"
+description: "Browse PolicyPak Remote Work Delivery Manager articles on installing applications in order, deploying UWP apps and TCP/IP printers, and Dropbox links."
 sidebar_position: 10
 pagination_prev: null
 pagination_next: null

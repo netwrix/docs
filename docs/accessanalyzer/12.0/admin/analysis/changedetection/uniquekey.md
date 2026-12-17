@@ -1,6 +1,6 @@
 ---
 title: "Change Detection: Unique Key"
-description: "Change Detection: Unique Key"
+description: "Use the Unique Key page in Access Analyzer Change Detection to select columns that together form a ROWKEY and uniquely identify each row in the source table."
 sidebar_position: 30
 ---
 

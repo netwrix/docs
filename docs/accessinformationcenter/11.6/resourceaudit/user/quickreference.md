@@ -1,6 +1,6 @@
 ---
 title: "User Reports Quick Reference"
-description: "User Reports Quick Reference"
+description: "Compare the Access Information Center User Audit reports for Active Directory and Entra ID users, including activity, effective access, and permissions."
 sidebar_position: 10
 ---
 

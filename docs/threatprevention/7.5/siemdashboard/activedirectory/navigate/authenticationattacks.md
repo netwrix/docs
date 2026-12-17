@@ -1,6 +1,6 @@
 ---
 title: "Authentication Attacks Dashboard"
-description: "Authentication Attacks Dashboard"
+description: "Review a timeline of authentication attacks and a table of attack offenses recorded in Splunk for a chosen timeframe in Netwrix Threat Prevention."
 sidebar_position: 20
 ---
 

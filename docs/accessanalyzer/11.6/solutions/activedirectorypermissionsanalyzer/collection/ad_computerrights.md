@@ -1,6 +1,6 @@
 ---
 title: "AD_ComputerRights Job"
-description: "AD_ComputerRights Job"
+description: "Learn how the Access Analyzer AD_ComputerRights Job collects permissions applied to computers in Active Directory using the ADPermissions Data Collector."
 sidebar_position: 10
 ---
 

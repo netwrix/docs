@@ -1,6 +1,6 @@
 ---
 title: "Enrollment Secret Configuration Window"
-description: "Enrollment Secret Configuration Window"
+description: "Generate a Threat Prevention enrollment secret, valid for 1 hour, and copy it into the Agent Setup wizard to manually deploy the Agent."
 sidebar_position: 30
 ---
 

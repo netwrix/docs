@@ -1,6 +1,6 @@
 ---
 title: "View and Search Collected Data"
-description: "View and Search Collected Data"
+description: "Search data collected by Netwrix Auditor to see who changed what, when, and where, then filter results, customize columns, and save, export, or alert on them."
 sidebar_position: 40
 ---
 

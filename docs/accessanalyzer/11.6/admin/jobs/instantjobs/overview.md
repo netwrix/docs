@@ -1,6 +1,6 @@
 ---
 title: "Instant Job Wizard"
-description: "Instant Job Wizard"
+description: "Learn how to install an instant solution or instant job in Enterprise Auditor with the Instant Job Wizard, including host assignment and host list steps."
 sidebar_position: 50
 ---
 

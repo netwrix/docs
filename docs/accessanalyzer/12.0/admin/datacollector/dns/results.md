@@ -1,6 +1,6 @@
 ---
 title: "DNS: Results"
-description: "DNS: Results"
+description: "Select which DNS properties Access Analyzer gathers on the Results page, using individual choices or the Select All, Clear All, and Reset to defaults buttons."
 sidebar_position: 20
 ---
 

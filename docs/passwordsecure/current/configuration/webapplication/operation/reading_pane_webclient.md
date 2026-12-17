@@ -1,6 +1,6 @@
 ---
 title: "Reading pane"
-description: "Reading pane"
+description: "Learn how the reading pane in the Password Secure Web Application shows record tags, whether a record is public or private, and password masking."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID"
-description: "Microsoft Entra ID"
+description: "Add a Microsoft Entra ID host in Activity Monitor to track sign-in and audit events, then send activity to a log file, Syslog server, or Netwrix Threat Manager."
 sidebar_position: 70
 ---
 

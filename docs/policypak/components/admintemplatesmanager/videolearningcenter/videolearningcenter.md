@@ -1,6 +1,6 @@
 ---
 title: "Video Learning Center"
-description: "Video Learning Center"
+description: "Watch PolicyPak videos on exporting GPOs to PolicyPak Cloud, MDM, and SCCM, Admin Templates Manager, and Preferences for printers, drive maps, and shortcuts."
 sidebar_position: 20
 pagination_prev: null
 pagination_next: null
@@ -25,7 +25,7 @@ See the following Video topics for GPO Export Merge, Admin Templates, and Prefe
 
 ## Admin Templates Methods: Cloud, MDM, SCCM, etc.
 
-- [Reduce GPOs (and/or export them for use with PolicyPak Cloud or with MDM)](/docs/policypak/deliverymethods/grouppolicy/videos/tipsandtricks/exportgpos.md)
+- [Reduce GPOs (and/or export them for use with PolicyPak Cloud or with MDM)](/docs/policypak/configuration/delivery-methods/grouppolicy/videos/tipsandtricks/exportgpos.md)
 - [PolicyPak Cloud: Deploy Group Policy Admin template settings over the internet](/docs/policypak/components/admintemplatesmanager/videolearningcenter/admintemplatesmethods/deployinternet.md)
 
 ## Admin Templates: Tips & Tricks

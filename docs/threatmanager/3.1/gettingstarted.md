@@ -1,6 +1,6 @@
 ---
 title: "Getting Started with Threat Manager"
-description: "Getting Started with Threat Manager"
+description: "Set up Threat Manager after installation: send file system, Active Directory, and Microsoft Entra ID activity data and enable console features and policies."
 sidebar_position: 2
 ---
 

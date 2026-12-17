@@ -1,6 +1,6 @@
 ---
 title: "Configure HPE Aruba Devices"
-description: "Configure HPE Aruba Devices"
+description: "Configure HPE Aruba devices to send Syslog messages to Netwrix Auditor Server through the Command Line Interface or the Management Console."
 sidebar_position: 70
 ---
 

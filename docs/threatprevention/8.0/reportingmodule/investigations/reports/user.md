@@ -1,6 +1,6 @@
 ---
 title: "User Details"
-description: "User Details Page"
+description: "Use Threat Prevention to view a user's name, DN, email, and domain, plus the groups they are direct or indirect members of."
 sidebar_position: 30
 ---
 

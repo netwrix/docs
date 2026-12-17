@@ -1,6 +1,6 @@
 ---
 title: "File and Folder Browsers"
-description: "File and Folder Browsers"
+description: "Learn how to configure a text box and button as a file or folder browser in PolicyPak DesignStudio so the Capture Wizard can detect changes."
 sidebar_position: 50
 ---
 

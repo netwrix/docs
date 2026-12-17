@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Procedure"
-description: "Upgrade Procedure"
+description: "Learn how to upgrade Activity Monitor to 10.2 by installing the new console and upgrading activity agents in batches from the Agents tab."
 sidebar_position: 30
 ---
 

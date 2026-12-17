@@ -1,6 +1,6 @@
 ---
 title: "System Audit and Support"
-description: "System Audit and Support"
+description: "Run a Password Policy Enforcer audit of your domain controllers to check PPE versions and health, and export settings or configuration reports for support."
 sidebar_position: 40
 ---
 
@@ -16,7 +16,7 @@ or
 Double click the **PPE Configuration** desktop shortcut.
 
 Click the **System Audit and Support** tile on the Configuration Console dashboard. This feature is
-only available when you select **domain** with the [Connect To a Configuration](configconsole.md#connect-to-a-configuration)
+only available when you select **domain** with the [Connect To a Configuration](../configuration/configconsole.md#connect-to-a-configuration)
 configuration setting. System Audit and Support opens on the **Version Tracker** tab.
 
 ## Version Tracker

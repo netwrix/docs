@@ -1,6 +1,6 @@
 ---
 title: "Role Assignment"
-description: "Role Assignment"
+description: "Learn how Identity Manager role assignment detects missing or non-conforming assignments so users get the appropriate access rights after the role model is set."
 sidebar_position: 90
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configuring Password Reset"
-description: "Configuring Password Reset"
+description: "Configure Password Reset in the Configuration Console: manage domains, move the database, set enrollment questions, e-mail triggers and verification codes."
 sidebar_position: 40
 ---
 

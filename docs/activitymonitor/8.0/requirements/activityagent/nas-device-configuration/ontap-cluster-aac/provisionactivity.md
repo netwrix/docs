@@ -1,6 +1,6 @@
 ---
 title: "Provision ONTAP Account"
-description: "Provision ONTAP Account"
+description: "Create the security role and security login that let the Activity Monitor Agent connect to ONTAP API, with commands for ONTAPI/ZAPI and REST API."
 sidebar_position: 10
 ---
 

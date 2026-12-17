@@ -1,6 +1,6 @@
 ---
 title: "Archive Data"
-description: "Archive Data"
+description: "Configure the Archive DB tab in Threat Prevention by entering the server, port, database, and authentication details so the Move operation can archive data."
 sidebar_position: 20
 ---
 

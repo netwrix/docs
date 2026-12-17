@@ -1,6 +1,6 @@
 ---
 title: "Oracle Database Monitoring Scope"
-description: "Oracle Database Monitoring Scope"
+description: "Learn how to exclude OS users or database users from the Oracle Database monitoring scope in Netwrix Auditor by editing the data source of a monitoring plan."
 sidebar_position: 10
 ---
 

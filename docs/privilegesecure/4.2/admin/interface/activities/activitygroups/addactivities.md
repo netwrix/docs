@@ -1,6 +1,6 @@
 ---
 title: "Add Activities Window"
-description: "Add Activities Window"
+description: "Use the Add Activities window in Privilege Secure to search available activities, select them, and add them to an activity group on the Access Policies page."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Windows Solution"
-description: "Windows Solution"
+description: "Inventory, assess, and secure Windows desktops and servers with Access Analyzer, covering privileged accounts, security configuration, and compliance."
 sidebar_position: 160
 ---
 
@@ -22,7 +22,7 @@ inventory.
 **Requirements, Permissions, and Ports**
 
 See the
-[Target Windows Server and Desktop Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/requirements/windows/target.md)
+[Target Windows Server and Desktop Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/solutions/windows/requirements/target.md)
 topic for additional information.
 
 **Location**

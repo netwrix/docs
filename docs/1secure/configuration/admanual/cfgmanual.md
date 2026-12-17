@@ -1,6 +1,6 @@
 ---
 title: "Active Directory: manual configuration"
-description: "Active Directory: manual configuration"
+description: "Manually configure a domain for monitoring in 1Secure: set audit policies, object-level auditing, event log size, and Exchange audit logging settings."
 sidebar_position: 30
 ---
 

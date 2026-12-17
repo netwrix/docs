@@ -1,6 +1,6 @@
 ---
 title: "Nasuni"
-description: "Nasuni"
+description: "Add a Nasuni Edge Appliance host to Activity Monitor, pick the file, directory, and link operations to monitor, and log to a file or Syslog server."
 sidebar_position: 80
 ---
 

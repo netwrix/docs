@@ -1,6 +1,6 @@
 ---
 title: "Alias Server Host Name"
-description: "Alias Server Host Name"
+description: "Learn how to set an alias server host name in the Access Information Center config file so notification email hyperlinks use a custom URL."
 sidebar_position: 20
 ---
 

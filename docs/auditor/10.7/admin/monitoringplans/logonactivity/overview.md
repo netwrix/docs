@@ -1,6 +1,6 @@
 ---
 title: "Logon Activity"
-description: "Logon Activity"
+description: "Configure the Logon Activity data source in an Auditor monitoring plan, including collection method, audit settings, user exclusions, and the audited domain."
 sidebar_position: 110
 ---
 

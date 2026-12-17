@@ -1,6 +1,6 @@
 ---
 title: "Manage Group Lifecycle Settings"
-description: "Manage Group Lifecycle Settings"
+description: "Set group expiry policies, exempt containers, auto delete expired groups, and enable usage lifecycle and attestation in GroupID identity stores."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "What's New"
-description: "What's New"
+description: "See what's new in Netwrix Auditor 10.7: Netwrix Privilege Secure integration, data sensitivity tags, SharePoint Online risks, and an Exchange Online report."
 sidebar_position: 30
 ---
 

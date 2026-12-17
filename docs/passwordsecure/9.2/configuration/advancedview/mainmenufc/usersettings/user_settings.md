@@ -1,6 +1,6 @@
 ---
 title: "User settings"
-description: "User settings"
+description: "Configure Netwrix Password Secure user settings at user level, globally, or by organisational unit, and use five security levels to control changes."
 sidebar_position: 40
 ---
 

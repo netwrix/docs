@@ -1,6 +1,6 @@
 ---
 title: "TargetResourceReportAccessControlRules"
-description: "TargetResourceReportAccessControlRules"
+description: "Learn how Identity Manager scaffolding generates the right to apply a report for a profile on a given entity, with properties and example XML."
 sidebar_position: 30
 ---
 

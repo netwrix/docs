@@ -1,6 +1,6 @@
 ---
 title: "Choose Appropriate Execution Scenario"
-description: "Choose Appropriate Execution Scenario"
+description: "Choose where to run the Netwrix Auditor Activity Records to Event Log add-on and whether to use current user or explicitly defined credentials."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AD_HardcodedDCs Job"
-description: "AD_HardcodedDCs Job"
+description: "Use the Access Analyzer AD_HardcodedDCs Job to find hosts that contacted only one domain controller and review its analysis tasks and report."
 sidebar_position: 30
 ---
 

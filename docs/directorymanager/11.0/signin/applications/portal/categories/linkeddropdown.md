@@ -1,6 +1,6 @@
 ---
 title: "Linked Field Drop-down List Display Type"
-description: "Linked Field Drop-down List Display Type"
+description: "Define a linked field dropdown list display type in Directory Manager so selecting a key value auto populates its linked fields in the portal."
 sidebar_position: 40
 ---
 

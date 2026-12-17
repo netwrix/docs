@@ -1,6 +1,6 @@
 ---
 title: "Configure Basic Domain Audit Policies"
-description: "Configure Basic Domain Audit Policies"
+description: "Set up basic local audit policies in Group Policy Management to track changes to user accounts and groups and identify originating workstations in Auditor."
 sidebar_position: 20
 ---
 

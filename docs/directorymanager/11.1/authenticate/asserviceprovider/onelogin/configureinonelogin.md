@@ -1,6 +1,6 @@
 ---
 title: "Configure Directory Manager In OneLogin"
-description: "Configure Directory Manager In OneLogin"
+description: "Set up OneLogin single sign-on for Directory Manager: create a SAML app, add the consumer and audience URLs, define users, and download the metadata file."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Locking Down the Use of Application Settings Manager ACL Lockdown™"
-description: "Locking Down the Use of Application Settings Manager ACL Lockdown™"
+description: "Learn how PolicyPak Application Settings Manager ACL Lockdown™ uses Windows ACLs to stop users from changing application settings, with a WinZip example."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Create a New Entry"
-description: "Create a New Entry"
+description: "Store a password in Netwrix Password Secure by choosing a form, organization unit, and permission template, then saving the entry."
 sidebar_position: 30
 ---
 

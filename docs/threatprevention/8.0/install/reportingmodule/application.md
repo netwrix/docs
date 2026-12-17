@@ -1,6 +1,6 @@
 ---
 title: "Install the Netwrix Threat Manager Reporting Module"
-description: "Install the Netwrix Threat Manager Reporting Module"
+description: "Install the Netwrix Threat Manager Reporting Module step by step, including the database connection, install folder, and Windows firewall rule settings."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Design a Portal with Display Types"
-description: "Design a Portal with Display Types"
+description: "Use display types to control the layout, pages, and data fields of a GroupID portal, including search forms, toolbars, the navigation bar, and bad words list."
 sidebar_position: 50
 ---
 

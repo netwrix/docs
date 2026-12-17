@@ -1,6 +1,6 @@
 ---
 title: "General Options"
-description: "General Options"
+description: "Configure general classification engine settings in Data Classification, such as Max Categories, Classifier Threads, and advanced options."
 sidebar_position: 10
 ---
 

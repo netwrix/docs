@@ -1,6 +1,6 @@
 ---
 title: "Special Features in the Firefox AppSet"
-description: "Special Features in the Firefox AppSet"
+description: "Learn how to prevent extra tabs when Firefox first starts and change the default search engine in Firefox with PolicyPak, using the Options menu and Extras tab."
 sidebar_position: 80
 ---
 

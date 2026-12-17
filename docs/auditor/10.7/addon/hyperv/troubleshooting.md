@@ -1,6 +1,6 @@
 ---
 title: "Maintenance and Troubleshooting"
-description: "Maintenance and Troubleshooting"
+description: "Check why collected data is missing in Auditor, monitor several SCVMM servers, modify the task schedule, and add servers to the TrustedHosts list."
 sidebar_position: 60
 ---
 

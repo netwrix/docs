@@ -1,6 +1,6 @@
 ---
 title: "1.Users and Roles Job Group"
-description: "1.Users and Roles Job Group"
+description: "Use the Access Analyzer Users and Roles Job Group to review user security, roles, and object permissions on SQL or Azure SQL servers, including password issues."
 sidebar_position: 40
 ---
 

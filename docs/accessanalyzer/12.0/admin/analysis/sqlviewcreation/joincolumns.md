@@ -1,6 +1,6 @@
 ---
 title: "SQLViewCreations: Join Columns"
-description: "SQLViewCreations: Join Columns"
+description: "Select a join column from each source table and choose an Inner, Right Outer, Left Outer, or Full Outer join type in the Access Analyzer SQLViewCreation module."
 sidebar_position: 30
 ---
 

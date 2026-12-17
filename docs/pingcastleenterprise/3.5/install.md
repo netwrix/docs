@@ -1,4 +1,5 @@
 ---
+description: "Learn the requirements, licensing, architecture, and network ports for PingCastle Enterprise, and install it on Windows Server with IIS and SQL Server."
 slug: /
 sidebar_position: 1
 ---

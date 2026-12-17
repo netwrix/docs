@@ -1,6 +1,6 @@
 ---
 title: "Combo Boxes"
-description: "Combo Boxes"
+description: "Learn how to fix combo box entries that PolicyPak DesignStudio brings in incorrectly by using the List Collection Editor or the Configuration Wizard."
 sidebar_position: 40
 ---
 

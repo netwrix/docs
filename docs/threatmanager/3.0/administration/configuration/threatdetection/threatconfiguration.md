@@ -1,6 +1,6 @@
 ---
 title: "Fine Tune a Threat"
-description: "Fine Tune a Threat"
+description: "Configure a threat in Threat Manager: set its status and threat level, assign email, SIEM, or playbook responses, enable rollup, and add exclusions."
 sidebar_position: 10
 ---
 

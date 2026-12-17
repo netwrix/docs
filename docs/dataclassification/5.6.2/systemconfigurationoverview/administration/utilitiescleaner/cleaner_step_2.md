@@ -1,6 +1,6 @@
 ---
 title: "Step 2: Maintenance Options"
-description: "Step 2: Maintenance Options"
+description: "Choose maintenance options for Data Classification, including whether to shrink the Text.cse file on Rebuild Index and re-run the product configuration wizard."
 sidebar_position: 20
 ---
 

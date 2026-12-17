@@ -1,6 +1,6 @@
 ---
 title: "Sign In Using AD FS"
-description: "Sign In Using AD FS"
+description: "Learn how to sign in to the GroupID portal with AD FS single sign-on, using either SP-initiated or IdP-initiated sign-in, in Directory Manager."
 sidebar_position: 30
 ---
 

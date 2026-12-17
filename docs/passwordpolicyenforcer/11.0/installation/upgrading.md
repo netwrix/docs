@@ -1,6 +1,6 @@
 ---
 title: "Upgrading Password Policy Enforcer"
-description: "Upgrading Password Policy Enforcer"
+description: "Learn how to upgrade the Password Policy Enforcer server, client, and Mailer from version 9.0 or later to 11, including Group Policy and license notes."
 sidebar_position: 110
 ---
 

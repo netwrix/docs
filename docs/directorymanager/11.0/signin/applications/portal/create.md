@@ -1,6 +1,6 @@
 ---
 title: "Create a GroupID Portal"
-description: "Create a GroupID Portal"
+description: "Learn how to create a GroupID portal in Admin Center, host it in native IIS or remote IIS, and deploy multiple instances for load balancing."
 sidebar_position: 10
 ---
 

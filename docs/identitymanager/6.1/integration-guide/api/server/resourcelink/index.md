@@ -1,6 +1,6 @@
 ---
 title: "ResourceLink"
-description: "ResourceLink"
+description: "Return non optimized resource navigation links in Identity Manager that were created, deleted, or updated after a given date, using page size."
 sidebar_position: 130
 ---
 

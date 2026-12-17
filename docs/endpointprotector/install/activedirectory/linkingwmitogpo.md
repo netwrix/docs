@@ -1,6 +1,6 @@
 ---
 title: "Linking the WMI to GPO"
-description: "Linking the WMI to GPO"
+description: "Learn how to link WMI filters to the Endpoint Protector 32-bit and 64-bit GPOs using the Group Policy Management console and WMI Filtering section."
 sidebar_position: 30
 ---
 

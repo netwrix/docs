@@ -1,6 +1,6 @@
 ---
 title: "History Tab for Host"
-description: "History Tab for Host"
+description: "Review session history for a selected host resource in Privilege Secure, search the table, view session logs, and check status, user, and access policy."
 sidebar_position: 80
 ---
 

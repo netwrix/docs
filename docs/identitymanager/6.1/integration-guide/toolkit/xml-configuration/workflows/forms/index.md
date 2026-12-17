@@ -1,6 +1,6 @@
 ---
 title: "Forms"
-description: "Forms"
+description: "Learn how Identity Manager workflows use forms to collect input data, and choose a form type to create, update, or delete resources and records."
 sidebar_position: 20
 ---
 

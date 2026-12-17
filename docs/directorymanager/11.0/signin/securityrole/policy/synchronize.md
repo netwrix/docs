@@ -1,6 +1,6 @@
 ---
 title: "Synchronize Policy"
-description: "Synchronize Policy"
+description: "Control which providers, identity stores, object types, and attributes role members can use in GroupID Synchronize jobs."
 sidebar_position: 80
 ---
 

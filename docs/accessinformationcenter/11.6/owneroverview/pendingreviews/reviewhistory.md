@@ -1,6 +1,6 @@
 ---
 title: "Review History Page"
-description: "Review History Page"
+description: "View completed resource reviews in Access Information Center, including reviewer details from Active Directory, review status, and the changes owners suggested."
 sidebar_position: 70
 ---
 

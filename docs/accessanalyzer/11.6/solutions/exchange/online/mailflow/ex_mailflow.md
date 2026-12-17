@@ -1,6 +1,6 @@
 ---
 title: "0. Collection > EX_Mailflow Job"
-description: "0. Collection > EX_Mailflow Job"
+description: "Learn how the Access Analyzer EX_Mailflow job collects Office 365 message trace data, and how to set the date range and months of history to keep."
 sidebar_position: 10
 ---
 

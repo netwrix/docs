@@ -1,6 +1,6 @@
 ---
 title: "CLU: Profile Parameters"
-description: "CLU: Profile Parameters"
+description: "Configure Access Analyzer Command Line Utility profile parameters, including profile name, utility path, start in path, command line, and output file name."
 sidebar_position: 20
 ---
 

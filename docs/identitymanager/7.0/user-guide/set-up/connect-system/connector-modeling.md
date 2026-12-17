@@ -1,6 +1,6 @@
 ---
 title: "Model the Data"
-description: "Model the Data"
+description: "Choose a connector model in Identity Manager: compare the User, User-Group, Account-Profile-Transaction, and Star templates."
 sidebar_position: 10
 ---
 

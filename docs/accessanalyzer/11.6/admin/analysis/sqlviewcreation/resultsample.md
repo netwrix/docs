@@ -1,6 +1,6 @@
 ---
 title: "SQLViewCreation: Result Sample"
-description: "SQLViewCreation: Result Sample"
+description: "Preview a sample of the completed data manipulation in the Access Analyzer View and Table Creation Analysis Module wizard using Show Preview, then continue."
 sidebar_position: 90
 ---
 

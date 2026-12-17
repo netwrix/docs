@@ -1,6 +1,6 @@
 ---
 title: "Create Subscriptions"
-description: "Create Subscriptions"
+description: "Create Auditor subscriptions to reports, searches, the Behavior anomalies dashboard, or risk assessment overview, and set the file format and delivery options."
 sidebar_position: 10
 ---
 

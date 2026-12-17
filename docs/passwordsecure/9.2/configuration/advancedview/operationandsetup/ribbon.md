@@ -1,6 +1,6 @@
 ---
 title: "Ribbon"
-description: "Ribbon"
+description: "Learn how the Netwrix Password Secure ribbon works, including its dynamic actions, context menu, main menu access, ribbon tabs, and content tabs."
 sidebar_position: 10
 ---
 

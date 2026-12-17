@@ -29,7 +29,7 @@ Each card opens the list it counts, and the number on the card equals the number
 
 Under **What was discovered**, the headline reads "Your environment has" the number of AI agents "across" the number of platforms. The line under it says how many agents are high risk and how many open issues there are to resolve. **View issues** opens the **Issues** page.
 
-The category list shows only the categories that hold agents. Under the categories, a line says how many shadow AI tools need a decision.
+The category list shows only the categories that hold agents. Under the categories, a line says how many shadow AI tools need a decision. Where some platforms aren't connected, a line counts them, for example "3 more platforms you can connect". Click it to list each platform with **Connect**. A platform you skipped in Get started reads **Skipped in setup**.
 
 The picture beside the category list draws every agent as one dot, grouped around the ring by the platform it is on. One dot can stand for several agents. Each dot takes the color of its category, the same color the category list shows, as the legend under the picture says. Bigger dots have more open issues. Hover over a dot to see its platform and its risk. Select a dot to open the agent. To see only the agents at risk, use the picture's **High risk** filter.
 

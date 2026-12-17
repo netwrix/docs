@@ -1,6 +1,6 @@
 ---
 title: "Import a Taxonomy"
-description: "Import a Taxonomy"
+description: "Import a taxonomy into Data Classification from SharePoint, an XML file, or a built-in definition, then merge, compare, back up, and bulk update it."
 sidebar_position: 50
 ---
 

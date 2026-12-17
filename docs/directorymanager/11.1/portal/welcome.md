@@ -1,6 +1,6 @@
 ---
 title: "Welcome to the Portal"
-description: "Welcome to the Portal"
+description: "Use the Directory Manager portal to search the directory, manage groups and users, approve workflow requests, and run reports."
 sidebar_position: 50
 ---
 

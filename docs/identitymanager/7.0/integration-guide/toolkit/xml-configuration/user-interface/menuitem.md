@@ -1,6 +1,6 @@
 ---
 title: "MenuItem"
-description: ""
+description: "Learn how to configure a MenuItem in Identity Manager, including its identifier, display name, icon code, parent menu item, linked workflow, and URI properties."
 sidebar_position: 7
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Elevating Scripts"
-description: "Elevating Scripts"
+description: "Learn how to use PolicyPak Least Privilege Manager to elevate or block scripts, such as BAT, CMD, PS1, JS, JSE, VBS, VBE, and JAR files."
 sidebar_position: 40
 ---
 

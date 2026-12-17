@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online Permissions"
-description: "SharePoint Online Permissions"
+description: "See the Tenant Global Administrator role and API permissions Enterprise Auditor needs for agent-less SharePoint Online scans."
 sidebar_position: 30
 ---
 

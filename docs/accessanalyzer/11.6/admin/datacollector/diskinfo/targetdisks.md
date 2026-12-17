@@ -1,6 +1,6 @@
 ---
 title: "DiskInfo: Target Disks"
-description: "DiskInfo: Target Disks"
+description: "Select which disks to scan in Enterprise Auditor: all storage devices, a single drive letter, mount points, or a registry lookup."
 sidebar_position: 10
 ---
 

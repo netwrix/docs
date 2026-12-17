@@ -1,6 +1,6 @@
 ---
 title: "AD_MailSecurityGroups Job"
-description: "AD_MailSecurityGroups Job"
+description: "Use the Access Analyzer AD_MailSecurityGroups Job to find mail-enabled security groups in Active Directory and review membership and domain summary tables."
 sidebar_position: 80
 ---
 

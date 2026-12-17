@@ -1,6 +1,6 @@
 ---
 title: "Resources"
-description: "Resources"
+description: "Find Identity Manager references that generate access control rules and permissions to view, create, update, delete, and query resources."
 sidebar_position: 10
 ---
 

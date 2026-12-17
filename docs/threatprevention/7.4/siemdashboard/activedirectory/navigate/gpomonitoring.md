@@ -1,6 +1,6 @@
 ---
 title: "GPO Monitoring Dashboard"
-description: "GPO Monitoring Dashboard"
+description: "See the Threat Prevention GPO Monitoring dashboard cards for top GPOs, event status, changes by domain, and change details over the last 24 hours."
 sidebar_position: 30
 ---
 

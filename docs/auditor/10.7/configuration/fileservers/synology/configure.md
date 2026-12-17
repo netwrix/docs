@@ -1,6 +1,6 @@
 ---
 title: "Configure Synology File Servers for Audit"
-description: "Configure Synology File Servers for Audit"
+description: "Set up a Synology file server for Netwrix Auditor by enabling SMB log settings and configuring Log Center to send logs to a Syslog server over TCP or UDP."
 sidebar_position: 10
 ---
 

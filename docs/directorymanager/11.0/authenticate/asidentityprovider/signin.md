@@ -1,6 +1,6 @@
 ---
 title: "Sign In Using GroupID"
-description: "Sign In Using GroupID"
+description: "Learn how users sign in to service providers with GroupID single sign-on, including from the SAML Applications tab in GroupID Authenticate."
 sidebar_position: 30
 ---
 

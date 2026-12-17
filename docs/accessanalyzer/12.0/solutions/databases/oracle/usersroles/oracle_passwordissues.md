@@ -1,6 +1,6 @@
 ---
 title: "Oracle_PasswordIssues Job"
-description: "Oracle_PasswordIssues Job"
+description: "Use the Access Analyzer Oracle_PasswordIssues job to check Oracle user passwords against password policies and find weak hashes and default passwords."
 sidebar_position: 10
 ---
 

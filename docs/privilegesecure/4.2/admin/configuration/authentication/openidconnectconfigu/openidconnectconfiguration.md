@@ -1,6 +1,6 @@
 ---
 title: "OpenID Connect Configuration Wizard"
-description: "OpenID Connect Configuration Wizard"
+description: "Configure an OpenID Connect authentication connector in Privilege Secure: set up the client, test login, and map a User Id Field to an Active Directory field."
 sidebar_position: 20
 ---
 

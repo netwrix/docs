@@ -1,6 +1,6 @@
 ---
 title: "0.Collection > AD_ActivityCollection Job"
-description: "0.Collection > AD_ActivityCollection Job"
+description: "Learn how Enterprise Auditor imports Netwrix Activity Monitor logs from a network share or API Server and how to change retention."
 sidebar_position: 20
 ---
 

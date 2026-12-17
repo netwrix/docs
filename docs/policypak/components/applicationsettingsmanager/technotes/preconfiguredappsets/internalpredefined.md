@@ -1,6 +1,6 @@
 ---
 title: "Other: What is \"Internal (pre-Defined)\" Item Level Targeting?"
-description: "Other: What is \"Internal (pre-Defined)\" Item Level Targeting?"
+description: "Learn what Internal (pre-Defined) Item Level Targeting is in PolicyPak Paks and how to check for it in the readme file, the DesignStudio, or a GPO."
 sidebar_position: 470
 ---
 

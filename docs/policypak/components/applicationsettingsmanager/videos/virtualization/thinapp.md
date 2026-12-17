@@ -1,6 +1,6 @@
 ---
 title: "Manage ThinApp Packages on Physical or VDI machines using PolicyPak"
-description: "Manage ThinApp Packages on Physical or VDI machines using PolicyPak"
+description: "Use Group Policy and Netwrix PolicyPak to configure deployed ThinApp packages and lock down settings so users can't work around them."
 sidebar_position: 40
 ---
 # Manage ThinApp Packages on Physical or VDI machines using PolicyPak

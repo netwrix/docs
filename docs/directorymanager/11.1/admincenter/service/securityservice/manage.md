@@ -1,6 +1,6 @@
 ---
 title: "Manage Security Service Settings"
-description: "Manage Security Service Settings"
+description: "Rename, start, stop, or delete Security services in Directory Manager, and enable Distributed Cache so services share session information."
 sidebar_position: 20
 ---
 

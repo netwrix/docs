@@ -1,6 +1,6 @@
 ---
 title: "Register in Microsoft Entra ID"
-description: "Register in Microsoft Entra ID"
+description: "Learn how to register GroupID in the Microsoft Entra Admin Center so it can access Microsoft Entra ID groups and users, including the required app and role."
 sidebar_position: 10
 ---
 

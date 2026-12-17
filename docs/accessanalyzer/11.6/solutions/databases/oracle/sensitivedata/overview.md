@@ -1,6 +1,6 @@
 ---
 title: "5.Sensitive Data Job Group"
-description: "5.Sensitive Data Job Group"
+description: "Find where sensitive data exists on targeted Oracle database servers and who can access it with the Enterprise Auditor 5.Sensitive Data Job Group."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Oracle LDAP"
-description: "Oracle LDAP"
+description: "Learn how the Usercube Oracle LDAP package manages entries in Oracle Internet Directory, with its identifier, export, and fulfill details."
 sidebar_position: 250
 ---
 

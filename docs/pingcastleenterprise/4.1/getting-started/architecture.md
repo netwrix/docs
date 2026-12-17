@@ -1,4 +1,5 @@
 ---
+description: "Learn how PingCastle Enterprise architecture works: the server, scheduler service, CloudAPI, and PingCastle.exe agents, plus how reports reach the server."
 sidebar_position: 2
 sidebar_label: Architecture
 ---

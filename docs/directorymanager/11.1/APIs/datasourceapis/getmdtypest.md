@@ -1,6 +1,6 @@
 ---
 title: "Get Metadata of Data Source by Server Enter and ID"
-description: "Get Metadata of Data Source by Server Enter and ID"
+description: "Use this Directory Manager API to get metadata for data sources by file server type and data source type: MS Excel, Text/CSV, MS Access, or SQL server."
 sidebar_position: 110
 ---
 

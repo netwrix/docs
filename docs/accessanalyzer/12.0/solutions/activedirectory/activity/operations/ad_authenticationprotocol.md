@@ -1,6 +1,6 @@
 ---
 title: "AD_AuthenticationProtocol Job"
-description: "AD_AuthenticationProtocol Job"
+description: "See which authentication protocols are in use and which services and computers may be affected if you disable NTLM in Access Analyzer."
 sidebar_position: 10
 ---
 

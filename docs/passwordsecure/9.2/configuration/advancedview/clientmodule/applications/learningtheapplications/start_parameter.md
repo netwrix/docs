@@ -1,6 +1,6 @@
 ---
 title: "Start Parameter"
-description: "Start Parameter"
+description: "Learn how to define start parameters for SSO applications in Password Secure, use the configuration window, and add field placeholders by type or name."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Create a Provisioning Rule"
-description: "Create a Provisioning Rule"
+description: "Learn how to define scalar, navigation, and query rules in Identity Manager to compute target resource values from source resources and provision them."
 sidebar_position: 80
 ---
 

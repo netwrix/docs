@@ -1,6 +1,6 @@
 ---
 title: "Protect Agent/Server Communication"
-description: "Protect Agent/Server Communication"
+description: "Learn how to protect Usercube agent and server communication with OpenID Connect, encryption certificates, and an OpenIdClient with a hashed secret."
 sidebar_position: 10
 ---
 

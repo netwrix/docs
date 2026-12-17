@@ -1,6 +1,6 @@
 ---
 title: "Roles module"
-description: "Roles module"
+description: "See the functions in the Password Secure roles module, such as add, delete, notifications, favourites, permissions, and user rights."
 sidebar_position: 40
 ---
 

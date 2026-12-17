@@ -1,6 +1,6 @@
 ---
 title: "Organisational structure module"
-description: "Organisational structure module"
+description: "Use the Password Secure Web Application organisational structure module to manage users, connect Active Directory, and predefine rights."
 sidebar_position: 30
 ---
 

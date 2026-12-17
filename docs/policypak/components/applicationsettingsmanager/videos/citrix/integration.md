@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and Citrix: Better Together.. A quick introduction!"
-description: "PolicyPak and Citrix: Better Together.. A quick introduction!"
+description: "Watch a two minute overview video to see how Netwrix PolicyPak helps with Citrix Virtual Apps, Citrix Virtual Desktops, and Citrix Endpoint Management."
 sidebar_position: 20
 ---
 # PolicyPak and Citrix: Better Together.. A quick introduction!

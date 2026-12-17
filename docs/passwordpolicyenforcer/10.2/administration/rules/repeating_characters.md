@@ -1,6 +1,6 @@
 ---
 title: "Repeating Characters Rule"
-description: "Repeating Characters Rule"
+description: "Set the maximum consecutive repeating characters allowed in passwords with the Password Policy Enforcer Repeating Characters rule, and customize its messages."
 sidebar_position: 160
 ---
 

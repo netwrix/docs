@@ -1,6 +1,6 @@
 ---
 title: "Customization Reports"
-description: "Customization Reports"
+description: "Use Flashlight reports to find customizations with poor script IDs, missing descriptions, or inactive owners, plus deleted ones."
 sidebar_position: 70
 ---
 

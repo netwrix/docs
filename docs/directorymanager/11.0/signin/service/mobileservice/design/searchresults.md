@@ -1,6 +1,6 @@
 ---
 title: "Customize the Search Results Pages"
-description: "Customize the Search Results Pages"
+description: "Add, edit, and remove fields on the Groups and Default search results pages in the GroupID mobile app using Admin Center Design Settings."
 sidebar_position: 20
 ---
 

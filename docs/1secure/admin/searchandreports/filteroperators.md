@@ -1,6 +1,6 @@
 ---
 title: "Filter Operators"
-description: "Filter Operators"
+description: "Use 1Secure search operators such as Contains, Equals, Starts with, and Ends with to set conditions for the data your filters retrieve."
 sidebar_position: 100
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Customizations Overview"
-description: "Customizations Overview"
+description: "Learn how Strongpoint for Salesforce customization records document what customizations exist, who uses them, and how they connect, so you can search them."
 sidebar_position: 70
 ---
 

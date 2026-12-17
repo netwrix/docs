@@ -1,6 +1,6 @@
 ---
 title: "Manage Firefox Add-ons using Group Policy"
-description: "Manage Firefox Add-ons using Group Policy"
+description: "Learn how Netwrix PolicyPak can enable or disable Firefox Extensions, Appearance, Plugins, and Services add-ons using Group Policy, with a video walkthrough."
 sidebar_position: 120
 ---
 # Manage Firefox Add-ons using Group Policy

@@ -1,6 +1,6 @@
 ---
 title: "Mobile devices"
-description: "Mobile devices"
+description: "Learn how the Netwrix Password Secure Mobile App stores passwords securely on iOS and Android smartphones and tablets."
 sidebar_position: 70
 ---
 

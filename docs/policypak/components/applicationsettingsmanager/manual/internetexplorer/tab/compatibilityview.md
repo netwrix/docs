@@ -1,6 +1,6 @@
 ---
 title: "Compatibility View Tab"
-description: "Compatibility View Tab"
+description: "Manage which websites open in Compatibility View for Internet Explorer using the Compatibility View tab in the PolicyPak Application Settings Manager IE AppSet."
 sidebar_position: 100
 ---
 

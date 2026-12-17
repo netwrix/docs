@@ -1,6 +1,6 @@
 ---
 title: "ExchangePS: Filter by Message"
-description: "ExchangePS: Filter by Message"
+description: "Define filter conditions for a Mailbox Search in Access Analyzer using specific words, date ranges, and search mailbox parameters."
 sidebar_position: 70
 ---
 

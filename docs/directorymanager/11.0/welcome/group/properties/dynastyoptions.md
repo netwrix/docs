@@ -1,6 +1,6 @@
 ---
 title: "Group properties - Dynasty Options tab"
-description: "Group properties - Dynasty Options tab"
+description: "Use the Dynasty Options tab in GroupID to edit Dynasty attributes, the alias and display name templates, managerial structure, and attribute inheritance."
 sidebar_position: 100
 ---
 

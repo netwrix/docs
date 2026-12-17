@@ -1,6 +1,6 @@
 ---
 title: "ADPermissions Data Collector"
-description: "ADPermissions Data Collector"
+description: "Learn how the Access Analyzer ADPermissions Data Collector gathers advanced security permissions of AD objects, plus its protocols, ports, and wizard pages."
 sidebar_position: 50
 ---
 

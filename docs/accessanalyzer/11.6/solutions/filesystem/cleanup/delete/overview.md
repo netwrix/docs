@@ -1,6 +1,6 @@
 ---
 title: "4. Delete Job Group"
-description: "4. Delete Job Group"
+description: "Use the Access Analyzer Delete job group to report on and delete resources from targeted file servers, with the prerequisite jobs and workflow steps."
 sidebar_position: 40
 ---
 

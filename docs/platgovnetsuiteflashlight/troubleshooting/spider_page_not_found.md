@@ -1,6 +1,6 @@
 ---
 title: "Spider Page Not Found"
-description: "Spider Page Not Found"
+description: "Fix the Spider Page Not Found error in Strongpoint for NetSuite Flashlight by turning on Web Site Hosting Files Always Available in General Preferences."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMetrics: Scope"
-description: "ExchangeMetrics: Scope"
+description: "Select the time period for data collection and choose the table design for the collected data in the Exchange Metrics Data Collector Wizard."
 sidebar_position: 20
 ---
 

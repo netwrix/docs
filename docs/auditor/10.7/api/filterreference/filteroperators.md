@@ -1,6 +1,6 @@
 ---
 title: "Operators"
-description: "Operators"
+description: "Learn how Netwrix Auditor filter operators such as Contains, Equals, Starts with, Ends with, and In group work, with examples for the Who filter."
 sidebar_position: 20
 ---
 

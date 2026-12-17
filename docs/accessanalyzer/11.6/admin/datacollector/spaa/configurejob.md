@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Custom Connection Profile & Host List"
-description: "SharePoint Custom Connection Profile & Host List"
+description: "Learn how to create a custom Connection Profile and host list for the SPAA Data Collector to scan SharePoint on-premises farms and SharePoint Online."
 sidebar_position: 20
 ---
 

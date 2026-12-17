@@ -1,6 +1,6 @@
 ---
 title: "FS_DomainUserACLs Job"
-description: "FS_DomainUserACLs Job"
+description: "Learn how the FS_DomainUserACLs job in Access Analyzer reports domain users with direct permissions on file server resources, plus its analysis tasks."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online"
-description: "SharePoint Online"
+description: "Learn how to add a SharePoint Online host to Activity Monitor, choose operations to monitor, and send activity to a log file or Syslog server."
 sidebar_position: 140
 ---
 

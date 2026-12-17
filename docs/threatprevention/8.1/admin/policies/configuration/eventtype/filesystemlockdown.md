@@ -1,6 +1,6 @@
 ---
 title: "File System Lockdown"
-description: "File System Lockdown Event Type"
+description: "Configure the File System Lockdown event type in Threat Prevention to block file create, read, write, delete, and rename activity on selected paths."
 sidebar_position: 120
 ---
 

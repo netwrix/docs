@@ -1,6 +1,6 @@
 ---
 title: "EPE Settings Window"
-description: "EPE Settings Window"
+description: "Configure Threat Prevention to deploy the HIBP hash database, check for updates, and customize EPE password rejection messages."
 sidebar_position: 30
 ---
 

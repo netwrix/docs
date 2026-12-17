@@ -1,6 +1,6 @@
 ---
 title: "AWS: Sensitive Data Settings"
-description: "AWS: Sensitive Data Settings"
+description: "Configure Access Analyzer sensitive data discovery settings, including file size, file types to scan, differential scans, and scan processes."
 sidebar_position: 40
 ---
 

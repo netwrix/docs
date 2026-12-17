@@ -1,6 +1,6 @@
 ---
 title: "Does PolicyPak Manage Chrome or Edge \"Flags\"?"
-description: "Does PolicyPak Manage Chrome or Edge \"Flags\"?"
+description: "Learn how to use Chrome flags and command-line switches with Netwrix PolicyPak Browser Router, such as launching a URL in Incognito mode."
 sidebar_position: 100
 ---
 

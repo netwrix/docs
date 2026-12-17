@@ -1,6 +1,6 @@
 ---
 title: "Configure Local Audit Policies"
-description: "Configure Local Audit Policies"
+description: "Configure local audit policies in the Local Security Policy snap-in so Auditor captures Who and When for changes to services, file shares, and the registry."
 sidebar_position: 40
 ---
 

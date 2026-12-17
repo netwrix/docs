@@ -1,6 +1,6 @@
 ---
 title: "SQL Server"
-description: "SQL Server"
+description: "Learn how Netwrix Auditor audits SQL Server, including the primary key requirement for Before and After values, monitored object types, and logons."
 sidebar_position: 110
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Google Workspace"
-description: "Google Workspace"
+description: "Configure the Identity Manager Google Workspace connector to export and fulfill users, groups, organizational units, and roles, with prerequisites."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "NetApp Data ONTAP"
-description: "NetApp Data ONTAP"
+description: "Configure audit settings for Data ONTAP with a monitoring plan or manually, including Clustered Data ONTAP 8 and ONTAP 9, for Netwrix Auditor."
 sidebar_position: 30
 ---
 

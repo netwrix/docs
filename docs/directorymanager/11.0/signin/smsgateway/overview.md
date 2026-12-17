@@ -1,6 +1,6 @@
 ---
 title: "SMS Gateway"
-description: "SMS Gateway"
+description: "Learn how GroupID uses an SMS gateway account to send verification codes and new passwords, which gateways it supports, and how to add a custom gateway."
 sidebar_position: 140
 ---
 

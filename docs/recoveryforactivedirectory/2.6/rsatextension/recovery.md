@@ -1,6 +1,6 @@
 ---
 title: "Restore an Object"
-description: "Restore an Object"
+description: "Restore deleted users, computers, groups, and OUs from the Recycle Bin in Active Directory Users and Computers with Recovery for Active Directory."
 sidebar_position: 20
 ---
 

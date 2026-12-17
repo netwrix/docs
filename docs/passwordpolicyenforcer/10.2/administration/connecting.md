@@ -1,6 +1,6 @@
 ---
 title: "Connect to a Configuration"
-description: "Connect to a Configuration"
+description: "Connect the Password Policy Enforcer console to a domain configuration in Active Directory or a local configuration in the registry."
 sidebar_position: 60
 ---
 

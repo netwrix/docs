@@ -1,6 +1,6 @@
 ---
 title: "2.Users Job Group"
-description: "2.Users Job Group"
+description: "Review AWS IAM user MFA status, access key usage, and stale users with the Access Analyzer 2.Users job group, plus root account security practices."
 sidebar_position: 40
 ---
 

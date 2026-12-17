@@ -1,6 +1,6 @@
 ---
 title: "Server Configuration"
-description: "Server Configuration"
+description: "Configure Usercube Server database, end-user authentication, and general-purpose settings in appsettings.json or environment variables."
 sidebar_position: 10
 ---
 

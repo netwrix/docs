@@ -1,6 +1,6 @@
 ---
 title: "Hitachi NAS Tab"
-description: "Hitachi NAS Tab"
+description: "Edit Hitachi host settings and the Path pooling interval, set to 15 seconds by default, on the Hitachi NAS tab in Activity Monitor host properties."
 sidebar_position: 50
 ---
 

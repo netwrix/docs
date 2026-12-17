@@ -1,6 +1,6 @@
 ---
 title: "Start Web Session"
-description: "Start Web Session"
+description: "Learn how to start a web activity session from the Privilege Secure browser extension by selecting a Resource and Activity, then launching the session."
 sidebar_position: 10
 ---
 

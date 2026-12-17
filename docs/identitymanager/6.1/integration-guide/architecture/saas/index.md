@@ -1,6 +1,6 @@
 ---
 title: "SaaS Environment"
-description: "SaaS Environment"
+description: "Review the architecture Netwrix recommends for Usercube in a SaaS environment, including when extra agents are needed on a sensitive network."
 sidebar_position: 10
 ---
 

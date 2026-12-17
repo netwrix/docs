@@ -1,6 +1,6 @@
 ---
 title: "Dell Celerra or VNX"
-description: "Dell Celerra or VNX"
+description: "Add a Dell Celerra or VNX host to Activity Monitor: choose protocols, operations, and log file or Syslog output, then edit host properties."
 sidebar_position: 12
 ---
 

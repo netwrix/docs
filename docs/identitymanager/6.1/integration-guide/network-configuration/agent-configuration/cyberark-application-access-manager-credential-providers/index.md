@@ -1,6 +1,6 @@
 ---
 title: "CyberArk's AAM Credential Providers"
-description: "CyberArk's AAM Credential Providers"
+description: "Learn how to connect Usercube to CyberArk AAM so credentials are stored in a vault instead of plain text in appsettings.agent.json."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Unix: Input"
-description: "Unix: Input"
+description: "Configure the Unix Data Collector Wizard Input page in Access Analyzer: choose a SQL table, filter nulls and duplicates, and set the data input method."
 sidebar_position: 20
 ---
 

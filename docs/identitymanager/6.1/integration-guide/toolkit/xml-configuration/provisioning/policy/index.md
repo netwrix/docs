@@ -1,6 +1,6 @@
 ---
 title: "Policy"
-description: "Policy"
+description: "Configure a Usercube policy and its properties, including grace period, maximum duration, and comment activation, with examples."
 sidebar_position: 90
 ---
 

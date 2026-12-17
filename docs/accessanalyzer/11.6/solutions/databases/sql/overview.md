@@ -1,6 +1,6 @@
 ---
 title: "SQL Job Group"
-description: "SQL Job Group"
+description: "Enterprise Auditor SQL Job Group reports on SQL Server and Azure SQL users, roles, activity, permissions, configuration, and sensitive data."
 sidebar_position: 70
 ---
 

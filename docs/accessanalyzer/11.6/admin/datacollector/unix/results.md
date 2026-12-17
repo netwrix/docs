@@ -1,6 +1,6 @@
 ---
 title: "Unix: Results"
-description: "Unix: Results"
+description: "Use the Results page of the Access Analyzer Unix Data Collector Wizard to choose which properties to return and which to use for the ROWKEY."
 sidebar_position: 50
 ---
 

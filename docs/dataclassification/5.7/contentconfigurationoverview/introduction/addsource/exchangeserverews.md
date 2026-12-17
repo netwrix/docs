@@ -1,6 +1,6 @@
 ---
 title: "Exchange Server (EWS)"
-description: "Exchange Server (EWS)"
+description: "Configure an Exchange Server (EWS) source in Netwrix Data Classification to crawl multiple mailboxes using Modern or Basic authentication and Match Rules."
 sidebar_position: 40
 ---
 

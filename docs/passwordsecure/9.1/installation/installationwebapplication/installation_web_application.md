@@ -1,6 +1,6 @@
 ---
 title: "Installation Web Application"
-description: "Installation Web Application"
+description: "Install the Web Application for Netwrix Password Secure: enable databases, then enter the destination, server IP, host address, and port."
 sidebar_position: 40
 ---
 

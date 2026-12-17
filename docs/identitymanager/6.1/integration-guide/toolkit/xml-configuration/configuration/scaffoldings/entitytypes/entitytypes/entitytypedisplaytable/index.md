@@ -1,6 +1,6 @@
 ---
 title: "EntityTypeDisplayTable"
-description: "EntityTypeDisplayTable"
+description: "Learn how to use EntityTypeDisplayTable in Identity Manager to display all resources of an entity type in a table, with its property and generated XML."
 sidebar_position: 30
 ---
 

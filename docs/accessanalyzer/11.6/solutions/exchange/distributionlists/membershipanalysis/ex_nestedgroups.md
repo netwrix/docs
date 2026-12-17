@@ -1,6 +1,6 @@
 ---
 title: "EX_NestedGroups Job"
-description: "EX_NestedGroups Job"
+description: "Learn how the Access Analyzer EX_NestedGroups job finds nesting in distribution groups and which analysis tasks create its Details and domain summary tables."
 sidebar_position: 40
 ---
 

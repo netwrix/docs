@@ -1,6 +1,6 @@
 ---
 title: "Change Owner"
-description: "Change Owner"
+description: "Use the Change Owner Parameters page in Access Analyzer to select a trustee as the new owner and replace the owner on all child objects."
 sidebar_position: 90
 ---
 

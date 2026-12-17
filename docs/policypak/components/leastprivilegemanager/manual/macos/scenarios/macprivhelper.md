@@ -1,6 +1,6 @@
 ---
 title: "Privilege Elevation (aka Helper Policies)"
-description: "Privilege Elevation (aka Helper Policies)"
+description: "Create a Privilege Elevation policy in PolicyPak Cloud so Mac helper applications install without admin rights, and review the action and approve types."
 sidebar_position: 80
 ---
 

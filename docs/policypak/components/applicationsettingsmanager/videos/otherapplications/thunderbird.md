@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak for Thunderbird"
-description: "PolicyPak for Thunderbird"
+description: "Learn how Netwrix PolicyPak delivers and locks down Thunderbird settings such as spell-check, anti-virus quarantine, default mail client, and updates."
 sidebar_position: 80
 ---
 # PolicyPak for Thunderbird

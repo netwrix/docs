@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Use the Activity Monitor Console to deploy and manage activity agents, configure host monitoring, and search events within activity log files."
 sidebar_position: 40
 ---
 

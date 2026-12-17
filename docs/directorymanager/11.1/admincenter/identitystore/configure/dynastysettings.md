@@ -1,6 +1,6 @@
 ---
 title: "Manage Dynasty Settings"
-description: "Manage Dynasty Settings"
+description: "Configure how Directory Manager updates Dynasty children, deletes empty and orphan child Dynasties, and sets attributes that children inherit from parents."
 sidebar_position: 60
 ---
 

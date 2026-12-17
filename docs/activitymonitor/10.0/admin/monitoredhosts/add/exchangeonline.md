@@ -1,6 +1,6 @@
 ---
 title: "Exchange Online"
-description: "Exchange Online"
+description: "Learn how to add an Exchange Online host to Activity Monitor, from connecting with Tenant ID and Client ID to choosing a Log File or Syslog Server output."
 sidebar_position: 50
 ---
 

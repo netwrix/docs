@@ -1,6 +1,6 @@
 ---
 title: "AD_CircularNesting Job"
-description: "AD_CircularNesting Job"
+description: "Use the Access Analyzer AD_CircularNesting job to find circularly nested Active Directory groups that complicate effective access, and review its report."
 sidebar_position: 20
 ---
 

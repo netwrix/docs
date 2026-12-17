@@ -1,6 +1,6 @@
 ---
 title: "Select Computer Window"
-description: "Select Computer Window"
+description: "Use the Select Computer window in Threat Prevention to browse or search for computers and add them to the Hosts (from) or Hosts (to) filter."
 sidebar_position: 100
 ---
 

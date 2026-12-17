@@ -1,6 +1,6 @@
 ---
 title: "Integration Event Log Fields"
-description: "Integration Event Log Fields"
+description: "See how the add-on fills Netwrix Auditor Integration event log fields, such as Source, EventID, and Task Category, from Activity Records."
 sidebar_position: 60
 ---
 

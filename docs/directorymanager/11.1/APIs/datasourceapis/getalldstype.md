@@ -1,6 +1,6 @@
 ---
 title: "Get All Data Sources by Type"
-description: "Get All Data Sources by Type"
+description: "Use the GET endpoint to retrieve all data sources of a specific type, such as SQL Server or MS Excel, and see a sample response in Directory Manager."
 sidebar_position: 70
 ---
 

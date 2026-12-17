@@ -1,6 +1,6 @@
 ---
 title: "Timeout Parameter"
-description: "Timeout Parameter"
+description: "Set the AuthSessionTimeout parameter in the Access Reviews config file to change how many minutes of inactivity end a user session. Default is 15."
 sidebar_position: 20
 ---
 

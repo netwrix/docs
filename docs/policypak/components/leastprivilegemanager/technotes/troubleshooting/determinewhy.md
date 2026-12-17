@@ -1,6 +1,6 @@
 ---
 title: "What log can help me determine why an application (MSI, etc.) was ALLOWED, ELEVATED or BLOCKED?"
-description: "What log can help me determine why an application (MSI, etc.) was ALLOWED, ELEVATED or BLOCKED?"
+description: "Find the ppUser_Operational.log file in Netwrix PolicyPak Least Privilege Manager to see why an application was allowed, elevated, or blocked."
 sidebar_position: 20
 ---
 

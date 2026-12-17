@@ -1,6 +1,6 @@
 ---
 title: "App Tokens Page"
-description: "App Tokens Page"
+description: "Generate, view, and copy app tokens in Threat Manager so the Activity Monitor and Access Analyzer can send data to the Threat Manager database."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "NetApp"
-description: "NetApp"
+description: "Add a NetApp host to Activity Monitor, set FPolicy options, pick CIFS or NFS protocols, and log activity to a file or Syslog server."
 sidebar_position: 90
 ---
 

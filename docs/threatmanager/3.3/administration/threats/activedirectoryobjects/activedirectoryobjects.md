@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Object Details Pages"
-description: "Active Directory Object Details Pages"
+description: "Learn how Threat Manager Active Directory object details pages show users, groups, and hosts, including profile cards, tabs, and tags."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "General Tab"
-description: "General Tab"
+description: "Edit a Threat Prevention template's name, description, and tags, view its history, and set a schedule for when its policies are active."
 sidebar_position: 10
 ---
 

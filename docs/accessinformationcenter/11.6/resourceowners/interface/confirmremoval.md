@@ -1,6 +1,6 @@
 ---
 title: "Confirm Removal Window"
-description: "Confirm Removal Window"
+description: "Remove a resource from the Resource Owners interface in Access Information Center while keeping its action history and canceling pending actions."
 sidebar_position: 50
 ---
 

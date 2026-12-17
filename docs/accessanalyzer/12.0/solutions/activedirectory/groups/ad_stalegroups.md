@@ -1,6 +1,6 @@
 ---
 title: "AD_StaleGroups Job"
-description: "AD_StaleGroups Job"
+description: "Use the Access Analyzer AD_StaleGroups Job to find groups with stale users who never logged on, are disabled, or have been inactive 60 days."
 sidebar_position: 110
 ---
 

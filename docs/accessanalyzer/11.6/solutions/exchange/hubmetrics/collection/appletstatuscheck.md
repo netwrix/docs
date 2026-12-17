@@ -1,6 +1,6 @@
 ---
 title: ".AppletStatusCheck Job"
-description: ".AppletStatusCheck Job"
+description: "Learn how the .AppletStatusCheck Job in Access Analyzer checks the health and status of the applet on target Exchange servers using the Script Data Collector."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Image management"
-description: "Image management"
+description: "Learn how to upload icons and logos in Password Secure image management, link them to data records, and see the required rights and file conditions."
 sidebar_position: 70
 ---
 

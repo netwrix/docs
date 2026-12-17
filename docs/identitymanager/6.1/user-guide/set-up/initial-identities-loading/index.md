@@ -1,6 +1,6 @@
 ---
 title: "Create the Workforce Repository"
-description: "Create the Workforce Repository"
+description: "Learn how to create the workforce repository in Usercube by loading identities from an Excel file with the right attributes and unique properties."
 sidebar_position: 20
 ---
 

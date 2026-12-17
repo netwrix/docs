@@ -1,6 +1,6 @@
 ---
 title: "Configure Local Audit Policies"
-description: "Configure Local Audit Policies"
+description: "Learn how to configure local audit policies in the Local Security Policy snap-in on target servers to capture Who and When values for Auditor changes."
 sidebar_position: 40
 ---
 

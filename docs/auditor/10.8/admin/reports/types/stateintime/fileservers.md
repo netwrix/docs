@@ -1,6 +1,6 @@
 ---
 title: "File Servers State-In-Time Reports"
-description: "File Servers State-In-Time Reports"
+description: "Review limitations for Auditor File Server State-in-Time reports, including which reports don't support the % wildcard in the Object Path field."
 sidebar_position: 30
 ---
 

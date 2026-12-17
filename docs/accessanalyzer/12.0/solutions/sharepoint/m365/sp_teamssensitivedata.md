@@ -1,6 +1,6 @@
 ---
 title: "SP_TeamsSensitiveData Job"
-description: "SP_TeamsSensitiveData Job"
+description: "Learn how the Access Analyzer SP_TeamsSensitiveData Job analyzes sensitive data activity in Teams sites and produces the Teams Sensitive Data Report."
 sidebar_position: 70
 ---
 

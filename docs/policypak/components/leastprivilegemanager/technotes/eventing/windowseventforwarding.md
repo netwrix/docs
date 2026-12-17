@@ -1,6 +1,6 @@
 ---
 title: "How to forward interesting events for Least Privilege Manager (or anything else) to a centralized location using Windows Event Forwarding."
-description: "How to forward interesting events for Least Privilege Manager (or anything else) to a centralized location using Windows Event Forwarding."
+description: "Learn how to forward Least Privilege Manager events to a central collector with Windows Event Forwarding, using Group Policy, WinRM, and a subscription."
 sidebar_position: 10
 ---
 

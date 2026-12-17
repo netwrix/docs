@@ -1,6 +1,6 @@
 ---
 title: "Add a Taxonomy"
-description: "Add a Taxonomy"
+description: "Learn how to add a taxonomy in Data Classification by uploading default taxonomies or importing a custom XML taxonomy file in the administrative web console."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Activity Summary Report"
-description: "Activity Summary Report"
+description: "Use the Activity Summary report at the File System node in Access Information Center to see total file and folder operations for each scanned server."
 sidebar_position: 20
 ---
 

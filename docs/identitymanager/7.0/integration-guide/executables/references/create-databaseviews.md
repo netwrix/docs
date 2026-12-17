@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Create-DatabaseViews"
-description: "Usercube-Create-DatabaseViews"
+description: "Use the Usercube-Create-DatabaseViews tool to generate SQL views of the entity model in the Identity Manager database, with an example command and arguments."
 sidebar_position: 60
 ---
 

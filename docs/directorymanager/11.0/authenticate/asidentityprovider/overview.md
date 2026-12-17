@@ -1,6 +1,6 @@
 ---
 title: "GroupID as an Identity Provider"
-description: "GroupID as an Identity Provider"
+description: "Register a third-party application as a service provider in GroupID to authenticate its users, and set default issuer URL and signing certificate values."
 sidebar_position: 10
 ---
 

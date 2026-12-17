@@ -1,6 +1,6 @@
 ---
 title: "Configuring the Web Console to use ADFS"
-description: "Configuring the Web Console to use ADFS"
+description: "Configure the Enterprise Auditor Web Console to use ADFS single sign-on by adding a relying party trust and updating the config file."
 sidebar_position: 80
 ---
 

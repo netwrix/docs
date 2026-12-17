@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Fulfill-EasyVista"
-description: "Usercube-Fulfill-EasyVista"
+description: "Use this Identity Manager executable to create, update, and archive employees in an EasyVista instance, with argument details and examples."
 sidebar_position: 170
 ---
 

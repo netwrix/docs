@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMailbox: Summary"
-description: "ExchangeMailbox: Summary"
+description: "Review the configured query on the Summary page of the Access Analyzer Exchange Mailbox Data Collector Wizard, then click Finish to save or Cancel to close."
 sidebar_position: 60
 ---
 

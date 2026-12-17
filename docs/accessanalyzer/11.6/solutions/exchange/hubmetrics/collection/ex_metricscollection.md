@@ -1,6 +1,6 @@
 ---
 title: "EX_MetricsCollection Job"
-description: "EX_MetricsCollection Job"
+description: "Learn how Access Analyzer collects Exchange message tracking logs and how to change the history retention period."
 sidebar_position: 20
 ---
 

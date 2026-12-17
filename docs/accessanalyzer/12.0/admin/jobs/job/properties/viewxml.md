@@ -1,6 +1,6 @@
 ---
 title: "View Job XML File"
-description: "View Job XML File"
+description: "Open a job's XML file in Access Analyzer with the View XML button in the Job Properties window to see its job, query, and reporting configurations."
 sidebar_position: 100
 ---
 

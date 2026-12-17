@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Protect-CertificatePassword"
-description: "Usercube-Protect-CertificatePassword"
+description: "Learn how to encrypt a .pfx archive password for Usercube and store the encrypted version in a configuration file in place of the plain text one."
 sidebar_position: 300
 ---
 

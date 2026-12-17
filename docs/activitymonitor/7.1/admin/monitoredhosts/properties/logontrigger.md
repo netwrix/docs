@@ -1,6 +1,6 @@
 ---
 title: "Logon Trigger Tab"
-description: "Logon Trigger Tab"
+description: "Configure a logon trigger for SQL activity monitoring in Activity Monitor so it can obtain client connection IP addresses, then use Check Status to verify it."
 sidebar_position: 70
 ---
 

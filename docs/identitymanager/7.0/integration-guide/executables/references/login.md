@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Login"
-description: "Usercube-Login"
+description: "Authenticate with an Identity Provider to get an authentication token for remote deployment or export of Identity Manager configuration."
 sidebar_position: 240
 ---
 

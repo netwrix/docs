@@ -1,6 +1,6 @@
 ---
 title: "Import the License File"
-description: "Import the License File"
+description: "Learn how to import a license file in Netwrix Privilege Secure from the About page, and how an expired license affects user logins and user count."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "New-Container"
-description: "New-Container"
+description: "Use the New-Container commandlet in Directory Manager to create an organizational unit in Directory, including nested units, with syntax and two examples."
 sidebar_position: 80
 ---
 

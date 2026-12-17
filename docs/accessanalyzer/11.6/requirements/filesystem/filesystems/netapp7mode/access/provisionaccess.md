@@ -1,6 +1,6 @@
 ---
 title: "Provision Account"
-description: "Provision Account"
+description: "Create a role, assign it to a group, and add a domain user to run Access Auditing and Sensitive Data Discovery Auditing scans from Enterprise Auditor."
 sidebar_position: 10
 ---
 

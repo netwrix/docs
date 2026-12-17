@@ -1,6 +1,6 @@
 ---
 title: "Role-Based Access and Delegation"
-description: "Role-Based Access and Delegation"
+description: "Learn how Auditor roles control access and delegation, from Global administrator to Contributor, and compare what each role can configure, review, and modify."
 sidebar_position: 230
 ---
 

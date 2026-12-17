@@ -1,6 +1,6 @@
 ---
 title: "SQLscripting Analysis Module"
-description: "SQLscripting Analysis Module"
+description: "Use the SQLscripting analysis module in Enterprise Auditor to apply SQL scripting to a job, check syntax, and manage variables and tables."
 sidebar_position: 50
 ---
 

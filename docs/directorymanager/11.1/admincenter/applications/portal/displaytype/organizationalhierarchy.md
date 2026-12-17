@@ -1,6 +1,6 @@
 ---
 title: "Specify Attributes for Organizational Hierarchy"
-description: "Specify Attributes for Organizational Hierarchy"
+description: "Replace one of the four attributes shown on the organizational hierarchy chart in the GroupID Portal by choosing a field, display name, and display type."
 sidebar_position: 120
 ---
 

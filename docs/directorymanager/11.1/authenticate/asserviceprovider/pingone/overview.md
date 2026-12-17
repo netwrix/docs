@@ -1,6 +1,6 @@
 ---
 title: "SAML Configuration for Directory Manager using PingOne"
-description: "SAML Configuration for Directory Manager using PingOne"
+description: "Learn the steps to configure single sign-on in Directory Manager using PingOne as a provider, from generating the metadata file to signing in."
 sidebar_position: 50
 ---
 

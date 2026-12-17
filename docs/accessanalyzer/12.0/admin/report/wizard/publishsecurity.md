@@ -1,6 +1,6 @@
 ---
 title: "Publish Security Page"
-description: "Publish Security Page"
+description: "Add or remove Report Viewer accounts and manage inherited report viewing permissions in the Access Analyzer Report Configuration wizard."
 sidebar_position: 30
 ---
 
@@ -11,7 +11,7 @@ with inherited permissions to view the generated report.
 
 :::note
 This page is only enabled if Role Based Access is configured for the Access Analyzer
-Console. See the [Role Based Access](/docs/accessanalyzer/12.0/admin/settings/access/rolebased/overview.md) topic for
+Console. See the [Role Based Access](/docs/accessanalyzer/12.0/configuration/role-based-access/overview.md) topic for
 additional information.
 :::
 

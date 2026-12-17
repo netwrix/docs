@@ -1,6 +1,6 @@
 ---
 title: "Google Drive"
-description: "Google Drive"
+description: "Configure tagging to write classifications to Google Drive document properties and set up collection exclusions by file location or metadata."
 sidebar_position: 60
 ---
 

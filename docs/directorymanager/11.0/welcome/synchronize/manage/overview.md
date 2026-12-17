@@ -1,6 +1,6 @@
 ---
 title: "Manage Jobs"
-description: "Manage Jobs"
+description: "Learn how Synchronize in Directory Manager lets you create, manage, and schedule jobs and job collections, with links to templates and scheduling."
 sidebar_position: 50
 ---
 

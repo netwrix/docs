@@ -1,6 +1,6 @@
 ---
 title: "Choose Appropriate Execution Scenario"
-description: "Choose Appropriate Execution Scenario"
+description: "Choose how to run the Auditor Add-on: on the Auditor Server or a remote server, with current user or explicitly defined credentials."
 sidebar_position: 20
 ---
 

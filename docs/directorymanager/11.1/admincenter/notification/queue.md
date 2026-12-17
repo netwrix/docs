@@ -1,6 +1,6 @@
 ---
 title: "Manage the Notification Queue"
-description: "Manage the Notification Queue"
+description: "View the Directory Manager notification queue in Admin Center, filter pending or failed notifications, and send or delete them manually."
 sidebar_position: 10
 ---
 

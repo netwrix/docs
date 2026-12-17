@@ -1,6 +1,6 @@
 ---
 title: "ReportQuery"
-description: "ReportQuery"
+description: "Define queries that generate a report in a CSV file in Identity Manager, and review the Identifier, Query, and ReturnedEntityType properties."
 sidebar_position: 10
 ---
 

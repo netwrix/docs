@@ -1,6 +1,6 @@
 ---
 title: "Synchronization"
-description: "Synchronization"
+description: "Learn how Netwrix Password Secure syncs data between the mobile database and the server database, what triggers it, and how newer fields are chosen."
 sidebar_position: 40
 ---
 

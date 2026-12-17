@@ -1,6 +1,6 @@
 ---
 title: "Execute PS Script"
-description: "Execute PS Script"
+description: "Run Windows PowerShell scripts against a selected event from the Recent Events tab of a policy in Netwrix Threat Prevention using the Execute PS script option."
 sidebar_position: 30
 ---
 

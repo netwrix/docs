@@ -1,6 +1,6 @@
 ---
 title: "Admin Center History"
-description: "Admin Center History"
+description: "See which Admin Center actions Directory Manager tracks, add notes to history items, filter them, and export history to Excel, CSV, or XML."
 sidebar_position: 60
 ---
 

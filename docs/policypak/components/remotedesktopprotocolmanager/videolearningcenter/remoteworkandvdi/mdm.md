@@ -1,6 +1,6 @@
 ---
 title: "Create and update .RDP files for end-users using PolicyPak MDM Edition"
-description: "Create and update .RDP files for end-users using PolicyPak MDM Edition"
+description: "Learn how PolicyPak RDP Manager lets you deliver .RDP files to end-users and dictate connections as you want them defined with PolicyPak MDM Edition."
 sidebar_position: 30
 ---
 

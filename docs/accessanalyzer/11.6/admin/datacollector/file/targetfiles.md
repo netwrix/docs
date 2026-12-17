@@ -1,6 +1,6 @@
 ---
 title: "File: Target Files"
-description: "File: Target Files"
+description: "Scope Enterprise Auditor data collection with filters for fixed path, registry lookup, name, last modification time, and file size."
 sidebar_position: 20
 ---
 

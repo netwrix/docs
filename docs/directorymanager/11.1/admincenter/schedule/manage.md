@@ -1,6 +1,6 @@
 ---
 title: "Manage Schedules"
-description: "Manage Schedules"
+description: "Learn how to view, search, run, disable, edit, terminate, and delete the schedules defined for an identity store in Directory Manager."
 sidebar_position: 160
 ---
 

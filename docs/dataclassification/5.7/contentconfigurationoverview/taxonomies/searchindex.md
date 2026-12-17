@@ -1,6 +1,6 @@
 ---
 title: "Search Index"
-description: "Search Index"
+description: "Learn how Netwrix Data Classification uses Bayesian inference and Shannon's information theory to weight query words and identify concepts."
 sidebar_position: 150
 ---
 

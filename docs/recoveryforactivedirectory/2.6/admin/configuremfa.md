@@ -1,6 +1,6 @@
 ---
 title: "Configure Multi-Factor Authentication"
-description: "Configure Multi-Factor Authentication"
+description: "Set up or turn off multi-factor authentication for your Recovery for Active Directory account using an authenticator app and a verification code."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "EWSMailbox Data Collector"
-description: "EWSMailbox Data Collector"
+description: "Configure the EWSMailbox Data Collector in Enterprise Auditor to scan mailbox contents, permissions, and sensitive data."
 sidebar_position: 140
 ---
 

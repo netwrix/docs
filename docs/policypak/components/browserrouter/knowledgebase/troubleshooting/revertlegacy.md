@@ -1,6 +1,6 @@
 ---
 title: "How do I revert to \"Legacy Browser Router Method & Features\" if directed?"
-description: "How do I revert to \"Legacy Browser Router Method & Features\" if directed?"
+description: "Learn how to enable the Revert to Legacy Browser Router Method & Features setting in Netwrix PolicyPak Browser Router when tech support directs you to."
 sidebar_position: 140
 ---
 
@@ -14,10 +14,10 @@ First, be sure you are eligible to use this function by copying the latest Polic
 `ADMX` files to your Central Store or using PolicyPak Cloud.
 
 Directions for Central Store:
-[Troubleshooting with ADMX files](/docs/policypak/deliverymethods/cloud/videos/gettingstarted/admxfiles.md)
+[Troubleshooting with ADMX files](/docs/policypak/configuration/delivery-methods/cloud/videos/gettingstarted/admxfiles.md)
 
 Directions for PolicyPak Cloud (if they are not already pre-placed
-there):[PolicyPakCloud: Upload and use your own ADMX files to PolicyPak Cloud](/docs/policypak/deliverymethods/cloud/videos/gettingstarted/admxfiles.md)
+there):[PolicyPakCloud: Upload and use your own ADMX files to PolicyPak Cloud](/docs/policypak/configuration/delivery-methods/cloud/videos/gettingstarted/admxfiles.md)
 
 Then, the setting you should use if directed by support is entitled:
 

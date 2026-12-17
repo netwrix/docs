@@ -1,6 +1,6 @@
 ---
 title: "Audit Database"
-description: "Audit Database"
+description: "Configure the Auditor Audit Database: set the default SQL Server instance, database retention, and SQL Server Reporting Services settings for monitoring plans."
 sidebar_position: 20
 ---
 

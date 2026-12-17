@@ -1,6 +1,6 @@
 ---
 title: "Configure Fortinet FortiGate Devices"
-description: "Configure Fortinet FortiGate Devices"
+description: "Configure Fortinet FortiGate devices for Netwrix Auditor by sending syslog in Common Event Format, and review the object types it can collect."
 sidebar_position: 60
 ---
 

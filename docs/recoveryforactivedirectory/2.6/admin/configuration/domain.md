@@ -1,6 +1,6 @@
 ---
 title: "Domains Page"
-description: "Domains Page"
+description: "View backed-up domains in Recovery for Active Directory, check backup status, and add, edit, or delete a domain configuration and its backup schedule."
 sidebar_position: 10
 ---
 

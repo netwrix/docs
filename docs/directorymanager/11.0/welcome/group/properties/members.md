@@ -1,6 +1,6 @@
 ---
 title: "Group properties - Members tab"
-description: "Group properties - Members tab"
+description: "View and modify the members of a group in Directory Manager, including nested group memberships, and see which member types an Office 365 group allows."
 sidebar_position: 30
 ---
 

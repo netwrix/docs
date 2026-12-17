@@ -1,6 +1,6 @@
 ---
 title: "Set-SmartGroup"
-description: "Set-SmartGroup"
+description: "Use the Set-SmartGroup commandlet in Directory Manager to modify a Smart Group, including its query, membership, and message settings, with syntax and examples."
 sidebar_position: 40
 ---
 

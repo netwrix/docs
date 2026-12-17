@@ -1,6 +1,6 @@
 ---
 title: "Base32 Parameter Names"
-description: "Base32 Parameter Names"
+description: "Look up the decimal to base32hex conversion table for Identity Manager parameter names, including dimension numbers from 0 to 127 written as 0 to 3V."
 sidebar_position: 70
 ---
 

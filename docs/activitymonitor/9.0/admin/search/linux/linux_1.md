@@ -1,6 +1,6 @@
 ---
 title: "Linux Search Results"
-description: "Linux Search Results"
+description: "Read Linux search results in Activity Monitor, including event columns such as Event Time, Agent, Host, and Path, and filter, sort, or export them."
 sidebar_position: 10
 ---
 

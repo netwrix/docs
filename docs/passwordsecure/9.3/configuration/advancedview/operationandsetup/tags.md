@@ -1,6 +1,6 @@
 ---
 title: "Tags"
-description: "Tags"
+description: "Learn how to add tags to records in Netwrix Password Secure, create new tags, set colours and descriptions, and which user right is needed to add them."
 sidebar_position: 50
 ---
 

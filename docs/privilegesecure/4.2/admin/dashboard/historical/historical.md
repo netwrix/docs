@@ -1,6 +1,6 @@
 ---
 title: "Historical Dashboard"
-description: "Historical Dashboard"
+description: "Review historical sessions in Privilege Secure, filter by resource name, user, or date, export a CSV, and open the replay viewer or session logs."
 sidebar_position: 40
 ---
 

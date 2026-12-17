@@ -1,6 +1,6 @@
 ---
 title: "ADInventory: Category"
-description: "ADInventory: Category"
+description: "Use the ADInventory Category page in Access Analyzer to choose a task: scan Active Directory, update SQL indexes, remove tables, or drop a domain."
 sidebar_position: 20
 ---
 

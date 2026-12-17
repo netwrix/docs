@@ -1,6 +1,6 @@
 ---
 title: "Shared Printers without Loopback: Use PolicyPak Scripts and PowerShell to deploy and remove printers"
-description: "Shared Printers without Loopback: Use PolicyPak Scripts and PowerShell to deploy and remove printers"
+description: "Learn how to use Netwrix PolicyPak Scripts Manager and PowerShell to add and remove shared printers for every user who logs on, without loopback."
 sidebar_position: 50
 ---
 # Shared Printers without Loopback: Use PolicyPak Scripts and PowerShell to deploy and remove printers

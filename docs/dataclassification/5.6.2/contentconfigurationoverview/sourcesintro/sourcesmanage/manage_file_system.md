@@ -1,6 +1,6 @@
 ---
 title: "File System"
-description: "File System"
+description: "Set up Data Classification file sources to include or exclude files and folders from crawling and to write tags to DOC, PPT, XLS, and PDF files."
 sidebar_position: 50
 ---
 

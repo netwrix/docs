@@ -1,6 +1,6 @@
 ---
 title: "Export Object Attachment Records"
-description: "Export Object Attachment Records"
+description: "Find the export file for object, profile, permission set, or user exports in Salesforce Classic or Lightning with Platform Governance for Salesforce Flashlight."
 sidebar_position: 70
 ---
 

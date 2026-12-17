@@ -1,6 +1,6 @@
 ---
 title: "Box_Folders_MostActive Job"
-description: "Box_Folders_MostActive Job"
+description: "Identify long-term activity and usage trends across your Box environment, including most active or stale folders, with Access Analyzer."
 sidebar_position: 10
 ---
 

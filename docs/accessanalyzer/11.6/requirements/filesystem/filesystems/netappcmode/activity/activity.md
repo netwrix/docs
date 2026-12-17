@@ -1,6 +1,6 @@
 ---
 title: "NetApp Data ONTAP Cluster-Mode Activity Auditing Configuration"
-description: "NetApp Data ONTAP Cluster-Mode Activity Auditing Configuration"
+description: "Plan and configure NetApp Data ONTAP Cluster-Mode activity auditing with Access Analyzer: ONTAP accounts, network ports, FPolicy, and agent setup."
 sidebar_position: 20
 ---
 

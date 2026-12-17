@@ -1,6 +1,6 @@
 ---
 title: "Language"
-description: ""
+description: "Learn how to declare a Language in Identity Manager to create a multilingual application, including its Code, IndicatorNumber, and JsonPath properties."
 sidebar_position: 7
 ---
 

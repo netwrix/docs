@@ -1,6 +1,6 @@
 ---
 title: "Reset Passwords"
-description: "Reset Passwords"
+description: "Learn how helpdesk users reset passwords in Admin Center in unrestricted or restricted mode, then send the new password or a secure link by SMS or email."
 sidebar_position: 10
 ---
 

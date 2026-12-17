@@ -1,6 +1,6 @@
 ---
 title: "VMware"
-description: "VMware"
+description: "Review the object types and attributes Netwrix Auditor can collect on a VMware server, standalone host or vCenter server, for change and access auditing."
 sidebar_position: 130
 ---
 

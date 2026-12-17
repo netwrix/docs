@@ -1,6 +1,6 @@
 ---
 title: "How-Tos"
-description: "How-Tos"
+description: "Step-by-step guides for Identity Manager UI settings: import product translations, create menu items, and customize display tables, search bars, and forms."
 sidebar_position: 10
 ---
 

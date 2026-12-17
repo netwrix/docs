@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMailbox Data Collector"
-description: "ExchangeMailbox Data Collector"
+description: "Report on Exchange mailbox statistics, content, permissions, and sensitive data in Enterprise Auditor with a MAPI-based data collector."
 sidebar_position: 170
 ---
 

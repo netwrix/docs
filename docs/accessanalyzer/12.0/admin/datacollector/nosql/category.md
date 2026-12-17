@@ -1,6 +1,6 @@
 ---
 title: "NoSQL: Category"
-description: "NoSQL: Category"
+description: "Choose a query category in the Access Analyzer NoSQL Data Collector Wizard, including Sensitive Data, MongoDB Database Sizing, and NoSQL Utilities."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Salesforce"
-description: "Salesforce"
+description: "See the Usercube Salesforce package, which manages Salesforce entities, and its identifier, export, fulfill, and incremental mode details."
 sidebar_position: 370
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Review Orphaned and Unused Accounts"
-description: "Review Orphaned and Unused Accounts"
+description: "Learn how to list orphaned and unused accounts in Usercube and connect each one to an owner or delete it to solve security and license issues."
 sidebar_position: 20
 ---
 

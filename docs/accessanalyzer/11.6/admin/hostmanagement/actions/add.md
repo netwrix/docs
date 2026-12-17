@@ -1,6 +1,6 @@
 ---
 title: "Add Hosts"
-description: "Add Hosts"
+description: "Create a new host list in Enterprise Auditor by entering hosts manually or importing them, then set the list name and inventory credentials."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Install Client via Group Policy"
-description: "Install Client via Group Policy"
+description: "Deploy the Netwrix Auditor client to multiple computers by extracting the MSI file, sharing the package, and creating a Group Policy in an organizational unit."
 sidebar_position: 10
 ---
 

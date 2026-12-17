@@ -1,6 +1,6 @@
 ---
 title: "Output for Monitored Hosts/Services"
-description: "Output for Monitored Hosts/Services"
+description: "Add File or Syslog outputs to a monitored host in Activity Monitor to send its event stream to daily TSV or JSON logs or a SIEM server."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Install the Threat Manager Application"
-description: "Install the Threat Manager Application"
+description: "Follow the Netwrix Threat Manager setup wizard to install the application, connect it to the PostgreSQL database, and set Windows firewall rules."
 sidebar_position: 20
 ---
 

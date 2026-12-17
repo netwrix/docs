@@ -1,4 +1,5 @@
 ---
+description: "Schedule Active Directory scans in PingCastle Enterprise 4.0 with PingCastleSchedulerService, credential profiles, run-as accounts, and privileged scan options."
 sidebar_position: 1
 sidebar_label: Active Directory scans
 ---

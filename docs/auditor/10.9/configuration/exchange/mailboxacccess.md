@@ -1,6 +1,6 @@
 ---
 title: "Configure Exchange for Monitoring Mailbox Access"
-description: "Configure Exchange for Monitoring Mailbox Access"
+description: "Manually configure Exchange 2019, 2016, 2013, and 2010 to track non-owner mailbox access in Netwrix Auditor without automatic audit settings."
 sidebar_position: 30
 ---
 
@@ -10,7 +10,7 @@ Netwrix Auditor allows tracking non-owner mailbox access in your Exchange organi
 
 Netwrix recommends selecting the **Adjust audit settings automatically** option when setting up Exchange
 monitoring in Netwrix Auditor. See the
-[Create a New Monitoring Plan](/docs/auditor/10.9/admin/monitoringplans/create.md) topic for additional
+[Create a New Monitoring Plan](/docs/auditor/10.9/configuration/monitoring-plans/create.md) topic for additional
 information.
 
 However, in some scenarios users may need to apply required audit settings manually. For that,

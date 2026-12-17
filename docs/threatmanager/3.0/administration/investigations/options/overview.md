@@ -1,6 +1,6 @@
 ---
 title: "Investigation Options"
-description: "Investigation Options"
+description: "Learn how Threat Manager investigation options let you edit, subscribe to, export, and run queries on an investigation, and build filters for report data."
 sidebar_position: 10
 ---
 

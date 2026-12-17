@@ -1,6 +1,6 @@
 ---
 title: "User Account Control Window"
-description: "User Account Control Window"
+description: "Select userAccountControl flags for a Threat Prevention policy to monitor, using the Attribute Set and Attribute Clear checkboxes in the AD Attributes filter."
 sidebar_position: 150
 ---
 

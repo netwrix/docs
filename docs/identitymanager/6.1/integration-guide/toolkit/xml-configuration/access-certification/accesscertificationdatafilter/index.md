@@ -1,6 +1,6 @@
 ---
 title: "AccessCertificationDataFilter"
-description: "AccessCertificationDataFilter"
+description: "Learn how Identity Manager defines the scope of assignments of entitlements to certify in an Access Certification Campaign."
 sidebar_position: 20
 ---
 

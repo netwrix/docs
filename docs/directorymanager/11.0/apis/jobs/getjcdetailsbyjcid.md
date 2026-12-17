@@ -1,6 +1,6 @@
 ---
 title: "Get Job Collection Details By Job Collection ID"
-description: "Get Job Collection Details By Job Collection ID"
+description: "Use the Directory Manager GET API to retrieve details of a job collection by its job collection ID, with the endpoint, HTTP method, and sample response."
 sidebar_position: 60
 ---
 

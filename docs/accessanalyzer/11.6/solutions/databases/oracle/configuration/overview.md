@@ -1,6 +1,6 @@
 ---
 title: "4.Configuration Job Group"
-description: "4.Configuration Job Group"
+description: "Check Oracle instance configuration settings in Access Analyzer, including database links, tablespace sizes, and remote OS authentication."
 sidebar_position: 60
 ---
 

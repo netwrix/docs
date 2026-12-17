@@ -1,6 +1,6 @@
 ---
 title: "EasyVista"
-description: "EasyVista"
+description: "Configure the Identity Manager EasyVista connector to export users and custom entities to CSV files and to create, update, and archive employees in EasyVista."
 sidebar_position: 50
 ---
 

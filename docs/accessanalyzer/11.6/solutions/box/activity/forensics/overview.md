@@ -1,6 +1,6 @@
 ---
 title: "Forensics Job Group"
-description: "Forensics Job Group"
+description: "Use the Access Analyzer Forensics Job Group to review Box deletions, downloads, permission changes, external user activity, and sharing from the past 30 days."
 sidebar_position: 10
 ---
 

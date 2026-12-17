@@ -1,6 +1,6 @@
 ---
 title: "Quick Start - Adding and Removing Features"
-description: "Quick Start - Adding and Removing Features"
+description: "Follow this Netwrix PolicyPak Feature Manager for Windows example to uninstall XPS Viewer and SMB 1.0, and install .Net 3.5, Telnet Client, and GPMC RSAT tools."
 sidebar_position: 20
 ---
 

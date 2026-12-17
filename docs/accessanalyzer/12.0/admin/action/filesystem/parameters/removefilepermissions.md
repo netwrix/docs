@@ -1,6 +1,6 @@
 ---
 title: "Remove File Permissions"
-description: "Remove File Permissions"
+description: "Use the Remove File Permissions Parameters page in Access Analyzer to pick users or groups and set how inherited permissions are handled."
 sidebar_position: 50
 ---
 

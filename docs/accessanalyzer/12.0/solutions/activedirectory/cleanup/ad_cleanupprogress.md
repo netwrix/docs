@@ -1,6 +1,6 @@
 ---
 title: "AD_CleanupProgress Job"
-description: "AD_CleanupProgress Job"
+description: "Learn how to run the Access Analyzer AD_CleanupProgress Job and review reports that track Active Directory computer, group, and user exceptions over time."
 sidebar_position: 50
 ---
 

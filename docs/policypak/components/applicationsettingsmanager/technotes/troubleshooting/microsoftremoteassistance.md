@@ -1,6 +1,6 @@
 ---
 title: "How to use Scripts Manager to workaround the \"PPAppLockdr64.dll is either not designed to run on Windows or it contains an error\" message when running Microsoft Remote Assistance (MSRA.exe) and the PolicyPak CSE is installed on Windows 10 1903"
-description: "How to use Scripts Manager to workaround the \"PPAppLockdr64.dll is either not designed to run on Windows or it contains an error\" message when running Microsoft Remote Assistance (MSRA.exe) and the PolicyPak CSE is installed on Windows 10 1903"
+description: "Use PolicyPak Scripts Manager to run a PowerShell script that sets Exploit Protection for msra.exe and stops the PPAppLockdr64.dll error in Remote Assistance."
 sidebar_position: 150
 ---
 

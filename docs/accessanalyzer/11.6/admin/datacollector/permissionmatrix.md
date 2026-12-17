@@ -1,6 +1,6 @@
 ---
 title: "Permissions by Data Collector (Matrix)"
-description: "Permissions by Data Collector (Matrix)"
+description: "Find the protocols, ports, and recommended permissions each Enterprise Auditor data collector requires, such as ActiveDirectory and ADInventory."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SharedFolders"
-description: "SharedFolders"
+description: "Export users and permissions from Windows shared folders to CSV files with the Identity Manager connector, including prerequisites and settings."
 sidebar_position: 290
 ---
 

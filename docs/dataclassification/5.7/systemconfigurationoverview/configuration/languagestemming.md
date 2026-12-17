@@ -1,6 +1,6 @@
 ---
 title: "Language Stemming"
-description: "Language Stemming"
+description: "Learn how Netwrix Data Classification uses language stemming, supported characters, diacritics, and fuzzy matching options to index and search documents."
 sidebar_position: 80
 ---
 

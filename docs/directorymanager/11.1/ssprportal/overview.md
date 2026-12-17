@@ -1,6 +1,6 @@
 ---
 title: "Welcome to the SSPR Portal"
-description: "Welcome to the SSPR Portal"
+description: "Learn how to launch the Directory Manager SSPR portal and use it to enroll, change, or reset your password, unlock your account, and link identity stores."
 sidebar_position: 60
 ---
 

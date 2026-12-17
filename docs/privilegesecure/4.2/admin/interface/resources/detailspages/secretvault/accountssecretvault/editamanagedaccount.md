@@ -1,6 +1,6 @@
 ---
 title: "Edit a Managed Account Window"
-description: "Edit a Managed Account Window"
+description: "Update managed account credentials in Privilege Secure by selecting a resource from the results list, clicking Edit, and clicking Okay when finished."
 sidebar_position: 20
 ---
 

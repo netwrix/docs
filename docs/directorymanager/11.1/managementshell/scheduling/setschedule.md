@@ -1,6 +1,6 @@
 ---
 title: "Set-Schedule"
-description: "Set-Schedule"
+description: "Use the Set-Schedule commandlet in Directory Manager to rename a schedule, change its targets and notification settings, or add and remove triggers."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Start Screen & Taskbar Manager: Manage Windows 10 Start Screen & Taskbar with your MDM service (Basics with MDM)"
-description: "PolicyPak Start Screen & Taskbar Manager: Manage Windows 10 Start Screen & Taskbar with your MDM service (Basics with MDM)"
+description: "Learn how to use PolicyPak Start Screen Manager to build Windows 10 Start Screen tiles, wrap them in an MSI, and deploy them with an MDM service."
 sidebar_position: 20
 ---
 # PolicyPak Start Screen & Taskbar Manager: Manage Windows 10 Start Screen & Taskbar with your MDM service (Basics with MDM)

@@ -1,6 +1,6 @@
 ---
 title: "Bring Your Own Vault (BYOV) Connector Configuration"
-description: "Bring Your Own Vault (BYOV) Connector Configuration"
+description: "Configure Netwrix Privilege Secure as a BYOV Integration Connector, then set up a user, activity, and policy to run activities as a specific account."
 sidebar_position: 10
 ---
 

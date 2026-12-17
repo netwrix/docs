@@ -1,6 +1,6 @@
 ---
 title: "AWS: Results"
-description: "AWS: Results"
+description: "Use the Results page in Access Analyzer to select the properties to gather, checking them individually or using the Select All and Clear All buttons."
 sidebar_position: 60
 ---
 

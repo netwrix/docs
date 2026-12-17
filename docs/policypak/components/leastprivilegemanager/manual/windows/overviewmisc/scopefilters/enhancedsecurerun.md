@@ -1,6 +1,6 @@
 ---
 title: "Scenario 1: Enhanced SecureRun / Prevent Untrusted Executables and Scripts from Running Even by LOCAL SYSTEM"
-description: "Scenario 1: Enhanced SecureRun / Prevent Untrusted Executables and Scripts from Running Even by LOCAL SYSTEM"
+description: "Learn how to set SecureRun on the computer side to block untrusted executables and scripts started by users or LOCAL SYSTEM, not only by standard users."
 sidebar_position: 10
 ---
 

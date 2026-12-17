@@ -1,6 +1,6 @@
 ---
 title: "Import Additional Owners"
-description: "Import Additional Owners"
+description: "Use the Import Additional Owners wizard in Directory Manager to add group owners from a text, CSV, Excel, or XML file by matching records to directory objects."
 sidebar_position: 160
 ---
 

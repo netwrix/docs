@@ -1,6 +1,6 @@
 ---
 title: "Dictionary Rule"
-description: "Dictionary Rule"
+description: "Set up the Password Policy Enforcer Dictionary rule to reject weak passwords, with options for a secondary dictionary, wildcard analysis, and tolerance."
 sidebar_position: 60
 ---
 

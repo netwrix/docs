@@ -1,6 +1,6 @@
 ---
 title: "More security with Combo Rules"
-description: "More security with Combo Rules"
+description: "Learn how Netwrix PolicyPak Least Privilege Manager combo rules elevate an application only when both its path and digital signature match."
 sidebar_position: 40
 ---
 # More security with Combo Rules

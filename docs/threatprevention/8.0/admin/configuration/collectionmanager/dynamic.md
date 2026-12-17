@@ -1,6 +1,6 @@
 ---
 title: "Dynamic Collections"
-description: "Dynamic Collections"
+description: "Set up dynamic collections in Threat Prevention using a database table, and review the table requirements for Domains & Servers, Objects, Hosts, and File Paths."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Using Modern Authentication with MS Teams"
-description: "Using Modern Authentication with MS Teams"
+description: "Set up modern authentication for MS Teams in Auditor: register a Microsoft Entra ID app, grant permissions, and configure a client secret."
 sidebar_position: 20
 ---
 
@@ -170,5 +170,5 @@ See the following Microsoft article for additional information on how to obtain 
 [Locate important IDs for a user](https://learn.microsoft.com/en-us/partner-center/find-ids-and-domain-names).
 
 Then, create a corresponding monitoring plan in Netwrix Auditor and add an item (Office 365 tenant)
-to it. See the [Microsoft Entra ID](/docs/auditor/10.9/admin/monitoringplans/microsoftentraid/overview.md)
+to it. See the [Microsoft Entra ID](/docs/auditor/10.9/configuration/monitoring-plans/microsoftentraid/overview.md)
 topic for additional information.

@@ -1,6 +1,6 @@
 ---
 title: "Configure Advanced Audit Policies"
-description: "Configure Advanced Audit Policies"
+description: "Configure advanced audit policies in Local Security Policy to get the Who and When values for changes to monitored system components in Auditor."
 sidebar_position: 50
 ---
 

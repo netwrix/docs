@@ -1,6 +1,6 @@
 ---
 title: "Exchange2K: Scope"
-description: "Exchange2K: Scope"
+description: "Define where to search Exchange Organization users, groups, contacts, and QBDGs in Access Analyzer by choosing a domain or server and OUs."
 sidebar_position: 20
 ---
 

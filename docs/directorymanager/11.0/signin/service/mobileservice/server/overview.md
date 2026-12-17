@@ -1,6 +1,6 @@
 ---
 title: "Server Settings"
-description: "Server Settings"
+description: "Learn which Directory Manager Mobile service server settings you can change, including the service name, identity stores, instance deployment, and logging."
 sidebar_position: 40
 ---
 

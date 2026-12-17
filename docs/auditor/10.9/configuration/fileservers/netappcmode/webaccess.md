@@ -1,6 +1,6 @@
 ---
 title: "Configure API Web Access"
-description: "Configure API Web Access"
+description: "Configure ONTAPI and RESTAPI web access on the cluster and SVM so Netwrix Auditor can obtain the CIFS audit configuration over HTTPS or HTTP."
 sidebar_position: 20
 ---
 

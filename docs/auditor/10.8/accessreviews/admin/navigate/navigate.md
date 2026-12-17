@@ -1,6 +1,6 @@
 ---
 title: "Navigation"
-description: "Navigation"
+description: "Learn how the four Access Reviews Console interfaces work in Auditor, which tabs each role can open, and what each interface is used for."
 sidebar_position: 20
 ---
 

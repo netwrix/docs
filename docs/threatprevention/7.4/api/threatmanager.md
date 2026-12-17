@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Threat Manager APIs"
-description: "Netwrix Threat Manager APIs"
+description: "Use Threat Prevention commands to set and view where event data is sent and to get or change LDAP Deception settings on the Honey Token Tab."
 sidebar_position: 50
 ---
 

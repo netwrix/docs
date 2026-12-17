@@ -1,6 +1,6 @@
 ---
 title: "AWS_AccessKeys Job"
-description: "AWS_AccessKeys Job"
+description: "Use the Access Analyzer AWS_AccessKeys job to see when AWS access keys were last rotated or used and to flag keys not rotated in over a year."
 sidebar_position: 10
 ---
 

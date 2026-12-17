@@ -1,6 +1,6 @@
 ---
 title: "Security Roles"
-description: "Security Roles"
+description: "Learn how GroupID security roles (Administrator, Helpdesk, and User) control access to the directory and can differ for each GroupID client."
 sidebar_position: 40
 ---
 

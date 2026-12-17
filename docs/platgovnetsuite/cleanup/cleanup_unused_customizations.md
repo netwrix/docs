@@ -1,6 +1,6 @@
 ---
 title: "Clean Up Unused Customizations"
-description: "Clean Up Unused Customizations"
+description: "Learn how to find unused customizations in Strongpoint for NetSuite, check dependencies, archive field data, and safely delete them using change requests."
 sidebar_position: 10
 ---
 

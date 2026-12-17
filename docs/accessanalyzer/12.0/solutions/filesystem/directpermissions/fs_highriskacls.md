@@ -1,6 +1,6 @@
 ---
 title: "FS_HighRiskACLs Job"
-description: "FS_HighRiskACLs Job"
+description: "Learn how the Access Analyzer FS_HighRiskACLs job reports on high risk security principals with direct permissions on targeted file servers."
 sidebar_position: 20
 ---
 

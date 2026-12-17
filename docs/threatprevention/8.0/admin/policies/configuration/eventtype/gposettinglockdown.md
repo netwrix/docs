@@ -1,6 +1,6 @@
 ---
 title: "GPO Setting Lockdown"
-description: "GPO Setting Lockdown Event Type"
+description: "Block all changes to specified GPOs in Threat Prevention, and scope the policy with Domains/Servers and AD Perpetrator filters."
 sidebar_position: 150
 ---
 

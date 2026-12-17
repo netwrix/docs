@@ -1,6 +1,6 @@
 ---
 title: "Using the Spider"
-description: "Using the Spider"
+description: "Run the Flashlight spider manually in NetSuite using Fast, Slow, or By Record type, or update one customization with Respider Now."
 sidebar_position: 10
 ---
 

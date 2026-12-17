@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak File Associations Manager: Manage Windows 10 & 11 File Associations"
-description: "PolicyPak File Associations Manager: Manage Windows 10 & 11 File Associations"
+description: "Learn how PolicyPak File Associations Manager sets computer and user file associations for Windows 10 and 11 with GPOs, without using an XML file."
 sidebar_position: 10
 ---
 # PolicyPak File Associations Manager: Manage Windows 10 & 11 File Associations

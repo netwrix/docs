@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Windows File Server Auditing"
-description: "Permissions for Windows File Server Auditing"
+description: "Learn which permissions and policies the Netwrix Auditor data collecting account needs to audit Windows file servers, including gMSA account considerations."
 sidebar_position: 70
 ---
 

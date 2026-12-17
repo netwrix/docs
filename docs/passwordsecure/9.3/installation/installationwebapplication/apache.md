@@ -1,6 +1,6 @@
 ---
 title: "Apache"
-description: "Apache"
+description: "Integrate the Password Secure Web Application on an Apache server: enter the document directory and SSL certificate paths, then copy the configuration."
 sidebar_position: 10
 ---
 

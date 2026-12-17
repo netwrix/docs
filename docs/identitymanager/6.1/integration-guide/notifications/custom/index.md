@@ -1,6 +1,6 @@
 ---
 title: "Custom Notifications"
-description: "Custom Notifications"
+description: "Configure Usercube notifications sent after a workflow activity or periodically through a task, using NotificationAspect and Notification."
 sidebar_position: 20
 ---
 

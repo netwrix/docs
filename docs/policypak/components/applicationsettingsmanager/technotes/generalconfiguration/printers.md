@@ -1,6 +1,6 @@
 ---
 title: "Can Application Manager help me in pushing, assigning or configuring printers?"
-description: "Can Application Manager help me in pushing, assigning or configuring printers?"
+description: "Find out if Netwrix PolicyPak can push or assign printers, and how it manages specific settings inside printer drivers alongside Group Policy Preferences."
 sidebar_position: 170
 ---
 

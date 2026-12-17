@@ -1,6 +1,6 @@
 ---
 title: "How To Create a Workflow"
-description: "How To Create a Workflow"
+description: "Create a workflow in Usercube using XML: declare activities, configure forms, then add access control rules, menu items, and aspects."
 sidebar_position: 20
 ---
 

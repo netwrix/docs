@@ -1,6 +1,6 @@
 ---
 title: "Set-MessagingServer"
-description: "Set-MessagingServer"
+description: "Use the Set-MessagingServer commandlet to configure the messaging system of an identity store in Directory Manager, with syntax, parameters, and examples."
 sidebar_position: 180
 ---
 

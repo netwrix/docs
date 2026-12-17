@@ -1,6 +1,6 @@
 ---
 title: "SPAA: Additional Scoping"
-description: "SPAA: Additional Scoping"
+description: "Use the Additional Scoping page in Access Analyzer to limit the scan by depth and enable a differential scan that only parses files changed since the last scan."
 sidebar_position: 60
 ---
 

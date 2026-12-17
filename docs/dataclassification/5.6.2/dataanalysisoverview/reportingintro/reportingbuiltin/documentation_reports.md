@@ -1,6 +1,6 @@
 ---
 title: "Document Reports"
-description: "Document Reports"
+description: "Review the built-in Data Classification document reports for document tagging, duplicate detection, manual tagging, near duplicates, and page statuses."
 sidebar_position: 40
 ---
 

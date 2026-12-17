@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Auditor Integration"
-description: "Netwrix Auditor Integration"
+description: "Learn how Netwrix Change Tracker forwards events to Netwrix Auditor through its API, so you can search them and build reports and alerts."
 sidebar_position: 10
 ---
 

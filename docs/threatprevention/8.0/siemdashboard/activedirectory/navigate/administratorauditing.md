@@ -1,6 +1,6 @@
 ---
 title: "Administrator Auditing Dashboard"
-description: "Administrator Auditing Dashboard"
+description: "See top client IPs, most active administrators, and group changes in Threat Prevention, and enable the Domain Admin Activity policy to fill the dashboard."
 sidebar_position: 40
 ---
 

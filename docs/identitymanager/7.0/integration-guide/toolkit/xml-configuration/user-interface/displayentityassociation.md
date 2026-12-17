@@ -1,6 +1,6 @@
 ---
 title: "DisplayEntityAssociation"
-description: ""
+description: "Reference an Entity Association between two properties of the same display entity type in Identity Manager, and review the IsHierarchical property."
 sidebar_position: 1
 ---
 

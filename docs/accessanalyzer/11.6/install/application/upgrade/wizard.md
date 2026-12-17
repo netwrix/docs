@@ -1,6 +1,6 @@
 ---
 title: "Enterprise Auditor Core Upgrade Instructions"
-description: "Enterprise Auditor Core Upgrade Instructions"
+description: "Upgrade Enterprise Auditor 11.6 on the same server: uninstall the old version, install the new one, and use the Upgrade Wizard to resolve conflicts."
 sidebar_position: 20
 ---
 

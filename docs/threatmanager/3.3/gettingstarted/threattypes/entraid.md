@@ -1,6 +1,6 @@
 ---
 title: "Entra ID Threats"
-description: "Entra ID Threats"
+description: "Review the Microsoft Entra ID threats Threat Manager monitors, such as impossible travel, first-time locations, and new application credentials."
 sidebar_position: 20
 ---
 

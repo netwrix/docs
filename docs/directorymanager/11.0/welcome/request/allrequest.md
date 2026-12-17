@@ -1,6 +1,6 @@
 ---
 title: "All Requests"
-description: "All Requests"
+description: "Review pending workflow requests in GroupID, and approve, deny, reroute, or filter them by requester, approver, date, target object, and status."
 sidebar_position: 20
 ---
 

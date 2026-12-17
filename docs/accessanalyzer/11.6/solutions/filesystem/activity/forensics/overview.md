@@ -1,6 +1,6 @@
 ---
 title: "Forensics Job Group"
-description: "Forensics Job Group"
+description: "Use the Access Analyzer Forensics job group to report on deletion and permission change activity events from targeted file servers."
 sidebar_position: 10
 ---
 

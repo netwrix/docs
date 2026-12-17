@@ -1,6 +1,6 @@
 ---
 title: "4-SQL_ServerLogons Job"
-description: "4-SQL_ServerLogons Job"
+description: "Use the Access Analyzer 4-SQL_ServerLogons Job to capture SQL server logon activity, including successful or failed logons."
 sidebar_position: 50
 ---
 

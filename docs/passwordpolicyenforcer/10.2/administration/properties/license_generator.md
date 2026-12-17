@@ -1,6 +1,6 @@
 ---
 title: "License Generator"
-description: "License Generator"
+description: "Use the Netwrix Password Policy Enforcer License Generator to create Evaluation, Perpetual, or Subscription licenses and save them as .txt files."
 sidebar_position: 10
 ---
 

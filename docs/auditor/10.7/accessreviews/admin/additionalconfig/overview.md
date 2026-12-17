@@ -1,6 +1,6 @@
 ---
 title: "Additional Configuration Options"
-description: "Additional Configuration Options"
+description: "Learn how Administrators can customize Auditor beyond the Configuration interface, including email templates and the timeout parameter."
 sidebar_position: 40
 ---
 

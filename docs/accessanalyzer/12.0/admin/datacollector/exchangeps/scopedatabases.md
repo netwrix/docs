@@ -1,6 +1,6 @@
 ---
 title: "ExchangePS: Scope by DB"
-description: "ExchangePS: Scope by DB"
+description: "In Access Analyzer, retrieve Exchange Organization databases and add or remove them in the Selected Databases list to define the search scope."
 sidebar_position: 40
 ---
 

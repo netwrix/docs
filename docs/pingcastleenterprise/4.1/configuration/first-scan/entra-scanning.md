@@ -1,4 +1,5 @@
 ---
+description: "Connect a Microsoft Entra ID tenant to PingCastle Enterprise, schedule scans, and grant the permissions the scanner needs."
 sidebar_position: 2
 ---
 # Entra Scanning

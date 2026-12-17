@@ -1,6 +1,6 @@
 ---
 title: "Usercube-CSV-Transform"
-description: "Usercube-CSV-Transform"
+description: "See Identity Manager examples and arguments for defining a primary key, renaming headers, and handling multi-valued columns in a generated file."
 sidebar_position: 30
 ---
 

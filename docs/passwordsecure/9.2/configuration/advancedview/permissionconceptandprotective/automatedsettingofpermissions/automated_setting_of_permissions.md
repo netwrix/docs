@@ -1,6 +1,6 @@
 ---
 title: "Automated setting of permissions"
-description: "Automated setting of permissions"
+description: "Learn how Netwrix Password Secure sets permissions manually, through inheritance from organisational structures, or by reusing predefined rights."
 sidebar_position: 20
 ---
 

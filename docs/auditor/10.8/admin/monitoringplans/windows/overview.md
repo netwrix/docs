@@ -1,6 +1,6 @@
 ---
 title: "Windows Server"
-description: "Windows Server"
+description: "Configure a Windows Server data source in an Auditor monitoring plan, choose which system components to audit for changes, and set the data collection method."
 sidebar_position: 200
 ---
 

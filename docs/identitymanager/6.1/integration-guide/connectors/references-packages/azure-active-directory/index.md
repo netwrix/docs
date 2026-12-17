@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID"
-description: "Microsoft Entra ID"
+description: "Learn how the Identity Manager Microsoft Entra ID package manages users and groups and supports incremental synchronization with the delta API."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PostgreSQL Solution"
-description: "PostgreSQL Solution"
+description: "Use the Enterprise Auditor PostgreSQL Solution to find PostgreSQL databases, see who has access to data, and locate sensitive data."
 sidebar_position: 50
 ---
 

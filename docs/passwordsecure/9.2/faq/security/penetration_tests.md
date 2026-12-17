@@ -1,6 +1,6 @@
 ---
 title: "Penetration tests"
-description: "Penetration tests"
+description: "See how external pentests of Netwrix Password Secure check new functions, source code, and cryptographic quality to find vulnerabilities before release."
 sidebar_position: 20
 ---
 

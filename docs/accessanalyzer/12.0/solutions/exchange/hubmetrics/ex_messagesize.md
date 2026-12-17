@@ -1,6 +1,6 @@
 ---
 title: "EX_MessageSize Job"
-description: "EX_MessageSize Job"
+description: "Use the Access Analyzer EX_MessageSize Job to see the size of sent and received messages and find which servers handle the largest mail."
 sidebar_position: 70
 ---
 

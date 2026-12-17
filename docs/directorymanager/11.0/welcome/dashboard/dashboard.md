@@ -1,6 +1,6 @@
 ---
 title: "Reports"
-description: "Reports"
+description: "Generate web-based GroupID reports for an identity store, then view, edit, delete, or download them in Excel and PDF formats."
 sidebar_position: 110
 ---
 

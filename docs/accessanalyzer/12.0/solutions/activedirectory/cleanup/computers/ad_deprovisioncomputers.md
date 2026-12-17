@@ -1,6 +1,6 @@
 ---
 title: "AD_DeprovisionComputers Job"
-description: "AD_DeprovisionComputers Job"
+description: "Deprovision stale computers in Access Analyzer by moving them to a staging OU, disabling accounts, and deleting them after 365 days by default."
 sidebar_position: 10
 ---
 

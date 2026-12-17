@@ -1,6 +1,6 @@
 ---
 title: "Microsoft 365"
-description: "Microsoft 365"
+description: "Learn how Microsoft 365 audit configuration in Auditor covers Exchange Online, Microsoft Entra ID, MS Teams, and SharePoint Online."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Export Users"
-description: "Export Users"
+description: "Export user information to an XLS file in Strongpoint for Salesforce, choose users and settings, and download the file from an email link."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Output Types"
-description: "Output Types"
+description: "Learn about the four Activity Monitor output types (Access Analyzer 26, File, Syslog, and Threat Manager) and the Output Properties tabs for each host type."
 sidebar_position: 40
 ---
 

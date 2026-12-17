@@ -1,6 +1,6 @@
 ---
 title: "Denying DLLs within Applications"
-description: "Denying DLLs within Applications"
+description: "Learn how to deny DLLs within applications, such as PowerShell's internal DLLs, by enabling a Global DLL policy and creating a New DLL Policy rule in PolicyPak."
 sidebar_position: 30
 ---
 

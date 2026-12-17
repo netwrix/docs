@@ -1,6 +1,6 @@
 ---
 title: "2.Users Job Group"
-description: "2.Users Job Group"
+description: "Find disabled or stale users, users without group membership, and blank user attributes in Microsoft Entra ID with the Access Analyzer Users job group."
 sidebar_position: 30
 ---
 

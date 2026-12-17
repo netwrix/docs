@@ -1,6 +1,6 @@
 ---
 title: "Cloud Services"
-description: "Cloud Services"
+description: "Learn how to run Netwrix Endpoint Protector Server in AWS, Google Cloud Platform, and Azure, and how BYOL licensing works for each cloud service."
 sidebar_position: 20
 ---
 

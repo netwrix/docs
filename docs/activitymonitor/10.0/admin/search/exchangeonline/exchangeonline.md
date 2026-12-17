@@ -1,6 +1,6 @@
 ---
 title: "Exchange Online Search Query"
-description: "Exchange Online Search Query"
+description: "Search Exchange Online activity recorded to a File output in Activity Monitor using General, User, Target, and DLP query filters, then sort and export results."
 sidebar_position: 50
 ---
 

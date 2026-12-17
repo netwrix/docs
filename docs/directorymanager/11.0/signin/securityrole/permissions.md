@@ -1,6 +1,6 @@
 ---
 title: "Security Role – Permissions"
-description: "Security Role – Permissions"
+description: "Learn how to allow or deny GroupID permissions for a security role, including Users, Groups, Admin Center, Synchronize, and Password Management."
 sidebar_position: 40
 ---
 

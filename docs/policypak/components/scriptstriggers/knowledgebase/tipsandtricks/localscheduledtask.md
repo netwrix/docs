@@ -1,6 +1,6 @@
 ---
 title: "How to Create a Local Scheduled Task to Reboot a PC every day at 9 AM"
-description: "How to Create a Local Scheduled Task to Reboot a PC every day at 9 AM"
+description: "Use a Netwrix PolicyPak Scripts policy with a PowerShell script to create a local scheduled task that reboots a PC daily at 9 AM, even if no one is logged in."
 sidebar_position: 190
 ---
 

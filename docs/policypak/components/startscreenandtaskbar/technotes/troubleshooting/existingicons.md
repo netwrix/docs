@@ -1,6 +1,6 @@
 ---
 title: "I use Partial/Merge mode, and expected existing icons to be maintained, but instead they were wiped out. What happened?"
-description: "I use Partial/Merge mode, and expected existing icons to be maintained, but instead they were wiped out. What happened?"
+description: "Learn why existing icons were wiped out in Partial/Merge mode, and how Netwrix PolicyPak Start Screen & Taskbar Manager treats apps pinned by Enterprise."
 sidebar_position: 30
 ---
 

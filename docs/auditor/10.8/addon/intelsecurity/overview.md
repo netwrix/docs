@@ -1,6 +1,6 @@
 ---
 title: "Intel Security"
-description: "Intel Security"
+description: "Learn how Netwrix Auditor Add-on for SIEM sends audit data to Intel Security through a PowerShell script, plus the prerequisites for running it."
 sidebar_position: 110
 ---
 

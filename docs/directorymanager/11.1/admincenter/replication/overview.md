@@ -1,6 +1,6 @@
 ---
 title: "Elasticsearch and Replication"
-description: "Elasticsearch and Replication"
+description: "Learn how Directory Manager searches use Elasticsearch, which objects the Replication service replicates, and where to find its logs."
 sidebar_position: 130
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Certificates"
-description: "Certificates"
+description: "Learn how Netwrix PolicyPak adds or removes certificates in Firefox, including DER format requirements, target location keywords, and troubleshooting."
 sidebar_position: 60
 ---
 

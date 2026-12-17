@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the 5. Public Folders Job Group"
-description: "Recommended Configurations for the 5. Public Folders Job Group"
+description: "Review dependencies, target hosts, Connection Profiles, schedule, history retention, and query settings for the Access Analyzer 5. Public Folders job group."
 sidebar_position: 10
 ---
 
@@ -50,19 +50,19 @@ list:
 **Connection Profile**
 
 A Connection Profile must be set directly on the collection jobs. See the
-[Exchange PowerShell Permissions](/docs/accessanalyzer/12.0/requirements/exchange/support/powershell.md) topic for
+[Exchange PowerShell Permissions](/docs/accessanalyzer/12.0/solutions/exchange/requirements/support/powershell.md) topic for
 credential requirements and assign the Connection Profile to the following jobs:
 
 - **Content** > **Collection** > **PF_ContentScans** Job
 - **Growth and Size** > **Collection** > **PF_FolderScans** Job
 - **Permissions** > **Collection** > **PF_EntitlementScans** Job
 
-See the [MAPI-Based Data Collector Permissions](/docs/accessanalyzer/12.0/requirements/exchange/support/mapi.md)
+See the [MAPI-Based Data Collector Permissions](/docs/accessanalyzer/12.0/solutions/exchange/requirements/support/mapi.md)
 topic for credential requirements and assign the Connection Profile to the following job:
 
 - **Ownership** > **Collection** > **PF_FolderOwnership** Job
 
-See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional
+See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional
 information.
 
 **Schedule Frequency**

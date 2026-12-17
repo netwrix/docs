@@ -1,6 +1,6 @@
 ---
 title: "Install software using web-based shares"
-description: "Install software using web-based shares"
+description: "Deploy software over the web with Netwrix PolicyPak Remote Work Delivery Manager from S3, Dropbox, or Azure, and uninstall it when the policy no longer applies."
 sidebar_position: 20
 ---
 # Install software using web-based shares

@@ -1,6 +1,6 @@
 ---
 title: "AD_StaleUsers Job"
-description: "AD_StaleUsers Job"
+description: "Learn how the Access Analyzer AD_StaleUsers job finds stale users by last log in or disabled status, and review its analysis tasks and Stale Users report."
 sidebar_position: 80
 ---
 

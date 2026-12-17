@@ -1,6 +1,6 @@
 ---
 title: "How to Set the Password for a Local Account using Scripts Manager"
-description: "How to Set the Password for a Local Account using Scripts Manager"
+description: "Set a local account password with a PowerShell script in Netwrix PolicyPak Scripts and Triggers Manager, using an encrypted password file on a share."
 sidebar_position: 140
 ---
 

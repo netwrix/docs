@@ -1,6 +1,6 @@
 ---
 title: "Apply on Demand Rules"
-description: "Apply on Demand Rules"
+description: "Set a PolicyPak Least Privilege Manager rule to Apply on Demand so users right-click an application and choose Run with PolicyPak On-Demand."
 sidebar_position: 10
 ---
 

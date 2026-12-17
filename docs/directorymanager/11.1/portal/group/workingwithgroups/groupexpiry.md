@@ -1,6 +1,6 @@
 ---
 title: "Group Expiry"
-description: "Group Expiry"
+description: "Learn how Directory Manager expires groups manually or with the Group Lifecycle job, and what happens to a group and its members when it expires."
 sidebar_position: 90
 ---
 

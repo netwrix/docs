@@ -1,6 +1,6 @@
 ---
 title: "Create a Resource Type"
-description: "Create a Resource Type"
+description: "Learn how to create a resource type in Usercube and set its entity types, approval workflow, and provisioning options for a managed system."
 sidebar_position: 10
 ---
 

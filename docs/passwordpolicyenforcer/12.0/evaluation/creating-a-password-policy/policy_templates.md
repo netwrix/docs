@@ -1,6 +1,6 @@
 ---
 title: "Policy Templates"
-description: "Policy Templates"
+description: "Browse the built-in policy templates in Password Policy Enforcer based on regulatory frameworks such as CIS, NIST, PCI DSS, and NERC CIP."
 sidebar_position: 10
 ---
 

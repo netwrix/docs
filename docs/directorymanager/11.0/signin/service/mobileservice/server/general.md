@@ -1,6 +1,6 @@
 ---
 title: "Manage General Server Settings"
-description: "Manage General Server Settings"
+description: "Change a Mobile service's display name and associate identity stores with it in Directory Manager Admin Center so they are available for app login."
 sidebar_position: 10
 ---
 

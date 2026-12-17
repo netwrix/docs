@@ -1,6 +1,6 @@
 ---
 title: "Existing Assignments"
-description: "Existing Assignments"
+description: "Learn how Usercube deduces existing role assignments from synchronized data using the Compute Role Model task and navigation rules in reverse."
 sidebar_position: 80
 ---
 

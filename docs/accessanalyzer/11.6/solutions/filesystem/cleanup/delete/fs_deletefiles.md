@@ -1,6 +1,6 @@
 ---
 title: "FS_DeleteFiles Job"
-description: "FS_DeleteFiles Job"
+description: "Configure the Access Analyzer FS_DeleteFiles job to delete quarantined files from targeted file servers and set the days without access threshold."
 sidebar_position: 10
 ---
 

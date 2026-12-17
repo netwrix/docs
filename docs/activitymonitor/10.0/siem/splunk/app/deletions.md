@@ -1,6 +1,6 @@
 ---
 title: "Deletions Dashboard"
-description: "Deletions Dashboard"
+description: "View deletion events in the Netwrix Activity Monitor App for Splunk, with an activity timeline, top five users, and latest events for the last 24 hours."
 sidebar_position: 40
 ---
 

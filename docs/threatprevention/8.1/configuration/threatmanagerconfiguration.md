@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Threat Manager Configuration Window"
-description: "Netwrix Threat Manager Configuration Window"
+description: "Configure Netwrix Threat Prevention to send policy event data to Threat Manager, and set up the Event Sink, Honey Token, and Forged PAC tabs."
 sidebar_position: 80
 ---
 

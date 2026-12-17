@@ -1,6 +1,6 @@
 ---
 title: "LDAP Search Operations Use Case"
-description: "LDAP Search Operations Use Case"
+description: "Use the LDAP Search option in Threat Prevention to find activity that doesn't match your security configurations, filtered by protocol and search scope."
 sidebar_position: 10
 ---
 

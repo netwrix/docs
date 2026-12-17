@@ -1,6 +1,6 @@
 ---
 title: "Quick Start Guide"
-description: "Quick Start Guide"
+description: "Install the Usercube bootstrap version step by step: set up the certificate and database, deploy the configuration, launch the server, and sign in."
 sidebar_position: 30
 ---
 

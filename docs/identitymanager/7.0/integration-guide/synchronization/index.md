@@ -1,6 +1,6 @@
 ---
 title: "Synchronization"
-description: "Synchronization"
+description: "Find links to Identity Manager guides on Upward Data Synchronization, how to synchronize data for a managed system, and using Thresholds to anticipate changes."
 sidebar_position: 60
 ---
 

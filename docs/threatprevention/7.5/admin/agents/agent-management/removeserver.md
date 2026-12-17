@@ -1,6 +1,6 @@
 ---
 title: "Remove Server from List"
-description: "Remove Server from List"
+description: "Learn how to remove a server from the Agents Interface list in Threat Prevention, and what happens if the Agent on that server sends information again."
 sidebar_position: 70
 ---
 

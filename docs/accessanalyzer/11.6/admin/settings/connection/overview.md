@@ -1,6 +1,6 @@
 ---
 title: "Connection"
-description: "Connection"
+description: "Learn how Enterprise Auditor authenticates to target hosts using local login credentials or a Connection Profile, and how passwords are stored."
 sidebar_position: 30
 ---
 

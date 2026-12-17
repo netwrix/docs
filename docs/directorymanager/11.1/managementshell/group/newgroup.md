@@ -1,6 +1,6 @@
 ---
 title: "New-Group"
-description: "New-Group"
+description: "Use the New-Group commandlet in Directory Manager to create an unmanaged group in a container, with syntax, required parameters, and examples."
 sidebar_position: 50
 ---
 

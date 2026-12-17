@@ -1,6 +1,6 @@
 ---
 title: "Application Settings"
-description: "Application Settings"
+description: "Configure the Identity Manager agent's appsettings.json file, including Scheduler, Jobs, EncryptionCertificate, and folder path settings."
 sidebar_position: 10
 ---
 

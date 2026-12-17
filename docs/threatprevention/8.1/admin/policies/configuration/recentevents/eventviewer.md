@@ -1,6 +1,6 @@
 ---
 title: "Event Viewer Window"
-description: "Event Viewer Window"
+description: "Learn how to open the Event Viewer window in Netwrix Threat Prevention and review one event at a time, then move between events with the arrow buttons."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "InvokeApiTask"
-description: "InvokeApiTask"
+description: "Use this tool to launch any Usercube API, and look up its required properties: Agent, ApiUrl, DisplayName_L1, HttpCommand, and OpenIdClient."
 sidebar_position: 50
 ---
 

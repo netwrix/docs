@@ -1,6 +1,6 @@
 ---
 title: "Threats"
-description: "Threats"
+description: "Learn how the Threats interface in the Netwrix Threat Manager Reporting Module lets you launch a product tour or request a quote for the full version."
 sidebar_position: 30
 ---
 

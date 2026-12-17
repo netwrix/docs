@@ -1,6 +1,6 @@
 ---
 title: "Work with Collected Data"
-description: "Work with Collected Data"
+description: "Start the Auditor client, go to Search, and click Search, then apply a filter to narrow your search results to the NetwrixAPI data source only."
 sidebar_position: 30
 ---
 

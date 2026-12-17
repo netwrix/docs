@@ -1,6 +1,6 @@
 ---
 title: "Understanding Group Action Modes"
-description: "Understanding Group Action Modes"
+description: "Learn how the Create, Replace, Update, and Delete Action options in the PolicyPak Start Screen Tile Group Editor affect groups and their icons."
 sidebar_position: 10
 ---
 

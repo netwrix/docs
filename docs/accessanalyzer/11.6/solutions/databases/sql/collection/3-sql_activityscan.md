@@ -1,6 +1,6 @@
 ---
 title: "3-SQL_ActivityScan Job"
-description: "3-SQL_ActivityScan Job"
+description: "Learn how the Access Analyzer 3-SQL_ActivityScan Job collects user activity from SQL server instances and databases, and how to configure its query."
 sidebar_position: 40
 ---
 

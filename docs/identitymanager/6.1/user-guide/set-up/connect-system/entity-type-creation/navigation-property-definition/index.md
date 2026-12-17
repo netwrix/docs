@@ -1,6 +1,6 @@
 ---
 title: "Define Navigation Properties"
-description: "Define Navigation Properties"
+description: "Link an entity type to other entity types in Usercube by mapping navigation properties from a source and choosing a storage indicator."
 sidebar_position: 40
 ---
 

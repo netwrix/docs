@@ -1,4 +1,5 @@
 ---
+description: "Learn how to upgrade PingCastle Enterprise: check your version, back up the database, meet ASP.NET requirements, and replace files from the zip."
 sidebar_position: 2
 ---
 # PingCastle Enterprise Upgrade Guide

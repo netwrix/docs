@@ -1,6 +1,6 @@
 ---
 title: "Avoid Pop-ups with Admin Approval"
-description: "Avoid Pop-ups with Admin Approval"
+description: "Find which applications cause unwanted Admin Approval pop-ups and overcome them with PolicyPak Least Privilege Manager rules and logs."
 sidebar_position: 50
 ---
 

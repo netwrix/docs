@@ -1,6 +1,6 @@
 ---
 title: "SMARTLog: Criteria"
-description: "SMARTLog: Criteria"
+description: "Set search criteria on the SMARTLog Criteria wizard page in Access Analyzer by adding conditions and groups, then run Show data to test the query results."
 sidebar_position: 50
 ---
 

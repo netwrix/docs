@@ -1,6 +1,6 @@
 ---
 title: "Closing Brokered Processes"
-description: "Closing Brokered Processes"
+description: "Learn what happens in PolicyPak when a brokered process is terminated, including the message you see and the video session recording sent to the server."
 sidebar_position: 10
 ---
 

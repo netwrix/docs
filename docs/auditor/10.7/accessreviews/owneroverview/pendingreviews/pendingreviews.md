@@ -1,6 +1,6 @@
 ---
 title: "Pending Reviews"
-description: "Pending Reviews"
+description: "Open My Reviews in the Access Reviews Console, see your pending reviews, and recommend access or membership changes for your resources."
 sidebar_position: 20
 ---
 

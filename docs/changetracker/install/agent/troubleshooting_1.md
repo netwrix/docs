@@ -1,6 +1,6 @@
 ---
 title: "Common Troubleshooting Tips"
-description: "Common Troubleshooting Tips"
+description: "Fix Netwrix Change Tracker Proxy Agent errors on Linux, including permission denied, no such file or directory, and missing shared library errors."
 sidebar_position: 80
 ---
 

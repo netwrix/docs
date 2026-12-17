@@ -1,6 +1,6 @@
 ---
 title: "Server"
-description: "Server"
+description: "Review Usercube server requirements, including the license key, ASP.Net hosting bundle, IIS hosting, service accounts, SSL certificate, and RSA key pairs."
 sidebar_position: 30
 ---
 

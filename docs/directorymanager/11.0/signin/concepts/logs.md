@@ -1,6 +1,6 @@
 ---
 title: "Get Logs"
-description: "Get Logs"
+description: "Collect GroupID logs for services, portals, tools, Management Shell, and Windows Event Viewer in Admin Center and download them as one zipped file."
 sidebar_position: 100
 ---
 

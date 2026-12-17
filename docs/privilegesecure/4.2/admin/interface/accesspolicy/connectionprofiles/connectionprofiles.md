@@ -1,6 +1,6 @@
 ---
 title: "Connection Profiles Page"
-description: "Connection Profiles Page"
+description: "Configure Privilege Secure connection profiles: set proxy, session control, credential management, and approval workflow options for an access policy."
 sidebar_position: 40
 ---
 

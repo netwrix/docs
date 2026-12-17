@@ -1,6 +1,6 @@
 ---
 title: "PasswordResetSettings"
-description: "PasswordResetSettings"
+description: "Configure Usercube password reset settings such as generated password length, character counts, default password, and notifications."
 sidebar_position: 80
 ---
 

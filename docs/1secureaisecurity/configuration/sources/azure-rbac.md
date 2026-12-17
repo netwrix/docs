@@ -11,7 +11,7 @@ Connect Azure role-based access control (RBAC) so AI Security can read the Azure
 ## Before you start
 
 * Connect Microsoft Entra ID first, or at least create its app registration. You need its three values: the Directory (tenant) ID, the Application (client) ID, and the client secret value. See [Microsoft Entra ID](/docs/1secureaisecurity/configuration/sources/microsoft-entra-id.md).
-* Have Owner or User Access Administrator on each subscription, to assign roles. No custom role is needed.
+* Have Owner, User Access Administrator, or Role Based Access Control Administrator on each subscription, to assign roles. No custom role is needed.
 * Sign in to the Azure portal at portal.azure.com.
 
 ## Create the credential in Azure

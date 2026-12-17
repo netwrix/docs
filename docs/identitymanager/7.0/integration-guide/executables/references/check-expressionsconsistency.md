@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Check-ExpressionsConsistency"
-description: "Usercube-Check-ExpressionsConsistency"
+description: "Use the Usercube-Check-ExpressionsConsistency tool to check C# expressions for compatibility with Identity Manager, with example command and arguments."
 sidebar_position: 390
 ---
 

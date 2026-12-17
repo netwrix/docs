@@ -1,6 +1,6 @@
 ---
 title: "Windows Server Ports"
-description: "Windows Server Ports"
+description: "Review the protocols and ports Netwrix Auditor for Windows Server requires, and configure Windows Firewall inbound connection rules on audited servers."
 sidebar_position: 10
 ---
 

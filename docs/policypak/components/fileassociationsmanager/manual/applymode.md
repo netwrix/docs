@@ -1,6 +1,6 @@
 ---
 title: "Apply Mode or \"Apply Once and Drift\""
-description: "Apply Mode or \"Apply Once and Drift\""
+description: "Create PolicyPak File Associations Manager policies that apply once, so users can drift and choose their own application, such as Adobe Acrobat Reader."
 sidebar_position: 60
 ---
 

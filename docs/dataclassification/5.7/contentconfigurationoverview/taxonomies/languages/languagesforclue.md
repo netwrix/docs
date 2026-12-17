@@ -1,6 +1,6 @@
 ---
 title: "Languages for Clue"
-description: "Languages for Clue"
+description: "Restrict a clue in Data Classification to a subset of available languages when a word has different meanings in other languages."
 sidebar_position: 10
 ---
 

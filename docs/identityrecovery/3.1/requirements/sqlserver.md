@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Requirements"
-description: "SQL Server Requirements"
+description: "Check supported Windows Server and SQL Server versions, RAM, CPU, and disk sizing, recovery model, and database permissions for Identity Recovery."
 sidebar_position: 20
 ---
 

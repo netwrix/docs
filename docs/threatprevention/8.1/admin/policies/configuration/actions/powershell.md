@@ -1,6 +1,6 @@
 ---
 title: "PowerShell 4.0 Actions"
-description: "PowerShell 4.0 Actions"
+description: "Learn how to add a PowerShell 4.0 script action to a Threat Prevention policy or template, edit it in the Script Editor, and review the default script."
 sidebar_position: 30
 ---
 

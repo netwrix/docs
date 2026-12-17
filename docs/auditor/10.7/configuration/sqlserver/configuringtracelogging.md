@@ -1,6 +1,6 @@
 ---
 title: "Configuring Trace Logging"
-description: "Configuring Trace Logging"
+description: "Learn how to exclude SQL Server instances from automatic trace logging and change the trace log location in Netwrix Auditor using text files."
 sidebar_position: 30
 ---
 

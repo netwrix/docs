@@ -12,7 +12,7 @@ Two sides hold a trace: 1Secure, which holds the source and what it read, and yo
 
 ## Prerequisites
 
-- A Global Administrator or Privileged Role Administrator in Microsoft Entra ID, for the application and the directory role.
+- A Global Administrator in Microsoft Entra ID, for the application and the directory role.
 - An Owner of each Azure subscription or management group, for the Azure roles.
 - A Power Platform administrator, for the management application.
 - A System Administrator in each Power Platform environment, for the application users.

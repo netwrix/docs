@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Start Screen Manager: Using Item Level Targeting"
-description: "PolicyPak Start Screen Manager: Using Item Level Targeting"
+description: "See how Netwrix PolicyPak Start Screen Manager collections give East Sales Users and West Sales Users different Start Menus by security group."
 sidebar_position: 40
 ---
 # PolicyPak Start Screen Manager: Using Item Level Targeting

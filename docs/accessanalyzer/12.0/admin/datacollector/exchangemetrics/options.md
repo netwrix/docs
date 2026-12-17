@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMetrics: Options"
-description: "ExchangeMetrics: Options"
+description: "Configure query options in Access Analyzer, including host-side cleanup, applet logging, applet history, and AD database creation."
 sidebar_position: 70
 ---
 

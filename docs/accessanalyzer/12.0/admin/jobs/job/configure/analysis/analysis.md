@@ -1,6 +1,6 @@
 ---
 title: "Analysis Node"
-description: "Analysis Node"
+description: "Learn how the Access Analyzer Analysis node lists, creates, orders, validates, and runs analysis tasks on collected data, including email notifications."
 sidebar_position: 30
 ---
 

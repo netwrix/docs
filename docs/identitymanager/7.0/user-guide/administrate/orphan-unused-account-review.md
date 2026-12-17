@@ -1,6 +1,6 @@
 ---
 title: "Review Orphaned and Unused Accounts"
-description: "Review Orphaned and Unused Accounts"
+description: "Review orphaned accounts on the Resource Reconciliation page in Identity Manager, and list unused accounts to remediate license and security issues."
 sidebar_position: 20
 ---
 

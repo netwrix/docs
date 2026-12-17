@@ -1,6 +1,6 @@
 ---
 title: "Additional Properties Tab"
-description: "Additional Properties Tab"
+description: "Edit the Additional Properties tab in Activity Monitor to customize the reported hostname and add comments that appear in the Monitored Hosts & Services table."
 sidebar_position: 20
 ---
 

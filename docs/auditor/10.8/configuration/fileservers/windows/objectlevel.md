@@ -1,6 +1,6 @@
 ---
 title: "Configure Object-Level Access Auditing"
-description: "Configure Object-Level Access Auditing"
+description: "Set Auditing Entries in Netwrix Auditor to track successful and failed changes and read access on file shares on Windows Server."
 sidebar_position: 20
 ---
 

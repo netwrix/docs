@@ -1,6 +1,6 @@
 ---
 title: "Dell Unity Target Requirements"
-description: "Dell Unity Target Requirements"
+description: "Review Enterprise Auditor permissions, ports, and CEE requirements for Access Auditing and Activity Auditing scans of Dell Unity devices."
 sidebar_position: 40
 ---
 

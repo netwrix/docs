@@ -1,6 +1,6 @@
 ---
 title: "6.Sensitive Data > SP_SensitiveData Job"
-description: "6.Sensitive Data > SP_SensitiveData Job"
+description: "Learn how the Access Analyzer SP_SensitiveData Job finds sensitive data in SharePoint farms, with its analysis tasks, result tables, and reports."
 sidebar_position: 80
 ---
 

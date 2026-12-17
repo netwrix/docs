@@ -1,6 +1,6 @@
 ---
 title: "MS SQL Server Tab"
-description: "MS SQL Server Tab"
+description: "Configure SQL activity monitoring in Activity Monitor: set the audit polling interval, enable Trace automatically, and test the SQL Server connection."
 sidebar_position: 80
 ---
 

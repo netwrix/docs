@@ -1,6 +1,6 @@
 ---
 title: "How to Add and Remove Bookmarks folders from the Firefox menu and toolbar"
-description: "How to Add and Remove Bookmarks folders from the Firefox menu and toolbar"
+description: "Learn how to create and delete a bookmarks folder in Firefox, on both the menu and the toolbar, using PolicyPak."
 sidebar_position: 130
 ---
 # How to Add and Remove Bookmarks folders from the Firefox menu and toolbar

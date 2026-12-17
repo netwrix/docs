@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the 6. Distribution Lists Job Group"
-description: "Recommended Configurations for the 6. Distribution Lists Job Group"
+description: "Set up the Access Analyzer 6. Distribution Lists job group with its dependencies, daily schedule, and steps to analyze list membership."
 sidebar_position: 10
 ---
 

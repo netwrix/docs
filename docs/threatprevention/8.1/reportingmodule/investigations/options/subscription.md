@@ -1,6 +1,6 @@
 ---
 title: "Add Subscription"
-description: "Add Subscription"
+description: "Learn how to subscribe to a saved investigation in Threat Prevention so report results are emailed to recipients on a schedule in CSV, PDF, JSON, or Excel."
 sidebar_position: 30
 ---
 

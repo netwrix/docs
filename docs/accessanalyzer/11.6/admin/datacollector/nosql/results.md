@@ -1,6 +1,6 @@
 ---
 title: "NoSQL: Results"
-description: "NoSQL: Results"
+description: "Use the NoSQL Data Collector Wizard Results page in Access Analyzer to select the properties to gather, with Select All, Clear All, and Reset to Defaults."
 sidebar_position: 60
 ---
 

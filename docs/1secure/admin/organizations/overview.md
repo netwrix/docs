@@ -1,6 +1,6 @@
 ---
 title: "Manage Organizations"
-description: "Manage Organizations"
+description: "Learn how Netwrix 1Secure administrators and Managed Service Providers add organizations, users, and data sources, and manage parent and child tenants."
 sidebar_position: 30
 ---
 

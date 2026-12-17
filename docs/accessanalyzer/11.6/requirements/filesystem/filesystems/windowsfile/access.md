@@ -1,6 +1,6 @@
 ---
 title: "Windows File Server Access & Sensitive Data Auditing Configuration"
-description: "Windows File Server Access & Sensitive Data Auditing Configuration"
+description: "Learn the credential rights Access Analyzer needs for Access Auditing and Sensitive Data Discovery scans on Windows file servers, clusters, and DFS namespaces."
 sidebar_position: 10
 ---
 

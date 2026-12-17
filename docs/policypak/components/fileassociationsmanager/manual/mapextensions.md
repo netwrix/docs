@@ -1,6 +1,6 @@
 ---
 title: "Quick Start - Mapping Extensions to Applications"
-description: "Quick Start - Mapping Extensions to Applications"
+description: "Learn how to use PolicyPak File Associations Manager to map PDF, MAILTO, and MP4 to Acrobat Reader, Claws Mail or Outlook, and Metro Media Player."
 sidebar_position: 30
 ---
 

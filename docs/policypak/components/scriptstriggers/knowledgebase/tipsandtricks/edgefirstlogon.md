@@ -1,6 +1,6 @@
 ---
 title: "How to Run Microsoft Edge Once at a User's 1st Logon using Scripts and Triggers Manager"
-description: "How to Run Microsoft Edge Once at a User's 1st Logon using Scripts and Triggers Manager"
+description: "Learn how to run Microsoft Edge once at a user's first logon with a Scripts and Triggers Policy, using a script and a Logon trigger in PolicyPak."
 sidebar_position: 180
 ---
 

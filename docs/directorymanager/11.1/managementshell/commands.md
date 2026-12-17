@@ -1,6 +1,6 @@
 ---
 title: "All Commands"
-description: "All Commands"
+description: "Find Directory Manager Management Shell cmdlets, such as contact, group, user, and mailbox cmdlets, or list them all with Get-ImanamiCommand."
 sidebar_position: 10
 ---
 

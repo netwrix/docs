@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and Edge ‘Special' policies"
-description: "PolicyPak and Edge ‘Special' policies"
+description: "Learn how Netwrix PolicyPak Browser Router special policies force Edge to open Internet Explorer for Enterprise site list and intranet zone sites."
 sidebar_position: 40
 ---
 # PolicyPak and Edge ‘Special' policies

@@ -1,6 +1,6 @@
 ---
 title: "Validate Setup"
-description: "Validate Setup"
+description: "Check the Dell CEE registry key settings and services for Activity Monitor when events aren't registering, and collect CEE debug logs for Netwrix Support."
 sidebar_position: 30
 ---
 

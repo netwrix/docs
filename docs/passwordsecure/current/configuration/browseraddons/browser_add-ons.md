@@ -1,6 +1,6 @@
 ---
 title: "Browser Add-ons"
-description: "Browser Add-ons"
+description: "Use the Netwrix Password Secure browser add-on in Microsoft Edge, Google Chrome, or Mozilla Firefox to search for passwords and fill in login masks."
 sidebar_position: 50
 ---
 

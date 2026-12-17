@@ -1,6 +1,6 @@
 ---
 title: "Target Box Requirements, Permissions, and Ports"
-description: "Target Box Requirements, Permissions, and Ports"
+description: "Review the target environment requirements, permissions, and firewall ports needed to scan Box for Business with Enterprise Auditor for Box."
 sidebar_position: 10
 ---
 

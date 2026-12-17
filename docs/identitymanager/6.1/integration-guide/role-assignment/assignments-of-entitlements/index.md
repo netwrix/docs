@@ -1,6 +1,6 @@
 ---
 title: "Entitlement Assignment"
-description: "Entitlement Assignment"
+description: "Learn how Usercube assigns entitlements as roles, tracks approval workflow and provisioning states, and reviews non-conforming assignments."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Usercube-New-OpenIDSecret"
-description: "Usercube-New-OpenIDSecret"
+description: "Generate a hash from an OpenID client secret, or a random one, with the Identity Manager New-OpenIDSecret tool, then enter it in the OpenIdClient configuration."
 sidebar_position: 270
 ---
 

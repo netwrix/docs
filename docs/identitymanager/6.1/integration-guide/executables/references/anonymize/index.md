@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Anonymize"
-description: "Usercube-Anonymize"
+description: "Use the Usercube anonymize tool to anonymize strings, numbers, emails, and RDN values in a CSV file or SQL Server database."
 sidebar_position: 20
 ---
 

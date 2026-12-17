@@ -1,6 +1,6 @@
 ---
 title: "Test Policy"
-description: "Test Policy"
+description: "Test your Password Policy Enforcer configuration by simulating a password change for one user or checking a file of passwords with a bulk test report."
 sidebar_position: 60
 ---
 

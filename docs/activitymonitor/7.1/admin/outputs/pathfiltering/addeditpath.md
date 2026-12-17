@@ -1,6 +1,6 @@
 ---
 title: "Add or Edit Path Window"
-description: "Add or Edit Path Window"
+description: "Add or edit a path filter for a monitored host in Activity Monitor, choose Included or Excluded, and use wildcard characters to match file paths."
 sidebar_position: 10
 ---
 

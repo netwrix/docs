@@ -1,6 +1,6 @@
 ---
 title: "Installing Gen 7 Agent for Linux"
-description: "Installing Gen 7 Agent for Linux"
+description: "Learn how to install the Change Tracker Gen 7 Agent on Linux, Debian, and Mac OSX, configure HubDetails.xml, start the service, and uninstall it."
 sidebar_position: 30
 ---
 

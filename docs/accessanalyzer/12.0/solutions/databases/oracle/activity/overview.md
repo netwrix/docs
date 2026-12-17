@@ -1,6 +1,6 @@
 ---
 title: "2.Activity Job Group"
-description: "2.Activity Job Group"
+description: "Use the Access Analyzer 2.Activity Job Group to review Oracle login activity, permission changes, sensitive data activity, and unusual database activity."
 sidebar_position: 40
 ---
 

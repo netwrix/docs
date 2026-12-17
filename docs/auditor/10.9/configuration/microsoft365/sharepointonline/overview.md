@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online"
-description: "SharePoint Online"
+description: "Prepare SharePoint Online for monitoring in Netwrix Auditor: enable the unified audit log, set up a Data Collecting Account, and review collected object types."
 sidebar_position: 30
 ---
 

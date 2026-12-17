@@ -1,6 +1,6 @@
 ---
 title: "Get-PPEPasswordTest"
-description: "Get-PPEPasswordTest"
+description: "Use the Get-PPEPasswordTest cmdlet to run the Password Policy Enforcer password test for a user, with syntax, parameters, and an example."
 sidebar_position: 110
 ---
 

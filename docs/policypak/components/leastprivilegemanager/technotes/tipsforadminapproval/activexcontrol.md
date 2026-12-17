@@ -1,6 +1,6 @@
 ---
 title: "How do I install an Active X control if it is not digitally signed?"
-description: "How do I install an Active X control if it is not digitally signed?"
+description: "Install an unsigned ActiveX control using Netwrix PolicyPak Least Privilege Manager, Internet Explorer security, and Trusted Sites."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Add or Edit Process Window"
-description: "Add or Edit Process Window"
+description: "Add or edit a process exclusion in Activity Monitor by entering a process name or picking a running process, then filter All events or only Read events."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SMS Gateway"
-description: "SMS Gateway"
+description: "Learn when Directory Manager needs an SMS gateway account for verification codes and password reset links, and how to write a custom gateway."
 sidebar_position: 140
 ---
 

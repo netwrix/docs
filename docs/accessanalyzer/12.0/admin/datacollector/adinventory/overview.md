@@ -1,6 +1,6 @@
 ---
 title: "ADInventory Data Collector"
-description: "ADInventory Data Collector"
+description: "Learn how the Access Analyzer ADInventory Data Collector catalogues user, group, and computer objects, with its LDAP protocol, ports, and permissions."
 sidebar_position: 40
 ---
 

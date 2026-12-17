@@ -1,6 +1,6 @@
 ---
 title: "ArcSight"
-description: "ArcSight"
+description: "Learn how the Netwrix Auditor Add-on for ArcSight exports Activity Records in CEF format to ArcSight Logger, and review the prerequisites to run it."
 sidebar_position: 30
 ---
 

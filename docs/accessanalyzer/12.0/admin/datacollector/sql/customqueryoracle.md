@@ -1,6 +1,6 @@
 ---
 title: "SQL: Custom Oracle Query"
-description: "SQL: Custom Oracle Query"
+description: "Configure the Custom Query page for a Custom Oracle Query in Access Analyzer: pick a data source and database, enter a SQL script, and validate it."
 sidebar_position: 80
 ---
 

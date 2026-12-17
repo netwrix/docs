@@ -1,6 +1,6 @@
 ---
 title: "Integration API Ports"
-description: "Integration API Ports"
+description: "Review the full list of protocols and ports required for add-ons or queries that use the Netwrix Auditor Integration API."
 sidebar_position: 20
 ---
 

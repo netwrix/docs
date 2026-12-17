@@ -1,6 +1,6 @@
 ---
 title: "Accounts Tab for Secret Vault"
-description: "Accounts Tab for Secret Vault"
+description: "Use the Accounts tab in Privilege Secure to search, add, edit, delete, and refresh managed accounts for a Secret Vault resource and review the table columns."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Applet Mode Port Requirements"
-description: "Applet Mode Port Requirements"
+description: "Find the firewall ports (TCP 445, 8766, and 8767) required for Enterprise Auditor FSAA and Sensitive Data Discovery Auditing scans in applet mode."
 sidebar_position: 20
 ---
 

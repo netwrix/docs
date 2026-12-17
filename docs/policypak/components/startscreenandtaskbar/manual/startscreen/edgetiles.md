@@ -1,6 +1,6 @@
 ---
 title: "Adding Edge Tiles"
-description: "Adding Edge Tiles"
+description: "Learn how to add an Edge tile to a policy in PolicyPak Start Screen & Taskbar Manager, set its URL, size, and color, and see it after GPUpdate."
 sidebar_position: 40
 ---
 

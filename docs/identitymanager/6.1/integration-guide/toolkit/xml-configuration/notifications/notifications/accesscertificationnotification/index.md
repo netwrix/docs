@@ -1,6 +1,6 @@
 ---
 title: "AccessCertificationNotification"
-description: "AccessCertificationNotification"
+description: "Configure the Identity Manager access certification reminder notification, including ReminderInterval, TitleExpression, RazorTemplate, and CssTemplate."
 sidebar_position: 10
 ---
 

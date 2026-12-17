@@ -1,6 +1,6 @@
 ---
 title: "User, Group, & Application Details Page"
-description: "User, Group, & Application Details Page"
+description: "Review a selected user, group, or application in Privilege Secure, including active and scheduled sessions, and lock or unlock accounts and reset MFA."
 sidebar_position: 20
 ---
 

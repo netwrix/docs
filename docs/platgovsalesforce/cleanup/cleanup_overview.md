@@ -1,6 +1,6 @@
 ---
 title: "Clean Up Overview"
-description: "Clean Up Overview"
+description: "Learn how Strongpoint for Salesforce clean up tools help Administrators find unused customizations, fix missing help text and owners, and track clean up status."
 sidebar_position: 90
 ---
 
@@ -96,7 +96,7 @@ requests as appropriate.
 ### Manage the Change or Clean Up
 
 You can find more information about how to use the Change Request under
-[Managing Change](/docs/platgovsalesforce/changemanagement/change_management_overview.md). After the appropriate
+[Managing Change](/docs/platgovsalesforce/change-enablement/change_management_overview.md). After the appropriate
 investigations are conducted and approvals are obtained the customization can be changed as
 appropriate based on company policies and procedures.
 

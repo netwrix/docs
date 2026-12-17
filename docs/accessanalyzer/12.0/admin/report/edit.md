@@ -1,6 +1,6 @@
 ---
 title: "Editing Existing Reports"
-description: "Editing Existing Reports"
+description: "Learn how to edit an existing report in Access Analyzer with the Report Configuration Wizard, and when changes to job settings require updating it."
 sidebar_position: 20
 ---
 
