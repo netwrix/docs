@@ -1,6 +1,6 @@
 ---
 title: "Second Way Authentication - SWA"
-description: "Second Way Authentication - SWA"
+description: "Set up Second Way Authentication in Directory Manager so unenrolled users can unlock accounts and reset passwords using security questions, mobile, or email."
 sidebar_position: 150
 ---
 

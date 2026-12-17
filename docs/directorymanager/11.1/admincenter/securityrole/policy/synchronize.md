@@ -1,6 +1,6 @@
 ---
 title: "Synchronize Policy"
-description: "Synchronize Policy"
+description: "Configure the Directory Manager Synchronize policy to control which providers, identity stores, data sources, object types, and attributes role members can use."
 sidebar_position: 80
 ---
 

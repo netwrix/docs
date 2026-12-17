@@ -1,6 +1,6 @@
 ---
 title: "Membership Object Type Enforcement Policy"
-description: "Membership Object Type Enforcement Policy"
+description: "Limit which object types role members can add to static group membership in Directory Manager, for all groups or only specific groups and containers."
 sidebar_position: 100
 ---
 

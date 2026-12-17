@@ -1,6 +1,6 @@
 ---
 title: "Manage the Global Question Pool"
-description: "Manage the Global Question Pool"
+description: "Add or remove predefined security questions in the Directory Manager global question pool used for enrollment and authentication, and search the list."
 sidebar_position: 110
 ---
 

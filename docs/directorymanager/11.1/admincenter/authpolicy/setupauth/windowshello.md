@@ -1,6 +1,6 @@
 ---
 title: "Set up Authentication via Windows Hello"
-description: "Set up Authentication via Windows Hello"
+description: "Learn how to enable Windows Hello on Windows 10 with a PIN, face, or fingerprint, then enable and enforce it for an identity store in Directory Manager."
 sidebar_position: 50
 ---
 

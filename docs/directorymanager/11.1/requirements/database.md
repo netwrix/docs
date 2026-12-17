@@ -1,6 +1,6 @@
 ---
 title: "Database Requirements"
-description: "Database Requirements"
+description: "Find the Microsoft SQL Server versions and editions Directory Manager supports, plus SQL Server Browser service and SQL certificate requirements."
 sidebar_position: 40
 ---
 

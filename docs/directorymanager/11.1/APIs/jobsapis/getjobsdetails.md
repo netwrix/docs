@@ -1,6 +1,6 @@
 ---
 title: "Get a Job Details"
-description: "Get a Job Details"
+description: "Use the Directory Manager GET API to retrieve the details of a job by its job ID, including field mappings, object options, sync queries, and settings."
 sidebar_position: 90
 ---
 

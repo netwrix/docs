@@ -1,6 +1,6 @@
 ---
 title: "Generate Reports"
-description: "Generate Reports"
+description: "Generate reports in Directory Manager portal by choosing a source container, filter criteria, and sort field, then download them as PDF, Excel, or HTML."
 sidebar_position: 10
 ---
 

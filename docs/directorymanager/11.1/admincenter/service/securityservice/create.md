@@ -1,6 +1,6 @@
 ---
 title: "Create a Security Service"
-description: "Create a Security Service"
+description: "Learn how to create a Security service in native IIS or remote IIS in Directory Manager, bind it to a Data service, and launch it from Admin Center."
 sidebar_position: 10
 ---
 

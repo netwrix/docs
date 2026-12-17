@@ -1,6 +1,6 @@
 ---
 title: "Get-ReplicationStatus"
-description: "Get-ReplicationStatus"
+description: "Use the Get-ReplicationStatus commandlet in Directory Manager to check the replication status of objects in an identity store."
 sidebar_position: 50
 ---
 

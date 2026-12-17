@@ -1,6 +1,6 @@
 ---
 title: "Overview"
-description: "Overview"
+description: "View and manage the properties of users, mailboxes, and contacts in Active Directory in GroupID, based on the permissions your administrator has granted."
 sidebar_position: 10
 ---
 

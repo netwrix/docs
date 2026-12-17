@@ -1,6 +1,6 @@
 ---
 title: "Get File Server Metadata by Type"
-description: "Get File Server Metadata by Type"
+description: "Use the Directory Manager GET API to retrieve metadata for data sources by file server type, such as Excel data sources with source files in the cloud."
 sidebar_position: 100
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Get-Status"
-description: "Get-Status"
+description: "Use the Get-Status command in Directory Manager to check a user's status against the profile validation criteria and see the days left to validate again."
 sidebar_position: 20
 ---
 

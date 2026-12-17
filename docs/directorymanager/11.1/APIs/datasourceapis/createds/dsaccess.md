@@ -1,6 +1,6 @@
 ---
 title: "Create a Data Source for MS Access"
-description: "Create a Data Source for MS Access"
+description: "Create a data source for an Access database in Directory Manager, with the endpoint, POST method, and sample request and response syntax."
 sidebar_position: 20
 ---
 

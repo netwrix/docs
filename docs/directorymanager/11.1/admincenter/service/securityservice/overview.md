@@ -1,6 +1,6 @@
 ---
 title: "Security Service"
-description: "Security Service"
+description: "Learn how the Netwrix Directory Manager Security service provides single sign-on, authenticates users, authorizes them by role, and encrypts data."
 sidebar_position: 20
 ---
 

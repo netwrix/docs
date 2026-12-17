@@ -1,6 +1,6 @@
 ---
 title: "ISmsGateway.ProxyUsername"
-description: "ISmsGateway.ProxyUsername"
+description: "Get or set the user name for connecting to a proxy server with the ISmsGateway.ProxyUsername property in Directory Manager, as a System.String."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ISmsGateway.SendShortMessage"
-description: "ISmsGateway.SendShortMessage"
+description: "Use the ISmsGateway.SendShortMessage method in Directory Manager to send text messages to mobile phone numbers and get delivery status."
 sidebar_position: 90
 ---
 

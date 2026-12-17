@@ -1,6 +1,6 @@
 ---
 title: "ISmsGateway.Url"
-description: "ISmsGateway.Url"
+description: "Get or set the URL an SMS gateway provides for sending messages, and learn when to specify it for your gateway provider in Directory Manager."
 sidebar_position: 130
 ---
 

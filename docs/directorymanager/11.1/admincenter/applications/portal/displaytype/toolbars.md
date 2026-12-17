@@ -1,6 +1,6 @@
 ---
 title: "Customize the Toolbars"
-description: "Customize the Toolbars"
+description: "Learn which Directory Manager portal toolbars you can customize, including the User, Group, and Search toolbars, and the pages and tabs where each one appears."
 sidebar_position: 50
 ---
 

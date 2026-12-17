@@ -1,6 +1,6 @@
 ---
 title: "Certificate for Entra ID Authentication"
-description: "Certificate for Entra ID Authentication"
+description: "Generate a self-signed certificate in Windows PowerShell for Directory Manager authentication in Microsoft Entra ID, then export it in .pfx format."
 sidebar_position: 30
 ---
 

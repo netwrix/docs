@@ -1,6 +1,6 @@
 ---
 title: "Customize the Navigation Bar"
-description: "Customize the Navigation Bar"
+description: "Customize the Directory Manager portal navigation bar by adding, updating, rearranging, and removing nodes, sub-nodes, and tabs from Admin Center."
 sidebar_position: 60
 ---
 

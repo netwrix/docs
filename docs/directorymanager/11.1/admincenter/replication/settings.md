@@ -1,6 +1,6 @@
 ---
 title: "Manage Global Replication Settings"
-description: "Manage Global Replication Settings"
+description: "Set the Directory Manager replication interval, force a run, view replication status, and check Elasticsearch health in Admin Center."
 sidebar_position: 10
 ---
 

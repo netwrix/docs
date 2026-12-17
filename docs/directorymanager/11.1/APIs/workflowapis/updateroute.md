@@ -1,6 +1,6 @@
 ---
 title: "Update a Route"
-description: "Update a Route"
+description: "Use the Directory Manager API to update a workflow route in an identity store with a PATCH request, and review the sample request and response."
 sidebar_position: 160
 ---
 

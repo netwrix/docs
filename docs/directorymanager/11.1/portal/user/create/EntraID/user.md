@@ -1,6 +1,6 @@
 ---
 title: "Create a Microsoft Entra ID User"
-description: "Create a Microsoft Entra ID User"
+description: "Learn how to create a Microsoft Entra ID user in Directory Manager portal with the Create User wizard, from account details and password to directory roles."
 sidebar_position: 10
 ---
 

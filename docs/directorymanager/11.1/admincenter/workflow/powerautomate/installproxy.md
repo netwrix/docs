@@ -1,6 +1,6 @@
 ---
 title: "Install Reverse Proxy for Power Automate"
-description: "Install Reverse Proxy for Power Automate"
+description: "Install the reverse proxy for Netwrix Directory Manager, with TLS certificate requirements, installer parameters, and troubleshooting."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Create a Security Role"
-description: "Create a Security Role"
+description: "Create a security role for an identity store in Directory Manager, either manually or by copying an existing role, and set criteria, priority, and permissions."
 sidebar_position: 10
 ---
 

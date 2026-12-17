@@ -1,6 +1,6 @@
 ---
 title: "Installer"
-description: "Installer"
+description: "Learn how to install Directory Manager with the Preparation, Installation, and Configuration tools, plus who can install and the four installation cases."
 sidebar_position: 10
 ---
 

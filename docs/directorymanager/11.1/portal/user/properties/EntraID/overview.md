@@ -1,6 +1,6 @@
 ---
 title: "Overview"
-description: "Overview"
+description: "View and manage the properties of users and mailboxes in a Microsoft Entra ID identity store in Directory Manager, based on your granted permissions."
 sidebar_position: 20
 ---
 

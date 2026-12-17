@@ -1,6 +1,6 @@
 ---
 title: "SendSmsMessageResult.Success"
-description: "SendSmsMessageResult.Success"
+description: "Find out how Directory Manager returns a boolean value showing whether a text message was successfully sent to the target mobile phone numbers."
 sidebar_position: 30
 ---
 

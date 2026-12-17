@@ -1,6 +1,6 @@
 ---
 title: "Dashboard"
-description: "Dashboard"
+description: "Use the Directory Manager Admin Center dashboard to view widgets for performance analytics, alerts, and reporting across identity stores on a single page."
 sidebar_position: 30
 ---
 

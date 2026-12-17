@@ -1,6 +1,6 @@
 ---
 title: "Email tab"
-description: "Object properties - Email tab"
+description: "View the addresses assigned to a mail-enabled object in Directory Manager, and select Office 365 subscriptions to assign to a mailbox on the Email tab."
 sidebar_position: 30
 ---
 

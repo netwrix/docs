@@ -1,6 +1,6 @@
 ---
 title: "Directory Roles page"
-description: "Directory Roles page"
+description: "Assign a role and role privileges to a user on the Microsoft Entra Admin Center portal in Directory Manager, choosing from three roles."
 sidebar_position: 50
 ---
 

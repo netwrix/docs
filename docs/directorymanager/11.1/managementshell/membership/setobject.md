@@ -1,6 +1,6 @@
 ---
 title: "Set-Object"
-description: "Set-Object"
+description: "Use the Set-Object commandlet in Directory Manager to modify a user, contact, group, or mailbox, with syntax, parameters, and an example."
 sidebar_position: 50
 ---
 

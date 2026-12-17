@@ -1,6 +1,6 @@
 ---
 title: "Access Admin Center"
-description: "Access Admin Center"
+description: "Learn how to sign in to the Directory Manager Admin Center with an identity store account or SAML provider, pass second factor authentication, and sign out."
 sidebar_position: 40
 ---
 

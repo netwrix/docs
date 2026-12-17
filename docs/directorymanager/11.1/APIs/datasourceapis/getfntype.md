@@ -1,6 +1,6 @@
 ---
 title: "Get Filenames by Type"
-description: "Get Filenames by Type"
+description: "Use the Directory Manager API to get source file names on local servers or in cloud for a data source type, such as Excel in OneDrive."
 sidebar_position: 80
 ---
 

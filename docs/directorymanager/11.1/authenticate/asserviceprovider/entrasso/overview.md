@@ -1,6 +1,6 @@
 ---
 title: "SAML Configuration for Directory Manager using Microsoft Entra ID SSO"
-description: "SAML Configuration for Directory Manager using Microsoft Entra ID SSO"
+description: "Learn the steps to set up single sign-on in Directory Manager with Microsoft Entra ID as the provider, from generating URLs to signing in."
 sidebar_position: 20
 ---
 

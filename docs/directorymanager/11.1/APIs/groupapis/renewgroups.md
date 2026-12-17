@@ -1,6 +1,6 @@
 ---
 title: "Renew Groups"
-description: "Renew Groups"
+description: "Use the Renew Groups API in Directory Manager to renew multiple groups with a POST request that lists their identities in the request body."
 sidebar_position: 170
 ---
 

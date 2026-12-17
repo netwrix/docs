@@ -1,6 +1,6 @@
 ---
 title: "All Workflow Routes"
-description: "All Workflow Routes"
+description: "Use the GET method of this Directory Manager API to retrieve all system defined and user defined workflow routes in a specified identity store."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Licensing"
-description: "Licensing"
+description: "Learn about Directory Manager license types and add-ons, what happens when a license expires, and how to add, update, or remove a license in Admin Center."
 sidebar_position: 100
 ---
 

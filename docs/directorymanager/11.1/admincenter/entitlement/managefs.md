@@ -1,6 +1,6 @@
 ---
 title: "Manage File Servers"
-description: "Manage File Servers"
+description: "Choose file servers in an Active Directory identity store for Directory Manager entitlement management, exclude shared folders, and change service accounts."
 sidebar_position: 10
 ---
 

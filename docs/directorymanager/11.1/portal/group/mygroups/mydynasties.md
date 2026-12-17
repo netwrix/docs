@@ -1,6 +1,6 @@
 ---
 title: "My Dynasties"
-description: "My Dynasties"
+description: "List the Dynasties you are the primary owner of in Directory Manager, and add groups where you are an additional owner."
 sidebar_position: 60
 ---
 

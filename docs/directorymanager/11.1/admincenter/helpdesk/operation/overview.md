@@ -1,6 +1,6 @@
 ---
 title: "Operations"
-description: "Helpdesk Operations"
+description: "Learn how helpdesk users in Directory Manager Admin Center reset passwords, unlock accounts, unenroll users, search users, and export user lists."
 sidebar_position: 10
 ---
 

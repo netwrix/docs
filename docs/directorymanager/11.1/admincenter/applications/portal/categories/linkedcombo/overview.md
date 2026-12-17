@@ -1,6 +1,6 @@
 ---
 title: "Linked Combo Display Type"
-description: "Linked Combo Display Type"
+description: "Learn how to define a linked combo display type in Directory Manager, link fields such as country and state on a portal page, and reload the source data file."
 sidebar_position: 100
 ---
 

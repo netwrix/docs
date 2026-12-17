@@ -1,6 +1,6 @@
 ---
 title: "Visual Basic .NET for Directory Manager (formerly GroupID)"
-description: "Visual Basic .NET for Directory Manager (formerly GroupID)"
+description: "Learn Visual Basic .NET basics for DTM scripting in Directory Manager, including declaring variables, string handling, line continuation, decisions, and loops."
 sidebar_position: 30
 ---
 

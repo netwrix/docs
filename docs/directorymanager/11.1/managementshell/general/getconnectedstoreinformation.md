@@ -1,6 +1,6 @@
 ---
 title: "Get-ConnectedStoreInformation"
-description: "Get-ConnectedStoreInformation"
+description: "Use the Get-ConnectedStoreInformation commandlet in Directory Manager to view the connected identity store's name, last replication time, and messaging servers."
 sidebar_position: 20
 ---
 

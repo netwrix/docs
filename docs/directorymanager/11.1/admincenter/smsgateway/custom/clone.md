@@ -1,6 +1,6 @@
 ---
 title: "ISmsGateway.Clone"
-description: "ISmsGateway.Clone"
+description: "Use the Directory Manager ISmsGateway.Clone method to return a clone object of the ISMSGateway interface, with syntax, namespace, and return type."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Password Expiry Options tab"
-description: "Query Designer - Password Expiry Options tab"
+description: "Define the password expiry policy for a Directory Manager password expiry group, including the domain expiration policy, expiration range, and warning emails."
 sidebar_position: 40
 ---
 

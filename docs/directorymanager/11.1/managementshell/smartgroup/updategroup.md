@@ -1,6 +1,6 @@
 ---
 title: "Update-Group"
-description: "Update-Group"
+description: "Use the Update-Group commandlet in Directory Manager to refresh Smart Group or Dynasty membership with recipients returned by the group's LDAP query."
 sidebar_position: 50
 ---
 

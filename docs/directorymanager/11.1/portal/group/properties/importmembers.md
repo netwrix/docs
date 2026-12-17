@@ -1,6 +1,6 @@
 ---
 title: "Import Group Members"
-description: "Import Group Members"
+description: "Use the Import Members wizard in Directory Manager to add group members from a text, CSV, Excel, or XML file, or from another group."
 sidebar_position: 150
 ---
 

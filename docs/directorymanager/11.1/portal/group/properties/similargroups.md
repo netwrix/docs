@@ -1,6 +1,6 @@
 ---
 title: "Similar Groups tab"
-description: "Group properties - Similar Groups tab"
+description: "Use Directory Manager to compare groups by group type and membership, see the six most similar groups, and view common members in Similarity Details."
 sidebar_position: 130
 ---
 

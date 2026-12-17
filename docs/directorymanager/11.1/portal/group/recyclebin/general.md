@@ -1,6 +1,6 @@
 ---
 title: "General tab"
-description: "General tab"
+description: "View general attributes of a deleted group in Directory Manager, including name, common name, Object GUID, last known parent, creation date, and deletion date."
 sidebar_position: 10
 ---
 

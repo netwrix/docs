@@ -1,6 +1,6 @@
 ---
 title: "Specify Attributes for the Object Card"
-description: "Specify Attributes for the Object Card"
+description: "Learn how to set the header, body, and footer of the object card shown in the Directory Manager portal for User, Contact, Group, and Mailbox objects."
 sidebar_position: 130
 ---
 

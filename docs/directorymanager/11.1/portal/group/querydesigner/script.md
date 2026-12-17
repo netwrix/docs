@@ -1,6 +1,6 @@
 ---
 title: "Script tab"
-description: "Query Designer - Script tab"
+description: "Review the read-only group script in Directory Manager, load the default script, compile it to check for errors, view references, and preview query results."
 sidebar_position: 50
 ---
 

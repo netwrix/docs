@@ -1,6 +1,6 @@
 ---
 title: "Authentication Policy"
-description: "Authentication Policy"
+description: "Compare second factor, multifactor, and second way authentication in Directory Manager, including when each applies and which authentication types it supports."
 sidebar_position: 20
 ---
 

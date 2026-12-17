@@ -1,6 +1,6 @@
 ---
 title: "Portal"
-description: "Directory Manager Portal"
+description: "Learn how a Directory Manager portal lets users search the directory, manage groups and users, approve workflow requests, and run reports in an identity store."
 sidebar_position: 20
 ---
 

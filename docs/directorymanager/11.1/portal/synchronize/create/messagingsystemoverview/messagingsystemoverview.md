@@ -1,6 +1,6 @@
 ---
 title: "Messaging System"
-description: "Messaging System"
+description: "Configure messaging systems in Directory Manager to sync or deprovision Exchange, Google Workspace, and Office 365 subscriptions through a Synchronize job."
 sidebar_position: 70
 ---
 

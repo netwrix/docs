@@ -1,6 +1,6 @@
 ---
 title: "General tab"
-description: "Group properties - General tab"
+description: "Use the General tab in Directory Manager to view or change a group's display name, alias, expiration policy, group scope, group type, and email."
 sidebar_position: 10
 ---
 

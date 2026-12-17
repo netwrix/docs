@@ -1,6 +1,6 @@
 ---
 title: "Deleted Groups"
-description: "Deleted Groups"
+description: "Learn how Directory Manager handles physically and logically deleted groups, and how to filter, restore, or permanently delete them from the Recycle Bin."
 sidebar_position: 60
 ---
 

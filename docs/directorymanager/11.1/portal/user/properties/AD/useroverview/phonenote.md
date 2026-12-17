@@ -1,6 +1,6 @@
 ---
 title: "Phone / Notes tab"
-description: "Object properties - Phone / Notes tab"
+description: "View or update business, home, mobile, fax, pager, and assistant phone numbers and notes for a user or contact in Directory Manager."
 sidebar_position: 80
 ---
 

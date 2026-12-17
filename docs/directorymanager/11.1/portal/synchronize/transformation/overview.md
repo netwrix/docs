@@ -1,6 +1,6 @@
 ---
 title: "Transform"
-description: "Transform"
+description: "Apply Synchronize transformations in Directory Manager to change source data before it is saved to the destination, or write scripts."
 sidebar_position: 60
 ---
 

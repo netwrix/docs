@@ -1,6 +1,6 @@
 ---
 title: "Get-UserEnrollment"
-description: "Get-UserEnrollment"
+description: "Use the Get-UserEnrollment cmdlet in Directory Manager to retrieve a user's enrollment information and check specific enrollment types."
 sidebar_position: 20
 ---
 

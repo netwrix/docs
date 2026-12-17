@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Identity Store"
-description: "Microsoft Entra ID Identity Store"
+description: "Create a Microsoft Entra ID identity store in Directory Manager, assign the User Account Administrator role, and learn service account limitations."
 sidebar_position: 20
 ---
 

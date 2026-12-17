@@ -1,6 +1,6 @@
 ---
 title: "Transfer-DirectReports"
-description: "Transfer-DirectReports"
+description: "Use the Transfer-DirectReports commandlet in Directory Manager to transfer direct reports to a specified manager in the connected identity store."
 sidebar_position: 50
 ---
 

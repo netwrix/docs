@@ -1,6 +1,6 @@
 ---
 title: "Dynasties"
-description: "Dynasties"
+description: "View the Dynasties in Directory Manager, see whether each is a parent, middle, or leaf Dynasty, and search them with Dynasties Grid Filters."
 sidebar_position: 70
 ---
 

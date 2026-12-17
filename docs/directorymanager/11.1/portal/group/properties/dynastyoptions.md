@@ -1,6 +1,6 @@
 ---
 title: "Dynasty Options tab"
-description: "Group properties - Dynasty Options tab"
+description: "Use the Dynasty Options tab in Directory Manager to change Dynasty attributes and structure, edit alias and display name templates, and set inheritance."
 sidebar_position: 100
 ---
 

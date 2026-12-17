@@ -1,6 +1,6 @@
 ---
 title: "Helpdesk"
-description: "Helpdesk"
+description: "Use the Directory Manager Admin Center Helpdesk section to unlock accounts, reset passwords, unenroll users, and view user activity in an identity store."
 sidebar_position: 100
 ---
 

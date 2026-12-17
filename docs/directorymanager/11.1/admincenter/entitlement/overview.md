@@ -1,6 +1,6 @@
 ---
 title: "Entitlement"
-description: "Entitlement"
+description: "See how Directory Manager Entitlement lets you view and update permissions on file servers and SharePoint sites, with perpetual or temporary assignment."
 sidebar_position: 70
 ---
 

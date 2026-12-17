@@ -1,6 +1,6 @@
 ---
 title: "Get-Object"
-description: "Get-Object"
+description: "Use the Get-Object commandlet in Directory Manager to retrieve objects from one or more containers in a domain that match the criteria you give."
 sidebar_position: 30
 ---
 

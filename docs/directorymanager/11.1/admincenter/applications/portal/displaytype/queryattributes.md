@@ -1,6 +1,6 @@
 ---
 title: "Specify Smart Group Query Attributes"
-description: "Specify Smart Group Query Attributes"
+description: "Choose which schema attributes appear in Directory Manager Query Designers, set operators, display types, and max length, and update or remove attributes."
 sidebar_position: 90
 ---
 

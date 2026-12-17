@@ -1,6 +1,6 @@
 ---
 title: "Configure Password Options"
-description: "Configure Password Options"
+description: "Set password restrictions for a Directory Manager identity store: restrict passwords, define regular expressions for allowed ones, or import a disallowed list."
 sidebar_position: 160
 ---
 

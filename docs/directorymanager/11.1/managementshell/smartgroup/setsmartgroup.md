@@ -1,6 +1,6 @@
 ---
 title: "Set-SmartGroup"
-description: "Set-SmartGroup"
+description: "Use the Set-SmartGroup commandlet in Directory Manager to modify a Smart Group, including its LDAP query, membership, and message acceptance lists."
 sidebar_position: 40
 ---
 

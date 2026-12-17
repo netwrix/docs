@@ -1,6 +1,6 @@
 ---
 title: "General tab"
-description: "Query Designer - General tab"
+description: "Select which object types and sub-types to include in a Directory Manager search, based on the option chosen in the Find list."
 sidebar_position: 30
 ---
 

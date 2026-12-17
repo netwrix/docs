@@ -1,6 +1,6 @@
 ---
 title: "Directory Manager Management Shell"
-description: "Directory Manager Management Shell"
+description: "Learn how to open Directory Manager Management Shell, connect it to an identity store, and enable remoting to run PowerShell Core commands remotely."
 sidebar_position: 110
 ---
 

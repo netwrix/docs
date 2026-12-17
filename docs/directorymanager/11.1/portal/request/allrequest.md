@@ -1,6 +1,6 @@
 ---
 title: "All Requests"
-description: "All Requests"
+description: "Learn how to approve, deny, reroute, and filter pending workflow requests from enterprise users in Directory Manager using the All Requests tab."
 sidebar_position: 20
 ---
 

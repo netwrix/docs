@@ -1,6 +1,6 @@
 ---
 title: "Get a Contact"
-description: "Get a Contact"
+description: "Use the Directory Manager API to get information about a contact in a specified identity store, except in a Microsoft Entra ID based identity store."
 sidebar_position: 40
 ---
 

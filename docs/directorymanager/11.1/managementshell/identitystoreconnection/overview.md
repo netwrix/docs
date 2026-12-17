@@ -1,6 +1,6 @@
 ---
 title: "Identity Store Connection Commands"
-description: "Identity Store Connection Commands"
+description: "Use the Connect-IdentityStore and Get-Token cmdlets to connect to an identity store with a chosen authentication mode and get a token from Directory Manager."
 sidebar_position: 90
 ---
 

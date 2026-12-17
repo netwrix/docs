@@ -1,6 +1,6 @@
 ---
 title: "Security Roles"
-description: "Security Roles"
+description: "See the built-in Administrator, Helpdesk, and User roles in Directory Manager and assign a user different roles in different clients."
 sidebar_position: 40
 ---
 

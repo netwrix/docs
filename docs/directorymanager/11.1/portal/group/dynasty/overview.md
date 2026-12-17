@@ -1,6 +1,6 @@
 ---
 title: "Dynasty"
-description: "Dynasty"
+description: "Learn how a Directory Manager Dynasty uses a group-by field to create and update child Smart Groups, and how child groups inherit parent properties."
 sidebar_position: 20
 ---
 

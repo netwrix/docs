@@ -1,6 +1,6 @@
 ---
 title: "Password page"
-description: "Password page"
+description: "Set a password for the user account in Directory Manager and choose whether it must change at next logon, never expires, or is disabled."
 sidebar_position: 50
 ---
 

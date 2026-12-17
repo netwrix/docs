@@ -1,6 +1,6 @@
 ---
 title: "Create Microsoft Entra ID User Objects"
-description: "Create Microsoft Entra ID User Objects"
+description: "Learn how to create a user or a mailbox in a Microsoft Entra ID identity store with Directory Manager, with links to the steps for each type."
 sidebar_position: 20
 ---
 

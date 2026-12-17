@@ -1,6 +1,6 @@
 ---
 title: "Customize Notifications"
-description: "Customize Notifications"
+description: "Customize Directory Manager notification templates in each supported language, including the subject line, message content and format, and tags."
 sidebar_position: 20
 ---
 

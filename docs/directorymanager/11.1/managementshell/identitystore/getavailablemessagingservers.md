@@ -1,6 +1,6 @@
 ---
 title: "Get-AvailableMessagingServers"
-description: "Get-AvailableMessagingServers"
+description: "Retrieve the messaging servers available for a messaging provider in a Directory Manager identity store, with examples for Exchange 2013, Office365, and GSuite."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Mailbox Commands"
-description: "Mailbox Commands"
+description: "Use Directory Manager cmdlets to retrieve, create, modify, and delete a mailbox with Get-Mailbox, New-Mailbox, Set-Mailbox, and Remove-Mailbox."
 sidebar_position: 100
 ---
 

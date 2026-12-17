@@ -1,6 +1,6 @@
 ---
 title: "Exchange Subscription"
-description: "Exchange Subscription"
+description: "Sync Exchange subscriptions in a Directory Manager Synchronize job: select the Exchange version, enter domain and credentials, and set server priority."
 sidebar_position: 10
 ---
 

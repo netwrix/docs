@@ -1,6 +1,6 @@
 ---
 title: "Account tab"
-description: "User properties - Account tab"
+description: "Set a user's account expiry policy, disable the user account, or clear the locked-out checkbox to unlock the account in Directory Manager."
 sidebar_position: 10
 ---
 

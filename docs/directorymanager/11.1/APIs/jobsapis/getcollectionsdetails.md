@@ -1,6 +1,6 @@
 ---
 title: "Get Job Collections Details"
-description: "Get Job Collections Details"
+description: "Use this Directory Manager API to retrieve information about jobs within a job collection based on the criteria provided in the request syntax."
 sidebar_position: 50
 ---
 

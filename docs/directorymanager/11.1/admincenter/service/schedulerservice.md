@@ -1,6 +1,6 @@
 ---
 title: "Scheduler Service"
-description: "Scheduler Service"
+description: "Learn how the Directory Manager Scheduler service triggers schedules, how to view its details in Admin Center, and which service settings you can manage."
 sidebar_position: 50
 ---
 

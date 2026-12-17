@@ -1,6 +1,6 @@
 ---
 title: "User Lifecycle Commands"
-description: "User Lifecycle Commands"
+description: "Find Directory Manager cmdlets for user lifecycle tasks, including Extend-User, Get-Status, Reinstate-User, Terminate-DirectReports, and Transfer-DirectReports."
 sidebar_position: 160
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Get All Groups"
-description: "Get All Groups"
+description: "Retrieve all groups in the directory for a specified user with the Directory Manager API, including the GET endpoint and sample response."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Email Service Logs"
-description: "Email Service Logs"
+description: "Use the Directory Manager Email Service Logs API to send a GET request and download Email service logs, saved from the encrypted response as a zip file."
 sidebar_position: 30
 ---
 
