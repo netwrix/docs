@@ -124,7 +124,7 @@ Success shows the message **Connection successful**. Failure shows an alert titl
 
 ## Discovery
 
-Discovery collects everything within the URL scope you set on the source's **Discovery** step. With **Differential scan** on, the default, a run after the first collects only what changed since the last successful run, read from the SharePoint change log: new, changed, moved, and deleted objects, and every permission, group membership, and sharing link change. Discovery runs in full the first time, when its scope settings change, when the last successful run is more than 50 days old (SharePoint keeps about 60 days of changes), and when its saved state is missing. A site collection it hasn't collected before is collected in full. Turn **Differential scan** off to collect everything on every run. [Collected attributes](#collected-attributes) lists every value discovery stores.
+Discovery collects everything within the URL scope you set on the source's **Discovery** step. With **Differential scan** on, the default, a run after the first collects only what changed since the last successful run, read from the SharePoint change log: new, changed, moved, and deleted objects, and every permission, group membership, and sharing link change. Discovery runs in full the first time, when its scope settings change, when the last successful run is more than 50 days old (SharePoint keeps about 60 days of changes), and when its saved state is missing. It collects in full any site collection it hasn't collected before. Turn **Differential scan** off to collect everything on every run. [Collected attributes](#collected-attributes) lists every value discovery stores.
 
 Discovery skips some content on every run, whatever the scope:
 
