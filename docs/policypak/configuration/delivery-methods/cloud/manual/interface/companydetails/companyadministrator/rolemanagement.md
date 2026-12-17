@@ -9,16 +9,23 @@ sidebar_position: 30
 PolicyPak Cloud has four roles that you can assign to company admins. You can only assign or remove
 a role that you hold yourself.
 
-To view or change an existing admin's roles, open the admin in **Company Administrators** and select
-the **Role Management** tab. The tab lists **Notification options admin** and **Join Token Manager**
-for every admin. It lists **Customer Admin Manager** only when you hold that role. You can select a
-role's checkbox only if you hold that role.
+## View or change an admin's roles
 
-When you create a new company admin, you can choose the same roles, plus **Authentication options
-admin**, in the **Role Membership** section of the new admin dialog.
+1. In the **Company administrators** list, click **Edit** next to the admin.
+2. Select the **Role Management** tab. Each role appears as a checkbox, and a selected checkbox means
+   the admin holds that role.
+   - **Notification options admin** and **Join Token Manager** always appear.
+   - **Customer Admin Manager** appears only if you hold that role.
+   - A checkbox is unavailable if you don't hold that role.
+3. Select or clear a checkbox, and then click **Yes** to confirm the change.
+4. If you assigned **Customer Admin Manager** or **Join Token Manager**, enter a two-factor
+   authentication (2FA) code to confirm.
 
-When you assign the Authentication Options Admin, Customer Admin Manager, or Join Token Manager role,
-PolicyPak Cloud asks you to confirm the change with a two-factor authentication (2FA) code.
+## Assign roles to a new admin
+
+When you add a company admin with **Add company admin**, the **Role Membership** section of the dialog
+lists **Authentication options admin**, **Notification Admin**, **Customer Admin Manager**, and
+**Join Token Manager**. You can select only the roles you hold.
 
 ## Available roles
 
