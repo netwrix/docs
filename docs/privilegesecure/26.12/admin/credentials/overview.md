@@ -80,6 +80,8 @@ The managed type decides how an account rotates. See [Password rotation methods]
 | **Internal** | An account that Privilege Secure itself uses, with no dependencies. See [Manage internal service accounts](/docs/privilegesecure/26.12/admin/credentials/internal-service-accounts.md). |
 | **Service** | An account that one or more Windows services or scheduled tasks use. This includes Internal accounts that have dependencies. See [Rotate service accounts and their dependencies](/docs/privilegesecure/26.12/admin/credentials/service-account-dependencies.md). |
 
+Privilege Secure sets the managed type from the dependents it finds, not from group membership. A Domain Admins member that runs a Windows service shows **Service**, and **Manage** is disabled for it. See [When Manage is unavailable](/docs/privilegesecure/26.12/admin/credentials/manage-credentials.md#when-manage-is-unavailable).
+
 ## Status
 
 | Status | Meaning |

@@ -8,7 +8,7 @@ sidebar_position: 32
 
 A sudoers tag changes how `sudo` treats the commands that follow it on a rule. This page lists the tags that `sudo` supports and shows which ones the **Add Sudoers rule** action accepts.
 
-Tags apply to everything after them on the same rule line until an opposite tag overrides them. Separate several tags with colons or commas, depending on where you write them. In a sudoers file, tags are joined with colons. In the **Commands** field of the action, use commas or colons. See [Sudoers tags in the Commands field](/docs/privilegesecure/26.12/configuration/activities/action-types.md#sudoers-tags-in-the-commands-field).
+Tags apply to everything after them on the same rule line until an opposite tag overrides them. Separate several tags with colons or commas, depending on where you write them. In a sudoers file, join tags with colons. In the **Commands** field of the action, use commas or colons. See [Sudoers tags in the Commands field](/docs/privilegesecure/26.12/configuration/activities/action-types.md#sudoers-tags-in-the-commands-field).
 
 ## Authentication
 
@@ -70,7 +70,7 @@ Tag support in your environment can vary by sudo version and platform. See the s
 
 From 26.07.3, the **Commands** field of the **Add Sudoers rule** action accepts sudoers tags. It accepts every tag in this reference except `PASSWD` and `NOPASSWD`. The **Prompt for password** field controls password behavior instead. If you enter `PASSWD` or `NOPASSWD` in **Commands**, Privilege Secure ignores it and writes a warning to the action log, and the other tags and the commands still apply.
 
-For the accepted formats, the rules for combining tags, and the cases where the action fails, see [Add Sudoers rule](/docs/privilegesecure/26.12/configuration/activities/action-types.md#add-sudoers-rule).
+For the accepted formats, the rules for combining tags, and the cases where the action fails, see [Add Sudoers rule](/docs/privilegesecure/26.12/configuration/activities/action-types.md#add-sudoers-rule). For where the tags appear in the rule file that the action writes, see [The rule file on the target](/docs/privilegesecure/26.12/configuration/activities/action-types.md#the-rule-file-on-the-target).
 
 ## Related topics
 

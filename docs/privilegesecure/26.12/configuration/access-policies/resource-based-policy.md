@@ -56,6 +56,8 @@ The table has these columns:
 
 When you search for a user who isn't in the policy, an **Add User** box appears. Click it to open the add window with the search results.
 
+A policy applies to the direct members of an Active Directory group on this tab. It doesn't apply to members of groups nested in that group. See [How group membership applies](/docs/privilegesecure/26.12/configuration/access-policies/overview.md#how-group-membership-applies).
+
 For more on user types, see [Add domain users and groups](/docs/privilegesecure/26.12/admin/users-groups/add-users-groups.md) and [User and group collections](/docs/privilegesecure/26.12/admin/users-groups/collections.md).
 
 The **CERTIFIED** column shows an icon for each user, application, and local user:
@@ -107,6 +109,20 @@ The table has these columns:
 | **ACTIVE SESSION COUNT** | The number of active sessions on the resource. |
 
 To remove an item, select its checkbox and click **Remove**.
+
+## Match the activity platform to the resources
+
+Users see an activity of the policy on **My Activities** only for resources whose platform matches the activity. An activity matches a resource when one of these is true:
+
+- The resource's platform is the same as the activity's **Platform**.
+- The activity's **Platform** is **None Specified**. It matches resources of any platform.
+- The activity's **Platform** is **Active Directory**, or a platform based on it. It matches resources of any platform except Microsoft Entra ID tenants.
+
+A resource with no platform never matches. If no resource in the policy matches, users don't see the activity at all. The card counts only the resources that match, such as "3 Resources".
+
+The match uses the exact platform. A platform that you create from **Windows** is a different platform. An activity set to **Windows** doesn't match resources on that platform. An activity set to that platform doesn't match resources on **Windows**.
+
+For example, a Local Administrator Password Solution (LAPS) activity uses **Vault** as its **Login Account** and the LAPS connector as its **Vault Connector**. Set its **Platform** to the platform of the computers that LAPS manages, such as **Windows**. Then add the activity and those computers, or a resource group that holds them, to a resource-based policy. See [LAPS integration](/docs/privilegesecure/26.12/integrations/vaults/laps.md).
 
 ## Related topics
 

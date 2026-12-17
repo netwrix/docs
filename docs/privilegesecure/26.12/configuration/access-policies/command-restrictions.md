@@ -40,6 +40,8 @@ This restriction blocks a command and sends an email:
 
 The proxy skips a rule whose expression isn't valid.
 
+The match is case-sensitive. `shutdown` doesn't match `SHUTDOWN`. To ignore case, start the expression with `(?i)`, as in `(?i)shutdown`.
+
 :::note
 Go (RE2) syntax isn't the same as the POSIX extended regular expressions that `sudoers` rules use. A `sudoers` expression must match the whole command path or argument string. For `sudoers` patterns, see [Sudoers pattern reference](/docs/privilegesecure/26.12/configuration/service-accounts/sudoers-pattern-reference.md).
 :::
@@ -76,6 +78,10 @@ The proxy builds the command line from the characters that the user types, and i
 - Runs the command through an alias
 - Runs the command from a script
 
+The proxy checks commands only in an interactive SSH session that has a terminal. It doesn't check a command that the SSH client runs without a terminal, such as `ssh <host> <command>`, or file transfers over SCP or SFTP.
+
+{/* TODO verify: whether a command pasted together with its line break in one paste bypasses the rule. The proxy tests the text typed before the Enter key, not the text that arrives with it. */}
+
 Use command restrictions to log commands, to discourage unwanted ones, and to alert your security team. To limit what a user can run, also restrict the account's privileges. See [Sudoers pattern reference](/docs/privilegesecure/26.12/configuration/service-accounts/sudoers-pattern-reference.md).
 
 ## Apply a command restriction
@@ -86,6 +92,28 @@ Use command restrictions to log commands, to discourage unwanted ones, and to al
 1. Click **Save**.
 
 See [Connection profiles](/docs/privilegesecure/26.12/configuration/access-policies/connection-profiles.md).
+
+Privilege Secure copies the rules into a session when the session is created. A change to a command restriction or to the connection profile applies to new sessions only. A session that already exists keeps the rules it started with.
+
+## Check what a rule did
+
+Each time a rule matches, Privilege Secure writes a Warning event that starts with `Command Restriction Action:`. The event names the user, the resource, the command line, and the action. Find it on the **Events** page. See [Events](/docs/privilegesecure/26.12/admin/audit-reporting/events.md).
+
+When the rule has **Email** selected, the Email Service sends a message to the **Email Recipient** with the subject `NPS Command Restriction Action On: <user>`. The message names the user, the activity, the resource, the action, and the command line.
+
+## Troubleshoot a rule that doesn't act
+
+If a command runs without being blocked, or no email arrives, check these items:
+
+1. **The session uses the connection profile that has the restriction.** The session uses the connection profile of the access policy that Privilege Secure picked for it. When more than one policy matches, the policy whose name sorts first wins. See [Policy selection for a session](/docs/privilegesecure/26.12/configuration/access-policies/overview.md#policy-selection-for-a-session).
+1. **The session started after the change.** Start a new session to test a rule.
+1. **The rule is active.** The proxy ignores rules with **Active** cleared.
+1. **The expression matches the case of the command.** Add `(?i)` to ignore case.
+1. **The user typed the command at a terminal prompt.** See [Limitations](#limitations).
+1. **A Warning event exists.** If the event exists but no email arrived, the match worked and the problem is in email delivery.
+1. **Email is set up.** The rule needs **Email** selected and the restriction needs an **Email Recipient**. The SMTP server must be set on the Email Service. Check the **Email Queue** tab for the message. See [Configure email notifications](/docs/privilegesecure/26.12/configuration/system-settings/email.md).
+
+{/* TODO verify: what happens when Email is selected and Email Recipient is empty (expected: no message is sent). */}
 
 ## Delete a command restriction
 

@@ -19,6 +19,10 @@ The LAPS connector reads the legacy LAPS password attribute, `ms-Mcs-AdmPwd`, an
 - WinRM access from Privilege Secure to the target computers. At check-in, Privilege Secure runs `gpupdate /force` over WinRM so the computer applies the new password. If WinRM is disabled or the connection fails, the password doesn't change until the next Group Policy refresh on the computer.
 - The service account added in Privilege Secure. See [Service accounts](/docs/privilegesecure/26.12/configuration/service-accounts/service-accounts.md).
 
+## Give users the activity
+
+A LAPS activity appears in **My Activities** only for a user in a resource-based access policy. The policy must hold a resource on the platform that the activity uses, and the user must belong to the policy directly or through a group that is a direct member. See [Why a user can't see an activity](/docs/privilegesecure/26.12/configuration/access-policies/overview.md#why-a-user-cant-see-an-activity) and [Match the activity platform to the resources](/docs/privilegesecure/26.12/configuration/access-policies/resource-based-policy.md#match-the-activity-platform-to-the-resources).
+
 ## Add a LAPS connector
 
 1. Select **Configuration** > **Integration Connectors**.

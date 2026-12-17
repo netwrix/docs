@@ -188,6 +188,21 @@ On a group that maps to an OU, a CN, or an Active Directory group, the tab also 
 
 **Onboard** is unavailable when **Auto-Onboard** is selected on the group.
 
+## Why resources leave a group
+
+A resource leaves a resource group in these cases:
+
+- A user selects it on the group's **Resources** tab and selects **Remove**.
+- The group maps to an OU, a CN, or an Active Directory group. Each mapping run removes the resources that are no longer in the OU, CN, or group. Turning on AD group mapping replaces the resources that the group had before.
+- Someone removes the resource from Privilege Secure, or deletes its domain. Removal deletes the resource and its group memberships. If the resource comes back later, it doesn't rejoin the groups you added it to by hand.
+- The resource changes platform. A default group holds the resources of its platform, so the resource moves to the default group of its new platform.
+
+To find who removed a resource, open **Auditing & Reporting** > **DB Change History**. Set **Change type** to **Deletes** and **Data table** to **Managed Resource Join**. The **BY** column shows the user. Changes that a mapping makes show `<NPS Internal>`. See [Database change history](/docs/privilegesecure/26.12/admin/audit-reporting/db-change-history.md).
+
+For example, the resource `app05.example.com` is missing from the group `Branch servers`. In **DB Change History**, a **Managed Resource Join** deletion shows the user who removed it and the time.
+
+{/* TODO verify: the exact Data table label for group membership (expected Managed Resource Join), what WHICH RECORD shows for it, and whether OU mapping removals appear (they use direct SQL and might not be recorded). */}
+
 ## Copy or delete a group
 
 Hover over a group in the list to show the copy and delete icons. The copy icon duplicates the group. The trash icon deletes it after you confirm.

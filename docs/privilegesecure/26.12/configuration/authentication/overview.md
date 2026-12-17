@@ -49,6 +49,23 @@ A user can have a connector of their own and also belong to groups that have con
 
 These rules apply to every connector type, including OpenID Connect and SAML connectors.
 
+## Sign-in factors
+
+Each user has one connector, set on the user or inherited from a group. That connector decides how the user signs in. Privilege Secure doesn't chain connectors, so a user can't have both an identity provider sign-in and a RADIUS second factor, or three factors.
+
+| The user's connector | Sign-in |
+| --- | --- |
+| **Internal MFA** | Password, then a one-time code from an authenticator app or a recovery code. |
+| An **MFA** (RADIUS) connector, or the built-in **Duo** connector | Password, then a code that Privilege Secure passes to the RADIUS server to check. |
+| **Not Required** | Password only. |
+| An **OpenID Connect** or **SAML** connector | The identity provider sign-in only. Privilege Secure doesn't ask for a second factor. |
+
+To combine single sign-on with a second factor, such as a one-time password app or push approval, enforce MFA at the identity provider. For example, add the second factor to the sign-in policy for the Privilege Secure application at the identity provider. The identity provider then asks for both factors before it returns the user to Privilege Secure.
+
+A user whose connector is OpenID Connect or SAML can still sign in with a password while no connector is exclusive, for example through `?adlogin=1`. Privilege Secure then asks for an **Internal MFA** code as the second factor.
+
+{/* TODO verify: lab-confirm that a user assigned to a SAML connector who signs in with ?adlogin=1 and a password gets the Internal MFA prompt (or the Register Authenticator page on first use). Code falls back to Internal MFA in SbPAMSignInManager.TwoFactorAuthenticatorSignInAsync. */}
+
 ## Default and exclusive connectors
 
 An OpenID Connect or SAML connector can be the default connector or the exclusive connector for the sign-in page. Multi-factor authentication (MFA) connectors can be neither. Only one connector at a time can be the default or the exclusive connector. To change it, clear the current default or exclusive connector first.

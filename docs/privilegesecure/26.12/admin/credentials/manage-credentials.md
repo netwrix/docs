@@ -1,6 +1,6 @@
 ---
 title: "Manage, rotate, and verify credentials"
-description: "Bring accounts under Privilege Secure management, rotate and verify their passwords, and set the session password options for each account."
+description: "Manage accounts in Privilege Secure, rotate passwords, verify them, set session password options, and give approval-gated access to privileged accounts."
 sidebar_position: 20
 ---
 
@@ -24,6 +24,24 @@ The toolbar buttons stay disabled until you select a row. The selected row decid
 A button also needs the role permission for its action. **PW History** isn't available for Internal accounts. **Session PW Options** is available only for accounts with method **Automatic**, and not for accounts on Cisco, website, secret vault, Microsoft SQL Server, or Oracle platforms.
 
 **PW History** works on one managed row at a time. See [View passwords and password history](/docs/privilegesecure/26.12/admin/credentials/password-history.md).
+
+### When Manage is unavailable
+
+On the **Credentials** page, **Manage** stays disabled when any of these is true:
+
+- Your role doesn't have the **[C] Manage** permission.
+- A selected row has managed type **Service**. The account has one or more dependents.
+- Every selected row is already managed.
+
+Group membership doesn't change this. Members of Domain Admins, Enterprise Admins, or Schema Admins, and the built-in domain Administrator, follow the same rules as any other account. Privileged accounts often run Windows services or scheduled tasks, so a host scan records dependents for them and their managed type becomes **Service**. Check the **Dependents** column of the row.
+
+What you can do instead:
+
+- For a **Service** account, select **Service Account Details** and rotate the account from the **Account Dependencies** dialog. The first rotation brings the account under management with method **Manual**. See [Rotate service accounts and their dependencies](/docs/privilegesecure/26.12/admin/credentials/service-account-dependencies.md).
+- To manage the account like any other account, move its services and scheduled tasks to another account, and then scan the resources again. When **Dependents** shows 0, the managed type changes to **Standard** and **Manage** is available. See [Give approval-gated access to a privileged account](#give-approval-gated-access-to-a-privileged-account).
+- If you selected several rows, clear the **Service** rows from the selection.
+
+The **Users** tab of a domain or resource adds one more rule. **Manage** is disabled there when every selected account has a Privilege Secure role, is already managed, or has dependents. See [Domains](/docs/privilegesecure/26.12/resources/domains.md).
 
 ## Prerequisites
 
@@ -92,6 +110,8 @@ The session password options decide what happens to a managed account's password
 
 A newly managed account has **Rotate on Session Start** and **Rotate on Session End** selected and **Keep Enabled** cleared.
 
+The rotate options apply only to accounts with method **Automatic** and no dependents. Privilege Secure doesn't rotate an account with dependents at the start or end of a session. The session's action log records "Not triggering password rotation for service account" instead. When several credential-release sessions use the same account at once, only the first session rotates the password at the start. At the end, the account is rotated and disabled only when the last of those sessions ends.
+
 Privilege Secure also changes the state of a managed account around a session. In a resource-based session, the account is enabled when the session starts and disabled when it ends. In a credential-release session, the account is disabled again after the release by default.
 
 You can set the options on the **Credentials** page or on the **Users** tab of the resource, domain, or database that holds the account.
@@ -120,5 +140,41 @@ These options belong to the account on the resource. You can't set them for each
 :::
 
 When the last credential-release session that uses the account ends, Privilege Secure disables the account. It doesn't disable a platform's built-in administrator account or a vaulted account. With **Keep Enabled** selected, it leaves the account enabled instead. **Keep Enabled** is cleared by default, so the account is disabled after the release. Privilege Secure reads the setting only for credential-release sessions, so it has no effect on resource-based sessions.
+
+{/* TODO verify: whether the built-in domain Administrator is left enabled after a credential release on a domain resource when Keep Enabled is cleared. The built-in account check runs only when the session has a host, and it compares the account name with the Built-in Account of the Active Directory platform. */}
+
+## Give approval-gated access to a privileged account
+
+Use a credential-based access policy to give audited, approval-gated access to a privileged account, such as the built-in domain Administrator. Users request the account, an approver approves the request, and Privilege Secure records the session.
+
+The account's managed type decides what's possible:
+
+| Managed type | Credential-based policy | Rotation | Disabled after a release |
+| --- | --- | --- | --- |
+| **Service** (one or more dependents) | Can't be added. The **Add Credentials** window lists only managed accounts without dependents. | Only from **Service Account Details**. No scheduled rotation, no rotation around sessions, and **Rotate PW Now** on the toolbar is disabled. | Not applicable, because no credential-release session uses the account. |
+| **Standard**, method **Manual** | Can be added. | You change the password on the resource, then record it in Privilege Secure. | Yes. **Session PW Options** isn't available for method **Manual**, so **Keep Enabled** stays cleared. |
+| **Standard**, method **Automatic** | Can be added. | On schedule, with **Rotate PW Now**, and at session start or end if those options are selected. | Only when **Keep Enabled** is cleared. |
+
+An account that must never be disabled therefore needs managed type **Standard**, method **Automatic**, and **Keep Enabled** selected.
+
+### Prerequisites
+
+- The services and scheduled tasks that ran as the account now run as a different account, such as a dedicated service account or a group Managed Service Account (gMSA). An account that Windows services and scheduled tasks use shouldn't also be an interactive account.
+- A connection profile with a **Tiered** approval workflow. See [Configure approval workflows](/docs/privilegesecure/26.12/configuration/access-policies/approval-workflows.md).
+
+### Set up the account
+
+1. Scan each resource that held a dependent. In the **Account Dependencies** dialog, select the resources on the **Resources** tab, and then select **Scan**. See [Scan resources for dependents](/docs/privilegesecure/26.12/admin/credentials/service-account-dependencies.md#scan-resources-for-dependents).
+2. On the **Credentials** page, check that **Dependents** shows 0 and **Managed Type** shows **Standard**.
+3. If the account is managed with method **Manual**, select **Unmanage**.
+4. Select the row, select **Manage**, and then select **Automatic**.
+5. Select **Session PW Options**, select **Keep Enabled (Credential Release only)**, and select the rotate options you need. Select **Okay**.
+6. Add the account to a credential-based access policy whose connection profile requires approval. See [Create a credential-based access policy](/docs/privilegesecure/26.12/configuration/access-policies/credential-based-policy.md).
+
+For example, with **Rotate on Session Start** cleared and **Rotate on Session End** and **Keep Enabled** selected, the row shows **No | Yes** in **Rotate Start | End** and **Yes** in **Keep Enabled**. After each release, the domain Administrator stays enabled and gets a new password.
+
+{/* TODO verify: after the last dependent is removed and the resources are rescanned, whether a Service account that was managed from Service Account Details shows method Manual or Automatic, and whether Unmanage is needed before Manage. */}
+
+If the account must keep its services and scheduled tasks, leave it as a **Service** account. Rotate it from **Service Account Details** so that each dependent receives the new password, and don't use it for interactive access.
 
 For how policy types treat the account, see [Key concepts](/docs/privilegesecure/26.12/getting-started/key-concepts.md) and [Create a credential-based access policy](/docs/privilegesecure/26.12/configuration/access-policies/credential-based-policy.md).

@@ -77,7 +77,7 @@ Expand a card to see your sessions for that activity and to create a new one. Se
 
 When a session is ready, you launch it from the card or from the Dashboard. See [Connect to a session](/docs/privilegesecure/26.12/user-guide/connect-session.md). What you can do after you connect, such as viewing a password, depends on the connection profile in your access policy. See [Connection profiles](/docs/privilegesecure/26.12/configuration/access-policies/connection-profiles.md).
 
-Each card shows the activity name and, below it, the name of the resource. Select a card to expand a panel under it. When you have no session for the activity, the panel shows "Create your first session!", the note "The session will be recorded and created with temporary credentials", and a **Create session** button.
+Each card shows the activity name and the name of the resource under it. Select a card to expand a panel under it. When you have no session for the activity, the panel shows "Create your first session!", the note "The session will be recorded and created with temporary credentials", and a **Create session** button.
 
 When you have sessions for the activity, the panel shows a tile for each session, with a **+** (**Create a session**) button beside the tiles. A card that has a session also shows a green dot. Each tile shows the resource name, the login account, when the session started and when it ends, and its status, such as "Waiting for approval". The **...** menu on a tile that waits for approval has **Copy username** and **Stop session**.
 
@@ -86,4 +86,4 @@ When you have sessions for the activity, the panel shows a tile for each session
 
 ## When the page is empty
 
-If the page shows no cards, you don't belong to an access policy that grants an activity. Ask your Privilege Secure administrator to add you to an access policy.
+If the page shows no cards, you don't belong to an access policy that grants an activity. Ask your Privilege Secure administrator to add you to an access policy. Group membership that you get only through a nested group doesn't count. Administrators can find the cause with [Why a user can't see an activity](/docs/privilegesecure/26.12/configuration/access-policies/overview.md#why-a-user-cant-see-an-activity).

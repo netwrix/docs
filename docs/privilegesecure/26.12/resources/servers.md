@@ -122,6 +122,8 @@ The **System Information** tab shows what the last scan of a Linux or BSD server
 
 The tab appears after a scan of the server collects this information. It's the last tab on the page. Select **Scan Now** to collect it again.
 
+The scan runs these checks with `sudo -n /bin/sh -c`, so the service account needs `/bin/sh -c *` without a password for the tab to show complete results. The checks never fail the scan. The sudoers check reads the file `/etc/sudoers.d/<service-account>` on Linux, or `/usr/local/etc/sudoers.d/<service-account>` on FreeBSD. If the account's rule is in another file, the check reports the file as not found.
+
 {/* TODO verify: whether the tab appears for every Linux and BSD server, or only for servers scanned through command plans, and which role it needs (the endpoint that serves it allows administrators). */}
 
 The tab has a sub-tab for each section of the results, with **Property** and **Value** columns. The sub-tabs appear in this order:

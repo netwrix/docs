@@ -38,6 +38,8 @@ The **Users** tab works the same way as it does on a resource-based policy. See 
 
 The **Activities** tab of a credential-based policy is read-only. It shows that users can access the credentials and files listed on the other tabs.
 
+On **My Activities**, a credential-based policy shows only credential checkout cards and File Release cards. An activity that opens a session on a resource, such as an activity that signs in with a LAPS vault connector, doesn't appear here. Put that activity in a resource-based policy with the resources it runs on. See [Match the activity platform to the resources](/docs/privilegesecure/26.12/configuration/access-policies/resource-based-policy.md#match-the-activity-platform-to-the-resources).
+
 ## Add credentials
 
 The **Credentials** tab lists the credentials and credential groups that users can check out.

@@ -48,6 +48,26 @@ The header has these buttons:
 
 The **Properties** tab holds **Display Name**, **SamAccountName**, **Department**, **User Principal Name**, and **Email**. For details on each tab and on lockout, see [User and group details](/docs/privilegesecure/26.12/admin/users-groups/user-details.md).
 
+## Keep a local administrator for emergency access
+
+A local user checks its password in Privilege Secure. It still signs in when Active Directory, the identity provider, or a RADIUS server is unavailable. Set up a local administrator before you need one. A local user without the Administrator role can't give itself the role, so an existing local user doesn't help unless it already holds the role.
+
+1. Add a local user, for example `nps-breakglass`. See [Add a local user](#add-a-local-user).
+1. Give the user the Administrator role. Open the user, select the **User Roles** tab, click **Add**, select **Administrator**, and click **Add**. See [Assign administrators, reviewers, and auditors](/docs/privilegesecure/26.12/admin/roles/assign-roles.md).
+1. On the **Authentication Connector** tab, select **Internal MFA**. Internal MFA is built in and doesn't depend on an external server. Don't select a RADIUS, OpenID Connect, or SAML connector for this account.
+1. Sign out, and sign in as the new user to test it. Enter the user name and password, and select `<none>` in **Domain**. Register the authenticator app, and save the recovery codes.
+1. Store the password and the recovery codes in a safe place that doesn't depend on Privilege Secure, Active Directory, or the identity provider.
+
+To sign in with the account when a default connector hides the password fields, add `?adlogin=1` to the sign-in address, for example `https://<nps-server>:6500/?adlogin=1`. Then sign in with the password and `<none>` as the domain.
+
+:::warning
+An exclusive connector blocks every password sign-in, including this account. Don't set an exclusive connector unless you accept that risk. See [Default and exclusive connectors](/docs/privilegesecure/26.12/configuration/authentication/overview.md#default-and-exclusive-connectors).
+:::
+
+If no account in the Administrator role can sign in, the console has no way to restore access. Contact Netwrix Support. For lockouts, see [Keep a second administrator](/docs/privilegesecure/26.12/admin/users-groups/user-details.md#keep-a-second-administrator).
+
+{/* TODO verify: lab-confirm (1) a local user with the Administrator role and Internal MFA signs in through https://<nps-server>:6500/?adlogin=1 with Domain <none> while a SAML connector is the default; (2) the same sign-in is refused with "Not an allowed login method." while a SAML connector is exclusive. */}
+
 ## Change your own password
 
 Local users change their own passwords from **User Options** > **Settings** > **Change Password**. Enter **Old Password**, **Password**, and **Confirm Password**, then click **Save**. After a successful change, the console signs the user out and shows the sign-in page.

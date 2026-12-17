@@ -68,7 +68,7 @@ The object type in the message is `user`, `group`, `computer`, or `service accou
 
 ## Host scans cause Active Directory account lockouts
 
-**Symptom:** Accounts that Privilege Secure manages are locked out in Active Directory again and again. For the affected resources, the operating system is blank after a host scan. Logoff and monitor steps fail for those resources with the message "Unsupported OS". Password rotation can then run while a user still has a live session that uses the old password.
+**Symptom:** Active Directory locks out the accounts that Privilege Secure manages again and again. For the affected resources, the operating system is blank after a host scan. Logoff and monitor steps fail for those resources with the message "Unsupported OS". Password rotation can then run while a user still has a live session that uses the old password.
 
 **Cause:** The host scan connects to the resource with PowerShell remoting, and the resource then has to contact a domain controller. This second network hop is a double hop. It fails when Kerberos delegation between the resource and the domain controller isn't possible, so the scan doesn't record the operating system. Without an operating system, the logoff and monitor steps fail with "Unsupported OS". Password rotation still runs while a user's session uses the old password, and the old password then locks the account.
 
@@ -90,7 +90,45 @@ If the scan still fails after the account has every listed command, contact [Net
 
 In 26.07.3, the Linux command plans run these commands through `sudo`: `getent`, `id`, `useradd`, `usermod`, `userdel`, `groupadd`, `gpasswd`, `chpasswd`, `pkill`, `who`, `w`, `last`, `write`, `find`, `test`, `md5sum`, `/bin/rm`, `/usr/sbin/adcli`, `/bin/sh`, and `/bin/bash`. The plan that adds a sudoers file also runs `visudo`, `tee`, `/bin/mv`, `/bin/chmod`, `/bin/grep`, `/bin/sed`, and `stat`. The plans call the commands shown with a full path by that exact path. Sudoers rules match on the command path, so write those rules with the full path. The plans resolve the other commands through the target's PATH.
 
-The account scan runs `/bin/bash` through `sudo`, and the SSH key certificate operations run `/bin/sh` through `sudo`. Allowing a shell through `sudo` is effectively full root access. Grant these only on resources where you use those operations, and accept that the service account then has unrestricted root. On other resources, ensure the sudoers file allows each command that the operations on that resource need.
+The account scan runs `/bin/bash` through `sudo`, and the SSH key certificate operations run `/bin/sh` through `sudo`. A shell that `sudo` allows gives the account full root access. Grant these only on resources where you use those operations, and accept that the service account then has unrestricted root. On other resources, ensure the sudoers file allows each command that the operations on that resource need.
+
+### What a Linux scan runs
+
+A scan of a Linux resource connects as the service account over SSH and runs these steps in order:
+
+1. **System information.** Checks the installed packages, the service account, its sudoers file, and the network, through `sudo -n /bin/sh -c`. The results appear on the **System Information** tab of the server. This step never fails the scan. See [System Information tab](/docs/privilegesecure/26.12/resources/servers.md#system-information-tab).
+1. **Version.** Reads `/etc/os-release`, `uname -r`, and the addresses from `ip`, without `sudo`.
+1. **Accounts and groups.** Runs `getent passwd` and `getent group` without `sudo`. It then runs `/bin/bash -c` through the **Elevation Command** of the service account (`sudo` by default) to read `/etc/login.defs`, `/etc/shadow`, the last sign-in of each account, and the sudoers files.
+
+The SSH session requests a terminal, and the account step runs `sudo` without `-n`. When `sudo` asks for a password, Privilege Secure stops the command and reports that the account is missing a `NOPASSWD` grant. See [A Linux action fails because the account has no NOPASSWD grant](/docs/privilegesecure/26.12/troubleshooting/sessions.md#a-linux-action-fails-because-the-account-has-no-nopasswd-grant).
+
+### Scans fail although the account has NOPASSWD: ALL
+
+**Symptom:** The service account has a rule such as `svc_sbpam ALL=(ALL) NOPASSWD: ALL`, but scans of the Linux resource still fail.
+
+**Cause:** One of these is common:
+
+- A later rule in the sudoers files also matches the account and has no `NOPASSWD` tag. For example, the account is in the `sudo` or `wheel` group, and a rule such as `%sudo ALL=(ALL:ALL) ALL` comes after the account's rule. When several rules match, `sudo` uses the last one, so it asks for a password.
+- The **Elevation Command** of the service account isn't `sudo`, or the command it names doesn't allow `/bin/bash -c`. See [Service accounts](/docs/privilegesecure/26.12/configuration/service-accounts/service-accounts.md).
+- `/bin/bash` doesn't exist on the resource. The account scan calls it by that path.
+
+**Fix:**
+
+1. On the resource, sign in as the service account and run the same kind of command that the scan runs:
+
+   ```bash
+   sudo -n /bin/bash -c 'head -1 /etc/shadow' >/dev/null && echo OK
+   ```
+
+   If the command prints `OK`, `sudo` allows the scan's shell command without a password. Any other output names the problem.
+
+1. As root, run `sudo -l -U <service-account>` and check that the last rule listed for the account has `NOPASSWD`.
+1. Move the account's rule after any group rule that matches it, or put it in its own file in `/etc/sudoers.d`, which `/etc/sudoers` reads at the end on most distributions. Check the file with `visudo -cf <file>`.
+1. Select **Scan Now** on the server, then read the **Summary** and **Checks** on the **System Information** tab.
+
+The sudoers check on the **System Information** tab reads the file `/etc/sudoers.d/<service-account>`. If the account's rule is in another file, that check reports the file as not found, even when `sudo` works.
+
+{/* TODO verify: in a lab, reproduce a scan failure with a NOPASSWD: ALL rule followed by a %sudo rule, and capture the error text in the scan history and the action log. */}
 
 ## Related topics
 
