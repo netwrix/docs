@@ -257,7 +257,7 @@ When you run `nwxctl install` again with the same settings on a server that is a
 | 20 | No release matches, or the release has no media for this architecture. |
 | 21 | The media was rejected: it's missing, has a bad signature, or is for another architecture. |
 | 30 | Preflight checks failed (`--accept-warnings` covers only warnings). |
-| 40 | The command timed out waiting. |
+| 40 | The command timed out waiting. After `upgrade` or `downgrade`, it can also mean that running scans didn't stop within `--drain-timeout`, and nothing was upgraded. See [Stop scans for an upgrade or rollback](#stop-scans-for-an-upgrade-or-rollback). |
 | 60 | The upgrade is held (`nwxctl upgrade-status` shows the reason), or an application's sync failed after the release was applied (`nwxctl doctor` shows what failed). |
 | 70 | `nwxctl backup restore` refused: a database is in use (add `--force`) or no safety backup can be taken (add `--skip-backup`). |
 | 130 | You interrupted the command. |
@@ -411,8 +411,33 @@ Before it changes anything, it checks that the kubeconfig reaches a cluster with
 | `--timeout` | `30m` | How long `--wait` follows the upgrade. |
 | `--progress` | `auto` | Download progress style: `auto`, `bar`, `ascii`, or `lines`. |
 | `--dry-run` | `false` | Validate the media and preconditions and print the planned changes without changing the cluster, for example `Would upgrade 1.4.2 -> 1.5.0 (downloaded). Nothing changed.` |
+| `--drain-timeout` | `15m` | How long to wait for running scans to stop before the upgrade changes anything. |
+| `--force` | `false` | Delete the scan jobs still running when `--drain-timeout` passes, and go on. |
 
 `--license-key`, `--issuer-mode`, and the `--acme-*` and `--adcs-*` flags appear in `--help` but `upgrade` refuses them. Use `nwxctl license show`, `nwxctl connect --license-key`, and `nwxctl cert issuer set` instead. The global `--kubeconfig`, `--argocd-namespace`, and `--tmp-dir` flags apply. For the exit codes, see [Upgrade exit codes](upgrade-to-a-new-version.md#upgrade-exit-codes).
+
+### Stop Scans for an Upgrade or Rollback
+
+`nwxctl upgrade` and `nwxctl downgrade` stop every scan before they change anything, so no scan writes while the database schemas change. The release's database migrations also refuse to run while a scan runs.
+
+- **When the installed release is 1.4.0 or later,** `nwxctl` asks `core-api` to hold scans. No new run starts, each run that hasn't ended is stopped with the upgrade as its reason, and the scan jobs that are left are deleted. A paused run stays paused and resumes after the upgrade. A run that's still pausing is waited for. While it waits, the command prints what's left, for example `Waiting for scans to end: 1 run(s), 1 job(s), 0 pod(s): ...`. The hold stays in place while the new release rolls out. When the new release is healthy, the command releases the hold and prints `Scan dispatch resumed.`, and scheduled scans start again on their schedule.
+- **When the installed release is older than 1.4.0,** it has no hold. `nwxctl` pauses the `netwrix` application, scales `core-api-worker` and `connector-api` to zero, deletes the scan jobs, and waits until no scan job or pod is left. The new release's migration marks the runs that didn't end, and the new release brings the two services back.
+
+If scans are still running when `--drain-timeout` passes (15 minutes by default), the command stops with exit code `40` before it changes the release, lets scans start again, and names what still runs:
+
+```text
+scans were still running after 15m0s: ...; their runs were stopped, scans were started again and the upgrade was not started. Wait for them to end and run this again, or pass --force to delete their Jobs and go on
+```
+
+Wait for those scans to end, or stop them on the **Sources** page, then run the command again, with a longer `--drain-timeout` if you need it. `--force` deletes the scan jobs still running when the timeout passes and goes on. `nwxctl upgrade-status --wait` reports a drain that timed out in the upgrade job as exit code `40` too.
+
+When the hold is in place, a command that returns before the new release is healthy leaves scans stopped and says so. That's `downgrade` without `--wait`, an upgrade without `--wait` to a release whose media the cluster already has, and an upgrade that fails part-way. On the older path, an upgrade that fails part-way brings the two services back with the old release instead. When the install is healthy, start scans again:
+
+```bash
+sudo nwxctl scan resume
+```
+
+It prints `Scans start again as scheduled; start one now from the Sources page.` and does nothing when no hold is in place. A rollback to a release older than 1.4.0 lets scans start again by itself, because that release has no hold.
 
 ### Upgrade From a Release With No nwxctl Pod
 
@@ -427,6 +452,8 @@ No longer following 1.*, so the version poller does not upgrade it again. To fol
 ```
 
 An air-gapped install keeps its constraint, because it has no version poller. See [Rolling back to a previous version](roll-back-to-a-previous-version.md).
+
+`downgrade` stops every scan first and takes `--drain-timeout` and `--force`, as `upgrade` does. See [Stop scans for an upgrade or rollback](#stop-scans-for-an-upgrade-or-rollback).
 
 ### Check Upgrade Status
 

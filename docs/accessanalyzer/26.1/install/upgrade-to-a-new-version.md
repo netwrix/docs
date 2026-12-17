@@ -237,11 +237,12 @@ The install stays connected afterwards. See [Download the new release](#download
 
 1. Checks the preconditions: the cluster runs from offline media, the root application's automated sync is on, the release is newer than the installed one, and the server has enough disk space. If any check fails, the upgrade stops and changes nothing.
 2. Downloads and checks the media, or reuses media already on disk.
-3. Pauses automated sync, so ArgoCD doesn't act on a half-loaded release.
-4. Removes images older than the previous release from the in-cluster registry. The registry keeps the current release and the one before it.
-5. Loads the new charts and images into the cluster and points the root application at the new version.
-6. Turns automated sync back on and waits for every application to become healthy.
-7. Deletes the downloaded media.
+3. Stops every scan and waits until none is left. See [Stop scans for an upgrade or rollback](installer-reference.md#stop-scans-for-an-upgrade-or-rollback).
+4. Pauses automated sync, so ArgoCD doesn't act on a half-loaded release.
+5. Removes images older than the previous release from the in-cluster registry. The registry keeps the current release and the one before it.
+6. Loads the new charts and images into the cluster and points the root application at the new version.
+7. Turns automated sync back on, waits for every application to become healthy, and lets scans start again.
+8. Deletes the downloaded media.
 
 If something interrupts the upgrade (a dropped SSH session or a stopped pod), the upgrade turns automated sync back on before it exits. Run the same command again to finish the upgrade.
 
@@ -306,7 +307,7 @@ Before it changes anything, the command checks that the server runs from offline
    sudo nwxctl upgrade --bundle-dir /etc/dspm/media/dspm-airgap-media-v<version>-<arch>.tar.gz
    ```
 
-   The command loads the chart snapshot and container images into the cluster, applies the bundled ArgoCD manifest, and re-seeds the registry pull secret into every application namespace. It then re-pins the `netwrix` app to the new version and records the previous version in the `dspm.netwrix.com/previous-target-revision` annotation. Finally, it waits for every application to become Synced and Healthy. Add `--wait` to follow the upgrade to the end. The wait defaults to 30 minutes. Pass `--timeout` with a duration such as `45m` to change it.
+   The command first stops every scan and waits until none is left (see [Stop scans for an upgrade or rollback](installer-reference.md#stop-scans-for-an-upgrade-or-rollback)). It then loads the chart snapshot and container images into the cluster, applies the bundled ArgoCD manifest, and re-seeds the registry pull secret into every application namespace. It then re-pins the `netwrix` app to the new version and records the previous version in the `dspm.netwrix.com/previous-target-revision` annotation. Finally, it waits for every application to become Synced and Healthy. Add `--wait` to follow the upgrade to the end. The wait defaults to 30 minutes. Pass `--timeout` with a duration such as `45m` to change it.
 
    Exit code `0` means the cluster runs the new release and every application is healthy. For any other code, see [Upgrade exit codes](#upgrade-exit-codes).
 
@@ -377,7 +378,7 @@ A rollback follows database schema changes only where the release allows it, so 
 | `16` | Automated sync is off for `netwrix`, so the upgrade would never apply. Also the exit code when the upgrade Job refuses to run the host's `nwxctl`, for example because it's older than the release needs, isn't an ELF executable, or isn't owned by root, and when `dspm-installer` 1.0.23 refuses an upgrade to 1.4.0 or later. | On a connected install, run `sudo nwxctl auto-update on`. On an air-gapped install, run `sudo nwxctl component resume netwrix`. If `nwxctl upgrade-status` names a required installer version, install that `nwxctl` in the home directory with `sudo install -D -m 0755 nwxctl /var/lib/dspm/installer/nwxctl` (see [Download the Latest Installer](#download-the-latest-installer) for where to get the binary), then start the upgrade again. If `dspm-installer` refused the upgrade, run it with `nwxctl` instead, as [Upgrade from a release with no nwxctl pod](#upgrade-from-a-release-with-no-nwxctl-pod) describes. |
 | `20` | No release matches, or the release has no media for this architecture. | Check the release number. |
 | `21` | The media was rejected: it's missing, is an archive passed to a connected install, has a bad signature, or is for another architecture. | Run `nwxctl media verify <directory>` and read what it reports. |
-| `40` | The command timed out waiting. | Run `sudo nwxctl upgrade-status --wait` or `sudo nwxctl status --wait` to keep waiting, or [roll back](#roll-back-an-upgrade). |
+| `40` | The command timed out waiting, or running scans didn't stop within `--drain-timeout`. | If the message says scans were still running, nothing was upgraded. Wait for those scans to end, or stop them on the **Sources** page, then run the upgrade again, with a longer `--drain-timeout` or with `--force`. See [Stop scans for an upgrade or rollback](installer-reference.md#stop-scans-for-an-upgrade-or-rollback). Otherwise run `sudo nwxctl upgrade-status --wait` or `sudo nwxctl status --wait` to keep waiting, or [roll back](#roll-back-an-upgrade). |
 | `60` | The upgrade is held, or an application's sync failed after the new release was applied. | If `nwxctl upgrade-status` shows `State: Failed (exit 60)`, a failed `Health checks` row that names an application, and `Next: nwxctl doctor`, run `sudo nwxctl doctor` to see what failed, often the `db-seeds` database migration. Argo CD doesn't retry a failed sync: after you fix the cause, run `sudo nwxctl component sync <application>` and then `sudo nwxctl component sync netwrix`, or [roll back](#roll-back-an-upgrade). Otherwise read the `Held:` reason in `nwxctl upgrade-status`. If it says a host upgrade paused automated sync, wait for it if it's still running, and don't resume sync while it runs. If it was interrupted, run `sudo nwxctl upgrade --bundle-dir <path>` again. If it ended without restoring sync, run `sudo nwxctl component resume netwrix`. If it names a database restore, finish the restore first: its output lists the commands that bring the services back, and until then `upgrade`, `downgrade` and `auto-update on` are refused with code `16`. If it says no offline media is published for the release yet, wait for the media. If the upgrade stopped part-way, run the command on the `Next:` line, for example `sudo nwxctl upgrade --to <release>`. |
 | `130` | You interrupted the command with Ctrl+C. | Run the same command again. |
 
@@ -388,6 +389,8 @@ A rollback follows database schema changes only where the release allows it, so 
 **An upgrade exits with code `40`, and running it again says the cluster is already on that version.** The new version is in place but wasn't healthy in time. Run `sudo nwxctl status --wait`.
 
 **The upgrade stops about free space.** Free space on the media volume, or point the media elsewhere with `--tmp-dir`. The check counts media from other releases as free, because the upgrade deletes them, but it deletes nothing unless the check passes.
+
+**Scans don't start after an upgrade.** An upgrade that failed part-way, or that returned before the new release was healthy, leaves scans stopped and says so. When `sudo nwxctl status` shows the install is healthy, run `sudo nwxctl scan resume`.
 
 **The progress bar shows garbled characters.** Run with `--progress ascii`, or set `DSPM_PROGRESS=ascii`.
 

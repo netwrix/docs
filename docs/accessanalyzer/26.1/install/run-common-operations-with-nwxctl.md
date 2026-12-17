@@ -45,6 +45,7 @@ If you used `aa` on an earlier release, see [Coming from dspm-installer, dspmctl
 | Open a shell in a service | `sudo nwxctl service shell <service>` |
 | Run one command in a service | `sudo nwxctl service shell <service> -- <command>` |
 | List scans | `sudo nwxctl scan list` |
+| Start scans again after an upgrade or rollback stopped them | `sudo nwxctl scan resume` |
 | Run any `kubectl` command in the Access Analyzer namespace | `nwxctl kubectl <kubectl arguments>` |
 | Pick a common `kubectl` command from a list | `nwxctl kubectl` |
 | Show the Access Analyzer, installer, Kubernetes, and operating system versions | `sudo nwxctl version` |
@@ -278,6 +279,16 @@ sudo nwxctl scan why scan-8e90
 Name a scan from `nwxctl scan list`, or a source or connector such as `corp-ad` to see its newest scan. With no name on a terminal, `nwxctl scan why` lists the scans to pick from. Add `--tail <lines>` for more log lines.
 
 To list only the failed scans, with the reason each one failed, run `sudo nwxctl scan list --failed`.
+
+### Start Scans Again After an Upgrade
+
+An upgrade or rollback stops every scan before it changes anything. When it returns before the new release is healthy, or fails part-way, scans stay stopped and the command says so. When the install is healthy, start them again:
+
+```bash
+sudo nwxctl scan resume
+```
+
+Scheduled scans then start on their schedule, and you can start one now from the **Sources** page. The command does nothing when scans aren't stopped. See [Stop scans for an upgrade or rollback](installer-reference.md#stop-scans-for-an-upgrade-or-rollback).
 
 ### Check When a Source Last Wrote Data
 

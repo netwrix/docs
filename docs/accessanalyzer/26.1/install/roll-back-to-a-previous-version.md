@@ -12,7 +12,7 @@ A rollback changes your database schema. The database setup job (`db-seeds`) run
 
 ## Before You Roll Back
 
-1. **Confirm the last upgrade finished cleanly.** If an earlier upgrade failed partway through its database migrations, `db-seeds` treats the schema as dirty and refuses to roll back. Fix that failure first, or contact Netwrix Support. `sudo nwxctl doctor` has a `Migrations` row that fails when the schema is dirty, or when migrations are pending and nothing is syncing, and `sudo nwxctl db migrations` shows the schema version of each database.
+1. **Confirm the last upgrade finished cleanly.** If an earlier upgrade failed partway through its database migrations, `db-seeds` treats the schema as dirty and refuses to roll back. Fix that failure first, or contact Netwrix Support. `sudo nwxctl doctor` has a `Migrations` row that fails when the schema is dirty, or when migrations are pending and nothing is syncing, and `sudo nwxctl db migrations` shows the schema version of each database. A rollback from 1.4.0 to an earlier release also copies the ClickHouse landing tables (`entities`, `ownerships`, `permission_sets`, and `permissions`) back to their earlier layout. When their disk has less free space than 1.1 times their size, that migration fails and leaves the schema dirty, so compare `sudo nwxctl db size` with `sudo nwxctl host disk` first.
 2. **Take a backup.** Back up PostgreSQL, ClickHouse, and the k3s datastore, and wait for the backups to finish:
 
    ```bash
@@ -40,6 +40,8 @@ You need the **Administrator** role.
 
 The app is unavailable for a short time while it redeploys. Reload the page when it finishes.
 
+The Settings page doesn't stop running scans before it rolls back, as `nwxctl downgrade` does. Stop them on the **Sources** page first, or roll back with `nwxctl downgrade`.
+
 This pins the install to the version you chose. Selecting a version also clears the annotation that lets the automatic updater move the install, Automatic updates stop until you [resume them](#resume-automatic-updates).
 
 Air-gapped installs don't show a version picker. Use `nwxctl downgrade` instead.
@@ -56,6 +58,8 @@ Run these commands on the install host. `nwxctl` needs `sudo` because only root 
    ```
 
    `--to` takes an exact release without a `v` prefix, such as `{{previousAppVersion}}`. `--wait` follows the rollback until it finishes. Without `--to`, the command goes back to the release the last upgrade started from.
+
+   Before it re-pins anything, the command stops every scan and waits until no scan job or pod is left, as an upgrade does. See [Stop scans for an upgrade or rollback](installer-reference.md#stop-scans-for-an-upgrade-or-rollback) for `--drain-timeout` and `--force`. Without `--wait`, scans stay stopped and the command says so: run `sudo nwxctl scan resume` after step 4. A rollback to a release older than 1.4.0 lets scans start again by itself.
 
    `nwxctl downgrade` leaves automated sync on, so ArgoCD doesn't undo the change and self-heal finishes it. `nwxctl upgrade --to <version> --allow-downgrade` with an older release does the same as `nwxctl downgrade --to <version>`.
 
@@ -162,6 +166,8 @@ sudo nwxctl upgrade --bundle-dir /path/to/older-dspm-airgap-media --allow-downgr
 **`db-seeds` fails with "database schema is ahead of this release's newest migration."** The stored down migrations are missing or the chain between the current schema and the older release is broken, so `db-seeds` can't roll back safely. Contact Netwrix Support. Don't edit the schema by hand: the stored down migrations are the source of truth for the rollback, and manual changes break the chain `db-seeds` validates.
 
 **After a rollback to 1.3.0, `nwxctl status` exits with code `10`.** That release has no `nwxctl` pod, so commands that run in the cluster can't run until you upgrade again. Run `sudo nwxctl version` to see what the cluster runs. If the rollback is still running, wait for it to finish.
+
+**`nwxctl downgrade` exits with code `40` and says scans were still running.** Nothing was rolled back. Wait for those scans to end, or stop them on the **Sources** page, then run it again, with a longer `--drain-timeout` or with `--force`.
 
 **The install upgraded itself again after a rollback.** Something turned automatic updates back on with a constraint that includes the newer release, such as `nwxctl auto-update on 1.*`. Run `nwxctl auto-update` to see the constraint the updater follows, set one that excludes the newer release, then check the result with steps 3 and 4.
 
