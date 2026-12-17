@@ -10,6 +10,8 @@ The Remote Access Gateway extends Netwrix Privilege Secure for Access Management
 
 The browser experience matches the Privilege Secure console for the actions an external user needs: request an activity, wait for approval, and connect to the session. See [Connect to a session in the browser](/docs/privilegesecure/26.12/remote-access-gateway/user-guide/browser-sessions.md).
 
+Privilege Secure includes the Remote Access Gateway. It doesn't need a separate license.
+
 ## Components
 
 The Remote Access Gateway has three components. Install the portal in the demilitarized zone (DMZ). Install the gateway and the Apache Guacamole daemon (guacd) inside your network.

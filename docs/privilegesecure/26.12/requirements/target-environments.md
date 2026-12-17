@@ -60,6 +60,21 @@ Some actions on Active Directory resources run a command on the target host that
 
 Without delegation, the second hop fails. The command can't read the domain, so the collected data is incomplete. Password rotation can still proceed while a session holds the old password. This can cause recurring Active Directory account lockouts.
 
+### Network Level Authentication for RDP
+
+Privilege Secure supports RDP targets that require Network Level Authentication (NLA). The Privilege Secure proxy negotiates the security layer with the target and, when the target requires NLA, authenticates through the Windows Credential Security Support Provider (CredSSP). Sessions that you open from the console and sessions that you open through the Remote Access Gateway use the same proxy.
+
+If a session to an NLA target fails to connect, check these settings on the target:
+
+- NTLM restrictions. A policy that blocks NTLM can stop NLA when Kerberos isn't available for the connection.
+- Membership of the account in the Protected Users group.
+- The CredSSP policy.
+- The security layers and TLS versions that the target allows.
+
+The session log shows a hint with the failure. For the "ERRCONNECT_SECURITY_NEGO_CONNECT_FAILED" error, see the Knowledge Base article [Resolving ERRCONNECT_SECURITY_NEGO_CONNECT_FAILED for Windows RDP sessions](/docs/kb/privilegesecure/troubleshooting-and-errors/resolving-errconnect-security-nego-connect-failed-for-windows-rdp-sessions).
+
+{/* TODO verify: with R&D the supported NLA behavior, including whether Privilege Secure requires NLA to stay enabled on targets and which Windows policies block the connection. */}
+
 ### Non-domain-joined hosts
 
 On a Windows host that isn't joined to a domain, remote PowerShell can fail with "Access is denied" for a local service account. User Account Control (UAC) filters remote sign-ins by local accounts, which causes the error. First, confirm that the service account is a member of the local **Administrators** group on the host. If the error continues, run this command in a PowerShell session that you started as an administrator:

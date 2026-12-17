@@ -80,7 +80,7 @@ The gateway connects to guacd on `Guacd.Hostname` and `Guacd.Port` over TLS. The
 Keep `Guacd.InsecureSkipVerify` set to `false`. When it is `true`, the gateway sends session traffic to guacd without TLS, and it logs a warning.
 :::
 
-In the default networking mode, WSL 2 runs behind network address translation (NAT). The address of the WSL instance can change when WSL or the server restarts. After a restart, run `wsl hostname -I` on the gateway server. If the address changed, run `Configure-Gateway.ps1 -NPSGuacdHost <new address> -NPSHost <Privilege Secure URL>`. Then recycle the `NPSGatewayAppPool` application pool so the gateway reads the new value. The script also resets `NPS.Uri`, `Guacd.ServerThumbprint`, and `Guacd.InsecureSkipVerify`.
+In the default networking mode, Windows Subsystem for Linux 2 (WSL 2) runs behind network address translation (NAT). The address of the WSL instance can change when WSL or the server restarts. After a restart, run `wsl hostname -I` on the gateway server. If the address changed, run `Configure-Gateway.ps1 -NPSGuacdHost <new address> -NPSHost <Privilege Secure URL>`. Then recycle the `NPSGatewayAppPool` application pool so the gateway reads the new value. The script also resets `NPS.Uri`, `Guacd.ServerThumbprint`, and `Guacd.InsecureSkipVerify`.
 
 ### Skip certificate validation for Privilege Secure
 
@@ -141,6 +141,25 @@ Write the layout name in lowercase. guacd matches layout names exactly, and if i
 `server-layout` is also in the default RDP `Client.UnencryptedArguments`, so a request can set the layout for one session, which overrides the default. The gateway accepts a per-session value only in the form of a layout name, such as `de-de-qwertz`, or the value `failsafe`, and converts it to lowercase. It ignores a value with another form, such as `de-de-qwertz;x`, and keeps the default.
 
 {/* TODO verify: whether the portal offers users a way to choose the keyboard layout for a single session, or whether only the gateway default applies. */}
+
+### Set the RDP security mode
+
+The `security` argument selects the security protocol for the RDP connection that guacd opens. In a gateway deployment, guacd connects to the Privilege Secure proxy, and the proxy then connects to the target. The proxy handles Network Level Authentication (NLA) with the target. See [Network Level Authentication for RDP](/docs/privilegesecure/26.12/requirements/target-environments.md#network-level-authentication-for-rdp).
+
+The default is `any`, which selects the security mode that both sides support. Leave it at `any` unless Netwrix Support asks you to change it. The Apache Guacamole manual lists these values:
+
+| Value | Meaning |
+| --- | --- |
+| `any` | Select the mode automatically from the protocols that the client and the server support. This is the default. |
+| `nla` | Use NLA. Credentials are required in advance, and authentication happens before the session starts. |
+| `nla-ext` | Use NLA and also require the server to send an "Early User Authorization Result". |
+| `tls` | Use RDP authentication and encryption over TLS. |
+| `vmconnect` | Use only the protocols that Hyper-V VMConnect supports. |
+| `rdp` | Use the legacy RDP encryption. Newer Windows versions disable it. |
+
+To change the value, add `security` under `Client.DefaultArguments.rdp` in `appsettings.json`, and recycle the gateway application pool as in [Set the RDP keyboard layout](#set-the-rdp-keyboard-layout).
+
+{/* TODO verify: that each value works for the connection from guacd to the Privilege Secure proxy, and which values Netwrix supports. */}
 
 ### Correct the colors in RDP sessions
 

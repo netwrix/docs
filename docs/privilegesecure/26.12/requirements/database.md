@@ -6,12 +6,14 @@ sidebar_position: 30
 
 # Database requirements
 
-Netwrix Privilege Secure for Access Management (Privilege Secure) stores its data in one of two databases:
+Netwrix Privilege Secure for Access Management (Privilege Secure) stores its data in a database. PostgreSQL is the primary supported database. Use the PostgreSQL 18 database that the installer provides unless Netwrix Support has agreed to another option.
 
-| Database | Provided by | Default port |
-| --- | --- | --- |
-| PostgreSQL 18 (bundled installer) | Netwrix | 5432 |
-| Microsoft SQL Server | You | 1433 |
+| Database | Provided by | Default port | Support |
+| --- | --- | --- | --- |
+| PostgreSQL 18 (bundled installer) | Netwrix | 5432 | Primary supported database |
+| Microsoft SQL Server | You | 1433 | Contact Netwrix Support first |
+
+If you want to use Microsoft SQL Server, or move an existing installation from PostgreSQL to SQL Server, contact Netwrix Support before you start. Support reviews your environment and guides the migration.
 
 A server that was migrated from an earlier PostgreSQL version can use a different port. See [Database ports](/docs/privilegesecure/26.12/requirements/ports.md#database).
 
@@ -33,7 +35,7 @@ Follow these guidelines for PostgreSQL versions:
 You provide SQL Server. The Setup Launcher doesn't install it. SQL Server uses port 1433 by default.
 
 :::note
-A SQL Server deployment is an advanced configuration that requires additional support from Netwrix. Contact Netwrix Support before you choose SQL Server.
+A SQL Server deployment is an advanced configuration that requires additional support from Netwrix. Contact Netwrix Support before you choose SQL Server, and before you migrate an existing PostgreSQL installation to SQL Server. Don't start the migration on your own.
 :::
 
 Privilege Secure supports Microsoft SQL Server 2022.

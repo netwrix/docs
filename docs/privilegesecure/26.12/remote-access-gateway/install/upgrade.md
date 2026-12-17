@@ -20,7 +20,9 @@ Both installers upgrade an existing installation in place and refuse to install 
 - Back up `C:\ProgramData\Stealthbits\PAM\RagGateway\appsettings.json` on the gateway server.
 - Back up `nginx.conf` on the portal server. See [Upgrade the portal](#upgrade-the-portal).
 
-Netwrix recommends the same release for the gateway, the portal, and the Privilege Secure application server. Netwrix tests the latest gateway and portal with the latest application server.
+Run the same release on the gateway, the portal, and the Privilege Secure application server. Upgrade all three in the same maintenance window. Netwrix tests the latest gateway and portal with the latest application server, and doesn't support mixed releases.
+
+{/* TODO verify: with R&D that mixed releases of the portal, gateway, and application server aren't supported. */}
 
 ## Upgrade the gateway
 

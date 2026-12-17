@@ -95,4 +95,4 @@ See [Portal and gateway certificates](/docs/privilegesecure/26.12/remote-access-
 
 ## Licensing
 
-The portal sign-in page requires a valid Privilege Secure license. See [Activate a license](/docs/privilegesecure/26.12/install/activate-license.md).
+Privilege Secure includes the Remote Access Gateway, so it doesn't need a separate license. The portal sign-in page requires a valid Privilege Secure license. See [Activate a license](/docs/privilegesecure/26.12/install/activate-license.md).

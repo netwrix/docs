@@ -73,6 +73,18 @@ The upgrade keeps the existing encryption key and creates one only when none exi
 
 Upgrade each remote service node with its own installer. See the [high availability upgrade article](/docs/kb/privilegesecure/high-availability-and-clustering/configuring-and-upgrading-in-high-availability-mode-and-using-remote-services-configurations).
 
+### Permissions the upgrade needs
+
+Run `NPS_Setup.exe` as an administrator on the application server. The installer writes to these locations, so the account needs full control of each:
+
+- The installation folder, `C:\Program Files\Stealthbits\PAM` by default.
+- The configuration folder, `C:\ProgramData\Stealthbits\PAM`.
+- The PostgreSQL data folder, when you use the bundled database.
+
+If you removed permissions on any of these folders or changed User Account Control (UAC) settings on the server, restore them before you upgrade. The upgrade can stop partway when it can't write to a folder.
+
+{/* TODO verify: the complete list of folders the installer writes to, including the PostgreSQL data folder path on a PostgreSQL 18 server, and whether a custom installation path changes the list. */}
+
 ### What the upgrade keeps
 
 - The SAML templates, when you upgrade from 26.03.2 or later.
@@ -128,6 +140,10 @@ The next scheduled run also clears the label. See [Run a synchronization](/docs/
 ## Upgrade the Remote Access Gateway separately
 
 The Remote Access Gateway uses its own installer, so the application server upgrade doesn't upgrade it. See [Upgrade the Remote Access Gateway](/docs/privilegesecure/26.12/remote-access-gateway/install/upgrade.md).
+
+Run the same release on the application server, the Remote Access Gateway gateway, and the portal. Upgrade all three in the same maintenance window. Don't leave one component on an earlier release, for example the portal on 26.12 while the gateway and application server stay on 26.07.
+
+{/* TODO verify: with R&D that mixed releases of the portal, gateway, and application server aren't supported. */}
 
 ## Related topics
 

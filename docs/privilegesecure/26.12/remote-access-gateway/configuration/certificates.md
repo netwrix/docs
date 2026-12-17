@@ -62,7 +62,11 @@ The private key file has no encryption. Limit read access to the file to adminis
 
 ## Regenerate the guacd certificate
 
-Regenerate the guacd certificate when you need a new one. The gateway accepts only the guacd certificate whose thumbprint is in `Guacd.ServerThumbprint`, so the gateway and guacd must always use the same certificate.
+Regenerate the guacd certificate when you need a new one, and before the current one expires. The install script creates a self-signed certificate with the Windows PowerShell default lifetime of one year, so plan to regenerate it every year. Check the expiration date in `guacd.crt`, or in the **NPS Guacd Service** certificate in the local computer certificate store.
+
+{/* TODO verify: with R&D the lifetime of the generated guacd certificate, the symptom when it expires (for example, sessions fail to open), and whether the gateway or guacd enforces the expiration date. */}
+
+The gateway accepts only the guacd certificate whose thumbprint is in `Guacd.ServerThumbprint`, so the gateway and guacd must always use the same certificate.
 
 1. On the gateway server, delete `guacd.thumbprint` from `C:\ProgramData\Stealthbits\PAM\RagGateway`.
 2. Go to the gateway installation folder and run `Configure-Gateway.ps1` again with the same parameters as at install:

@@ -120,3 +120,23 @@ What happens to the activity depends on the **End web sessions automatically** s
 
 - When the setting is on, the activity ends after you close the last browser tab for it.
 - When the setting is off, the activity stays open. Click the red icon next to the activity to end it.
+
+## Troubleshoot web sessions
+
+### A web session closes soon after it starts
+
+**Symptom:** The session ends after about 30 seconds, or the extension shows "Lost connectivity with Netwrix Privilege Secure."
+
+**Cause:** The extension lost its live connection to the Privilege Secure server. This can happen when the extension is older than the server release. Releases from 26.07.4 change how the server authenticates this connection.
+
+**Fix:** Update the extension in the Chrome Web Store or Microsoft Edge Add-ons, then start the session again. If the problem continues, send the extension version and the time of the failure to Netwrix Support.
+
+{/* TODO verify: the extension version that works with 26.12 and with 26.07.4 and later, and the exact error text. The extension build in the store is documented as 25.8.26. */}
+
+### The extension blocks pages that aren't part of the session
+
+See [Why a tab is locked](/docs/privilegesecure/26.12/user-guide/browser-extension/browser-extension.md#why-a-tab-is-locked).
+
+### The extension can't fill in the credentials
+
+Check that the connection profile for the activity allows autofill, as described in [Use the privileged session banner](#use-the-privileged-session-banner). Some sign-in pages don't use a standard form. For those, use **Copy credentials** and paste the values.
