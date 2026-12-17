@@ -1,6 +1,6 @@
 ---
 title: "History in GroupID"
-description: "History in GroupID"
+description: "See what history GroupID tracks for Admin Center, Helpdesk, identity store configurations, and objects, where it appears, and how retention works."
 sidebar_position: 30
 ---
 

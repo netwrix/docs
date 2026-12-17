@@ -1,6 +1,6 @@
 ---
 title: "Get-Mailbox"
-description: "Get-Mailbox"
+description: "Use the Get-Mailbox commandlet in Directory Manager to retrieve basic information about mailboxes that match your criteria, with syntax and an example."
 sidebar_position: 10
 ---
 

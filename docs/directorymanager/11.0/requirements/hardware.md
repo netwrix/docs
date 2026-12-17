@@ -1,6 +1,6 @@
 ---
 title: "Hardware Requirements"
-description: "Hardware Requirements"
+description: "Find the minimum hardware requirements for GroupID, including processor, RAM for GroupID-managed or self-managed Elasticsearch, and disk space for installation."
 sidebar_position: 10
 ---
 

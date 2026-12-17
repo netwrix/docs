@@ -1,6 +1,6 @@
 ---
 title: "Event Logging"
-description: "Event Logging"
+description: "Learn how GroupID uses file logging and Windows logging to record events for clients and services, and where to find log files in an IIS deployment."
 sidebar_position: 10
 ---
 

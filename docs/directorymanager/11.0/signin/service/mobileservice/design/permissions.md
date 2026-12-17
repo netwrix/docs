@@ -1,6 +1,6 @@
 ---
 title: "Grant Permissions to Security Roles"
-description: "Grant Permissions to Security Roles"
+description: "Learn how to grant GroupID app permissions, such as Directory Search and Workflow, to security roles in an identity store linked to a Mobile service."
 sidebar_position: 40
 ---
 

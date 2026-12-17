@@ -1,6 +1,6 @@
 ---
 title: "New-Schedule"
-description: "New-Schedule"
+description: "Use the New-Schedule commandlet in Directory Manager Management Shell to create a schedule in an identity store, with syntax, parameters, and five examples."
 sidebar_position: 40
 ---
 

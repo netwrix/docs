@@ -1,6 +1,6 @@
 ---
 title: "Configure Multifactor Authentication"
-description: "Configure Multifactor Authentication"
+description: "Set up a multifactor authentication policy for an identity store in GroupID, so users enroll and authenticate to reset passwords or unlock accounts."
 sidebar_position: 10
 ---
 

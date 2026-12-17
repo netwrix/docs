@@ -1,6 +1,6 @@
 ---
 title: "Remove-Schedule"
-description: "Remove-Schedule"
+description: "Use the Remove-Schedule commandlet in Directory Manager to remove a schedule by name or ID from the identity store, with syntax and examples."
 sidebar_position: 50
 ---
 

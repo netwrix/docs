@@ -1,6 +1,6 @@
 ---
 title: "Manage Reports"
-description: "Manage Reports"
+description: "Learn how to run, edit, download, and delete generated reports from the Reports listing in GroupID Portal, with downloads in Excel, PDF, or HTML format."
 sidebar_position: 20
 ---
 

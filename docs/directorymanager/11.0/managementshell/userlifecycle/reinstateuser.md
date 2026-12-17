@@ -1,6 +1,6 @@
 ---
 title: "Reinstate-User"
-description: "Reinstate-User"
+description: "Use the Reinstate-User command in Directory Manager to activate or disable a user, with syntax, the required Identity parameter, and an example."
 sidebar_position: 30
 ---
 

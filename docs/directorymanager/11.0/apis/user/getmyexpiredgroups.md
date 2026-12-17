@@ -1,6 +1,6 @@
 ---
 title: "Get My Expired Groups"
-description: "Get My Expired Groups"
+description: "Retrieve the expired groups of the authenticated user in Directory Manager with a GET request, with a sample request and response."
 sidebar_position: 60
 ---
 

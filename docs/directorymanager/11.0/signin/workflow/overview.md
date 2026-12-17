@@ -1,6 +1,6 @@
 ---
 title: "Workflows"
-description: "Workflows"
+description: "Learn how GroupID workflows require approval before changes reach the directory, including system workflows, Synchronize jobs, and approval scenarios."
 sidebar_position: 80
 ---
 

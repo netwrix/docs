@@ -1,6 +1,6 @@
 ---
 title: "The Send As and Send on Behalf features"
-description: "The Send As and Send on Behalf features"
+description: "Learn how Send As and Send on Behalf let a user choose another user's address in Outlook, and how to add and remove objects in Directory Manager."
 sidebar_position: 30
 ---
 

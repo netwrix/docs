@@ -1,6 +1,6 @@
 ---
 title: "Configure Relaying Party Trust in AD FS"
-description: "Configure Relaying Party Trust in AD FS"
+description: "Set up a relying party trust in AD FS for a GroupID client, including the consumer URL, audience URL, and claim rules for authentication in Directory Manager."
 sidebar_position: 20
 ---
 

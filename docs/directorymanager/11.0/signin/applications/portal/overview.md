@@ -1,6 +1,6 @@
 ---
 title: "GroupID Portal"
-description: "GroupID Portal"
+description: "Learn how a GroupID portal lets users search the directory, manage groups and users, approve workflow requests, and run reports across linked identity stores."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure in Microsoft Entra ID"
-description: "Configure in Microsoft Entra ID"
+description: "Learn how to configure GroupID in Microsoft Entra ID, so you can create an identity store and manage groups and users in that identity provider."
 sidebar_position: 80
 ---
 

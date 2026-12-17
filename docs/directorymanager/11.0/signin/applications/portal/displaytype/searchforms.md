@@ -1,6 +1,6 @@
 ---
 title: "Customize Search Forms"
-description: "Customize Search Forms"
+description: "Learn how to add, edit, remove, and rearrange fields on the existing search forms of a Directory Manager portal, including Default and Find Dialog."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Group Owners Policy"
-description: "Group Owners Policy"
+description: "Learn how to enforce a primary owner and set a minimum and maximum number of additional owners for groups created or updated in GroupID security roles."
 sidebar_position: 10
 ---
 

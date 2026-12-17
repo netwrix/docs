@@ -1,6 +1,6 @@
 ---
 title: "Configure an Identity Store"
-description: "Configure an Identity Store"
+description: "Edit an identity store in GroupID to set its SMTP server, security roles, replication settings, workflows, entitlements, and schedules."
 sidebar_position: 50
 ---
 

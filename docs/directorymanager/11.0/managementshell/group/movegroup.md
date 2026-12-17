@@ -1,6 +1,6 @@
 ---
 title: "Move-Group"
-description: "Move-Group"
+description: "Use the Move-Group commandlet in Directory Manager to move a group to another container in the same domain or a different domain in the same forest."
 sidebar_position: 40
 ---
 

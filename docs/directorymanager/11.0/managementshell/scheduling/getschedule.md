@@ -1,6 +1,6 @@
 ---
 title: "Get-Schedule"
-description: "Get-Schedule"
+description: "Use the Get-Schedule cmdlet in Directory Manager to retrieve scheduled jobs from the connected identity store and filter them by job type or trigger type."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "History in Helpdesk"
-description: "History in Helpdesk"
+description: "Learn how to view, search, and export GroupID history in Helpdesk, including password resets, unlocks, and enrollments, in Basic or Administrative layout."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SAML Configuration for GroupID using Okta"
-description: "SAML Configuration for GroupID using Okta"
+description: "Learn the steps to set up single sign-on in GroupID with Okta as the provider: generate the URLs, configure GroupID in Okta, and configure the Okta provider."
 sidebar_position: 30
 ---
 

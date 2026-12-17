@@ -1,6 +1,6 @@
 ---
 title: "Manage an Identity Store"
-description: "Manage an Identity Store"
+description: "View identity store details, update general info, exclude a domain from replication, set DC priority, and delete an identity store in GroupID."
 sidebar_position: 20
 ---
 

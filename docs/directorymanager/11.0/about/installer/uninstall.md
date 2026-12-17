@@ -1,6 +1,6 @@
 ---
 title: "Uninstall GroupID"
-description: "Uninstall GroupID"
+description: "Uninstall GroupID from Control Panel to upgrade, or remove it completely, including folders, registry keys, the IIS site, app pools, and certificates."
 sidebar_position: 40
 ---
 

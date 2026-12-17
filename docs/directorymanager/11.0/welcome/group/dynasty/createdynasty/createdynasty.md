@@ -1,6 +1,6 @@
 ---
 title: "Create an Active Directory Dynasty"
-description: "Create an Active Directory Dynasty"
+description: "Create a Dynasty in the GroupID portal using the Organizational, Geographical, Managerial, or Custom template and set up its owners."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Create an AD Mailbox"
-description: "Create an AD Mailbox"
+description: "Learn how to create a mailbox in Active Directory with the Create Mailbox wizard in the GroupID portal, including account, password, and Exchange settings."
 sidebar_position: 30
 ---
 

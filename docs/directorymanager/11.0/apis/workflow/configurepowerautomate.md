@@ -1,6 +1,6 @@
 ---
 title: "Configure Power Automate"
-description: "Configure Power Automate"
+description: "Link a GroupID identity store to Power Automate and trigger a flow from GroupID, with the endpoint, POST method, and sample request and response."
 sidebar_position: 30
 ---
 

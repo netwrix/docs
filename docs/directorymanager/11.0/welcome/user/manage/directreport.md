@@ -1,6 +1,6 @@
 ---
 title: "Update your Direct Reports"
-description: "Update your Direct Reports"
+description: "View your direct reports in Directory Manager, then edit their properties, add them to a group, send email, or export the list to a Microsoft Excel file."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "User properties - Job Info tab"
-description: "User properties - Job Info tab"
+description: "Learn what the Job Info tab in Directory Manager user properties shows, including the Title and Department fields for a user or mailbox."
 sidebar_position: 40
 ---
 

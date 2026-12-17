@@ -1,6 +1,6 @@
 ---
 title: "Contact Reports"
-description: "Contact Reports"
+description: "Find Directory Manager reports for Contact objects, including mail-enabled users and contacts with a phone number, and search by name in Search Reports."
 sidebar_position: 60
 ---
 

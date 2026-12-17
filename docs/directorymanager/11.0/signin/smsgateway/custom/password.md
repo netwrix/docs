@@ -1,6 +1,6 @@
 ---
 title: "ISmsGateway.Password"
-description: "ISmsGateway.Password"
+description: "Learn how the ISmsGateway.Password property gets or sets the password of the user account registered with the SMS gateway provider in Directory Manager."
 sidebar_position: 30
 ---
 

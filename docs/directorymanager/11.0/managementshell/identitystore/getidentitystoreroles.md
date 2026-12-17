@@ -1,6 +1,6 @@
 ---
 title: "Get-IdentityStoreRoles"
-description: "Get-IdentityStoreRoles"
+description: "Use the Get-IdentityStoreRoles commandlet in Directory Manager to retrieve the name, priority, criteria, and permissions of security roles in an identity store."
 sidebar_position: 70
 ---
 

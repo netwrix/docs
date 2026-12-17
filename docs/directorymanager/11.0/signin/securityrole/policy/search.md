@@ -1,6 +1,6 @@
 ---
 title: "Search Policy"
-description: "Search Policy"
+description: "Set the GroupID Search policy to limit role members' search to one container or an LDAP filter criterion across the portal, Management Shell, and mobile app."
 sidebar_position: 40
 ---
 

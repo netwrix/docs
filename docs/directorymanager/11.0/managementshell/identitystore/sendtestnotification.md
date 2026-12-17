@@ -1,6 +1,6 @@
 ---
 title: "Send-TestNotification"
-description: "Send-TestNotification"
+description: "Use the Send-TestNotification cmdlet in Directory Manager to send a test email through an identity store's SMTP server and validate SMTP settings."
 sidebar_position: 150
 ---
 

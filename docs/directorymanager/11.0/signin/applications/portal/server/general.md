@@ -1,6 +1,6 @@
 ---
 title: "Manage General Server Settings"
-description: "Manage General Server Settings"
+description: "Change a portal's display name, associate identity stores with it, and view its deployments in Directory Manager Admin Center."
 sidebar_position: 10
 ---
 

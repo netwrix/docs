@@ -1,6 +1,6 @@
 ---
 title: "Scheduling Commands"
-description: "Scheduling Commands"
+description: "Find the GroupID Management Shell cmdlets for scheduling: get, create, modify, run, stop, and remove scheduled jobs, including those on a group or OU."
 sidebar_position: 130
 ---
 

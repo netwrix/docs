@@ -1,6 +1,6 @@
 ---
 title: "Query Designer - Password Expiry Options tab"
-description: "Query Designer - Password Expiry Options tab"
+description: "Set the password expiry policy for a password expiry group in GroupID Query Designer, including maximum password age, expiration range, and warning emails."
 sidebar_position: 40
 ---
 

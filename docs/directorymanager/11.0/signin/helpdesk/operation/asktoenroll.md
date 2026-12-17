@@ -1,6 +1,6 @@
 ---
 title: "Notify Users to Enroll"
-description: "Notify Users to Enroll"
+description: "Send email notifications from the Helpdesk in GroupID that direct unenrolled users to enroll their identity store accounts."
 sidebar_position: 50
 ---
 

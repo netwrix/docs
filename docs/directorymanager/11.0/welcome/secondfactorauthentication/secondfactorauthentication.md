@@ -1,6 +1,6 @@
 ---
 title: "Second Factor Authentication"
-description: "Second Factor Authentication"
+description: "Learn how GroupID second factor authentication works and which of the seven authentication types users can enroll in and authenticate with on the portal."
 sidebar_position: 40
 ---
 

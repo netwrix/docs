@@ -1,6 +1,6 @@
 ---
 title: "Certificate for Modern Authentication"
-description: "Certificate for Modern Authentication"
+description: "Generate a certificate with GroupID PowerShell, upload it in Microsoft Entra Admin Center, copy its thumbprint, and verify Modern Authentication."
 sidebar_position: 30
 ---
 

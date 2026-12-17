@@ -1,6 +1,6 @@
 ---
 title: "Set Up Authentication Types"
-description: "Set Up Authentication Types"
+description: "Learn how to set up authentication types for an identity store in Directory Manager, including security questions, SMS, email, YubiKey, and Windows Hello."
 sidebar_position: 50
 ---
 

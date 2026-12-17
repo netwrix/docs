@@ -1,6 +1,6 @@
 ---
 title: "Delete a Portal"
-description: "Delete a Portal"
+description: "Learn how to delete a portal or one of its deployment instances in Directory Manager using Applications in Admin Center."
 sidebar_position: 20
 ---
 

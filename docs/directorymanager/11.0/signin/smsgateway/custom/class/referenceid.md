@@ -1,6 +1,6 @@
 ---
 title: "ShortMessage.ReferenceId"
-description: "ShortMessage.ReferenceId"
+description: "Learn how to get or set the reference ID for a text message with the ReferenceId property of the ShortMessage class in Directory Manager, a string value."
 sidebar_position: 50
 ---
 

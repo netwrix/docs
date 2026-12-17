@@ -1,6 +1,6 @@
 ---
 title: "Get-Contact"
-description: "Get-Contact"
+description: "Use the Get-Contact cmdlet in Directory Manager to retrieve basic information about a contact, with syntax, parameters, and an example using a search container."
 sidebar_position: 10
 ---
 

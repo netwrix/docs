@@ -1,6 +1,6 @@
 ---
 title: "Transfer Ownership"
-description: "Transfer Ownership"
+description: "Use the Transfer Ownership wizard in GroupID Portal to assign owners to orphan groups or move group ownership from one recipient to another."
 sidebar_position: 100
 ---
 

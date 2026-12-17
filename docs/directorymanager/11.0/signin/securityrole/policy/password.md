@@ -1,6 +1,6 @@
 ---
 title: "Set a Password Policy"
-description: "Set a Password Policy"
+description: "Set a Password policy in GroupID for an identity store or security roles, with security question, authentication lockout, and password validation settings."
 sidebar_position: 60
 ---
 

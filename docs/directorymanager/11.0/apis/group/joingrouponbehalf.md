@@ -1,6 +1,6 @@
 ---
 title: "Join a Group on behalf of another user"
-description: "Join a Group on behalf of another user"
+description: "Use the Directory Manager POST API to join a group on behalf of another user by specifying the identity store, the user's identity, and membership type details."
 sidebar_position: 100
 ---
 

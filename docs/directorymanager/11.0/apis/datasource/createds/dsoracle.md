@@ -1,6 +1,6 @@
 ---
 title: "Create a Data Source for Oracle"
-description: "Create a Data Source for Oracle"
+description: "Create an Oracle data source in GroupID with the POST API, with sample request and response syntax for queries and Synchronize jobs."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "License GroupID"
-description: "License GroupID"
+description: "Learn about GroupID license types and add-ons, what happens when a license expires, and how to add, update, or remove a license in Admin Center."
 sidebar_position: 80
 ---
 

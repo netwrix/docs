@@ -1,6 +1,6 @@
 ---
 title: "Create a Route"
-description: "Create a Route"
+description: "Use the Directory Manager API to create a workflow route with a name, objects, event, fields, filter, and approver."
 sidebar_position: 40
 ---
 

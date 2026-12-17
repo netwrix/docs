@@ -1,6 +1,6 @@
 ---
 title: "Manage Schedules"
-description: "Manage Schedules"
+description: "Learn how GroupID lets you view, search, enable, disable, run, terminate, and delete schedules, and update their triggers, targets, and notifications."
 sidebar_position: 160
 ---
 

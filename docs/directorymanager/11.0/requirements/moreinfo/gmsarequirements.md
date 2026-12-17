@@ -1,6 +1,6 @@
 ---
 title: "gMSA for Active Directory"
-description: "gMSA for Active Directory"
+description: "Check gMSA status, required permissions, and allowed principals so GroupID can use a Group Managed Service Account with an Active Directory identity store."
 sidebar_position: 20
 ---
 

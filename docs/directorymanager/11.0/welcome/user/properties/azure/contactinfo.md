@@ -1,6 +1,6 @@
 ---
 title: "User properties - Contact Info tab"
-description: "User properties - Contact Info tab"
+description: "View or update a user's street address, city, state, postal code, country, office number, and mobile number on the Contact Info tab in Directory Manager."
 sidebar_position: 10
 ---
 

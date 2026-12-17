@@ -1,6 +1,6 @@
 ---
 title: "Admin Center"
-description: "Admin Center"
+description: "Learn how to launch Admin Center, view its hosting and deployment settings in native IIS, change its display name, and configure event logging for GroupID."
 sidebar_position: 10
 ---
 

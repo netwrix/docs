@@ -1,6 +1,6 @@
 ---
 title: "Job Templates"
-description: "Job Templates"
+description: "Learn how to create, import, export, rename, delete, and filter job templates in GroupID Synchronize, and create a new job from a template."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Get Jobs Names"
-description: "Get Jobs Names"
+description: "Use the Directory Manager GET API to retrieve a list of job names, both predefined and user created, with the endpoint, HTTP method, and sample response."
 sidebar_position: 100
 ---
 

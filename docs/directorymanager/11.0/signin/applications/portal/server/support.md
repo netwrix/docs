@@ -1,6 +1,6 @@
 ---
 title: "Add Support for a Portal"
-description: "Add Support for a Portal"
+description: "Update the support email address behind a portal's Contact link, change the Help URL, and view the portal's client ID in GroupID Admin Center settings."
 sidebar_position: 60
 ---
 

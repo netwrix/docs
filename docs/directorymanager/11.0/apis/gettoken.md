@@ -1,6 +1,6 @@
 ---
 title: "Get Token"
-description: "Get Token"
+description: "Use the Get Token API in GroupID to generate a token for a user to access the APIs, or to get a new valid token when the session token expires."
 sidebar_position: 80
 ---
 

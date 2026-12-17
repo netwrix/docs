@@ -1,6 +1,6 @@
 ---
 title: "Dashboard"
-description: "Dashboard"
+description: "Learn how to navigate the GroupID portal dashboard, including Quick Search, top right options, the menu pane, and cards such as My Groups and Pending Requests."
 sidebar_position: 20
 ---
 

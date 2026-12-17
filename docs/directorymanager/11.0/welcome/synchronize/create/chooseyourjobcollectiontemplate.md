@@ -1,6 +1,6 @@
 ---
 title: "Choose your Job Template"
-description: "Choose your Job Template"
+description: "Create a job collection in GroupID Synchronize by entering its details and choosing either a job group template or a new job group built to your own settings."
 sidebar_position: 10
 ---
 

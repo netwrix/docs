@@ -1,6 +1,6 @@
 ---
 title: "Customize Object Properties Pages"
-description: "Customize Object Properties Pages"
+description: "Learn how to add, edit, and remove fields on the user, contact, and group properties pages shown in the GroupID app, using Admin Center."
 sidebar_position: 30
 ---
 

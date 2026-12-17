@@ -1,6 +1,6 @@
 ---
 title: "Sign In Using PingOne"
-description: "Sign In Using PingOne"
+description: "Learn how to sign in to the GroupID portal Wizard with PingOne single sign-on, using either SP-initiated or IdP-initiated sign-in."
 sidebar_position: 30
 ---
 

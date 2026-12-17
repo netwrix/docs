@@ -1,6 +1,6 @@
 ---
 title: "Customize the Create Object Wizards"
-description: "Customize the Create Object Wizards"
+description: "Add, update, rearrange, and remove pages and fields on the GroupID portal wizards that create users, mailboxes, contacts, and groups."
 sidebar_position: 100
 ---
 

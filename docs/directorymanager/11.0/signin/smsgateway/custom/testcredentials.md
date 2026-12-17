@@ -1,6 +1,6 @@
 ---
 title: "ISmsGateway.TestCredentials"
-description: "ISmsGateway.TestCredentials"
+description: "Learn how Directory Manager tests the credentials for communicating with the SMS gateway and returns True if the credentials are valid."
 sidebar_position: 110
 ---
 

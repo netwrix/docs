@@ -1,6 +1,6 @@
 ---
 title: "Delete a User"
-description: "Delete a User"
+description: "Use the Directory Manager API to delete a single user with a DELETE request to the Users endpoint, and review the sample response syntax."
 sidebar_position: 20
 ---
 

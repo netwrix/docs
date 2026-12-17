@@ -1,6 +1,6 @@
 ---
 title: "Get-Computer"
-description: "Get-Computer"
+description: "Use the Get-Computer commandlet in Directory Manager to retrieve a computer object's information from the connected identity store by its identity."
 sidebar_position: 10
 ---
 

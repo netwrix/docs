@@ -1,6 +1,6 @@
 ---
 title: "Set-Contact"
-description: "Set-Contact"
+description: "Use the Set-Contact cmdlet in Directory Manager to modify a contact in the directory, including its city, title, company, and email address."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Visual Basic .NET for GroupID"
-description: "Visual Basic .NET for GroupID"
+description: "Learn Visual Basic .NET syntax for GroupID DTM scripts, including declaring variables, manipulating strings, line continuation, decision structures, and loops."
 sidebar_position: 30
 ---
 

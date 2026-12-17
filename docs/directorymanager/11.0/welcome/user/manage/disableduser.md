@@ -1,6 +1,6 @@
 ---
 title: "Disabled Users"
-description: "Disabled Users"
+description: "Learn how to view disabled and expired users in Directory Manager, reinstate disabled users, extend expired users, and export the list to Excel."
 sidebar_position: 70
 ---
 

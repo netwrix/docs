@@ -1,6 +1,6 @@
 ---
 title: "Computer Reports"
-description: "Computer Reports"
+description: "Find Directory Manager computer reports for disabled, enabled, managed, unmanaged, and inactive computers and Domain Controllers, then generate them."
 sidebar_position: 50
 ---
 

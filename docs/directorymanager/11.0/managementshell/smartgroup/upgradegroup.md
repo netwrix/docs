@@ -1,6 +1,6 @@
 ---
 title: "Upgrade-Group"
-description: "Upgrade-Group"
+description: "Use the Upgrade-Group commandlet to upgrade managed (Smart Groups and Dynasties) and non-managed GroupID 9 and 10 groups to GroupID 11.0."
 sidebar_position: 60
 ---
 

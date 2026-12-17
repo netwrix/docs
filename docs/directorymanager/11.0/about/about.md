@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Learn how the GroupID installer auto detects and installs prerequisite software and Windows features, with configuration and upgrade built into installation."
 sidebar_position: 30
 ---
 

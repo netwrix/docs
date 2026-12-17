@@ -1,6 +1,6 @@
 ---
 title: "Installation Tool"
-description: "Installation Tool"
+description: "Install GroupID by accepting the license agreement and copying files to the default location, then configure it right away or later."
 sidebar_position: 30
 ---
 

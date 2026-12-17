@@ -1,6 +1,6 @@
 ---
 title: "Delete Users"
-description: "Delete Users"
+description: "Use the Directory Manager Delete Users API to delete multiple users from an identity store with an HTTP DELETE request, with sample request and response syntax."
 sidebar_position: 30
 ---
 

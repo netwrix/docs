@@ -1,6 +1,6 @@
 ---
 title: "Welcome to the Portal"
-description: "Welcome to the Portal"
+description: "Learn how the GroupID portal lets users search the directory, manage groups and users, approve requests, run reports, and view history in an identity store."
 sidebar_position: 50
 ---
 

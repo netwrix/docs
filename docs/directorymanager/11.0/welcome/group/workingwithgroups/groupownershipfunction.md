@@ -1,6 +1,6 @@
 ---
 title: "Group Ownership Functions"
-description: "Group Ownership Functions"
+description: "Change a group's primary owner, set temporary or permanent additional owners, and import or export them in the GroupID portal."
 sidebar_position: 50
 ---
 

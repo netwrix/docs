@@ -1,6 +1,6 @@
 ---
 title: "Groups"
-description: "Groups"
+description: "Learn how Directory Manager lets you create static groups, Smart Groups, and Dynasties, and how membership is updated for each group type."
 sidebar_position: 10
 ---
 

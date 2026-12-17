@@ -1,6 +1,6 @@
 ---
 title: "Specify Attributes for Import/Export of Group Owners and Members"
-description: "Specify Attributes for Import/Export of Group Owners and Members"
+description: "Specify, update, or remove the schema attributes used to import and export group members and additional owners in Directory Manager."
 sidebar_position: 80
 ---
 

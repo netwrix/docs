@@ -1,6 +1,6 @@
 ---
 title: "Manage Settings for a Native IIS Deployment"
-description: "Manage Settings for a Native IIS Deployment"
+description: "Directory Manager: start or stop a portal instance in native IIS, change its IIS application name, or move it to a different IIS site."
 sidebar_position: 20
 ---
 

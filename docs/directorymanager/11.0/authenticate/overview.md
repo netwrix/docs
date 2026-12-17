@@ -1,6 +1,6 @@
 ---
 title: "Authenticate"
-description: "Authenticate"
+description: "Set up single sign-on with the GroupID federation service, using GroupID as a service provider with SAML 2.0 or as an identity provider."
 sidebar_position: 70
 ---
 

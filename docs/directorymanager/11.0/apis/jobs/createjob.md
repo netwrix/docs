@@ -1,6 +1,6 @@
 ---
 title: "Create a New Job"
-description: "Create a New Job"
+description: "Use the Directory Manager API to create a new Synchronize job, a set of sequential commands that move data from one data source to another."
 sidebar_position: 10
 ---
 

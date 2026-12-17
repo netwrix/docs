@@ -1,6 +1,6 @@
 ---
 title: "Get-Object"
-description: "Get-Object"
+description: "Use the Get-Object commandlet in Directory Manager to retrieve objects from one or more domain containers that match criteria such as an LDAP filter."
 sidebar_position: 30
 ---
 

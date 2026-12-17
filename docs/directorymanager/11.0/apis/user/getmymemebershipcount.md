@@ -1,6 +1,6 @@
 ---
 title: "Get My Membership Count"
-description: "Get My Membership Count"
+description: "Use the Directory Manager GET API to let an authenticated user retrieve the number of groups they are a member of, with endpoint, sample request, and response."
 sidebar_position: 120
 ---
 

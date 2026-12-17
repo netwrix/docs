@@ -1,6 +1,6 @@
 ---
 title: "General page"
-description: "General page"
+description: "Set basic group details in Directory Manager: choose a container, name the group with a prefix, select a security type and group type, and add a description."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Group Management Concepts"
-description: "Group Management Concepts"
+description: "Learn the GroupID group management concepts: group classification, group types, group scope, and the Private, Semi-Private, and Public security types."
 sidebar_position: 10
 ---
 

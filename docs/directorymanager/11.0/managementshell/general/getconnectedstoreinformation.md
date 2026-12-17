@@ -1,6 +1,6 @@
 ---
 title: "Get-ConnectedStoreInformation"
-description: "Get-ConnectedStoreInformation"
+description: "Use the Directory Manager Management Shell commandlet to view the connected identity store name, last replication time to Elasticsearch, and messaging servers."
 sidebar_position: 20
 ---
 

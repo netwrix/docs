@@ -1,6 +1,6 @@
 ---
 title: "Create a Data Source for ODBC"
-description: "Create a Data Source for ODBC"
+description: "Use the Directory Manager POST API to create an ODBC data source, with the endpoint, HTTP method, and sample request and response syntax for MS Excel."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Add-GroupMember"
-description: "Add-GroupMember"
+description: "Add one or more objects to a group in GroupID with perpetual or temporary membership, and see the commandlet syntax, required parameters, and examples."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Group properties - Advanced tab"
-description: "Group properties - Advanced tab"
+description: "Control group visibility in the address book, out-of-office replies, and non-delivery report recipients in Directory Manager."
 sidebar_position: 80
 ---
 

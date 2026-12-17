@@ -1,6 +1,6 @@
 ---
 title: "My Groups' History"
-description: "My Groups' History"
+description: "View GroupID history for groups you own, switch between Detailed and Administrative views, filter entries, add notes, and export history to Excel, CSV, or XML."
 sidebar_position: 30
 ---
 

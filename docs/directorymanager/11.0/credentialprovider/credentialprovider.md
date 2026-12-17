@@ -1,6 +1,6 @@
 ---
 title: "GroupID Credential Provider"
-description: "GroupID Credential Provider"
+description: "Directory Manager Credential Provider adds Windows logon screen links that route users to web pages to unlock accounts and reset passwords."
 sidebar_position: 60
 ---
 

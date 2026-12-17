@@ -1,6 +1,6 @@
 ---
 title: "Synchronize"
-description: "Synchronize"
+description: "Create Synchronize jobs in Directory Manager to provision, de-provision, or synchronize data across directory servers, databases, or files."
 sidebar_position: 90
 ---
 

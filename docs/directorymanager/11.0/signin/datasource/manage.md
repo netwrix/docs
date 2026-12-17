@@ -1,6 +1,6 @@
 ---
 title: "Manage a Data Source"
-description: "Manage a Data Source"
+description: "Search for a data source by provider, update its display name and service account credentials, or delete it in Directory Manager."
 sidebar_position: 20
 ---
 

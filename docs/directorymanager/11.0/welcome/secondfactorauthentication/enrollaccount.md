@@ -1,6 +1,6 @@
 ---
 title: "Enroll Your Identity Store Account"
-description: "Enroll Your Identity Store Account"
+description: "Learn how to enroll your identity store account in GroupID using Security Questions, SMS, Email, Authenticator, YubiKey, or Windows Hello."
 sidebar_position: 10
 ---
 

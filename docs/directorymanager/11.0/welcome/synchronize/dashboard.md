@@ -1,6 +1,6 @@
 ---
 title: "Dashboard"
-description: "Dashboard"
+description: "Use the GroupID Portal Synchronize dashboard to search jobs and job templates, check background job status, and view successful or pinned jobs."
 sidebar_position: 10
 ---
 

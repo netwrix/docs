@@ -1,6 +1,6 @@
 ---
 title: "Members page"
-description: "Members page"
+description: "Add, import, and remove group members on the Members page in Directory Manager, and view the type, display name, and nested group membership of each member."
 sidebar_position: 20
 ---
 

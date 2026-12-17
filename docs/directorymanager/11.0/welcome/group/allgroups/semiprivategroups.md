@@ -1,6 +1,6 @@
 ---
 title: "Semi Private Groups"
-description: "Semi Private Groups"
+description: "View semi private groups created using GroupID in the connected identity store, and filter them with Private Group Grid Filters in Directory Manager."
 sidebar_position: 20
 ---
 

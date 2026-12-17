@@ -1,6 +1,6 @@
 ---
 title: "Manage Deployment Settings"
-description: "Manage Deployment Settings"
+description: "Manage Mobile service deployments in Directory Manager: start or stop instances, view launch URLs, manage event logging, and change IIS sites."
 sidebar_position: 20
 ---
 

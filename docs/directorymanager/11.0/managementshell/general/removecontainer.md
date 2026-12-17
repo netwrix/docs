@@ -1,6 +1,6 @@
 ---
 title: "Remove-Container"
-description: "Remove-Container"
+description: "Use the Remove-Container commandlet in Directory Manager to delete leaf-level organizational units that contain no objects, with syntax and examples."
 sidebar_position: 90
 ---
 

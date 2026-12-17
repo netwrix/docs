@@ -1,6 +1,6 @@
 ---
 title: "User properties - Account tab"
-description: "User properties - Account tab"
+description: "Use the Account tab in Directory Manager user properties to set an account expiry date, disable a user account, or unlock an account that is locked out."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure GroupID In Okta"
-description: "Configure GroupID In Okta"
+description: "Create a SAML 2.0 app for GroupID in Okta, download the Okta metadata file, and add and assign users so they can sign in with Okta single sign-on."
 sidebar_position: 20
 ---
 

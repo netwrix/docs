@@ -1,6 +1,6 @@
 ---
 title: "Specify Attributes for the Object Card"
-description: "Specify Attributes for the Object Card"
+description: "Choose which attributes appear in the header and body of the object card in the Directory Manager portal, and show or hide the footer buttons."
 sidebar_position: 130
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Common Errors"
-description: "Common Errors"
+description: "Look up the errors common to all APIs in Directory Manager, including codes 400, 401, 404, 405, 500, 501, and 503, with a description of each."
 sidebar_position: 90
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Group Management"
-description: "Group Management"
+description: "Create static groups, Smart Groups, and Dynasties in Directory Manager, and manage group ownership, expiry policies, and membership."
 sidebar_position: 70
 ---
 

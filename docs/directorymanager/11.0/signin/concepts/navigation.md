@@ -1,6 +1,6 @@
 ---
 title: "Navigation"
-description: "Navigation"
+description: "Navigate GroupID Admin Center with Quick Search, the top right options, and the menu pane to reach identity stores, replication, and notifications."
 sidebar_position: 20
 ---
 

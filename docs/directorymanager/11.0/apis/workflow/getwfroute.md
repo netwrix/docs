@@ -1,6 +1,6 @@
 ---
 title: "Get a Workflow Route"
-description: "Get a Workflow Route"
+description: "Use the Directory Manager GET method to return a workflow route by its ID for an identity store, with a sample response showing fields, filters, and approvers."
 sidebar_position: 90
 ---
 

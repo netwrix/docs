@@ -1,6 +1,6 @@
 ---
 title: "ISmsGateway.ProxyDomain"
-description: "ISmsGateway.ProxyDomain"
+description: "Get or set the domain name or IP address of the proxy server used for SMS gateway communication with the ProxyDomain property in Directory Manager."
 sidebar_position: 40
 ---
 

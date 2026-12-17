@@ -1,6 +1,6 @@
 ---
 title: "Update-Group"
-description: "Update-Group"
+description: "Update Smart Group and Dynasty membership in GroupID based on LDAP query results, with command syntax, parameters, and examples."
 sidebar_position: 50
 ---
 

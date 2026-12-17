@@ -1,6 +1,6 @@
 ---
 title: "Search Users"
-description: "Search Users"
+description: "Search for users in one or all identity stores in GroupID Helpdesk, filter by name, email address, or enrollment, and view account details."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Synchronized Job Collection"
-description: "Synchronized Job Collection"
+description: "Add existing or new jobs to a Directory Manager synchronized job collection, then rename, reorder, and remove jobs, and set On Failure to Abort or Continue."
 sidebar_position: 30
 ---
 

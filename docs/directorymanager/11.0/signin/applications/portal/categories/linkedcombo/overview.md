@@ -1,6 +1,6 @@
 ---
 title: "Linked Combo Display Type"
-description: "Linked Combo Display Type"
+description: "Learn how to define a linked combo display type in Directory Manager, link it to portal fields, and reload the source data file after updates."
 sidebar_position: 90
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Sample Transform Scripts"
-description: "Sample Transform Scripts"
+description: "Review sample Directory Manager transform scripts that assemble full names, build user names from name parts, and translate department codes."
 sidebar_position: 20
 ---
 

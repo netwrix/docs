@@ -1,6 +1,6 @@
 ---
 title: "Change your Password"
-description: "Change your Password"
+description: "Learn how to change your identity store account password in Admin Center in GroupID, then use the new password to sign in to GroupID and other applications."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Validate your profile"
-description: "Validate your profile"
+description: "Learn how to validate your GroupID profile, update your details, change your primary manager, and transfer or terminate direct reports in the portal."
 sidebar_position: 80
 ---
 

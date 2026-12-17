@@ -1,6 +1,6 @@
 ---
 title: "ShortMessage.Validate"
-description: "ShortMessage.Validate"
+description: "The Validate method in Directory Manager checks message length, the MacLength property, and phone numbers, and returns True if all checks pass."
 sidebar_position: 60
 ---
 

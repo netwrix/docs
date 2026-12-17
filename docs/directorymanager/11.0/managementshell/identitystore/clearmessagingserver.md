@@ -1,6 +1,6 @@
 ---
 title: "Clear-MessagingServer"
-description: "Clear-MessagingServer"
+description: "Remove the configured messaging server from an identity store in Directory Manager, which also clears its SMTP, notification, and password expiry settings."
 sidebar_position: 10
 ---
 

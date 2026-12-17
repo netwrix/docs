@@ -1,6 +1,6 @@
 ---
 title: "Delete a Group"
-description: "Delete a Group"
+description: "Use the Directory Manager API to delete a group from an identity store with a DELETE request, and review the endpoint and sample response syntax."
 sidebar_position: 30
 ---
 
