@@ -1,12 +1,17 @@
 ---
-title: "ISmsGateway.TestProxy"
-description: "Use the TestProxy method of ISmsGateway in Directory Manager to test proxy settings and get a Boolean that is true when the settings are valid."
+title: "ISmsGateway.TestProxy Method (SMS Gateway API)"
+description: "Validate the proxy settings Directory Manager uses to reach a custom SMS gateway by implementing the ISmsGateway.TestProxy method."
+keywords:
+  - ISmsGateway.TestProxy
+  - SMS gateway proxy settings
+  - custom SMS gateway
+  - Imanami.PublicInterfaces
 sidebar_position: 120
 ---
 
-# ISmsGateway.TestProxy
+# ISmsGateway.TestProxy Method (SMS Gateway API)
 
-Tests the proxy settings.
+Tests the proxy settings of the SMS gateway.
 
 **Namespace:** Imanami.PublicInterfaces
 

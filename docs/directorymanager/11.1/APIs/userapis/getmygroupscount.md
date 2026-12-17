@@ -1,10 +1,15 @@
 ---
-title: "Get My Groups Count"
-description: "Use the Directory Manager Get My Groups Count API to retrieve the number of groups of the authenticated user, with endpoint and sample request."
+title: "Get My Groups Count with the Directory Manager API"
+description: "Get the number of groups that belong to the authenticated user."
+keywords:
+  - Directory Manager API
+  - my groups count
+  - Groups/count endpoint
 sidebar_position: 110
+unlisted: true
 ---
 
-# Get My Groups Count
+# Get My Groups Count with the Directory Manager API
 
 This API retrieves the number of groups of the authenticated user.
 
@@ -16,7 +21,7 @@ This API retrieves the number of groups of the authenticated user.
 
 **GET**
 
-#### Sample Request Syntax
+### Sample Request Syntax
 
 ```
 {
@@ -25,7 +30,7 @@ This API retrieves the number of groups of the authenticated user.
 }
 ```
 
-#### Sample Response Syntax
+### Sample Response Syntax
 
 ```
 {

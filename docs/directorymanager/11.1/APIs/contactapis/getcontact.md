@@ -1,17 +1,22 @@
 ---
-title: "Get a Contact"
-description: "Use the Directory Manager API to get information about a contact in a specified identity store, except in a Microsoft Entra ID based identity store."
+title: "Get a Contact with the Directory Manager API"
+description: "Retrieve the attributes of a contact in an identity store by sending a GET request with the contact identity."
+keywords:
+  - get contact API
+  - GET Contacts
+  - contact attributes
+  - Directory Manager API
 sidebar_position: 40
+unlisted: true
 ---
 
-# Get a Contact
+# Get a Contact with the Directory Manager API
 
 Use this API to retrieve information about a contact in a specified identity store.
 
 :::note
-The contact object type isn't supported in a Microsoft Entra ID based identity store.
+The contact object type isn't supported in a Microsoft Entra ID-based identity store.
 :::
-
 
 ## Endpoint
 
@@ -21,7 +26,7 @@ The contact object type isn't supported in a Microsoft Entra ID based identity s
 
 **GET**
 
-#### Sample Request Syntax
+### Sample Request Syntax
 
 ```
 [
@@ -29,7 +34,7 @@ The contact object type isn't supported in a Microsoft Entra ID based identity s
   ]
 ```
 
-#### Sample Response Syntax
+### Sample Response Syntax
 
 ```
 {
