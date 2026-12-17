@@ -28,7 +28,7 @@ You can also change the criterion, such as specify a different OU or group for f
 2. On the **Identity Stores** page, click the ellipsis button for an identity store and select **Edit**.
 3. Click **Entitlement** under **Settings** in the left pane to launch the **Entitlement** page. When no file server is defined, you land on a blank page.
 4. Click **Set up File Servers**.
-5. In the **Search Criteria** area, specify a group or container to fetch the server objects from. These server objects are essentially joined to the domain the identity store is connected to.
+5. In the **Search Criteria** area, specify a group or container to fetch the server objects from. These server objects are joined to the domain the identity store is connected to.
 
     **Designate a container as criteria:**
 

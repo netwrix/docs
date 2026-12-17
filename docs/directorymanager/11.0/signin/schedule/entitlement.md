@@ -31,7 +31,7 @@ the specified servers (for Active Directory), and the document libraries present
 sites (for SharePoint). It then replicates these permissions to Elasticsearch, enabling users to
 view, manage, and update these permissions in the GroupID portal.
 
-On the very first run of the Entitlement schedule, it computes all permissions from the beginning and
+On the first run of the Entitlement schedule, it computes all permissions from the beginning and
 performs a complete replication. On each later run, it creates a parallel index for that specific
 server/SharePoint site index with the suffix _replication, which computes all permissions from
 scratch. In the meantime, users can perform actions in GroupID Entitlement. The actions performed

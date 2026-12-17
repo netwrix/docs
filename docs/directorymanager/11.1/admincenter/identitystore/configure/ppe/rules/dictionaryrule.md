@@ -12,7 +12,7 @@ sidebar_position: 60
 
 # Configure the Dictionary Rule in Directory Manager
 
-The Dictionary rule rejects passwords that are vulnerable to guessing, hybrid, and precomputed attacks. These attacks can crack weak passwords in seconds, and they are very effective against passwords based on common words.
+The Dictionary rule rejects passwords that are vulnerable to guessing, hybrid, and precomputed attacks. These attacks can crack weak passwords in seconds, and they are effective against passwords based on common words.
 
 Each password policy has two Dictionary rules. You can use the second rule with a different dictionary file. You can also use it to enforce a more tolerant policy for passphrases by disabling the primary rule for long passwords.
 

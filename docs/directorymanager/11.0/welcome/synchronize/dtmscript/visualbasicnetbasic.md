@@ -112,7 +112,7 @@ For a list of such string methods, see
 
 ## Line Continuation
 
-With extensive string manipulation, statement lines frequently become quite long. To break
+With extensive string manipulation, statement lines frequently become long. To break
 a statement into two or more lines, insert a space followed by an underscore ("\_") just before
 each line break.
 
