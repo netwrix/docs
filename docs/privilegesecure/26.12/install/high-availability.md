@@ -59,6 +59,48 @@ An upgrade to 26.12 moves each server's database from PostgreSQL 16 to PostgreSQ
 
 {/* TODO verify: the supported order for the PostgreSQL 16 to 18 migration in an active-passive pair, for example whether the secondary is migrated or rebuilt from the primary with the HA manager. */}
 
+## Set up replication between two servers
+
+Use the HA manager to start replication from the primary server to the secondary server. Both servers run the same Privilege Secure version, and each has its own PostgreSQL instance.
+
+1. On both servers, delete the contents of the `Archive` folder under the **PgDataDir** folder that the HA manager shows.
+2. On the primary server, open `NPS.HaMgr.exe`.
+3. Enter the primary server's address in **Primary IP** and the secondary server's address in **Secondary IP**.
+4. If the HA manager reports that the secondary server isn't in `pg_hba.conf`, click **Update pg_hba.conf**, and then confirm the prompt. The HA manager edits the file for you.
+5. Click **Install HA**.
+6. On the secondary server, open the HA manager. Check that **Primary IP** is the primary server and **Secondary IP** is the secondary server.
+7. When the HA manager asks whether to create a backup, click **No**. The secondary server then copies the database directly from the primary server. **Yes** first writes a ZIP backup of the current database to the **PgDataDir** folder, and **Cancel** stops the setup.
+8. Wait until the copy finishes. The HA manager shows "Secondary setup complete". **Postgres Status** is **Running Primary** on the primary server and **Running Replica** on the secondary server.
+
+To check the pair later, open the HA manager on either server and confirm that the replication status is active.
+
+{/* TODO verify: the exact label of the replication status field and its active value, and why the Archive folder must be empty before the setup. */}
+
+After a failover, the HA manager treats the server that you failed over to as a standalone primary. It keeps that server's address as **Primary IP** and clears **Secondary IP**. To restore the pair, set up replication again.
+
+## Create a test copy of a deployment
+
+You can turn a production pair, NPS1 as the primary server and NPS2 as the secondary server, into a test copy, NPS3, that has its own full database. The procedure ends with NPS1 and NPS2 paired again and NPS3 independent. Replace the example names with your server names and addresses.
+
+Before you start:
+
+- All the servers must be in a workgroup, not in a domain. A clone of a domain-joined server has the same security identifier (SID) as the original. Changing it takes a Sysprep, and this procedure doesn't cover that case.
+- The encryption keys on NPS1 and NPS2 are identical. The clone has the same keys as NPS1. See [Encryption keys](/docs/privilegesecure/26.12/configuration/encryption-keys/encryption-keys.md).
+- Keep NPS3 off the production network until you change its name and address.
+
+1. On NPS2, open the HA manager and click **Failover**. NPS2 becomes a standalone primary, so both databases are primary and no longer replicate.
+2. In the HA manager on both servers, check **Postgres Status** and the server addresses.
+3. Shut down NPS1, clone it in your hypervisor, and name the clone NPS3.
+4. On NPS3, change the computer name and the IP address. Disconnect NPS3 from the production network, or disable its Action and Scheduler services, until you finish.
+5. Start NPS3 and NPS1.
+6. Set up replication from NPS1 to NPS3. Follow [Set up replication between two servers](#set-up-replication-between-two-servers), with NPS1 as **Primary IP** and NPS3 as **Secondary IP**.
+7. On NPS3, open the HA manager and click **Failover**. NPS3 breaks the connection to NPS1 and its database becomes primary.
+8. Shut down NPS3, or keep it isolated from production.
+9. Set up replication from NPS1 to NPS2 the same way, with NPS1 as **Primary IP** and NPS2 as **Secondary IP**.
+10. On NPS1 and NPS2, sign in to the Privilege Secure Console. Select **System Settings** > **Services** and click **Register Services**. Under **Service Nodes**, confirm that both servers are online.
+
+{/* TODO verify: that NPS1 and NPS2 both run as independent primaries after step 1, and that the former secondary's address needs no manual change. */}
+
 ## Back up and recover
 
 Plan backups around four items:
