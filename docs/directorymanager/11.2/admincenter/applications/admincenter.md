@@ -1,6 +1,6 @@
 ---
 title: "Admin Center"
-description: "Admin Center"
+description: "Find Admin Center hosting details in native IIS, launch the application, view deployment settings, and configure event logging in Directory Manager."
 sidebar_position: 10
 ---
 

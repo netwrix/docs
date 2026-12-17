@@ -1,6 +1,6 @@
 ---
 title: "Update Signing Key"
-description: "Update Signing Key"
+description: "Learn how the Directory Manager Configuration Tool updates the signing key for a single instance or multiple instances with one or more clusters."
 sidebar_position: 40
 ---
 

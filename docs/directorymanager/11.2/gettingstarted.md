@@ -1,6 +1,6 @@
 ---
 title: "Getting Started"
-description: "Getting Started"
+description: "Learn about the Directory Manager clients, initial Admin Center configurations, compatible devices and browsers, and supported languages before you begin."
 sidebar_position: 3
 ---
 

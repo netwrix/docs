@@ -1,6 +1,6 @@
 ---
 title: "Parameters"
-description: "Parameters"
+description: "Look up Directory Manager Management Shell commandlet parameters in alphabetical order, with descriptions and syntax, plus unsupported parameters."
 sidebar_position: 20
 ---
 

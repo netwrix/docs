@@ -1,6 +1,6 @@
 ---
 title: "Get Token"
-description: "Get Token"
+description: "Use the Directory Manager Get Token API to generate a token for a user, or get a new valid token when it expires, with a POST request to the token endpoint."
 sidebar_position: 90
 ---
 

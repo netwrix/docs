@@ -1,6 +1,6 @@
 ---
 title: "Get-GroupMember"
-description: "Get-GroupMember"
+description: "Use the Get-GroupMember commandlet in Directory Manager to retrieve the members of a group from the directory and apply filters to the results."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Permissions"
-description: "Microsoft Entra ID Permissions"
+description: "Find the role assignments and application permissions Directory Manager needs on a registered Microsoft Entra ID app, including Graph API and Exchange Online."
 sidebar_position: 20
 ---
 

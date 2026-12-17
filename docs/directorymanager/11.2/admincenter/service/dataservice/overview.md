@@ -1,6 +1,6 @@
 ---
 title: "Data Service"
-description: "Data Service"
+description: "Learn how Directory Manager Data services handle core operations, how the default service is created, and how to create multiple services for load balancing."
 sidebar_position: 10
 ---
 

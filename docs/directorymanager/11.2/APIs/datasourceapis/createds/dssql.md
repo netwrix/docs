@@ -1,6 +1,6 @@
 ---
 title: "Create a Data Source for SQL Server"
-description: "Create a Data Source for SQL Server"
+description: "Create a SQL Server data source in Directory Manager that can be used in queries and as source and destination in Synchronize jobs."
 sidebar_position: 60
 ---
 

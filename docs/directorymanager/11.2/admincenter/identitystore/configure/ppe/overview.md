@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Password Policy Enforcer Policies"
-description: "Netwrix Password Policy Enforcer Policies"
+description: "Learn how to add, edit, and delete Netwrix Password Policy Enforcer policies in Directory Manager to enforce password rules on Active Directory domain accounts."
 sidebar_position: 170
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Group Name Prefixes"
-description: "Group Name Prefixes"
+description: "Learn how to define group name prefixes for an identity store or security role in Directory Manager, and how to add, edit, delete, and enforce them."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Patterns Rule"
-description: "Patterns Rule"
+description: "Configure Password Policy Enforcer to reject character and keyboard patterns, with substitution, words typed backwards, and tolerance."
 sidebar_position: 90
 ---
 

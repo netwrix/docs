@@ -1,6 +1,6 @@
 ---
 title: "Create an Active Directory Dynasty"
-description: "Create an Active Directory Dynasty"
+description: "Learn how to create an Active Directory Dynasty in the Directory Manager portal using the Organizational, Geographical, Managerial, or Custom template."
 sidebar_position: 10
 ---
 

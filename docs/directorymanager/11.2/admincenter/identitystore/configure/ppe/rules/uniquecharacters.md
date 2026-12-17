@@ -1,6 +1,6 @@
 ---
 title: "Unique Characters Rule"
-description: "Unique Characters Rule"
+description: "Set a minimum number of unique characters that Directory Manager passwords must contain, and see how case sensitivity affects the count."
 sidebar_position: 120
 ---
 

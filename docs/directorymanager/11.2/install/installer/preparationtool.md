@@ -1,6 +1,6 @@
 ---
 title: "Preparation Tool"
-description: "Preparation Tool"
+description: "Use the Directory Manager preparation tool to install prerequisite software and Windows features on a machine, and check each item as Passed or Failed."
 sidebar_position: 10
 ---
 

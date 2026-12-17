@@ -1,6 +1,6 @@
 ---
 title: "Specify Attributes for the Object Card"
-description: "Specify Attributes for the Object Card"
+description: "Customize the header, body, and footer of the object card in GroupID Portal, and add, rename, or remove attributes shown for each object type."
 sidebar_position: 130
 ---
 

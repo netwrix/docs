@@ -1,6 +1,6 @@
 ---
 title: "Get a Contact"
-description: "Get a Contact"
+description: "Use the Directory Manager GET API to retrieve a contact from a specified identity store, with the endpoint, sample request, and sample response."
 sidebar_position: 40
 ---
 

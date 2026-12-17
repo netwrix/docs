@@ -1,6 +1,6 @@
 ---
 title: "Customize Search Results"
-description: "Customize Search Results"
+description: "Learn how to add, edit, remove, and rearrange fields on the search result pages of a Directory Manager portal using Admin Center."
 sidebar_position: 20
 ---
 

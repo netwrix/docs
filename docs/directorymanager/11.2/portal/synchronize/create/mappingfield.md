@@ -1,6 +1,6 @@
 ---
 title: "Map Fields"
-description: "Map Fields"
+description: "Find the mandatory attributes Directory Manager needs for User, Contact, and Group objects by provider, plus the transformations to apply."
 sidebar_position: 40
 ---
 

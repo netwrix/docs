@@ -1,6 +1,6 @@
 ---
 title: "Remove-IdentityStore"
-description: "Remove-IdentityStore"
+description: "Use the Remove-IdentityStore commandlet to remove an identity store from Directory Manager, with syntax, the required IdentityStoreName parameter, and examples."
 sidebar_position: 140
 ---
 

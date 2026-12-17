@@ -1,6 +1,6 @@
 ---
 title: "Overview"
-description: "Overview"
+description: "View and manage Active Directory user and mailbox user properties in Directory Manager, including the General, Organization, Member Of, Account, and Email tabs."
 sidebar_position: 30
 ---
 

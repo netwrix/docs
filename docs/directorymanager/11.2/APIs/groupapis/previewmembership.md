@@ -1,6 +1,6 @@
 ---
 title: "Preview of a Smart Group Membership"
-description: "Get Preview of a Smart Group Membership"
+description: "Use the Directory Manager API to preview Smart Group membership changes from a query in the body, with sample request and response syntax."
 sidebar_position: 150
 ---
 

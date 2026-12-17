@@ -1,6 +1,6 @@
 ---
 title: "Membership Life Cycle Schedule"
-description: "Membership Life Cycle Schedule"
+description: "Learn how the Directory Manager Membership Life Cycle schedule adds and removes temporary group members on set dates, and how to create the schedule."
 sidebar_position: 80
 ---
 

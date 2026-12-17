@@ -1,6 +1,6 @@
 ---
 title: "Approve a Request"
-description: "Approve a Request"
+description: "Use the Directory Manager API to approve a specified workflow request with a POST call, with the endpoint, sample request syntax, and sample response syntax."
 sidebar_position: 20
 ---
 

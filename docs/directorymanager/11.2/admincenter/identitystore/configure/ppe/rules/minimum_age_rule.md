@@ -1,6 +1,6 @@
 ---
 title: "Age (Min) Rule"
-description: "Age (Min) Rule"
+description: "Enable the Minimum Age rule in Directory Manager and set the days a user must wait before changing a password, to stop quick password cycling."
 sidebar_position: 20
 ---
 

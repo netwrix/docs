@@ -1,6 +1,6 @@
 ---
 title: "New-User"
-description: "New-User"
+description: "Use the New-User commandlet in Directory Manager to create a user in Directory, with syntax, required parameters such as Name and Password, and an example."
 sidebar_position: 30
 ---
 

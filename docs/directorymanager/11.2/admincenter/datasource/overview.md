@@ -1,6 +1,6 @@
 ---
 title: "Data Sources"
-description: "Data Sources"
+description: "Learn which data source providers you can create in Directory Manager and how they are used in Synchronize jobs, query-based searches, and membership queries."
 sidebar_position: 50
 ---
 

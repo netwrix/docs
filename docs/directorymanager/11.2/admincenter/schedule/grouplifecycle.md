@@ -1,6 +1,6 @@
 ---
 title: "Group Life Cycle Schedule"
-description: "Group Life Cycle Schedule"
+description: "Create a Group Life Cycle schedule in Directory Manager to expire and logically delete groups, send notifications, and start group attestation."
 sidebar_position: 20
 ---
 

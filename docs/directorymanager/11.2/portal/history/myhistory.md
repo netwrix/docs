@@ -1,6 +1,6 @@
 ---
 title: "My History"
-description: "My History"
+description: "Learn how to view your history in Directory Manager, filter it, add notes to history items, and export it to Excel, CSV, or XML."
 sidebar_position: 10
 ---
 

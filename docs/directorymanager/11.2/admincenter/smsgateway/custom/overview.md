@@ -1,6 +1,6 @@
 ---
 title: "ISMSGateway Members"
-description: "ISMSGateway Members"
+description: "See the ISMSGateway, ShortMessage, and SendSmsMessageResult members to implement when you define a custom gateway in Directory Manager."
 sidebar_position: 30
 ---
 

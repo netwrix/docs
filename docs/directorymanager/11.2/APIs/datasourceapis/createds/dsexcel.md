@@ -1,6 +1,6 @@
 ---
 title: "Create a Data Source for MS Excel"
-description: "Create a Data Source for MS Excel"
+description: "Use the Directory Manager POST API to create a Microsoft Excel data source, with the endpoint, sample request syntax, and sample response syntax."
 sidebar_position: 30
 ---
 

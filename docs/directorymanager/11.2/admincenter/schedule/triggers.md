@@ -1,6 +1,6 @@
 ---
 title: "Triggers"
-description: "Triggers"
+description: "Define a Directory Manager schedule trigger that runs on a schedule or at startup, with one-time, daily, weekly, or monthly options and expiry settings."
 sidebar_position: 170
 ---
 

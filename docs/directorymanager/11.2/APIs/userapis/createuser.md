@@ -1,6 +1,6 @@
 ---
 title: "Create a User"
-description: "Create a User"
+description: "Use the POST API in Directory Manager to create a user in an identity store, setting the container, given name, display name, and other attributes."
 sidebar_position: 10
 ---
 

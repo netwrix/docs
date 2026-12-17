@@ -1,6 +1,6 @@
 ---
 title: "Radio Button Display Type"
-description: "Radio Button Display Type"
+description: "Learn how to define a radio display type in Directory Manager, add radio buttons to a set, set visibility by security role, and choose a default selection."
 sidebar_position: 70
 ---
 

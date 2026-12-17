@@ -1,6 +1,6 @@
 ---
 title: "History in Helpdesk"
-description: "History in Helpdesk"
+description: "View, search, and export Directory Manager history in Helpdesk, including password changes, resets, unlocks, and enrollments, in Basic or Administrative view."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Email tab"
-description: "Object properties - Email tab"
+description: "View the addresses assigned to a mail-enabled object and the subscriptions assigned to its mailbox in Directory Manager."
 sidebar_position: 30
 ---
 

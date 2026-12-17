@@ -1,6 +1,6 @@
 ---
 title: "Image Display Type"
-description: "Image Display Type"
+description: "Learn how to define an image display type in GroupID, set its height, width, and maximum size, and link it to attributes such as jpegPhoto."
 sidebar_position: 50
 ---
 

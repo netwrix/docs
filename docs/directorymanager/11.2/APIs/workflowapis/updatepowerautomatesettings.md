@@ -1,6 +1,6 @@
 ---
 title: "Update Power Automate Settings"
-description: "Update Power Automate Settings"
+description: "Use the Directory Manager PATCH API endpoint to update the Power Automate settings you defined for an identity store, with sample request and response syntax."
 sidebar_position: 170
 ---
 

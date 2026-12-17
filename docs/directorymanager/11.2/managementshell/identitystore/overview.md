@@ -1,6 +1,6 @@
 ---
 title: "Identity Store Commands"
-description: "Identity Store Commands"
+description: "Find Directory Manager Management Shell cmdlets to create, modify, and remove identity stores and manage their SMTP servers and notifications."
 sidebar_position: 80
 ---
 

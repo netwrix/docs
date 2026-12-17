@@ -1,6 +1,6 @@
 ---
 title: "Get a User"
-description: "Get a User"
+description: "Use the Directory Manager API to get information about a single user with a GET request, including the endpoint and sample response syntax."
 sidebar_position: 150
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Sign In Using Microsoft Entra ID SSO"
-description: "Sign In Using Microsoft Entra ID SSO"
+description: "Learn how to sign in to the Directory Manager portal Wizard with Microsoft Entra ID SSO, using either SP-initiated or IdP-initiated single sign-on."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Manage Jobs"
-description: "Manage Jobs"
+description: "Learn how Synchronize lets you create, manage, and schedule jobs and job collections from a single system."
 sidebar_position: 50
 ---
 

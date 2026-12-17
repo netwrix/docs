@@ -1,6 +1,6 @@
 ---
 title: "Link Identity Stores"
-description: "Link Identity Stores"
+description: "Link identity stores in Directory Manager so identical user and group objects stay auto synced, and see how a portal works in linked mode."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "The Send As and Send on Behalf features"
-description: "The Send As and Send on Behalf features"
+description: "Learn how the Send As and Send on Behalf features let a Directory Manager portal user allow other objects to send Outlook messages using their address."
 sidebar_position: 30
 ---
 

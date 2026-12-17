@@ -1,6 +1,6 @@
 ---
 title: "Find Dialog Box"
-description: "Find Dialog Box"
+description: "Learn how to use the Find dialog box in Directory Manager to search User, Group, and Contact objects in the connected identity store."
 sidebar_position: 20
 ---
 

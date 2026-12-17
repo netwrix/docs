@@ -1,6 +1,6 @@
 ---
 title: "Customize the Create Object Wizards"
-description: "Customize the Create Object Wizards"
+description: "Add, update, rearrange, and remove pages and fields on the Directory Manager portal wizards that create users, groups, and Dynasties."
 sidebar_position: 100
 ---
 

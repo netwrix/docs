@@ -1,6 +1,6 @@
 ---
 title: "History Rule"
-description: "History Rule"
+description: "Configure the History rule in Password Policy Enforcer to block password reuse by number of changes or days, and choose a hash function such as Argon2."
 sidebar_position: 70
 ---
 

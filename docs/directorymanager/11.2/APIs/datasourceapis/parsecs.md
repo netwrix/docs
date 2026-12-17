@@ -1,6 +1,6 @@
 ---
 title: "Parse a Connection String"
-description: "Parse a Connection String"
+description: "Send a POST request to the Directory Manager API to parse a one-line connection string and return its database, user name, and password."
 sidebar_position: 150
 ---
 

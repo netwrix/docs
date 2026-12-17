@@ -1,6 +1,6 @@
 ---
 title: "Job Templates"
-description: "Job Templates"
+description: "Learn how to create, import, export, rename, delete, and filter job templates in Directory Manager Synchronize, and create new jobs from a template."
 sidebar_position: 40
 ---
 

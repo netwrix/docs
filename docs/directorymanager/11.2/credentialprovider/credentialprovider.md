@@ -1,6 +1,6 @@
 ---
 title: "Credential Provider"
-description: "Overview of the Netwrix Directory Manager Credential Provider 3.1.1.0: package components, default settings, and system requirements."
+description: "Learn how the Netwrix Directory Manager Credential Provider adds password reset and account unlock links to the Windows logon screen on client workstations."
 sidebar_position: 70
 ---
 

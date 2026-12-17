@@ -1,6 +1,6 @@
 ---
 title: "My Deleted Groups"
-description: "My Deleted Groups"
+description: "Learn how to view deleted groups you own in Directory Manager, include groups where you are an additional owner, and filter the My Deleted Groups list."
 sidebar_position: 40
 ---
 

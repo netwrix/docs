@@ -1,6 +1,6 @@
 ---
 title: "Directory Manage Applications"
-description: "Directory Manage Applications"
+description: "Use Admin Center to create and manage Directory Manager Portal, Data Service, and Security Service, and set deployment and log options for other services."
 sidebar_position: 120
 ---
 

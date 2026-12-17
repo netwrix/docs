@@ -1,6 +1,6 @@
 ---
 title: "SSL Certificate for LDAP/Authentication"
-description: "SSL Certificate for LDAP/Authentication"
+description: "Install self-signed SSL/TLS certificates in the Trusted Root store and check the validity requirements for Directory Manager LDAP and authentication."
 sidebar_position: 60
 ---
 

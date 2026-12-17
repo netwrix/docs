@@ -1,6 +1,6 @@
 ---
 title: "Advanced tab"
-description: "Object properties - Advanced tab"
+description: "Specify advanced settings for a user or mailbox in Directory Manager, including home page, employee ID, address book visibility, admin notes, and recipient."
 sidebar_position: 20
 ---
 

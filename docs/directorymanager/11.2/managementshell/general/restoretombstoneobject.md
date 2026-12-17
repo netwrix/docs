@@ -1,6 +1,6 @@
 ---
 title: "Restore-TombStoneObject"
-description: "Restore-TombStoneObject"
+description: "Use the Restore-TombStoneObject commandlet in Directory Manager to restore a tombstone object as an unmanaged group to its original container."
 sidebar_position: 100
 ---
 

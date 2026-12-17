@@ -1,6 +1,6 @@
 ---
 title: "Manage General Server Settings"
-description: "Manage General Server Settings"
+description: "Change a portal's display name, associate identity stores with a portal, and view its deployments in native IIS or remote IIS in Directory Manager."
 sidebar_position: 10
 ---
 

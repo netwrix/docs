@@ -1,6 +1,6 @@
 ---
 title: "Get-SchemaAttributes"
-description: "Get-SchemaAttributes"
+description: "List the schema attributes available for an identity store in Directory Manager, with the syntax and an example in alphabetical order."
 sidebar_position: 100
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Create a Data Source"
-description: "Create a Data Source"
+description: "Create Directory Manager data sources for Microsoft Excel, Microsoft Access, Oracle, and SQL Server to use in Synchronize jobs and queries."
 sidebar_position: 10
 ---
 

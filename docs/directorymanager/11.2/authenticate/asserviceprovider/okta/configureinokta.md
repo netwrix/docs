@@ -1,6 +1,6 @@
 ---
 title: "Configure Directory Manager In Okta"
-description: "Configure Directory Manager In Okta"
+description: "Create a SAML 2.0 app for Directory Manager in Okta, download the Okta metadata file, and configure users who can sign in using Okta single sign-on."
 sidebar_position: 20
 ---
 

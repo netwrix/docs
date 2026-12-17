@@ -1,6 +1,6 @@
 ---
 title: "Clear-Notifications"
-description: "Clear-Notifications"
+description: "Use the Clear-Notifications commandlet in Directory Manager to remove notification settings from an identity store, one at a time or by set."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Text Box Display Type"
-description: "Text Box Display Type"
+description: "Learn how to define a Directory Manager text box display type with a default value, regular expression validation, and a unique value check."
 sidebar_position: 20
 ---
 

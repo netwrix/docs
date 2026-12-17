@@ -1,6 +1,6 @@
 ---
 title: "User Reports"
-description: "User Reports"
+description: "Browse the User Reports category in Directory Manager, including disabled, inactive, and tombstone users, and generate reports on user objects in the directory."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Remove-User"
-description: "Remove-User"
+description: "Learn the syntax and parameters of the Remove-User commandlet in Directory Manager, and see an example that deletes a user from the directory by identity."
 sidebar_position: 40
 ---
 

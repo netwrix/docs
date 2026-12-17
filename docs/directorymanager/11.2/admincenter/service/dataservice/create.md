@@ -1,6 +1,6 @@
 ---
 title: "Create a Data Service"
-description: "Create a Data Service"
+description: "Create a Data service in native IIS in Directory Manager by setting the IIS site and binding Elasticsearch, Replication, and Scheduler services."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Create a New Job Collection"
-description: "Create a New Job Collection"
+description: "Use the Directory Manager API to create a new job collection, a group of individual jobs that run in a particular order, with a POST request and sample syntax."
 sidebar_position: 20
 ---
 

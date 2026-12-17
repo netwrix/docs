@@ -1,6 +1,6 @@
 ---
 title: "Group Deletion"
-description: "Group Deletion"
+description: "Learn how Directory Manager handles physical and logical group deletion, including expiry policies, the Group Life Cycle job, and renewing deleted groups."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SendSmsMessageResult.Message"
-description: "SendSmsMessageResult.Message"
+description: "Find out how Directory Manager returns the ShortMessage object processed by the ISmsGateway.SendShortMessage method, with its namespace, assembly, and syntax."
 sidebar_position: 20
 ---
 

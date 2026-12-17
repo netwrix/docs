@@ -1,6 +1,6 @@
 ---
 title: "Filter Criteria tab"
-description: "Query Designer - Filter Criteria tab"
+description: "Add custom filter criteria to a Directory Manager query in the Query Designer, choosing an attribute and condition and combining rows with AND and OR operators."
 sidebar_position: 10
 ---
 

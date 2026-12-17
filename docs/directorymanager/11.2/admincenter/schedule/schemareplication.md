@@ -1,6 +1,6 @@
 ---
 title: "Schema Replication Schedule"
-description: "Schema Replication Schedule"
+description: "Learn how the Directory Manager Schema Replication schedule copies identity provider schema to the database and how to edit its Scheduler service and triggers."
 sidebar_position: 110
 ---
 

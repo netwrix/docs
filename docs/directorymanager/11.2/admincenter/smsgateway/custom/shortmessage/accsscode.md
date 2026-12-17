@@ -1,6 +1,6 @@
 ---
 title: "ShortMessage.AccessCode"
-description: "ShortMessage.AccessCode"
+description: "Use the Directory Manager ShortMessage.AccessCode property to get or set the confirmation code sent to registered mobile phone users, as a string."
 sidebar_position: 10
 ---
 

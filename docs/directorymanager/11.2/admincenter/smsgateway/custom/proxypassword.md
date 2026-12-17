@@ -1,6 +1,6 @@
 ---
 title: "ISmsGateway.ProxyPassword"
-description: "ISmsGateway.ProxyPassword"
+description: "Get or set the password of the user account used to connect to the proxy server, for proxy servers that require a user name and password in Directory Manager."
 sidebar_position: 60
 ---
 

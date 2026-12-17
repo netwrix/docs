@@ -1,6 +1,6 @@
 ---
 title: "Notify Users to Enroll"
-description: "Notify Users to Enroll"
+description: "Send email notifications from the Helpdesk in Admin Center to unenrolled users, directing them to enroll their identity store accounts in Directory Manager."
 sidebar_position: 50
 ---
 

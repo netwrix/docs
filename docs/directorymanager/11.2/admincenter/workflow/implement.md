@@ -1,6 +1,6 @@
 ---
 title: "Implement Workflows"
-description: "Implement Workflows"
+description: "Create a Directory Manager workflow by choosing objects, events, fields, filters, and approvers, and optionally link it to a Power Automate flow."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Set-Notifications"
-description: "Set-Notifications"
+description: "Use the Set-Notifications commandlet in Directory Manager to change an identity store's notification settings, including recipients, CC, and group owners."
 sidebar_position: 190
 ---
 

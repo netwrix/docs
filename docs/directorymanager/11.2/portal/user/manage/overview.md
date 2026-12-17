@@ -1,6 +1,6 @@
 ---
 title: "Manage Users"
-description: "Manage Users"
+description: "Use the Directory Manager portal to update your direct reports, validate your profile, reset your password, change your password, and unlock your accounts."
 sidebar_position: 20
 ---
 

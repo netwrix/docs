@@ -1,6 +1,6 @@
 ---
 title: "Manage Data Service Settings"
-description: "Manage Data Service Settings"
+description: "Learn how to rename, start, stop, configure file logging for, and delete a Data service in Directory Manager, and view its deployment details."
 sidebar_position: 20
 ---
 

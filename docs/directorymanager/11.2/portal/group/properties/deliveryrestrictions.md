@@ -1,6 +1,6 @@
 ---
 title: "Delivery Restrictions tab"
-description: "Group properties - Delivery Restrictions tab"
+description: "Set Accept from and Reject from lists in Directory Manager to control which users, contacts, and groups can send email to a group."
 sidebar_position: 50
 ---
 

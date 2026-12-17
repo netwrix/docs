@@ -1,6 +1,6 @@
 ---
 title: "Integrate with Power Automate"
-description: "Integrate with Power Automate"
+description: "Link a Directory Manager identity store workflow to a Power Automate flow so the flow triggers automatically when the workflow does."
 sidebar_position: 40
 ---
 

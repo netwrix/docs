@@ -1,6 +1,6 @@
 ---
 title: "Upgrade-Group"
-description: "Upgrade-Group"
+description: "Use the Upgrade-Group commandlet to upgrade managed and non-managed GroupID 10 SR2 groups to Directory Manager 11.2, including syntax and examples."
 sidebar_position: 60
 ---
 

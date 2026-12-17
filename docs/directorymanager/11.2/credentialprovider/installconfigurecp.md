@@ -1,6 +1,6 @@
 ---
 title: "Installation and Configuration"
-description: "Install, deploy, and configure the Netwrix Directory Manager Credential Provider on Windows computers, including Group Policy and Intune deployment."
+description: "Install and configure Netwrix Directory Manager Credential Provider for password reset and account unlock from the Windows login screen."
 sidebar_position: 1
 ---
 

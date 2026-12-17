@@ -1,6 +1,6 @@
 ---
 title: "Owners page"
-description: "Owners page"
+description: "Set the primary owner and additional owners for a group in Directory Manager, including temporary ownership periods and notification settings for each owner."
 sidebar_position: 30
 ---
 

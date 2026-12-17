@@ -1,6 +1,6 @@
 ---
 title: "Overview"
-description: "Overview"
+description: "Learn which properties users, mailboxes, and contacts have in an Active Directory based identity store in GroupID, and view them by tab."
 sidebar_position: 10
 ---
 

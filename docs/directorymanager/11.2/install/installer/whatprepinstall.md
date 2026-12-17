@@ -1,6 +1,6 @@
 ---
 title: "What does the Preparation Tool Install"
-description: "What does the Preparation Tool Install"
+description: "See what the Directory Manager Preparation Tool installs, including IIS role services, .NET 10, PowerShell Core, and Elasticsearch."
 sidebar_position: 20
 ---
 

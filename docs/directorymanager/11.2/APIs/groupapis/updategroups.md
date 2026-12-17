@@ -1,6 +1,6 @@
 ---
 title: "Update Groups"
-description: "Update Groups"
+description: "Use the Directory Manager API with the PATCH method to update multiple groups in an identity store, with the endpoint, sample request, and sample response."
 sidebar_position: 190
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Entitlement"
-description: "Entitlement"
+description: "View and update NTFS permissions on Active Directory file servers and SharePoint sites with Directory Manager Entitlement, including temporary permissions."
 sidebar_position: 70
 ---
 

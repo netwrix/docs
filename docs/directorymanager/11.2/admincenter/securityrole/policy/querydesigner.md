@@ -1,6 +1,6 @@
 ---
 title: "Query Designer Policy"
-description: "Query Designer Policy"
+description: "Define a Directory Manager Query Designer policy for a security role to restrict containers, object types, tabs, attributes, and operators in queries."
 sidebar_position: 90
 ---
 

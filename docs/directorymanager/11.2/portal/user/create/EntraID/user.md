@@ -1,6 +1,6 @@
 ---
 title: "Create a Microsoft Entra ID User"
-description: "Create a Microsoft Entra ID User"
+description: "Create a user in a Microsoft Entra ID based identity store using the Create User wizard in Directory Manager portal, from Account to Summary."
 sidebar_position: 10
 ---
 

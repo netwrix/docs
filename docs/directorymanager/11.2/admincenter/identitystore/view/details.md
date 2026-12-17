@@ -1,6 +1,6 @@
 ---
 title: "History Item Details"
-description: "History Item Details"
+description: "Learn what the Directory Manager History Details dialog box shows for a history item, and how to add, edit, or remove a note on actions you performed."
 sidebar_position: 20
 ---
 

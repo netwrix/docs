@@ -1,6 +1,6 @@
 ---
 title: "Validate Data Connectivity of a Data Source"
-description: "Validate Data Connectivity of a Data Source"
+description: "Use the Directory Manager API to validate a data source's connection with the provider or a source file, with sample request and response."
 sidebar_position: 170
 ---
 

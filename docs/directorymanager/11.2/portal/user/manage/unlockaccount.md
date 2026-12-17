@@ -1,6 +1,6 @@
 ---
 title: "Unlock your accounts"
-description: "Unlock your accounts"
+description: "Unlock your own identity store account in Directory Manager after wrong password attempts, without contacting the administrator."
 sidebar_position: 40
 ---
 

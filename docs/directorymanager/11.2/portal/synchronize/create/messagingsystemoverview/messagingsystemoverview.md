@@ -1,6 +1,6 @@
 ---
 title: "Messaging System"
-description: "Messaging System"
+description: "Configure messaging systems in Directory Manager to create or edit mail enabled objects through a Synchronize job, and sync or deprovision subscriptions."
 sidebar_position: 70
 ---
 

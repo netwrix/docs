@@ -1,6 +1,6 @@
 ---
 title: "Check the Roles of a User"
-description: "Check the Roles of a User"
+description: "Find the highest priority security role of a user in a Directory Manager client or identity store with Check Security Roles in Admin Center."
 sidebar_position: 50
 ---
 

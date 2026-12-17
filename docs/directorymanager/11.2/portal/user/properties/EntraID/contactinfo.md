@@ -1,6 +1,6 @@
 ---
 title: "Contact Info tab"
-description: "User properties - Contact Info tab"
+description: "View or update a user or mailbox's contact information in Directory Manager, including street address, office number, and mobile number."
 sidebar_position: 10
 ---
 

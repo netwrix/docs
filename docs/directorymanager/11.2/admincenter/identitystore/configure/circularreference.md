@@ -1,6 +1,6 @@
 ---
 title: "Manage Circular Reference"
-description: "Manage Circular Reference"
+description: "Learn how Directory Manager handles circular reference in manager and group membership updates, and how to allow it by clearing a checkbox in Admin Center."
 sidebar_position: 120
 ---
 

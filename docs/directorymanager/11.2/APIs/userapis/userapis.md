@@ -1,6 +1,6 @@
 ---
 title: "User APIs"
-description: "User APIs"
+description: "Find Directory Manager APIs for user-specific functions, such as creating a user, deleting users, and getting groups, dynasties, and memberships."
 sidebar_position: 70
 ---
 

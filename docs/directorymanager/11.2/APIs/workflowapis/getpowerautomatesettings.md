@@ -1,6 +1,6 @@
 ---
 title: "Get Power Automate Settings"
-description: "Get Power Automate Settings"
+description: "Use the Directory Manager GET API to retrieve Power Automate settings for a linked identity store, with the endpoint and a sample response."
 sidebar_position: 140
 ---
 

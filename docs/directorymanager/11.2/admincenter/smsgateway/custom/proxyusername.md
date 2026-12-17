@@ -1,6 +1,6 @@
 ---
 title: "ISmsGateway.ProxyUsername"
-description: "ISmsGateway.ProxyUsername"
+description: "Learn how the ISmsGateway.ProxyUsername property gets or sets the user name for connecting to a proxy server in Directory Manager when it requires a password."
 sidebar_position: 80
 ---
 

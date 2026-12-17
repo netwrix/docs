@@ -1,6 +1,6 @@
 ---
 title: "Configure a Messaging Provider"
-description: "Configure a Messaging Provider"
+description: "Set up Microsoft Exchange, Office 365, Google Workspace, or another external messaging provider in Directory Manager, and set Exchange server priority."
 sidebar_position: 100
 ---
 

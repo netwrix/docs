@@ -1,6 +1,6 @@
 ---
 title: "Directory Manager Management Shell"
-description: "Directory Manager Management Shell"
+description: "Learn how to connect Directory Manager Management Shell to an identity store, run commandlets for Active Directory and Microsoft Entra ID, and enable remoting."
 sidebar_position: 110
 ---
 

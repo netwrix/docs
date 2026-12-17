@@ -1,6 +1,6 @@
 ---
 title: "Manage a Data Source"
-description: "Manage a Data Source"
+description: "Learn how to search, update, and delete data sources in Directory Manager Admin Center, including editing service account credentials and display names."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Manage Local Replication Settings"
-description: "Manage Local Replication Settings"
+description: "Choose which object attributes Directory Manager replicates to Elasticsearch, force run the Replication service, and restore object data for an identity store."
 sidebar_position: 30
 ---
 

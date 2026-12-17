@@ -1,6 +1,6 @@
 ---
 title: "Logs APIs"
-description: "Logs APIs"
+description: "Use the Directory Manager logs APIs to collect logs for its services, clients, and Windows events and dump them to a location you choose."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure Directory Manager in Microsoft Entra ID for SSO"
-description: "Configure Directory Manager in Microsoft Entra ID for SSO"
+description: "Create the Directory Manager application in Microsoft Entra Admin Center, assign owners and users, and set up SAML single sign-on for the portal."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Get Default Routes"
-description: "Get Default Routes"
+description: "Use the Directory Manager Get Default Routes API to retrieve the default workflows that trigger when their associated events occur, with a sample response."
 sidebar_position: 110
 ---
 

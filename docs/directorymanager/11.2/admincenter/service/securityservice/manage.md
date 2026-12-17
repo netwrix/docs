@@ -1,6 +1,6 @@
 ---
 title: "Manage Security Service Settings"
-description: "Manage Security Service Settings"
+description: "Learn how to view details, enable Distributed Cache in Advanced Settings, and delete a Security service in Directory Manager Admin Center."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Display Type Categories"
-description: "Display Type Categories"
+description: "Learn how Directory Manager basic and custom display types control the portal fields used to capture and view schema attribute values."
 sidebar_position: 40
 ---
 

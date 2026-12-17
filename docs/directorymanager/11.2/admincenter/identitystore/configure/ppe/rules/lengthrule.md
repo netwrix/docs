@@ -1,6 +1,6 @@
 ---
 title: "Length Rule"
-description: "Length Rule"
+description: "Configure the Length rule in Directory Manager to reject passwords with too few or too many characters by setting a minimum, a maximum, or both."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Workflow Acceleration Schedule"
-description: "Workflow Acceleration Schedule"
+description: "Learn how the Workflow Acceleration schedule works in Directory Manager and how to update its Scheduler service, triggers, and authentication in Admin Center."
 sidebar_position: 150
 ---
 

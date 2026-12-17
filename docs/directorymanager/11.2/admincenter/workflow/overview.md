@@ -1,6 +1,6 @@
 ---
 title: "Workflows"
-description: "Workflows"
+description: "Learn how Directory Manager workflows route changes to approvers before they are committed to the directory, including system workflows and Synchronize jobs."
 sidebar_position: 80
 ---
 

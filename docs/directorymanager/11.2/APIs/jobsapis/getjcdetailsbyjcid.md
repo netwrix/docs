@@ -1,6 +1,6 @@
 ---
 title: "Get Job Collection Details By Job Collection ID"
-description: "Get Job Collection Details By Job Collection ID"
+description: "Use the GET method on the Directory Manager DataSyncJobs Collections endpoint to retrieve details of a job collection by its job collection ID."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Generate the Consumer URL and Metadata File"
-description: "Generate the Consumer URL and Metadata File"
+description: "Generate the consumer URL and download the metadata file in Directory Manager Authenticate, then import it into PingOne to populate client configurations."
 sidebar_position: 10
 ---
 

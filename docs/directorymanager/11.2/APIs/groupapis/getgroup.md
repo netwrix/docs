@@ -1,6 +1,6 @@
 ---
 title: "Get a Group"
-description: "Get a Group"
+description: "Use the Get Group API in Directory Manager to retrieve details of a specified group with a GET request, with sample request and response syntax."
 sidebar_position: 90
 ---
 

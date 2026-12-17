@@ -1,6 +1,6 @@
 ---
 title: "Uninstall"
-description: "Uninstall"
+description: "Learn how to uninstall Directory Manager from Control Panel, then completely remove its folders, registry keys, IIS site, application pools, and certificates."
 sidebar_position: 40
 ---
 

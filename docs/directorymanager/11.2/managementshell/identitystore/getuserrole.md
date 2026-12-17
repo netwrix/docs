@@ -1,6 +1,6 @@
 ---
 title: "Get-UserRole"
-description: "Get-UserRole"
+description: "Use the Get-UserRole cmdlet in Directory Manager to view a user's role in an identity store, by client, as the highest priority role or all roles."
 sidebar_position: 120
 ---
 

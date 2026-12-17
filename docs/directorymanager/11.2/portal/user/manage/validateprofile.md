@@ -1,6 +1,6 @@
 ---
 title: "Validate your profile"
-description: "Validate your profile"
+description: "Learn how to validate your profile in Directory Manager, update your details, change your primary manager, and transfer or terminate direct reports."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Create a Portal"
-description: "Create a Portal"
+description: "Create a Directory Manager portal in native IIS from Admin Center, with service endpoints, support information, identity stores, and SSPR mode."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Reset Passwords"
-description: "Reset Passwords"
+description: "Learn how enrolled and unenrolled users reset a forgotten identity store account password in the Directory Manager portal using multifactor authentication."
 sidebar_position: 30
 ---
 

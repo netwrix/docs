@@ -1,6 +1,6 @@
 ---
 title: "History"
-description: "History"
+description: "Learn how the Directory Manager portal logs actions on objects and where to view history, including My History and My Groups' History pages."
 sidebar_position: 100
 ---
 

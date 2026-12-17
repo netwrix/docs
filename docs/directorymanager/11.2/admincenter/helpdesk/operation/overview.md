@@ -1,6 +1,6 @@
 ---
 title: "Operations"
-description: "Helpdesk Operations"
+description: "Directory Manager helpdesk users can reset passwords, unlock accounts, notify users to enroll, unenroll users, search users, and export lists."
 sidebar_position: 10
 ---
 

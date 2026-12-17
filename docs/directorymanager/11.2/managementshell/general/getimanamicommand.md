@@ -1,6 +1,6 @@
 ---
 title: "Get-ImanamiCommand"
-description: "Get-ImanamiCommand"
+description: "Retrieve basic information about Directory Manager Management Shell commandlets and command elements, filtered by name, verb, or noun."
 sidebar_position: 40
 ---
 

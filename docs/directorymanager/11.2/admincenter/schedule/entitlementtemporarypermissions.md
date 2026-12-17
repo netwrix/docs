@@ -1,6 +1,6 @@
 ---
 title: "Entitlement Temporary Permissions Schedule"
-description: "Entitlement Temporary Permissions Schedule"
+description: "Edit the schedule that temporarily grants and revokes permissions on file shares and SharePoint document libraries in Directory Manager."
 sidebar_position: 60
 ---
 

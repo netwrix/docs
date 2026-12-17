@@ -1,6 +1,6 @@
 ---
 title: "My Groups' History"
-description: "My Groups' History"
+description: "View the history of actions you performed on groups you own in Directory Manager, filter it, add notes to history items, and export it to Excel, CSV, or XML."
 sidebar_position: 30
 ---
 

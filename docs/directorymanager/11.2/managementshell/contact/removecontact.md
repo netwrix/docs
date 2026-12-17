@@ -1,6 +1,6 @@
 ---
 title: "Remove-Contact"
-description: "Remove-Contact"
+description: "Use the Remove-Contact cmdlet in Directory Manager to delete a contact from the directory, with syntax, the required Identity parameter, and an example."
 sidebar_position: 30
 ---
 

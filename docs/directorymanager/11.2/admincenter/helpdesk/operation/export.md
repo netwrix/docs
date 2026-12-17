@@ -1,6 +1,6 @@
 ---
 title: "Export Users' List to a File"
-description: "Export Users' List to a File"
+description: "Learn how to export users from all identity stores or a filtered list in Directory Manager Admin Center to an Excel, XML, or CSV file from the Helpdesk page."
 sidebar_position: 40
 ---
 

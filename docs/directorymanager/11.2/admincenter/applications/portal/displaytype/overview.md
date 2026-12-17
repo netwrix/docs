@@ -1,6 +1,6 @@
 ---
 title: "Design a Portal with Display Types"
-description: "Design a Portal with Display Types"
+description: "Use display types to control the layout, pages, and data fields of a Directory Manager portal, including search forms, toolbars, and the navigation bar."
 sidebar_position: 50
 ---
 

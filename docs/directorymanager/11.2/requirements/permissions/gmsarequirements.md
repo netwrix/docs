@@ -1,6 +1,6 @@
 ---
 title: "gMSA for Active Directory"
-description: "gMSA for Active Directory"
+description: "Verify gMSA status, required permissions, and allowed principals so a Group Managed Service Account works with Directory Manager to connect an identity store."
 sidebar_position: 20
 ---
 

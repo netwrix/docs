@@ -1,6 +1,6 @@
 ---
 title: "Get Parameters of a Data Source"
-description: "Get Parameters of a Data Source"
+description: "Use the Directory Manager API to retrieve data source parameters with a GET request, including the connection string, column names, and table names."
 sidebar_position: 130
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Implement and Deploy a Custom SMS Gateway"
-description: "Implement and Deploy a Custom SMS Gateway"
+description: "Learn how to implement the ISMSGateway interface, add MEF metadata, and register a custom SMS gateway with Directory Manager using the Custom Gateway API."
 sidebar_position: 20
 ---
 

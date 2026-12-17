@@ -1,6 +1,6 @@
 ---
 title: "Scheduler Service Logs"
-description: "Scheduler Service Logs"
+description: "Use the Directory Manager API with a GET request to download Scheduler Service logs, and save the encrypted response as a zip file to the location you choose."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Directory Manager as a Service Provider"
-description: "Directory Manager as a Service Provider"
+description: "Configure Directory Manager as a service provider with identity providers including Microsoft Entra ID SSO, PingOne, and OneLogin."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Reports Schedule"
-description: "Reports Schedule"
+description: "Create a Reports schedule in Directory Manager to auto generate reports for an identity store, add triggers and authentication, and email recipients."
 sidebar_position: 100
 ---
 

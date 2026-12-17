@@ -1,6 +1,6 @@
 ---
 title: "Reset your password"
-description: "Reset your password"
+description: "Learn how to reset your identity store password, or another user's if you have the rights, in the Directory Manager portal under the defined password policy."
 sidebar_position: 30
 ---
 

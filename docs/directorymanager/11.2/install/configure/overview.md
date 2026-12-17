@@ -1,6 +1,6 @@
 ---
 title: "Configuration"
-description: "Configuration"
+description: "Use the Directory Manager Configuration Tool to configure a new server, including the license, services, Elasticsearch, and SQL Server."
 sidebar_position: 20
 ---
 

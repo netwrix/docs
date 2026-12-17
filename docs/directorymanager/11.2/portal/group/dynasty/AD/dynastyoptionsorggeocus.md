@@ -1,6 +1,6 @@
 ---
 title: "Dynasty Options page"
-description: "Dynasty Options page"
+description: "Learn how to add, edit, and remove Dynasty attributes in Directory Manager, set the child container, and apply Left, Right, or Regular Expression filters."
 sidebar_position: 20
 ---
 

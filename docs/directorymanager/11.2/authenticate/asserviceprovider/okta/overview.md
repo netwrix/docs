@@ -1,6 +1,6 @@
 ---
 title: "SAML Configuration for Directory Manager using Okta"
-description: "SAML Configuration for Directory Manager using Okta"
+description: "Learn how to configure single sign-on in Directory Manager using Okta as a provider, from generating URLs to signing in with Okta."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Registration and Permissions Assignment"
-description: "Registration and Permissions Assignment"
+description: "Register Directory Manager in Microsoft Entra ID, upload a certificate, assign directory roles, and add Microsoft Graph API permissions step by step."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Database tab"
-description: "Query Designer - Database tab"
+description: "Use the Database tab in Directory Manager to set a group's membership from an external data provider by mapping a column to a directory attribute."
 sidebar_position: 70
 ---
 

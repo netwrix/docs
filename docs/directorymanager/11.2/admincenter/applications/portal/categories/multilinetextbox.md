@@ -1,6 +1,6 @@
 ---
 title: "Multiline Textbox Display Type"
-description: "Multiline Textbox Display Type"
+description: "Learn how to define a multiline textbox display type in Directory Manager, set its number of rows, and collect lengthy values such as a Description field."
 sidebar_position: 80
 ---
 

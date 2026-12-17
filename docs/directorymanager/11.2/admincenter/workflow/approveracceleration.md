@@ -1,6 +1,6 @@
 ---
 title: "Workflow Approver Acceleration"
-description: "Workflow Approver Acceleration"
+description: "Learn how Directory Manager workflow approver acceleration forwards undecided requests to the next approver, and how to set the days and maximum levels."
 sidebar_position: 30
 ---
 

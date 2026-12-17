@@ -1,6 +1,6 @@
 ---
 title: "Members tab"
-description: "Group properties - Members tab"
+description: "View and manage group members in Directory Manager: add, import, export, or remove members, and set temporary or permanent membership with start and end dates."
 sidebar_position: 30
 ---
 

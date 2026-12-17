@@ -1,6 +1,6 @@
 ---
 title: "Smart Group Commands"
-description: "Smart Group Commands"
+description: "Find Directory Manager cmdlets to create, retrieve, modify, update, upgrade, and convert Smart Groups to static groups, including Dynasties."
 sidebar_position: 140
 ---
 

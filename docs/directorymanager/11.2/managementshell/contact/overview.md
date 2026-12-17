@@ -1,6 +1,6 @@
 ---
 title: "Contact Commands"
-description: "Contact Commands"
+description: "Use Directory Manager cmdlets to retrieve, create, modify, and remove contacts in the directory with Get-Contact, New-Contact, Set-Contact, and Remove-Contact."
 sidebar_position: 40
 ---
 

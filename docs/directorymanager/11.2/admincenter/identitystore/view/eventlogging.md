@@ -1,6 +1,6 @@
 ---
 title: "Event Logging"
-description: "Event Logging"
+description: "Learn how Directory Manager uses Windows logging and file logging for its clients and services, and where to find and read the log files."
 sidebar_position: 10
 ---
 

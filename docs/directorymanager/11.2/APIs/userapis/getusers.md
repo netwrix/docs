@@ -1,6 +1,6 @@
 ---
 title: "Get Users"
-description: "Get Users"
+description: "Use the Get Users API to retrieve information about multiple users from a specified identity store, with a sample GET request and response."
 sidebar_position: 160
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Portal Settings"
-description: "Portal Settings"
+description: "Customize the GroupID portal with user settings for identity store mode, notification language, time zone, start page, history items, and search results."
 sidebar_position: 50
 ---
 

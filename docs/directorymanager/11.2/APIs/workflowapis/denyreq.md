@@ -1,6 +1,6 @@
 ---
 title: "Deny a Request"
-description: "Deny a Request"
+description: "Deny a workflow request in an identity store with the Directory Manager API using POST, with sample request and response syntax."
 sidebar_position: 80
 ---
 

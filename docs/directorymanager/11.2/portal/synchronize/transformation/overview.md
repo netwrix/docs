@@ -1,6 +1,6 @@
 ---
 title: "Transform"
-description: "Transform"
+description: "Learn how Synchronize transformations such as Static, Resolve, Join, Left, Substring, and Script change source data before it is saved to the destination."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Request Inbox"
-description: "Request Inbox"
+description: "Use the Directory Manager portal Request Inbox to view pending workflow requests, then approve, deny, or filter them and see old and new values."
 sidebar_position: 30
 ---
 

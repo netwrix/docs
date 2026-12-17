@@ -1,6 +1,6 @@
 ---
 title: "Delete a Data Source"
-description: "Delete a Data Source"
+description: "Use the Directory Manager DELETE API to delete a specified data source, and learn how deletion affects Synchronize jobs, membership queries, and search queries."
 sidebar_position: 20
 ---
 

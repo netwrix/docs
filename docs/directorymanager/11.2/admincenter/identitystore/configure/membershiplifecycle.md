@@ -1,6 +1,6 @@
 ---
 title: "Manage Membership Life Cycle Policies"
-description: "Manage Membership Life Cycle Policies"
+description: "Learn how to define, edit, reapply, and delete Directory Manager membership lifecycle policies that add or remove group members temporarily for a set period."
 sidebar_position: 50
 ---
 

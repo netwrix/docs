@@ -1,6 +1,6 @@
 ---
 title: "Security Utility"
-description: "Security Utility"
+description: "Restrict the IP addresses that can access Directory Manager services and generate a secure password for the GroupID user account using the security utility."
 sidebar_position: 40
 ---
 

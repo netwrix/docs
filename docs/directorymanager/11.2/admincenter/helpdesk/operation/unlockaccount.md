@@ -1,6 +1,6 @@
 ---
 title: "Unlock Accounts"
-description: "Unlock Accounts"
+description: "Learn how helpdesk users unlock locked user accounts in an identity store in Directory Manager, in both unrestricted and restricted modes."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ISmsGateway.ProxyHostName"
-description: "ISmsGateway.ProxyHostName"
+description: "Use the ISmsGateway.ProxyHostName property in Directory Manager to get or set the host name of the proxy server used to reach the SMS gateway."
 sidebar_position: 50
 ---
 

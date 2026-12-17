@@ -1,6 +1,6 @@
 ---
 title: "Get-IdentityStore"
-description: "Get-IdentityStore"
+description: "Use the Get-IdentityStore commandlet in Directory Manager to retrieve identity store details by name, or list all, connected, enabled, or disabled stores."
 sidebar_position: 60
 ---
 

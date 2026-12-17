@@ -1,6 +1,6 @@
 ---
 title: "All Groups"
-description: "All Groups"
+description: "Use the All Groups tab in Directory Manager to view, filter, renew, expire, move, and delete groups, set owners, and join or leave group membership."
 sidebar_position: 30
 ---
 

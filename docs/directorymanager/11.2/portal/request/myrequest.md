@@ -1,6 +1,6 @@
 ---
 title: "My Requests"
-description: "My Requests"
+description: "View workflow requests you initiated in Directory Manager, including pending, approved, and denied ones, and filter them to see status, approvers, and changes."
 sidebar_position: 10
 ---
 

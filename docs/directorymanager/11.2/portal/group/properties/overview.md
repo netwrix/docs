@@ -1,6 +1,6 @@
 ---
 title: "Group Properties"
-description: "Group Properties"
+description: "View group properties in Directory Manager and join, leave, move, delete, or upgrade a group to a Smart Group or Dynasty."
 sidebar_position: 90
 ---
 

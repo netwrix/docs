@@ -1,6 +1,6 @@
 ---
 title: "Manage Group Membership Settings"
-description: "Manage Group Membership Settings"
+description: "Set maximum group membership limits, nest members into child groups, and alert on out-of-bounds changes in Directory Manager."
 sidebar_position: 70
 ---
 

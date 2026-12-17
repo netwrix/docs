@@ -1,6 +1,6 @@
 ---
 title: "Manage Security Roles"
-description: "Manage Security Roles"
+description: "View, enable, disable, and delete security roles in Directory Manager, and change role priority, criteria, and permissions from Admin Center."
 sidebar_position: 20
 ---
 

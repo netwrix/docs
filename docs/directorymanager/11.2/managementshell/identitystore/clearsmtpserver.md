@@ -1,6 +1,6 @@
 ---
 title: "Clear-SmtpServer"
-description: "Clear-SmtpServer"
+description: "Use the Clear-SmtpServer commandlet in Directory Manager to remove SMTP server configurations and notification settings from an identity store."
 sidebar_position: 30
 ---
 

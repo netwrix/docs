@@ -1,6 +1,6 @@
 ---
 title: "Create a Microsoft Entra ID Mailbox"
-description: "Create a Microsoft Entra ID Mailbox"
+description: "Learn how to create a mailbox in a Microsoft Entra ID identity store with the Directory Manager portal Create Mailbox wizard, from account details to summary."
 sidebar_position: 20
 ---
 

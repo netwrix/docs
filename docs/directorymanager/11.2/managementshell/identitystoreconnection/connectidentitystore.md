@@ -1,6 +1,6 @@
 ---
 title: "Connect-IdentityStore"
-description: "Connect-IdentityStore"
+description: "Use the Connect-IdentityStore cmdlet in Directory Manager Management Shell to connect to an identity store with an authentication mode and credentials."
 sidebar_position: 10
 ---
 

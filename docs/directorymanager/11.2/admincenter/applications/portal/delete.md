@@ -1,6 +1,6 @@
 ---
 title: "Delete a Portal"
-description: "Delete a Portal"
+description: "Learn how to delete a portal or a single deployment instance in native IIS, remote IIS, or Docker from Admin Center in Directory Manager."
 sidebar_position: 20
 ---
 

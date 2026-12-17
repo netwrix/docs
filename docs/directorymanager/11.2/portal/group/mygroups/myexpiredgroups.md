@@ -1,6 +1,6 @@
 ---
 title: "My Expired Groups"
-description: "My Expired Groups"
+description: "Find expired groups on the My Expired Groups tab in Directory Manager and learn what happens when a group expires, including the EXPIRED_ name prefix."
 sidebar_position: 20
 ---
 

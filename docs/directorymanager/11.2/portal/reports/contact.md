@@ -1,6 +1,6 @@
 ---
 title: "Contact Reports"
-description: "Contact Reports"
+description: "Browse Directory Manager contact reports, including mail-enabled users and contacts with a phone number, and search by name to generate a report."
 sidebar_position: 60
 ---
 

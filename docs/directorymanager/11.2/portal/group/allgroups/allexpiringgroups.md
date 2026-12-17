@@ -1,6 +1,6 @@
 ---
 title: "Expiring Groups"
-description: "Expiring Groups"
+description: "Review groups in the connected identity store that expire in 30 days or less in Directory Manager, and filter them or expire a group manually before its date."
 sidebar_position: 50
 ---
 

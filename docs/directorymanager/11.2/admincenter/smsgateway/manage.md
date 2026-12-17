@@ -1,6 +1,6 @@
 ---
 title: "Manage SMS Gateway Accounts"
-description: "Manage SMS Gateway Accounts"
+description: "Create, edit, test, set as default, and delete SMS gateway accounts in Directory Manager, and link them to an identity store from Admin Center."
 sidebar_position: 10
 ---
 

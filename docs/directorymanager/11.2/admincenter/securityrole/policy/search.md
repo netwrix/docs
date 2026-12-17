@@ -1,6 +1,6 @@
 ---
 title: "Search Policy"
-description: "Search Policy"
+description: "Set the Directory Manager Search policy to limit role members' search scope to one container or a filter criterion for the portal and Management Shell."
 sidebar_position: 40
 ---
 

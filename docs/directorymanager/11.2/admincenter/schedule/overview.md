@@ -1,6 +1,6 @@
 ---
 title: "Schedules"
-description: "Schedules"
+description: "Create scheduled jobs in Directory Manager for an identity store, including group life cycle, history retention, reports, and synchronize schedules."
 sidebar_position: 60
 ---
 

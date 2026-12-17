@@ -1,6 +1,6 @@
 ---
 title: "Choose Your Job Template"
-description: "Choose Your Job Template"
+description: "Create a job in Directory Manager Synchronize by entering a name, description, and owners, then starting from a blank job or a pre-defined template."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Set up Rules"
-description: "Set up Rules"
+description: "Set up Netwrix Password Policy Enforcer rules for each policy, and learn how character substitution detection and tolerance settings affect password checks."
 sidebar_position: 10
 ---
 

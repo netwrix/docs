@@ -1,6 +1,6 @@
 ---
 title: "Create a New Job"
-description: "Create a New Job"
+description: "Create a new Synchronize job in Directory Manager with a POST request to the DataSyncJobs endpoint, with sample request syntax included."
 sidebar_position: 10
 ---
 
