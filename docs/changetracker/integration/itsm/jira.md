@@ -180,38 +180,27 @@ configuration file as described in [Configure the connector](#configure-the-conn
 
 ### Silent installation
 
-To script the installation, put a `defaults.json` file in the same folder as the installer. The
-installer reads the file automatically and uses its values in place of the wizard defaults. The
-`services` list selects the connector, and the entry named `jira` takes the following values.
+To script the installation, use the `defaults.json` file described in
+[Silent installation](/docs/changetracker/integration/itsm/syncserviceinstall.md#silent-installation).
+The entry named `jira` takes these values:
 
 ```json
 {
-  "hub": {
-    "url": "https://<hub-server>/api",
-    "user": "<sync-service-user>",
-    "password": "$CT_SYNC_PASSWORD"
-  },
-  "services": [
-    {
-      "name": "jira",
-      "enabled": true,
-      "url": "https://<your-site>.atlassian.net",
-      "user": "<service-account-email>",
-      "token": "$JIRA_API_TOKEN",
-      "filter": "project = CHG",
-      "approvedstatuses": "Approved,Implementing,Completed",
-      "itemfields": "labels",
-      "startfield": "Planned start",
-      "endfield": "Planned end",
-      "timezone": "America/Los_Angeles"
-    }
-  ]
+  "name": "jira",
+  "enabled": true,
+  "url": "https://<your-site>.atlassian.net",
+  "user": "<service-account-email>",
+  "token": "$JIRA_API_TOKEN",
+  "filter": "project = CHG",
+  "approvedstatuses": "Approved,Implementing,Completed",
+  "itemfields": "labels",
+  "startfield": "Planned start",
+  "endfield": "Planned end",
+  "timezone": "America/Los_Angeles"
 }
 ```
 
-A value that starts with `$` names an environment variable that the installer reads instead, so you
-don't need to store secrets in the file. The installer stores the token encrypted in the
-configuration file.
+The installer stores the token encrypted in the configuration file.
 
 ## Configure the connector
 
