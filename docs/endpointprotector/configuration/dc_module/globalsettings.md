@@ -596,7 +596,7 @@ In this section, you can manage the following settings:
   place, such as files named, deleted, accessed, modified, etc.
 
     To enable this feature, you can do so from Device Control, Global Settings, or granularly for
-    Groups or Computers.
+    Groups, Users, or Computers.
 
 - File Shadowing – this feature extends the information File Tracing provides, creating exact
   copies of the files users access.
@@ -610,9 +610,19 @@ Shadowing on all supported Removable Devices:
   printers, clipboards, etc.
 - E-mail Body
 
+:::note
+The **Content Aware Protection** option controls only whether Endpoint Protector saves a copy of the files involved in Content Aware Protection events. The Content Aware Protection policies decide what Endpoint Protector scans, reports, and blocks.
+:::
+
 :::warning
 File Shadowing requires File Tracing.
 :::
+
+You can set File Tracing and File Shadowing at the Global, Group, User, and Computer levels. For example, to create shadow copies for a single user, enable File Tracing and File Shadowing in that user's settings (**Device Control** > **Users** > **Manage Settings**). A user, a computer, or a group that has no settings of its own inherits them from the level above. The File Tracing and Shadowing settings decide which files Endpoint Protector shadows. They don't decide where Endpoint Protector stores the shadows.
+
+For copies of printed documents, select **Content Aware Protection** under File Shadowing, and select **Printers** in the Policy Exit Points of the Content Aware Protection policy.
+
+By default, the Client sends the File Shadows to the Endpoint Protector Server. To store them in an external repository, create a File Shadow Repository in **System Maintenance** > [**File Shadow Repository**](/docs/endpointprotector/admin/systemmaintenance/shadowrepository.md). Endpoint Protector assigns each repository to departments, so the department of the computer decides where its File Shadows go, not the user or group settings.
 
 
 Network traffic and Endpoint Protector settings for different computers or file sizes can delay File

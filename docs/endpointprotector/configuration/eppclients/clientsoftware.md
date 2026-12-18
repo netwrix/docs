@@ -41,6 +41,8 @@ The server address that a generated installer uses depends on the operating syst
 - **Windows** – The generated MSI file name includes the server FQDN or IP address, in the format `EPPClientSetup.<version>_x86_64_[a=<server-address>].msi`, for example `EPPClientSetup.2608.1.1.3_x86_64_[a=domain.netwrix.com].msi`. The installer configures the server field with this address, even if you pass a different value in the installation parameters. To use a different address, rename the MSI file or enter the FQDN or IP address in the `[a=…]` part of the file name.
 - **macOS** – The generated package updates the script it contains with the server address.
 
+You can add other values to the MSI file name, such as `o=0` to skip the classic Outlook add-in. Separate the values with commas inside the brackets, for example `[a=domain.netwrix.com,o=0]`. See [Classic Outlook add-in](/docs/endpointprotector/install/eppclient/installeppclient.md#classic-outlook-add-in).
+
 For more client install options, see [Install the EPP Client](/docs/endpointprotector/install/eppclient/installeppclient.md)
 
 ## Client Software Upgrade

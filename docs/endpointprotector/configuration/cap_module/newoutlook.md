@@ -8,6 +8,10 @@ sidebar_position: 50
 
 Endpoint Protector extends Content Aware Protection to New Outlook without requiring a mail transfer agent (MTA), SMTP forwarder, or any other mail-flow infrastructure. The integration uses Microsoft's native Office Add-in framework, deployed at the Microsoft 365 account level rather than installed on individual devices. This reduces the infrastructure you need to roll out Data Loss Prevention (DLP) for New Outlook across your organization.
 
+:::note
+Classic Outlook (the desktop version, also called old Outlook) is still supported. The EPP Client installs its classic Outlook add-in with the Client, and you can skip it at install time. See [Classic Outlook add-in](/docs/endpointprotector/install/eppclient/installeppclient.md#classic-outlook-add-in). The New Outlook add-in described on this page is delivered separately and requires manual configuration.
+:::
+
 With Endpoint Protector Clients, you can fully manage New Outlook as a Content Aware Protection Exit Point via the Microsoft 365 Web Add-in. COM add-ins for classic Outlook install directly on individual endpoints. In contrast, you must deploy Microsoft Web Add-ins centrally using the Microsoft 365 Admin Center or manually within the user account in the Outlook application.
 
 Microsoft 365 Web Add-ins associate with user accounts rather than computers or devices. After you deploy an add-in to a user account, every device the user employs to access that account has the add-in available. This means you can't restrict it to just one device, such as the user's Mac computer only.

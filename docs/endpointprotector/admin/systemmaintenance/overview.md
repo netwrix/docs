@@ -159,6 +159,16 @@ To configure an SFTP Server, provide the following information:
 - Password – the associated password
 - Enable storage
 
+The Endpoint Protector Server opens the connection, so the **Server IP Address** must be reachable from the Endpoint Protector Server itself. Use the internal address of the SFTP server when both servers are on the same network, and an address that is reachable across your NAT or firewall boundary when they aren't. If you leave **Server Port** empty, Endpoint Protector uses port 22.
+
+Enter the **Remote Directory** as an absolute path that ends with a slash and doesn't contain `..`, for example `/epp/`. Endpoint Protector adds the folder names directly after the path, so a path without the final slash gives wrong folder names. For an account that is restricted to a chroot directory, enter the path as the account sees it after it signs in, where the chroot root is `/`.
+
+Save the settings, and then click **Test**. Endpoint Protector signs in to the SFTP server, creates the `shadows`, `logbackup`, and `sysbackup` folders in the Remote Directory, and uploads a file named `eppexstest.txt`. The test returns one of these results:
+
+- **Connection Successful!**—the sign-in, the folders, and the upload worked.
+- **Incorrect credentials.**—the SFTP server rejected the username or password.
+- **There was an error while running the test. Please check the credentials and server settings.**—any other failure, such as an unreachable server or port, or a Remote Directory that doesn't exist or can't be written to. The message doesn't say which, so check the address, port, and directory first.
+
 ![Conﬁgure an SFTP Server](sftpserver.webp)
 
 ### Samba / Network Share Server
