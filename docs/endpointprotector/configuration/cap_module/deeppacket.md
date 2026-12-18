@@ -405,7 +405,7 @@ You can limit what Deep Packet Inspection inspects in these ways:
 - **DPI Allowlists** (per policy)—allow confidential uploads to specific web domains. You select them in the **Policy Allowlists** of a Content Aware Protection policy. See [Deep Packet Inspection Allowlists](/docs/endpointprotector/configuration/denylistsallowlists/allowlists.md#deep-packet-inspection).
 - **DPI Monitored URL Categories** (per policy)—limit DPI to the URL categories you select. You set them in a Content Aware Protection policy. See [DPI Monitored URL Categories](/docs/endpointprotector/configuration/cap_module/contentdetection.md#dpi-monitored-url-categories).
 - **DPI Applications** (per application, for all policies)—enable or disable DPI for an individual application. The setting belongs to the application, not to a policy. See [Deep Packet Inspection Applications](#deep-packet-inspection-applications).
-- **DPI Bypass** (not per policy)—Endpoint Protector bypasses traffic that it can't inspect. You set it in the Device Control settings, globally or granularly for groups, users, or computers. See [Global Settings - DPI configuration](/docs/endpointprotector/configuration/dc_module/globalsettings.md#dpi-configuration).
+- **DPI Bypass** (not per policy)—Endpoint Protector bypasses traffic that it can't inspect. You set it in the Device Control settings, either globally or granularly for groups, users, or computers. See [Global Settings - DPI configuration](/docs/endpointprotector/configuration/dc_module/globalsettings.md#dpi-configuration).
 
 :::note
 The EPP Server sends the DPI allowlists and the monitored URL categories of all the policies that apply to an endpoint to the Client as one combined set.
