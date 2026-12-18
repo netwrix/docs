@@ -103,7 +103,7 @@ Starting with the 2511 Clients release, the install parameters "IPV6MAPPING," "S
 
 #### Classic Outlook add-in
 
-The EPP Client installs its add-in for classic Outlook (the desktop version, also called old Outlook) by default. When classic Outlook is installed and a Content Aware Protection policy is configured, the add-in is deployed to the computer. On a computer where Outlook is already running, restart Outlook or the computer so that Outlook loads the add-in.
+The EPP Client installs its add-in for classic Outlook (the desktop version, also called old Outlook) by default. When classic Outlook is installed and a Content Aware Protection policy is configured, the EPP Client deploys the add-in to the computer. On a computer where Outlook is already running, restart Outlook or the computer so that Outlook loads the add-in.
 
 This add-in applies to classic Outlook only. The add-in for New Outlook is delivered separately and requires manual configuration. See [Content Aware Protection for New Outlook](/docs/endpointprotector/configuration/cap_module/newoutlook.md).
 
