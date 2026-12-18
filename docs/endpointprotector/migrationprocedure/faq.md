@@ -223,8 +223,9 @@ If a server is stuck on 2608 because it can't reach the activation service, rede
 
 **Steps for a migration to 2611:**
 1. Download the 2611 Appliance Base Installer from the My Products portal before the migration maintenance window.
-2. Deploy the 2611 base image. You don't need to apply a patch, and activation works without extra setup, so you don't need to activate a trial license first.
-3. Restore your backup and import your license. Then activate the licensed modules.
+2. Deploy the 2611 base image. Activation works without extra setup, so you don't need to activate a trial license first.
+3. Apply the 2612.0.1.0 offline patch before you restore your backup.
+4. Restore your backup and import your license. Then activate the licensed modules.
 
 ---
 
@@ -304,6 +305,14 @@ Contact Netwrix Support before attempting any rollback.
 ## 25. CAP Policies Don't Trigger After Migration {#cap-policies-dont-trigger-after-migration}
 
 In rare cases, a Content Aware Protection (CAP) policy restored from a System Configuration Backup doesn't redistribute correctly and stops triggering, with no error reported. If you notice a CAP policy isn't triggering after migration, open the affected policy, then edit and save it — even without changing anything — to redistribute it to endpoints. This resolves the issue. See [CAP Policies Not Triggering After Migration](/docs/endpointprotector/migrationprocedure/troubleshooting#cap-policies-not-triggering-after-migration) in Troubleshooting for more detail.
+
+---
+
+## 26. Do I Need the 2611 Patch Before Applying 2612? {#do-i-need-the-2611-patch-before-applying-2612}
+
+No. 2612.0.1.0 is a cumulative hotfix patch for the 2611 platform, delivered as an offline patch. It applies to servers that run 2608 or 2611. A server that's still on 2608 receives all the 2611 changes when you apply 2612, so you don't need to apply a separate 2611 patch first.
+
+After you deploy the 2611 base image in a migration, Netwrix recommends applying the 2612 patch before you restore your backup. See the [2612.0.1.0 release notes](https://community.netwrix.com/t/netwrix-endpoint-protector-server-version-2612-0-1-0-hotfix-released/166644) and [ADV-2026-032](https://community.netwrix.com/t/adv-2026-032-sql-injection-vulnerabilities-in-netwrix-endpoint-protector/166369).
 
 ---
 

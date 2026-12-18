@@ -14,10 +14,10 @@ This article covers on-premises Endpoint Protector (EPP) Servers running the 250
 
 ## Overview
 
-Since you're already on the image-based platform, migrating to 2611 doesn't require the intermediate version step that legacy 5.x servers need. The procedure has three parts: back up your configuration, deploy the new 2611 base image, and restore the backup onto it. There's no intermediate 2608 step, and you don't need to apply a patch or activate a trial license before the restore.
+Since you're already on the image-based platform, migrating to 2611 doesn't require the intermediate version step that legacy 5.x servers need. The procedure has four parts: back up your configuration, deploy the new 2611 base image, apply the 2612 hotfix offline patch, and restore the backup onto it. There's no intermediate 2608 step, and you don't need to activate a trial license.
 
 :::note
-If your server already runs 2608, you don't need to migrate. Apply the 2611 offline patch in **System Configuration** → **Server Update** → **Software Update**.
+If your server already runs 2608, you don't need to migrate. Apply the 2612 offline patch in **System Configuration** → **Server Update** → **Software Update**. The 2612 patch is cumulative, so it also brings in the 2611 changes.
 :::
 
 ### Backup Compatibility
@@ -175,7 +175,7 @@ If your organization has compliance requirements for data retention (e.g., GDPR,
 
 ### Obtaining the 2611 Base Image
 
-Download the 2611 Appliance Base Installer from the [My Products portal on netwrix.com](https://customer.netwrix.com/sign_in.html?rf=my_products.html) before the maintenance window begins. A server you deploy from the 2611 base image doesn't need the Offline Activation Patch. You still activate the server and the licensed modules after you restore your backup and import your license, but activation works without extra setup and no longer requires a connection to the Netwrix activation service, so you don't need to activate a trial license first.
+Download the 2611 Appliance Base Installer from the [My Products portal on netwrix.com](https://customer.netwrix.com/sign_in.html?rf=my_products.html) before the maintenance window begins. A server you deploy from the 2611 base image doesn't need the Offline Activation Patch. You still activate the server and the licensed modules after you restore your backup and import your license, but activation works without extra setup and no longer requires a connection to the Netwrix activation service, so you don't need to activate a trial license first. Also download the 2612.0.1.0 offline patch, which you apply right after the deployment (see [Apply the 2612 Offline Patch](#apply-the-2612-offline-patch)).
 
 ### Pre-Migration Checklist Summary
 
@@ -192,6 +192,7 @@ Download the 2611 Appliance Base Installer from the [My Products portal on netwr
 | 9 | EPP Client 2611 Hotfix 1 (2611.x.2.x) packages downloaded | ☐ |
 | 10 | Enforced Encryption (EE) Client 2611 packages downloaded (if applicable) | ☐ |
 | 11 | 2611 Appliance Base Installer downloaded from the My Products portal | ☐ |
+| 12 | 2612.0.1.0 offline patch downloaded from the My Products portal | ☐ |
 
 ---
 
@@ -264,7 +265,24 @@ Blocking client connectivity prevents endpoints from registering with an incompl
 
 ### Confirm the Server Version
 
-After the new VM starts, go to **Appliance → Server Information** and confirm that the server version is **2611**. The 2611 base image is already on 2611, so you don't need to apply a 2611 offline patch. Activation works without extra setup, so you don't need to activate a trial license before you restore your backup.
+After the new VM starts, go to **Appliance → Server Information** and confirm that the server version is **2611**. The 2611 base image is already on 2611, so you don't need a 2611 offline patch. Activation works without extra setup, so you don't need to activate a trial license before you restore your backup.
+
+### Apply the 2612 Offline Patch
+
+Netwrix recommends applying the 2612.0.1.0 hotfix patch right after you deploy the 2611 base image and before you restore your backup. The patch is cumulative for the 2611 platform and delivers security hardening and fixes. For details, see the [2612.0.1.0 release notes](https://community.netwrix.com/t/netwrix-endpoint-protector-server-version-2612-0-1-0-hotfix-released/166644) and [ADV-2026-032](https://community.netwrix.com/t/adv-2026-032-sql-injection-vulnerabilities-in-netwrix-endpoint-protector/166369).
+
+1. Download the Endpoint Protector 2612.0.1.0 offline patch from the [My Products portal on netwrix.com](https://customer.netwrix.com/sign_in.html?rf=my_products.html).
+2. Go to **System Configuration** → **Server Update** → **Software Update** and click **Offline Patch Upload**.
+3. Select the 2612 patch file you downloaded and start the upload.
+
+![System Configuration → Software Update — patch upload and version progression](../admin/systemconfiguration/softwareupdate.webp)
+
+4. After the patch completes, refresh the browser and confirm in **Appliance → Server Information** that the server version is **2612.0.1.0**.
+5. Confirm the server is stable and all services are running before you continue to the backup restore.
+
+:::note
+The 2612 patch applies to servers that run 2608 or 2611. It's cumulative, so you don't need to apply a separate 2611 patch first.
+:::
 
 ### Restoring Your Backup onto 2611
 
@@ -321,7 +339,7 @@ Complete all items in this checklist after you finish the migration.
 
 | Check | How to Verify |
 |---|---|
-| Server version shows the latest 2611.x.x.x version | Appliance → Server Information |
+| Server version shows 2612.0.1.0 or later | Appliance → Server Information |
 | Server responds to browser access | `https://<server>:443` loads normally |
 | License imported successfully and active | System Configuration → System Licensing |
 
