@@ -26,8 +26,6 @@ The top of the main pane shows the **Name**, **Description**, and **Created By**
 
 The activities table lists the activities in the group. The first column shows the name of each activity, which links to the activity. The second column shows the date and time the activity was created. Resize or sort the columns as needed. The table has these controls:
 
-{/* TODO verify: the exact labels of the two column headers in the activities table. In 26.07.3 the headers render as raw localization keys, so the page doesn't name them. Confirm the labels after the product fixes the headers. */}
-
 - **Search**: filter the table.
 - **Add**: open the **Add Activities** dialog.
 - **Remove**: remove the selected activities from the group after you confirm. This doesn't delete the activities.

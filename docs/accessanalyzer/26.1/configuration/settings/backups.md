@@ -6,7 +6,7 @@ sidebar_position: 5
 
 ## What a Backup Contains
 
-A backup is a compressed copy of the Access Analyzer configuration database, including settings and user accounts. It doesn't include scan results, the analytics store behind dashboards and reports, or the server's own configuration. A backup lets you recover a working configuration.
+A backup is a compressed copy of the Access Analyzer configuration database, including settings and user accounts. It doesn't include the data that discovery and classification collect, the analytics store behind dashboards and reports, or the server's own configuration. A backup lets you recover a working configuration.
 
 Backups are off until an Admin turns them on. Only [Admins](../../admin/users.md) see the **Backups** card on **Settings > System**.
 

@@ -30,7 +30,7 @@ Endpoint Protector's server platform requires a full image migration rather than
 
 Every on-premises EPP Server — whether it's still on a legacy 5.x release or on the 2509–2604 image-based platform — needs to complete this migration to reach 2611. You deploy the 2611 base image directly and then restore your backup. There's no intermediate 2608 step.
 
-A server that already runs 2608 doesn't need a migration. Apply the 2611 offline patch in **System Configuration** → **Server Update** → **Software Update**.
+A server that already runs 2608 doesn't need a migration. Apply the 2612 offline patch in **System Configuration** → **Server Update** → **Software Update**. The 2612 patch is a cumulative hotfix for the 2611 platform, so a server on 2608 receives all the 2611 changes with it.
 
 :::warning The 2611 Base Image Requires a Full Migration
 You can't apply 2611 as a cumulative or offline patch on top of an existing 2509–2604 server, the way you move between patches within that platform (for example, 2509 → 2510 → 2604). The 2611 platform is a new base image, so reaching it always requires the full migration procedure described in this guide: deploy a new 2611 VM from the base installer, then restore your configuration backup onto it. There's no in-place upgrade path from 2509–2604 to 2611.
@@ -52,6 +52,10 @@ Servers that stay on 2608 still need the Offline Activation Patch to activate Co
 For on-premises servers, apply backend security updates (Ubuntu operating system patches and system components) as a routine, both before and after a migration. The new server doesn't update itself. See [Security Updates](/docs/endpointprotector/admin/systemconfiguration/overview#security-updates). Netwrix maintains SaaS-hosted servers, so this applies to self-hosted deployments only.
 :::
 
+:::tip Apply the 2612 Hotfix Patch
+After you deploy the 2611 base image, Netwrix recommends applying the 2612.0.1.0 offline patch before you restore your backup. 2612 is a cumulative hotfix patch for the 2611 platform. It delivers security hardening (see [ADV-2026-032](https://community.netwrix.com/t/adv-2026-032-sql-injection-vulnerabilities-in-netwrix-endpoint-protector/166369)) and fixes, and it applies to servers that run 2608 or 2611. Because it's cumulative, a server that's still on 2608 receives all the 2611 changes when you apply 2612.
+:::
+
 The migration path depends on where you're starting from:
 
 ```mermaid
@@ -63,17 +67,18 @@ flowchart TD
     Q -->|"Already on 5.9.4.2"| Backup1
 
     Q -->|"2509, 2510, 2601, 2602, or 2604"| Backup2["Create backup<br/>→ System Backup v2 export"]
-    Q -->|"Already on 2608"| PatchOnly["Apply the 2611 offline patch<br/>→ no migration needed"]
+    Q -->|"Already on 2608"| PatchOnly["Apply the 2612 offline patch<br/>→ cumulative, includes the 2611 changes<br/>→ no migration needed"]
     PatchOnly --> Done
 
     Backup1 --> Deploy["Phase 2: Deploy the 2611 base image<br/>→ fresh VM, same or new IP/FQDN"]
     Backup2 --> Deploy
 
-    Deploy --> Restore["Restore backup onto 2611<br/>Upload client packages<br/>→ imports your configuration backup"]
+    Deploy --> Patch2612["Apply the 2612 offline patch<br/>→ recommended, before the backup import"]
+    Patch2612 --> Restore["Restore backup onto the patched 2611 server<br/>Upload client packages<br/>→ imports your configuration backup"]
     Restore --> License["Import license on the restored server<br/>→ verify it imported successfully"]
     License --> Verify["Post-Migration Verification"]
     Verify --> ClientUpgrade["Client Upgrade to 2611, then<br/>restore client connectivity"]
-    ClientUpgrade --> Done(["✅ Done — running on 2611"])
+    ClientUpgrade --> Done(["✅ Done — running on 2611 with the 2612 patch"])
 
     classDef startPoint fill:#fdebd3,stroke:#d68910,color:#7e5109
     classDef upgraded fill:#e8f8f0,stroke:#28a745,color:#1e7e34
@@ -92,7 +97,7 @@ Check your current server version under **Appliance → Server Information**, th
 |---|---|
 | Any version from **5.7.0.0 to 5.9.4.2** (5700, 5710, 5800, 5810, 5820, 5900, 5910, 5920, 5930, 5940, 5941, 5942) | [Migrating from a Legacy 5.x Server to 2611](/docs/endpointprotector/migrationprocedure/migration-legacy-5x) |
 | Any version from **2509 to 2604** (2509, 2510, 2601, 2602, 2604) | [Migrating from a 2509–2604 Server to 2611](/docs/endpointprotector/migrationprocedure/migration-2509-2604-image) |
-| **2608** (2608.0.1.0) | No migration needed. Apply the 2611 offline patch in **System Configuration** → **Server Update** → **Software Update**. |
+| **2608** (2608.0.1.0) | No migration needed. Apply the 2612 offline patch in **System Configuration** → **Server Update** → **Software Update**. It's cumulative and includes the 2611 changes. |
 
 Both articles converge on the same two final phases, common to every migration regardless of your starting version:
 
