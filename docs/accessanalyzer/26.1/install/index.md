@@ -8,7 +8,7 @@ Access Analyzer runs on a single Linux server that you own. You download one ins
 An installation takes three steps, each on its own page.
 
 1. [Requirements](../requirements/index.md)—pick a size, confirm the server has enough CPU, RAM, and disk (including about 16 GB for the install media), and gather the license key, hostname, TLS certificate, and first administrator's email address before you start.
-2. [Install Access Analyzer](run-the-installer.md)—copy the certificate to the server and run `dspm-installer`, either answering the prompts or passing everything as flags.
+2. [Install Access Analyzer](run-the-installer.md)—copy the certificate to the server and run `nwxctl install`, either answering the prompts or passing everything as flags.
 3. [Sign in for the first time](first-sign-in.md)—open the web application, change the first administrator's one-time password, and either connect Active Directory or Entra ID or skip that step for later.
 
 After the first sign-in, the [Guides](../getting-started/guides/index.md) show you how to scan your first source.

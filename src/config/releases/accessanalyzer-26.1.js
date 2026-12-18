@@ -4,8 +4,10 @@
 // and every entry is a row of the table on release-notes/versions.md.
 // installer is the newest stable dspm-installer release when the release shipped
 // (the tag times decide ties on the same day). Releases from 1.2.0 pin it for
-// in-app upgrades. 1.1.10 pins 1.0.20-alpha.9, an alpha of 1.0.20.
+// in-app upgrades. 1.1.10 pins 1.0.20-alpha.9, an alpha of 1.0.20. From 1.4.0
+// the installer is nwxctl, which has the release's own version.
 export const accessAnalyzer261Releases = [
+  { version: '1.4.0', date: '2026-12-18', installer: '1.4.0' },
   { version: '1.3.0', date: '2026-11-24', installer: '1.0.23' },
   { version: '1.2.1', date: '2026-11-13', installer: '1.0.23' },
   { version: '1.2.0', date: '2026-10-28', installer: '1.0.21' },
@@ -25,9 +27,11 @@ export const accessAnalyzer261Releases = [
 // Fills {{previousAppVersion}} while the list above has a single entry.
 export const accessAnalyzer261ReleaseBefore = '1.1.10';
 
-// The stable dspm-installer releases the list above refers to. k3s and argocd
-// are the defaults in deploy/installer/internal/config/config.go at the tag.
+// The stable installer releases the list above refers to: dspm-installer, and
+// nwxctl from 1.4.0. k3s and argocd are the defaults in
+// deploy/installer/internal/config/config.go at the tag.
 export const accessAnalyzer261Installers = [
+  { version: '1.4.0', k3s: 'v1.33.4+k3s1', argocd: '3.2.0' },
   { version: '1.0.23', k3s: 'v1.33.4+k3s1', argocd: '3.2.0' },
   { version: '1.0.21', k3s: 'v1.33.4+k3s1', argocd: '3.2.0' },
   { version: '1.0.20', k3s: 'v1.33.4+k3s1', argocd: '3.2.0' },
