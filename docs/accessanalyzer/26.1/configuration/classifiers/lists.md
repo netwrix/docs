@@ -54,10 +54,10 @@ Under **Scores a pattern's matches**, click **Add a pattern** to bind the list t
 | **Context words** | They appear near a value and make it more likely. |
 | **Column headers** | They're short words that count only in a column header. |
 
-When a scan decides whether a match of that pattern is labeled, it uses the list's words in place of the built-in ones. Use this to teach a built-in classifier the labels your organization writes next to a value, without copying the classifier.
+When classification decides whether a match of that pattern is labeled, it uses the list's words in place of the built-in ones. Use this to teach a built-in classifier the labels your organization writes next to a value, without copying the classifier.
 
 ## Edit or delete a list
 
-Open the list's **Actions** menu and click **Edit** or **Delete**. A change to a list applies to every classifier that reads it, from the next scan on. You can't delete a list while a classifier reads it; the message names the classifiers to change first.
+Open the list's **Actions** menu and click **Edit** or **Delete**. A change to a list applies to every classifier that reads it, from the next classification run on. You can't delete a list while a classifier reads it; the message names the classifiers to change first.
 
 Built-in lists are read-only and can't be copied. To change what one does, create your own list and bind it to the same pattern under [Scores a pattern's matches](#score-a-patterns-matches).

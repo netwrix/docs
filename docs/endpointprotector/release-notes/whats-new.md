@@ -1,6 +1,6 @@
 ---
 title: "What's New"
-description: "Find Netwrix Endpoint Protector release notes on the Netwrix Community, with a chronology of releases from 5.9.4.2 to 2611 and a link to each release post."
+description: "Find Netwrix Endpoint Protector release notes on the Netwrix Community, with a chronology of releases from 5.9.4.2 to 2612 and a link to each release post."
 sidebar_position: 1
 sidebar_label: "What's New"
 ---
@@ -13,6 +13,7 @@ Release notes for Netwrix Endpoint Protector are published on the Netwrix Commun
 
 | Release | Date | Component | Release notes |
 |---|---|---|---|
+| 2612 | December 2026 | Server (Hotfix) | [Netwrix Endpoint Protector Server Version 2612.0.1.0 (Hotfix) Released](https://community.netwrix.com/t/netwrix-endpoint-protector-server-version-2612-0-1-0-hotfix-released/166644) |
 | 2611 | November 2026 | EPP Client (Hotfix 1) | [Netwrix Endpoint Protector Client Version 2611 (Now with Hotfix 1)](https://community.netwrix.com/t/netwrix-endpoint-protector-client-version-2611-now-with-hotfix-1/163147) |
 | 2611 | November 2026 | Server | [Netwrix Endpoint Protector Server Version 2611](https://community.netwrix.com/t/netwrix-endpoint-protector-server-version-2611/163148) |
 | 2608 | September 2026 | Server | [Netwrix Endpoint Protector Server 2608.0.1.0](https://community.netwrix.com/t/netwrix-endpoint-protector-server-2608-0-1-0/140427) |

@@ -16,14 +16,14 @@ The import also accepts a host list exported from Access Analyzer 11 or 12 and d
 ## Before You Start
 
 - Create the [service accounts](../service-accounts/index.md) the sources need. The import skips any row that names a service account that doesn't exist.
-- Check the connection requirements for each type on its page: [SMB file servers](smb-file-servers.md) (the **File Server** source type), [Active Directory](active-directory.md), [Entra ID](entra-id.md), and [SharePoint Online](microsoft-365.md). The import doesn't test connections; it only creates the sources.
+- Check the connection requirements for each type on its page: [SMB file servers](smb-file-servers.md) (the **File Server** source type), [Active Directory](active-directory.md), [Entra ID](entra-id.md), and [SharePoint Online](microsoft-365.md). The import doesn't test connections, and the first discovery run of each source it creates is queued right away; see [What imported sources do](#what-imported-sources-do).
 - Keep the file to 5 MB and 5,000 data rows at most. Split larger inventories into several files.
 
 Users with the Viewer role don't see the **Import CSV** button.
 
 ## Import a File
 
-1. Go to **Configuration > Sources**.
+1. Go to **Discovery > Sources**.
 2. Click **Import CSV**.
 3. Click **Download CSV template** if you want a starting point. The template has the header row and one example row per source type.
 
@@ -37,6 +37,12 @@ Users with the Viewer role don't see the **Import CSV** button.
 9. Click **Done**.
 
 If you try to close the dialog before the import finishes, a warning says **If you close now, this import will be discarded.** Click **Stay** to continue or **Discard import** to abandon it.
+
+## What Imported Sources Do
+
+Each source the import creates starts with the same defaults as a source added on the **Add source** page: **Enable automatic discovery** on, and for File Server and SharePoint Online sources **Enable automatic classification** on, with the default discovery and classification settings, every published classifier, a refresh interval of 5 days, and no blackout schedule. The first discovery run of each source is queued as soon as the import creates it, and classification follows once a discovery run of the source has ended without failing. When many runs wait at once, they start as capacity allows; see [Data freshness](../../admin/discovery-and-classification/schedule-and-freshness.md#data-freshness).
+
+To change a source's settings or schedule, click its row on the Sources page and click **Edit source**. See [Discovery and classification settings](../../admin/discovery-and-classification/settings.md) and [Schedule and data freshness](../../admin/discovery-and-classification/schedule-and-freshness.md).
 
 ## File Format
 
@@ -53,13 +59,14 @@ The file is a standard CSV with a header row. The import matches header names af
 | `labels` | No | All types | `key=value` pairs separated by `;`, for example `env=production;team=finance`. Same rules as [labels](labels.md) set on a source: one value per key, at most 50 labels, no `=`, `;`, or `,` inside a key or value. |
 | `host` | For File Server, Active Directory, and SharePoint Online | File Server, Active Directory, SharePoint Online | Hostname or IP address of the SMB server or domain controller. For SharePoint Online, the SharePoint Online domain, such as `contoso.sharepoint.com`. |
 | `port` | For Active Directory | File Server, Active Directory | Port number, 1 to 65535. Optional for File Server, where an empty cell means 445. Required for Active Directory: 389 for LDAP, or 636 for LDAPS. |
+| `smb_port` | No | Active Directory | SMB port of the domain controller, 1 to 65535, used only to read group policy settings; see [Active Directory](active-directory.md#network). An empty cell means 445. |
 | `domain` | For Active Directory | File Server, Active Directory | Windows domain or workgroup name for File Server; DNS name of the domain for Active Directory. |
 | `enforce_strict_ssl_validation` | No | Active Directory | `true` or `false`, ignoring case. Empty means `false`. Sets **Enforce strict SSL validation**; see [Active Directory](active-directory.md). |
 | `tenant_id` | For Entra ID | Entra ID | The directory (tenant) ID. |
 | `azure_cloud` | No | Entra ID, SharePoint Online | `AzurePublic`, `AzureUsGovernmentGcc`, `AzureUsGovernmentGccHigh`, `AzureUsGovernmentDoD`, or `AzureChina`. The default is `AzurePublic`. |
 | `sharepoint_domain` | No | SharePoint Online | The column earlier templates used for the SharePoint Online domain. The import still reads it for a SharePoint Online row whose `host` cell is empty, so older files keep working. |
 
-The header row in the downloaded template is the authoritative list of connection columns for your installation. Each connection column is the snake_case form of the field's key, so the template's columns are `host`, `port`, `domain`, `enforce_strict_ssl_validation`, `tenant_id`, and `azure_cloud`.
+The header row in the downloaded template is the authoritative list of connection columns for your installation. Each connection column is the snake_case form of the field's key, so the template's columns are `host`, `port`, `smb_port`, `domain`, `enforce_strict_ssl_validation`, `tenant_id`, and `azure_cloud`.
 
 ### Values for `type`
 
@@ -181,7 +188,7 @@ A cleared row shows the status **Excluded**. The import doesn't create it and do
 
 ### Import a Host List
 
-1. Go to **Configuration > Sources**.
+1. Go to **Discovery > Sources**.
 2. Click **Import CSV**.
 3. Drop the host-list file on the upload area, or click the area to browse for it. The preview opens with a message that starts **Access Analyzer 11 or 12 host list detected.**
 4. Check the **Type** of each row. To change a row's type, choose another type in the list in that row's **Type** column.

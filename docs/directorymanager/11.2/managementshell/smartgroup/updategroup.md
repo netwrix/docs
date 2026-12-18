@@ -1,52 +1,211 @@
 ---
-title: "Update-Group"
-description: "Update-Group"
+document type: cmdlet
+external help file: Imanami.GroupID.Management.dll-Help.xml
+HelpUri: https://docs.netwrix.com/docs/directorymanager/11_2/managementshell/smartgroup/updategroup
+Locale: en-US
+Module Name: Imanami.GroupID.Management
+ms.date: 11/27/2026
+PlatyPS schema version: 2024-05-01
+title: Update-Group
+description: "Starts a membership update for a Smart Group, Dynasty, or Password Expiry group in Directory Manager."
+keywords:
+  - Update-Group
+  - update Smart Group membership
+  - refresh Dynasty
+  - Password Expiry group
+  - Management Shell
 sidebar_position: 50
 ---
 
 # Update-Group
 
-The Update-Group commandlet modifies the membership of a Smart Group or Dynasty according to the
-results returned by the LDAP query. This query is associated with the group or Dynasty creation and
-can be updated anytime using the **Set-SmartGroup** commandlet. When the Update-Group commandlet is
-executed, it searches the directory to find recipients matching the criteria defined in the query
-and modifies the group membership list with the returned recipients, if any.
+## SYNOPSIS
 
-You can view events related to this commandlet in Directory Manager portal, against the History node
-in the left panel.
+Starts a membership update for a Smart Group, Dynasty, or Password Expiry group.
 
-## Syntax
+## SYNTAX
+
+### __AllParameterSets
 
 ```
-Update-Group
--Identity <string>
-[-SearchContainer <string>]
-[-IdentityStoreId <int>]
-[-SecurityToken <CustomClaimsPrincipal>]
-[-Credential <pscredential>]
-[<CommonParameters>]
+Update-Group -Identity <string> [-SearchContainer <string>] [-IdentityStoreId <int>]
+ [-SecurityToken <CustomClaimsPrincipal>] [-Credential <pscredential>]
 ```
 
-## Required Parameter
+## ALIASES
 
-- Identity
+None.
 
-Example 1:
+## DESCRIPTION
 
-The following command updates all the Directory Manager groups, by using the credentials of a
-locally logged on user, in a container specified by the "SearchContainer" parameter.
+Update-Group changes group membership. It starts an update of a Smart Group, Dynasty, or Password Expiry group, so that the membership reflects the query of the group.
 
+The command starts the update and returns without waiting for it to finish. Membership changes appear later. If updates are disabled for the group, the command reports that the update isn't enabled. If it finds no matching group of these types, it reports that it found no objects to update.
+
+The SearchContainer parameter only limits where the command looks for the group that you specify in Identity. It doesn't search subcontainers, and it doesn't update the other groups in the container.
+
+You can view events for this cmdlet in the History area of the Directory Manager portal.
+
+## EXAMPLES
+
+### Example 1: Update a Smart Group
+
+This example starts an update of the Smart_Training group and then lists the members that Directory Manager returns for the group. Because the update runs after the command returns, the list can show the earlier membership, and it doesn't confirm that the update is complete.
+
+```powershell
+Update-Group -Identity "CN=Smart_Training,OU=Recruiting,DC=example,DC=com"
+Get-GroupMember -Identity "CN=Smart_Training,OU=Recruiting,DC=example,DC=com"
 ```
-Update-Group -SearchContainer “OU=Sales,DC=Contoso,DC=com”
+
+### Example 2: Update a group in another identity store
+
+This example looks for the group in the Recruiting container and updates it. It signs in to identity store 2 with the account that you enter, and then lists the members in that identity store. As in Example 1, the list doesn't confirm that the update is complete.
+
+```powershell
+$credential = Get-Credential
+Update-Group -Identity "CN=Smart_Training,OU=Recruiting,DC=example,DC=com" -SearchContainer "OU=Recruiting,DC=example,DC=com" -IdentityStoreId 2 -Credential $credential
+Get-GroupMember -Identity "CN=Smart_Training,OU=Recruiting,DC=example,DC=com" -IdentityStoreId 2 -Credential $credential
 ```
 
-Example 2:
+## PARAMETERS
 
-The following command updates all Smart Groups and Dynasties present in the container Training,
-using the credentials set in the $Credentials environment variable. See the
-[Set the $Credentials Environment Variable](/docs/directorymanager/11.2/managementshell/setthecredential.md) topic for setting
-credentials in an environment variable.
+### -Credential
 
+Specifies the user account to run the command as. Use it together with IdentityStoreId. To create the value, use Get-Credential.
+
+```yaml
+Type: System.Management.Automation.PSCredential
+DefaultValue: ''
+SupportsWildcards: false
+Aliases:
+- PSCredential
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
 ```
-Update-Group -SearchContainer "OU=Training,DC=HR,DC=Imanami,DC=US" -Credential $Cred
+
+### -Identity
+
+Specifies the Smart Group, Dynasty, or Password Expiry group to update. Use a distinguished name, GUID, SID, SAM account name, or name. You can pipe the value, or pipe an object that has a matching property name.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases:
+- ObjectGuid
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: true
+  ValueFromPipeline: true
+  ValueFromPipelineByPropertyName: true
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
 ```
+
+### -IdentityStoreId
+
+Specifies the ID of the identity store to sign in to with the account in Credential. Use it together with Credential.
+
+```yaml
+Type: System.Int32
+DefaultValue: ''
+SupportsWildcards: false
+Aliases:
+- storeid
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -SearchContainer
+
+Specifies the distinguished name of the container in which to look for the group. The command doesn't search its subcontainers.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: true
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -SecurityToken
+
+Specifies a security token, as a CustomClaimsPrincipal object, under which the command runs.
+
+```yaml
+Type: Imanami.STS.Core.Models.CustomClaimsPrincipal
+DefaultValue: ''
+SupportsWildcards: false
+Aliases:
+- token
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### CommonParameters
+
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable,
+-InformationAction, -InformationVariable, -OutBuffer, -OutVariable, -PipelineVariable,
+-ProgressAction, -Verbose, -WarningAction, and -WarningVariable. For more information, see
+[about_CommonParameters](https://go.microsoft.com/fwlink/?LinkID=113216).
+
+## INPUTS
+
+### System.String
+
+You can pipe a group identity to Identity. Identity and SearchContainer also accept input by property name.
+
+## OUTPUTS
+
+### System.String
+
+Returns status text. For each matching group, it says that the update event was triggered, or that the update isn't enabled, or shows the message and status that the service returned. If no group matches, it returns No Objects Found To Be Updated. If the search fails, the command writes an error and then returns No Objects Found To Be Updated.
+
+## NOTES
+
+You must connect to an identity store before you run this cmdlet.
+
+A valid group management license is required.
+
+## RELATED LINKS
+
+- [Get-SmartGroup](/docs/directorymanager/11.2/managementshell/smartgroup/getsmartgroup.md)
+- [Set-SmartGroup](/docs/directorymanager/11.2/managementshell/smartgroup/setsmartgroup.md)
+- [New-SmartGroup](/docs/directorymanager/11.2/managementshell/smartgroup/newsmartgroup.md)
+- [Get-GroupMember](/docs/directorymanager/11.2/managementshell/membership/getgroupmember.md)

@@ -48,8 +48,6 @@ The **Credentials** tab lists the credentials and credential groups that users c
 - The type filter offers **All**, **Credential**, and **Credential Group**.
 - **Refresh** reloads the table.
 
-{/* TODO verify: whether a supported way exists to release credentials from an external vault connector, and whether contacting Netwrix Support is the right instruction. */}
-
 The table has these columns:
 
 | Column | Description |

@@ -33,6 +33,28 @@ topic for additional information.
 :::
 
 
+### Add the Service Account as an Administrative User on the Nasuni Filer
+
+Also set the account that Enterprise Auditor scans use as an Administrative User in each filer's
+CIFS settings. Use an account on the Nasuni Management Console (NMC) with Admin group access to
+make this change, and repeat these steps for each target filer.
+
+**Step 1 –** Launch the NMC.
+
+**Step 2 –** Select **Filers** at the top of the page.
+
+**Step 3 –** Select the target host filer.
+
+**Step 4 –** Under **Network**, click the **Private IP Address**.
+
+**Step 5 –** Click **Configuration**, then **General Settings**.
+
+**Step 6 –** In **General CIFS Settings**, set the service account as an **Administrative User**,
+then save the settings.
+
+Then add the matching credential to the Connection Profile. See the
+[Nasuni Credentials for a Connection Profile](/docs/accessanalyzer/11.6/admin/settings/connection/create/nasuni.md) topic.
+
 ## Access & Sensitive Data Auditing Port Requirements
 
 The firewall ports required by Enterprise Auditor for Access Auditing (FSAA) and/or Sensitive Data

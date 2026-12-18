@@ -66,8 +66,6 @@ Logout is blocked while a session is active. The extension shows the message "Al
 
 The extension then shows a countdown timer with the time left in the session. A **REC** icon shows on the extension when the page is being recorded.
 
-{/* TODO screenshot: extension showing the countdown timer and REC icon during a web session (store 25.8.26) */}
-
 If the access policy requires approval, the status dot next to the activity shows an orange dot. Pointing at it shows "pending approval. Please return once approved." Come back to the extension after the approver approves the session.
 
 ### Configure Session dialog
