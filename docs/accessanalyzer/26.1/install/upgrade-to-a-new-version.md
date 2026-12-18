@@ -273,11 +273,12 @@ The install stays connected afterwards. See [Download the new release](#download
 1. Checks the preconditions: the cluster runs from offline media, the root application's automated sync is on, the release is newer than the installed one, and the server has enough disk space. If any check fails, the upgrade stops and changes nothing.
 2. Downloads and checks the media, or reuses media already on disk.
 3. Stops every scan and waits until none is left. See [Stop scans for an upgrade or rollback](installer-reference.md#stop-scans-for-an-upgrade-or-rollback).
-4. Pauses automated sync, so ArgoCD doesn't act on a half-loaded release.
-5. Removes images older than the previous release from the in-cluster registry. The registry keeps the current release and the one before it.
-6. Loads the new charts and images into the cluster and points the root application at the new version.
-7. Turns automated sync back on, waits for every application to become healthy, and lets scans start again.
-8. Deletes the downloaded media.
+4. Grows every volume claim that's smaller than the installed size needs, where the claim's StorageClass can expand volumes in place. It takes no backup first. A claim that can't grow keeps its size, and the upgrade goes on with a warning. See [Grow volumes an earlier resize didn't grow](change-the-deployment-size.md#grow-volumes-an-earlier-resize-didnt-grow).
+5. Pauses automated sync, so ArgoCD doesn't act on a half-loaded release.
+6. Removes images older than the previous release from the in-cluster registry. The registry keeps the current release and the one before it.
+7. Loads the new charts and images into the cluster and points the root application at the new version.
+8. Turns automated sync back on, waits for every application to become healthy, and lets scans start again.
+9. Deletes the downloaded media.
 
 If something interrupts the upgrade (a dropped SSH session or a stopped pod), the upgrade turns automated sync back on before it exits. Run the same command again to finish the upgrade.
 
@@ -342,7 +343,7 @@ Before it changes anything, the command checks that the server runs from offline
    sudo nwxctl upgrade --bundle-dir /etc/dspm/media/dspm-airgap-media-v<version>-<arch>.tar.gz
    ```
 
-   The command first stops every scan and waits until none is left (see [Stop scans for an upgrade or rollback](installer-reference.md#stop-scans-for-an-upgrade-or-rollback)). It then loads the chart snapshot and container images into the cluster, applies the bundled ArgoCD manifest, and re-seeds the registry pull secret into every application namespace. It then re-pins the `netwrix` app to the new version and records the previous version in the `dspm.netwrix.com/previous-target-revision` annotation. Finally, it waits for every application to become Synced and Healthy. Add `--wait` to follow the upgrade to the end. The wait defaults to 30 minutes. Pass `--timeout` with a duration such as `45m` to change it.
+   The command first stops every scan and waits until none is left (see [Stop scans for an upgrade or rollback](installer-reference.md#stop-scans-for-an-upgrade-or-rollback)) and grows the volume claims that are smaller than the installed size needs (see [Grow volumes an earlier resize didn't grow](change-the-deployment-size.md#grow-volumes-an-earlier-resize-didnt-grow)). It then loads the chart snapshot and container images into the cluster, applies the bundled ArgoCD manifest, and re-seeds the registry pull secret into every application namespace. It then re-pins the `netwrix` app to the new version and records the previous version in the `dspm.netwrix.com/previous-target-revision` annotation. Finally, it waits for every application to become Synced and Healthy. Add `--wait` to follow the upgrade to the end. The wait defaults to 30 minutes. Pass `--timeout` with a duration such as `45m` to change it.
 
    Exit code `0` means the cluster runs the new release and every application is healthy. For any other code, see [Upgrade exit codes](#upgrade-exit-codes).
 

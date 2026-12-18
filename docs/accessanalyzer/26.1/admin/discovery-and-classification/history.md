@@ -76,7 +76,7 @@ The dashboards count differently: **Total Objects Scanned** on the [Data securit
 | **Post-processing** | Collection is done and the report refresh is running. |
 | **Completed** | Finished, and the run's data is in the reports. |
 | **Failed** | The run ended without finishing. |
-| **Stopped** | **Stop run** or **Stop** ended it. |
+| **Stopped** | **Stop run** or **Stop** ended it, or Access Analyzer stopped the discovery run to free space for the other discovery runs. See [When discovery queue storage fills up](index.md#when-discovery-queue-storage-fills-up). |
 | **Cancelled** | Ended before it could finish, such as a pending run that was stopped, or a run that was still in progress when Access Analyzer was upgraded. |
 
 **Completed**, **Failed**, **Stopped**, and **Cancelled** are final; a run in one of those states never changes again.
