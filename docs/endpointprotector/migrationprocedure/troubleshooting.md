@@ -227,14 +227,14 @@ If errors appear instead:
 
 ### Content Aware Protection or eDiscovery Can't Be Activated on 2608
 
-**Symptom:** A server on 2608 can't activate Content Aware Protection or eDiscovery, or can't activate the trial license that it needs before it can apply the 2611 offline patch. This happens mostly in air-gapped or restricted-network environments.
+**Symptom:** A server on 2608 can't activate Content Aware Protection or eDiscovery, or can't activate the trial license that it needs before it can apply the 2612 offline patch. This happens mostly in air-gapped or restricted-network environments.
 
 **Root cause:** On 2608, license and module activation requires a connection to the Netwrix activation service. Since 2611, activation no longer needs that online connection.
 
 **Resolution:** Use one of these options:
 
 - **Redeploy from the 2611 base image.** Deploy a new server from the 2611 Appliance Base Installer and restore your backup, as described in [Migrating from a 2509–2604 Server to 2611](/docs/endpointprotector/migrationprocedure/migration-2509-2604-image) or [Migrating from a Legacy 5.x Server to 2611](/docs/endpointprotector/migrationprocedure/migration-legacy-5x). Activation works on the new server without extra setup.
-- **Request the Offline Activation Patch.** Contact Netwrix Support for the Offline Activation Patch file for 2608. It removes the online dependency, so you can activate the server offline, and then apply the 2611 offline patch in **System Configuration** → **Server Update** → **Software Update**.
+- **Request the Offline Activation Patch.** Contact Netwrix Support for the Offline Activation Patch file for 2608. It removes the online dependency, so you can activate the server offline, and then apply the 2612 offline patch in **System Configuration** → **Server Update** → **Software Update**. The 2612 patch is cumulative, so it includes the 2611 changes.
 
 ## EPP Client
 
