@@ -10,7 +10,7 @@ These are behaviors of Access Analyzer 26.1 to plan around. Each item links to t
 
 The [installer](../install/index.md) **must** run as root or through `sudo`; _a non-root account cannot complete it_.
 
-Access Analyzer serves the web application only over HTTPS, and the installer never generates a certificate, so **you must have one ready** for the server's hostname, _which must be a DNS name rather than an IP address_. See [Requirements](../requirements/index.md).
+Access Analyzer serves the web application only over HTTPS, so the installer needs a certificate for the server's hostname, _which must be a DNS name rather than an IP address_. Bring one of your own, let the installer generate a self-signed one (`--generate-self-signed-cert`, for evaluation and labs), or hand issuance to the cluster with `--issuer-mode`. See [Requirements](../requirements/index.md).
 
 ## Sources
 
@@ -29,8 +29,8 @@ Access Analyzer serves the web application only over HTTPS, and the installer ne
 1. You can't delete, rename, or label the [System agent](../configuration/agents/index.md), and it shares the server with Access Analyzer itself, so deploy a dedicated agent for heavy scans.
 2. You can't [remove an agent](../configuration/agents/deploy-agent.md#remove-an-agent) while a scan is running on it, and removal leaves the agent software on the host until you uninstall it.
 3. A scan [routed by label](../configuration/agents/agent-labels.md) never falls back to the System agent. If no online agent carries the label, the execution waits, and Access Analyzer marks it Failed after about two hours.
-4. After a release moves k3s forward, [agents can't join](../configuration/agents/deploy-agent.md#agents-cant-join-after-a-k3s-change) a media install that you set up from an earlier release, because `dspm-installer upgrade` doesn't upgrade k3s. `install-agent` exits with code 16.
-5. While `install-agent` runs, its `--token` value is visible in the host's process list and in `sudo` logs. Run it only on a host where you trust everyone who can see them.
+4. After a release moves k3s forward, [agents can't join](../configuration/agents/deploy-agent.md#agents-cant-join-after-a-k3s-change) a media install that you set up from an earlier release, because `nwxctl upgrade` doesn't upgrade k3s. `nwxctl agent install` stops with an error.
+5. While `nwxctl agent install` runs, its `--token` value is visible in the host's process list and in `sudo` logs. Run it only on a host where you trust everyone who can see them.
 
 ## Scans
 

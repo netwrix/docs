@@ -34,6 +34,7 @@ const MOVED_PAGES = {
   'guides/sharepoint-online':                        'getting-started/guides/sharepoint-online',
   'guides/smb-file-servers':                         'getting-started/guides/smb-file-servers',
   'install/requirements':                            'requirements',
+  'install/run-common-operations-with-aa':           'install/run-common-operations-with-nwxctl',
   'install/tls-certificate-requirements':            'requirements/tls-certificate-requirements',
   'key-concepts':                                    'getting-started/key-concepts',
   'known-limitations':                               'getting-started/known-limitations',
