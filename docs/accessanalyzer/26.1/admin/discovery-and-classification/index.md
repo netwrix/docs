@@ -82,7 +82,7 @@ The dialog's footer has **Delete source** and **Edit source**. See [Sources](../
 
 For example, after you grant the service account access to a new share, click **Run now** on the **Discovery** card of the file server, so the share appears in the reports without waiting for the next automatic run.
 
-If the process already has a run in progress, **Run now** resumes a paused run, or moves a queued discovery run ahead of the automatic runs, instead of starting a second run. A queued classification run keeps its place in line until it starts. **Run now** on a classification refuses to start until a discovery run of the source has ended: run discovery first. While **Pause all sources** is on, **Run now** is unavailable.
+If the process already has a run in progress, **Run now** resumes a paused run, or moves a queued discovery run ahead of the automatic runs, instead of starting a second run. A queued classification run keeps its place in the queue until it starts. **Run now** on a classification refuses to start until a discovery run of the source has ended: run discovery first. While **Pause all sources** is on, **Run now** is unavailable.
 
 ## Pause, Resume, or Stop a Run
 
