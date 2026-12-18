@@ -1,9 +1,9 @@
 // Redirects for the unversioned Netwrix Privilege Secure 26.03 addresses.
 //
-// 26.07 is the latest version, so the unversioned addresses (for example
-// `/docs/privilegesecure/admin/accesspolicy`) now follow the 26.07 layout. Bookmarks, Knowledge
+// 26.12 is the latest version, so the unversioned addresses (for example
+// `/docs/privilegesecure/admin/accesspolicy`) now follow the 26.12 layout. Bookmarks, Knowledge
 // Base articles, and search results still link to the 26.03 layout. Each address below
-// redirects to the 26.07 page that covers the same topic. The versioned 26_03 addresses keep
+// redirects to the 26.12 page that covers the same topic. The versioned 26_03 addresses keep
 // working and are not listed.
 
 const PRODUCT_PATH = '/docs/privilegesecure';
@@ -246,5 +246,5 @@ const PAGES = {
 
 export const privilegeSecure2603Redirects = Object.entries(PAGES).map(([from, to]) => ({
   from: `${PRODUCT_PATH}/${from}`,
-  to: `${PRODUCT_PATH}/26_07/${to}`,
+  to: `${PRODUCT_PATH}/26_12/${to}`,
 }));
