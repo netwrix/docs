@@ -13,7 +13,7 @@ Run the commands on this page on the Access Analyzer server, with `sudo`. See [U
 ## Before You Start
 
 1. **Check the server against the new size.** Compare the server's CPU cores, RAM, and free disk on the storage volume with the figures for the new size in [Size](../requirements/index.md#size). `nwxctl resize` checks CPU and RAM itself, but it doesn't check disk. The storage volume is the one that holds `/var/lib`, or the directory you passed to `--storage-dir` at install time.
-2. **Stop running scans.** The resize restarts the ClickHouse database, the message queue, and the worker services with their new resources. A scan that runs across that restart fails, and you have to run it again. See [Stop an execution](../admin/scans/scan-executions.md#stop-an-execution).
+2. **Pause all sources.** The resize restarts the ClickHouse database, the message queue, and the worker services with their new resources, and a run that's in progress across that restart can fail. Go to **Discovery > Sources** and turn on **Pause all sources** at the top of the page. Runs in progress pause where they are and keep their progress, and no new run starts. A report refresh that's already running isn't paused and finishes. Before you resize, filter the **Discovery > History** page by the **Running** status, which also lists runs whose report refresh is still going, and then by **Pausing**, and wait until neither lists a run. See [Pause all sources](../admin/discovery-and-classification/index.md#pause-all-sources).
 3. **Wait for any upgrade to finish.** `nwxctl resize` refuses to run while an upgrade is in progress.
 
 ## Resize the Deployment
@@ -45,7 +45,7 @@ The same output as text, shortened:
 Size tier is now large.
 ```
 
-Exit code `0` means every component runs the new size. Restart the scans you stopped. If the command exits with any other code, see [If the Resize Stops](#if-the-resize-stops).
+Exit code `0` means every component runs the new size. [Check the result](#check-the-result), then turn off **Pause all sources** on the **Discovery > Sources** page. The runs it paused resume where they left off. If the command exits with any other code, see [If the Resize Stops](#if-the-resize-stops).
 
 ### What the Resize Does
 
@@ -154,7 +154,7 @@ On the default host-path storage, every claim shows `local-path` and keeps its o
 
 ![The volume claim list with requested size, capacity, and StorageClass, followed by nwxctl component list --all showing automatic sync on for every component](/images/accessanalyzer/26.1/install/nwxctl-resize-check.webp)
 
-Confirm every pod is running before you restart scans:
+Confirm every pod is running before you turn off **Pause all sources**:
 
 ```bash
 sudo kubectl get pods -n access-analyzer
