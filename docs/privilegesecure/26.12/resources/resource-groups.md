@@ -51,7 +51,7 @@ Mapping adds the computers in an Active Directory OU or CN to the group.
 1. Select **Map to OU or CN**. This shows **Sync Now**, **Distinguished Name**, **Include Child OUs**, and **Auto-Onboard**. **Sync Now** becomes available after you save.
 1. Enter the **Distinguished Name** of the OU or CN. The format is `OU=Name,DC=domain,DC=com` or `CN=Name,DC=domain,DC=com`.
 1. (Optional) Select **Include Child OUs** to include the OUs below the one you entered.
-1. (Optional) Select **Auto-Onboard** to have Privilege Secure manage the computers it finds. See the next section.
+1. (Optional) Select **Auto-Onboard** to have Privilege Secure manage the computers it finds. See [Auto-onboard computers](#auto-onboard-computers).
 1. Select **Save**.
 1. Select **Sync Now** to map the OU to the group immediately.
 

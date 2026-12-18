@@ -54,7 +54,7 @@ The account can be a manually managed account, or an account that a secret vault
 
 ### Prerequisites
 
-- The account is managed by Privilege Secure, or it's in a secret vault in Privilege Secure. See [Secret vaults](/docs/privilegesecure/26.12/resources/secret-vaults.md).
+- Privilege Secure manages the account, or the account is in a secret vault in Privilege Secure. See [Secret vaults](/docs/privilegesecure/26.12/resources/secret-vaults.md).
 - For an automatically managed account, rotate the password at least once after you start managing the account. Until then, Privilege Secure has no stored password for the account.
 
 ### Create the connector

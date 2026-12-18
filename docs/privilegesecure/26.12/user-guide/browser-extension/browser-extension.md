@@ -17,7 +17,7 @@ With the extension, you can:
 - Sign in to Privilege Secure from the extension popup with your credentials, multi-factor authentication (MFA), or an OpenID Connect provider that your administrator configured.
 - See the website activities that your access policies give you, and start a session for one of them.
 - Fill the managed account's credentials into the site's sign-in form, or copy the username and password to the clipboard.
-- Watch the time remaining in the session. A **REC** icon shows on the extension when the page is being recorded.
+- Watch the time remaining in the session. A **REC** icon shows on the extension when the extension records the page.
 - Extend or end a session from the extension.
 
 To open an RDP or SSH resource from outside your network, use the Remote Access Gateway instead. See [Remote Access Gateway browser sessions](/docs/privilegesecure/26.12/remote-access-gateway/user-guide/browser-sessions.md).

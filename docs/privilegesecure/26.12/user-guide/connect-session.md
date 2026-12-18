@@ -27,7 +27,7 @@ Click the **connect** icon. What happens next depends on the session type:
 | Web | Opens the website in a new browser tab. |
 | File | Downloads the encrypted file. |
 
-The console hands the `ssh://` link to your operating system, so an SSH client must be registered for the `ssh://` protocol on your computer. To register one, see [Launch a local SSH client from the console](/docs/privilegesecure/26.12/user-guide/connect-own-client.md#launch-a-local-ssh-client-from-the-console).
+The console hands the `ssh://` link to your operating system, so you must register an SSH client for the `ssh://` protocol on your computer. To register one, see [Launch a local SSH client from the console](/docs/privilegesecure/26.12/user-guide/connect-own-client.md#launch-a-local-ssh-client-from-the-console).
 
 A locked session can't be launched. If an administrator locked your session, contact them.
 

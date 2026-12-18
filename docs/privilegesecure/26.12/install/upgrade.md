@@ -85,7 +85,7 @@ Upgrade each remote service node with its own installer. See the [high availabil
 ### What the upgrade keeps
 
 - The SAML templates, when you upgrade from 26.03.2 or later.
-- The IIS site bindings for the console. The upgrade doesn't remove the console's IIS site, so its bindings stay. After the new files are installed, the installer re-applies each binding that has a certificate. If a binding's certificate is no longer in the server's certificate stores, the installer skips it, so check that binding after the upgrade.
+- The IIS site bindings for the console. The upgrade doesn't remove the console's IIS site, so its bindings stay. After it installs the new files, the installer re-applies each binding that has a certificate. If a binding's certificate is no longer in the server's certificate stores, the installer skips it, so check that binding after the upgrade.
 - The database connection settings and the JSON Web Token (JWT) settings. The installer doesn't overwrite these files, so a non-default database host stays.
 
 ### Upgrade PostgreSQL from 16 to 18

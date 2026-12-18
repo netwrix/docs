@@ -112,7 +112,7 @@ A newly managed account has **Rotate on Session Start** and **Rotate on Session 
 
 The rotate options apply only to accounts with method **Automatic** and no dependents. Privilege Secure doesn't rotate an account with dependents at the start or end of a session. The session's action log records "Not triggering password rotation for service account" instead. When several credential-release sessions use the same account at once, only the first session rotates the password at the start. At the end, the account is rotated and disabled only when the last of those sessions ends.
 
-Privilege Secure also changes the state of a managed account around a session. In a resource-based session, the account is enabled when the session starts and disabled when it ends. In a credential-release session, the account is disabled again after the release by default.
+Privilege Secure also changes the state of a managed account around a session. In a resource-based session, Privilege Secure enables the account when the session starts and disables it when it ends. In a credential-release session, the account is disabled again after the release by default.
 
 You can set the options on the **Credentials** page or on the **Users** tab of the resource, domain, or database that holds the account.
 
@@ -137,7 +137,7 @@ To set the options from a resource instead, open the resource, domain, or databa
 These options belong to the account on the resource. You can't set them for each requesting user.
 :::
 
-When the last credential-release session that uses the account ends, Privilege Secure disables the account. It doesn't disable a vaulted account or the built-in administrator account of a server. With **Keep Enabled** selected, it leaves the account enabled instead. To keep any other account enabled, including the built-in domain Administrator, select **Keep Enabled**. **Keep Enabled** is cleared by default, so the account is disabled after the release. Privilege Secure reads the setting only for credential-release sessions, so it has no effect on resource-based sessions.
+When the last credential-release session that uses the account ends, Privilege Secure disables the account. It doesn't disable a vaulted account or the built-in administrator account of a server. With **Keep Enabled** selected, it leaves the account enabled instead. To keep any other account enabled, including the built-in domain Administrator, select **Keep Enabled**. **Keep Enabled** is cleared by default, so Privilege Secure disables the account after the release. Privilege Secure reads the setting only for credential-release sessions, so it has no effect on resource-based sessions.
 
 ## Give approval-gated access to a privileged account
 

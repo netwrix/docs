@@ -18,7 +18,7 @@ The Privilege Secure console is a web application. You open it in a browser, sig
   ```
 
   `<nps-server>` is the NetBIOS name, fully qualified domain name (FQDN), or IP address of the server that runs Privilege Secure. A firewall can restrict access to the server, so ask your administrator if the page doesn't load.
-- If you're the administrator who installed the product and this is the first sign-in, see [Run the setup wizard](/docs/privilegesecure/26.12/install/first-launch.md) for the setup wizard.
+- If you're the administrator who installed the product and this is the first sign-in, see [Run the setup wizard](/docs/privilegesecure/26.12/install/first-launch.md).
 
 To reach the console from outside the network through a browser, see [Sign in to the Remote Access Gateway portal](/docs/privilegesecure/26.12/remote-access-gateway/user-guide/sign-in.md).
 

@@ -84,7 +84,7 @@ The host in the archive path must match an entry exactly. Privilege Secure doesn
 ### Turn on audit retention
 
 :::warning
-After the archive copy is verified, Privilege Secure deletes the audit records from the database. The **DB Change History** page and other reports that read audit data, such as session history, no longer show the archived records.
+After Privilege Secure verifies the archive copy, it deletes the audit records from the database. The **DB Change History** page and other reports that read audit data, such as session history, no longer show the archived records.
 :::
 
 1. Select **System Settings** > **Data Retention**.
