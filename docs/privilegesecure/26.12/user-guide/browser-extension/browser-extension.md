@@ -31,11 +31,7 @@ A web session runs in your own browser, in a tab that the extension controls. Th
 3. The extension records the tab while the session runs, sends the recording to Privilege Secure, and shows a **REC** icon.
 4. The extension stays connected to the Privilege Secure server. If the connection drops, or you end the session, the extension closes the session and locks the tab.
 
-{/* TODO verify: with R&D that website traffic never passes through a Privilege Secure server. To segment a web application behind Privilege Secure, use the Remote Access Gateway or a network control, not the browser extension. */}
-
 The extension decides which pages belong to a session by the URLs and match types on the website resource. A tab whose address matches the resource, but that doesn't have a running session, shows the message "Please start the session for this tab". See [Why a tab is locked](#why-a-tab-is-locked).
-
-{/* TODO verify: with R&D that a dedicated browser profile is the supported way to keep a privileged and a regular sign-in apart, and whether the extension is supported in InPrivate or incognito windows. */}
 
 ## Keep privileged and regular sign-ins apart
 

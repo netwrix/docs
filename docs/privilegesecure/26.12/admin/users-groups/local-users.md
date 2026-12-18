@@ -66,8 +66,6 @@ An exclusive connector blocks every password sign-in, including this account. Do
 
 If no account in the Administrator role can sign in, the console has no way to restore access. Contact Netwrix Support. For lockouts, see [Keep a second administrator](/docs/privilegesecure/26.12/admin/users-groups/user-details.md#keep-a-second-administrator).
 
-{/* TODO verify: lab-confirm (1) a local user with the Administrator role and Internal MFA signs in through https://<nps-server>:6500/?adlogin=1 with Domain <none> while a SAML connector is the default; (2) the same sign-in is refused with "Not an allowed login method." while a SAML connector is exclusive. */}
-
 ## Change your own password
 
 Local users change their own passwords from **User Options** > **Settings** > **Change Password**. Enter **Old Password**, **Password**, and **Confirm Password**, then click **Save**. After a successful change, the console signs the user out and shows the sign-in page.

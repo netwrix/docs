@@ -189,8 +189,6 @@ Cmnd_Alias CMD_JSMITH_<SESSION_ID>_00001 = /usr/bin/systemctl
 jsmith ALL=(RA_JSMITH_<SESSION_ID>_00001) NOPASSWD:SETENV: CMD_JSMITH_<SESSION_ID>_00001
 ```
 
-{/* TODO verify: capture a real rule file from a lab session and confirm the file name and content match these examples. */}
-
 Privilege Secure checks the rule with `visudo` and sets the file mode to `440`. **Remove Sudoers rule** deletes the file for the same session.
 
 ### What the service account needs
@@ -225,5 +223,3 @@ If the action succeeded but the user still can't use `sudo`, check these items o
 1. The name on the account line matches the account that the user signed in with: `id -un`. With **Username Format** set to `Username@Domain`, a login account in the form `DOMAIN\user` is written as `user@DOMAIN`. For a local account on the resource, set **Username Format** to `Username`.
 1. **Prompt for password** is cleared if the user must run commands without a password.
 1. Run `sudo -l` as the user to list the rules that `sudo` applies.
-
-{/* TODO verify: the login account name format of an Activity Token session on a Linux resource with the default Login Account Template, and whether the default Username@Domain format then writes a name that doesn't match the local account. */}

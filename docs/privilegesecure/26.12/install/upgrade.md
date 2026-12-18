@@ -82,8 +82,6 @@ The upgrade keeps the existing encryption key and creates one only when none exi
 
 Upgrade each remote service node with its own installer. See the [high availability upgrade article](/docs/kb/privilegesecure/high-availability-and-clustering/configuring-and-upgrading-in-high-availability-mode-and-using-remote-services-configurations).
 
-{/* TODO verify: the complete list of folders the installer writes to, including the PostgreSQL data folder path on a PostgreSQL 18 server, and whether a custom installation path changes the list. */}
-
 ### What the upgrade keeps
 
 - The SAML templates, when you upgrade from 26.03.2 or later.
@@ -130,11 +128,7 @@ These points apply to the migration:
 - The migration switches local password authentication in `pg_hba.conf` to `scram-sha-256`.
 - Migration logs are in `C:\ProgramData\Stealthbits\PAM\Log`. See [Troubleshoot installation and upgrade](/docs/privilegesecure/26.12/install/troubleshoot-installation.md).
 
-{/* TODO verify: whether Netwrix supports removing PostgreSQL 16 and its data folder after a successful migration, and the recommended steps. */}
-
 ### Servers that still run PostgreSQL 12
-
-{/* TODO verify: the supported path for a server that still runs PostgreSQL 12, and whether the 26.07 Setup Launcher is the right tool for the first step. */}
 
 The 26.12 Setup Launcher migrates only from PostgreSQL 16. It doesn't detect PostgreSQL 12 data. On such a server, the launcher offers **Install PostgreSQL18** instead of a migration. Don't click it. Upgrade to 26.07 first, and complete its PostgreSQL 12 to 16 migration. Then upgrade to 26.12.
 

@@ -71,8 +71,6 @@ If a session to an NLA target fails to connect, check these settings on the targ
 
 The session log shows a hint with the failure. For the "ERRCONNECT_SECURITY_NEGO_CONNECT_FAILED" error, see the Knowledge Base article [Resolving ERRCONNECT_SECURITY_NEGO_CONNECT_FAILED for Windows RDP sessions](/docs/kb/privilegesecure/troubleshooting-and-errors/resolving-errconnect-security-nego-connect-failed-for-windows-rdp-sessions).
 
-{/* TODO verify: with R&D the supported NLA behavior, including whether Privilege Secure requires NLA to stay enabled on targets and which Windows policies block the connection. */}
-
 ### Non-domain-joined hosts
 
 On a Windows host that isn't joined to a domain, remote PowerShell can fail with "Access is denied" for a local service account. User Account Control (UAC) filters remote sign-ins by local accounts, which causes the error. First, confirm that the service account is a member of the local **Administrators** group on the host. If the error continues, run this command in a PowerShell session that you started as an administrator:

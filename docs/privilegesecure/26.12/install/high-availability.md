@@ -43,8 +43,6 @@ For the full setup and upgrade procedures, use these Knowledge Base articles:
 
 The HA manager supports PostgreSQL 18, the version that the 26.12 installer provides. It finds the installed PostgreSQL version on each server and uses its Windows service, for example `postgresql-x64-18`. It also works with PostgreSQL 16 and 12. Run the same PostgreSQL major version on both servers of a pair. Replication copies the database files, so it doesn't work across major versions.
 
-{/* TODO verify: the exact message the HA manager shows when the secondary setup fails. */}
-
 The servers in a pair must reach each other on the console port, 6500 by default, and on the PostgreSQL port. See [Ports](/docs/privilegesecure/26.12/requirements/ports.md).
 
 The HA manager takes the PostgreSQL port from the database settings of the Privilege Secure configuration, which default to 5432. If none is set, it uses 5432. If your PostgreSQL instance listens on a different port, enter that port in the HA manager.
@@ -54,8 +52,6 @@ To upgrade a high availability pair, fail over and upgrade the secondary server,
 
 An upgrade to 26.12 moves each server's database from PostgreSQL 16 to PostgreSQL 18. Complete the migration on both servers before you re-establish replication.
 :::
-
-{/* TODO verify: the supported order for the PostgreSQL 16 to 18 migration in an active-passive pair, for example whether the secondary is migrated or rebuilt from the primary with the HA manager. */}
 
 ## Set up replication between two servers
 

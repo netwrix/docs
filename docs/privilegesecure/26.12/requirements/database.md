@@ -16,8 +16,6 @@ The bundled database uses port 5432 by default. A server that was migrated from 
 
 When you upgrade from 26.07 or 26.03, the Setup Launcher migrates the bundled database from PostgreSQL 16 to PostgreSQL 18. See [Upgrade PostgreSQL from 16 to 18](/docs/privilegesecure/26.12/install/upgrade.md#upgrade-postgresql-from-16-to-18).
 
-{/* TODO verify: the minimum PostgreSQL version that Netwrix supports for a PostgreSQL database that you provide, and whether 26.12 still supports PostgreSQL 16 there. */}
-
 Follow these guidelines for PostgreSQL versions:
 
 - You can apply minor updates within PostgreSQL 18. Back up the database first.
@@ -30,8 +28,6 @@ A SQL Server deployment is an advanced configuration that requires additional su
 :::
 
 Privilege Secure supports Microsoft SQL Server 2022.
-
-{/* TODO verify: the minimum supported SQL Server version for 26.12, and whether later versions such as SQL Server 2025 are supported. */}
 
 ## High availability
 

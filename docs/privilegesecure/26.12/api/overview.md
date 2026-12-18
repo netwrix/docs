@@ -17,8 +17,6 @@ Netwrix publishes an OpenAPI specification for the REST API. The specification d
 - To browse the endpoints, see the [API reference](/docs/privilegesecure/26.12/api/reference/index.md). It's generated from the specification.
 - To download the specification, use [privilegesecure-26.12.json](/openapi/privilegesecure-26.12.json). It's an OpenAPI 3.0 JSON file.
 
-{/* TODO verify: this section uses the specification published for 26.07.3. Replace the file and the link when Netwrix publishes the 26.12 specification, which adds endpoints such as the expected object counts of a domain sync. */}
-
 Privilege Secure 26.12 has some endpoints that the specification and the reference don't list yet.
 
 ## Base URL

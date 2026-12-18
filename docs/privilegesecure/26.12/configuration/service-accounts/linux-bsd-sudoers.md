@@ -150,8 +150,6 @@ The session log shows the result of the remove step:
 
 Also check that the activity still has its automatic disable or delete step. If someone removed that step, Privilege Secure doesn't remove the account. See [Remove the automatic account steps](/docs/privilegesecure/26.12/configuration/activities/actions.md#remove-the-automatic-account-steps).
 
-{/* TODO verify: on Ubuntu 24.04, which processes can restart after pkill and block userdel (for example a systemd user manager with lingering enabled), and the exact userdel error text. */}
-
 ## Check the policy
 
 1. Validate the file before you rely on it:
