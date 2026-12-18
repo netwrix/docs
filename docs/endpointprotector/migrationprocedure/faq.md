@@ -295,7 +295,7 @@ Keeping two live EPP Server instances in production at the same time can have li
 
 Netwrix doesn't support reverting or downgrading an EPP Server to an older version, on any migration or upgrade path. If you discover critical issues after migrating, you can only rely on your own backups — specifically, the pre-migration VM snapshot of your old server. This is why keeping the old server VM alive and taking a snapshot before migration is mandatory.
 
-Check that the version on your pre-migration snapshot is still supported before you roll back to it. Rolling back to a version past its support lifecycle leaves you without security patches or Netwrix Support — see [Netwrix Endpoint Protector Server Supportability](/docs/endpointprotector/supportability/server-supportability) before deciding to roll back.
+Check that the version on your pre-migration snapshot is still supported before you roll back to it. Rolling back to a version past its support lifecycle leaves you without security patches or Netwrix Support — see [Netwrix Endpoint Protector Server Supportability](/docs/endpointprotector/gettingstarted/supportability/server-supportability) before deciding to roll back.
 
 Contact Netwrix Support before attempting any rollback.
 

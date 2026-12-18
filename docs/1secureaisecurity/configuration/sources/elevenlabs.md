@@ -87,7 +87,7 @@ The test reads the agent list with the key.
 | "No credential is stored for this source." | No key is stored. | Click **Edit**, and paste the key. |
 | "The stored credential can't be used. Enter it again." | AI Security can't use the stored key. | Click **Edit**, and paste the key again. |
 | "The platform refused the credential. It is wrong, expired or revoked." | ElevenLabs refused the key: it is wrong, or deleted. | Create a new key, and paste it under **Edit**. |
-| "The credential works, but access was denied. A permission is missing." | ElevenLabs accepted the key and refused the agent list. Under **Technical details**, the test says: "Create an ElevenLabs API key with read access to Conversational AI and to workspace webhooks, then save it in the source's settings." | Edit the key's restrictions, or create a new key with that access. |
+| "The credential works, but access was denied. A permission is missing." | ElevenLabs accepted the key and refused the agent list. Under it, the test says: "Create an ElevenLabs API key with read access to Conversational AI and to workspace webhooks, then save it in the source's settings." | Edit the key's restrictions, or create a new key with that access. |
 | "The platform didn't answer, or said it is down or busy." | ElevenLabs didn't answer. | Test again later. |
 | "The platform didn't answer in time." | ElevenLabs didn't answer in time. | Click **Test again**. |
 | "A live connection test isn't available for this platform. All required settings are entered." | AI Security has no live test for this platform. | Run a scan to prove the key. |

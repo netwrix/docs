@@ -1,0 +1,206 @@
+---
+title: "Netwrix Endpoint Protector Agent Support Policy"
+sidebar_label: "Client Statement"
+description: "Learn which EPP Client (agent) versions and client operating systems Netwrix supports, how to roll out updates in phases, and how to stay supported."
+sidebar_position: 10
+---
+
+# Netwrix Endpoint Protector Agent Support Policy
+
+Netwrix supports and enhances only the current shipping version of the Netwrix Endpoint Protector (EPP) Client, also called the EPP agent.
+
+You can download the latest EPP agent for each OS (and the latest EasyLock client) **only** from the Netwrix portal. Note, some previous versions of EPP Server allowed you to acquire the agent directly from within the server. Netwrix has phased out that option in favor of this modern approach.
+
+The following sections cover key points about the support policy and recommendations for rolling out agent updates.
+
+:::note
+This supportability document covers only the EPP agent and client components, not the Server. For a server-specific supportability statement, read the companion guide “Netwrix Endpoint Protector Server-Side Support Policy.”
+:::
+
+:::note
+In this document, “EPP Agent” refers collectively to the EPP Client and the EE Client (Enforced Encryption, EasyLock), which Netwrix installs as agent applications on the endpoint operating system. EPP agents consist of two parts: the EPP Client itself and the EasyLock client. This support guide applies equally to both.
+:::
+
+## Support Policy Overview
+
+The Agent support policy includes the following:
+
+- Current Shipping Version Only: Netwrix supports only the latest available version of the EPP agent for each client OS. This ensures access to the newest features, performance improvements, and bug fixes.
+- Bug Fixes: Netwrix addresses critical bugs immediately and then re-ships the agent to the Netwrix portal, where it's available for all customers. The EPP agent has no fixed release timeline.
+- Feature Updates: Netwrix generally introduces new features alongside EPP server releases (or patches to EPP servers). The latest EPP client can accept those new directives from the fully-patched server.
+- Proactive Testing Encouraged: Netwrix advises customers to maintain endpoints on EPP agent versions released within the past year for optimal compatibility, bug fixes, and security fixes.
+
+Staying as close as possible to the latest release reduces the risk of encountering untested upgrade paths or outdated behaviors.
+
+Netwrix supports only the latest EPP Agent (including the EasyLock client), and applies all fixes (bugs, security updates, and so on) to the latest agent before re-shipping it to the Netwrix portal.
+
+## How to Stay Supported (Fully)
+
+To maintain full support and avoid disruptions, follow these recommendations:
+
+- Regular Updates: Keep both the EPP server and agent versions current. Staying within one version of the latest EPP server release ensures continued access to new features and fixes.
+- EPP Cumulative updates: When a new patch for EPP server version is available, test the update in your environment promptly to ensure compatibility and performance.
+- Issue Reproduction: To ensure the most accurate troubleshooting, Netwrix Support will ask you to reproduce issues using the latest agent (and server, if applicable). This ensures that testing runs against the supported configuration and that Netwrix can deliver a fix more quickly. If you can't update your production environment immediately, validate the issue in a test environment using current versions.
+- The following decision tree shows how Netwrix can help you fastest:
+
+```mermaid
+flowchart TD
+    Q1["Do you have an issue?"] --> Q2{"Are you running the<br/>latest EPP agent?"}
+
+    Q2 -->|"Yes"| Q3{"Are you on the latest EPP server<br/>(fully patched)?"}
+    Q2 -->|"No"| Q4{"Can you reproduce the issue using the<br/>latest agent in a test environment?"}
+
+    Q3 -->|"Yes"| A1["Proceed: Support will engage<br/>using your production logs."]
+    Q3 -->|"No"| A2["Recommendation: Update to the latest server<br/>or reproduce the issue in a test lab."]
+
+    Q4 -->|"Yes"| A3["Proceed: Share test logs with<br/>support for full analysis."]
+    Q4 -->|"No"| A4["Action required: Update your environment or replicate<br/>in a lab using supported versions."]
+
+    classDef proceed fill:#e8f8f0,stroke:#28a745,color:#1e7e34
+    classDef recommend fill:#fdf6d8,stroke:#d4ac0d,color:#7d6608
+    classDef action fill:#fdecea,stroke:#d9534f,color:#8a1f1b
+
+    class A1,A3 proceed
+    class A2 recommend
+    class A4 action
+```
+
+## How to Get the Best Support Experience
+
+Upgrading every server and endpoint in your environment to the very latest version isn't always possible immediately. However, for the most accurate diagnosis and resolution of issues, Netwrix support engineers work from environments running a supported EPP Server (with the latest cumulative patches) together with the latest EPP Agent.
+
+To make troubleshooting easier without disrupting your production environment, many customers choose to maintain a small test lab. With this approach, you can:
+
+- Validate updates and patches in a safe setting before full deployment
+- Test new major versions and Offline Patches ahead of time
+- Verify the latest agent’s compatibility with your systems
+
+If needed, Netwrix can usually provide complimentary licenses for this type of lab environment.
+
+As long as you can replicate a concern with a supported server (with latest patch) and latest client (in production or a test environment), Netwrix will then work to fix it.
+
+When you replicate an issue in this “latest environment” — whether in production or in your lab — the Netwrix support team can work more quickly and effectively to help resolve it.
+
+## Testing and Rolling Out EPP Agent Updates
+
+Netwrix recommends a phased, ring-based rollout for EPP Agent updates. For the recommended rings, percentages, and how to define them, see [Test and Roll Out EPP Client Updates](/docs/endpointprotector/install/eppclient/eppclientrollout.md).
+
+## How to Stay Supported
+
+Not all customers can update immediately. Keep the following in mind:
+
+- The latest EPP server always has the newest features and directives that it can deliver to the agent. Therefore the latest agent is always the best choice.
+- Reproduction of Issues: If you encounter a bug or problem, the Netwrix support team will require you to replicate the issue on the latest agent version. Netwrix Support needs logs from this latest agent version to proceed with troubleshooting.
+- Regular Updates Recommended: While you can continue to use older agent versions, Netwrix highly recommends staying (at least) on versions released within the past six months. This ensures you benefit from the latest fixes and features. Only the latest EPP agent is within Full Support.
+- Testing on Clean Machines: To facilitate accurate troubleshooting, maintain a 'clean' testing machine with minimal software installed. Use this machine for pre-rollout testing and issue validation.
+
+## Lifecycle of Updates
+
+For planning purposes, here is the typical Netwrix cadence for shipping:
+
+- Regular Agent Updates: Netwrix releases new agent versions approximately every 4–6 weeks. These releases include bug fixes, performance improvements, and feature updates that don't require a server update.
+- Agent updates along with EPP server: If a new feature ships in EPP server which requires the EPP agent, Netwrix aims to ship the matching EPP agent at nearly the same time as the EPP server.
+
+Note: This could mean that Netwrix releases a bugfix for the agent on a Monday and, if EPP server ships with a new feature, replaces the agent in the Netwrix portal the same week. This likely won’t happen often, but it’s possible. In this case, you’re welcome to use the “bugfix only” release, or the newest EPP agent, which shipped with support for any new EPP server features.
+
+- Notification of Updates: Netwrix notifies customers of new versions via the Netwrix Community only
+- Hotfixes: Through hotfix releases, Netwrix may address critical issues that affect a single customer in an unusual scenario. These hotfix releases work the same as any other EPP agent release: Netwrix replaces the existing EPP agent version in the portal with a fix that helps this one customer and anyone else affected by the bug. In these cases, Netwrix makes the latest EPP agent available immediately in the Netwrix portal and may or may not pair it with a broad announcement if it doesn’t affect many customers and isn't a security concern.
+
+## Client OS Supportability Statement
+
+Netwrix develops and tests Netwrix Endpoint Protector (EPP) Agents against actively supported operating systems to ensure security, compatibility, and reliability. This means the agent support lifecycle aligns with the vendor‑published support timelines for each platform.
+
+Following the official operating system vendor policies lets Netwrix:
+
+- Deliver stable, fully tested updates
+- Ensure compatibility with the latest OS features and security updates
+- Avoid security and reliability risks associated with unsupported operating systems
+
+The following outlines the current Netwrix OS support approach for Windows, macOS, and Linux environments, including version requirements, exceptions, and links to vendor documentation for up‑to‑date lifecycle information.
+
+### Processor Architecture Support
+
+The EPP Client supports both x86-64 and ARM64 processor architectures across all three supported platforms:
+
+- **Windows** — x86-64 and ARM64 (Windows on ARM)
+- **macOS** — x86-64 (Intel) and ARM64 (Apple Silicon)
+- **Linux** — x86-64 and ARM64 (RHEL 10.x and Ubuntu 26.04)
+
+This ensures consistent Data Loss Prevention (DLP) coverage regardless of the underlying CPU architecture, including on Apple Silicon Macs, Windows on ARM devices, and ARM-based Linux servers.
+
+### Windows Client and Server OS Support
+
+Netwrix Endpoint Protector (EPP) Agent supports all **Microsoft Windows client and server operating systems** that remain within Microsoft’s **Mainstream Support** or **Extended Security Update (ESU)** phase. This includes:
+
+- **Client OS**: [Microsoft Supported Versions – Windows Client](https://learn.microsoft.com/en-us/windows/release-health/supported-versions-windows-client)
+- **Server OS**: [Microsoft Supported Versions – Windows Server](https://learn.microsoft.com/en-us/windows/release-health/windows-server-release-info)
+
+_Extended Support Behavior_
+
+When a Windows OS transitions from **Mainstream** to **Extended Support**, Netwrix will adopt a **“Best Effort” support model**, which includes:
+
+- Providing assistance with known issues, where possible
+- Continuing agent operation, assuming compatibility
+- Avoiding development of new fixes or enhancements for those platforms
+
+However, **legacy operating systems may lack compatibility with modern security components** that current environments increasingly require, such as updated encryption libraries or secure communications mechanisms. These limitations are outside Netwrix’s control and may impact agent reliability or feature availability.
+
+#### Windows 10 End of Life Note
+
+Windows 10 has reached end of support. Netwrix will treat Windows 10 the same as other Extended Support operating systems:
+
+- Netwrix won't commit development fixes for OS-specific issues
+- Operation is “best effort” only
+- Netwrix notes any known incompatibilities in the Netwrix Community Release Notes
+
+[Source: Microsoft announcement](https://support.microsoft.com/en-us/windows/windows-10-support-has-ended-on-october-14-2025-2ca8b313-1946-43d3-b55c-2b95b107f281#:~:text=Windows%2010%20support%20has%20ended%20on%20October%2014%2C%202025%20%2D%20Microsoft%20Support.)
+
+_General Guidance_
+
+Netwrix strongly encourages customers to plan migrations to supported operating systems ahead of published Microsoft end-of-life (EOL) timelines. This ensures continued compatibility, access to full product capabilities, and ongoing support.
+
+**Important:**
+Netwrix **doesn't support** EPP on early builds of Windows 10 64bit, Windows 10 32bit, Windows Server 2019, Windows Server 2016, Windows Server 2012 R2, Windows Server 2008, Windows 7, Windows XP, or any earlier versions. The final EPP Agent build with “best effort” support for these operating systems is 5.9.4.0 (Windows version 6.2.3.1010). Netwrix won't produce future builds for them.
+
+### macOS Clients
+
+For macOS endpoints, Netwrix follows Apple’s official macOS support policy. Netwrix tests and certifies each EPP Client release against the current macOS release and the three prior major versions (n‑3), consistent with Apple’s three‑year maintenance cycle.
+
+More information:
+
+- [Apple macOS Release Notes](https://developer.apple.com/documentation/macos-release-notes)
+- [macOS End‑of‑Life Dates](https://endoflife.date/macos)
+
+### Linux Clients
+
+Netwrix delivers DLP coverage across a wide set of Linux distributions, spanning officially certified, on-request, and community-compatible builds. The EPP Client for Linux is kernel neutral: it doesn't rely on kernel-level modules, which keeps it broadly compatible across Linux distributions and kernel versions without a rebuild for each one. See [Kernel Independence](/docs/endpointprotector/configuration/eppclients/agent.md#kernel-independence) in the EPP Client documentation for details.
+
+Netwrix tests and certifies the EPP Client for Linux against:
+- Ubuntu LTS versions that are still within their official support lifecycle
+- Red Hat Enterprise Linux versions that are still within their official support lifecycle (highest minor release for each version only.)
+
+References:
+- [Ubuntu Release Cycle](https://ubuntu.com/about/release-cycle)
+- [Red Hat Updates and Support Policy](https://access.redhat.com/support/policy/updates/errata)
+
+Netwrix doesn't build an EPP Client for the following Linux distributions by default:
+- Debian
+- Fedora
+- SUSE
+- OpenSUSE
+- SLED Linux Enterprise Server
+- Pardus OS
+- AWS Linux 2
+
+Netwrix builds a Client for the latest version of any of these, or for a custom Linux distribution, on request, as a **Feature Request (FR)** through Netwrix Support.
+
+Netwrix Product Management reviews and prioritizes these requests, which may involve a billable service. After approval, Netwrix builds the client using a **Quick Test** process in QA, and you're responsible for verifying that all functionality works as expected.
+
+:::note
+For Ubuntu-based distributions outside the officially tested and certified list, such as Mint Linux, and RHEL-based distributions such as Rocky Linux, Oracle Linux, or CentOS, the EPP Client installer built for the corresponding base version generally works without additional configuration. In some cases, the Linux administrator might need to manually adjust dependencies to match the base distribution. For installation steps, see [Linux](/docs/endpointprotector/install/eppclient/installeppclient.md#linux) install guide under Agent install parameters in the Install the EPP Client documentation.
+:::
+
+## Final Thoughts
+
+Use a supported operating system and the latest version of the Netwrix Endpoint Protector agent to get the latest features and fixes. Roll out EPP updates in phases and on a regular schedule.
+<br/>For assistance with your rollout strategy, contact the Netwrix support team.

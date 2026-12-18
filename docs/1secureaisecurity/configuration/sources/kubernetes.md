@@ -77,13 +77,15 @@ AI agents often run as ordinary workloads in a cluster. The cluster is the one p
 3. Create a token for the service account.
 
    ```sh
-   kubectl create token onesecure-ai-security -n onesecure-ai-security --duration=8760h
+   kubectl create token onesecure-ai-security -n onesecure-ai-security --duration=2160h
    ```
 
-   A token that doesn't expire is a secret of type `kubernetes.io/service-account-token` in the same namespace. Use it only if your policy allows a token with no expiry.
+   Kubernetes recommends tokens that end. Ask for the shortest life your team will renew, and set a reminder: scans stop reading the cluster when the token ends. This example asks for 90 days. The API server may cap it lower.
+
+   A token that doesn't expire is a secret of type `kubernetes.io/service-account-token` in the same namespace. Kubernetes advises it only where a token that ends won't do, so use it only if your policy allows a token with no expiry.
 
    :::warning
-   The token expires after the duration you ask for, and the API server may cap it lower. Create a new token, and enter it under **Edit** on the source before the old one expires.
+   The token expires after the duration you ask for. Create a new token, and enter it under **Edit** on the source before the old one expires.
    :::
 
 4. If the API server uses the cluster's own authority, print the cluster's certificate authority (CA) certificate as PEM text.

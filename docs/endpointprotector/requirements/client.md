@@ -36,7 +36,7 @@ instead.
 
 :::note
 For the supported operating systems and lifecycle policy for each platform, see
-[Client Supportability](/docs/endpointprotector/supportability/client-supportability.md).
+[Client Supportability](/docs/endpointprotector/gettingstarted/supportability/client-supportability.md).
 :::
 
 ## Resource Consumption

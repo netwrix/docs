@@ -33,11 +33,11 @@ openssl req -x509 -newkey rsa:2048 -nodes -sha256 -days 730 \
 
 Upload `mip-labeling.crt` to the app registration. You paste the contents of both files into Access Analyzer when you authenticate.
 
-Labels that encrypt need more: two Azure Rights Management permissions and two tenant settings. See [Requirements](labels-that-encrypt.md#requirements).
+Labels that encrypt need more: two Azure Rights Management permissions and three tenant settings. See [Requirements](labels-that-encrypt.md#requirements).
 
 ## Turn on MIP labeling
 
-1. Go to **Settings**, and under **Scanning**, click **Classification**.
+1. Go to **Settings > Classification**.
 2. Click the **MIP labels** tab.
 3. Under **Microsoft Information Protection**, turn on **Enable MIP labeling**.
 
@@ -93,7 +93,7 @@ Disconnecting deletes the stored certificate and the synced labels. MIP labeling
 
 ## Troubleshooting
 
-When Microsoft Entra or Access Analyzer refuses the credential, the dialog shows **Could not authenticate the account** with one of these reasons:
+When Access Analyzer refuses a value, the reason appears under the field it's about. When Microsoft Entra refuses the sign-in, the dialog shows **Could not authenticate the account** with Microsoft's reason.
 
 | Message | Cause and fix |
 |---|---|
@@ -101,8 +101,8 @@ When Microsoft Entra or Access Analyzer refuses the credential, the dialog shows
 | "tenantId must be a tenant GUID or a domain name" | **Tenant ID or domain** isn't a tenant ID or a domain name. |
 | "clientId must be an application (client) ID GUID" | **Application (client) ID** isn't a client ID. Copy it from the app registration's overview. |
 | "no certificate found in certificatePem" | **Certificate (PEM)** doesn't hold a PEM certificate. Paste the whole file, including the `BEGIN` and `END` lines. |
-| "no private key found in privateKeyPem" | **Private key (PEM, unencrypted RSA)** doesn't hold a PEM private key. |
+| "no private key found in privateKeyPem" | **Private key (PEM, unencrypted RSA)** doesn't hold a PEM private key that Access Analyzer can read. An elliptic curve key that starts with `-----BEGIN EC PRIVATE KEY-----` gets this message too. Create an RSA certificate. |
 | "encrypted private keys are not supported; supply an unencrypted PEM key" | A passphrase protects the key. Export the key without a passphrase. |
-| "the private key must be an RSA key" | The certificate or the key uses another algorithm, such as elliptic curve. Create an RSA certificate. |
+| "the private key must be an RSA key" | The key starts with `-----BEGIN PRIVATE KEY-----` but uses another algorithm, such as elliptic curve. Create an RSA certificate. |
 | "the private key does not belong to the certificate" | The certificate and the key come from different pairs. |
 | "the certificate has expired" or "the certificate is not valid yet" | The current date is outside the certificate's validity period. |

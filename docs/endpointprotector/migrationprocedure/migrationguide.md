@@ -15,11 +15,11 @@ Netwrix discontinued support for Endpoint Protector Server version **5.9.4.2 and
 
 **Complete migration to the new image-based platform immediately.**
 
-For the full support lifecycle and version status, see: [Netwrix Endpoint Protector Server Supportability](/docs/endpointprotector/supportability/server-supportability)
+For the full support lifecycle and version status, see: [Netwrix Endpoint Protector Server Supportability](/docs/endpointprotector/gettingstarted/supportability/server-supportability)
 :::
 
 :::note
-This guide covers **on-premises (Self-Hosted)** deployments only. The Netwrix team migrates Netwrix-hosted **SaaS** appliances directly, so customers don't need to take any action. Unlike the self-hosted paths in this guide, SaaS migrations **do** carry historical log data over as part of that Netwrix-managed process — after migration, SaaS customers see two tabs in the Reports menu: one for historical data still held in MySQL, and one for current data captured and stored in CrateDB going forward. See [Deployment Models: SaaS vs. Self-Hosted Update Cadence](/docs/endpointprotector/supportability/server-supportability#deployment-models-saas-vs-self-hosted-update-cadence).
+This guide covers **on-premises (Self-Hosted)** deployments only. The Netwrix team migrates Netwrix-hosted **SaaS** appliances directly, so customers don't need to take any action. Unlike the self-hosted paths in this guide, SaaS migrations **do** carry historical log data over as part of that Netwrix-managed process — after migration, SaaS customers see two tabs in the Reports menu: one for historical data still held in MySQL, and one for current data captured and stored in CrateDB going forward. See [Deployment Models: SaaS vs. Self-Hosted Update Cadence](/docs/endpointprotector/gettingstarted/supportability/server-supportability#deployment-models-saas-vs-self-hosted-update-cadence).
 :::
 
 ---

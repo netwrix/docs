@@ -14,6 +14,7 @@ Connect OpenAI so AI Security can use two kinds of key to read one OpenAI API or
 - A project owner creates each project key.
 - Sign in to the OpenAI platform at platform.openai.com.
 - Open a password manager. OpenAI shows each key once.
+- A ChatGPT Enterprise key belongs on the ChatGPT Enterprise source, not this one.
 - Turn on the agents beta for the organization. Without it, no key can read agents.
 
 ## Connect OpenAI
@@ -60,7 +61,7 @@ The test uses the Admin key only. It doesn't use the project keys, so a wrong or
 With the Admin key, AI Security reads the following:
 
 - The organization's projects and members. The members also place Codex and ChatGPT users that an endpoint product sees under this organization.
-- Every admin key and every project API key: name, owner, when it was created, and when it was last used. OpenAI never returns key values. OpenAI states no expiry on a key, so the scan records whether a key expires as not read.
+- Every admin key and every project API key: name, owner, when it was created, and when it was last used. OpenAI never returns key values. A key can be given an expiry when it is created. Where OpenAI doesn't return one for a key, whether that key expires is recorded as not read.
 - Each project's service accounts.
 - Who created each key, from the organization audit log's `api_key.created` events.
   - The scan names a member who created a key in the console, or through a key of their own, by email address.
@@ -74,7 +75,7 @@ An issue about the organization holding more than one admin key appears on **Ope
 With a project key for a project, AI Security reads the following:
 
 - The project's agents, both saved agents and those that exist only on a session: whether instructions are set, how long they are, and their first sentence, Model Context Protocol (MCP) tools, environments, their network settings, and whether an agent can run other agents. Where no network setting is stated, the platform default applies, which is unrestricted outbound.
-- Sessions, as events with a start time and a status. A source's first scan reads the sessions started in the last 3 days, or in the Activity window the organization chose under Settings. Each later scan reads on from where the previous scan stopped, and catches up on no more than the last 14 days, or the Activity window where the organization chose a longer one. The listing has no time filter, so AI Security reads it newest first and stops at the first older session.
+- Sessions, as events with a start time and a status. A source's first scan reads the sessions started in the last 3 days, or in the Activity window the organization chose under Settings. Each later scan reads on from a little before where the previous scan stopped, and catches up on no more than the last 14 days, or the Activity window where the organization chose a longer one. The listing has no time filter, so AI Security reads it newest first and stops at the first older session.
 - Vaults: which MCP servers their credentials authenticate to, with the authentication type, OAuth client ID, scopes, and expiry. AI Security never reads a secret.
 
 An agent that exists only on a session stays for a while after the last scan that saw it. The sandboxes and vaults that a session showed stay linked to a saved agent while that agent stays.
@@ -87,7 +88,7 @@ An agent that exists only on a session stays for a while after the last scan tha
 
 ### What it never touches
 
-- Instructions beyond whether they are present, their length, and their first sentence.
+- Instructions beyond whether they are present, their length, and their first sentence, cut short where it is long.
 - Session transcripts, turn output, and command text. AI Security records sessions as metadata only.
 - Secret values in vault and tool records.
 - From the audit log, anything beyond who created a key, when, and the key's ID.
@@ -110,7 +111,7 @@ An agent that exists only on a session stays for a while after the last scan tha
 | "No credential is stored for this source." or "The credential is missing settings this platform needs." | No Admin key is stored. | Click **Edit**, and enter the Admin key, and the project keys again if you use them. |
 | "The stored credential can't be used. Enter it again." | The stored keys can't be used. | Click **Edit**, and enter them again. |
 | "The platform refused the credential. It is wrong, expired or revoked." | OpenAI refused the Admin key: it is wrong, or deleted. | Create a new admin key, and enter it under **Edit**. |
-| "The credential works, but access was denied. A permission is missing." | OpenAI accepted the key and refused the project list. The test says: "Save an Admin key, created by an organization owner under Settings, API keys, Admin keys, in the source's settings." or, for an empty list, "Check that the Admin key in the source's settings belongs to the organization you meant to scan." | Put an Admin key from the right organization in **Admin key**. If the key is restricted or its permissions were edited, create a new admin key with permissions set to **All** and enter that one. |
+| "The credential works, but access was denied. A permission is missing." | OpenAI accepted the key and refused the project list. Under it, the test says: "Save an Admin key, created by an organization owner under Settings, Organization, Admin keys, in the source's settings." or, for an empty list, "Check that the Admin key in the source's settings belongs to the organization you meant to scan." Where OpenAI's answer names a missing scope, such as `api.management.read` for a project key, the test lists it under "The credential needs these scopes:". | Put an Admin key from the right organization in **Admin key**. If the key is restricted or its permissions were edited, create a new admin key with permissions set to **All** and enter that one. |
 | "The platform didn't answer, or said it is down or busy." | OpenAI didn't answer. | Test again later. |
 | "The platform slowed down the test. Wait a few minutes and test again." | OpenAI rate limited the read. This is a warning, not a missing permission. | Wait a few minutes, then click **Test again**. |
 | "The platform didn't answer in time." | OpenAI didn't answer in time. | Click **Test again**. |
