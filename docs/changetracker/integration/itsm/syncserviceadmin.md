@@ -85,6 +85,9 @@ notification Method.
 
 ## Configuration Options
 
+This table lists the shared and ServiceNow keys. For the Jira keys, see
+[Jira Integration](/docs/changetracker/integration/itsm/jira.md#configuration-keys).
+
 | Key                                                                   | Notes                                                                                                                                                                                                                                                                                                                                                                                                               |
 | --------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | restSyncProvider.retryTimes                                           | Byte (default: 3, max: 255) Determines how many times the service retries a failed REST request before abandoning it.                                                                                                                                                                                                                                                                                                      |
