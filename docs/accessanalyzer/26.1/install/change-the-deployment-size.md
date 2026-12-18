@@ -118,9 +118,9 @@ Don't uninstall and reinstall Access Analyzer to recover from a failed resize. `
 
 ## Grow Volume Claims That Are Too Small
 
-On the default host-path storage (`local-path`), no claim needs to grow, and you can skip this section.
+On host-path storage (the default `local-path`, or a directory you passed to `--postgres-data-dir` or `--clickhouse-data-dir`), no claim needs to grow, and you can skip this section. To see each claim's StorageClass, run the command in [Check the result](#check-the-result).
 
-On a StorageClass, a volume claim can be smaller than the installed size needs. A resize with an earlier release of the installer changed CPU and RAM but left the claims at their original size. A StatefulSet can also recreate a claim at the size the install started with, and a new release can raise the size a claim needs.
+On any other StorageClass, a volume claim can be smaller than the installed size needs. A resize with an earlier release of the installer changed CPU and RAM but left the claims at their original size. A StatefulSet can also recreate a claim at the size the install started with, and a new release can raise the size a claim needs.
 
 An upgrade grows these claims before it deploys the new release, where the StorageClass can expand volumes in place. Growing a claim keeps its data, so the upgrade takes no backup first. The upgrade uses the claim sizes built into the `nwxctl` that runs it. An upgrade from the **Settings** page, an automatic update, and `sudo nwxctl upgrade` on a connected install switch to the newest `nwxctl` first. Before an air-gapped upgrade, [download the latest installer](upgrade-to-a-new-version.md#download-the-latest-installer).
 
@@ -151,7 +151,9 @@ When a claim that has to grow is on a StorageClass that can't expand volumes, th
 sudo kubectl patch storageclass <storage-class> -p '{"allowVolumeExpansion": true}'
 ```
 
-Otherwise, add `--skip-volume-check` to grow the other claims and leave that one at its size. The service on that claim can then fill its volume before it reaches its own limit.
+Replace `<storage-class>` with the name in the **SC** column of the command in [Check the result](#check-the-result).
+
+Otherwise, add `--skip-volume-check` to grow the other claims and leave that one at its size. The service on that claim can then fill its volume before it reaches its own limit. To grow the claim later, move it to a StorageClass that can expand volumes, and run the command again.
 
 If automatic sync on `netwrix` is off, the command says so. Run `sudo nwxctl auto-update on` to turn it back on, or `sudo nwxctl component resume netwrix` on an air-gapped install.
 

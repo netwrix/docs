@@ -111,7 +111,7 @@ The run page and the run's dialog on the History page offer the same controls as
 
 ## When Discovery Queue Storage Fills Up
 
-A discovery run keeps the work it still has to do, such as the folders a file server crawl hasn't read yet, in a discovery queue on the server. A paused or failed discovery run keeps its queue, so its next run continues where it stopped. Every queue shares one storage volume, and the space the queues can use depends on the [deployment size](../../requirements/index.md#size):
+A discovery run keeps the work it still has to do, such as the folders a file server crawl hasn't read yet, in a discovery queue on the server. A paused or failed discovery run keeps its queue, so its next run continues where it stopped. Every queue shares one dedicated volume, and the space the queues can use depends on the [deployment size](../../requirements/index.md#size):
 
 | Size | Discovery queue storage |
 |---|---|
@@ -126,7 +126,7 @@ When that storage fills up, Access Analyzer protects the runs in progress:
 - **Running discovery runs wait for room.** A running discovery run that finds the storage full waits until there is room, and doesn't fail.
 - **Access Analyzer frees space when every run is stuck.** When the storage is full and no running discovery run makes progress for 10 minutes, Access Analyzer frees space one queue at a time. It first deletes the queue of a discovery run that isn't running, such as a paused or failed run, and the run's page notes that its queue was deleted. That source's next discovery run starts its crawl from the beginning. Only when no such queue is left does Access Analyzer stop a running discovery run, which then shows **Stopped**. In both cases it picks the least urgent run first: automatic runs of processes with time to spare, then due soon, then past due or overdue, then manual runs. Among runs in the same group, it picks the one that started most recently. See [How the interval sets the order](schedule-and-freshness.md#how-the-interval-sets-the-order).
 
-Discovery runs that show **Stopped** on the **History** page although nobody stopped them, and run pages that note a deleted queue, mean Access Analyzer freed space this way. If that happens regularly, the server's size is too small for the discovery runs that run at the same time. [Change the deployment size](../../install/change-the-deployment-size.md) to a larger size, or schedule fewer large file servers to run at the same time.
+When Access Analyzer frees space this way, the run's page notes that its queue was deleted, or the run shows **Stopped** on the **History** page although nobody stopped it. If that happens regularly, the server's size is too small for the discovery runs that run at the same time. [Change the deployment size](../../install/change-the-deployment-size.md) to a larger size, or schedule fewer large file servers to run at the same time.
 
 ## Change Settings While a Run Is in Progress
 
