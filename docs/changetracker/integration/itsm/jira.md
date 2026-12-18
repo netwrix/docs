@@ -89,7 +89,7 @@ For example, with `affectedItemFields` set to `labels`, an issue labeled `web01`
 links the Planned Change to the device `web01` and the group `finance-servers`.
 
 When you edit the affected items in Jira, the next poll replaces the linked devices and groups
-on the Planned Change, so devices you remove from the issue are also removed from Change Tracker.
+on the Planned Change, so the poll also removes from Change Tracker any devices you remove from the issue.
 
 :::warning
 A Planned Change with no linked devices or groups never captures events. If you leave
@@ -143,7 +143,7 @@ affecting anyone else.
 ## Install the Jira connector
 
 **Step 1 –** Run the Sync Service installer. On the **Select Components** page, under **ITSM
-Integration**, select **Atlassian Jira Cloud**. Select only one ITSM system.
+Integration**, select **Atlassian Jira Cloud**. Select only one IT Service Management (ITSM) system.
 
 **Step 2 –** Enter the Change Tracker Hub connection details. See
 [Sync Service Installation](/docs/changetracker/integration/itsm/syncserviceinstall.md#change-tracker-hub-connection).
@@ -175,7 +175,7 @@ any error the test reports before you continue.
 :::note
 The wizard configures Jira Cloud with email and API token authentication. For Jira Data Center,
 bearer token authentication, Assets, and sub-task mode, install the connector and then edit the
-configuration file as described in the next section.
+configuration file as described in [Configure the connector](#configure-the-connector).
 :::
 
 ### Silent installation
