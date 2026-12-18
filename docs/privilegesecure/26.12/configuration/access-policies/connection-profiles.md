@@ -127,8 +127,8 @@ The **Website** section applies to website sessions.
 
 | Setting | Description |
 | --- | --- |
-| **Clear Website Data Before Start** | Clears the browser cache before the session starts. |
-| **Clear Website Data After Stop** | Clears the browser cache after the session ends. |
+| **Clear Website Data Before Start** | Clears the website's cookies and local storage before the session starts. |
+| **Clear Website Data After Stop** | Clears the website's cookies and local storage after the session ends. |
 | **Record Session Audio** | Records the computer audio during the session. |
 
 ## Custom Fields

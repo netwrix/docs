@@ -367,14 +367,14 @@ const config = {
         docsPluginId: 'privilegesecure26_12',
         config: {
           'privilegesecure-api': {
-            specPath: '.generated/privilegesecure-26.07.json',
+            specPath: '.generated/privilegesecure-26.12.json',
             outputDir: 'docs/privilegesecure/26.12/api/reference',
             sidebarOptions: {
               groupPathsBy: 'tag',
               categoryLinkSource: 'tag',
               sidebarCollapsed: true,
             },
-            downloadUrl: '/openapi/privilegesecure-26.07.json',
+            downloadUrl: '/openapi/privilegesecure-26.12.json',
             version: '26.12',
             label: 'Privilege Secure API',
             baseUrl: '/docs/privilegesecure/26_12/api/reference/',

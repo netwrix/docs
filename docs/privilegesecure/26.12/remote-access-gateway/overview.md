@@ -9,7 +9,6 @@ sidebar_position: 10
 The Remote Access Gateway extends Netwrix Privilege Secure for Access Management (Privilege Secure) to external users, such as remote workers and third-party vendors. Users sign in to a web portal and open Remote Desktop Protocol (RDP) and Secure Shell (SSH) sessions in the browser. They don't need a VPN or a Privilege Secure client. Release notes and download pages also call the feature Session Remote Access or Secure Remote Access (SRA). File names and installers use the abbreviation RAG, for example `NPS.RagGateway.exe`.
 
 The browser experience matches the Privilege Secure console for the actions an external user needs: request an activity, wait for approval, and connect to the session. See [Connect to a session in the browser](/docs/privilegesecure/26.12/remote-access-gateway/user-guide/browser-sessions.md).
-
 Privilege Secure includes the Remote Access Gateway. It doesn't need a separate license.
 
 ## Components

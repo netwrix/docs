@@ -55,7 +55,13 @@ The **Sync** button is a split button. Select the main part of the button to sta
 - Use **Sync** for routine updates. After the first synchronization, it reads only the objects that changed.
 - **Full Sync** is in the button menu. It starts a synchronization that reads every object again instead of only the objects that changed.
 
-While a synchronization runs, the **Sync** button shows that it's busy, and a **Cancel** button appears next to it so you can stop the run. A progress message shows the current step, for example "Processing users (imported 1,200)..." or "Waiting for action service...". The message appears only while the run is in progress.
+While a synchronization runs, the **Sync** button shows that it's busy, and a **Cancel** button appears next to it so you can stop the run. The page also shows the progress of the run:
+
+- A bar with the overall percentage.
+- A bar for each of **Groups**, **Users**, **Computers**, and **Memberships**. Groups, users, and computers synchronize at the same time, and memberships follow.
+- A message with the current step, for example "Processing groups, users and computers..." or "Waiting for action service...".
+
+Each of the four bars shows a count, for example "1,200 of 8,400". The total is the number of objects that Privilege Secure stored for the domain before this run. On the first synchronization there's no total, so the count shows as, for example, "1,200 imported". The progress appears only while the run is in progress.
 
 Track progress on the **History** tab. A completed run ends with an entry such as "Domain corp.example.com sync complete."
 

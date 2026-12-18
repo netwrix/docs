@@ -19,8 +19,6 @@ The Enablement Toolkit is a Windows application with a graphical interface for c
 1. Run the Enablement Toolkit as a local administrator. If your account isn't a local administrator, Windows asks for administrator credentials.
 1. Accept the end-user license agreement (EULA). The Enablement Toolkit window opens.
 
-{/* TODO screenshot: Enablement Toolkit main window with the operation menu open */}
-
 ## The toolkit window
 
 The fields in the window change with the selected operation. These controls are always present:

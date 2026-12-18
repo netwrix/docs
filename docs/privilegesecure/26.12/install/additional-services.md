@@ -37,8 +37,6 @@ The Action, Scheduler, and SIEM installers also add the Proxy Service if it is m
 4. Accept the license terms and click **Install**.
 5. When the installation completes, click **Close**.
 
-{/* TODO screenshot: a service setup wizard with the Options page. Use one service as the example. */}
-
 ## Copy the encryption keys
 
 The remote service must use the same encryption keys as the application server.

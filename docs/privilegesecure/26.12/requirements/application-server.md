@@ -46,10 +46,8 @@ The check finds PowerShell through the `App Paths\pwsh.exe` registry key. An ins
 
 | Software | Version |
 | --- | --- |
-| .NET 10 Hosting Bundle | Included in the installer |
-| Microsoft Visual C++ runtime | Included in the installer |
-
-{/* TODO verify: the exact .NET 10 Hosting Bundle and Visual C++ runtime builds that the 26.12.0 installer includes. 26.07 listed 10.0.10 and 14.51.36247.0. */}
+| .NET 10 Hosting Bundle | 10.0.16 |
+| Microsoft Visual C++ runtime | 14.52.37025.0 |
 | Internet Information Services (IIS) | Features that the installer's IIS package (`NPS.IIS.msi`) enables |
 
 ## Sizing

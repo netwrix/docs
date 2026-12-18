@@ -121,16 +121,6 @@ bind() to 0.0.0.0:80 failed (10013: An attempt was made to access a socket in a 
 
 **Fix:** Run `Configure-Gateway.ps1` again so that it stores the new thumbprint. See [Portal and gateway certificates](/docs/privilegesecure/26.12/remote-access-gateway/configuration/certificates.md#regenerate-the-guacd-certificate).
 
-## Sessions fail after the guacd certificate expires
-
-**Symptom:** Sessions that worked stop opening, about a year after you installed the gateway. The guacd certificate in `guacd.crt` has an expiration date in the past.
-
-**Cause:** The guacd certificate that the install script generates is self-signed and valid for a limited time.
-
-**Fix:** Regenerate the guacd certificate. See [Regenerate the guacd certificate](/docs/privilegesecure/26.12/remote-access-gateway/configuration/certificates.md#regenerate-the-guacd-certificate).
-
-{/* TODO verify: the symptom and log messages that appear when the guacd certificate expires. */}
-
 ## Sessions fail after the server restarts
 
 **Symptom:** Users sign in to the portal and request sessions, but the sessions don't open after the gateway server restarts.

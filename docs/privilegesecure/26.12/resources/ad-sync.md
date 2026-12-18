@@ -80,6 +80,8 @@ A script that tracks a synchronization through the REST API can compare its prog
 GET https://<nps-server>:6500/api/v1/DomainSync/stats/domain/<domain-configuration-id>/expected
 ```
 
+To find the domain configuration ID, open the details page of the domain. The ID is the last part of the address, after `/resources/domains/`.
+
 The caller needs the Administrator role. The response holds four counts for the domain:
 
 | Field | Count |
@@ -101,7 +103,5 @@ For example:
 ```
 
 The counts are what the last synchronization stored. They're all `0` for a domain that has never synchronized. While a synchronization processes objects, the endpoint keeps returning the counts from before it started. Otherwise, it can return counts up to 30 seconds old.
-
-{/* TODO verify: where an administrator finds the domain configuration ID (for example, in the address of the domain's details page). */}
 
 The API reference for this release is generated from the 26.07.3 specification and doesn't list this endpoint. For the base URL and how to get a token, see [REST API overview](/docs/privilegesecure/26.12/api/overview.md) and [Authenticate to the API](/docs/privilegesecure/26.12/api/authentication.md).

@@ -122,9 +122,7 @@ The **System Information** tab shows what the last scan of a Linux or BSD server
 
 The tab appears after a scan of the server collects this information. It's the last tab on the page. Select **Scan Now** to collect it again.
 
-The scan runs these checks with `sudo -n /bin/sh -c`, so the service account needs `/bin/sh -c *` without a password for the tab to show complete results. The checks never fail the scan. The sudoers check reads the file `/etc/sudoers.d/<service-account>` on Linux, or `/usr/local/etc/sudoers.d/<service-account>` on FreeBSD. If the account's rule is in another file, the check reports the file as not found.
-
-{/* TODO verify: whether the tab appears for every Linux and BSD server, or only for servers scanned through command plans, and which role it needs (the endpoint that serves it allows administrators). */}
+For complete results, allow the service account to run `/bin/sh -c *` with `sudo` without a password. Keep the account's sudoers rule in `/etc/sudoers.d/<service-account>` on Linux, or in `/usr/local/etc/sudoers.d/<service-account>` on FreeBSD. If the rule is in another file, the tab reports the file as not found. A failed check doesn't fail the scan.
 
 The tab has a sub-tab for each section of the results, with **Property** and **Value** columns. The sub-tabs appear in this order:
 
@@ -139,13 +137,9 @@ The tab has a sub-tab for each section of the results, with **Property** and **V
 
 Any other section that the scan returns appears before **Summary**. Nested values show as dotted names.
 
-{/* TODO verify: the property names on the Network and Checks sub-tabs, from a scan of a real Linux server. */}
-
 To save the results, select **Export** under the table on the **Summary** sub-tab. Privilege Secure downloads a Markdown file named `SystemInformation-<server>.md` that holds every section.
 
 For example, if scans of a Linux server fail, open the **System Information** tab and read **Summary**. If it counts failed checks, select **Checks** to find them, and **Errors** to read the messages. For sudoers problems, see [Linux resources fail to scan](/docs/privilegesecure/26.12/troubleshooting/ad-sync-and-scans.md#linux-resources-fail-to-scan).
-
-{/* TODO screenshot: the System Information tab of a Linux server with the Checks sub-tab selected. */}
 
 ## Test connectivity to a server
 

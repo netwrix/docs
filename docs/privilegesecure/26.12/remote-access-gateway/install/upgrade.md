@@ -10,8 +10,6 @@ The Remote Access Gateway installs from its own package, separate from the Netwr
 
 Both installers upgrade an existing installation in place and refuse to install over a newer version.
 
-{/* TODO verify: how long the gateway and the portal are unavailable during an upgrade. This is runtime behavior that the installer code doesn't show. */}
-
 ## Before you upgrade
 
 - Get the Remote Access Gateway package for the release that you are upgrading to from the Netwrix Customer Portal. Search for **Privilege Secure** and download the Remote Access Gateway package.
@@ -20,9 +18,7 @@ Both installers upgrade an existing installation in place and refuse to install 
 - Back up `C:\ProgramData\Stealthbits\PAM\RagGateway\appsettings.json` on the gateway server.
 - Back up `nginx.conf` on the portal server. See [Upgrade the portal](#upgrade-the-portal).
 
-Run the same release on the gateway, the portal, and the Privilege Secure application server. Upgrade all three in the same maintenance window. Netwrix tests the latest gateway and portal with the latest application server, and doesn't support mixed releases.
-
-{/* TODO verify: with R&D that mixed releases of the portal, gateway, and application server aren't supported. */}
+Run the same release on the gateway, the portal, and the Privilege Secure application server. Upgrade all three in the same maintenance window. Netwrix doesn't support mixed releases.
 
 ## Upgrade the gateway
 

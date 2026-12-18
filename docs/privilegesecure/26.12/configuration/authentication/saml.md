@@ -108,8 +108,6 @@ Several SAML connectors can be active at the same time. Adding a connector doesn
 - **All SAML connectors on a server send the same Entity ID.** The Entity ID comes from a template file that applies to the whole server. If both connectors use applications in the same IdP tenant, check that the IdP accepts two applications with the same identifier. See [Use a different Entity ID](#use-a-different-entity-id).
 - **Start the sign-in from the Privilege Secure sign-in page.** A sign-in started from the button carries the connector in the request. A sign-in started from the IdP portal (IdP-initiated) makes Privilege Secure find the connector from the IdP issuer, which can fail when several connectors exist.
 
-{/* TODO verify: IdP-initiated sign-in with two or more SAML connectors. Code matches the connector whose Login URI contains the last path segment of the IdP issuer and expects exactly one match; an issuer that ends with "/" (Microsoft Entra ID) yields an empty segment. Confirm in the lab whether IdP-initiated sign-in fails, and whether to keep this bullet. */}
-
 ## Use a connector with the Remote Access Gateway
 
 A connector marked **Use Remote Access Gateway** works only when users sign in through the Remote Access Gateway portal. A connector that isn't marked works only on the console. To offer SAML sign-in in both places, create one connector for each.
@@ -139,8 +137,6 @@ Change the Entity ID when the IdP needs a unique identifier for each application
 1. Sign in through the connector to test the change.
 
 The change applies to the next sign-in, without a restart, because Privilege Secure reads the file for each request. To keep the two files consistent, you can put the same value in `SamlSignoutTemplate.xml`, which has no effect on sign-in or sign-out.
-
-{/* TODO verify: lab-confirm that an edited Issuer takes effect without iisreset or a service restart (code reads the file on every request; QA's own test runs iisreset after the edit). */}
 
 Each server reads its own copy of the file. When several servers serve the same environment, such as a High Availability pair, make the same change on each of them. After every upgrade, check that the file still holds your value.
 

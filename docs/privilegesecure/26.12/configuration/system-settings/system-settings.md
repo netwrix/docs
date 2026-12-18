@@ -145,4 +145,4 @@ Each entry has a read-only **Description** and a **Timeout Override** checkbox. 
 
 **System Settings** > **Database** shows the database that Privilege Secure uses, as read-only fields: **Host**, **Port**, **Database**, and **Service Status**. For PostgreSQL, a table of server parameters follows, with a **Name** and a **Value** for each. For SQL Server, only the connection fields appear. For the supported databases, see [Database requirements](/docs/privilegesecure/26.12/requirements/database.md).
 
-With the bundled PostgreSQL database, the Setup Launcher records port 5432 on a fresh installation. **Port** shows the port your installation uses. {/* TODO verify: the port after an upgrade from PostgreSQL 16. See the port TODO in the install pages. */}
+With the bundled PostgreSQL database, the Setup Launcher records port 5432 on a fresh installation. **Port** shows the port your installation uses.

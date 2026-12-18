@@ -30,8 +30,6 @@ The examples use these placeholders. Replace them with your values.
 3. Select **I agree to the license terms and conditions** and click **Install**.
 4. When the page shows "Installation Successfully Completed", click **Close**.
 
-{/* TODO screenshot: the gateway installer license page and the completion page. */}
-
 The installer creates the IIS site **NPS Gateway Web Service**, which listens on HTTPS port 6550. The gateway isn't a Windows service, so it doesn't appear in `services.msc`. To confirm the binding, run:
 
 ```powershell

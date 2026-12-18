@@ -57,7 +57,9 @@ The editor offers 25 fields. Each field belongs to the event, the session behind
 Fields about a session, account, or resource are empty for events that don't involve one.
 
 :::note
-The built-in **CEF** and **LEEF** templates write each field as `key=value`. Some keys differ from the field names in the editor, for example `ActivitySessionSattus`, `ManagedAccounttype`, `ManagedSourceHostName`, `ActivitySessionCreateFromAddress`, `EventTimeUtc`, `ManagedResourceHostDNSHostName`, and `ManagedResourceHostNetBIOSName`. Match these keys exactly in your SIEM parser, or create a custom template with the keys that you want.
+The built-in **CEF** and **LEEF** templates write each field as `key=value`. Some keys differ from the field names in the editor, for example `ManagedAccounttype`, `ManagedSourceHostName`, `ActivitySessionCreateFromAddress`, `EventTimeUtc`, `ManagedResourceHostDNSHostName`, and `ManagedResourceHostNetBIOSName`. Match these keys exactly in your SIEM parser, or create a custom template with the keys that you want.
+
+From 26.12, the built-in templates write `ActivitySessionStatus` instead of the misspelled `ActivitySessionSattus`, so update any SIEM parser that matches the old key.
 :::
 
 ### Header placeholders

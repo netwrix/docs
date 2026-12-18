@@ -34,7 +34,7 @@ For example, enter the name `Branch servers`, enter `ops@example.com` as the not
 
 The four default groups start with **Manage Local Administrator Accounts** set to **Off (do not manage accounts)**.
 
-![The New Resource Group form with Map to OU or CN selected.](/images/privilegesecure/26.12/resources/new-resource-group-form.webp)
+![The New Resource Group form with Map to AD Group selected, showing the Domain and AD Group fields.](/images/privilegesecure/26.12/resources/new-resource-group-form.webp)
 
 ## Map a group to an OU or CN
 
@@ -99,8 +99,6 @@ For example, select the domain `example.com`, enter `sql` in **AD Group**, and s
 When you save, Privilege Secure reads the current members of the Active Directory group from the domain and updates the resources of the group. If it can't reach the domain, it uses the members from the last synchronization. Privilege Secure does this again when you change the Active Directory group, **Include Nested Groups**, or **Auto-Onboard**.
 
 If the resource group already has resources when you turn on the mapping, the **Enable AD Group Mapping** window opens. It explains that the mapping replaces the current resources of the group with the computers that are members of the Active Directory group. Select **Enable AD Group Mapping** to continue.
-
-{/* TODO screenshot: a resource group with Map to AD Group selected, showing Domain, AD Group, Only groups with resources, Include Nested Groups, and Auto-Onboard. */}
 
 ### Nested groups
 
@@ -196,12 +194,6 @@ A resource leaves a resource group in these cases:
 - The group maps to an OU, a CN, or an Active Directory group. Each mapping run removes the resources that are no longer in the OU, CN, or group. Turning on AD group mapping replaces the resources that the group had before.
 - Someone removes the resource from Privilege Secure, or deletes its domain. Removal deletes the resource and its group memberships. If the resource comes back later, it doesn't rejoin the groups you added it to by hand.
 - The resource changes platform. A default group holds the resources of its platform, so the resource moves to the default group of its new platform.
-
-To find who removed a resource, open **Auditing & Reporting** > **DB Change History**. Set **Change type** to **Deletes** and **Data table** to **Managed Resource Join**. The **BY** column shows the user. Changes that a mapping makes show `<NPS Internal>`. See [Database change history](/docs/privilegesecure/26.12/admin/audit-reporting/db-change-history.md).
-
-For example, the resource `app05.example.com` is missing from the group `Branch servers`. In **DB Change History**, a **Managed Resource Join** deletion shows the user who removed it and the time.
-
-{/* TODO verify: the exact Data table label for group membership (expected Managed Resource Join), what WHICH RECORD shows for it, and whether OU mapping removals appear (they use direct SQL and might not be recorded). */}
 
 ## Copy or delete a group
 

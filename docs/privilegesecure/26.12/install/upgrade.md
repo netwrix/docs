@@ -58,32 +58,29 @@ Privilege Secure creates two default activity groups: **Domain Administrator Acc
 2. Run `NPS_Setup.exe` as an administrator. The Setup Launcher shows the installed version and the version you are installing.
 3. If you use the bundled PostgreSQL database, complete [Upgrade PostgreSQL from 16 to 18](#upgrade-postgresql-from-16-to-18) first.
 4. Click **Netwrix Privilege Secure Upgrade**.
-5. When the launcher reports an existing installation, click **OK**.
+
+   ![The Setup Launcher after the PostgreSQL migration, with green checkmarks next to Pre-requisites Setup and PostgreSQL Setup and the Netwrix Privilege Secure Upgrade button available.](/images/privilegesecure/26.12/install/upgrade-launcher-upgrade-button.webp)
+
+5. When the **Update Netwrix Privilege Secure?** message reports an existing installation, click **OK**.
 
    The launcher stops the services and uninstalls an old Stealthbits Privileged Activity Manager installation if one exists. It then starts the installer, which replaces the earlier version.
 
-6. When the installer finishes, click **OK** to restart the server.
-7. Clear the browser cache on the computers that use the Privilege Secure Console.
-8. Open the console and sign in. The URL is `https://<nps-server>:6500`.
-9. Check the **Service Nodes** page. If a node is offline, run **Register Services**. See [Set the NPS Rest URL and register services](/docs/privilegesecure/26.12/configuration/system-settings/services-url.md).
+6. In the **Netwrix Privilege Secure Setup** window, select **I agree to the license terms and conditions**, and click **Install**. To change the installation folder first, click **Options**. The default is `C:\Program Files\Stealthbits\PAM\`.
+7. Wait while the installer runs. The **Setup Progress** page names each component as it processes it, for example **Netwrix Privilege Secure IIS Configuration** and **Netwrix Privilege Secure Key Utilities**. The upgrade can take several minutes.
 
-{/* TODO screenshot: the Setup Launcher in its upgrade state, with the Netwrix Privilege Secure Upgrade button visible. */}
+8. When the page shows **Installation Successfully Completed.**, click **Close**.
+
+   The launcher then shows the new version next to **Installed Version**.
+
+   If the launcher shows the **Reboot Server Now** message, click **OK** to restart the server.
+
+9. Clear the browser cache on the computers that use the Privilege Secure Console.
+10. Open the console and sign in. The URL is `https://<nps-server>:6500`. The footer of the sign-in page shows the version.
+11. Check the **Service Nodes** page. If a node is offline, run **Register Services**. See [Set the NPS Rest URL and register services](/docs/privilegesecure/26.12/configuration/system-settings/services-url.md).
 
 The upgrade keeps the existing encryption key and creates one only when none exists. See [Encryption key management](/docs/privilegesecure/26.12/configuration/encryption-keys/encryption-keys.md).
 
 Upgrade each remote service node with its own installer. See the [high availability upgrade article](/docs/kb/privilegesecure/high-availability-and-clustering/configuring-and-upgrading-in-high-availability-mode-and-using-remote-services-configurations).
-
-### Permissions the upgrade needs
-
-Run `NPS_Setup.exe` as an administrator on the application server. The installer writes to these locations, so the account needs full control of each:
-
-- The installation folder, `C:\Program Files\Stealthbits\PAM` by default.
-- The configuration folder, `C:\ProgramData\Stealthbits\PAM`.
-- The PostgreSQL data folder, when you use the bundled database.
-
-If you removed permissions on any of these folders or changed User Account Control (UAC) settings on the server, restore them before you upgrade. The upgrade can stop partway when it can't write to a folder.
-
-{/* TODO verify: the complete list of folders the installer writes to, including the PostgreSQL data folder path on a PostgreSQL 18 server, and whether a custom installation path changes the list. */}
 
 ### What the upgrade keeps
 
@@ -95,11 +92,32 @@ If you removed permissions on any of these folders or changed User Account Contr
 
 Privilege Secure 26.12 uses PostgreSQL 18. When the Setup Launcher finds PostgreSQL 16 on the server, it asks for two database steps before the application upgrade. The launcher hides the upgrade button until both steps finish. This migration can take from several minutes to many hours, depending on the size of the database. Plan downtime.
 
-1. Click **Step 1 - Upgrade PostgreSQL to V18**. The launcher runs the PostgreSQL 18 installer.
+![The Setup Launcher before the PostgreSQL upgrade, with the Step 1 - Upgrade PostgreSQL to V18 button below the Pre-requisites Setup button.](/images/privilegesecure/26.12/install/upgrade-launcher-step1-upgrade-postgresql.webp)
+
+1. Click **Step 1 - Upgrade PostgreSQL to V18**. The launcher runs the Netwrix PostgreSQL v18 setup, which has these pages:
+   1. Click **Install**. To see the folder options, select **Advanced Installation** first.
+   2. Select **I accept the license agreement**, and click **Next**.
+   3. Check the **Install Folder** and **Data Folder**, and click **Next**. The defaults are `C:\Program Files\Stealthbits\PostgreSQL18` and `C:\ProgramData\Stealthbits\PostgreSQL18`.
+   4. Read the endpoint protection (antivirus) notice. It lists the exclusions to add: the process `postgres.exe` and the install and data folders. Add the exclusions, select **I have configured endpoint protection exclusions and acknowledge skipping this step may result in data corruption or loss**, and click **Next**.
+   5. When the **Stop Services** message lists `postgresql-x64-16 - PostgreSQL Server 16`, click **OK**. The setup stops the PostgreSQL 16 service and restarts it at the end of the install.
+   6. Wait for the progress bars. When the page reads **Netwrix PostgreSQL v18 has been successfully installed.**, click **Exit**.
 2. When the button changes, click **Step 2 - Migrate PostgreSQL Data to V18**. Read the **Migrate Database?** warning, and click **Yes** to continue.
+
+   ![The Migrate Database? warning that the migration can take from several minutes to many hours, with Yes and No buttons.](/images/privilegesecure/26.12/install/upgrade-launcher-migrate-database-warning.webp)
+
+   While the migration runs, the launcher shows **Migrating** and the last file it copied.
+
 3. When the migration finishes, click **Netwrix Privilege Secure Upgrade**.
 
 The migration stops the Privilege Secure services and IIS, copies the data to PostgreSQL 18, and starts PostgreSQL 18. When it succeeds, the launcher shows a green checkmark next to the **PostgreSQL Setup** button.
+
+After the migration, the bundled database uses these folders:
+
+| Item | PostgreSQL 16 | PostgreSQL 18 |
+| --- | --- | --- |
+| Install folder | `C:\Program Files\Stealthbits\PostgreSQL16` | `C:\Program Files\Stealthbits\PostgreSQL18` |
+| Data folder | `C:\ProgramData\Stealthbits\PostgreSQL16` | `C:\ProgramData\Stealthbits\PostgreSQL18` |
+| Windows service | `postgresql-x64-16` (Disabled) | `postgresql-x64-18` (Running) |
 
 These points apply to the migration:
 
@@ -110,15 +128,9 @@ These points apply to the migration:
 - The migration switches local password authentication in `pg_hba.conf` to `scram-sha-256`.
 - Migration logs are in `C:\ProgramData\Stealthbits\PAM\Log`. See [Troubleshoot installation and upgrade](/docs/privilegesecure/26.12/install/troubleshoot-installation.md).
 
-{/* TODO verify: whether Netwrix supports removing PostgreSQL 16 and its data folder after a successful migration, and the recommended steps. */}
-
-{/* TODO screenshot: the Setup Launcher with the Step 1 - Upgrade PostgreSQL to V18 button. */}
-
 ### Servers that still run PostgreSQL 12
 
-The 26.12 Setup Launcher migrates only from PostgreSQL 16. It doesn't detect PostgreSQL 12 data. If the server still runs PostgreSQL 12, upgrade to 26.07 first, and complete its PostgreSQL 12 to 16 migration. Then upgrade to 26.12.
-
-{/* TODO verify: the supported path for a server that still runs PostgreSQL 12, and whether the 26.07 Setup Launcher is the right tool for the first step. */}
+The 26.12 Setup Launcher migrates only from PostgreSQL 16. It doesn't detect PostgreSQL 12 data. On such a server, the launcher offers **Install PostgreSQL18** instead of a migration. Don't click it. Upgrade to 26.07 first, and complete its PostgreSQL 12 to 16 migration. Then upgrade to 26.12.
 
 To move to Microsoft SQL Server during an upgrade, contact Netwrix Support before you click **Switch to SQL Server**.
 
@@ -140,10 +152,6 @@ The next scheduled run also clears the label. See [Run a synchronization](/docs/
 ## Upgrade the Remote Access Gateway separately
 
 The Remote Access Gateway uses its own installer, so the application server upgrade doesn't upgrade it. See [Upgrade the Remote Access Gateway](/docs/privilegesecure/26.12/remote-access-gateway/install/upgrade.md).
-
-Run the same release on the application server, the Remote Access Gateway gateway, and the portal. Upgrade all three in the same maintenance window. Don't leave one component on an earlier release, for example the portal on 26.12 while the gateway and application server stay on 26.07.
-
-{/* TODO verify: with R&D that mixed releases of the portal, gateway, and application server aren't supported. */}
 
 ## Related topics
 

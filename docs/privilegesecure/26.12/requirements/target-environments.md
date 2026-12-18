@@ -26,8 +26,6 @@ Privilege Secure also supports any device that accepts an SSH connection, and an
 
 Privilege Secure has no Arista-specific platform in 26.12.
 
-{/* TODO verify: that 26.12 still has no Arista-specific platform. */}
-
 Websites and secret vaults are platforms too. For the full platform list and their settings, see [Platforms](/docs/privilegesecure/26.12/resources/platforms/platforms.md).
 
 ## Service account permissions
@@ -72,8 +70,6 @@ If a session to an NLA target fails to connect, check these settings on the targ
 - The security layers and TLS versions that the target allows.
 
 The session log shows a hint with the failure. For the "ERRCONNECT_SECURITY_NEGO_CONNECT_FAILED" error, see the Knowledge Base article [Resolving ERRCONNECT_SECURITY_NEGO_CONNECT_FAILED for Windows RDP sessions](/docs/kb/privilegesecure/troubleshooting-and-errors/resolving-errconnect-security-nego-connect-failed-for-windows-rdp-sessions).
-
-{/* TODO verify: with R&D the supported NLA behavior, including whether Privilege Secure requires NLA to stay enabled on targets and which Windows policies block the connection. */}
 
 ### Non-domain-joined hosts
 

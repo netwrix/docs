@@ -37,7 +37,7 @@ Group membership doesn't change this. Members of Domain Admins, Enterprise Admin
 
 What you can do instead:
 
-- For a **Service** account, select **Service Account Details** and rotate the account from the **Account Dependencies** dialog. The first rotation brings the account under management with method **Manual**. See [Rotate service accounts and their dependencies](/docs/privilegesecure/26.12/admin/credentials/service-account-dependencies.md).
+- For a **Service** account, select **Service Account Details** and rotate the account from the **Account Dependencies** dialog. See [Rotate service accounts and their dependencies](/docs/privilegesecure/26.12/admin/credentials/service-account-dependencies.md).
 - To manage the account like any other account, move its services and scheduled tasks to another account, and then scan the resources again. When **Dependents** shows 0, the managed type changes to **Standard** and **Manage** is available. See [Give approval-gated access to a privileged account](#give-approval-gated-access-to-a-privileged-account).
 - If you selected several rows, clear the **Service** rows from the selection.
 
@@ -131,17 +131,13 @@ The **Rotate Start | End** and **Keep Enabled** columns then show the options. F
 
 To set the options from a resource instead, open the resource, domain, or database, select the **Users** tab, select the account, and select **Session PW Options**.
 
-![The Password Reset Options dialog with Rotate on Session Start, Rotate on Session End, and Keep Enabled options.](/images/privilegesecure/26.12/admin/password-reset-options-dialog.webp)
-
-{/* TODO screenshot: replace with the 26.12 Session PW Options dialog. */}
+![The Session PW Options dialog with Rotate on Session Start, Rotate on Session End, and Keep Enabled options.](/images/privilegesecure/26.12/admin/password-reset-options-dialog.webp)
 
 :::note
 These options belong to the account on the resource. You can't set them for each requesting user.
 :::
 
-When the last credential-release session that uses the account ends, Privilege Secure disables the account. It doesn't disable a platform's built-in administrator account or a vaulted account. With **Keep Enabled** selected, it leaves the account enabled instead. **Keep Enabled** is cleared by default, so the account is disabled after the release. Privilege Secure reads the setting only for credential-release sessions, so it has no effect on resource-based sessions.
-
-{/* TODO verify: whether the built-in domain Administrator is left enabled after a credential release on a domain resource when Keep Enabled is cleared. The built-in account check runs only when the session has a host, and it compares the account name with the Built-in Account of the Active Directory platform. */}
+When the last credential-release session that uses the account ends, Privilege Secure disables the account. It doesn't disable a vaulted account or the built-in administrator account of a server. With **Keep Enabled** selected, it leaves the account enabled instead. To keep any other account enabled, including the built-in domain Administrator, select **Keep Enabled**. **Keep Enabled** is cleared by default, so the account is disabled after the release. Privilege Secure reads the setting only for credential-release sessions, so it has no effect on resource-based sessions.
 
 ## Give approval-gated access to a privileged account
 
@@ -152,7 +148,7 @@ The account's managed type decides what's possible:
 | Managed type | Credential-based policy | Rotation | Disabled after a release |
 | --- | --- | --- | --- |
 | **Service** (one or more dependents) | Can't be added. The **Add Credentials** window lists only managed accounts without dependents. | Only from **Service Account Details**. No scheduled rotation, no rotation around sessions, and **Rotate PW Now** on the toolbar is disabled. | Not applicable, because no credential-release session uses the account. |
-| **Standard**, method **Manual** | Can be added. | You change the password on the resource, then record it in Privilege Secure. | Yes. **Session PW Options** isn't available for method **Manual**, so **Keep Enabled** stays cleared. |
+| **Standard**, method **Manual** | Can be added. | You change the password on the resource, then record it in Privilege Secure. | Yes, except the built-in administrator account of a server. **Session PW Options** isn't available for method **Manual**, so **Keep Enabled** stays cleared. |
 | **Standard**, method **Automatic** | Can be added. | On schedule, with **Rotate PW Now**, and at session start or end if those options are selected. | Only when **Keep Enabled** is cleared. |
 
 An account that must never be disabled therefore needs managed type **Standard**, method **Automatic**, and **Keep Enabled** selected.
@@ -166,14 +162,12 @@ An account that must never be disabled therefore needs managed type **Standard**
 
 1. Scan each resource that held a dependent. In the **Account Dependencies** dialog, select the resources on the **Resources** tab, and then select **Scan**. See [Scan resources for dependents](/docs/privilegesecure/26.12/admin/credentials/service-account-dependencies.md#scan-resources-for-dependents).
 2. On the **Credentials** page, check that **Dependents** shows 0 and **Managed Type** shows **Standard**.
-3. If the account is managed with method **Manual**, select **Unmanage**.
-4. Select the row, select **Manage**, and then select **Automatic**.
+3. If **Method** shows **Manual**, select the row, and then select **Unmanage**.
+4. If the account isn't managed, select the row, select **Manage**, and then select **Automatic**.
 5. Select **Session PW Options**, select **Keep Enabled (Credential Release only)**, and select the rotate options you need. Select **Okay**.
 6. Add the account to a credential-based access policy whose connection profile requires approval. See [Create a credential-based access policy](/docs/privilegesecure/26.12/configuration/access-policies/credential-based-policy.md).
 
 For example, with **Rotate on Session Start** cleared and **Rotate on Session End** and **Keep Enabled** selected, the row shows **No | Yes** in **Rotate Start | End** and **Yes** in **Keep Enabled**. After each release, the domain Administrator stays enabled and gets a new password.
-
-{/* TODO verify: after the last dependent is removed and the resources are rescanned, whether a Service account that was managed from Service Account Details shows method Manual or Automatic, and whether Unmanage is needed before Manage. */}
 
 If the account must keep its services and scheduled tasks, leave it as a **Service** account. Rotate it from **Service Account Details** so that each dependent receives the new password, and don't use it for interactive access.
 

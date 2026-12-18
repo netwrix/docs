@@ -39,24 +39,16 @@ The launcher shows the steps for your situation on screen. For a first installat
 3. Review the grid. It lists the prerequisites, including Windows PowerShell 5.1 or later, .NET Framework 4.7.2, and PowerShell 7.6 or later, with a link to download each missing item.
 4. Install anything that is missing, and then confirm that PowerShell 7.6 or later is installed.
 
-{/* TODO screenshot: the Netwrix Setup Launcher main window with the four buttons */}
-{/* TODO screenshot: the Pre-requisites Setup grid */}
-
 ### Install the PostgreSQL database
 
 1. In the launcher, click **PostgreSQL Setup**. If the button reads **Install PostgreSQL18**, click that instead.
-2. In the setup wizard, click **Install**.
-3. Accept the license agreement and click **Next**.
-4. Review the install folder and the data folder. To change a location, click **Browse**. Click **Next**.
-5. When the installation finishes, click **Exit**.
+2. In the setup wizard, click **Install**. To change the folders, select **Advanced Installation** first.
+3. Accept the license agreement, and click **Next**.
+4. Check the **Install Folder** and **Data Folder**, and click **Next**. The defaults are `C:\Program Files\Stealthbits\PostgreSQL18` and `C:\ProgramData\Stealthbits\PostgreSQL18`.
+5. Read the endpoint protection (antivirus) notice, and add the exclusions that it lists. Then select the acknowledgment checkbox, and click **Next**.
+6. When the installation finishes, click **Exit**.
 
-The installer adds PostgreSQL 18 as the `postgresql-x64-18` Windows service. Check the install folder and the data folder in the setup wizard.
-
-{/* TODO verify: on a fresh 26.12 installation, confirm the PostgreSQL 18 install folder and data folder. */}
-{/* TODO screenshot: replace both wizard images with the PostgreSQL 18 setup wizard. The current images show the PostgreSQL 16 wizard. */}
-![The Netwrix PostgreSQL setup wizard install page.](/images/privilegesecure/26.12/install/postgresql-wizard-install.webp)
-
-![The Netwrix PostgreSQL setup wizard page with the install and data folders.](/images/privilegesecure/26.12/install/postgresql-wizard-folders.webp)
+The installer adds PostgreSQL 18 as the `postgresql-x64-18` Windows service.
 
 If PostgreSQL 18 is already on the server, the launcher shows a green checkmark next to the database button. If you start a new PostgreSQL installation anyway, the launcher warns you that PostgreSQL is already installed at a given location and asks you to confirm.
 
@@ -73,9 +65,7 @@ Install the database before you install the application.
 3. In **Install Folder**, keep the default `C:\Program Files\Stealthbits\PAM` or click **Browse** to change it. Click **OK**.
 4. Click **Install**. The installation takes a few minutes.
 5. When the installation finishes, click **Close**.
-6. When the launcher shows "Reboot Server Now", click **OK** to restart the server.
-
-{/* TODO screenshot: the Netwrix Privilege Secure Setup wizard license agreement, options, and completion pages */}
+6. If the launcher shows the **Reboot Server Now** message, click **OK** to restart the server.
 
 The installer creates the "SbPAM Web Service" site in IIS on HTTPS port 6500 and a Windows Firewall exception for that port. It also adds a desktop shortcut named **Netwrix Privilege Secure** that opens `https://localhost:6500`.
 
@@ -112,15 +102,11 @@ SQL Server is an advanced configuration that requires additional support from Ne
 
 The **Advanced** checkbox appears only when the launcher detects an installed Privilege Secure version 4.1 or later. It's hidden on a server without Privilege Secure and when the installed version matches the installer. The switch therefore applies to an existing installation. To go back, click **Switch to PostgreSQL**.
 
-{/* TODO verify: how a first installation on a server without Privilege Secure chooses SQL Server, because the Advanced checkbox is hidden there. */}
-
 To point an installed Privilege Secure at a local or remote database, use the Netwrix Privilege Secure Database Configuration Tool. The `NPS.DbCfg.msi` file in the `Extras` folder installs it. The tool lets you choose the active database and enter the type, host, port, name, user, and password. It also lets you test the connection and save.
 
 By default, the database settings point to the local server: PostgreSQL on port 5432 or SQL Server on port 1433, with the database name `PAM`.
 
 On a fresh installation, the Setup Launcher records port 5432 in the `Port` value under `HKEY_LOCAL_MACHINE\SOFTWARE\Stealthbits Technologies\PostgreSQL18`. When the launcher migrates PostgreSQL 16 to 18, PostgreSQL 18 keeps the port that PostgreSQL 16 used. A server that was earlier migrated from PostgreSQL 12 can use port 5437. To see the port your installation uses, check **System Settings** > **Database**.
-
-{/* TODO verify: the port that the bundled PostgreSQL 18 installer configures on a fresh installation, and the port after a 16 to 18 migration on a server that earlier moved from PostgreSQL 12. */}
 
 ## If the installer can't reach the database
 

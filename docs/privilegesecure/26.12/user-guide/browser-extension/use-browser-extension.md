@@ -66,8 +66,6 @@ Logout is blocked while a session is active. The extension shows the message "Al
 
 The extension then shows a countdown timer with the time left in the session. A **REC** icon shows on the extension when the page is being recorded.
 
-{/* TODO screenshot: extension showing the countdown timer and REC icon during a web session (store 25.8.26) */}
-
 If the access policy requires approval, the status dot next to the activity shows an orange dot. Pointing at it shows "pending approval. Please return once approved." Come back to the extension after the approver approves the session.
 
 ### Configure Session dialog
@@ -125,13 +123,11 @@ What happens to the activity depends on the **End web sessions automatically** s
 
 ### A web session closes soon after it starts
 
-**Symptom:** The session ends after about 30 seconds, or the extension shows "Lost connectivity with Netwrix Privilege Secure."
+**Symptom:** The session ends, and the extension shows "Lost connectivity with Netwrix Privilege Secure. Please check your connection and try again."
 
-**Cause:** The extension lost its live connection to the Privilege Secure server. This can happen when the extension is older than the server release. Releases from 26.07.4 change how the server authenticates this connection.
+**Cause:** The extension lost its connection to the Privilege Secure server and couldn't reconnect within about 30 seconds.
 
-**Fix:** Update the extension in the Chrome Web Store or Microsoft Edge Add-ons, then start the session again. If the problem continues, send the extension version and the time of the failure to Netwrix Support.
-
-{/* TODO verify: the extension version that works with 26.12 and with 26.07.4 and later, and the exact error text. The extension build in the store is documented as 25.8.26. */}
+**Fix:** Check that your computer can reach the Privilege Secure server. Update the extension in the Chrome Web Store or Microsoft Edge Add-ons, and then start the session again. If the problem continues, send the extension version and the time of the failure to Netwrix Support.
 
 ### The extension blocks pages that aren't part of the session
 

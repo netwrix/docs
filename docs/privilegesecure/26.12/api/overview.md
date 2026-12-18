@@ -12,12 +12,12 @@ The API returns JSON and uses standard HTTP methods. This page describes the con
 
 ## OpenAPI specification and reference
 
-Netwrix publishes an OpenAPI specification for the REST API. The specification describes each endpoint, with its parameters, request body, responses, and sign-in requirement. Use it to browse the API, or import it into a tool that reads OpenAPI files, such as a client generator or an API testing tool.
+Netwrix publishes an OpenAPI specification for the REST API. The specification describes endpoints, with their parameters, request body, responses, and sign-in requirement. Use it to browse the API, or import it into a tool that reads OpenAPI files, such as a client generator or an API testing tool.
 
 - To browse the endpoints, see the [API reference](/docs/privilegesecure/26.12/api/reference/index.md). It's generated from the specification.
-- To download the specification, use [privilegesecure-26.07.json](/openapi/privilegesecure-26.07.json). It's an OpenAPI 3.0 JSON file.
+- To download the specification, use [privilegesecure-26.12.json](/openapi/privilegesecure-26.12.json). It's an OpenAPI 3.0 JSON file.
 
-{/* TODO verify: this section uses the specification published for 26.07.3. Replace the file and the link when Netwrix publishes the 26.12 specification, which adds endpoints such as the expected object counts of a domain sync. */}
+Privilege Secure 26.12 has some endpoints that the specification and the reference don't list yet.
 
 ## Base URL
 

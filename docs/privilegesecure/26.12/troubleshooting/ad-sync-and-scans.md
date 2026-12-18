@@ -58,8 +58,6 @@ The object type in the message is `user`, `group`, `computer`, or `service accou
 
 **Fix:** Shorten the distinguished name of the object in Active Directory to 850 characters or fewer. For example, move it to an OU with a shorter path or rename it. Then run **Sync** on the domain. To find the skipped objects, search the `PAM-Web` log for `AD Sync skipped`. See [Log files](/docs/privilegesecure/26.12/admin/audit-reporting/log-files.md).
 
-{/* TODO verify: that Support has confirmed this known issue for publication, and that the sync writes the warning to the PAM-Web log on every install. */}
-
 ## A host scan fails with a null platform ID error
 
 **Symptom:** A scan or sync fails with the error "Cannot convert null to type 'System.Guid'" for the platform ID. A Windows resource added from Active Directory can also keep a blank operating system and IP address after its first scan.
@@ -98,7 +96,7 @@ A scan of a Linux resource connects as the service account over SSH and runs the
 
 1. **System information.** Checks the installed packages, the service account, its sudoers file, and the network, through `sudo -n /bin/sh -c`. The results appear on the **System Information** tab of the server. This step never fails the scan. See [System Information tab](/docs/privilegesecure/26.12/resources/servers.md#system-information-tab).
 1. **Version.** Reads `/etc/os-release`, `uname -r`, and the addresses from `ip`, without `sudo`.
-1. **Accounts and groups.** Runs `getent passwd` and `getent group` without `sudo`. It then runs `/bin/bash -c` through the **Elevation Command** of the service account (`sudo` by default) to read `/etc/login.defs`, `/etc/shadow`, the last sign-in of each account, and the sudoers files.
+1. **Accounts and groups.** Runs `getent passwd` and `getent group` without `sudo`. It also runs `/bin/bash -c` through the **Elevation Command** of the service account (`sudo` by default). Those commands read `/etc/login.defs`, `/etc/shadow`, the last sign-in of each account, and the sudoers files.
 
 The SSH session requests a terminal, and the account step runs `sudo` without `-n`. When `sudo` asks for a password, Privilege Secure stops the command and reports that the account is missing a `NOPASSWD` grant. See [A Linux action fails because the account has no NOPASSWD grant](/docs/privilegesecure/26.12/troubleshooting/sessions.md#a-linux-action-fails-because-the-account-has-no-nopasswd-grant).
 
@@ -127,8 +125,6 @@ The SSH session requests a terminal, and the account step runs `sudo` without `-
 1. Select **Scan Now** on the server, then read the **Summary** and **Checks** on the **System Information** tab.
 
 The sudoers check on the **System Information** tab reads the file `/etc/sudoers.d/<service-account>`. If the account's rule is in another file, that check reports the file as not found, even when `sudo` works.
-
-{/* TODO verify: in a lab, reproduce a scan failure with a NOPASSWD: ALL rule followed by a %sudo rule, and capture the error text in the scan history and the action log. */}
 
 ## Related topics
 

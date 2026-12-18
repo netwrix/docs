@@ -43,10 +43,6 @@ For the full setup and upgrade procedures, use these Knowledge Base articles:
 
 The HA manager supports PostgreSQL 18, the version that the 26.12 installer provides. It finds the installed PostgreSQL version on each server and uses its Windows service, for example `postgresql-x64-18`. It also works with PostgreSQL 16 and 12. Run the same PostgreSQL major version on both servers of a pair. Replication copies the database files, so it doesn't work across major versions.
 
-If the secondary setup fails, the HA manager reports the error and doesn't report the setup as complete. Read the error, fix the cause, and run the setup again.
-
-{/* TODO verify: the exact message the HA manager shows when the secondary setup fails. */}
-
 The servers in a pair must reach each other on the console port, 6500 by default, and on the PostgreSQL port. See [Ports](/docs/privilegesecure/26.12/requirements/ports.md).
 
 The HA manager takes the PostgreSQL port from the database settings of the Privilege Secure configuration, which default to 5432. If none is set, it uses 5432. If your PostgreSQL instance listens on a different port, enter that port in the HA manager.
@@ -57,49 +53,33 @@ To upgrade a high availability pair, fail over and upgrade the secondary server,
 An upgrade to 26.12 moves each server's database from PostgreSQL 16 to PostgreSQL 18. Complete the migration on both servers before you re-establish replication.
 :::
 
-{/* TODO verify: the supported order for the PostgreSQL 16 to 18 migration in an active-passive pair, for example whether the secondary is migrated or rebuilt from the primary with the HA manager. */}
-
 ## Set up replication between two servers
 
 Use the HA manager to start replication from the primary server to the secondary server. Both servers run the same Privilege Secure version, and each has its own PostgreSQL instance.
 
-1. On both servers, delete the contents of the `Archive` folder under the **PgDataDir** folder that the HA manager shows.
-2. On the primary server, open `NPS.HaMgr.exe`.
-3. Enter the primary server's address in **Primary IP** and the secondary server's address in **Secondary IP**.
-4. If the HA manager reports that the secondary server isn't in `pg_hba.conf`, click **Update pg_hba.conf**, and then confirm the prompt. The HA manager edits the file for you.
-5. Click **Install HA**.
-6. On the secondary server, open the HA manager. Check that **Primary IP** is the primary server and **Secondary IP** is the secondary server.
-7. When the HA manager asks whether to create a backup, click **No**. The secondary server then copies the database directly from the primary server. **Yes** first writes a ZIP backup of the current database to the **PgDataDir** folder, and **Cancel** stops the setup.
-8. Wait until the copy finishes. The HA manager shows "Secondary setup complete". **Postgres Status** is **Running Primary** on the primary server and **Running Replica** on the secondary server.
+:::warning
+The setup on the secondary server deletes that server's database and replaces it with a copy of the primary database.
+:::
 
-To check the pair later, open the HA manager on either server and confirm that the replication status is active.
+Before you start, give the secondary server the same encryption keys as the primary server. See [How to Configure Encryption Keys in Multiple NPS Server Environments](/docs/kb/privilegesecure/high-availability-and-clustering/how-to-configure-encryption-keys-in-multiple-nps-server-environments).
 
-{/* TODO verify: the exact label of the replication status field and its active value, and why the Archive folder must be empty before the setup. */}
+1. On the primary server, open `NPS.HaMgr.exe`.
+2. Enter IP addresses, such as `10.0.0.11` and `10.0.0.12`, in **Primary IP** and **Secondary IP**. Don't enter host names or `127.0.0.1`.
+3. If the tool shows the **Update pg_hba.conf** button, click it. The HA manager adds the secondary server to `pg_hba.conf`. If the tool shows **Firewall Port Not Open** next to the PostgreSQL port, click **Add**.
+4. Copy `C:\ProgramData\Stealthbits\PAM\HA\appsettings.json` from the primary server to the same path on the secondary server. The file holds the encrypted replication password.
+5. On the secondary server, open the HA manager. Check **Primary IP** and **Secondary IP**.
+6. Click **Configure HA Secondary**. If the button doesn't appear, close the tool on both servers. Open it on the primary server, and then on the secondary server.
+7. In the **Confirm Backup** message, choose an option:
+   - **Yes** writes a ZIP backup of the secondary database to the folder that contains the **PgDataDir** folder, and then continues.
+   - **No** continues without a backup.
+   - **Cancel** stops the setup.
+8. Wait until the copy finishes. **HA Status** shows **Replication Active**. **Postgres Status** starts with **Running Primary** on the primary server and **Running Replica** on the secondary server.
+
+If the setup fails, **HA Status** shows **Replication Not Active**, and **HA App Logs** shows the error, for example "Failed to restore primary to secondary." The secondary server can be left without a database until a setup succeeds. If you chose **Yes** to back up, the ZIP file is in the folder that contains **PgDataDir**. Fix the cause, and run the setup again.
+
+To check the pair later, open the HA manager on either server and confirm that **HA Status** shows **Replication Active**.
 
 After a failover, the HA manager treats the server that you failed over to as a standalone primary. It keeps that server's address as **Primary IP** and clears **Secondary IP**. To restore the pair, set up replication again.
-
-## Create a test copy of a deployment
-
-You can turn a production pair, NPS1 as the primary server and NPS2 as the secondary server, into a test copy, NPS3, that has its own full database. The procedure ends with NPS1 and NPS2 paired again and NPS3 independent. Replace the example names with your server names and addresses.
-
-Before you start:
-
-- All the servers must be in a workgroup, not in a domain. A clone of a domain-joined server has the same security identifier (SID) as the original. Changing it takes a Sysprep, and this procedure doesn't cover that case.
-- The encryption keys on NPS1 and NPS2 are identical. The clone has the same keys as NPS1. See [Encryption keys](/docs/privilegesecure/26.12/configuration/encryption-keys/encryption-keys.md).
-- Keep NPS3 off the production network until you change its name and address.
-
-1. On NPS2, open the HA manager and click **Failover**. NPS2 becomes a standalone primary, so both databases are primary and no longer replicate.
-2. In the HA manager on both servers, check **Postgres Status** and the server addresses.
-3. Shut down NPS1, clone it in your hypervisor, and name the clone NPS3.
-4. On NPS3, change the computer name and the IP address. Disconnect NPS3 from the production network, or disable its Action and Scheduler services, until you finish.
-5. Start NPS3 and NPS1.
-6. Set up replication from NPS1 to NPS3. Follow [Set up replication between two servers](#set-up-replication-between-two-servers), with NPS1 as **Primary IP** and NPS3 as **Secondary IP**.
-7. On NPS3, open the HA manager and click **Failover**. NPS3 breaks the connection to NPS1 and its database becomes primary.
-8. Shut down NPS3, or keep it isolated from production.
-9. Set up replication from NPS1 to NPS2 the same way, with NPS1 as **Primary IP** and NPS2 as **Secondary IP**.
-10. On NPS1 and NPS2, sign in to the Privilege Secure Console. Select **System Settings** > **Services** and click **Register Services**. Under **Service Nodes**, confirm that both servers are online.
-
-{/* TODO verify: that NPS1 and NPS2 both run as independent primaries after step 1, and that the former secondary's address needs no manual change. */}
 
 ## Back up and recover
 
@@ -156,8 +136,7 @@ After an upgrade, the primary Privilege Secure Console can show no nodes for the
 2. Select **System Settings** > **Services** to open the page that holds the **NPS Rest URL** setting. See [Set the NPS Rest URL and register services](/docs/privilegesecure/26.12/configuration/system-settings/services-url.md).
 3. Enter the fully qualified domain name (FQDN) URL of the secondary server, for example `https://<secondary-server-fqdn>:6500`. Don't add a trailing slash.
 4. Click **Register Services**.
-
-The secondary node then appears in the primary console.
+5. Open **Service Nodes**, and confirm that both servers are online. Repeat the check in the primary console.
 
 ## Related topics
 

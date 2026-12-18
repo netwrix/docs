@@ -140,8 +140,6 @@ Write the layout name in lowercase. guacd matches layout names exactly, and if i
 
 `server-layout` is also in the default RDP `Client.UnencryptedArguments`, so a request can set the layout for one session, which overrides the default. The gateway accepts a per-session value only in the form of a layout name, such as `de-de-qwertz`, or the value `failsafe`, and converts it to lowercase. It ignores a value with another form, such as `de-de-qwertz;x`, and keeps the default.
 
-{/* TODO verify: whether the portal offers users a way to choose the keyboard layout for a single session, or whether only the gateway default applies. */}
-
 ### Set the RDP security mode
 
 The `security` argument selects the security protocol for the RDP connection that guacd opens. In a gateway deployment, guacd connects to the Privilege Secure proxy, and the proxy then connects to the target. The proxy handles Network Level Authentication (NLA) with the target. See [Network Level Authentication for RDP](/docs/privilegesecure/26.12/requirements/target-environments.md#network-level-authentication-for-rdp).
@@ -158,8 +156,6 @@ The default is `any`, which selects the security mode that both sides support. L
 | `rdp` | Use the legacy RDP encryption. Newer Windows versions disable it. |
 
 To change the value, add `security` under `Client.DefaultArguments.rdp` in `appsettings.json`, and recycle the gateway application pool as in [Set the RDP keyboard layout](#set-the-rdp-keyboard-layout).
-
-{/* TODO verify: that each value works for the connection from guacd to the Privilege Secure proxy, and which values Netwrix supports. */}
 
 ### Correct the colors in RDP sessions
 
@@ -183,8 +179,6 @@ The setting is on the Privilege Secure application server, not on the gateway se
 5. Open a new RDP session, and check that the colors look right.
 
 To turn the filter on again, set `ColorChannelSwap` to `true`. The filter applies only to RDP sessions, not to SSH, VNC, or Telnet sessions.
-
-{/* TODO verify: whether the setting also applies to RDP sessions that open in the browser from the Privilege Secure console, and that SbPAMAppPool is the pool to recycle. */}
 
 ## Log level
 

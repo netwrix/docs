@@ -168,11 +168,11 @@ The action fails in these cases:
 
 ### The rule file on the target
 
-The action connects to the resource as the service account over SSH and runs the `AddUserSudoers` command plan of the resource's platform. It runs only on resources whose platform uses command plans, such as Linux and BSD. On other resources, it does nothing.
+The action connects to the resource over SSH as the service account. It runs only on resources whose platform uses command plans, such as Linux and BSD. On other resources, it does nothing.
 
-The plan writes the file to `/etc/sudoers.d` on Linux and `/usr/local/etc/sudoers.d` on BSD. The file name has three parts: a 5-digit number, the login account name, and the session ID. Dots in the account name become hyphens, because `sudo` skips files in the drop-in directory whose names contain a dot. For example: `/etc/sudoers.d/00001-jsmith-<session-id>`.
+The action writes the file to `/etc/sudoers.d` on Linux and `/usr/local/etc/sudoers.d` on BSD. The file name has three parts: a 5-digit number, the login account name, and the session ID. Dots in the account name become hyphens, because `sudo` skips files in the drop-in directory whose names contain a dot. For example: `/etc/sudoers.d/00001-jsmith-<session-id>`.
 
-The file has a `Runas_Alias` line for **Run As** and a `Cmnd_Alias` line for the commands (omitted when **Commands** is `ALL`). It also has a line for the login account. The tags go before the commands on that line, and `NOPASSWD:` goes before them when **Prompt for password** is cleared. The alias names are built from the file name in uppercase, with every character other than a letter, a digit, or an underscore changed to an underscore.
+The file has a `Runas_Alias` line for **Run As** and a `Cmnd_Alias` line for the commands (omitted when **Commands** is `ALL`). It also has a line for the login account. The tags go before the commands on that line, and `NOPASSWD:` goes before them when **Prompt for password** is cleared.
 
 For example, with the login account `jsmith`, **Run As** `root`, **Commands** `ALL`, and **Prompt for password** cleared, the file contains:
 
@@ -189,17 +189,15 @@ Cmnd_Alias CMD_JSMITH_<SESSION_ID>_00001 = /usr/bin/systemctl
 jsmith ALL=(RA_JSMITH_<SESSION_ID>_00001) NOPASSWD:SETENV: CMD_JSMITH_<SESSION_ID>_00001
 ```
 
-{/* TODO verify: capture a real rule file from a lab session and confirm the file name and content match these examples. */}
-
-The plan writes the file under a temporary name, checks it with `visudo -cf`, sets mode `440`, and renames it. It then confirms the mode and that the file has a line for the login account. **Remove Sudoers rule** deletes the file for the same session.
+Privilege Secure checks the rule with `visudo` and sets the file mode to `440`. **Remove Sudoers rule** deletes the file for the same session.
 
 ### What the service account needs
 
-The plan runs these commands through the service account's **Elevation Command** (`sudo` by default): `tee`, `visudo`, `find`, `test`, `stat`, `/bin/sed`, `/bin/chmod`, `/bin/mv`, `/bin/rm`, and `/bin/grep`. Each must run without a password prompt. The `SVC_ACT_SUDOERS` and `SVC_ACT_CHKSUM` aliases in the least-privilege policy cover them. See [Configure a least-privilege sudoers policy for Linux and BSD](/docs/privilegesecure/26.12/configuration/service-accounts/linux-bsd-sudoers.md).
+The action runs these commands through the service account's **Elevation Command** (`sudo` by default): `tee`, `visudo`, `find`, `test`, `stat`, `/bin/sed`, `/bin/chmod`, `/bin/mv`, `/bin/rm`, and `/bin/grep`. Each must run without a password prompt. The `SVC_ACT_SUDOERS` and `SVC_ACT_CHKSUM` aliases in the least-privilege policy cover them. See [Configure a least-privilege sudoers policy for Linux and BSD](/docs/privilegesecure/26.12/configuration/service-accounts/linux-bsd-sudoers.md).
 
-The plan also creates a working directory under `$TMPDIR`, or `/tmp` when `TMPDIR` isn't set, without `sudo`. The service account needs write access there.
+The action also creates a working directory under `$TMPDIR`, or `/tmp` when `TMPDIR` isn't set, without `sudo`. The service account needs write access there.
 
-`sudo` reads the drop-in directory only when the main sudoers file includes it. On Linux, `/etc/sudoers` must contain `@includedir /etc/sudoers.d` or `#includedir /etc/sudoers.d`. The plan doesn't check this line. Without it, the action reports success, but `sudo` never reads the rule.
+`sudo` reads the drop-in directory only when the main sudoers file includes it. On Linux, `/etc/sudoers` must contain `@includedir /etc/sudoers.d` or `#includedir /etc/sudoers.d`. The action doesn't check this line. Without it, the action reports success, but `sudo` never reads the rule.
 
 ### When the user gets no sudo rights
 
@@ -214,7 +212,7 @@ If the action can't write the rule, it logs a warning in the session log and the
 | `<user> not added to sudoers - visudo_failed:...` | `visudo -cf` rejected the rule. The message includes the `visudo` output and the rule. |
 | `<user> not added to sudoers - perm_failed:...` | The file doesn't have mode `440` after `chmod`. |
 | `<user> not added to sudoers - content_check_failed:...` | The file has no line for the login account. |
-| `<user> not added to sudoers - claim_dir_unsafe:...`, `claim_failed:...`, or `mv_failed:...` | The plan couldn't create its working directory or rename the file. |
+| `<user> not added to sudoers - claim_dir_unsafe:...`, `claim_failed:...`, or `mv_failed:...` | The action couldn't create its working directory or rename the file. |
 
 A message about a `NOPASSWD` grant means that the service account can't run one of the commands in the preceding section without a password. See [A Linux action fails because the account has no NOPASSWD grant](/docs/privilegesecure/26.12/troubleshooting/sessions.md#a-linux-action-fails-because-the-account-has-no-nopasswd-grant).
 
@@ -225,5 +223,3 @@ If the action succeeded but the user still can't use `sudo`, check these items o
 1. The name on the account line matches the account that the user signed in with: `id -un`. With **Username Format** set to `Username@Domain`, a login account in the form `DOMAIN\user` is written as `user@DOMAIN`. For a local account on the resource, set **Username Format** to `Username`.
 1. **Prompt for password** is cleared if the user must run commands without a password.
 1. Run `sudo -l` as the user to list the rules that `sudo` applies.
-
-{/* TODO verify: the login account name format of an Activity Token session on a Linux resource with the default Login Account Template, and whether the default Username@Domain format then writes a name that doesn't match the local account. */}

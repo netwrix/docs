@@ -36,8 +36,6 @@ The examples use these placeholders. Replace them with your values.
 
 The installer places the Proxy Service in the `ProxyService` folder under `C:\Program Files\Stealthbits\PAM`, so `sbpam-proxy.exe` is in `C:\Program Files\Stealthbits\PAM\ProxyService`. The installer adds Windows Firewall rules for ports 4422, 4489, and 6520 to 6525.
 
-{/* TODO screenshot: Proxy Service setup wizard Options page. */}
-
 Open `services.msc` and confirm the Proxy Service is running and set to start automatically.
 
 ## Register the remote Proxy Service
@@ -109,8 +107,6 @@ Run these commands as administrator on the remote proxy server.
    ```
    "C:\Program Files\Stealthbits\PAM\ProxyService\sbpam-proxy.exe" register -s 203.0.113.10 -t <join-token>
    ```
-
-{/* TODO screenshot: the proxy registration output. Use placeholders for the server, account, and hash. */}
 
 The Proxy Service is now registered. Confirm it appears on the Service Nodes page of the console.
 

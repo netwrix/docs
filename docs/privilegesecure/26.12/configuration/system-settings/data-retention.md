@@ -42,9 +42,7 @@ Deleted data can't be recovered. Privilege Secure deletes records older than the
 1. Enter the number of days to keep in the matching days field. For example, enter `365` in **Email Retention Days** to keep one year of email.
 1. Click **Save**.
 
-![The Data Retention panel with its three options and their days fields.](/images/privilegesecure/26.12/configuration/system-settings-data-retention.webp)
-
-{/* TODO screenshot: the Data Retention panel with the audit fields (Enable Audit Retention, Audit Retention Days, Audit Archive Path, Service Account, Validate Path). */}
+![The Data Retention panel with its four retention options and the audit archive service account and path fields.](/images/privilegesecure/26.12/configuration/system-settings-data-retention.webp)
 
 ## Archive and remove old audit data
 
@@ -64,11 +62,9 @@ Privilege Secure never deletes audit data unless all of these are true: audit re
 
 Privilege Secure sends the service account's password only to hosts that a server administrator allows. The list lives in the web service configuration, not in the console, so you can't change it from the console or the API.
 
-1. On each Privilege Secure server, open the web service configuration file.
+1. On each Privilege Secure server, open the web service configuration file, `appsettings.json`. On a default installation, it's in `C:\ProgramData\Stealthbits\PAM\WebService`.
 1. Add the archive host under `AuditArchive`. Use `SmbHosts` for a network share. Use `SftpHosts` for an SFTP server, with the SHA-256 fingerprint of the server's host key.
 1. Restart the web service. It reads the list only when it starts.
-
-{/* TODO verify: the exact configuration file to edit (for example, appsettings.user.json in the Stealthbits ProgramData folder) and its full path. */}
 
 For example, this configuration allows one file server and one SFTP server:
 
@@ -146,8 +142,6 @@ The first run after you turn on audit retention can take many hours on a databas
 
 When several Privilege Secure servers share one database, only one server archives at a time. The others log "Audit data is being archived by another node; skipping".
 
-{/* TODO verify: audit archiving was tested on PostgreSQL. Confirm that it's supported on SQL Server, including with more than one Privilege Secure server. */}
-
 ### What the archive contains
 
 The archive folder receives one ZIP file and one checksum file for each batch:
@@ -171,8 +165,6 @@ Privilege Secure never deletes files from the archive. Keep or remove them accor
 ## When the cleanup runs
 
 By default, the cleanup runs on each Privilege Secure server when the web service starts and then every 24 hours. Each run deletes a limited number of records, so a large backlog takes several days to clear. The run deletes SIEM and email records in batches, up to 500,000 rows for each table. From Privilege Secure 26.07.3, deletion runs faster than in earlier releases. Audit data follows its own batches. See [How archiving runs](#how-archiving-runs).
-
-{/* TODO verify: Support to confirm whether changing the data-retention cleanup interval is a supported customer setting. The cleanup interval is a configuration value in the web service. The default is 1440 minutes, and the service limits any value to the range 60 to 1440. Don't document the setting until Support approves it. */}
 
 ## Session recording retention
 

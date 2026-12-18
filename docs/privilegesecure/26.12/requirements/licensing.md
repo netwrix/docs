@@ -10,7 +10,7 @@ A license file sets how many users Netwrix Privilege Secure for Access Managemen
 
 ## What uses a license
 
-A user who has provisioned access consumes a license after their first sign-in. This applies to every user, regardless of role.
+A user who has provisioned access consumes a license after their first sign-in. This applies to every user, regardless of role. The licensed user count excludes users whose account is deleted in Privilege Secure.
 
 When the number of licensed users reaches the number of credits, a user who signs in for the first time can't sign in. This happens because Privilege Secure can't create the user. The same happens when the trial license has expired or when the license service isn't reachable. Users who already have a license can still sign in, but they can't start sessions.
 

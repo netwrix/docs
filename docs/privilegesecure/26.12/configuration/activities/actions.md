@@ -68,12 +68,12 @@ For an activity with the Managed or Activity Token login account, Privilege Secu
 | **Pre-Session (Grant)** | First step | **Create or Enable Account** when **Create Account** is selected, otherwise **Enable Account** |
 | **Post-Session (Remove)** | Last step | **Delete Account** when **Create Account** and **Delete After Use** are selected, otherwise **Disable Account** |
 
-You can remove either step from the activity. Sessions of the activity then don't run it. Remove a step when something else controls the state of the login account. For example, remove both steps when enabling and disabling the account for every session exceeds what Microsoft Entra ID allows.
-
-{/* TODO verify: confirm which Entra ID limits customers hit, and whether removing Disable Account also stops the password rotation at session end for a Managed login account. */}
+You can remove either step from the activity. Sessions of the activity then don't run it. Remove a step when something else controls the state of the login account.
 
 :::warning
 When you remove **Disable Account** or **Delete Account**, the login account stays enabled after the session ends. Ensure that another process disables or removes it.
+
+For a Managed login account, removing a step also removes the password rotation that goes with it. Without the first step, Privilege Secure doesn't rotate the password at session start. Without the last step, it doesn't rotate the password at session end, even when **Rotate on Session End** is selected.
 :::
 
 To remove a step:
@@ -88,8 +88,6 @@ The step stays in the list, struck through and followed by "(removed - will not 
 For example, to stop Privilege Secure from disabling a managed account after each session, remove **Disable Account** and save. The next session of the activity enables the account at the start and leaves it enabled at the end.
 
 The change applies to sessions that start after you save.
-
-{/* TODO verify: confirm that sessions already running keep the steps they started with. */}
 
 ## Vault activities
 

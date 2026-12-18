@@ -14,9 +14,7 @@ The **Credentials** tile on the Dashboard shows the same table. See [Dashboard](
 
 To open the page, select **Credentials** in the left navigation. The **Credentials** menu also holds **Credential Groups** and **Credential Policy Overrides**.
 
-![The Credentials page with a managed account selected, showing the Manage, Unmanage, Rotate, Verify, and View History toolbar and the Method, Managed type, and Privilege type filters.](/images/privilegesecure/26.12/admin/credentials-page-row-selected.webp)
-
-{/* TODO screenshot: replace with the 26.12 Credentials page, showing the Rotate PW Now, Verify PW, PW History, and Session PW Options buttons and the Rotate Start | End and Keep Enabled columns. */}
+![The Credentials page with a managed account selected, showing the Manage, Unmanage, Rotate PW Now, Verify PW, PW History, and Session PW Options toolbar and the Method, Managed type, and Privilege type filters.](/images/privilegesecure/26.12/admin/credentials-page-row-selected.webp)
 
 ## Toolbar
 

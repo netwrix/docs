@@ -33,8 +33,6 @@ For the supported browsers, see [Client requirements](/docs/privilegesecure/26.1
 
 Each wizard page shows its position, for example "Step 2 out of 5".
 
-{/* TODO screenshot: wizard Welcome page. Blur nothing; no lab values on this page. */}
-
 1. On the Welcome page, click **Let's get started**.
 
 2. On **Create Your First User**, enter the following, and then click **Next**:
@@ -42,8 +40,6 @@ Each wizard page shows its position, for example "Step 2 out of 5".
    - **Domain** – The domain of the account, in `domain.com` format.
    - **Username** – The account name.
    - **Password** – The account password. Use the eye icon to show the entry.
-
-   {/* TODO screenshot: Create Your First User page. Use a placeholder domain and account. */}
 
 3. On **Register Authenticator**, register the account with your MFA app:
 
@@ -53,8 +49,6 @@ Each wizard page shows its position, for example "Step 2 out of 5".
 
    To register MFA later, click **Setup Later**. The wizard then skips the recovery codes. The account then uses the built-in **Not Required** authentication connector, so it signs in without a verification code. To add MFA afterward, an administrator assigns the **Internal MFA** connector to the account on the **Authentication Connector** tab. See [User and group details](/docs/privilegesecure/26.12/admin/users-groups/user-details.md#authentication-connector). The account registers its authenticator at the next sign-in. See [Register multi-factor authentication](/docs/privilegesecure/26.12/user-guide/sign-in.md#register-multi-factor-authentication).
 
-   {/* TODO screenshot: Register Authenticator page. Blur the QR code and the key. */}
-
 4. If you registered MFA, save the one-time recovery codes. You can use a recovery code to sign in if you lose the device that runs the authenticator app.
 
    1. Click **Copy to clipboard** to copy the recovery codes.
@@ -63,27 +57,17 @@ Each wizard page shows its position, for example "Step 2 out of 5".
 
    If you clicked **Setup Later**, go on to step 5.
 
-   {/* TODO screenshot: recovery codes page. Blur the recovery codes. */}
-
 5. On **Add an Active Directory Service Account**, enter the **Service Account Username** and the password, and then click **Next**. The domain comes from the first page.
 
    The account must be a member of the Domain Admins group of the domain. If it isn't, the wizard rejects the account and reports that the user isn't a member of Domain Admins.
-
-   {/* TODO screenshot: Add an Active Directory Service Account page. Use a placeholder account. */}
 
 6. On **Synchronize the Active Directory Domain to Netwrix Privilege Secure**, click **Sync**. The page shows progress while it processes computers, groups, group members, service accounts, and users. The wizard also registers and health-checks the Privilege Secure services during this step. When synchronization completes, the next page opens.
 
    Privilege Secure then synchronizes the domain automatically every 24 hours. To change the schedule later, see [Schedule synchronization](/docs/privilegesecure/26.12/resources/domains.md#schedule-synchronization).
 
-   {/* TODO screenshot: domain synchronization in progress. */}
-
 7. On **Add a Resource**, select one system from the list, and then click **Add resource**. Use **Search resources** to filter the list. The list comes from the synchronization in the previous step. Adding a resource checks connectivity and sets up an initial activity that starts a privileged session on that resource. You can add more resources later.
 
-   {/* TODO screenshot: Add a Resource page. */}
-
    The **Check Resource** window runs the connectivity tests, including DNS resolution and Windows Remote Management (WinRM). If a test fails, click **Details** or **Troubleshoot** for the cause, fix the configuration, and click **Retest**. Click **Close** to cancel the tests. When all tests succeed, the window and the wizard close.
-
-   {/* TODO screenshot: Check Resource window with test results. */}
 
 When the wizard closes, the console opens **My Activities**. Adding the resource also creates an access policy named `New Policy <domain>`, where `<domain>` is your domain. The policy gives the first administrator the **Activity Token for Domain Admin Access** activity on that resource.
 

@@ -126,8 +126,8 @@ The message action writes to every terminal that the user is signed in to. The c
 
 When a session that uses an Activity Token account ends, Privilege Secure removes the account from the Linux resource in these steps:
 
-1. **Log off.** If no other session still uses the account, Privilege Secure ends the account's processes with `pkill -9 -u "<user>"`. If another session uses the same account, it skips this step and logs `Logoff skipped for <user> on <host>: user is still in use by another session`.
-1. **Remove the account.** This step also runs only when the ending session is the last one that uses the account. If the account has an SSH key certificate, Privilege Secure removes it first. It then reads the account's home directory with `getent passwd`, and runs `userdel -r "<user>"` up to 10 times, 3 seconds apart, until the account is gone. If the home directory still exists afterward, it removes it, unless the home directory is `/`.
+1. **Log off.** If no other session still uses the account, Privilege Secure ends the account's processes. If another session uses the same account, it skips this step and logs `Logoff skipped for <user> on <host>: user is still in use by another session`.
+1. **Remove the account.** This step also runs only when the ending session is the last one that uses the account. Privilege Secure removes the account and its home directory.
 
 When **Delete After Use** is cleared, for example for a managed account, Privilege Secure disables the Linux account with `usermod -L` instead. See [Create an activity](/docs/privilegesecure/26.12/configuration/activities/create-activity.md).
 
@@ -138,7 +138,7 @@ The session log shows the result of the remove step:
 | `<user> is DELETED` | The account and its home directory are gone. |
 | `<user> already removed` | The account didn't exist when the step started. |
 | `<user> account removed but home directory still exists` | `userdel` removed the account, but the home directory remains. |
-| `<user> still exists` | `userdel` didn't remove the account after 10 attempts. |
+| `<user> still exists` | `userdel` couldn't remove the account. |
 | `<user> removal not confirmed: <output>` | The step couldn't read the result. The message includes the command output. |
 
 `userdel` fails while a process runs as the account. The log-off step ends those processes, but a process that starts again before `userdel` runs can still block it. To check an account that remains on the resource, run these commands as root:
@@ -149,8 +149,6 @@ The session log shows the result of the remove step:
 1. `userdel -r <user>` removes the account by hand. The error message names the process that blocks it.
 
 Also check that the activity still has its automatic disable or delete step. If someone removed that step, Privilege Secure doesn't remove the account. See [Remove the automatic account steps](/docs/privilegesecure/26.12/configuration/activities/actions.md#remove-the-automatic-account-steps).
-
-{/* TODO verify: on Ubuntu 24.04, which processes can restart after pkill and block userdel (for example a systemd user manager with lingering enabled), and the exact userdel error text. */}
 
 ## Check the policy
 

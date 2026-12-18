@@ -48,8 +48,6 @@ Privilege Secure changes the membership with a service account that depends on t
 | Microsoft Entra ID | The service account of the Entra ID tenant that holds the group. |
 | SQL Server and Oracle | The service account of the database server that holds the role. |
 
-{/* TODO screenshot: the Add Groups/Roles dialog with the Platform list open and several groups and roles selected */}
-
 ## Request a session with group selection
 
 When a user requests a session for one of these activities, the request dialog includes a **Group Selection** step after **Activity Selection**. The step is titled **Select Groups & Roles**.
