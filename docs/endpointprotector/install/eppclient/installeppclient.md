@@ -95,10 +95,24 @@ You can also use the following CLI commands to install Endpoint Protector Client
 - SUPPRESSRD – suppress FileRead/FileDelete events for NS and Removable devices
 - DISABLECAP – disabling loading of CAP drivers (CAP will not work)
 - CERTVALIDATIONPROP – server certificate validation at installation (1 – validate, 0 – skip)
+- INSTALL_OUTLOOK_EXT – classic Outlook add-in (1 – install, the default; 0 – don't install). See [Classic Outlook add-in](#classic-outlook-add-in).
 
 :::note
 Starting with the 2511 Clients release, the install parameters "IPV6MAPPING," "SUPPRESSRD," and "DISABLECAP" will persist during the EPP Client upgrade process.
 :::
+
+#### Classic Outlook add-in
+
+The EPP Client installs its add-in for classic Outlook (the desktop version, also called old Outlook) by default. When classic Outlook is installed and a Content Aware Protection policy is configured, the add-in is deployed to the computer. On a computer where Outlook is already running, restart Outlook or the computer so that Outlook loads the add-in.
+
+This add-in applies to classic Outlook only. The add-in for New Outlook is delivered separately and requires manual configuration. See [Content Aware Protection for New Outlook](/docs/endpointprotector/configuration/cap_module/newoutlook.md).
+
+To install the EPP Client without the classic Outlook add-in, use one of these methods:
+
+- Pass `INSTALL_OUTLOOK_EXT=0` to the `msiexec` command, for example `msiexec.exe /i "C:\Work\Tools\EPPClientSetup.<version>_x86_64.msi" /q INSTALL_OUTLOOK_EXT=0`.
+- Add `o=0` to the MSI file name, for example `EPPClientSetup.<version>_x86_64_[o=0].msi`. To set more than one value in the name, separate them with commas inside the brackets, for example `[a=epp.example.com,o=0]`.
+
+To remove the classic Outlook add-in from computers where it's already installed, contact Netwrix Support and request the classic Outlook add-in removal script.
 
 ### macOS
 :::note

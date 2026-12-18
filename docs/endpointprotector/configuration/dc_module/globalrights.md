@@ -72,7 +72,7 @@ Current list of all Device Categories:
 - Additional Keyboard
 - USB Modem
 - Android Smartphone (Media Transfer Protocol)
-- Chip Card Device
+- Chip Card Device (including YubiKeys)
 - Biometric Devices
 - Audio Card Output
 - Audio Card Input
@@ -94,6 +94,10 @@ the wired network isn't present.
 
 :::note
 Audio Card Output and Audio Card Input are supported on Windows and macOS. Audio Card Input provides Allow Access and Deny Access rights.
+:::
+
+:::note
+YubiKeys belong to the **Chip Card Device** device type, which versions before 2611 show as **Chip Card Device**. The EPP Client reads the real serial number of a YubiKey, so you can identify a specific YubiKey by its serial number. On Windows, when you deny access to this device type, the Client blocks the smart card (CCID) and FIDO interfaces of the YubiKey. It leaves the OTP interface enabled, because the Client reads the serial number through it.
 :::
 
 :::note

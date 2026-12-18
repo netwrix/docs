@@ -102,6 +102,12 @@ You can edit the Administrator contact information that is displayed to a user f
 Configuration, System Settings, as the Main Administrator Contact Details.
 :::
 
+When you select the e-mail option, Endpoint Protector opens a new message in the default e-mail client of the computer you use to browse the console. The subject is "Endpoint Protector - Offline Temporary Password", and the body contains the password, the Computer Name, the IP Address, and the Duration. Endpoint Protector doesn't send the message itself.
+
+:::note
+Endpoint Protector fills the **To** field with the **Username** from **System Configuration** > [**Mail Settings**](/docs/endpointprotector/admin/systemconfiguration/mailsettings.md). It doesn't use the Main Administrator Contact Details. If the **To** field is empty, set the Username in Mail Settings, or enter the recipient address in your e-mail client.
+:::
+
 
 Like generating an OTP for a specific device, generating one for all devices or file transfers doesn't require both Computer Name and Username—use just one. To restrict the OTP to a specific computer and user, fill both fields.
 

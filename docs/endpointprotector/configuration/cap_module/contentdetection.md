@@ -116,48 +116,7 @@ You can use the following Denylists:
 - Source Code - An N-gram based detection method is used to increase the accuracy of these ﬁle
   types. However, as various source code is closely linked together (e.g.: C, C++, etc.), these also
   are checked. To make things easier, Endpoint Protector automatically marks these correlations.
-
-When the Deep Packet Inspection is enabled an extended way to monitor Git is available. If Git is
-selected from the Restricted Apps, Git-related actions (fetch, clone, push, pull) will be blocked,
-regardless of the git application used. This completely blocks Git. However, Deep
-Packet Inspection Allowlists let you allow a speciﬁc Git linked to a speciﬁc domain (e.g.:
-internalgit.mydomain.com).
-
-:::note
-All Git traﬃc is encrypted therefore, allowing a speciﬁc domain will result in any ﬁle
-transfers to be allowed, regardless of content or other policy restrictions deﬁned.
-:::
-
-
-If Git is selected from Restricted Apps, no Endpoint Protector client notiﬁcations and logs will be
-generated for the Git-related actions (fetch, clone, push, pull).
-
-**Italian SSN and ID Usage**
-
-Starting with Endpoint Protector server version 5.7.0.0, Italian SSN was added to the PII list.
-Similar to Italian ID, if selected from the list of PIIs, the SSN will detect the same entity.
-
-:::info
-When using Italian SSN and ID, upgrade to the latest Endpoint Protector agent version.
-:::
-
-
-To maintain compatibility with older agent versions after the server upgrade, Italian ID will remain
-under section ID and server upgrade will retain previous settings, including Italian ID.
-
-- Use Italian SSN when deploying to agent versions xxx and later
-- Use Italian ID when deploying to agent versions xxx and earlier
-- Use both Italian SSN and ID for a mixed environment of new and older agent versions
-
-Because the Italian SSN and ID detect the same entity, don't select Italian ID to avoid multiple
-reporting results.
-
-The new Endpoint Protector agent versions will report on both Italian ID and SSN.
-
-- Predeﬁned Content - the majority of the Predeﬁned Content items are country-speciﬁc (e.g.
-  Australia, Canada, Germany, Korea, United Kingdom, United States, .etc.). To avoid a large number
-  of logs or potential false positives, only enable the Passports that apply to your region or
-  sensitive data.
+- Predeﬁned Content - ready-made detection items for personal and financial data. See [Predefined Content items](#predefined-content-items).
 - Custom Content
 - File Name
 - File Location
@@ -166,6 +125,38 @@ The new Endpoint Protector agent versions will report on both Italian ID and SSN
 - Domain and URL
 
 ![Policy Denylists](policydenylists.webp)
+
+#### Predefined Content items
+
+Predefined Content items detect common types of sensitive data, such as national identification numbers, tax numbers, passport and driving license numbers, bank and credit card numbers, and phone numbers and addresses. Most items are country-specific, and the console groups them by data type and then by country.
+
+An item doesn't report every text that looks like the data. It reports a match only when the text has the expected format and passes the item's validity checks, such as a check digit or a valid value range. This reduces false positives.
+
+To keep the number of logs and false positives low:
+
+- Select only the items that apply to your region or to the data you must protect.
+- Avoid selecting two items that detect the same kind of value, for example an ID item and an SSN item for the same country, so the same value isn't reported more than once.
+
+The Custom Content, Regular Expressions, and HIPAA denylists detect data that Predefined Content doesn't cover.
+
+#### Blocking Git
+
+When Deep Packet Inspection is enabled, you can also block Git. Select **Git** in the policy's Source Code denylist (Endpoint Protector lists it as a Restricted App). Endpoint Protector then blocks Git-related actions (fetch, clone, push, pull) over HTTPS and over SSH (port 22), regardless of the git application used. This completely blocks Git. However, Deep Packet Inspection Allowlists let you allow a specific Git linked to a specific domain (for example, internalgit.mydomain.com) for HTTPS.
+
+:::note
+All Git traﬃc is encrypted therefore, allowing a speciﬁc domain will result in any ﬁle
+transfers to be allowed, regardless of content or other policy restrictions deﬁned.
+:::
+
+:::warning
+The Git setting applies to every computer where the policy applies, and the policy action doesn't control it. The EPP Server sends the Restricted Apps of all the policies that apply to a computer as one list, so Git is blocked even when the policy action is Report Only. Deep Packet Inspection Allowlists apply to web domains only and can't allow Git over SSH.
+:::
+
+
+For Git over HTTPS, if Git is selected from Restricted Apps, no Endpoint Protector client notiﬁcations and logs will be
+generated for the Git-related actions (fetch, clone, push, pull).
+
+When Endpoint Protector blocks Git over SSH, the EPP Client reports the event to the EPP Server with the reason Git over SSH and shows a notification titled DPI Git Over SSH.
 
 ### HIPAA Compliance
 

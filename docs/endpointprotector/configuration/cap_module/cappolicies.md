@@ -115,6 +115,10 @@ Initially, Netwrix recommends using the Report only action to gain a better view
 across your network and not interrupt your activity.
 :::
 
+:::note
+Selecting Git in a policy blocks Git even when the policy action is Report only. See [Policy Denylists](/docs/endpointprotector/configuration/cap_module/contentdetection.md#policy-denylists).
+:::
+
 - **Policy Type**—select **Standard** (default), **Outside Network**, or **Outside Hours**.
 
 :::note

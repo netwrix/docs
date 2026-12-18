@@ -47,6 +47,10 @@ From this section, you can create system alerts, including Apple Push Notificati
    You can disable the Update and Support system alert from **General Dashboard** > **System Status**.
    :::
 
+   :::note
+   The **Device Control – Logs Amount** and **Content Aware – Logs Amount** alerts are sent once, when the number of stored logs reaches or passes the threshold you set. They aren't repeated while the count stays above the threshold. For example, with a threshold of 1,000,000 logs and 3,000,000 stored logs, you receive one alert, not three. If you delete logs so the count falls to or below the threshold, the alert is sent again the next time the count reaches it.
+   :::
+
 2. Enter an **Alert Name**.
 3. Configure the alert options based on the event type you selected.
 4. Select the **Administrators** who will receive the alerts.
