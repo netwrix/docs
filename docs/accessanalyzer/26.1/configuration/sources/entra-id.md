@@ -1,12 +1,12 @@
 ---
 title: Entra ID
-description: Add an Entra ID source to sync the users, groups, directory roles, and memberships of a Microsoft Entra ID tenant.
+description: Add an Entra ID source to collect the users, groups, directory roles, and memberships of a Microsoft Entra ID tenant.
 sidebar_position: 3
 ---
 
-An **Entra ID** source points Access Analyzer at one Microsoft Entra ID tenant. Identity syncs sign in to the tenant as an app registration and read its users, groups, group owners, directory roles, role assignments, and memberships through Microsoft Graph. The sync is read-only.
+An **Entra ID** source points Access Analyzer at one Microsoft Entra ID tenant. Discovery signs in to the tenant as an app registration and reads its users, groups, group owners, directory roles, role assignments, and memberships through Microsoft Graph. It only reads.
 
-Besides feeding the identity reports, an Entra ID source completes your SharePoint Online data. After a SharePoint Online scan, Access Analyzer expands Entra ID group memberships using the most recent completed Entra ID sync of the same tenant. Without one, the reports can't show names for Entra ID users and groups or expand Entra ID group membership. See [SharePoint Online](microsoft-365.md).
+Besides feeding the identity reports, an Entra ID source completes your SharePoint Online data. The report refresh at the end of each SharePoint Online discovery run expands Entra ID group memberships using the most recent completed discovery run of an Entra ID source for the same tenant. Without one, the reports can't show names for Entra ID users and groups or expand Entra ID group membership. See [SharePoint Online](microsoft-365.md).
 
 :::note
 
@@ -20,7 +20,7 @@ For an end-to-end walkthrough, see [Scan Entra ID](../../getting-started/guides/
 
 ### App Registration
 
-The sync uses the OAuth 2.0 client credentials flow, so no user signs in. In the Microsoft Entra admin center:
+Discovery uses the OAuth 2.0 client credentials flow, so no user signs in. In the Microsoft Entra admin center:
 
 1. Register an application in the tenant you want to scan.
 2. On the app's **Overview** page, copy the **Application (client) ID** and the **Directory (tenant) ID**.
@@ -37,7 +37,7 @@ The sync uses the OAuth 2.0 client credentials flow, so no user signs in. In the
 
 6. Grant admin consent for the permissions. A tenant administrator must approve the consent.
 
-The sync reads data with `Directory.Read.All` and `AuditLog.Read.All`. Access Analyzer reserves `Policy.Read.All` and `InformationProtectionPolicy.Read.All` for upcoming features that read the tenant's policies and sensitivity labels. Granting them now means the app registration won't need new permissions and another admin consent when those features arrive.
+Discovery reads data with `Directory.Read.All` and `AuditLog.Read.All`. Access Analyzer reserves `Policy.Read.All` and `InformationProtectionPolicy.Read.All` for upcoming features that read the tenant's policies and sensitivity labels. Granting them now means the app registration won't need new permissions and another admin consent when those features arrive.
 
 :::note
 Registering the application and granting admin consent requires a user account with the **Global Administrator**, **Application Administrator**, or **Cloud Application Administrator** role.
@@ -49,7 +49,7 @@ Entra ID sources use a [Client ID and secret](../service-accounts/client-id-secr
 
 ### Network
 
-The agent that runs the sync needs outbound HTTPS access to Microsoft's sign-in service and to Microsoft Graph for the cloud you select in **Azure cloud**:
+The agent that runs the source's discovery needs outbound HTTPS access to Microsoft's sign-in service and to Microsoft Graph for the cloud you select in **Azure cloud**:
 
 | Azure cloud | Sign-in service | Microsoft Graph |
 |---|---|---|
@@ -59,32 +59,39 @@ The agent that runs the sync needs outbound HTTPS access to Microsoft's sign-in 
 | **Azure Government (DoD)** | `login.microsoftonline.us` | `dod-graph.microsoft.us` |
 | **Azure China (21Vianet)** | `login.chinacloudapi.cn` | `microsoftgraph.chinacloudapi.cn` |
 
-You choose the agent on the scan, not on the source; see [Agents](../agents/index.md).
+Any agent can run the source's discovery unless you pin the source to an agent label in the **Agent** field of the **Connection** step. Pin a label only when some agents can't reach these hosts; see [Agent](../../admin/discovery-and-classification/settings.md#agent).
 
 ## Add an Entra ID Source
 
-1. Go to **Configuration > Sources**.
-2. Click **Add source**.
+1. Go to **Discovery > Sources**.
+2. Click **Add source**. The **Add source** page opens on its **Connection** step.
 3. In **Source type**, select **Entra ID**.
 4. Under **Details**, enter a **Name**.
 5. Add a **Description** and **Labels** if you want them; see [Labels](labels.md).
 6. Under **Connection**, fill in the fields described in the following table.
 7. Under **Access**, in **Service account**, select the **Client ID/secret** account you set up for this app registration.
-8. Click **Test connection** and wait for **Connection successful**.
-9. Click **Add source**.
+8. If the step shows **Agent**, keep **Any agent** unless only some agents can reach Microsoft Graph.
+9. Click **Test connection** and wait for **Connection successful**.
+10. Click **Next**, and review **Workers** on the **Discovery** step; see [Discovery](#discovery).
+11. Click **Next**. On the **Schedule** step, keep **Enable automatic discovery** on so that the source keeps collecting, and set **Refresh at least every**; see [Schedule and data freshness](../../admin/discovery-and-classification/schedule-and-freshness.md).
+12. Click **Add source**.
+
+For example, for a tenant in the commercial cloud whose **Directory (tenant) ID** is `00000000-0000-0000-0000-000000000000`, enter `Contoso Entra ID` as the **Name** and that ID as the **Tenant ID**, leave **Azure cloud** at **Azure (Commercial)**, and select the service account that holds the app registration's client ID and secret.
 
 | Field | Required | What to enter | Default |
 |---|---|---|---|
 | **Tenant ID** | Yes | The **Directory (tenant) ID** of the tenant, a globally unique identifier (GUID) such as `xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`. | None |
 | **Azure cloud** | No | The cloud that hosts the tenant: **Azure (Commercial)**, **Azure Government (GCC)**, **Azure Government (GCC High)**, **Azure Government (DoD)**, or **Azure China (21Vianet)**. | Azure (Commercial) |
 
-![Add source dialog with Entra ID selected](/images/accessanalyzer/26.1/sources/add-entra-id.webp)
+![Connection step of the Add source page with Entra ID selected](/images/accessanalyzer/26.1/sources/add-entra-id.webp)
 
-Changing **Tenant ID** on an existing source shows the warning **Existing scan data won't follow this change**: data already synced stays with the old tenant. If you only want a different display name, change **Name** instead.
+With **Enable automatic discovery** on, the new source needs no further action: its first discovery run is queued when you click **Add source**.
+
+Changing **Tenant ID** on an existing source shows the warning **Data collected so far won't follow this change**: data already collected stays with the old tenant. If you only want a different display name, change **Name** instead.
 
 ## What Test Connection Checks
 
-**Test connection** signs in to the selected cloud with the service account's client ID and secret, checks that the app registration holds the Graph application permissions the sync needs, and reads the tenant's organization details. The button becomes available after you enter a **Tenant ID** and select a service account.
+**Test connection** signs in to the selected cloud with the service account's client ID and secret, checks that the app registration holds the Graph application permissions discovery needs, and reads the tenant's organization details. The button becomes available after you enter a **Tenant ID** and select a service account.
 
 Success shows a **Connection successful** notification. Failure shows a **Connection failed** alert with the reason. Two failures are common:
 
@@ -97,25 +104,27 @@ If Access Analyzer has no specific reason to report, the alert shows **Please ch
 
 **Test connection** doesn't check `Policy.Read.All`, `InformationProtectionPolicy.Read.All`, or `AuditLog.Read.All`, so a successful test doesn't confirm that the app registration has them. Grant all four permissions in [App registration](#app-registration) regardless.
 
-## Sync Options
+## Discovery
 
-An **Identity sync** reads the whole tenant on every run; there's no differential mode for this source type. It has one option:
+Discovery reads the whole tenant on every run; there's no differential mode for this source type. It has one setting, on the source's **Discovery** step:
 
-| Option | Default | Effect |
+| Setting | Default | Effect |
 |---|---|---|
-| **Workers** | 8 | Concurrent workers, from 1 to 16. The users, groups, and roles collections run as separate work items, so values above 3 don't add more parallel collections. The value also caps the Microsoft Graph requests in flight at 4 times the worker count, with a minimum of 16. All requests share the tenant's Microsoft Graph throttling limits. |
+| **Workers** | 8 | Concurrent workers, from 1 to 16. The collections run as separate work items and share the tenant's Microsoft Graph throttling limits. |
+
+See [Entra ID discovery settings](../../admin/discovery-and-classification/settings.md#entra-id-discovery-settings) for the settings of every source type.
 
 ## Collected Attributes
 
-The sync reads users whose user type is **Member** or **Guest** and skips any other account, recording the count in the scan logs. It reads active role assignments, not eligible Privileged Identity Management (PIM) assignments. It also reads the tenant's organization details and initial domain to decide whether sign-in activity is available and to calculate password expiry dates, but it doesn't store them as records.
+Discovery reads users whose user type is **Member** or **Guest** and skips any other account, recording the count in the run's logs. It reads active role assignments, not eligible Privileged Identity Management (PIM) assignments. It also reads the tenant's organization details and initial domain to decide whether sign-in activity is available and to calculate password expiry dates, but it doesn't store them as records.
 
-The sync doesn't collect multi-factor authentication (MFA) status, account lock state, or the principal types you can assign a directory role to, so report columns for them stay empty.
+Discovery doesn't collect multi-factor authentication (MFA) status, account lock state, or the principal types you can assign a directory role to, so report columns for them stay empty.
 
-After each sync, a follow-up step refreshes the report tables. The synced data drives the [Identity reports](../../admin/dashboards-reports/reports/identity.md).
+After each discovery run, its report refresh brings the data into the report tables. The collected data drives the [Identity reports](../../admin/dashboards-reports/reports/identity.md).
 
-The following tables are a reference list of what an Identity sync reads from the tenant and stores. The **Attribute** column shows the name Access Analyzer stores the value under, and **Source** shows the Microsoft Graph property it comes from. An attribute is empty when the tenant has no value for it.
+The following tables are a reference list of what discovery reads from the tenant and stores. The **Attribute** column shows the name Access Analyzer stores the value under, and **Source** shows the Microsoft Graph property it comes from. An attribute is empty when the tenant has no value for it.
 
-Each record also carries identifiers and timestamps that Access Analyzer uses to track which source and sync wrote it and when; they aren't listed.
+Each record also carries identifiers and timestamps that Access Analyzer uses to track which source and run wrote it and when; they aren't listed.
 
 ### Users
 

@@ -19,7 +19,11 @@ Here is the current state of all versions of Endpoint Protector Server.
 
 | **Discontinued Support** | **Limited Support** | **N-1 Track (Active Support)** | **N Track (Active Support)** |
 | --- | --- | --- | --- |
-| All versions before 5.9.4.2 <br/> Limited support ended Feb 11, 2026. | | 2608.0.1.0 <br/><br/>Released 1st September, 2026.<br/>Active Support | 2611.0.1.0 <br/><br/>Released 17th November, 2026.<br/>Full Active Support. |
+| All versions before 5.9.4.2 <br/> Limited support ended Feb 11, 2026. | | 2608.0.1.0 <br/><br/>Released 1st September, 2026.<br/>Active Support | 2612.0.1.0 <br/><br/>Hotfix for 2611.0.1.0 (released 17th November, 2026). Released 18th December, 2026.<br/>Full Active Support. |
+
+:::note
+2612.0.1.0 is a cumulative hotfix patch for the 2611 platform, delivered as an offline patch. It applies to servers that run 2608 or 2611. A server on 2608 receives all the 2611 changes when you apply 2612.
+:::
 
 # Support Definitions Used In This Document
 
