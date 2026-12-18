@@ -6,7 +6,7 @@ sidebar_position: 10
 
 # User guide overview
 
-This section is for people who use Privilege Secure to get access, rather than to configure it. You work in the console in a browser, in your own Remote Desktop or SSH client, or in the browser extension.
+This user guide is for people who use Privilege Secure to get access, rather than to configure it. You work in the console in a browser, in your own Remote Desktop or SSH client, or in the browser extension.
 
 Every person who signs in is a user. Approvers, reviewers, and auditors do the tasks of a user and some extra tasks. The roles in the console are Administrators, Users, Reviewers, and Auditors. An approver isn't a role. The approvers for a request are the users and groups that the approval workflow of the connection profile names.
 

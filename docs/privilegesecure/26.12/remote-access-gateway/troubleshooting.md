@@ -6,7 +6,7 @@ sidebar_position: 60
 
 # Troubleshoot the Remote Access Gateway
 
-Use this page when users can't sign in to the portal, the portal doesn't load, or a session doesn't open. Each entry gives the symptom, the cause, and the fix.
+Use this page to troubleshoot the Remote Access Gateway when users can't sign in to the portal, the portal doesn't load, or a session doesn't open. Each entry gives the symptom, the cause, and the fix.
 
 ## Log files
 

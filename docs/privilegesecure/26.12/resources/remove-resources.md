@@ -6,7 +6,7 @@ sidebar_position: 110
 
 # Remove resources
 
-Removing a resource stops Netwrix Privilege Secure for Access Management (Privilege Secure) from managing it. The removal deletes all records of the resource from the Privilege Secure database.
+When you remove resources, you stop Netwrix Privilege Secure for Access Management (Privilege Secure) from managing it. The removal deletes all records of the resource from the Privilege Secure database.
 
 :::warning
 Removal doesn't prevent a later domain sync, import, or manual add from bringing the resource back.

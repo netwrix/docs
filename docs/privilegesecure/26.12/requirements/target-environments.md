@@ -6,7 +6,7 @@ sidebar_position: 60
 
 # Target environment requirements
 
-Netwrix Privilege Secure for Access Management (Privilege Secure) manages resources on the platforms in this table. Each platform needs its own service account permissions. See [Service account permissions](#service-account-permissions).
+Netwrix Privilege Secure for Access Management (Privilege Secure) manages resources on the target platforms in this table. Each platform needs its own service account permissions. See [Service account permissions](#service-account-permissions).
 
 | Platform | Requirement |
 | --- | --- |

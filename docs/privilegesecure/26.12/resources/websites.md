@@ -6,7 +6,7 @@ sidebar_position: 80
 
 # Websites
 
-A website resource lets Netwrix Privilege Secure for Access Management (Privilege Secure) grant access to a web application. You list the URLs that belong to the site and, if needed, add managed user accounts that activities sign in with.
+Websites are resources that let Netwrix Privilege Secure for Access Management (Privilege Secure) grant access to a web application. You list the URLs that belong to the site and, if needed, add managed user accounts that activities sign in with.
 
 ## Add a website
 

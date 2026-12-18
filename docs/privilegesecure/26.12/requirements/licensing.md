@@ -6,7 +6,7 @@ sidebar_position: 80
 
 # Licensing
 
-A license file sets how many users Netwrix Privilege Secure for Access Management (Privilege Secure) allows. The file provides a number of credits, and each credit allows one user.
+Licensing works through a license file, which sets how many users Netwrix Privilege Secure for Access Management (Privilege Secure) allows. The file provides a number of credits, and each credit allows one user.
 
 ## What uses a license
 

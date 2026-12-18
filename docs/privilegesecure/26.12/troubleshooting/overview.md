@@ -6,7 +6,7 @@ sidebar_position: 10
 
 # Troubleshooting
 
-Use this section when Netwrix Privilege Secure for Access Management (Privilege Secure) doesn't behave as expected. Start with the symptom, find the matching page, and follow the fix.
+Use this troubleshooting section when Netwrix Privilege Secure for Access Management (Privilege Secure) doesn't behave as expected. Start with the symptom, find the matching page, and follow the fix.
 
 ## Find the right page
 

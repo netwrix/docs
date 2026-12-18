@@ -6,7 +6,7 @@ sidebar_position: 20
 
 # Key concepts
 
-Privilege Secure grants access through an **access policy**. A policy links the people who request access, the work they do, and the systems or secrets they reach. This page defines each part. It doesn't describe settings or steps.
+Privilege Secure grants access through an **access policy**. A policy links the people who request access, the work they do, and the systems or secrets they reach. This page defines each of these concepts. It doesn't describe settings or steps.
 
 ## Access policies
 

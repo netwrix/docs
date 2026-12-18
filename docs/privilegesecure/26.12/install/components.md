@@ -6,7 +6,7 @@ sidebar_position: 20
 
 # Installation package contents
 
-The Netwrix Privilege Secure for Access Management (Privilege Secure) download is a zip file named `privilegesecure-accessmanagement-<version>.zip`. It contains the Setup Launcher, the main installer, and standalone installers for services and tools.
+The Netwrix Privilege Secure for Access Management (Privilege Secure) installation package is a zip file named `privilegesecure-accessmanagement-<version>.zip`. It contains the Setup Launcher, the main installer, and standalone installers for services and tools.
 
 ![The extracted download package with the NPS_Setup.exe launcher and the Pre-Reqs and Extras folders.](/images/privilegesecure/26.12/install/installation-package-contents.webp)
 

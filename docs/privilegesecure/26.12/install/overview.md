@@ -6,7 +6,7 @@ sidebar_position: 10
 
 # Installation overview
 
-Netwrix Privilege Secure for Access Management (Privilege Secure) installs on a Windows application server. You can install every component on that server, or add services on other servers for scale, redundancy, or network segmentation.
+Netwrix Privilege Secure for Access Management (Privilege Secure) installs on a Windows application server. This installation overview shows where components go. You can install every component on that server, or add services on other servers for scale, redundancy, or network segmentation.
 
 For the components and how they connect, see [Architecture and components](/docs/privilegesecure/26.12/getting-started/architecture.md).
 
