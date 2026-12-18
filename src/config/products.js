@@ -647,9 +647,16 @@ const ALL_PRODUCTS = [
     icon: '',
     versions: [
       {
+        version: '26.12',
+        label: '26.12',
+        isLatest: true,
+        sidebarFile: './sidebars/privilegesecure/26.12.js',
+        apiSidebarPath: './docs/privilegesecure/26.12/api/reference/sidebar.ts',
+      },
+      {
         version: '26.07',
         label: '26.07',
-        isLatest: true,
+        isLatest: false,
         sidebarFile: './sidebars/privilegesecure/26.07.js',
         apiSidebarPath: './docs/privilegesecure/26.07/api/reference/sidebar.ts',
       },
@@ -663,10 +670,11 @@ const ALL_PRODUCTS = [
         version: '25.12',
         label: '25.12',
         isLatest: false,
+        hidden: true, // Not offered in the version switcher or menus; its pages stay reachable by URL
         sidebarFile: './sidebars/privilegesecure/25.12.js',
       },
     ],
-    defaultVersion: '26.07',
+    defaultVersion: '26.12',
   },
   {
     id: 'privilegesecurediscovery',

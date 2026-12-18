@@ -50,7 +50,7 @@ this topic:
 - **Activity** — Defines which type of privileged session a user can start on a resource, including the actions performed before, during, and after the session (such as granting or revoking access).
 
 For additional information, see the
-[Netwrix Privilege Secure](/docs/privilegesecure/25_12/)
+[Netwrix Privilege Secure](/docs/privilegesecure/26_12/)
 documentation.
 
 ## Enable and Configure Netwrix Privilege Secure Integration
@@ -99,7 +99,7 @@ the Application name and Certificate Serial Number that you received.
 ![npsapplicationuser](/images/auditor/10.8/admin/settings/npsapplicationuser.webp)
 
 **NOTE:** For details on creating an application user, see the
-[Netwrix Privilege Secure](/docs/privilegesecure/25_12/) documentation.
+[Netwrix Privilege Secure](/docs/privilegesecure/26_12/) documentation.
 
 
 **Step 10 –** In Netwrix Auditor, enter the API key from Netwrix Privilege Secure and click **Next**.

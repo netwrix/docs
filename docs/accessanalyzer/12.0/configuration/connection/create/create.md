@@ -44,6 +44,9 @@ are:
 - [Oracle for User Credentials](/docs/accessanalyzer/12.0/configuration/connection/create/oracle.md)
 - [Exchange Modern Authentication for User Credentials](/docs/accessanalyzer/12.0/configuration/connection/create/exchangemodernauth.md)
 
+To set up the credential for scanning Nasuni Edge Appliances, see the
+[Nasuni Credentials for a Connection Profile](/docs/accessanalyzer/12.0/configuration/connection/create/nasuni.md) topic.
+
 See the individual account type sections for information on the fields. Then click OK.
 
 ![Error Message for Password](/images/accessanalyzer/12.0/admin/settings/connection/profile/passworddifferserror.webp)

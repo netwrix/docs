@@ -16,6 +16,7 @@ import { threatManager33Redirects } from './src/config/redirects/threatmanager-3
 import { privilegeSecureDiscoveryLegacyPaths, privilegeSecureDiscoveryRedirects } from './src/config/redirects/privilegesecurediscovery.js';
 import { threatPrevention81Redirects } from './src/config/redirects/threatprevention-8.1.js';
 import { directoryManager110Redirects } from './src/config/redirects/directorymanager-11.0.js';
+import { directoryManager112Redirects } from './src/config/redirects/directorymanager-11.2.js';
 import { privilegeSecure42Redirects } from './src/config/redirects/privilegesecure-4.2.js';
 import { passwordReset33Redirects } from './src/config/redirects/passwordreset-3.3.js';
 import { platgovnetsuiteRestructureRedirects } from './src/config/redirects/platgovnetsuite-restructure.js';
@@ -254,6 +255,8 @@ const config = {
           ...(activeProductIds.includes('privilegesecurediscovery') ? privilegeSecureDiscoveryRedirects : []),
           ...(activeProductIds.includes('threatprevention') ? threatPrevention81Redirects : []),
           ...(activeProductIds.includes('directorymanager') ? directoryManager110Redirects : []),
+          // The 11.2 pages exist only when the build includes that version.
+          ...(activeProductIds.includes('directorymanager') && activeVersionsByProduct.directorymanager.map(versionToUrl).includes('11_2') ? directoryManager112Redirects : []),
           ...(activeProductIds.includes('privilegesecure') ? privilegeSecure42Redirects : []),
           ...(activeProductIds.includes('passwordreset') ? passwordReset33Redirects : []),
           ...(activeProductIds.includes('platgovsalesforce') ? platgovsalesforceRestructureRedirects : []),
@@ -354,6 +357,28 @@ const config = {
             version: '26.07',
             label: 'Privilege Secure API',
             baseUrl: '/docs/privilegesecure/26_07/api/reference/',
+          },
+        },
+      },
+    ],
+    [
+      'docusaurus-plugin-openapi-docs',
+      {
+        id: 'openapi-privilegesecure-2612',
+        docsPluginId: 'privilegesecure26_12',
+        config: {
+          'privilegesecure-api': {
+            specPath: '.generated/privilegesecure-26.12.json',
+            outputDir: 'docs/privilegesecure/26.12/api/reference',
+            sidebarOptions: {
+              groupPathsBy: 'tag',
+              categoryLinkSource: 'tag',
+              sidebarCollapsed: true,
+            },
+            downloadUrl: '/openapi/privilegesecure-26.12.json',
+            version: '26.12',
+            label: 'Privilege Secure API',
+            baseUrl: '/docs/privilegesecure/26_12/api/reference/',
           },
         },
       },

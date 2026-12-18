@@ -7,11 +7,11 @@ description: "Become a certified Presales Engineer for Netwrix Identity Manager"
 ---
 
 
-import { NIMValue, NIMLifeCycle, NIMGovFundamentals, NIMConcepts, NIMArchitecture, NIMProjectPlanning, NIMTaskAllocation, NIMIntro, NIMReport, NIMConnectors, NIMResources, NIMJobs, NIMRoleModel, NIMAccessCert, NIMRisks, NIMRoleMining, NIMServerInstall, NIMAgentInstall, NIMAdminConnectors, NIMDemo, NIMAdditional } from '@site/src/training/identity-manager';
+import { NIMValue, NIMLifeCycle, NIMGovFundamentals, NIMConcepts, NIMArchitecture, NIMProjectPlanning, NIMTaskAllocation, NIMIntro, NIMReport, NIMConnectors, NIMResources, NIMJobs, NIMRoleModel, NIMAccessCert, NIMRisks, NIMRoleMining, NIMServerInstall, NIMAgentInstall, NIMAdminConnectors, NIMGovReview, NIMDemo, NIMAdditional } from '@site/src/training/identity-manager';
 import { Company, NIM } from '@site/src/training/products';
 
 
-Estimated length: 9 hours 42 minutes
+Estimated length: 10 hours 2 minutes
 
 Prerequisite: <NIM /> Sales Professional learning path
 
@@ -36,6 +36,7 @@ This learning path grants <Company /> certification as a Presales Engineer for t
 * 3729 <NIM /> – How to Install an IGA Core Solution Server On-Premises
 * 3730 <NIM /> – How to Install an Agent
 * 3731 <NIM /> – How to Administrate Connectors
+* 3732 <NIM /> – Governance Reviews & Reconciliation
 * 5720 <NIM /> – Demo the Basic Use Cases
 
 <NIMValue />
@@ -75,6 +76,8 @@ This learning path grants <Company /> certification as a Presales Engineer for t
 <NIMAgentInstall />
 
 <NIMAdminConnectors />
+
+<NIMGovReview />
 
 <NIMDemo />
 
