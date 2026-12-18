@@ -118,7 +118,11 @@ Don't uninstall and reinstall Access Analyzer to recover from a failed resize. `
 
 ## Grow Volumes an Earlier Resize Didn't Grow
 
-A resize with an earlier release of the installer changed CPU and RAM but left the volume claims at their original size. A StatefulSet can also recreate a claim at the size the install started with. To grow those claims, run `resize` with the size the install already records. The command grows every claim that's smaller than that size where the storage allows it, and changes nothing else: it records no new size and runs no sync.
+A resize with an earlier release of the installer changed CPU and RAM but left the volume claims at their original size. A StatefulSet can also recreate a claim at the size the install started with, and a new release can raise the size a claim needs.
+
+An upgrade grows those claims before it deploys the new release, as a resize does but without a backup. It uses the claim sizes built into the `nwxctl` that runs it. An upgrade from the **Settings** page, an automatic update, and `sudo nwxctl upgrade` on a connected install switch to the newest `nwxctl` first. Before an air-gapped upgrade, [download the latest installer](upgrade-to-a-new-version.md#download-the-latest-installer). When a claim's StorageClass can't expand volumes in place, the upgrade leaves the claim at its size and finishes with a warning, which `nwxctl upgrade-status` shows in its **Note** row. `sudo nwxctl doctor` warns about every claim smaller than the installed size until it grows. On the default host-path storage (`local-path`), no claim needs to grow.
+
+To grow those claims without an upgrade, run `resize` with the size the install already records. The command grows every claim that's smaller than that size where the storage allows it, and changes nothing else: it records no new size and runs no sync.
 
 1. Read the recorded size:
 
@@ -133,6 +137,8 @@ A resize with an earlier release of the installer changed CPU and RAM but left t
    ```bash
    sudo nwxctl resize large
    ```
+
+When a claim that has to grow is on a StorageClass that can't expand volumes, the command refuses and changes nothing. Add `--skip-volume-check` to grow the other claims and leave that one at its size. The service on that claim can then fill its volume before it reaches its own limit, so move the claim to a StorageClass with `allowVolumeExpansion: true`.
 
 If automatic sync on `netwrix` is off, the command says so. Run `sudo nwxctl auto-update on` to turn it back on, or `sudo nwxctl component resume netwrix` on an air-gapped install.
 

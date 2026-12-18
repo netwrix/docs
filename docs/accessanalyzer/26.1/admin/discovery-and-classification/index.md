@@ -109,6 +109,18 @@ Turning automatic runs off never stops a run in progress. The run goes on to its
 
 The run page and the run's dialog on the History page offer the same controls as **Pause**, **Resume**, and **Stop**. See [Run history](history.md#the-run-page).
 
+## When Discovery Queue Storage Fills Up
+
+A discovery run keeps the work it still has to do, such as the folders a file server crawl hasn't read yet, in a discovery queue on the server. A paused or failed discovery run keeps its queue, so its next run continues where it stopped. Every queue shares one storage volume, whose size depends on the [deployment size](../../requirements/index.md#size).
+
+When that storage fills up, Access Analyzer protects the runs in progress:
+
+- **New discovery runs wait.** While the queues of running discovery runs fill 85% of the storage, a discovery run that needs a new queue stays **Pending**. Access Analyzer tries to start it every minute, for up to 24 hours. The queues of paused and failed runs don't count toward the 85%.
+- **Running discovery runs wait for room.** A running discovery run that finds the storage full waits until there is room, and doesn't fail.
+- **Access Analyzer frees space when every run is stuck.** When the storage is full and no running discovery run makes progress for 10 minutes, Access Analyzer frees space one queue at a time. It first deletes the queue of a discovery run that isn't running, such as a paused or failed run, and the run's page notes that its queue was deleted. That source's next discovery run starts its crawl from the beginning. Only when no such queue is left does Access Analyzer stop a running discovery run, which then shows **Stopped**. In both cases it picks the least urgent run first: automatic runs ahead of schedule, then due, then past due, then manual runs, and among those the run that started most recently.
+
+If Access Analyzer stops or clears runs this way regularly, the server's size is too small for the discovery runs that run at the same time. [Change the deployment size](../../install/change-the-deployment-size.md) to a larger size, or schedule fewer large file servers to run at the same time.
+
 ## Change Settings While a Run Is in Progress
 
 Most settings reach a run in progress. On the **Discovery** and **Classification** steps, a setting marked **Applies to the current run at once** takes effect in the running job, such as **Workers**.
