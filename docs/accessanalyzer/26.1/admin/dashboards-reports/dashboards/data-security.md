@@ -1,10 +1,10 @@
 ---
 title: Data Security Dashboard
-description: Scan coverage, sensitive data findings, and permissions across your File Server and SharePoint Online sources, plus an Activity tab of events from Netwrix Activity Monitor.
+description: Discovery coverage, sensitive data findings, and permissions across File Server and SharePoint Online sources, plus an Activity tab of Activity Monitor events.
 sidebar_position: 1
 ---
 
-The Data security dashboard is the first place to look after a scan. It pulls every File Server and SharePoint Online source into one view: the number of repositories and objects scanned, the sensitive data findings, and the permissions collected, with a table at the bottom that lists each share and site. A second tab shows access events from Netwrix Activity Monitor.
+The Data security dashboard is the first place to look once discovery has run. It pulls every File Server and SharePoint Online source into one view: the number of repositories and objects discovered, the sensitive data findings, and the permissions collected, with a table at the bottom that lists each share and site. A second tab shows access events from Netwrix Activity Monitor.
 
 Open it from **Dashboards > Data security**. Users with the Admin or Viewer role can see it. [Dashboards and reports](../index.md) explains the **Refresh** button, how to drill into a chart, and how fresh the numbers are.
 
@@ -12,7 +12,7 @@ Open it from **Dashboards > Data security**. Users with the Admin or Viewer role
 
 ## Data Prerequisites
 
-An Access scan on your File Server and SharePoint Online sources fills the **Scan Overview** tab. Until a Classification scan has run on those sources as well, **Sensitive Data Findings** shows 0, **Sensitive Data by Source** stays empty, and the **Sensitive Files** and **Sensitive Findings** columns of **Data Source Inventory** have nothing to report. The **Activity** tab holds no scan data at all: it shows events from Netwrix Activity Monitor and stays empty until that connection is in place. [Scan types](../../scans/scan-types.md) covers the scans; [Netwrix Activity Monitor](../../../integrations/netwrix-activity-monitor.md) covers the feed.
+Discovery of your File Server and SharePoint Online sources fills the **Scan Overview** tab. Until a classification run has completed on those sources as well, **Sensitive Data Findings** shows 0, **Sensitive Data by Source** stays empty, and the **Sensitive Files** and **Sensitive Findings** columns of **Data Source Inventory** have nothing to report. The **Activity** tab holds no discovery or classification data at all: it shows events from Netwrix Activity Monitor and stays empty until that connection is in place. [Discovery and classification settings](../../discovery-and-classification/settings.md) covers what each process collects; [Netwrix Activity Monitor](../../../integrations/netwrix-activity-monitor.md) covers the feed.
 
 ## Tabs and Filters
 
@@ -36,9 +36,9 @@ The table lists the cards in the order they appear, top to bottom and left to ri
 
 | Card | What it shows | How to read it |
 |---|---|---|
-| **Total Data Repositories** | The number of file shares plus SharePoint Online site collections your scans have covered | The breadth of coverage; if you expect 40 shares and see 12, you haven't scanned some sources yet |
-| **Total Objects Scanned** | The number of shares, folders, and files on file servers, plus site collections, sites, document libraries, folders, and files in SharePoint Online, in the latest inventory | Counts each object once, however many runs read it; see [Objects and identities](../../../getting-started/key-concepts.md#objects-and-identities). Rises with each newly scanned source |
-| **Sensitive Data Findings** | The total number of pattern matches across both source types | Zero until a Classification scan has run; a single file can contribute several matches |
+| **Total Data Repositories** | The number of file shares plus SharePoint Online site collections that discovery has covered | The breadth of coverage; if you expect 40 shares and see 12, some sources haven't completed a discovery run yet |
+| **Total Objects Scanned** | The number of shares, folders, and files on file servers, plus site collections, sites, document libraries, folders, and files in SharePoint Online, in the latest inventory | Counts each object once, however many runs read it; see [Objects and identities](../../../getting-started/key-concepts.md#objects-and-identities). Rises with each source's first discovery run |
+| **Sensitive Data Findings** | The total number of pattern matches across both source types | Zero until a classification run has completed; a single file can contribute several matches |
 | **Permissions Analyzed** | The number of permission entries collected | A rough measure of how much data the permission reports draw on |
 | **Objects by Data Source** | A bar chart comparing object counts for File Servers and SharePoint Online | Shows where the bulk of your data sits |
 | **Sensitive Data by Source** | A pie chart splitting the findings between File Servers and SharePoint Online | Shows which platform carries more sensitive content |

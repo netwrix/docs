@@ -28,7 +28,7 @@ sequenceDiagram
     end
 ```
 
-Once Access Analyzer accepts the token, each side remembers the other's certificate, and the agent never needs the token again. From then on the agent sends events as they happen, and Access Analyzer stores them alongside its scan results.
+Once Access Analyzer accepts the token, each side remembers the other's certificate, and the agent never needs the token again. From then on the agent sends events as they happen, and Access Analyzer stores them alongside the data that discovery and classification collect.
 
 The Activity Monitor output sends three kinds of events: File System, SharePoint Online, and Microsoft 365 Copilot.
 
@@ -92,7 +92,7 @@ Access Analyzer treats an agent that connects with an unrecognized certificate a
 
 ## Connection Settings
 
-Four settings tune how the listener treats agent connections. The defaults suit most environments. To change a value, go to **Settings > Activity Monitor**, click **Settings** at the top of the tab to open the **Activity Monitor settings** dialog, edit the value, and click **Save**. Changes apply to new connections without a restart. The dialog lays out each setting the same way as the Application tab, including the **Overridden** badge and the reset-to-default control; see [Application settings](../configuration/settings/application.md).
+Four settings tune how the listener treats agent connections. The defaults suit most environments. To change a value, go to **Settings > Activity Monitor**, click **Settings** at the top of the tab to open the **Activity Monitor settings** dialog, edit the value, and click **Save**. Changes apply to new connections without a restart. The dialog lays out each setting the same way as the other Settings sections, including the **Overridden** badge and the reset-to-default control; see [Change a setting](../configuration/settings/application.md#change-a-setting).
 
 | Setting | Default | Range | What it controls |
 |---|---|---|---|

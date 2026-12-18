@@ -21,6 +21,10 @@ Starting with the EPP 5.9.4.2 release, Netwrix offers EPP server patches only as
 
 Beginning with EPP Server version 2509, all patches are cumulative updates that bring your server directly to the latest version regardless of your current patch level.
 
+:::tip
+The latest patch is 2612.0.1.0, a cumulative hotfix for the 2611 platform. It applies to servers that run 2608 or 2611, and a server on 2608 receives all the 2611 changes with it. Netwrix recommends that all on-premises customers apply it. See the [2612.0.1.0 release notes](https://community.netwrix.com/t/netwrix-endpoint-protector-server-version-2612-0-1-0-hotfix-released/166644) and [ADV-2026-032](https://community.netwrix.com/t/adv-2026-032-sql-injection-vulnerabilities-in-netwrix-endpoint-protector/166369).
+:::
+
 :::note
 Download the latest offline patches from the Netwrix My Products portal:
 [Netwrix Customer Portal](https://www.netwrix.com/sign_in.html?rf=my_products.html).
