@@ -49,7 +49,7 @@ For example, an arm64 host can't join a server that runs from offline media on a
 
 Preflight fails on a host with less than 4 CPU cores, 4 GB of memory, or 5 GB of free disk. Discovery of a File Server source reserves 2 cores on its own, and the operating system and k3s need the rest. The more CPU and memory you give an agent, the more runs it takes at once.
 
-Each run reserves CPU and memory on the agent that runs it. An agent starts a run only when it has that much unreserved. A run that doesn't fit on any agent it can use waits until a running one finishes. The reservations don't change with the size of the agent or the size of the server.
+Each run reserves CPU and memory on the agent that runs it. An agent starts a run only when it has that much unreserved. A run that doesn't fit on any agent it can use waits until a running one finishes. Until it starts, runs queued after it at the same or a lower priority don't start on those agents, even smaller runs that would fit; see [How the interval sets the order](../../admin/discovery-and-classification/schedule-and-freshness.md#how-the-interval-sets-the-order). The reservations don't change with the size of the agent or the size of the server.
 
 | Run | Reserves | Runs at once on a 4-core, 4 GB agent |
 |---|---|---|

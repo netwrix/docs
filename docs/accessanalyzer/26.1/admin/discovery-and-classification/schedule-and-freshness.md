@@ -33,7 +33,9 @@ While the server has spare capacity, every process runs back to back, and the in
 3. Processes that are due soon follow. They can also take capacity from processes that aren't due yet.
 4. Processes with time to spare use only the capacity that's left.
 
-A run that gives up its capacity this way doesn't fail. It waits for capacity again and then continues: discovery picks up its remaining work, and classification skips the files it has already classified.
+Within each group, runs start in the order they were queued. A run that waits for room keeps its place: until it starts, no run behind it, in its group or a later one, starts on the server or an agent it waits for, even a smaller run that would fit. A large file server's discovery therefore isn't held back by a stream of short Active Directory and Entra ID runs. A run behind it can still start on the server or an agent that the waiting run can't use, for example when the waiting source is pinned to an [agent label](../../configuration/agents/agent-labels.md).
+
+A run that gives up its capacity this way doesn't fail. It waits for capacity again, behind the runs already waiting in its group, and then continues: discovery picks up its remaining work, and classification skips the files it has already classified.
 
 A process that has never collected counts as due, so a new source's first discovery runs before sources that still have time. Time inside a blackout window doesn't count as time the process can run.
 
