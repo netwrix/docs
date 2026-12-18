@@ -20,6 +20,7 @@ Key concepts appear throughout the documentation:
 | Version | Status | Notes |
 |---------|--------|-------|
 | `26.12` | Latest (default) | YY.MM versioning scheme. Copied from 26.07; update for 26.12 release. |
+| `25.12` | Hidden | Reachable by URL only. Legacy layout |
 | `26.07` | Active | YY.MM versioning scheme. One cumulative section that covers 25.12.0, 26.03.x, and 26.07.0 through 26.07.3. Section Guide layout (see below). |
 | `26.03` | Active | YY.MM versioning scheme. Legacy layout |
 | `4.2` | Hidden | Files are kept in the repo but the version is not listed in `src/config/products.js`, so it is not built or published. `src/config/redirects/privilegesecure-4.2.js` redirects the 4_2 addresses that have a 26.03 counterpart. Semantic versioning; includes `remoteaccessgateway/` and `revieweruser/` sections not in other versions |

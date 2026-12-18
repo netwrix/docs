@@ -666,6 +666,13 @@ const ALL_PRODUCTS = [
         isLatest: false,
         sidebarFile: './sidebars/privilegesecure/26.03.js',
       },
+      {
+        version: '25.12',
+        label: '25.12',
+        isLatest: false,
+        hidden: true, // Not offered in the version switcher or menus; its pages stay reachable by URL
+        sidebarFile: './sidebars/privilegesecure/25.12.js',
+      },
     ],
     defaultVersion: '26.12',
   },
