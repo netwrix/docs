@@ -35,7 +35,7 @@ The reference built into your server lists every endpoint, parameter, and respon
 Starting with version 2611, every Endpoint Protector Server includes the full API and its reference. You create the API clients that your integrations use in the console. See [API clients](/docs/endpointprotector/integrations/epp_rest_api/apiclients.md).
 
 :::note
-Upgrade your Endpoint Protector Server to version 2611 or later to use all the API capabilities. Earlier versions offer a smaller API, without the full reference on the server. The **API Clients** page, where you create client IDs and secrets, is part of the console from version 2611. On the earlier servers 2604 to 2608, activating the API required manual intervention from Netwrix Support. To use the API fully, update your Endpoint Protector Server to the latest version.
+Upgrade your Endpoint Protector Server to version 2611 or later to use all the API capabilities. Earlier versions offer a smaller API, without the full reference on the server. The **API Clients** page, where you create client IDs and secrets, is part of the console from version 2611. On the earlier servers 2604 to 2608, Netwrix Support had to activate the API manually. To use the API fully, update your Endpoint Protector Server to the latest version.
 :::
 
 The API is enabled by default. You don't need to turn it on or request access.

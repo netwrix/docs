@@ -144,8 +144,8 @@ The Custom Content, Regular Expressions, and HIPAA denylists detect data that Pr
 When Deep Packet Inspection is enabled, you can also block Git. Select **Git** in the policy's Source Code denylist (Endpoint Protector lists it as a Restricted App). Endpoint Protector then blocks Git-related actions (fetch, clone, push, pull) over HTTPS and over SSH (port 22), regardless of the git application used. This completely blocks Git. However, Deep Packet Inspection Allowlists let you allow a specific Git linked to a specific domain (for example, internalgit.mydomain.com) for HTTPS.
 
 :::note
-All Git traﬃc is encrypted therefore, allowing a speciﬁc domain will result in any ﬁle
-transfers to be allowed, regardless of content or other policy restrictions deﬁned.
+All Git traffic is encrypted. Therefore, allowing a specific domain allows any file
+transfers, regardless of content or other defined policy restrictions.
 :::
 
 :::warning
@@ -153,8 +153,8 @@ The Git setting applies to every computer where the policy applies, and the poli
 :::
 
 
-For Git over HTTPS, if Git is selected from Restricted Apps, no Endpoint Protector client notiﬁcations and logs will be
-generated for the Git-related actions (fetch, clone, push, pull).
+For Git over HTTPS, if you select Git from Restricted Apps, the Endpoint Protector Client doesn't generate
+notifications or logs for the Git-related actions (fetch, clone, push, pull).
 
 When Endpoint Protector blocks Git over SSH, the EPP Client reports the event to the EPP Server with the reason Git over SSH and shows a notification titled DPI Git Over SSH.
 
