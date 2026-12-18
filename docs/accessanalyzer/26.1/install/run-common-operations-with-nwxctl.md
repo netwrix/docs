@@ -103,7 +103,7 @@ sudo nwxctl doctor
 - That the Kubernetes service on the host is running, and that each server in the cluster is ready.
 - That every Argo CD component is `Synced` and `Healthy`.
 - That every service is ready.
-- That every persistent volume is healthy. It warns when a volume claim is smaller than the installed size needs, when a claim failed to grow, and when a claim waits for its pod to restart or for its storage driver to finish growing it. Each warning names the next step, such as `sudo nwxctl resize <size>`. See [Grow volumes an earlier resize didn't grow](change-the-deployment-size.md#grow-volumes-an-earlier-resize-didnt-grow).
+- That every persistent volume is healthy. It warns when a volume claim is smaller than the installed size needs, when a claim failed to grow, and when a claim waits for its pod to restart or for its storage driver to finish growing it. Each warning names the next step, such as `sudo nwxctl resize <size>`. See [Grow volume claims that are too small](change-the-deployment-size.md#grow-volume-claims-that-are-too-small).
 - That PostgreSQL, ClickHouse, and Redis accept connections.
 - That the web application answers an HTTPS request with a certificate that verifies, against the system's trusted roots or the install's own certificate, so a self-signed install passes. When the certificate doesn't verify, for example because it expired, the check also asks the `webapp` service and `core-api` directly and names any that don't answer.
 - How long the web TLS certificate stays valid.
