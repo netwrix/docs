@@ -82,7 +82,7 @@ The dialog's footer has **Delete source** and **Edit source**. See [Sources](../
 
 For example, after you grant the service account access to a new share, click **Run now** on the **Discovery** card of the file server, so the share appears in the reports without waiting for the next automatic run.
 
-If the process already has a run in progress, **Run now** resumes a paused run, or moves a queued discovery run ahead of the automatic runs, instead of starting a second run. A queued classification run keeps its place in the queue until it starts. **Run now** on a classification refuses to start until a discovery run of the source has ended: run discovery first. While **Pause all sources** is on, **Run now** is unavailable.
+If the process already has a run in progress, **Run now** resumes a paused run, or moves a queued run ahead of the automatic runs, instead of starting a second run. A run that has already started keeps running as it is. **Run now** on a classification refuses to start until a discovery run of the source has ended: run discovery first. While **Pause all sources** is on, **Run now** is unavailable.
 
 ## Pause, Resume, or Stop a Run
 
@@ -108,6 +108,25 @@ For example, stop a classification run that you started by mistake with the wron
 Turning automatic runs off never stops a run in progress. The run goes on to its end, and only the next automatic run doesn't start.
 
 The run page and the run's dialog on the History page offer the same controls as **Pause**, **Resume**, and **Stop**. See [Run history](history.md#the-run-page).
+
+## When Discovery Queue Storage Fills Up
+
+A discovery run keeps the work it still has to do, such as the folders a file server crawl hasn't read yet, in a discovery queue on the server. A paused or failed discovery run keeps its queue, so its next run continues where it stopped. Every queue shares one dedicated volume, and the space the queues can use depends on the [deployment size](../../requirements/index.md#size):
+
+| Size | Discovery queue storage |
+|---|---|
+| small | 21 GiB |
+| medium | 42 GiB |
+| large | 88 GiB |
+| enterprise | 308 GiB |
+
+When that storage fills up, Access Analyzer protects the runs in progress:
+
+- **New discovery runs wait.** While the queues of running discovery runs fill 85% of the storage, a discovery run that needs a new queue stays **Pending**. Access Analyzer tries to start it every minute, for up to 24 hours. If it still can't start, the run ends as **Failed**, and the process starts its next run after the wait that follows a failure. See [How runs start](#how-runs-start). The queues of paused and failed runs don't count toward the 85%.
+- **Running discovery runs wait for room.** A running discovery run that finds the storage full waits until there is room, and doesn't fail.
+- **Access Analyzer frees space when every run is stuck.** When the storage is full and no running discovery run makes progress for 10 minutes, Access Analyzer frees space one queue at a time. It first deletes the queue of a discovery run that isn't running, such as a paused or failed run, and the run's page notes that its queue was deleted. That source's next discovery run starts its crawl from the beginning. Only when no such queue is left does Access Analyzer stop a running discovery run, which then shows **Stopped**. In both cases it picks the least urgent run first: automatic runs of processes with time to spare, then due soon, then past due or overdue, then manual runs. Among runs in the same group, it picks the one that started most recently. See [How the interval sets the order](schedule-and-freshness.md#how-the-interval-sets-the-order).
+
+When Access Analyzer frees space this way, the run's page notes that its queue was deleted, or the run shows **Stopped** on the **History** page although nobody stopped it. If that happens regularly, the server's size is too small for the discovery runs that run at the same time. [Change the deployment size](../../install/change-the-deployment-size.md) to a larger size, or schedule fewer large file servers to run at the same time.
 
 ## Change Settings While a Run Is in Progress
 
