@@ -52,7 +52,7 @@ A message confirms the save: **Pattern "`<name>`" created**. Use the pattern in 
 
 ## Regular expression dialect
 
-Access Analyzer compiles regular expressions with a linear-time engine that uses the RE2 dialect. Linear-time matching means a pattern can't stall a scan on a pathological input, but the engine rejects a few constructs that other regex engines accept:
+Access Analyzer compiles regular expressions with a linear-time engine that uses the RE2 dialect. Linear-time matching means a pattern can't stall classification on a pathological input, but the engine rejects a few constructs that other regex engines accept:
 
 | Construct | Tokens |
 |---|---|
@@ -78,11 +78,11 @@ A checksum checks the whole match, unless the match captures exactly one named g
 
 ## Change a built-in pattern
 
-Built-in patterns are read-only. Click **Edit a copy** to create your own copy; scans then use your copy wherever a classifier uses the built-in pattern. Click **Restore the built-in** to delete your copy. Scans run the built-in pattern as shipped from their next run, and past findings stay.
+Built-in patterns are read-only. Click **Edit a copy** to create your own copy; classification then uses your copy wherever a classifier uses the built-in pattern. Click **Restore the built-in** to delete your copy. Classification runs the built-in pattern as shipped from the next run, and past findings stay.
 
 ## Edit or delete a custom pattern
 
 1. On the **Patterns** tab, open the pattern's **Actions** menu.
 2. Click **Edit** to change the pattern in the side panel, or **Delete** to remove it.
 
-A change to a pattern applies to every classifier whose detectors use it, from the next scan on. Before you delete a pattern, check the **Classifiers** column for the classifiers that use it.
+A change to a pattern applies to every classifier whose detectors use it, from the next classification run on. Before you delete a pattern, check the **Classifiers** column for the classifiers that use it.

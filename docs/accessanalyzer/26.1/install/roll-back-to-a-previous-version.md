@@ -19,8 +19,28 @@ A rollback changes your database schema. The database setup job (`db-seeds`) run
    sudo nwxctl backup create all
    ```
 
-   A rollback can change the ClickHouse schema (scan results and reporting data) as well as the Postgres schema, so both backups matter. `sudo nwxctl backup list postgres` and `sudo nwxctl backup list clickhouse` show the backups you have. `backup create all` skips a target that has nothing to run. A target whose backups are off in **Settings** > **Backups** shows `skipped: backups are disabled in Settings > System`, and one on a size with backups off, such as `micro`, shows `skipped: no postgres-backup CronJob (backups are off at this size)`. When it skips every target, it prints `0 backups taken.` and exits with code `1`, so you have no backup. `backup create postgres` on its own exits with code `1` and `no postgres-backup CronJob in access-analyzer (backups are off at this size); nothing to run`. `backup list postgres` exits with code `1` with the same kind of message, and `backup list` without a target exits with code `2` and `which backups is required`.
+   A rollback can change the ClickHouse schema (collected data and reporting data) as well as the Postgres schema, so both backups matter. `sudo nwxctl backup list postgres` and `sudo nwxctl backup list clickhouse` show the backups you have. `backup create all` skips a target that has nothing to run. A target whose backups are off in **Settings** > **Backups** shows `skipped: backups are disabled in Settings > System`, and one on a size with backups off, such as `micro`, shows `skipped: no postgres-backup CronJob (backups are off at this size)`. When it skips every target, it prints `0 backups taken.` and exits with code `1`, so you have no backup. `backup create postgres` on its own exits with code `1` and `no postgres-backup CronJob in access-analyzer (backups are off at this size); nothing to run`. `backup list postgres` exits with code `1` with the same kind of message, and `backup list` without a target exits with code `2` and `which backups is required`.
 3. **Note the version you're rolling back to**, for example `{{previousAppVersion}}`.
+
+## Roll Back to a Release Earlier Than 1.4.0
+
+Releases earlier than 1.4.0 collect through scans, and 1.4.0 and later releases run discovery and classification per source. Neither release can continue the other's runs, so prepare before you roll back across that change:
+
+1. Go to **Discovery > Sources**, and turn on **Pause all sources**. Every run in progress pauses where it is, and no run starts.
+2. Go to **Discovery > History**, and wait until no run shows **Running**, **Post-processing**, **Pausing**, **Resuming**, or **Stopping**. Leave the paused runs paused: the rollback cancels every unfinished run.
+3. Roll back as this page describes.
+
+After the rollback, Access Analyzer rebuilds scans from your sources:
+
+- Each source gets scans of its own: an Access scan for a File Server or SharePoint Online source, or an Identity sync for an Active Directory or Entra ID source, and a Classification scan for a File Server or SharePoint Online source, even one whose classification was off. Each scan targets that source alone, with the source's settings, classifier selection, and agent label.
+- A label-targeted Access scan or Identity sync comes back as it was if nothing it reaches has changed since the upgrade: every label it selects still exists, no other label-targeted Access scan or Identity sync reaches its sources, and every source that carries all of its labels has discovery on, with the settings and agent label the upgrade gave it from that scan. Its sources then get no Access scan or Identity sync of their own. Otherwise, each of its sources gets its own. A rollback soon after the upgrade keeps more label-targeted scans than one after weeks of changes to sources, labels, and settings.
+- Several scans of one source, label-targeted Classification scans, schedules, and blackout schedules don't come back.
+- No scan runs on a schedule. Each rebuilt scan's schedule is set to daily at 02:00 UTC and turned off, and a restored label-targeted scan keeps its own schedule, turned off. On the Scans page, run each source's Access scan or Identity sync, then its Classification scan, and turn schedules on where you want them.
+- Runs stay, under the scan rebuilt for their source. Unfinished runs end as **Cancelled**.
+- The first run of each scan collects in full.
+- A source's suppression rules apply to its Classification scan.
+
+If you upgrade again later, **Pause all sources** is still on after the upgrade: turn it off at the top of the Sources page. Sources keep the settings, classifier selection, blackout schedules, and agent label they had before the rollback, so changes made to their scans while rolled back don't carry over. A source added while rolled back gets its settings from its scans, as in [Upgrade to 1.4.0](upgrade-to-a-new-version.md#upgrade-to-140).
 
 ## Choose a Method
 

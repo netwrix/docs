@@ -364,6 +364,28 @@ const config = {
     [
       'docusaurus-plugin-openapi-docs',
       {
+        id: 'openapi-privilegesecure-2612',
+        docsPluginId: 'privilegesecure26_12',
+        config: {
+          'privilegesecure-api': {
+            specPath: '.generated/privilegesecure-26.12.json',
+            outputDir: 'docs/privilegesecure/26.12/api/reference',
+            sidebarOptions: {
+              groupPathsBy: 'tag',
+              categoryLinkSource: 'tag',
+              sidebarCollapsed: true,
+            },
+            downloadUrl: '/openapi/privilegesecure-26.12.json',
+            version: '26.12',
+            label: 'Privilege Secure API',
+            baseUrl: '/docs/privilegesecure/26_12/api/reference/',
+          },
+        },
+      },
+    ],
+    [
+      'docusaurus-plugin-openapi-docs',
+      {
         id: 'openapi-privilegesecurediscovery',
         docsPluginId: 'privilegesecurediscovery',
         config: {
