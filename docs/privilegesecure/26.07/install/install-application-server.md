@@ -39,9 +39,6 @@ The launcher shows the steps for your situation on screen. For a first installat
 3. Review the grid. It lists the prerequisites, including .NET Framework 4.7.2 and PowerShell 7.6 or later, with a link to download each missing item.
 4. Install anything that is missing, and then confirm that PowerShell 7.6 or later is installed.
 
-{/* TODO screenshot: the Netwrix Setup Launcher main window with the four buttons */}
-{/* TODO screenshot: the Pre-requisites Setup grid */}
-
 ### Install the PostgreSQL database
 
 1. In the launcher, click **PostgreSQL Setup**. If the button reads **Install PostgreSQL16**, click that instead.
@@ -52,7 +49,6 @@ The launcher shows the steps for your situation on screen. For a first installat
 
 The installer puts PostgreSQL 16 in a `PostgreSQL16` folder under the Stealthbits folders in `C:\Program Files` and `C:\ProgramData`. Check the paths in the setup wizard.
 
-{/* TODO verify: on a fresh installation, confirm the PostgreSQL 16 install folder, data folder, and service name. These values were read on a server where the Netwrix installer upgraded PostgreSQL 12 to 16. */}
 ![The Netwrix PostgreSQL 16 setup wizard install page.](/images/privilegesecure/26.07/install/postgresql-wizard-install.webp)
 
 ![The Netwrix PostgreSQL 16 setup wizard page with the install and data folders.](/images/privilegesecure/26.07/install/postgresql-wizard-folders.webp)
@@ -73,8 +69,6 @@ Install the database before you install the application.
 4. Click **Install**. The installation takes a few minutes.
 5. When the installation finishes, click **Close**.
 6. When the launcher shows "Reboot Server Now", click **OK** to restart the server.
-
-{/* TODO screenshot: the Netwrix Privilege Secure Setup wizard license agreement, options, and completion pages */}
 
 The installer creates the "SbPAM Web Service" site in IIS on HTTPS port 6500 and a Windows Firewall exception for that port. It also adds a desktop shortcut named **Netwrix Privilege Secure** that opens `https://localhost:6500`.
 
@@ -109,17 +103,13 @@ SQL Server is an advanced configuration that requires additional support from Ne
 3. If you need SQL Server software, click **Download SQL Server (if needed)**. This opens the Microsoft download page.
 4. Install SQL Server, install Privilege Secure, and then point it at the SQL Server database with the Database Configuration Tool, which can also create the database.
 
-The **Advanced** checkbox appears only when the launcher detects an installed Privilege Secure version 4.1 or later. It's hidden on a server without Privilege Secure and when the installed version matches the installer. The switch therefore applies to an existing installation. To go back, click **Switch to PostgreSQL**.
-
-{/* TODO verify: how a first installation on a server without Privilege Secure chooses SQL Server, because the Advanced checkbox is hidden there. */}
+The **Advanced** checkbox appears only when the launcher detects an installed Privilege Secure version 4.1 or later. It's hidden on a server without Privilege Secure. The switch therefore applies to an existing installation. To go back, click **Switch to PostgreSQL**.
 
 To point an installed Privilege Secure at a local or remote database, use the Netwrix Privilege Secure Database Configuration Tool. The `NPS.DbCfg.msi` file in the `Extras` folder installs it. The tool lets you choose the active database and enter the type, host, port, name, user, and password. It also lets you test the connection and save.
 
 By default, the database settings point to the local server: PostgreSQL on port 5432 or SQL Server on port 1433, with the database name `PAM`.
 
 On a server that was upgraded from PostgreSQL 12 to 16, PostgreSQL 16 listens on port 5437. The installer records the port in the `Port` value under `HKEY_LOCAL_MACHINE\SOFTWARE\Stealthbits Technologies\PostgreSQL16`.
-
-{/* TODO verify: the port that the bundled PostgreSQL 16 installer configures on a fresh installation. The Setup Launcher uses 5432 when the registry has no `Port` value, but the prebuilt installer isn't in the product source, so confirm the fresh-install port on a new host. */}
 
 ## If the installer can't reach the database
 

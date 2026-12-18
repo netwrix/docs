@@ -37,8 +37,6 @@ Deleted data can't be recovered. Privilege Secure deletes records older than the
 
 By default, the cleanup runs when the web service starts and then every 24 hours. Each run deletes a limited number of records, so a large backlog takes several days to clear. The run deletes SIEM and email records in batches, up to 500,000 rows for each table. From Privilege Secure 26.07.3, deletion runs faster than in earlier releases.
 
-{/* TODO verify: Support to confirm whether changing the data-retention cleanup interval is a supported customer setting. The cleanup interval is a configuration value in the web service. The default is 1440 minutes, and the service limits any value to the range 60 to 1440. Don't document the setting until Support approves it. */}
-
 ## Session recording retention
 
 Session recording (input and output log) retention deletes session recordings from disk when they are older than the number of days you set. The session proxy reads this setting from the web service. By default, it checks for expired recordings about once an hour and deletes the input and output log files that are older than the cutoff. The web service cleanup job doesn't handle session recordings. Each proxy deletes only the recordings stored on its own server.
