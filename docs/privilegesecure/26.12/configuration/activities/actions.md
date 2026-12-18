@@ -68,6 +68,8 @@ For an activity with the Managed or Activity Token login account, Privilege Secu
 | **Pre-Session (Grant)** | First step | **Create or Enable Account** when **Create Account** is selected, otherwise **Enable Account** |
 | **Post-Session (Remove)** | Last step | **Delete Account** when **Create Account** and **Delete After Use** are selected, otherwise **Disable Account** |
 
+{/* TODO verify: confirm which Entra ID limits customers hit when an activity enables and disables the account for every session. */}
+
 You can remove either step from the activity. Sessions of the activity then don't run it. Remove a step when something else controls the state of the login account.
 
 :::warning
@@ -88,6 +90,8 @@ The step stays in the list, struck through and followed by "(removed - will not 
 For example, to stop Privilege Secure from disabling a managed account after each session, remove **Disable Account** and save. The next session of the activity enables the account at the start and leaves it enabled at the end.
 
 The change applies to sessions that start after you save.
+
+{/* TODO verify: confirm that sessions already running keep the steps they started with. */}
 
 ## Vault activities
 

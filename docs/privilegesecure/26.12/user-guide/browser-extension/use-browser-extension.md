@@ -123,6 +123,8 @@ What happens to the activity depends on the **End web sessions automatically** s
 
 ### A web session closes soon after it starts
 
+{/* TODO verify: the extension version that works with 26.12 and with 26.07.4 and later, and the exact error text. The extension build in the store is documented as 25.8.26. */}
+
 **Symptom:** The session ends, and the extension shows "Lost connectivity with Netwrix Privilege Secure. Please check your connection and try again."
 
 **Cause:** The extension lost its connection to the Privilege Secure server and couldn't reconnect within about 30 seconds.

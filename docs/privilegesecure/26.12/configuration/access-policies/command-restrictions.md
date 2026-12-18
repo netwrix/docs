@@ -80,6 +80,8 @@ The proxy builds the command line from the characters that the user types, and i
 
 The proxy checks commands only in an interactive SSH session that has a terminal. It doesn't check a command that the SSH client runs without a terminal, such as `ssh <host> <command>`, or file transfers over SCP or SFTP.
 
+{/* TODO verify: whether a command pasted together with its line break in one paste bypasses the rule. The proxy tests the text typed before the Enter key, not the text that arrives with it. */}
+
 Use command restrictions to log commands, to discourage unwanted ones, and to alert your security team. To limit what a user can run, also restrict the account's privileges. See [Sudoers pattern reference](/docs/privilegesecure/26.12/configuration/service-accounts/sudoers-pattern-reference.md).
 
 ## Apply a command restriction
@@ -110,6 +112,8 @@ If a command runs without being blocked, or no email arrives, check these items:
 1. **The user typed the command at a terminal prompt.** See [Limitations](#limitations).
 1. **A Warning event exists.** If the event exists but no email arrived, the match worked and the problem is in email delivery.
 1. **Email is set up.** The rule needs **Email** selected and the restriction needs an **Email Recipient**. The SMTP server must be set on the Email Service. Check the **Email Queue** tab for the message. See [Configure email notifications](/docs/privilegesecure/26.12/configuration/system-settings/email.md).
+
+{/* TODO verify: what happens when Email is selected and Email Recipient is empty (expected: no message is sent). */}
 
 ## Delete a command restriction
 

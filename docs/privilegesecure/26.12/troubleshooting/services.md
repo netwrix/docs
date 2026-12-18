@@ -48,6 +48,8 @@ See [Set the NPS Rest URL and register services](/docs/privilegesecure/26.12/con
 1. Click **Save**, and then click **Register Services**.
 1. Open **Service Nodes**, and confirm that both servers are online. Repeat the check in the primary console.
 
+{/* TODO verify: that registering from the secondary server's own console restores its nodes after an upgrade, and when high availability must be reconfigured. Needs a second server in a high availability pair; release code and public sources don't describe this case. */}
+
 For replication between the two servers, see [High availability](/docs/privilegesecure/26.12/install/high-availability.md).
 
 ## Host Scan service shows offline but the Windows service is running

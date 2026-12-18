@@ -64,6 +64,8 @@ To combine single sign-on with a second factor, such as a one-time password app 
 
 A user whose connector is OpenID Connect or SAML can still sign in with a password while no connector is exclusive, for example through `?adlogin=1`. Privilege Secure then asks for an **Internal MFA** code as the second factor.
 
+{/* TODO verify: lab-confirm that a user assigned to a SAML connector who signs in with ?adlogin=1 and a password gets the Internal MFA prompt (or the Register Authenticator page on first use). Code falls back to Internal MFA in SbPAMSignInManager.TwoFactorAuthenticatorSignInAsync. */}
+
 ## Default and exclusive connectors
 
 An OpenID Connect or SAML connector can be the default connector or the exclusive connector for the sign-in page. Multi-factor authentication (MFA) connectors can be neither. Only one connector at a time can be the default or the exclusive connector. To change it, clear the current default or exclusive connector first.

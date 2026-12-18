@@ -80,6 +80,8 @@ For example, the user `jsmith` is a member of the global group `Server Ops`. `Se
 
 Privilege Secure reads group membership from its own copy of the directory, which a domain synchronization updates. It doesn't query Active Directory when the user signs in or requests a session. After you change a group in Active Directory, run a synchronization of the domain, or wait for the next scheduled one. See [Run a synchronization](/docs/privilegesecure/26.12/resources/domains.md#run-a-synchronization).
 
+{/* TODO verify: members from another forest that Active Directory stores as foreign security principals in a domain local group don't resolve to Privilege Secure users. The sync code matches members by distinguished name only. */}
+
 The **Include Nested Groups** option on a resource group follows nested groups of computers. It doesn't change how policies match users. See [Map a group to an Active Directory group](/docs/privilegesecure/26.12/resources/resource-groups.md#map-a-group-to-an-active-directory-group).
 
 ## Why a user can't see an activity

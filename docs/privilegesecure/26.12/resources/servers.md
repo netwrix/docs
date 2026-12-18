@@ -122,6 +122,8 @@ The **System Information** tab shows what the last scan of a Linux or BSD server
 
 The tab appears after a scan of the server collects this information. It's the last tab on the page. Select **Scan Now** to collect it again.
 
+{/* TODO verify: whether the tab appears for every Linux and BSD server, or only for servers scanned through command plans, and which role it needs (the endpoint that serves it allows administrators). */}
+
 For complete results, allow the service account to run `/bin/sh -c *` with `sudo` without a password. Keep the account's sudoers rule in `/etc/sudoers.d/<service-account>` on Linux, or in `/usr/local/etc/sudoers.d/<service-account>` on FreeBSD. If the rule is in another file, the tab reports the file as not found. A failed check doesn't fail the scan.
 
 The tab has a sub-tab for each section of the results, with **Property** and **Value** columns. The sub-tabs appear in this order:
@@ -136,6 +138,8 @@ The tab has a sub-tab for each section of the results, with **Property** and **V
 | **Summary** | The number of checks that passed, failed, and warned, and the number of errors and warnings. |
 
 Any other section that the scan returns appears before **Summary**. Nested values show as dotted names.
+
+{/* TODO verify: the property names on the Network and Checks sub-tabs, from a scan of a real Linux server. */}
 
 To save the results, select **Export** under the table on the **Summary** sub-tab. Privilege Secure downloads a Markdown file named `SystemInformation-<server>.md` that holds every section.
 

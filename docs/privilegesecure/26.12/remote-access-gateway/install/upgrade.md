@@ -10,6 +10,8 @@ The Remote Access Gateway installs from its own package, separate from the Netwr
 
 Both installers upgrade an existing installation in place and refuse to install over a newer version.
 
+{/* TODO verify: how long the gateway and the portal are unavailable during an upgrade. This is runtime behavior that the installer code doesn't show. */}
+
 ## Before you upgrade
 
 - Get the Remote Access Gateway package for the release that you are upgrading to from the Netwrix Customer Portal. Search for **Privilege Secure** and download the Remote Access Gateway package.

@@ -176,6 +176,8 @@ The account can be a manually managed account, or an account that a secret vault
 4. Leave **Checkin Script Block** empty. If you leave it empty, the built-in check-in deletes the credential record that is linked to the connector, when the last session that uses it ends.
 5. Click **Save**.
 
+{/* TODO verify: that this script, carried over from the 26.03 documentation, runs unchanged in a session on 26.07.3. It depends on the records in your vault and on a live session. */}
+
 ### Manage the account manually
 
 1. Select **Credentials** in the left navigation.

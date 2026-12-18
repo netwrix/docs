@@ -137,6 +137,8 @@ To set the options from a resource instead, open the resource, domain, or databa
 These options belong to the account on the resource. You can't set them for each requesting user.
 :::
 
+{/* TODO verify: whether the built-in domain Administrator is left enabled after a credential release on a domain resource when Keep Enabled is cleared. The built-in account check runs only when the session has a host, and it compares the account name with the Built-in Account of the Active Directory platform. */}
+
 When the last credential-release session that uses the account ends, Privilege Secure disables the account. It doesn't disable a vaulted account or the built-in administrator account of a server. With **Keep Enabled** selected, it leaves the account enabled instead. To keep any other account enabled, including the built-in domain Administrator, select **Keep Enabled**. **Keep Enabled** is cleared by default, so the account is disabled after the release. Privilege Secure reads the setting only for credential-release sessions, so it has no effect on resource-based sessions.
 
 ## Give approval-gated access to a privileged account
@@ -168,6 +170,8 @@ An account that must never be disabled therefore needs managed type **Standard**
 6. Add the account to a credential-based access policy whose connection profile requires approval. See [Create a credential-based access policy](/docs/privilegesecure/26.12/configuration/access-policies/credential-based-policy.md).
 
 For example, with **Rotate on Session Start** cleared and **Rotate on Session End** and **Keep Enabled** selected, the row shows **No | Yes** in **Rotate Start | End** and **Yes** in **Keep Enabled**. After each release, the domain Administrator stays enabled and gets a new password.
+
+{/* TODO verify: after the last dependent is removed and the resources are rescanned, whether a Service account that was managed from Service Account Details shows method Manual or Automatic, and whether Unmanage is needed before Manage. */}
 
 If the account must keep its services and scheduled tasks, leave it as a **Service** account. Rotate it from **Service Account Details** so that each dependent receives the new password, and don't use it for interactive access.
 

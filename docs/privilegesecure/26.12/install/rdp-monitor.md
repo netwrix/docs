@@ -46,6 +46,8 @@ Start an RDP session to the target host through an access policy that records th
 
 If the timeline shows keystrokes but no Windows events, confirm that the service is running and that **Record Proxy Session** is turned on in the connection profile.
 
+{/* TODO: add an example of the Windows event entries that appear in the timeline, after a lab capture on a 26.07 target. */}
+
 ## Related topics
 
 - [Installation package contents](/docs/privilegesecure/26.12/install/components.md)

@@ -48,6 +48,8 @@ The launcher shows the steps for your situation on screen. For a first installat
 5. Read the endpoint protection (antivirus) notice, and add the exclusions that it lists. Then select the acknowledgment checkbox, and click **Next**.
 6. When the installation finishes, click **Exit**.
 
+{/* TODO verify: on a fresh 26.12 installation, confirm the PostgreSQL 18 install folder and data folder. */}
+
 The installer adds PostgreSQL 18 as the `postgresql-x64-18` Windows service.
 
 If PostgreSQL 18 is already on the server, the launcher shows a green checkmark next to the database button. If you start a new PostgreSQL installation anyway, the launcher warns you that PostgreSQL is already installed at a given location and asks you to confirm.
@@ -102,11 +104,15 @@ SQL Server is an advanced configuration that requires additional support from Ne
 
 The **Advanced** checkbox appears only when the launcher detects an installed Privilege Secure version 4.1 or later. It's hidden on a server without Privilege Secure and when the installed version matches the installer. The switch therefore applies to an existing installation. To go back, click **Switch to PostgreSQL**.
 
+{/* TODO verify: how a first installation on a server without Privilege Secure chooses SQL Server, because the Advanced checkbox is hidden there. */}
+
 To point an installed Privilege Secure at a local or remote database, use the Netwrix Privilege Secure Database Configuration Tool. The `NPS.DbCfg.msi` file in the `Extras` folder installs it. The tool lets you choose the active database and enter the type, host, port, name, user, and password. It also lets you test the connection and save.
 
 By default, the database settings point to the local server: PostgreSQL on port 5432 or SQL Server on port 1433, with the database name `PAM`.
 
 On a fresh installation, the Setup Launcher records port 5432 in the `Port` value under `HKEY_LOCAL_MACHINE\SOFTWARE\Stealthbits Technologies\PostgreSQL18`. When the launcher migrates PostgreSQL 16 to 18, PostgreSQL 18 keeps the port that PostgreSQL 16 used. A server that was earlier migrated from PostgreSQL 12 can use port 5437. To see the port your installation uses, check **System Settings** > **Database**.
+
+{/* TODO verify: the port that the bundled PostgreSQL 18 installer configures on a fresh installation, and the port after a 16 to 18 migration on a server that earlier moved from PostgreSQL 12. */}
 
 ## If the installer can't reach the database
 

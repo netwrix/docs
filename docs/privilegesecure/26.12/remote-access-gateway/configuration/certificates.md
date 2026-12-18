@@ -62,6 +62,8 @@ The private key file has no encryption. Limit read access to the file to adminis
 
 ## Regenerate the guacd certificate
 
+{/* TODO verify: with R&D the lifetime of the generated guacd certificate, the symptom when it expires (for example, sessions fail to open), and whether the gateway or guacd enforces the expiration date. */}
+
 Regenerate the guacd certificate when you need a new one. The gateway accepts only the guacd certificate whose thumbprint is in `Guacd.ServerThumbprint`, so the gateway and guacd must always use the same certificate.
 
 1. On the gateway server, delete `guacd.thumbprint` from `C:\ProgramData\Stealthbits\PAM\RagGateway`.

@@ -195,6 +195,8 @@ A resource leaves a resource group in these cases:
 - Someone removes the resource from Privilege Secure, or deletes its domain. Removal deletes the resource and its group memberships. If the resource comes back later, it doesn't rejoin the groups you added it to by hand.
 - The resource changes platform. A default group holds the resources of its platform, so the resource moves to the default group of its new platform.
 
+{/* TODO verify: the exact Data table label for group membership (expected Managed Resource Join), what WHICH RECORD shows for it, and whether OU mapping removals appear (they use direct SQL and might not be recorded). */}
+
 ## Copy or delete a group
 
 Hover over a group in the list to show the copy and delete icons. The copy icon duplicates the group. The trash icon deletes it after you confirm.

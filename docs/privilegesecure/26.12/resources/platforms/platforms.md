@@ -127,6 +127,8 @@ You can delete a platform that you created or copied. You can't delete a built-i
 
 Privilege Secure doesn't delete a platform that resources still use. The deletion fails with the message "Platform `<name>` cannot be deleted because resources are associated with it".
 
+{/* TODO verify: the exact text the console shows when the deletion fails, and whether resources that were deleted from Privilege Secure still block it. */}
+
 ## Change platform settings
 
 1. Select **Platforms**, then select the platform.

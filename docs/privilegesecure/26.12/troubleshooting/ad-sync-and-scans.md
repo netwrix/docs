@@ -126,6 +126,8 @@ The SSH session requests a terminal, and the account step runs `sudo` without `-
 
 The sudoers check on the **System Information** tab reads the file `/etc/sudoers.d/<service-account>`. If the account's rule is in another file, that check reports the file as not found, even when `sudo` works.
 
+{/* TODO verify: in a lab, reproduce a scan failure with a NOPASSWD: ALL rule followed by a %sudo rule, and capture the error text in the scan history and the action log. */}
+
 ## Related topics
 
 - [Active Directory domains](/docs/privilegesecure/26.12/resources/domains.md)

@@ -121,6 +121,8 @@ bind() to 0.0.0.0:80 failed (10013: An attempt was made to access a socket in a 
 
 **Fix:** Run `Configure-Gateway.ps1` again so that it stores the new thumbprint. See [Portal and gateway certificates](/docs/privilegesecure/26.12/remote-access-gateway/configuration/certificates.md#regenerate-the-guacd-certificate).
 
+{/* TODO verify: the symptom and log messages that appear when the guacd certificate expires. */}
+
 ## Sessions fail after the server restarts
 
 **Symptom:** Users sign in to the portal and request sessions, but the sessions don't open after the gateway server restarts.
