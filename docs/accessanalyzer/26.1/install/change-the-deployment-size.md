@@ -116,9 +116,20 @@ Then [check the result](#check-the-result).
 Don't uninstall and reinstall Access Analyzer to recover from a failed resize. `nwxctl uninstall` permanently deletes all Access Analyzer data. Finish the resize instead.
 :::
 
-## Grow Volumes an Earlier Resize Didn't Grow
+## Grow Volume Claims That Are Too Small
 
-A resize with an earlier release of the installer changed CPU and RAM but left the volume claims at their original size. A StatefulSet can also recreate a claim at the size the install started with. To grow those claims, run `resize` with the size the install already records. The command grows every claim that's smaller than that size where the storage allows it, and changes nothing else: it records no new size and runs no sync.
+On host-path storage (the default `local-path`, or a directory you passed to `--postgres-data-dir` or `--clickhouse-data-dir`), no claim needs to grow, and you can skip this section. To see each claim's StorageClass, run the command in [Check the result](#check-the-result).
+
+On any other StorageClass, a volume claim can be smaller than the installed size needs. A resize with an earlier release of the installer changed CPU and RAM but left the claims at their original size. A StatefulSet can also recreate a claim at the size the install started with, and a new release can raise the size a claim needs.
+
+An upgrade grows these claims before it deploys the new release, where the StorageClass can expand volumes in place. Growing a claim keeps its data, so the upgrade takes no backup first. The upgrade uses the claim sizes built into the `nwxctl` that runs it. An upgrade from the **Settings** page, an automatic update, and `sudo nwxctl upgrade` on a connected install switch to the newest `nwxctl` first. Before an air-gapped upgrade, [download the latest installer](upgrade-to-a-new-version.md#download-the-latest-installer).
+
+Two commands show a claim that's still too small:
+
+- `sudo nwxctl upgrade-status` shows a **Note** row after an upgrade that couldn't grow a claim.
+- `sudo nwxctl doctor` warns about every claim smaller than the installed size until it grows.
+
+To grow those claims without an upgrade, run `resize` with the size the install already records. The command grows every claim that's smaller than that size where the storage allows it, and changes nothing else: it records no new size and runs no sync.
 
 1. Read the recorded size:
 
@@ -133,6 +144,16 @@ A resize with an earlier release of the installer changed CPU and RAM but left t
    ```bash
    sudo nwxctl resize large
    ```
+
+When a claim that has to grow is on a StorageClass that can't expand volumes, the command refuses and changes nothing. If the storage provider supports volume expansion, turn it on for the StorageClass and run the command again:
+
+```bash
+sudo kubectl patch storageclass <storage-class> -p '{"allowVolumeExpansion": true}'
+```
+
+Replace `<storage-class>` with the name in the **SC** column of the command in [Check the result](#check-the-result).
+
+Otherwise, add `--skip-volume-check` to grow the other claims and leave that one at its size. The service on that claim can then fill its volume before it reaches its own limit. To grow the claim later, move it to a StorageClass that can expand volumes, and run the command again.
 
 If automatic sync on `netwrix` is off, the command says so. Run `sudo nwxctl auto-update on` to turn it back on, or `sudo nwxctl component resume netwrix` on an air-gapped install.
 

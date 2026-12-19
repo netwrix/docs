@@ -66,8 +66,6 @@ Privilege Secure creates two default activity groups: **Domain Administrator Acc
 8. Open the console and sign in. The URL is `https://<nps-server>:6500`.
 9. Check the **Service Nodes** page. If a node is offline, run **Register Services**. See [Set the NPS Rest URL and register services](/docs/privilegesecure/26.07/configuration/system-settings/services-url.md).
 
-{/* TODO screenshot: the Setup Launcher in its upgrade state, with the Netwrix Privilege Secure Upgrade button visible. */}
-
 The upgrade keeps the existing encryption key and creates one only when none exists. See [Encryption key management](/docs/privilegesecure/26.07/configuration/encryption-keys/encryption-keys.md).
 
 Upgrade each remote service node with its own installer. See the [high availability upgrade article](/docs/kb/privilegesecure/high-availability-and-clustering/configuring-and-upgrading-in-high-availability-mode-and-using-remote-services-configurations).
