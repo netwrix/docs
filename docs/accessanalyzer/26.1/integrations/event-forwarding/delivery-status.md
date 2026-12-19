@@ -108,7 +108,7 @@ The table uses the terms Transport Layer Security (TLS), certificate authority (
 
 **Send test event** shows the same titles as the table. For six reasons, it shows different advice, because a test is something you send again.
 
-![The Edit destination drawer after **Send test event**, with the red alert "Splunk refused the token" and what to do](/images/accessanalyzer/26.1/integrations/event-forwarding/edit-destination-delivery-failure.webp)
+![The Edit destination drawer after Send test event, with the red alert "Splunk refused the token" and what to do](/images/accessanalyzer/26.1/integrations/event-forwarding/edit-destination-delivery-failure.webp)
 
 The table lists them:
 
