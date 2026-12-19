@@ -17,7 +17,7 @@ The syslog header has these values:
 | Priority | `110`, which is facility 13 (log audit) and severity 6 (informational) |
 | Version | `1` |
 | Timestamp | The time of the entry in Coordinated Universal Time (UTC), to the microsecond |
-| Host name | The host name of the Access Analyzer server |
+| Host name | The host name of the Access Analyzer server, or `-` when the name is empty, longer than 255 octets, or has characters other than printable ASCII without spaces |
 | App name | `access-analyzer` |
 | Process ID | `core-api` |
 | Message ID | `audit` |
@@ -39,7 +39,7 @@ Syslog has no delivery acknowledgement. Access Analyzer counts a batch as delive
 
 ## Set Up rsyslog
 
-Add a file such as `/etc/rsyslog.d/<access-analyzer>.conf` with the following configuration. Replace each value in angle brackets with the path to the CA certificate, server certificate, and private key on the receiver, and with the path of the file that stores the events:
+Add a file such as `/etc/rsyslog.d/<access-analyzer>.conf` with the following configuration. Replace each value in angle brackets with the path to the certificate authority (CA) certificate, server certificate, and private key on the receiver, and with the path of the file that stores the events:
 
 ```text
 global(
@@ -55,7 +55,7 @@ ruleset(name="access-analyzer") {
 }
 ```
 
-`StreamDriver.AuthMode="anon"` accepts a connection without a client certificate. rsyslog reads octet-counted messages by default.
+`StreamDriver.AuthMode="anon"` accepts a connection without a client certificate. The CA file line stays because the configuration this page is based on sets it, and rsyslog's `gtls` driver is configured with one even when it doesn't check clients. rsyslog reads octet-counted messages by default.
 
 Restart rsyslog, for example with `sudo systemctl restart rsyslog`.
 
@@ -80,7 +80,7 @@ Restart syslog-ng, for example with `sudo systemctl restart syslog-ng`.
 
 {/* TODO(AA-2445): untested; keep only if the lead's run (Task 14) passes with them. */}
 
-To make the receiver require and check a client certificate, change its authentication settings: in rsyslog, `StreamDriver.AuthMode="x509/certvalid"` with a `PermittedPeer` or a certificate authority (CA); in syslog-ng, `peer-verify(required-trusted)` with `ca-file()`. Then enter the **Client certificate** and **Client key** on the destination. See [Manage Destinations](manage-destinations.md).
+To make the receiver require and check a client certificate, change its authentication settings: in rsyslog, `StreamDriver.AuthMode="x509/certvalid"`, which accepts any client certificate that the CA file validates (to also limit which clients connect, use `x509/name` or `x509/fingerprint` with `PermittedPeer`); in syslog-ng, `peer-verify(required-trusted)` with `ca-file()`. Then enter the **Client certificate** and **Client key** on the destination. See [Manage Destinations](manage-destinations.md).
 
 ## Add the Destination
 
