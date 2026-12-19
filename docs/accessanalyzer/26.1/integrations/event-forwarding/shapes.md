@@ -4,6 +4,93 @@ description: Rename or leave out the fields a destination receives, and learn th
 sidebar_position: 8
 ---
 
-Rename or leave out the fields a destination receives, and learn the rules that apply to each name you choose.
+Rename or leave out the fields a destination receives, and learn the rules that apply to each name you choose. Use this when your Security Information and Event Management (SIEM) system already uses other names for the same data, or when you don't want a destination to receive a field.
 
-{/* TODO(AA-2445): written in Task 10 */}
+A change applies to one destination only. It changes the names of fields and which fields an event carries. It never changes a value, the order of the fields, the syslog header, the Common Event Format (CEF) header, or the envelope of a Splunk HTTP Event Collector (HEC) event. For the default names and values, see [Event Reference](event-reference.md).
+
+## Change the Fields of a Destination
+
+1. Open the destination's drawer. To change an existing destination, open the row's actions menu and select **Edit**. For steps, see [Manage Destinations](manage-destinations.md).
+2. Find the **Fields** section. Its table has three columns: **Field**, **Sent as**, and **Send**.
+3. To rename a field, enter the new name in the **Sent as** box of its row. The box shows the default name until you enter one. To keep the default name, leave the box empty.
+4. To leave a field out, clear **Send** in its row. The **Sent as** box of that row is disabled until you select **Send** again.
+5. Check the sample in **Sample event as it will be sent**. It updates a moment after each change.
+6. Select **Save changes** for an existing destination, or **Add destination** for a new one.
+
+To undo every change, select **Use the default layout**. It empties every name and selects **Send** for every field. Save the destination to apply it.
+
+The **Field** column shows each field's default name. A field that CEF writes as a custom field also shows "CEF custom field label (csN)", where `csN` is the key, such as `cs1`. For these fields, a rename changes the label text only. The key stays the same, so a SIEM that maps `cs1` keeps working. The fields are `cs1` to `cs6` and `c6a2`. The label of `c6a2` is `Source IPv6 Address` by default, for Internet Protocol version 6 (IPv6).
+
+If you leave out a CEF custom field, the line carries neither the key nor its label. If you leave out `user` or `apiClient` for Splunk HEC, the whole object is left out.
+
+## Fields You Can't Leave Out
+
+Every event carries its entry id, time, and action, so you can't clear **Send** for these fields. You can rename them. Their **Send** boxes show the tooltip "Always sent".
+
+| Destination | Fields that are always sent |
+|---|---|
+| Syslog | `externalId` and `cs3` (entry id), `rt` (time), and `act` (action) |
+| Splunk HEC | `id` (entry id), `createdAt` (time), and `action` |
+
+Splunk HEC also writes `resourceType` by default, but you can leave it out.
+
+If you rename the entry id, drop repeats on your name for it. In CEF, renaming `cs3` changes only its label, and `cs3` keeps its key. See [Delivery Guarantee and Limits](delivery.md).
+
+## Rules for Names
+
+Access Analyzer checks each name when you save, and the preview checks it as you type. A name is accepted when it meets all of these rules:
+
+- It starts with a letter, then holds only letters, digits, and underscores, and is at most 63 characters long.
+- It isn't the name of another field of the same destination. Names are compared without regard to case, so `Action` and `action` are the same name. This includes the default name of a field you left out, and a name you gave to another field.
+- For a syslog destination, it isn't a CEF custom field key, such as `cs6`, `cn1`, `flexString1`, or `deviceCustomString1`, with or without `Label`.
+- It isn't a name that your SIEM already reads as another field.
+
+A name that matches the field's own default name, in any case, is always accepted.
+
+### Names Your SIEM Already Reads
+
+A name that the receiving system treats as a field of its own would be read as that field instead of yours. Access Analyzer refuses these names:
+
+- **Syslog.** Every key and full name in the CEF extension dictionary, in any case. Examples are `duser`, `dhost`, `deviceAction`, `destinationUserName`, `fname`, and `reason`.
+- **Splunk HEC.** The envelope keys `time`, `host`, `source`, `sourcetype`, `index`, `event`, and `fields`, and the default fields of Splunk: `linecount`, `punct`, `splunk_server`, `eventtype`, `tag`, `timestartpos`, `timeendpos`, and the `date_` fields such as `date_hour`.
+
+### Messages
+
+The drawer shows a message on the row that has the problem, as written here:
+
+| Message | What to do |
+|---|---|
+| "must start with a letter and hold only letters, digits and underscores, at most 63 characters" | Change the name to fit the first rule. |
+| "is a CEF custom field, which takes a label; choose another name" | Choose a name that isn't a custom field key. |
+| "is already the name of another field: " followed by that field's id | Choose a name that no other field has, or rename the other field. |
+| "is a name the SIEM already reads as another field" | Choose a name that the SIEM doesn't read as a field of its own. |
+
+A list holds at most 64 entries, so you can rename or leave out at most 64 fields each. Both catalogs are smaller than this, so you reach the limit only through the API.
+
+A syslog message, header included, is at most 2,048 octets. Access Analyzer refuses a syslog shape whose longest possible record would pass that limit, even when every value is at its shortest. The drawer shows this message in its alert: "makes a syslog record too long to carry every value; use shorter names". Shorten the names you chose.
+
+While a message shows, the sample event keeps its last good version, and the alert **Preview not updated** says what to fix.
+
+## Test and Preview
+
+**Sample event as it will be sent** uses the same code that builds the events Access Analyzer sends, with the fields, names, **Index**, and **Source type** on the screen. It doesn't read the saved destination or its secrets, and it sends nothing.
+
+**Send test event** uses the fields and names on the screen, whether saved or not. See [Manage Destinations](manage-destinations.md).
+
+## When Changes Apply
+
+A saved change applies to the destination within 30 seconds. This includes entries it replays after being off or after a failure. A batch is never mixed: each batch uses one set of names and fields.
+
+An event that a SIEM already received keeps the names it was sent with.
+
+## Releases and Rollbacks
+
+A stored shape never stops delivery. If a later release can't place a field of the shape, it removes that field from the shape when it loads the shape. This happens when a name you chose is no longer valid, for example because that release adds a field whose default name is the same. The new field is then left out for that destination, and the drawer shows it with **Send** cleared. Rename a field or select **Send** to change this.
+
+After a rollback to a release without this feature, the destination sends the fields you left out again, and the renamed fields go back to their default names. Your stored choices apply again after you upgrade.
+
+## Receivers
+
+- **rsyslog and syslog-ng.** Both accept a renamed key that has an underscore.
+- **rsyslog.** The CEF parser of rsyslog (`liblognorm`) drops the first character of the first key of the extension. By default, that key is `rt`. If you rename the first key, rsyslog shows the same cut on your name.
+- **Microsoft Sentinel.** Microsoft Sentinel wasn't checked with renamed keys. After you rename a key, check that the column you need still has its value. A rename of a custom field changes only its label. See [Forward Events to Microsoft Sentinel](microsoft-sentinel.md).
