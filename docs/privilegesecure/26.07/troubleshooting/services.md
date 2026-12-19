@@ -47,9 +47,7 @@ See [Set the NPS Rest URL and register services](/docs/privilegesecure/26.07/con
 1. In **NPS Rest URL**, enter the fully qualified domain name (FQDN) URL of the secondary server, such as `https://<secondary-server>:6500`.
 1. Click **Save**, and then click **Register Services**.
 
-The secondary node then appears in the primary console. If high availability doesn't work after the upgrade, reconfigure it. See [High availability](/docs/privilegesecure/26.07/install/high-availability.md).
-
-{/* TODO verify: that registering from the secondary server's own console restores its nodes after an upgrade, and when high availability must be reconfigured. Needs a second server in a high availability pair; release code and public sources don't describe this case. */}
+The secondary node then appears in the primary console. To upgrade a high availability pair and re-establish replication, see [Configuring and upgrading in high availability mode](/docs/kb/privilegesecure/high-availability-and-clustering/configuring-and-upgrading-in-high-availability-mode-and-using-remote-services-configurations). See also [High availability](/docs/privilegesecure/26.07/install/high-availability.md).
 
 ## Host Scan service shows offline but the Windows service is running
 
