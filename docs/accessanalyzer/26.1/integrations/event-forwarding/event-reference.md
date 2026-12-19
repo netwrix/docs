@@ -4,21 +4,23 @@ description: Look up each field and value of the audit log events that Access An
 sidebar_position: 7
 ---
 
-Look up each field and value of the audit log events that Access Analyzer sends to your Security Information and Event Management (SIEM) system. Access Analyzer sends each audit log entry in one of two formats: a Common Event Format (CEF) line inside a syslog message, or a JavaScript Object Notation (JSON) event for Splunk HTTP Event Collector (HEC).
+Look up each field and value of the audit log events that Access Analyzer sends to your Security Information and Event Management (SIEM) system. Access Analyzer sends each audit log entry in one of two formats: a Common Event Format (CEF) line inside a syslog message, or a JavaScript Object Notation (JSON) event for Splunk HTTP (Hypertext Transfer Protocol) Event Collector (HEC).
 
 ## Fields
 
-The table lists the fields in the order that a CEF line writes them. The **Fields** table in a destination's drawer has the same order. A field with no value is left out of both formats. HEC writes its fields in the order of its own column.
+The rows follow the order that a CEF line writes its fields. The **Fields** table in a destination's drawer has the same order, except that `cs3` comes after Resource id there. A CEF field with no value is left out.
+
+A HEC event writes its keys in this order: `id`, `action`, `resourceType`, `resourceId`, `ipAddress`, `userAgent`, `changes`, `metadata`, `description`, `userId`, `user`, `apiClientId`, `apiClient`, `result`, `actorKind`, `createdAt`. HEC always writes `id`, `action`, `resourceType` and `createdAt`, even when a value is empty. It leaves out every other key that has no value. The envelope around `event` also carries `time`, `host`, `source`, `sourcetype` and `index`. See [Forward Events to Splunk](splunk-hec.md).
 
 | Field | CEF key | HEC name (in `event`) | Notes |
 |---|---|---|---|
 | Time | `rt`, in milliseconds since 1970 | `createdAt` | `createdAt` is a Request for Comments (RFC) 3339 time in Coordinated Universal Time (UTC), with up to six fractional digits and no trailing zeros. The syslog header also carries the time, to the microsecond. The HEC envelope `time` is in seconds with milliseconds. |
-| Entry id | `externalId`, and `cs3` with `cs3Label=auditEntryId` | `id` | Drop repeats on this value. If you renamed the entry id in **Fields**, drop repeats on your name for it. In CEF, `cs3` keeps its key and only its label changes. |
+| Entry id | `externalId`, and `cs3` with `cs3Label=auditEntryId` | `id` | Drop repeats on this value. If you renamed the entry id in **Fields**, drop repeats on your name for it. In CEF, a rename of `externalId` changes that key itself, while a rename of `cs3` changes only its label `cs3Label`, and `cs3` keeps its key. |
 | Category | `cat`, always `audit` | None | |
 | Action | `act`, and the CEF header's event class ID and name | `action` | Such as `user.login`. |
-| Actor name | `suser` | `user.name` and `user.email`, or `apiClient.name` | For a user, `suser` is the email, or the name when there is no email. For an API client, it is the client's name, or its id when the client no longer exists. |
+| Actor name | `suser` | `user.name` and `user.email`, or `apiClient.name` | For a user, `suser` is the email, or the name when there is no email. For an application programming interface (API) client, it is the client's name, or its id when the name is empty or the client no longer exists. |
 | Actor id | `suid` | `userId` and `user.id`, or `apiClientId` | The user's id, or else the API client's id. |
-| Client address | `src` for an Internet Protocol version 4 (IPv4) address, or `c6a2` with `c6a2Label=Source IPv6 Address` for an IPv6 address | `ipAddress` | CEF sends an IPv4-mapped IPv6 address as IPv4, drops an IPv6 zone (`fe80::1%eth0` becomes `fe80::1`), and leaves out text that isn't an IP address. HEC sends the address as Access Analyzer stores it. |
+| Client address | `src` for an Internet Protocol version 4 (IPv4) address, or `c6a2` with `c6a2Label=Source IPv6 Address` for an IPv6 address | `ipAddress` | CEF sends an IPv4-mapped IPv6 address as IPv4, drops an IPv6 zone (`fe80::1%eth0` becomes `fe80::1`), and leaves out text that isn't an Internet Protocol (IP) address. HEC sends the address as Access Analyzer stores it. |
 | User agent | `requestClientApplication` | `userAgent` | |
 | Resource type | `cs1` with `cs1Label=resourceType` | `resourceType` | |
 | Resource id | `cs2` with `cs2Label=resourceId` | `resourceId` | |
@@ -26,10 +28,10 @@ The table lists the fields in the order that a CEF line writes them. The **Field
 | Outcome | `outcome`, either `success` or `failure` | None | `success` for a result of `succeeded`. `failure` for `failed` or `refused`. |
 | Result | `cs6` with `cs6Label=result` | `result` | `succeeded`, `failed` or `refused`. |
 | Actor kind | `cs5` with `cs5Label=actorKind` | `actorKind` | `user`, `integration` or `system`. |
-| Server | `dvchost`, and the host name in the syslog header | `host` in the envelope, outside `event` | The host name of the Access Analyzer server. |
+| Server | `dvchost`, and the host name in the syslog header | `host` in the envelope, outside `event` | The host name of the Access Analyzer server. The syslog header has `-` instead when the name is empty, longer than 255 octets, or has characters other than printable ASCII without spaces. |
 | Description | `msg` | `description` | |
-| Changes | Not sent | `changes` | JSON. |
-| Metadata | Not sent | `metadata` | JSON. |
+| Changes | Not sent | `changes` | JSON. Stored text that isn't JSON is sent as a JSON string. |
+| Metadata | Not sent | `metadata` | JSON. Stored text that isn't JSON is sent as a JSON string. |
 | Product version | The version in the CEF header | None | |
 
 The CEF header is `CEF:0|Netwrix|Access Analyzer|<version>|<action>|<action>|3|`. The severity is always `3`.
@@ -38,9 +40,9 @@ The CEF header is `CEF:0|Netwrix|Access Analyzer|<version>|<action>|<action>|3|`
 
 - Text that isn't valid UTF-8 (Unicode Transformation Format, 8-bit) becomes the replacement character `U+FFFD` in both formats.
 - In CEF, control characters become spaces. CEF escapes `\`, `=` and `|` with a backslash, and writes line breaks as `\n` and `\r`.
-- Access Analyzer cuts long text before it builds either format. A description is cut past 2,048 characters, a user agent past 1,024, and a resource id or client address past 256. Each cut value ends in `…`.
+- Access Analyzer cuts long text before it builds either format. A description is at most 2,048 characters, a user agent at most 1,024, and a resource id or client address at most 256. A longer value is cut to that length and ends in `…`.
 - A change or metadata value over 16 kibibytes (KiB) is replaced by `{"truncated":true,"bytes":<size>}`, where `<size>` is its size in bytes.
-- A syslog message, header included, is at most 2,048 octets. When a message would be longer, Access Analyzer shortens the longest values first, each ending in `…`. Ids, times, labels, and the other values that Access Analyzer sets are never shortened.
+- A syslog message, header included, is at most 2,048 octets. When a message would be longer, Access Analyzer shortens the longest values first, each ending in `…`. These values are never shortened: `rt`, `externalId`, `cat`, `suid`, `src`, `c6a2`, `cs3`, `cs4`, `outcome`, `cs6`, `cs5`, and every label. Any other value can be shortened, including the version and the action in the CEF header, `act`, `suser`, `requestClientApplication`, `cs1`, `cs2`, `dvchost` and `msg`.
 
 ## Test Events
 
