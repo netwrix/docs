@@ -49,7 +49,7 @@ A name that is the field's own default name is always accepted. A different capi
 
 ### Names Your SIEM Already Reads
 
-A name that the receiving system treats as a field of its own would be read as that field instead of yours. Access Analyzer refuses these names:
+If you give a field a name that the receiving system treats as a field of its own, the system reads it as that field instead of yours. Access Analyzer refuses these names:
 
 - **Syslog.** Every key and full name in the CEF extension dictionary, in any case. Examples are `duser`, `dhost`, `deviceAction`, `destinationUserName`, `fname`, and `reason`.
 - **Splunk HEC.** The envelope keys `time`, `host`, `source`, `sourcetype`, `index`, `event`, and `fields`, and the default fields of Splunk: `linecount`, `punct`, `splunk_server`, `eventtype`, `tag`, `timestartpos`, `timeendpos`, and the `date_` fields such as `date_hour`.

@@ -4,11 +4,11 @@ description: Look up each field and value of the audit log events that Access An
 sidebar_position: 7
 ---
 
-Look up each field and value of the audit log events that Access Analyzer sends to your Security Information and Event Management (SIEM) system. Access Analyzer sends each audit log entry in one of two formats: a Common Event Format (CEF) line inside a syslog message, or a JavaScript Object Notation (JSON) event for Splunk HTTP (Hypertext Transfer Protocol) Event Collector (HEC).
+Look up each field and value of the audit log events that Access Analyzer sends to your Security Information and Event Management (SIEM) system. Access Analyzer sends each audit log entry in one of two formats: a Common Event Format (CEF) line inside a syslog message, or a JavaScript Object Notation (JSON) event for Splunk Hypertext Transfer Protocol (HTTP) Event Collector (HEC).
 
 ## Fields
 
-The rows follow the order that a CEF line writes its fields. For a syslog destination, the **Fields** table in the drawer has the same order, except that `cs3` comes after Resource id there. For a Splunk HEC destination, it follows the HEC key order that the following paragraph lists. A CEF field with no value is left out.
+The rows follow the order that a CEF line writes its fields. For a syslog destination, the **Fields** table in the drawer has the same order, except that the table moves `cs3` up beside `externalId`. For a Splunk HEC destination, it follows the HEC key order that the following paragraph lists. A CEF field with no value is left out.
 
 A HEC event writes its keys in this order: `id`, `action`, `resourceType`, `resourceId`, `ipAddress`, `userAgent`, `changes`, `metadata`, `description`, `userId`, `user`, `apiClientId`, `apiClient`, `result`, `actorKind`, `createdAt`. HEC always writes `id`, `action` and `createdAt`, even when a value is empty, and you can't leave them out in **Fields**. It writes `resourceType` even when it is empty, unless you leave it out in **Fields**. It leaves out every other key that has no value, except `metadata` on the two delivery entries, which is `{}`. The envelope around `event` also carries `time`, `host`, `source`, `sourcetype` and `index`. See [Forward Events to Splunk](splunk-hec.md).
 
@@ -46,9 +46,9 @@ The CEF header is `CEF:0|Netwrix|Access Analyzer|<version>|<action>|<action>|3|`
 
 ## Test Events
 
-A test event has the action `event_destination.test` and the description `Test event from Access Analyzer, sent to check this destination. It is not an entry of the audit log.` It has its own id, and Access Analyzer never sends it again.
+A test event has the action `event_destination.test` and the description "Test event from Access Analyzer, sent to check this destination. It is not an entry of the audit log." It has its own id, and Access Analyzer never sends it again.
 
-The audit log also records that someone ran a test, under the same action `event_destination.test`, and forwards that entry like any other. That entry has no description, so a description tells the two apart. It records whether the test event was delivered.
+The audit log also records that someone ran a test, under the same action `event_destination.test`, and forwards that entry like any other. That entry has no description, so a description tells the two apart. If you left out the description in **Fields**, the two can't be told apart in CEF. It records whether the test event was delivered.
 
 ## Example Syslog Message
 

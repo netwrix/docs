@@ -10,7 +10,7 @@ Tested with Splunk Enterprise 10.6.2. Splunk Cloud wasn't tested.
 
 ## Set Up Splunk
 
-In Splunk, do the following. For the steps, see Splunk's documentation for HTTP Event Collector.
+In Splunk, do the following. For the steps, see Splunk's [Set up and use HTTP Event Collector in Splunk Web](https://help.splunk.com/en/splunk-enterprise/get-data-in/get-started-with-getting-data-in/9.4/get-data-with-http-event-collector/set-up-and-use-http-event-collector-in-splunk-web).
 
 1. Turn on HEC, with Secure Sockets Layer (SSL) enabled so the collector uses Hypertext Transfer Protocol Secure (HTTPS).
 2. Create a token.
@@ -61,20 +61,20 @@ Splunk's `max_content_length` counts the uncompressed body. When Splunk refuses 
 
 The rules for each field are in [Manage Destinations](manage-destinations.md).
 
-In Splunk, search for `action="event_destination.test"` to find the test event. If it doesn't arrive, see [Delivery Status and Failures](delivery-status.md).
+In Splunk, search for `index=<your-index> action="event_destination.test"` to find the test event. Use the index you set in **Index**, or the token's default index. Splunk searches only the default indexes of your role unless the search names the index. If it doesn't arrive, see [Delivery Status and Failures](delivery-status.md).
 
 ## Search the Events
 
 Search for the source type:
 
 ```text
-sourcetype="netwrix:access-analyzer:audit"
+index=<your-index> sourcetype="netwrix:access-analyzer:audit"
 ```
 
 Splunk extracts the JSON fields at search time, so you can search and table them by name. This search lists user sign-ins:
 
 ```text
-sourcetype="netwrix:access-analyzer:audit" action="user.login" | table _time user.name ipAddress result
+index=<your-index> sourcetype="netwrix:access-analyzer:audit" action="user.login" | table _time user.name ipAddress result
 ```
 
 A customized `props.conf` for the source type can change the extraction.

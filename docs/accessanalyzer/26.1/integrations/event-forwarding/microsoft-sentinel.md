@@ -37,9 +37,10 @@ Access Analyzer sends audit messages with priority `110`, which is facility 13 (
 
 The forwarder that Microsoft's script creates listens on port 514 without TLS. Access Analyzer sends only TLS, so add a TLS listener that passes its messages to the agent the same way as the port 514 ones. By convention a TLS listener uses port 6514.
 
-Use the `global`, `module`, and `input` lines of the rsyslog TLS listener in [Forward Events to a Syslog Receiver](syslog.md#set-up-rsyslog), with these differences:
+Install rsyslog's TLS driver, then use the `global` and `input` lines of the rsyslog TLS listener in [Forward Events to a Syslog Receiver](syslog.md#set-up-rsyslog), with these differences:
 
-- Bind the `input` to the ruleset that handles the port 514 messages on the forwarder, instead of the example's `access-analyzer` ruleset that writes to a file.
+- Microsoft's script already loads `imtcp` and creates the port 514 input. Don't add another `module(load="imtcp")` line. The TLS settings are on the port 6514 `input` itself.
+- Leave out the example's `ruleset="access-analyzer"`, which writes to a file. Messages from the port 6514 input must reach the same output that the Azure Monitor Agent (AMA) reads the port 514 messages from. Microsoft's page doesn't describe that output, so check it in the forwarder's configuration. {/* TODO(AA-2445): confirm in the Sentinel run (Task 14) what the port 514 messages go to, and whether the 6514 input needs a ruleset or output of its own. */}
 - Give the listener a certificate whose name matches the host in the destination's **Address**.
 
 {/* TODO(AA-2445): the exact TLS listener block used in the 2026-12-10 Azure run wasn't kept; add the block from the Sentinel run (Task 14), or keep this page's statement that the route wasn't tested with the current build. */}

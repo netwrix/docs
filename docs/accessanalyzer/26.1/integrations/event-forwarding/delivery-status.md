@@ -48,16 +48,14 @@ Lost entries are entries the audit log's retention removed before the destinatio
 
 The details show only the reason Access Analyzer sorted the failure into, never the destination's own answer. To see the receiver's side, look in the receiver's own logs.
 
-After you fix the cause, Access Analyzer retries at the **Next attempt** time, up to 5 minutes later. Saving the destination with a corrected token retries at once.
-
-![The destination drawer for a Splunk HEC destination that shows the failure "Splunk refused the token" with what to do](/images/accessanalyzer/26.1/integrations/event-forwarding/edit-destination-delivery-failure.webp)
+After you fix the cause, Access Analyzer retries at the **Next attempt** time, up to 5 minutes later. Saving the destination after you change it retries within about 30 seconds instead.
 
 ## Audit Log Entries
 
 Access Analyzer records two audit log entries about a destination's delivery:
 
-- `event_destination.delivery_failed` is written once for each failure. For a failure that needs you, Access Analyzer writes it at once. For a failure that can pass on its own, it writes the entry after the failure has lasted 60 seconds. It checks at each failed attempt, so with the retry back-off the entry appears after about 75 seconds. A short drop writes nothing.
-- `event_destination.delivery_recovered` is written when a delivery the destination confirms ends a failure that was reported in the audit log.
+- Access Analyzer writes `event_destination.delivery_failed` once for each failure. For a failure that needs you, it writes the entry at once. For a failure that can pass on its own, it writes the entry after the failure has lasted 60 seconds. It checks at each failed attempt, so with the retry back-off the entry appears after about 75 seconds. A short drop writes nothing.
+- Access Analyzer writes `event_destination.delivery_recovered` when a delivery the destination confirms ends a failure that it reported in the audit log.
 
 Failures of Access Analyzer's own audit log or secrets store, and entries the destination refuses and Access Analyzer skips, write neither entry.
 
@@ -108,7 +106,11 @@ The table uses the terms Transport Layer Security (TLS), certificate authority (
 
 ## Advice After a Test Event
 
-**Send test event** shows the same titles as the table. For six reasons, it shows different advice, because a test is something you send again:
+**Send test event** shows the same titles as the table. For six reasons, it shows different advice, because a test is something you send again.
+
+![The Edit destination drawer after **Send test event**, with the red alert "Splunk refused the token" and what to do](/images/accessanalyzer/26.1/integrations/event-forwarding/edit-destination-delivery-failure.webp)
+
+The table lists them:
 
 | Code | Advice after a test |
 |---|---|

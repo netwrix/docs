@@ -19,8 +19,6 @@ Open **Configuration > Settings**, then select **Event forwarding** under **Syst
 
 Access Analyzer shows "Destination added" and "Events start within 30 seconds." In practice, the first events arrive about 30 seconds after you save.
 
-![The Edit destination drawer for a Splunk HEC destination, with the Name, Kind, Address, Index, Source type, and CA certificate fields, and the Send test event, Cancel, and Save changes buttons](/images/accessanalyzer/26.1/integrations/event-forwarding/edit-destination-splunk-hec.webp)
-
 | Field | What to enter |
 |---|---|
 | **Name** | 1 to 100 characters. The name must be unique. |
@@ -53,6 +51,8 @@ Access Analyzer answers "Test event delivered", or a failure title with what to 
 ## Change a Destination
 
 Open the row's actions menu and select **Edit**. Change the fields and select **Save changes**. For a destination that's on, Access Analyzer shows "Destination saved" and "The new settings apply within 30 seconds." For one that's off, it says "The new settings apply once it is turned on."
+
+![The Edit destination drawer for a Splunk HEC destination, with the Name, Kind, Address, Index, Source type, and CA certificate fields, and the Send test event, Cancel, and Save changes buttons](/images/accessanalyzer/26.1/integrations/event-forwarding/edit-destination-splunk-hec.webp)
 
 ### Stored Secrets
 

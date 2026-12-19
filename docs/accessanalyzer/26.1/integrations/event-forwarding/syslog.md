@@ -41,23 +41,40 @@ Syslog has no delivery acknowledgement. Access Analyzer counts a batch as delive
 
 ## Set Up rsyslog
 
-Add a file such as `/etc/rsyslog.d/<access-analyzer>.conf` with the following configuration. Replace each value in angle brackets with the path to the certificate authority (CA) certificate, server certificate, and private key on the receiver, and with the path of the file that stores the events:
+Install rsyslog's TLS driver first. On Debian and Ubuntu, and on Red Hat Enterprise Linux (RHEL) and its derivatives, it's the `rsyslog-gnutls` package, for example `sudo apt install rsyslog-gnutls` or `sudo dnf install rsyslog-gnutls`. Without it, rsyslog can't load the TLS driver and the listener doesn't start.
+
+Add a file such as `/etc/rsyslog.d/<access-analyzer>.conf` with the following configuration. Replace each value in angle brackets with the path to the server certificate and private key on the receiver, and with the path of the file that stores the events:
 
 ```text
 global(
-  DefaultNetstreamDriver="gtls"
-  DefaultNetstreamDriverCAFile="<path-to-ca.crt>"
   DefaultNetstreamDriverCertFile="<path-to-server.crt>"
   DefaultNetstreamDriverKeyFile="<path-to-server.key>"
 )
-module(load="imtcp" StreamDriver.Name="gtls" StreamDriver.Mode="1" StreamDriver.AuthMode="anon")
-input(type="imtcp" port="6514" ruleset="access-analyzer")
+module(load="imtcp")
+input(type="imtcp" port="6514"
+  StreamDriver.Name="gtls" StreamDriver.Mode="1" StreamDriver.AuthMode="anon"
+  ruleset="access-analyzer")
 ruleset(name="access-analyzer") {
   action(type="omfile" file="<path-to-events.log>")
 }
 ```
 
-`StreamDriver.AuthMode="anon"` accepts a connection without a client certificate. `DefaultNetstreamDriverCAFile` is only needed when the receiver checks client certificates. rsyslog reads octet-counted messages by default.
+The TLS settings sit on the port 6514 `input`, so they don't affect any other listener. If your rsyslog configuration already has a `module(load="imtcp")` line, leave it as it is and don't add a second one. rsyslog loads a module once, and it ignores the settings on a second load line. If it has no such line yet, add `module(load="imtcp")` once, as in the example.
+
+`StreamDriver.AuthMode="anon"` accepts a connection without a client certificate. To require client certificates, add the path to the certificate authority (CA) certificate that signed them to the `global` block, and change the `input` to check them:
+
+```text
+global(
+  DefaultNetstreamDriverCAFile="<path-to-ca.crt>"
+  DefaultNetstreamDriverCertFile="<path-to-server.crt>"
+  DefaultNetstreamDriverKeyFile="<path-to-server.key>"
+)
+input(type="imtcp" port="6514"
+  StreamDriver.Name="gtls" StreamDriver.Mode="1" StreamDriver.AuthMode="x509/certvalid"
+  ruleset="access-analyzer")
+```
+
+Leave out `DefaultNetstreamDriverCAFile` unless you require client certificates. rsyslog reads octet-counted messages by default.
 
 The user that rsyslog runs as must be able to read the private key file. rsyslog drops its privileges after it starts, and a key that only `root` can read makes every TLS handshake fail.
 
