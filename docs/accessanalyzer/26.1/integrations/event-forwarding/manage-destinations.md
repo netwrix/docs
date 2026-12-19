@@ -43,9 +43,7 @@ The drawer also has a **Fields** section that sets which fields each event carri
 
 **Send test event** sends one event with the action `event_destination.test` to check that the destination receives events. In the drawer, it tests the values on screen, whether you saved them or not. On a destination's row, it tests the saved destination.
 
-Access Analyzer answers "Test event delivered", or a failure title with what to do. The reasons are in [Delivery Status and Failures](delivery-status.md).
-
-{/* TODO(AA-2445): link to delivery-status.md#failure-reasons once Task 8 writes the Failure Reasons heading */}
+Access Analyzer answers "Test event delivered", or a failure title with what to do. The reasons are in [Delivery Status and Failures](delivery-status.md#failure-reasons).
 
 - A test never changes the destination's delivery figures.
 - Each user can send up to 10 tests a minute. Over the limit, Access Analyzer says "Too many test events were sent in a minute. Wait a minute, then send it again."

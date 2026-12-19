@@ -99,6 +99,4 @@ Access Analyzer reports a failure with a reason code. These codes are particular
 - `event_refused`: Splunk refused an entry on its own, with HTTP 413 or an event-format error. Access Analyzer skips it.
 - `destination_unavailable`: Splunk answered HTTP 429, 408, or 5xx. Access Analyzer retries.
 
-The remedy for each is in [Delivery Status and Failures](delivery-status.md).
-
-{/* TODO(AA-2445): link #failure-reasons once Task 8 writes it */}
+The remedy for each is in [Delivery Status and Failures](delivery-status.md#failure-reasons).
