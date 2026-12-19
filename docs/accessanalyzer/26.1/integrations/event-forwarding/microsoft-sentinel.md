@@ -7,7 +7,7 @@ sidebar_position: 3
 Send the audit log to Microsoft Sentinel through a Linux log forwarder that runs the Azure Monitor Agent (AMA), and find each field in the Sentinel `CommonSecurityLog` table. Access Analyzer doesn't connect to Azure. It sends each audit log entry as a Common Event Format (CEF) line in a Transport Layer Security (TLS) syslog message to your forwarder, and the agent sends the entries to Sentinel.
 
 :::note
-The 2026-12-10 test of this route, with an rsyslog TLS listener on an Azure virtual machine (VM), predates changes to the event record. This page will be re-checked against the current build. Syslog-ng as the forwarder wasn't tested.
+The 2026-12-10 test of this route, with an rsyslog TLS listener on an Azure virtual machine (VM), predates changes to the event record, so the fields in this page's table might differ from what your workspace shows. Syslog-ng as the forwarder wasn't tested.
 :::
 
 {/* TODO(AA-2445): re-test the route with the current record (Task 14) and replace the note above with the tested versions. */}
@@ -82,14 +82,14 @@ Microsoft Sentinel maps each CEF key to a `CommonSecurityLog` column. [CEF and C
 | `DeviceEventClassID` | `DeviceEventClassID` | The action, such as `user.login` |
 | `Name` | `Activity` | The action |
 | `Severity` | `LogSeverity` | `3` for every entry |
-| `rt` | `ReceiptTime` | The time of the entry, in milliseconds since 1970-01-01 UTC |
+| `rt` | `ReceiptTime` | The time of the entry, in milliseconds since 1970-01-01 Coordinated Universal Time (UTC) |
 | `externalId` | `ExternalID` | The entry id. See the note after the table. |
 | `cat` | `DeviceEventCategory` | `audit` |
 | `act` | `DeviceAction` | The action |
-| `suser` | `SourceUserName` | The email or name of the user, or the name of the API client |
+| `suser` | `SourceUserName` | The email or name of the user, or the name of the application programming interface (API) client, or its id when the name is empty or the client no longer exists |
 | `suid` | `SourceUserID` | The id of the user or API client |
-| `src` | `SourceIP` | The client's IPv4 address |
-| `c6a2` | `DeviceCustomIPv6Address2` | The client's IPv6 address. The label `c6a2Label` goes to `DeviceCustomIPv6Address2Label`. |
+| `src` | `SourceIP` | The client's Internet Protocol version 4 (IPv4) address |
+| `c6a2` | `DeviceCustomIPv6Address2` | The client's Internet Protocol version 6 (IPv6) address. The label `c6a2Label` goes to `DeviceCustomIPv6Address2Label`. |
 | `requestClientApplication` | `RequestClientApplication` | The client's user agent |
 | `cs1` | `DeviceCustomString1` | The resource type. The label `cs1Label` goes to `DeviceCustomString1Label`. |
 | `cs2` | `DeviceCustomString2` | The resource id. The label `cs2Label` goes to `DeviceCustomString2Label`. |
@@ -103,7 +103,7 @@ Microsoft Sentinel maps each CEF key to a `CommonSecurityLog` column. [CEF and C
 
 {/* TODO(AA-2445): confirm each column against a live CommonSecurityLog row in the Sentinel run (Task 14); remove any row it doesn't confirm. */}
 
-Access Analyzer leaves out a key with no value. See [Event Reference](event-reference.md) for the values of each field.
+Access Analyzer leaves out a key with no value. See [Event Reference](event-reference.md) for the values of each field. The table lists the default keys. If you rename a field that isn't a custom field in **Fields**, such as `suser`, Sentinel no longer puts it in the column listed here. A rename of `cs1` to `cs6` or `c6a2` changes only its label.
 
 Three behaviors matter in Sentinel:
 
@@ -111,4 +111,4 @@ Three behaviors matter in Sentinel:
 - **A pipe in a value arrives as `\|`.** Sentinel's agent splits a value at a bare pipe, so Access Analyzer escapes each pipe. Other CEF parsers may show the backslash too.
 - **The result is in `DeviceCustomString6`.** `EventOutcome` is only `success` or `failure`, so use `DeviceCustomString6` to tell a failed entry from a refused one.
 
-An IPv6 address of a client goes out without its zone, and text that isn't an IP address is left out of the CEF line. See [Event Reference](event-reference.md).
+An IPv6 address of a client goes out without its zone, and text that isn't an IPv4 or IPv6 address is left out of the CEF line. See [Event Reference](event-reference.md).

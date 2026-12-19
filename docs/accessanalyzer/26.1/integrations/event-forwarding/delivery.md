@@ -41,7 +41,7 @@ While a destination fails, the entries it hasn't received stay in the audit log.
 | A failure that needs you, such as a rejected token or a certificate that fails its check | Every 5 minutes |
 | An entry the destination refuses on its own | Every 5 seconds |
 
-When you fix a setting, the change applies within 30 seconds. When the destination recovers, it gets everything it missed, in order, and then the new entries.
+After a timeout, Access Analyzer halves the batch for that destination, down to one entry, and grows it by a tenth after each batch the destination takes, up to 500. When you fix a setting, the change applies within 30 seconds. When the destination recovers, it gets everything it missed, in order, and then the new entries.
 
 ## Lost Entries
 
@@ -49,10 +49,12 @@ The audit log deletes entries when they pass its retention. While a destination 
 
 The destination's delivery details list the count under **Lost**, with the period and the number of entries for each action. An entry that carries a time far older than the entries around it in stored order, such as an imported one, isn't counted.
 
-Delivery details show a period with the number unknown, such as "Events from <start> to <end> may have been lost. The number is unknown.", in these cases. When some entries were already counted, the text reads "At least <number> events lost from <start> to <end>. More may have been lost." The cases are:
+Delivery details show a period with the number unknown in these cases:
 
 - You shorten the audit log's retention while a destination fails.
 - You turn a destination back on, and the last entry it received is older than the retention.
+
+When no entries were counted, the text reads "Events from `<start>` to `<end>` may have been lost. The number is unknown." When some entries were already counted, it reads "At least `<number>` events lost from `<start>` to `<end>`. More may have been lost."
 
 To keep entries from being lost, fix a failing destination before the retention reaches its unsent entries. See [Delivery Status and Failures](delivery-status.md) and [Manage Destinations](manage-destinations.md).
 
@@ -80,6 +82,7 @@ Access Analyzer refuses these addresses:
 - `localhost` and names under it
 - Loopback and link-local addresses
 - Unspecified addresses, such as `0.0.0.0`, `::`, and any address that starts with `0.`
+- An Internet Protocol version 6 (IPv6) address that stands for one of these Internet Protocol version 4 (IPv4) addresses, as an IPv4-mapped address, an IPv4-compatible address, or a Network Address Translation 64 (NAT64) address in `64:ff9b::/96`
 
 Saving or testing a destination with one of these addresses fails. A name that resolves to one of them fails at connection with the reason `address_not_allowed`. Private addresses are allowed.
 

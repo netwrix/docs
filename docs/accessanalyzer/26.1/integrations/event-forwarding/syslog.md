@@ -17,7 +17,7 @@ The syslog header has these values:
 | Priority | `110`, which is facility 13 (log audit) and severity 6 (informational) |
 | Version | `1` |
 | Timestamp | The time of the entry in Coordinated Universal Time (UTC), to the microsecond |
-| Host name | The host name of the Access Analyzer server, or `-` when the name is empty, longer than 255 octets, or has characters other than printable ASCII without spaces |
+| Host name | The host name of the Access Analyzer server, or `-` when the name is empty, longer than 255 octets, or has characters other than printable American Standard Code for Information Interchange (ASCII) characters without spaces |
 | App name | `access-analyzer` |
 | Process ID | `core-api` |
 | Message ID | `audit` |
@@ -105,4 +105,4 @@ Each message is one line, like this one:
 <110>1 2026-12-16T10:00:00.123456Z aa.example.com access-analyzer core-api audit - CEF:0|Netwrix|Access Analyzer|26.1.0|user.login|user.login|3|rt=1797415200123 externalId=7b9e2d41-5c3a-4f8e-b1d6-0a2c4e6f8b13 cat=audit act=user.login suser=jane.doe@example.com suid=0d6f4c1e-93a7-4b52-8e1f-5a7c9b3d2e10 src=203.0.113.24 requestClientApplication=Mozilla/5.0 cs1Label=resourceType cs1=User cs2Label=resourceId cs2=0d6f4c1e-93a7-4b52-8e1f-5a7c9b3d2e10 cs3Label=auditEntryId cs3=7b9e2d41-5c3a-4f8e-b1d6-0a2c4e6f8b13 outcome=success cs6Label=result cs6=succeeded cs5Label=actorKind cs5=user dvchost=aa.example.com msg=Signed in
 ```
 
-Access Analyzer sends an entry again in rare cases. If you renamed the entry id in **Fields**, drop repeats on your name for it. In CEF, `cs3` keeps its key and only its label changes. See [Delivery Guarantee and Limits](delivery.md) and [Event Reference](event-reference.md).
+Access Analyzer sends an entry again in rare cases. Drop repeats on the entry id: `externalId`, or `cs3` with the label `auditEntryId`. If you renamed the entry id in **Fields**, drop repeats on your name for it. In CEF, `cs3` keeps its key and only its label changes. See [Delivery Guarantee and Limits](delivery.md) and [Event Reference](event-reference.md).

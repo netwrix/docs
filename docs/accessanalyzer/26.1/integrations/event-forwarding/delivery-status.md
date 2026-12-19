@@ -20,7 +20,7 @@ Open **Configuration > Settings**, then select **Event forwarding** under **Syst
 
 A destination whose failure needs you shows **Needs attention** even when its status is old.
 
-For **Status unknown**, the row also shows a note. The note reads "Status not updated since `<time>`. The audit service may be stopped." When the audit service has never reported, the note reads "No status reported yet. The audit service may be stopped."
+When a destination's status is old, the row also shows a note beside its badge, whether the badge is **Status unknown** or **Needs attention**. The note reads "Status not updated since `<time>`. The audit service may be stopped." When the audit service has never reported, the note reads "No status reported yet. The audit service may be stopped."
 
 ## Delivery Details
 
@@ -30,7 +30,7 @@ Select the arrow at the start of a destination's row to show its delivery detail
 |---|---|
 | **Sent** | The number of events the destination confirmed. |
 | **Last confirmed** | The time of the last confirmed delivery, or "Never". |
-| **Waiting** | The number of events not yet delivered and the age of the oldest. Past one million, it reads "More than 1,000,000 events". When the count is more than 2 minutes old, the text ends with ", as of `<time>`". Before the first count it reads "Not counted yet", and with nothing waiting it reads "None". It doesn't show for a destination that's off. |
+| **Waiting** | The number of events not yet delivered and the age of the oldest. Past one million, it reads "More than 1,000,000 events". When the count is more than 2 minutes old, the age becomes "oldest from `<time>`" and the text ends with ", as of `<time>`". Before the first count it reads "Not counted yet", and with nothing waiting it reads "None". It doesn't show for a destination that's off. |
 | **Failure** | The failure's title, then "Since `<time>`" and the number of attempts, then "Next attempt `<time>`", then what to do. The next attempt doesn't show while the status is unknown. When the destination is off, the label is **Last failure** and the item shows only the title, the time, and the attempts. |
 | **Product store** | A failure of Access Analyzer's own audit log or secrets store, with its title, "Since `<time>`", and what to do. It shows only when the destination is on. |
 | **Skipped** | "None", or "`<number>` events refused by the destination and skipped" with a **Skipped events** list. The list shows the **Entry ID**, **Action**, and **Skipped** time of each entry. It holds the latest 1,000 entries. When more than 1,000 were skipped, a note says "Only the latest are listed." |
@@ -51,7 +51,7 @@ The details show only the reason Access Analyzer sorted the failure into, never 
 Access Analyzer records two audit log entries about a destination's delivery:
 
 - `event_destination.delivery_failed` is written once for each failure. For a failure that needs you, Access Analyzer writes it at once. For a failure that can pass on its own, it writes the entry after the failure has lasted 60 seconds. It checks at each failed attempt, so with the retry back-off the entry appears after about 75 seconds. A short drop writes nothing.
-- `event_destination.delivery_recovered` is written when a delivery the destination confirms ends a failure that was recorded.
+- `event_destination.delivery_recovered` is written when a delivery the destination confirms ends a failure that was reported in the audit log.
 
 Failures of Access Analyzer's own audit log or secrets store, and entries the destination refuses and Access Analyzer skips, write neither entry.
 
@@ -66,7 +66,7 @@ The entry's change data holds `kind`, `reason`, and `failingSince`, and for a re
 
 Access Analyzer sorts every failure into one of 29 reasons. The audit log entries show the code in lowercase. The Application Programming Interface (API) shows it in uppercase. The first seven reasons can pass on their own and show **Retrying**. The next 18 last until you change something and show **Needs attention**. `event_refused` is the destination refusing one entry. The last three are about Access Analyzer's own stores.
 
-The table uses the terms Transport Layer Security (TLS), certificate authority (CA), Privacy-Enhanced Mail (PEM), Splunk HTTP Event Collector (HEC), and Hypertext Transfer Protocol (HTTP).
+The table uses the terms Transport Layer Security (TLS), certificate authority (CA), Privacy-Enhanced Mail (PEM), Hypertext Transfer Protocol (HTTP), Splunk HTTP Event Collector (HEC), and Uniform Resource Locator (URL).
 
 | Code | Message on the page | What to do |
 |---|---|---|
@@ -113,4 +113,4 @@ The table uses the terms Transport Layer Security (TLS), certificate authority (
 | `audit_log_unavailable` | "Look for database errors in **System logs**, then send it again." |
 | `audit_log_not_storing` | "Look for audit service errors in **System logs**, then send it again." |
 
-Two other results have their own text. When a user sends more than 10 tests in a minute, Access Analyzer says "Too many test events were sent in a minute. Wait a minute, then send it again." When it refuses the test before sending it, the title is "The test event could not be sent". A delivered test shows "Test event delivered" and "The destination accepted it. Look for the action event_destination.test in your SIEM." See [Manage Destinations](manage-destinations.md).
+Three other results have their own text. When Access Analyzer gets no answer, it says "Access Analyzer did not answer. Check your connection, then send it again." When a user sends more than 10 tests in a minute, Access Analyzer says "Too many test events were sent in a minute. Wait a minute, then send it again." When it refuses the test before sending it, the title is "The test event could not be sent". A delivered test shows "Test event delivered" and "The destination accepted it. Look for the action event_destination.test in your SIEM." See [Manage Destinations](manage-destinations.md).

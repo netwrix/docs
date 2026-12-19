@@ -67,7 +67,7 @@ To replace a stored secret without changing anything else, open the actions menu
 
 ## Turn a Destination Off and On
 
-Use the switch on the destination's row. Access Analyzer stops sending when you turn it off. When you turn it back on, it shows "<name> turned on" and "Events it missed while off are sent first, as far back as the audit log keeps them." The audit log's retention removes old entries, so a destination that was off longer than the retention can't receive the removed ones. See [Delivery Guarantee and Limits](delivery.md).
+Use the switch on the destination's row. Access Analyzer stops sending when you turn it off. When you turn it back on, it shows "`<name>` turned on" and "Events it missed while off are sent first, as far back as the audit log keeps them." The audit log's retention removes old entries, so a destination that was off longer than the retention can't receive the removed ones. See [Delivery Guarantee and Limits](delivery.md).
 
 ## Delete a Destination
 
