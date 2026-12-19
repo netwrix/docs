@@ -69,7 +69,7 @@ Access Analyzer records a start by the system at most once every 10 minutes for 
 
 ### Sign-Ins
 
-Sign-ins through the Access Analyzer sign-in page write these entries:
+Sign-ins write these entries:
 
 - `user.login_failed` for a failed sign-in. The entry has a reason and the client's address.
 - `security.change_password` for a password change at sign-in, with the result `succeeded`, `failed`, or `refused`.
@@ -109,9 +109,9 @@ Access Analyzer records its own event forwarding activity with the actions `even
 - A request with no valid sign-in (HTTP status 401), a request that fails authentication with status 400 or 503, and a request that Access Analyzer refuses before it checks the sign-in, such as one over the rate limit for an IP address or over the size limit for a request.
 - Most checks that change nothing, such as testing a source connection, a directory, or a sensitive data pattern. Testing an event forwarding destination is recorded.
 - A scan that finishes or fails on its own.
-- A failed system start that didn't create a run, a failed or repeated system pause, resume, or stop, a retried stop, and each further pass of an upgrade that stops scans after the first one that moved a run.
+- A failed system start that didn't create a run, a failed or repeated pause, resume, or stop by the scan loop, a retried stop, and each further pass of an upgrade that stops scans after the first one that moved a run.
 - The system's starts that Access Analyzer folds into an earlier entry.
-- A sign-in that doesn't go through the Access Analyzer sign-in page, and a sign-in that fails at Microsoft Entra ID before it returns to Access Analyzer. An Entra ID sign-in that Access Analyzer refuses after it returns is recorded as `user.login_failed`.
+- A password or second-step failure that doesn't go through the Access Analyzer sign-in page, and a sign-in that fails at Microsoft Entra ID before it returns to Access Analyzer. An Entra ID sign-in that Access Analyzer refuses after it returns is recorded as `user.login_failed`.
 - A wrong one-time code on a session that has already expired.
 - The findings themselves, and the product's own remediation events. Event forwarding doesn't send them. Only suppressing a finding, removing a suppression, and applying sensitivity label writes are recorded.
 
