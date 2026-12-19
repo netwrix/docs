@@ -43,6 +43,8 @@ Syslog has no delivery acknowledgement. Access Analyzer counts a batch as delive
 
 Install rsyslog's TLS driver first. On Debian and Ubuntu, and on Red Hat Enterprise Linux (RHEL) and its derivatives, it's the `rsyslog-gnutls` package, for example `sudo apt install rsyslog-gnutls` or `sudo dnf install rsyslog-gnutls`. Without it, rsyslog can't load the TLS driver and the listener doesn't start.
 
+This configuration needs an rsyslog version that accepts TLS settings on an input. It was tested on rsyslog 8.2302, 8.2312, and 8.2604. rsyslog 8.2102, which Red Hat Enterprise Linux (RHEL) 8 ships, doesn't accept them: it reports that the parameter isn't known and then serves port 6514 without TLS. For that version, see [Older rsyslog Versions](#older-rsyslog-versions).
+
 Add a file such as `/etc/rsyslog.d/<access-analyzer>.conf` with the following configuration. Replace each value in angle brackets with the path to the server certificate and private key on the receiver, and with the path of the file that stores the events:
 
 ```text
@@ -79,6 +81,25 @@ Leave out `DefaultNetstreamDriverCAFile` unless you require client certificates.
 The user that rsyslog runs as must be able to read the private key file. rsyslog drops its privileges after it starts, and a key that only `root` can read makes every TLS handshake fail.
 
 Restart rsyslog, for example with `sudo systemctl restart rsyslog`.
+
+### Older rsyslog Versions
+
+On a version that doesn't accept TLS settings on an input, such as 8.2102, set them once on the module instead:
+
+```text
+global(
+  DefaultNetstreamDriver="gtls"
+  DefaultNetstreamDriverCertFile="<path-to-server.crt>"
+  DefaultNetstreamDriverKeyFile="<path-to-server.key>"
+)
+module(load="imtcp" StreamDriver.Mode="1" StreamDriver.AuthMode="anon")
+input(type="imtcp" port="6514" ruleset="access-analyzer")
+ruleset(name="access-analyzer") {
+  action(type="omfile" file="<path-to-events.log>")
+}
+```
+
+This makes every TCP input on that rsyslog use TLS. It doesn't suit a receiver that also takes plain TCP, such as on port 514. Use a newer rsyslog or syslog-ng there.
 
 ## Set Up syslog-ng
 

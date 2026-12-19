@@ -37,6 +37,8 @@ Access Analyzer sends audit messages with priority `110`, which is facility 13 (
 
 The forwarder that Microsoft's script creates listens on port 514 without TLS. Access Analyzer sends only TLS, so add a TLS listener that passes its messages to the agent the same way as the port 514 ones. By convention a TLS listener uses port 6514.
 
+The rsyslog block needs a version that accepts TLS settings on an input: it was tested on 8.2302, 8.2312, and 8.2604, and RHEL 8's 8.2102 doesn't accept them. A forwarder that also takes plain TCP on port 514 can't use the older-version alternative, because it makes every TCP input use TLS. On RHEL 8, use a newer rsyslog or syslog-ng instead.
+
 Install rsyslog's TLS driver, then use the `global` and `input` lines of the rsyslog TLS listener in [Forward Events to a Syslog Receiver](syslog.md#set-up-rsyslog), with these differences:
 
 - Microsoft's script already loads `imtcp` and creates the port 514 input. Don't add another `module(load="imtcp")` line. The TLS settings are on the port 6514 `input` itself.
