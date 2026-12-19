@@ -17,7 +17,7 @@ A change applies to one destination only. It changes the names of fields and whi
 5. Check the sample in **Sample event as it will be sent**. It updates a moment after each change.
 6. Select **Save changes** for an existing destination, or **Add destination** for a new one.
 
-To undo every change, select **Use the default layout**. It empties every name and selects **Send** for every field. Save the destination to apply it.
+If you change **Kind**, the table resets to the fields of the new kind. To undo every change, select **Use the default layout**. It empties every name and selects **Send** for every field. Save the destination to apply it.
 
 The **Field** column shows each field's default name. A field that CEF writes as a custom field also shows "CEF custom field label (csN)", where `csN` is the key, such as `cs1`. For these fields, a rename changes the label text only. The key stays the same, so a SIEM that maps `cs1` keeps working. The fields are `cs1` to `cs6` and `c6a2`. The label of `c6a2` is `Source IPv6 Address` by default, for Internet Protocol version 6 (IPv6).
 
@@ -45,7 +45,7 @@ Access Analyzer checks each name when you save, and the preview checks it as you
 - For a syslog destination, it isn't a CEF custom field key, such as `cs6`, `cn1`, `flexString1`, or `deviceCustomString1`, with or without `Label`.
 - It isn't a name that your SIEM already reads as another field.
 
-A name that matches the field's own default name, in any case, is always accepted.
+A name that is the field's own default name is always accepted. A different capitalization of it is accepted only when it also meets the first rule, so it isn't accepted for the default label of `c6a2`, which has spaces.
 
 ### Names Your SIEM Already Reads
 
@@ -65,7 +65,7 @@ The drawer shows a message on the row that has the problem, as written here:
 | "is already the name of another field: " followed by that field's id | Choose a name that no other field has, or rename the other field. |
 | "is a name the SIEM already reads as another field" | Choose a name that the SIEM doesn't read as a field of its own. |
 
-A list holds at most 64 entries, so you can rename or leave out at most 64 fields each. Both catalogs are smaller than this, so you reach the limit only through the API.
+A list holds at most 64 entries, so you can rename or leave out at most 64 fields each. Both catalogs are smaller than this, so you reach the limit only through the application programming interface (API).
 
 A syslog message, header included, is at most 2,048 octets. Access Analyzer refuses a syslog shape whose longest possible record would pass that limit, even when every value is at its shortest. The drawer shows this message in its alert: "makes a syslog record too long to carry every value; use shorter names". Shorten the names you chose.
 
@@ -85,12 +85,18 @@ An event that a SIEM already received keeps the names it was sent with.
 
 ## Releases and Rollbacks
 
-A stored shape never stops delivery. If a later release can't place a field of the shape, it removes that field from the shape when it loads the shape. This happens when a name you chose is no longer valid, for example because that release adds a field whose default name is the same. The new field is then left out for that destination, and the drawer shows it with **Send** cleared. Rename a field or select **Send** to change this.
+A stored shape never stops delivery. When Access Analyzer loads a stored shape, it cleans it so that it fits the release that is running, and the shape in the drawer is the cleaned one. The cleaning has three separate outcomes:
 
-After a rollback to a release without this feature, the destination sends the fields you left out again, and the renamed fields go back to their default names. Your stored choices apply again after you upgrade.
+- **A later release adds a field whose default name is a name you already chose.** Your rename stays, and the new field is left out of that destination, so the drawer shows it with **Send** cleared. To send the new field, rename one of the two fields, then select **Send** for the new one.
+- **A release no longer allows a rename you stored.** Access Analyzer removes that rename, and the field goes out under its default name. Your other renames and the fields you left out stay as they are.
+- **A syslog shape would no longer fit in 2,048 octets.** Access Analyzer removes every rename of the destination, so every field goes out under its default name. The fields you left out stay left out. Shorten the names, then save the destination again.
+
+After a rollback to a release without this feature, the destination sends the fields you left out again, and the renamed fields go back to their default names. That release ignores the stored shape and doesn't remove it, so the shape applies again after you upgrade.
 
 ## Receivers
 
-- **rsyslog and syslog-ng.** Both accept a renamed key that has an underscore.
+- **rsyslog and syslog-ng.** Both accept a renamed key that has an underscore. syslog-ng was checked with its key-value parser (`kv-parser`), because it has no CEF parser.
 - **rsyslog.** The CEF parser of rsyslog (`liblognorm`) drops the first character of the first key of the extension. By default, that key is `rt`. If you rename the first key, rsyslog shows the same cut on your name.
 - **Microsoft Sentinel.** Microsoft Sentinel wasn't checked with renamed keys. After you rename a key, check that the column you need still has its value. A rename of a custom field changes only its label. See [Forward Events to Microsoft Sentinel](microsoft-sentinel.md).
+
+{/* TODO(AA-2445): check renamed keys in Microsoft Sentinel in Task 14 */}
