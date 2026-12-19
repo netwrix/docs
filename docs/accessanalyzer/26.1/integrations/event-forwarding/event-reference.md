@@ -10,11 +10,11 @@ Look up each field and value of the audit log events that Access Analyzer sends 
 
 The rows follow the order that a CEF line writes its fields. For a syslog destination, the **Fields** table in the drawer has the same order, except that `cs3` comes after Resource id there. For a Splunk HEC destination, it follows the HEC key order that the following paragraph lists. A CEF field with no value is left out.
 
-A HEC event writes its keys in this order: `id`, `action`, `resourceType`, `resourceId`, `ipAddress`, `userAgent`, `changes`, `metadata`, `description`, `userId`, `user`, `apiClientId`, `apiClient`, `result`, `actorKind`, `createdAt`. HEC always writes `id`, `action` and `createdAt`, even when a value is empty, and you can't leave them out in **Fields**. It writes `resourceType` even when it is empty, unless you leave it out in **Fields**. It leaves out every other key that has no value. The envelope around `event` also carries `time`, `host`, `source`, `sourcetype` and `index`. See [Forward Events to Splunk](splunk-hec.md).
+A HEC event writes its keys in this order: `id`, `action`, `resourceType`, `resourceId`, `ipAddress`, `userAgent`, `changes`, `metadata`, `description`, `userId`, `user`, `apiClientId`, `apiClient`, `result`, `actorKind`, `createdAt`. HEC always writes `id`, `action` and `createdAt`, even when a value is empty, and you can't leave them out in **Fields**. It writes `resourceType` even when it is empty, unless you leave it out in **Fields**. It leaves out every other key that has no value, except `metadata` on the two delivery entries, which is `{}`. The envelope around `event` also carries `time`, `host`, `source`, `sourcetype` and `index`. See [Forward Events to Splunk](splunk-hec.md).
 
 | Field | CEF key | HEC name (in `event`) | Notes |
 |---|---|---|---|
-| Time | `rt`, in milliseconds since 1970 | `createdAt` | `createdAt` is a Request for Comments (RFC) 3339 time in Coordinated Universal Time (UTC), with up to six fractional digits and no trailing zeros. The syslog header also carries the time, to the microsecond. The HEC envelope `time` is in seconds with milliseconds. |
+| Time | `rt`, in milliseconds since 1970 | `createdAt` | `createdAt` is a Request for Comments (RFC) 3339 time in Coordinated Universal Time (UTC), with up to six fractional digits and no trailing zeros for audit log entries. A test event has nine. The syslog header also carries the time, to the microsecond. The HEC envelope `time` is in seconds with milliseconds. |
 | Entry id | `externalId`, and `cs3` with `cs3Label=auditEntryId` | `id` | Drop repeats on this value. If you renamed the entry id in **Fields**, drop repeats on your name for it. In CEF, a rename of `externalId` changes that key itself, while a rename of `cs3` changes only its label `cs3Label`, and `cs3` keeps its key. |
 | Category | `cat`, always `audit` | None | |
 | Action | `act`, and the CEF header's event class ID and name | `action` | Such as `user.login`. |
@@ -52,30 +52,24 @@ The audit log also records that someone ran a test, under the same action `event
 
 ## Example Syslog Message
 
-This message is a user's successful sign-in, as one line:
-
-{/* TODO(AA-2445): replace with a message captured in Task 14 */}
+This message is a user's successful change to an app setting, as one line:
 
 ```text
-<110>1 2026-12-16T10:00:00.123456Z aa.example.com access-analyzer core-api audit - CEF:0|Netwrix|Access Analyzer|26.1.0|user.login|user.login|3|rt=1797415200123 externalId=7b9e2d41-5c3a-4f8e-b1d6-0a2c4e6f8b13 cat=audit act=user.login suser=jane.doe@example.com suid=0d6f4c1e-93a7-4b52-8e1f-5a7c9b3d2e10 src=203.0.113.24 requestClientApplication=Mozilla/5.0 cs1Label=resourceType cs1=User cs2Label=resourceId cs2=0d6f4c1e-93a7-4b52-8e1f-5a7c9b3d2e10 cs3Label=auditEntryId cs3=7b9e2d41-5c3a-4f8e-b1d6-0a2c4e6f8b13 outcome=success cs6Label=result cs6=succeeded cs5Label=actorKind cs5=user dvchost=aa.example.com msg=Signed in
+<110>1 2026-12-19T04:25:40.374331Z aa.example.com access-analyzer core-api audit - CEF:0|Netwrix|Access Analyzer|1.0.0|app_setting.update|app_setting.update|3|rt=1797654340374 externalId=6938b3f1-b4ed-4ed8-bd86-158d98c63c80 cat=audit act=app_setting.update suser=admin@example.com suid=54e6f05f-f2b5-430a-9abb-646cc7801c76 src=192.0.2.10 requestClientApplication=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 cs1Label=resourceType cs1=AppSetting cs2Label=resourceId cs2=activitymonitor_connection_timeout cs3Label=auditEntryId cs3=6938b3f1-b4ed-4ed8-bd86-158d98c63c80 outcome=success cs6Label=result cs6=succeeded cs5Label=actorKind cs5=user dvchost=aa.example.com
 ```
 
-This message is a failed action by an API client that connected over IPv6. The address is in `c6a2`, the API client's id is in `cs4`, and `outcome=failure` goes with `cs6=failed`:
-
-{/* TODO(AA-2445): replace with a message captured in Task 14 */}
+This message is a failed action by an API client. The API client's id is in `cs4`, and `outcome=failure` goes with `cs6=failed`:
 
 ```text
-<110>1 2026-12-16T10:00:00.123456Z aa.example.com access-analyzer core-api audit - CEF:0|Netwrix|Access Analyzer|26.1.0|source.create|source.create|3|rt=1797415200123 externalId=7b9e2d41-5c3a-4f8e-b1d6-0a2c4e6f8b13 cat=audit act=source.create suser=Nightly export suid=2f1c6a8e-7d4b-4c1a-9a53-0d5e7b2c9f10 c6a2Label=Source IPv6 Address c6a2=2001:db8::8a2e:370:7334 requestClientApplication=export-tool/2.1 cs1Label=resourceType cs1=Source cs2Label=resourceId cs2=b3c1d2e4-5f60-4a7b-8c9d-0e1f2a3b4c5d cs3Label=auditEntryId cs3=7b9e2d41-5c3a-4f8e-b1d6-0a2c4e6f8b13 cs4Label=apiClientId cs4=2f1c6a8e-7d4b-4c1a-9a53-0d5e7b2c9f10 outcome=failure cs6Label=result cs6=failed cs5Label=actorKind cs5=integration dvchost=aa.example.com msg=Created a source
+<110>1 2026-12-19T04:26:06.788534Z aa.example.com access-analyzer core-api audit - CEF:0|Netwrix|Access Analyzer|1.0.0|app_setting.update|app_setting.update|3|rt=1797654366788 externalId=398a447a-0276-499f-8295-4ca3a51d6906 cat=audit act=app_setting.update suser=siem-export suid=bbc7f043-a353-428a-8d1e-b3a5745a0f12 src=192.0.2.10 requestClientApplication=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 cs1Label=resourceType cs1=AppSetting cs2Label=resourceId cs2=activitymonitor_connection_timeout cs3Label=auditEntryId cs3=398a447a-0276-499f-8295-4ca3a51d6906 cs4Label=apiClientId cs4=bbc7f043-a353-428a-8d1e-b3a5745a0f12 outcome=failure cs6Label=result cs6=failed cs5Label=actorKind cs5=integration dvchost=aa.example.com
 ```
 
 ## Example Splunk Event
 
-This event is the same sign-in as the first message, as one line of JSON:
-
-{/* TODO(AA-2445): replace with a message captured in Task 14 */}
+This event is a user's successful change to an app setting, as one line of JSON:
 
 ```json
-{"time":1797415200.123,"host":"aa.example.com","source":"access-analyzer","sourcetype":"netwrix:access-analyzer:audit","index":"main","event":{"id":"7b9e2d41-5c3a-4f8e-b1d6-0a2c4e6f8b13","action":"user.login","resourceType":"User","resourceId":"0d6f4c1e-93a7-4b52-8e1f-5a7c9b3d2e10","ipAddress":"203.0.113.24","userAgent":"Mozilla/5.0","description":"Signed in","userId":"0d6f4c1e-93a7-4b52-8e1f-5a7c9b3d2e10","user":{"id":"0d6f4c1e-93a7-4b52-8e1f-5a7c9b3d2e10","name":"Jane Doe","email":"jane.doe@example.com"},"result":"succeeded","actorKind":"user","createdAt":"2026-12-16T10:00:00.123456Z"}}
+{"time":1797654308.848,"host":"aa.example.com","source":"access-analyzer","sourcetype":"netwrix:access-analyzer:audit","index":"main","event":{"id":"0b2add84-eb58-41c5-af1c-b998b4b20ecd","action":"app_setting.update","resourceType":"AppSetting","resourceId":"activitymonitor_connection_timeout","ipAddress":"192.0.2.10","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","changes":{"activitymonitor_connection_timeout":{"before":700,"after":701}},"userId":"54e6f05f-f2b5-430a-9abb-646cc7801c76","user":{"id":"54e6f05f-f2b5-430a-9abb-646cc7801c76","name":"Admin","email":"admin@example.com"},"result":"succeeded","actorKind":"user","createdAt":"2026-12-19T04:25:08.848577Z"}}
 ```
 
 ## Rename or Leave Out Fields

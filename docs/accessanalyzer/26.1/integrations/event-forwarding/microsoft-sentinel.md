@@ -101,9 +101,9 @@ Microsoft Sentinel maps each CEF key to a `CommonSecurityLog` column. [CEF and C
 | `dvchost` | `DeviceName` | The host name of the Access Analyzer server |
 | `msg` | `Message` | The description of the entry |
 
-{/* TODO(AA-2445): confirm each column against a live CommonSecurityLog row in the Sentinel run (Task 14); remove any row it doesn't confirm. */}
+{/* TODO(AA-2445): confirm each column against a live CommonSecurityLog row in the Sentinel run (Task 14), including `externalId`, which Microsoft's page maps to ExternalID but an earlier run saw dropped; remove any row it doesn't confirm. */}
 
-Access Analyzer leaves out a key with no value. See [Event Reference](event-reference.md) for the values of each field. The table lists the default keys. If you rename a field that isn't a custom field in **Fields**, such as `suser`, Sentinel no longer puts it in the column listed here. A rename of `cs1` to `cs6` or `c6a2` changes only its label.
+Access Analyzer leaves out a key with no value. See [Event Reference](event-reference.md) for the values of each field. The table lists the default keys. If you rename a field that isn't a custom field in **Fields**, such as `suser`, Sentinel no longer puts it in the column listed here. A rename of `cs1` through `cs6`, or of `c6a2`, changes only the label.
 
 Three behaviors matter in Sentinel:
 

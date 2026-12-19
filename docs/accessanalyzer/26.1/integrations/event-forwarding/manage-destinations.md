@@ -8,7 +8,7 @@ A destination is one Security Information and Event Management (SIEM) receiver o
 
 Open **Configuration > Settings**, then select **Event forwarding** under **System**. The **Destinations** list shows each destination's name, kind, and address, its delivery badge, a **Send test event** button, a switch that turns it on or off, and an actions menu.
 
-{/* TODO(AA-2445): screenshot of the Destinations list with two destinations */}
+![The Event forwarding page in Settings, with the Destinations list showing a syslog destination and a Splunk HEC destination, each with a Sending badge, a Send test event button, an on and off switch, and an actions menu](/images/accessanalyzer/26.1/integrations/event-forwarding/destinations-list.webp)
 
 ## Add a Destination
 
@@ -17,9 +17,9 @@ Open **Configuration > Settings**, then select **Event forwarding** under **Syst
 3. Optionally select **Send test event** to check the values before you save them.
 4. Select **Add destination**.
 
-Access Analyzer shows "Destination added" and "Events start within 30 seconds."
+Access Analyzer shows "Destination added" and "Events start within 30 seconds." In practice, the first events arrive about 30 seconds after you save.
 
-{/* TODO(AA-2445): screenshot of the drawer for a Splunk HEC destination */}
+![The Edit destination drawer for a Splunk HEC destination, with the Name, Kind, Address, Index, Source type, and CA certificate fields, and the Send test event, Cancel, and Save changes buttons](/images/accessanalyzer/26.1/integrations/event-forwarding/edit-destination-splunk-hec.webp)
 
 | Field | What to enter |
 |---|---|

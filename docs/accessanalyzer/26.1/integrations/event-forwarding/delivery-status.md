@@ -20,11 +20,13 @@ Open **Configuration > Settings**, then select **Event forwarding** under **Syst
 
 A destination whose failure needs you shows **Needs attention** even when its status is old.
 
-When a destination's status is old, the row also shows a note beside its badge, whether the badge is **Status unknown** or **Needs attention**. The note reads "Status not updated since `<time>`. The audit service may be stopped." When the audit service has never reported, the note reads "No status reported yet. The audit service may be stopped."
+When the status of a destination that's on is old, the row also shows a note beside its badge, whether the badge is **Status unknown** or **Needs attention**. The note reads "Status not updated since `<time>`. The audit service may be stopped." When the audit service has never reported, the note reads "No status reported yet. The audit service may be stopped."
 
 ## Delivery Details
 
 Select the arrow at the start of a destination's row to show its delivery details. The details list these items:
+
+![The Destinations list with the delivery details of a Splunk HEC destination open, showing Sent, Last confirmed, Waiting, Failure, Skipped, and Lost](/images/accessanalyzer/26.1/integrations/event-forwarding/delivery-details-needs-attention.webp)
 
 | Item | What it shows |
 |---|---|
@@ -33,7 +35,7 @@ Select the arrow at the start of a destination's row to show its delivery detail
 | **Waiting** | The number of events not yet delivered and the age of the oldest. Past one million, it reads "More than 1,000,000 events". When the count is more than 2 minutes old, the age becomes "oldest from `<time>`" and the text ends with ", as of `<time>`". Before the first count it reads "Not counted yet", and with nothing waiting it reads "None". It doesn't show for a destination that's off. |
 | **Failure** | The failure's title, then "Since `<time>`" and the number of attempts, then "Next attempt `<time>`", then what to do. The next attempt doesn't show while the status is unknown. When the destination is off, the label is **Last failure** and the item shows only the title, the time, and the attempts. |
 | **Product store** | A failure of Access Analyzer's own audit log or secrets store, with its title, "Since `<time>`", and what to do. It shows only when the destination is on. |
-| **Skipped** | "None", or "`<number>` events refused by the destination and skipped" with a **Skipped events** list. The list shows the **Entry ID**, **Action**, and **Skipped** time of each entry. It holds the latest 1,000 entries. When more than 1,000 were skipped, a note says "Only the latest are listed." |
+| **Skipped** | "None", or "`<number>` events refused by the destination and skipped" ("1 event refused by the destination and skipped" for one entry) with a **Skipped events** list. The list shows the **Entry ID**, **Action**, and **Skipped** time of each entry. It holds the latest 1,000 entries. When more than 1,000 were skipped, a note says "Only the latest are listed." |
 | **Lost** | "None", or the period and the number of entries lost. See the wordings in the following list. A second line starts "By action:" and lists each action with its count, the largest first. |
 
 **Lost** has three wordings:
@@ -45,6 +47,10 @@ Select the arrow at the start of a destination's row to show its delivery detail
 Lost entries are entries the audit log's retention removed before the destination received them. See [Delivery Guarantee and Limits](delivery.md).
 
 The details show only the reason Access Analyzer sorted the failure into, never the destination's own answer. To see the receiver's side, look in the receiver's own logs.
+
+After you fix the cause, Access Analyzer retries at the **Next attempt** time, up to 5 minutes later. Saving the destination with a corrected token retries at once.
+
+![The destination drawer for a Splunk HEC destination that shows the failure "Splunk refused the token" with what to do](/images/accessanalyzer/26.1/integrations/event-forwarding/edit-destination-delivery-failure.webp)
 
 ## Audit Log Entries
 
@@ -73,7 +79,7 @@ The table uses the terms Transport Layer Security (TLS), certificate authority (
 | `timeout` | "The destination did not answer in time" | Check that the receiver is running and that this appliance can reach its address. |
 | `connection_refused` | "The destination refused the connection" | Check the port, and that the receiver is listening on it. |
 | `host_not_found` | "The host name was not found" | Check the address for typos, and that the name resolves from this appliance. |
-| `closed_early` | "The destination closed the connection before it took the event" | Check the receiver's logs for why it dropped the connection, such as a size limit or a TLS setting. |
+| `closed_early` | "The destination closed the connection before it took the event" | Check the receiver's logs for why it dropped the connection, such as a size limit, a required client certificate, or a TLS setting. |
 | `network_error` | "The network connection to the destination failed" | Check the routes and firewalls between this appliance and the destination. |
 | `destination_unavailable` | "The destination is busy or unavailable" | "It answered with a server error or asked to slow down. Events wait and are sent once it recovers." |
 | `unknown` | "Delivery failed for a reason that could not be identified" | Check the receiver's logs. If it keeps failing, contact Netwrix support with the time it happened. |
@@ -113,4 +119,4 @@ The table uses the terms Transport Layer Security (TLS), certificate authority (
 | `audit_log_unavailable` | "Look for database errors in **System logs**, then send it again." |
 | `audit_log_not_storing` | "Look for audit service errors in **System logs**, then send it again." |
 
-Three other results have their own text. When Access Analyzer gets no answer, it says "Access Analyzer did not answer. Check your connection, then send it again." When a user sends more than 10 tests in a minute, Access Analyzer says "Too many test events were sent in a minute. Wait a minute, then send it again." When it refuses the test before sending it, the title is "The test event could not be sent". A delivered test shows "Test event delivered" and "The destination accepted it. Look for the action event_destination.test in your SIEM." See [Manage Destinations](manage-destinations.md).
+Three other results have their own text. When Access Analyzer gets no answer, or the error has no detail, it says "Access Analyzer did not answer. Check your connection, then send it again." When a user sends more than 10 tests in a minute, Access Analyzer says "Too many test events were sent in a minute. Wait a minute, then send it again." When it refuses the test before sending it, the title is "The test event could not be sent". A delivered test shows "Test event delivered" and "The destination accepted it. Look for the action event_destination.test in your SIEM." See [Manage Destinations](manage-destinations.md).

@@ -79,7 +79,7 @@ While a message shows, the sample event keeps its last good version, and the ale
 
 ## When Changes Apply
 
-A saved change applies to the destination within 30 seconds. This includes entries it replays after being off or after a failure. A batch is never mixed: each batch uses one set of names and fields.
+A saved change applies to the destination in about 30 seconds. This includes entries it replays after being off or after a failure. A batch is never mixed: each batch uses one set of names and fields.
 
 An event that a SIEM already received keeps the names it was sent with.
 

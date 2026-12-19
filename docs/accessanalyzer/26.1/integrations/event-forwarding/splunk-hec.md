@@ -6,7 +6,7 @@ sidebar_position: 2
 
 Create a Splunk Hypertext Transfer Protocol (HTTP) Event Collector (HEC) token, add it to Access Analyzer as a destination, and search Splunk for the audit log events it sends. Access Analyzer sends each audit log entry to your Security Information and Event Management (SIEM) system as a JavaScript Object Notation (JSON) event.
 
-{/* TODO(AA-2445): add the tested Splunk version after Task 14 */}
+Tested with Splunk Enterprise 10.6.2. Splunk Cloud wasn't tested.
 
 ## Set Up Splunk
 
@@ -14,11 +14,11 @@ In Splunk, do the following. For the steps, see Splunk's documentation for HTTP 
 
 1. Turn on HEC, with Secure Sockets Layer (SSL) enabled so the collector uses Hypertext Transfer Protocol Secure (HTTPS).
 2. Create a token.
-3. Turn off indexer acknowledgement for the token. When it is on, delivery fails, and Access Analyzer shows "The token requires indexer acknowledgement" in the destination's delivery status. {/* TODO(AA-2445): confirm on the live Splunk run in Task 14 */} Access Analyzer confirms delivery without it.
+3. Turn off indexer acknowledgement for the token. When it is on, delivery fails, and Access Analyzer shows "The token requires indexer acknowledgement" in the destination's delivery status. Access Analyzer confirms delivery without it.
 4. Give the token an allowed-index list that holds the index you plan to name in Access Analyzer.
 
 :::warning
-If the token has no allowed-index list and **Index** names an index that Splunk doesn't have, Splunk answers that it took the events and drops them. {/* TODO(AA-2445): confirm on the live Splunk run in Task 14 */} Access Analyzer counts them as delivered. Give the token allowed indexes, or leave **Index** empty to use the token's default index.
+If the token has no allowed-index list and **Index** names an index that Splunk doesn't have, Splunk answers that it took the events and drops them. Access Analyzer counts them as delivered. Give the token allowed indexes, or leave **Index** empty to use the token's default index.
 :::
 
 ## What Splunk Gets
@@ -44,7 +44,7 @@ Access Analyzer doesn't follow redirects, so the token goes only to the address 
 
 ### Size Limits
 
-Splunk's `max_content_length` counts the uncompressed body. {/* TODO(AA-2445): confirm on the live Splunk run in Task 14 */} When Splunk refuses a batch as too large, Access Analyzer splits the batch until it fits. When Splunk refuses one entry on its own, Access Analyzer skips that entry and lists it under **Skipped events** in the destination's delivery details. After three refused entries in a row, Access Analyzer treats the refusals as `request_rejected` and stops delivery instead of skipping more. See [Delivery Status and Failures](delivery-status.md).
+Splunk's `max_content_length` counts the uncompressed body. When Splunk refuses a batch as too large, Access Analyzer splits the batch until it fits. When Splunk refuses one entry on its own, Access Analyzer skips that entry and lists it under **Skipped events** in the destination's delivery details. After three refused entries in a row, Access Analyzer treats the refusals as `request_rejected` and stops delivery instead of skipping more. See [Delivery Status and Failures](delivery-status.md).
 
 ## Add the Destination
 
@@ -71,7 +71,13 @@ Search for the source type:
 sourcetype="netwrix:access-analyzer:audit"
 ```
 
-{/* TODO(AA-2445): whether the JSON fields are extracted at search time for this sourcetype without KV_MODE = json; add a field search example only after the lead's Splunk run. */}
+Splunk extracts the JSON fields at search time, so you can search and table them by name. This search lists user sign-ins:
+
+```text
+sourcetype="netwrix:access-analyzer:audit" action="user.login" | table _time user.name ipAddress result
+```
+
+A customized `props.conf` for the source type can change the extraction.
 
 Access Analyzer sends an entry again in rare cases. Drop repeats on the entry's `id`. If you renamed the entry id in **Fields**, drop repeats on your name for it. See [Delivery Guarantee and Limits](delivery.md).
 
@@ -79,10 +85,8 @@ Access Analyzer sends an entry again in rare cases. Drop repeats on the entry's 
 
 Each event is one line of JSON, like this one:
 
-{/* TODO(AA-2445): replace with an event captured in Task 14 */}
-
 ```json
-{"time":1797415200.123,"host":"aa.example.com","source":"access-analyzer","sourcetype":"netwrix:access-analyzer:audit","index":"main","event":{"id":"7b9e2d41-5c3a-4f8e-b1d6-0a2c4e6f8b13","action":"user.login","resourceType":"User","resourceId":"0d6f4c1e-93a7-4b52-8e1f-5a7c9b3d2e10","ipAddress":"203.0.113.24","userAgent":"Mozilla/5.0","description":"Signed in","userId":"0d6f4c1e-93a7-4b52-8e1f-5a7c9b3d2e10","user":{"id":"0d6f4c1e-93a7-4b52-8e1f-5a7c9b3d2e10","name":"Jane Doe","email":"jane.doe@example.com"},"result":"succeeded","actorKind":"user","createdAt":"2026-12-16T10:00:00.123456Z"}}
+{"time":1797654308.848,"host":"aa.example.com","source":"access-analyzer","sourcetype":"netwrix:access-analyzer:audit","index":"main","event":{"id":"0b2add84-eb58-41c5-af1c-b998b4b20ecd","action":"app_setting.update","resourceType":"AppSetting","resourceId":"activitymonitor_connection_timeout","ipAddress":"192.0.2.10","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","changes":{"activitymonitor_connection_timeout":{"before":700,"after":701}},"userId":"54e6f05f-f2b5-430a-9abb-646cc7801c76","user":{"id":"54e6f05f-f2b5-430a-9abb-646cc7801c76","name":"Admin","email":"admin@example.com"},"result":"succeeded","actorKind":"user","createdAt":"2026-12-19T04:25:08.848577Z"}}
 ```
 
 ## Failures Particular to Splunk

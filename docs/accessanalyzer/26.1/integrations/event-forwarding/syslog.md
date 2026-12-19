@@ -6,6 +6,8 @@ sidebar_position: 1
 
 Set up a syslog receiver that accepts Transport Layer Security (TLS) connections, add it as a destination in Access Analyzer, and confirm that it receives events. This page has example configurations for rsyslog and syslog-ng. Any receiver that meets the requirements works.
 
+Tested with rsyslog 8.2312.0 and syslog-ng 4.13.1.
+
 ## What the Receiver Gets
 
 Access Analyzer sends each audit log entry as a Request for Comments (RFC) 5424 syslog message over TLS (RFC 5425). The text of each message is one Common Event Format (CEF) line. Each message, syslog header included, is at most 2,048 octets. Access Analyzer shortens the longest values first when a message would be longer.
@@ -55,7 +57,9 @@ ruleset(name="access-analyzer") {
 }
 ```
 
-`StreamDriver.AuthMode="anon"` accepts a connection without a client certificate. rsyslog's `gtls` driver expects a CA file even when it doesn't check clients. {/* TODO(AA-2445): confirm on a live rsyslog receiver in Task 14 */} rsyslog reads octet-counted messages by default.
+`StreamDriver.AuthMode="anon"` accepts a connection without a client certificate. `DefaultNetstreamDriverCAFile` is only needed when the receiver checks client certificates. rsyslog reads octet-counted messages by default.
+
+The user that rsyslog runs as must be able to read the private key file. rsyslog drops its privileges after it starts, and a key that only `root` can read makes every TLS handshake fail.
 
 Restart rsyslog, for example with `sudo systemctl restart rsyslog`.
 
@@ -74,11 +78,11 @@ log { source(s_tls); destination(d_file); };
 
 The `syslog()` driver reads octet-counted messages, so leave **End each message with a line feed** off. `peer-verify(optional-untrusted)` accepts a connection without a client certificate.
 
+If syslog-ng reports that port 6514 is in use, remove any other source that listens on it, such as `default-network-drivers()`. If your configuration doesn't load files from `conf.d`, add `@include "/etc/syslog-ng/conf.d/*.conf"`. With `file()`, syslog-ng replaces the host name in the stored line with the sender's resolved name unless you set `keep-hostname(yes)`. The message on the wire doesn't change.
+
 Restart syslog-ng, for example with `sudo systemctl restart syslog-ng`.
 
 ## Require a Client Certificate
-
-{/* TODO(AA-2445): untested; keep only if the lead's run (Task 14) passes with them. */}
 
 To make the receiver require and check a client certificate, change its authentication settings: in rsyslog, `StreamDriver.AuthMode="x509/certvalid"`, which accepts any client certificate that the CA file validates (to also limit which clients connect, use `x509/name` or `x509/fingerprint` with `PermittedPeer`); in syslog-ng, `peer-verify(required-trusted)` with `ca-file()`. Then enter the **Client certificate** and **Client key** on the destination. See [Manage Destinations](manage-destinations.md).
 
@@ -99,10 +103,8 @@ On the receiver, look for a message whose CEF action is `event_destination.test`
 
 Each message is one line, like this one:
 
-{/* TODO(AA-2445): replace with a message captured in Task 14 */}
-
 ```text
-<110>1 2026-12-16T10:00:00.123456Z aa.example.com access-analyzer core-api audit - CEF:0|Netwrix|Access Analyzer|26.1.0|user.login|user.login|3|rt=1797415200123 externalId=7b9e2d41-5c3a-4f8e-b1d6-0a2c4e6f8b13 cat=audit act=user.login suser=jane.doe@example.com suid=0d6f4c1e-93a7-4b52-8e1f-5a7c9b3d2e10 src=203.0.113.24 requestClientApplication=Mozilla/5.0 cs1Label=resourceType cs1=User cs2Label=resourceId cs2=0d6f4c1e-93a7-4b52-8e1f-5a7c9b3d2e10 cs3Label=auditEntryId cs3=7b9e2d41-5c3a-4f8e-b1d6-0a2c4e6f8b13 outcome=success cs6Label=result cs6=succeeded cs5Label=actorKind cs5=user dvchost=aa.example.com msg=Signed in
+<110>1 2026-12-19T04:25:40.374331Z aa.example.com access-analyzer core-api audit - CEF:0|Netwrix|Access Analyzer|1.0.0|app_setting.update|app_setting.update|3|rt=1797654340374 externalId=6938b3f1-b4ed-4ed8-bd86-158d98c63c80 cat=audit act=app_setting.update suser=admin@example.com suid=54e6f05f-f2b5-430a-9abb-646cc7801c76 src=192.0.2.10 requestClientApplication=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 cs1Label=resourceType cs1=AppSetting cs2Label=resourceId cs2=activitymonitor_connection_timeout cs3Label=auditEntryId cs3=6938b3f1-b4ed-4ed8-bd86-158d98c63c80 outcome=success cs6Label=result cs6=succeeded cs5Label=actorKind cs5=user dvchost=aa.example.com
 ```
 
 Access Analyzer sends an entry again in rare cases. Drop repeats on the entry id: `externalId`, or `cs3` with the label `auditEntryId`. If you renamed the entry id in **Fields**, drop repeats on your name for it. In CEF, `cs3` keeps its key and only its label changes. See [Delivery Guarantee and Limits](delivery.md) and [Event Reference](event-reference.md).

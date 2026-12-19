@@ -9,9 +9,9 @@ Event forwarding sends every entry of the Access Analyzer audit log to your Secu
 
 Access Analyzer sends each audit log entry to every destination you've turned on. It sends only audit log entries, not findings or remediation events.
 
-A new destination starts sending within 30 seconds of being added. It gets the entries stored from when it starts sending. It doesn't send older entries, including those stored in those 30 seconds.
+A new destination starts sending about 30 seconds after you add it. It gets the entries stored from when it starts sending. It doesn't send older entries, including those stored in that time.
 
-Event forwarding has no feature flag and needs no restart. With no destination, Access Analyzer sends nothing. A new or changed destination applies within 30 seconds.
+Event forwarding has no feature flag and needs no restart. With no destination, Access Analyzer sends nothing. A new or changed destination applies in about 30 seconds.
 
 ## Destination Kinds
 

@@ -12,7 +12,7 @@ Access Analyzer delivers each audit log entry to each destination at least once 
 
 The order is the order in which the audit log stored the entries, not the time each entry carries. An entry added later by an import, such as the audit entries of report views, which reach the audit log up to 10 minutes after they happen, can carry an older time than the entries before it.
 
-A new destination gets the entries stored from when it starts sending, which is within 30 seconds of being added. It doesn't get older entries, including those stored in those 30 seconds. A destination you turn back on resumes where it stopped.
+A new destination gets the entries stored from when it starts sending, which is about 30 seconds after you add it. It doesn't get older entries, including those stored in that time. A destination you turn back on resumes where it stopped.
 
 ## Repeats
 
@@ -41,7 +41,7 @@ While a destination fails, the entries it hasn't received stay in the audit log.
 | A failure that needs you, such as a rejected token or a certificate that fails its check | Every 5 minutes |
 | An entry the destination refuses on its own | Every 5 seconds |
 
-After a timeout, Access Analyzer halves the batch for that destination, down to one entry, and grows it by a tenth after each batch the destination takes, up to 500. When you fix a setting, the change applies within 30 seconds. When the destination recovers, it gets everything it missed, in order, and then the new entries.
+After a timeout, Access Analyzer halves the batch for that destination, down to one entry, and grows it by a tenth after each batch the destination takes, up to 500. When you fix a setting, the change applies in about 30 seconds. When the destination recovers, it gets everything it missed, in order, and then the new entries.
 
 ## Lost Entries
 
