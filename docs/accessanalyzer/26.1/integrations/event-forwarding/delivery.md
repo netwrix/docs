@@ -10,7 +10,7 @@ Understand which events a destination receives, when a destination can receive r
 
 Access Analyzer delivers each audit log entry to each destination at least once and in order. Each destination has its own place in the audit log, so a slow or failing destination holds up neither the audit log nor the other destinations.
 
-The order is the order in which the audit log stored the entries, not the time each entry carries. An entry added later by an import, such as the reporting audit import, can carry an older time than the entries before it.
+The order is the order in which the audit log stored the entries, not the time each entry carries. An entry added later by an import, such as the audit entries of report views, which reach the audit log up to 10 minutes after they happen, can carry an older time than the entries before it.
 
 A new destination gets the entries stored from when it starts sending, which is within 30 seconds of being added. It doesn't get older entries, including those stored in those 30 seconds. A destination you turn back on resumes where it stopped.
 
@@ -26,9 +26,10 @@ If you renamed the entry id in **Fields**, drop repeats on your name for it. In 
 
 Repeats happen in these cases:
 
+- **A send fails after the destination took some or all of the batch.** A timeout or a dropped connection are examples. Access Analyzer can't tell how much arrived, so it sends the batch again, up to 500 entries.
 - **The server stops between sending a batch and recording it.** The destination gets that batch again, up to 500 entries.
-- **The clock that the audit log's storage uses steps back.** Access Analyzer sends the entries since about its last reading of that clock again, rather than skip any.
-- **You roll Access Analyzer back past the release that changed how the audit log is stored, and then upgrade again.** The destination gets up to one hour of entries twice. An entry that was stored more than an hour after the time it carries, and not yet sent when the storage changed, isn't sent. {/* TODO(AA-2445): name the release that changed how the audit log is stored, when the release ships */}
+- **The server's clock steps back.** Access Analyzer sends again the entries from about the last time it read the clock, less the size of the step and a second. A step can be any size. When the first reading finds the clock earlier than the last entry it recorded, it goes back one hour.
+- **You roll Access Analyzer back to a release before 1.2.1, which changed how the audit log is stored, and then upgrade again.** The destination gets up to one hour of entries twice. An entry that was stored more than an hour after the time it carries, and not yet sent when the storage changed, isn't sent.
 
 ## When a Destination Is Down
 
@@ -48,7 +49,7 @@ The audit log deletes entries when they pass its retention. While a destination 
 
 The destination's delivery details list the count under **Lost**, with the period and the number of entries for each action. An entry that carries a time far older than the entries around it in stored order, such as an imported one, isn't counted.
 
-Delivery details show a period with the number unknown, such as "Events from <start> to <end> may have been lost. The number is unknown.", in these cases:
+Delivery details show a period with the number unknown, such as "Events from <start> to <end> may have been lost. The number is unknown.", in these cases. When some entries were already counted, the text reads "At least <number> events lost from <start> to <end>. More may have been lost." The cases are:
 
 - You shorten the audit log's retention while a destination fails.
 - You turn a destination back on, and the last entry it received is older than the retention.
@@ -57,9 +58,9 @@ To keep entries from being lost, fix a failing destination before the retention 
 
 ## Refused Entries
 
-A destination can refuse one entry on its own, for example because it is too large. Access Analyzer skips that entry so the rest go through, and lists it under **Skipped events** in the delivery details. The list holds the latest 1,000 for each destination.
+A destination can refuse one entry on its own, for example because it is too large. Access Analyzer holds that entry while the later ones go out, counts it as skipped after the destination takes a later entry, and lists it under **Skipped events** in the delivery details. The list holds the latest 1,000 for each destination.
 
-When a destination refuses three entries in a row and takes none after them, Access Analyzer stops delivery with the reason `request_rejected` and skips nothing. See [Delivery Status and Failures](delivery-status.md).
+When a destination refuses three entries in a row and takes none after them, Access Analyzer stops delivery with the reason `request_rejected`, skips nothing, and retries every 5 minutes. See [Delivery Status and Failures](delivery-status.md).
 
 ## Limits
 
