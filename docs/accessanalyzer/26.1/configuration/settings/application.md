@@ -151,6 +151,8 @@ When you save a shorter retention, a **Remove older audit log entries?** dialog 
 
 If Access Analyzer saves the new retention but can't reach the storage to remove the older entries, the message **Audit log retention saved, but not trimmed** appears. The audit log hides the older entries, and a notice under the setting offers **Trim now** to remove them when the storage is reachable.
 
+Event forwarding sends the same entries to your SIEM. If a destination can't receive them for longer than the retention, the retention can remove entries it hasn't received yet, and the destination's delivery details count them as lost. See [Delivery guarantee and limits](../../integrations/event-forwarding/delivery.md).
+
 ## Netwrix Activity Monitor Settings
 
 These settings tune the listener that Netwrix Activity Monitor agents connect to. They're on the **Activity Monitor** tab, which only Admins see: click **Settings** at the top of the tab to open the **Activity Monitor settings** dialog, edit the values, and click **Save**. For the integration itself, see [Netwrix Activity Monitor](../../integrations/netwrix-activity-monitor.md).

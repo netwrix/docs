@@ -1,9 +1,9 @@
 ---
 title: Settings
-description: The Settings page holds deployment-wide defaults, feature flags, user accounts, single sign-on, backups, and system logs across six tabs, each shown only to the roles that can use it.
+description: The Settings page holds deployment-wide defaults, feature flags, user accounts, single sign-on, backups, system logs, and event forwarding across seven tabs.
 ---
 
-Settings holds what applies to the whole installation rather than to one source: classification and Netwrix Activity Monitor defaults, Activity Monitor agent enrollment, feature flags, user accounts, single sign-on, backups, and system logs. Open **Configuration > Settings** in the sidebar. Every role can open the page, but it shows only the tabs your role can use.
+Settings holds what applies to the whole installation rather than to one source: classification and Netwrix Activity Monitor defaults, Activity Monitor agent enrollment, feature flags, user accounts, single sign-on, backups, system logs, and event forwarding. Open **Configuration > Settings** in the sidebar. Every role can open the page, but it shows only the tabs your role can use.
 
 ![Settings page on the Application tab, with the Homepage and File server scanning cards](/images/accessanalyzer/26.1/settings/application.webp)
 
@@ -17,6 +17,7 @@ Settings holds what applies to the whole installation rather than to one source:
 | **System** | [Backups](backups.md) and [single sign-on](single-sign-on.md) | Admin, User admin |
 | [**Activity Monitor**](../../integrations/netwrix-activity-monitor.md) | The enrollment token for Netwrix Activity Monitor agents, the enrolled agents, and the **Settings** dialog with the Activity Monitor connection settings | Admin |
 | [**System logs**](system-logs.md) | Application logs from every component, with search, filter, and download | Admin |
+| [**Event forwarding**](../../integrations/event-forwarding/manage-destinations.md) | The SIEM destinations that receive the audit log, and whether each one receives it | Admin |
 
 ## Permissions by Role
 
