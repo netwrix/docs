@@ -8,9 +8,9 @@ Look up each field and value of the audit log events that Access Analyzer sends 
 
 ## Fields
 
-The rows follow the order that a CEF line writes its fields. The **Fields** table in a destination's drawer has the same order, except that `cs3` comes after Resource id there. A CEF field with no value is left out.
+The rows follow the order that a CEF line writes its fields. For a syslog destination, the **Fields** table in the drawer has the same order, except that `cs3` comes after Resource id there. For a Splunk HEC destination, it follows the HEC key order that the following paragraph lists. A CEF field with no value is left out.
 
-A HEC event writes its keys in this order: `id`, `action`, `resourceType`, `resourceId`, `ipAddress`, `userAgent`, `changes`, `metadata`, `description`, `userId`, `user`, `apiClientId`, `apiClient`, `result`, `actorKind`, `createdAt`. HEC always writes `id`, `action`, `resourceType` and `createdAt`, even when a value is empty. It leaves out every other key that has no value. The envelope around `event` also carries `time`, `host`, `source`, `sourcetype` and `index`. See [Forward Events to Splunk](splunk-hec.md).
+A HEC event writes its keys in this order: `id`, `action`, `resourceType`, `resourceId`, `ipAddress`, `userAgent`, `changes`, `metadata`, `description`, `userId`, `user`, `apiClientId`, `apiClient`, `result`, `actorKind`, `createdAt`. HEC always writes `id`, `action` and `createdAt`, even when a value is empty, and you can't leave them out in **Fields**. It writes `resourceType` even when it is empty, unless you leave it out in **Fields**. It leaves out every other key that has no value. The envelope around `event` also carries `time`, `host`, `source`, `sourcetype` and `index`. See [Forward Events to Splunk](splunk-hec.md).
 
 | Field | CEF key | HEC name (in `event`) | Notes |
 |---|---|---|---|
@@ -20,7 +20,7 @@ A HEC event writes its keys in this order: `id`, `action`, `resourceType`, `reso
 | Action | `act`, and the CEF header's event class ID and name | `action` | Such as `user.login`. |
 | Actor name | `suser` | `user.name` and `user.email`, or `apiClient.name` | For a user, `suser` is the email, or the name when there is no email. For an application programming interface (API) client, it is the client's name, or its id when the name is empty or the client no longer exists. |
 | Actor id | `suid` | `userId` and `user.id`, or `apiClientId` | The user's id, or else the API client's id. |
-| Client address | `src` for an Internet Protocol version 4 (IPv4) address, or `c6a2` with `c6a2Label=Source IPv6 Address` for an IPv6 address | `ipAddress` | CEF sends an IPv4-mapped IPv6 address as IPv4, drops an IPv6 zone (`fe80::1%eth0` becomes `fe80::1`), and leaves out text that isn't an Internet Protocol (IP) address. HEC sends the address as Access Analyzer stores it. |
+| Client address | `src` for an Internet Protocol version 4 (IPv4) address, or `c6a2` with `c6a2Label=Source IPv6 Address` for an Internet Protocol version 6 (IPv6) address | `ipAddress` | CEF sends an IPv4-mapped IPv6 address as IPv4, drops an IPv6 zone (`fe80::1%eth0` becomes `fe80::1`), and leaves out text that isn't an Internet Protocol (IP) address. HEC sends the address as Access Analyzer stores it. |
 | User agent | `requestClientApplication` | `userAgent` | |
 | Resource type | `cs1` with `cs1Label=resourceType` | `resourceType` | |
 | Resource id | `cs2` with `cs2Label=resourceId` | `resourceId` | |
@@ -28,7 +28,7 @@ A HEC event writes its keys in this order: `id`, `action`, `resourceType`, `reso
 | Outcome | `outcome`, either `success` or `failure` | None | `success` for a result of `succeeded`. `failure` for `failed` or `refused`. |
 | Result | `cs6` with `cs6Label=result` | `result` | `succeeded`, `failed` or `refused`. |
 | Actor kind | `cs5` with `cs5Label=actorKind` | `actorKind` | `user`, `integration` or `system`. |
-| Server | `dvchost`, and the host name in the syslog header | `host` in the envelope, outside `event` | The host name of the Access Analyzer server. The syslog header has `-` instead when the name is empty, longer than 255 octets, or has characters other than printable ASCII without spaces. |
+| Server | `dvchost`, and the host name in the syslog header | `host` in the envelope, outside `event` | The host name of the Access Analyzer server. The syslog header has `-` instead when the name is empty, longer than 255 octets, or has characters other than printable American Standard Code for Information Interchange (ASCII) characters without spaces. |
 | Description | `msg` | `description` | |
 | Changes | Not sent | `changes` | JSON. Stored text that isn't JSON is sent as a JSON string. |
 | Metadata | Not sent | `metadata` | JSON. Stored text that isn't JSON is sent as a JSON string. |
