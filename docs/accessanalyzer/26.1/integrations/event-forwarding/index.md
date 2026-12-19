@@ -24,7 +24,7 @@ Microsoft Sentinel takes the syslog kind through its own forwarder. See [Forward
 
 ## Who Can Manage Destinations
 
-Only users with the Admin role can see and manage destinations. An API client with an administrator's scopes can manage them through the API with the scopes `event-destinations:read` and `event-destinations:write`.
+Only users with the Admin role can see and manage destinations. An Application Programming Interface (API) client with an administrator's scopes can do the same, using the scopes `event-destinations:read` and `event-destinations:write`.
 
 ## Limits
 
@@ -32,7 +32,7 @@ These limits apply to every destination. [Delivery Guarantee and Limits](deliver
 
 - TLS 1.2 or later only.
 - Access Analyzer always checks the destination's certificate.
-- No User Datagram Protocol (UDP), no plain Transmission Control Protocol (TCP), and no RFC 3164 (Berkeley Software Distribution (BSD) syslog).
+- No User Datagram Protocol (UDP), no plain Transmission Control Protocol (TCP), and no RFC 3164, the Berkeley Software Distribution (BSD) syslog format.
 - No HTTP proxy.
 - Access Analyzer refuses addresses that point at the Access Analyzer server itself.
 
