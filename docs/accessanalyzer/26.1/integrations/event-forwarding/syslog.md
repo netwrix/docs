@@ -55,7 +55,7 @@ ruleset(name="access-analyzer") {
 }
 ```
 
-`StreamDriver.AuthMode="anon"` accepts a connection without a client certificate. The CA file line stays because the configuration this page is based on sets it, and rsyslog's `gtls` driver is configured with one even when it doesn't check clients. rsyslog reads octet-counted messages by default.
+`StreamDriver.AuthMode="anon"` accepts a connection without a client certificate. rsyslog's `gtls` driver expects a CA file even when it doesn't check clients. {/* TODO(AA-2445): confirm on a live rsyslog receiver in Task 14 */} rsyslog reads octet-counted messages by default.
 
 Restart rsyslog, for example with `sudo systemctl restart rsyslog`.
 
