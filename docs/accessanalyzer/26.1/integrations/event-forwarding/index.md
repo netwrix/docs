@@ -17,8 +17,8 @@ Event forwarding has no feature flag and needs no restart. With no destination, 
 
 A destination is one of two kinds:
 
-- **Syslog over TLS** sends Transport Layer Security (TLS) protected syslog messages in the RFC 5424 format. Each message carries one Common Event Format (CEF) line. See [Forward Events to a Syslog Receiver](syslog.md).
-- **Splunk HTTP Event Collector (HEC)** sends JSON events to Splunk. See [Forward Events to Splunk](splunk-hec.md).
+- **Syslog over TLS** sends Transport Layer Security (TLS) protected syslog messages in the Request for Comments (RFC) 5424 format. Each message carries one Common Event Format (CEF) line. See [Forward Events to a Syslog Receiver](syslog.md).
+- **Splunk HTTP Event Collector (HEC)** sends JavaScript Object Notation (JSON) events to Splunk over Hypertext Transfer Protocol (HTTP). See [Forward Events to Splunk](splunk-hec.md).
 
 Microsoft Sentinel takes the syslog kind through its own forwarder. See [Forward Events to Microsoft Sentinel](microsoft-sentinel.md).
 
@@ -32,7 +32,7 @@ These limits apply to every destination. [Delivery Guarantee and Limits](deliver
 
 - TLS 1.2 or later only.
 - Access Analyzer always checks the destination's certificate.
-- No User Datagram Protocol (UDP), no plain Transmission Control Protocol (TCP), and no RFC 3164 (BSD syslog).
+- No User Datagram Protocol (UDP), no plain Transmission Control Protocol (TCP), and no RFC 3164 (Berkeley Software Distribution (BSD) syslog).
 - No HTTP proxy.
 - Access Analyzer refuses addresses that point at the Access Analyzer server itself.
 

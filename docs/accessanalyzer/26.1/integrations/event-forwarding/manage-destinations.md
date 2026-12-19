@@ -4,7 +4,7 @@ description: Add, change, test, turn off, and delete the SIEM destinations that 
 sidebar_position: 4
 ---
 
-A destination is one SIEM receiver of the audit log. You manage destinations in the Access Analyzer web app. Only users with the Admin role can see and manage them.
+A destination is one Security Information and Event Management (SIEM) receiver of the audit log. You manage destinations in the Access Analyzer web app. Only users with the Admin role can see and manage them.
 
 Open **Configuration > Settings**, then select **Event forwarding** under **System**. The **Destinations** list shows each destination's name, kind, and address, its delivery badge, a **Send test event** button, a switch that turns it on or off, and an actions menu.
 
@@ -24,10 +24,10 @@ Access Analyzer shows "Destination added" and "Events start within 30 seconds."
 | Field | What to enter |
 |---|---|
 | **Name** | 1 to 100 characters. The name must be unique. |
-| **Kind** | **Syslog over TLS** or **Splunk HTTP Event Collector (HEC)**. |
+| **Kind** | **Syslog over TLS**, which uses Transport Layer Security (TLS), or **Splunk HTTP Event Collector (HEC)**. |
 | **Address** | Syslog: the host and port, such as `siem.example.com:6514`. Put an IPv6 address in brackets. Splunk HEC: the full `https` URL, such as `https://splunk.example.com:8088/services/collector/event`, with no user name or query. Up to 2,048 characters. |
-| **End each message with a line feed** | Syslog only. Select it only when the receiver can't read octet-counted messages (RFC 6587). |
-| **Client certificate** | Syslog only. Paste a PEM certificate, up to 16 KB, only when the receiver asks for a client certificate. The field takes certificates only and refuses a private key. |
+| **End each message with a line feed** | Syslog only. Select it only when the receiver can't read octet-counted messages (Request for Comments (RFC) 6587). |
+| **Client certificate** | Syslog only. Paste a Privacy-Enhanced Mail (PEM) certificate, up to 16 KB, only when the receiver asks for a client certificate. The field takes certificates only and refuses a private key. |
 | **Client key** | Syslog only. It appears after you enter a **Client certificate**. Paste the certificate's private key in PEM, up to 8 KB. |
 | **Token** | Splunk HEC only. Up to 4,096 printable characters, with no spaces or line breaks. |
 | **Index** | Splunk HEC only. Up to 80 lowercase letters, digits, underscores, and hyphens, starting with a letter or digit. Leave it empty to use the token's default index. |
@@ -50,6 +50,7 @@ Access Analyzer answers "Test event delivered", or a failure title with what to 
 - A test never changes the destination's delivery figures.
 - Each user can send up to 10 tests a minute. Over the limit, Access Analyzer says "Too many test events were sent in a minute. Wait a minute, then send it again."
 - A test waits at most 12 seconds.
+- If Access Analyzer refuses the test before sending it, the title is "The test event could not be sent". When the problem is in the form, the text says "Fix the marked fields, then send it again."
 
 ## Change a Destination
 
@@ -76,4 +77,4 @@ Open the actions menu, select **Delete**, then confirm with **Delete destination
 
 ## Changes in the Audit Log
 
-Access Analyzer records every change in the audit log with the actions `event_destination.create`, `event_destination.update`, `event_destination.delete`, and `event_destination.test`. An entry records the settings before and after the change. For a token or client key it records "replaced" or "removed", never the secret.
+Access Analyzer records every change in the audit log with the actions `event_destination.create`, `event_destination.update`, `event_destination.delete`, and `event_destination.test`. An `event_destination.create`, `event_destination.update`, or `event_destination.delete` entry records the settings before and after the change. For a token or client key it records "replaced" or "removed", never the secret. An `event_destination.test` entry records the settings tested and whether the event arrived.
