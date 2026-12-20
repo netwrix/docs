@@ -48,7 +48,7 @@ The CEF header is `CEF:0|Netwrix|Access Analyzer|<version>|<action>|<action>|3|`
 
 A test event has the action `event_destination.test` and the description "Test event from Access Analyzer, sent to check this destination. It is not an entry of the audit log." It has its own id, and Access Analyzer never sends it again.
 
-The audit log also records that someone ran a test, under the same action `event_destination.test`, and forwards that entry like any other. That entry has no description, so a description tells the two apart. If you left out the description in **Fields**, the two can't be told apart in CEF. The audit log entry records whether the test event was delivered.
+The audit log also records that someone ran a test, under the same action `event_destination.test`, and forwards that entry like any other. That entry has no description, so a description tells the two apart. If you left out the description in **Fields**, you can't tell the two apart in CEF. The audit log entry records whether the test event was delivered.
 
 ## Example Syslog Message
 

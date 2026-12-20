@@ -41,7 +41,7 @@ A request that no specific entry covers gets a general entry with the action nam
 
 A state-changing request that Access Analyzer refuses with Hypertext Transfer Protocol (HTTP) status 403 (not permitted) or 429 (too many requests) gets an entry with the result `refused`. A request that fails with another error status of 400 or higher gets an entry with the result `failed`.
 
-Access Analyzer records a refusal at most once a minute for each actor, resource type, and action, so a script that keeps retrying a refused action doesn't flood the audit log.
+Access Analyzer records a refusal at most once a minute for each actor, resource type, and action, so a script that keeps retrying a refused action doesn't fill the audit log with repeated entries.
 
 ### Configuration Changes
 
