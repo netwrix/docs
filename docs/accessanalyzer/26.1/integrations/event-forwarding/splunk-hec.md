@@ -42,7 +42,7 @@ In Splunk, search for `index=<your-index> action="event_destination.test"` to fi
 
 ## What Splunk Gets
 
-Access Analyzer sends one request for each batch of up to 500 entries. Access Analyzer compresses the request body with gzip and puts the token in the `Authorization` header. Access Analyzer sends each entry as one HEC event with these envelope fields:
+Access Analyzer sends one request for each batch of up to 500 entries, compresses the request body with gzip, and puts the token in the `Authorization` header. It sends each entry as one HEC event with these envelope fields:
 
 | Field | Value |
 |---|---|

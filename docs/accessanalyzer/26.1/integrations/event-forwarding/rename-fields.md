@@ -38,7 +38,7 @@ If you rename the entry id, deduplicate on your name for it. In CEF, renaming `c
 
 ## Rules for Names
 
-Access Analyzer checks each name when you save, and the preview checks it as you type. A name is accepted when it meets all of these rules:
+Access Analyzer checks each name when you save, and the preview checks it as you type. Access Analyzer accepts a name when it meets all of these rules:
 
 - It starts with a letter, then holds only letters, digits, and underscores, and is at most 63 characters long.
 - It isn't the name of another field of the same destination. Names are compared without regard to case, so `Action` and `action` are the same name. This includes the default name of a field you left out, and a name you gave to another field.
