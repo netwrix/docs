@@ -9,4 +9,4 @@ Discovery and classification tell you what data exists and who can reach it. Act
 
 You can also open Access Analyzer's analytics store, the ClickHouse database that holds the data discovery and classification collect, so an external tool, such as a business intelligence (BI) platform, can query it directly. See [External analytics store access](external-clickhouse-access.md).
 
-Access Analyzer can also send its audit log to your security information and event management (SIEM) system, over syslog with TLS or to a Splunk HTTP Event Collector. See [Event forwarding](event-forwarding/index.md).
+Access Analyzer can also send its audit log to your security information and event management (SIEM) system, such as Splunk or Microsoft Sentinel, over syslog with TLS or through the Splunk HTTP Event Collector. See [Event forwarding](event-forwarding/index.md).
