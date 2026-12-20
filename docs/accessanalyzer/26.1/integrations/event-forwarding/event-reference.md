@@ -10,11 +10,11 @@ Look up each field and value of the audit log events that Access Analyzer sends 
 
 The rows follow the order that a CEF line writes its fields. For a syslog destination, the **Fields** table in the drawer has the same order, except that the table moves `cs3` up beside `externalId`. For a Splunk HEC destination, it follows the HEC key order that the following paragraph lists. A CEF field with no value is left out.
 
-A HEC event writes its keys in this order: `id`, `action`, `resourceType`, `resourceId`, `ipAddress`, `userAgent`, `changes`, `metadata`, `description`, `userId`, `user`, `apiClientId`, `apiClient`, `result`, `actorKind`, `createdAt`. HEC always writes `id`, `action` and `createdAt`, even when a value is empty, and you can't leave them out in **Fields**. It writes `resourceType` even when it is empty, unless you leave it out in **Fields**. It leaves out every other key that has no value, except `metadata` on the two delivery entries, which is `{}`. The envelope around `event` also carries `time`, `host`, `source`, `sourcetype` and `index`. See [Forward Events to Splunk](splunk-hec.md).
+A HEC event writes its keys in this order: `id`, `action`, `resourceType`, `resourceId`, `ipAddress`, `userAgent`, `changes`, `metadata`, `description`, `userId`, `user`, `apiClientId`, `apiClient`, `result`, `actorKind`, `createdAt`. HEC always writes `id`, `action` and `createdAt`, even when a value is empty, and you can't leave them out in **Fields**. It writes `resourceType` even when it is empty, unless you leave it out in **Fields**. It leaves out every other key that has no value. The envelope around `event` also carries `time`, `host`, `source`, `sourcetype` and `index`. See [Forward Events to Splunk](splunk-hec.md).
 
 | Field | CEF key | HEC name (in `event`) | Notes |
 |---|---|---|---|
-| Time | `rt`, in milliseconds since 1970 | `createdAt` | `createdAt` is a Request for Comments (RFC) 3339 time in Coordinated Universal Time (UTC), with up to six fractional digits and no trailing zeros for audit log entries. A test event has nine. The syslog header also carries the time, to the microsecond. The HEC envelope `time` is in seconds with milliseconds. |
+| Time | `rt`, in milliseconds since 1970 | `createdAt` | `createdAt` is a Request for Comments (RFC) 3339 time in Coordinated Universal Time (UTC), with up to six fractional digits and no trailing zeros, for audit log entries and test events alike. The syslog header also carries the time, to the microsecond. The HEC envelope `time` is in seconds with milliseconds. |
 | Entry id | `externalId`, and `cs3` with `cs3Label=auditEntryId` | `id` | Drop repeats on this value. If you renamed the entry id in **Fields**, drop repeats on your name for it. In CEF, a rename of `externalId` changes that key itself, while a rename of `cs3` changes only its label `cs3Label`, and `cs3` keeps its key. |
 | Category | `cat`, always `audit` | None | |
 | Action | `act`, and the CEF header's event class ID and name | `action` | Such as `user.login`. |
@@ -48,7 +48,7 @@ The CEF header is `CEF:0|Netwrix|Access Analyzer|<version>|<action>|<action>|3|`
 
 A test event has the action `event_destination.test` and the description "Test event from Access Analyzer, sent to check this destination. It is not an entry of the audit log." It has its own id, and Access Analyzer never sends it again.
 
-The audit log also records that someone ran a test, under the same action `event_destination.test`, and forwards that entry like any other. That entry has no description, so a description tells the two apart. If you left out the description in **Fields**, the two can't be told apart in CEF. The audit log entry records whether the test event was delivered.
+The audit log also records that someone ran a test, under the same action `event_destination.test`, and forwards that entry like any other. That entry has no description, so the description tells you which is which. If you left out the description in **Fields**, you can't tell the two apart in CEF. The audit log entry records whether the test event was delivered.
 
 ## Example Syslog Message
 
