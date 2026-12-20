@@ -63,7 +63,7 @@ A change to a user's role records the old and new role. Administrators created d
 Access Analyzer records starts, stops, pauses, and resumes of a scan. The action is `source.<process>_<verb>` for a source's scan, such as `source.discovery_run`, or `scan_execution.<verb>` for a single run, such as `scan_execution.stop`. The verb is `run`, `stop`, `pause`, or `resume`. The entry carries the source, the run, and, for a stop or a pause, the status the run reached.
 
 - **By a person or an integration.** Access Analyzer records the action, with the person or integration as the actor, including an action that failed.
-- **By the system.** Access Analyzer records the actions that change a run. The entry has no user and carries a reason: `schedule`, `restart`, `blackout`, `pause_all`, `upgrade`, or `discover_conversion`. A stop that follows a scope change or a source deletion carries the person or integration that made the change, and the reason `scope_change` or `source_deleted`.
+- **By the system.** Access Analyzer records the actions that change a run. The entry has no user and carries a reason: `schedule`, `restart`, `blackout`, `pause_all`, `upgrade`, `queue_deadlock`, or `discover_conversion`. The reason `queue_deadlock` marks a discovery that Access Analyzer stopped because the shared discovery queue store was full and no discovery could move. A stop that follows a scope change or a source deletion carries the person or integration that made the change, and the reason `scope_change` or `source_deleted`.
 
 Access Analyzer records a start by the system at most once every 10 minutes for each source. That entry's `startsSince` count is the number of system starts since the previous recorded start, including the ones that got no entry of their own.
 
@@ -111,7 +111,7 @@ Access Analyzer records its own event forwarding activity with the actions `even
 - A scan that finishes or fails on its own.
 - A failed system start that didn't create a run.
 - A failed or repeated pause, resume, or stop by the scan loop, and a retried stop.
-- Each further pass of an upgrade that stops scans after the first one that moved a run.
+- Each further pass of an upgrade that stops scans, or of the check that frees a full discovery queue store, after the first one that moved a run.
 - The system's starts that Access Analyzer folds into an earlier entry.
 - A password or second-step failure that doesn't go through the Access Analyzer sign-in page, and a sign-in that fails at Microsoft Entra ID before it returns to Access Analyzer. An Entra ID sign-in that Access Analyzer refuses after it returns is recorded as `user.login_failed`.
 - A wrong one-time code on a session that has already expired.
