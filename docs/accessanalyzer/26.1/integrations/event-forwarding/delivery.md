@@ -45,7 +45,7 @@ After a timeout, Access Analyzer halves the batch for that destination, down to 
 
 ## Lost Entries
 
-The audit log deletes entries when they pass its retention. While a destination fails, Access Analyzer doesn't let the retention delete an unsent entry without counting it. Entries that carry a time older than the retention period minus one day are counted as lost and skipped, so they start counting as lost about a day before the retention would delete them. Access Analyzer counts for up to 10 seconds after each failed attempt.
+The audit log deletes entries when they pass its retention. While a destination fails, Access Analyzer doesn't let the retention delete an unsent entry without counting it. Access Analyzer counts entries that carry a time older than the retention period minus one day as lost and skips them, so they start counting as lost about a day before the retention would delete them. Access Analyzer counts for up to 10 seconds after each failed attempt.
 
 The destination's delivery details list the count under **Lost**, with the period and the number of entries for each action. An entry that carries a time far older than the entries around it in stored order, such as an imported one, isn't counted.
 

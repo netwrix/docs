@@ -27,7 +27,7 @@ You need:
 Follow Microsoft's procedure, [Ingest syslog and CEF messages to Microsoft Sentinel - AMA](https://learn.microsoft.com/en-us/azure/sentinel/connect-cef-syslog-ama), to:
 
 1. Open the **Common Event Format (CEF) via AMA** connector in Microsoft Sentinel and create a DCR for your forwarder. In the DCR's **Collect** tab, select the facility **audit** and a minimum log level that includes informational messages.
-2. Run the installation script that Microsoft gives on the connector page, on the forwarder. It configures the syslog service to listen on port 514 and forward to the agent.
+2. On the forwarder, run the installation script that Microsoft gives on the connector page. It configures the syslog service to listen on port 514 and forward to the agent.
 
 Microsoft explains the design in [Syslog and CEF AMA connectors](https://learn.microsoft.com/en-us/azure/sentinel/cef-syslog-ama-overview). If events don't arrive, see [Troubleshoot CEF and Syslog via AMA connectors](https://learn.microsoft.com/en-us/azure/sentinel/cef-syslog-ama-troubleshooting).
 
