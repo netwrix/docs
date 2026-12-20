@@ -23,7 +23,7 @@ If the token has no allowed-index list and **Index** names an index that Splunk 
 
 ## What Splunk Gets
 
-Access Analyzer sends one request for each batch of up to 500 entries. The request body is compressed with gzip, and the token is in the `Authorization` header. Access Analyzer sends each entry as one HEC event with these envelope fields:
+Access Analyzer sends one request for each batch of up to 500 entries. Access Analyzer compresses the request body with gzip and puts the token in the `Authorization` header. Access Analyzer sends each entry as one HEC event with these envelope fields:
 
 | Field | Value |
 |---|---|

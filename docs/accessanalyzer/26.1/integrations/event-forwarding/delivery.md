@@ -8,7 +8,7 @@ Understand which events a destination receives, when a destination can receive r
 
 ## What Each Destination Receives
 
-Access Analyzer delivers each audit log entry to each destination at least once and in order. Each destination has its own place in the audit log, so a slow or failing destination holds up neither the audit log nor the other destinations.
+Access Analyzer delivers each audit log entry to each destination at least once and in order. Each destination has its own place in the audit log, so a slow or failing destination delays neither the audit log nor the other destinations.
 
 The order is the order in which the audit log stored the entries, not the time each entry carries. An entry added later by an import, such as the audit entries of report views, which reach the audit log up to 10 minutes after they happen, can carry an older time than the entries before it.
 
