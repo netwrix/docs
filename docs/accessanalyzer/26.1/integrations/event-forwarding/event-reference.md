@@ -8,14 +8,12 @@ Look up each field and value of the audit log events that Access Analyzer sends 
 
 ## Fields
 
-The rows follow the order that a CEF line writes its fields. For a syslog destination, the **Fields** table in the drawer has the same order, except that the table moves `cs3` up beside `externalId`. For a Splunk HEC destination, it follows the HEC key order that the following paragraph lists. A CEF field with no value is left out.
-
-A HEC event writes its keys in this order: `id`, `action`, `resourceType`, `resourceId`, `ipAddress`, `userAgent`, `changes`, `metadata`, `description`, `userId`, `user`, `apiClientId`, `apiClient`, `result`, `actorKind`, `createdAt`. HEC always writes `id`, `action` and `createdAt`, even when a value is empty, and you can't leave them out in **Fields**. It writes `resourceType` even when it is empty, unless you leave it out in **Fields**. It leaves out every other key that has no value. The envelope around `event` also carries `time`, `host`, `source`, `sourcetype` and `index`. See [Forward Events to Splunk](splunk-hec.md).
+The rows follow the order that a CEF line writes its fields. For a syslog destination, the **Fields** table in the drawer has the same order, except that the table moves `cs3` up beside `externalId`. For a Splunk HEC destination, it follows the HEC key order given after the table. A CEF field with no value is left out.
 
 | Field | CEF key | HEC name (in `event`) | Notes |
 |---|---|---|---|
 | Time | `rt`, in milliseconds since 1970 | `createdAt` | `createdAt` is a Request for Comments (RFC) 3339 time in Coordinated Universal Time (UTC), with up to six fractional digits and no trailing zeros, for audit log entries and test events alike. The syslog header also carries the time, to the microsecond. The HEC envelope `time` is in seconds with milliseconds. |
-| Entry id | `externalId`, and `cs3` with `cs3Label=auditEntryId` | `id` | Drop repeats on this value. If you renamed the entry id in **Fields**, drop repeats on your name for it. In CEF, a rename of `externalId` changes that key itself, while a rename of `cs3` changes only its label `cs3Label`, and `cs3` keeps its key. |
+| Entry id | `externalId`, and `cs3` with `cs3Label=auditEntryId` | `id` | Deduplicate on this value. If you renamed the entry id in **Fields**, deduplicate on your name for it. In CEF, a rename of `externalId` changes that key itself, while a rename of `cs3` changes only its label `cs3Label`, and `cs3` keeps its key. |
 | Category | `cat`, always `audit` | None | |
 | Action | `act`, and the CEF header's event class ID and name | `action` | Such as `user.login`. |
 | Actor name | `suser` | `user.name` and `user.email`, or `apiClient.name` | For a user, `suser` is the email, or the name when there is no email. For an application programming interface (API) client, it is the client's name, or its id when the name is empty or the client no longer exists. |
@@ -35,6 +33,8 @@ A HEC event writes its keys in this order: `id`, `action`, `resourceType`, `reso
 | Product version | The version in the CEF header | None | |
 
 The CEF header is `CEF:0|Netwrix|Access Analyzer|<version>|<action>|<action>|3|`. The severity is always `3`.
+
+A HEC event writes its keys in this order: `id`, `action`, `resourceType`, `resourceId`, `ipAddress`, `userAgent`, `changes`, `metadata`, `description`, `userId`, `user`, `apiClientId`, `apiClient`, `result`, `actorKind`, `createdAt`. HEC always writes `id`, `action` and `createdAt`, even when a value is empty, and you can't leave them out in **Fields**. It writes `resourceType` even when it is empty, unless you leave it out in **Fields**. It leaves out every other key that has no value. The envelope around `event` also carries `time`, `host`, `source`, `sourcetype` and `index`. See [Forward Events to Splunk](splunk-hec.md).
 
 ## Value Rules
 
@@ -74,4 +74,4 @@ This event is a user's successful change to an app setting, as one line of JSON:
 
 ## Rename or Leave Out Fields
 
-You can rename most fields, or leave them out, for each destination. See [Rename or Leave Out Fields](shapes.md).
+You can rename most fields, or leave them out, for each destination. See [Rename or Leave Out Fields](rename-fields.md).

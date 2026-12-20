@@ -9,9 +9,9 @@ Event forwarding sends every entry of the Access Analyzer audit log to your Secu
 
 Access Analyzer sends each audit log entry to every destination you've turned on. It sends only audit log entries, not findings or remediation events.
 
-A new destination starts sending about 30 seconds after you add it. It gets the entries stored from when it starts sending. It doesn't send older entries, including those stored in that time.
+A new destination starts sending about 30 seconds after you add it. It gets the entries stored from when it starts sending. It doesn't send older entries, including any stored in the 30 seconds between adding the destination and its first send.
 
-Event forwarding has no feature flag and needs no restart. With no destination, Access Analyzer sends nothing. A new or changed destination applies in about 30 seconds.
+Event forwarding has no feature flag and needs no restart. With no destination, Access Analyzer sends nothing. A changed destination applies in about 30 seconds.
 
 ## Destination Kinds
 
@@ -24,7 +24,7 @@ Microsoft Sentinel takes the syslog kind through its own forwarder. See [Forward
 
 ## Who Can Manage Destinations
 
-Only users with the Admin role can see and manage destinations. An Application Programming Interface (API) client with an administrator's scopes can do the same, using the scopes `event-destinations:read` and `event-destinations:write`.
+Only users with the Admin role can see and manage destinations. An Application Programming Interface (API) client can do the same if it has the `event-destinations:read` and `event-destinations:write` scopes.
 
 ## Limits
 
@@ -49,3 +49,10 @@ Gather these before you add a destination:
 1. Prepare your receiver and add the destination. Follow the page for your SIEM: [syslog](syslog.md), [Splunk](splunk-hec.md), or [Microsoft Sentinel](microsoft-sentinel.md).
 2. Change, test, turn off, or delete destinations as needed. See [Manage Destinations](manage-destinations.md).
 3. Check that each destination receives events. See [Delivery Status and Failures](delivery-status.md).
+
+## Reference
+
+- [Event Reference](event-reference.md): each field and value of the events that Access Analyzer sends.
+- [Rename or Leave Out Fields](rename-fields.md): change the field names or the fields a destination receives.
+- [What the Audit Log Records](recorded-actions.md): the actions, sign-ins, and changes that the audit log records, and the ones it doesn't.
+- [Delivery Guarantee and Limits](delivery.md): repeats, lost entries, retries, and limits.

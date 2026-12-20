@@ -15,7 +15,7 @@ Every entry carries a result and an actor kind. See [Event Reference](event-refe
 | Result | `succeeded`, `failed`, `refused` | `succeeded`: the action took effect. `failed`: the action didn't complete. `refused`: Access Analyzer turned the request down, for example for a missing permission or a locked account. |
 | Actor kind | `user`, `integration`, `system` | `user`: a person signed in to the web app. `integration`: an application programming interface (API) client. `system`: Access Analyzer itself, such as a scheduled scan. |
 
-Entries written before the result and actor kind existed get them from what the entry already says:
+Entries written before Access Analyzer recorded a result and actor kind get them from what the entry already says:
 
 - The actor kind is `user` when the entry names a user, `integration` when it names an API client, and `system` otherwise.
 - The result is `failed` for the actions `app_setting.audit_retention_update_failed`, `event_destination.delivery_failed`, `nam_agent.enrollment_failed`, and `user.login_failed`, and for an entry whose recorded outcome is `failed` or `unavailable`. It is `refused` when the recorded outcome is `refused`. Otherwise it is `succeeded`.
@@ -65,7 +65,7 @@ Access Analyzer records starts, stops, pauses, and resumes of a scan. The action
 - **By a person or an integration.** Access Analyzer records the action, with the person or integration as the actor, including an action that failed.
 - **By the system.** Access Analyzer records the actions that change a run. The entry has no user and carries a reason: `schedule`, `restart`, `blackout`, `pause_all`, `upgrade`, or `discover_conversion`. A stop that follows a scope change or a source deletion carries the person or integration that made the change, and the reason `scope_change` or `source_deleted`.
 
-Access Analyzer records a start by the system at most once every 10 minutes for each source. That entry's `startsSince` count says how many starts it stands for, counting the starts since the previous entry that got no entry of their own.
+Access Analyzer records a start by the system at most once every 10 minutes for each source. That entry's `startsSince` count is the number of system starts since the previous recorded start, including the ones that got no entry of their own.
 
 ### Sign-Ins
 
@@ -109,7 +109,9 @@ Access Analyzer records its own event forwarding activity with the actions `even
 - A request with no valid sign-in (HTTP status 401), a request that fails authentication with status 400 or 503, and a request that Access Analyzer refuses before it checks the sign-in, such as one over the rate limit for an IP address or over the size limit for a request.
 - Most checks that change nothing, such as testing a source connection, a directory, or a sensitive data pattern. Testing an event forwarding destination is recorded.
 - A scan that finishes or fails on its own.
-- A failed system start that didn't create a run, a failed or repeated pause, resume, or stop by the scan loop, a retried stop, and each further pass of an upgrade that stops scans after the first one that moved a run.
+- A failed system start that didn't create a run.
+- A failed or repeated pause, resume, or stop by the scan loop, and a retried stop.
+- Each further pass of an upgrade that stops scans after the first one that moved a run.
 - The system's starts that Access Analyzer folds into an earlier entry.
 - A password or second-step failure that doesn't go through the Access Analyzer sign-in page, and a sign-in that fails at Microsoft Entra ID before it returns to Access Analyzer. An Entra ID sign-in that Access Analyzer refuses after it returns is recorded as `user.login_failed`.
 - A wrong one-time code on a session that has already expired.

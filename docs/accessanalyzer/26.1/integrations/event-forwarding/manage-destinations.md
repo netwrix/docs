@@ -14,28 +14,29 @@ Open **Configuration > Settings**, then select **Event forwarding** under **Syst
 
 1. Select **Add destination**.
 2. Fill in the fields in the following table. The fields shown depend on the **Kind** you choose.
+
+   | Field | What to enter |
+   |---|---|
+   | **Name** | 1 to 100 characters. The name must be unique. |
+   | **Kind** | **Syslog over TLS**, which uses Transport Layer Security (TLS), or **Splunk HTTP Event Collector (HEC)**. |
+   | **Address** | Syslog: the host and port, such as `siem.example.com:6514`. Put an Internet Protocol version 6 (IPv6) address in brackets. Splunk HEC: the full `https` Uniform Resource Locator (URL), such as `https://splunk.example.com:8088/services/collector/event`, with no user name or query. Up to 2,048 characters. |
+   | **End each message with a line feed** | Syslog only. Select it only when the receiver can't read octet-counted messages (Request for Comments (RFC) 6587). |
+   | **Client certificate** | Syslog only. Paste a Privacy-Enhanced Mail (PEM) certificate, up to 16 kilobytes (KB), only when the receiver asks for a client certificate. The field takes certificates only and refuses a private key. |
+   | **Client key** | Syslog only. It appears after you enter a **Client certificate**. Paste the certificate's private key in PEM, up to 8 KB. |
+   | **Token** | Splunk HEC only. Up to 4,096 printable characters, with no spaces or line breaks. |
+   | **Index** | Splunk HEC only. Up to 80 lowercase letters, digits, underscores, and hyphens, starting with a letter or digit. Leave it empty to use the token's default index. |
+   | **Source type** | Splunk HEC only. Up to 128 characters, with no spaces. Leave it empty to use `netwrix:access-analyzer:audit`. |
+   | **CA certificate** | The PEM certificate of the certificate authority (CA) that signed the receiver's certificate, up to 32 KB. Leave it empty to trust the public authorities the Access Analyzer server trusts. The field takes certificates only. |
+   | **Events to send** | **Audit log**, the only option. Findings and remediation events aren't sent. |
+
 3. Optionally select **Send test event** to check the values before you save them.
 4. Select **Add destination**.
 
-Access Analyzer shows "Destination added" and "Events start within about 30 seconds." In practice, the first events arrive about 30 seconds after you save.
-
-| Field | What to enter |
-|---|---|
-| **Name** | 1 to 100 characters. The name must be unique. |
-| **Kind** | **Syslog over TLS**, which uses Transport Layer Security (TLS), or **Splunk HTTP Event Collector (HEC)**. |
-| **Address** | Syslog: the host and port, such as `siem.example.com:6514`. Put an Internet Protocol version 6 (IPv6) address in brackets. Splunk HEC: the full `https` Uniform Resource Locator (URL), such as `https://splunk.example.com:8088/services/collector/event`, with no user name or query. Up to 2,048 characters. |
-| **End each message with a line feed** | Syslog only. Select it only when the receiver can't read octet-counted messages (Request for Comments (RFC) 6587). |
-| **Client certificate** | Syslog only. Paste a Privacy-Enhanced Mail (PEM) certificate, up to 16 kilobytes (KB), only when the receiver asks for a client certificate. The field takes certificates only and refuses a private key. |
-| **Client key** | Syslog only. It appears after you enter a **Client certificate**. Paste the certificate's private key in PEM, up to 8 KB. |
-| **Token** | Splunk HEC only. Up to 4,096 printable characters, with no spaces or line breaks. |
-| **Index** | Splunk HEC only. Up to 80 lowercase letters, digits, underscores, and hyphens, starting with a letter or digit. Leave it empty to use the token's default index. |
-| **Source type** | Splunk HEC only. Up to 128 characters, with no spaces. Leave it empty to use `netwrix:access-analyzer:audit`. |
-| **CA certificate** | The PEM certificate of the certificate authority (CA) that signed the receiver's certificate, up to 32 KB. Leave it empty to trust the public authorities the Access Analyzer server trusts. The field takes certificates only. |
-| **Events to send** | **Audit log**. |
+Access Analyzer shows "Destination added" and "Events start within about 30 seconds."
 
 For example, a syslog destination might use the name `SIEM production`, the **Kind** **Syslog over TLS**, and the **Address** `siem.example.com:6514`, with the other fields empty.
 
-The drawer also has a **Fields** section that sets which fields each event carries and what they're called. See [Rename or Leave Out Fields](shapes.md).
+The drawer also has a **Fields** section that sets which fields each event carries and what they're called. See [Rename or Leave Out Fields](rename-fields.md).
 
 ## Send a Test Event
 
@@ -56,7 +57,7 @@ Open the row's actions menu and select **Edit**. Change the fields and select **
 
 ### Stored Secrets
 
-Access Analyzer never shows a stored token or client key again. It keeps them when you edit other settings. It sends them only to the host and port they were saved for:
+Access Analyzer never shows a stored token or client key again. It keeps them when you edit other settings. To keep a secret from reaching another host, Access Analyzer asks for it again when you change where it goes:
 
 - Changing **Kind**, the host, or the port asks for the token or client key again.
 - A new **CA certificate** asks for the token again.

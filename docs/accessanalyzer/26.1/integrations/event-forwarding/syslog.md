@@ -45,7 +45,7 @@ Install rsyslog's TLS driver first. On Debian and Ubuntu, and on Red Hat Enterpr
 
 This configuration needs an rsyslog version that accepts TLS settings on an input. It was tested on rsyslog 8.2302, 8.2312, and 8.2604. rsyslog 8.2102, which Red Hat Enterprise Linux (RHEL) 8 ships, doesn't accept them: it reports that the parameter isn't known and then serves port 6514 without TLS. For that version, see [Older rsyslog Versions](#older-rsyslog-versions).
 
-Add a file such as `/etc/rsyslog.d/<access-analyzer>.conf` with the following configuration. Replace each value in angle brackets with the path to the server certificate and private key on the receiver, and with the path of the file that stores the events:
+Add a file such as `/etc/rsyslog.d/access-analyzer.conf` with the following configuration. Replace each value in angle brackets with the path to the server certificate and private key on the receiver, and with the path of the file that stores the events:
 
 ```text
 global(
@@ -105,7 +105,7 @@ This makes every TCP input on that rsyslog use TLS. It doesn't suit a receiver t
 
 ## Set Up syslog-ng
 
-Add the following to your syslog-ng configuration, for example in `/etc/syslog-ng/conf.d/<access-analyzer>.conf`. Replace each value in angle brackets with the path to the server certificate and private key on the receiver, and with the path of the file that stores the events:
+Add the following to your syslog-ng configuration, for example in `/etc/syslog-ng/conf.d/access-analyzer.conf`. Replace each value in angle brackets with the path to the server certificate and private key on the receiver, and with the path of the file that stores the events:
 
 ```text
 source s_tls {
@@ -124,7 +124,14 @@ Restart syslog-ng, for example with `sudo systemctl restart syslog-ng`.
 
 ## Require a Client Certificate
 
-To make the receiver require and check a client certificate, change its authentication settings: in rsyslog, `StreamDriver.AuthMode="x509/certvalid"`, which accepts any client certificate that the CA file validates (to also limit which clients connect, use `x509/name` or `x509/fingerprint` with `PermittedPeer`); in syslog-ng, `peer-verify(required-trusted)` with `ca-file()`. Then enter the **Client certificate** and **Client key** on the destination. See [Manage Destinations](manage-destinations.md).
+To make the receiver require and check a client certificate, change its authentication settings:
+
+- **rsyslog:** set `StreamDriver.AuthMode="x509/certvalid"`, which accepts any client certificate that the CA file validates. [Set Up rsyslog](#set-up-rsyslog) shows the `global` and `input` lines.
+- **syslog-ng:** set `peer-verify(required-trusted)` with `ca-file()`.
+
+To also limit which clients connect in rsyslog, use `x509/name` or `x509/fingerprint` with `PermittedPeer`.
+
+Then enter the **Client certificate** and **Client key** on the destination. See [Manage Destinations](manage-destinations.md).
 
 ## Add the Destination
 
@@ -147,4 +154,4 @@ Each message is one line, like this one:
 <110>1 2026-12-19T04:25:40.374331Z aa.example.com access-analyzer core-api audit - CEF:0|Netwrix|Access Analyzer|1.0.0|app_setting.update|app_setting.update|3|rt=1797654340374 externalId=6938b3f1-b4ed-4ed8-bd86-158d98c63c80 cat=audit act=app_setting.update suser=admin@example.com suid=54e6f05f-f2b5-430a-9abb-646cc7801c76 src=192.0.2.10 requestClientApplication=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 cs1Label=resourceType cs1=AppSetting cs2Label=resourceId cs2=activitymonitor_connection_timeout cs3Label=auditEntryId cs3=6938b3f1-b4ed-4ed8-bd86-158d98c63c80 outcome=success cs6Label=result cs6=succeeded cs5Label=actorKind cs5=user dvchost=aa.example.com
 ```
 
-Access Analyzer sends an entry again in rare cases. Drop repeats on the entry id: `externalId`, or `cs3` with the label `auditEntryId`. If you renamed the entry id in **Fields**, drop repeats on your name for it. In CEF, `cs3` keeps its key and only its label changes. See [Delivery Guarantee and Limits](delivery.md) and [Event Reference](event-reference.md).
+Access Analyzer sends an entry again in rare cases. Deduplicate on the entry id: `externalId`, or `cs3` with the label `auditEntryId`. If you renamed the entry id in **Fields**, deduplicate on your name for it. In CEF, `cs3` keeps its key and only its label changes. See [Delivery Guarantee and Limits](delivery.md) and [Event Reference](event-reference.md).

@@ -6,7 +6,9 @@ sidebar_position: 2
 
 Create a Splunk Hypertext Transfer Protocol (HTTP) Event Collector (HEC) token, add it to Access Analyzer as a destination, and search Splunk for the audit log events it sends. Access Analyzer sends each audit log entry to your Security Information and Event Management (SIEM) system as a JavaScript Object Notation (JSON) event.
 
+:::note
 Tested with Splunk Enterprise 10.6.2. Splunk Cloud wasn't tested.
+:::
 
 ## Set Up Splunk
 
@@ -20,6 +22,23 @@ In Splunk, do the following. For the steps, see Splunk's [Set up and use HTTP Ev
 :::warning
 If the token has no allowed-index list and **Index** names an index that Splunk doesn't have, Splunk answers that it took the events and drops them. Access Analyzer counts them as delivered. Give the token allowed indexes, or leave **Index** empty to use the token's default index.
 :::
+
+## Add the Destination
+
+1. Open **Configuration > Settings**, then select **Event forwarding** under **System**.
+2. Select **Add destination**.
+3. Enter a **Name**.
+4. For **Kind**, select **Splunk HTTP Event Collector (HEC)**.
+5. For **Address**, enter the collector's URL.
+6. For **Token**, enter the HEC token.
+7. Optionally, enter an **Index** and a **Source type**.
+8. If a private certificate authority (CA) signed the collector's certificate, paste that CA's certificate in Privacy-Enhanced Mail (PEM) format into **CA certificate**.
+9. Select **Send test event**.
+10. Select **Add destination**.
+
+The rules for each field are in [Manage Destinations](manage-destinations.md).
+
+In Splunk, search for `index=<your-index> action="event_destination.test"` to find the test event. Use the index you set in **Index**, or the token's default index. Splunk searches only the default indexes of your role unless the search names the index. If it doesn't arrive, see [Delivery Status and Failures](delivery-status.md).
 
 ## What Splunk Gets
 
@@ -46,23 +65,6 @@ Access Analyzer doesn't follow redirects, so the token goes only to the address 
 
 Splunk's `max_content_length` counts the uncompressed body. When Splunk refuses a batch as too large, Access Analyzer splits the batch until it fits. When Splunk refuses one entry on its own, Access Analyzer skips that entry and lists it under **Skipped events** in the destination's delivery details. After three refused entries in a row, Access Analyzer treats the refusals as `request_rejected` and stops delivery instead of skipping more. See [Delivery Status and Failures](delivery-status.md).
 
-## Add the Destination
-
-1. Open **Configuration > Settings**, then select **Event forwarding** under **System**.
-2. Select **Add destination**.
-3. Enter a **Name**.
-4. For **Kind**, select **Splunk HTTP Event Collector (HEC)**.
-5. For **Address**, enter the collector's URL.
-6. For **Token**, enter the HEC token.
-7. Optionally, enter an **Index** and a **Source type**.
-8. If a private certificate authority (CA) signed the collector's certificate, paste that CA's certificate in Privacy-Enhanced Mail (PEM) format into **CA certificate**.
-9. Select **Send test event**.
-10. Select **Add destination**.
-
-The rules for each field are in [Manage Destinations](manage-destinations.md).
-
-In Splunk, search for `index=<your-index> action="event_destination.test"` to find the test event. Use the index you set in **Index**, or the token's default index. Splunk searches only the default indexes of your role unless the search names the index. If it doesn't arrive, see [Delivery Status and Failures](delivery-status.md).
-
 ## Search the Events
 
 Search for the source type:
@@ -79,7 +81,7 @@ index=<your-index> sourcetype="netwrix:access-analyzer:audit" action="user.login
 
 A customized `props.conf` for the source type can change the extraction.
 
-Access Analyzer sends an entry again in rare cases. Drop repeats on the entry's `id`. If you renamed the entry id in **Fields**, drop repeats on your name for it. See [Delivery Guarantee and Limits](delivery.md).
+Access Analyzer sends an entry again in rare cases. Deduplicate on the entry's `id`. If you renamed the entry id in **Fields**, deduplicate on your name for it. See [Delivery Guarantee and Limits](delivery.md).
 
 ## Example Event
 

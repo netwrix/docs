@@ -34,7 +34,7 @@ Every event carries its entry id, time, and action, so you can't clear **Send** 
 
 Splunk HEC also writes `resourceType` by default, but you can leave it out.
 
-If you rename the entry id, drop repeats on your name for it. In CEF, renaming `cs3` changes only its label, and `cs3` keeps its key. See [Delivery Guarantee and Limits](delivery.md).
+If you rename the entry id, deduplicate on your name for it. In CEF, renaming `cs3` changes only its label, and `cs3` keeps its key. See [Delivery Guarantee and Limits](delivery.md).
 
 ## Rules for Names
 
@@ -65,9 +65,9 @@ The drawer shows a message on the row that has the problem, as written here:
 | "is already the name of another field: " followed by that field's id | Choose a name that no other field has, or rename the other field. |
 | "is a name the SIEM already reads as another field" | Choose a name that the SIEM doesn't read as a field of its own. |
 
-A list holds at most 64 entries, so you can rename or leave out at most 64 fields each. Both catalogs are smaller than this, so you reach the limit only through the application programming interface (API).
+A destination can have at most 64 renames and at most 64 left-out fields. Both catalogs are smaller than this, so you reach the limit only through the application programming interface (API).
 
-A syslog message, header included, is at most 2,048 octets. Access Analyzer refuses a syslog shape whose longest possible record would pass that limit, even when every value is at its shortest. The drawer shows this message in its alert: "makes a syslog record too long to carry every value; use shorter names". Shorten the names you chose.
+A syslog message, header included, is at most 2,048 octets. Access Analyzer refuses field settings for a syslog destination whose longest possible record would pass that limit, even when every value is at its shortest. The drawer shows this message in its alert: "makes a syslog record too long to carry every value; use shorter names". Shorten the names you chose.
 
 While a message shows, the sample event keeps its last good version, and the alert **Preview not updated** says what to fix.
 
@@ -85,16 +85,16 @@ An event that a SIEM already received keeps the names it was sent with.
 
 ## Releases and Rollbacks
 
-A stored shape never stops delivery. When Access Analyzer loads a stored shape, it cleans it so that it fits the release that is running, and the shape in the drawer is the cleaned one. The cleaning has three separate outcomes:
+Stored field settings never stop delivery. When Access Analyzer loads them, it cleans them so that they fit the release that is running, and the drawer shows the cleaned settings. The cleaning has three separate outcomes:
 
 - **A later release adds a field whose default name is a name you already chose.** Your rename stays, and the new field is left out of that destination, so the drawer shows it with **Send** cleared. To send the new field, rename one of the two fields, then select **Send** for the new one.
 - **A release no longer allows a rename you stored.** Access Analyzer removes that rename, and the field goes out under its default name. Your other renames and the fields you left out stay as they are.
-- **A syslog shape would no longer fit in 2,048 octets.** Access Analyzer removes every rename of the destination, so every field goes out under its default name. The fields you left out stay left out. Shorten the names, then save the destination again.
+- **The field settings of a syslog destination would no longer fit in 2,048 octets.** Access Analyzer removes every rename of the destination, so every field goes out under its default name. The fields you left out stay left out. Shorten the names, then save the destination again.
 
-After a rollback to a release without this feature, the destination sends the fields you left out again, and the renamed fields go back to their default names. That release ignores the stored shape and doesn't remove it, so the shape applies again after you upgrade.
+After a rollback to a release without this feature, the destination sends the fields you left out again, and the renamed fields go back to their default names. That release ignores the stored field settings and doesn't remove them, so they apply again after you upgrade.
 
 ## Receivers
 
-- **rsyslog and syslog-ng.** Both accept a renamed key that has an underscore. syslog-ng was checked with its key-value parser (`kv-parser`), because it has no CEF parser.
+- **rsyslog and syslog-ng.** Both accept a renamed key that has an underscore. The test used syslog-ng's key-value parser (`kv-parser`), because syslog-ng has no CEF parser.
 - **rsyslog.** The CEF parser of rsyslog (`liblognorm`) drops the first character of the first key of the extension. By default, that key is `rt`. If you rename the first key, rsyslog shows the same cut on your name.
 - **Microsoft Sentinel.** A renamed key that Sentinel maps no longer fills its column. It lands in `AdditionalExtensions` as `name=value`, with the other unmapped keys separated by semicolons. A rename of a custom field changes only its label, and the value stays in `DeviceCustomString1` to `DeviceCustomString6`. A key you leave out leaves its column empty. See [Forward Events to Microsoft Sentinel](microsoft-sentinel.md).
