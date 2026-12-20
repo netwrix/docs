@@ -17,7 +17,7 @@ Access Analyzer sends events to the forwarder. The forwarder's syslog service pa
 You need:
 
 - A Microsoft Sentinel workspace with the Common Event Format solution installed from the Content hub.
-- A Linux VM as the log forwarder, with rsyslog installed. The Azure Monitor Agent and a data collection rule (DCR) must be on it.
+- A Linux virtual machine (VM) as the log forwarder, with rsyslog installed. The Azure Monitor Agent and a data collection rule (DCR) must be on it.
 - A TLS listener on the forwarder. See [Add a TLS Listener](#add-a-tls-listener).
 
 ## Set Up the Forwarder
@@ -70,11 +70,11 @@ For the TLS options of rsyslog, see [Encrypting Syslog Traffic with TLS](https:/
 4. For **Kind**, select **Syslog over TLS**.
 5. For **Address**, enter `<forwarder-host>:6514`. The host must match the name in the listener's certificate.
 6. If a private certificate authority (CA) signed the listener's certificate, paste that CA's certificate in Privacy-Enhanced Mail (PEM) format into **CA certificate**.
-7. Leave **End each message with a line feed** off. Both framings worked in the 2026-12-10 test, and octet counting is the default. See [Forward Events to a Syslog Receiver](syslog.md#what-the-receiver-gets).
+7. Leave **End each message with a line feed** off. The test used the default, octet counting. See [Forward Events to a Syslog Receiver](syslog.md#what-the-receiver-gets).
 8. Select **Send test event**.
 9. Select **Add destination**.
 
-The test event has the CEF action `event_destination.test`. To find it, wait for the events to arrive (in the test, the first entry was queryable about 5 minutes after it was sent, and Microsoft says logs can take up to 20 minutes to appear) and run this query in the Log Analytics workspace:
+The test event has the CEF action `event_destination.test`. To find it, wait for the events to arrive (in the test, events appeared within about 15 minutes, and Microsoft says logs can take up to 20 minutes to appear) and run this query in the Log Analytics workspace:
 
 ```kusto
 CommonSecurityLog
