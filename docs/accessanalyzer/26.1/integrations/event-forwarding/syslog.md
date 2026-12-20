@@ -80,6 +80,8 @@ Leave out `DefaultNetstreamDriverCAFile` unless you require client certificates.
 
 The user that rsyslog runs as must be able to read the private key file. rsyslog drops its privileges after it starts, and a key that only `root` can read makes every TLS handshake fail.
 
+On Ubuntu, AppArmor limits the files rsyslog can read. If the listener doesn't start, rsyslog logs "Could not create tcp listener, ignoring port 6514", and `dmesg` shows `apparmor="DENIED" profile="rsyslogd"`, allow the directory of the certificate and key in `/etc/apparmor.d/local/usr.sbin.rsyslogd`, for example with the line `/etc/ssl/<your-directory>/** r,`. Then run `sudo apparmor_parser -r /etc/apparmor.d/usr.sbin.rsyslogd` and restart rsyslog.
+
 Restart rsyslog, for example with `sudo systemctl restart rsyslog`.
 
 ### Older rsyslog Versions

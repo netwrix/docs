@@ -19,10 +19,10 @@ A new destination gets the entries stored from when it starts sending, which is 
 A destination can receive an entry more than once. Drop repeats on the entry id:
 
 - Syslog and Common Event Format (CEF): `externalId`, or `cs3` with the label `auditEntryId`
-- Microsoft Sentinel: `DeviceCustomString3` in the `CommonSecurityLog` table
+- Microsoft Sentinel: `ExtID` or `DeviceCustomString3` in the `CommonSecurityLog` table
 - Splunk HTTP Event Collector (HEC): `id`
 
-If you renamed the entry id in **Fields**, drop repeats on your name for it. In CEF, `cs3` keeps its key and only its label changes, so for Sentinel use `DeviceCustomString3` whatever name you gave it. See [Event Reference](event-reference.md).
+If you renamed the entry id in **Fields**, drop repeats on your name for it. In CEF, `cs3` keeps its key and only its label changes, so for Sentinel use `DeviceCustomString3` whatever name you gave it. `ExtID` carries the `externalId` key. See [Event Reference](event-reference.md).
 
 Repeats happen in these cases:
 

@@ -97,6 +97,4 @@ After a rollback to a release without this feature, the destination sends the fi
 
 - **rsyslog and syslog-ng.** Both accept a renamed key that has an underscore. syslog-ng was checked with its key-value parser (`kv-parser`), because it has no CEF parser.
 - **rsyslog.** The CEF parser of rsyslog (`liblognorm`) drops the first character of the first key of the extension. By default, that key is `rt`. If you rename the first key, rsyslog shows the same cut on your name.
-- **Microsoft Sentinel.** Microsoft Sentinel wasn't checked with renamed keys. After you rename a key, check that the column you need still has its value. A rename of a custom field changes only its label. See [Forward Events to Microsoft Sentinel](microsoft-sentinel.md).
-
-{/* TODO(AA-2445): check renamed keys in Microsoft Sentinel in Task 14 */}
+- **Microsoft Sentinel.** A renamed key that Sentinel maps no longer fills its column. It lands in `AdditionalExtensions` as `name=value`, with the other unmapped keys separated by semicolons. A rename of a custom field changes only its label, and the value stays in `DeviceCustomString1` to `DeviceCustomString6`. A key you leave out leaves its column empty. See [Forward Events to Microsoft Sentinel](microsoft-sentinel.md).
