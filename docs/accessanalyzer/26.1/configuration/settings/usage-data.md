@@ -4,13 +4,28 @@ description: See what usage data Access Analyzer sends Netwrix, where it goes, a
 sidebar_position: 7
 ---
 
-Access Analyzer sends Netwrix usage data to help improve the product. Usage data is counts, true-or-false values, and values from fixed lists that describe the size, setup, and health of an installation. It identifies the installation, not a person. It never includes names, paths, host names, email addresses, IP addresses, or file content. Sending is on by default. On the **Usage data** page of Settings, Admins can turn it off, see every property Access Analyzer can send, and read each batch it sent in the last 7 days.
+Access Analyzer sends Netwrix usage data to help improve the product. Usage data is counts, true-or-false values, and values from fixed lists that describe the size, setup, and health of an installation and how people use it: sign-ins, the pages and reports they open, and the scans and upgrades that finish. Events about a signed-in user identify the user only by a keyed hash, never by name or email address. Usage data never includes names, paths, host names, email addresses, IP addresses, or file content. Sending is on by default. On the **Usage data** page of Settings, Admins can turn it off, see every property Access Analyzer can send, and read each batch it sent in the last 7 days.
 
 {/* TODO: add a screenshot of the Usage data page */}
 
 ## What Access Analyzer Sends
 
-Access Analyzer sends one event, the deployment snapshot (`deployment_snapshot`). The server sends a snapshot at these times, and the snapshot's `trigger` property records which one:
+Access Analyzer sends these events:
+
+| Event | When Access Analyzer queues it | Identifies |
+|---|---|---|
+| `deployment_snapshot` | At start-up, every 24 hours, and when an Admin clicks **Send snapshot now**. | The installation |
+| `user_signed_in` | A user signs in. | The user |
+| `user_sign_in_failed` | A sign-in fails after the identity provider let the user in. | The installation |
+| `$pageview` | A user opens a page of the web application. | The user |
+| `$pageleave` | A user leaves a page of the web application. | The user |
+| `scan_finished` | A discovery or classification run of a source reaches a final status: once per run, 5 to 10 minutes after the run ends. | The installation |
+| `report_viewed` | A user opens a report, a few minutes later. | The user |
+| `report_downloaded` | A user downloads a report's results, a few minutes later. | The user |
+| `report_query_run` | A user runs a query of their own in reporting, a few minutes later. | The user |
+| `upgrade_finished` | An upgrade from downloaded media ends: once per run. | The installation |
+
+The server sends a deployment snapshot at these times, and the snapshot's `trigger` property records which one:
 
 - `startup`: each time a background worker takes over scheduling jobs, such as after a restart or an upgrade.
 - `daily`: every 24 hours after that.
@@ -25,10 +40,10 @@ Each event in a batch has these fields:
 | Field | What it holds |
 |---|---|
 | `event` | The event name. |
-| `distinct_id` | The install ID: a random universally unique identifier (UUID) that Access Analyzer makes the first time the installation starts. |
+| `distinct_id` | For an event that identifies a user, the user's `user_id_hash`. For any other event, the install ID: a random universally unique identifier (UUID) that Access Analyzer makes the first time the installation starts. |
 | `uuid` | A unique ID for the event. |
 | `timestamp` | When the event happened. |
-| `properties` | The properties in the two tables that follow. |
+| `properties` | The properties in the tables that follow. |
 
 ### Properties Sent With Every Event
 
@@ -44,6 +59,16 @@ Access Analyzer adds these properties to every event. **Sent with every event** 
 | `schema_version` | Whole number |  | Version of the list of events and properties. |
 | `$geoip_disable` | True or false | Always `true` | Always true, so PostHog doesn't look up a location for the event. |
 | `$process_person_profile` | True or false | Always `false` | Always false, so PostHog makes no person profile for the event. |
+
+### Properties Sent With Every Event About a User
+
+An event that identifies a user also carries these properties. **Sent with every event about a user** on the **Usage data** page lists the same properties.
+
+| Property | Type | Values | Description |
+|---|---|---|---|
+| `user_id_hash` | SHA-256 hash |  | The user, as an HMAC-SHA-256 of their internal ID keyed with a secret that never leaves the installation. The same on every sign-in by that user and different on another installation. It is also the event's distinct_id. |
+| `$session_id` | UUID |  | Random ID of the user's session, made at sign-in and changed after 24 hours or 30 idle minutes. It isn't derived from the user or the sign-in. |
+| `role` | One of the listed values | `administrator`, `viewer`, `user_admin`, `unknown` | The user's role. |
 
 ### Deployment Snapshot Properties
 
@@ -88,8 +113,108 @@ A name with a part in angle brackets stands for one property for each value of t
 | `settings_overridden` | List | Keys of Access Analyzer's own settings | Keys of the settings changed from their defaults. Their values are never sent. |
 | `log_errors_24h_<service>` | Whole number | `<service>`: `core_api`, `core_api_worker`, `nam_listener`, `connector_api`, `platform_service`, `classification`, `common_functions`, `connector_file_server`, `connector_active_directory`, `connector_entra_id`, `connector_sharepoint`, `webapp`, `metabase`, `zitadel`, `postgres`, `clickhouse`, `redis`, `nats`, `prometheus`, `postfix_relay`, `other` | Log entries at the error, fatal, or critical level this service wrote in the last 24 hours. A connector counts the jobs it runs, `common_functions` every common function, and `other` every service not listed. |
 | `log_panics_24h_<service>` | Whole number | The same values as `log_errors_24h_<service>`. | Go panics this service logged in the last 24 hours, recovered ones included, and Go runtime crashes in the collected output of its containers. |
-| `telemetry_dropped_24h` | Whole number |  | Telemetry events dropped in the last 24 hours because the queue was full or PostHog refused them. |
+| `telemetry_dropped_24h` | Whole number |  | Telemetry events dropped in the last 24 hours because the queue was full, the day's usage events passed their cap, or PostHog refused them. |
 | `telemetry_queue_depth` | Whole number |  | Telemetry events waiting to be sent. |
+
+### Sign-In Event Properties
+
+`user_signed_in` carries this property:
+
+| Property | Type | Values | Description |
+|---|---|---|---|
+| `sign_in_provider` | One of the listed values | `local`, `ldap`, `ad`, `oidc`, `entra_oidc`, `saml`, `entra_saml`, `unknown` | How the user signed in, local for an account kept in Access Analyzer, otherwise the kind of identity provider set up for sign-in. |
+
+`user_sign_in_failed` carries no user, only this property:
+
+| Property | Type | Values | Description |
+|---|---|---|---|
+| `reason` | One of the listed values | `account_inactive`, `no_matching_user`, `email_not_verified`, `linking_conflict` | Why Access Analyzer refused the sign-in. |
+
+### Page Event Properties
+
+The web application reports page events to the server every 10 seconds, and when its tab is hidden or closed. The server checks them against this page and queues them. A page left within a second of opening, such as one that redirects to another page, sends nothing unless the browser already reported its `$pageview`.
+
+`$pageview` carries these properties:
+
+| Property | Type | Values | Description |
+|---|---|---|---|
+| `$pathname` | Route pattern | `/home`, `/reporting/*`, `/configuration/sources`, `/configuration/sources/new`, `/configuration/sources/:ID/edit`, `/configuration/classifiers`, `/configuration/classifiers/new`, `/configuration/classifiers/:ID/edit`, `/runs`, `/runs/:ID/:tab?`, `/agents`, `/service-accounts`, `/settings`, `/settings/classification/:tab?/:sourceType?`, `/settings/retention`, `/settings/feature-flags`, `/settings/ai`, `/settings/activity-monitor/:tab?`, `/settings/backups/:tab?`, `/settings/updates`, `/settings/logs`, `/settings/usage-data`, `/settings/api-access`, `/settings/users`, `/settings/authentication`, `/settings/certificates`, `/profile`, `/setup`, `/*` | The page's route pattern, such as /runs/:ID/:tab?, never its address. |
+| `$current_url` | URL | `https://app.invalid` followed by a `$pathname` value | https://app.invalid followed by the page's route pattern, so PostHog's page reports work without the real address. |
+| `product_area` | One of the listed values | `home`, `reporting`, `sources`, `classifiers`, `runs`, `agents`, `service_accounts`, `settings`, `profile`, `setup`, `other` | The part of the product the page belongs to. |
+
+`$pageleave` carries the same properties, plus how long the page was visible:
+
+| Property | Type | Values | Description |
+|---|---|---|---|
+| `$pathname` | Route pattern | `/home`, `/reporting/*`, `/configuration/sources`, `/configuration/sources/new`, `/configuration/sources/:ID/edit`, `/configuration/classifiers`, `/configuration/classifiers/new`, `/configuration/classifiers/:ID/edit`, `/runs`, `/runs/:ID/:tab?`, `/agents`, `/service-accounts`, `/settings`, `/settings/classification/:tab?/:sourceType?`, `/settings/retention`, `/settings/feature-flags`, `/settings/ai`, `/settings/activity-monitor/:tab?`, `/settings/backups/:tab?`, `/settings/updates`, `/settings/logs`, `/settings/usage-data`, `/settings/api-access`, `/settings/users`, `/settings/authentication`, `/settings/certificates`, `/profile`, `/setup`, `/*` | The page's route pattern, such as /runs/:ID/:tab?, never its address. |
+| `$current_url` | URL | `https://app.invalid` followed by a `$pathname` value | https://app.invalid followed by the page's route pattern, so PostHog's page reports work without the real address. |
+| `product_area` | One of the listed values | `home`, `reporting`, `sources`, `classifiers`, `runs`, `agents`, `service_accounts`, `settings`, `profile`, `setup`, `other` | The part of the product the page belongs to. |
+| `duration_seconds` | Whole number |  | Seconds the page was visible, up to 1800. |
+
+### Scan Event Properties
+
+`scan_finished` carries these properties:
+
+| Property | Type | Values | Description |
+|---|---|---|---|
+| `scan_type` | One of the listed values | `discovery`, `sensitive_data_scan`, `unknown` | The kind of run. |
+| `process` | One of the listed values | `discovery`, `classification`, `unknown` | The source process the run belongs to. |
+| `source_type` | One of the listed values | `file_server`, `active_directory`, `entra_id`, `sharepoint`, `custom`, `unknown` | The kind of source, custom for a source type made on this installation. |
+| `trigger` | One of the listed values | `manual`, `scheduled`, `unknown` | Whether someone started the run or its schedule did. |
+| `status` | One of the listed values | `completed`, `failed`, `stopped`, `cancelled` | How the run ended. |
+| `duration_seconds` | Number |  | Seconds from the run's start to its end, when it started. |
+| `queued_seconds` | Number |  | Seconds the run waited in the queue. |
+| `paused_seconds` | Number |  | Seconds the run was paused. |
+| `pause_reason` | One of the listed values | `blackout`, `promote`, `global`, `unknown` | Why the run was paused, for a run that ended while paused. |
+| `objects_completed` | Whole number |  | Objects the run finished. |
+| `objects_total` | Whole number |  | Objects the run found to do, when known. |
+| `retry_objects` | Whole number |  | For a completed classification run, the objects it left for the next run to try again. |
+| `ai_state` | One of the listed values | `running`, `patterns_only`, `completed`, `degraded`, `unknown` | For a classification run that used AI, how its AI judging ended. |
+| `ai_requested` | Whole number |  | For a classification run that used AI, the AI judgments it asked for. |
+| `ai_answered` | Whole number |  | For a classification run that used AI, the AI judgments it got. |
+| `ai_failed` | Whole number |  | For a classification run that used AI, the AI judgments that failed. |
+| `ai_files_judged` | Whole number |  | For a classification run that used AI, the files AI judged. |
+
+### Report Event Properties
+
+Access Analyzer reads report events from Metabase's usage records, so they arrive a few minutes after the user acts. A report that Access Analyzer ships is sent by its entity ID, which is the same on every installation. A report made on the installation is sent only as `custom`, without its ID or name.
+
+`report_viewed` carries these properties:
+
+| Property | Type | Values | Description |
+|---|---|---|---|
+| `report_kind` | One of the listed values | `built_in`, `custom` | Whether the report is one Access Analyzer ships or one made on this installation. |
+| `report_entity_id` | Report entity ID |  | The entity ID of a report Access Analyzer ships, the same on every installation. Never sent for a custom report. |
+
+`report_downloaded` carries these properties:
+
+| Property | Type | Values | Description |
+|---|---|---|---|
+| `report_kind` | One of the listed values | `built_in`, `custom` | Whether the report is one Access Analyzer ships or one made on this installation. |
+| `report_entity_id` | Report entity ID |  | The entity ID of a report Access Analyzer ships, the same on every installation. Never sent for a custom report. |
+| `format` | One of the listed values | `csv`, `xlsx`, `json`, `unknown` | The download's file format. |
+| `row_count_range` | One of the listed values | `none`, `1_to_100`, `101_to_1000`, `1001_to_10000`, `10001_to_100000`, `over_100000` | How many rows the download held, as a range. |
+
+`report_query_run` carries these properties. The query itself is never sent.
+
+| Property | Type | Values | Description |
+|---|---|---|---|
+| `native` | True or false |  | Whether the query was written in SQL rather than built with the query builder. |
+| `row_count_range` | One of the listed values | `none`, `1_to_100`, `101_to_1000`, `1001_to_10000`, `10001_to_100000`, `over_100000` | How many rows the query returned, as a range. |
+
+### Upgrade Event Properties
+
+`upgrade_finished` carries these properties:
+
+| Property | Type | Values | Description |
+|---|---|---|---|
+| `from_version` | Release version |  | The version deployed when the run started. |
+| `to_version` | Release version |  | The version the run installs. |
+| `state` | One of the listed values | `succeeded`, `failed` | How the run ended. |
+| `phase` | One of the listed values | `starting`, `preconditions`, `download`, `deploy`, `switch-source`, `wait-healthy`, `unknown` | For a failed run, the step it failed on. |
+| `exit_code` | Whole number |  | The run's exit code, when known. |
+| `duration_seconds` | Number |  | Seconds from the run's start to its end. |
+| `hold_reason` | One of the listed values | `media_release_missing`, `registry_unreachable`, `stopped_midway`, `start_failed` | Why the next automatic upgrade is held, when it is. |
 
 ## What Access Analyzer Never Sends
 
@@ -101,13 +226,16 @@ Usage data never includes:
 - Email addresses
 - IP addresses
 - Free text
+- User IDs. An event about a user carries only `user_id_hash`, a keyed hash of the user's internal ID.
+- Page addresses. Page events carry the page's route pattern, such as `/runs/:id/:tab?`, never the address the browser showed.
+- Report names and queries. A custom report is sent only as `custom`, and a query only as whether it was SQL and how many rows it returned, as a range.
 - File content
 - The license key. Access Analyzer sends only its SHA-256 hash, `license_key_hash`.
 - Setting values. Access Analyzer sends only the keys of the settings changed from their defaults, `settings_overridden`.
 
 Every event asks PostHog to skip its location lookup (`$geoip_disable`) and to make no person profile (`$process_person_profile`). PostHog sees the IP address that each batch comes from, and Netwrix's PostHog project discards it.
 
-Usage data comes only from the server. The web application loads no analytics script, so browsers send nothing to PostHog.
+Usage data goes to PostHog only from the server. The web application loads no analytics script: it reports page events to the server, which checks and queues them with the rest.
 
 ## Where Usage Data Goes
 
@@ -117,7 +245,7 @@ The server sends usage data to PostHog, the product analytics service Netwrix us
 - If your firewall allows outbound traffic only to listed hosts, allow `us.i.posthog.com` on TCP 443 from the server, or turn usage data off.
 - An air-gapped installation queues and sends nothing.
 
-Events wait in a queue on the server until PostHog accepts them. Every minute, the server sends the waiting events in batches of up to 100. The queue holds at most 10,000 events, and none older than 7 days. Past either limit, Access Analyzer drops the oldest events and counts them under **Dropped in the last 24 hours**.
+Events wait in a queue on the server until PostHog accepts them. Every minute, the server sends the waiting events in batches of up to 100. The queue holds at most 10,000 events, and none older than 7 days. Past either limit, Access Analyzer drops the oldest events and counts them under **Dropped in the last 24 hours**. Besides deployment snapshots, Access Analyzer queues at most 20,000 events a day, counted by UTC day, and drops and counts the rest of that day's events the same way.
 
 ## Open the Usage Data Page
 
@@ -135,7 +263,7 @@ Usage data is on by default, on new installations and on installations upgraded 
 1. [Open the **Usage data** page](#open-the-usage-data-page).
 2. Turn **Send usage data** off or on.
 
-The switch saves the change at once. When you turn it off, Access Analyzer deletes the events waiting to be sent, queues no new ones, and stops sending within a minute. Access Analyzer records each change in the [audit log](application.md#audit-log).
+The switch saves the change at once. When you turn it off, Access Analyzer deletes the events waiting to be sent, queues no new ones, and stops sending within a minute. When you turn it back on, Access Analyzer sends nothing that happened while it was off. A browser tab that found usage data off stops reporting page events until it reloads. Access Analyzer records each change in the [audit log](application.md#audit-log).
 
 For example, to keep a test installation from sending usage data, turn **Send usage data** off. Under **Status**, **Sending** changes to **Off**, with the reason "Usage data is turned off here, so nothing is sent."
 
@@ -145,12 +273,12 @@ For example, to keep a test installation from sending usage data, turn **Send us
 
 | Item | What it shows |
 |---|---|
-| **Install ID** | The ID sent as `distinct_id` and `nwx_install_id`, with a button that copies it. It identifies the installation, not a person. |
+| **Install ID** | The ID sent as `nwx_install_id` with every event, and as `distinct_id` with each event that doesn't identify a user, with a button that copies it. It identifies the installation, not a person. |
 | **Sending** | **On**, **Off**, or **Paused**. When nothing is sent, a line under it says why. |
 | **Last successful send** | When PostHog last accepted a batch, or **Never**. |
 | **Last failed send** | When the last attempt failed and why, or **None**. See [Troubleshoot Failed Sends](#troubleshoot-failed-sends). |
 | **Waiting to be sent** | How many events wait in the queue. |
-| **Dropped in the last 24 hours** | How many events Access Analyzer dropped in the last 24 hours, because the queue was full, the events were older than 7 days, or PostHog refused them. |
+| **Dropped in the last 24 hours** | How many events Access Analyzer dropped in the last 24 hours, because the queue was full, the events were older than 7 days, the day's events passed the daily limit, or PostHog refused them. |
 
 When nothing is sent, the line under **Sending** gives one of these reasons:
 
