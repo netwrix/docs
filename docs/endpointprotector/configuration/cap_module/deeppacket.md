@@ -105,7 +105,7 @@ Auto-refresh Certificate** and chose **Automatically** option
 **Step 4 –** Reboot the endpoint to enforce a new Certificate.
 
 :::note
-On Windows, the Endpoint Protector Client updates the certificate automatically. On macOS and Linux, you must add the new certificate to the endpoint manually. See [DPI Certificate on macOS](#dpi-certificate-on-macos) and [DPI Certificate on Linux](#dpi-certificate-on-linux).
+On Windows and Linux, the Endpoint Protector Client updates the certificate automatically. On macOS, you must add the new certificate to the endpoint manually. See [DPI Certificate on macOS](#dpi-certificate-on-macos).
 :::
 
 
@@ -177,8 +177,8 @@ select **Always Trust**.
 **Step 6 –** **Save** the changes.
 
 :::warning
-Regenerating the Server Certificate Stack requires macOS and Linux users to manually
-add the new certificate to the keychain. On Windows, Endpoint Protector updates the certificate
+Regenerating the Server Certificate Stack requires macOS users to manually
+add the new certificate to the keychain. On Windows and Linux, Endpoint Protector updates the certificate
 automatically.
 :::
 
@@ -239,8 +239,8 @@ For more details on certificate installation and management on Linux, see the fo
 
 :::warning
 Add the certificate correctly so the Endpoint Protector Client functions
-properly. If you regenerate the Server Certificate Stack, Linux users must manually reconfigure the
-certificate using the steps in this section.
+properly. If you regenerate the Server Certificate Stack, Endpoint Protector updates the certificate
+on Linux automatically.
 :::
 
 
