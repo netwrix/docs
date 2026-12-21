@@ -52,7 +52,7 @@ Access Analyzer adds these properties to every event. **Sent with every event** 
 | Property | Type | Values | Description |
 |---|---|---|---|
 | `nwx_install_id` | UUID |  | Random ID made the first time this installation starts. It identifies the installation, not a person. |
-| `license_key_hash` | SHA-256 hash |  | SHA-256 of the license key. It identifies the customer; the key itself is never sent. |
+| `license_key_hash` | SHA-256 hash |  | SHA-256 of the license key. It identifies the customer; Access Analyzer never sends the key itself. |
 | `product_version` | Release version |  | Access Analyzer release the installation runs. |
 | `size_tier` | One of the listed values | `micro`, `small`, `medium`, `large`, `enterprise`, `unknown` | Size chosen at install. |
 | `install_mode` | One of the listed values | `media`, `registry`, `airgap`, `unknown` | How the installation gets its releases. |
@@ -110,7 +110,7 @@ A name with a part in angle brackets stands for one property for each value of t
 | `api_clients_used_30d` | Whole number |  | API clients used in the last 30 days. |
 | `service_accounts_<type>` | Whole number | `<type>`: `username_password`, `client_id_secret`, `client_id_certificate`, `ssh_private_key` | Service accounts of this type. |
 | `backups_enabled_<target>` | True or false | `<target>`: `postgres`, `k3s`, `clickhouse` | Whether backups of this target are switched on. |
-| `settings_overridden` | List | Keys of Access Analyzer's own settings | Keys of the settings changed from their defaults. Their values are never sent. |
+| `settings_overridden` | List | Keys of Access Analyzer's own settings | Keys of the settings changed from their defaults. Access Analyzer never sends their values. |
 | `log_errors_24h_<service>` | Whole number | `<service>`: `core_api`, `core_api_worker`, `nam_listener`, `connector_api`, `platform_service`, `classification`, `common_functions`, `connector_file_server`, `connector_active_directory`, `connector_entra_id`, `connector_sharepoint`, `webapp`, `metabase`, `zitadel`, `postgres`, `clickhouse`, `redis`, `nats`, `prometheus`, `postfix_relay`, `other` | Log entries at the error, fatal, or critical level this service wrote in the last 24 hours. A connector counts the jobs it runs, `common_functions` every common function, and `other` every service not listed. |
 | `log_panics_24h_<service>` | Whole number | The same values as `log_errors_24h_<service>`. | Go panics this service logged in the last 24 hours, recovered ones included, and Go runtime crashes in the collected output of its containers. |
 | `telemetry_dropped_24h` | Whole number |  | Telemetry events dropped in the last 24 hours because the queue was full, the day's usage events passed their cap, or PostHog refused them. |
@@ -195,7 +195,7 @@ Access Analyzer reads report events from Metabase's usage records, so they arriv
 | `format` | One of the listed values | `csv`, `xlsx`, `json`, `unknown` | The download's file format. |
 | `row_count_range` | One of the listed values | `none`, `1_to_100`, `101_to_1000`, `1001_to_10000`, `10001_to_100000`, `over_100000` | How many rows the download held, as a range. |
 
-`report_query_run` carries these properties. The query itself is never sent.
+`report_query_run` carries these properties. Access Analyzer never sends the query itself.
 
 | Property | Type | Values | Description |
 |---|---|---|---|
@@ -245,7 +245,7 @@ The server sends usage data to PostHog, the product analytics service Netwrix us
 - If your firewall allows outbound traffic only to listed hosts, allow `us.i.posthog.com` on TCP 443 from the server, or turn usage data off.
 - An air-gapped installation queues and sends nothing.
 
-Events wait in a queue on the server until PostHog accepts them. Every minute, the server sends the waiting events in batches of up to 100. The queue holds at most 10,000 events, and none older than 7 days. Past either limit, Access Analyzer drops the oldest events and counts them under **Dropped in the last 24 hours**. Besides deployment snapshots, Access Analyzer queues at most 10,000 page events and 20,000 other events a day, counted by UTC day, and drops and counts the rest of that day's events the same way. Page events have a limit of their own, so the pages users open never crowd out the sign-in, scan, upgrade, and report events.
+Events wait in a queue on the server until PostHog accepts them. Every minute, the server sends the waiting events in batches of up to 100. The queue holds at most 10,000 events, and none older than 7 days. Past either limit, Access Analyzer drops the oldest events and counts them under **Dropped in the last 24 hours**. Besides deployment snapshots, Access Analyzer queues at most 10,000 page events and 20,000 other events a day, counted by UTC day, and drops and counts the rest of that day's events the same way. Page events have a limit of their own, so page events never use up the daily limit for sign-in, scan, upgrade, and report events.
 
 ## Open the Usage Data Page
 
