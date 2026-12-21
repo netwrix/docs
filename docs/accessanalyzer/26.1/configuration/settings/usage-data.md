@@ -245,7 +245,7 @@ The server sends usage data to PostHog, the product analytics service Netwrix us
 - If your firewall allows outbound traffic only to listed hosts, allow `us.i.posthog.com` on TCP 443 from the server, or turn usage data off.
 - An air-gapped installation queues and sends nothing.
 
-Events wait in a queue on the server until PostHog accepts them. Every minute, the server sends the waiting events in batches of up to 100. The queue holds at most 10,000 events, and none older than 7 days. Past either limit, Access Analyzer drops the oldest events and counts them under **Dropped in the last 24 hours**. Besides deployment snapshots, Access Analyzer queues at most 20,000 events a day, counted by UTC day, and drops and counts the rest of that day's events the same way.
+Events wait in a queue on the server until PostHog accepts them. Every minute, the server sends the waiting events in batches of up to 100. The queue holds at most 10,000 events, and none older than 7 days. Past either limit, Access Analyzer drops the oldest events and counts them under **Dropped in the last 24 hours**. Besides deployment snapshots, Access Analyzer queues at most 10,000 page events and 20,000 other events a day, counted by UTC day, and drops and counts the rest of that day's events the same way. Page events have a limit of their own, so the pages users open never crowd out the sign-in, scan, upgrade, and report events.
 
 ## Open the Usage Data Page
 
@@ -278,7 +278,7 @@ For example, to keep a test installation from sending usage data, turn **Send us
 | **Last successful send** | When PostHog last accepted a batch, or **Never**. |
 | **Last failed send** | When the last attempt failed and why, or **None**. See [Troubleshoot Failed Sends](#troubleshoot-failed-sends). |
 | **Waiting to be sent** | How many events wait in the queue. |
-| **Dropped in the last 24 hours** | How many events Access Analyzer dropped in the last 24 hours, because the queue was full, the events were older than 7 days, the day's events passed the daily limit, or PostHog refused them. |
+| **Dropped in the last 24 hours** | How many events Access Analyzer dropped in the last 24 hours, because the queue was full, the events were older than 7 days, the day's events passed a daily limit, or PostHog refused them. |
 
 When nothing is sent, the line under **Sending** gives one of these reasons:
 
