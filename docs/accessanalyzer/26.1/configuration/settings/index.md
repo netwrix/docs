@@ -17,6 +17,7 @@ Settings holds what applies to the whole installation rather than to one source:
 | **System** | [Backups](backups.md) and [single sign-on](single-sign-on.md) | Admin, User admin |
 | [**Activity Monitor**](../../integrations/netwrix-activity-monitor.md) | The enrollment token for Netwrix Activity Monitor agents, the enrolled agents, and the **Settings** dialog with the Activity Monitor connection settings | Admin |
 | [**System logs**](system-logs.md) | Application logs from every component, with search, filter, and download | Admin |
+| [**Usage data**](usage-data.md) | What Access Analyzer sends Netwrix to help improve the product, and the switch that stops it | Admin |
 
 ## Permissions by Role
 
