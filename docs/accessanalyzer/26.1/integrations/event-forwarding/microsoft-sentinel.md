@@ -128,7 +128,7 @@ Access Analyzer leaves out a key with no value. See [Event Reference](event-refe
 
 Five behaviors matter in Sentinel:
 
-- **`externalId` arrives in `ExtID`.** Sentinel doesn't fill `ExternalID` for it. The entry id is also in `cs3`, so use `ExtID` or `DeviceCustomString3` (label `auditEntryId`) to identify an entry, and to deduplicate. Access Analyzer sends an entry again in rare cases. If you renamed the entry id in **Fields**, `cs3` keeps its key and its column, `DeviceCustomString3`, and only the label in `DeviceCustomString3Label` changes. Deduplicate on `DeviceCustomString3`, whatever the label. See [Delivery Guarantee and Limits](delivery.md).
+- **`externalId` arrives in `ExtID`.** Sentinel doesn't fill `ExternalID` for it. The entry id is also in `cs3`, so use `ExtID` or `DeviceCustomString3` (label `eventId`) to identify an entry, and to deduplicate. Access Analyzer sends an entry again in rare cases. If you renamed the entry id in **Fields**, `cs3` keeps its key and its column, `DeviceCustomString3`, and only the label in `DeviceCustomString3Label` changes. Deduplicate on `DeviceCustomString3`, whatever the label. See [Delivery Guarantee and Limits](delivery.md).
 - **`ReceiptTime` is the raw number, not a datetime.** Use `TimeGenerated` for time filters.
 - **A semicolon in a value arrives as a space.** The agent uses semicolons to separate the extensions it doesn't map. A value such as the user agent shows two spaces where the semicolon was.
 - **A pipe in a value arrives as `\|`.** Sentinel's agent splits a value at a bare pipe, so Access Analyzer escapes each pipe. Other CEF parsers may show the backslash too.

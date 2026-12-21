@@ -18,7 +18,7 @@ A new destination gets the entries stored from when it starts sending, which is 
 
 A destination can receive an entry more than once. Use the entry id to remove duplicates (deduplicate) in your Security Information and Event Management (SIEM) system:
 
-- Syslog and Common Event Format (CEF): `externalId`, or `cs3` with the label `auditEntryId`
+- Syslog and Common Event Format (CEF): `externalId`, or `cs3` with the label `eventId`
 - Microsoft Sentinel: `ExtID` or `DeviceCustomString3` in the `CommonSecurityLog` table
 - Splunk HTTP Event Collector (HEC): `id`
 

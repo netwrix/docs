@@ -25,12 +25,12 @@ If you leave out a CEF custom field, the line carries neither the key nor its la
 
 ## Fields You Can't Leave Out
 
-Every event carries its entry id, time, and action, so you can't clear **Send** for these fields. You can rename them. Their **Send** boxes show the tooltip "Always sent".
+Every event carries its entry id, time, action, and event kind, so you can't clear **Send** for these fields. You can rename them. Their **Send** boxes show the tooltip "Always sent".
 
 | Destination | Fields that are always sent |
 |---|---|
-| Syslog | `externalId` and `cs3` (entry id), `rt` (time), and `act` (action) |
-| Splunk HEC | `id` (entry id), `createdAt` (time), and `action` |
+| Syslog | `externalId` and `cs3` (entry id), `rt` (time), `act` (action), and `cat` (event kind) |
+| Splunk HEC | `id` (entry id), `createdAt` (time), `action`, and `eventKind` (event kind) |
 
 Splunk HEC also writes `resourceType` by default, but you can leave it out.
 

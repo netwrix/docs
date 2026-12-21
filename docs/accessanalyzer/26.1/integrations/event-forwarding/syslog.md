@@ -21,7 +21,7 @@ The syslog header has these values:
 | Timestamp | The time of the entry in Coordinated Universal Time (UTC), to the microsecond |
 | Host name | The host name of the Access Analyzer server, or `-` when the name is empty, longer than 255 octets, or has characters other than printable American Standard Code for Information Interchange (ASCII) characters without spaces |
 | App name | `access-analyzer` |
-| Process ID | `core-api` |
+| Process ID | `-`, the nil value of RFC 5424 |
 | Message ID | `audit` |
 | Structured data | None |
 
@@ -151,7 +151,7 @@ On the receiver, look for a message whose CEF action is `event_destination.test`
 Each message is one line, like this one:
 
 ```text
-<110>1 2026-12-19T04:25:40.374331Z aa.example.com access-analyzer core-api audit - CEF:0|Netwrix|Access Analyzer|1.0.0|app_setting.update|app_setting.update|3|rt=1797654340374 externalId=6938b3f1-b4ed-4ed8-bd86-158d98c63c80 cat=audit act=app_setting.update suser=admin@example.com suid=54e6f05f-f2b5-430a-9abb-646cc7801c76 src=192.0.2.10 requestClientApplication=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 cs1Label=resourceType cs1=AppSetting cs2Label=resourceId cs2=activitymonitor_connection_timeout cs3Label=auditEntryId cs3=6938b3f1-b4ed-4ed8-bd86-158d98c63c80 outcome=success cs6Label=result cs6=succeeded cs5Label=actorKind cs5=user dvchost=aa.example.com
+<110>1 2026-12-19T04:25:40.374331Z aa.example.com access-analyzer - audit - CEF:0|Netwrix|Access Analyzer|1.0.0|app_setting.update|app_setting.update|3|rt=1797654340374 externalId=6938b3f1-b4ed-4ed8-bd86-158d98c63c80 cat=audit act=app_setting.update suser=admin@example.com suid=54e6f05f-f2b5-430a-9abb-646cc7801c76 src=192.0.2.10 requestClientApplication=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 cs1Label=resourceType cs1=AppSetting cs2Label=resourceId cs2=activitymonitor_connection_timeout cs3Label=eventId cs3=6938b3f1-b4ed-4ed8-bd86-158d98c63c80 outcome=success cs6Label=result cs6=succeeded cs5Label=actorKind cs5=user dvchost=aa.example.com
 ```
 
-Access Analyzer sends an entry again in rare cases. Deduplicate on the entry id: `externalId`, or `cs3` with the label `auditEntryId`. If you renamed the entry id in **Fields**, deduplicate on your name for it. In CEF, `cs3` keeps its key and only its label changes. See [Delivery Guarantee and Limits](delivery.md) and [Event Reference](event-reference.md).
+Access Analyzer sends an entry again in rare cases. Deduplicate on the entry id: `externalId`, or `cs3` with the label `eventId`. If you renamed the entry id in **Fields**, deduplicate on your name for it. In CEF, `cs3` keeps its key and only its label changes. See [Delivery Guarantee and Limits](delivery.md) and [Event Reference](event-reference.md).

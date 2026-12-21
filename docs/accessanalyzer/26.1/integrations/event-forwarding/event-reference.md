@@ -13,8 +13,8 @@ The rows follow the order that a CEF line writes its fields. For a syslog destin
 | Field | CEF key | HEC name (in `event`) | Notes |
 |---|---|---|---|
 | Time | `rt`, in milliseconds since 1970 | `createdAt` | `createdAt` is a Request for Comments (RFC) 3339 time in Coordinated Universal Time (UTC), with up to six fractional digits and no trailing zeros, for audit log entries and test events alike. The syslog header also carries the time, to the microsecond. The HEC envelope `time` is in seconds with milliseconds. |
-| Entry id | `externalId`, and `cs3` with `cs3Label=auditEntryId` | `id` | Deduplicate on this value. If you renamed the entry id in **Fields**, deduplicate on your name for it. In CEF, a rename of `externalId` changes that key itself, while a rename of `cs3` changes only its label `cs3Label`, and `cs3` keeps its key. |
-| Category | `cat`, always `audit` | None | |
+| Entry id | `externalId`, and `cs3` with `cs3Label=eventId` | `id` | Deduplicate on this value. If you renamed the entry id in **Fields**, deduplicate on your name for it. In CEF, a rename of `externalId` changes that key itself, while a rename of `cs3` changes only its label `cs3Label`, and `cs3` keeps its key. |
+| Event kind | `cat`, always `audit` | `eventKind`, always `audit` | Tells event kinds apart. You can't leave it out in **Fields**. |
 | Action | `act`, and the CEF header's event class ID and name | `action` | Such as `user.login`. |
 | Actor name | `suser` | `user.name` and `user.email`, or `apiClient.name` | For a user, `suser` is the email, or the name when there is no email. For an application programming interface (API) client, it is the client's name, or its id when the name is empty or the client no longer exists. |
 | Actor id | `suid` | `userId` and `user.id`, or `apiClientId` | The user's id, or else the API client's id. |
@@ -34,7 +34,7 @@ The rows follow the order that a CEF line writes its fields. For a syslog destin
 
 The CEF header is `CEF:0|Netwrix|Access Analyzer|<version>|<action>|<action>|3|`. The severity is always `3`.
 
-A HEC event writes its keys in this order: `id`, `action`, `resourceType`, `resourceId`, `ipAddress`, `userAgent`, `changes`, `metadata`, `description`, `userId`, `user`, `apiClientId`, `apiClient`, `result`, `actorKind`, `createdAt`. HEC always writes `id`, `action` and `createdAt`, even when a value is empty, and you can't leave them out in **Fields**. It writes `resourceType` even when it is empty, unless you leave it out in **Fields**. It leaves out every other key that has no value. The envelope around `event` also carries `time`, `host`, `source`, `sourcetype` and `index`. See [Forward Events to Splunk](splunk-hec.md).
+A HEC event writes its keys in this order: `eventKind`, `id`, `action`, `resourceType`, `resourceId`, `ipAddress`, `userAgent`, `changes`, `metadata`, `description`, `userId`, `user`, `apiClientId`, `apiClient`, `result`, `actorKind`, `createdAt`. HEC always writes `eventKind`, `id`, `action` and `createdAt`, even when a value is empty, and you can't leave them out in **Fields**. It writes `resourceType` even when it is empty, unless you leave it out in **Fields**. It leaves out every other key that has no value. The envelope around `event` also carries `time`, `host`, `source`, `sourcetype` and `index`. See [Forward Events to Splunk](splunk-hec.md).
 
 ## Value Rules
 
@@ -55,13 +55,13 @@ The audit log also records that someone ran a test, under the same action `event
 This message is a user's successful change to an app setting, as one line:
 
 ```text
-<110>1 2026-12-19T04:25:40.374331Z aa.example.com access-analyzer core-api audit - CEF:0|Netwrix|Access Analyzer|1.0.0|app_setting.update|app_setting.update|3|rt=1797654340374 externalId=6938b3f1-b4ed-4ed8-bd86-158d98c63c80 cat=audit act=app_setting.update suser=admin@example.com suid=54e6f05f-f2b5-430a-9abb-646cc7801c76 src=192.0.2.10 requestClientApplication=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 cs1Label=resourceType cs1=AppSetting cs2Label=resourceId cs2=activitymonitor_connection_timeout cs3Label=auditEntryId cs3=6938b3f1-b4ed-4ed8-bd86-158d98c63c80 outcome=success cs6Label=result cs6=succeeded cs5Label=actorKind cs5=user dvchost=aa.example.com
+<110>1 2026-12-19T04:25:40.374331Z aa.example.com access-analyzer - audit - CEF:0|Netwrix|Access Analyzer|1.0.0|app_setting.update|app_setting.update|3|rt=1797654340374 externalId=6938b3f1-b4ed-4ed8-bd86-158d98c63c80 cat=audit act=app_setting.update suser=admin@example.com suid=54e6f05f-f2b5-430a-9abb-646cc7801c76 src=192.0.2.10 requestClientApplication=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 cs1Label=resourceType cs1=AppSetting cs2Label=resourceId cs2=activitymonitor_connection_timeout cs3Label=eventId cs3=6938b3f1-b4ed-4ed8-bd86-158d98c63c80 outcome=success cs6Label=result cs6=succeeded cs5Label=actorKind cs5=user dvchost=aa.example.com
 ```
 
 This message is a failed action by an API client. The API client's id is in `cs4`, and `outcome=failure` goes with `cs6=failed`:
 
 ```text
-<110>1 2026-12-19T04:26:06.788534Z aa.example.com access-analyzer core-api audit - CEF:0|Netwrix|Access Analyzer|1.0.0|app_setting.update|app_setting.update|3|rt=1797654366788 externalId=398a447a-0276-499f-8295-4ca3a51d6906 cat=audit act=app_setting.update suser=siem-export suid=bbc7f043-a353-428a-8d1e-b3a5745a0f12 src=192.0.2.10 requestClientApplication=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 cs1Label=resourceType cs1=AppSetting cs2Label=resourceId cs2=activitymonitor_connection_timeout cs3Label=auditEntryId cs3=398a447a-0276-499f-8295-4ca3a51d6906 cs4Label=apiClientId cs4=bbc7f043-a353-428a-8d1e-b3a5745a0f12 outcome=failure cs6Label=result cs6=failed cs5Label=actorKind cs5=integration dvchost=aa.example.com
+<110>1 2026-12-19T04:26:06.788534Z aa.example.com access-analyzer - audit - CEF:0|Netwrix|Access Analyzer|1.0.0|app_setting.update|app_setting.update|3|rt=1797654366788 externalId=398a447a-0276-499f-8295-4ca3a51d6906 cat=audit act=app_setting.update suser=siem-export suid=bbc7f043-a353-428a-8d1e-b3a5745a0f12 src=192.0.2.10 requestClientApplication=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 cs1Label=resourceType cs1=AppSetting cs2Label=resourceId cs2=activitymonitor_connection_timeout cs3Label=eventId cs3=398a447a-0276-499f-8295-4ca3a51d6906 cs4Label=apiClientId cs4=bbc7f043-a353-428a-8d1e-b3a5745a0f12 outcome=failure cs6Label=result cs6=failed cs5Label=actorKind cs5=integration dvchost=aa.example.com
 ```
 
 ## Example Splunk Event
@@ -69,7 +69,7 @@ This message is a failed action by an API client. The API client's id is in `cs4
 This event is a user's successful change to an app setting, as one line of JSON:
 
 ```json
-{"time":1797654308.848,"host":"aa.example.com","source":"access-analyzer","sourcetype":"netwrix:access-analyzer:audit","index":"main","event":{"id":"0b2add84-eb58-41c5-af1c-b998b4b20ecd","action":"app_setting.update","resourceType":"AppSetting","resourceId":"activitymonitor_connection_timeout","ipAddress":"192.0.2.10","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","changes":{"activitymonitor_connection_timeout":{"before":700,"after":701}},"userId":"54e6f05f-f2b5-430a-9abb-646cc7801c76","user":{"id":"54e6f05f-f2b5-430a-9abb-646cc7801c76","name":"Admin","email":"admin@example.com"},"result":"succeeded","actorKind":"user","createdAt":"2026-12-19T04:25:08.848577Z"}}
+{"time":1797654308.848,"host":"aa.example.com","source":"access-analyzer","sourcetype":"netwrix:access-analyzer:audit","index":"main","event":{"eventKind":"audit","id":"0b2add84-eb58-41c5-af1c-b998b4b20ecd","action":"app_setting.update","resourceType":"AppSetting","resourceId":"activitymonitor_connection_timeout","ipAddress":"192.0.2.10","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","changes":{"activitymonitor_connection_timeout":{"before":700,"after":701}},"userId":"54e6f05f-f2b5-430a-9abb-646cc7801c76","user":{"id":"54e6f05f-f2b5-430a-9abb-646cc7801c76","name":"Admin","email":"admin@example.com"},"result":"succeeded","actorKind":"user","createdAt":"2026-12-19T04:25:08.848577Z"}}
 ```
 
 ## Rename or Leave Out Fields
