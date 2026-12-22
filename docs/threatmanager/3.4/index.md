@@ -15,6 +15,11 @@ own business processes using integrated PowerShell or webhook facilities.
 Threat Manager can also deliver threat data to administrators in their preferred applications,
 including Microsoft Teams, Slack, ServiceNow, and a wide variety of SIEM platforms.
 
+## Breaking Changes
+
+Review the [Breaking Changes in 3.4](/docs/threatmanager/3.4/breakingchanges.md) page before you
+upgrade. It lists the changes that alter existing behavior.
+
 ## Architecture
 
 The following diagram is a visual representation of Threat Manager architecture. It maps out the

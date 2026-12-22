@@ -28,8 +28,8 @@ The Processing tab contains the configuration options for processing the threat.
 
 - Threat Level – The relative severity level, or risk level, of the threat. Threat level controls
   the visibility of the threat and lets you sort, filter, and influence various dashboards and
-  visualizations throughout the console. This setting doesn't influence the behavior of the threat
-  response.
+  visualizations throughout the console. Apart from the Audit and Informational levels (see the
+  warning below), this setting doesn't influence the behavior of the threat response.
     - High – Indicates a serious threat that should be investigated immediately. The high threat
       level setting can be used as a filter on the [Threats Page](/docs/threatmanager/3.4/administration/threats/threats.md).
     - Medium – Indicates a potentially serious threat of activities leading to a serious threat that
@@ -37,13 +37,22 @@ The Processing tab contains the configuration options for processing the threat.
       [Threats Page](/docs/threatmanager/3.4/administration/threats/threats.md).
     - Low – Indicates activity that is a potential risk or a bad practice. The low threat level
       setting can be used as a filter on the [Threats Page](/docs/threatmanager/3.4/administration/threats/threats.md).
-    - Audit – Indicates activity that isn't necessarily a threat, but should be monitored. The
-      audit setting can be used as a filter on the [Threats Page](/docs/threatmanager/3.4/administration/threats/threats.md). Some threats will
+    - Audit – Indicates activity that isn't necessarily a threat, but should be monitored, such as
+      first-time client use or first-time host use, which can be common events but may also
+      indicate a threat. The audit setting can be used as a filter on the [Threats Page](/docs/threatmanager/3.4/administration/threats/threats.md). Some threats will
       auto-escalate from audit to a higher level, for example, threats with a high threat event
-      count or if the perpetrators of the threat are sensitive users. Audit events are also shown on
-      the [Home Page](/docs/threatmanager/3.4/administration/home.md).
-    - Informational – Indicates first-time client use or first-time host use, which can be common
-      events but may also indicate a threat
+      count or if the perpetrators of the threat are sensitive users. Audit threats are hidden from
+      the threat timeline by default and appear when Audit is selected in the Level filter. Audit
+      events are also shown on the [Home Page](/docs/threatmanager/3.4/administration/home.md).
+    - Informational – Indicates activity that doesn't need follow-up. Informational threats don't
+      escalate to a higher level based on the number of events. They are hidden from the threat timeline by default and appear
+      when Informational is selected in the Level filter.
+
+:::warning Change in Threat Manager 3.4
+Starting in Threat Manager 3.4, threats at the Audit and Informational levels no longer trigger email alerts, SIEM alerts, or playbook responses. A 
+response is triggered only when the threat escalates to Low or higher. See
+[Breaking Changes in 3.4](/docs/threatmanager/3.4/breakingchanges.md) for all changes in this release.
+:::
 
 **Threat Response:**
 

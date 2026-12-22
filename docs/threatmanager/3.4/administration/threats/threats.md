@@ -36,8 +36,9 @@ The Threats list is displayed below the Historical Events section.
 
 ![threatlist](/images/threatmanager/3.0/administration/threatlist.webp)
 
-The list displays threats that have a threat level of Low, Medium, High, or Audit for the selected
-timeframe. Each threat in the list contains a link which opens the
+The list displays threats that have a threat level of Low, Medium, or High for the selected
+timeframe. Audit and Informational threats are hidden by default and appear when they are selected
+in the Level filter. Each threat in the list contains a link which opens the
 [User Details Page](/docs/threatmanager/3.4/administration/threats/activedirectoryobjects/user.md) or the [Group Details Page](/docs/threatmanager/3.4/administration/threats/activedirectoryobjects/group.md) and a
 host link which opens the [Host Details Page](/docs/threatmanager/3.4/administration/threats/activedirectoryobjects/host.md). In addition, threats have an
 Edit button which opens the Edit Threats window. The View Details button opens the
@@ -65,6 +66,7 @@ additional information:
 
 The Level section displays the threat types which can be selected for filtering. Levels are assigned
 or configured on the [Threat Detection Page](/docs/threatmanager/3.4/configuration/threatdetection/threatdetection.md).
+Only the levels that have threats in the selected timeframe are listed, with High first.
 
 ### Tags
 
