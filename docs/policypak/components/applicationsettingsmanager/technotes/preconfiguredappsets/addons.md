@@ -1,6 +1,6 @@
 ---
 title: "Firefox: Can I enable / disable add-ons for Firefox?"
-description: "Firefox: Can I enable / disable add-ons for Firefox?"
+description: "Watch a video showing how PolicyPak lets you enable or disable add-ons for Firefox and manage Firefox add-ons using Group Policy."
 sidebar_position: 160
 ---
 

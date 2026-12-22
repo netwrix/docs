@@ -1,6 +1,6 @@
 ---
 title: "Forged PAC"
-description: "Forged PAC Analytic Type"
+description: "Configure the Forged PAC analytic policy in Threat Prevention to detect Kerberos tickets with a modified PAC, and review incident details in the data grid."
 sidebar_position: 70
 ---
 

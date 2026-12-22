@@ -1,6 +1,6 @@
 ---
 title: "Create a New Entry from Scratch"
-description: "Create a New Entry from Scratch"
+description: "Fill out a form in Netwrix Password Secure and save a password with an organization unit, permission template, username, URL, and tags."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Privilege Creep/Escalation"
-description: "Privilege Creep/Escalation"
+description: "Use Threat Prevention Privilege Creep/Escalation to search an Account Name and view the last twenty successful group modification events."
 sidebar_position: 30
 ---
 

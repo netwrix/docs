@@ -1,6 +1,6 @@
 ---
 title: "Workday"
-description: "Workday"
+description: "Set up the Identity Manager Workday connector to export users and groups from a Workday instance, with connection settings, XPath attributes, and CSV output."
 sidebar_position: 330
 ---
 

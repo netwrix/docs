@@ -1,6 +1,6 @@
 ---
 title: "Enterprise Password Enforcer"
-description: "Enterprise Password Enforcer"
+description: "Learn how Threat Prevention blocks breached and well-known passwords, shows users why a change failed, and covers Microsoft Entra ID resets."
 sidebar_position: 20
 ---
 

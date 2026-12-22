@@ -1,6 +1,6 @@
 ---
 title: "0-AzureSQL_InstanceDiscovery Job"
-description: "0-AzureSQL_InstanceDiscovery Job"
+description: "Find out how Access Analyzer discovers Azure SQL Server Instances from target endpoints and gathers instance connection details using the SQL Data Collector."
 sidebar_position: 10
 ---
 

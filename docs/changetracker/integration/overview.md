@@ -1,7 +1,7 @@
 ---
 title: "Integrations"
-description: "Integrations"
-sidebar_position: 110
+description: "Find the integrations Netwrix Change Tracker supports, including Netwrix products, the API, IT Service Management, Splunk, and VMware."
+sidebar_position: 100
 ---
 
 # Integrations

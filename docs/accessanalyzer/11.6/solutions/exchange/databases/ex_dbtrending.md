@@ -1,6 +1,6 @@
 ---
 title: "EX_DBTrending"
-description: "EX_DBTrending"
+description: "Learn how the Access Analyzer EX_DBTrending job projects mailbox and public folder database growth and which analysis tasks and report it produces."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SharePointAccess Data Collector"
-description: "SharePointAccess Data Collector"
+description: "Learn how the SharePointAccess (SPAA) Data Collector audits access, group membership, and content in SharePoint on-premises and SharePoint Online."
 sidebar_position: 330
 ---
 

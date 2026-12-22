@@ -1,6 +1,6 @@
 ---
 title: "Agent Backup"
-description: "Agent Backup"
+description: "Back up Activity Monitor Agent configuration, passwords, Active Directory event data, and activity logs on file system servers and domain controllers."
 sidebar_position: 10
 ---
 

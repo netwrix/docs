@@ -1,6 +1,6 @@
 ---
 title: "Authentication"
-description: "Authentication"
+description: "Use a PowerShell script to authenticate to the Change Tracker API, create a session, and learn when to use an API key instead."
 sidebar_position: 20
 ---
 

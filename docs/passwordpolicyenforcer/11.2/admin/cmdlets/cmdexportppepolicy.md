@@ -1,6 +1,6 @@
 ---
 title: "Export-PPEPolicy"
-description: "Export-PPEPolicy"
+description: "Use the Export-PPEPolicy cmdlet to export a Password Policy Enforcer policy to a file. See the syntax, parameters, and an example."
 sidebar_position: 40
 ---
 

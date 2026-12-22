@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Registry Key Configuration"
-description: "Active Directory Registry Key Configuration"
+description: "Review registry keys for Netwrix Auditor that control Active Directory security log backups, audit check errors, and SQL and database timeouts."
 sidebar_position: 100
 ---
 

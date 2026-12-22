@@ -1,6 +1,6 @@
 ---
 title: "Manage Firefox using Group Policy, SCCM, or your own management tool"
-description: "Manage Firefox using Group Policy, SCCM, or your own management tool"
+description: "Watch a video showing how PolicyPak manages and locks down Firefox settings like the Home Page using Group Policy, SCCM, or your own management tool."
 sidebar_position: 10
 ---
 # Manage Firefox using Group Policy, SCCM, or your own management tool

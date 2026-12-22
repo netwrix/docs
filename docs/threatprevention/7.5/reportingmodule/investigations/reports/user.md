@@ -1,6 +1,6 @@
 ---
 title: "User Details"
-description: "User Details Page"
+description: "See a user's profile details and the groups they are a direct member of or an indirect member of through nested groups in Threat Prevention."
 sidebar_position: 30
 ---
 

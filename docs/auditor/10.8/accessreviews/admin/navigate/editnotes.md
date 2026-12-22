@@ -1,6 +1,6 @@
 ---
 title: "Edit Notes Window"
-description: "Edit Notes Window"
+description: "Learn how to add or edit a note in Auditor by selecting an item, clicking Edit Notes, typing in the textbox, and clicking OK."
 sidebar_position: 20
 ---
 

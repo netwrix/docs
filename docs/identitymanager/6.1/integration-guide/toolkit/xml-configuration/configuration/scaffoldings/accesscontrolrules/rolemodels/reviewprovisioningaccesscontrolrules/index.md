@@ -1,6 +1,6 @@
 ---
 title: "ReviewProvisioningAccessControlRules"
-description: "ReviewProvisioningAccessControlRules"
+description: "Generate the right to access the review provisioning pages for an entity type and profile in Identity Manager, with a dashboard shortcut."
 sidebar_position: 110
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Work with Collected Data"
-description: "Work with Collected Data"
+description: "Run example Splunk searches on Netwrix Auditor data by index, fields, or CIM data model, including user account creation and deletion events."
 sidebar_position: 20
 ---
 

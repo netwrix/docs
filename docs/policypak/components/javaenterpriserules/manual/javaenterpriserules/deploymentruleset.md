@@ -1,6 +1,6 @@
 ---
 title: "Checking the Active Deployment Rule Set"
-description: "Checking the Active Deployment Rule Set"
+description: "Learn how to check the active Java Deployment Rule Set on a machine from the Security tab, so PolicyPak Java Rules Manager applies the expected rules."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "General Tab"
-description: "General Tab"
+description: "Use the General tab in Access Analyzer job properties to change the job name and description, set the log level, write CSV files, and set a timeout."
 sidebar_position: 10
 ---
 

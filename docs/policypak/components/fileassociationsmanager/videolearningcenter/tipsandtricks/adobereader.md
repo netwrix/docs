@@ -1,6 +1,6 @@
 ---
 title: "Force IE to use Adobe Reader for PDFs"
-description: "Force IE to use Adobe Reader for PDFs"
+description: "Learn how Netwrix PolicyPak Application Manager and File Associations Manager make PDF links open in Adobe Reader instead of Internet Explorer."
 sidebar_position: 10
 ---
 # Force IE to use Adobe Reader for PDFs

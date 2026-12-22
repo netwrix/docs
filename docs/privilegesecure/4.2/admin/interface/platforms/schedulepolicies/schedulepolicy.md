@@ -1,6 +1,6 @@
 ---
 title: "Add Schedule Policy"
-description: "Add Schedule Policy"
+description: "Learn how to add a schedule policy in Privilege Secure by choosing a frequency of every X hours, every X days, weekly, or monthly, then saving it."
 sidebar_position: 10
 ---
 

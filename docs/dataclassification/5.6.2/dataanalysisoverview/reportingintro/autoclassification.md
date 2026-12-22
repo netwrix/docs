@@ -1,6 +1,6 @@
 ---
 title: "Queued and Custom Reports"
-description: "Queued and Custom Reports"
+description: "Download large search exports from the Queued Reports dashboard, and add custom reports to the main reports list by deploying a plugin in Data Classification."
 sidebar_position: 40
 ---
 

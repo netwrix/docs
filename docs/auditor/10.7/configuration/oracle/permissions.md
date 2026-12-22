@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Oracle Database Auditing"
-description: "Permissions for Oracle Database Auditing"
+description: "Learn which privileges Netwrix Auditor needs for Oracle Database auditing and how to grant CREATE SESSION and SELECT to an existing or new account."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure an Incremental Job"
-description: "Configure an Incremental Job"
+description: "Make a Usercube job incremental with DoNotDeleteChanges, SetRecentlyModifiedFlagTask, and Dirty so tasks run only on modified resources."
 sidebar_position: 40
 ---
 

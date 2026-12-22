@@ -1,6 +1,6 @@
 ---
 title: "Internet Explorer: Why Internet Explorer is not launching after I apply \"Perform ACL Lockdown\"?"
-description: "Internet Explorer: Why Internet Explorer is not launching after I apply \"Perform ACL Lockdown\"?"
+description: "Learn why iexplorer.exe closes and Internet Explorer fails to launch after you select Perform ACL Lockdown in PolicyPak, and how to uncheck the option."
 sidebar_position: 380
 ---
 

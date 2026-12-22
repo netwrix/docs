@@ -1,6 +1,6 @@
 ---
 title: "Version 8.16.6.30233"
-description: "Version 8.16.6.30233"
+description: "Password Secure 8.16.6.30233 release notes: Public objects are now Shared in the FullClient and Web Application, and a Server fix."
 sidebar_position: 90
 ---
 

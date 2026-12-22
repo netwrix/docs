@@ -1,6 +1,6 @@
 ---
 title: "Fine-Tune Your Plan and Edit Settings"
-description: "Fine-Tune Your Plan and Edit Settings"
+description: "Edit Auditor monitoring plan settings, including the plan name, data collection account, Audit Database, and Activity Summary delivery and recipients."
 sidebar_position: 210
 ---
 

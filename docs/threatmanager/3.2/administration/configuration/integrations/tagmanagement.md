@@ -1,6 +1,6 @@
 ---
 title: "Tag Management Page"
-description: "Tag Management Page"
+description: "Learn how to add custom tags in Threat Manager, view built-in tags, and apply or remove tags on user, group, file, and computer objects."
 sidebar_position: 100
 ---
 

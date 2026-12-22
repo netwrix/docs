@@ -1,6 +1,6 @@
 ---
 title: "Threats Page"
-description: "Threats Page"
+description: "Investigate threats in Threat Manager with a historical timeline and filters for type, level, tags, host, user, and status."
 sidebar_position: 30
 ---
 

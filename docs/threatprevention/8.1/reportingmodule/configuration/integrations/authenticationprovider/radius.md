@@ -1,6 +1,6 @@
 ---
 title: "RADIUS"
-description: "RADIUS Authentication Provider"
+description: "Set up a RADIUS authentication provider in Threat Prevention, including proxy server, port, shared secret, MFA dialog text, and user access."
 sidebar_position: 10
 ---
 

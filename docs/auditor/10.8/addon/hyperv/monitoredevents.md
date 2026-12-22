@@ -1,6 +1,6 @@
 ---
 title: "Monitoring Scope"
-description: "Monitoring Scope"
+description: "Review the events Auditor can report for virtual machines, hypervisor hosts, host clusters, host groups, private clouds, VM networks, and user roles."
 sidebar_position: 50
 ---
 

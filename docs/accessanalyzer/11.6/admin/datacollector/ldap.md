@@ -1,6 +1,6 @@
 ---
 title: "LDAP Data Collector"
-description: "LDAP Data Collector"
+description: "Configure LDAP queries in Enterprise Auditor to return Active Directory objects and attributes using filters, wildcards, and connection options."
 sidebar_position: 250
 ---
 

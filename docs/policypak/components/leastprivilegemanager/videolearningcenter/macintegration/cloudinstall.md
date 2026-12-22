@@ -1,6 +1,6 @@
 ---
 title: "PolicyPakfor MacOS Installation (using PolicyPak Cloud)"
-description: "PolicyPakfor MacOS Installation (using PolicyPak Cloud)"
+description: "Learn how to get PolicyPak installed quickly on your Macs using PolicyPak Cloud with this guide."
 sidebar_position: 10
 ---
 

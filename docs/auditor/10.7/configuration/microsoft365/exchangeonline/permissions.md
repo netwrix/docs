@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Exchange Online Auditing"
-description: "Permissions for Exchange Online Auditing"
+description: "Set up a Microsoft Entra ID app with the permissions and roles Auditor needs to audit Exchange Online, including non-owner mailbox access auditing."
 sidebar_position: 20
 ---
 

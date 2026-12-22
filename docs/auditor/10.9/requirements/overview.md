@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Review the requirements for the server where Netwrix Auditor is installed, plus the architecture, components, data sources, and workflow stages."
 sidebar_position: 20
 ---
 # Requirements
@@ -61,7 +61,7 @@ The general workflow stages are as follows:
     consolidate data from multiple independent sources (event logs, configuration snapshots,
     change history records, etc.). Netwrix Auditor Server and Integration API implement this
     capability.
-  - See the [Integration API](/docs/auditor/10.9/api/overview.md) topic for additional information on custom data
+  - See the [Integration API](/docs/auditor/10.9/integrations/api/overview.md) topic for additional information on custom data
     source processing workflow.
 - Netwrix Auditor stores audit data in the Audit databases and the repository (Long-Term Archive)
   and preserves it there according to the corresponding retention settings.

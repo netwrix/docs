@@ -1,6 +1,6 @@
 ---
 title: "Collect Diagnostics"
-description: "Collect Diagnostics"
+description: "Learn how PolicyPak for Mac automatically locates all relevant logs and zips them up, ready for investigation by the PolicyPak team."
 sidebar_position: 140
 ---
 

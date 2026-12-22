@@ -1,6 +1,6 @@
 ---
 title: "Nutanix Activity Auditing Configuration"
-description: "Nutanix Activity Auditing Configuration"
+description: "Learn how to configure Netwrix Activity Monitor to monitor Nutanix devices by creating a REST API access user on the Nutanix Files server."
 sidebar_position: 20
 ---
 

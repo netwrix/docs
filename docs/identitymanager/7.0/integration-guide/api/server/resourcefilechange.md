@@ -1,5 +1,6 @@
 ---
 title: "ResourceFileChange"
+description: "Return all resource file changes for a job instance identifier in Identity Manager, and filter them by change operation type or set a page size."
 sidebar_position: 12
 ---
 

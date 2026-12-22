@@ -1,6 +1,6 @@
 ---
 title: "Create a Role Manually"
-description: "Create a Role Manually"
+description: "Learn how to create a single role manually in Identity Manager, fill in its fields, add a navigation rule, and verify the role and rule were created."
 sidebar_position: 30
 ---
 

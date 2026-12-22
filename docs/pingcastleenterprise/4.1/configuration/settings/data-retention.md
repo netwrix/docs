@@ -1,4 +1,5 @@
 ---
+description: "Configure PingCastle Enterprise data retention: cap user lists in HTML reports, archive reports after a set number of days, and set audit log retention."
 sidebar_position: 7
 ---
 import Tabs from '@theme/Tabs';

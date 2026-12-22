@@ -1,4 +1,5 @@
 ---
+description: "Configure the PingCastle Enterprise support link, HTTPS redirection, and allowed hosts, with changes taking effect in about 30 seconds without a restart."
 sidebar_position: 6
 ---
 # Application

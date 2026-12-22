@@ -1,6 +1,6 @@
 ---
 title: "Least Privilege Manager for Mac: Mount / Unmount Part I"
-description: "Least Privilege Manager for Mac: Mount / Unmount Part I"
+description: "Watch a quick tour of Netwrix PolicyPak Least Privilege Manager for Mac showing how to Allow, Block, and Elevate mounting of USB and DMG."
 sidebar_position: 100
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure ConnectWise"
-description: "Configure ConnectWise"
+description: "Run the ConfigureConnection.exe wizard to connect Netwrix Auditor to ConnectWise Manage, set ticket routing, and map activity record fields to ticket fields."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Host Investigation Dashboard"
-description: "Host Investigation Dashboard"
+description: "Open the Host Investigation dashboard in the Netwrix Activity Monitor App for QRadar to review a host's file activity, users, resources, and offenses."
 sidebar_position: 60
 ---
 

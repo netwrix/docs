@@ -1,6 +1,6 @@
 ---
 title: "Content Tab"
-description: "Content Tab"
+description: "Learn how to configure Content Advisor settings on the Content tab with PolicyPak Application Settings Manager to allow or block websites in IE."
 sidebar_position: 40
 ---
 

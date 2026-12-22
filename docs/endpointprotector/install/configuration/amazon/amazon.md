@@ -1,6 +1,6 @@
 ---
 title: "Amazon Web Services"
-description: "Amazon Web Services"
+description: "Learn how to get the Endpoint Protector AMI, launch an EC2 instance, configure network settings, request an Elastic IP, and secure your instance in AWS."
 sidebar_position: 10
 ---
 

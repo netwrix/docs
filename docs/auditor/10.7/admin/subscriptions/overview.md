@@ -1,6 +1,6 @@
 ---
 title: "Subscriptions"
-description: "Subscriptions"
+description: "Learn how Netwrix Auditor subscriptions schedule email delivery of reports, search results, and risk assessment overview, including on-demand delivery."
 sidebar_position: 60
 ---
 

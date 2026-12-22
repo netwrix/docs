@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak & Citrix XenApp"
-description: "PolicyPak & Citrix XenApp"
+description: "See how Netwrix PolicyPak adds Group Policy support to Citrix XenApp streamed apps and locks users down so they can't work around settings."
 sidebar_position: 20
 ---
 # PolicyPak & Citrix XenApp

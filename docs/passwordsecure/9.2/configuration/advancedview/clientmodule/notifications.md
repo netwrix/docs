@@ -1,6 +1,6 @@
 ---
 title: "Notifications"
-description: "Notifications"
+description: "Configure Netwrix Password Secure notifications for records, mark them as read or unread, forward them to email addresses, and set up automatic deletion."
 sidebar_position: 30
 ---
 

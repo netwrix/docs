@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Search Results"
-description: "SharePoint Search Results"
+description: "Review search results in Activity Monitor, see event time, user, and protocol for each event, and filter, sort, or export the results."
 sidebar_position: 10
 ---
 

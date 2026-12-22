@@ -1,6 +1,6 @@
 ---
 title: "EPE Settings Window"
-description: "EPE Settings Window"
+description: "Configure Enterprise Password Enforcer settings in Threat Prevention: deploy the HIBP database, schedule update checks, and set user feedback."
 sidebar_position: 30
 ---
 

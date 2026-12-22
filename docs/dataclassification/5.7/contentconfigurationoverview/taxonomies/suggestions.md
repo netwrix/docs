@@ -1,6 +1,6 @@
 ---
 title: "Suggestions"
-description: "Suggestions"
+description: "Learn how Data Classification suggests clues for a term from the whole class, a single clue, or a class document, and how to add them to term clues."
 sidebar_position: 100
 ---
 

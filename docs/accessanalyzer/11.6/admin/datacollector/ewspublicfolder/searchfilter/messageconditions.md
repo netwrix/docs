@@ -1,6 +1,6 @@
 ---
 title: "EWSPublicFolder FW: Message Conditions"
-description: "EWSPublicFolder FW: Message Conditions"
+description: "Use the Access Analyzer EWSPublicFolder Filter Wizard Message Conditions page to pick a message category, set conditions, and edit dates and search terms."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Permissions for organisational structures"
-description: "Permissions for organisational structures"
+description: "Learn how Netwrix Password Secure permissions for organisational structures control who can edit, delete, and grant access, and how the add right works."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Collection APIs"
-description: "Collection APIs"
+description: "Use Get-SICollection, Remove-SICollection, Export-SICollection, and Import-SICollection to manage Threat Prevention collections."
 sidebar_position: 30
 ---
 

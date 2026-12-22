@@ -1,6 +1,6 @@
 ---
 title: "4.Group Policy Job Group"
-description: "4.Group Policy Job Group"
+description: "Use the Access Analyzer 4.Group Policy Job Group to audit GPOs and settings, find link locations, spot misconfigurations, and consolidate redundant GPOs."
 sidebar_position: 40
 ---
 

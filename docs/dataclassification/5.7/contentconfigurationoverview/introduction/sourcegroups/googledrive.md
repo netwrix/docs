@@ -1,6 +1,6 @@
 ---
 title: "Dynamic Source Groups — Google Drive Organization"
-description: "Dynamic Source Groups — Google Drive Organization"
+description: "Configure Google Drive dynamic source groups in Data Classification, including shared and user drive crawling, match rules, and connection settings."
 sidebar_position: 30
 ---
 

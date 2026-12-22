@@ -1,6 +1,6 @@
 ---
 title: "Domain Details Page"
-description: "Domain Details Page"
+description: "Review a domain's users, groups, members, and computers, check synchronization status, and set the sync frequency on the Privilege Secure Domain Details page."
 sidebar_position: 20
 ---
 

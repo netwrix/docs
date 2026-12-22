@@ -1,6 +1,6 @@
 ---
 title: "Export"
-description: "Export"
+description: "Learn how Netwrix Password Secure exports data from the MSSQL database using the WebViewer export or export wizard, and which rights are required."
 sidebar_position: 80
 ---
 

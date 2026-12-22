@@ -1,6 +1,6 @@
 ---
 title: "Group Details"
-description: "Group Details Page"
+description: "View group membership details in Threat Prevention, including direct and indirect members, the groups a group belongs to, and its profile card and tags."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ActiveDirectory: Directory Scope"
-description: "ActiveDirectory: Directory Scope"
+description: "Configure the Directory Scope page in the Active Directory Data Collector Wizard to set the target domain, connect, and add or remove OUs from the query scope."
 sidebar_position: 20
 ---
 

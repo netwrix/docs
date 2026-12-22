@@ -1,6 +1,6 @@
 ---
 title: "Role-Based Access and Delegation"
-description: "Role-Based Access and Delegation"
+description: "Delegate control in Auditor so only appropriate users can modify the configuration or view audit data, and compare each role's access."
 sidebar_position: 230
 ---
 

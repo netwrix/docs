@@ -1,6 +1,6 @@
 ---
 title: "FSMO Role Monitoring"
-description: "FSMO Role Monitoring Event Type"
+description: "Configure the FSMO Role Monitoring event type in Threat Prevention to generate events when domain controllers acquire or relinquish FSMO roles."
 sidebar_position: 130
 ---
 

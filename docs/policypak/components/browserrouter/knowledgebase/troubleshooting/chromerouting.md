@@ -1,6 +1,6 @@
 ---
 title: "An older CSE isn't routing from Chrome or Edge to other browsers, because the older CSE isn't downloading the latest Chrome extension. What can I do?"
-description: "An older CSE isn't routing from Chrome or Edge to other browsers, because the older CSE isn't downloading the latest Chrome extension. What can I do?"
+description: "Learn why an older PolicyPak CSE can't route from Chrome or Edge to other browsers, and whether to upgrade the CSE or use the workaround."
 sidebar_position: 190
 ---
 

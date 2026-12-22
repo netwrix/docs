@@ -1,6 +1,6 @@
 ---
 title: "3.Broken Inheritance > SP_BrokenInheritance Job"
-description: "3.Broken Inheritance > SP_BrokenInheritance Job"
+description: "Learn how the Access Analyzer SP_BrokenInheritance job analyzes SharePoint site-level broken inheritance and trustees, and review its analysis tasks and report."
 sidebar_position: 50
 ---
 

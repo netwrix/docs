@@ -1,6 +1,6 @@
 ---
 title: "Form field permissions"
-description: "Form field permissions"
+description: "Learn how to set separate permissions for individual form fields, such as the password field of a record, in Netwrix Password Secure."
 sidebar_position: 40
 ---
 

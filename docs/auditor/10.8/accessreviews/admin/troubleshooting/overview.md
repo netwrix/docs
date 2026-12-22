@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting"
-description: "Troubleshooting"
+description: "Troubleshoot the Netwrix Auditor Access Reviews application: check installation directory permissions, set the log level, and fix invalid credential passwords."
 sidebar_position: 60
 ---
 

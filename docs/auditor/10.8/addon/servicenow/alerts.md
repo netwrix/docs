@@ -1,6 +1,6 @@
 ---
 title: "Integrate Alerts with Add-On"
-description: "Integrate Alerts with Add-On"
+description: "Learn how to integrate Auditor alerts with the ServiceNow add-on by uploading the shipped alert set and setting the Response Action to create tickets."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Database Maintenance Window"
-description: "Database Maintenance Window"
+description: "Set up Threat Prevention database maintenance to delete or archive aged data by Event Type, Analytics, or Policy, and check job status and schedule."
 sidebar_position: 20
 ---
 

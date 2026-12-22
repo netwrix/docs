@@ -1,6 +1,6 @@
 ---
 title: "Local Account Password Options Page"
-description: "Local Account Password Options Page"
+description: "Set local account password length, unique characters, character requirements, and expiration days on the Privilege Secure Local Account Password Options page."
 sidebar_position: 50
 ---
 

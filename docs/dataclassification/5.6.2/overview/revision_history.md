@@ -1,6 +1,6 @@
 ---
 title: "Revision History"
-description: "Revision History"
+description: "Review the revision history for Netwrix Data Classification documentation, with release dates and summaries for the 5.5.4 and 5.6.1 versions."
 sidebar_position: 40
 ---
 

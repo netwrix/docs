@@ -1,6 +1,6 @@
 ---
 title: "Additional Configuration"
-description: "Additional Configuration"
+description: "Learn about the optional Graph, Info, Logs, User Edits, and User Suggestions tabs in Netwrix Data Classification taxonomies and what each one shows."
 sidebar_position: 170
 ---
 

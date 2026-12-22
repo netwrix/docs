@@ -1,6 +1,6 @@
 ---
 title: "8.Domains Job Group"
-description: "8.Domains Job Group"
+description: "Use the Access Analyzer 8.Domains job group to report on Active Directory permissions on domain objects, certificate templates, and certificate vulnerabilities."
 sidebar_position: 100
 ---
 

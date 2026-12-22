@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Teams Auditing"
-description: "Permissions for Teams Auditing"
+description: "Find out how Netwrix Auditor accesses Microsoft Teams with modern authentication, including multi-factor authentication, or with basic authentication."
 sidebar_position: 20
 ---
 

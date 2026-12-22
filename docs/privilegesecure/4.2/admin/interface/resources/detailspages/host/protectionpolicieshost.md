@@ -1,6 +1,6 @@
 ---
 title: "Protection Policies Tab for Host"
-description: "Protection Policies Tab for Host"
+description: "Review the protection policies associated with a selected host in Privilege Secure, search the policy table, and open policy details by name."
 sidebar_position: 30
 ---
 

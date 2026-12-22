@@ -1,6 +1,6 @@
 ---
 title: "Configure Advanced Audit Policies"
-description: "Configure Advanced Audit Policies"
+description: "Set up Auditor to collect Logon Activity changes with more granularity by enabling security options and advanced audit policies in Group Policy."
 sidebar_position: 30
 ---
 

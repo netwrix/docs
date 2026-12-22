@@ -1,6 +1,6 @@
 ---
 title: "SingleRole"
-description: "SingleRole"
+description: "Learn how to declare a single role in Usercube, including parameterized roles, examples, and properties such as Category and EntityType."
 sidebar_position: 160
 ---
 

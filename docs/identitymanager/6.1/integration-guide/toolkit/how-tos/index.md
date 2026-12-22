@@ -1,6 +1,6 @@
 ---
 title: "How-Tos"
-description: "How-Tos"
+description: "Follow step-by-step guides to deploy, export, and adjust scaffolded XML configuration for the Usercube application."
 sidebar_position: 90
 ---
 

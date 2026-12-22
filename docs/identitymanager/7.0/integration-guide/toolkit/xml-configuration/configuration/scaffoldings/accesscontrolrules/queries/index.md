@@ -1,6 +1,6 @@
 ---
 title: "Queries"
-description: "Queries"
+description: "Find Identity Manager queries that generate access control rules for settings, report views, applying reports to entities, and running queries."
 sidebar_position: 10
 ---
 

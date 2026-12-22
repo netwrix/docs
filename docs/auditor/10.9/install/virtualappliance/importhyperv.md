@@ -1,6 +1,6 @@
 ---
 title: "Import Virtual Machine from Image to Hyper-V"
-description: "Import Virtual Machine from Image to Hyper-V"
+description: "Import the Netwrix Auditor virtual appliance into Hyper-V Manager: unzip the package, run the Import virtual machine wizard, and start the new virtual machine."
 sidebar_position: 20
 ---
 

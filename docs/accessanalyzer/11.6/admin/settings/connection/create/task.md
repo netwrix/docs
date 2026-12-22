@@ -1,6 +1,6 @@
 ---
 title: "Task for User Credentials"
-description: "Task for User Credentials"
+description: "See which credentials Access Analyzer needs for Task (Local) and Task (Domain) accounts: domain, user name, password, and password storage."
 sidebar_position: 50
 ---
 

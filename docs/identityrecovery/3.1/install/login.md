@@ -1,6 +1,6 @@
 ---
 title: "Log into the Recovery Console"
-description: "Log into the Recovery Console"
+description: "Learn how to open the Identity Recovery Recovery Console locally or remotely, sign in with Domain\\Username credentials, and verify with MFA."
 sidebar_position: 40
 ---
 

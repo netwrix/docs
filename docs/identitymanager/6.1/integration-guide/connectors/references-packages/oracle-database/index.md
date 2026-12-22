@@ -1,6 +1,6 @@
 ---
 title: "Oracle Database"
-description: "Oracle Database"
+description: "Export data from an Oracle database with the Usercube package, including the ReadCommitted isolation level and Oracle.ManagedDataAccess.Core setup."
 sidebar_position: 240
 ---
 

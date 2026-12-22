@@ -1,6 +1,6 @@
 ---
 title: "Exchange2K: MAPI Settings"
-description: "Exchange2K: MAPI Settings"
+description: "Configure MAPI connection settings for target Exchange servers in Access Analyzer, including mailbox and client access server for Exchange 2010 and 2013."
 sidebar_position: 40
 ---
 

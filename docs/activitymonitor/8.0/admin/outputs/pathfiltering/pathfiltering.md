@@ -1,6 +1,6 @@
 ---
 title: "Path Filtering Tab"
-description: "Path Filtering Tab"
+description: "Use the Path Filtering tab in Activity Monitor to include or exclude paths, reorder the filter list, and test whether a path is included or excluded."
 sidebar_position: 70
 ---
 

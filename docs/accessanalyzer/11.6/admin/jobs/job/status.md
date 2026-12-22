@@ -1,6 +1,6 @@
 ---
 title: "Status Node"
-description: "Status Node"
+description: "Learn how the Access Analyzer job Status node shows ConnectStatus, Job Stats, Task Stats, and Messages tables for host connection status and warnings."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "4.Content Job Group"
-description: "4.Content Job Group"
+description: "Use Access Analyzer to find the content taking up the most space and content that hasn't been accessed in a long time across SharePoint farms."
 sidebar_position: 60
 ---
 

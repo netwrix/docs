@@ -1,6 +1,6 @@
 ---
 title: "User Guide"
-description: "User Guide"
+description: "Follow step-by-step procedures to set up Identity Manager from the beginning with the IGA Core Solution, from configuration to deployment and maintenance."
 sidebar_position: 20
 ---
 

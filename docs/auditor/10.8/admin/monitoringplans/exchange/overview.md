@@ -1,6 +1,6 @@
 ---
 title: "Exchange"
-description: "Exchange"
+description: "Set up the Exchange data source in an Auditor monitoring plan: choose data collection, audit settings, and non-owner mailbox access notifications."
 sidebar_position: 70
 ---
 
@@ -62,7 +62,7 @@ collection.
 
 **Step 3 –** Select the type of the Access Policy you want to use in Netwrix Privilege Secure.
 Credential-based is the default option. Refer to the
-[Netwrix Privilege Secure](/docs/privilegesecure/25_12/)
+[Netwrix Privilege Secure](/docs/privilegesecure/26_12/)
 documentation for information about Access Policies.
 
 In this case, you need to provide the username of the account that Netwrix Privilege Secure manages,

@@ -1,6 +1,6 @@
 ---
 title: "Scenario 2: Specific Rule to Block an App from Being Run, Even as Local System"
-description: "Scenario 2: Specific Rule to Block an App from Being Run, Even as Local System"
+description: "Learn how to block PowerShell or PSEXEC with an explicit deny rule on the Computer side in PolicyPak, so the app is blocked for Standard and System."
 sidebar_position: 20
 ---
 

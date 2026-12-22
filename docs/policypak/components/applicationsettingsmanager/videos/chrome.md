@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and Chrome Incompatible apps"
-description: "PolicyPak and Chrome Incompatible apps"
+description: "Learn the workaround to stop the \"Chrome incompatible apps\" message that can appear after Chrome crashes when Netwrix PolicyPak is installed."
 sidebar_position: 10
 ---
 

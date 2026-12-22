@@ -1,6 +1,6 @@
 ---
 title: "DNS: Results"
-description: "DNS: Results"
+description: "Select the DNS properties for Enterprise Auditor to gather on the Results page of the Domain Name System Data Collector Wizard, for any category."
 sidebar_position: 20
 ---
 

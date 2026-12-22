@@ -1,6 +1,6 @@
 ---
 title: "Request Usercube's API via Postman"
-description: "Request Usercube's API via Postman"
+description: "Configure Postman to get an access token, use it as a Bearer Token, and create a combined OAuth 2.0 request to call the Usercube API."
 sidebar_position: 10
 ---
 

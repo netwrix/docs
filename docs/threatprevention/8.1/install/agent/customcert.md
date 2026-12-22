@@ -1,6 +1,6 @@
 ---
 title: "Create Custom Managed Certificates for Each Agent"
-description: "Create Custom Managed Certificates for Each Agent"
+description: "Learn how to use the SIAgentCert.exe utility to generate, sign, and enroll a custom certificate on each Netwrix Threat Prevention Agent machine."
 sidebar_position: 10
 ---
 

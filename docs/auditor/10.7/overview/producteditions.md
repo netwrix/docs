@@ -1,6 +1,6 @@
 ---
 title: "Product Editions"
-description: "Product Editions"
+description: "Compare the Enterprise Advanced and Free Community Edition of Netwrix Auditor, including data source limits, included features, and how to upgrade."
 sidebar_position: 20
 ---
 

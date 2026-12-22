@@ -1,6 +1,6 @@
 ---
 title: "Getting Started"
-description: "Getting Started"
+description: "Set up Threat Prevention users, alerts, collections, policies, and database maintenance, then install the Reporting Module to view events."
 sidebar_position: 10
 ---
 

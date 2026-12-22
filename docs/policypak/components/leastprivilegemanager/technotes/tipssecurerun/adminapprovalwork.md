@@ -1,6 +1,6 @@
 ---
 title: "How does the option \"Show Admin Approval dialog for untrusted application\" in Admin Approval work?"
-description: "How does the option \"Show Admin Approval dialog for untrusted application\" in Admin Approval work?"
+description: "Learn how the Show Admin Approval dialog for untrusted applications option decides when the Admin Approval dialog appears, based on SecureRun and elevation."
 sidebar_position: 90
 ---
 

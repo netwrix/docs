@@ -1,6 +1,6 @@
 ---
 title: "Application Launch Approval"
-description: "Application Launch Approval"
+description: "Learn how to allow or deny which users can launch which applications using Netwrix PolicyPak LPM and Mac Client alongside PolicyPak Cloud."
 sidebar_position: 70
 ---
 # Application Launch Approval

@@ -1,6 +1,6 @@
 ---
 title: "Creating new passwords"
-description: "Creating new passwords"
+description: "Learn how to create a new password record in Password Secure by selecting a form, entering data, and setting validity, tags, and permissions."
 sidebar_position: 10
 ---
 

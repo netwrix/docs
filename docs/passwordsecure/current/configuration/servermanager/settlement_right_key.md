@@ -1,6 +1,6 @@
 ---
 title: "Settlement right key"
-description: "Settlement right key"
+description: "Learn how Password Secure repairs passwords that lack a valid right key, from the Server Manager review to fixing reparable and irreparable records."
 sidebar_position: 50
 ---
 

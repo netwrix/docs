@@ -11,25 +11,25 @@ Starting with version 10.7, you can integrate Netwrix Auditor with Netwrix Privi
 You can configure the integration for the following Auditor data sources:
 
 - Active Directory. For details, see
-    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/admin/monitoringplans/activedirectory/overview.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
+    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/configuration/monitoring-plans/activedirectory/overview.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
 
 - Group Policy. For details, see
-    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/admin/monitoringplans/grouppolicy/overview.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
+    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/configuration/monitoring-plans/grouppolicy/overview.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
 
 - Logon Activity. For details, see
-    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/admin/monitoringplans/logonactivity/overview.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
+    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/configuration/monitoring-plans/logonactivity/overview.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
 
 - Microsoft Entra ID. For details, see
-    [How to Add Microsoft Entra ID Monitoring Plan Using Netwrix Privilege Secure](/docs/auditor/10.9/admin/monitoringplans/microsoftentraid/overview.md#how-to-add-microsoft-entra-id-monitoring-plan-using-netwrix-privilege-secure).
+    [How to Add Microsoft Entra ID Monitoring Plan Using Netwrix Privilege Secure](/docs/auditor/10.9/configuration/monitoring-plans/microsoftentraid/overview.md#how-to-add-microsoft-entra-id-monitoring-plan-using-netwrix-privilege-secure).
 
 - Windows File Server. For details, see
-    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/admin/monitoringplans/fileservers/windowsfileserver.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
+    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/configuration/monitoring-plans/fileservers/windowsfileserver.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
 
 - Windows Server. For details, see
-    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/admin/monitoringplans/windows/overview.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
+    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/configuration/monitoring-plans/windows/overview.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
 
 - Exchange. For details, see
-    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/admin/monitoringplans/exchange/overview.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
+    [Use Netwrix Privilege Secure as a Data Collecting Account](/docs/auditor/10.9/configuration/monitoring-plans/exchange/overview.md#use-netwrix-privilege-secure-as-a-data-collecting-account).
 
 ## Software Requirements
 
@@ -50,7 +50,7 @@ this topic:
 - **Activity** — Defines which type of privileged session a user can start on a resource, including the actions performed before, during, and after the session (such as granting or revoking access).
 
 For additional information, see the
-[Netwrix Privilege Secure](/docs/privilegesecure/25_12/)
+[Netwrix Privilege Secure](/docs/privilegesecure/26_12/)
 documentation.
 
 ## Enable and Configure Netwrix Privilege Secure Integration
@@ -99,7 +99,7 @@ the Application name and Certificate Serial Number that you received.
 ![npsapplicationuser](/images/auditor/10.9/admin/settings/npsapplicationuser.webp)
 
 **NOTE:** For details on creating an application user, see the
-[Netwrix Privilege Secure](/docs/privilegesecure/25_12/) documentation.
+[Netwrix Privilege Secure](/docs/privilegesecure/26_12/) documentation.
 
 
 **Step 10 –** In Netwrix Auditor, enter the API key from Netwrix Privilege Secure and click **Next**.

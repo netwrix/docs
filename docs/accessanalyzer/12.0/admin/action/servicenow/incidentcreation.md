@@ -1,6 +1,6 @@
 ---
 title: "ServiceNow Action: Incident Creation"
-description: "ServiceNow Action: Incident Creation"
+description: "Learn how to use the Incident Creation page in the Access Analyzer ServiceNow Action to select Mandatory and Optional fields for incident reports."
 sidebar_position: 20
 ---
 

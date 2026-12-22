@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Learn which Identity Recovery components and services get installed, find the install topics, and see licensing and download details."
 sidebar_position: 30
 ---
 

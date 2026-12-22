@@ -1,6 +1,6 @@
 ---
 title: "AD_DomainControllers Job"
-description: "AD_DomainControllers Job"
+description: "Learn how the Access Analyzer AD_DomainControllers Job collects domain controller details on domains, sites, and trusts, and how to set up TLS/SSL."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Dell Isilon/PowerScale"
-description: "Dell Isilon/PowerScale"
+description: "Configure native audit settings for Dell Isilon/PowerScale in Netwrix Auditor, including SMB sharing, audit filters, and the actions that can be monitored."
 sidebar_position: 20
 ---
 

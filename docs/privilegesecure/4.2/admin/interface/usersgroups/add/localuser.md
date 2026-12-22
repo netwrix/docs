@@ -1,6 +1,6 @@
 ---
 title: "Add Local User"
-description: "Add Local User"
+description: "Learn how to add a local user in Privilege Secure, set a password, and assign roles and access policies without relying on Active Directory authentication."
 sidebar_position: 30
 ---
 

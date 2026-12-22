@@ -1,6 +1,6 @@
 ---
 title: "Installation Guide"
-description: "Installation Guide"
+description: "Install Usercube in a production environment and see the Windows Server, IIS, and SQL Server knowledge needed for administrators and architects."
 sidebar_position: 40
 ---
 

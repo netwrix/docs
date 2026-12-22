@@ -1,6 +1,6 @@
 ---
 title: "Appendix for the StealthAUDIT MAPI CDO Installation Guide"
-description: "Appendix for the StealthAUDIT MAPI CDO Installation Guide"
+description: "Learn how to install the Microsoft Exchange MAPI CDO for Enterprise Auditor, including the requirements to meet first and the steps to run the installer."
 sidebar_position: 10
 ---
 

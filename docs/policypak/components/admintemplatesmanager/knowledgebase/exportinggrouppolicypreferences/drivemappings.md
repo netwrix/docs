@@ -1,6 +1,6 @@
 ---
 title: "How to deliver network drive mappings using Group Policy Preferences on the computer side"
-description: "How to deliver network drive mappings using Group Policy Preferences on the computer side"
+description: "Deliver PolicyPak network drive mappings on the computer side by exporting a Group Policy Preferences drive map and copying it to a server share."
 sidebar_position: 50
 ---
 

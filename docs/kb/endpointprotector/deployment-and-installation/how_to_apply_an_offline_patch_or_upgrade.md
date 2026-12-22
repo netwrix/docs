@@ -32,7 +32,7 @@ The Offline Patch Uploader is the only available update method. Netwrix dropped 
 To stay informed about future version releases, visit the [Netwrix Community Endpoint Protector](https://community.netwrix.com/c/products/endpoint-protector/22) page and click the **Subscribe** button.
 
 > **IMPORTANT:**
-> If you are migrating a 5.x server to the current image-based platform (2611, using the 2608 base image and the 2611 Offline Patch) rather than applying a routine patch, follow the [EPP Server Migration & Upgrade Guide](/docs/endpointprotector/install/migrationprocedure/migrationguide) instead. It covers the mandatory intermediate upgrade to 5.9.4.2 and the full migration sequence in detail.
+> If you are migrating a 5.x server to the current image-based platform (2611, using the 2608 base image and the 2611 Offline Patch) rather than applying a routine patch, follow the [EPP Appliance migration guide](/docs/endpointprotector/migrationprocedure/migrationguide) instead. It covers the mandatory intermediate upgrade to 5.9.4.2 and the full migration sequence in detail.
 
 ## Instructions
 
@@ -46,7 +46,7 @@ To stay informed about future version releases, visit the [Netwrix Community End
 All offline patches are available from the [My Products portal on netwrix.com](https://customer.netwrix.com/sign_in.html?rf=my_products.html). Sign in and download the offline patch file matching your current server version and the version you want to upgrade to.
 
 > **NOTE:**
-> See the [EPP Server Migration & Upgrade Guide](/docs/endpointprotector/install/migrationprocedure/migrationguide) to verify which upgrade patches are available for your current version. If the patch you need is missing from the My Products portal, contact [Netwrix Support](https://www.netwrix.com/support.html) for assistance.
+> See the [EPP Appliance migration guide](/docs/endpointprotector/migrationprocedure/migrationguide) to verify which upgrade patches are available for your current version. If the patch you need is missing from the My Products portal, contact [Netwrix Support](https://www.netwrix.com/support.html) for assistance.
 
 ### Step 3 — Apply the Offline Patch
 

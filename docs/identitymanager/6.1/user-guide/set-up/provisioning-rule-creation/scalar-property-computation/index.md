@@ -1,6 +1,6 @@
 ---
 title: "Compute a Scalar Property"
-description: "Compute a Scalar Property"
+description: "Learn how to create scalar rules in Usercube that compute and provision scalar property values for target resources from source resources."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ResourceTypeMappingControlRules"
-description: "ResourceTypeMappingControlRules"
+description: "Scaffold the right for a profile to start Fulfillment to an external system, such as LDAP or MicrosoftEntraID, in Identity Manager."
 sidebar_position: 70
 ---
 

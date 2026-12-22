@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { isIndexableSite } from '../config/indexing.js';
-import { buildRobotsTxt, noIndexRoutes } from './robotsTxt.js';
+import { buildRobotsTxt, noIndexRoutes, noIndexSourceRoutes } from './robotsTxt.js';
 
 test('docs.netwrix.com is crawlable and advertises its sitemap', () => {
   assert.equal(
@@ -33,4 +33,12 @@ test('docs.netwrix.com disallows the routes of noIndex products', () => {
     buildRobotsTxt('https://docs.netwrix.com', routes),
     'User-agent: *\nAllow: /\nDisallow: /docs/beta\nDisallow: /docs/beta/2_0\n\nSitemap: https://docs.netwrix.com/sitemap.xml\n',
   );
+});
+
+test('noIndexSourceRoutes lists the Markdown source prefix of noIndex products only', () => {
+  const products = [
+    { id: 'a', path: 'docs/a', noIndex: true, versions: [{ version: '1.0' }] },
+    { id: 'b', path: 'docs/b', versions: [{ version: '1.0' }] },
+  ];
+  assert.deepEqual(noIndexSourceRoutes(products), ['/md-source/a']);
 });

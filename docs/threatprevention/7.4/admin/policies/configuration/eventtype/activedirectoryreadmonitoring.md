@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Read Monitoring Event Type"
-description: "Active Directory Read Monitoring Event Type"
+description: "Configure the Active Directory Read Monitoring event type in Threat Prevention, including its filters for domains, classes, objects, attributes, and hosts."
 sidebar_position: 30
 ---
 

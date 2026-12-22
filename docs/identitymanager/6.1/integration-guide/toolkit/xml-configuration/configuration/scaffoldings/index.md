@@ -1,6 +1,6 @@
 ---
 title: "Scaffoldings"
-description: "Scaffoldings"
+description: "Learn how Usercube scaffoldings generate complex XML configuration from one element, and export the generated items with Usercube-Export-Configuration."
 sidebar_position: 10
 ---
 

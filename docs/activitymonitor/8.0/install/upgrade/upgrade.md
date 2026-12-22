@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Procedure"
-description: "Upgrade Procedure"
+description: "Upgrade Netwrix Activity Monitor from 7.1 to 8.0 by installing the console, upgrading activity agents in batches, and optionally deploying AD agents."
 sidebar_position: 30
 ---
 

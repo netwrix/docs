@@ -1,6 +1,6 @@
 ---
 title: "Create a New Job"
-description: "Create a New Job"
+description: "Learn how to create a new job in Access Analyzer from the Jobs tree or a job group, and follow the naming rules for job names before you configure it."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Right-Click Menus"
-description: "Right-Click Menus"
+description: "Look up the right-click commands in Threat Prevention for the Agents, Policies, Templates, Folder, and Tags nodes, plus the data grid column headers."
 sidebar_position: 10
 ---
 

@@ -62,6 +62,8 @@ Example tasks for a "fix all issues" request:
 
 Only include tasks for what the writer actually asked for.
 
+Findability suggestions in the review (title, H1, opening sentence, link text, alt text) follow `.claude/references/seo-guide.md`. Apply them only when the writer asks, and change only how the page is labeled or introduced, never what it says. To fix a `description`, run `node scripts/seo/describe.mjs --file <path>`; it changes only that line.
+
 Post a progress comment and capture its ID from the command output — you'll update this comment as work proceeds:
 
 ```bash

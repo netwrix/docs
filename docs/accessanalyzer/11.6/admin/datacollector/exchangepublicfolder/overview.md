@@ -1,6 +1,6 @@
 ---
 title: "ExchangePublicFolder Data Collector"
-description: "ExchangePublicFolder Data Collector"
+description: "Learn how the ExchangePublicFolder Data Collector in Enterprise Auditor audits Exchange public folder contents, permissions, ownership, and replicas using MAPI."
 sidebar_position: 200
 ---
 

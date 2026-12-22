@@ -1,6 +1,6 @@
 ---
 title: "Subscriptions and Exports Page"
-description: "Subscriptions and Exports Page"
+description: "Use the Threat Manager Subscriptions and Exports page to review scheduled investigation reports, filter the table, and run, edit, duplicate, or disable them."
 sidebar_position: 80
 ---
 

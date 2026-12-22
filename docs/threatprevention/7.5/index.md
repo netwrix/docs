@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Threat Prevention v7.5 Documentation"
-description: "Netwrix Threat Prevention v7.5 Documentation"
+description: "Learn how Netwrix Threat Prevention v7.5 monitors and blocks risky activity in Active Directory, Exchange, and file systems, with alerts and audit details."
 sidebar_position: 1
 ---
 

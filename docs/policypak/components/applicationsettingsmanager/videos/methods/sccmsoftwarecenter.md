@@ -1,6 +1,6 @@
 ---
 title: "Perform Desktop Lockdown using Microsoft SCCM and PolicyPak"
-description: "Perform Desktop Lockdown using Microsoft SCCM and PolicyPak"
+description: "Watch how to use the PolicyPak Exporter Tool to build an MSI that locks down Java and Chrome settings on endpoints with Microsoft SCCM instead of Group Policy."
 sidebar_position: 20
 ---
 # Perform Desktop Lockdown using Microsoft SCCM and PolicyPak

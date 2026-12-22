@@ -1,4 +1,5 @@
 ---
+description: "Find PingCastle Enterprise settings for authentication, licensing, email, and logging, and how version 4.0 migrates them to the database."
 sidebar_position: 1
 sidebar_label: Settings overview
 ---

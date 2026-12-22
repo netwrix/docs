@@ -1,6 +1,6 @@
 ---
 title: "SG_LSASettings Job"
-description: "SG_LSASettings Job"
+description: "Find targeted hosts vulnerable to mimikatz by checking RunAsPPL, RestrictAnonymous, and ValidateKdcPacSignature keys in Access Analyzer."
 sidebar_position: 20
 ---
 

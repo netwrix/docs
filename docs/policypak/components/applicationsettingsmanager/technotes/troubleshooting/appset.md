@@ -1,6 +1,6 @@
 ---
 title: "What are the two ways to export AppSet settings and why would I use one over the other?"
-description: "What are the two ways to export AppSet settings and why would I use one over the other?"
+description: "Learn the two ways to export AppSet settings in Netwrix PolicyPak, and when to use each for Group Policy, PPExporter, or PolicyPak Cloud."
 sidebar_position: 60
 ---
 

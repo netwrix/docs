@@ -1,6 +1,6 @@
 ---
 title: "Activities Pane"
-description: "Activities Pane"
+description: "Learn how the Enterprise Auditor Console Activities pane lists the activities available for a selected console section and acts as navigation for wizards."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Deploy the Configuration"
-description: "Deploy the Configuration"
+description: "Learn how to deploy the XML configuration for Identity Manager, locally for on-premise or remotely for SaaS, using the Usercube-Deploy-Configuration executable."
 sidebar_position: 90
 ---
 

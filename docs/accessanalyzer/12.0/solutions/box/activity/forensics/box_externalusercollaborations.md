@@ -1,6 +1,6 @@
 ---
 title: "Box_ExternalUserCollaborations Job"
-description: "Box_ExternalUserCollaborations Job"
+description: "Review Box external user collaborations in Access Analyzer with the Box_ExternalUserCollaborations Job, its analysis tasks, and a report on the last 30 days."
 sidebar_position: 40
 ---
 

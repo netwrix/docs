@@ -1,6 +1,6 @@
 ---
 title: "End Web Session"
-description: "End Web Session"
+description: "Learn how to end a web session early in Privilege Secure using the browser extension's END MY SESSION link, and what happens to the Activity."
 sidebar_position: 20
 ---
 

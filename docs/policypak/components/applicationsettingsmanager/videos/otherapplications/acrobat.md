@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak for Adobe Acrobat"
-description: "PolicyPak for Adobe Acrobat"
+description: "Learn how Netwrix PolicyPak uses Group Policy to deliver, lock down, and revoke Acrobat Reader settings like updates, JavaScript, and Enhanced Security."
 sidebar_position: 30
 ---
 # PolicyPak for Adobe Acrobat

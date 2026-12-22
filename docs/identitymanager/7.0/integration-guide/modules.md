@@ -1,6 +1,6 @@
 ---
 title: "Modules"
-description: "Modules"
+description: "Learn how to configure Identity Manager integration modules in appsettings.json for credential protection with Azure Key Vault and CyberArk, and for logging."
 sidebar_position: 50
 ---
 

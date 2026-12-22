@@ -1,6 +1,6 @@
 ---
 title: "API Server Tab"
-description: "API Server Tab"
+description: "Configure the Activity Monitor API server port, register applications with read-only permissions, and set an IPv4 or IPv6 whitelist from the API Server tab."
 sidebar_position: 40
 ---
 

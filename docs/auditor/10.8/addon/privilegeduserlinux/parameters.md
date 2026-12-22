@@ -1,6 +1,6 @@
 ---
 title: "Define Parameters"
-description: "Define Parameters"
+description: "Fill in the add-on wizard for Netwrix Auditor: UDP port, endpoint, certificate thumbprint, credentials, monitoring plan, and accept list."
 sidebar_position: 20
 ---
 

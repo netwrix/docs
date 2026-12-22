@@ -1,6 +1,6 @@
 ---
 title: "Overview"
-description: "Overview"
+description: "Learn how Identity Manager's server, database, and agents connect, compare SaaS and On-Premise, and choose the installation setup that fits your organization."
 sidebar_position: 10
 ---
 

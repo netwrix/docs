@@ -1,6 +1,6 @@
 ---
 title: "Amazon Web Services (AWS) Solution"
-description: "Amazon Web Services (AWS) Solution"
+description: "Find RAM, CPU, and disk space requirements for the Netwrix Enterprise Auditor Console server in the AWS solution, based on the number of accounts."
 sidebar_position: 30
 ---
 

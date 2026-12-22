@@ -1,6 +1,6 @@
 ---
 title: "2.Activity Job Group"
-description: "2.Activity Job Group"
+description: "Access Analyzer jobs show SQL and Azure SQL user login activity, object permission changes, unusual database activity, and activity against sensitive data."
 sidebar_position: 50
 ---
 

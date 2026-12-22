@@ -1,6 +1,6 @@
 ---
 title: "User Management"
-description: "User Management"
+description: "Configure authentication, manage users, and assign permissions to non-Super Users in Netwrix Data Classification."
 sidebar_position: 20
 ---
 

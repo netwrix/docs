@@ -1,4 +1,5 @@
 ---
+description: "Set up PingCastle Enterprise synchronization between high-trust and low-trust instances, including API key, export level, license checks, and testing."
 sidebar_position: 5
 sidebar_label: Synchronization
 ---

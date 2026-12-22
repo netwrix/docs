@@ -1,6 +1,6 @@
 ---
 title: "Operations Tab"
-description: "Operations Tab"
+description: "Edit monitoring scope by operation for an Activity Monitor output on Linux, Microsoft Entra ID, Nasuni, Nutanix, Qumulo, and SharePoint hosts."
 sidebar_position: 60
 ---
 

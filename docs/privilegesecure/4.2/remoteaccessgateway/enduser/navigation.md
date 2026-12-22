@@ -1,6 +1,6 @@
 ---
 title: "Navigation"
-description: "Navigation"
+description: "Learn how the Privilege Secure Console top navigation works, including the Access and Dashboard interfaces, the Help link, and the User Menu."
 sidebar_position: 30
 ---
 

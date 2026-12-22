@@ -1,6 +1,6 @@
 ---
 title: "Browser"
-description: "Browser"
+description: "See the required versions of Chrome, Edge, Firefox, and Safari for Password Secure, and which browser extension from the store is supported."
 sidebar_position: 10
 ---
 

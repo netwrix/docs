@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Active Directory Auditing"
-description: "Permissions for Active Directory Auditing"
+description: "Review the account requirements and permissions Auditor needs for Active Directory auditing, including the Deleted Objects container and Exchange changes."
 sidebar_position: 110
 ---
 

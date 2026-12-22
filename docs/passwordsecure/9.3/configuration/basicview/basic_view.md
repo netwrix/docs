@@ -1,6 +1,6 @@
 ---
 title: "The Basic view"
-description: "The Basic view"
+description: "Learn how the Password Secure Basic view gives end users quick access to daily passwords, who it suits, and what rights and installation it needs."
 sidebar_position: 30
 ---
 

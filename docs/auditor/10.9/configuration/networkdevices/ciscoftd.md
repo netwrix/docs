@@ -1,6 +1,6 @@
 ---
 title: "Configure Cisco FTD Devices"
-description: "Configure Cisco FTD Devices"
+description: "Set up syslog on Cisco FTD devices for Netwrix Auditor using a platform settings policy in Firepower Management Center, with UDP and logging level 1 to 6."
 sidebar_position: 25
 ---
 

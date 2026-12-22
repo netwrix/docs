@@ -1,6 +1,6 @@
 ---
 title: "Using Basic Authentication with SharePoint Online"
-description: "Using Basic Authentication with SharePoint Online"
+description: "Learn which roles and permissions Auditor needs for basic authentication with SharePoint Online, and how to assign and later revoke a privileged role."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Nutanix Files Auditing"
-description: "Permissions for Nutanix Files Auditing"
+description: "Learn which accounts and roles Netwrix Auditor needs to audit Nutanix Files, including File Server Admin, Backup Admin, and REST API access users."
 sidebar_position: 50
 ---
 

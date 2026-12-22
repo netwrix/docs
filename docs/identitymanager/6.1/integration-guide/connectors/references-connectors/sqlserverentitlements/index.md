@@ -1,6 +1,6 @@
 ---
 title: "Sql Server Entitlements"
-description: "Sql Server Entitlements"
+description: "Export Microsoft SQL Server principals (logins, users, and roles) to CSV with Usercube, including prerequisites and connection settings."
 sidebar_position: 310
 ---
 

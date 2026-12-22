@@ -1,6 +1,6 @@
 ---
 title: "System"
-description: "System"
+description: "Configure Data Classification system health settings, including log level, log targets, file log retention, database size limits, and configuration export."
 sidebar_position: 50
 ---
 

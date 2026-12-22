@@ -1,6 +1,6 @@
 ---
 title: "AD Users Tab"
-description: "AD Users Tab"
+description: "Set domain controllers, lookup timeout, cache TTL for successful and failed results, and maximum cache size for Active Directory queries in Activity Monitor."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Standard Reference Tables & Views for the DropboxAccess Data Collector"
-description: "Standard Reference Tables & Views for the DropboxAccess Data Collector"
+description: "Look up the Access Analyzer tables and views for Dropbox auditing, including teams, groups, shared folders, rights, and sensitive data matches."
 sidebar_position: 10
 ---
 

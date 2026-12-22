@@ -1,6 +1,6 @@
 ---
 title: "History Tab for Domain"
-description: "History Tab for Domain"
+description: "Review synchronization history for a domain resource in Privilege Secure, and filter events by status, event type, or service type."
 sidebar_position: 40
 ---
 

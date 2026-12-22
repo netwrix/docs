@@ -1,6 +1,6 @@
 ---
 title: "Services Data Collector"
-description: "Services Data Collector"
+description: "Learn how the Enterprise Auditor Services Data Collector enumerates status and settings from remote services, including protocols, ports, and permissions."
 sidebar_position: 320
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Jobs"
-description: "Jobs"
+description: "Browse Identity Manager access control rules for jobs, including permissions to run jobs, read job logs, and launch provisioning and synchronization tasks."
 sidebar_position: 10
 ---
 

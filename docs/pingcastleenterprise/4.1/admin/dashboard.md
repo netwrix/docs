@@ -1,4 +1,5 @@
 ---
+description: "Use the PingCastle Enterprise dashboard to track your Active Directory maturity score, review KPIs by area, and plan remediation with the Rule Matrix."
 sidebar_position: 2
 sidebar_label: Dashboard
 ---

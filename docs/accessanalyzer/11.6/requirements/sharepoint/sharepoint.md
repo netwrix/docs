@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Solution"
-description: "SharePoint Solution"
+description: "Review Netwrix Enterprise Auditor SharePoint solution requirements for RAM, CPU, and disk space on the Console and SQL Server."
 sidebar_position: 100
 ---
 

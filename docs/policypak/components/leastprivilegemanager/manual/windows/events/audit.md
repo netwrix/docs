@@ -1,6 +1,6 @@
 ---
 title: "Creating Policy from Audit Event"
-description: "Creating Policy from Audit Event"
+description: "Use stored Windows events and the MMC snap-in wizard to create PolicyPak rules by pasting in Event log details for supported PolicyPak Event IDs."
 sidebar_position: 40
 ---
 

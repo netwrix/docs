@@ -1,6 +1,6 @@
 ---
 title: "Upgrade to the Latest Version"
-description: "Upgrade to the Latest Version"
+description: "Prepare for and run an upgrade to Netwrix Auditor 10.9, with backup steps, known issues, and the setup procedure for the server and remote clients."
 sidebar_position: 80
 ---
 

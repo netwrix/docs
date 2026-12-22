@@ -1,6 +1,6 @@
 ---
 title: "Review Provisioning"
-description: "Review Provisioning"
+description: "Approve or decline addition, association, update, and deletion orders in Identity Manager before provisioning orders are generated."
 sidebar_position: 10
 ---
 

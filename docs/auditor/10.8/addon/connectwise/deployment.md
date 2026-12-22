@@ -1,6 +1,6 @@
 ---
 title: "Deploy the Add-On"
-description: "Deploy the Add-On"
+description: "Deploy the Netwrix Auditor Add-On for ConnectWise Manage by preparing Auditor, running install.cmd, and setting alert response actions."
 sidebar_position: 10
 ---
 

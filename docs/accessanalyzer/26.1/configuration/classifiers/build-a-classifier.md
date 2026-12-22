@@ -6,11 +6,11 @@ sidebar_position: 1
 
 The built-in classifiers cover regulated identifiers, financial data, and secrets, not identifiers that only your organization uses, such as employee numbers, customer account codes, or project codenames. A custom classifier finds one of those and decides how severe each finding is.
 
-You build classifiers in the classifier builder. It opens when you click **New classifier** on the **Classifiers** tab, when you open a classifier, and when you copy a built-in classifier with **Edit (makes your copy)**. You need the Admin role.
+You build classifiers in the classifier builder. It opens when you click **New classifier** on the **Classifiers** tab, when you open a classifier, and when you copy a built-in classifier with **Edit a copy**. You need the Admin role.
 
 ## Parts of a classifier
 
-The builder lays a classifier out from top to bottom in the order the scan evaluates it:
+The builder lays a classifier out from top to bottom in the order classification evaluates it:
 
 ![Classifier builder for a new classifier with Run if, Detectors, Severity variables, and Severities](/images/accessanalyzer/26.1/classifiers/builder-new.webp)
 
@@ -19,7 +19,7 @@ The builder lays a classifier out from top to bottom in the order the scan evalu
 | **Run if** | Optional conditions about the file, built from **File**, **CEL expression**, and **Group** conditions. When they're false, the classifier doesn't run on the file. |
 | **Detectors** | What the classifier looks for. A detector either finds values that match a pattern, narrowed by filters, or asks System One a question about the file. |
 | **Severity variables** | Optional conditions you name once and reuse in any severity rule. |
-| **Severities** | Rules under **Critical**, **High**, **Medium**, and **Low**. The scan reports the highest severity whose rule matches; if no rule matches, the classifier reports nothing. |
+| **Severities** | Rules under **Critical**, **High**, **Medium**, and **Low**. Classification reports the highest severity whose rule matches; if no rule matches, the classifier reports nothing. |
 
 ### The builder toolbar
 
@@ -62,8 +62,8 @@ If something is missing, the builder highlights it and reports **Fix the highlig
 |---|---|---|
 | Name | Yes | Up to 120 characters. |
 | **Description** | No | Up to 2,000 characters. |
-| **Regulations** | No | The regulations the classifier supports. They drive the **Regulation** filter on the **Classifiers** tab and in the scan wizard. |
-| **Labels** | No | Key and value pairs. Scans set to **Classifiers matching labels** run the classifiers that carry their labels. |
+| **Regulations** | No | The regulations the classifier supports. They drive the **Regulation** filter on the **Classifiers** tab and on a source's **Classification** step. |
+| **Labels** | No | Key and value pairs. Sources set to **Classifiers matching labels** run the classifiers that carry their labels. |
 
 ## Detectors
 
@@ -149,13 +149,17 @@ Under any severity, click **Ask System One before `<severity>` is final** to add
 
 A review has the same **Confidence** and **Model** settings as a System One detector, and it counts toward the same limit on System One questions. Click **Remove** to delete a review.
 
+### MIP label for a severity
+
+With Microsoft Information Protection (MIP) labeling on, each severity that has a rule also shows a **MIP label** list. Select a label there to apply it to every file where the classifier reports that severity. See [Apply labels with classifiers](../mip-labels/apply-labels-with-classifiers.md).
+
 ## Severity variables
 
 A severity variable is a named condition you define once under **Severity variables** and reuse in any severity rule with the **Variable** condition. Use one when several severities share a test, such as "a card number near a card label", so a change to the test applies everywhere it's used.
 
 ## Test a classifier
 
-The **Test** panel runs the classifier you're editing on sample text with the same engine a scan uses, before you save.
+The **Test** panel runs the classifier you're editing on sample text with the same engine classification uses, before you save.
 
 1. Click **Test** at the right edge of the builder.
 2. Optionally, enter a file path, such as `/HR/onboarding/new-hires.txt`. Conditions that read the file name or folder path use it.
@@ -179,4 +183,4 @@ The decision tree draws the file, each detector with its match count, and each s
 2. Change the classifier in the builder.
 3. Test it, and then click **Save changes**.
 
-To change a built-in classifier, click **Edit (makes your copy)**. See [Built-in and custom classifiers](index.md#built-in-and-custom-classifiers).
+To change a built-in classifier, click **Edit a copy**. See [Built-in and custom classifiers](index.md#built-in-and-custom-classifiers).

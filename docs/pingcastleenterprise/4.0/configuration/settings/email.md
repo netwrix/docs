@@ -1,4 +1,5 @@
 ---
+description: "Configure email in PingCastle Enterprise with SMTP or Microsoft Graph, and set the web host, reminder days, and weekly report."
 sidebar_position: 3
 sidebar_label: Email
 ---

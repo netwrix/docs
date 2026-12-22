@@ -1,4 +1,5 @@
 ---
+description: "Learn what PingCastle Enterprise 4.0 is, the web-based edition that adds a scheduler service, agents, an API, and centralized reporting."
 slug: /
 sidebar_position: 1
 sidebar_label: About PingCastle Enterprise

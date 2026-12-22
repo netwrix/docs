@@ -1,6 +1,6 @@
 ---
 title: "Rename Scheduled Task Wizard"
-description: "Rename Scheduled Task Wizard"
+description: "Use the Rename Scheduled Task wizard in Access Analyzer to re-enter credentials so a renamed job, job group, inventory query, or discovery query still runs."
 sidebar_position: 20
 ---
 

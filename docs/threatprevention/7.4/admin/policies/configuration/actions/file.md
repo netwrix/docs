@@ -1,6 +1,6 @@
 ---
 title: "File Actions"
-description: "File Actions"
+description: "Add a File action to a Threat Prevention policy or template to write collected event data to a log file in XML or CSV format, with size limits."
 sidebar_position: 10
 ---
 

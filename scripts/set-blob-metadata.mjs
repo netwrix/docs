@@ -37,6 +37,8 @@ const CONTENT_TYPE_BY_EXTENSION = new Map(Object.entries({
   htm: 'text/html',
   xml: 'application/xml',
   txt: 'text/plain',
+  md: 'text/markdown; charset=utf-8',
+  mdx: 'text/markdown; charset=utf-8',
   png: 'image/png',
   jpg: 'image/jpeg',
   jpeg: 'image/jpeg',

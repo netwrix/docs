@@ -1,6 +1,6 @@
 ---
 title: "AD_OURights Job"
-description: "AD_OURights Job"
+description: "Learn how the Access Analyzer AD_OURights Job collects permissions applied to organizational units in Active Directory using the ADPermissions Data Collector."
 sidebar_position: 60
 ---
 

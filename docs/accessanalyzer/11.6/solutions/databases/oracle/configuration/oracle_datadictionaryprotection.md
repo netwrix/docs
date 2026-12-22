@@ -1,6 +1,6 @@
 ---
 title: "Oracle_DataDictionaryProtection Job"
-description: "Oracle_DataDictionaryProtection Job"
+description: "Use the Access Analyzer Oracle_DataDictionaryProtection job to find Oracle instances whose data dictionary views are accessible by all schemas."
 sidebar_position: 30
 ---
 

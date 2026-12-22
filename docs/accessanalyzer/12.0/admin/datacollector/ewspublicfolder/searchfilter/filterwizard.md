@@ -1,6 +1,6 @@
 ---
 title: "EWSPublicFolder FW: Search Filter"
-description: "EWSPublicFolder FW: Search Filter"
+description: "Choose a filter template in Access Analyzer, then edit message class, date range, and attachment conditions for the search."
 sidebar_position: 10
 ---
 

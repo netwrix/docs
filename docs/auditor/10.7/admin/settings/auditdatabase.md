@@ -1,6 +1,6 @@
 ---
 title: "Audit Database"
-description: "Audit Database"
+description: "Configure global Audit Database settings in Auditor: the default SQL Server instance, database retention, and SQL Server Reporting Services settings."
 sidebar_position: 20
 ---
 

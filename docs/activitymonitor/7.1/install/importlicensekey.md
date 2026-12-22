@@ -1,6 +1,6 @@
 ---
 title: "Import License Key"
-description: "Import License Key"
+description: "Import a license key file into the Activity Monitor Console by loading the .lic file in the License Information window and clicking Apply."
 sidebar_position: 40
 ---
 

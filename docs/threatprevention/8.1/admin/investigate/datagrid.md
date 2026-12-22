@@ -1,6 +1,6 @@
 ---
 title: "Investigate Data Grid"
-description: "Investigate Data Grid"
+description: "Learn how to view events in the Netwrix Threat Prevention Investigate data grid, choose Production or Archive data, set event limits, and read column details."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Data Source Configuration"
-description: "Data Source Configuration"
+description: "See which data sources Netwrix Auditor can monitor, including Active Directory, Exchange, File Servers, Microsoft 365, SQL Server, and VMware."
 sidebar_position: 30
 ---
 

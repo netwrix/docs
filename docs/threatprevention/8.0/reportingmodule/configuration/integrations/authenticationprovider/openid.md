@@ -1,6 +1,6 @@
 ---
 title: "OpenID"
-description: "OpenID Authentication Provider"
+description: "Set up an OpenID authentication provider in Threat Prevention with Authority, Client Id, Login Type, and User Source, and view assigned users and groups."
 sidebar_position: 20
 ---
 

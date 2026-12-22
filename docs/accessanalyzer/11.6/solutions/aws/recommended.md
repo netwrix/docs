@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configuration for the AWS Solution"
-description: "Recommended Configuration for the AWS Solution"
+description: "Configure the AWS Solution in Enterprise Auditor: set the Connection Profile, schedule frequency, run order, and analysis parameters."
 sidebar_position: 10
 ---
 

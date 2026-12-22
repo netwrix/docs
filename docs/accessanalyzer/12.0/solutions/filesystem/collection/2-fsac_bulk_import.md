@@ -1,6 +1,6 @@
 ---
 title: "2-FSAC Bulk Import Job"
-description: "2-FSAC Bulk Import Job"
+description: "Learn how the 2-FSAC Bulk Import job in Access Analyzer imports collected access information from targeted file servers into SQL Server."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AWS: Category"
-description: "AWS: Category"
+description: "Use the AWS Category page in Access Analyzer to choose a scan type, such as Org, IAM, S3, or SDD data, or run the Drop AWS DC Tables maintenance task."
 sidebar_position: 10
 ---
 

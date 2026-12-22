@@ -1,6 +1,6 @@
 ---
 title: "Working with predefined rights"
-description: "Working with predefined rights"
+description: "Use predefined rights in Password Secure when creating a password and preview read, write, delete, and authorize permissions by color."
 sidebar_position: 10
 ---
 

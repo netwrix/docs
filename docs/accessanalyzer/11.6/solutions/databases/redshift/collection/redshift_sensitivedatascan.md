@@ -1,6 +1,6 @@
 ---
 title: "Redshift_SensitiveDataScan Job"
-description: "Redshift_SensitiveDataScan Job"
+description: "Set up the Enterprise Auditor Redshift sensitive data scan to choose criteria, create a connection, and select the database objects to scan."
 sidebar_position: 20
 ---
 

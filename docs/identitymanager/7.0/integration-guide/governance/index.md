@@ -1,6 +1,6 @@
 ---
 title: "Governance"
-description: "Governance"
+description: "Learn how Identity Manager governance uses reporting, certification campaigns, and risk management to control entitlement assignments."
 sidebar_position: 120
 ---
 

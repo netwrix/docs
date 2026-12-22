@@ -1,6 +1,6 @@
 ---
 title: "OpenIdClient"
-description: "OpenIdClient"
+description: "Declare an Open Id Connect clientId and hashed secret to call the Usercube API, and restrict its scope with a profile and profile context."
 sidebar_position: 50
 ---
 

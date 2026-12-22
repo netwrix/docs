@@ -1,6 +1,6 @@
 ---
 title: "Using the .reg Importer Utility"
-description: "Using the .reg Importer Utility"
+description: "Import an existing .reg file into Netwrix PolicyPak Application Settings Manager and choose whether the checked or unchecked state matches each file."
 sidebar_position: 120
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Job"
-description: "Job"
+description: "Run a job in Identity Manager with the RunJob POST endpoint, using the job id, an optional jobLogLevel override, and the required api-version parameter."
 sidebar_position: 10
 ---
 

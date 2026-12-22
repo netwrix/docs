@@ -1,6 +1,6 @@
 ---
 title: "File System Supported Platforms"
-description: "File System Supported Platforms"
+description: "See which Windows file servers, NAS devices, and Unix platforms Netwrix Enterprise Auditor supports for file system auditing and scans."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "What is the Chrome Extension ID for all the published versions of PolicyPak Browser Router Client Side Extension?"
-description: "What is the Chrome Extension ID for all the published versions of PolicyPak Browser Router Client Side Extension?"
+description: "Look up the Chrome Extension ID for each CSE version of PolicyPak Browser Router, check whether it is still in the Chrome Store, and force-install it."
 sidebar_position: 110
 ---
 

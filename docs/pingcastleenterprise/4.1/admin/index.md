@@ -1,4 +1,5 @@
 ---
+description: "Learn how PingCastle Enterprise administration works: the main views, user roles, and entity, domain, and claims-based permissions that control access."
 sidebar_position: 1
 sidebar_label: Administration overview
 ---

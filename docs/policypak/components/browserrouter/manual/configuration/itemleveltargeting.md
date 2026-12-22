@@ -1,6 +1,6 @@
 ---
 title: "Using Item-Level Targeting with Collections and Policies"
-description: "Using Item-Level Targeting with Collections and Policies"
+description: "Learn how to use Item-Level Targeting with PolicyPak Browser Router collections and policies to control where each item applies, with real-world examples."
 sidebar_position: 90
 ---
 

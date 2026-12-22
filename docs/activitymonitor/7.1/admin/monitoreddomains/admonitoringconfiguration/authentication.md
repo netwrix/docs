@@ -1,6 +1,6 @@
 ---
 title: "Authentication Tab"
-description: "Authentication Tab"
+description: "Configure Activity Monitor authentication event filters for hosts, IP addresses, servers, users, operations, and the Forged PAC analytic on a domain."
 sidebar_position: 30
 ---
 

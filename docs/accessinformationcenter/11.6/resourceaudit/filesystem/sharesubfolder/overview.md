@@ -1,6 +1,6 @@
 ---
 title: "Share & Subfolder Levels Reports"
-description: "Share & Subfolder Levels Reports"
+description: "Find Access Information Center reports at the share and subfolder levels, including activity, effective access, exceptions, permissions, and sensitive content."
 sidebar_position: 110
 ---
 

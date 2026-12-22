@@ -1,6 +1,6 @@
 ---
 title: "PF_Owners Job"
-description: "PF_Owners Job"
+description: "Learn how the Access Analyzer PF_Owners job identifies each public folder's Most Probable Owner and which analysis tasks and reports it provides."
 sidebar_position: 20
 ---
 

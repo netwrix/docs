@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for Entra ID Job Group"
-description: "Recommended Configurations for Entra ID Job Group"
+description: "Set up the Entra ID Job Group in Enterprise Auditor: assign the Local host, use the default connection profile, schedule runs, and follow the workflow."
 sidebar_position: 10
 ---
 

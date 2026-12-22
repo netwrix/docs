@@ -1,6 +1,6 @@
 ---
 title: "Action Service Requirements"
-description: "Action Service Requirements"
+description: "Check Threat Manager Action Service requirements: supported Windows Server versions, minimum RAM, CPU, and disk space, plus .NET and PowerShell needs."
 sidebar_position: 40
 ---
 

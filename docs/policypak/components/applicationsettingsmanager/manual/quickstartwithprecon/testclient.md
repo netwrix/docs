@@ -1,6 +1,6 @@
 ---
 title: "Testing Your Application Settings Manager Settings on Your Client (Target) Machine"
-description: "Testing Your Application Settings Manager Settings on Your Client (Target) Machine"
+description: "Test PolicyPak Application Settings Manager on a client machine by running WinZip and checking the locked and hidden settings."
 sidebar_position: 30
 ---
 

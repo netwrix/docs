@@ -1,6 +1,6 @@
 ---
 title: "MySQL_Configuration Job"
-description: "MySQL_Configuration Job"
+description: "Learn how the Access Analyzer MySQL_Configuration Job collects MySQL server instance and database configuration settings using its Database Sizing query."
 sidebar_position: 10
 ---
 

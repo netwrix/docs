@@ -1,0 +1,10 @@
+{
+  "label": "SharePoint Agent Installation",
+  "position": 6,
+  "collapsed": true,
+  "collapsible": true,
+  "link": {
+    "type": "doc",
+    "id": "overview"
+  }
+}

@@ -1,6 +1,6 @@
 ---
 title: "Add Users & Groups Window"
-description: "Add Users & Groups Window"
+description: "Use the Add Users & Groups window in Privilege Secure to search, filter, and select users and groups to onboard from Active Directory into the console."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "NAS Device Support"
-description: "NAS Device Support"
+description: "Learn how Threat Prevention supports NAS devices through Activity Monitor proxy servers, and see the supported Windows Server versions and NAS platforms."
 sidebar_position: 10
 ---
 

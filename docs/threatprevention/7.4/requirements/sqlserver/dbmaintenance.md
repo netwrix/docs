@@ -1,6 +1,6 @@
 ---
 title: "Database Maintenance Feature Requirements"
-description: "Database Maintenance Feature Requirements"
+description: "Learn which database rights Threat Prevention needs for Database Maintenance in the NVMonitorData, NVMonitorConfig, master, and msdb databases."
 sidebar_position: 10
 ---
 

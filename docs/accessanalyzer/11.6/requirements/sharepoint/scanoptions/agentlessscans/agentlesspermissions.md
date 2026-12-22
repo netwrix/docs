@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Agent-Less Permissions"
-description: "SharePoint Agent-Less Permissions"
+description: "See the local group memberships Enterprise Auditor needs on the SharePoint Application Server for agent-less scans: Backup Operators and WSS_WPG."
 sidebar_position: 10
 ---
 

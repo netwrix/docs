@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Read Monitoring"
-description: "Active Directory Read Monitoring Event Type"
+description: "Use Threat Prevention filters to report on users reading security-related Active Directory attributes and limit Event Database growth."
 sidebar_position: 30
 ---
 

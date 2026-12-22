@@ -1,6 +1,6 @@
 ---
 title: "State–In–Time Reports"
-description: "State–In–Time Reports"
+description: "Generate Auditor state-in-time reports from daily configuration snapshots to see how a data source looked at a specific moment, including baseline checks."
 sidebar_position: 60
 ---
 

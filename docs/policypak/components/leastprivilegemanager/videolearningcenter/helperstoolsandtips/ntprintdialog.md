@@ -1,6 +1,6 @@
 ---
 title: "Least Privilege Manager: Install Printers via Native NTPRINT Dialog"
-description: "Least Privilege Manager: Install Printers via Native NTPRINT Dialog"
+description: "Learn how to install printers through the native NTPRINT dialog by using Least Privilege Manager."
 sidebar_position: 40
 ---
 # Least Privilege Manager: Install Printers via Native NTPRINT Dialog

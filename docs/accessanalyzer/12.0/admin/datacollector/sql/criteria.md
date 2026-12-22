@@ -1,6 +1,6 @@
 ---
 title: "SQL: Criteria"
-description: "SQL: Criteria"
+description: "Select which sensitive data criteria Access Analyzer scans for, using global criterion selection, system criteria, or user-defined criteria."
 sidebar_position: 40
 ---
 
@@ -15,7 +15,7 @@ The options on the Criteria page are:
 
 - Use Global Criterion Selection – Select this option to inherit sensitive data criteria settings
   from the **Settings > Sensitive Data** node. See the
-  [Sensitive Data](/docs/accessanalyzer/12.0/admin/settings/sensitivedata/overview.md) topic for additional information.
+  [Sensitive Data](/docs/accessanalyzer/12.0/configuration/sensitive-data/overview.md) topic for additional information.
 - Use the following selected criteria – Select this option to use the table to select which
   sensitive data criteria to scan for
 
@@ -31,7 +31,7 @@ The table contains the following types of criteria:
 
     Use the Sensitive Data Criteria Editor in the **Settings > Sensitive Data** to create and edit
     user-defined criteria. See the
-    [Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitivedatadiscovery/criteriaeditor/overview.md)
+    [Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitive-data-discovery/criteriaeditor/overview.md)
     topic for additional information.
 
 :::note

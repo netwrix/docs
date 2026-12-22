@@ -1,6 +1,6 @@
 ---
 title: "User Details Page"
-description: "User Details Page"
+description: "View a user's profile details and the groups they belong to, both direct and indirect, on the Threat Prevention User Details page in investigation reports."
 sidebar_position: 30
 ---
 

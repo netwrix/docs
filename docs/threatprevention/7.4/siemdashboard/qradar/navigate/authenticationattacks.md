@@ -1,6 +1,6 @@
 ---
 title: "Authentication Attacks Dashboard"
-description: "Authentication Attacks Dashboard"
+description: "Review past-week authentication attack incidents in Threat Prevention, with a timeline, type breakdown, and QRadar offense details."
 sidebar_position: 30
 ---
 

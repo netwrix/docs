@@ -46,7 +46,11 @@ A rule the scanner doesn't evaluate can't be changed, and hovering its controls 
 
 ## Alerts tab
 
-The **Alerts** tab lists all AI Security alerts, what triggers each one, and whether this organization receives it. Alerts are grouped as **Agent change**, **Data access**, **Governance**, **Identity lifecycle**, and **Runtime**.
+The **Alerts** tab lists all AI Security alerts, what triggers each one, and whether this organization receives it. Alerts are grouped as **Agent change**, **Data access**, **Governance**, **Identity lifecycle**, and **Runtime**. **Change what we alert on**, on the **Alerts** page, opens this tab.
+
+**Action** sets what happens to an alert. **Off** turns it off. **Log** raises it and lists it on the **Alerts** page.
+
+**Severity** shows the severity the alert is raised at, marked "(default)", or **Varies (default)** where the severity depends on what each alert finds. Choose another severity to raise every alert of that kind at it from the next scan on.
 
 **Roll up** is the period in which repeat alerts of one kind about the same item are combined into one alert. For example, with a roll up of 24 hours, repeats of one kind of alert about the same agent within 24 hours arrive as one alert. An alert raised from an issue shows **Once per issue**, its only choice: AI Security sends it once for each issue.
 
@@ -54,8 +58,9 @@ The **Alerts** tab lists all AI Security alerts, what triggers each one, and whe
 
 1. Select the **Alerts** tab.
 2. Find the alert's row.
-3. Turn the **Enabled** switch on or off to choose whether this organization receives the alert.
-4. In **Roll up**, choose the period.
+3. In **Action**, choose **Off** or **Log**.
+4. In **Severity**, choose a severity, or the one marked "(default)".
+5. In **Roll up**, choose the period.
 
 Each change saves on its own. If a change can't be saved, the row says "This alert couldn't be saved."
 
@@ -80,12 +85,13 @@ To set the schedule:
 
 ### Scan limits
 
-Scan limits set how far back a source's first scan looks, and how long each source's scan may run. Empty fields use the default, and changes apply from the next scan. Click **Save** to keep a change. The same **Save** keeps the scan schedule.
+Scan limits set how far back a source's first scan looks, how long each source's scan may run, and whether a scan reads only what changed. Empty fields use the default, and changes apply from the next scan. Click **Save** to keep a change. The same **Save** keeps the scan schedule.
 
 | Setting | What it limits |
 |---------|----------------|
 | Activity window | How far back a first scan looks, from 1 to 365 days. Left empty, each platform uses its own default, between 3 and 180 days. A later scan reads on from where the last one stopped. A source not scanned for more than 14 days catches up on the last 14 days only, or on the Activity window where it is longer, and older activity isn't read. Agent activity is kept for 180 days, so a longer window shows no more than that. |
 | Time per source | How long each source's scan may run. Reads past this limit continue on the next scans. |
+| Scan mode | **Changes only, recommended** reads what changed since the last scan. **Full scan** reads everything again on every scan, for when a scan seems to miss changes. Switch back to **Changes only** once things look right. |
 
 The **Settings** tab doesn't hold limits for one platform. Where a platform has any, they are under **Scan settings** on the platform's card on the **Sources** page, and they apply to every source of that platform.
 
@@ -104,15 +110,7 @@ A source that runs out of time is read in part, and the scan drawer says "Raise 
 
 ### Retention
 
-Retention shows how long scan results are kept before 1Secure removes them. Netwrix sets these periods. The card shows them under "Set by Netwrix.", and you can't change them.
-
-| Data | Kept for |
-|------|----------|
-| Agent activity | 180 days, counted from when the activity happened. |
-| Trend history | 400 days. |
-| Acknowledged alerts | 90 days, counted from the acknowledgment. Open alerts are never removed. |
-
-The periods may change after the Beta.
+Retention shows how long scan results are kept before 1Secure removes them. Netwrix sets these periods. Each is a number of days. Its info icon says "Set by Netwrix.", and you can't change them.
 
 ### Marked as not AI-related
 

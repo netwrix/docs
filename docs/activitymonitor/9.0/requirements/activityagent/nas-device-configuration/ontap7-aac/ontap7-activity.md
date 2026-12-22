@@ -1,6 +1,6 @@
 ---
 title: "NetApp Data ONTAP 7-Mode Activity Auditing Configuration"
-description: "NetApp Data ONTAP 7-Mode Activity Auditing Configuration"
+description: "Follow the configuration checklist for Activity Monitor auditing of NetApp Data ONTAP 7-Mode, including FPolicy account, firewall ports, and FPolicy setup."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Reporting Capabilities"
-description: "Reporting Capabilities"
+description: "Use Analysis Reports in the Data Classification management console to view the Dashboard graphs for document progress, index size, and classification coverage."
 sidebar_position: 10
 ---
 

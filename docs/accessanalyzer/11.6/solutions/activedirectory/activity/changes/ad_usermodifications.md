@@ -1,6 +1,6 @@
 ---
 title: "AD_UserModifications Job"
-description: "AD_UserModifications Job"
+description: "Use the Access Analyzer AD_UserModifications Job to report on all changes to user objects, with analysis tasks and a User Account Changes report."
 sidebar_position: 30
 ---
 

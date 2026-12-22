@@ -1,6 +1,6 @@
 ---
 title: "Request History Page"
-description: "Request History Page"
+description: "Use the Request History page in the Your Access portal to view pending and processed requests, check decisions and reviewers, and cancel pending requests."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Update Credential Passwords"
-description: "Update Credential Passwords"
+description: "Learn how to update passwords for the Database, Active Directory, SMTP authentication, Application Service, and Builtin Administrator accounts in Auditor."
 sidebar_position: 30
 ---
 

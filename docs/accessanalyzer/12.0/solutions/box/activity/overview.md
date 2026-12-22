@@ -1,6 +1,6 @@
 ---
 title: "1.Activity Job Group"
-description: "1.Activity Job Group"
+description: "Use the Access Analyzer Box 1.Activity Job Group to track long-term activity trends, usage statistics, and suspicious behavior across your Box environment."
 sidebar_position: 30
 ---
 

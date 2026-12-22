@@ -1,6 +1,6 @@
 ---
 title: "0-FS_Nasuni Job"
-description: "0-FS_Nasuni Job"
+description: "Add the 0-FS_Nasuni job in Access Analyzer to target Nasuni Edge Appliances and collect system information, volume data, and share data."
 sidebar_position: 30
 ---
 

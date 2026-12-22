@@ -1,6 +1,6 @@
 ---
 title: "Backup management"
-description: "Backup management"
+description: "Learn how to create backup schedules in Server Manager for Netwrix Password Secure, run incremental and full backups, and restore databases from backups."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Export Users"
-description: "Export Users"
+description: "Learn how to export user information from Platform Governance for Salesforce Flashlight to an XLS file, choose users and settings, and download UserExport.xls."
 sidebar_position: 60
 ---
 

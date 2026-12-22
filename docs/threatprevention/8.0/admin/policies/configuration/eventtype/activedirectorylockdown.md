@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Lockdown"
-description: "Active Directory Lockdown Event Type"
+description: "Set up the Threat Prevention Active Directory Lockdown event type to block or allow changes using event, object, and host filters."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Security"
-description: "Security"
+description: "Learn how Netwrix Password Secure protects data with AES 256 and RSA 4096 encryption, PBKDF2, two-factor authentication, and MDM support in the mobile app."
 sidebar_position: 10
 ---
 

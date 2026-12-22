@@ -1,6 +1,6 @@
 ---
 title: "1.HUB Metrics Job Group"
-description: "1.HUB Metrics Job Group"
+description: "Learn how the Access Analyzer Metrics Job Group parses Message Tracking Logs to report on mail-flow activity, delivery times, domains, and users."
 sidebar_position: 20
 ---
 

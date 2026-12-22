@@ -1,6 +1,6 @@
 ---
 title: "Agent Information"
-description: "Agent Information"
+description: "Learn which Threat Prevention Agent modules to deploy on domain controllers, Exchange servers, and Windows file servers, plus the WMI requirement."
 sidebar_position: 30
 ---
 

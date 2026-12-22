@@ -1,4 +1,5 @@
 ---
+description: "Configure HTTPS for PingCastle Enterprise in IIS, set the Webhost URL, and raise the IIS upload limit and manual report import size limit."
 sidebar_position: 2
 sidebar_label: HTTPS and IIS configuration
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the 5.Domains Job Group"
-description: "Recommended Configurations for the 5.Domains Job Group"
+description: "Learn how to configure the Access Analyzer 5.Domains job group, including targeted hosts, Connection Profile, schedule, query settings, and workflow steps."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "Permissions Report"
+description: "Find which trustees have direct and inherited rights on an Active Directory object in Access Information Center, with allow and deny masks."
 sidebar_position: 20
 ---
 

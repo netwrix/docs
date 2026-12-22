@@ -1,6 +1,6 @@
 ---
 title: "Inactivity Alerts Tab"
-description: "Inactivity Alerts Tab"
+description: "Set up Inactivity Alerts in Activity Monitor agent properties to send Syslog or email alerts when an agent stops receiving events, and set the alert timing."
 sidebar_position: 100
 ---
 

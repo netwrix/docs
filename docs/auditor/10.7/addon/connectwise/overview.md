@@ -1,6 +1,6 @@
 ---
 title: "ConnectWise Manage"
-description: "ConnectWise Manage"
+description: "Learn how the Netwrix Auditor add-on creates service tickets in ConnectWise Manage for security alerts, with its workflow and prerequisites."
 sidebar_position: 50
 ---
 

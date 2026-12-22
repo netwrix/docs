@@ -1,6 +1,6 @@
 ---
 title: "Manual setting of permissions"
-description: "Manual setting of permissions"
+description: "Set permissions manually on existing records in Password Secure: add users and roles, grant Read, Write, and Authorize, and reuse permission templates."
 sidebar_position: 10
 ---
 

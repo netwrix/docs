@@ -1,6 +1,6 @@
 ---
 title: "Notification: Criteria"
-description: "Notification: Criteria"
+description: "Set criteria that trigger a notification in Access Analyzer by choosing No Criteria, Simple Criteria, or Advanced Criteria with the Filter Builder."
 sidebar_position: 40
 ---
 

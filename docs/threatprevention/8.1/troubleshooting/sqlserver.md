@@ -1,6 +1,6 @@
 ---
 title: "Restrict SQL Server Maximum Server Memory"
-description: "Restrict SQL Server Maximum Server Memory"
+description: "Learn how to limit SQL Server memory for Threat Prevention by setting maximum server memory to 60-70% of physical RAM in Management Studio."
 sidebar_position: 60
 ---
 

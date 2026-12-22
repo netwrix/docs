@@ -1,6 +1,6 @@
 ---
 title: "Tab system"
-description: "Tab system"
+description: "Use Password Secure tabs to structure and find passwords, switch between personal and public tabs in Basic view, and show or hide public tabs."
 sidebar_position: 50
 ---
 

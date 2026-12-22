@@ -1,6 +1,6 @@
 ---
 title: "TextSearch: Source Files"
-description: "TextSearch: Source Files"
+description: "Specify which files to search in Access Analyzer by path, registry lookup, file name, file type, subfolders, and last modification time."
 sidebar_position: 10
 ---
 

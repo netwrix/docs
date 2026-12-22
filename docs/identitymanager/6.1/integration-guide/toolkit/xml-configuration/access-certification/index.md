@@ -1,6 +1,6 @@
 ---
 title: "Access Certification"
-description: "Access Certification"
+description: "Browse Identity Manager topics on AccessCertificationCampaignPolicy, AccessCertificationDataFilter, and AccessCertificationOwnerFilter."
 sidebar_position: 110
 ---
 

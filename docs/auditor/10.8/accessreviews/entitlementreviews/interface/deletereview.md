@@ -1,6 +1,6 @@
 ---
 title: "Delete Review Window"
-description: "Delete Review Window"
+description: "Learn how the Auditor Delete Review window lets you delete an entire review or a single review instance from the Entitlement Reviews interface."
 sidebar_position: 10
 ---
 

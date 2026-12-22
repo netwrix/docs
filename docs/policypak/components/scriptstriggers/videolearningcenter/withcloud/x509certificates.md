@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud Scripts Manager: Distribute and Import X.509 certificates"
-description: "PolicyPak Cloud Scripts Manager: Distribute and Import X.509 certificates"
+description: "Learn how to use Netwrix PolicyPak Cloud and Scripts Manager to distribute and import X.509 certificates to endpoints for use with PolicyPak VPN Manager."
 sidebar_position: 10
 ---
 # PolicyPak Cloud Scripts Manager: Distribute and Import X.509 certificates

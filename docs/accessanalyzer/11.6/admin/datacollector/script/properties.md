@@ -1,6 +1,6 @@
 ---
 title: "Script Properties"
-description: "Script Properties"
+description: "Configure Enterprise Auditor script query properties on the Data Source tab: set the source, path, and property attributes, and add or remove properties."
 sidebar_position: 60
 ---
 

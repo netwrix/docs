@@ -1,6 +1,6 @@
 ---
 title: "Authentication Provider Page"
-description: "Authentication Provider Page"
+description: "Add and configure a Threat Manager authentication provider on the Integrations interface, with support for RADIUS, OpenID, and SAML provider types."
 sidebar_position: 40
 ---
 

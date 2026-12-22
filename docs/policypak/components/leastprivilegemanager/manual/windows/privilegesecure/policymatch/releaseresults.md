@@ -1,6 +1,6 @@
 ---
 title: "Credential Release Results"
-description: "Credential Release Results"
+description: "See how to launch an application with Run with Netwrix Privilege Secure, sign in with Active Directory credentials and Two-Factor, and run it as another user."
 sidebar_position: 20
 ---
 

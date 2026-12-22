@@ -1,6 +1,6 @@
 ---
 title: "Index Maintenance"
-description: "Index Maintenance"
+description: "Run the Cleaner tool from NDC Management Web Console to maintain the index after large content deletions in Data Classification. Superusers only."
 sidebar_position: 10
 ---
 

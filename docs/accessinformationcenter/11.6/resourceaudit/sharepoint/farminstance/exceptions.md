@@ -1,6 +1,6 @@
 ---
 title: "Exceptions Report"
-description: "Exceptions Report"
+description: "See exceptions on a farm or instance, such as open access and permissions granted to stale or disabled users, in Access Information Center."
 sidebar_position: 30
 ---
 

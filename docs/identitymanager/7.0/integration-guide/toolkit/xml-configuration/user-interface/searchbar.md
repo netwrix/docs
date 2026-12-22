@@ -1,6 +1,6 @@
 ---
 title: "SearchBar"
-description: ""
+description: "Configure the Identity Manager SearchBar to search by EntityType properties, and set the design element, Criterion columns, input types, and search operators."
 sidebar_position: 8
 ---
 

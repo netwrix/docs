@@ -1,6 +1,6 @@
 ---
 title: "Monitored Content"
-description: "Monitored Content"
+description: "Reduce Classifier load in Data Classification by re-classifying monitored content when it is tagged with a term or after a minimum number of days."
 sidebar_position: 20
 ---
 

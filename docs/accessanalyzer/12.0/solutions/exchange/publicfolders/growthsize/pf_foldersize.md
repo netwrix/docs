@@ -1,6 +1,6 @@
 ---
 title: "PF_FolderSize Job"
-description: "PF_FolderSize Job"
+description: "Learn how the Access Analyzer PF_FolderSize job tracks public folder size and 30 day growth, and which analysis tasks and report it provides."
 sidebar_position: 30
 ---
 

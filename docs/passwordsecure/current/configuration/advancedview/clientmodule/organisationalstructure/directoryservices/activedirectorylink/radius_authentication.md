@@ -1,6 +1,6 @@
 ---
 title: "RADIUS authentication"
-description: "RADIUS authentication"
+description: "Learn how to connect a RADIUS server to Netwrix Password Secure, including the requirements and settings such as host address, secret, ports, and timeout."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Delete Review Window"
-description: "Delete Review Window"
+description: "Learn how to delete an entire review or a single review instance in Access Information Center Resource Reviews, and confirm or cancel with Yes or No."
 sidebar_position: 10
 ---
 

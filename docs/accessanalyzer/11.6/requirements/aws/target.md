@@ -1,6 +1,6 @@
 ---
 title: "Target Amazon Web Service Requirements, Permissions, and Ports"
-description: "Target Amazon Web Service Requirements, Permissions, and Ports"
+description: "Review the permissions and firewall port 443 that Enterprise Auditor for AWS needs to scan Amazon AWS IAM and S3 in target AWS accounts."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Predefined ILTs (Internal Filters)"
-description: "Predefined ILTs (Internal Filters)"
+description: "Learn how PolicyPak Pak designers use predefined Item-Level Targeting filters to apply a Pak only when conditions like Operating System or File Match are true."
 sidebar_position: 40
 ---
 # Predefined ILTs (Internal Filters)

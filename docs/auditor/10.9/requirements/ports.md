@@ -1,6 +1,6 @@
 ---
 title: "Protocols and Ports Required"
-description: "Protocols and Ports Required"
+description: "Find the firewall ports Netwrix Auditor needs for inbound and outbound connections, and learn how to create Windows Firewall rules manually."
 sidebar_position: 80
 ---
 
@@ -53,7 +53,7 @@ Server and on your target servers.
 - [Exchange Ports](/docs/auditor/10.9/configuration/exchange/ports.md)
 - [Exchange Online Ports](/docs/auditor/10.9/configuration/microsoft365/exchangeonline/ports.md)
 - [Group Policy Ports](/docs/auditor/10.9/configuration/grouppolicy/ports.md)
-- [Integration API Ports](/docs/auditor/10.9/api/ports.md)
+- [Integration API Ports](/docs/auditor/10.9/integrations/api/ports.md)
 - [ Logon Activity Ports](/docs/auditor/10.9/configuration/logonactivity/ports.md)
 - [Nutanix Ports](/docs/auditor/10.9/configuration/fileservers/nutanix/ports.md)
 - [Oracle Database Ports](/docs/auditor/10.9/configuration/oracle/ports.md)

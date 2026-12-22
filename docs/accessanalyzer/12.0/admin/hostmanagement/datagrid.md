@@ -1,6 +1,6 @@
 ---
 title: "Host Inventory Data Grid"
-description: "Host Inventory Data Grid"
+description: "Learn what host inventory data Access Analyzer shows in the data grid, including inventory state icons, column definitions, and right-click menus."
 sidebar_position: 10
 ---
 

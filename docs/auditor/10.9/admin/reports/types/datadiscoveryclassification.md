@@ -1,6 +1,6 @@
 ---
 title: "Data Discovery and Classification Reports"
-description: "Data Discovery and Classification Reports"
+description: "Review Auditor Data Discovery and Classification reports for File Servers, SharePoint, and SharePoint Online to find sensitive data, owners, and permissions."
 sidebar_position: 30
 ---
 

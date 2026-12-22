@@ -1,6 +1,6 @@
 ---
 title: "Tags Node"
-description: "Tags Node"
+description: "Learn how to use tags in Netwrix Threat Prevention to organize templates into folders under the TAGS node, and how edits apply wherever a template appears."
 sidebar_position: 100
 ---
 

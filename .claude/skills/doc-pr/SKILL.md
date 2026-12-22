@@ -40,11 +40,13 @@ This stage applies the doc-help editing analysis to the PR changes — but non-i
 
    **Clarity** — Is the new content easy to understand on its own? Does it use a term or concept that hasn't been defined yet in the document?
 
+   **Findability** — For each new or changed page, read `.claude/references/seo-guide.md`. Does the opening paragraph name the subject and task in words a searcher would type? Is the title specific and the H1 the same as `title`? Is link text descriptive and image alt text meaningful? Also check the page's `description`: if it repeats the title, is missing, or says something the page doesn't, suggest a replacement written from the page body. A separate `seo-check` comment already lists the mechanical SEO findings (missing or title-copy descriptions, duplicate titles, opening paragraphs), so do not repeat those. Add what a script can't judge: whether the description is accurate and useful, and whether the opening sentence says what the page covers.
+
    **Completeness** — Does the new content leave the reader with an unanswered question? If it introduces a new concept, term, step, or instruction, does it provide enough context — or does the reader need to look elsewhere?
 
 For each issue found, note:
 - The file path and line number
-- The priority category (Structure, Clarity, or Completeness)
+- The priority category (Structure, Clarity, Findability, or Completeness)
 - A specific description of the problem
 - A concrete suggested fix
 
@@ -71,6 +73,7 @@ Write the full review body to `/tmp/doc-pr-review.md` using the Write tool. Foll
 
 - **Structure** — Line N: description. Suggested fix: "..."
 - **Clarity** — Line N: description. Suggested fix: "..."
+- **Findability** — Line N: description. Suggested fix: "..."
 - **Completeness** — Line N: description. Suggested fix: "..."
 
 (Repeat for each file. Write "No issues found." if clean.)

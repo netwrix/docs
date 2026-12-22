@@ -1,6 +1,6 @@
 ---
 title: "Schedule Tab for Protection Policies"
-description: "Schedule Tab for Protection Policies"
+description: "Use the Schedule tab in Privilege Secure to view scheduled tasks for a protection policy, check last and next run times, and open task logs."
 sidebar_position: 40
 ---
 

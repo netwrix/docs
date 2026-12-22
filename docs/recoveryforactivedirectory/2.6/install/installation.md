@@ -1,6 +1,6 @@
 ---
 title: "Install the RSAT Extension"
-description: "Install the RSAT Extension"
+description: "Install the RSAT Extension on a remote machine with ADUC for Recovery for Active Directory using the MSI installer, then verify the Rollback option in ADUC."
 sidebar_position: 50
 ---
 

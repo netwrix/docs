@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Data Discovery Add-On"
-description: "Sensitive Data Discovery Add-On"
+description: "Learn how the Sensitive Data Discovery Add-On lets Enterprise Auditor scan file content for sensitive data criteria and which solutions support it."
 sidebar_position: 50
 ---
 

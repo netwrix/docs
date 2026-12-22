@@ -1,6 +1,6 @@
 ---
 title: "Indicator"
-description: "Indicator"
+description: "Configure an Identity Manager indicator that shows a banner on a resource when a binding matches an item value, with XML examples and a property reference."
 sidebar_position: 60
 ---
 

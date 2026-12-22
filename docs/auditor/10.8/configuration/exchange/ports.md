@@ -1,6 +1,6 @@
 ---
 title: "Exchange Ports"
-description: "Exchange Ports"
+description: "Review the protocols and ports Netwrix Auditor Server needs to monitor Exchange, including TCP 135, 5985, 5986, 80, and 443, plus the dynamic range."
 sidebar_position: 10
 ---
 

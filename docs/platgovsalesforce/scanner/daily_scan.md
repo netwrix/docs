@@ -1,6 +1,6 @@
 ---
 title: "Daily Scan Configuration"
-description: "Daily Scan Configuration"
+description: "Configure Strongpoint for Salesforce to scan only selected Salesforce object types on a daily schedule, instead of scanning all objects."
 sidebar_position: 30
 ---
 

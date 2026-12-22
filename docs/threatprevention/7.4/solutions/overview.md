@@ -1,6 +1,6 @@
 ---
 title: "Solutions"
-description: "Solutions"
+description: "Browse the pre-defined Threat Prevention solutions for Active Directory, Exchange, File System, and LDAP, plus the licensed modules each includes."
 sidebar_position: 30
 ---
 

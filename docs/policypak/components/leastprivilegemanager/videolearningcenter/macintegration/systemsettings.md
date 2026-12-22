@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak for Mac / Least Priv Manager: System Settings policy"
-description: "PolicyPak for Mac / Least Priv Manager: System Settings policy"
+description: "Watch a video showing how PolicyPak for Mac lets MacOS users get past System Settings prompts that require administrative rights."
 sidebar_position: 40
 ---
 

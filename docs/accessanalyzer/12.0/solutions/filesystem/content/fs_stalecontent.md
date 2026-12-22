@@ -1,6 +1,6 @@
 ---
 title: "Stale > FS_StaleContent Job"
-description: "Stale > FS_StaleContent Job"
+description: "Learn how the Access Analyzer FS_StaleContent job reports on stale content from targeted file servers, with its analysis tasks and the Hosts and Shares reports."
 sidebar_position: 30
 ---
 

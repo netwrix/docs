@@ -1,6 +1,6 @@
 ---
 title: "SQL Server"
-description: "SQL Server"
+description: "Prepare SQL Server for monitoring with Netwrix Auditor, and review the traces, triggers, monitored object types, and data types it collects."
 sidebar_position: 110
 ---
 

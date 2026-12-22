@@ -1,6 +1,6 @@
 ---
 title: "Supported Data Sources"
-description: "Supported Data Sources"
+description: "See which platforms and versions Netwrix Auditor can monitor, including Active Directory, Exchange, SQL Server, Oracle, and Microsoft 365."
 sidebar_position: 10
 ---
 
@@ -435,8 +435,8 @@ See the [User Activity](/docs/auditor/10.9/configuration/useractivity/overview.m
 
 Auditor supports monitoring the following versions:
 
-- VMware ESX/ESXi: 6.0 – 6.7, 7.0, 8.0
-- VMware vCenter Server: 6.0 – 6.7, 7.0, 8.0
+- VMware ESX/ESXi: 6.0 – 6.7, 7.0, 8.0, 9.0
+- VMware vCenter Server: 6.0 – 6.7, 7.0, 8.0, 9.0
 
 See the [VMware](/docs/auditor/10.9/configuration/vmware/overview.md) topic for additional information.
 
@@ -481,4 +481,4 @@ other systems and applications to your audit trails.
 
 Add-ons are also available to export the data that Auditor collects to other systems (e.g., ArcSight and ServiceNow).
 
-See the [Integration API](/docs/auditor/10.9/api/overview.md) topic for additional information.
+See the [Integration API](/docs/auditor/10.9/integrations/api/overview.md) topic for additional information.

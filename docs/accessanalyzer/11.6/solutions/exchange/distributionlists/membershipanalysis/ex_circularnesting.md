@@ -1,6 +1,6 @@
 ---
 title: "EX_CircularNesting Job"
-description: "EX_CircularNesting Job"
+description: "Learn how the Access Analyzer EX_CircularNesting job finds circular nesting in Exchange distribution groups and which analysis tasks and tables it creates."
 sidebar_position: 10
 ---
 

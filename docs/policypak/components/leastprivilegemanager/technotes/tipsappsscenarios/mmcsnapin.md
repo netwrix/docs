@@ -1,6 +1,6 @@
 ---
 title: "How do I elevate MMC snap ins without granting administrative rights?"
-description: "How do I elevate MMC snap ins without granting administrative rights?"
+description: "Learn how to create a Least Privilege Manager policy in PolicyPak that lets standard users run MMC snap-ins like services.msc with elevated privileges."
 sidebar_position: 30
 ---
 

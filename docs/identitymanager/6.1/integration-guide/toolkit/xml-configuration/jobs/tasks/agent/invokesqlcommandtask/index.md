@@ -1,6 +1,6 @@
 ---
 title: "InvokeSqlCommandTask"
-description: "InvokeSqlCommandTask"
+description: "Use this Identity Manager task to take an SQL file or an SQL command as input and output several CSV files that the collection can use."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "List view"
-description: "List view"
+description: "Learn how the Netwrix Password Secure list view shows filtered records, narrows results with search, marks favourites, and opens records for editing."
 sidebar_position: 30
 ---
 

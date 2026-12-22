@@ -1,6 +1,6 @@
 ---
 title: "AWS_CustomManagedPolicies Job"
-description: "AWS_CustomManagedPolicies Job"
+description: "Use the AWS_CustomManagedPolicies job in Access Analyzer to review customer managed policies in your AWS Organization through analysis tasks and a report."
 sidebar_position: 10
 ---
 

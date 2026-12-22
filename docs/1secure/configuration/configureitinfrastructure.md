@@ -1,6 +1,6 @@
 ---
 title: "Configure IT Infrastructure for Auditing and Monitoring"
-description: "Configure IT Infrastructure for Auditing and Monitoring"
+description: "Learn which native audit settings to adjust for Active Directory, Azure AD, and file servers so Netwrix 1Secure can collect audit data."
 sidebar_position: 60
 ---
 

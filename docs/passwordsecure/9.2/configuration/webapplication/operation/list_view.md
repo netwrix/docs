@@ -1,6 +1,6 @@
 ---
 title: "List view"
-description: "List view"
+description: "Use list view in the Password Secure Web Application to see filtered elements; it can't be configured and has no context menus."
 sidebar_position: 50
 ---
 

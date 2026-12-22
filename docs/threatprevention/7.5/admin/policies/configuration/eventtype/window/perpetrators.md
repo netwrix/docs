@@ -1,6 +1,6 @@
 ---
 title: "Select Active Directory Perpetrators Window"
-description: "Select Active Directory Perpetrators Window"
+description: "Select Active Directory users and groups as perpetrators in Threat Prevention by choosing an Agent and checking items in the domain tree."
 sidebar_position: 70
 ---
 

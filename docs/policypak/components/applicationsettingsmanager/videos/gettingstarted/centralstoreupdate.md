@@ -1,6 +1,6 @@
 ---
 title: "Updating PolicyPak Central Store"
-description: "Updating PolicyPak Central Store"
+description: "Learn two ways to update Paks in the Netwrix PolicyPak Central Store and your GPOs: copy the DLLs over manually or use the GPO Touch Tool."
 sidebar_position: 20
 ---
 # Updating PolicyPak Central Store

@@ -1,6 +1,6 @@
 ---
 title: "PF_Entitlements Job"
-description: "PF_Entitlements Job"
+description: "Access Analyzer analysis tasks and reports show permissions applied to each public folder in the Exchange environment, including unresolved SIDs."
 sidebar_position: 20
 ---
 

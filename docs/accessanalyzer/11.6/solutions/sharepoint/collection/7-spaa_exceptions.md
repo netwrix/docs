@@ -1,6 +1,6 @@
 ---
 title: "7-SPAA_Exceptions Job"
-description: "7-SPAA_Exceptions Job"
+description: "Learn how this Access Analyzer job finds open resources, disabled users, and stale users in scanned data and how to set the #opengroups parameter."
 sidebar_position: 70
 ---
 

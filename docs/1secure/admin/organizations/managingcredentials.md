@@ -1,6 +1,6 @@
 ---
 title: "Manage Credentials"
-description: "Manage Credentials"
+description: "Review, edit, or delete the credentials you set up for Netwrix 1Secure data sources, and learn how to handle expired or lost credentials."
 sidebar_position: 90
 ---
 

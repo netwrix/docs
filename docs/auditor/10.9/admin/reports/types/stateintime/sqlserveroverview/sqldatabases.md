@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Databases"
-description: "SQL Server Databases"
+description: "Use the Netwrix Auditor report to inventory databases and database snapshots on a SQL Server instance, with state, size, and backup date."
 sidebar_position: 30
 ---
 

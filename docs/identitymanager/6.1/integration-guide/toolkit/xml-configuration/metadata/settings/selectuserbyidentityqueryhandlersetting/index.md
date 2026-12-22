@@ -1,6 +1,6 @@
 ---
 title: "SelectUserByIdentityQueryHandlerSetting"
-description: "SelectUserByIdentityQueryHandlerSetting"
+description: "Learn how Usercube matches end-user authentication credentials to a resource, trimming the login with the AfterToken and BeforeToken attributes."
 sidebar_position: 120
 ---
 

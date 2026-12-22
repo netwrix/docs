@@ -1,4 +1,5 @@
 ---
+description: "Import PingCastle.exe reports into PingCastle Enterprise by drag and drop or Agent mode, and bulk import entities with an Excel file."
 sidebar_position: 5
 sidebar_label: Importing data
 ---

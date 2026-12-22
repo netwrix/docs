@@ -1,5 +1,5 @@
 #!/bin/bash
-# Stop hook: before Claude finishes, run the pre-PR style check (Vale, Dale, AI-isms) on the
+# Stop hook: before Claude finishes, run the pre-PR style check (Vale, Dale, AI-isms, SEO) on the
 # docs THIS SESSION edited (recorded by post-edit-record.sh): new pages whole, existing pages on
 # their changed lines. Other drafts on the branch are not this session's to rewrite, so they are
 # left alone. If anything is flagged, exit 2 hands the findings back to Claude to fix. After 3
@@ -50,9 +50,10 @@ fi
 echo $((ROUNDS + 1)) > "$COUNTER"
 
 {
-  echo "The AI-isms check flagged documentation you wrote or edited (round $((ROUNDS + 1)) of 3):"
+  echo "The style and SEO check flagged documentation you wrote or edited (round $((ROUNDS + 1)) of 3):"
   echo "$OUTPUT"
   echo ""
-  echo "Rewrite the flagged lines in plain, specific wording without changing what they say. Do not add new filler. Then finish."
+  echo "Rewrite the flagged lines in plain, specific wording without changing what they say. Do not add new filler."
+  echo "For a seo:description finding, write one sentence (70 to 160 characters) from the page body saying what the reader can do or learn, or run: node scripts/seo/describe.mjs --file <path>. Standard: .claude/references/seo-guide.md. Then finish."
 } >&2
 exit 2

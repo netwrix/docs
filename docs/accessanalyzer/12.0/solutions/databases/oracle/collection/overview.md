@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "Collect summary data from Oracle Database Servers in Access Analyzer, including instances, permissions, sensitive data, user activity, and configuration."
 sidebar_position: 20
 ---
 

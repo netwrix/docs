@@ -1,6 +1,6 @@
 ---
 title: "Favorites"
-description: "Favorites Page"
+description: "Learn how to view saved investigations marked as favorites in Threat Prevention, and how to add or remove an investigation from your Favorites list."
 sidebar_position: 40
 ---
 

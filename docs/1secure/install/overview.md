@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Learn how to install the Netwrix Cloud Agent so Netwrix 1Secure, a cloud product, can collect data from your on-premises sources."
 sidebar_position: 40
 ---
 

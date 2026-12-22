@@ -1,6 +1,6 @@
 ---
 title: "ADActivity Data Collector"
-description: "ADActivity Data Collector"
+description: "See how the Enterprise Auditor ADActivity Data Collector reads Active Directory activity log files, with its protocols, ports, and permissions."
 sidebar_position: 30
 ---
 

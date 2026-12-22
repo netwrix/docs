@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Reports Quick Reference"
-description: "Sensitive Content Reports Quick Reference"
+description: "List files matching Sensitive Data Discovery criteria in Access Information Center, with matches, activity, and permissions tables."
 sidebar_position: 10
 ---
 

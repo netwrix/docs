@@ -1,6 +1,6 @@
 ---
 title: "ActiveDirectory Data Collector"
-description: "ActiveDirectory Data Collector"
+description: "Learn how the ActiveDirectory Data Collector audits objects published in Active Directory, including its protocols, ports, permissions, and wizard pages."
 sidebar_position: 20
 ---
 

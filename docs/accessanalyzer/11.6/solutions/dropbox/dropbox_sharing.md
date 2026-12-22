@@ -1,6 +1,6 @@
 ---
 title: "2.Sharing > Dropbox_Sharing Job"
-description: "2.Sharing > Dropbox_Sharing Job"
+description: "Review which Dropbox resources are being shared and under which policy, with a Shared Files and Folders report by team, in Access Analyzer."
 sidebar_position: 40
 ---
 

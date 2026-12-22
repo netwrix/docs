@@ -1,6 +1,6 @@
 ---
 title: "Other: I added a AppSet and some items are grayed out / not available. In other AppSets, everything seems available. What's happening?"
-description: "Other: I added a AppSet and some items are grayed out / not available. In other AppSets, everything seems available. What's happening?"
+description: "Learn why some items are grayed out in an AppSet in Netwrix PolicyPak: grayed-out settings can't be delivered, so not everything is manageable."
 sidebar_position: 490
 ---
 

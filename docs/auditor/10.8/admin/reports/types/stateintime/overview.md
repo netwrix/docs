@@ -1,6 +1,6 @@
 ---
 title: "State–In–Time Reports"
-description: "State–In–Time Reports"
+description: "Generate Auditor state-in-time reports from daily configuration snapshots to see a data source's state at a past moment, and set baselines for Windows Server."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "What happens to a application setting when the GPO falls out of scope?"
-description: "What happens to a application setting when the GPO falls out of scope?"
+description: "Learn what happens to a Netwrix PolicyPak application setting when the GPO falls out of scope, and how to revert it to the default value."
 sidebar_position: 30
 ---
 

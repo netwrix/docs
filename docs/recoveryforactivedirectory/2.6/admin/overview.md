@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Use Netwrix Recovery for Active Directory to roll back and recover AD objects, back up and recover forests, and view the audit log."
 sidebar_position: 40
 ---
 

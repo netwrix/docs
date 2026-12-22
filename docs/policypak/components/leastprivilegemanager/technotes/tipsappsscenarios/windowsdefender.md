@@ -1,6 +1,6 @@
 ---
 title: "How-to elevate Windows Defender Firewall in Least Privilege Manager?"
-description: "How-to elevate Windows Defender Firewall in Least Privilege Manager?"
+description: "Elevate the Windows Defender Firewall in Least Privilege Manager by replacing Services.msc with WF.msc or by creating a COM Class policy."
 sidebar_position: 50
 ---
 

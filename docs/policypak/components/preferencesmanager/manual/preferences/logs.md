@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting Logs"
-description: "Troubleshooting Logs"
+description: "Find the PolicyPak Preferences Manager client-side extension log files for computer and user policies, with their locations, to help diagnose problems."
 sidebar_position: 10
 ---
 

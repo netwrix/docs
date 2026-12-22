@@ -1,6 +1,6 @@
 ---
 title: "RecordSection"
-description: "RecordSection"
+description: "Learn how to configure record sections in Usercube to group entity type properties into sections such as personal data, contract, and position, with examples."
 sidebar_position: 100
 ---
 

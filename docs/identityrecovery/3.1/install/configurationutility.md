@@ -1,6 +1,6 @@
 ---
 title: "Configuration Utility"
-description: "Configuration Utility"
+description: "Use the Recovery Configuration Utility to register or unregister the RSAT Extension, update Identity Recovery database settings, and view license information."
 sidebar_position: 20
 ---
 

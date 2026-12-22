@@ -1,6 +1,6 @@
 ---
 title: "Application Settings"
-description: "Application Settings"
+description: "Learn which settings the Usercube server's appsettings.json file accepts, including ApplicationUri, Agents, AppDisplay, and DataProtection."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Using Feature Manager for Windows with Servers"
-description: "Using Feature Manager for Windows with Servers"
+description: "Use Netwrix PolicyPak Feature Manager for Windows with servers to turn on Network Load Balancing and turn off SMB 1.0 on Windows Server 2012 R2 and later."
 sidebar_position: 40
 ---
 

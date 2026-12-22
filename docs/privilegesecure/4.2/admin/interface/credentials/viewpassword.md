@@ -1,6 +1,6 @@
 ---
 title: "View Password Window"
-description: "View Password Window"
+description: "Learn how the Privilege Secure View Password window shows a managed account's current passwords, with a countdown, eye icon, and Copy to Clipboard."
 sidebar_position: 50
 ---
 

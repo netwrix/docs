@@ -1,6 +1,6 @@
 ---
 title: "Install Components & Methods"
-description: "Install Components & Methods"
+description: "Learn what the NPS.zip download contains and which Privilege Secure installers to use for the Setup Launcher, PostgreSQL database, application, and services."
 sidebar_position: 10
 ---
 

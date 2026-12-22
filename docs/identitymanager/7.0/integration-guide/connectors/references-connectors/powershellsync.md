@@ -1,6 +1,6 @@
 ---
 title: "PowerShellSync"
-description: "PowerShellSync"
+description: "Learn how to synchronize data from any managed system with Identity Manager by writing a PowerShell script that generates CSV files."
 sidebar_position: 200
 ---
 

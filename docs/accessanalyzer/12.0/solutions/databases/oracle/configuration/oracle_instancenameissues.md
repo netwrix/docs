@@ -1,6 +1,6 @@
 ---
 title: "Oracle_InstanceNameIssues Job"
-description: "Oracle_InstanceNameIssues Job"
+description: "Use the Oracle_InstanceNameIssues Job in Access Analyzer to check whether Oracle instance names and SIDs follow best practices and DISA STIG V-61413."
 sidebar_position: 40
 ---
 

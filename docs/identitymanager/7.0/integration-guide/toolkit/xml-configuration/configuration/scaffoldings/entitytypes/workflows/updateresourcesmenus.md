@@ -1,6 +1,6 @@
 ---
 title: "UpdateResourcesMenus"
-description: " "
+description: "Set the required EntityType property, the identifier of the entity type used in scaffolding, in Identity Manager and see the XML configuration it generates."
 sidebar_position: 3
 ---
 

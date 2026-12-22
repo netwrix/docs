@@ -1,6 +1,6 @@
 ---
 title: "PolicyPakJava Rules Manager and PolicyPak Browser Router: Better Together"
-description: "PolicyPakJava Rules Manager and PolicyPak Browser Router: Better Together"
+description: "Learn how PolicyPak Browser Router opens the right browser for a website and PolicyPak Java Rules Manager sets which Java version runs for that site."
 sidebar_position: 20
 ---
 # PolicyPakJava Rules Manager and PolicyPak Browser Router: Better Together

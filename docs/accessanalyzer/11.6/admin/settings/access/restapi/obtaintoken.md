@@ -1,6 +1,6 @@
 ---
 title: "Use the Client Credentials Grant to Obtain an Access Token"
-description: "Use the Client Credentials Grant to Obtain an Access Token"
+description: "Request an access token from the Enterprise Auditor token endpoint using the Client Credentials grant, Client ID, and Client Secret."
 sidebar_position: 20
 ---
 

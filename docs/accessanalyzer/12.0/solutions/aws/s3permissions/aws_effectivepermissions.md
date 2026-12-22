@@ -1,6 +1,6 @@
 ---
 title: "AWS_EffectivePermissions Job"
-description: "AWS_EffectivePermissions Job"
+description: "Use the Access Analyzer AWS_EffectivePermissions job to identify and summarize effective permissions on AWS S3 buckets, with analysis tasks and a report."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Using Standard Field Impact Analysis"
-description: "Using Standard Field Impact Analysis"
+description: "Find customizations that use standard NetSuite fields in Flashlight and filter by customization type or Script ID to see the impact of changes."
 sidebar_position: 30
 ---
 

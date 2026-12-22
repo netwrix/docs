@@ -1,6 +1,6 @@
 ---
 title: "Okta"
-description: "Okta"
+description: "Learn how the Netwrix Auditor add-on for Okta captures Syslog messages, converts them to Activity Records, and sends them to Auditor via the Integration API."
 sidebar_position: 160
 ---
 

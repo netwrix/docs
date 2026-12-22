@@ -1,6 +1,6 @@
 ---
 title: "Bad User ID (by Source Host)"
-description: "Bad User ID (by Source Host) Analytic Type"
+description: "Configure the Threat Prevention Bad User ID (by source host) analytic to track failed logins with non-existing accounts per host over a set number of days."
 sidebar_position: 10
 ---
 

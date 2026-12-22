@@ -1,6 +1,6 @@
 ---
 title: "Manage Java JRE Control Panel applet with Group Policy"
-description: "Manage Java JRE Control Panel applet with Group Policy"
+description: "Learn how Netwrix PolicyPak uses Group Policy to configure the Java Control Panel, hide the Java console, and lock down JRE Auto-Download settings."
 sidebar_position: 30
 ---
 # Manage Java JRE Control Panel applet with Group Policy

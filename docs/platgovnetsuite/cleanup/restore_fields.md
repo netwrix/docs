@@ -1,6 +1,6 @@
 ---
 title: "Restore Fields"
-description: "Restore Fields"
+description: "Restore archived fields in Strongpoint for NetSuite by using Import Assistant and the CSV archive file, since no direct restore tool exists."
 sidebar_position: 80
 ---
 

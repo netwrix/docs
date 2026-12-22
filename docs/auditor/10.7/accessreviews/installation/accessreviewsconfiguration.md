@@ -1,6 +1,6 @@
 ---
 title: "Select Data Sources"
-description: "Select Data Sources"
+description: "Learn how to select data sources for Netwrix Auditor Access Reviews, either in the General Settings or in a specific monitoring plan."
 sidebar_position: 20
 ---
 

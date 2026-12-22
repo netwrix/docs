@@ -1,6 +1,6 @@
 ---
 title: "Compute a Resource Type's Provisioning Arguments"
-description: "Compute a Resource Type's Provisioning Arguments"
+description: "Configure a resource type's ArgumentsExpression in Usercube to compute provisioning arguments, like the workflow to launch or the record to copy."
 sidebar_position: 10
 ---
 

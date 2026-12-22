@@ -1,6 +1,6 @@
 ---
 title: "Deploy the Add-On"
-description: "Deploy the Add-On"
+description: "Deploy the CyberArk add-on for Auditor: prepare Auditor, set up Syslog forwarding in CyberArk, install the add-on, and configure its parameters."
 sidebar_position: 20
 ---
 

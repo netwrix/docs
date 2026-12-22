@@ -1,6 +1,6 @@
 ---
 title: "Exchange Server (Graph)"
-description: "Exchange Server (Graph)"
+description: "Configure an Exchange Server (Graph) source in Netwrix Data Classification to crawl and classify multiple Exchange Online mailboxes in one tenant."
 sidebar_position: 45
 ---
 

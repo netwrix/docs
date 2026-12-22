@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Export-Bacpac"
-description: "Usercube-Export-Bacpac"
+description: "Use the Usercube-Export-Bacpac tool to export the Usercube database to a bacpac file as a backup, with arguments to exclude history, job, and workflow data."
 sidebar_position: 10
 ---
 

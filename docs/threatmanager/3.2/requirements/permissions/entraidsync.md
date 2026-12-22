@@ -1,6 +1,6 @@
 ---
 title: "Application Permissions for Entra ID Sync"
-description: "Application Permissions for Entra ID Sync"
+description: "Review the application permissions required for the credential used by Threat Manager for Microsoft Entra ID Sync, listed by object type and function."
 sidebar_position: 20
 ---
 

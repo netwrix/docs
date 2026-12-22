@@ -1,6 +1,6 @@
 ---
 title: "1-FSAC System Scans Job"
-description: "1-FSAC System Scans Job"
+description: "Learn how the Access Analyzer 1-FSAC System Scans job collects file server activity events and how to configure its Activity Scan query and settings."
 sidebar_position: 50
 ---
 

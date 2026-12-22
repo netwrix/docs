@@ -1,6 +1,6 @@
 ---
 title: "Deploy the Add-On"
-description: "Deploy the Add-On"
+description: "Learn how to deploy the Netwrix Auditor Add-On for ConnectWise Manage, from enabling Integration API to configuring alerts and TLS 1.2 support."
 sidebar_position: 10
 ---
 

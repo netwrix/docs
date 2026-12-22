@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Logon Activity Auditing"
-description: "Permissions for Logon Activity Auditing"
+description: "Find which domain account Netwrix Auditor needs for logon activity auditing, and how to set up a non-administrative account with minimum rights."
 sidebar_position: 50
 ---
 

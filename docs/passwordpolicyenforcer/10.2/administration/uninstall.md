@@ -1,6 +1,6 @@
 ---
 title: "Uninstall Netwrix Password Policy Enforcer"
-description: "Uninstall Netwrix Password Policy Enforcer"
+description: "Learn how to uninstall Netwrix Password Policy Enforcer and Netwrix Password Policy Client from Programs and Features, then reboot the Domain Controller."
 sidebar_position: 40
 ---
 

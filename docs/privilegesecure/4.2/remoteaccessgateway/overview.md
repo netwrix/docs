@@ -1,6 +1,6 @@
 ---
 title: "Remote Access Gateway"
-description: "Remote Access Gateway"
+description: "Add the Remote Access Gateway to Netwrix Privilege Secure for remote workers and third-party vendors, with VPN-less RDP and SSH in the browser."
 sidebar_position: 10
 ---
 

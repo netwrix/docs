@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Action Options"
-description: "Active Directory Action Options"
+description: "Configure Active Directory action options in Access Analyzer: use the default domain controller, specify a domain, or insert a source table field."
 sidebar_position: 30
 ---
 

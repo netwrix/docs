@@ -1,6 +1,6 @@
 ---
 title: "Account Permissions in SQL Server"
-description: "Account Permissions in SQL Server"
+description: "Review the effective permissions an account has on SQL Server objects in Netwrix Auditor, and see how they were granted, such as directly or inherited."
 sidebar_position: 10
 ---
 

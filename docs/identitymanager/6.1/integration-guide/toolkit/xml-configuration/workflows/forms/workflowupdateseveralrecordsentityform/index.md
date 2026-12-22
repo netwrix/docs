@@ -1,6 +1,6 @@
 ---
 title: "WorkflowUpdateSeveralRecordsEntityForm"
-description: "WorkflowUpdateSeveralRecordsEntityForm"
+description: "Configure the WorkflowUpdateSeveralRecordsEntityForm in Identity Manager to create, update, or delete one or several records, with a user positions example."
 sidebar_position: 90
 ---
 

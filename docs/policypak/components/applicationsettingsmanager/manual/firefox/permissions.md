@@ -1,6 +1,6 @@
 ---
 title: "Permissions and Pop Ups"
-description: "Permissions and Pop Ups"
+description: "Learn how to view Firefox permissions and pop-ups, and how Netwrix PolicyPak manages them with the Permissions tab, keywords, and plugin short names."
 sidebar_position: 30
 ---
 

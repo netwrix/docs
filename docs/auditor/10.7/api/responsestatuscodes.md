@@ -1,6 +1,6 @@
 ---
 title: "Response Status Codes"
-description: "Response Status Codes"
+description: "Look up Netwrix Auditor response status codes and what each means when you write, retrieve, or search Activity Records."
 sidebar_position: 100
 ---
 

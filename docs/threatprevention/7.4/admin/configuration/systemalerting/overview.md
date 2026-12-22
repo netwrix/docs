@@ -1,6 +1,6 @@
 ---
 title: "System Alerting Window"
-description: "System Alerting Window"
+description: "Use the Threat Prevention System Alerting window to configure alerts sent by email, to Windows Event Log, and to SIEM products across five alert types."
 sidebar_position: 80
 ---
 

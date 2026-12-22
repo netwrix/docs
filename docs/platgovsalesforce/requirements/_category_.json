@@ -1,0 +1,10 @@
+{
+  "label": "Requirements",
+  "position": 30,
+  "collapsed": true,
+  "collapsible": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Check the permissions, org types, and license type you need before you install Strongpoint for Salesforce."
+  }
+}

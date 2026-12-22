@@ -1,6 +1,6 @@
 ---
 title: "Copy files and keep them up to date with your MDM service"
-description: "Copy files and keep them up to date with your MDM service"
+description: "Learn how Netwrix PolicyPak Remote Work Delivery Manager downloads a file from a web service and keeps it updated automatically with an MDM like Intune."
 sidebar_position: 20
 ---
 # Copy files and keep them up to date with your MDM service

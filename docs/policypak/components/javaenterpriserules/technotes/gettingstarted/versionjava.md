@@ -1,6 +1,6 @@
 ---
 title: "What is the earliest version / what versions of Java are required for Java Rules Manager to work with?"
-description: "What is the earliest version / what versions of Java are required for Java Rules Manager to work with?"
+description: "Find out which Java version Netwrix PolicyPak Java Rules Manager needs: Java 7 U 40 or later must be on the machine before you make maps to any Java version."
 sidebar_position: 60
 ---
 

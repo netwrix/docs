@@ -1,6 +1,6 @@
 ---
 title: "File Monitor Settings Window"
-description: "File Monitor Settings Window"
+description: "Configure Threat Prevention file monitoring and blocking settings, including log retention, Office temp file filtering, and excluded accounts and processes."
 sidebar_position: 60
 ---
 

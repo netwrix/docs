@@ -1,6 +1,6 @@
 ---
 title: "Preparing the Computer"
-description: "Preparing the Computer"
+description: "Prepare a computer to evaluate Password Policy Enforcer by disabling the Windows password policy in Group Policy and creating two test accounts."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ADInventory: Summary"
-description: "ADInventory: Summary"
+description: "Review the configuration settings on the Access Analyzer ADInventory Summary page, then click Finish to save changes or Cancel to close the wizard."
 sidebar_position: 80
 ---
 

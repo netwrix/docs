@@ -1,6 +1,6 @@
 ---
 title: "Active Directory: Automatic Configuration"
-description: "Active Directory: Automatic Configuration"
+description: "Let Netwrix Auditor adjust Active Directory audit settings automatically in a new or existing monitoring plan, or with the Audit Configuration Assistant."
 sidebar_position: 20
 ---
 

@@ -1,4 +1,5 @@
 ---
+description: "Learn how PingCastle Enterprise per-user and legacy per-domain licensing works, how to identify your license model, and how to upload a new license."
 sidebar_position: 3
 sidebar_label: License
 ---

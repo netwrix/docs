@@ -1,6 +1,6 @@
 ---
 title: "Taxonomy Settings Levels"
-description: "Taxonomy Settings Levels"
+description: "Review Data Classification taxonomy settings at the termset level, including Content Filters, Max Categories, and Default Threshold."
 sidebar_position: 10
 ---
 

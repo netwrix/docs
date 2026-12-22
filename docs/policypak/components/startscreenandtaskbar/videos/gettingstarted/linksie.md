@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Start Screen Manager: Add IE links"
-description: "PolicyPak Start Screen Manager: Add IE links"
+description: "Learn how to add Internet Explorer links to the Windows 10 Start Menu using Netwrix PolicyPak Start Screen Manager and a custom desktop application tile."
 sidebar_position: 50
 ---
 # PolicyPak Start Screen Manager: Add IE links

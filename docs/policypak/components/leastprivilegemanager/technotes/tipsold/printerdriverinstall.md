@@ -1,6 +1,6 @@
 ---
 title: "How to elevate Print driver installation using Least Privilege Manager? (alternate method)"
-description: "How to elevate Print driver installation using Least Privilege Manager? (alternate method)"
+description: "Learn the alternate method that lets a non-admin user install a print driver by elevating rundll32.exe with Netwrix PolicyPak Least Privilege Manager."
 sidebar_position: 20
 ---
 

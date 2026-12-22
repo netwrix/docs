@@ -1,6 +1,6 @@
 ---
 title: "ADActivity: Scope"
-description: "ADActivity: Scope"
+description: "Configure the Access Analyzer ADActivity Scoping and Retention page: set relative or absolute timespans, choose event types, and set days to store data."
 sidebar_position: 50
 ---
 

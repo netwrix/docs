@@ -1,6 +1,6 @@
 ---
 title: "Activity Details Report"
-description: "Activity Details Report"
+description: "Review user activity events on a selected farm over a date range in the Access Information Center Activity Details report, with an Active Users Trend graph."
 sidebar_position: 10
 ---
 

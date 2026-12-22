@@ -1,6 +1,6 @@
 ---
 title: "Dynamic Collections"
-description: "Dynamic Collections"
+description: "Set up dynamic collections in Threat Prevention by pointing to a database table, and review the table requirements for each collection category and its schema."
 sidebar_position: 20
 ---
 

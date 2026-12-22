@@ -1,6 +1,6 @@
 ---
 title: "SQL Data Collector"
-description: "SQL Data Collector"
+description: "Learn how the Access Analyzer SQL Data Collector gathers database configuration, permissions, and sensitive data details for Db2, MySQL, Oracle, and SQL Server."
 sidebar_position: 360
 ---
 
@@ -94,9 +94,9 @@ For SQL:
     - Grant View server state to [DOMAIN\USER]
     - Grant Control Server to [DOMAIN\USER] (specifically required for the Weak Passwords Job)
 
-See the [Azure SQL Auditing Configuration](/docs/accessanalyzer/12.0/requirements/databases/azuresql/azuresqlaccess.md)
+See the [Azure SQL Auditing Configuration](/docs/accessanalyzer/12.0/solutions/databases/requirements/azuresql/azuresqlaccess.md)
 topic and the
-[AzureSQL Target Least Privilege Model](/docs/accessanalyzer/12.0/requirements/databases/azuresql/azuresql.md)
+[AzureSQL Target Least Privilege Model](/docs/accessanalyzer/12.0/solutions/databases/requirements/azuresql/azuresql.md)
 topic for additional information.
 
 **Sensitive Data Discovery Considerations**

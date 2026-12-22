@@ -1,6 +1,6 @@
 ---
 title: "Script Example 2: Command Query"
-description: "Script Example 2: Command Query"
+description: "See an Access Analyzer script example that reads a database list from SQL Server and uses the File System Data Collector to get database file paths and sizes."
 sidebar_position: 80
 ---
 

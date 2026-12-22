@@ -1,6 +1,6 @@
 ---
 title: "Notifications Page"
-description: "Notifications Page"
+description: "Configure email notifications in Recovery for Active Directory so an email is sent when a collection (backup) job completes, including SMTP settings and a test."
 sidebar_position: 30
 ---
 

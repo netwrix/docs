@@ -1,6 +1,6 @@
 ---
 title: "Domain Backup Configuration Page"
-description: "Domain Backup Configuration Page"
+description: "Learn how the Domain Backup Configuration page in the Recovery Console prompts you to add a domain and its backup configurations on first sign-in."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "RACF"
-description: "RACF"
+description: "Configure the Usercube RACF connector to export users, groups, and general resources from a RACF file to CSV files in Usercube format."
 sidebar_position: 210
 ---
 

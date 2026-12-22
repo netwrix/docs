@@ -1,6 +1,6 @@
 ---
 title: "Feature Manager For Windows Servers"
-description: "Feature Manager For Windows Servers"
+description: "Watch how Netwrix PolicyPak Feature Manager for Windows turns Windows features and optional features on or off on servers using a GPO."
 sidebar_position: 20
 ---
 # Feature Manager For Windows Servers

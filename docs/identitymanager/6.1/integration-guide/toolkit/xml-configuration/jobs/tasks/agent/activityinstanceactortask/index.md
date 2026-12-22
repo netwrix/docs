@@ -1,6 +1,6 @@
 ---
 title: "ActivityInstanceActorTask"
-description: "ActivityInstanceActorTask"
+description: "Update all the actors of workflow instances in Identity Manager, and check the required properties and the limit of 20 actors per activity instance."
 sidebar_position: 10
 ---
 

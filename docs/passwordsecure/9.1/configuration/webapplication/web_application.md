@@ -1,6 +1,6 @@
 ---
 title: "Web Application"
-description: "Web Application"
+description: "Learn how the Netwrix Password Secure Web Application gives browser access to the database on Windows, macOS, and Linux, including on tablets and smartphones."
 sidebar_position: 40
 ---
 

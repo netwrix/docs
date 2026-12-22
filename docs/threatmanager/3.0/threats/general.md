@@ -1,6 +1,6 @@
 ---
 title: "General Threats"
-description: "General Threats"
+description: "See which general threats Threat Manager monitors for File System and Active Directory, such as abnormal user behavior and first-time client or host use."
 sidebar_position: 40
 ---
 

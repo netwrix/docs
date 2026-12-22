@@ -1,6 +1,6 @@
 ---
 title: "NetApp Data ONTAP 7-Mode Target Requirements"
-description: "NetApp Data ONTAP 7-Mode Target Requirements"
+description: "Find the permissions and port requirements for Netwrix Enterprise Auditor scans of NetApp Data ONTAP 7-Mode devices."
 sidebar_position: 70
 ---
 

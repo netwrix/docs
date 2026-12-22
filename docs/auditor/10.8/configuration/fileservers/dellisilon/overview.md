@@ -1,6 +1,6 @@
 ---
 title: "Dell Isilon/PowerScale"
-description: "Dell Isilon/PowerScale"
+description: "Configure Dell Isilon/PowerScale for monitoring in Netwrix Auditor, with audit settings, SMB sharing, access zone filters, and the actions Auditor can report."
 sidebar_position: 20
 ---
 

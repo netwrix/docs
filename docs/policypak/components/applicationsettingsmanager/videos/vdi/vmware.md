@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and VMWare Horizon View"
-description: "PolicyPak and VMWare Horizon View"
+description: "Learn how Netwrix PolicyPak locks down and manages application settings for users on VMware Horizon View floating linked clones with Persona Management."
 sidebar_position: 20
 ---
 # PolicyPak and VMWare Horizon View

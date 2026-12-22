@@ -1,6 +1,6 @@
 ---
 title: "Database Details Page"
-description: "Database Details Page"
+description: "Review a database resource's platform, server, IP address, port, domain, and service account in Privilege Secure, and scan it for users and groups."
 sidebar_position: 60
 ---
 

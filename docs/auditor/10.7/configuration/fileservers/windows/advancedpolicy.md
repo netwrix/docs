@@ -1,6 +1,6 @@
 ---
 title: "Configure Advanced Audit Policies"
-description: "Configure Advanced Audit Policies"
+description: "Configure advanced audit policies to limit tracked events and keep the AuditArchive and Security event log from overfilling, using Local Security Policy."
 sidebar_position: 40
 ---
 

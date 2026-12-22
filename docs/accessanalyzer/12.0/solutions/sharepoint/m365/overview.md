@@ -1,6 +1,6 @@
 ---
 title: "8.M365 Job Group"
-description: "8.M365 Job Group"
+description: "Run the Access Analyzer 8.M365 Job Group to report on SharePoint activity, including external users, shared links, OneDrives, and stale Teams sites."
 sidebar_position: 100
 ---
 

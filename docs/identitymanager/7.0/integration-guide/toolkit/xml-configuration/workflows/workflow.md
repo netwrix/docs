@@ -1,6 +1,6 @@
 ---
 title: "Workflow"
-description: ""
+description: "Learn how a workflow in Identity Manager models multi-step processes as activities, with XML examples and the properties and activity templates available."
 sidebar_position: 2
 ---
 

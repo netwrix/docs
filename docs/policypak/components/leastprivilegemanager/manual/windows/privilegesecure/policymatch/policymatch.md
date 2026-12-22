@@ -1,6 +1,6 @@
 ---
 title: "Credential Based Policy Match"
-description: "Credential Based Policy Match"
+description: "Learn how Netwrix Privilege Secure brokers a connection to launch NotepadP.exe as EastSalesUser1 while it runs as EastSalesAdmin9 from Active Directory."
 sidebar_position: 40
 ---
 

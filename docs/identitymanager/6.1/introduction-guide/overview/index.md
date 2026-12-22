@@ -1,6 +1,6 @@
 ---
 title: "IGA and Usercube"
-description: "IGA and Usercube"
+description: "Learn how Usercube automates IGA by managing identities and entitlements, provisioning managed systems, and checking permission compliance."
 sidebar_position: 10
 ---
 

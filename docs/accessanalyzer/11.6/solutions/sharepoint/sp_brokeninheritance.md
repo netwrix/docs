@@ -1,6 +1,6 @@
 ---
 title: "3.Broken Inheritance > SP_BrokenInheritance Job"
-description: "3.Broken Inheritance > SP_BrokenInheritance Job"
+description: "Use the Access Analyzer SP_BrokenInheritance job to report on SharePoint site broken inheritance and trustees, then move access to group membership."
 sidebar_position: 50
 ---
 

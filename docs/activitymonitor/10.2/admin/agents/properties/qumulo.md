@@ -1,6 +1,6 @@
 ---
 title: "Qumulo Tab"
-description: "Qumulo Tab"
+description: "Configure the syslog TCP port and the IPv4 or IPv6 allowlist that control how Qumulo nodes connect to the agent in Netwrix Activity Monitor."
 sidebar_position: 170
 ---
 

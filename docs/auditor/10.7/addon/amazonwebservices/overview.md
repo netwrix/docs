@@ -1,6 +1,6 @@
 ---
 title: "Amazon Web Services"
-description: "Amazon Web Services"
+description: "Learn how the Netwrix Auditor Add-on for Amazon Web Services collects AWS CloudTrail logs and sends them to Auditor for long-term review and search."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Ensure users utilize the RIGHT browser for the right website !"
-description: "Ensure users utilize the RIGHT browser for the right website !"
+description: "Learn how Netwrix PolicyPak Browser Router lets you create routes that open specific websites in specific browsers and block sites like Facebook."
 sidebar_position: 10
 ---
 # Ensure users utilize the RIGHT browser for the right website !

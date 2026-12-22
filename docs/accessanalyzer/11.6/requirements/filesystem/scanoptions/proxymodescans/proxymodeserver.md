@@ -1,6 +1,6 @@
 ---
 title: "Proxy Mode Server Requirements"
-description: "Proxy Mode Server Requirements"
+description: "Review Enterprise Auditor proxy mode server requirements, including Windows Server versions, RAM, CPU, and disk space by environment size, plus .NET Framework."
 sidebar_position: 10
 ---
 

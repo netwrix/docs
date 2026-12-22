@@ -1,6 +1,6 @@
 ---
 title: "Import-PPEPolicy"
-description: "Import-PPEPolicy"
+description: "Use the Import-PPEPolicy cmdlet to import a Password Policy Enforcer policy from a file with the -File parameter. Run it as an administrator."
 sidebar_position: 170
 ---
 

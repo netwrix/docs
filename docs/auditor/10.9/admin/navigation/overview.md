@@ -1,6 +1,6 @@
 ---
 title: "Navigation"
-description: "Navigation"
+description: "Use Netwrix Auditor home screen tiles to create monitoring plans, search activity records, open reports, and check alerts and health status."
 sidebar_position: 10
 ---
 
@@ -29,7 +29,7 @@ and viewing data about your IT ecosystem.
 
 - The "Create a monitoring plan" link prompts you to create a monitoring plan for at least one data
   source (such as Active Directory, Exchange Online or network devices). For detailed instructions
-  on how to create a monitoring plan, see the [Monitoring Plans](/docs/auditor/10.9/admin/monitoringplans/overview.md)
+  on how to create a monitoring plan, see the [Monitoring Plans](/docs/auditor/10.9/configuration/monitoring-plans/overview.md)
   topic for additional information. Wait until the initial data collection completes.
 
 - Clicking the second link opens a dashboard that lists all the monitoring plans you’ve created,
@@ -53,7 +53,7 @@ This section contains four tiles for getting security intelligence about your IT
 
 | Tile                    | Description                                                                                                                                                                                                       |
 | ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| NEW MONITORING PLAN     | Create a new monitoring plan for a particular data source. See the [Create a New Monitoring Plan](/docs/auditor/10.9/admin/monitoringplans/create.md) topic for additional information.                                                 |
+| NEW MONITORING PLAN     | Create a new monitoring plan for a particular data source. See the [Create a New Monitoring Plan](/docs/auditor/10.9/configuration/monitoring-plans/create.md) topic for additional information.                                                 |
 | SEARCH ACTIVITY RECORDS | Investigate incidents by running interactive searches using data collected across the entire IT infrastructure. See the [View and Search Collected Data](/docs/auditor/10.9/admin/search/overview.md) topic for additional information. |
 | REPORTS                 | Access the predefined reports for each data source and create custom reports. See the [Reports](/docs/auditor/10.9/admin/reports/overview.md) topic for additional information.                                                         |
 | BEHAVIOR ANOMALIES      | Detect and investigate unusual behavior in your IT environment. See the [Behavior Anomalies](/docs/auditor/10.9/admin/behavioranomalies/overview.md) topic for additional information.                                                  |
@@ -65,7 +65,7 @@ following links:
 
 | Option           | Description                                                                                                                                                                                                                                                            |
 | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Monitoring plans | Opens the Monitoring plans wizard, where you can add, edit, and delete monitoring plans, as well as group them into folders. See the [Monitoring Plans](/docs/auditor/10.9/admin/monitoringplans/overview.md) topic for additional information.                                               |
+| Monitoring plans | Opens the Monitoring plans wizard, where you can add, edit, and delete monitoring plans, as well as group them into folders. See the [Monitoring Plans](/docs/auditor/10.9/configuration/monitoring-plans/overview.md) topic for additional information.                                               |
 | Subscriptions    | Opens the Subscriptions wizard, where you can subscribe to Auditor reports and searches to stay informed about what's happening in your infrastructure. See the [Subscriptions](/docs/auditor/10.9/admin/subscriptions/overview.md) topic for additional information. |
 | Alert settings   | Opens the All Alerts wizard, where you can create, edit, and enable or disable alerts on critical events in your environment. See the [Alerts](/docs/auditor/10.9/admin/alertsettings/overview.md)topic for additional information.                                                          |
 

@@ -1,6 +1,6 @@
 ---
 title: "MonitoredContent"
-description: "MonitoredContent"
+description: "Learn how to reduce Classifier load by re-classifying monitored content using a tagged term or a minimum reclassification period of 1 to 180 days."
 sidebar_position: 20
 ---
 

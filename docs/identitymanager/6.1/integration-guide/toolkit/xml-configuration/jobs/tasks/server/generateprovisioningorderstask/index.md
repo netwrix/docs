@@ -1,6 +1,6 @@
 ---
 title: "GenerateProvisioningOrdersTask"
-description: "GenerateProvisioningOrdersTask"
+description: "Identity Manager task that builds JSON files of provisioning orders for resources, started with a connector or a resourceType list."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "See how Password Reset cuts password help desk calls and lets users reset passwords and unlock accounts themselves, with identity checks for security."
 sidebar_position: 20
 ---
 

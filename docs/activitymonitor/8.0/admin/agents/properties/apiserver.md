@@ -1,6 +1,6 @@
 ---
 title: "API Server Tab"
-description: "API Server Tab"
+description: "Configure the Activity Monitor API server port, register applications, set their permissions, and generate a Client ID and Client Secret."
 sidebar_position: 40
 ---
 

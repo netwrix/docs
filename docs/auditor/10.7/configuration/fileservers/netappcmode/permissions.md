@@ -1,6 +1,6 @@
 ---
 title: "Permissions for NetApp Auditing"
-description: "Permissions for NetApp Auditing"
+description: "Learn which NTFS, share, ONTAPI, and RESTAPI permissions the Netwrix Auditor account needs to collect data from NetApp."
 sidebar_position: 60
 ---
 

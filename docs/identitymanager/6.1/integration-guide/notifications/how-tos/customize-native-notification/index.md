@@ -1,6 +1,6 @@
 ---
 title: "Customize a Native Notification"
-description: "Customize a Native Notification"
+description: "Replace the default cshtml template of a Usercube native notification by copying it and configuring a NotificationTemplate XML element."
 sidebar_position: 10
 ---
 

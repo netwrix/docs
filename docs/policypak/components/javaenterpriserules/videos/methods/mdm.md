@@ -1,6 +1,6 @@
 ---
 title: "Manage Java with Java Rules Manager and your MDM service"
-description: "Manage Java with Java Rules Manager and your MDM service"
+description: "Learn how to use Netwrix PolicyPak MDM and your MDM service to route Java 8 and Java 7 to the right websites by exporting policies as an MSI."
 sidebar_position: 50
 ---
 # Manage Java with Java Rules Manager and your MDM service

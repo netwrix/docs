@@ -1,6 +1,6 @@
 ---
 title: "To do for Administration"
-description: "To do for Administration"
+description: "Use this checklist to prepare Netwrix Password Secure for the Basic view, including the user rights, settings, and ways to provide or create passwords."
 sidebar_position: 10
 ---
 

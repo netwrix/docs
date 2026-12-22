@@ -1,6 +1,6 @@
 ---
 title: "Why Won't my Windows Security Settings Export using GPO Export Manager"
-description: "Why Won't my Windows Security Settings Export using GPO Export Manager"
+description: "Fix the error when Windows security settings won't export in Netwrix PolicyPak Security Settings Manager by using a domain-based GPO in the GPMC."
 sidebar_position: 20
 ---
 

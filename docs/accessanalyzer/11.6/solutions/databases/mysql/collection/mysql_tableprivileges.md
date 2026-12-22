@@ -1,6 +1,6 @@
 ---
 title: "MySQL_TablePrivileges Job"
-description: "MySQL_TablePrivileges Job"
+description: "Learn how the Access Analyzer MySQL_TablePrivileges job collects table privileges from targeted MySQL servers using the SQL Data Collector query."
 sidebar_position: 30
 ---
 

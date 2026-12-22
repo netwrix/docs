@@ -1,6 +1,6 @@
 ---
 title: "AWS_S3BucketTags Job"
-description: "AWS_S3BucketTags Job"
+description: "Use the AWS_S3BucketTags job in Access Analyzer to identify tags on AWS S3 Buckets, review the analysis tasks, and view the Bucket Tags report."
 sidebar_position: 20
 ---
 

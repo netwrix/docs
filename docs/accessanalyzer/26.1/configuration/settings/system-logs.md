@@ -6,7 +6,7 @@ sidebar_position: 6
 
 ## What the System Logs Tab Shows
 
-**Settings > System logs** is a single searchable view of application logs from every Access Analyzer component, kept for 30 days. Only Admins can open it. Look here when Netwrix Activity Monitor events stop arriving, or when a scan execution's own logs don't explain a failure.
+**Settings > System logs** is a single searchable view of application logs from every Access Analyzer component, kept for 30 days. Only Admins can open it. Look here when Netwrix Activity Monitor events stop arriving, or when [a run's own logs](../../admin/discovery-and-classification/history.md#the-run-page) don't explain a failure.
 
 ![System logs tab with search, filters, and log table](/images/accessanalyzer/26.1/settings/system-logs.webp)
 

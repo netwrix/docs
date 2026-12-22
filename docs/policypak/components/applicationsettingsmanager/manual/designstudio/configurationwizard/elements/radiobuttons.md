@@ -1,6 +1,6 @@
 ---
 title: "Radio Buttons"
-description: "Radio Buttons"
+description: "Learn how to group and ungroup radio buttons in PolicyPak, then run the Configuration Wizard on each group when the Capture Wizard misreads a set."
 sidebar_position: 10
 ---
 

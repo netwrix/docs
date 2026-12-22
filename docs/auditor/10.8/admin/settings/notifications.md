@@ -1,6 +1,6 @@
 ---
 title: "Notifications"
-description: "Notifications"
+description: "Configure Netwrix Auditor email notifications via Exchange Online or SMTP, and set the summary email recipient for product activity and health summaries."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Box_FileMetrics Job"
-description: "Box_FileMetrics Job"
+description: "Use the Box_FileMetrics Job in Access Analyzer to view file size, staleness, and ownership in Box, with reports by file extension and by user."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Start Activity Session"
-description: "Start Activity Session"
+description: "Start an activity session from the Active Sessions dashboard in Privilege Secure, and learn how session extension works for RDP and SSH."
 sidebar_position: 20
 ---
 

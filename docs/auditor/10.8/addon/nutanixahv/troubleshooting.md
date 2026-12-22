@@ -1,6 +1,6 @@
 ---
 title: "Maintenance and Troubleshooting"
-description: "Maintenance and Troubleshooting"
+description: "Troubleshoot missing collected data in Auditor by checking service account rights, Integration API settings, and settings.xml, and add a second Prism instance."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "CLU: Execution Options"
-description: "CLU: Execution Options"
+description: "Set local or remote execution, output file, remote copy, and timeout options for the Access Analyzer Command Line Utility."
 sidebar_position: 30
 ---
 

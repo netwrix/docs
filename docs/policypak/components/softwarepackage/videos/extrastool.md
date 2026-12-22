@@ -1,6 +1,6 @@
 ---
 title: "Software Package Manager - Extras Tool"
-description: "Software Package Manager - Extras Tool"
+description: "Learn how to survey a machine for the applications you already use, then export those settings for use with Netwrix PolicyPak Software Package Manager + Winget."
 sidebar_position: 10
 ---
 # Software Package Manager - Extras Tool

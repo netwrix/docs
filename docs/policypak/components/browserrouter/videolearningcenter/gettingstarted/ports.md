@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Browser Router and Ports"
-description: "PolicyPak Browser Router and Ports"
+description: "Learn how Netwrix PolicyPak Browser Router routes specific websites to Internet Explorer, Edge, Chrome, or Firefox based on ports in this demo."
 sidebar_position: 50
 ---
 # PolicyPak Browser Router and Ports

@@ -1,6 +1,6 @@
 ---
 title: "Set Up"
-description: "Set Up"
+description: "Set up Identity Manager step by step: load identities, connect a managed system, synchronize data, create provisioning rules, and build the role catalog."
 sidebar_position: 20
 ---
 

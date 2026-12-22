@@ -132,7 +132,8 @@ export async function fixPage(file, { where = null, maxPasses = config.loop.maxP
   const rangesNow = () => (where ? rangesFor(file, where) : null);
   const original = fs.readFileSync(file, 'utf8');
   const valeBefore = valeGate(file).findings.length;
-  const check = () => checkPage(file, { ranges: rangesNow(), lint: true, valeOptional: true, daleFn });
+  // seo: false: frontmatter, titles, and opening paragraphs are not prose this loop can rewrite (the writer or describe.mjs handles them).
+  const check = () => checkPage(file, { ranges: rangesNow(), lint: true, valeOptional: true, seo: false, daleFn });
   let current = await check();
   const before = problemCount(current);
   if (current.pass) return { path: file, passes: 0, status: 'unchanged', findings_before: before, findings_after: 0, applied: 0, rejected: 0, suggestions: 0, review: [], patch: '' };

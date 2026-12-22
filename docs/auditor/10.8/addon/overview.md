@@ -1,6 +1,6 @@
 ---
 title: "Add-Ons"
-description: "Add-Ons"
+description: "Find free Netwrix Auditor add-ons in the Add-on Store and learn how to deploy them to integrate on-premises and cloud applications with Netwrix Auditor."
 sidebar_position: 80
 ---
 

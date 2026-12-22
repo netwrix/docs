@@ -1,6 +1,6 @@
 ---
 title: "AWS: Login Roles"
-description: "AWS: Login Roles"
+description: "Add the AWS roles Access Analyzer uses to scan AWS accounts, import them from a CSV file, and set the maximum session duration in hours."
 sidebar_position: 20
 ---
 
@@ -16,7 +16,7 @@ the categories of:
 ![AWS Query Login Roles](/images/accessanalyzer/12.0/admin/datacollector/aws/loginroles.webp)
 
 Add the login roles that allow Access Analyzer to scan the AWS accounts. See the
-[Configure AWS for Scans](/docs/accessanalyzer/12.0/requirements/aws/configurescans.md) topic for additional
+[Configure AWS for Scans](/docs/accessanalyzer/12.0/solutions/aws/requirements/configurescans.md) topic for additional
 information. The page has the following options:
 
 - Import From File – Browse to the location of a CSV file from which to import the roles

@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Windows Server Auditing"
-description: "Permissions for Windows Server Auditing"
+description: "Learn the account requirements for Auditor to audit Windows servers, including local Administrators membership and how to assign registry Read permission."
 sidebar_position: 120
 ---
 

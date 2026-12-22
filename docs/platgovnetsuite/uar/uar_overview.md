@@ -1,6 +1,6 @@
 ---
 title: "Welcome"
-description: "Welcome"
+description: "Learn how User Access Review helps you review NetSuite roles, permissions, and membership, and what UAR Admin, Owner, and Auditor roles can do."
 sidebar_position: 110
 ---
 

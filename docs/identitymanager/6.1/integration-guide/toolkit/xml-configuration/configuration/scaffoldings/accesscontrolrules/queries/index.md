@@ -1,6 +1,6 @@
 ---
 title: "Queries"
-description: "Queries"
+description: "Learn how Identity Manager scaffolding queries generate access control rules for settings, report views, target resource reports, and running queries."
 sidebar_position: 60
 ---
 

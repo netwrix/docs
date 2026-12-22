@@ -1,6 +1,6 @@
 ---
 title: "Change and Activity Reports"
-description: "Change and Activity Reports"
+description: "Find where Netwrix Auditor change and activity reports live for each data source, then filter by monitoring plan and subscribe to reports you want regularly."
 sidebar_position: 50
 ---
 

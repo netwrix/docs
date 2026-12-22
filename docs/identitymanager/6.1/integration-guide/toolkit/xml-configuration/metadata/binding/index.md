@@ -1,6 +1,6 @@
 ---
 title: "Binding"
-description: "Binding"
+description: "Learn how a Usercube binding uses a path of scalar and navigation properties to configure a set of property keys in metadata."
 sidebar_position: 20
 ---
 

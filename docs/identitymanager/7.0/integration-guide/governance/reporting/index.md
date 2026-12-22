@@ -1,6 +1,6 @@
 ---
 title: "Reporting"
-description: "Reporting"
+description: "Learn how the Identity Manager Reporting module generates basic CSV reports with API query grammar, or advanced reports with the Business Intelligence module."
 sidebar_position: 10
 ---
 

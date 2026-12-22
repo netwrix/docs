@@ -1,6 +1,6 @@
 ---
 title: "Cisco Meraki Dashboard"
-description: "Cisco Meraki Dashboard"
+description: "Set up a Cisco Meraki Dashboard account for Netwrix Auditor data collection, using read-only basic authorization or an API key for MFA accounts."
 sidebar_position: 40
 ---
 

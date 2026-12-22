@@ -1,6 +1,6 @@
 ---
 title: "Effective Access Report"
-description: "Effective Access Report"
+description: "See every resource an audited group can access, the level of access granted, and the Permission Source table in Access Information Center."
 sidebar_position: 30
 ---
 

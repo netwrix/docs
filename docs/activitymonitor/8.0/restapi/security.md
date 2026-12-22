@@ -1,6 +1,6 @@
 ---
 title: "Security and Access Control"
-description: "Security and Access Control"
+description: "Learn how Activity Monitor secures its REST-style API with TLS v1.2 and OAuth 2.0 client credentials, and how permissions control access to resources."
 sidebar_position: 10
 ---
 

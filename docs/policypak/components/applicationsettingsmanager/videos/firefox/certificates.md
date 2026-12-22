@@ -1,6 +1,6 @@
 ---
 title: "Manage Firefox Certificates"
-description: "Manage Firefox Certificates"
+description: "Learn how Netwrix PolicyPak adds or removes certificates in Firefox by pointing to the certificate file, naming the store, and using a SHA-1 fingerprint."
 sidebar_position: 100
 ---
 # Manage Firefox Certificates

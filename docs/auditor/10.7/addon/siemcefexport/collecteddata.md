@@ -1,6 +1,6 @@
 ---
 title: "Work with Collected Data"
-description: "Work with Collected Data"
+description: "Learn how to open a CEF log file in the destination folder and review audit data exported from the Audit Database so you can feed it to your SIEM solutions."
 sidebar_position: 50
 ---
 

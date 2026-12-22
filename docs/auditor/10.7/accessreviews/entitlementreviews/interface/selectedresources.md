@@ -1,6 +1,6 @@
 ---
 title: "Selected Resources Window"
-description: "Selected Resources Window"
+description: "Review the resources selected in the Create Review Wizard in Auditor, see each resource's location and reviewer, and remove resources from the review."
 sidebar_position: 30
 ---
 

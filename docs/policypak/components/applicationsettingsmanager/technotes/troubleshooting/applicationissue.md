@@ -1,6 +1,6 @@
 ---
 title: "How do I know if Application Manager is not behaving properly versus the target application not behaving properly?"
-description: "How do I know if Application Manager is not behaving properly versus the target application not behaving properly?"
+description: "Troubleshoot Netwrix PolicyPak Application Manager by testing with WinZip 14, trying settings manually, and checking lockdown to find the cause."
 sidebar_position: 80
 ---
 

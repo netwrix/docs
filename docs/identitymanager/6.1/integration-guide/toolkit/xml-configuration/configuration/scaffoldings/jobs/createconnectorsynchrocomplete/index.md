@@ -1,6 +1,6 @@
 ---
 title: "CreateConnectorSynchroComplete"
-description: "CreateConnectorSynchroComplete"
+description: "Generate a Complete mode synchronization job for a connector in Identity Manager, with properties, child elements, and generated XML examples."
 sidebar_position: 60
 ---
 

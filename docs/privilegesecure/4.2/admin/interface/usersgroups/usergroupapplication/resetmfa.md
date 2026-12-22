@@ -1,6 +1,6 @@
 ---
 title: "Reset User MFA"
-description: "Reset User MFA"
+description: "Learn how Privilege Secure administrators reset a user's MFA from the Users & Groups page so the user must register a new authenticator at next login."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Role Model"
-description: "Role Model"
+description: "Learn how the Usercube role model uses single and composite roles, assignment rules, and dimensions to represent entitlements and enforce assignment policies."
 sidebar_position: 80
 ---
 

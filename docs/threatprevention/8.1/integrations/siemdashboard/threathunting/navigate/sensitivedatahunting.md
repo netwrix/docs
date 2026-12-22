@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Data Hunting"
-description: "Sensitive Data Hunting"
+description: "Use the Sensitive Data Hunting option in Threat Prevention to search by file name with wildcards and view the last fifty File System events in a timeframe."
 sidebar_position: 20
 ---
 

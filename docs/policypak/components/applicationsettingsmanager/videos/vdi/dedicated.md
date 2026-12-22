@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and VMware Horizon View – Dedicated VDI"
-description: "PolicyPak and VMware Horizon View – Dedicated VDI"
+description: "Watch how Netwrix PolicyPak sets and guarantees application settings for WinZip and Mozilla Firefox in VMware Horizon View dedicated VDI desktops."
 sidebar_position: 30
 ---
 # PolicyPak and VMware Horizon View – Dedicated VDI

@@ -1,6 +1,6 @@
 ---
 title: "Ownership Job Group"
-description: "Ownership Job Group"
+description: "Learn how the Access Analyzer Ownership job group identifies each public folder's Most Probable Owner using folder ownership, content posted, and content size."
 sidebar_position: 40
 ---
 

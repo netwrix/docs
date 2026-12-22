@@ -1,6 +1,6 @@
 ---
 title: "Linux Generic Syslog"
-description: "Linux Generic Syslog"
+description: "Learn how the Linux Generic Syslog add-on sends Linux activity to Netwrix Auditor as Activity Records, and review the prerequisites and Syslog setup."
 sidebar_position: 120
 ---
 

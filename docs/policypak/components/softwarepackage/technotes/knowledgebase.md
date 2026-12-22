@@ -1,6 +1,6 @@
 ---
 title: "Knowledge Base"
-description: "Knowledge Base"
+description: "Read the PolicyPak Software Package Manager Knowledge Base article on how to install WinGet on a server used as a management station (unsupported)."
 sidebar_position: 10
 pagination_prev: null
 pagination_next: null

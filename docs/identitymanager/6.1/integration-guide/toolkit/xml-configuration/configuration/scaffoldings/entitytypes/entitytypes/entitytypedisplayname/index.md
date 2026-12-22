@@ -1,6 +1,6 @@
 ---
 title: "EntityTypeDisplayName"
-description: "EntityTypeDisplayName"
+description: "Learn how to use the EntityTypeDisplayName element in Identity Manager to create a default display name expression for an entity type's resources."
 sidebar_position: 20
 ---
 

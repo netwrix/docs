@@ -1,6 +1,6 @@
 ---
 title: "Application server"
-description: "Application server"
+description: "See Netwrix Password Secure application server requirements, including system components, service user rights, and required ports and firewall rules."
 sidebar_position: 10
 ---
 

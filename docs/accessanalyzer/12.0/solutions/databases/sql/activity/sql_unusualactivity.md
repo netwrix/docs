@@ -1,6 +1,6 @@
 ---
 title: "SQL_UnusualActivity Job"
-description: "SQL_UnusualActivity Job"
+description: "Use the Access Analyzer SQL_UnusualActivity Job to find outlier user activity by database on SQL and Azure SQL instances."
 sidebar_position: 50
 ---
 

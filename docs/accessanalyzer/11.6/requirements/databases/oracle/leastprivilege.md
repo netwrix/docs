@@ -1,6 +1,6 @@
 ---
 title: "Oracle Target Least Privilege Model"
-description: "Oracle Target Least Privilege Model"
+description: "Learn which Oracle privileges Enterprise Auditor needs for least privilege scans, including Create Session, SELECT grants, and the SYSDBA role."
 sidebar_position: 10
 ---
 

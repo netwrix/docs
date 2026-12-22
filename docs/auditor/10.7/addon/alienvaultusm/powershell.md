@@ -1,6 +1,6 @@
 ---
 title: "Run the Add-On with PowerShell"
-description: "Run the Add-On with PowerShell"
+description: "Run the Auditor add-on from Windows PowerShell with script parameters, check the Netwrix Auditor Integration event log, and apply filters to Activity Records."
 sidebar_position: 40
 ---
 

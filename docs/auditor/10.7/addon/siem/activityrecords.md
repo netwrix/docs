@@ -1,6 +1,6 @@
 ---
 title: "Export Activity Records"
-description: "Export Activity Records"
+description: "Export Activity Records from Auditor to the Netwrix Auditor Integration event log, in bulk or only those tied to an alert, and schedule a daily task."
 sidebar_position: 30
 ---
 

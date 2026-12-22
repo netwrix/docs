@@ -1,6 +1,6 @@
 ---
 title: "Update SQL Server Service Account Password"
-description: "Update SQL Server Service Account Password"
+description: "Learn how to update the SQL Server service account password in Identity Recovery using the Recovery Configuration Utility, then test the connection and save."
 sidebar_position: 20
 ---
 

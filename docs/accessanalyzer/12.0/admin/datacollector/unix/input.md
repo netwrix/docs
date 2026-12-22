@@ -1,6 +1,6 @@
 ---
 title: "Unix: Input"
-description: "Unix: Input"
+description: "Choose a SQL table, filter rows, and select a data input method for the Unix Data Collector Wizard in Access Analyzer."
 sidebar_position: 20
 ---
 

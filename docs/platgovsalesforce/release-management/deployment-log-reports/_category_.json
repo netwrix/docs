@@ -1,0 +1,10 @@
+{
+  "label": "Deployment Log Reports",
+  "position": 60,
+  "collapsed": true,
+  "collapsible": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Built-in reports for successful, failed, pending, rolled-back, and environment-compare deployments."
+  }
+}

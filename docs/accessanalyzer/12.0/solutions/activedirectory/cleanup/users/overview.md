@@ -1,6 +1,6 @@
 ---
 title: "2.Users Job Group"
-description: "2.Users Job Group"
+description: "Learn how the 2.Users Job Group in Access Analyzer deprovisions stale and unused user accounts, including prerequisites, scheduling, and status reporting."
 sidebar_position: 30
 ---
 

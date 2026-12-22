@@ -1,6 +1,6 @@
 ---
 title: "Exporting Collections"
-description: "Exporting Collections"
+description: "Export a PolicyPak Browser Router collection or policy to XML for PolicyPak Exporter or PolicyPak Cloud, keeping Item-Level Targeting."
 sidebar_position: 120
 ---
 

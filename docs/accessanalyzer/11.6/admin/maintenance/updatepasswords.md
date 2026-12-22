@@ -1,6 +1,6 @@
 ---
 title: "Updating Passwords"
-description: "Updating Passwords"
+description: "Update credential passwords in Enterprise Auditor, including Storage Profiles, Connection Profiles, and Schedule Service Accounts."
 sidebar_position: 20
 ---
 

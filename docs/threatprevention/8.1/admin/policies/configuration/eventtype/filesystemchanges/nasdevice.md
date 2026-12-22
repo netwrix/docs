@@ -1,6 +1,6 @@
 ---
 title: "Monitor NAS Devices"
-description: "Monitor NAS Devices"
+description: "Learn how to monitor NAS devices in Netwrix Threat Prevention by creating a File System Changes policy that uses paths from the Activity Monitor agent."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "History Tab"
-description: "History Tab"
+description: "Use the History tab in Privilege Secure to review session history for a user, group, or application, search the table, view session logs, and refresh."
 sidebar_position: 60
 ---
 

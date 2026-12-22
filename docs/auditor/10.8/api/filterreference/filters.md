@@ -1,6 +1,6 @@
 ---
 title: "Filters"
-description: "Filters"
+description: "Look up the available Netwrix Auditor search filters, such as Who, Where, Action, and When, with each filter's description, max length, and supported operators."
 sidebar_position: 10
 ---
 

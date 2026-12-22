@@ -1,6 +1,6 @@
 ---
 title: "Conforming Assignments"
-description: "Conforming Assignments"
+description: "Learn how Usercube decides the appropriate assignments for an identity using roles, dimensions, assignment rules, resource types, and provisioning rules."
 sidebar_position: 70
 ---
 

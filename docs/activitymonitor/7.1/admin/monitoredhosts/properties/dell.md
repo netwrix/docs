@@ -1,6 +1,6 @@
 ---
 title: "Dell Tab"
-description: "Dell Tab"
+description: "Use the Dell tab in a host's Properties window in Activity Monitor to view or change the Dell host monitored for activity and its host aliases."
 sidebar_position: 30
 ---
 

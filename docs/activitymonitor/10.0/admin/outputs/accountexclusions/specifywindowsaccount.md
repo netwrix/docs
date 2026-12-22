@@ -1,6 +1,6 @@
 ---
 title: "Specify Account or Group Window"
-description: "Specify Account or Group Window"
+description: "Learn how to select a domain, enter a Windows account in NTAccount, UPN, or SID format, resolve it, and add it to a field in Activity Monitor."
 sidebar_position: 20
 ---
 

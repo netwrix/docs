@@ -1,6 +1,6 @@
 ---
 title: "Agent Installation"
-description: "Agent Installation"
+description: "Find Change Tracker agent installation guides for Windows, Linux, Solaris, and AIX, plus command line setup, first run, and troubleshooting."
 sidebar_position: 30
 ---
 

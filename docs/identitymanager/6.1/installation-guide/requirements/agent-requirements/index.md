@@ -1,6 +1,6 @@
 ---
 title: "Agent"
-description: "Agent"
+description: "Check the Usercube agent requirements: ASP.NET 8.0 Runtime, hosting options, service accounts, permissions, SSL certificate, and SMTP access."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "E-mail Page"
-description: "E-mail Page"
+description: "Use the E-mail page of the Report Configuration wizard in Access Analyzer to choose whether to email a report, set the format, subject, and recipients."
 sidebar_position: 20
 ---
 

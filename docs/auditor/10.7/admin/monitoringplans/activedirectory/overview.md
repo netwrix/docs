@@ -1,6 +1,6 @@
 ---
 title: "Active Directory"
-description: "Active Directory"
+description: "Set up Auditor to monitor Active Directory: choose partitions, data collection method, audit settings, snapshots, and user exclusions."
 sidebar_position: 40
 ---
 

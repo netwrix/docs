@@ -1,6 +1,6 @@
 ---
 title: "Live Session Viewer Window"
-description: "Live Session Viewer Window"
+description: "Watch a live RDP, SSH, or website host activity session in Netwrix Privilege Secure, then lock the session or terminate it as an Administrator."
 sidebar_position: 30
 ---
 

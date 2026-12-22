@@ -1,6 +1,6 @@
 ---
 title: "Settings"
-description: "Settings"
+description: "Open the Settings interface in the Activity Monitor App for QRadar, save your QRadar SEC token, and find the IBM Knowledge Center link on generating it."
 sidebar_position: 20
 ---
 

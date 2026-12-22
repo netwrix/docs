@@ -1,6 +1,6 @@
 ---
 title: "PowerShell Action: Script"
-description: "PowerShell Action: Script"
+description: "Enter or open a PowerShell script in Access Analyzer, use built-in variables, and configure columns, parameters, and input data for the action module."
 sidebar_position: 10
 ---
 

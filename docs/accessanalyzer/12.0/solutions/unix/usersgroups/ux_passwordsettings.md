@@ -1,6 +1,6 @@
 ---
 title: "UX_PasswordSettings Job"
-description: "UX_PasswordSettings Job"
+description: "See local user passwords and system password settings on audited Unix and Linux hosts with the Access Analyzer UX_PasswordSettings job and its reports."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Password History Options Page"
-description: "Password History Options Page"
+description: "Set the Historical Password Limit and Days of Password Retention for password history in Privilege Secure, then save or cancel your changes."
 sidebar_position: 60
 ---
 

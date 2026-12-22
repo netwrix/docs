@@ -1,6 +1,6 @@
 ---
 title: "nginx"
-description: "nginx"
+description: "Integrate the Password Secure Web Application onto an nginx server using document directory and SSL certificate settings."
 sidebar_position: 30
 ---
 

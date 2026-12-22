@@ -1,6 +1,6 @@
 ---
 title: "Details"
-description: "Details"
+description: "Use the Details tab in Data Classification to view all Config settings, spot values that differ from the defaults, and search for a property or value."
 sidebar_position: 40
 ---
 

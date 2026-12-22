@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Access Analyzer (formerly Enterprise Auditor) Integration"
-description: "Netwrix Access Analyzer (formerly Enterprise Auditor) Integration"
+description: "Set up Netwrix Access Analyzer to send sensitive data matches to Threat Manager with the FS_DEFEND_SDD job, an app token, a Connection Profile, and a host list."
 sidebar_position: 15
 ---
 

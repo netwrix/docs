@@ -1,6 +1,6 @@
 ---
 title: "GPOTouch Utility"
-description: "GPOTouch Utility"
+description: "Learn how the Netwrix PolicyPak GPOTouch Utility updates older Pak DLLs and GPOs containing PolicyPak data to the latest versions."
 sidebar_position: 70
 ---
 # GPOTouch Utility

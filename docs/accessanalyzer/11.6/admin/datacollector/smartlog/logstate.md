@@ -1,6 +1,6 @@
 ---
 title: "SMARTLog: Log State"
-description: "SMARTLog: Log State"
+description: "Configure the SMARTLog Log State page in Enterprise Auditor to search the log from where the last search left off using the Persist log state option."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Rename Review Window"
-description: "Rename Review Window"
+description: "Rename a review in Auditor Entitlement Reviews: select it on the Manage Reviews page, click Rename, edit the name in the textbox, and click OK."
 sidebar_position: 20
 ---
 

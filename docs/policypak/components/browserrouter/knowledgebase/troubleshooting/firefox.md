@@ -1,6 +1,6 @@
 ---
 title: "Why don't routes work from Firefox to other browsers (in Firefox 49+) ?"
-description: "Why don't routes work from Firefox to other browsers (in Firefox 49+) ?"
+description: "Fix Netwrix PolicyPak Browser Router not routing sites from Firefox to other browsers by disabling the multi-process windows setting in Firefox."
 sidebar_position: 60
 ---
 

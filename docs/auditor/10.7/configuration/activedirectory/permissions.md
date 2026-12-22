@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Active Directory Auditing"
-description: "Permissions for Active Directory Auditing"
+description: "Learn which account permissions Netwrix Auditor needs to collect Active Directory data, including Domain Admins and Exchange Server."
 sidebar_position: 110
 ---
 

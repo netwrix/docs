@@ -1,6 +1,6 @@
 ---
 title: "Reporting"
-description: "Reporting"
+description: "Configure Enterprise Auditor global reporting settings, including the Web Console URL, publish option, and email report content."
 sidebar_position: 90
 ---
 

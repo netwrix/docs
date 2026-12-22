@@ -1,10 +1,10 @@
 ---
 title: "Intune Windows Deployment"
-description: "Microsoft Intune EPP Client Windows Deployment"
+description: "Deploy the Endpoint Protector MSI package for Windows with Microsoft Intune: download the package, create a line of business app, and assign it to a group."
 sidebar_position: 10
 ---
 
-# Windows Deployment
+# Intune Windows Deployment
 
 To deploy the Endpoint Protector MSI package for Windows using Intune, follow these steps:
 

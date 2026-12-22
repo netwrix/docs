@@ -1,6 +1,6 @@
 ---
 title: "SharePoint"
-description: "SharePoint"
+description: "Learn how to add a SharePoint host to Activity Monitor, choose which SharePoint operations to monitor, and send activity to a log file or Syslog server."
 sidebar_position: 130
 ---
 

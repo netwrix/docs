@@ -1,6 +1,6 @@
 ---
 title: "EX_MBRights Job"
-description: "EX_MBRights Job"
+description: "Learn how the EX_MBRights job in Access Analyzer uses the ExchangePS Data Collector to collect mailbox rights, and how to scope the query."
 sidebar_position: 20
 ---
 

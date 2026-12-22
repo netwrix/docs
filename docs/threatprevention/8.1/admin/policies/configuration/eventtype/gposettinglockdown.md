@@ -1,6 +1,6 @@
 ---
 title: "GPO Setting Lockdown"
-description: "GPO Setting Lockdown Event Type"
+description: "Block all changes to specified GPOs in Netwrix Threat Prevention by scoping the policy with GPO, Domains/Servers, and AD Perpetrator filters."
 sidebar_position: 150
 ---
 

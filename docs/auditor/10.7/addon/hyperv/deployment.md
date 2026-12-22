@@ -1,6 +1,6 @@
 ---
 title: "Deployment Scenarios"
-description: "Deployment Scenarios"
+description: "Compare Auditor add-on deployment scenarios for the SCVMM server and Management Console, and review example sets of add-on parameters."
 sidebar_position: 20
 ---
 

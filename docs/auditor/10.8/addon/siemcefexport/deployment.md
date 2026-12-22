@@ -1,6 +1,6 @@
 ---
 title: "deployment"
-description: "deployment"
+description: "Choose an execution scenario for the Netwrix Auditor add-on, running on the Auditor Server or a remote server, and export Activity Records to a local folder."
 sidebar_position: 20
 ---
 

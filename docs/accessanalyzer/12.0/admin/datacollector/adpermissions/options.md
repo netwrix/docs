@@ -1,6 +1,6 @@
 ---
 title: "ADPermissions: Options"
-description: "ADPermissions: Options"
+description: "Configure Access Analyzer ADPermissions Options to encrypt communication with SSL, collect only updates since the last scan, and track changes."
 sidebar_position: 50
 ---
 

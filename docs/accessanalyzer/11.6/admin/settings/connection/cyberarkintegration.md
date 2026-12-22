@@ -1,6 +1,6 @@
 ---
 title: "CyberArk Integration"
-description: "CyberArk Integration"
+description: "Set up the Enterprise Auditor CyberArk integration to retrieve service account passwords from the CyberArk Password Vault using User Credentials."
 sidebar_position: 20
 ---
 

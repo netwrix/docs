@@ -1,6 +1,6 @@
 ---
 title: "Data Source"
-description: "Data Source"
+description: "Choose the data source for a chart in the Access Analyzer Chart Configuration wizard, including tables from executed jobs, all instances, and historical data."
 sidebar_position: 20
 ---
 

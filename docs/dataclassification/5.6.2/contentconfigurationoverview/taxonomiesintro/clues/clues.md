@@ -1,6 +1,6 @@
 ---
 title: "Classification Rules (Clues)"
-description: "Classification Rules (Clues)"
+description: "Learn how clues work in Netwrix Data Classification, review predefined rules for personally identifiable information, and add new clues."
 sidebar_position: 60
 ---
 

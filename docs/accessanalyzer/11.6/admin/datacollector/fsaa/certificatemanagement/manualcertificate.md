@@ -1,6 +1,6 @@
 ---
 title: "FSAA Manual Certificate Configuration"
-description: "FSAA Manual Certificate Configuration"
+description: "Create and store the certificates for FSAA scans with manual certificate exchange using FSAACertificateManager.exe in Enterprise Auditor."
 sidebar_position: 10
 ---
 

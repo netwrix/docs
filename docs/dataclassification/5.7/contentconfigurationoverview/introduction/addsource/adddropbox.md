@@ -1,6 +1,6 @@
 ---
 title: "Dropbox"
-description: "Dropbox"
+description: "Set up the Dropbox source in Data Classification to crawl and classify cloud storage content using an app key, app secret, and authorization code."
 sidebar_position: 20
 ---
 

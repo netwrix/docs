@@ -1,6 +1,6 @@
 ---
 title: "AD_CertificateRequests Job"
-description: "AD_CertificateRequests Job"
+description: "Review certificate requests and expiring certificates in Access Analyzer, and set the number of days that counts as close to expiration."
 sidebar_position: 30
 ---
 

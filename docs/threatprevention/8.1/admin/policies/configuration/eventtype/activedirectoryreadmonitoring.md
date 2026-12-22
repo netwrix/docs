@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Read Monitoring"
-description: "Active Directory Read Monitoring Event Type"
+description: "Learn how to set up Threat Prevention filters for the Active Directory Read Monitoring event type and limit scope to avoid database and performance impact."
 sidebar_position: 30
 ---
 

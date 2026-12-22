@@ -1,4 +1,5 @@
 ---
+description: "Configure PingCastle Enterprise data retention: limit user list output, set when reports are archived, and control audit log retention and export row limits."
 sidebar_position: 7
 ---
 import Tabs from '@theme/Tabs';

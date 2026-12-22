@@ -1,6 +1,6 @@
 ---
 title: "Configuration"
-description: "Configuration"
+description: "Configure a Discovery Service Task in Netwrix Password Secure to run a Network Scan, set the network filter and interval, and list discovered accounts."
 sidebar_position: 20
 ---
 

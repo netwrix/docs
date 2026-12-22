@@ -1,6 +1,6 @@
 ---
 title: "Rotation Methods"
-description: "Rotation Methods"
+description: "See how Privilege Secure rotates credentials for standard, internal, and service accounts, and when to use Schedule Rotation or Rotate Service Account."
 sidebar_position: 10
 ---
 

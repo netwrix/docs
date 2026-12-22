@@ -1,6 +1,6 @@
 ---
 title: "Mailbox: Affected Mailboxes"
-description: "Mailbox: Affected Mailboxes"
+description: "Select the mailboxes to target in the Access Analyzer Mailbox action wizard by data table column or by a list of users, including from the global address list."
 sidebar_position: 100
 ---
 

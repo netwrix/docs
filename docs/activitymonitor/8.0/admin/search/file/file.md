@@ -1,6 +1,6 @@
 ---
 title: "File Search Query"
-description: "File Search Query"
+description: "Search Windows file server and NAS device activity recorded to a File output in Activity Monitor by time range, file path, host, source, user, and operation."
 sidebar_position: 20
 ---
 

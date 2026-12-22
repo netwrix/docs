@@ -1,6 +1,6 @@
 ---
 title: "Permissions for VMware Server Auditing"
-description: "Permissions for VMware Server Auditing"
+description: "Account permissions for Netwrix Auditor on VMware hosts: Administrators group for state-in-time data, Read-only role for activity data."
 sidebar_position: 20
 ---
 

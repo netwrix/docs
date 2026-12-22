@@ -1,6 +1,6 @@
 ---
 title: "Shared Folders"
-description: "Shared Folders"
+description: "Learn how the Shared Folders package in Identity Manager manages users and permissions, with its identifier, export file, and incremental mode details."
 sidebar_position: 410
 ---
 

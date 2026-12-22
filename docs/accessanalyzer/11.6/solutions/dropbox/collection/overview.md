@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "Learn how the Dropbox 0.Collection job group scans a Dropbox site and imports permissions and sensitive data with scan and bulk import jobs."
 sidebar_position: 20
 ---
 

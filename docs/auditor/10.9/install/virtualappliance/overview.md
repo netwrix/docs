@@ -1,6 +1,6 @@
 ---
 title: "Virtual Deployment Overview"
-description: "Virtual Deployment Overview"
+description: "Learn how to deploy Netwrix Auditor as a virtual appliance on Microsoft Hyper-V or VMware vSphere, including available configurations and hardware requirements."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Favorites"
-description: "Favorites Page"
+description: "Learn how to open the Favorites page in Threat Prevention Investigations, view your saved favorite investigations, and add or remove them with the star icon."
 sidebar_position: 40
 ---
 

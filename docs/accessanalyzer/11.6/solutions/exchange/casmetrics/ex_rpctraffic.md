@@ -1,6 +1,6 @@
 ---
 title: "Outlook Anywhere > EX_RPCTraffic Job"
-description: "Outlook Anywhere > EX_RPCTraffic Job"
+description: "Use the Access Analyzer EX_RPCTraffic job to see Outlook Anywhere traffic, review its analysis tasks, and run reports on top servers and users."
 sidebar_position: 40
 ---
 

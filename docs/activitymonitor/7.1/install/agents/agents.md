@@ -1,6 +1,6 @@
 ---
 title: "Agent Information"
-description: "Agent Information"
+description: "Learn which Activity Monitor agent to deploy for each system, including the Activity Agent, AD Agent, and Linux Agent, and what you need to deploy them."
 sidebar_position: 20
 ---
 

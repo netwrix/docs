@@ -11,6 +11,16 @@
     ],
     "concurrency": 3
   },
+  "seo": {
+    "descMin": 70,
+    "descMax": 160,
+    "titleMax": 60,
+    "touchedPages": "warn",
+    "guideMaxAgeDays": 180,
+    "intro": true,
+    "duplicateTitles": true,
+    "genericTitles": ["overview", "introduction", "conclusion", "summary", "index", "home", "getting started", "reference", "faq"]
+  },
   "readability": {
     "fleschMin": 45,
     "meanSentenceWordsMax": 16,

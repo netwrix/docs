@@ -1,5 +1,6 @@
 ---
 title: Strongpoint for Salesforce - Zendesk Integration
+description: "Install the Strongpoint for Salesforce Zendesk app, connect it to Salesforce, set up approvals, and push Zendesk tickets into Salesforce Change Requests."
 ---
 
 # Overview

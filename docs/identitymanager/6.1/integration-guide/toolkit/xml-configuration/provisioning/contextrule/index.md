@@ -1,6 +1,6 @@
 ---
 title: "ContextRule"
-description: "ContextRule"
+description: "Configure a context rule in Identity Manager to generate contexts for provisioning, with examples for role mining and certification items."
 sidebar_position: 60
 ---
 

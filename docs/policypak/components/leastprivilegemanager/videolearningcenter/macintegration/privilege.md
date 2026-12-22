@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak LPM for MacOS: Privilege Policies (for Helper Apps)"
-description: "PolicyPak LPM for MacOS: Privilege Policies (for Helper Apps)"
+description: "Learn how to fix applications that need admin rights to install their MacOS helper apps, using PolicyPak LPM for MacOS privilege policies."
 sidebar_position: 130
 ---
 

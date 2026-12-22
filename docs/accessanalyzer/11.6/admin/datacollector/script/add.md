@@ -1,6 +1,6 @@
 ---
 title: "Add a Script to an Existing Query"
-description: "Add a Script to an Existing Query"
+description: "Learn how to add a script to an existing query in Access Analyzer using the Query Properties window and VBScript Editor to convert returned data."
 sidebar_position: 20
 ---
 

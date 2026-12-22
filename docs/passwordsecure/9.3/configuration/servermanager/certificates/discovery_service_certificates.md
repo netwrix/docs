@@ -1,6 +1,6 @@
 ---
 title: "Discovery service certificates"
-description: "Discovery service certificates"
+description: "Learn why a Password Secure discovery service certificate needs no renewal and must be transferred when the database moves to another server."
 sidebar_position: 40
 ---
 

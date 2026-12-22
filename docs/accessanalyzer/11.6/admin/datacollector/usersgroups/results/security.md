@@ -1,6 +1,6 @@
 ---
 title: "UsersGroups: Security Category"
-description: "UsersGroups: Security Category"
+description: "Choose which security policy data Access Analyzer returns, including user rights assignment, password policy, audit policy, and account lockout policy."
 sidebar_position: 30
 ---
 

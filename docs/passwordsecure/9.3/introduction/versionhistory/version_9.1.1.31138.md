@@ -1,6 +1,6 @@
 ---
 title: "Version 9.1.1.31138"
-description: "Version 9.1.1.31138"
+description: "Password Secure release notes: what is new, improved, and fixed in the Advanced view, web app, server, and browser extension."
 sidebar_position: 50
 ---
 

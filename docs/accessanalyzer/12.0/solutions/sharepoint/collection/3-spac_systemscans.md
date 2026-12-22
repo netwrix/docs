@@ -1,6 +1,6 @@
 ---
 title: "3-SPAC_SystemScans Job"
-description: "3-SPAC_SystemScans Job"
+description: "See how Access Analyzer collects activity, user, and group information to determine who has performed activity in each level of the SharePoint farm."
 sidebar_position: 30
 ---
 

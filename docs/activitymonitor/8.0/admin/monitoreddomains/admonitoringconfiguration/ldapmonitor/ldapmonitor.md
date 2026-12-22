@@ -1,6 +1,6 @@
 ---
 title: "LDAP Monitor Tab"
-description: "LDAP Monitor Tab"
+description: "Configure the LDAP Monitor tab in Activity Monitor to filter events by host, LDAP query, operation, server, and user, with include and exclude options."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Using Basic Authentication with Microsoft Entra ID"
-description: "Using Basic Authentication with Microsoft Entra ID"
+description: "Find the roles Auditor needs for basic authentication with Microsoft Entra ID and how to assign a privileged, Security Administrator, or Security Reader role."
 sidebar_position: 10
 ---
 

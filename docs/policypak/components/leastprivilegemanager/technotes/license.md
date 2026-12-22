@@ -1,6 +1,6 @@
 ---
 title: "What is the difference between Least Privilege Manager Standard and Complete licenses?"
-description: "What is the difference between Least Privilege Manager Standard and Complete licenses?"
+description: "Compare Netwrix PolicyPak Least Privilege Manager Standard and Complete licenses, see which policies each includes, and check your license type."
 sidebar_position: 10
 ---
 

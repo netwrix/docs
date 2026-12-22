@@ -1,6 +1,6 @@
 ---
 title: "Risk Metrics"
-description: "Manage Risk Metrics"
+description: "Learn how to view, modify thresholds and severity for, remove, and add back risk metrics in a 1Secure risk profile."
 sidebar_position: 10
 ---
 

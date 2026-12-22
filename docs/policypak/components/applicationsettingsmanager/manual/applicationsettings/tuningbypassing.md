@@ -1,6 +1,6 @@
 ---
 title: "Tuning and Bypassing Item-Level Targeting"
-description: "Tuning and Bypassing Item-Level Targeting"
+description: "Learn how to tune or bypass Item-Level Targeting in PolicyPak Application Settings Manager by setting the BypassAllILT, Timeout, and Lifetime registry values."
 sidebar_position: 90
 ---
 

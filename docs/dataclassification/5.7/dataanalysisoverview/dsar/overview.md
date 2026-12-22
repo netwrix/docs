@@ -1,6 +1,6 @@
 ---
 title: "Data Subject Access Requests"
-description: "Data Subject Access Requests"
+description: "Learn how Netwrix Data Classification supports Data Subject Access Requests (DSAR) against indexed content sources, with roles, settings, and search results."
 sidebar_position: 20
 ---
 

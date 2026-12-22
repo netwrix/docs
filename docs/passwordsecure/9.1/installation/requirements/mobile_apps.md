@@ -1,6 +1,6 @@
 ---
 title: "Mobile Apps"
-description: "Mobile Apps"
+description: "Check the minimum and recommended iOS, iPadOS, and Android versions for the Password Secure mobile apps, which need an official OS with no jailbreak or root."
 sidebar_position: 50
 ---
 

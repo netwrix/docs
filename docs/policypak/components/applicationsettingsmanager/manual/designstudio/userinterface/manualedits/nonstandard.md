@@ -1,6 +1,6 @@
 ---
 title: "Non-Standard Captures"
-description: "Non-Standard Captures"
+description: "Learn how PolicyPak DesignStudio captures applications like Adobe Reader that lack tabs, then delete errant captured items, realign controls, and rename tabs."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Compute a **scalar** Property"
-description: "Compute a **scalar** Property"
+description: "Learn how to create scalar rules in Identity Manager that compute and provision scalar property values for target resources from source resources."
 sidebar_position: 20
 ---
 

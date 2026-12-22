@@ -1,6 +1,6 @@
 ---
 title: "Update Credential Passwords"
-description: "Update Credential Passwords"
+description: "Update passwords for database, Active Directory, SMTP, application, and Builtin Administrator accounts in Netwrix Auditor Access Reviews."
 sidebar_position: 30
 ---
 

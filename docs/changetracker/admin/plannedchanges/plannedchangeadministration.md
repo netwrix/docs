@@ -1,6 +1,6 @@
 ---
 title: "Planned Changes Administration"
-description: "Planned Changes Administration"
+description: "Edit the schedule, device group assignment, and rules for Planned Changes in Change Tracker, or create rules from observed events."
 sidebar_position: 10
 ---
 

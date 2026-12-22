@@ -1,6 +1,6 @@
 ---
 title: "5.Sensitive Data Job Group"
-description: "5.Sensitive Data Job Group"
+description: "Find where sensitive data exists and who has access to it across targeted SQL and Azure SQL server databases with the Access Analyzer Sensitive Data Job Group."
 sidebar_position: 80
 ---
 

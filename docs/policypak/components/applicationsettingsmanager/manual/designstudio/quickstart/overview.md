@@ -1,6 +1,6 @@
 ---
 title: "Quick Start"
-description: "Quick Start"
+description: "Get started with Netwrix PolicyPak DesignStudio: create or edit AppSets, scrape application interfaces, and build a PuTTY AppSet for use in GPOs."
 sidebar_position: 10
 ---
 

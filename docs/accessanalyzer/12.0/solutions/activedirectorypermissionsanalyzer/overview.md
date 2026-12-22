@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Permissions Analyzer Solution"
-description: "Active Directory Permissions Analyzer Solution"
+description: "Use the Access Analyzer Active Directory Permissions Analyzer Solution to see effective permissions on AD users, groups, computers, and organizational units."
 sidebar_position: 50
 ---
 
@@ -32,7 +32,7 @@ article for additional information.
 **Requirements, Permissions, and Ports**
 
 See the
-[Domain Target Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/requirements/activedirectorypermissionsanalyzer/target.md)
+[Domain Target Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/solutions/activedirectorypermissionsanalyzer/requirements/target.md)
 topic for additional information.
 
 **Location**

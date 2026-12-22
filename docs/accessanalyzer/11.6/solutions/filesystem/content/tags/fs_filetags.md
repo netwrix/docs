@@ -1,6 +1,6 @@
 ---
 title: "FS_FileTags Job"
-description: "FS_FileTags Job"
+description: "Use the Access Analyzer FS_FileTags job to report on resources classified with metadata file tags on targeted file servers, with a File Tags report."
 sidebar_position: 20
 ---
 

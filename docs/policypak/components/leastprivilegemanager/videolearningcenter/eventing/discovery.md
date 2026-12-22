@@ -1,6 +1,6 @@
 ---
 title: "Use Discovery to know what rules to make as you transition from Local Admin rights"
-description: "Use Discovery to know what rules to make as you transition from Local Admin rights"
+description: "Use Netwrix PolicyPak Discovery to audit what users do with Local Admin rights, so you can build rules before moving to Standard User or SecureRun."
 sidebar_position: 20
 ---
 # Use Discovery to know what rules to make as you transition from Local Admin rights

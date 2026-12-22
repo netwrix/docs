@@ -1,6 +1,6 @@
 ---
 title: "Configuring Elements"
-description: "Configuring Elements"
+description: "Use the PolicyPak DesignStudio wizard to configure checkboxes, radio buttons, sliders, spinboxes, text boxes, and combo boxes, plus Min and Max."
 sidebar_position: 60
 ---
 

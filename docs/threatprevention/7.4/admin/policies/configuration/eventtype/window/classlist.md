@@ -1,6 +1,6 @@
 ---
 title: "Class List Window"
-description: "Class List Window"
+description: "Select AD classes to include or exclude in the AD Classes filter in Threat Prevention by connecting to a server and choosing from the fetched list."
 sidebar_position: 30
 ---
 

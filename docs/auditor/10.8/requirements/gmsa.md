@@ -1,6 +1,6 @@
 ---
 title: "Use Group Managed Service Account (gMSA)"
-description: "Use Group Managed Service Account (gMSA)"
+description: "Learn how to check for or create a KDS root key, create a gMSA, assign permissions, and apply it as a data collecting account in Auditor."
 sidebar_position: 100
 ---
 

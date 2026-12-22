@@ -1,6 +1,6 @@
 ---
 title: "Create Users"
-description: "Create Users"
+description: "Configure the Access Analyzer Create Users page to create users on a target, setting the OU, name fields, logon names, password, and account options."
 sidebar_position: 50
 ---
 

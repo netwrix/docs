@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMetrics: Results"
-description: "ExchangeMetrics: Results"
+description: "Select which properties the Exchange Metrics Data Collector gathers in Access Analyzer, using Check All, Uncheck All, Reset Defaults, or Expand All."
 sidebar_position: 30
 ---
 

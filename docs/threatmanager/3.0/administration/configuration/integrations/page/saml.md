@@ -1,6 +1,6 @@
 ---
 title: "SAML Authentication Provider"
-description: "SAML Authentication Provider"
+description: "Configure login URI, login type, user claim, and certificate settings for a Security Assertion Markup Language provider in Threat Manager."
 sidebar_position: 30
 ---
 

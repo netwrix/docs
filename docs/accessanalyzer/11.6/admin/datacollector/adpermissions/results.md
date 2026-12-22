@@ -1,6 +1,6 @@
 ---
 title: "ADPermissions: Results"
-description: "ADPermissions: Results"
+description: "Select the properties Enterprise Auditor gathers on the ADPermissions Data Collector Results page using Select All or Clear All."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "InvokeWorkflowAspect"
-description: "InvokeWorkflowAspect"
+description: "Use InvokeWorkflowAspect in Identity Manager to launch a workflow, with an example, property details, and PointCut settings for activity state and mode."
 sidebar_position: 60
 ---
 

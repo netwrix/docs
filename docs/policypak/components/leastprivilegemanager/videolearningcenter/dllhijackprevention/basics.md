@@ -1,6 +1,6 @@
 ---
 title: "DLL Hijack Protection Basics: Get to know the system with a simple example"
-description: "DLL Hijack Protection Basics: Get to know the system with a simple example"
+description: "Watch how PolicyPak DLL Hijack Protection blocks a DLL run with rundll32.exe from an untrusted path, and how to authorize it by identity or by rule."
 sidebar_position: 10
 ---
 

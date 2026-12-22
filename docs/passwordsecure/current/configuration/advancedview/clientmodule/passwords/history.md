@@ -1,6 +1,6 @@
 ---
 title: "History"
-description: "History"
+description: "Use the Password Secure history to trace record changes, compare versions with the current one, and restore earlier versions from the reading pane or Extras."
 sidebar_position: 60
 ---
 

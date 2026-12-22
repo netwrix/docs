@@ -1,6 +1,6 @@
 ---
 title: "Login to EPE REST Service APIs"
-description: "Login to EPE REST Service APIs"
+description: "Use the Threat Prevention login, logoff, and Token APIs to get a session hash or access_token for api/Epe/CheckPassword requests."
 sidebar_position: 20
 ---
 

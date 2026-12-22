@@ -1,6 +1,6 @@
 ---
 title: "Oracle_SensitiveData Job"
-description: "Oracle_SensitiveData Job"
+description: "Review the analysis tasks and reports in Access Analyzer that show sensitive data discovered in targeted Oracle database servers based on scan criteria."
 sidebar_position: 20
 ---
 

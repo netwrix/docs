@@ -1,6 +1,6 @@
 ---
 title: "User Behavior and Blind Spot Analysis Reports"
-description: "User Behavior and Blind Spot Analysis Reports"
+description: "Use the Auditor User Behavior and Blind Spot Analysis reports to spot abnormal access, stale data, failed activity spikes, and harmful files."
 sidebar_position: 40
 ---
 

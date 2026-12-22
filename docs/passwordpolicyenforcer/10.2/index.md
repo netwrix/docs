@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Password Policy Enforcer v10.2"
-description: "Netwrix Password Policy Enforcer v10.2"
+description: "Learn how Netwrix Password Policy Enforcer secures your network by making users choose strong passwords and rejecting any that break the policy."
 sidebar_position: 1
 ---
 

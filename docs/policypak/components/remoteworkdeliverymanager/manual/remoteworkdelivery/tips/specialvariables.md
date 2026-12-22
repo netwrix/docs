@@ -1,6 +1,6 @@
 ---
 title: "About Special Variables"
-description: "About Special Variables"
+description: "Learn how to use the %DestinationFile% and %DestinationDir% variables in PolicyPak post copy and revert action processes, with example commands."
 sidebar_position: 20
 ---
 

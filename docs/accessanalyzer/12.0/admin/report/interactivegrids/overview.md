@@ -1,6 +1,6 @@
 ---
 title: "Interactive Grids"
-description: "Interactive Grids"
+description: "Learn how interactive grids in Access Analyzer reports let you filter data, group it, and download it to a CSV file."
 sidebar_position: 70
 ---
 

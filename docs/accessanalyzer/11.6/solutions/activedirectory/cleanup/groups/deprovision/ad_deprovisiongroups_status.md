@@ -1,6 +1,6 @@
 ---
 title: "AD_DeprovisionGroups_Status Job"
-description: "AD_DeprovisionGroups_Status Job"
+description: "Learn how the Access Analyzer AD_DeprovisionGroups_Status Job tracks Deprovisioning workflow actions and view its Group Deprovisioning report."
 sidebar_position: 20
 ---
 

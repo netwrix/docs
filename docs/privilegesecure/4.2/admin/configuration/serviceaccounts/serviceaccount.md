@@ -1,6 +1,6 @@
 ---
 title: "Add Service Account"
-description: "Add Service Account"
+description: "Learn how to add a service account to the Privilege Secure console from the Service Accounts page, including accounts checked out through a vault connector."
 sidebar_position: 10
 ---
 

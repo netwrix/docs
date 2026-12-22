@@ -1,6 +1,6 @@
 ---
 title: "Permissions for SQL Server Auditing"
-description: "Permissions for SQL Server Auditing"
+description: "Learn which account requirements apply to SQL Server auditing in Auditor and how to assign the System Administrator role to the data collection account."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Group Managed Service Accounts (gMSA) Configuration"
-description: "Group Managed Service Accounts (gMSA) Configuration"
+description: "See the prerequisites for running a job or scheduled task in Enterprise Auditor with a gMSA/MSA account, including required permissions."
 sidebar_position: 30
 ---
 

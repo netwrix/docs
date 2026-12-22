@@ -1,6 +1,6 @@
 ---
 title: "Link to Computer, Filter by User"
-description: "Link to Computer, Filter by User"
+description: "Learn how PolicyPak Least Privilege Manager links a GPO to computers and uses item-level targeting to elevate apps only for a chosen user or security group."
 sidebar_position: 30
 ---
 # Link to Computer, Filter by User

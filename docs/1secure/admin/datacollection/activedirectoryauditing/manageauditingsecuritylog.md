@@ -1,6 +1,6 @@
 ---
 title: "Configure the Manage Auditing and Security Log Policy"
-description: "Configure the Manage Auditing and Security Log Policy"
+description: "Assign the Manage auditing and security log right to a data collection account for 1Secure using Group Policy on domain controllers."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Using DesignStudio Tools"
-description: "Using DesignStudio Tools"
+description: "Use Netwrix PolicyPak DesignStudio tools to set options, find unconfigured elements, merge AppSets, and preview an existing AppSet."
 sidebar_position: 130
 ---
 

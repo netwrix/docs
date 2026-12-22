@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Teams Auditing"
-description: "Permissions for Teams Auditing"
+description: "Plan the data collection account for auditing Microsoft Teams in Auditor, with links to topics on basic authentication and modern authentication with MS Teams."
 sidebar_position: 20
 ---
 

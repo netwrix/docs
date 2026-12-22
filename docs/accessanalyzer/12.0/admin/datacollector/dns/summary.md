@@ -1,6 +1,6 @@
 ---
 title: "DNS: Summary"
-description: "DNS: Summary"
+description: "Review the configured query on the Summary page of the Access Analyzer Domain Name System Data Collector Wizard, then click Finish to save or Cancel to close."
 sidebar_position: 30
 ---
 

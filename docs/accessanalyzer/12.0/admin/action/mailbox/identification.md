@@ -1,6 +1,6 @@
 ---
 title: "Mailbox: Mailbox Identification"
-description: "Mailbox: Mailbox Identification"
+description: "Choose which mailboxes the Delete Mailbox Contents action targets in Access Analyzer, using a data table column or a list of users from the GAL."
 sidebar_position: 40
 ---
 

@@ -11,7 +11,7 @@ Connect Azure AI Foundry so AI Security can read your Foundry estate: the AI res
 ## Before you start
 
 * Connect Microsoft Entra ID first, or at least create its app registration. You need its three values: the Directory (tenant) ID, the Application (client) ID, and the client secret value. See [Microsoft Entra ID](/docs/1secureaisecurity/configuration/sources/microsoft-entra-id.md).
-* Have Owner or User Access Administrator on each subscription and each project, to assign roles.
+* Have Owner, User Access Administrator, or Role Based Access Control Administrator on each subscription and each project, to assign roles.
 * Sign in to the Azure portal at portal.azure.com.
 
 ## Create the credential in Azure
@@ -61,7 +61,7 @@ A scan of this source also reads the other Microsoft platforms that the same thr
 
 ## Let 1Secure assign the roles
 
-If you connected Microsoft Entra ID with **Sign in with Microsoft**, 1Secure can assign Reader and Foundry User for you. Your account needs Owner or User Access Administrator on the subscriptions and projects.
+If you connected Microsoft Entra ID with **Sign in with Microsoft**, 1Secure can assign Reader and Foundry User for you. Your account needs Owner, User Access Administrator, or Role Based Access Control Administrator on the subscriptions and projects.
 
 1. On the **Sources** page, select the Azure AI Foundry row. Its drawer opens.
 2. On the **Azure Reader on your subscriptions** card, click **Let 1Secure do it**. A card is a panel in the drawer that grants a permission the source's last test found missing, so the card shows while a role is still needed.

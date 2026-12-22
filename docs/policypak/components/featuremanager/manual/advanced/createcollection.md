@@ -1,6 +1,6 @@
 ---
 title: "Creating a Collection within the Wizard"
-description: "Creating a Collection within the Wizard"
+description: "Learn how to create a new collection while working through the PolicyPak Feature Manager for Windows wizard, with the same options as creating one manually."
 sidebar_position: 50
 ---
 

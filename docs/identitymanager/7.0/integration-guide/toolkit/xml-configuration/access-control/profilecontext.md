@@ -1,6 +1,6 @@
 ---
 title: "ProfileContext"
-description: ""
+description: "Learn how ProfileContext in Identity Manager contains dimension values that define a connected user's scope of responsibility, with an example."
 sidebar_position: 7
 ---
 

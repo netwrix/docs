@@ -1,6 +1,6 @@
 ---
 title: "View/Edit Host"
-description: "View/Edit Host"
+description: "Open the Host Details View in Enterprise Auditor to review collected host inventory, edit it manually, and export it to an HTML file."
 sidebar_position: 160
 ---
 

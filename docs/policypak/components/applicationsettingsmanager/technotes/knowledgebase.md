@@ -1,6 +1,6 @@
 ---
 title: "Knowledge Base"
-description: "Knowledge Base"
+description: "Read articles with answers about Application Manager licensing, GPO backup and export, the central store, Chrome, and Firefox."
 sidebar_position: 10
 pagination_prev: null
 pagination_next: null

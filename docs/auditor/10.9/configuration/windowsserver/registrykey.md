@@ -1,6 +1,6 @@
 ---
 title: "Windows Server Auditing Registry Keys"
-description: "Windows Server Auditing Registry Keys"
+description: "Find the registry keys you can configure for monitoring Windows Server and event logs in Netwrix Auditor, including security log backup settings."
 sidebar_position: 110
 ---
 

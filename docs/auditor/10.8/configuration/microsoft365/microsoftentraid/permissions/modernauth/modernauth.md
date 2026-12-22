@@ -1,6 +1,6 @@
 ---
 title: "Using Modern Authentication with Microsoft Entra ID"
-description: "Using Modern Authentication with Microsoft Entra ID"
+description: "Register a Microsoft Entra ID app, grant Application permissions, configure a client secret, and add a monitoring plan so Auditor can use modern authentication."
 sidebar_position: 20
 ---
 

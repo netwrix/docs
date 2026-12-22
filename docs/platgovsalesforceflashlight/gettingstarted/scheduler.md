@@ -1,6 +1,6 @@
 ---
 title: "Running the Scheduler"
-description: "Running the Scheduler"
+description: "Learn how to use the Strongpoint scheduler in Flashlight to enable automated scans and set the frequency, day, and time for Field Usage and DLU documentation."
 sidebar_position: 60
 ---
 

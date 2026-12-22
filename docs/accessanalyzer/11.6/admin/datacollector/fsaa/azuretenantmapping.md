@@ -1,6 +1,6 @@
 ---
 title: "FSAA: Azure Tenant Mapping"
-description: "FSAA: Azure Tenant Mapping"
+description: "Use the Azure Tenant Mapping page in Access Analyzer to enter an App ID and a domain name or Tenant ID for Azure Information Protection scanning."
 sidebar_position: 70
 ---
 

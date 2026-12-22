@@ -1,6 +1,6 @@
 ---
 title: "Recent Events Tab"
-description: "Recent Events Tab"
+description: "Use the Threat Prevention Recent Events tab to view events recently monitored or blocked by a policy, set time ranges, and review data grid columns."
 sidebar_position: 40
 ---
 

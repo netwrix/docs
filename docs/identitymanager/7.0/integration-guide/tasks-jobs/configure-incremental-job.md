@@ -1,6 +1,6 @@
 ---
 title: "Configure an Incremental Job"
-description: "Configure an Incremental Job"
+description: "Learn how to make an Identity Manager job incremental by setting DoNotDeleteChanges, tagging modified resources, and running later tasks with Dirty set to true."
 sidebar_position: 60
 ---
 

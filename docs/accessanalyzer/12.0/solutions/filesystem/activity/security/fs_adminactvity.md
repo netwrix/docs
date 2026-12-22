@@ -1,6 +1,6 @@
 ---
 title: "FS_AdminActvity Job"
-description: "FS_AdminActvity Job"
+description: "Use the FS_AdminActivity job in Access Analyzer to report on administrator activity from targeted file servers, including suspicious admin activity."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Drop AWS Tables"
-description: "Drop AWS Tables"
+description: "Learn how to configure an Access Analyzer job that uses the AWS Data Collector to remove AWS DC data and tables from the database when troubleshooting."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Can I get more details on how PolicyPak Scripts Manager processes run?"
-description: "Can I get more details on how PolicyPak Scripts Manager processes run?"
+description: "Find where PolicyPak Scripts Manager logs script errors and learn how the CSE handles timeouts, new processes, and standard or trigger-based policies."
 sidebar_position: 170
 ---
 

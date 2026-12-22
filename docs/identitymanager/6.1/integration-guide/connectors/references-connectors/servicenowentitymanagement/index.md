@@ -1,6 +1,6 @@
 ---
 title: "ServiceNow"
-description: "ServiceNow"
+description: "Configure the Usercube ServiceNow connector to export users and groups to CSV files and to create, update, or delete data in ServiceNow."
 sidebar_position: 260
 ---
 

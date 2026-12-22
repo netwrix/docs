@@ -1,6 +1,6 @@
 ---
 title: "Edit or Delete a Playbook Step"
-description: "Edit or Delete a Playbook Step"
+description: "Learn how to edit a playbook step in Threat Manager by expanding it, making changes, and clicking Save, or remove a step by clicking Delete."
 sidebar_position: 10
 ---
 

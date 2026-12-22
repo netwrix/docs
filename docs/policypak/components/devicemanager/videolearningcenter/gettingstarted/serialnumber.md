@@ -1,6 +1,6 @@
 ---
 title: "Permit specific devices by serial number"
-description: "Permit specific devices by serial number"
+description: "Learn how Netwrix PolicyPak Device Manager lets you allow specific USB sticks by serial number and set which users get Read, Read/Write, or Full access."
 sidebar_position: 40
 ---
 # Permit specific devices by serial number

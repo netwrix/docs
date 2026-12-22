@@ -1,6 +1,6 @@
 ---
 title: "Using Block Policies"
-description: "Using Block Policies"
+description: "Learn how to block specific websites in PolicyPak Browser Router by creating a rule with the Block website type and adding Block Text for users."
 sidebar_position: 40
 ---
 

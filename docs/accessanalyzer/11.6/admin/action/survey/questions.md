@@ -1,6 +1,6 @@
 ---
 title: "Survey: Questions"
-description: "Survey: Questions"
+description: "Add and configure Access Analyzer survey questions, including question text, subjects, answer column names, question types, and descriptions."
 sidebar_position: 30
 ---
 

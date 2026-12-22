@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Auditor v10.7 Documentation"
-description: "Netwrix Auditor v10.7 Documentation"
+description: "Learn how Netwrix Auditor controls changes, configurations, and access in hybrid IT environments and detects insider threats."
 sidebar_position: 1
 ---
 

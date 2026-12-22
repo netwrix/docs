@@ -1,6 +1,6 @@
 ---
 title: "Understand Enforce Admin Approval for all installers behavior"
-description: "Understand Enforce Admin Approval for all installers behavior"
+description: "Learn how the PolicyPak Enforce Admin Approval for all installers setting traps installers, and how to write rules so Java and OneDrive still run."
 sidebar_position: 50
 ---
 # Understand "Enforce Admin Approval for all installers" behavior

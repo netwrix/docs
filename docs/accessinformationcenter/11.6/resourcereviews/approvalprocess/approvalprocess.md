@@ -1,6 +1,6 @@
 ---
 title: "Approval Process"
-description: "Approval Process"
+description: "Review owner-recommended changes in Access Information Center, then accept, decline, or defer them one by one or in batches."
 sidebar_position: 50
 ---
 

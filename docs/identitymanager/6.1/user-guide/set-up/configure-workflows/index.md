@@ -1,6 +1,6 @@
 ---
 title: "Configure Onboarding Workflows"
-description: "Configure Onboarding Workflows"
+description: "Configure Usercube onboarding workflows: choose whether a review step is required, adjust homonym detection, and verify the setup for employees and contractors."
 sidebar_position: 30
 ---
 

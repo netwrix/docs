@@ -86,6 +86,11 @@ test('contentTypeFor maps the extensions the az update-batch steps covered', () 
   assert.equal(Object.keys(expected).length, 19, 'should cover all 19 original patterns');
 });
 
+test('contentTypeFor serves the /md-source/ Markdown files as text/markdown', () => {
+  assert.equal(contentTypeFor('md-source/a/b.md'), 'text/markdown; charset=utf-8');
+  assert.equal(contentTypeFor('md-source/a/b.mdx'), 'text/markdown; charset=utf-8');
+});
+
 test('contentTypeFor is case-insensitive and ignores unknown or absent extensions', () => {
   assert.equal(contentTypeFor('a/B.WEBP'), 'image/webp');
   assert.equal(contentTypeFor('a/README'), undefined);

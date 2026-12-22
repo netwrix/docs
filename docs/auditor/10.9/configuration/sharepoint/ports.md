@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Ports"
-description: "SharePoint Ports"
+description: "Review the protocols and ports Netwrix Auditor for SharePoint needs, including the UDP and TCP ports for Network Traffic Compression Service installation."
 sidebar_position: 10
 ---
 

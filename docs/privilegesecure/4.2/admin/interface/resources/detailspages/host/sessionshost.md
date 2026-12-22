@@ -1,6 +1,6 @@
 ---
 title: "Sessions Tab for Host"
-description: "Sessions Tab for Host"
+description: "Use the Sessions tab for a host resource in Privilege Secure to search sessions, view session logs, and check status, start, end, and login account details."
 sidebar_position: 10
 ---
 

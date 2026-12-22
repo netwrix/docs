@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Search Results"
-description: "Active Directory Search Results"
+description: "See what each column in Activity Monitor Active Directory search results shows, and how to filter, sort, and export events and view attribute changes."
 sidebar_position: 10
 ---
 

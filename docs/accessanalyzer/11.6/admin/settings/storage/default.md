@@ -1,6 +1,6 @@
 ---
 title: "Set a Default Storage Profile"
-description: "Set a Default Storage Profile"
+description: "Change the default Storage Profile in Enterprise Auditor, choose how to migrate host management data, and relaunch the application to apply it."
 sidebar_position: 30
 ---
 

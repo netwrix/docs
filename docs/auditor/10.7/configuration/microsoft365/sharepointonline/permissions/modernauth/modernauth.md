@@ -1,6 +1,6 @@
 ---
 title: "Using Modern Authentication with SharePoint Online"
-description: "Using Modern Authentication with SharePoint Online"
+description: "Set up modern authentication for SharePoint Online in Netwrix Auditor: register a Microsoft Entra ID app, grant permissions, and configure a client secret."
 sidebar_position: 10
 ---
 

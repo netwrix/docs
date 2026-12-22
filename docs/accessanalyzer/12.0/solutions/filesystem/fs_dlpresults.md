@@ -1,6 +1,6 @@
 ---
 title: "7.Sensitive Data > FS_DLPResults Job"
-description: "7.Sensitive Data > FS_DLPResults Job"
+description: "Learn how the Access Analyzer FS_DLPResults job reports on file server shares with sensitive data, including its analysis tasks and pre-configured reports."
 sidebar_position: 90
 ---
 

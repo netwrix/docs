@@ -1,6 +1,6 @@
 ---
 title: "Authentication Connector Tab"
-description: "Authentication Connector Tab"
+description: "Choose the MFA method for a user or group in Privilege Secure, including Internal MFA, Duo, Duo SAML, or Not Required, and see which method takes priority."
 sidebar_position: 70
 ---
 

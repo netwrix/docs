@@ -1,6 +1,6 @@
 ---
 title: ".NIS Inventory Solution"
-description: ".NIS Inventory Solution"
+description: "Collect user and group membership from a NIS domain in Enterprise Auditor, map it to Windows-style SIDs, and use it when auditing NFS shares."
 sidebar_position: 30
 ---
 

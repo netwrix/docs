@@ -1,6 +1,6 @@
 ---
 title: "Granting Permissions for 'Deleted Objects' Container"
-description: "Granting Permissions for 'Deleted Objects' Container"
+description: "Learn how to use dsacls to grant a user or group permission to view the Deleted Objects container for 1Secure data collection."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Adjust the Workforce Data Model"
-description: "Adjust the Workforce Data Model"
+description: "Scan the Usercube workforce data model, deactivate empty properties, change displaying modes, then save and reload to apply the changes."
 sidebar_position: 40
 ---
 

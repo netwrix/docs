@@ -1,6 +1,6 @@
 ---
 title: "Action Queue"
-description: "Action Queue"
+description: "View pending and in-progress Threat Manager Action Service actions, such as Honeytoken deployments and Playbook executions, and stop them."
 sidebar_position: 20
 ---
 

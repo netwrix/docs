@@ -1,6 +1,6 @@
 ---
 title: "Problems with PolicyPak AppLock™"
-description: "Problems with PolicyPak AppLock™"
+description: "Find out why PolicyPak AppLock™ features don't show on the client machine, including what to check when UI captured in PolicyPak DesignStudio fails to deploy."
 sidebar_position: 40
 ---
 

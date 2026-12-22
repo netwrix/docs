@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Procedure"
-description: "Upgrade Procedure"
+description: "Upgrade Netwrix Activity Monitor to 10.0 by installing over the existing console, then select activity agents on the Agents tab and upgrade them in batches."
 sidebar_position: 30
 ---
 

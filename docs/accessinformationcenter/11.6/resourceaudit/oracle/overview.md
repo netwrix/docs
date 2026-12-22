@@ -1,6 +1,6 @@
 ---
 title: "Oracle Reports"
-description: "Oracle Reports"
+description: "Learn how to access Oracle reports in the Access Information Center Resource Audit interface, including Permissions and Sensitive Data Content reports."
 sidebar_position: 100
 ---
 

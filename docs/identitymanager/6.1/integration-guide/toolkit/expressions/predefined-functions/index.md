@@ -1,6 +1,6 @@
 ---
 title: "Predefined functions"
-description: "Predefined functions"
+description: "Look up the Usercube predefined functions for entity property expressions and scalar rules, with descriptions, parameters, return types, and examples."
 sidebar_position: 20
 ---
 

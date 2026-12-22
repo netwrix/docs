@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Action Module"
-description: "Active Directory Action Module"
+description: "Use the Access Analyzer Active Directory Action Module to make bulk changes to AD objects, such as deleting users or changing group memberships."
 sidebar_position: 20
 ---
 

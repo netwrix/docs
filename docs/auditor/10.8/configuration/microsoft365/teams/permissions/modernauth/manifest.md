@@ -1,6 +1,6 @@
 ---
 title: "Assign Application Permissions Using Manifest"
-description: "Assign Application Permissions Using Manifest"
+description: "Edit the requiredResourceAccess property in the app manifest to assign application permissions for Auditor, for both clear installations and upgrades."
 sidebar_position: 10
 ---
 

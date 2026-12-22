@@ -1,6 +1,6 @@
 ---
 title: "AWS_UnusedManagedPolicies Job"
-description: "AWS_UnusedManagedPolicies Job"
+description: "Find unused customer managed policies in the AWS Organization with Access Analyzer, and optionally include AWS managed policies."
 sidebar_position: 50
 ---
 

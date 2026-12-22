@@ -1,6 +1,6 @@
 ---
 title: "PgSQL_Configuration Job"
-description: "PgSQL_Configuration Job"
+description: "Learn how the PgSQL_Configuration Job in Access Analyzer returns additional configuration settings from PostgreSQL servers using the SQL Data Collector."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SQL_SensitiveDataPermissions Job"
-description: "SQL_SensitiveDataPermissions Job"
+description: "Use the Access Analyzer SQL_SensitiveDataPermissions job to see permissions on database objects with sensitive data across targeted SQL or Azure SQL servers."
 sidebar_position: 20
 ---
 

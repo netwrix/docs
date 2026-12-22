@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Fulfill-Scim"
-description: "Usercube-Fulfill-Scim"
+description: "Use the Usercube-Fulfill-Scim executable in Identity Manager to create, update, and delete entries in an application through the SCIM API."
 sidebar_position: 180
 ---
 

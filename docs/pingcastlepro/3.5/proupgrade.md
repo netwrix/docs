@@ -1,4 +1,5 @@
 ---
+description: "Learn how to upgrade PingCastle Pro: check your version with the About link, back up the database, and meet the software requirements."
 sidebar_position: 6
 ---
 # PingCastle Pro Upgrade Guide

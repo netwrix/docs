@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting"
-description: "Troubleshooting"
+description: "Find Enterprise Auditor log locations, set the Application log level to Debug, and learn FSAA log naming conventions for troubleshooting and Netwrix Support."
 sidebar_position: 40
 ---
 

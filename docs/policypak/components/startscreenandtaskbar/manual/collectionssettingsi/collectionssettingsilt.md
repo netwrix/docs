@@ -1,6 +1,6 @@
 ---
 title: "Collections, Policy Settings, and Item-Level Targeting"
-description: "Collections, Policy Settings, and Item-Level Targeting"
+description: "Learn how Netwrix PolicyPak collections group policies and how Item-Level Targeting controls where Start Screen Manager and Taskbar Manager items apply."
 sidebar_position: 50
 ---
 

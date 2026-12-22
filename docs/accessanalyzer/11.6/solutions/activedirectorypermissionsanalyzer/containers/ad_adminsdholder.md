@@ -1,6 +1,6 @@
 ---
 title: "AD_AdminSDHolder Job"
-description: "AD_AdminSDHolder Job"
+description: "Review permissions applied to the AdminSDHolder container in Active Directory with the Access Analyzer AD_AdminSDHolder Job's analysis tasks and report."
 sidebar_position: 10
 ---
 

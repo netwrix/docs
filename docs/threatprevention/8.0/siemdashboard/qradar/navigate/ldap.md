@@ -1,6 +1,6 @@
 ---
 title: "LDAP Dashboard"
-description: "LDAP Dashboard"
+description: "Use the Threat Prevention LDAP dashboard to review top users, top source hosts, and LDAP query details recorded in a chosen time interval."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Export the Configuration"
-description: "Export the Configuration"
+description: "Export the Identity Manager configuration as XML files to a folder, locally for on-premise or remotely for SaaS, with Usercube-Export-Configuration."
 sidebar_position: 100
 ---
 

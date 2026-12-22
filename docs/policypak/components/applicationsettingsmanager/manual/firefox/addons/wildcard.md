@@ -1,6 +1,6 @@
 ---
 title: "Using a Wildcard"
-description: "Using a Wildcard"
+description: "Use all, extension, plugin, and service keywords in PolicyPak to enable or disable add-ons, extensions, plugins, and services instead of IDs."
 sidebar_position: 30
 ---
 

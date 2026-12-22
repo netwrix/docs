@@ -1,6 +1,6 @@
 ---
 title: "Backlog"
-description: "Backlog"
+description: "View the Backlog overview in Threat Manager to see a summary of threats and system jobs, including the events queued for processing and other job details."
 sidebar_position: 10
 ---
 

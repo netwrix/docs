@@ -1,6 +1,6 @@
 ---
 title: "Agent Restoration"
-description: "Agent Restoration"
+description: "Restore configuration and activity log files for Activity Monitor Agents on file system servers, SharePoint servers, and domain controllers."
 sidebar_position: 20
 ---
 

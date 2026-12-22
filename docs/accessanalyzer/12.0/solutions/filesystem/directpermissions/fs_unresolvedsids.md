@@ -1,6 +1,6 @@
 ---
 title: "FS_UnresolvedSIDs Job"
-description: "FS_UnresolvedSIDs Job"
+description: "Use the Access Analyzer FS_UnresolvedSIDs job to report on unresolved SIDs with direct permissions on resources from targeted file servers."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SP_HighRiskPermissions Job"
-description: "SP_HighRiskPermissions Job"
+description: "Use the Access Analyzer SP_HighRiskPermissions job to find where Authenticated Users, Anonymous Logon, or Domain users have direct permissions."
 sidebar_position: 30
 ---
 

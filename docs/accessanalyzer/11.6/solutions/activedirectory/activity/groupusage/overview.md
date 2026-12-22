@@ -1,6 +1,6 @@
 ---
 title: "Group Usage Job Group"
-description: "Group Usage Job Group"
+description: "Use the Access Analyzer Group Usage Job Group to see how group membership changes affect access, what group members do, and where groups are used."
 sidebar_position: 40
 ---
 

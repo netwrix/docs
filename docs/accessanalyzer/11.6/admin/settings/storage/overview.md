@@ -1,6 +1,6 @@
 ---
 title: "Storage"
-description: "Storage"
+description: "Learn how Enterprise Auditor Storage Profiles store SQL Server connection details, and how to add, set as default, or delete a profile."
 sidebar_position: 130
 ---
 

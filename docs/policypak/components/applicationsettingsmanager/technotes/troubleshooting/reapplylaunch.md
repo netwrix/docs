@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak should be reapplying my settings on application launch time. Why doesn't \"reapply on launch\" work ?"
-description: "PolicyPak should be reapplying my settings on application launch time. Why doesn't \"reapply on launch\" work ?"
+description: "Learn why reapply on launch doesn't work in Netwrix PolicyPak, which patch KB3033929 it requires up to CSE build 901, and when the patch is no longer required."
 sidebar_position: 120
 ---
 

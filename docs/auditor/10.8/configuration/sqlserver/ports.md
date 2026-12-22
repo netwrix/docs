@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Ports"
-description: "SQL Server Ports"
+description: "Review the protocols and ports required for Netwrix Auditor for SQL Server, including TCP 1433 and UDP 1434 for the SQL Server Browser Service."
 sidebar_position: 10
 ---
 

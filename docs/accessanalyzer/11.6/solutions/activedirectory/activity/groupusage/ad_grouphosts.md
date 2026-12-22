@@ -1,6 +1,6 @@
 ---
 title: "AD_GroupHosts Job"
-description: "AD_GroupHosts Job"
+description: "Learn how the AD_GroupHosts Job in Access Analyzer identifies where groups may provide access, and review its analysis tasks and Group Host Usage report."
 sidebar_position: 20
 ---
 

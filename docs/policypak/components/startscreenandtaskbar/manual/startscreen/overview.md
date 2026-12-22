@@ -1,6 +1,6 @@
 ---
 title: "Quick Start - Start Screen Manager"
-description: "Quick Start - Start Screen Manager"
+description: "Follow this Quickstart to install Adobe Acrobat Reader and use Start Screen & Taskbar Manager to place applications in a Start Menu group with a GPO."
 sidebar_position: 30
 ---
 

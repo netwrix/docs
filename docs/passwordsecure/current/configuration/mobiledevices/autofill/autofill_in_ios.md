@@ -1,6 +1,6 @@
 ---
 title: "Autofill in iOS"
-description: "Autofill in iOS"
+description: "Learn the requirements for Netwrix Password Secure autofill and how it handles no, exact, or several matching passwords on login screens."
 sidebar_position: 10
 ---
 

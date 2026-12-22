@@ -1,6 +1,6 @@
 ---
 title: "Policies and Settings"
-description: "Policies and Settings"
+description: "Learn how PolicyPak delivers an RDP file to the user desktop with a GPO, including general, logon, display, and experience settings."
 sidebar_position: 10
 ---
 

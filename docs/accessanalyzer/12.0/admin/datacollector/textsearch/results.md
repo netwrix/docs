@@ -1,6 +1,6 @@
 ---
 title: "TextSearch: Results"
-description: "TextSearch: Results"
+description: "Select the properties Access Analyzer gathers, choose Bytes, KBytes, MBytes, or GBytes size units, and return only files with at least one match."
 sidebar_position: 40
 ---
 

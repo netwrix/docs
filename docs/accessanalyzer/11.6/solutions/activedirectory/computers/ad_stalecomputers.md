@@ -1,6 +1,6 @@
 ---
 title: "AD_StaleComputers Job"
-description: "AD_StaleComputers Job"
+description: "Learn how the Access Analyzer AD_StaleComputers Job finds stale computers for cleanup and how to set days since last logon and disabled account parameters."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ExchangePS Data Collector"
-description: "ExchangePS Data Collector"
+description: "Learn how the Access Analyzer ExchangePS Data Collector uses PowerShell to return Exchange 2010 and newer data, with its ports, permissions, and wizard pages."
 sidebar_position: 190
 ---
 

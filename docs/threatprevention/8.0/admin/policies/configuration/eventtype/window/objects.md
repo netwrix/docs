@@ -1,6 +1,6 @@
 ---
 title: "Select Active Directory Objects Window"
-description: "Select Active Directory Objects Window"
+description: "Select AD objects in Browse Mode or Search Mode and add them to the AD Objects, LDAP Query, or LDAP Result filter in Threat Prevention."
 sidebar_position: 60
 ---
 

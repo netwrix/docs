@@ -1,6 +1,6 @@
 ---
 title: "SystemInfo: Job Scope"
-description: "SystemInfo: Job Scope"
+description: "Choose Don't Use Scoping or Use Scoping on the Job Scope wizard page in Access Analyzer to control scoping during execution for File Shares."
 sidebar_position: 60
 ---
 

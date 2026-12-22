@@ -1,6 +1,6 @@
 ---
 title: 'Configure Access this computer from the network Policy'
-description: "Configure Access this computer from the network Policy"
+description: "Configure the Access this computer from the network policy in Group Policy Management so the data collection account is allowed, then run gpupdate /force."
 sidebar_position: 20
 ---
 

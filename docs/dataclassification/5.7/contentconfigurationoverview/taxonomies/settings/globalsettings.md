@@ -1,6 +1,6 @@
 ---
 title: "Global Settings"
-description: "Global Settings"
+description: "Use the Global Settings panel under Content > Taxonomies to update, compare, back up, export, edit, or delete your taxonomies in Data Classification."
 sidebar_position: 20
 ---
 

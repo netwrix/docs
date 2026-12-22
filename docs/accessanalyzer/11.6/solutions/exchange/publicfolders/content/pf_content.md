@@ -1,6 +1,6 @@
 ---
 title: "PF_Content Job"
-description: "PF_Content Job"
+description: "Learn how the Access Analyzer PF_Content job analyzes public folder sizing and content aging by size and count, and which reports it produces."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SP_StaleUsers Job"
-description: "SP_StaleUsers Job"
+description: "Learn how the Access Analyzer SP_StaleUsers job finds stale users with direct permissions on SharePoint resources, and review its analysis tasks and report."
 sidebar_position: 50
 ---
 

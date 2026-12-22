@@ -1,6 +1,6 @@
 ---
 title: "Communication Settings"
-description: "Communication Settings"
+description: "Configure email servers, email groups, and health service notifications in Data Classification to send report subscriptions and health errors automatically."
 sidebar_position: 20
 ---
 

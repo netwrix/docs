@@ -1,6 +1,6 @@
 ---
 title: "Allow ONE user (or group) access to USB and/or CD-ROM and DVDs"
-description: "Allow ONE user (or group) access to USB and/or CD-ROM and DVDs"
+description: "Learn how Netwrix PolicyPak Device Manager lets you give one trusted user or group read, read/write, or full access to USB sticks and CD-ROMs."
 sidebar_position: 20
 ---
 # Allow ONE user (or group) access to USB and/or CD-ROM and DVDs

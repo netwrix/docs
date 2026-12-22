@@ -1,6 +1,6 @@
 ---
 title: "Host Details"
-description: "Host Details Page"
+description: "See the groups a host is a direct member of or belongs to through nested groups, plus its profile details, in Threat Prevention investigation reports."
 sidebar_position: 20
 ---
 

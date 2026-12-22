@@ -1,6 +1,6 @@
 ---
 title: 'Configure Access this computer from the network Policy'
-description: "Configure Access this computer from the network Policy"
+description: "Set up the Access this computer from the network policy for Auditor data collection in Group Policy Management, then apply it with gpupdate /force."
 sidebar_position: 20
 ---
 

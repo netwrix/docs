@@ -1,6 +1,6 @@
 ---
 title: "2-FSAA Bulk Import Job"
-description: "2-FSAA Bulk Import Job"
+description: "Learn how the Access Analyzer 2-FSAA Bulk Import job imports collected file server access data into SQL Server, and review its query and analysis tasks."
 sidebar_position: 70
 ---
 

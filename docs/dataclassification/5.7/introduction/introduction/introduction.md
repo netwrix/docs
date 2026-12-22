@@ -1,6 +1,6 @@
 ---
 title: "Configure IT Infrastructure"
-description: "Configure IT Infrastructure"
+description: "Configure infrastructure so Data Classification can crawl sources such as Box, Dropbox, Microsoft Exchange, SharePoint, NFS File Share, and Google Drive."
 sidebar_position: 70
 ---
 

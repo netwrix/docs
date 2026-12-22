@@ -1,6 +1,6 @@
 ---
 title: "Dell Unity Activity Auditing Configuration"
-description: "Dell Unity Activity Auditing Configuration"
+description: "Set up Dell Unity SMB auditing in Netwrix Activity Monitor: plan deployment, install Dell CEE, configure the device, and set up the agent."
 sidebar_position: 50
 ---
 

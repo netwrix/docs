@@ -1,6 +1,6 @@
 ---
 title: "Publish Security Page"
-description: "Publish Security Page"
+description: "In Enterprise Auditor, control which users, groups, and service accounts can view a report in the Web Console by managing Report Viewer roles."
 sidebar_position: 30
 ---
 

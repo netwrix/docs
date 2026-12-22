@@ -1,6 +1,6 @@
 ---
 title: "Mailbox: Criteria Selection"
-description: "Mailbox: Criteria Selection"
+description: "Use the Criteria Selection page in Access Analyzer to choose search criteria from a previous Exchange Mailbox Data Collector query or define new criteria."
 sidebar_position: 20
 ---
 

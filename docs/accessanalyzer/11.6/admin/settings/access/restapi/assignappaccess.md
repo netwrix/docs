@@ -1,6 +1,6 @@
 ---
 title: "Assign Application Access through the Web Service"
-description: "Assign Application Access through the Web Service"
+description: "Select database objects, set access expiration, and generate a Client ID and Client secret for a Web Service application in Enterprise Auditor."
 sidebar_position: 10
 ---
 

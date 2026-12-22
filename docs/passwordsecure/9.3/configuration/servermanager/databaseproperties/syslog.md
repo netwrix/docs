@@ -1,6 +1,6 @@
 ---
 title: "Syslog"
-description: "Syslog"
+description: "Transfer the server logs and the Logbook to a Syslog server in Password Secure by activating the Syslog interface in a database's settings."
 sidebar_position: 20
 ---
 

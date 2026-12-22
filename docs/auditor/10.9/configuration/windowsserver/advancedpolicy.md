@@ -1,6 +1,6 @@
 ---
 title: "Configure Advanced Audit Policies"
-description: "Configure Advanced Audit Policies"
+description: "Set up advanced audit policies in Local Security Policy to capture Who and When values for system changes, and enable Audit Logon and Audit Logoff."
 sidebar_position: 50
 ---
 

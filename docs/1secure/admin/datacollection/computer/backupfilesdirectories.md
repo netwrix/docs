@@ -1,6 +1,6 @@
 ---
 title: "Configure the Back up Files and Directories Policy"
-description: "Configure the Back up Files and Directories Policy"
+description: "Assign the Back up files and directories right for 1Secure using the Local Security Policy snap-in or Group Policy Management Console."
 sidebar_position: 10
 ---
 

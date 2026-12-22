@@ -1,6 +1,6 @@
 ---
 title: "Target SQL Server Requirements, Permissions, and Ports"
-description: "Target SQL Server Requirements, Permissions, and Ports"
+description: "Review the Enterprise Auditor for Databases requirements, permissions, and firewall ports needed to scan target SQL Server and Azure SQL environments."
 sidebar_position: 70
 ---
 

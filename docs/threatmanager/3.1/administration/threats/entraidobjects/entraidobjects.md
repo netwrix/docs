@@ -1,6 +1,6 @@
 ---
 title: "Entra ID Object Details Pages"
-description: "Entra ID Object Details Pages"
+description: "Use the Entra ID object details pages in Threat Manager to review users, groups, applications, and roles, including profile cards, tabs, and tags."
 sidebar_position: 30
 ---
 

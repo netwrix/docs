@@ -1,6 +1,6 @@
 ---
 title: "HTML WebViewer export"
-description: "HTML WebViewer export"
+description: "Learn how to export passwords from Netwrix Password Secure to an encrypted HTML file with the WebViewer wizard, then open it in a browser and log in."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Nutanix Tab"
-description: "Nutanix Tab"
+description: "Configure the Agent server port and an optional IP allowlist for Nutanix nodes on the Nutanix tab of Activity Monitor agent properties."
 sidebar_position: 150
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Expressions"
-description: "Expressions"
+description: "Learn how to define Usercube attributes with built-in functions, C# expressions, and literal expressions in XML configuration and the UI."
 sidebar_position: 40
 ---
 

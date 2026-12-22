@@ -1,6 +1,6 @@
 ---
 title: "FS_LargestResources Job"
-description: "FS_LargestResources Job"
+description: "Learn how the Access Analyzer FS_LargestResources job reports on the largest folders and shares on targeted file servers, with its analysis tasks and reports."
 sidebar_position: 20
 ---
 

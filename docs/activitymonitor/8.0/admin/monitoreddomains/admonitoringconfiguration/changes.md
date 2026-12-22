@@ -1,6 +1,6 @@
 ---
 title: "Changes Tab"
-description: "Changes Tab"
+description: "Enable AD Changes in Activity Monitor and modify event filters for attributes, classes, objects, servers, and users to monitor domain changes."
 sidebar_position: 20
 ---
 

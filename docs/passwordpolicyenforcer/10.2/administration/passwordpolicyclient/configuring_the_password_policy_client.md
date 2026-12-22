@@ -1,6 +1,6 @@
 ---
 title: "Configuring the Password Policy Client"
-description: "Configuring the Password Policy Client"
+description: "Configure the Netwrix Password Policy Client with GPOs: install the administrative template and change display settings for small screens."
 sidebar_position: 20
 ---
 

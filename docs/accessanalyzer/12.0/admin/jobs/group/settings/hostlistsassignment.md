@@ -1,6 +1,6 @@
 ---
 title: "Host Lists Assignment"
-description: "Host Lists Assignment"
+description: "Assign target host lists to a job group in Access Analyzer, filter the lists, and set child job groups and jobs to inherit the host list settings."
 sidebar_position: 30
 ---
 

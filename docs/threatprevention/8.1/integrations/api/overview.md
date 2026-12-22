@@ -1,6 +1,6 @@
 ---
 title: "PowerShell API Integration"
-description: "PowerShell API Integration"
+description: "Use Netwrix Threat Prevention PowerShell APIs to view or change policies, collections, and Threat Manager settings without opening the Administration Console."
 sidebar_position: 50
 ---
 

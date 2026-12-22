@@ -1,6 +1,6 @@
 ---
 title: "Deploy and Manage Java with PDQ Deploy and PolicyPak"
-description: "Deploy and Manage Java with PDQ Deploy and PolicyPak"
+description: "Learn how to deploy Java with PDQ Deploy, then use Netwrix PolicyPak to manage Java updates, security level, and the site exceptions list."
 sidebar_position: 10
 ---
 # Deploy and Manage Java with PDQ Deploy and PolicyPak

@@ -1,6 +1,6 @@
 ---
 title: "Advanced Notes for Policy Processing and Logs"
-description: "Advanced Notes for Policy Processing and Logs"
+description: "Learn how PolicyPak Application Settings Manager processes User, Switched, and Computer policies at start-up and logon, and which log files it writes."
 sidebar_position: 80
 ---
 

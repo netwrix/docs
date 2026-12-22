@@ -1,6 +1,6 @@
 ---
 title: "Notification: Event Log"
-description: "Notification: Event Log"
+description: "Set the log type, event ID, and description for an Event log notification in Access Analyzer, including how to pass fields into the description."
 sidebar_position: 90
 ---
 

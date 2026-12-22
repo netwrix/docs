@@ -1,6 +1,6 @@
 ---
 title: "Save Current View"
-description: "Save Current View"
+description: "Create a dynamic host list in Access Analyzer by filtering the host inventory data grid and using Save Current View from the Host Management node."
 sidebar_position: 110
 ---
 

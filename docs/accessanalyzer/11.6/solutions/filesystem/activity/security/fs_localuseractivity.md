@@ -1,6 +1,6 @@
 ---
 title: "FS_LocalUserActivity Job"
-description: "FS_LocalUserActivity Job"
+description: "Use the Access Analyzer FS_LocalUserActivity job to report on local user activity from targeted file servers and review its Local User Activity report."
 sidebar_position: 30
 ---
 

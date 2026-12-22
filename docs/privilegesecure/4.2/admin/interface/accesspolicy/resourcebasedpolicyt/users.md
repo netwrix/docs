@@ -1,6 +1,6 @@
 ---
 title: "Users Tab for Resource Based Access Policies"
-description: "Users Tab for Resource Based Access Policies"
+description: "Learn how to add, remove, search, and filter the users and groups tied to a resource based access policy in Privilege Secure, and read the table columns."
 sidebar_position: 10
 ---
 

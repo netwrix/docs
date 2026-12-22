@@ -1,6 +1,6 @@
 ---
 title: "Maintenance and Troubleshooting"
-description: "Maintenance and Troubleshooting"
+description: "Find where Auditor add-on operations are logged, how to set LogLevel in Settings.xml, and what to check if you can't see collected data."
 sidebar_position: 50
 ---
 

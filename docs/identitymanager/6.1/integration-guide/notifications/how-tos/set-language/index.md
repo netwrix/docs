@@ -1,6 +1,6 @@
 ---
 title: "Set Notifications' Languages"
-description: "Set Notifications' Languages"
+description: "Set the language of Usercube notification emails by configuring the first language or a LanguageCode in MailSetting in the XML configuration."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Search Parameters"
-description: "Search Parameters"
+description: "Learn how to build Auditor search parameters in XML or JSON, with filters, operators, and a continuation mark, to narrow activity records search results."
 sidebar_position: 20
 ---
 

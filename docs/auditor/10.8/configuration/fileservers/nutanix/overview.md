@@ -1,6 +1,6 @@
 ---
 title: "Nutanix"
-description: "Nutanix"
+description: "Configure Nutanix File Server for auditing SMB shares in Netwrix Auditor: create a REST API user account, open a TCP port, and set up a partner server."
 sidebar_position: 40
 ---
 

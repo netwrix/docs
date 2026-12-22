@@ -1,6 +1,6 @@
 ---
 title: "Installing applications-and-Preconfigured-Rules"
-description: "Installing applications-and-Preconfigured-Rules"
+description: "Learn how Netwrix PolicyPak Least Privilege Manager lets standard users install their own applications, such as iTunes, using preconfigured rules."
 sidebar_position: 40
 ---
 # Installing applications-and-Preconfigured-Rules

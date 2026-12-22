@@ -1,6 +1,6 @@
 ---
 title: "0.Collection > EX_MailboxActivity Job"
-description: "0.Collection > EX_MailboxActivity Job"
+description: "Learn how the Access Analyzer EX_MailboxActivity job collects Native Mailbox Access Auditing logs from Exchange to report on mailbox logon activity."
 sidebar_position: 10
 ---
 
@@ -36,7 +36,7 @@ The following query is included with the EX_MailboxActivity job:
     :::note
     The ExchangePS Data Collector is capable of targeting Exchange Online as well as
     Exchange on-premises environments. See the
-    [Exchange PowerShell Permissions](/docs/accessanalyzer/12.0/requirements/exchange/support/powershell.md)
+    [Exchange PowerShell Permissions](/docs/accessanalyzer/12.0/solutions/exchange/requirements/support/powershell.md)
     topic for credential requirements.
 
     :::

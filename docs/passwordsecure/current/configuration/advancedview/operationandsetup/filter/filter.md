@@ -1,6 +1,6 @@
 ---
 title: "Filter"
-description: "Filter"
+description: "Learn how to use the PSR client filter in Password Secure to narrow records with organization, form, content, and tag criteria, and who may edit filters."
 sidebar_position: 20
 ---
 

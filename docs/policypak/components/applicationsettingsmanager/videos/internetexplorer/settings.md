@@ -1,6 +1,6 @@
 ---
 title: "Manage Internet Explorer Settings With PolicyPak Application Settings Manager"
-description: "Manage Internet Explorer Settings With PolicyPak Application Settings Manager"
+description: "Learn how Netwrix PolicyPak Application Manager lets you manage all areas and settings of Internet Explorer now that IEM is deprecated."
 sidebar_position: 90
 ---
 # Manage Internet Explorer Settings With PolicyPak Application Settings Manager

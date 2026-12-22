@@ -1,6 +1,6 @@
 ---
 title: "FS_MissingFullControl Job"
-description: "FS_MissingFullControl Job"
+description: "Learn how the Access Analyzer FS_MissingFullControl job reports on folders and shares on targeted file servers that have no Full Control rights granted."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Scripts & Triggers: Events !"
-description: "PolicyPak Scripts & Triggers: Events !"
+description: "Learn how Netwrix PolicyPak Scripts & Triggers Manager runs a script when an Event Log entry appears, using the log, source, and Event ID."
 sidebar_position: 70
 ---
 # PolicyPak Scripts & Triggers: Events !

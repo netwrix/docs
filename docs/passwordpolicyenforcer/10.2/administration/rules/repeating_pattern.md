@@ -1,6 +1,6 @@
 ---
 title: "Repeating Pattern Rule"
-description: "Repeating Pattern Rule"
+description: "Configure the Password Policy Enforcer Repeating Pattern rule to reject repeating character sequences, with options for bi-directional analysis and tolerance."
 sidebar_position: 150
 ---
 

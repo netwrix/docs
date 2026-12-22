@@ -1,6 +1,6 @@
 ---
 title: "Cost overview module"
-description: "Cost overview module"
+description: "Use the Password Secure Cost overview module to view billed customers, track user and option changes by month, and export values as a CSV file."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "File Servers Monitoring Scope"
-description: "File Servers Monitoring Scope"
+description: "Exclude data from the Windows File Server, NetApp Filer, and Dell Data Storage monitoring scope in Auditor using the UI or omit list txt files."
 sidebar_position: 20
 ---
 

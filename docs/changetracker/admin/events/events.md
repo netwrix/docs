@@ -1,6 +1,6 @@
 ---
 title: "Events Tab"
-description: "Events Tab"
+description: "Filter and review device events in Change Tracker, acknowledge them, and use them to create or expand Planned Change rules or scheduled reports."
 sidebar_position: 20
 ---
 

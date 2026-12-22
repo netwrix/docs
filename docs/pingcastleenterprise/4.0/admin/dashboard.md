@@ -1,4 +1,5 @@
 ---
+description: "Use the PingCastle Enterprise dashboard to review the Maturity Assessment score, open the Rule Matrix, and plan remediation of Active Directory security."
 sidebar_position: 2
 sidebar_label: Dashboard
 ---

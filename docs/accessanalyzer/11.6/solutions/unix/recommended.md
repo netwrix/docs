@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the Unix Job Group"
-description: "Recommended Configurations for the Unix Job Group"
+description: "Learn the recommended Access Analyzer settings for the Unix job group, including target hosts, connection profile, schedule frequency, and workflow steps."
 sidebar_position: 10
 ---
 

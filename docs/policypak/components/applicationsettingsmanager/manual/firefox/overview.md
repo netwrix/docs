@@ -1,6 +1,6 @@
 ---
 title: "Firefox AppSet"
-description: "Firefox AppSet"
+description: "Learn how to use the Mozilla Firefox 23.0 AppSet in PolicyPak, which works with Firefox ESR, and how to migrate from older Firefox AppSets."
 sidebar_position: 90
 ---
 

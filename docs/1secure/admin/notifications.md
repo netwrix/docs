@@ -1,6 +1,6 @@
 ---
 title: "Notifications"
-description: "Notifications"
+description: "Learn how to review Netwrix 1Secure notifications for agent updates, organization status changes, and expired credentials, and fix issues from the Bell icon."
 sidebar_position: 90
 ---
 

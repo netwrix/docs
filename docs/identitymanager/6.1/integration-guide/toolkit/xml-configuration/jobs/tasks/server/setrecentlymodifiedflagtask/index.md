@@ -1,6 +1,6 @@
 ---
 title: "SetRecentlyModifiedFlagTask"
-description: "SetRecentlyModifiedFlagTask"
+description: "Set the dirty flag on resources from change tables in Identity Manager so role model computation treats only dirty resources."
 sidebar_position: 210
 ---
 

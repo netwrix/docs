@@ -1,6 +1,6 @@
 ---
 title: "Getting Started"
-description: "Getting Started"
+description: "Configure console users, an Active Directory service account, and notifications for the Access Information Center after first launch."
 sidebar_position: 10
 ---
 

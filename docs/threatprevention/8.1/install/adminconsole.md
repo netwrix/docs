@@ -1,6 +1,6 @@
 ---
 title: "Administration Console Remote Install"
-description: "Administration Console Remote Install"
+description: "Install the Netwrix Threat Prevention Administration Console on a remote workstation and copy the ca-crt.pem certificate so it can reach Enterprise Manager."
 sidebar_position: 50
 ---
 

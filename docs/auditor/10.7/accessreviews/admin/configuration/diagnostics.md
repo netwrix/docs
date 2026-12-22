@@ -1,6 +1,6 @@
 ---
 title: "Diagnostics Page"
-description: "Diagnostics Page"
+description: "Download application logs and enable debug logging on the Diagnostics page of the Auditor Configuration interface to troubleshoot issues with Netwrix Support."
 sidebar_position: 50
 ---
 

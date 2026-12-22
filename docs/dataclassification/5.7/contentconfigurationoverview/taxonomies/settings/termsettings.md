@@ -1,6 +1,6 @@
 ---
 title: "Term Settings"
-description: "Term Settings"
+description: "Review the Settings tab in Term Management for a selected term, including Available for Tagging, Synchronise Term, Relevance Threshold, and Boosts."
 sidebar_position: 30
 ---
 

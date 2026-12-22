@@ -1,6 +1,6 @@
 ---
 title: "Cisco Platform Policy Configuration"
-description: "Cisco Platform Policy Configuration"
+description: "Learn what each Cisco platform setting does in Netwrix Privilege Secure, including built-in account, password complexity, scan schedule, and Reset on Mismatch."
 sidebar_position: 30
 ---
 

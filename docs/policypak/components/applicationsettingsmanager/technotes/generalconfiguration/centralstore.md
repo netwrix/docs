@@ -1,6 +1,6 @@
 ---
 title: "How can I use the PolicyPakCentral store (if I was already using the PolicyPak Local store?)"
-description: "How can I use the PolicyPakCentral store (if I was already using the PolicyPak Local store?)"
+description: "Learn how to move from the PolicyPak Local store to the central store by creating a folder in SYSVOL and copying your PolicyPak dll files into it."
 sidebar_position: 120
 ---
 

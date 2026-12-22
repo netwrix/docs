@@ -1,6 +1,6 @@
 ---
 title: "Review and Manage Subscriptions"
-description: "Review and Manage Subscriptions"
+description: "Search, enable, disable, edit, and remove subscriptions in Netwrix Auditor, and set the hour when SSRS and other subscription types start generating."
 sidebar_position: 20
 ---
 

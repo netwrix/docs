@@ -2,6 +2,7 @@ import { writeFileSync } from 'fs';
 import { join } from 'path';
 import { isIndexableSite } from '../config/indexing.js';
 import { PRODUCTS, generateRouteBasePath } from '../config/products.js';
+import { MD_SOURCE_BASE } from '../utils/markdownSource.js';
 
 /** Route prefixes of products flagged noIndex, for example /docs/1secureaisecurity. */
 export function noIndexRoutes(products = PRODUCTS) {
@@ -10,6 +11,13 @@ export function noIndexRoutes(products = PRODUCTS) {
     .flatMap((product) =>
       product.versions.map((version) => `/${version.customRoutePath || generateRouteBasePath(product.path, version.version)}`),
     );
+}
+
+/** Markdown source prefixes of noIndex products, for example /md-source/1secureaisecurity. */
+export function noIndexSourceRoutes(products = PRODUCTS) {
+  return products
+    .filter((product) => product.noIndex)
+    .map((product) => `${MD_SOURCE_BASE}/${product.path.replace(/^docs\//, '')}`);
 }
 
 export function buildRobotsTxt(siteUrl, disallowRoutes = []) {
@@ -27,7 +35,7 @@ export default function robotsTxtPlugin() {
   return {
     name: 'robots-txt',
     async postBuild({ siteConfig, outDir }) {
-      writeFileSync(join(outDir, 'robots.txt'), buildRobotsTxt(siteConfig.url, noIndexRoutes()));
+      writeFileSync(join(outDir, 'robots.txt'), buildRobotsTxt(siteConfig.url, [...noIndexRoutes(), ...noIndexSourceRoutes()]));
     },
   };
 }

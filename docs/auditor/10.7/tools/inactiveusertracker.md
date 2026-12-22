@@ -1,6 +1,6 @@
 ---
 title: "Inactive User Tracker"
-description: "Inactive User Tracker"
+description: "Create a monitoring plan in Auditor Inactive User Tracker to find inactive user and computer accounts, notify managers, and disable, move, or delete them."
 sidebar_position: 30
 ---
 

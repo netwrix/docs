@@ -1,6 +1,6 @@
 ---
 title: "Passphrase"
-description: "Passphrase"
+description: "Configure the Passphrase tab in Netwrix Password Policy Enforcer to set a length threshold and choose which password rules are disabled for passphrases."
 sidebar_position: 30
 ---
 

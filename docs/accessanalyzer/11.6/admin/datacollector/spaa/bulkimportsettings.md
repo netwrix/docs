@@ -1,6 +1,6 @@
 ---
 title: "SPAA: Bulk Import Settings"
-description: "SPAA: Bulk Import Settings"
+description: "Set bulk import settings for access scan and sensitive content scan results, including the Set Host ID checkbox, in Enterprise Auditor."
 sidebar_position: 80
 ---
 

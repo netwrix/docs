@@ -1,6 +1,6 @@
 ---
 title: "ECC Migration"
-description: "ECC Migration"
+description: "Find the Password Secure ECC migration guides, with one section for administrators in the Admin Manual and one for end users in the User Manual."
 sidebar_position: 30
 ---
 

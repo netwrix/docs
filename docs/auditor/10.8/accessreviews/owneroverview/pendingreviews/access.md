@@ -1,6 +1,6 @@
 ---
 title: "Perform an Access Review"
-description: "Perform an Access Review"
+description: "Learn how to perform an Access review in Auditor: recommend access level changes or removal for trustees, add notes, and submit to the Review Administrator."
 sidebar_position: 10
 ---
 

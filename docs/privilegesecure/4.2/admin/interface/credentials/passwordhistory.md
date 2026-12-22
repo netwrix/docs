@@ -1,6 +1,6 @@
 ---
 title: "Password History Window"
-description: "Password History Window"
+description: "View all historical passwords for a managed account in Privilege Secure, and learn how to show, hide, refresh, resize, and sort the password table."
 sidebar_position: 40
 ---
 

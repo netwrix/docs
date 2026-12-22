@@ -1,6 +1,6 @@
 ---
 title: "2-Dropbox_SDD Bulk Import Job"
-description: "2-Dropbox_SDD Bulk Import Job"
+description: "Learn how the 2-Dropbox_SDD Bulk Import job loads data from the 1-Dropbox_SDD Scan job into the Access Analyzer database for analysis tasks."
 sidebar_position: 40
 ---
 

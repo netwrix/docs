@@ -1,6 +1,6 @@
 ---
 title: "Error message The element 'emailSettings' in namespace \"…AdminApproval\" has incomplete content encountered when editing Admin Approval policy"
-description: "Error message The element 'emailSettings' in namespace \"…AdminApproval\" has incomplete content encountered when editing Admin Approval policy"
+description: "Fix the incomplete emailSettings error when editing an Admin Approval policy in Netwrix PolicyPak by editing the exported XML or resetting the Email tab."
 sidebar_position: 140
 ---
 

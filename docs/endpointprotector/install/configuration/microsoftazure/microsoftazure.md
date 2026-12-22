@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Azure"
-description: "Microsoft Azure"
+description: "Learn how to deploy Endpoint Protector in Azure by getting the specialized VM, creating a Storage Account and Container, and configuring the disk and VM."
 sidebar_position: 30
 ---
 

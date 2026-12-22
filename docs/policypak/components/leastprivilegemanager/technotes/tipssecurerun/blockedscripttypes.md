@@ -1,6 +1,6 @@
 ---
 title: "What is the supported list of BLOCKED script types for PolicyPak SecureRun™ ?"
-description: "What is the supported list of BLOCKED script types for PolicyPak SecureRun™ ?"
+description: "See the list of script types that PolicyPak SecureRun™ blocks, including BAT, CMD, JS, JSE, VBS, VBE, PS1, and JAR, and how to allow PowerShell."
 sidebar_position: 40
 ---
 

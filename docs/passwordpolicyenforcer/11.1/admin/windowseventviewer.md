@@ -1,6 +1,6 @@
 ---
 title: "View Event Logs in Windows Event Viewer"
-description: "View Event Logs in Windows Event Viewer"
+description: "Open Windows Event Viewer, go to Windows Logs > Application, and select a Netwrix Password Policy Enforcer event to see its details on the General tab."
 sidebar_position: 100
 ---
 

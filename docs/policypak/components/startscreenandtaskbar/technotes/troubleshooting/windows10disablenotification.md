@@ -1,6 +1,6 @@
 ---
 title: "How to Disable the \"How do you want to open this? Keep using this app\" Notification in Windows 10"
-description: "How to Disable the \"How do you want to open this? Keep using this app\" Notification in Windows 10"
+description: "Disable the New App Installed notification with Group Policy Preferences Registry or Netwrix PolicyPak Scripts Manager, with steps for each."
 sidebar_position: 120
 ---
 

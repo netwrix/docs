@@ -1,6 +1,6 @@
 ---
 title: "Server Functionality"
-description: "Server Functionality"
+description: "Log in to the Endpoint Protector server over HTTPS, use the Configuration Wizard, and review the dashboard, system status, and effective rights."
 sidebar_position: 20
 ---
 

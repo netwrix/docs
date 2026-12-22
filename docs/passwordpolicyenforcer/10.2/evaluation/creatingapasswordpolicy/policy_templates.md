@@ -1,6 +1,6 @@
 ---
 title: "Policy Templates"
-description: "Policy Templates"
+description: "Review the built-in Password Policy Enforcer policy templates for CIS, HIPAA, NERC CIP, NIST 800-63b, PCI DSS, and ISO/IEC 27002 password requirements."
 sidebar_position: 10
 ---
 

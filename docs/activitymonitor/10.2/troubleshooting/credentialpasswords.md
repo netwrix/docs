@@ -1,6 +1,6 @@
 ---
 title: "Update Credential Passwords"
-description: "Update Credential Passwords"
+description: "Learn where to update credential passwords in Activity Monitor for agent, archive, Panzura, monitored host, and inactivity alert email accounts."
 sidebar_position: 10
 ---
 
@@ -59,7 +59,7 @@ under the **Monitored Host** tab. Then, click the **Edit** button to update the 
 
 ![Monitored Host User Account](/images/activitymonitor/9.0/troubleshooting/monitoredhostuseraccount.webp)
 
-See the [Nutanix Tab](/docs/activitymonitor/10.2/admin/monitoredhosts/properties/nutanix.md) topic for additional
+See the [Nutanix Tab](/docs/activitymonitor/10.2/configuration/monitored-hosts/properties/nutanix.md) topic for additional
 information.
 
 ## Agent Inactivity Alerts Email Account
@@ -80,5 +80,5 @@ detected by the monitored host. The credentials can be updated in the monitored 
 
 ![Monitored Host Inactivity Alerts Email Credentials Page](/images/activitymonitor/9.0/troubleshooting/monitoredhostinactivityalertsemailcredentials.webp)
 
-See the [Inactivity Alerts Tab](/docs/activitymonitor/10.2/admin/monitoredhosts/properties/inactivityalerts.md) topic for
+See the [Inactivity Alerts Tab](/docs/activitymonitor/10.2/configuration/monitored-hosts/properties/inactivityalerts.md) topic for
 additional information.

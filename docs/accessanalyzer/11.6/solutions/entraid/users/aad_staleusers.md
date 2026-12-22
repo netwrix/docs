@@ -1,6 +1,6 @@
 ---
 title: "AAD_StaleUsers Job"
-description: "AAD_StaleUsers Job"
+description: "See how Access Analyzer identifies potentially stale users to review and clean up, plus the analysis tasks, tables, and Stale Users report."
 sidebar_position: 30
 ---
 

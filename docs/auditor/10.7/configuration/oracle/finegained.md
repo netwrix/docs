@@ -1,6 +1,6 @@
 ---
 title: "Configure Fine Grained Auditing"
-description: "Configure Fine Grained Auditing"
+description: "Learn how to create, disable, and delete Fine Grained audit policies for Oracle Database Enterprise Edition, with example commands for Netwrix Auditor."
 sidebar_position: 40
 ---
 

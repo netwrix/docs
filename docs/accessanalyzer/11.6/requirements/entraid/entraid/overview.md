@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Tenant Target Requirements"
-description: "Microsoft Entra ID Tenant Target Requirements"
+description: "Find what Netwrix Enterprise Auditor needs to scan Microsoft Entra ID, including web application registration and TCP ports 80 and 443."
 sidebar_position: 10
 ---
 

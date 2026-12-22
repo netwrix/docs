@@ -1,6 +1,6 @@
 ---
 title: "SQLViewCreation: Filter"
-description: "SQLViewCreation: Filter"
+description: "Use the Filter page in the SQLViewCreation wizard of Enterprise Auditor to add custom filters with the Filter Builder and limit the data in each column."
 sidebar_position: 50
 ---
 

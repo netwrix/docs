@@ -1,6 +1,6 @@
 ---
 title: "AD_DCLogonGroups Job"
-description: "AD_DCLogonGroups Job"
+description: "Use the AD_DCLogonGroups Job in Access Analyzer to identify users who can log on to Domain Controllers through effective membership in privileged groups."
 sidebar_position: 30
 ---
 

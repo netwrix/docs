@@ -1,6 +1,6 @@
 ---
 title: "Schedules"
-description: "Schedules"
+description: "Learn how to schedule jobs, job groups, Host Discovery queries, and Host Inventory queries in Enterprise Auditor using the Schedule Service Account."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "BasketRulesControlRules"
-description: "BasketRulesControlRules"
+description: "Generate the permissions to execute the requests that display information in the rights basket in Identity Manager using the Profile property."
 sidebar_position: 10
 ---
 

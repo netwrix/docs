@@ -1,6 +1,6 @@
 ---
 title: "Amazon Web Services"
-description: "Amazon Web Services"
+description: "Learn how the Netwrix Auditor Add-on for Amazon Web Services collects AWS CloudTrail events and sends them to the Long-Term Archive and Audit Database."
 sidebar_position: 20
 ---
 

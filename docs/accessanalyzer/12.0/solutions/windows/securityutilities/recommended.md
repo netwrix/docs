@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configurations for the Security Utilities Job Group"
-description: "Recommended Configurations for the Security Utilities Job Group"
+description: "Review Access Analyzer recommended configurations for the Security Utilities job group: dependencies, targeted hosts, schedule, history retention, and workflow."
 sidebar_position: 10
 ---
 

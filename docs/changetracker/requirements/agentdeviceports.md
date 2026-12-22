@@ -1,6 +1,6 @@
 ---
 title: "Agent and Device Ports"
-description: "Agent and Device Ports"
+description: "Look up the default and recommended ports Change Tracker uses for the console, agents, agentless Linux and Windows devices, and network devices."
 sidebar_position: 20
 ---
 

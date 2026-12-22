@@ -1,6 +1,6 @@
 ---
 title: "ExportTask"
-description: "ExportTask"
+description: "Run a connection's export in Usercube with the ExportTask, and see its properties such as Agent, Connection, and ContinueOnError."
 sidebar_position: 30
 ---
 

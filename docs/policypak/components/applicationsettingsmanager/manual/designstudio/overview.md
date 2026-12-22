@@ -1,6 +1,6 @@
 ---
 title: "DesignStudio"
-description: "DesignStudio"
+description: "Use this Netwrix PolicyPak DesignStudio reference guide for advanced scenarios, tips, tricks, and quirks to apply when building AppSets."
 sidebar_position: 110
 ---
 

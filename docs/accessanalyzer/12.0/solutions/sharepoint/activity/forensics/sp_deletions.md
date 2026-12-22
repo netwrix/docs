@@ -1,6 +1,6 @@
 ---
 title: "SP_Deletions Job"
-description: "SP_Deletions Job"
+description: "Find SharePoint deletion events from the past 30 days in Access Analyzer, including which resources were deleted and which users performed them."
 sidebar_position: 10
 ---
 

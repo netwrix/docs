@@ -1,6 +1,6 @@
 ---
 title: "ActiveDirectory: Category"
-description: "ActiveDirectory: Category"
+description: "Review the Access Analyzer ActiveDirectory Data Collector categories, such as Domains, DNS Services, Directory Security, and AD Replication."
 sidebar_position: 10
 ---
 

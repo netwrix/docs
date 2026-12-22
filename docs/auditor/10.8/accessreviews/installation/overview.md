@@ -1,6 +1,6 @@
 ---
 title: "Installation Overview"
-description: "Installation Overview"
+description: "Check Netwrix Auditor Access Reviews prerequisites: permissions, version compatibility, supported browsers, and screen resolution."
 sidebar_position: 10
 ---
 

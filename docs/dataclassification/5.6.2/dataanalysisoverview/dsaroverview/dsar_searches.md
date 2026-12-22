@@ -1,6 +1,6 @@
 ---
 title: "Manage Search Requests"
-description: "Manage Search Requests"
+description: "Learn how to filter search requests by status or owner, cancel pending searches, and use a previous search as a template in Data Classification."
 sidebar_position: 40
 ---
 

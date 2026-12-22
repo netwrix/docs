@@ -1,6 +1,6 @@
 ---
 title: "Schedule Database Maintenance"
-description: "Schedule Database Maintenance"
+description: "Schedule the Threat Prevention database maintenance job to run once now, once later, daily, weekly, or monthly, and find it in SQL Server Agent."
 sidebar_position: 30
 ---
 

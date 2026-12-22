@@ -1,6 +1,6 @@
 ---
 title: "Agents"
-description: "Agents"
+description: "Use the Change Tracker agentsRanked endpoint to pull agent statuses, configurations, and group memberships, with a PowerShell example that writes a CSV file."
 sidebar_position: 10
 ---
 

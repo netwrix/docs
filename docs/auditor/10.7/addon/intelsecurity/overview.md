@@ -1,6 +1,6 @@
 ---
 title: "Intel Security"
-description: "Intel Security"
+description: "Learn how the Netwrix Auditor Add-on for SIEM sends audit data to Intel Security, including how it works, prerequisites, and compatibility notes."
 sidebar_position: 110
 ---
 

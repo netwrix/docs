@@ -1,6 +1,6 @@
 ---
 title: "Add Administrators Window"
-description: "Add Administrators Window"
+description: "Use the Add Administrators window in Privilege Secure to select onboarded users, groups, and applications and grant them the Administrator role."
 sidebar_position: 10
 ---
 

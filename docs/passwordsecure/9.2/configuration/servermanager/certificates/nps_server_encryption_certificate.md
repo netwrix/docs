@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Password Secure Server Encryption Certificate"
-description: "Netwrix Password Secure Server Encryption Certificate"
+description: "Netwrix Password Secure adds the Server Encryption Certificate in 8.16.0. Learn why it matters for offline licenses and to export it."
 sidebar_position: 60
 ---
 

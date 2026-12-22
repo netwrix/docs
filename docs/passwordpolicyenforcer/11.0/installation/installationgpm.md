@@ -1,6 +1,6 @@
 ---
 title: "Install with Group Policy Management"
-description: "Install with Group Policy Management"
+description: "Install Password Policy Enforcer on domain controllers with Group Policy Management by creating a distribution point and a GPO, then restarting."
 sidebar_position: 40
 ---
 

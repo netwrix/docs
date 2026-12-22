@@ -1,6 +1,6 @@
 ---
 title: "SQL Custom Connection Profile & Default Dynamic Host List"
-description: "SQL Custom Connection Profile & Default Dynamic Host List"
+description: "Set up the Access Analyzer Connection Profile and Host List for the SQL Data Collector, including the default dynamic SQL Servers host list."
 sidebar_position: 10
 ---
 
@@ -24,9 +24,9 @@ Create a Connection Profile and set the following information on the User Creden
 
         - Application – Uses the configured Profile Security setting as selected at the
           **Settings** > **Application** node. See the
-          [Application](/docs/accessanalyzer/12.0/admin/settings/application/overview.md) topic for additional information.
+          [Application](/docs/accessanalyzer/12.0/configuration/application/overview.md) topic for additional information.
         - CyberArk – Uses the CyberArk Enterprise Password Vault. See the
-          [CyberArk Integration](/docs/accessanalyzer/12.0/admin/settings/connection/cyberarkintegration.md) topic for
+          [CyberArk Integration](/docs/accessanalyzer/12.0/integrations/cyberark.md) topic for
           additional information. The password fields don't apply for CyberArk password storage.
 
     - Password – Enter the password
@@ -38,11 +38,11 @@ Create a Connection Profile and set the following information on the User Creden
     - User name – Enter user name
     - Password Storage – Application (Uses the configured Profile Security setting as selected at
       the **Settings** > **Application** node. See the
-      [Application](/docs/accessanalyzer/12.0/admin/settings/application/overview.md) topic for additional information.)
+      [Application](/docs/accessanalyzer/12.0/configuration/application/overview.md) topic for additional information.)
     - Password – Enter the password
     - Confirm – Re-enter the password
 
-See the [Connection](/docs/accessanalyzer/12.0/admin/settings/connection/overview.md) topic for additional information.
+See the [Connection](/docs/accessanalyzer/12.0/configuration/connection/overview.md) topic for additional information.
 
 ## Host List
 

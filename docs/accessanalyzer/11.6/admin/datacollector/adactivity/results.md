@@ -1,6 +1,6 @@
 ---
 title: "ADActivity: Results"
-description: "ADActivity: Results"
+description: "Choose which properties Enterprise Auditor gathers on the ADActivity Results wizard page, using the Select All and Clear All buttons or picking each one."
 sidebar_position: 60
 ---
 

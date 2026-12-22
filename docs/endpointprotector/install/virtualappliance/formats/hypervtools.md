@@ -1,6 +1,6 @@
 ---
 title: "Hyper-V"
-description: "Hyper-V"
+description: "Deploy the Endpoint Protector Virtual Appliance on Microsoft Hyper-V 2022 using the VHD format, with steps to create and configure the virtual machine."
 sidebar_position: 20
 ---
 

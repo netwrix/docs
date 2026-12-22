@@ -1,6 +1,6 @@
 ---
 title: "Resource Reviews Interface"
-description: "Resource Reviews Interface"
+description: "Use the Access Information Center Resource Reviews interface to create, edit, stop, and run reviews, send reminders, and view details for each review instance."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Data Criteria Editor"
-description: "Sensitive Data Criteria Editor"
+description: "Use the Access Analyzer Sensitive Data Criteria Editor to view System Criteria and to add, customize, duplicate, or remove user-created criteria."
 sidebar_position: 50
 ---
 

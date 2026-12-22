@@ -1,6 +1,6 @@
 ---
 title: "Oracle_SystemAdministrators Job"
-description: "Oracle_SystemAdministrators Job"
+description: "Use the Access Analyzer Oracle_SystemAdministrators job to see which users hold DBA, SYSDBA, and SYSOPER roles across all targeted Oracle database servers."
 sidebar_position: 30
 ---
 

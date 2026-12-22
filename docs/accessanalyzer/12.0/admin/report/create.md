@@ -1,6 +1,6 @@
 ---
 title: "Creating a Report"
-description: "Creating a Report"
+description: "Learn how to create a custom report from a job's Reports node or copy an existing report, then generate it in Access Analyzer."
 sidebar_position: 10
 ---
 

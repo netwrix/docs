@@ -1,6 +1,6 @@
 ---
 title: "Alerts Interface"
-description: "Alerts Interface"
+description: "View recent Security, Operations, and Configuration alerts in Threat Prevention by count or hours, and export the grid to a CSV file."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Bucket Level Reports"
-description: "Bucket Level Reports"
+description: "See which reports are available at the Bucket level in Access Information Center, including the Permissions Report and Sensitive Content Report."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "UX_NFSConfiguration Job"
-description: "UX_NFSConfiguration Job"
+description: "Learn how the Access Analyzer UX_NFSConfiguration job collects NFS configuration from Unix and Linux hosts to help identify and categorize risk."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "File System Action: Parameters"
-description: "File System Action: Parameters"
+description: "Find the File System Action Parameters pages in Access Analyzer for operations such as Change Owner, Add Tags, and Change Share Permissions."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Custom Search-Based Reports"
-description: "Custom Search-Based Reports"
+description: "Save a search as a custom report in Netwrix Auditor, then modify, subscribe to, delete, or organize it into folders under Reports → Custom."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Creating a Report"
-description: "Creating a Report"
+description: "Learn how to create a custom report in a job's Reports node or copy an existing report, then configure it with the wizard and generate it in Enterprise Auditor."
 sidebar_position: 10
 ---
 

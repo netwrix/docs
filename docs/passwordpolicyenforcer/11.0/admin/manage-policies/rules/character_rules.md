@@ -1,6 +1,6 @@
 ---
 title: "Character (Granular) Rules"
-description: "Character (Granular) Rules"
+description: "Configure Password Policy Enforcer Character rules to require or block characters, restrict positions, embed characters, and define custom character sets."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Organisational structure module"
-description: "Organisational structure module"
+description: "Manage users, import from Active Directory, use Radius, and predefine rights in the Password Secure Web Application."
 sidebar_position: 30
 ---
 

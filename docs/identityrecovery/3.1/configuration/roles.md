@@ -1,6 +1,6 @@
 ---
 title: "Users and Roles Page"
-description: "Users and Roles Page"
+description: "Add or remove users and groups, and assign the Administrator or Operator role, to control who can sign in to the Netwrix Identity Recovery console."
 sidebar_position: 20
 ---
 

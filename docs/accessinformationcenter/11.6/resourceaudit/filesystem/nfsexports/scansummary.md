@@ -1,6 +1,6 @@
 ---
 title: "Scan Summary Report"
-description: "Scan Summary Report"
+description: "View the Scan Summary report at the NFS Exports node in Access Information Center to see each share's name, path, subfolder count, and exceptions."
 sidebar_position: 10
 ---
 

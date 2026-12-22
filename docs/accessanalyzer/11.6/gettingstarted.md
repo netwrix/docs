@@ -1,6 +1,6 @@
 ---
 title: "Getting Started"
-description: "Getting Started"
+description: "Follow the Enterprise Auditor workflow after install: configure Storage and global Settings, discover hosts, and run jobs, job groups, and solutions."
 sidebar_position: 2
 ---
 

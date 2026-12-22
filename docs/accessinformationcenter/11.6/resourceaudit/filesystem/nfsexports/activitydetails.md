@@ -1,6 +1,6 @@
 ---
 title: "Activity Details Report"
-description: "Activity Details Report"
+description: "Review every operation logged for NFS Exports shares and subfolders in Access Information Center, including trustee details and a Permission Changes table."
 sidebar_position: 20
 ---
 

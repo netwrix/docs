@@ -1,6 +1,6 @@
 ---
 title: "Pending Reviews"
-description: "Pending Reviews"
+description: "Learn how resource owners use the Pending Reviews page in Auditor to start an Access or Membership review, recommend changes, and submit them."
 sidebar_position: 20
 ---
 

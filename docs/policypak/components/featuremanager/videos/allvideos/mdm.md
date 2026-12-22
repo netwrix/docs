@@ -1,6 +1,6 @@
 ---
 title: "Feature Manager for Windows + MDM"
-description: "Feature Manager for Windows + MDM"
+description: "Learn how to deploy your Netwrix PolicyPak Software Feature Manager for Windows policies using your own MDM service."
 sidebar_position: 40
 ---
 # Feature Manager for Windows + MDM

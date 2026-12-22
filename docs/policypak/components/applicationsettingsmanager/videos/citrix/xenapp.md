@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak enhances XenApp with Group Policy"
-description: "PolicyPak enhances XenApp with Group Policy"
+description: "Watch how Netwrix PolicyPak uses Group Policy to deploy and lock down application settings for XenApp users and reapply any they change."
 sidebar_position: 50
 ---
 # PolicyPak enhances XenApp with Group Policy

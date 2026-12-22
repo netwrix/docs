@@ -1,6 +1,6 @@
 ---
 title: "Features and Benefits"
-description: "Features and Benefits"
+description: "Learn how Netwrix Data Classification identifies important data, reduces risk, meets privacy and compliance requirements, and cuts storage and management costs."
 sidebar_position: 10
 ---
 

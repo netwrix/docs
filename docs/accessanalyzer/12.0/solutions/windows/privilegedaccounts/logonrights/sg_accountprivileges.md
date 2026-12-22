@@ -1,6 +1,6 @@
 ---
 title: "SG_AccountPrivileges Job"
-description: "SG_AccountPrivileges Job"
+description: "Learn how the Access Analyzer SG_AccountPrivileges job identifies account privileges on all Windows hosts using a PowerShell query, analysis task, and report."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Agent API"
-description: "Agent API"
+description: "Find the Agent API section for Identity Manager, which links to the Job page."
 sidebar_position: 50
 ---
 

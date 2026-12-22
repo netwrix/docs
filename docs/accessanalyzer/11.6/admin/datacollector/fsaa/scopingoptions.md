@@ -1,6 +1,6 @@
 ---
 title: "FSAA: Scoping Options"
-description: "FSAA: Scoping Options"
+description: "Add, edit, import, and export scoping options to include or exclude shares and folders in an FSAA scan, and set priority to resolve conflicts."
 sidebar_position: 90
 ---
 

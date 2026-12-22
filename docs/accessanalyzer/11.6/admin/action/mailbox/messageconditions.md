@@ -1,6 +1,6 @@
 ---
 title: "Mailbox: Message Conditions"
-description: "Mailbox: Message Conditions"
+description: "Set message search filter conditions for the Delete Mailbox Contents operation in Access Analyzer, such as message classes, dates, and search terms."
 sidebar_position: 70
 ---
 

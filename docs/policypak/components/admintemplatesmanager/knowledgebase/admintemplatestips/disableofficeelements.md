@@ -1,6 +1,6 @@
 ---
 title: "How do I disable elements in Office (Outlook, etc.) using PolicyPak and ADMX files?"
-description: "How do I disable elements in Office (Outlook, etc.) using PolicyPak and ADMX files?"
+description: "Disable Outlook command bar buttons and menu items, such as Page Color, with Netwrix PolicyPak Administrative Templates Manager and Office ADMX files."
 sidebar_position: 20
 ---
 

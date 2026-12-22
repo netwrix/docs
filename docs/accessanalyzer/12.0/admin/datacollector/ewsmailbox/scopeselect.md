@@ -1,6 +1,6 @@
 ---
 title: "EWSMailbox: Scope Select"
-description: "EWSMailbox: Scope Select"
+description: "Use the EWSMailbox Scope Select page in Access Analyzer to retrieve available mailboxes, then add, select, deselect, or remove them to scope a scan."
 sidebar_position: 40
 ---
 

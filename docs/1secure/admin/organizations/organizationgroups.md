@@ -1,6 +1,6 @@
 ---
 title: "Organization Groups"
-description: "Organization Groups"
+description: "Learn how to add, modify, filter, and delete organization groups in 1Secure so designated users can manage only the organizations assigned to them."
 sidebar_position: 80
 ---
 

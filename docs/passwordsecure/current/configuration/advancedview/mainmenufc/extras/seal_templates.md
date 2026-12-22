@@ -1,6 +1,6 @@
 ---
 title: "Seal templates"
-description: "Seal templates"
+description: "Save seal configurations as seal templates in Password Secure, then edit them or create new ones and reuse them when creating new seals."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configuration of SAML"
-description: "Configuration of SAML"
+description: "Set up SAML for Password Secure: turn it on in the Server Manager, create a SAML application in the Advanced view, and verify users by e-mail."
 sidebar_position: 30
 ---
 

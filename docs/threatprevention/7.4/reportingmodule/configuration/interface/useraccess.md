@@ -1,6 +1,6 @@
 ---
 title: "User Access Page"
-description: "User Access Page"
+description: "Add console access, assign roles, and configure authentication types for users and groups in Netwrix Threat Manager, and set login page options."
 sidebar_position: 20
 ---
 

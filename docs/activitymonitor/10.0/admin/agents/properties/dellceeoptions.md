@@ -1,6 +1,6 @@
 ---
 title: "Dell CEE Options Tab"
-description: "Dell CEE Options Tab"
+description: "Configure Dell CEE settings in Activity Monitor: choose synchronous or asynchronous delivery, pick MS-RPC or HTTP, and set up Windows and Linux CEE manually."
 sidebar_position: 70
 ---
 

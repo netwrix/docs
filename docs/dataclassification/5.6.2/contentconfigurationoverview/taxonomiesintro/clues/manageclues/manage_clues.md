@@ -1,6 +1,6 @@
 ---
 title: "Manage Clues"
-description: "Manage Clues"
+description: "Learn how to edit, delete, bulk import, and copy or move clues for a taxonomy term set in Data Classification, and preview edits before applying them."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "EX_UserMetrics Job"
-description: "EX_UserMetrics Job"
+description: "See how the Access Analyzer EX_UserMetrics Job reports user mail flow, including top senders and receivers by message count and volume."
 sidebar_position: 90
 ---
 

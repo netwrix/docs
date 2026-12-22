@@ -1,6 +1,6 @@
 ---
 title: "Script Example 1: Conversion of Data"
-description: "Script Example 1: Conversion of Data"
+description: "See an Access Analyzer script example that queries with the Perfmon Data Collector and converts system up time in seconds to days, hours, minutes, and seconds."
 sidebar_position: 70
 ---
 

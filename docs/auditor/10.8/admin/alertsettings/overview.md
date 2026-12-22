@@ -1,6 +1,6 @@
 ---
 title: "Alerts"
-description: "Alerts"
+description: "Configure Netwrix Auditor alerts to get notified about suspicious activity, manage predefined alerts, create custom alerts, and apply tags to group them."
 sidebar_position: 70
 ---
 

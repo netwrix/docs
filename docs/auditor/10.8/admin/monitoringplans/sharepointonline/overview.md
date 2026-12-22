@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Online"
-description: "SharePoint Online"
+description: "Learn how to add a Microsoft 365 tenant as a monitored item in Netwrix Auditor, choosing basic or modern authentication to collect SharePoint Online audit data."
 sidebar_position: 160
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AutoAction Analysis Module"
-description: "AutoAction Analysis Module"
+description: "Use the Auto Action analysis module in Access Analyzer to run a pre-configured action from the current job as part of an analysis task."
 sidebar_position: 10
 ---
 

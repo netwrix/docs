@@ -1,6 +1,6 @@
 ---
 title: "MSP"
-description: "MSP"
+description: "Get started with MSP in Netwrix Password Secure, with guidance on configuring and operating the software, whether you are a partner or an end user."
 sidebar_position: 100
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Host Management"
-description: "Host Management"
+description: "Use the Host Management node in Enterprise Auditor to manage hosts, review host inventory, and work with Default and Custom host lists."
 sidebar_position: 30
 ---
 

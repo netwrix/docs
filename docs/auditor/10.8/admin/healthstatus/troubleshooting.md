@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting"
-description: "Troubleshooting"
+description: "Troubleshoot Netwrix Auditor issues such as failed logons, missing search or report results, blank report windows, and report subscriptions you can't access."
 sidebar_position: 50
 ---
 

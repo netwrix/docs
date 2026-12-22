@@ -1,6 +1,6 @@
 ---
 title: "ConnectWise"
-description: "ConnectWise"
+description: "Connect Netwrix 1Secure to ConnectWise to deliver alerts as service tickets, add a company, and manage delivery settings and API permissions."
 sidebar_position: 10
 ---
 

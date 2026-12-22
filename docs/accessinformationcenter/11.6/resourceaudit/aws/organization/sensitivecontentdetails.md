@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Details Report"
-description: "Sensitive Content Details Report"
+description: "Use the Access Information Center Sensitive Content Details report to see a count of files with criteria matches, plus the Prefix, Match, and Suffix text."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Cloud and SUDO support"
-description: "PolicyPak Cloud and SUDO support"
+description: "Watch a short PolicyPak Cloud video on automatically running SUDO commands in Macland with ELEVATE, DENY, and ALLOW rules."
 sidebar_position: 50
 ---
 # PolicyPak Cloud and SUDO support

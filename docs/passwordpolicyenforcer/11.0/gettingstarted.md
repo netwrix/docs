@@ -1,6 +1,6 @@
 ---
 title: "Getting Started"
-description: "Getting Started"
+description: "Install Password Policy Enforcer on servers and clients, and exclude PPE files from antivirus checks so the password policy is enforced."
 sidebar_position: 2
 ---
 

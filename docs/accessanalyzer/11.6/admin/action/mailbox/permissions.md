@@ -1,6 +1,6 @@
 ---
 title: "Mailbox: Permissions"
-description: "Mailbox: Permissions"
+description: "Use the Access Analyzer Mailbox Permissions wizard page to choose users, folders, and permission levels to add, change, or remove, including child folders."
 sidebar_position: 90
 ---
 

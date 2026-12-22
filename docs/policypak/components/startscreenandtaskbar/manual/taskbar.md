@@ -1,6 +1,6 @@
 ---
 title: "Quick Start - Taskbar Manager"
-description: "Quick Start - Taskbar Manager"
+description: "Create your first Netwrix PolicyPak Taskbar Manager collection, set the Action field to Replace, and pin Adobe Reader and UWP apps to the Taskbar."
 sidebar_position: 40
 ---
 

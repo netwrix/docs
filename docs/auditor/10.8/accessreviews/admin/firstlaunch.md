@@ -1,6 +1,6 @@
 ---
 title: "First Launch"
-description: "First Launch"
+description: "Launch the Access Reviews Console for the first time in Auditor, set the Builtin Administrator password, and configure console access and notifications."
 sidebar_position: 10
 ---
 

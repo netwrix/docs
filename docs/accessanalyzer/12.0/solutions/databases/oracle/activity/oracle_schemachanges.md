@@ -1,6 +1,6 @@
 ---
 title: "Oracle_SchemaChanges Job"
-description: "Oracle_SchemaChanges Job"
+description: "See how Access Analyzer reports schema changes across Oracle database objects, with analysis tasks and a Schema Change Activity report."
 sidebar_position: 40
 ---
 

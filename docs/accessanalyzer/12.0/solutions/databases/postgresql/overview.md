@@ -1,6 +1,6 @@
 ---
 title: "PostgreSQL Solution"
-description: "PostgreSQL Solution"
+description: "Use the Access Analyzer PostgreSQL Solution to find where sensitive data is stored, see who has access to it, and review PostgreSQL database configurations."
 sidebar_position: 50
 ---
 
@@ -35,7 +35,7 @@ practices that keep PostgreSQL Server safe and operational.
 **Requirements, Permissions, and Ports**
 
 See the
-[Target PostgreSQL Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/requirements/databases/postgresql.md)
+[Target PostgreSQL Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/solutions/databases/requirements/postgresql.md)
 topic for additional information.
 
 **Sensitive Data Discovery Considerations**

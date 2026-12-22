@@ -1,6 +1,6 @@
 ---
 title: "URL & Login"
-description: "URL & Login"
+description: "Find the Access Information Center URL and default port, sign in with domain credentials, and open it from the Enterprise Auditor Web Console."
 sidebar_position: 60
 ---
 

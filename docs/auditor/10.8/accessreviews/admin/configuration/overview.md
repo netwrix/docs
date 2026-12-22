@@ -1,6 +1,6 @@
 ---
 title: "Configuration Interface Overview"
-description: "Configuration Interface Overview"
+description: "Administrators can configure console access, Active Directory, notifications, the database, and diagnostics in Auditor."
 sidebar_position: 30
 ---
 

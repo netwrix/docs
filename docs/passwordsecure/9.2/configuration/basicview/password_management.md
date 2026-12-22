@@ -1,6 +1,6 @@
 ---
 title: "Password management"
-description: "Password management"
+description: "Create passwords in Password Secure Basic view using an existing application or the + symbol, then change or delete them from the tile options."
 sidebar_position: 60
 ---
 

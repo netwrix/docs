@@ -1,6 +1,6 @@
 ---
 title: "User Activity Ports"
-description: "User Activity Ports"
+description: "Review the protocols and ports Netwrix Auditor needs for User Activity monitoring, including TCP, UDP, and ICMP, between the server and monitored computers."
 sidebar_position: 10
 ---
 

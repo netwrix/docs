@@ -1,6 +1,6 @@
 ---
 title: "How can I use Least Privilege Manager to get Sage 50 to work without admin rights?"
-description: "How can I use Least Privilege Manager to get Sage 50 to work without admin rights?"
+description: "Learn how Netwrix PolicyPak Least Privilege Manager runs Sage 50 without admin rights, using the pre-configured XML and a fix for report printer hangs."
 sidebar_position: 80
 ---
 

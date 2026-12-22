@@ -1,6 +1,6 @@
 ---
 title: "About Threat Manager"
-description: "About Threat Manager Page"
+description: "Find the application version, copyright information, and third-party licenses for Threat Manager on the About Threat Manager page in System Settings."
 sidebar_position: 50
 ---
 

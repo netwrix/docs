@@ -1,6 +1,6 @@
 ---
 title: "Notification: Time Window"
-description: "Notification: Time Window"
+description: "Decide in Access Analyzer whether a notification includes only rows from the most recent run, and learn when the Time Window checkbox is available."
 sidebar_position: 110
 ---
 

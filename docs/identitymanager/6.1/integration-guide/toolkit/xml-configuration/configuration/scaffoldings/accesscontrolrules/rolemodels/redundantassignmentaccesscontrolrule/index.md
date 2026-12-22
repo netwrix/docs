@@ -1,6 +1,6 @@
 ---
 title: "RedundantAssignmentAccessControlRule"
-description: "RedundantAssignmentAccessControlRule"
+description: "Generate permissions in Identity Manager for a profile to access the Redundant Assignment page and analyze and remove redundant assignments."
 sidebar_position: 100
 ---
 

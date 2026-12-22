@@ -1,6 +1,6 @@
 ---
 title: "Start Pending Modules"
-description: "Start Pending Modules"
+description: "Learn how to start pending modules on a server in Threat Prevention when an Agent deployed in Safe Mode shows Active (Modules Pending) status."
 sidebar_position: 30
 ---
 

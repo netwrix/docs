@@ -1,6 +1,6 @@
 ---
 title: "Version 9.1.0.30996"
-description: "Version 9.1.0.30996"
+description: "Review the Netwrix Password Secure 9.1.0.30996 release notes for browser extension, server, and basic view changes, renamed components, and fixes."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Policy Configuration"
-description: "Policy Configuration"
+description: "Learn how to configure a Threat Prevention policy using the General, Event Type, and Actions tabs, and how PowerShell can manage policies."
 sidebar_position: 20
 ---
 

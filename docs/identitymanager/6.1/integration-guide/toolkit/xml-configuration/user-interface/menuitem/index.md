@@ -1,6 +1,6 @@
 ---
 title: "MenuItem"
-description: "MenuItem"
+description: "A menu item displays grouped navigation actions in Identity Manager; see its properties, including identifier, display name, and workflow."
 sidebar_position: 70
 ---
 

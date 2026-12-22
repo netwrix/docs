@@ -1,6 +1,6 @@
 ---
 title: "1-Dropbox_SDD Scan Job"
-description: "1-Dropbox_SDD Scan Job"
+description: "Configure the Sensitive Data Scan query in Access Analyzer to scan Dropbox for sensitive data, choosing users, file types, and DLP criteria."
 sidebar_position: 20
 ---
 

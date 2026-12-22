@@ -1,6 +1,6 @@
 ---
 title: "DB Connection Manager Wizard"
-description: "DB Connection Manager Wizard"
+description: "Use SIDBConfigMgr.exe to update SQL Server connection settings for the NVMonitorConfig, NVMonitorData, and Archive databases in Netwrix Threat Prevention."
 sidebar_position: 90
 ---
 

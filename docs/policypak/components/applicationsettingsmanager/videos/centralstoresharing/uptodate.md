@@ -1,6 +1,6 @@
 ---
 title: "Keeping Application Settings Manager and Paks up to date"
-description: "Keeping Application Settings Manager and Paks up to date"
+description: "Upgrade Netwrix PolicyPak from a previous version: recompile your Paks, update the Admin Console, and upgrade Group Policy Objects."
 sidebar_position: 40
 ---
 # Keeping Application Settings Manager and Paks up to date

@@ -1,6 +1,6 @@
 ---
 title: "Configuration > MongoDB_Database_Sizing Job"
-description: "Configuration > MongoDB_Database_Sizing Job"
+description: "Review the default analysis tasks and the Database Sizing report for MongoDB databases in Access Analyzer, including top databases by size."
 sidebar_position: 30
 ---
 

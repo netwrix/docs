@@ -1,6 +1,6 @@
 ---
 title: "Sessions Tab"
-description: "Sessions Tab"
+description: "Review sessions for a selected user, group, or application in Privilege Secure, and search, end, view logs for, or refresh sessions and check their status."
 sidebar_position: 20
 ---
 

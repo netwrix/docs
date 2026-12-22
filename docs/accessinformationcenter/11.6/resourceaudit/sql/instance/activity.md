@@ -1,6 +1,6 @@
 ---
 title: "Activity Report"
-description: "Activity Report"
+description: "View activity across an entire instance in Access Information Center, with columns for access time, trustee, operation, access allowed or denied, and path."
 sidebar_position: 10
 ---
 

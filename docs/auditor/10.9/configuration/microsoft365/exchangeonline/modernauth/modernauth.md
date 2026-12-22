@@ -1,6 +1,6 @@
 ---
 title: "Access Exchange Online Using Modern Authentication"
-description: "Access Exchange Online Using Modern Authentication"
+description: "Register a Microsoft Entra ID app, grant permissions and roles, create a client secret, and add an Exchange Online monitoring plan in Netwrix Auditor."
 sidebar_position: 30
 ---
 
@@ -174,5 +174,5 @@ See the following Microsoft article for additional information on how to obtain 
 [Locate important IDs for a user](https://learn.microsoft.com/en-us/partner-center/find-ids-and-domain-names).
 
 Then, create a corresponding monitoring plan in Netwrix Auditor and add an item (Office 365 tenant)
-to it. See the [Microsoft Entra ID](/docs/auditor/10.9/admin/monitoringplans/microsoftentraid/overview.md)
+to it. See the [Microsoft Entra ID](/docs/auditor/10.9/configuration/monitoring-plans/microsoftentraid/overview.md)
 topic for additional information.

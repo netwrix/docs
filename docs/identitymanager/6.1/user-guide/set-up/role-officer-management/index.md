@@ -1,6 +1,6 @@
 ---
 title: "Manage Role Officers"
-description: "Manage Role Officers"
+description: "Learn how to manage role officers in Identity Manager to ensure approval for entitlement assignments; full documentation is coming soon."
 sidebar_position: 110
 ---
 

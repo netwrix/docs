@@ -1,6 +1,6 @@
 ---
 title: "Password module"
-description: "Password module"
+description: "Learn what the Password Secure Password Module can do, including create, quick search, password generator, and keyboard navigation."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "VMware Monitoring Scope"
-description: "VMware Monitoring Scope"
+description: "Edit the .txt files in the VMware Auditing folder to exclude object types, properties, and values from Netwrix Auditor VMware reports."
 sidebar_position: 10
 ---
 

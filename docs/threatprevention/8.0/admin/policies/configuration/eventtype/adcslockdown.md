@@ -1,6 +1,6 @@
 ---
 title: "ADCS Lockdown"
-description: "ADCS Lockdown Event Type"
+description: "Configure the Threat Prevention ADCS Lockdown event type to block certificate requests in ADCS using Domains/Servers, attribute, perpetrator, and host filters."
 sidebar_position: 230
 ---
 

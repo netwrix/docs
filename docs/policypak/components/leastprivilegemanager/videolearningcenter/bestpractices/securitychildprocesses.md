@@ -1,6 +1,6 @@
 ---
 title: "Security and Child Processes"
-description: "Security and Child Processes"
+description: "Control whether PolicyPak Least Privilege Manager elevates child processes, including unsigned, untrusted, and unrelated executables."
 sidebar_position: 40
 ---
 # Security and Child Processes

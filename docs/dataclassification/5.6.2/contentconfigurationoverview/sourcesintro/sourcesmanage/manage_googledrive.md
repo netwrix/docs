@@ -1,6 +1,6 @@
 ---
 title: "Google Drive"
-description: "Google Drive"
+description: "Configure tagging and exclusions for a Google Drive source in Data Classification, with file location filters and metadata conditions."
 sidebar_position: 60
 ---
 

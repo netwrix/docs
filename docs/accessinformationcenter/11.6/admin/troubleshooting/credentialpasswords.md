@@ -1,6 +1,6 @@
 ---
 title: "Update Credential Passwords"
-description: "Update Credential Passwords"
+description: "Learn how to update passwords for the database, Active Directory, SMTP authentication, and Builtin Administrator accounts in Access Information Center."
 sidebar_position: 30
 ---
 

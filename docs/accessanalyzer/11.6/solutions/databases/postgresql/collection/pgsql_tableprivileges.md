@@ -1,6 +1,6 @@
 ---
 title: "PgSQL_TablePrivileges Job"
-description: "PgSQL_TablePrivileges Job"
+description: "Learn how the PgSQL_TablePrivileges job in Access Analyzer collects PostgreSQL table privileges from targeted servers and imports permissions to the AIC."
 sidebar_position: 30
 ---
 

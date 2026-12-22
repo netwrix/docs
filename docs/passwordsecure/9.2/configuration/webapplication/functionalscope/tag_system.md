@@ -1,6 +1,6 @@
 ---
 title: "Tag system"
-description: "Tag system"
+description: "Lists the functions the Password Secure tag system offers in the Web Application: Add, Delete, and Edit."
 sidebar_position: 20
 ---
 

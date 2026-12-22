@@ -1,6 +1,6 @@
 ---
 title: "1-AD_Scan Job"
-description: "1-AD_Scan Job"
+description: "Configure the Access Analyzer 1-AD_Scan Job to collect Active Directory data, scope scan options, add custom attributes, and enable SSL encryption."
 sidebar_position: 20
 ---
 

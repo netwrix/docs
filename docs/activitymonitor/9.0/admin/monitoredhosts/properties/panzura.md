@@ -1,6 +1,6 @@
 ---
 title: "Panzura Tab"
-description: "Panzura Tab"
+description: "Edit Panzura host settings in Activity Monitor, including the filer name, credentials, protocol, and HTTPS certificate options, from the host Properties window."
 sidebar_position: 120
 ---
 

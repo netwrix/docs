@@ -9,7 +9,7 @@ sidebar_position: 10
 ## About PolicyPak Secure Download Manager
 
 Before reading this section, ensure you have read the
-[Installation Quick Start](/docs/policypak/gettingstarted/overviewinstall/overviewinstall.md)
+[Installation Quick Start](/docs/policypak/install/overviewinstall.md)
 topics, which help you learn to do the following:
 
 - Install the Admin MSI on your GPMC machine
@@ -19,7 +19,7 @@ topics, which help you learn to do the following:
 
 Optionally, this manual demonstrates how to use on-premises Active Directory and Group Policy to
 deploy Secure Download Manager directives. If you don't want to use Group Policy, read the
-[MDM & UEM Tools](/docs/policypak/gettingstarted/mdmmanual/overview.md) topics for additional
+[MDM & UEM Tools](/docs/policypak/configuration/delivery-methods/mdm/manual/overview.md) topics for additional
 information on how to deploy your directives.
 
 With PolicyPak Secure Download Manager, you can do the following:
@@ -86,7 +86,7 @@ Alternatively, export the Secure Download Manager policy and deliver it using:
 
 - **Microsoft SCCM** — wrap the exported XML with the PolicyPak Exporter tool.
 - **Microsoft Intune** — use the PolicyPak Exporter tool; see the
-  [MDM & UEM Tools](/docs/policypak/gettingstarted/mdmmanual/overview.md) topics.
+  [MDM & UEM Tools](/docs/policypak/configuration/delivery-methods/mdm/manual/overview.md) topics.
 - **PolicyPak Cloud** — create and deliver policies from the cloud console to domain-joined and
   non-domain-joined machines.
 

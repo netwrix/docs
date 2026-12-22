@@ -1,6 +1,6 @@
 ---
 title: "Standard Reference Tables & Views for the ADActivity Data Collector"
-description: "Standard Reference Tables & Views for the ADActivity Data Collector"
+description: "Look up the standard reference tables and views the Access Analyzer ADActivity Data Collector writes, including events, LDAP, process, and authentication data."
 sidebar_position: 10
 ---
 

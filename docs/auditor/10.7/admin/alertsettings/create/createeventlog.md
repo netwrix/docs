@@ -1,6 +1,6 @@
 ---
 title: "Create Alerts for Event Log"
-description: "Create Alerts for Event Log"
+description: "Create alerts in Auditor for Event Log: set the alert name, email notifications, and event filters such as event log, Event ID, computer, and user."
 sidebar_position: 10
 ---
 

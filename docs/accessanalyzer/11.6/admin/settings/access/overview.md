@@ -1,6 +1,6 @@
 ---
 title: "Access"
-description: "Access"
+description: "Use the Access node in Enterprise Auditor to grant Role Based Access to users and groups, and REST API access to applications using the Web Service."
 sidebar_position: 10
 ---
 

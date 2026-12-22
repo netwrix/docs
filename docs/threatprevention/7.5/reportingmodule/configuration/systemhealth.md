@@ -1,6 +1,6 @@
 ---
 title: "System Health Interface"
-description: "System Health Interface"
+description: "Check whether Threat Prevention application server services are online or offline and review their details and capabilities."
 sidebar_position: 20
 ---
 

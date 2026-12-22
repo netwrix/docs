@@ -1,6 +1,6 @@
 ---
 title: "Audit Interfaces"
-description: "Audit Interfaces"
+description: "Learn how the Access Information Center audit interfaces are laid out, including the Reports, Results, Group Membership, and Resources panes."
 sidebar_position: 10
 ---
 

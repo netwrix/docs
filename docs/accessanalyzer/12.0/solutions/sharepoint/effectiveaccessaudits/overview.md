@@ -1,6 +1,6 @@
 ---
 title: "Effective Access Audits Job Group"
-description: "Effective Access Audits Job Group"
+description: "Learn how the Access Analyzer Effective Access Audits Job Group reports on specific trustees' effective access across the SharePoint environment."
 sidebar_position: 110
 ---
 

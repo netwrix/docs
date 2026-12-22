@@ -1,6 +1,6 @@
 ---
 title: "Installation"
-description: "Installation"
+description: "Install Password Policy Enforcer/Web with the Setup Wizard, prepare IIS on Windows 2008 or 2012, and upgrade from V3.x, V6.x, or V7.x."
 sidebar_position: 20
 ---
 

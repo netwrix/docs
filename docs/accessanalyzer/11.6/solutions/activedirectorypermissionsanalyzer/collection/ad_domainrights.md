@@ -1,6 +1,6 @@
 ---
 title: "AD_DomainRights Job"
-description: "AD_DomainRights Job"
+description: "Learn how the AD_DomainRights Job in Access Analyzer collects permissions applied to Domains in Active Directory using the ADPermissions Data Collector."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "I'm attempting to use an older CSE but routing from Edge / Chrome to other browsers is not working. Why is this?"
-description: "I'm attempting to use an older CSE but routing from Edge / Chrome to other browsers is not working. Why is this?"
+description: "Learn why routing from Chrome or Edge to other browsers can stop working with an older PolicyPak Browser Router CSE, and what to do about it."
 sidebar_position: 200
 ---
 

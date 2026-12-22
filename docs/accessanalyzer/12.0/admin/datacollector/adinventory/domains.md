@@ -1,6 +1,6 @@
 ---
 title: "ADInventory: Domains"
-description: "ADInventory: Domains"
+description: "Use the ADInventory Domains page in Access Analyzer to select domains and remove their host-related data from the SQL server."
 sidebar_position: 40
 ---
 

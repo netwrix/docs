@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Scripts + Triggers: Perform actions at LOCK and UNLOCK of session"
-description: "PolicyPak Scripts + Triggers: Perform actions at LOCK and UNLOCK of session"
+description: "Watch a demo of Session Lock and Session Unlock trigger types with Netwrix PolicyPak Scripts, and learn which processes require Run Interactive."
 sidebar_position: 30
 ---
 # PolicyPak Scripts + Triggers: Perform actions at LOCK and UNLOCK of session

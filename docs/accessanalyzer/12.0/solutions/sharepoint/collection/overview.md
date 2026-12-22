@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "Learn how the Access Analyzer SharePoint 0.Collection job group gathers farm data with the SPAA Data Collector, and in what order to run its jobs."
 sidebar_position: 20
 ---
 
@@ -244,7 +244,7 @@ topic for additional information on the data collected.
 Customized search criteria can be created with the Criteria Editor accessible through the
 [SPAA: Select DLP Criteria](/docs/accessanalyzer/12.0/admin/datacollector/spaa/selectdlpcriteria.md) page of the
 SharePoint Access Auditor Data Collector Wizard. See the
-[Sensitive Data](/docs/accessanalyzer/12.0/admin/settings/sensitivedata/overview.md) topic for additional
+[Sensitive Data](/docs/accessanalyzer/12.0/configuration/sensitive-data/overview.md) topic for additional
 information.
 
 The 0.Collection jobs that comprise this auditing component are:

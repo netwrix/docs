@@ -1,6 +1,6 @@
 ---
 title: "Dependency Relationship Diagram"
-description: "Dependency Relationship Diagram"
+description: "Use Strongpoint's Dependency Relationship Diagram in Flashlight to view objects, customizations, scripts, reports, and workflows and trace their dependencies."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure Pulse Secure Devices"
-description: "Configure Pulse Secure Devices"
+description: "Set up a Pulse Secure device to send syslog events to Netwrix Auditor, including Login/Logout, VPN Tunneling, and administrator logins and changes."
 sidebar_position: 100
 ---
 

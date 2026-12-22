@@ -1,6 +1,6 @@
 ---
 title: "Role Management Page"
-description: "Role Management Page"
+description: "Use the Role Management page in Privilege Secure to view default roles, create custom roles, and search, copy, or delete them."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SP_DomainUsers Job"
-description: "SP_DomainUsers Job"
+description: "Use the Access Analyzer SP_DomainUsers Job to find SharePoint locations where domain users are applied directly on permissions instead of groups."
 sidebar_position: 10
 ---
 

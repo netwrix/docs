@@ -1,6 +1,6 @@
 ---
 title: "Permissions for SharePoint Auditing"
-description: "Permissions for SharePoint Auditing"
+description: "Learn the account permissions needed for SharePoint auditing in Netwrix Auditor, including the SharePoint_Shell_Access role and Log on as a service policy."
 sidebar_position: 20
 ---
 

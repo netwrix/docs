@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Dell Data Storage Auditing"
-description: "Permissions for Dell Data Storage Auditing"
+description: "Learn which account permissions Auditor needs to collect data from Dell VNX, VNXe, Celerra, and Unity file storage, including local Administrators membership."
 sidebar_position: 50
 ---
 

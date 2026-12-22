@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Password Reset and Web"
-description: "Netwrix Password Reset and Web"
+description: "Learn how Netwrix Password Reset and Web let users change passwords, reset forgotten ones, and unlock accounts from a browser with Password Policy Enforcer."
 sidebar_position: 160
 ---
 

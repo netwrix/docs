@@ -1,6 +1,6 @@
 ---
 title: "SPAA: Agent Settings"
-description: "SPAA: Agent Settings"
+description: "Configure the SharePoint Agent Service in Access Analyzer by enabling agent service scans, entering a Network Port, and choosing the Agent Service Identity."
 sidebar_position: 70
 ---
 
@@ -21,5 +21,5 @@ Agent Service Identity radio buttons are:
     - You can substitute the token `%HOST%` for the host name
 
 This option requires you to install the SharePoint Agent on the application server. See the
-[SharePoint Agent Installation](/docs/accessanalyzer/12.0/install/sharepointagent/overview.md) topic for additional
+[SharePoint Agent Installation](/docs/accessanalyzer/12.0/solutions/sharepoint/sharepointagent/overview.md) topic for additional
 information.

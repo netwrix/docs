@@ -1,6 +1,6 @@
 ---
 title: "WorkflowOverviewControlRules"
-description: "WorkflowOverviewControlRules"
+description: "Generate the rights to access the workflow supervision page in Identity Manager, plus a dashboard shortcut to the page."
 sidebar_position: 50
 ---
 

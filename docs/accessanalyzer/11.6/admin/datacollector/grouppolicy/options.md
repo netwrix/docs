@@ -1,6 +1,6 @@
 ---
 title: "GroupPolicy: Options"
-description: "GroupPolicy: Options"
+description: "Use the Options page in Access Analyzer to choose how multi-valued properties are returned and how policy results are presented on rows."
 sidebar_position: 40
 ---
 

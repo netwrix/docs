@@ -1,6 +1,6 @@
 ---
 title: "Change Detection: Input"
-description: "Change Detection: Input"
+description: "Use the Input Data Source page in Access Analyzer Change Detection to select a data source table from the list to analyze for changes."
 sidebar_position: 20
 ---
 

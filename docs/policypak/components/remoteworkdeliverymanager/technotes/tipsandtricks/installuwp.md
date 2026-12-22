@@ -1,6 +1,6 @@
 ---
 title: "How to Install UWP applications using PolicyPak Remote Work Delivery Manager"
-description: "How to Install UWP applications using PolicyPak Remote Work Delivery Manager"
+description: "Install the Azure VPN Client UWP application with PolicyPak Remote Work Delivery Manager using either the Standard Policy (SMB/UNC) or Web Policy method."
 sidebar_position: 20
 ---
 

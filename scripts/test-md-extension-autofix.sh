@@ -222,8 +222,8 @@ assert_true "inject_frontmatter: file now starts with ---" "$R"
 grep -q 'title: "My Article"' "$TMPDIR_FM/article-dir/my-article.md" && R=0 || R=1
 assert_true "inject_frontmatter: title derived from h1" "$R"
 
-grep -q 'description: "My Article"' "$TMPDIR_FM/article-dir/my-article.md" && R=0 || R=1
-assert_true "inject_frontmatter: description matches title" "$R"
+grep -q '^description:' "$TMPDIR_FM/article-dir/my-article.md" && R=1 || R=0
+assert_true "inject_frontmatter: no description (a title copy would fail the SEO check; the writer adds one, or runs scripts/seo/describe.mjs)" "$R"
 
 grep -q 'sidebar_position:' "$TMPDIR_FM/article-dir/my-article.md" && R=0 || R=1
 assert_true "inject_frontmatter: sidebar_position present" "$R"

@@ -1,6 +1,6 @@
 ---
 title: "Overcome Print Nightmare Standard User UAC Prompts"
-description: "Overcome Print Nightmare Standard User UAC Prompts"
+description: "Learn how Netwrix PolicyPak Least Privilege Manager helper tools let standard users add network and local printers without getting stuck at UAC prompts."
 sidebar_position: 20
 ---
 # Overcome Print Nightmare Standard User UAC Prompts

@@ -1,6 +1,6 @@
 ---
 title: "Review Instances"
-description: "Review Instances"
+description: "Run a completed review again in Auditor to create a new instance, using Run Again on the Manage Reviews page in the Entitlement Reviews interface."
 sidebar_position: 10
 ---
 

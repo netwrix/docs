@@ -1,6 +1,6 @@
 ---
 title: "Baseline Policy Rule Options: Rule Creation Options"
-description: "Baseline Policy Rule Options: Rule Creation Options"
+description: "Learn what the Change Tracker baseline policy rule creation options do, and how to review and edit rules before you run your first Baseline Policy report."
 sidebar_position: 10
 ---
 

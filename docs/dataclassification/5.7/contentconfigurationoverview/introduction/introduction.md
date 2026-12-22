@@ -1,6 +1,6 @@
 ---
 title: "Content Sources"
-description: "Content Sources"
+description: "Learn how to add and manage content sources in Netwrix Data Classification, and organize repositories to be crawled and classified into source groups."
 sidebar_position: 10
 ---
 

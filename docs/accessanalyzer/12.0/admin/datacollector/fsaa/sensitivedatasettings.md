@@ -1,6 +1,6 @@
 ---
 title: "FSAA: Sensitive Data Settings"
-description: "FSAA: Sensitive Data Settings"
+description: "Configure sensitive data discovery in Access Analyzer, including file size limits, file types to scan, differential scans, and performance options."
 sidebar_position: 110
 ---
 

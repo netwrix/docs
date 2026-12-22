@@ -1,6 +1,6 @@
 ---
 title: "Data Grid Functionality"
-description: "Data Grid Functionality"
+description: "Learn how to sort, filter, search, and export data in Threat Prevention Administration Console data grids, and restore removed columns."
 sidebar_position: 20
 ---
 

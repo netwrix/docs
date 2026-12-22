@@ -1,6 +1,6 @@
 ---
 title: "7-SPAA_Exceptions Job"
-description: "7-SPAA_Exceptions Job"
+description: "Learn how Access Analyzer searches scanned data for open resources, disabled users, and stale users and summarizes SharePoint exceptions per host."
 sidebar_position: 70
 ---
 

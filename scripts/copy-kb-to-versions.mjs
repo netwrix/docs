@@ -27,7 +27,8 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { PRODUCTS, getActiveVersions } from '../src/config/products.js';
+import { PRODUCTS, getActiveVersions, getKbFolderName } from '../src/config/products.js';
+import { kbCanonicalPath, withCanonicalUrl } from './lib/kb-canonical.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -75,10 +76,7 @@ function buildConfig() {
       .map(v => v.version);
 
     // Special handling: KB folder name mapping (for legacy naming)
-    const kbFolderName =
-      productId === 'recoveryforactivedirectory' ? 'recoveryad' :
-      productId === 'identityrecovery' ? 'recoveryad' :
-      productId;
+    const kbFolderName = getKbFolderName(productId);
 
     // Special handling: Unversioned products (version: 'current')
     // For these products, copy KB to root level instead of /current/ folder
@@ -334,7 +332,11 @@ function rewriteKbLinks(content, sourceFilePath, kbSourceRoot, productName) {
 function rewriteAndCopyMarkdownFile(srcPath, destPath, kbSourceRoot, productName, errorCount) {
   try {
     const content = fs.readFileSync(srcPath, 'utf8');
-    const transformedContent = rewriteKbLinks(content, srcPath, kbSourceRoot, productName);
+    let transformedContent = rewriteKbLinks(content, srcPath, kbSourceRoot, productName);
+    // The same article is served at /docs/kb/... and at every product version that receives it. Record the
+    // /docs/kb/... URL so src/theme/DocItem/Metadata can point search engines at it (rel="canonical").
+    const rel = path.relative(path.resolve(PROJECT_ROOT, 'docs/kb'), path.resolve(PROJECT_ROOT, srcPath));
+    transformedContent = withCanonicalUrl(transformedContent, kbCanonicalPath(rel, content));
     fs.writeFileSync(destPath, transformedContent, 'utf8');
     return true;
   } catch (err) {

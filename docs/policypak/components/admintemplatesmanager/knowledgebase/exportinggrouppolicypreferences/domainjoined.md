@@ -1,6 +1,6 @@
 ---
 title: "Why do I see slowdowns on my machines when PolicyPak Preferences is licensed and computers domain joined? Can this be worked around?"
-description: "Why do I see slowdowns on my machines when PolicyPak Preferences is licensed and computers domain joined? Can this be worked around?"
+description: "Learn why slowdowns can occur on domain joined computers when Netwrix PolicyPak Preferences is licensed, and how to un-license the component."
 sidebar_position: 40
 ---
 
@@ -20,6 +20,6 @@ licensed.
 
 To that end, here is the documentation to un-license a single component, like PolicyPak Preferences: If you're an on-Prem cloud or MDM customer.
 
-[What if I want to unlicense specific components via ADMX or PolicyPak Cloud?](/docs/policypak/licensing/knowledgebase/activedirectorygposccm/componentscloud.md)
+[What if I want to unlicense specific components via ADMX or PolicyPak Cloud?](/docs/policypak/install/licensing/knowledgebase/activedirectorygposccm/componentscloud.md)
 
 

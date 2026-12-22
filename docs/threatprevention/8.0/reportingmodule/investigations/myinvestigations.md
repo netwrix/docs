@@ -1,6 +1,6 @@
 ---
 title: "My Investigations"
-description: "My Investigations Page"
+description: "View the list of saved investigations in Threat Prevention, see which ones are marked as favorites, and open one to run, modify, subscribe to, or export it."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Import Window"
-description: "Import Window"
+description: "Import an exported XML file into Threat Prevention, choose destination folders for policies and templates, and set how duplicate items are handled."
 sidebar_position: 20
 ---
 

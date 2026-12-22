@@ -1,6 +1,6 @@
 ---
 title: "Unix Connection Profile & Host List"
-description: "Unix Connection Profile & Host List"
+description: "Create a Unix Connection Profile and custom host list for the NIS Data Collector in Access Analyzer, including account, SSH port, and private key settings."
 sidebar_position: 20
 ---
 

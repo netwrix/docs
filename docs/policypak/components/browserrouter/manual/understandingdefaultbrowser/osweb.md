@@ -1,6 +1,6 @@
 ---
 title: "Using \"OS Web Browser Look & Feel\""
-description: "Using \"OS Web Browser Look & Feel\""
+description: "Learn how the OS Web Browser Look & Feel policy in Browser Router sets the display used in the Windows settings for Default Web browser."
 sidebar_position: 110
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AD_LAPSPermissions Job"
-description: "AD_LAPSPermissions Job"
+description: "Use the AD_LAPSPermissions Job in Access Analyzer to find Active Directory objects with access to LAPS attributes or to computer objects that may expose them."
 sidebar_position: 20
 ---
 

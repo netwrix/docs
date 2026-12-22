@@ -1,6 +1,6 @@
 ---
 title: "Navigation"
-description: "Navigation"
+description: "Learn how to navigate the Access Information Center Home page and find which interfaces, buttons, and portals each user role and license can open."
 sidebar_position: 30
 ---
 

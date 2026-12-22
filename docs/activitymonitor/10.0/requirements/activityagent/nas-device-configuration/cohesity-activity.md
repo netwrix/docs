@@ -1,6 +1,6 @@
 ---
 title: "Cohesity SmartFiles Activity Auditing Configuration"
-description: "Cohesity SmartFiles Activity Auditing Configuration"
+description: "Set up Netwrix Activity Monitor to monitor Cohesity SmartFiles: create an API key and SMB account, enable File Services Audit, and add the host."
 sidebar_position: 8
 ---
 

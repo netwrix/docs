@@ -1,6 +1,6 @@
 ---
 title: "RADIUS Server"
-description: "RADIUS Server"
+description: "Learn how Netwrix Auditor Add-on for RADIUS Server collects user and device logon activity from a Windows Server running RADIUS and sends it to Netwrix Auditor."
 sidebar_position: 190
 ---
 

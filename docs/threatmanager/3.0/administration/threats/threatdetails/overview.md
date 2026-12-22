@@ -1,6 +1,6 @@
 ---
 title: "Threat Details Page"
-description: "Threat Details Page"
+description: "Review a threat in Threat Manager, assign an owner, set its status, choose a response playbook, and check event details, related threats, and history."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Network Traffic Compression"
-description: "Network Traffic Compression"
+description: "Learn how network traffic compression in Netwrix 1Secure reduces bandwidth use for remote sites, and which data sources support it."
 sidebar_position: 80
 ---
 

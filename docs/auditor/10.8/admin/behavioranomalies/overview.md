@@ -1,6 +1,6 @@
 ---
 title: "Behavior Anomalies"
-description: "Behavior Anomalies"
+description: "Learn how Netwrix Auditor detects behavior anomalies such as activity surges and mass deletions, using alerts, risk scores, and the dashboard."
 sidebar_position: 80
 ---
 

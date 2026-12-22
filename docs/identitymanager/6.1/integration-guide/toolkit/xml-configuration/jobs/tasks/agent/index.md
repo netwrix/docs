@@ -1,6 +1,6 @@
 ---
 title: "Agent Tasks"
-description: "Agent Tasks"
+description: "Browse the Identity Manager agent tasks, including ExportTask, FulfillTask, InvokeApiTask, and InvokeSqlCommandTask, and see what each one does."
 sidebar_position: 10
 ---
 

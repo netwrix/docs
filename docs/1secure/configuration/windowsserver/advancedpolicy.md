@@ -1,6 +1,6 @@
 ---
 title: "Configure Advanced Audit Policies"
-description: "Configure Advanced Audit Policies"
+description: "Set up advanced audit policies on Windows servers using Local Security Policy or auditpol so 1Secure can capture Who and When for changes."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "CreateAdministratorProfile"
-description: "CreateAdministratorProfile"
+description: "Learn how the Identity Manager scaffolding creates the administrator profile with a predefined set of rights and the scaffoldings it generates."
 sidebar_position: 20
 ---
 

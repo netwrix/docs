@@ -1,6 +1,6 @@
 ---
 title: "Patterns Rule"
-description: "Patterns Rule"
+description: "Set up the Patterns rule in Password Policy Enforcer to reject character patterns like abcde and keyboard patterns like qwerty, with tolerance."
 sidebar_position: 90
 ---
 

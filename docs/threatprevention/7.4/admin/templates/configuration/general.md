@@ -1,6 +1,6 @@
 ---
 title: "General Tab"
-description: "General Tab"
+description: "Edit a Threat Prevention template's name, description, tags, and schedule, and set when an enabled policy is active using the weekly calendar."
 sidebar_position: 10
 ---
 

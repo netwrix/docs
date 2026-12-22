@@ -1,6 +1,6 @@
 ---
 title: "User Details Page"
-description: "User Details Page"
+description: "Review an Active Directory user's profile, threats, activity by host and client, and direct and indirect group membership in Threat Manager."
 sidebar_position: 10
 ---
 

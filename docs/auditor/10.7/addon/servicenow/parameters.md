@@ -1,6 +1,6 @@
 ---
 title: "Define Parameters"
-description: "Define Parameters"
+description: "Set general parameters in ITSMSettings.xml for the Auditor ITSM add-on, such as connection settings, ticket flood limits, and reopening closed tickets."
 sidebar_position: 20
 ---
 

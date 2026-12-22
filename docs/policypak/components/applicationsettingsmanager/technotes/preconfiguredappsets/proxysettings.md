@@ -1,6 +1,6 @@
 ---
 title: "Chrome: How do I manage the Proxy settings for Google Chrome?"
-description: "Chrome: How do I manage the Proxy settings for Google Chrome?"
+description: "Learn how to manage Google Chrome proxy settings, which use the same settings as the system, with the Netwrix PolicyPak Pak for Internet Explorer."
 sidebar_position: 50
 ---
 

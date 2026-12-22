@@ -1,6 +1,6 @@
 ---
 title: "Additional FSAA Workflows"
-description: "Additional FSAA Workflows"
+description: "Use the FSAA Data Collector in Access Analyzer to remove scan executables, update the proxy service, remove host data, and drop tables and views."
 sidebar_position: 150
 ---
 
@@ -80,7 +80,7 @@ process.
 :::
 
 
-Follow the [Upgrade Proxy Service Procedure](/docs/accessanalyzer/12.0/install/filesystemproxy/upgrade.md) and use
+Follow the [Upgrade Proxy Service Procedure](/docs/accessanalyzer/12.0/solutions/filesystem/filesystemproxy/upgrade.md) and use
 the FS_UpdateProxy Job.
 
 ## Remove Host Category

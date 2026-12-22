@@ -1,6 +1,6 @@
 ---
 title: "EX_MetricsDetails Job"
-description: "EX_MetricsDetails Job"
+description: "Configure the Access Analyzer EX_MetricsDetails job to collect daily user-to-user traffic by setting the internal domains for senders and recipients."
 sidebar_position: 30
 ---
 

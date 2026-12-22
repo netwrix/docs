@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMetrics: Message Activity Filter"
-description: "ExchangeMetrics: Message Activity Filter"
+description: "Filter Access Analyzer message activity by sender and recipient domain using Exact matches, Contains, Begins with, or Ends with conditions."
 sidebar_position: 80
 ---
 

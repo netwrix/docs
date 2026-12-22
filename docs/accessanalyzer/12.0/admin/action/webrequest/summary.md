@@ -1,6 +1,6 @@
 ---
 title: "Web Request: Summary"
-description: "Web Request: Summary"
+description: "Review the configured action on the Web Request Action Module Wizard Summary page in Access Analyzer, then click Finish to save or Cancel to close."
 sidebar_position: 50
 ---
 

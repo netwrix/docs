@@ -1,6 +1,6 @@
 ---
 title: "Change Share Permissions"
-description: "Change Share Permissions"
+description: "Use the Change Share Permissions Parameters page in Access Analyzer to set the permission status and control for the selected group or users."
 sidebar_position: 40
 ---
 

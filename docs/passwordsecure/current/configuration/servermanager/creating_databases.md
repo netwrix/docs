@@ -1,6 +1,6 @@
 ---
 title: "Creating databases"
-description: "Creating databases"
+description: "Create a new MSSQL database in Netwrix Password Secure with the database wizard: set the server, name, template, and first user."
 sidebar_position: 40
 ---
 

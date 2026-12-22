@@ -1,6 +1,6 @@
 ---
 title: "AAD_UserAttributeCompletion Job"
-description: "AAD_UserAttributeCompletion Job"
+description: "Learn how the Access Analyzer AAD_UserAttributeCompletion job finds blank user attributes in Microsoft Entra ID and review its analysis tasks and report."
 sidebar_position: 40
 ---
 

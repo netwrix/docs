@@ -1,6 +1,6 @@
 ---
 title: "PostgreSQL"
-description: "PostgreSQL"
+description: "Check PostgreSQL version, service user role, required extensions, UTF8 encoding, and port requirements for Netwrix Password Secure."
 sidebar_position: 40
 ---
 

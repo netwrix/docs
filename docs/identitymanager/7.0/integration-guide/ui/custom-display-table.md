@@ -1,6 +1,6 @@
 ---
 title: "Customize Display Tables"
-description: "Customize Display Tables"
+description: "Define how Identity Manager displays entity type data using a table, a resource table with an owner column, or tiles in a display table."
 sidebar_position: 30
 ---
 

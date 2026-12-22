@@ -1,6 +1,6 @@
 ---
 title: "Simulation"
-description: "Simulation"
+description: "Assess how creating, modifying, or deleting roles and rules affects assignments and provisioning in Usercube before you apply the changes."
 sidebar_position: 110
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Auditing"
-description: "Microsoft Entra ID Auditing"
+description: "Learn how Netwrix 1Secure audits Office 365 organizations that use modern authentication and MFA, through a registered Microsoft Entra ID app."
 sidebar_position: 20
 ---
 

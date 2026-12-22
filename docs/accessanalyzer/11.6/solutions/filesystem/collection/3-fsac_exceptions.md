@@ -1,6 +1,6 @@
 ---
 title: "3-FSAC Exceptions Job"
-description: "3-FSAC Exceptions Job"
+description: "Review the analysis tasks that flag unusual share, user, and sensitive data activity in Enterprise Auditor, and adjust their customizable parameters."
 sidebar_position: 110
 ---
 

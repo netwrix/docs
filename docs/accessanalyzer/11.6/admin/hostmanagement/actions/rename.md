@@ -1,6 +1,6 @@
 ---
 title: "Rename List"
-description: "Rename List"
+description: "Learn how to rename a host list in Access Analyzer using the Rename List option, and why renaming a list assigned to a job can cause the job to fail."
 sidebar_position: 100
 ---
 

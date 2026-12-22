@@ -1,6 +1,6 @@
 ---
 title: "Using the Finder"
-description: "Using the Finder"
+description: "Use the Strongpoint Finder to search scanner-created standard and customized objects, view record details, and export results to XLS."
 sidebar_position: 30
 ---
 

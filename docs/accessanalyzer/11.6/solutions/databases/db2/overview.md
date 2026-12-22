@@ -1,6 +1,6 @@
 ---
 title: "Db2 Solution"
-description: "Db2 Solution"
+description: "Use the preconfigured jobs and reports in the Enterprise Auditor Db2 Solution to review Db2 configuration, permissions, and sensitive data."
 sidebar_position: 10
 ---
 

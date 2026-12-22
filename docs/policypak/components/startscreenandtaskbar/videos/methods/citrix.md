@@ -1,6 +1,6 @@
 ---
 title: "PP Start Screen and Taskbar manager with Citrix XenApp and XenDesktop"
-description: "PP Start Screen and Taskbar manager with Citrix XenApp and XenDesktop"
+description: "Watch how Netwrix PolicyPak Start Screen and Taskbar Manager puts Citrix XenApp and XenDesktop icons on real and remote desktop Start Menus and Taskbars."
 sidebar_position: 40
 ---
 # PP Start Screen and Taskbar manager with Citrix XenApp and XenDesktop

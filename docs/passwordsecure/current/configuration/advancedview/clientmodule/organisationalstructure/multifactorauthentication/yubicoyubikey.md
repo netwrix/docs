@@ -1,6 +1,6 @@
 ---
 title: "Yubico / Yubikey"
-description: "Yubico / Yubikey"
+description: "Set up Yubikey multifactor authentication in Netwrix Password Secure: request a Yubico API key, configure the database, enroll users, and log in."
 sidebar_position: 10
 ---
 

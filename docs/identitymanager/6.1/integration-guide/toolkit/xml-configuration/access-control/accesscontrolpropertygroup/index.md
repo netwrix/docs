@@ -1,6 +1,6 @@
 ---
 title: "AccessControlPropertyGroup"
-description: "AccessControlPropertyGroup"
+description: "Learn how AccessControlPropertyGroup in Identity Manager hides properties based on the connected user's profiles and scopes of responsibility."
 sidebar_position: 20
 ---
 

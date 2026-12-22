@@ -1,6 +1,6 @@
 ---
 title: "Computer Reports"
-description: "Computer Reports"
+description: "Learn how Access Information Center Computer reports show where a computer has access, what it does with that access, and its Active Directory permissions."
 sidebar_position: 150
 ---
 

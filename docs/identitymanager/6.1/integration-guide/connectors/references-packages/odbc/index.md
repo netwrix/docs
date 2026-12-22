@@ -1,6 +1,6 @@
 ---
 title: "ODBC"
-description: "ODBC"
+description: "Learn how the Database/ODBC package in Identity Manager exports data from a generic ODBC compatible database, without incremental mode."
 sidebar_position: 210
 ---
 

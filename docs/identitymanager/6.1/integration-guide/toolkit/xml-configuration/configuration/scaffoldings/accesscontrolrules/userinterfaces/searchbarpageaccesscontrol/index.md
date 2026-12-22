@@ -1,6 +1,6 @@
 ---
 title: "SearchBarPageAccessControl"
-description: "SearchBarPageAccessControl"
+description: "Give access rights to search bar navigation elements on role model pages in Identity Manager, per page, profile, and EntityType."
 sidebar_position: 20
 ---
 

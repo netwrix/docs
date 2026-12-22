@@ -1,6 +1,6 @@
 ---
 title: "Using Basic Authentication with MS Teams"
-description: "Using Basic Authentication with MS Teams"
+description: "See which roles the account needs for basic authentication with Teams in Auditor and how to assign a privileged role in Microsoft Entra ID."
 sidebar_position: 10
 ---
 

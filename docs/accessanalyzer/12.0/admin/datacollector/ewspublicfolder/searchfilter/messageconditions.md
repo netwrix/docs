@@ -1,6 +1,6 @@
 ---
 title: "EWSPublicFolder FW: Message Conditions"
-description: "EWSPublicFolder FW: Message Conditions"
+description: "Filter message searches in Access Analyzer by message category, conditions, message classes, date ranges, and search terms."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Actions Node"
-description: "Actions Node"
+description: "Add, create, reorder, and execute action tasks in the Enterprise Auditor Actions node to act on collected and analyzed data."
 sidebar_position: 40
 ---
 

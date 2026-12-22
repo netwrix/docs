@@ -1,6 +1,6 @@
 ---
 title: "Dell PowerStore"
-description: "Dell PowerStore"
+description: "Add a Dell host to Activity Monitor, select the protocols and operations to monitor, and send activity to a log file or Syslog server."
 sidebar_position: 30
 ---
 

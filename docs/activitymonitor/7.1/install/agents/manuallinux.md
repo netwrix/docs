@@ -1,6 +1,6 @@
 ---
 title: "Manually Install the Linux Agent"
-description: "Manually Install the Linux Agent"
+description: "Learn how to manually install the Activity Monitor Linux agent from an RPM package, generate a client certificate, and add the agent to the console."
 sidebar_position: 20
 ---
 

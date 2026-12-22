@@ -1,6 +1,6 @@
 ---
 title: "Remove Resource Window"
-description: "Remove Resource Window"
+description: "Learn how to remove selected resources from the database in Privilege Secure using the Remove Resource window and the Remove from Database checkbox."
 sidebar_position: 50
 ---
 

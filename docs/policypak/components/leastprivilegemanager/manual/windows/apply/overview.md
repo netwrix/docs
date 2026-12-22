@@ -1,6 +1,6 @@
 ---
 title: "Apply on Demand Rules and Self-Elevation Rules"
-description: "Apply on Demand Rules and Self-Elevation Rules"
+description: "Learn how Apply on Demand rules and Self-Elevation rules let advanced users, such as developers or first level support personnel, elevate when they need it."
 sidebar_position: 30
 ---
 

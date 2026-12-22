@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Deploy Configuration"
-description: "Usercube-Deploy Configuration"
+description: "Deploy XML configuration files from a folder to Identity Manager locally or remotely, with arguments to simulate changes first."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Solutions"
-description: "Solutions"
+description: "Explore the Enterprise Auditor Instant Job Library solutions, including the Active Directory Inventory and Entra ID Inventory core solutions."
 sidebar_position: 60
 ---
 

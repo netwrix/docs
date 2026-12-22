@@ -1,6 +1,6 @@
 ---
 title: "How do I add the Least Privilege Manager Helper tools to the Left and Right side of the Start Menu?"
-description: "How do I add the Least Privilege Manager Helper tools to the Left and Right side of the Start Menu?"
+description: "Learn how to add the Least Privilege Manager Helper tools for Network Connections, Printers, and Remove Programs to the left and right sides of the Start Menu."
 sidebar_position: 40
 ---
 

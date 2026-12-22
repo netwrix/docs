@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Data Job Group"
-description: "Sensitive Data Job Group"
+description: "Find where sensitive data exists and who has access to it across targeted PostgreSQL databases using the Access Analyzer Sensitive Data Job Group."
 sidebar_position: 40
 ---
 

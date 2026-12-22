@@ -1,6 +1,6 @@
 ---
 title: "EX_DLCleanup Job"
-description: "EX_DLCleanup Job"
+description: "Learn how the EX_DLCleanup job in Access Analyzer finds stale Distribution Groups using member logons, membership counts, and last mail sent."
 sidebar_position: 40
 ---
 

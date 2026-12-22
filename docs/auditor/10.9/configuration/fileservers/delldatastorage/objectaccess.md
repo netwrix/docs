@@ -1,6 +1,6 @@
 ---
 title: "Configure Audit Object Access Policy"
-description: "Configure Audit Object Access Policy"
+description: "Set the Audit object access policy to Success and Failure in a GPO linked to an OU for your Dell Data Storage appliance, then update group policies."
 sidebar_position: 30
 ---
 

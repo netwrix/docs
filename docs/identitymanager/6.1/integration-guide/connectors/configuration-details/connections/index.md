@@ -1,6 +1,6 @@
 ---
 title: "Connections"
-description: "Connections"
+description: "Learn how Usercube connections are configured, how connection tables and schema refresh work, and how to set secured options."
 sidebar_position: 10
 ---
 

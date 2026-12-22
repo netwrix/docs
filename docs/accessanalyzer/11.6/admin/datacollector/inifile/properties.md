@@ -1,6 +1,6 @@
 ---
 title: "INIFile: Properties"
-description: "INIFile: Properties"
+description: "Choose which INI file data Access Analyzer collects, including all contents, section name, key name, or differences from a standard."
 sidebar_position: 20
 ---
 

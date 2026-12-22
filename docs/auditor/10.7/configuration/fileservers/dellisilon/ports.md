@@ -1,6 +1,6 @@
 ---
 title: "Dell Isilon/PowerScale Ports"
-description: "Dell Isilon/PowerScale Ports"
+description: "Review the protocols and ports Netwrix Auditor for Dell Isilon/PowerScale needs, including TCP 8080 from Auditor Server to the cluster."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AccessControlRule"
-description: "AccessControlRule"
+description: "Learn how to give a profile permissions on an entity type in Usercube using access control rules, with entries, filters, and examples."
 sidebar_position: 30
 ---
 

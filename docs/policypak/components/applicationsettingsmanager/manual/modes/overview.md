@@ -1,6 +1,6 @@
 ---
 title: "Modes"
-description: "Modes"
+description: "Learn about the per-attribute modes in PolicyPak Application Settings Manager, including Enforcement, Reversion, ACL Lockdown, and Applock modes."
 sidebar_position: 20
 ---
 

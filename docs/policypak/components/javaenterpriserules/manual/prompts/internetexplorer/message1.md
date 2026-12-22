@@ -1,6 +1,6 @@
 ---
 title: "IE Message 1"
-description: "IE Message 1"
+description: "Remove the Java message that appears for applets in Internet Explorer by making the site a Trusted Site or using PolicyPak Application Settings Manager."
 sidebar_position: 10
 ---
 

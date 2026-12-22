@@ -1,6 +1,6 @@
 ---
 title: "Application Silent Installer Option"
-description: "Application Silent Installer Option"
+description: "Install the Privilege Secure application from the command prompt with nps.exe /quiet, and optionally use PRODUCTDIR to set a non-default installation directory."
 sidebar_position: 20
 ---
 

@@ -1,0 +1,22 @@
+---
+title: "Configure Jobs"
+description: "Learn how Identity Manager job scaffoldings define permissions for creating and using jobs, including Complete and Incremental Synchronization jobs."
+sidebar_position: 40
+---
+
+# Configure Jobs
+
+This guide shows how to define the permissions for creating and using jobs with scaffoldings.
+
+Identity Manager has two important jobs: the Complete Job and the Incremental Synchronization. These two jobs synchronize and fill connectors. See the [Set up Complete Synchronization](./jobdaily.md) and [Set Up Incremental Synchronization](./jobfast.md) topics for additional information.
+
+## Job Scaffoldings
+
+Identity Manager provides six scaffoldings that automatically create jobs in the configuration:
+
+- A job for all connectors on an Agent (Complete/Incremental mode); See the
+[Create Agent Synchro Complete](../../integrations/toolkit/xml-configuration/configuration/scaffoldings/jobs/createagentsynchrocomplete.md) and [Create Agent Synchro Incremental](../../integrations/toolkit/xml-configuration/configuration/scaffoldings/jobs/createagentsynchroincremental.md) topics for additional information.
+- A job for a specific connector (Complete/Incremental mode).
+- [Create Initialization Job](../../integrations/toolkit/xml-configuration/configuration/scaffoldings/jobs/createinitializationjob.md)
+- [Create Access Certification Job](../../integrations/toolkit/xml-configuration/configuration/scaffoldings/jobs/createaccesscertificationjob.md)
+

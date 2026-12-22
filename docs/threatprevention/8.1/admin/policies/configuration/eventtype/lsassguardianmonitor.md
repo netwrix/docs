@@ -1,6 +1,6 @@
 ---
 title: "Process Guardian – Monitor"
-description: "Process Guardian – Monitor Event Type"
+description: "Set up the Process Guardian – Monitor event type in Netwrix Threat Prevention to track access to Lsass or custom processes using filters, paths, and checksums."
 sidebar_position: 190
 ---
 

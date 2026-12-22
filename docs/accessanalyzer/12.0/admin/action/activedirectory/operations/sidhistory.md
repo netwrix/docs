@@ -1,6 +1,6 @@
 ---
 title: "Clear/Set SID History"
-description: "Clear/Set SID History"
+description: "Overwrite, append to, or clear the SID history for targeted objects in the Access Analyzer Active Directory Action Module, using a source table column."
 sidebar_position: 10
 ---
 

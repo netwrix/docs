@@ -1,6 +1,6 @@
 ---
 title: "Managing databases"
-description: "Managing databases"
+description: "Configure Password Secure database settings, show connection locks, disconnect sessions, and restore backups from the history or a file."
 sidebar_position: 70
 ---
 

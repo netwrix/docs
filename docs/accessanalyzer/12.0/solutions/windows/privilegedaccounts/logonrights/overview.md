@@ -1,6 +1,6 @@
 ---
 title: "Logon Rights Job Group"
-description: "Logon Rights Job Group"
+description: "Learn how the Access Analyzer Logon Rights job group collects local policy information and reports on privileged users across audited Windows servers."
 sidebar_position: 30
 ---
 

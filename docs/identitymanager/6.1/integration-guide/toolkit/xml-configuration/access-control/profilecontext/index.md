@@ -1,6 +1,6 @@
 ---
 title: "ProfileContext"
-description: "ProfileContext"
+description: "Learn how to declare a profile context in Identity Manager using a category and a dimension, and see its properties and Id requirements."
 sidebar_position: 70
 ---
 

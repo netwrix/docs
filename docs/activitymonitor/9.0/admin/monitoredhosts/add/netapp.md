@@ -1,6 +1,6 @@
 ---
 title: "NetApp"
-description: "NetApp"
+description: "Add a NetApp host to Activity Monitor: choose the agent, connect to the Filer or SVM, configure FPolicy, pick protocols and operations, and set log output."
 sidebar_position: 90
 ---
 

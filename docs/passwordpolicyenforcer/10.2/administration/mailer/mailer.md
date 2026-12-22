@@ -1,6 +1,6 @@
 ---
 title: "Mailer"
-description: "Mailer"
+description: "Learn how to install the Netwrix Password Policy Enforcer Mailer so domain users get email reminders before their passwords expire."
 sidebar_position: 120
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Import License Key"
-description: "Import License Key"
+description: "Learn how to import a license key file into the Activity Monitor Console, replacing the 10-day trial license, and get ready to deploy activity agents."
 sidebar_position: 40
 ---
 

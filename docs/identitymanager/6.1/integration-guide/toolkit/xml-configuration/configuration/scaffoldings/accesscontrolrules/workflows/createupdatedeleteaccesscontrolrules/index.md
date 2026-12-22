@@ -1,6 +1,6 @@
 ---
 title: "CreateUpdateDeleteAccessControlRules"
-description: "CreateUpdateDeleteAccessControlRules"
+description: "Generate execution rights for the create, update, and delete workflows in Identity Manager, with prerequisites, properties, and an example of the generated XML."
 sidebar_position: 10
 ---
 

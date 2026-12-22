@@ -1,6 +1,6 @@
 ---
 title: "To do for Administration"
-description: "To do for Administration"
+description: "Prepare Netwrix Password Secure for the Basic view: review the user rights and settings to configure, and the ways end users can create passwords."
 sidebar_position: 10
 ---
 

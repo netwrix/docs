@@ -1,6 +1,6 @@
 ---
 title: "AppSets: How often do the AppSets for specific apps get updated?"
-description: "AppSets: How often do the AppSets for specific apps get updated?"
+description: "Learn how often Netwrix PolicyPak AppSets get updated, which apps like Java, Firefox, and Internet Explorer are updated right away, and when updates are needed."
 sidebar_position: 540
 ---
 

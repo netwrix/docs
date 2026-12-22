@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Data > MongoDB_SensitiveData Job"
-description: "Sensitive Data > MongoDB_SensitiveData Job"
+description: "Learn how the Access Analyzer MongoDB_SensitiveData job finds sensitive data in targeted MongoDB databases, with its analysis tasks and reports."
 sidebar_position: 40
 ---
 

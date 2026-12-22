@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Identity Recovery v3.1"
-description: "Netwrix Identity Recovery v3.1"
+description: "Learn how Netwrix Identity Recovery rolls back Active Directory objects or single attributes and restores a domain controller or an entire forest."
 sidebar_position: 1
 ---
 

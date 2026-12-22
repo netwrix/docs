@@ -1,6 +1,6 @@
 ---
 title: "Add Activity Groups"
-description: "Add Activity Groups"
+description: "Learn how to add an activity group in Privilege Secure by entering a name and description, saving it, and then adding activities to the group."
 sidebar_position: 10
 ---
 

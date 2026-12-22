@@ -1,6 +1,6 @@
 ---
 title: "Pak Preview"
-description: "Pak Preview"
+description: "Use Pak Preview in PolicyPak DesignStudio to edit a compiled AppSet or capture additional tabs and configuration settings, including downloaded AppSets."
 sidebar_position: 60
 ---
 

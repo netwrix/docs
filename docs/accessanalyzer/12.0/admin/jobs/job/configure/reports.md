@@ -1,6 +1,6 @@
 ---
 title: "Reports Node"
-description: "Reports Node"
+description: "Use the Reports node in Access Analyzer to create, configure, generate, copy, and delete reports for a job, and open them in the Results node."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "ExchangePublicFolder: Scope"
-description: "ExchangePublicFolder: Scope"
+description: "Choose default or system public folders and scope the query to all public folders, selected public folders, or a selected table in Enterprise Auditor."
 sidebar_position: 20
 ---
 

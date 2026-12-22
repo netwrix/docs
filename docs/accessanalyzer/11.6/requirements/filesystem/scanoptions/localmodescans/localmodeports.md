@@ -1,6 +1,6 @@
 ---
 title: "Local Mode Port Requirements"
-description: "Local Mode Port Requirements"
+description: "Review the firewall ports Enterprise Auditor needs for local mode FSAA and Sensitive Data Discovery Auditing scans, including NetApp Data ONTAP."
 sidebar_position: 20
 ---
 

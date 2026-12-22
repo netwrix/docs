@@ -1,6 +1,6 @@
 ---
 title: "Categorize Resources"
-description: "Categorize Resources"
+description: "Correlate accounts with their owners and classify them into resource types in Usercube, so that accounts follow the identity's lifecycle."
 sidebar_position: 70
 ---
 

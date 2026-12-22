@@ -1,6 +1,6 @@
 ---
 title: "ExchangePublicFolder: Options"
-description: "ExchangePublicFolder: Options"
+description: "Set Access Analyzer query options for public folders, including message size units, the large attachment threshold, and attachment type counts."
 sidebar_position: 40
 ---
 

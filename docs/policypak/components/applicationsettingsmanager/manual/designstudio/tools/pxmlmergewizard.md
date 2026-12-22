@@ -1,6 +1,6 @@
 ---
 title: "PXML Merge Wizard"
-description: "PXML Merge Wizard"
+description: "Use the PXML Merge Wizard in PolicyPak DesignStudio to update an AppSet with AppLock codes and new elements from an updated application."
 sidebar_position: 40
 ---
 

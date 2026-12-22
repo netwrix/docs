@@ -1,6 +1,6 @@
 ---
 title: "Understanding Cloud.log"
-description: "Understanding Cloud.log"
+description: "Learn how Cloud.log lists processes a user ran that PolicyPak policies allowed, elevated, or blocked, and how it relates to endpointpolicymanagerd.log."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SQL_ControlServer Job"
-description: "SQL_ControlServer Job"
+description: "Find control server permissions on SQL and Azure SQL server instances in Access Analyzer, summarized by instance and domain user."
 sidebar_position: 10
 ---
 

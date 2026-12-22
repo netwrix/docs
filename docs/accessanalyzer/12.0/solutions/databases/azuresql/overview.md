@@ -17,7 +17,7 @@ security assessment for Azure SQL.
 **Requirements, Permissions, and Ports**
 
 See the
-[Target Azure SQL Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/requirements/databases/azuresql/overview.md)
+[Target Azure SQL Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/solutions/databases/requirements/azuresql/overview.md)
 topic for additional information.
 
 **Sensitive Data Discovery Considerations**

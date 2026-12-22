@@ -1,6 +1,6 @@
 ---
 title: "importrdpfile"
-description: "importrdpfile"
+description: "Import an existing, saved RDP file into PolicyPak by browsing to it, and see the file path and all other settings imported automatically."
 sidebar_position: 20
 ---
 

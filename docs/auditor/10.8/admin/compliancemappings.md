@@ -1,6 +1,6 @@
 ---
 title: "Compliance Mappings"
-description: "Compliance Mappings"
+description: "Open Netwrix Auditor compliance mapping guides for popular standards, review a brief description of each, and download the E-book with detailed requirements."
 sidebar_position: 100
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Instance Permissions Node Report"
-description: "Instance Permissions Node Report"
+description: "Find the report available at the Instance Permissions node in Access Information Center, and see which reports are displayed but not populated."
 sidebar_position: 60
 ---
 

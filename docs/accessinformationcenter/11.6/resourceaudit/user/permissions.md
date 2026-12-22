@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "Permissions Report"
+description: "Use the Access Information Center Permissions report to see every resource where a user has been assigned permissions, with direct and inherited filters."
 sidebar_position: 110
 ---
 

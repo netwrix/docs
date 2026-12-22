@@ -1,6 +1,6 @@
 ---
 title: "Ad Hoc Audits Job Group"
-description: "Ad Hoc Audits Job Group"
+description: "Learn how the Access Analyzer Ad Hoc Audits Job Group reports on user-provided shares and trustees from targeted file servers using CSV input."
 sidebar_position: 100
 ---
 

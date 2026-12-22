@@ -1,6 +1,6 @@
 ---
 title: "UX_Samba Job"
-description: "UX_Samba Job"
+description: "Use the Access Analyzer UX_Samba job to find potentially insecure Samba share configurations by risk level and view hosts with the most risky shares."
 sidebar_position: 30
 ---
 

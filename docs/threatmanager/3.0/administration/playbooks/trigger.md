@@ -1,6 +1,6 @@
 ---
 title: "Trigger a Playbook Manually"
-description: "Trigger a Playbook Manually"
+description: "Trigger a playbook manually in Threat Manager using the Threat Response button, then check the Playbooks Execution History table for results."
 sidebar_position: 60
 ---
 

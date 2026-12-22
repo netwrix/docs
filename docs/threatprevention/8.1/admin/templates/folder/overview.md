@@ -1,6 +1,6 @@
 ---
 title: "Pre-Created Templates"
-description: "Pre-Created Templates"
+description: "Browse the pre-created policy templates in Threat Prevention by folder, and import them from SI_Templates_All.xml in the Administration Console."
 sidebar_position: 20
 ---
 

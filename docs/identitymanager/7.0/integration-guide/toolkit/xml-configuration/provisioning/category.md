@@ -1,10 +1,10 @@
 ---
 title: "Category"
-description: ""
+description: "Declare a Category in Identity Manager XML to group Composite Roles, Single Roles, and Resource Types, with an example and property reference."
 sidebar_position: 2
 ---
 
-A category is a classification of Composite Roles, [Single Roles or/and [Resource Types](/docs/identitymanager/current/integration-guide/toolkit/xml-configuration/provisioning/resourcetype). Use it to group multiple roles of the same context.
+A category is a classification of Composite Roles, [Single Roles or/and [Resource Types](/docs/identitymanager/current/integrations/toolkit/xml-configuration/provisioning/resourcetype). Use it to group multiple roles of the same context.
 
 
 ## Examples

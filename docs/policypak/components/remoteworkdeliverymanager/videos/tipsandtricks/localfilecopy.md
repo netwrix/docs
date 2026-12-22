@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak: Remote Work Delivery Manager Local File Copy Magic"
-description: "PolicyPak: Remote Work Delivery Manager Local File Copy Magic"
+description: "Learn how to copy files from one local folder to another with Netwrix PolicyPak Remote Work Delivery Manager by hand-editing the XML policy file."
 sidebar_position: 10
 ---
 # PolicyPak: Remote Work Delivery Manager Local File Copy Magic

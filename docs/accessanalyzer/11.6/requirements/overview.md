@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Review Enterprise Auditor requirements for the Console server and SQL Server, including supported versions, permissions, and browsers."
 sidebar_position: 20
 ---
 

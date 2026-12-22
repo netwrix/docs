@@ -1,6 +1,6 @@
 ---
 title: "Survey HTML Style"
-description: "Survey HTML Style"
+description: "Choose an HTML style for a survey in Access Analyzer, preview it in the Sample box, and hide and lock previous responses so users can't change them."
 sidebar_position: 40
 ---
 

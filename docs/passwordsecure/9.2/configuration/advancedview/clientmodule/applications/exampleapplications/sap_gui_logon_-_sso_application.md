@@ -1,6 +1,6 @@
 ---
 title: "SAP GUI logon - SSO Application"
-description: "SAP GUI logon - SSO Application"
+description: "Log in to SAP from Password Secure using start parameters: create a form, a record, and an SSO application, then link the record to the application."
 sidebar_position: 10
 ---
 

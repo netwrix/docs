@@ -1,6 +1,6 @@
 ---
 title: "Item-Level Targeting for an AppSet Entry"
-description: "Item-Level Targeting for an AppSet Entry"
+description: "Learn how to use Item-Level Targeting with a PolicyPak Application Settings Manager AppSet entry to control which users and computers receive its settings."
 sidebar_position: 10
 ---
 

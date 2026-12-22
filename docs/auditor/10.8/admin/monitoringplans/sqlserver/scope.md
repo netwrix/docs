@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Monitoring Scope"
-description: "SQL Server Monitoring Scope"
+description: "Exclude data from the SQL Server monitoring scope in Netwrix Auditor by editing omit list text files for logons, objects, paths, properties, and errors."
 sidebar_position: 20
 ---
 

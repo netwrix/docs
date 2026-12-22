@@ -1,6 +1,6 @@
 ---
 title: "Delete Host(s)"
-description: "Delete Host(s)"
+description: "Learn how to delete a host in Access Analyzer, either permanently from the master host table or from a single host list, and what the confirmation prompts mean."
 sidebar_position: 30
 ---
 

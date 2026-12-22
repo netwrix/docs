@@ -1,6 +1,6 @@
 ---
 title: "Scheduling Automatic Reports"
-description: "Scheduling Automatic Reports"
+description: "Learn how to save a filter as a named query in Change Tracker, schedule regular automatic reports, and add email recipients beyond the user who saves it."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Workday"
-description: "Workday"
+description: "Learn how the Identity Manager Workday package manages users and groups in Workday, with its identifier, export library, and no fulfill support."
 sidebar_position: 470
 ---
 

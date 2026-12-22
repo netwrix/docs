@@ -1,6 +1,6 @@
 ---
 title: "Schedule Policies Page"
-description: "Schedule Policies Page"
+description: "View, search, create, edit, and delete schedule policies in Netwrix Privilege Secure, and see where schedules apply, such as platforms and host scans."
 sidebar_position: 40
 ---
 

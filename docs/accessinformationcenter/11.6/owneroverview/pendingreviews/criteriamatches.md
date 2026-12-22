@@ -1,6 +1,6 @@
 ---
 title: "Criteria Matches Window"
-description: "Criteria Matches Window"
+description: "See the criteria name, criteria type, and highlighted file content for each match in a Sensitive Data review in Access Information Center."
 sidebar_position: 50
 ---
 

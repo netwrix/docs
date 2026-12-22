@@ -1,6 +1,6 @@
 ---
 title: "Auditing Tab"
-description: "Auditing Tab"
+description: "Modify Isilon Options in Activity Monitor, enable protocol access auditing in OneFS, and choose which Dell Isilon access zones to monitor."
 sidebar_position: 10
 ---
 

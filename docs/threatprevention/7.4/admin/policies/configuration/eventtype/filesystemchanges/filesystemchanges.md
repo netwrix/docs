@@ -1,6 +1,6 @@
 ---
 title: "File System Changes Event Type"
-description: "File System Changes Event Type"
+description: "Choose which file access, property, and share operations Threat Prevention monitors, and scope them by path, agent, and perpetrator."
 sidebar_position: 110
 ---
 

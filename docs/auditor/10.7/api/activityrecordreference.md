@@ -1,6 +1,6 @@
 ---
 title: "Reference for Creating Activity Records"
-description: "Reference for Creating Activity Records"
+description: "Look up Activity Record elements for Auditor, including mandatory status and datatypes, plus the recommended 50MB file size limit for input Activity Records."
 sidebar_position: 70
 ---
 

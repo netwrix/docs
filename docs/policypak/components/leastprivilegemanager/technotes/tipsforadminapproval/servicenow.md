@@ -1,6 +1,6 @@
 ---
 title: "How can I integrate Least Privilege Manager and Servicenow (or any other help desk) via email?"
-description: "How can I integrate Least Privilege Manager and Servicenow (or any other help desk) via email?"
+description: "Learn how to connect Netwrix PolicyPak Least Privilege Manager to Servicenow or another help desk by sending Email Admin Approval requests to its inbox."
 sidebar_position: 60
 ---
 

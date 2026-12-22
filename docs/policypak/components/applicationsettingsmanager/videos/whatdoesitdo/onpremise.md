@@ -1,6 +1,6 @@
 ---
 title: "PolicyPakOn-Premise QuickStart for PolicyPak Application Manager"
-description: "PolicyPakOn-Premise QuickStart for PolicyPak Application Manager"
+description: "Watch how to quick start Netwrix PolicyPak Application Manager with Active Directory, using a WinZip 14 example, the central store, and Group Policy."
 sidebar_position: 30
 ---
 # PolicyPakOn-Premise QuickStart for PolicyPak Application Manager

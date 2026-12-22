@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "Permissions Report"
+description: "See trustee rights, Active Directory details, and allow and deny masks on a selected resource in Access Information Center."
 sidebar_position: 10
 ---
 

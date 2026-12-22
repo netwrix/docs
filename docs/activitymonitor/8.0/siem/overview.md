@@ -1,6 +1,6 @@
 ---
 title: "SIEM Integrations"
-description: "SIEM Integrations"
+description: "Learn how Stealthbits File Activity Monitor Apps for Splunk and QRadar track file access and permission changes across Windows and NAS file systems."
 sidebar_position: 70
 ---
 

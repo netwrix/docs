@@ -1,6 +1,6 @@
 ---
 title: "Using Collections for Groupings and Advanced Configuration"
-description: "Using Collections for Groupings and Advanced Configuration"
+description: "Use PolicyPak Remote Work Delivery Manager collections to group policy settings, apply Item-Level Targeting, and process policies sequentially or synchronously."
 sidebar_position: 50
 ---
 

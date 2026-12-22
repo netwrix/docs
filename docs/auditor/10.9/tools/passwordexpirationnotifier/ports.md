@@ -1,6 +1,6 @@
 ---
 title: "Password Expiration Notifier Ports"
-description: "Password Expiration Notifier Ports"
+description: "Review the protocol and port Netwrix Auditor Password Expiration Notifier needs: TCP port 389 for LDAP common queries from the server to domain controllers."
 sidebar_position: 10
 ---
 

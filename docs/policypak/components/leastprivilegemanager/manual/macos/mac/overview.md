@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting + Logging the Mac OS Client"
-description: "Troubleshooting + Logging the Mac OS Client"
+description: "Learn how to read and use PolicyPak log files on the Mac OS client to understand why a rule isn't applying and troubleshoot the problem."
 sidebar_position: 40
 ---
 

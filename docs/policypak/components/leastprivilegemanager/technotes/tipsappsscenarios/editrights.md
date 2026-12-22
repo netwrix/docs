@@ -1,6 +1,6 @@
 ---
 title: "Allowing access/edit rights to specific files for standard users"
-description: "Allowing access/edit rights to specific files for standard users"
+description: "Learn how to create a Netwrix PolicyPak Least Privilege Manager rule that lets standard users edit only a specific file, such as the hosts file, in Notepad."
 sidebar_position: 70
 ---
 

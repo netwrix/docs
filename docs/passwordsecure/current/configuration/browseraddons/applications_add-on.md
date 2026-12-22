@@ -1,6 +1,6 @@
 ---
 title: "Applications"
-description: "Applications"
+description: "Learn how Password Secure applications map record fields to website fields, and how to create one when the login mask can't be filled automatically."
 sidebar_position: 10
 ---
 

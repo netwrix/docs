@@ -1,6 +1,6 @@
 ---
 title: "File: Results"
-description: "File: Results"
+description: "Choose which properties the File Search Wizard returns as result columns in Access Analyzer, and set permission filters for users and groups and size units."
 sidebar_position: 30
 ---
 

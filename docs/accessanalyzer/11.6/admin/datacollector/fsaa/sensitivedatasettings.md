@@ -1,6 +1,6 @@
 ---
 title: "FSAA: Sensitive Data Settings"
-description: "FSAA: Sensitive Data Settings"
+description: "Configure sensitive data discovery in Enterprise Auditor, including the file types to scan, differential scans, and the number of scan processes."
 sidebar_position: 110
 ---
 

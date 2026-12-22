@@ -1,6 +1,6 @@
 ---
 title: "Why does PolicyPak SecureRun block \"inline commands\" and what can I do to overcome or revert the behavior ?"
-description: "Why does PolicyPak SecureRun block \"inline commands\" and what can I do to overcome or revert the behavior ?"
+description: "Learn why Netwrix PolicyPak SecureRun blocks inline commands in Command Prompt and PowerShell, and how to allow them with a rule or a legacy setting."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Using File Association Manager in the PolicyPak Cloud environment"
-description: "Using File Association Manager in the PolicyPak Cloud environment"
+description: "Learn how to use the File Association Manager Helper utility to create file associations on a sample workstation and import them into PolicyPak Cloud."
 sidebar_position: 40
 ---
 # Using File Association Manager in the PolicyPak Cloud environment

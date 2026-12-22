@@ -1,6 +1,6 @@
 ---
 title: "EWSMailbox: Filter"
-description: "EWSMailbox: Filter"
+description: "Filter an Enterprise Auditor mailbox scan by including or excluding folders and attachments, and set message and attachment size limits."
 sidebar_position: 70
 ---
 

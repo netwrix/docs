@@ -1,6 +1,6 @@
 ---
 title: "Activity Summary Email"
-description: "Activity Summary Email"
+description: "Learn what Netwrix Auditor Activity Summary emails list, how the Active Directory columns read, and how to deliver a summary on demand or disable it."
 sidebar_position: 220
 ---
 

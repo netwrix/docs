@@ -1,6 +1,6 @@
 ---
 title: "Jobs"
-description: "Jobs"
+description: "Learn how Identity Manager jobs chain tasks, how agents execute them, the ways to trigger a job, and how to monitor runs on the Job Execution page."
 sidebar_position: 20
 ---
 

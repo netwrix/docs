@@ -1,6 +1,6 @@
 ---
 title: "LDAP > AD_LDAPQueries Job"
-description: "LDAP > AD_LDAPQueries Job"
+description: "Use the Access Analyzer AD_LDAPQueries Job to analyze LDAP traffic, find the most expensive queries, and review active servers, users, and signing status."
 sidebar_position: 50
 ---
 

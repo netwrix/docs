@@ -1,6 +1,6 @@
 ---
 title: "Why am I seeing an PolicyPak \"advertisement\" tile on my Start Screen (when I only use the TaskBar manager and NOT the Start Screen Manager?)"
-description: "Why am I seeing an PolicyPak \"advertisement\" tile on my Start Screen (when I only use the TaskBar manager and NOT the Start Screen Manager?)"
+description: "Learn why a Netwrix PolicyPak advertisement tile appears on a blank Start Screen and how to remove it with the Start Screen Manager or Scripts Manager."
 sidebar_position: 80
 ---
 

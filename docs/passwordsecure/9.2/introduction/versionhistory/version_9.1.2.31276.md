@@ -1,6 +1,6 @@
 ---
 title: "Version 9.1.2.31276"
-description: "Version 9.1.2.31276"
+description: "Learn what is new and fixed in Password Secure 9.1.2.31276, including database aliases and OTP filling in the browser extension."
 sidebar_position: 40
 ---
 

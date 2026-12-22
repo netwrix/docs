@@ -1,6 +1,6 @@
 ---
 title: "Box"
-description: "Configure Box for Crawling"
+description: "Learn how to configure Box for crawling in Netwrix Data Classification by creating a custom app, generating a key pair, and authorizing the app."
 sidebar_position: 10
 ---
 

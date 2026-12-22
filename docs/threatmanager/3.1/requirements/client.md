@@ -1,6 +1,6 @@
 ---
 title: "Client Requirements"
-description: "Client Requirements"
+description: "See which browsers can access Threat Manager, a web service: Google Chrome, Apple Safari, Microsoft Edge, and Mozilla Firefox."
 sidebar_position: 30
 ---
 

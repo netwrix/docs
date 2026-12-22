@@ -1,6 +1,6 @@
 ---
 title: "Log Files"
-description: "Log Files"
+description: "Find where Threat Manager log files are stored and which log to check for troubleshooting threat response, AD syncs, email notifications, and licensing."
 sidebar_position: 10
 ---
 

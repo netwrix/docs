@@ -1,6 +1,6 @@
 ---
 title: "Oracle Solution"
-description: "Oracle Solution"
+description: "Learn how Access Analyzer for Oracle shows who has and who is accessing data, where sensitive data lives, and how Oracle databases are configured."
 sidebar_position: 40
 ---
 
@@ -41,7 +41,7 @@ Discovery enables the solution to search database content for sensitive data.
 **Requirements, Permissions, and Ports**
 
 See the
-[Target Oracle Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/requirements/databases/oracle/oracle.md)
+[Target Oracle Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/solutions/databases/requirements/oracle/oracle.md)
 topic for additional information.
 
 **Sensitive Data Discovery Considerations**

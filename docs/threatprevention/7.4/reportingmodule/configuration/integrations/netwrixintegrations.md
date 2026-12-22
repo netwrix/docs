@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Integrations Page"
-description: "Netwrix Integrations Page"
+description: "Add, view, and edit Netwrix product integrations in the Threat Manager Reporting Module, including the default data source for Investigation reports."
 sidebar_position: 60
 ---
 

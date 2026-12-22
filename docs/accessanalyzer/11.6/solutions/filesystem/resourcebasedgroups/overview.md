@@ -1,6 +1,6 @@
 ---
 title: "Resource Based Groups Job Group"
-description: "Resource Based Groups Job Group"
+description: "Use the Enterprise Auditor Resource Based Groups Job Group to move folder permissions to a resource based groups model. See prerequisites and scheduling."
 sidebar_position: 120
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Owner Portal Overview"
-description: "Owner Portal Overview"
+description: "Learn how owners use the Access Information Center Owner portal to manage assigned resources, review access requests, and check Ownership Status."
 sidebar_position: 20
 ---
 

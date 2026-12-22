@@ -1,6 +1,6 @@
 ---
 title: "Instantly Put the smackdown on USB sticks and CD-ROMs"
-description: "Instantly Put the smackdown on USB sticks and CD-ROMs"
+description: "Watch how Netwrix PolicyPak Device Manager uses one Group Policy setting to block all USB sticks and CD-ROMs from being read, written, or executed."
 sidebar_position: 10
 ---
 # Instantly Put the smackdown on USB sticks and CD-ROMs

@@ -1,6 +1,6 @@
 ---
 title: "Mobile devices"
-description: "Mobile devices"
+description: "Learn how the Netwrix Password Secure Mobile App handles password management, SSO, synchronization, and the tab system on iOS and Android devices."
 sidebar_position: 70
 ---
 

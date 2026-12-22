@@ -1,6 +1,6 @@
 ---
 title: "Finding and Fixing GPOs with PolicyPak DLL Orphans"
-description: "Finding and Fixing GPOs with PolicyPak DLL Orphans"
+description: "Learn how PolicyPak GPOTouch finds PolicyPak DLL Orphans and copies the original DLL into the Central Storage or Local Store to repair the GPO."
 sidebar_position: 60
 ---
 

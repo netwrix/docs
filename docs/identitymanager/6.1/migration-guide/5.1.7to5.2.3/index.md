@@ -1,6 +1,6 @@
 ---
 title: "5.1.7 to 5.2.3"
-description: "5.1.7 to 5.2.3"
+description: "Migrate Identity Manager from 5.1.7 to 5.2.3 with steps for integrated agent, server-only, and remote agent-only installations."
 sidebar_position: 20
 ---
 

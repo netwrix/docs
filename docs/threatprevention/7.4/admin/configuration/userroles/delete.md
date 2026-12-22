@@ -1,6 +1,6 @@
 ---
 title: "Delete User"
-description: "Delete User"
+description: "Learn how to delete a user in Threat Prevention from the Users and Roles window, and why you can't remove the last user with Administrator rights."
 sidebar_position: 30
 ---
 

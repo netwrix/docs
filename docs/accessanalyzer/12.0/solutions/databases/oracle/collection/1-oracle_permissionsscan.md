@@ -1,6 +1,6 @@
 ---
 title: "1-Oracle_PermissionsScan Job"
-description: "1-Oracle_PermissionsScan Job"
+description: "Learn how the Access Analyzer 1-Oracle_PermissionsScan Job collects Oracle database level permissions and how to customize its PermissionsScan query."
 sidebar_position: 20
 ---
 

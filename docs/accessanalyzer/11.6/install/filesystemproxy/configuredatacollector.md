@@ -1,6 +1,6 @@
 ---
 title: "File System Data Collection Configuration for Proxy as a Service"
-description: "File System Data Collection Configuration for Proxy as a Service"
+description: "Set up Access Analyzer to run proxy mode as a service for file system scans by choosing applet settings and a scan server in the Data Collector Wizard."
 sidebar_position: 20
 ---
 

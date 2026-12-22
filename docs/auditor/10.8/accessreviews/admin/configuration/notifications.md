@@ -1,6 +1,6 @@
 ---
 title: "Notifications Page"
-description: "Notifications Page"
+description: "Configure the SMTP server, email security, sender notification options, and weekly reminders for owners with pending reviews in Access Reviews."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Investigation Reports"
-description: "Investigation Reports"
+description: "Learn what a Threat Prevention investigation report shows on its Event Details, Events Over Time, and Top Resources tabs, including perpetrators and targets."
 sidebar_position: 20
 ---
 

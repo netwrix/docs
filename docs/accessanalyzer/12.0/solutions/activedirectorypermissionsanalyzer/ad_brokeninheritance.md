@@ -1,6 +1,6 @@
 ---
 title: "6.Broken Inheritance > AD_BrokenInheritance Job"
-description: "6.Broken Inheritance > AD_BrokenInheritance Job"
+description: "Learn how the Access Analyzer AD_BrokenInheritance Job reports on Active Directory locations with broken inheritance, and review its analysis tasks and report."
 sidebar_position: 80
 ---
 

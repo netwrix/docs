@@ -1,6 +1,6 @@
 ---
 title: "Advanced Standard Policies: Copying Multiple Files Wizard"
-description: "Advanced Standard Policies: Copying Multiple Files Wizard"
+description: "Learn how the PolicyPak Copy multiple files from same directory wizard sets source filters, previews files, and uses the overwrite mode options."
 sidebar_position: 20
 ---
 

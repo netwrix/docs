@@ -1,6 +1,6 @@
 ---
 title: "Errorcodes of the Basic view"
-description: "Errorcodes of the Basic view"
+description: "Look up the 7 error codes of the Basic view in Password Secure, such as SavePasswordUnknown and NoDefaultForm, and what each one means."
 sidebar_position: 10
 ---
 

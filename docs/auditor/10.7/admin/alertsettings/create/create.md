@@ -1,6 +1,6 @@
 ---
 title: "Create Alerts"
-description: "Create Alerts"
+description: "Create a custom alert in Auditor by setting recipients, filters, thresholds, and risk scores, and see which roles are required to create or modify alerts."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak File Associations Manager: Understanding the First Login"
-description: "PolicyPak File Associations Manager: Understanding the First Login"
+description: "Learn why PolicyPak File Associations Manager shows a popup at a user's first login, and how logging off and back on stops it on the second login."
 sidebar_position: 50
 ---
 # PolicyPak File Associations Manager: Understanding the First Login

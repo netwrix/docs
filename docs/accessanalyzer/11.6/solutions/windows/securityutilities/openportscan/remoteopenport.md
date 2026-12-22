@@ -1,6 +1,6 @@
 ---
 title: "RemoteOpenPort Job"
-description: "RemoteOpenPort Job"
+description: "Learn how the Access Analyzer RemoteOpenPort job runs netstat remotely to gather available port information on targeted hosts, plus its query and analysis task."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Target Server Considerations"
-description: "Target Server Considerations"
+description: "Learn the isolation, Windows Server OS, virtual machine, and 100 Mbps bandwidth requirements for target servers in an Identity Recovery forest recovery."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Host Inventory Data Grid"
-description: "Host Inventory Data Grid"
+description: "Review host inventory data in the Enterprise Auditor Host Management data grid, including inventory state, operating system, and host roles."
 sidebar_position: 10
 ---
 

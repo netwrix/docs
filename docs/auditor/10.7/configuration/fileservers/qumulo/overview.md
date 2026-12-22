@@ -1,6 +1,6 @@
 ---
 title: "Qumulo"
-description: "Qumulo"
+description: "Configure audit for Qumulo in Netwrix Auditor, set the Remote Syslog address and port, and see which file and folder actions are collected."
 sidebar_position: 50
 ---
 

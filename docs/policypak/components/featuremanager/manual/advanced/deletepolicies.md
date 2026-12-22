@@ -1,6 +1,6 @@
 ---
 title: "Deleting Policies"
-description: "Deleting Policies"
+description: "Learn how to delete a PolicyPak policy by right-clicking it and selecting Delete Policy, and why deleting doesn't revert the current state on the machine."
 sidebar_position: 10
 ---
 

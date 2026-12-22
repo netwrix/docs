@@ -1,6 +1,6 @@
 ---
 title: "Correlate Resources"
-description: "Correlate Resources"
+description: "Create correlation rules in Usercube to match accounts to their owners, set confidence rates, and verify the results."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Oracle Database Ports"
-description: "Oracle Database Ports"
+description: "Review the protocols and ports Netwrix Auditor for Oracle Database needs, including TCP 1521 and 2484 to the Oracle Database Server and UDP 53 for DNS."
 sidebar_position: 10
 ---
 

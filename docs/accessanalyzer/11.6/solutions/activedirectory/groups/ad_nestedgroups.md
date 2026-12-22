@@ -1,6 +1,6 @@
 ---
 title: "AD_NestedGroups Job"
-description: "AD_NestedGroups Job"
+description: "Use the Access Analyzer AD_NestedGroups Job to find nested groups in Active Directory, see their levels of nesting, and review the Nested Groups report."
 sidebar_position: 90
 ---
 

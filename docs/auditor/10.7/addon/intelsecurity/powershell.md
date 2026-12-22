@@ -1,6 +1,6 @@
 ---
 title: "Run the Add-On with PowerShell"
-description: "Run the Add-On with PowerShell"
+description: "Run the Netwrix Auditor add-on for Intel Security from Windows PowerShell, add script parameters, and learn how filters affect Activity Records."
 sidebar_position: 30
 ---
 

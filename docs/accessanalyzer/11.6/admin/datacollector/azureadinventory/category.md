@@ -1,6 +1,6 @@
 ---
 title: "AzureADInventory: Category"
-description: "AzureADInventory: Category"
+description: "Choose which Inventory task to perform in Access Analyzer: Scan Entra ID to import objects into the SQL Server database, or Remove Tables."
 sidebar_position: 30
 ---
 

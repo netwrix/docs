@@ -1,6 +1,6 @@
 ---
 title: "Functional scope"
-description: "Functional scope"
+description: "See what the Password Secure Web Application covers, from global settings and user rights to the password, tag system, roles, forms, and logbook modules."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Active Directory App for Splunk"
-description: "Active Directory App for Splunk"
+description: "Install the Netwrix Active Directory App for Splunk and configure a UDP data input so Threat Prevention can send Active Directory events to Splunk."
 sidebar_position: 20
 ---
 

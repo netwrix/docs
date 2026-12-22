@@ -1,6 +1,6 @@
 ---
 title: "Suppress Windows Explorer Activity"
-description: "Suppress Windows Explorer Activity"
+description: "Learn why File Explorer preview reads show up as user activity and which Activity Monitor options suppress excessive directory traversal and file read events."
 sidebar_position: 10
 ---
 

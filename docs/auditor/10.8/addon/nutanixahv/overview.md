@@ -1,6 +1,6 @@
 ---
 title: "Nutanix AHV"
-description: "Nutanix AHV"
+description: "Learn how the Netwrix Auditor add-on collects Nutanix activity data with Syslog and REST API, and check its prerequisites and upgrade path."
 sidebar_position: 150
 ---
 

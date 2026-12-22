@@ -1,6 +1,6 @@
 ---
 title: "Windows"
-description: "Windows"
+description: "Add an Agent's Windows host to Activity Monitor, choose protocols and file operations to monitor, and send activity to a log file or Syslog server."
 sidebar_position: 160
 ---
 

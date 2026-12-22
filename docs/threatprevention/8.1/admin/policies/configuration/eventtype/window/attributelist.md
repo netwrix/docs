@@ -1,6 +1,6 @@
 ---
 title: "Attribute List Window"
-description: "Attribute List Window"
+description: "Select Active Directory attributes to include or exclude in a Threat Prevention policy filter by connecting to a server and fetching its schema attributes."
 sidebar_position: 20
 ---
 

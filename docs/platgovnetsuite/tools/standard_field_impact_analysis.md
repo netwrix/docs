@@ -1,6 +1,6 @@
 ---
 title: "Standard Field Impact Analysis"
-description: "Standard Field Impact Analysis"
+description: "Run the Standard Field Impact Analysis tool in Strongpoint to find customizations that use a standard field, filtered by customization type and script ID."
 sidebar_position: 20
 ---
 

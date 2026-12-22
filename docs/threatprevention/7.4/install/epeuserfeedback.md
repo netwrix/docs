@@ -1,6 +1,6 @@
 ---
 title: "EPE User Feedback Module"
-description: "EPE User Feedback Module"
+description: "Install the optional EPE User Feedback module for Threat Prevention to show end users why a password was rejected, and edit the login screen text in the GPO."
 sidebar_position: 60
 ---
 

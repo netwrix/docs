@@ -1,6 +1,6 @@
 ---
 title: "Java: How to disable prompt \"You Java version is insecure\"?"
-description: "Java: How to disable prompt \"You Java version is insecure\"?"
+description: "Learn how to hide the insecure Java version warning in PolicyPak by selecting Enable – hide warning and run with protection, in the Java 7 Pak or Java 8 Pak."
 sidebar_position: 410
 ---
 

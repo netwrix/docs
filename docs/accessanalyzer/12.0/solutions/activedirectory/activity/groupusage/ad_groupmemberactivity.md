@@ -1,6 +1,6 @@
 ---
 title: "AD_GroupMemberActivity Job"
-description: "AD_GroupMemberActivity Job"
+description: "Learn how the Access Analyzer AD_GroupMemberActivity Job analyzes AD actions by group members and how to customize the admin group SIDs it uses."
 sidebar_position: 30
 ---
 

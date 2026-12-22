@@ -1,6 +1,6 @@
 ---
 title: "Additional Configuration Wizard Information"
-description: "Additional Configuration Wizard Information"
+description: "Learn how the PolicyPak DesignStudio Configuration Wizard handles multiple detected changes, asks you to re-try an item, and uses linked label selection."
 sidebar_position: 50
 ---
 

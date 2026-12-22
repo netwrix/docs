@@ -1,6 +1,6 @@
 ---
 title: "SelectPersonasByFilterQueryHandlerSetting"
-description: "SelectPersonasByFilterQueryHandlerSetting"
+description: "Learn how to use the SelectPersonasByFilterQueryHandlerSetting in Identity Manager to filter the entity type used by the authentication mechanism."
 sidebar_position: 110
 ---
 

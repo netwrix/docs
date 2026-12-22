@@ -1,6 +1,6 @@
 ---
 title: "User Login After First Launch"
-description: "User Login After First Launch"
+description: "Learn how users log into Netwrix Threat Manager after installation, locally on the default port or through the Web Console on port 8082."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Applies To Tab"
-description: "Applies To Tab"
+description: "Set the scope of analysis rules in Enterprise Auditor by choosing source data, a time window, and which hosts the rules apply to."
 sidebar_position: 30
 ---
 

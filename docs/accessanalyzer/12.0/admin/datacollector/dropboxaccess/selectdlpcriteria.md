@@ -1,6 +1,6 @@
 ---
 title: "DropboxAccess: Select DLP Criteria"
-description: "DropboxAccess: Select DLP Criteria"
+description: "Select which system and user criteria Access Analyzer uses to search for sensitive data, and use the Edit button to create or customize user-defined criteria."
 sidebar_position: 70
 ---
 
@@ -21,5 +21,5 @@ The table contains the following types of criteria:
 
 Use the **Edit** button to access the Criteria Editor, where you can create or customize
 user-defined criteria. See the
-[Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitivedatadiscovery/criteriaeditor/overview.md) topic
+[Sensitive Data Criteria Editor](/docs/accessanalyzer/12.0/sensitive-data-discovery/criteriaeditor/overview.md) topic
 for additional information.

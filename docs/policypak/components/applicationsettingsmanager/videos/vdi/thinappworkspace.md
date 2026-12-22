@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak and VMware Horizon Workspace Applications and ThinApp Entitled Packages"
-description: "PolicyPak and VMware Horizon Workspace Applications and ThinApp Entitled Packages"
+description: "Learn how Netwrix PolicyPak manages and locks down settings in ThinApp applications delivered by VMware Horizon Workspace, such as Adobe Reader and Firefox."
 sidebar_position: 60
 ---
 # PolicyPak and VMware Horizon Workspace Applications and ThinApp Entitled Packages

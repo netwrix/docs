@@ -1,6 +1,6 @@
 ---
 title: "Tasks"
-description: "Tasks"
+description: "Learn how Usercube tasks work, including transactional and idempotent design, single responsibility, and the complete and incremental modes used inside jobs."
 sidebar_position: 10
 ---
 

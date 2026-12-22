@@ -1,6 +1,6 @@
 ---
 title: "CreateConnectorSynchroIncremental"
-description: "CreateConnectorSynchroIncremental"
+description: "Generate an Incremental synchronization job for a connector in Identity Manager, with properties, child elements, and an XML example."
 sidebar_position: 70
 ---
 

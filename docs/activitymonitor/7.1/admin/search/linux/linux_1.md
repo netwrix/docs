@@ -1,6 +1,6 @@
 ---
 title: "Linux Search Results"
-description: "Linux Search Results"
+description: "Read Linux search results in Activity Monitor: check search status, filter, sort, and export events, and see what each results column shows."
 sidebar_position: 10
 ---
 

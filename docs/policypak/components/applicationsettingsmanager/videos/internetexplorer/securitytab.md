@@ -1,6 +1,6 @@
 ---
 title: "Manage Internet Explorer Security tab"
-description: "Manage Internet Explorer Security tab"
+description: "Learn how to use Netwrix PolicyPak Application Manager to set a Custom level for Local intranet and assign sites to zones in Replace or Merge mode."
 sidebar_position: 80
 ---
 # Manage Internet Explorer Security tab

@@ -1,6 +1,6 @@
 ---
 title: "Jobs"
-description: "Jobs"
+description: "Learn how to define a job with the Job tag in Identity Manager to orchestrate tasks together and perform specific actions, with task types as child elements."
 sidebar_position: 50
 ---
 

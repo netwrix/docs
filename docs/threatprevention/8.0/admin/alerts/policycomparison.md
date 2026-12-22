@@ -1,6 +1,6 @@
 ---
 title: "Policy Comparison Window"
-description: "Policy Comparison Window"
+description: "Compare the old and new xml of an edited policy in Threat Prevention, and set a third party comparison tool in place of the default fc.exe."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Job Properties"
-description: "Job Properties"
+description: "Configure a job individually in Access Analyzer through its tabs, including General, Performance, and Storage, or view its XML file."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Configure Cisco IOS Devices"
-description: "Configure Cisco IOS Devices"
+description: "Manually configure logging timestamp, logging trap, and logging host on a Cisco IOS device so Netwrix Auditor can collect syslog events."
 sidebar_position: 30
 ---
 

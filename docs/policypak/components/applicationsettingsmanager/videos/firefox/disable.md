@@ -1,6 +1,6 @@
 ---
 title: "Disable the following about:config, about:addons, pages, Developer Menu, and any Preferences in one click"
-description: "Disable the following about:config, about:addons, pages, Developer Menu, and any Preferences in one click"
+description: "Watch how PolicyPak hides about:config, about:addons, the Australis button, and Search, Content, and Application preferences in Firefox with one click."
 sidebar_position: 70
 ---
 # Disable the following about:config, about:addons, pages, Developer Menu, and any Preferences in one click

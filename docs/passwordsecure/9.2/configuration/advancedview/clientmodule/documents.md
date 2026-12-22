@@ -1,6 +1,6 @@
 ---
 title: "Documents"
-description: "Documents"
+description: "Learn how Netwrix Password Secure stores documents in the encrypted database or links files, selects uploads by drag & drop, and restores historical versions."
 sidebar_position: 20
 ---
 

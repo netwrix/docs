@@ -1,6 +1,6 @@
 ---
 title: "FS_MostActiveUsers Job"
-description: "FS_MostActiveUsers Job"
+description: "Learn how the Access Analyzer FS_MostActiveUsers job reports on the most active users, with its Last 30 Days analysis task and Most Active Users report."
 sidebar_position: 30
 ---
 

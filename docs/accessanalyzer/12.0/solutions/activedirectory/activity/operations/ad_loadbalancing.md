@@ -1,6 +1,6 @@
 ---
 title: "AD_LoadBalancing Job"
-description: "AD_LoadBalancing Job"
+description: "Use the Access Analyzer AD_LoadBalancing Job to see what percent of LDAP, Replication, Authentication, and Changes traffic each domain controller handles."
 sidebar_position: 40
 ---
 

@@ -8,7 +8,7 @@ sidebar_position: 3
 
 The Agents page lists every AI agent discovered across connected sources. Use it to find an agent, see what it can reach and who owns it, and work through its issues.
 
-![Agents page with the Agents, High risk, Issues, Newly discovered, and Can reach outside the company cards, the Agents list and Agent reach switch, the search box, and the agents table](/images/1secureaisecurity/pages/agents-page.webp)
+![Agents page with the Agents card, the Critical and high risk card, the Issues, New, and Can reach outside the company cards, the Insights, the Agent list and Agent reach switch, the search box, and the agents table](/images/1secureaisecurity/pages/agents-page.webp)
 
 ## Cards
 
@@ -52,6 +52,8 @@ Select a row to open the agent's drawer. It shows the agent's name, its platform
 | Issues | The agent's open issues. An agent with none reads "No open issues." |
 | Reach | What the agent can reach through its own grants and the identities it acts as, as a picture. |
 | Activity | The agent's history, such as when 1Secure discovered it, when it was created, and the permissions and owners added. |
+
+**Export audit trail**, in the drawer's **More actions** menu, downloads a CSV file with every entry the **Activity** tab lists, newest first.
 
 ### Next step
 

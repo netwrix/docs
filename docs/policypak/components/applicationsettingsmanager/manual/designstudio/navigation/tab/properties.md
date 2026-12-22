@@ -1,6 +1,6 @@
 ---
 title: "Properties"
-description: "Properties"
+description: "See how an element is set on the Properties tab in PolicyPak, which appears automatically when you select an element in the main pane."
 sidebar_position: 20
 ---
 

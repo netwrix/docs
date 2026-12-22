@@ -1,6 +1,6 @@
 ---
 title: "Configure Advanced Audit Policies"
-description: "Configure Advanced Audit Policies"
+description: "Use advanced audit policies instead of basic domain policies to collect Logon Activity changes with more granularity in Auditor."
 sidebar_position: 30
 ---
 

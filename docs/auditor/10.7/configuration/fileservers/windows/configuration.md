@@ -1,6 +1,6 @@
 ---
 title: "Configure the Back up Files and Directories Policy"
-description: "Configure the Back up Files and Directories Policy"
+description: "Set the Back up files and directories policy for an account in Auditor using the Local Security Policy snap-in or the Group Policy Management console."
 sidebar_position: 80
 ---
 

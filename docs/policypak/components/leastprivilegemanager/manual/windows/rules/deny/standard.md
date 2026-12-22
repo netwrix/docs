@@ -1,6 +1,6 @@
 ---
 title: "Denying Standard Applications"
-description: "Denying Standard Applications"
+description: "Learn how to deny applications in PolicyPak Least Privilege Manager by creating a rule type, picking a Signature Condition, and setting Deny execution."
 sidebar_position: 10
 ---
 

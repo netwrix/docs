@@ -27,7 +27,7 @@ Runtime Details:
 :::note
 This job applies labels by using the PurviewInformationProtection PowerShell module. The File System
 solution scans for labels separately, using the MIP File SDK. See the
-[Microsoft Information Protection Target Requirements](/docs/accessanalyzer/12.0/requirements/filesystem/filesystems/microsoftinformationprotection.md)
+[Microsoft Information Protection Target Requirements](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/filesystems/microsoftinformationprotection.md)
 topic for scan prerequisites. Use the [FS_MIPLabels Job](/docs/accessanalyzer/12.0/solutions/filesystem/content/tags/fs_miplabels.md)
 to report on the labels after a scan.
 :::
@@ -44,7 +44,7 @@ Complete the following before running the job:
   module
 - Register an application in Microsoft Entra ID for use with the `Set-Authentication` cmdlet. The
   application you created in the
-  [Create a Service Principal Account](/docs/accessanalyzer/12.0/requirements/filesystem/filesystems/microsoftinformationprotection.md#create-a-service-principal-account)
+  [Create a Service Principal Account](/docs/accessanalyzer/12.0/solutions/filesystem/requirements/filesystems/microsoftinformationprotection.md#create-a-service-principal-account)
   section already has the required permissions, and you can reuse it. See the
   [Microsoft documentation](https://learn.microsoft.com/en-us/powershell/azure/aip/setup-information-protection-client-powershell#create-and-configure-microsoft-entra-applications-for-set-authentication)
   for the required configuration.

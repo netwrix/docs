@@ -1,6 +1,6 @@
 ---
 title: "Modules"
-description: "Modules"
+description: "Configure Usercube modules in appsettings.json for credentials protection with Azure Key Vault or CyberArk, and for logging with QRadar."
 sidebar_position: 50
 ---
 

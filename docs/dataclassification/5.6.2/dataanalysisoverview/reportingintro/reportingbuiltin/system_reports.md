@@ -1,6 +1,6 @@
 ---
 title: "System Reports"
-description: "System Reports"
+description: "Browse the built-in Data Classification system reports, such as Files Skipped, iFilters Detected, Term Links, Taxonomy Log, and Source Statistics."
 sidebar_position: 50
 ---
 

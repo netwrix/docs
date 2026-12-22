@@ -1,6 +1,6 @@
 ---
 title: "Main menu"
-description: "Main menu"
+description: "Learn how the Password Secure Main menu (Backstage menu) works and find its General, Backup, License, and Advanced settings, usable in any module."
 sidebar_position: 90
 ---
 

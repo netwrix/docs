@@ -1,6 +1,6 @@
 ---
 title: "AD_MachineOwners Job"
-description: "AD_MachineOwners Job"
+description: "Learn how the Access Analyzer AD_MachineOwners Job identifies the owner of a host, with its analysis tasks, result tables, and Machine Owners report."
 sidebar_position: 50
 ---
 

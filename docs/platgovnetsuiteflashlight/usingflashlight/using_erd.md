@@ -1,6 +1,6 @@
 ---
 title: "Using the ERD"
-description: "Using the ERD"
+description: "Use the Flashlight Entity-Relationship Diagram (ERD) to select a record type and see each field's owner, Script ID, and related workflows, forms, and scripts."
 sidebar_position: 20
 ---
 

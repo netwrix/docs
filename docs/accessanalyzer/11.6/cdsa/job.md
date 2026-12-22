@@ -1,6 +1,6 @@
 ---
 title: "CDSA Job"
-description: "CDSA Job"
+description: "Add the CDSA Job in Access Analyzer to generate PowerPoint files for live delivery or printable PDFs, with Classic and ePHI Security Assessment slide shows."
 sidebar_position: 10
 ---
 

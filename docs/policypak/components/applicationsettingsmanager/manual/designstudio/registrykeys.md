@@ -1,6 +1,6 @@
 ---
 title: "Applying Settings within Multiple Registry Keys"
-description: "Applying Settings within Multiple Registry Keys"
+description: "Learn how to use an asterisk in place of the username so PolicyPak applies a captured setting across all subkeys in an application's profiles key."
 sidebar_position: 110
 ---
 

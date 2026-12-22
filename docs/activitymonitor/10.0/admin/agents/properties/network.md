@@ -1,6 +1,6 @@
 ---
 title: "Network Tab"
-description: "Network Tab"
+description: "Choose the network interface that NAS devices or API Server users use to connect to an Activity Monitor agent, or keep the default Auto Detect setting."
 sidebar_position: 130
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Deployment Procedure"
-description: "Deployment Procedure"
+description: "Install the Netwrix Auditor add-on for Azure Files, set up audit logging and a storage account, and configure the add-on with a Connection String."
 sidebar_position: 10
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Baseline"
-description: "Baseline"
-sidebar_position: 90
+description: "Learn how Netwrix Change Tracker captures a Baseline Source device to build a Gold Build Standard and track configuration drift across other devices."
+sidebar_position: 80
 ---
 
 # Baseline

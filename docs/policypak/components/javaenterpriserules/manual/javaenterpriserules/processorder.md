@@ -1,6 +1,6 @@
 ---
 title: "Checking the Processing Order"
-description: "Checking the Processing Order"
+description: "Learn how multiple GPOs with PolicyPak Java Rules Manager policies apply cumulatively and which Group Policy wins when a conflict occurs."
 sidebar_position: 50
 ---
 

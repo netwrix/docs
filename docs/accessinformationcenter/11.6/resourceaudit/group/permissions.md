@@ -1,6 +1,6 @@
 ---
 title: "Permissions Report"
-description: "Permissions Report"
+description: "View the Permissions report in Access Information Center to see every resource where a group has direct or inherited permissions, plus rights and masks."
 sidebar_position: 120
 ---
 

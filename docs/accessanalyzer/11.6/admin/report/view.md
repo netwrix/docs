@@ -1,6 +1,6 @@
 ---
 title: "Viewing Generated Reports"
-description: "Viewing Generated Reports"
+description: "Learn how to view generated reports in Enterprise Auditor, either in a job's Results node or as published reports in the Web Console."
 sidebar_position: 40
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Report Settings Tab"
-description: "Report Settings Tab"
+description: "Configure how Enterprise Auditor reports from a job are published, using default settings or custom Email settings with multiple addresses for the job."
 sidebar_position: 40
 ---
 

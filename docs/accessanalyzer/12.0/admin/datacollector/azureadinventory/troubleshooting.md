@@ -1,6 +1,6 @@
 ---
 title: "Troubleshooting AzureADInventory Data Collector"
-description: "Troubleshooting AzureADInventory Data Collector"
+description: "Clear AzureADInventory standard reference tables and fix timeout and closed connection errors in Access Analyzer by changing job XML parameters."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AzureADInventory Data Collector"
-description: "AzureADInventory Data Collector"
+description: "Use the AzureADInventory Data Collector in Enterprise Auditor to catalog Microsoft Entra ID users and groups, and review its ports and permissions."
 sidebar_position: 70
 ---
 

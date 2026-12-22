@@ -1,6 +1,6 @@
 ---
 title: "Action Service Install"
-description: "Action Service Install"
+description: "Install the Privilege Secure Action Service on a remote server, then set up the key exchange and register it with the Privilege Secure server."
 sidebar_position: 20
 ---
 

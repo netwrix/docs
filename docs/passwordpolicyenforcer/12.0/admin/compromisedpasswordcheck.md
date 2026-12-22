@@ -1,6 +1,6 @@
 ---
 title: "Password Scanner"
-description: "Password Scanner"
+description: "Configure the Password Scanner in Password Policy Enforcer to find compromised, reused, or blank passwords, email users, force changes, and schedule scans."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Bindings"
-description: "Bindings"
+description: "Learn the Identity Manager binding syntax for XML attributes, including how to write a path through the entity model and handle type inheritance."
 sidebar_position: 30
 ---
 

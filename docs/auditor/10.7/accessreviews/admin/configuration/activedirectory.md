@@ -1,6 +1,6 @@
 ---
 title: "Active Directory Page"
-description: "Active Directory Page"
+description: "Set up the Active Directory service account for Access Reviews, add authentication domains, and update the account password."
 sidebar_position: 20
 ---
 

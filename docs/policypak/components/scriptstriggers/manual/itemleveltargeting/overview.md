@@ -1,6 +1,6 @@
 ---
 title: "Using Item-Level Targeting with Collections and Policies"
-description: "Using Item-Level Targeting with Collections and Policies"
+description: "Learn how to set Item-Level Targeting on collections and policies in Netwrix PolicyPak Scripts & Triggers Manager to control where each policy applies."
 sidebar_position: 40
 ---
 

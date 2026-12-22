@@ -1,6 +1,6 @@
 ---
 title: "Select Computers Window"
-description: "Select Computers Window"
+description: "Choose computers for Agent deployment in Threat Prevention by adding a single host, browsing Active Directory, or importing a text or CSV file."
 sidebar_position: 10
 ---
 

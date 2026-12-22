@@ -1,6 +1,6 @@
 ---
 title: "EWSMailbox FW: BodyOptions"
-description: "EWSMailbox FW: BodyOptions"
+description: "Use the BodyOptions page of the EWSMailbox Filter Wizard in Access Analyzer to select the message size unit: KB, MB, or GB."
 sidebar_position: 40
 ---
 

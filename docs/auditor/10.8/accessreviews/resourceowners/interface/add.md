@@ -1,6 +1,6 @@
 ---
 title: "Add New Resource Wizard"
-description: "Add New Resource Wizard"
+description: "Use the Add new resource wizard in Auditor to select a File System, SharePoint, or group resource, assign owners from Active Directory, and add a description."
 sidebar_position: 10
 ---
 

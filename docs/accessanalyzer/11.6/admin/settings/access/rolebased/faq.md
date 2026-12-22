@@ -1,6 +1,6 @@
 ---
 title: "Role Based Access: FAQ"
-description: "Role Based Access: FAQ"
+description: "Find answers about Role Based Access in Enterprise Auditor, including locked jobs, role changes, the Schedule Service Account, and AD groups."
 sidebar_position: 90
 ---
 

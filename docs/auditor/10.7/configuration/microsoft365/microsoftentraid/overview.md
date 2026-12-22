@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID"
-description: "Microsoft Entra ID"
+description: "Configure audit settings for Microsoft Entra ID in Netwrix Auditor, and see the monitored object types, attributes, and MS Graph data sources collected."
 sidebar_position: 10
 ---
 

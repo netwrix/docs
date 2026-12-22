@@ -1,6 +1,6 @@
 ---
 title: "Windows Server Target Actions"
-description: "Windows Server Target Actions"
+description: "Configure Threat Manager playbook actions for Windows servers to close SMB sessions, create Windows Firewall rules, and disable user Remote Desktop access."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "User menu"
-description: "User menu"
+description: "Learn what the Netwrix Password Secure Web Application user menu offers, including Settings, Bin, Help, Basic view, Lock, and Log out."
 sidebar_position: 10
 ---
 

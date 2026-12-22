@@ -1,6 +1,6 @@
 ---
 title: "Discovery of Untrusted Standard Apps"
-description: "Discovery of Untrusted Standard Apps"
+description: "Learn how the Audit untrusted applications item in SecureRun™ generates Event 6210 to show which apps would be blocked once SecureRun™ is turned on."
 sidebar_position: 30
 ---
 

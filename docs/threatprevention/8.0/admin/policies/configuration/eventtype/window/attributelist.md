@@ -1,6 +1,6 @@
 ---
 title: "Attribute List Window"
-description: "Attribute List Window"
+description: "Use the Threat Prevention Attribute List window to connect to a server, select Active Directory attributes, and add them to a policy filter."
 sidebar_position: 20
 ---
 

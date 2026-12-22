@@ -1,6 +1,6 @@
 ---
 title: "Finalize the Installation"
-description: "Finalize the Installation"
+description: "Finish the Identity Manager agent installation: install the ASP.Net Runtime hosting bundle and adjust the configuration for a proxy."
 sidebar_position: 50
 ---
 

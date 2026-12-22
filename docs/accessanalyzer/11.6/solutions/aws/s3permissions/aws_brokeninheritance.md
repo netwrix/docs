@@ -1,6 +1,6 @@
 ---
 title: "AWS_BrokenInheritance Job"
-description: "AWS_BrokenInheritance Job"
+description: "See how the Access Analyzer AWS_BrokenInheritance job finds AWS S3 bucket permissions set directly on objects, with its analysis tasks and report."
 sidebar_position: 10
 ---
 

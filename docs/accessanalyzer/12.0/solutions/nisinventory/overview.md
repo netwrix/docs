@@ -1,6 +1,6 @@
 ---
 title: ".NIS Inventory Solution"
-description: ".NIS Inventory Solution"
+description: "Learn how the Access Analyzer .NIS Inventory Solution collects NIS domain user and group membership, with supported platforms, permissions, and ports."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "Access Analyzer jobs collect NFS and Samba configuration information to identify and categorize risk in audited Unix and Linux environments."
 sidebar_position: 10
 ---
 

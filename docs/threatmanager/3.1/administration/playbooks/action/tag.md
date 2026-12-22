@@ -1,6 +1,6 @@
 ---
 title: "Tag Threat Actions"
-description: "Tag Threat Actions"
+description: "Learn how to use Threat Manager actions to add or remove tags on objects associated with a threat and add or remove a user from a blocking policy."
 sidebar_position: 40
 ---
 

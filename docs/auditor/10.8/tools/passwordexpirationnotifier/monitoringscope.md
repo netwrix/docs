@@ -1,6 +1,6 @@
 ---
 title: "Password Expiration Monitoring Scope"
-description: "Password Expiration Monitoring Scope"
+description: "Exclude OUs from password expiration monitoring and alerting in Netwrix Auditor by editing the omitoulist.txt file, with wildcard and comment support."
 sidebar_position: 20
 ---
 

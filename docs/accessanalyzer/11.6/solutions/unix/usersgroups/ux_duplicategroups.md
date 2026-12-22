@@ -1,6 +1,6 @@
 ---
 title: "UX_DuplicateGroups Job"
-description: "UX_DuplicateGroups Job"
+description: "Use the Access Analyzer UX_DuplicateGroups job to find duplicate Unix or Linux groups with the same membership, and review the analysis tasks and report."
 sidebar_position: 20
 ---
 

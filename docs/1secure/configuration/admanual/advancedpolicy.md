@@ -1,6 +1,6 @@
 ---
 title: "Configure Advanced Audit Policies"
-description: "Configure Advanced Audit Policies"
+description: "Set advanced audit policies so 1Secure can track Active Directory account and group changes and the workstations behind them."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Uploading the Script and Package"
-description: "Uploading the Script and Package"
+description: "Upload the epp_change_ip.sh script and the Endpoint Protector Client package in Jamf, and set the server FQDN, department code, and port."
 sidebar_position: 20
 ---
 

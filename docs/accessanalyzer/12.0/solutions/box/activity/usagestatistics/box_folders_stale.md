@@ -1,6 +1,6 @@
 ---
 title: "Box_Folders_Stale Job"
-description: "Box_Folders_Stale Job"
+description: "Identify Box folders with no activity in the last 30 days in Access Analyzer, and review the analysis tasks and Stale Folders report."
 sidebar_position: 20
 ---
 

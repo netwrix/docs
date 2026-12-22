@@ -1,6 +1,6 @@
 ---
 title: "Access Policy Page"
-description: "Access Policy Page"
+description: "Use the Privilege Secure Access Policies page to view, search, create, and delete access policies and link users, activities, resources, and credentials."
 sidebar_position: 10
 ---
 

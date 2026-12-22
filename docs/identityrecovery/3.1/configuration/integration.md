@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Integrations Page"
-description: "Netwrix Integrations Page"
+description: "Connect Identity Recovery to Netwrix Threat Prevention by entering the SQL Server, choosing authentication, testing the connection, and adding accounts."
 sidebar_position: 40
 ---
 

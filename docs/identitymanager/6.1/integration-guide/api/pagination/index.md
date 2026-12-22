@@ -1,6 +1,6 @@
 ---
 title: "Pagination"
-description: "Pagination"
+description: "Use the PageSize and ContinuationToken parameters in Identity Manager to paginate functions that return a list of items."
 sidebar_position: 30
 ---
 

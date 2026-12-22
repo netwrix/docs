@@ -1,6 +1,6 @@
 ---
 title: "Add-On Parameters"
-description: "Add-On Parameters"
+description: "Learn how to edit Settings.xml to set the Auditor Server endpoint, UDP port, plan name, event store path, and log level for the add-on."
 sidebar_position: 10
 ---
 

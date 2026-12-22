@@ -1,6 +1,6 @@
 ---
 title: "Modify the Identity Data Model"
-description: "Modify the Identity Data Model"
+description: "Update the identity data model in Usercube by running a data model scan that suggests removing empty properties, then verify the changes."
 sidebar_position: 10
 ---
 

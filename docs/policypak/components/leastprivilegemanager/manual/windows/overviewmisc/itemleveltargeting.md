@@ -1,6 +1,6 @@
 ---
 title: "Item-Level Targeting with Collections and Policies"
-description: "Item-Level Targeting with Collections and Policies"
+description: "Learn how to set Item-Level Targeting on PolicyPak Least Privilege Manager collections and policies so rules apply only when your chosen conditions are true."
 sidebar_position: 70
 ---
 

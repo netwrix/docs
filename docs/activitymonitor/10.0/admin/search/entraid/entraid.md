@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Entra ID Search Query"
-description: "Microsoft Entra ID Search Query"
+description: "Search Microsoft Entra ID activity recorded to a File output in Activity Monitor, scoping results with user, audit event, sign-in, and location filters."
 sidebar_position: 40
 ---
 

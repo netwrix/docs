@@ -1,6 +1,6 @@
 ---
 title: "Version 8.16.1.29875"
-description: "Version 8.16.1.29875"
+description: "Release notes for Password Secure 8.16.1.29875: new email notification for user password changes, plus fixes for FullClient, Server, and Server Manager."
 sidebar_position: 130
 ---
 

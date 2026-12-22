@@ -1,5 +1,6 @@
 ---
 title: "ProvisioningEntityInstance"
+description: "Retrieve all policies that match a query, or a single policy by identifier, in Identity Manager, with page size and PostCondition options."
 sidebar_position: 7
 ---
 

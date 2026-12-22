@@ -1,6 +1,6 @@
 ---
 title: "Chrome Policies don't appear to work when using PolicyPak Cloud."
-description: "Chrome Policies don't appear to work when using PolicyPak Cloud."
+description: "Find out why Chrome policies aren't delivered by Netwrix PolicyPak Application Manager with PolicyPak Cloud when machines aren't domain joined."
 sidebar_position: 40
 ---
 

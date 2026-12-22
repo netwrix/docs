@@ -1,6 +1,6 @@
 ---
 title: "AD_ServiceAccounts Job"
-description: "AD_ServiceAccounts Job"
+description: "Learn how the Access Analyzer AD_ServiceAccounts Job identifies service accounts vulnerable to Kerberoasting when RC4 is the highest encryption type."
 sidebar_position: 60
 ---
 

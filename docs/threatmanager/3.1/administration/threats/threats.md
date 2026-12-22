@@ -1,6 +1,6 @@
 ---
 title: "Threats Page"
-description: "Threats Page"
+description: "Use the Threat Manager Threats page to investigate detected threats, filter them by type, level, tag, host, user, or status, and edit a threat's status."
 sidebar_position: 30
 ---
 

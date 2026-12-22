@@ -1,6 +1,6 @@
 ---
 title: "Copilot"
-description: "Copilot"
+description: "Learn how the Netwrix Auditor Add-On for Microsoft Copilot collects Copilot logs, its prerequisites, and how it sends Activity Records to Auditor."
 sidebar_position: 70
 ---
 

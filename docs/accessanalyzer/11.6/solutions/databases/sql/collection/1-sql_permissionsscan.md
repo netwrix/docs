@@ -1,6 +1,6 @@
 ---
 title: "1-SQL_PermissionsScan"
-description: "1-SQL_PermissionsScan"
+description: "Learn how the Access Analyzer 1-SQL_PermissionsScan job collects SQL server instance and database permissions and how to customize its query."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Prevent Users Running some commands with command lines"
-description: "Prevent Users Running some commands with command lines"
+description: "Learn how to use Netwrix PolicyPak Least Privilege Manager to deny execution of Chrome when users run it with the command-line argument --disable-extensions."
 sidebar_position: 70
 ---
 # Prevent Users Running some commands with command lines

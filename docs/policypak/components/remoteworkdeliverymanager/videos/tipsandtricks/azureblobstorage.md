@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak: Use Azure Blob Storage to Deploy and Patch your software"
-description: "PolicyPak: Use Azure Blob Storage to Deploy and Patch your software"
+description: "Learn how to upload software to Azure Blob Storage, deploy it with PolicyPak Remote Work Delivery Manager, and keep it updated by overwriting the file."
 sidebar_position: 20
 ---
 # PolicyPak: Use Azure Blob Storage to Deploy and Patch your software

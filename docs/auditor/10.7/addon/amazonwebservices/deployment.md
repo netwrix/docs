@@ -1,6 +1,6 @@
 ---
 title: "Choose Appropriate Execution Scenario"
-description: "Choose Appropriate Execution Scenario"
+description: "Run the Auditor add-on for Amazon Web Services on the Auditor Server or a remote computer, with current or specified user credentials."
 sidebar_position: 20
 ---
 

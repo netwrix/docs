@@ -1,6 +1,6 @@
 ---
 title: "DeployConfigurationTask"
-description: "DeployConfigurationTask"
+description: "Learn how Identity Manager retrieves configuration xml files from a folder to calculate the configuration items to insert, update, or delete."
 sidebar_position: 50
 ---
 

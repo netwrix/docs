@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Auditor v10.8 Documentation"
-description: "Netwrix Auditor v10.8 Documentation"
+description: "Explore Netwrix Auditor v10.8 documentation to learn how it detects insider threats, tracks changes, configurations, and access, and supports compliance audits."
 sidebar_position: 1
 ---
 

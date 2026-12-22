@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Compute-CorrelationKeys"
-description: "Usercube-Compute-CorrelationKeys"
+description: "Compute the values of all correlation keys in Usercube for all entity types or a list of entity types, or only for dirty resources."
 sidebar_position: 40
 ---
 

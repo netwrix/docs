@@ -1,6 +1,6 @@
 ---
 title: "Workflows"
-description: "Workflows"
+description: "Create, update, delete, and get activities in Identity Manager, and get activity instances and activityTemplates by identifier or query."
 sidebar_position: 160
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Seal overview"
-description: "Seal overview"
+description: "Use the Password Secure seal overview to check who can access a sealed data record and see the four seal states: sealed, release process, released, and broken."
 sidebar_position: 10
 ---
 

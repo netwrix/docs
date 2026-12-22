@@ -1,6 +1,6 @@
 ---
 title: "FileSystemOverview Job"
-description: "FileSystemOverview Job"
+description: "Learn how the Access Analyzer FileSystemOverview job gives an overview of all targeted file servers, which jobs it depends on, and what its report contains."
 sidebar_position: 130
 ---
 

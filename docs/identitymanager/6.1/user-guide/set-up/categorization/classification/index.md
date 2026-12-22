@@ -1,6 +1,6 @@
 ---
 title: "Classify Resources"
-description: "Classify Resources"
+description: "Create classification rules with a confidence rate in Usercube to assign resource types to uncorrelated resources, then verify the results."
 sidebar_position: 30
 ---
 

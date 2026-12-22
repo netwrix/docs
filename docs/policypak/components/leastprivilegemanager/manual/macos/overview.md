@@ -1,6 +1,6 @@
 ---
 title: "Least Privilege Manager (MacOS using PolicyPak Cloud)"
-description: "Least Privilege Manager (MacOS using PolicyPak Cloud)"
+description: "Learn supported versions, how to install the client, command line options, and mass installation tips for a Mac connected to PolicyPak Cloud."
 sidebar_position: 30
 ---
 

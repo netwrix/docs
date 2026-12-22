@@ -1,6 +1,6 @@
 ---
 title: "Users Tab for Access Certification"
-description: "Users Tab for Access Certification"
+description: "Review the users and groups in an access certification task in Privilege Secure, and add users and groups to a task before the reviewer certifies access."
 sidebar_position: 30
 ---
 

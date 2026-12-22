@@ -1,6 +1,6 @@
 ---
 title: "SQL: Filter"
-description: "SQL: Filter"
+description: "Use the Filter page in Access Analyzer to scope a query to specific databases or instances, manage connections, and add a custom filter."
 sidebar_position: 50
 ---
 

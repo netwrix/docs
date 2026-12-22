@@ -1,6 +1,6 @@
 ---
 title: "SIEM Tab"
-description: "SIEM Tab"
+description: "Configure a SIEM server and profiles in Netwrix Threat Prevention, assign them to events, and send alert notifications over UDP or TCP."
 sidebar_position: 30
 ---
 

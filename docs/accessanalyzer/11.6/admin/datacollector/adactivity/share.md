@@ -1,6 +1,6 @@
 ---
 title: "ADActivity: Share"
-description: "ADActivity: Share"
+description: "Set the UNC path to AD Activity archives on a Domain Controller share and include sub-directories when importing from a share in Enterprise Auditor."
 sidebar_position: 40
 ---
 

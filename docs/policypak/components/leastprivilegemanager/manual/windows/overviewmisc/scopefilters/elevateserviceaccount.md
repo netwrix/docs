@@ -1,6 +1,6 @@
 ---
 title: "Scenario 4: Elevating a Service Account"
-description: "Scenario 4: Elevating a Service Account"
+description: "Learn how PolicyPak lets you remove LOCAL SYSTEM from a service account and run its .exe with a custom token and only the privileges it needs."
 sidebar_position: 50
 ---
 

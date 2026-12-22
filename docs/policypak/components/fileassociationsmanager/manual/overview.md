@@ -1,6 +1,6 @@
 ---
 title: "File Associations Manager"
-description: "File Associations Manager"
+description: "Learn how PolicyPak File Associations Manager sets file extension and protocol associations, such as .pdf or MAILTO:, for Windows 10 applications."
 sidebar_position: 10
 ---
 
@@ -20,7 +20,7 @@ This is a self-imposed limitation by Microsoft on this Windows 10 feature.
 
 :::note
 Before reading this section, please ensure you have read
-[Installation Quick Start](/docs/policypak/gettingstarted/overviewinstall/overviewinstall.md), which will help you
+[Installation Quick Start](/docs/policypak/install/overviewinstall.md), which will help you
 learn to do the following:
 :::
 

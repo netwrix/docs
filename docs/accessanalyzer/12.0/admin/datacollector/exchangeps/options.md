@@ -1,6 +1,6 @@
 ---
 title: "ExchangePS: Options"
-description: "ExchangePS: Options"
+description: "Set message size units, result formatting, and multi-valued property handling for the ExchangePS Data Collector in Access Analyzer."
 sidebar_position: 110
 ---
 

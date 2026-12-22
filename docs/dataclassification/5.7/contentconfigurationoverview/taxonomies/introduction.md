@@ -1,6 +1,6 @@
 ---
 title: "Taxonomies"
-description: "Taxonomies"
+description: "Learn how Netwrix Data Classification taxonomies, terms, and rules (clues) work, and how to add and manage taxonomies in the web-based management console."
 sidebar_position: 5
 ---
 

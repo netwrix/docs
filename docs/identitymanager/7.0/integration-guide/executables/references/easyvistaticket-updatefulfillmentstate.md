@@ -1,6 +1,6 @@
 ---
 title: "Usercube-EasyVistaTicket-UpdateFulfillmentState"
-description: "Usercube-EasyVistaTicket-UpdateFulfillmentState"
+description: "Learn how to run this Identity Manager executable to set the fulfillment state of assigned resource types for closed or canceled EasyVista tickets."
 sidebar_position: 90
 ---
 

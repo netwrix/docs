@@ -1,6 +1,6 @@
 ---
 title: "IT Risk Assessment Dashboard"
-description: "IT Risk Assessment Dashboard"
+description: "Review Auditor IT risk levels in Users and Computers, Permissions, Data, and Infrastructure, adjust metric thresholds, and send results by email or PDF."
 sidebar_position: 10
 ---
 

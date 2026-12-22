@@ -1,6 +1,6 @@
 ---
 title: "How to Mitigate Windows Print Spooler Remote Code Execution Vulnerability (CVE-2021-34527)"
-description: "How to Mitigate Windows Print Spooler Remote Code Execution Vulnerability (CVE-2021-34527)"
+description: "Mitigate CVE-2021-34527 in PolicyPak by installing Microsoft updates, setting Point and Print Restrictions, and changing registry settings."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Add New Service Account Window"
-description: "Add New Service Account Window"
+description: "Learn how to add a new Service Account to a host resource in Privilege Secure, including the name, platform, Vault Connector, and authentication fields."
 sidebar_position: 80
 ---
 

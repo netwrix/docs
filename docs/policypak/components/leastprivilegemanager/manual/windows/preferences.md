@@ -1,6 +1,6 @@
 ---
 title: "Using Group Policy Preferences to Manage Local Admin Groups"
-description: "Using Group Policy Preferences to Manage Local Admin Groups"
+description: "Learn how to use Group Policy Preferences to clear local admin group members before deploying PolicyPak Least Privilege Manager to standard users."
 sidebar_position: 130
 ---
 

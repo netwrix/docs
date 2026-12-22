@@ -1,6 +1,6 @@
 ---
 title: "Configure a Parameterized Role"
-description: "Configure a Parameterized Role"
+description: "Learn how to reduce the number of roles in Usercube by configuring parameterized roles with a dimension and navigation rules, then verify them."
 sidebar_position: 80
 ---
 

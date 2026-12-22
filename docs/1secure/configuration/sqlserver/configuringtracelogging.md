@@ -1,6 +1,6 @@
 ---
 title: "Configure Trace Logging"
-description: "Configure Trace Logging"
+description: "Change the default SQL Server trace log location for Netwrix Auditor by editing the pathstotracelogs.txt file, with syntax and examples for multiple instances."
 sidebar_position: 30
 ---
 

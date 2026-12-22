@@ -1,6 +1,6 @@
 ---
 title: "Jira Field Mapping"
-description: "Jira Field Mapping"
+description: "Map a Jira field to a Netwrix Change Request with the Jira Field Mapping tool: find Jira API names, create a mapping record, and verify the result."
 sidebar_position: 10
 ---
 

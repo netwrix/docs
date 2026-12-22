@@ -1,6 +1,6 @@
 ---
 title: "Policy Properties"
-description: "Policy Properties"
+description: "Set a policy's name, notes, character set, and compliance level, and run a program on password change in Netwrix Password Policy Enforcer."
 sidebar_position: 40
 ---
 

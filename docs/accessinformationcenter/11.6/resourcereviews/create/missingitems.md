@@ -1,6 +1,6 @@
 ---
 title: "Missing Items Window"
-description: "Missing Items Window"
+description: "Find out why items appear in the Missing Items window when a resource list import in the Create Review or Edit Review wizards can't find items in the CSV file."
 sidebar_position: 20
 ---
 

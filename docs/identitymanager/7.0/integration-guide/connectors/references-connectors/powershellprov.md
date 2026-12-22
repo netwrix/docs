@@ -1,6 +1,6 @@
 ---
 title: "PowerShellProv"
-description: "PowerShellProv"
+description: "Set up the Identity Manager connector that runs a PowerShell script to create, update, and delete entities in a managed system."
 sidebar_position: 190
 ---
 

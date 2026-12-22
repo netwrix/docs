@@ -1,6 +1,6 @@
 ---
 title: "Report Options"
-description: "Report Options"
+description: "Learn how Query Settings work in Change Tracker built-in reports, including the Configuration Templates report, and how the Table of Contents option behaves."
 sidebar_position: 30
 ---
 

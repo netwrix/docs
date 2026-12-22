@@ -1,6 +1,6 @@
 ---
 title: "MySQL_SensitiveDataPermissions Job"
-description: "MySQL_SensitiveDataPermissions Job"
+description: "See all types of permissions on database objects containing sensitive data across targeted MySQL servers using Access Analyzer."
 sidebar_position: 20
 ---
 

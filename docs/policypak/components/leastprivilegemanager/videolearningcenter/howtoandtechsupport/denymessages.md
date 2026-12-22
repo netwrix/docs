@@ -1,6 +1,6 @@
 ---
 title: "Least Privilege Manager: Deny Messages"
-description: "Least Privilege Manager: Deny Messages"
+description: "Learn how Netwrix PolicyPak Least Privilege Manager lets you show a standard, custom, or no message when you deny a desktop or UWP application."
 sidebar_position: 50
 ---
 # Least Privilege Manager: Deny Messages

@@ -1,6 +1,6 @@
 ---
 title: "Install the Database"
-description: "Install the Database"
+description: "Create the Usercube database on SQL Server and initialize it with the Usercube.sql script using SQL Server Management Studio or the sqlcmd CLI."
 sidebar_position: 20
 ---
 

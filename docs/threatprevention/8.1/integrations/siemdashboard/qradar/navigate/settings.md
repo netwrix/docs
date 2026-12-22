@@ -1,6 +1,6 @@
 ---
 title: "Settings"
-description: "Settings"
+description: "Save the QRadar SEC token and add or remove Honey Accounts to monitor in the Active Directory App for QRadar used with Threat Prevention."
 sidebar_position: 110
 ---
 

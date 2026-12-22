@@ -1,6 +1,6 @@
 ---
 title: "Non-English Language Environments"
-description: "Non-English Language Environments"
+description: "Learn the SQL Server collation requirements for installing Enterprise Auditor in a non-English environment, and how to fix collation conflict errors."
 sidebar_position: 10
 ---
 

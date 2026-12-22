@@ -1,6 +1,6 @@
 ---
 title: "Usage Statistics Job Group"
-description: "Usage Statistics Job Group"
+description: "Use the Usage Statistics job group in Enterprise Auditor to find most active SharePoint sites and users, stale sites, and long term activity trends."
 sidebar_position: 20
 ---
 

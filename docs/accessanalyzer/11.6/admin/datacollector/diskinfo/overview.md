@@ -1,6 +1,6 @@
 ---
 title: "DiskInfo Data Collector"
-description: "DiskInfo Data Collector"
+description: "Learn the protocols, ports, and permissions Enterprise Auditor needs to enumerate disks with DiskInfo, and how to configure the Disk Info wizard."
 sidebar_position: 100
 ---
 

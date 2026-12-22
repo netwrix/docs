@@ -1,6 +1,6 @@
 ---
 title: "Route all sites to Chrome, with some exceptions"
-description: "Route all sites to Chrome, with some exceptions"
+description: "Learn how to use Netwrix PolicyPak Browser Router to send all HTTP and HTTPS traffic to Google Chrome while keeping a few exception sites in other browsers."
 sidebar_position: 50
 ---
 # Route all sites to Chrome, with some exceptions

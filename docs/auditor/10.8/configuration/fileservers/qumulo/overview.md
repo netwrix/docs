@@ -1,6 +1,6 @@
 ---
 title: "Qumulo"
-description: "Qumulo"
+description: "Learn how to configure audit settings for Qumulo in Netwrix Auditor, and see which actions on files, folders, and shares the product can collect."
 sidebar_position: 50
 ---
 

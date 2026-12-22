@@ -1,6 +1,6 @@
 ---
 title: "CUGC Connect PolicyPak + Citrix Demo You Gotta Try This!"
-description: "CUGC Connect PolicyPak + Citrix Demo You Gotta Try This!"
+description: "Watch a CUGC Connect webinar demo of PolicyPak with Citrix, covering Group Policy, local admin rights, file associations, and the Start Menu."
 sidebar_position: 40
 ---
 # CUGC Connect PolicyPak + Citrix Demo You Gotta Try This!

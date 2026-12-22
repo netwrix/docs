@@ -1,6 +1,6 @@
 ---
 title: "1.Organizations Job Group"
-description: "1.Organizations Job Group"
+description: "Learn how the Access Analyzer 1.Organizations job group reports on AWS Organization password policies and accounts, including member account users."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Agent Backup"
-description: "Agent Backup"
+description: "Learn how to back up the Activity Monitor agent configuration file, passwords, Active Directory event data file, and activity log files for recovery."
 sidebar_position: 10
 ---
 

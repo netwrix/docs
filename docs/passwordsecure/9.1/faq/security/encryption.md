@@ -1,6 +1,6 @@
 ---
 title: "Encryption"
-description: "Encryption"
+description: "See the encryption algorithms Netwrix Password Secure uses, including AES-GCM 256, PBKDF2, and ECC, and how its FIPS compliant methods protect secrets."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "SQLViewCreation: Input Source"
-description: "SQLViewCreation: Input Source"
+description: "Use the SQLViewCreation Input Source page in Access Analyzer to select the source tables or views to join or aggregate into a resulting table or view."
 sidebar_position: 20
 ---
 

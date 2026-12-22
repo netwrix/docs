@@ -1,6 +1,6 @@
 ---
 title: "Least Privilege Manager: Block All Unsigned with SecureRun"
-description: "Least Privilege Manager: Block All Unsigned with SecureRun"
+description: "Learn how PolicyPak SecureRun in Least Privilege Manager can block all unsigned apps with one checkbox, and how to create a Path rule to allow an exception."
 sidebar_position: 20
 ---
 # Least Privilege Manager: Block All Unsigned with SecureRun

@@ -1,6 +1,6 @@
 ---
 title: "AD_CertificateAudit Job"
-description: "AD_CertificateAudit Job"
+description: "Learn how the Access Analyzer AD_CertificateAudit job reports access rights to the Certificate Authority, including its analysis tasks, views, and report."
 sidebar_position: 20
 ---
 

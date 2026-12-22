@@ -1,6 +1,6 @@
 ---
 title: "Configure Audit Object Access Policy"
-description: "Configure Audit Object Access Policy"
+description: "Configure the Audit object access policy for Dell Data Storage in Auditor, then update group policies on Dell Unity or VNX."
 sidebar_position: 30
 ---
 

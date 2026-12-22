@@ -1,6 +1,6 @@
 ---
 title: "Activity Agent Server Requirements"
-description: "Activity Agent Server Requirements"
+description: "Review Activity Monitor Activity Agent server requirements, including supported Windows Server versions, RAM, processor, disk space, and monitored platforms."
 sidebar_position: 10
 ---
 

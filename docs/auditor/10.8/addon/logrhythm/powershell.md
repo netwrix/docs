@@ -1,6 +1,6 @@
 ---
 title: "Run the Add-On with PowerShell"
-description: "Run the Add-On with PowerShell"
+description: "Run the Netwrix Auditor Add-on for LogRhythm from Windows PowerShell with script parameters, and learn how the Integration event log and filters work."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Report"
-description: "Sensitive Content Report"
+description: "View files and per-file hit counts for sensitive criteria matches at the NFS Exports share and subfolder levels in Access Information Center."
 sidebar_position: 50
 ---
 

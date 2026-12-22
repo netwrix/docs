@@ -1,6 +1,6 @@
 ---
 title: "Ownership Confirmation Request Email"
-description: "Ownership Confirmation Request Email"
+description: "Learn how to confirm or decline ownership of a resource in Auditor Access Reviews using the Yes and No buttons, and what happens after you respond."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Privilege Secure Reviewer User Overview"
-description: "Privilege Secure Reviewer User Overview"
+description: "Learn how Privilege Secure Reviewers complete MFA registration and log in for the first time using the browser URL or an authentication connector."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "AD_UserAttributeCompletion Job"
-description: "AD_UserAttributeCompletion Job"
+description: "Learn how the Access Analyzer AD_UserAttributeCompletion Job finds blank User attributes in Active Directory and review its analysis tasks and report."
 sidebar_position: 90
 ---
 

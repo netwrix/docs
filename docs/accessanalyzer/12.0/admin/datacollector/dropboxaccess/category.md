@@ -1,6 +1,6 @@
 ---
 title: "DropboxAccess: Category"
-description: "DropboxAccess: Category"
+description: "Choose a query category in Access Analyzer to scan Dropbox access, scan for sensitive content, or bulk import scan results and create SQL views."
 sidebar_position: 30
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "0-Create Schema Job"
-description: "0-Create Schema Job"
+description: "Learn how the 0.Collection job group creates and updates tables, views, and functions for the File System Solution in Enterprise Auditor."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Password Never Expires Custom Script"
-description: "Password Never Expires Custom Script"
+description: "Threat Prevention script that emails an administrator when an Active Directory account is set to have its password never expire."
 sidebar_position: 20
 ---
 

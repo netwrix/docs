@@ -1,6 +1,6 @@
 ---
 title: "FTK Imager crashes with 'Server Busy' dialog box when \"Image Mounting\" while running elevated"
-description: "FTK Imager crashes with 'Server Busy' dialog box when \"Image Mounting\" while running elevated"
+description: "Fix the Server Busy dialog box in FTK Imager when mounting an image while elevated by deselecting Don't elevate Open/Save dialog in the PolicyPak policy."
 sidebar_position: 100
 ---
 

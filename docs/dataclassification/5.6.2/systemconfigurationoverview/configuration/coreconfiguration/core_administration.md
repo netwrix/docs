@@ -1,6 +1,6 @@
 ---
 title: "Administration"
-description: "Administration"
+description: "Set options in Netwrix Data Classification, such as color scheme, security trimming, AD groups lookup, and working set mode."
 sidebar_position: 40
 ---
 

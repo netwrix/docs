@@ -1,6 +1,6 @@
 ---
 title: "Survey: Summary"
-description: "Survey: Summary"
+description: "Review the survey configuration summary in Access Analyzer, save it as a named survey template for future use, and click Finish to finalize."
 sidebar_position: 90
 ---
 

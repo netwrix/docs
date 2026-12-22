@@ -1,6 +1,6 @@
 ---
 title: "Send Reminders Window"
-description: "Send Reminders Window"
+description: "Use the Send Reminders window in Auditor Entitlement Reviews to check the action status after sending immediate reminder emails to owners of active reviews."
 sidebar_position: 40
 ---
 

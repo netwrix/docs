@@ -1,6 +1,6 @@
 ---
 title: "Select Group Window"
-description: "Select Group Window"
+description: "Learn how the Select Group window in Access Information Center lists groups with the selected access level for a resource, and how to pick one for the wizard."
 sidebar_position: 60
 ---
 

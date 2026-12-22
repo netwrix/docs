@@ -1,6 +1,6 @@
 ---
 title: "Define Parameters"
-description: "Define Parameters"
+description: "Define Auditor Server host, credentials, and monitoring plan parameters for the add-on, and set the AWS region endpoint and access keys."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Email Alert"
-description: "Email Alert"
+description: "Set up the Email Alert workflow action in Data Classification: choose recipients, configure SMTP server settings, and write the email subject and body."
 sidebar_position: 10
 ---
 

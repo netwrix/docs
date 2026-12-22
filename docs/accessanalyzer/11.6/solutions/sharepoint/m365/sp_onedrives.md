@@ -1,6 +1,6 @@
 ---
 title: "SP_OneDrives Job"
-description: "SP_OneDrives Job"
+description: "Learn how the SP_OneDrives Job in Access Analyzer collects activity, sensitive data, and summary information across OneDrives, plus its reports."
 sidebar_position: 20
 ---
 

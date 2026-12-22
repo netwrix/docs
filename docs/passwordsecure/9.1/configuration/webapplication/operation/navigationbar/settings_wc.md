@@ -1,6 +1,6 @@
 ---
 title: "Settings"
-description: "Settings"
+description: "Learn how to change the language, manage seals, tags, and images, add icons and logos, and change your password in Password Secure Web Application settings."
 sidebar_position: 20
 ---
 

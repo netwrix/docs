@@ -1,6 +1,6 @@
 ---
 title: "Risk Assessment Dashboard"
-description: "Risk Assessment Dashboard"
+description: "Use the 1Secure Risk Assessment dashboard to review an organization's risks by severity, track risk trends over time, and check alignment with NIST."
 sidebar_position: 30
 ---
 

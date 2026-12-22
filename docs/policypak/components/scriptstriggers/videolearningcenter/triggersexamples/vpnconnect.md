@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Scripts & Triggers: Perform Scripts on VPN Connect and VPN Disconnect"
-description: "PolicyPak Scripts & Triggers: Perform Scripts on VPN Connect and VPN Disconnect"
+description: "Learn how Netwrix PolicyPak Scripts and Triggers runs a script on VPN connect, such as mapping a drive, and another script on VPN disconnect."
 sidebar_position: 50
 ---
 # PolicyPak Scripts & Triggers: Perform Scripts on VPN Connect and VPN Disconnect

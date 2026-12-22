@@ -1,4 +1,5 @@
 ---
+description: "Learn how to run a PingCastle healthcheck on Active Directory, read the HTML and XML reports, and build trust relationship maps."
 sidebar_position: 4
 ---
 # PingCastle Standard and Basic User Guide

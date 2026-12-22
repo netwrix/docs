@@ -1,6 +1,6 @@
 ---
 title: "SQL_Authentication Job"
-description: "SQL_Authentication Job"
+description: "Use the Access Analyzer SQL_Authentication Job to find SQL and Azure SQL servers that allow SQL server authentication alongside Windows authentication."
 sidebar_position: 10
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "EntityAssociation"
-description: "EntityAssociation"
+description: "Learn how to model an entity association in Usercube metadata, with examples of one-to-many and many-to-many associations and properties."
 sidebar_position: 40
 ---
 

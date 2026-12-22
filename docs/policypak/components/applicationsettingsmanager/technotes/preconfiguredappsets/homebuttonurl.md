@@ -1,6 +1,6 @@
 ---
 title: "Chrome: Why Homepage button URL is not working for Google Chrome?"
-description: "Chrome: Why Homepage button URL is not working for Google Chrome?"
+description: "Find out why the Home Button URL doesn't work in Chrome with PolicyPak, and how to fix it by checking and unchecking Use New Tab Page as homepage."
 sidebar_position: 80
 ---
 

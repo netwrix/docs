@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Application Control with PP Least Privilege Manager"
-description: "PolicyPak Application Control with PP Least Privilege Manager"
+description: "Learn how to use PolicyPak Least Privilege Manager to block PowerShell, Command Prompt, scripts, Java, and MSIs, and allow only the files you choose."
 sidebar_position: 60
 ---
 # PolicyPak Application Control with PP Least Privilege Manager

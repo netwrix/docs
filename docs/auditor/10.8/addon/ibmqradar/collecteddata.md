@@ -1,6 +1,6 @@
 ---
 title: "Work with Collected Data"
-description: "Work with Collected Data"
+description: "Open Event Viewer on the computer where you ran the add-on and review events in the Netwrix Auditor Integration log to see data collected by Auditor."
 sidebar_position: 50
 ---
 

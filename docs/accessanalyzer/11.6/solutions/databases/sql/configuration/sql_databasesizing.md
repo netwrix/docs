@@ -1,6 +1,6 @@
 ---
 title: "SQL_DatabaseSizing Job"
-description: "SQL_DatabaseSizing Job"
+description: "Use the Access Analyzer SQL_DatabaseSizing Job to review database file sizes and overall database sizes, with analysis tasks and a Database Sizing report."
 sidebar_position: 40
 ---
 

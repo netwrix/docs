@@ -1,6 +1,6 @@
 ---
 title: "Active Directory"
-description: "Active Directory"
+description: "Learn how the Identity Manager Active Directory package manages users and groups and supports incremental synchronization with the DirSync mechanism."
 sidebar_position: 10
 ---
 

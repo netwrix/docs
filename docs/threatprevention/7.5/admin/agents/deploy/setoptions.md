@@ -1,6 +1,6 @@
 ---
 title: "Set Options Window"
-description: "Set Options Window"
+description: "Set credentials, Enterprise Manager, modules, and safe mode for Threat Prevention Agent deployment, and update settings on existing Agents."
 sidebar_position: 20
 ---
 

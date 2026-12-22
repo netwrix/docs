@@ -1,6 +1,6 @@
 ---
 title: "Edit Schedule Policy"
-description: "Edit Schedule Policy"
+description: "Edit a scheduled task in Privilege Secure by opening the Schedule Policy Editor, choosing a frequency, and saving the change to the schedule."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Host Discovery Queries Activities Pane"
-description: "Host Discovery Queries Activities Pane"
+description: "Learn how the Access Analyzer Activities pane lets you create, edit, run, stop, schedule, and delete Host Discovery queries and view generated host lists."
 sidebar_position: 20
 ---
 
@@ -30,7 +30,7 @@ The options are:
 
 - Schedule – Opens the Schedule wizard to schedule query execution
 
-    - See the [Schedule](/docs/accessanalyzer/12.0/admin/settings/schedule.md) topic for additional information on the Schedule
+    - See the [Schedule](/docs/accessanalyzer/12.0/configuration/schedule.md) topic for additional information on the Schedule
       wizard
 
 - View Host List – Opens the [Host Management](/docs/accessanalyzer/12.0/admin/hostmanagement/overview.md) node directly to the

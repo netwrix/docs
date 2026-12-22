@@ -1,6 +1,6 @@
 ---
 title: "User-defined scripts"
-description: "User-defined scripts"
+description: "Write your own PowerShell scripts for Netwrix Password Secure, including the RunScript function, scriptblock, and invoke structure."
 sidebar_position: 40
 ---
 

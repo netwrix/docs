@@ -1,6 +1,6 @@
 ---
 title: "Import Action Steps for Playbooks"
-description: "Import Action Steps for Playbooks"
+description: "Learn how to import custom actions into Threat Manager from the Threat Response box so they appear in the Actions list and you can add them as Playbook steps."
 sidebar_position: 50
 ---
 

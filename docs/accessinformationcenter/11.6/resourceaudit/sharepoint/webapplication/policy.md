@@ -1,6 +1,6 @@
 ---
 title: "Policy Report"
-description: "Policy Report"
+description: "Use the Policy report in Access Information Center to see web application policies assigned to trustees for a SharePoint on-premise farm web application."
 sidebar_position: 20
 ---
 

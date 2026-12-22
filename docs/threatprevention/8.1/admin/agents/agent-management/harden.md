@@ -1,6 +1,6 @@
 ---
 title: "Harden Agent"
-description: "Harden Agent"
+description: "Learn how to harden a Threat Prevention Agent from the Agents interface so no one can alter, stop, or start it in the local Service Control Manager."
 sidebar_position: 40
 ---
 

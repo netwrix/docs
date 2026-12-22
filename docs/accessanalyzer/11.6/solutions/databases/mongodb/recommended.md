@@ -1,6 +1,6 @@
 ---
 title: "Recommended Configuration for the MongoDB Solution"
-description: "Recommended Configuration for the MongoDB Solution"
+description: "Learn the recommended configuration for the MongoDB Solution in Access Analyzer, including host list, Connection Profile, schedule frequency, and run order."
 sidebar_position: 10
 ---
 

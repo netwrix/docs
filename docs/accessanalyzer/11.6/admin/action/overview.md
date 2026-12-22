@@ -1,6 +1,6 @@
 ---
 title: "Action Modules"
-description: "Action Modules"
+description: "Learn how to create, configure, and execute Enterprise Auditor action modules that change users, permissions, files, and objects."
 sidebar_position: 100
 ---
 

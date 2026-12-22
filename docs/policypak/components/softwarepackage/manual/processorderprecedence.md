@@ -1,6 +1,6 @@
 ---
 title: "Understanding Processing Order and Precedence"
-description: "Understanding Processing Order and Precedence"
+description: "Learn how PolicyPak processes collections and policies in numerical order within a GPO, and how to order removal and installation policies by install time."
 sidebar_position: 30
 ---
 

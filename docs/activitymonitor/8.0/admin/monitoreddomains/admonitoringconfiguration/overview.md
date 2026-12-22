@@ -1,6 +1,6 @@
 ---
 title: "AD Monitoring Configuration Window"
-description: "AD Monitoring Configuration Window"
+description: "Edit the AD monitoring configuration for a domain in Activity Monitor using tabs such as Global Filters, Changes, and Authentication."
 sidebar_position: 10
 ---
 

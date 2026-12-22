@@ -1,6 +1,6 @@
 ---
 title: "SIEM Output Viewer"
-description: "SIEM Output Viewer"
+description: "Use the Threat Prevention SIEM Output Viewer to view and verify the event data sent to syslog (SIEM) in real time, then save or clear the results."
 sidebar_position: 70
 ---
 

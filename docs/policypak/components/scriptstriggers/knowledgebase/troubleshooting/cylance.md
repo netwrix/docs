@@ -1,6 +1,6 @@
 ---
 title: "What must I do in Cylance such that it will run Powershell scripts via PolicyPak Scripts Manager?"
-description: "What must I do in Cylance such that it will run Powershell scripts via PolicyPak Scripts Manager?"
+description: "Learn how to safelist scripts in the Cylance console under Protection, Script control, so Netwrix PolicyPak Scripts can run PowerShell scripts as expected."
 sidebar_position: 10
 ---
 

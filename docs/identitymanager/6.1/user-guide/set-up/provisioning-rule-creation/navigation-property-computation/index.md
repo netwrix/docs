@@ -1,6 +1,6 @@
 ---
 title: "Compute a Navigation Property"
-description: "Compute a Navigation Property"
+description: "Learn how to compute and provision navigation property values in Usercube by creating navigation rules and query rules for target resources."
 sidebar_position: 30
 ---
 

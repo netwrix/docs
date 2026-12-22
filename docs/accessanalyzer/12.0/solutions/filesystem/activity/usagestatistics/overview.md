@@ -1,6 +1,6 @@
 ---
 title: "Usage Statistics Job Group"
-description: "Usage Statistics Job Group"
+description: "Use the Access Analyzer Usage Statistics job group to report on group usage, most active servers, most active users, and stale shares on file servers."
 sidebar_position: 50
 ---
 

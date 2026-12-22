@@ -1,6 +1,6 @@
 ---
 title: "Properties Tab"
-description: "Properties Tab"
+description: "Learn how Privilege Secure administrators use the Properties tab to add metadata for an application, including display name, department, email, and UPN."
 sidebar_position: 110
 ---
 

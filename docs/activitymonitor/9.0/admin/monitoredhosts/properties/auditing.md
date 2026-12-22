@@ -1,6 +1,6 @@
 ---
 title: "Auditing Tab"
-description: "Auditing Tab"
+description: "Use the Auditing tab in Activity Monitor to change Isilon Options, enable protocol access auditing in OneFS, and choose which access zones to monitor."
 sidebar_position: 10
 ---
 

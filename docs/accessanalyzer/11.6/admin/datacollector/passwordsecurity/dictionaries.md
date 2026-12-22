@@ -1,6 +1,6 @@
 ---
 title: "PasswordSecurity: Dictionaries"
-description: "PasswordSecurity: Dictionaries"
+description: "Set up dictionaries for password scans in Netwrix Enterprise Auditor, including the Stealthbits dictionary, custom files, and the HIBP hash list."
 sidebar_position: 30
 ---
 

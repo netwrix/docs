@@ -1,6 +1,6 @@
 ---
 title: "Notifications"
-description: "Notifications"
+description: "Browse the Notification, Notifications (Typed), and NotificationTemplate pages to learn about notifications in Identity Manager."
 sidebar_position: 70
 ---
 

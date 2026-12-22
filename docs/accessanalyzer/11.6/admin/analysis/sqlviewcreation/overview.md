@@ -1,6 +1,6 @@
 ---
 title: "SQLViewCreation Analysis Module"
-description: "SQLViewCreation Analysis Module"
+description: "Create views or tables for Enterprise Auditor actions and reports with the SQLViewCreation analysis module and its wizard."
 sidebar_position: 60
 ---
 

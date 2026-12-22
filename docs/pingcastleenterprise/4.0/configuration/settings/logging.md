@@ -1,4 +1,5 @@
 ---
+description: "Set log levels, turn on file logging, choose a log file path and retention days, and download logs as .zip files in PingCastle Enterprise."
 sidebar_position: 5
 ---
 # Logging

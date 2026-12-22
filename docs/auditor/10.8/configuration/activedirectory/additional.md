@@ -1,6 +1,6 @@
 ---
 title: "Additional Configuration to Review Changes Made via Exchange Server"
-description: "Additional Configuration to Review Changes Made via Exchange Server"
+description: "Configure the Auditor data collection account to report who made changes through an on-premises Exchange server, including roles and gMSA limits."
 sidebar_position: 40
 ---
 

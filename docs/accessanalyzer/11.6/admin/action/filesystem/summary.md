@@ -1,6 +1,6 @@
 ---
 title: "File System Action: Summary"
-description: "File System Action: Summary"
+description: "Review the summary of a configured action in the Access Analyzer File System Action Module Wizard, then click Finish to save changes or Cancel to close."
 sidebar_position: 110
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Integration API"
-description: "Integration API"
+description: "Learn how Netwrix Auditor Integration API uses REST API endpoints to write Activity Records to the Audit Database and access audit data from remote computers."
 sidebar_position: 70
 ---
 

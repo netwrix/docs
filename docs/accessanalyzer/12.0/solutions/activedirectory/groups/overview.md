@@ -1,6 +1,6 @@
 ---
 title: "1.Groups Job Group"
-description: "1.Groups Job Group"
+description: "Use the Access Analyzer 1.Groups Job Group to find effective group membership and spot nested, circularly nested, empty, duplicate, and stale groups."
 sidebar_position: 10
 ---
 

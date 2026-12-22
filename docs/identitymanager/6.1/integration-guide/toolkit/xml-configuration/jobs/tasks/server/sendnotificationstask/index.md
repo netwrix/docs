@@ -1,6 +1,6 @@
 ---
 title: "SendNotificationsTask"
-description: "SendNotificationsTask"
+description: "Configure a task in Identity Manager that sends all custom notifications defined by the Notification XML tag, with an example and property details."
 sidebar_position: 170
 ---
 

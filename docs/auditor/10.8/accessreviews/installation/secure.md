@@ -1,6 +1,6 @@
 ---
 title: "Secure Console Access"
-description: "Secure Console Access"
+description: "Enable SSL for secure, remote connections to the Access Reviews console by creating an SSL binding in PowerShell and updating the BindingUrl key."
 sidebar_position: 30
 ---
 

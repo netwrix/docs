@@ -1,6 +1,6 @@
 ---
 title: "Navigation"
-description: "Navigation"
+description: "Learn how to navigate the Netwrix Threat Prevention Administration Console, including the Menu, Policy Center interfaces, and Status Bar."
 sidebar_position: 10
 ---
 

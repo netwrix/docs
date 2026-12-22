@@ -1,6 +1,6 @@
 ---
 title: "Statuses"
-description: "Statuses"
+description: "Learn how Netwrix 1Secure assigns statuses to sources, agents, and connectors so you can monitor their state, and when New changes to Healthy."
 sidebar_position: 80
 ---
 

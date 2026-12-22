@@ -1,6 +1,6 @@
 ---
 title: "Client configuration"
-description: "Client configuration"
+description: "Check Password Secure client requirements for the Windows Application, including OS, CPU, RAM, .NET Framework, ports, and MTU size."
 sidebar_position: 30
 ---
 

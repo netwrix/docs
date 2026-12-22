@@ -1,6 +1,6 @@
 ---
 title: "Configure the Target OU"
-description: "Configure the Target OU"
+description: "Set the target OU for an action task in Access Analyzer using the Active Directory Action Module Wizard, including creating the OU if it doesn't exist."
 sidebar_position: 60
 ---
 

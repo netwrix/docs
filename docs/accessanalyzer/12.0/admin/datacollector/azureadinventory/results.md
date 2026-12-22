@@ -1,6 +1,6 @@
 ---
 title: "AzureADInventory: Results"
-description: "AzureADInventory: Results"
+description: "Select which Microsoft Entra ID properties to gather with the AzureADInventory data collector in Access Analyzer and view them in SA_AzureADInventory_DEFAULT."
 sidebar_position: 60
 ---
 

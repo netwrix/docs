@@ -1,6 +1,6 @@
 ---
 title: "Soften Agent"
-description: "Soften Agent"
+description: "Learn how to soften a hardened Agent in Threat Prevention so you can control it from the local Service Control Manager, with steps from the Agents interface."
 sidebar_position: 50
 ---
 

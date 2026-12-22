@@ -1,6 +1,6 @@
 ---
 title: "Virtual Appliance"
-description: "Virtual Appliance"
+description: "Deploy the Endpoint Protector virtual appliance: choose an image format, then configure the network in the setup wizard."
 sidebar_position: 10
 ---
 

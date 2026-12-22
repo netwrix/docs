@@ -1,6 +1,6 @@
 ---
 title: "Create the Connector"
-description: "Create the Connector"
+description: "Learn how to create a connector in Usercube, the shell for entity types and connections of a managed system, and verify it in the connectors list."
 sidebar_position: 20
 ---
 

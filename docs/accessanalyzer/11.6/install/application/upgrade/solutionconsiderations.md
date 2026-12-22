@@ -1,6 +1,6 @@
 ---
 title: "Solution Upgrade Considerations"
-description: "Solution Upgrade Considerations"
+description: "Learn what to check when upgrading Enterprise Auditor, including required component versions and global sensitive data settings."
 sidebar_position: 10
 ---
 

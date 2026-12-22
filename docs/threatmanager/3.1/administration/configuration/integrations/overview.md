@@ -1,6 +1,6 @@
 ---
 title: "Integrations Interface"
-description: "Integrations Interface"
+description: "Open the Threat Manager Integrations interface from the gear icon to set up Netwrix and third-party integrations, such as Email, SIEM, and App Tokens."
 sidebar_position: 30
 ---
 

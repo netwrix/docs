@@ -1,6 +1,6 @@
 ---
 title: "Add-Ons"
-description: "Add-Ons"
+description: "Learn how Netwrix PolicyPak enables and disables Firefox add-ons of all types, and forces the installation or removal of specific add-ons."
 sidebar_position: 40
 ---
 

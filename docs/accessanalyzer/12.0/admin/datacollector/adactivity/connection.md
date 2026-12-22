@@ -1,6 +1,6 @@
 ---
 title: "ADActivity: SAM Connection"
-description: "ADActivity: SAM Connection"
+description: "Configure the SAM connection in Netwrix Activity Monitor: set the API server port, enable SSL, test the SAM host, and manage the Refresh token."
 sidebar_position: 30
 ---
 

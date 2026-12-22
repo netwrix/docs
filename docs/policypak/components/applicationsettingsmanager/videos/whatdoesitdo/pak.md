@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Application Manager Overview"
-description: "PolicyPak Application Manager Overview"
+description: "Learn how PolicyPak Application Settings Manager locks down the UI for hundreds of applications and secures your application settings."
 sidebar_position: 20
 ---
 # PolicyPak Application Manager Overview

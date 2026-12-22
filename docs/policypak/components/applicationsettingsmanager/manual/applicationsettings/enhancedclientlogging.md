@@ -1,6 +1,6 @@
 ---
 title: "Working with Technical Support for Enhanced Client Logging"
-description: "Working with Technical Support for Enhanced Client Logging"
+description: "Turn on enhanced client logging in PolicyPak by creating the ExtendedLogs REG_DWORD value when technical support asks for more troubleshooting information."
 sidebar_position: 30
 ---
 

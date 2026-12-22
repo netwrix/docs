@@ -1,6 +1,6 @@
 ---
 title: "Configuring Login Page Disclaimer"
-description: "Configuring Login Page Disclaimer"
+description: "Add a custom disclaimer to the Enterprise Auditor Web Console login page by creating Disclaimer.txt and editing the WebServer.exe.config file."
 sidebar_position: 70
 ---
 

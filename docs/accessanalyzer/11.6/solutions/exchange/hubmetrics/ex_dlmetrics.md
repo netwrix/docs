@@ -1,6 +1,6 @@
 ---
 title: "EX_DLMetrics Job"
-description: "EX_DLMetrics Job"
+description: "Learn how the Access Analyzer EX_DLMetrics Job reports distribution list usage, with its analysis tasks and reports on message count and message volume."
 sidebar_position: 40
 ---
 

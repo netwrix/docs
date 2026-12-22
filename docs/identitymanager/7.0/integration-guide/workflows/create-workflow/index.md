@@ -1,6 +1,6 @@
 ---
 title: "How To Create a Workflow"
-description: "How To Create a Workflow"
+description: "Learn how to create a workflow in Identity Manager through XML configuration, from activities, forms, and access control rules to menu items and aspects."
 sidebar_position: 20
 ---
 

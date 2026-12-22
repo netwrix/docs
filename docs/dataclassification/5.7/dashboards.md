@@ -1,6 +1,6 @@
 ---
 title: "Operations and Health Dashboards"
-description: "Operations and Health Dashboards"
+description: "Review Netwrix Data Classification service activity, processing statistics, exceptions, and System Health issues, and watch live work in the Service Viewer."
 sidebar_position: 60
 ---
 

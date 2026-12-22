@@ -1,6 +1,6 @@
 ---
 title: "Logbook"
-description: "Logbook"
+description: "Explore the Password Secure Web Application logbook with filter function and quick view, and see which Client logbook options aren't available yet."
 sidebar_position: 70
 ---
 

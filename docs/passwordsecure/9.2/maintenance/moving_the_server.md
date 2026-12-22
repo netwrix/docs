@@ -1,6 +1,6 @@
 ---
 title: "Moving the server"
-description: "Moving the server"
+description: "Follow the steps for moving the Netwrix Password Secure server: install the SQL server, back up the database and certificates, restore them, and update clients."
 sidebar_position: 20
 ---
 

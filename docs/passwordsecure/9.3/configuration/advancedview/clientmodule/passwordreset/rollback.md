@@ -1,6 +1,6 @@
 ---
 title: "Rollback"
-description: "Rollback"
+description: "Learn when a rollback starts in Password Secure Password Reset, how it restores the original password after a script error, and how to check the logbook."
 sidebar_position: 60
 ---
 

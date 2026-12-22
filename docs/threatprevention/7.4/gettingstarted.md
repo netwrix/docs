@@ -1,6 +1,6 @@
 ---
 title: "Getting Started"
-description: "Getting Started"
+description: "Configure users, alerts, collections, policies, and database maintenance in Threat Prevention, then set up the Threat Manager Reporting Module."
 sidebar_position: 2
 ---
 

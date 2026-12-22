@@ -1,6 +1,6 @@
 ---
 title: "MySQL"
-description: "MySQL"
+description: "Learn how to export data from a MySQL database with the Identity Manager MySQL package, including the MySql.Data.dll download and Runtime folder setup."
 sidebar_position: 200
 ---
 

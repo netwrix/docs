@@ -1,6 +1,6 @@
 ---
 title: "Requirements for SQL Server to Store Audit Data"
-description: "Requirements for SQL Server to Store Audit Data"
+description: "Find the supported SQL Server versions and editions for storing Netwrix Auditor audit data, including Express limits, Reporting Services, and AlwaysOn."
 sidebar_position: 40
 ---
 

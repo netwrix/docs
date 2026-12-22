@@ -1,6 +1,6 @@
 ---
 title: "Automate Add-On Execution"
-description: "Automate Add-On Execution"
+description: "Schedule a daily Task Scheduler task that runs the Netwrix Auditor Add-on for ArcSight with PowerShell, so ArcSight Logger receives the latest audit data."
 sidebar_position: 40
 ---
 

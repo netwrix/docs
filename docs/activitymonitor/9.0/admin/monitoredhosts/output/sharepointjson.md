@@ -1,6 +1,6 @@
 ---
 title: "SharePoint JSON Log File"
-description: "SharePoint JSON Log File"
+description: "Review the attributes SharePoint Activity Monitor writes to its JSON log file for Access Analyzer v10.0 consoles, with descriptions and examples."
 sidebar_position: 30
 ---
 

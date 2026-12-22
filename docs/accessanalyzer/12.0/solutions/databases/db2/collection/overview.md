@@ -1,6 +1,6 @@
 ---
 title: "0.Collection Job Group"
-description: "0.Collection Job Group"
+description: "Learn how the Access Analyzer Db2 Solution Set collection jobs scan targeted Db2 database servers for sensitive data, permissions, and configuration settings."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Enable Remote Registry Service"
-description: "Enable Remote Registry Service"
+description: "Learn how to set the Remote Registry service to start automatically and confirm it is running on the target server for 1Secure on Windows Server."
 sidebar_position: 60
 ---
 

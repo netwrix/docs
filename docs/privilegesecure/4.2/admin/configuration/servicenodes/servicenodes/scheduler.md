@@ -1,6 +1,6 @@
 ---
 title: "Scheduler Service"
-description: "Scheduler Service"
+description: "View scheduled services in Privilege Secure, check action counts by status for the past 24 hours, and search or sort the Action Queues table."
 sidebar_position: 40
 ---
 

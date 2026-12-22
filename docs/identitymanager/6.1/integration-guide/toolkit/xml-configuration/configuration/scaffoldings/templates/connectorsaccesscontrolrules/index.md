@@ -1,6 +1,6 @@
 ---
 title: "ConnectorsAccessControlRules"
-description: "ConnectorsAccessControlRules"
+description: "Generate permissions in Identity Manager for a profile to access connectors, policies, access roles, access rules, and job execution pages."
 sidebar_position: 10
 ---
 

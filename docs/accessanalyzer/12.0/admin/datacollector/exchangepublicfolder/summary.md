@@ -1,6 +1,6 @@
 ---
 title: "ExchangePublicFolder: Summary"
-description: "ExchangePublicFolder: Summary"
+description: "Review the summary of your configured query in the Access Analyzer Exchange Public Folder Data Collector Wizard, then click Finish to save or Cancel to close."
 sidebar_position: 60
 ---
 

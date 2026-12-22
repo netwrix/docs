@@ -1,6 +1,6 @@
 ---
 title: "UniverseDataModel"
-description: "UniverseDataModel"
+description: "Use the Usercube scaffolding to create entity instances and association instances in a universe from a template, with examples and properties."
 sidebar_position: 20
 ---
 

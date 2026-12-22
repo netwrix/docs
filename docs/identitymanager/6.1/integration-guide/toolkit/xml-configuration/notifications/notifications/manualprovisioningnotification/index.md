@@ -1,6 +1,6 @@
 ---
 title: "ManualProvisioningNotification"
-description: "ManualProvisioningNotification"
+description: "Configure the Identity Manager ManualProvisioningNotification reminder, including its reminder interval, subject expression, and Razor and CSS templates."
 sidebar_position: 20
 ---
 

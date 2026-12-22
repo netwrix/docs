@@ -1,6 +1,6 @@
 ---
 title: "System Health Interface"
-description: "System Health Interface"
+description: "Use the Threat Manager System Health interface to view database statistics, total events for all threat types, and a summary for each job."
 sidebar_position: 50
 ---
 

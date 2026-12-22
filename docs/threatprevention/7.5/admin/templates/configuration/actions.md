@@ -1,6 +1,6 @@
 ---
 title: "Actions Tab"
-description: "Actions Tab"
+description: "Configure Threat Prevention policy actions such as Send to Events DB, Send to SIEM, Email Notifications, and custom script actions."
 sidebar_position: 30
 ---
 

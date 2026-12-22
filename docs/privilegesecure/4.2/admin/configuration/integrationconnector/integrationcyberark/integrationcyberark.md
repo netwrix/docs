@@ -1,6 +1,6 @@
 ---
 title: "CyberArk Integration"
-description: "CyberArk Integration"
+description: "Learn how Privilege Secure maps to a CyberArk vault and how to add a CyberArk connector for service accounts and activities."
 sidebar_position: 20
 ---
 

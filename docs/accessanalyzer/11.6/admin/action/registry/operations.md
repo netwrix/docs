@@ -1,6 +1,6 @@
 ---
 title: "Registry: Operations"
-description: "Registry: Operations"
+description: "Choose registry operations for target hosts in Access Analyzer: add, modify, or delete values and keys, rename keys, and change permissions."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Mailbox: Sampling Host"
-description: "Mailbox: Sampling Host"
+description: "Pick the Exchange server Access Analyzer Mailbox actions target: global setting, System Attendant, mailbox alias, or Client Access Server."
 sidebar_position: 30
 ---
 

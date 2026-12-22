@@ -1,6 +1,6 @@
 ---
 title: "Using Email / Long Codes"
-description: "Using Email / Long Codes"
+description: "Learn how Netwrix PolicyPak Least Privilege Manager lets users email a request code and admins send back a response code to approve applications."
 sidebar_position: 30
 ---
 # Using Email / Long Codes

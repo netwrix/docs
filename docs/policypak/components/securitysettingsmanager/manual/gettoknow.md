@@ -1,6 +1,6 @@
 ---
 title: "Getting to Know PolicyPak Security Settings Manager"
-description: "Getting to Know PolicyPak Security Settings Manager"
+description: "Learn how PolicyPak Security Settings Manager exports computer-side security settings from a GPO as an XML file for PolicyPak Exporter or PolicyPak Cloud."
 sidebar_position: 10
 ---
 

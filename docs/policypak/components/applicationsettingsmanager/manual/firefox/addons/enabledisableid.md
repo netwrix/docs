@@ -1,6 +1,6 @@
 ---
 title: "Using the ID to Enable or Disable Add-Ons"
-description: "Using the ID to Enable or Disable Add-Ons"
+description: "See how PolicyPak uses a GUID or friendly name to enable or disable add-ons, with a snippet that disables the Clearly extension from Evernote."
 sidebar_position: 20
 ---
 

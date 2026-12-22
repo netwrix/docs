@@ -1,6 +1,6 @@
 ---
 title: "Alerts Overview Dashboard"
-description: "Alerts Overview Dashboard"
+description: "Use the Auditor Alerts overview dashboard to review triggered alerts, top 5 alerts by count, risk score by top 5 users, and recent alerts."
 sidebar_position: 10
 ---
 

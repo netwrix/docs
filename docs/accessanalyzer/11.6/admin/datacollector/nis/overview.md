@@ -1,6 +1,6 @@
 ---
 title: "NIS Data Collector"
-description: "NIS Data Collector"
+description: "Learn how the NIS Data Collector in Enterprise Auditor inventories a NIS domain for user and group data, with its protocols, ports, and wizard pages."
 sidebar_position: 260
 ---
 

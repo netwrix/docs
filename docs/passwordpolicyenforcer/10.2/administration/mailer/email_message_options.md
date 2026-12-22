@@ -1,6 +1,6 @@
 ---
 title: "Email Message Options"
-description: "Email Message Options"
+description: "Configure Password Policy Enforcer email message options for a policy: set when emails are sent, the From, Subject, and body, and use macros."
 sidebar_position: 20
 ---
 

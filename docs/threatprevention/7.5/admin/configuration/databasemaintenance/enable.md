@@ -1,6 +1,6 @@
 ---
 title: "Enable Database Maintenance"
-description: "Enable Database Maintenance"
+description: "Learn how to enable Threat Prevention database maintenance for event types, analytics, and policies, choosing Move or Delete and setting a retention period."
 sidebar_position: 10
 ---
 

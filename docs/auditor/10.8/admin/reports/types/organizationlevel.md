@@ -1,6 +1,6 @@
 ---
 title: "Organization Level Reports"
-description: "Organization Level Reports"
+description: "Browse Auditor Organization Level reports on changes and activity across all data sources, grouped by data source, server, or user, plus Self-Audit."
 sidebar_position: 20
 ---
 

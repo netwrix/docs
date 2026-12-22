@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Task Bar Manager differences between MERGE and REPLACE modes"
-description: "PolicyPak Task Bar Manager differences between MERGE and REPLACE modes"
+description: "Learn how Netwrix PolicyPak Taskbar Manager MERGE and REPLACE modes handle default and user-pinned apps, and why duplicate icons appear on the Taskbar."
 sidebar_position: 100
 ---
 

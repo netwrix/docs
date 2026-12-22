@@ -1,6 +1,6 @@
 ---
 title: "File System Action: Applet Settings"
-description: "File System Action: Applet Settings"
+description: "Choose where File System Action operations run in Access Analyzer: automatic host data, the local Enterprise Auditor server, or specific remote servers."
 sidebar_position: 100
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Prevent Weak Passwords Use Case"
-description: "Prevent Weak Passwords Use Case"
+description: "Create a Threat Prevention policy with the Password Enforcement Event Type to block weak passwords, then review blocked events in Recent Events."
 sidebar_position: 20
 ---
 

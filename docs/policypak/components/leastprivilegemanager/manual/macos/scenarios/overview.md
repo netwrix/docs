@@ -1,6 +1,6 @@
 ---
 title: "Supported Scenarios and Policy Types"
-description: "Supported Scenarios and Policy Types"
+description: "See the scenarios and policy types PolicyPak for Mac supports, including Package Installer, SUDO, Application Launch Approval, and Mount/Unmount policies."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "MySQL_SensitiveDataScan Job"
-description: "MySQL_SensitiveDataScan Job"
+description: "Configure the Access Analyzer MySQL_SensitiveDataScan Job to discover sensitive data in MySQL databases using the SQL Data Collector and its analysis tasks."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Usercube-Login"
-description: "Usercube-Login"
+description: "Use the Usercube-Login tool to authenticate through an Identity Provider and get the token needed for remote deployment and export of Usercube configuration."
 sidebar_position: 240
 ---
 

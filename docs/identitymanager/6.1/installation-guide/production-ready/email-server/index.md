@@ -1,6 +1,6 @@
 ---
 title: "Send Notifications"
-description: "Send Notifications"
+description: "Configure Usercube Server and Agent to send notification and Reset Password emails through a local pickup directory or an external SMTP server."
 sidebar_position: 50
 ---
 

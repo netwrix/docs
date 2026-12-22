@@ -1,6 +1,6 @@
 ---
 title: "SQL_LinkedServers Job"
-description: "SQL_LinkedServers Job"
+description: "Access Analyzer identifies linked servers that SQL and Azure SQL servers can execute commands on, with a Linked Servers report."
 sidebar_position: 50
 ---
 

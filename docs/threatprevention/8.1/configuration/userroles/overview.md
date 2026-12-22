@@ -1,6 +1,6 @@
 ---
 title: "Users and Roles Window"
-description: "Users and Roles Window"
+description: "Learn how to grant Administrator or Console Operator roles to Threat Prevention users, compare their Administration Console rights, and restrict admin features."
 sidebar_position: 110
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Windows default applications are not showing in Start Menu"
-description: "Windows default applications are not showing in Start Menu"
+description: "Fix missing QuickAssist.exe and Psr.exe icons in the Start Menu when using Netwrix PolicyPak Start Screens Manager GPO, on one computer or many."
 sidebar_position: 90
 ---
 

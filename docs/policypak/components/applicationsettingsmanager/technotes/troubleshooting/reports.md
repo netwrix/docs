@@ -1,6 +1,6 @@
 ---
 title: "How is Item Level Targeting handled in reports?"
-description: "How is Item Level Targeting handled in reports?"
+description: "Learn how PolicyPak reports handle Item Level Targeting: ILT always evaluates as true in reporting, even if it is FALSE, like Group Policy Preferences."
 sidebar_position: 90
 ---
 

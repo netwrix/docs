@@ -1,6 +1,6 @@
 ---
 title: "Binding"
-description: ""
+description: "Learn how a binding in Identity Manager metadata uses a path of scalar and navigation properties to configure a set of property keys."
 sidebar_position: 2
 ---
 

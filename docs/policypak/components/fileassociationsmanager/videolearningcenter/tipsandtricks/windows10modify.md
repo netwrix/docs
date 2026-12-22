@@ -1,6 +1,6 @@
 ---
 title: "Windows 10 File Associations: Set, Change and Remove Easily"
-description: "Windows 10 File Associations: Set, Change and Remove Easily"
+description: "Learn how Netwrix PolicyPak File Associations Manager sets, changes, and removes Windows 10 file associations for PDF, MP4, MAILTO, and XML files."
 sidebar_position: 30
 ---
 # Windows 10 File Associations: Set, Change and Remove Easily

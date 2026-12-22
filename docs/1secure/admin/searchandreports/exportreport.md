@@ -1,6 +1,6 @@
 ---
 title: "Export a Report or Investigation Results"
-description: "Export a Report or Investigation Results"
+description: "Learn how to export a report or new investigation results in 1Secure and receive them by email as an .xlsx file for easier review."
 sidebar_position: 70
 ---
 

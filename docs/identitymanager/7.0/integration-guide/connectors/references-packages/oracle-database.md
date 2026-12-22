@@ -1,6 +1,6 @@
 ---
 title: "Oracle Database"
-description: "Oracle Database"
+description: "Export data from an Oracle database with the Identity Manager Oracle package, which needs Oracle.ManagedDataAccess.Core copied to the Runtime folder."
 sidebar_position: 240
 ---
 

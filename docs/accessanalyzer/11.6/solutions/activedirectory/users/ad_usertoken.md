@@ -1,6 +1,6 @@
 ---
 title: "AD_UserToken Job"
-description: "AD_UserToken Job"
+description: "Use the Access Analyzer AD_UserToken job to report the number of SIDS and estimated token size per user and spot token bloat that affects login and Kerberos."
 sidebar_position: 110
 ---
 

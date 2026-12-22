@@ -1,6 +1,6 @@
 ---
 title: "Understanding Placeholder Modes"
-description: "Understanding Placeholder Modes"
+description: "Learn how the Gap and Edge link placeholder modes in PolicyPak Start Screen show missing applications and help you find errors in your policies."
 sidebar_position: 20
 ---
 

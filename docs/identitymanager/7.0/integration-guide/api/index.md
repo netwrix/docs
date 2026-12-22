@@ -1,6 +1,6 @@
 ---
 title: "API"
-description: "API"
+description: "Explore and test the Identity Manager REST API with Swagger UI, and find the OpenAPI definition files in JSON format for each version of the API."
 sidebar_position: 170
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Event Log Tab"
-description: "Event Log Tab"
+description: "Learn how to enable Event Log alerting in Netwrix Threat Prevention, choose which events notify the Windows Event Log, and set suppression times."
 sidebar_position: 20
 ---
 

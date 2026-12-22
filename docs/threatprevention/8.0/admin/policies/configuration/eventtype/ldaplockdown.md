@@ -1,6 +1,6 @@
 ---
 title: "LDAP Lockdown"
-description: "LDAP Lockdown Event Type"
+description: "Learn how Threat Prevention blocks LDAP queries that meet policy filters, using the LDAP Query, Hosts (from), and Rule Preview filters."
 sidebar_position: 170
 ---
 

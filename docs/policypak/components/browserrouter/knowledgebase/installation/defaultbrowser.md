@@ -1,6 +1,6 @@
 ---
 title: "When I unlicense or remove PolicyPakBrowser Router from scope,PolicyPak Browser Router Agent still shows as OS \"default browser\". Why is that and is there a workaround?"
-description: "When I unlicense or remove PolicyPakBrowser Router from scope,PolicyPak Browser Router Agent still shows as OS \"default browser\". Why is that and is there a workaround?"
+description: "Learn why PolicyPak Browser Router Agent still shows as the default browser after unlicensing in Legacy Browser Router mode, and how to work around it."
 sidebar_position: 40
 ---
 

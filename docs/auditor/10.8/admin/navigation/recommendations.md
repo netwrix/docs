@@ -1,6 +1,6 @@
 ---
 title: "Recommendations"
-description: "Recommendations"
+description: "Review Auditor recommendations on monitoring plans, State-in-Time data collection, Health Summary emails, and alerts, and manage which ones appear."
 sidebar_position: 10
 ---
 

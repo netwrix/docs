@@ -1,6 +1,6 @@
 ---
 title: "Proxy Mode with Applet Port Requirements"
-description: "Proxy Mode with Applet Port Requirements"
+description: "Firewall ports required for Enterprise Auditor FSAA and Sensitive Data Discovery Auditing scans in proxy mode with applet."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Footer"
-description: "Footer"
+description: "See how the Password Secure footer shows a selected record's logbook, history, linked documents, notifications, and password resets in tabs."
 sidebar_position: 70
 ---
 

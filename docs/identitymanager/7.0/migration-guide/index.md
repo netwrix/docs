@@ -1,6 +1,6 @@
 ---
 title: "Migration Guide"
-description: "Migration Guide"
+description: "Upgrade Netwrix Identity Manager by migrating the server with integrated agent and the agent, with specific notes for moving from v6.0 to v6.1 and v6.1 to SaaS."
 sidebar_position: 50
 ---
 

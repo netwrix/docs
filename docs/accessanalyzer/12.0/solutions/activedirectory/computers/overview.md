@@ -1,6 +1,6 @@
 ---
 title: "3.Computers Job Group"
-description: "3.Computers Job Group"
+description: "Use the Access Analyzer 3.Computers Job Group to find stale computers and computer accounts trusted for delegation, so you can spot administrative concerns."
 sidebar_position: 30
 ---
 

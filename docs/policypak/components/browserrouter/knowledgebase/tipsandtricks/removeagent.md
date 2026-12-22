@@ -1,6 +1,6 @@
 ---
 title: "How to remove the PolicyPak Browser Router Agent from the list of available Web Browser handlers under Default Apps in Windows 10"
-description: "How to remove the PolicyPak Browser Router Agent from the list of available Web Browser handlers under Default Apps in Windows 10"
+description: "Remove the PPBR Agent from the Default Apps Web Browser list by unlicensing Netwrix PolicyPak Browser Router and deleting a registry key."
 sidebar_position: 60
 ---
 

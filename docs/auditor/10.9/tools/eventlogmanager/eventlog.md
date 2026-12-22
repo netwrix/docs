@@ -1,6 +1,6 @@
 ---
 title: "Event Log"
-description: "Event Log"
+description: "Learn how to exclude data from the Event Log monitoring scope in Netwrix Auditor by editing the OmitErrorsList.txt and omitServerList.txt files."
 sidebar_position: 20
 ---
 

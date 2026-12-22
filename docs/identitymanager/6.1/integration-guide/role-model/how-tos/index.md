@@ -1,6 +1,6 @@
 ---
 title: "How-Tos"
-description: "How-Tos"
+description: "Follow practical step-by-step guides to set up the role model in Identity Manager, including how to configure a parameterized role."
 sidebar_position: 10
 ---
 

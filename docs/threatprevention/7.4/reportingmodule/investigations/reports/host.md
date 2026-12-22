@@ -1,6 +1,6 @@
 ---
 title: "Host Details Page"
-description: "Host Details Page"
+description: "Use the Netwrix Threat Prevention Host Details page to view a host profile and see the groups a host belongs to as a direct member or via a nested group."
 sidebar_position: 20
 ---
 

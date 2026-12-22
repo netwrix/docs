@@ -1,6 +1,6 @@
 ---
 title: "Reports with Video"
-description: "Reports with Video"
+description: "Play video of user activity captured by Netwrix Auditor by opening a User Activity report and clicking a link in the When column."
 sidebar_position: 30
 ---
 

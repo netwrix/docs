@@ -1,6 +1,6 @@
 ---
 title: "View Search Query Results"
-description: "View Search Query Results"
+description: "View Data Classification search query results, review search criteria and the audit log, filter results, export them to CSV or XLSX, and close the request."
 sidebar_position: 50
 ---
 

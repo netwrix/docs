@@ -1,6 +1,6 @@
 ---
 title: "Upgrade to the Latest Version"
-description: "Upgrade to the Latest Version"
+description: "Upgrade Netwrix Data Classification to the latest version: review prerequisites, back up the database and index files, and update taxonomies."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Bad User ID (by User)"
-description: "Bad User ID (by User) Analytic Type"
+description: "Learn how the Threat Prevention Bad User ID (by user) analytic detects logins with non-existing accounts, and how to configure its policy and review incidents."
 sidebar_position: 20
 ---
 

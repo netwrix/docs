@@ -1,6 +1,6 @@
 ---
 title: "Modifications to Existing Elements"
-description: "Modifications to Existing Elements"
+description: "Learn how to modify existing elements in PolicyPak, including moving items, resizing a tab, and selecting a new bitmap for a captured graphic."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Where does Browser Router store user selected browser (and how can I fake it if I need to) in versions 2536 and later?"
-description: "Where does Browser Router store user selected browser (and how can I fake it if I need to) in versions 2536 and later?"
+description: "Find where PolicyPak Browser Router stores the user selected browser in the registry for HTTP and HTTPS, and set it with Group Policy Preferences."
 sidebar_position: 70
 ---
 

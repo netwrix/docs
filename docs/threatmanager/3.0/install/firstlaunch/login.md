@@ -1,6 +1,6 @@
 ---
 title: "User Login After First Launch"
-description: "User Login After First Launch"
+description: "Learn how users log into Threat Manager after installation, locally on the default port with default credentials or through the Web Console."
 sidebar_position: 10
 ---
 

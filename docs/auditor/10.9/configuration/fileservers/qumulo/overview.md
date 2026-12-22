@@ -1,6 +1,6 @@
 ---
 title: "Qumulo"
-description: "Qumulo"
+description: "Learn how to configure native audit settings for Qumulo so Netwrix Auditor collects reliable change and access data, and see which actions it reports."
 sidebar_position: 50
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Change Permission Inheritance"
-description: "Change Permission Inheritance"
+description: "Use the Change Permission Inheritance Parameters page in Access Analyzer to choose how inherited permissions are changed by adding or removing inheritance."
 sidebar_position: 30
 ---
 

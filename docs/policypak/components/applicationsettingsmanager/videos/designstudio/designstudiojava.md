@@ -1,6 +1,6 @@
 ---
 title: "PolicyPak Using PolicyPak DesignStudio to modify the Java Paks for XP"
-description: "PolicyPak Using PolicyPak DesignStudio to modify the Java Paks for XP"
+description: "Watch how PolicyPak DesignStudio changes an existing Java Pak for Windows 7 and later to work on Windows XP by editing the Data root and ILT conditions."
 sidebar_position: 60
 ---
 

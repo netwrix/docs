@@ -1,6 +1,6 @@
 ---
 title: "Add or Edit Process Window"
-description: "Add or Edit Process Window"
+description: "Add or edit a process exclusion for a monitored host in Activity Monitor by entering a process name or picking one, and filter All events or Read events."
 sidebar_position: 10
 ---
 

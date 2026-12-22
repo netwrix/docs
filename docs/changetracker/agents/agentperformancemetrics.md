@@ -1,6 +1,6 @@
 ---
 title: "Agent Performance Metrics"
-description: "Agent Performance Metrics"
+description: "Compare Netwrix Change Tracker Gen7 Agent CPU, memory, disk, and network usage during polling, monitoring, and stress or load on Windows and Linux."
 sidebar_position: 10
 ---
 

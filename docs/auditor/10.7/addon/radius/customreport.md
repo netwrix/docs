@@ -1,6 +1,6 @@
 ---
 title: "Create Custom Report"
-description: "Create Custom Report"
+description: "Run a PowerShell script on the Auditor Server to create the RADIUS server logons since yesterday custom search-based report in the Auditor client."
 sidebar_position: 60
 ---
 

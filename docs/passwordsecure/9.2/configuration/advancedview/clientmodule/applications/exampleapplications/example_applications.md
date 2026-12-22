@@ -1,6 +1,6 @@
 ---
 title: "Example Applications"
-description: "Example Applications"
+description: "Browse example applications for Password Secure, including a SAML application for Dropbox and a SAML application for Postman."
 sidebar_position: 40
 ---
 

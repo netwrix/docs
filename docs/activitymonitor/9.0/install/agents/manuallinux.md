@@ -1,6 +1,6 @@
 ---
 title: "Manually Install the Linux Agent"
-description: "Manually Install the Linux Agent"
+description: "Install the Activity Monitor Linux agent manually from an rpm package, open the firewall port, generate a client certificate, and add the agent to the console."
 sidebar_position: 20
 ---
 

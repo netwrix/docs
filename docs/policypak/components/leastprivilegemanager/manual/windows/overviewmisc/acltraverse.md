@@ -1,6 +1,6 @@
 ---
 title: "Understanding ACL Manage File System and Registry (ACL Traverse)"
-description: "Understanding ACL Manage File System and Registry (ACL Traverse)"
+description: "Learn how PolicyPak Least Privilege Manager lets Standard Users change files and registry entries, such as the HOSTS file, by creating an ACL manage rule."
 sidebar_position: 50
 ---
 

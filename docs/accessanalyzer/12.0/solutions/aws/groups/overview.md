@@ -1,6 +1,6 @@
 ---
 title: "3.Groups Job Group"
-description: "3.Groups Job Group"
+description: "Review AWS IAM group membership, orphaned groups with no policy assigned, sensitive security group membership, and stale groups with Access Analyzer."
 sidebar_position: 50
 ---
 

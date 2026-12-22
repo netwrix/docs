@@ -1,6 +1,6 @@
 ---
 title: "Active Directory: automatic configuration"
-description: "Active Directory: automatic configuration"
+description: "Learn how Netwrix 1Secure automatically adjusts Active Directory audit settings at each data collection, for new or existing organizations."
 sidebar_position: 20
 ---
 

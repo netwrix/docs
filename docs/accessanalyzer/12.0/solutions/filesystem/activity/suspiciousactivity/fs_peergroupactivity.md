@@ -1,6 +1,6 @@
 ---
 title: "FS_PeerGroupActivity Job"
-description: "FS_PeerGroupActivity Job"
+description: "Use the Access Analyzer FS_PeerGroupActivity job to report on abnormal activity from targeted file servers using peer group analysis."
 sidebar_position: 50
 ---
 

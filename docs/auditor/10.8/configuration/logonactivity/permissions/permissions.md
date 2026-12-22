@@ -1,6 +1,6 @@
 ---
 title: "Permissions for Logon Activity Auditing"
-description: "Permissions for Logon Activity Auditing"
+description: "Choose the domain account for Logon Activity data collection in Netwrix Auditor and set up minimum rights, including privileges and registry key permissions."
 sidebar_position: 10
 ---
 

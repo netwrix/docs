@@ -1,6 +1,6 @@
 ---
 title: "Licensing"
-description: "Licensing"
+description: "Manage Endpoint Protector licenses: import licenses, view license details for modules and endpoints, and use free trials of modules."
 sidebar_position: 40
 ---
 
@@ -29,6 +29,8 @@ Your Endpoint Protector representative will provide a licensing file based on th
 
 The Endpoint Protector **Server ID** uniquely identiﬁes each server and links to the license
 ﬁle. Provide it to the Endpoint Protector representative before purchasing licenses.
+
+You can find the Server ID in the **Licensing Status** section of the **Licensing** page (**System Configuration** > **Licensing**). The console shows this identifier as **Server ID**, and it doesn't use the label Appliance ID. Netwrix issues each license file for one Server ID, and an import is refused if the file was issued for another Server ID. Until Netwrix issues a Server ID for the server, the page shows `OFFL0000`.
 
 The **License End Date** displays the validity of the licenses in the system, and **Support**
 represents the level of purchased Support (Standard or Premium)

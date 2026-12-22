@@ -1,6 +1,6 @@
 ---
 title: "Advanced Standard Policies: Copying Multiple Files with Recursion and Advanced Criteria"
-description: "Advanced Standard Policies: Copying Multiple Files with Recursion and Advanced Criteria"
+description: "Copy multiple files in PolicyPak Remote Work Delivery Manager using recursion, a Show Preview button, and file size, date, or attribute criteria."
 sidebar_position: 30
 ---
 

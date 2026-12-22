@@ -1,6 +1,6 @@
 ---
 title: "Entitlement Management"
-description: "Entitlement Management"
+description: "Learn how Usercube models entitlements as roles and assigns them to identities with provisioning, assignment, and categorization rules."
 sidebar_position: 20
 ---
 

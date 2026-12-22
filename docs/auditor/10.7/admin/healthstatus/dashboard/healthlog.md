@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Auditor Health Log"
-description: "Netwrix Auditor Health Log"
+description: "Review the Netwrix Auditor System Health log, filter events by level, source, or monitoring plan, and learn how to clear the log in Event Viewer."
 sidebar_position: 30
 ---
 

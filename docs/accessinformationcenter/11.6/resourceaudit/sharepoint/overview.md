@@ -1,6 +1,6 @@
 ---
 title: "SharePoint Reports"
-description: "SharePoint Reports"
+description: "Use Access Information Center to report on SharePoint access, activity, and sensitive data in on-premise farms and SharePoint Online."
 sidebar_position: 30
 ---
 

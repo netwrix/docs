@@ -1,6 +1,6 @@
 ---
 title: "Enrollment Secret Configuration Window"
-description: "Enrollment Secret Configuration Window"
+description: "Generate an enrollment secret in Threat Prevention to manually deploy the Agent and verify the EM cert value is the same as in the Agent installer."
 sidebar_position: 30
 ---
 

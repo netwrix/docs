@@ -1,6 +1,6 @@
 ---
 title: "Optimize"
-description: "Optimize"
+description: "Optimize Identity Manager by modifying the identity data model, creating an HR connector, managing risks, automating role assignments, and running simulations."
 sidebar_position: 40
 ---
 

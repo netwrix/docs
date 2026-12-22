@@ -1,6 +1,6 @@
 ---
 title: "Permissions by Role"
-description: "Permissions by Role"
+description: "See which 1Secure screens and actions the MSP, Business Viewer, and Co-managing Administrator roles can access, from alerts to reports."
 sidebar_position: 10
 ---
 

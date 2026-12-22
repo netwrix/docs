@@ -1,6 +1,6 @@
 ---
 title: "ExchangeMailbox: Scope"
-description: "ExchangeMailbox: Scope"
+description: "Use the Scope page in Access Analyzer to choose which mailboxes to query: all mailboxes, selected mailboxes from a server, or a selected table."
 sidebar_position: 20
 ---
 

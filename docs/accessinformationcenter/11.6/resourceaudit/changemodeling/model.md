@@ -1,6 +1,6 @@
 ---
 title: "Model Changes in the AIC"
-description: "Model Changes in the AIC"
+description: "Model resource access changes in the Access Information Center by adding or removing group members, then see how they affect a trustee's effective access."
 sidebar_position: 10
 ---
 

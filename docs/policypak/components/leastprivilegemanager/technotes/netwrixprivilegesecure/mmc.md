@@ -1,6 +1,6 @@
 ---
 title: "How does the Netwrix Privilege Secure MMC UI relate to the PolicyPak MMC UI?"
-description: "How does the Netwrix Privilege Secure MMC UI relate to the PolicyPak MMC UI?"
+description: "Learn how the Netwrix Privilege Secure Group Policy snap-in relates to the PolicyPak Admin Console, and which MSI to install to see all PolicyPak nodes."
 sidebar_position: 20
 ---
 

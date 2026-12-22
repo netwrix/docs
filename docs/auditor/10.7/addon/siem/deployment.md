@@ -1,6 +1,6 @@
 ---
 title: "Choose Appropriate Execution Scenario"
-description: "Choose Appropriate Execution Scenario"
+description: "Choose where to run the Auditor Add-on for SIEM, and whether to use current user credentials or explicitly defined credentials."
 sidebar_position: 20
 ---
 

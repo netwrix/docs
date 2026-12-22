@@ -1,6 +1,6 @@
 ---
 title: "Hyperlinks in Adobe documents do not work when Browser Router is set as the Default Browser"
-description: "Hyperlinks in Adobe documents do not work when Browser Router is set as the Default Browser"
+description: "Fix Adobe PDF links that won't open when Netwrix PolicyPak Browser Router is the default browser by removing or excluding the Attack Surface Reduction Rule."
 sidebar_position: 230
 ---
 
@@ -40,6 +40,6 @@ issue with Adobe and Browser Router.
 For a list of additional PolicyPak items that may need to be excluded please see the
 KB below:
 
-[How must I configure my Anti-virus or system-level software to work with PolicyPak CSE?](/docs/policypak/upgrademaintenance/antivirussystemsoftware/antivirus.md)
+[How must I configure my Anti-virus or system-level software to work with PolicyPak CSE?](/docs/policypak/upgrade-maintenance/antivirus-and-system-software/antivirus.md)
 
 

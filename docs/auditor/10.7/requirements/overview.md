@@ -1,6 +1,6 @@
 ---
 title: "Requirements"
-description: "Requirements"
+description: "Review Netwrix Auditor server requirements, plus its architecture, components, Long-Term Archive, Audit databases, and workflow stages."
 sidebar_position: 20
 ---
 

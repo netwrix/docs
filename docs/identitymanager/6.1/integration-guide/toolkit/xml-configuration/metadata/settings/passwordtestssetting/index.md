@@ -1,6 +1,6 @@
 ---
 title: "PasswordTestsSetting"
-description: "PasswordTestsSetting"
+description: "Configure the regular expressions that passwords set manually by users must match in Usercube to be considered strong or average, not weak."
 sidebar_position: 80
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Network Configuration"
-description: "Network Configuration"
+description: "Learn how to write Usercube network settings in JSON files or environment variables and manage several environments for the Server and Agent."
 sidebar_position: 230
 ---
 

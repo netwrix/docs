@@ -1,6 +1,6 @@
 ---
 title: "SPAA: Select DLP Criteria"
-description: "SPAA: Select DLP Criteria"
+description: "Configure criteria for discovering sensitive data in Enterprise Auditor by using global criteria or selecting System Criteria and User Criteria in the table."
 sidebar_position: 100
 ---
 

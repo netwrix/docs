@@ -1,6 +1,6 @@
 ---
 title: "Investigations Interface"
-description: "Investigations Interface"
+description: "Filter and investigate data in the Threat Manager Reporting module, save investigations, rerun them later, and search saved ones by name."
 sidebar_position: 20
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Deploy and Manage WinZip with PDQ Deploy and PolicyPak"
-description: "Deploy and Manage WinZip with PDQ Deploy and PolicyPak"
+description: "Watch how to deploy WinZip with PDQ Deploy, then use Netwrix PolicyPak to manage its password settings and disable controls across your organization."
 sidebar_position: 40
 ---
 # Deploy and Manage WinZip with PDQ Deploy and PolicyPak

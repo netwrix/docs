@@ -1,6 +1,6 @@
 ---
 title: "Automated Report Clean Up"
-description: "Automated Report Clean Up"
+description: "Create rules in Strongpoint for Salesforce to find, archive, and restore reports, with scheduling, previews, and owner notifications."
 sidebar_position: 110
 ---
 

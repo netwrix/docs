@@ -1,6 +1,6 @@
 ---
 title: "Resource Based Groups Job Group"
-description: "Resource Based Groups Job Group"
+description: "Learn how the Access Analyzer Resource Based Groups Job Group transforms folder permissions to a resource based groups model, with prerequisites and jobs."
 sidebar_position: 120
 ---
 

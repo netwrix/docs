@@ -1,6 +1,6 @@
 ---
 title: "Using Command Line Arguments"
-description: "Using Command Line Arguments"
+description: "Use PolicyPak command line arguments to open the right browser with options like -incognito or -private-window, or to launch a non-browser application."
 sidebar_position: 60
 ---
 

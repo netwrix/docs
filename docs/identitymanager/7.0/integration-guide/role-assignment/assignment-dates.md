@@ -1,6 +1,6 @@
 ---
 title: "Assignment Dates"
-description: "Assignment Dates"
+description: "Learn the start and end date rules for manual and automatic entitlement assignments to users in Identity Manager, including Context Rule dates."
 sidebar_position: 20
 ---
 

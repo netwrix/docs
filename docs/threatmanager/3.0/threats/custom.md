@@ -1,6 +1,6 @@
 ---
 title: "Custom Threats"
-description: "Custom Threats"
+description: "Create a custom threat in Threat Manager from an investigation, and set its severity, SIEM alert, email alert, playbook, threshold, and exclusions."
 sidebar_position: 50
 ---
 

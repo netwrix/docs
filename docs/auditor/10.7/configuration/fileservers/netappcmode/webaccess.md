@@ -1,6 +1,6 @@
 ---
 title: "Configure ONTAPI/RESTAPI Web Access"
-description: "Configure ONTAPI/RESTAPI Web Access"
+description: "Enable ONTAPI and RESTAPI access on the cluster and SVM, set HTTP, HTTPS, or SSL-only access, and check the role used by Netwrix Auditor."
 sidebar_position: 10
 ---
 

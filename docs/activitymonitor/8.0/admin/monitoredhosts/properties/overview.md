@@ -1,6 +1,6 @@
 ---
 title: "Host Properties Window"
-description: "Host Properties Window"
+description: "Open a host's Properties window in Activity Monitor to change its configuration settings, with tabs that vary by the type of host selected."
 sidebar_position: 20
 ---
 

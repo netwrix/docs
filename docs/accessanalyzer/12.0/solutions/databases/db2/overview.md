@@ -1,6 +1,6 @@
 ---
 title: "Db2 Solution"
-description: "Db2 Solution"
+description: "Use the Access Analyzer Db2 Solution to run preconfigured audit jobs and reports on Db2 data collection, configuration, permissions, and sensitive data."
 sidebar_position: 10
 ---
 
@@ -17,7 +17,7 @@ Permissions, and Sensitive Data.
 **Requirements, Permissions, and Ports**
 
 See the
-[Target Db2 Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/requirements/databases/db2.md) topic
+[Target Db2 Requirements, Permissions, and Ports](/docs/accessanalyzer/12.0/solutions/databases/requirements/db2.md) topic
 for additional information.
 
 **Sensitive Data Discovery Considerations**

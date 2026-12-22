@@ -1,6 +1,6 @@
 ---
 title: "Dell Tab"
-description: "Dell Tab"
+description: "See the Dell Celerra/VNX, Dell Isilon/PowerScale, Dell PowerStore, or Dell Unity host monitored for activity and its host aliases in Activity Monitor."
 sidebar_position: 30
 ---
 

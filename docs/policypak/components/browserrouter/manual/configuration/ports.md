@@ -1,6 +1,6 @@
 ---
 title: "Routing Using Ports"
-description: "Routing Using Ports"
+description: "Learn how PolicyPak Browser Router opens a specific website by port and inserts the port into Internet Explorer 11 Enterprise Mode v2 site lists."
 sidebar_position: 70
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Netwrix Privilege Secure and the NPS/PolicyPak Client"
-description: "Netwrix Privilege Secure and the NPS/PolicyPak Client"
+description: "Combine Netwrix PolicyPak Least Privilege Manager with Netwrix Privilege Secure to run programs with different Active Directory credentials."
 sidebar_position: 20
 ---
 # Netwrix Privilege Secure and the NPS/PolicyPak Client

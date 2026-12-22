@@ -1,6 +1,6 @@
 ---
 title: "Databases Solutions"
-description: "Databases Solutions"
+description: "Browse Access Analyzer database solutions for Db2, MongoDB, MySQL, Oracle, PostgreSQL, Redshift, and SQL, and see which audit types each platform supports."
 sidebar_position: 90
 ---
 

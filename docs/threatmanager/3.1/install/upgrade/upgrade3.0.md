@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Threat Manager from 2.8 to 3.0"
-description: "Upgrade Threat Manager from 2.8 to 3.0"
+description: "Learn how to upgrade Threat Manager from 2.8 to 3.0 by upgrading PostgreSQL from 14.8.x to 14.13.x and then installing Threat Manager 3.0."
 sidebar_position: 20
 ---
 

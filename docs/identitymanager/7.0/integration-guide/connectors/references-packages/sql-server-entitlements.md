@@ -1,6 +1,6 @@
 ---
 title: "SQL Server Entitlements"
-description: "SQL Server Entitlements"
+description: "Learn how the Identity Manager SQL Server Entitlements package exports SQL Server entitlements using Usercube-Export-SqlServerEntitlements.dll."
 sidebar_position: 360
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Which log file should I consult in order to troubleshoot when one or more settings are not getting applied to the Computer?"
-description: "Which log file should I consult in order to troubleshoot when one or more settings are not getting applied to the Computer?"
+description: "Find which ppSwitched log files in %localappdata%PolicyPak to check when Netwrix PolicyPak settings are not applied to the computer in Switched Mode."
 sidebar_position: 70
 ---
 

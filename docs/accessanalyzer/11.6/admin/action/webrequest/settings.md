@@ -1,6 +1,6 @@
 ---
 title: "Web Request: Settings"
-description: "Web Request: Settings"
+description: "Configure the Enterprise Auditor Web Request action: choose the input table rowkey, record the server response, and run requests asynchronously."
 sidebar_position: 40
 ---
 

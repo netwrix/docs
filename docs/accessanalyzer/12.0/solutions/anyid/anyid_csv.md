@@ -1,6 +1,6 @@
 ---
 title: "AnyID_CSV Job"
-description: "AnyID_CSV Job"
+description: "Import identities and attributes from a CSV file with the Access Analyzer AnyID_CSV job, then review the CSV Imports report."
 sidebar_position: 10
 ---
 
@@ -36,7 +36,7 @@ The AnyID_CSV job doesn't require a connection profile.
 
 **History Retention**
 
-Default Retention Period. See the [History](/docs/accessanalyzer/12.0/admin/settings/history.md) topic for additional
+Default Retention Period. See the [History](/docs/accessanalyzer/12.0/configuration/history.md) topic for additional
 information.
 
 **Multi-Console Support**

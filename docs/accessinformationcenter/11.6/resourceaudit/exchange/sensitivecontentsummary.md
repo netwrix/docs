@@ -1,6 +1,6 @@
 ---
 title: "Sensitive Content Summary Report"
-description: "Sensitive Content Summary Report"
+description: "View the Access Information Center Sensitive Content Summary report at the Exchange node to see file counts of criteria matches and a Details table by path."
 sidebar_position: 20
 ---
 

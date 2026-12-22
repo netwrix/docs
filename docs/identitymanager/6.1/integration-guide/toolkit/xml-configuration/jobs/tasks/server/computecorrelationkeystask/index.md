@@ -1,6 +1,6 @@
 ---
 title: "ComputeCorrelationKeysTask"
-description: "ComputeCorrelationKeysTask"
+description: "Pre-calculate the correlation keys that the Compute Role Model needs to match resources in Identity Manager, and review the task properties."
 sidebar_position: 20
 ---
 

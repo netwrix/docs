@@ -20,7 +20,7 @@ npm run clear            # Clear Docusaurus cache (fixes stale build issues)
 # Linting
 vale <file>              # Run Vale style checker on a markdown file
 /dale <file>             # Run Dale linter (Claude skill) on a markdown file
-npm run quality:check    # Vale + Dale + AI-isms check on your staged or branch docs (what the pre-commit hook runs)
+npm run quality:check    # Vale + Dale + AI-isms + SEO check on your staged or branch docs (what the pre-commit hook runs)
 npm run quality:check -- --file <path>   # the same check on one page, whole
 
 # Vale and the git hooks (hk) are pinned in .config/mise.toml
@@ -73,12 +73,13 @@ PRs target `dev`. Never commit directly to `dev` or `main`. The `sync-dev-to-mai
 
 | Workflow | Trigger | Purpose |
 |---|---|---|
-| `build-and-deploy.yml` | Push to main/dev, PRs to dev, manual | Build the site. Pushes deploy to Azure (`dev` to development, `main` to production); PRs build only |
-| `script-tests.yml` | PRs that change `scripts/` or `package.json` | Runs the repo's script tests. Docs are linted before the PR (pre-commit: Vale, Dale, AI-isms); `vale-autofix.yml` still lints on the PR as a backstop |
+| `build-and-deploy.yml` | Push to main/dev, PRs to dev, manual | Build the site. Pushes deploy to Azure (`dev` to development, `main` to production); PRs build only. Runs a non-blocking check of the KB canonical links, sitemap, and `robots.txt` (`scripts/seo/check-canonicals.mjs`) |
+| `script-tests.yml` | PRs that change `scripts/` or `package.json` | Runs the repo's script tests. Docs are linted before the PR (pre-commit: Vale, Dale, AI-isms); `vale-autofix.yml` still lints on the PR as a backstop, but only the lines the PR added or edited |
 | `md-extension-autofix.yml` | PRs to dev | Adds missing `.md` extensions and frontmatter, and commits the fix |
 | `claude-code-review.yml` | PRs to dev that change non-doc files | Code review comment |
 | `claude-code-followup.yml` | `@claude` comment on a code PR (owners, members, collaborators) | Answers or applies a fix |
 | `claude-doc-pr.yml` | PRs to dev with `docs/` changes; `@claude` comments | Editorial review (`doc-review` job) and `@claude` follow-up (`doc-followup` job) |
+| `seo-check.yml` | PRs to dev that change `docs/` pages | Posts one advisory comment listing SEO findings for the changed pages. Plain code: no model, no secrets. It never fails the PR, updates its comment on each push, and removes it once the findings are fixed |
 | `claude-issue-labeler.yml` | Issues opened/edited, comments | Security screening, CoC check, auto-labeling, content fix automation |
 | `auto-create-pr-tracking-issues.yml` | Review requested on a PR | Creates the admin or KB tracking issue |
 | `slack-notify-pr.yml` | PR opened, review requested or re-requested, PR comment | Posts to #docs-gh and @-mentions the CODEOWNERS teams for the changed files; skips GitHub's automatic CODEOWNERS review requests at open |
@@ -122,8 +123,8 @@ When a user asks for help with documentation, always use the appropriate tool:
 Project hooks are in `.claude/settings.json`:
 - **PostToolUse (Edit|Write)**: After editing a `docs/*.md` file, reminds to run `/dale`; a second hook records the file so the Stop hook knows which docs this session edited
 - **PostToolUse (Bash)**: After running `vale`, reminds to fix and re-run until clean
-- **Stop**: When Claude finishes a turn, runs the style check (Vale, Dale, AI-isms) on the docs this session edited and hands any findings back to Claude, up to 3 rounds
+- **Stop**: When Claude finishes a turn, runs the style and SEO check (Vale, Dale, AI-isms, description and title rules) on the docs this session edited and hands any findings back to Claude, up to 3 rounds
 
 Hook scripts live in `.claude/hooks/`.
 
-Git hooks are defined in `.config/hk.pkl` and installed by `mise install` once the user accepts mise's trust prompt for `.config/mise.toml` (`npm install` reinstalls them after that; it never trusts the config itself). Pre-commit applies the mechanical Vale fixes (`scripts/vale-local.mjs`), runs the anchor check, blocks on the style check (Vale, Dale, AI-isms: `scripts/quality/check.mjs --staged`), and warns about draft markers. Pre-push blocks on Vale warnings on lines the branch changed since it left `dev`. The hooks use `.vale-local.ini`, which adds the local-only `DaleLocal` style; CI keeps `.vale.ini`.
+Git hooks are defined in `.config/hk.pkl` and installed by `mise install` once the user accepts mise's trust prompt for `.config/mise.toml` (`npm install` reinstalls them after that; it never trusts the config itself). Pre-commit applies the mechanical Vale fixes (`scripts/vale-local.mjs`), runs the anchor check, blocks on the style and SEO check (Vale, Dale, AI-isms, description and title rules: `scripts/quality/check.mjs --staged`), and warns about draft markers. Pre-push blocks on Vale warnings on lines the branch changed since it left `dev`. The hooks use `.vale-local.ini`, which adds the local-only `DaleLocal` style; CI keeps `.vale.ini`.

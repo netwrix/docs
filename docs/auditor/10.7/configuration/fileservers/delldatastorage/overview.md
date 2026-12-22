@@ -1,6 +1,6 @@
 ---
 title: "Dell Data Storage"
-description: "Dell Data Storage"
+description: "Set up native auditing for Dell VNX, VNXe, Celerra, and Unity so Netwrix Auditor can collect change and access data from CIFS file shares."
 sidebar_position: 10
 ---
 

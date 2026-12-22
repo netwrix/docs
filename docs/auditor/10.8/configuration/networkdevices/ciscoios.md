@@ -1,6 +1,6 @@
 ---
 title: "Configure Cisco IOS Devices"
-description: "Configure Cisco IOS Devices"
+description: "Configure native syslog audit settings on a Cisco IOS device so Netwrix Auditor can collect change and access data, including logging trap and logging host."
 sidebar_position: 30
 ---
 

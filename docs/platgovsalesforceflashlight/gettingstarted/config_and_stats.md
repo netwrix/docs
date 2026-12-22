@@ -1,6 +1,6 @@
 ---
 title: "Viewing the Status Report"
-description: "Viewing the Status Report"
+description: "Open the Status Report in Platform Governance for Salesforce Flashlight to check scanner status, documentation stats, and scanner logs, or download a PDF."
 sidebar_position: 40
 ---
 

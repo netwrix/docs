@@ -1,6 +1,6 @@
 ---
 title: "Configure Core Audit for Qumulo File Servers"
-description: "Configure Core Audit for Qumulo File Servers"
+description: "Set up Qumulo file servers for auditing in Netwrix Auditor by connecting to Active Directory or LDAP and entering the Remote Syslog Address and port number."
 sidebar_position: 20
 ---
 

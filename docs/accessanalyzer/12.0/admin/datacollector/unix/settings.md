@@ -1,6 +1,6 @@
 ---
 title: "Unix: Settings"
-description: "Unix: Settings"
+description: "Set connection and processing timeouts, enable pre-execution file copy with SCP, and choose credential types in the Access Analyzer Unix Data Collector."
 sidebar_position: 10
 ---
 

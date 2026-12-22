@@ -1,14 +1,14 @@
 ---
 title: "Schedules"
-description: "Schedules"
-sidebar_position: 60
+description: "Learn how to schedule jobs, job groups, Host Discovery queries, and Host Inventory queries in Access Analyzer using the Schedule wizard."
+sidebar_position: 50
 ---
 
 # Schedules
 
 The Access Analyzer Console can only run one task at a time. However, with the Schedule Service
 Account, the Access Analyzer application can run multiple tasks simultaneously. See the
-[Schedule](/docs/accessanalyzer/12.0/admin/settings/schedule.md) topic for information on configuring the Schedule Service
+[Schedule](/docs/accessanalyzer/12.0/configuration/schedule.md) topic for information on configuring the Schedule Service
 Account.
 
 The following tasks can be scheduled:

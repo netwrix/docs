@@ -1,6 +1,6 @@
 ---
 title: "Install for SharePoint Core Service"
-description: "Install for SharePoint Core Service"
+description: "Install the Netwrix Auditor for SharePoint Core Service on the Central Administration computer, with prerequisites and setup wizard steps listed."
 sidebar_position: 50
 ---
 

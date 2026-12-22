@@ -1,6 +1,6 @@
 ---
 title: "Image management"
-description: "Image management"
+description: "Manage icons and logos in Password Secure image management, upload them manually or by favicon download, and link them to data records."
 sidebar_position: 70
 ---
 

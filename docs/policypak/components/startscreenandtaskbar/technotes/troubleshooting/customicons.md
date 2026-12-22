@@ -1,6 +1,6 @@
 ---
 title: "Custom icons for PolicyPak Start Screen & Taskbar Manager aren't working as expected. What can I do?"
-description: "Custom icons for PolicyPak Start Screen & Taskbar Manager aren't working as expected. What can I do?"
+description: "Troubleshoot custom icons that don't appear in Netwrix PolicyPak Start Screen & Taskbar Manager: manifest files, UNC paths, and application shortcuts."
 sidebar_position: 110
 ---
 

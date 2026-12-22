@@ -1,6 +1,6 @@
 ---
 title: "Source Groups"
-description: "Source Groups"
+description: "Learn how to create and edit source groups in Netwrix Data Classification, including mixed or source-specific groups, group settings, and dynamic source groups."
 sidebar_position: 60
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Enable Auditing for Dell PowerStore"
-description: "Enable Auditing for Dell PowerStore"
+description: "Set up auditing for Dell PowerStore in Activity Monitor by creating an event publishing pool and publisher, then enabling event publishing."
 sidebar_position: 20
 ---
 

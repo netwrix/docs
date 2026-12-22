@@ -1,6 +1,6 @@
 ---
 title: "Threat Hunting App for Splunk"
-description: "Threat Hunting App for Splunk"
+description: "Install the Netwrix Threat Hunting App for Splunk and set up a UDP data input so Threat Prevention or File Activity Monitor events reach Splunk."
 sidebar_position: 30
 ---
 

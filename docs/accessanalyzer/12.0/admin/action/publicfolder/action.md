@@ -1,6 +1,6 @@
 ---
 title: "Public Folder: Action"
-description: "Public Folder: Action"
+description: "Choose whether to define a new action or roll back a previously executed action on public folders in the Access Analyzer Public Folder Action Module Wizard."
 sidebar_position: 10
 ---
 

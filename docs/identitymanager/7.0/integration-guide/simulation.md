@@ -1,6 +1,6 @@
 ---
 title: "Simulation"
-description: "Simulation"
+description: "Use Identity Manager simulations to see how role and rule changes affect assignments and provisioning before you confirm or cancel them."
 sidebar_position: 110
 ---
 

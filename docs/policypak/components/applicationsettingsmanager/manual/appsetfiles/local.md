@@ -1,6 +1,6 @@
 ---
 title: "Local Storage for PolicyPak Extension DLLs"
-description: "Local Storage for PolicyPak Extension DLLs"
+description: "Learn where PolicyPak stores compiled AppSet extension DLLs locally, how PP- file naming works, and what happens when you manage GPOs from another station."
 sidebar_position: 10
 ---
 
