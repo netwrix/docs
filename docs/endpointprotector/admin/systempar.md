@@ -285,7 +285,7 @@ For a detailed view of all events and their descriptions, see the following tabl
 | Client Software Upgrade Job Status | Client Software Upgrade Job Status | |
 | Offline Temporary Password Used (Automatic) | Offline Temporary Password Used (Automatic) | |
 | NDC Labeling Applied | NDC labels written into a document (CAP / DPI / eDiscovery) | |
-| NDC Labeling Failed | NDC labels could not be written into a document (CAP / DPI / eDiscovery) | |
+| NDC Labeling Failed | NDC labels couldn't be written into a document (CAP / DPI / eDiscovery) | |
 | Fingerprint Dictionary Upload | Fingerprint Dictionary Upload | |
 
 

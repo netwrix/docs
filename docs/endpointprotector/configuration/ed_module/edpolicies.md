@@ -137,7 +137,7 @@ Changes to contextual detection in an eDiscovery policy don't affect Content Awa
 
 ### Policy entities
 
-Assign the policy to specific departments, groups, or computers. Only endpoints in the selected entities are scanned by this policy. Under **Include**, select the departments, groups, or computers that the policy applies to. Under **Exclude**, select the ones that the policy skips.
+Assign the policy to specific departments, groups, or computers. This policy scans only endpoints in the selected entities. Under **Include**, select the departments, groups, or computers that the policy applies to. Under **Exclude**, select the ones that the policy skips.
 
 4. Click **Save** to create the policy.
 

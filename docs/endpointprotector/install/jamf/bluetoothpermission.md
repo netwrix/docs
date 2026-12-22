@@ -10,8 +10,8 @@ sidebar_position: 15
 
 On macOS 27, the user must approve the Bluetooth permission for the EPP Client. Neither the EPP Client nor Jamf can grant it silently.
 
-- The PPPC profile has no Bluetooth entry, so an MDM can't grant Bluetooth through it.
-- The EPP Client can no longer write to the TCC database directly, as it did on earlier macOS versions.
+- The Privacy Preferences Policy Control (PPPC) profile has no Bluetooth entry, so an MDM can't grant Bluetooth through it.
+- The EPP Client can no longer write to the Transparency, Consent, and Control (TCC) database directly, as it did on earlier macOS versions.
 - Jamf can't force **Allow** and can't hide the **Not Now** button. The user always decides.
 - Jamf can deliver one managed prompt for the EPP Client through a Blueprint (**App Settings**, **App privacy permission defaults**). It's a native macOS prompt that shows your own text, and it replaces the standard Bluetooth pop-up when the user clicks **Allow**.
 
@@ -60,7 +60,7 @@ com.cososys.eppclient {anchor apple generic and certificate 1[field.1.2.840.1136
 **Step 6 –** Click **Configure** on the key, and set:
 
 - **Organization justification** – the text that users read in the prompt, for example `Endpoint Protector needs Bluetooth to control devices`.
-- **Bluetooth permission** – select the check box and choose **Allow**. Leave the other permissions cleared unless you need them.
+- **Bluetooth permission** – select the checkbox and choose **Allow**. Leave the other permissions cleared unless you need them.
 
 ![Organization justification and Bluetooth permission for the key](bluetoothkeyconfigure.webp)
 
@@ -82,7 +82,7 @@ codesign -v -R='anchor apple generic and certificate 1[field.1.2.840.113635.100.
 
 ## Bluetooth behavior on macOS 27
 
-With the Blueprint delivered, the user sees the managed prompt first. Use the latest EPP Client on macOS 27. The results below were observed on macOS 27.2.1 with an EPP Client newer than 2611.
+With the Blueprint delivered, the user sees the managed prompt first. Use the latest EPP Client on macOS 27. The following results are from tests on macOS 27.2.1 with an EPP Client newer than 2611.
 
 | Situation | What the user sees | Result |
 |---|---|---|

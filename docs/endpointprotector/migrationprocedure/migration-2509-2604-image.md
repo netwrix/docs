@@ -516,7 +516,7 @@ Don't start Audit Log Backup jobs immediately after migration. Allow the server 
 
 ### Backend Security Updates
 
-For on-premises servers, applying backend security updates (Ubuntu operating system patches and system components) is the customer's responsibility. After the migration is verified, open **System Configuration** → **Server Update** → **Security Updates**, apply any available updates, and make this a routine task. See [Security Updates](/docs/endpointprotector/install/update.md#security-updates).
+For on-premises servers, applying backend security updates (Ubuntu operating system patches and system components) is the customer's responsibility. After you verify the migration, open **System Configuration** → **Server Update** → **Security Updates**, apply any available updates, and make this a routine task. See [Security Updates](/docs/endpointprotector/install/update.md#security-updates).
 
 ### Performance Baseline Comparison
 

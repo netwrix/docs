@@ -108,7 +108,7 @@ The department code applies when the EPP Client registers with the EPP Server. A
 - Change the department in the web console. Go to **Device Control** > **Computers**, edit the computer, and select the new department.
 - Use the department code of the new department in the package, uninstall the EPP Client, and then install it again.
 
-Make sure that the department exists under **System Configuration** > **System Departments**. If the code is invalid, the computer joins the default department.
+ensure that the department exists under **System Configuration** > **System Departments**. If the code is invalid, the computer joins the default department.
 :::
 
 :::note

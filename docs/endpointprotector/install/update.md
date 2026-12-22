@@ -130,7 +130,7 @@ For the history of backend update events, go to the Admin action report and choo
 
 If **Apply Backend Updates** returns **Updates are not applied**, or **Check Backend Updates** returns no result, the EPP Server most likely can't reach the update repositories.
 
-1. Make sure the firewall allows every URL and port in [Required network access](#required-network-access). One blocked host, for example `cdn.crate.io`, is enough to make the updates fail.
+1. ensure the firewall allows every URL and port in [Required network access](#required-network-access). One blocked host, for example `cdn.crate.io`, is enough to make the updates fail.
 2. If your network requires an HTTP proxy for outbound connections, contact Netwrix Support to set it up for the backend updates. Don't change the configuration from the backend console.
 3. After you fix the network, click **Check Backend Updates** and **Apply Backend Updates** again. The result of each attempt is in the Admin action report (**Server Update** under the **UI Section** filter).
 

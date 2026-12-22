@@ -204,7 +204,7 @@ unique code it uses as the second authentication factor.
 The verification codes are time-based one-time passwords (TOTP), the same standard that Google Authenticator uses. The EPP Server and the authenticator app share a secret key, and the Server doesn't send any code to the app. Each side calculates the 6-digit code on its own from the secret and the current time, in 30-second intervals.
 
 :::warning
-The codes match only if the clock of the EPP Server and the clock of the device that runs the authenticator app agree. If the Server clock differs from real time by more than about 30 seconds, every administrator login that uses 2FA fails, even when the password and the secret are correct. After a migration or a restore, check the system clock before you test administrator logins. Keep NTP enabled on the Server, and make sure the Server can reach its time source, or point it to an internal time server.
+The codes match only if the clock of the EPP Server and the clock of the device that runs the authenticator app agree. If the Server clock differs from real time by more than about 30 seconds, every administrator login that uses 2FA fails, even when the password and the secret are correct. After a migration or a restore, check the system clock before you test administrator logins. Keep NTP enabled on the Server, and ensure the Server can reach its time source, or point it to an internal time server.
 :::
 
 ## System Departments
