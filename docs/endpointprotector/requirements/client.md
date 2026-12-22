@@ -94,6 +94,12 @@ exclusions listed in the following sections for EPP on the affected endpoint, th
 computer.
 :::
 
+### Temporary Files Created for OCR
+
+When the EPP Client scans an image with optical character recognition (OCR), it first saves a temporary copy of the image on the endpoint. The Client writes these files to `/var/tmp/epp` on macOS and Linux, and to `C:\Windows\Temp\epp` on Windows. The Client names each file with a hash of its content and an extension that matches the image type: `.png`, `.jpeg`, `.gif`, `.bmp`, `.tif`, or `.jp2`.
+
+The Client removes these files itself. When it tracks more than 50 files, it deletes the ones it hasn't used for an hour, and it deletes the remaining ones when the service stops normally. The Client doesn't remove orphaned files, which are the files that an unexpected stop, such as a crash, leaves behind. Delete them manually from the `epp` temporary folder (`/var/tmp/epp` on macOS and Linux, `C:\Windows\Temp\epp` on Windows). Stop the EPP Client service before you delete the files.
+
 ### Recommended Exclusions for Windows
 
 **Service Level Exclusions**

@@ -212,6 +212,10 @@ In this section you can manage user access to the Appliance through the SSH prot
 Set this option to **Enable** before requesting Support access.
 :::
 
+When this option is set to **Enable**, the SSH service on the Appliance runs, and you sign in over SSH with the `epproot` Linux user. This account is separate from the Endpoint Protector web console accounts. To change its password, see [How to Change epproot Password and Optimize Endpoint Protector On-Prem Appliance](/docs/kb/endpointprotector/deployment-and-installation/how_to_change_root_password). When you set the option to **Disable**, the SSH service stops.
+
+Use SSH access only as Netwrix Support instructs. Don't run update commands in the backend console. See [Security Updates](/docs/endpointprotector/admin/systemconfiguration/overview.md#security-updates).
+
 
 ![Manage user access to the Appliance through the SSH protocol](sshserver.webp)
 
