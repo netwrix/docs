@@ -72,6 +72,20 @@ onPremisesSecurityIdentifier,onPremisesSyncEnabled,proxyAddresses,
 renewedDateTime,securityEnabled,visibility,resourceProvisioningOptions,id            
 ```
 
+Netwrix Auditor uses the `groupTypes`, `securityEnabled`, and `mailEnabled` properties to set the
+group type that state-in-time reports show:
+
+| Group type in reports | Microsoft Entra ID properties                                                      |
+| --------------------- | ---------------------------------------------------------------------------------- |
+| Microsoft 365         | `groupTypes` contains `Unified`, regardless of `securityEnabled` and `mailEnabled` |
+| Security              | `securityEnabled` is `true` and `mailEnabled` is `false`                           |
+| Mail Enabled Security | `securityEnabled` is `true` and `mailEnabled` is `true`                            |
+| Distribution          | `securityEnabled` is `false`                                                       |
+
+The reports show a group with the **Dynamic** membership type if `groupTypes` contains
+`DynamicMembership`, and with the **Assigned** membership type otherwise. The reports always show
+Mail Enabled Security groups as **Assigned**.
+
 Devices properties:
 
 ```
@@ -118,6 +132,7 @@ ServicePrincipals properties:
 | Groups membership changes Collected via MS Graph on endpoint _/groups/delta?$deltaToken=latest&$select=members&$expand=members_                                          | Activity Record for groups membership                                                                                                                       |
 | All Users Collected via MS Graph on endpoint _/users/delta/…_                                                                                                            | Snapshot for users. Used for previous values in users Activity Record. Used in SSRS (SQL Server Reporting Services) report "Entra ID Accounts – Attributes" |
 | All Groups and membership Collected via MS Graph on endpoint _/groups/delta/…&$expand=members_                                                                           | Snapshot for groups and membership Groups snapshot used for previous values in groups Activity Record.                                                      |
+| Group members for state-in-time reports Collected via MS Graph on endpoint _/groups/\{id\}/members_ in batch requests | Direct members of Security, Mail Enabled Security, and Distribution groups. Netwrix Auditor collects direct members of Microsoft 365 groups only if the **Collect Microsoft 365 groups and their membership** option is selected in the monitoring plan. It doesn't collect members of dynamic distribution groups. Netwrix Auditor calculates nested membership from this data. Used in SSRS reports "Entra ID groups and their effective members", "Entra ID Accounts - Effective Group Membership", and "Entra ID Empty Groups" |
 | All devices Collected via MS Graph on endpoint _/devices_                                                                                                                | Snapshot for "Not used" devices.                                                                                                                            |
 | All service principals Collected via MS Graph on endpoint _/servicePrincipals_                                                                                           | Snapshot for service principals.                                                                                                                            |
 | All directory role templates Collected via MS Graph on endpoint _/directoryRoleTemplates_ All directory roles Collected via MS Graph on endpoint _/directoryRoles/delta_ | Snapshot for Entra ID directory roles Used in SSRS (SQL Server Reporting Services) report "Entra ID roles and their members"                                |

@@ -42,6 +42,22 @@ Complete the following fields:
 | Monitor this data source and collect activity data | Enable monitoring of the selected data source and configure Auditor to collect and store audit data.                                                                                                                                                  |
 | Monitor Microsoft Entra ID logon activity          | Specify what types of logon events you want to monitor: successful or failed, performed through Windows and SQL authentication. - Failed logons - Successful logons                                                                                   |
 | Collect data for state-in-time reports             | Configure Netwrix Auditor to store daily snapshots of your system configuration required for further state-in-time reports generation. See the [State–In–Time Reports](/docs/auditor/10.9/admin/reports/types/stateintime/overview.md) topic for additional information. |
+| Collect Microsoft 365 groups and their membership  | Select this option to collect Microsoft 365 groups and their members for state-in-time reports. With this data, the **Entra ID groups and their effective members**, **Entra ID Accounts - Effective Group Membership**, and **Entra ID Empty Groups** reports can show Microsoft 365 groups when you select **Microsoft 365** in the **Group type** filter. The option is available only when **Collect data for state-in-time reports** is selected. It's selected by default for a new monitoring plan. See the [Microsoft Entra ID State-In-Time Reports](/docs/auditor/10.9/admin/reports/types/stateintime/microsoftentraid.md) topic for additional information. |
+
+:::note
+To collect the members of Microsoft 365 groups, Netwrix Auditor sends a separate request to
+Microsoft Graph for each Microsoft 365 group. In a tenant with many Microsoft 365 groups, this can
+increase the time it takes to collect state-in-time data. If you clear the **Collect Microsoft 365
+groups and their membership** option, the reports don't show Microsoft 365 groups, even if you
+select **Microsoft 365** in the **Group type** filter.
+:::
+
+:::note
+After you upgrade, the **Collect Microsoft 365 groups and their
+membership** option is cleared in the monitoring plans that existed before the upgrade, so their
+data collection time doesn't change. To show Microsoft 365 groups in the reports for such a
+monitoring plan, select the option in its data source settings.
+:::
 
 Review your data source settings and click **Add** to go back to your plan. The newly created data
 source will appear in the **Data source** list. As a next step, click **Add item** to specify an
