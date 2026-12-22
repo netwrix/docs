@@ -1,6 +1,6 @@
 ---
 title: Installation
-description: How to prepare a server, run the Access Analyzer installer, and sign in for the first time.
+description: How to prepare a Linux server, run the Access Analyzer installer, and sign in for the first time.
 ---
 
 Access Analyzer runs on a single Linux server that you own. You download one installer binary, run it as root, and answer a few prompts. The installer downloads the release's offline media from Netwrix (or reads media you downloaded for an air-gapped server), checks the server, sets up every service, and prints the address and credentials you use to sign in.
