@@ -184,3 +184,11 @@ To reduce false positives, use contextual rules to combine several German PII pa
 - With **Block & Report** and **Block and Remediate**, the event appears in the Content Aware Protection logs and reports, with the policy name, the matched item, and the severity of the policy. **Block only** doesn't report the event.
 - A prompt without German PII goes through as usual.
 - Claude in a browser that you didn't select isn't covered. Select every browser that your users use.
+
+## Claude Code and Deep Packet Inspection
+
+EPP inspects the requests that Claude Code sends to Anthropic's API through Deep Packet Inspection (DPI). This covers the Claude Code CLI, the Code tab of the Claude app, and Claude Cowork. To monitor Claude Code, enable DPI for the computer and for the **Claude Code CLI** application. See [Deep Packet Inspection Applications](/docs/endpointprotector/configuration/cap_module/deeppacket.md#deep-packet-inspection-applications).
+
+When a policy blocks a Claude Code request, Claude Code shows an API error that contains this message: "Endpoint Protector blocked this request: it contains information that your organization's policy does not allow to be sent. Remove that information from the conversation, or start a new conversation, to continue."
+
+Claude Code adds some e-mail addresses to every request on its own, such as the address of the signed-in account and Anthropic's no-reply address in the attribution line. EPP doesn't scan these addresses, so a policy that detects e-mail addresses doesn't block every Claude Code request. EPP still scans e-mail addresses that the user types.

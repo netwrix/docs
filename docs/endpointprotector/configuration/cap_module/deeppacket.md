@@ -57,6 +57,10 @@ When should you choose Stealthy DPI over Regular DPI (Redirect-Based)?
 -   Third-Party DLP or Firewall Software: If third-party software has trouble handling or blocking network traffic originating from a local proxy, switch to Stealthy DPI.
 -   Security-Enhanced Applications: If certain applications experience connectivity issues with Regular DPI (Redirect-Based), opting for Stealthy DPI can resolve these issues.
 
+## The sslsplit process
+
+`sslsplit` (`sslsplit.exe` on Windows, `epp_sslsplit` on Linux) is the Endpoint Protector process behind Deep Packet Inspection. You see it in the process list of an endpoint while DPI is active. For its log, its paths, and the antivirus exclusions to configure for it, see [Security Exclusions](/docs/endpointprotector/requirements/client.md#security-exclusions).
+
 ## Deep Packet Inspection Diagrams
 
 The following diagrams illustrate the high-level logic for Deep Packet Inspection (DPI) across different operating systems. Additionally, they illustrate the distinctions between Stealthy and Regular DPI modes of operation for macOS.
@@ -100,6 +104,10 @@ Auto-refresh Certificate** and chose **Automatically** option
 
 **Step 4 –** Reboot the endpoint to enforce a new Certificate.
 
+:::note
+On Windows and Linux, the Endpoint Protector Client updates the certificate automatically. On macOS, you must add the new certificate to the endpoint manually. See [DPI Certificate on macOS](#dpi-certificate-on-macos).
+:::
+
 
 ![Configuring the Deep Packet Inspection - Auto-refresh Certificate feature](autorefreshcert.webp)
 
@@ -128,6 +136,15 @@ Deep Packet Inspection on macOS 11.0 and newer requires a Root Certificate.
 Deep Packet Inspection will only work on macOS 11.0 and newer if you add the Deep Packet
 Inspection Certificate for the Endpoint Protector Client.
 :::
+
+**Prerequisites**
+
+For Deep Packet Inspection to inspect browser uploads on a Mac, check both of these on each endpoint:
+
+- **Full Disk Access** for the Endpoint Protector Client. Grant it in **System Settings** > **Privacy & Security** > **Full Disk Access**, or in **System Preferences** > **Security & Privacy** > **Privacy** > **Full Disk Access** on older macOS versions. See [Install the EPP Client on macOS with DPI and VPN](/docs/endpointprotector/install/eppclient/eppclientmacosdpi.md).
+- The **Deep Packet Inspection certificate** installed in the **System** keychain and set to **Always Trust**. Endpoint Protector doesn't install it automatically, so follow the steps in this section.
+
+Restart the Mac after you enable DPI. To collect diagnostics for a DPI issue, use [Debug Logging](/docs/endpointprotector/configuration/dc_module/globalsettings.md#debug-logging).
 
 
 You can download this certificate from System Configuration, System Settings, and Deep Packet
@@ -160,8 +177,8 @@ select **Always Trust**.
 **Step 6 –** **Save** the changes.
 
 :::warning
-Regenerating the Server Certificate Stack requires macOS and Linux users to manually
-add the new certificate to the keychain. On Windows, Endpoint Protector updates the certificate
+Regenerating the Server Certificate Stack requires macOS users to manually
+add the new certificate to the keychain. On Windows and Linux, Endpoint Protector updates the certificate
 automatically.
 :::
 
@@ -222,8 +239,8 @@ For more details on certificate installation and management on Linux, see the fo
 
 :::warning
 Add the certificate correctly so the Endpoint Protector Client functions
-properly. If you regenerate the Server Certificate Stack, Linux users must manually reconfigure the
-certificate using the steps in this section.
+properly. If you regenerate the Server Certificate Stack, Endpoint Protector updates the certificate
+on Linux automatically.
 :::
 
 
@@ -380,6 +397,19 @@ Due to recent changes made by cloud providers, don't change the JSON parser unle
 Monitor Webmail stops working.
 :::
 
+
+## Excluding traffic from DPI
+
+You can limit what Deep Packet Inspection inspects in these ways:
+
+- **DPI Allowlists** (per policy)—allow confidential uploads to specific web domains. You select them in the **Policy Allowlists** of a Content Aware Protection policy. See [Deep Packet Inspection Allowlists](/docs/endpointprotector/configuration/denylistsallowlists/allowlists.md#deep-packet-inspection).
+- **DPI Monitored URL Categories** (per policy)—limit DPI to the URL categories you select. You set them in a Content Aware Protection policy. See [DPI Monitored URL Categories](/docs/endpointprotector/configuration/cap_module/contentdetection.md#dpi-monitored-url-categories).
+- **DPI Applications** (per application, for all policies)—enable or disable DPI for an individual application. The setting belongs to the application, not to a policy. See [Deep Packet Inspection Applications](#deep-packet-inspection-applications).
+- **DPI Bypass** (not per policy)—Endpoint Protector bypasses traffic that it can't inspect. You set it in the Device Control settings, either globally or granularly for groups, users, or computers. See [Global Settings - DPI configuration](/docs/endpointprotector/configuration/dc_module/globalsettings.md#dpi-configuration).
+
+:::note
+The EPP Server sends the DPI allowlists and the monitored URL categories of all the policies that apply to an endpoint to the Client as one combined set.
+:::
 
 ## Deep Packet Inspection Applications
 

@@ -10,6 +10,8 @@ In this section, you can create new classes of devices for easier management.
 Custom classes are especially useful for devices belonging to the same vendor and/or being the same
 product (same VID and/or PID).
 
+There is no limit on the number of Custom Classes you can define, in the web console or in the EPP Client.
+
 A new Custom Class can be created by clicking on the Create. An existing policy can be edited by
 double-clicking on it.
 

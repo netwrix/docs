@@ -93,3 +93,19 @@ upgrade the Endpoint Protector Client on macOS, restart your machine. If you ins
 macOS, you may still see EPPNotifier in the Notification settings. To remove it from the list,
 right-click and select "Reset notifications."
 :::
+
+## Uninstall the EPP Client on macOS
+
+To uninstall the EPP Client from a Mac, run the `remove-epp` executable from the EPP Client installation kit.
+
+**Step 1 –** Open **Terminal** and go to the installation kit folder.
+
+**Step 2 –** Run `sudo ./remove-epp`.
+
+**Step 3 –** Enter your administrator password when prompted. If an uninstall protection password is set, enter it when prompted. For more information, see [Security Password for Uninstall Protection](/docs/endpointprotector/admin/systemconfiguration/systemsecurity.md#security-password-for-uninstall-protection).
+
+The uninstaller reports the uninstall to the EPP Server, stops the EPP Client, and removes its components, including its system extension.
+
+:::note
+Installation kits for older EPP Client versions contain `remove-epp.command` instead of `remove-epp`. Run it the same way. If you don't have the installation kit, contact Netwrix Support.
+:::
