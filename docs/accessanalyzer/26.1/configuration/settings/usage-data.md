@@ -4,7 +4,7 @@ description: See what usage data Access Analyzer sends Netwrix, where it goes, a
 sidebar_position: 7
 ---
 
-Access Analyzer sends Netwrix usage data to help improve the product. Usage data is counts, true-or-false values, and values from fixed lists that describe the size, setup, and health of an installation and how people use it: sign-ins, the pages and reports they open, and the scans and upgrades that finish. Events about a signed-in user identify the user only by a keyed hash, never by name or email address. Usage data never includes names, paths, host names, email addresses, IP addresses, or file content. Sending is on by default. On the **Usage data** page of Settings, Admins can turn it off, see every property Access Analyzer can send, and read each batch it sent in the last 7 days.
+Access Analyzer sends Netwrix usage data to help improve the product. Usage data is numbers, true-or-false values, and values from fixed lists that describe the size, setup, and health of an installation and how people use it: sign-ins, the pages and reports they open, and the scans and upgrades that finish. Events about a signed-in user identify the user only by a keyed hash, never by name or email address. Usage data never includes names that you choose, paths, host names, email addresses, IP addresses, or file content. Sending is on by default. On the **Usage data** page of Settings, Admins can turn it off, see every property Access Analyzer can send, and read each batch it sent in the last 7 days.
 
 {/* TODO: add a screenshot of the Usage data page */}
 
@@ -92,6 +92,13 @@ A name with a part in angle brackets stands for one property for each value of t
 | `objects_<source_type>` | Whole number | The same values as `sources_<source_type>`. | Objects found by the latest completed discovery of each source of this type, added up. |
 | `processes_overdue` | Whole number |  | Discoveries and classifications past their freshness window. |
 | `processes_behind` | Whole number |  | Discoveries and classifications that aren't keeping up with their freshness window. |
+| `freshness_days_lowest_<process>` | Whole number | `<process>`: `discovery`, `classification` | Shortest freshness window, in days, among the sources with this process switched on. Not sent when there are none. |
+| `freshness_days_highest_<process>` | Whole number | The same values as `freshness_days_lowest_<process>`. | Longest freshness window, in days, among the sources with this process switched on. Not sent when there are none. |
+| `blackouts_<process>` | Whole number | The same values as `freshness_days_lowest_<process>`. | Sources with this process switched on that have a blackout schedule for it. |
+| `scan_setting_on_<setting>` | Whole number | `<setting>`: `file_server_discovery_exclude_system_shares`, `file_server_discovery_exclude_hidden_shares`, `file_server_discovery_enable_file_level_permission_scanning`, `file_server_classification_exclude_system_shares`, `file_server_classification_exclude_hidden_shares`, `file_server_classification_differential`, `active_directory_discovery_diff_scan`, `active_directory_discovery_collect_permissions`, `active_directory_discovery_collect_topology`, `active_directory_discovery_collect_gpo_settings`, `sharepoint_discovery_differential`, `sharepoint_discovery_collect_one_drive`, `sharepoint_discovery_include_hidden_items`, `sharepoint_classification_differential` | How many sources of this type with this process switched on have this setting on. Not sent when no source of this type has the process switched on. |
+| `scan_setting_lowest_<setting>` | Whole number | `<setting>`: `file_server_discovery_workers`, `file_server_discovery_scan_depth`, `file_server_classification_workers`, `active_directory_discovery_workers`, `entra_id_discovery_workers`, `sharepoint_discovery_workers`, `sharepoint_classification_workers` | Lowest value of this setting among the sources of this type with this process switched on. Not sent when there are none. |
+| `scan_setting_highest_<setting>` | Whole number | The same values as `scan_setting_lowest_<setting>`. | Highest value of this setting among the sources of this type with this process switched on. Not sent when there are none. |
+| `scan_setting_entries_<setting>` | Whole number | `<setting>`: `file_server_discovery_include_shares`, `file_server_discovery_exclude_shares`, `file_server_classification_include_shares`, `file_server_classification_exclude_shares`, `sharepoint_discovery_include_site_collections`, `sharepoint_discovery_exclude_site_collections`, `sharepoint_discovery_exclude_urls`, `sharepoint_discovery_include_hidden_urls`, `sharepoint_classification_include_site_collections`, `sharepoint_classification_exclude_site_collections`, `sharepoint_classification_exclude_urls` | How many entries this setting's list has, added up over the sources of this type with this process switched on. Access Analyzer never sends the entries themselves. Not sent when there are no such sources. |
 | `runs_<status>_24h` | Whole number | `<status>`: `completed`, `failed`, `stopped`, `cancelled` | Runs that ended with this status in the last 24 hours. |
 | `scans_held` | True or false |  | Whether a hold keeps every run from starting until an administrator or an upgrade releases it. |
 | `users_<role>` | Whole number | `<role>`: `administrator`, `viewer`, `user_admin` | Active users with this role. |
@@ -105,12 +112,20 @@ A name with a part in angle brackets stands for one property for each value of t
 | `ai_judgments_enabled` | True or false |  | Whether AI judgments are switched on. |
 | `ocr_enabled` | True or false |  | Whether optical character recognition (OCR) is switched on. |
 | `mip_labeling_enabled` | True or false |  | Whether sensitivity labeling is switched on. |
+| `max_matches_per_file` | Whole number |  | Classification's limit on the matches it keeps for one file. |
+| `max_file_size_mb_<source_type>` | Whole number | `<source_type>`: `file_server`, `sharepoint` | Classification's file size limit for sources of this type, in MB. |
+| `classifier_choice_<choice>` | Whole number | `<choice>`: `all`, `classifiers`, `labels` | Sources with classification switched on that run every published classifier (`all`), the ones picked for the source (`classifiers`), or the ones that match labels (`labels`). |
+| `classifiers_built_in_used` | List | Names of built-in classifiers, such as `us-ssn` | Built-in classifiers that at least one source with classification switched on runs. |
+| `classifiers_built_in_unpublished` | List | The same values as `classifiers_built_in_used`. | Built-in classifiers an administrator unpublished, so no source runs them. |
+| `classifiers_built_in_replaced` | List | The same values as `classifiers_built_in_used`. | Built-in classifiers a custom copy stands in for. |
+| `classifiers_custom` | Whole number |  | Custom classifiers. Access Analyzer never sends their names or rules. |
+| `classifiers_custom_used` | Whole number |  | Custom classifiers that at least one source with classification switched on runs. |
 | `activity_monitor_agents` | Whole number |  | Activity Monitor agents enrolled. |
 | `api_clients` | Whole number |  | API clients. |
 | `api_clients_used_30d` | Whole number |  | API clients used in the last 30 days. |
 | `service_accounts_<type>` | Whole number | `<type>`: `username_password`, `client_id_secret`, `client_id_certificate`, `ssh_private_key` | Service accounts of this type. |
 | `backups_enabled_<target>` | True or false | `<target>`: `postgres`, `k3s`, `clickhouse` | Whether backups of this target are switched on. |
-| `settings_overridden` | List | Keys of Access Analyzer's own settings | Keys of the settings changed from their defaults. Access Analyzer never sends their values. |
+| `settings_overridden` | List | Keys of Access Analyzer's own settings | Keys of the settings changed from their defaults, without their values. |
 | `log_errors_24h_<service>` | Whole number | `<service>`: `core_api`, `core_api_worker`, `nam_listener`, `connector_api`, `platform_service`, `classification`, `common_functions`, `connector_file_server`, `connector_active_directory`, `connector_entra_id`, `connector_sharepoint`, `webapp`, `metabase`, `zitadel`, `postgres`, `clickhouse`, `redis`, `nats`, `prometheus`, `postfix_relay`, `other` | Log entries at the error, fatal, or critical level this service wrote in the last 24 hours. A connector counts the jobs it runs, `common_functions` every common function, and `other` every service not listed. |
 | `log_panics_24h_<service>` | Whole number | The same values as `log_errors_24h_<service>`. | Go panics this service logged in the last 24 hours, recovered ones included, and Go runtime crashes in the collected output of its containers. |
 | `telemetry_dropped_24h` | Whole number |  | Telemetry events dropped in the last 24 hours because the queue was full, the day's usage events passed their cap, or PostHog refused them. |
@@ -220,7 +235,7 @@ Access Analyzer reads report events from Metabase's usage records, so they arriv
 
 Usage data never includes:
 
-- Names, such as user, source, server, share, or file names
+- Names that you choose, such as user, source, server, share, file, or custom classifier names. Access Analyzer sends the names of its own built-in classifiers.
 - Paths
 - Host names
 - Email addresses
@@ -231,7 +246,7 @@ Usage data never includes:
 - Report names and queries. A custom report is sent only as `custom`, and a query only as whether it was SQL and how many rows it returned, as a range.
 - File content
 - The license key. Access Analyzer sends only its SHA-256 hash, `license_key_hash`.
-- Setting values. Access Analyzer sends only the keys of the settings changed from their defaults, `settings_overridden`.
+- Text in settings, such as the shares or URLs that a scan includes or excludes. From settings, Access Analyzer sends only the switches and numbers that this page lists, and how many entries a list has.
 
 Every event asks PostHog to skip its location lookup (`$geoip_disable`) and to make no person profile (`$process_person_profile`). Cloudflare and PostHog see the IP address that each batch comes from, and Netwrix's PostHog project discards it.
 
