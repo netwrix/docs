@@ -100,3 +100,62 @@ administration page for instructions).
 - In the “ServiceNow OAuth2 Client ID” and “ServiceNow OAuth2 Client Secret” fields (not applicable
   if using Basic Authentication), enter the Client ID and Client Secret associated with the OAuth
   application registration.
+
+## Silent installation
+
+To install the Sync Service without answering the wizard, put a `defaults.json` file in the same
+folder as the installer. The installer reads the file automatically and uses its values in place of
+the wizard defaults. It applies to every ITSM connector.
+
+The file has these sections:
+
+- `hub` holds the Hub connection: `url`, `user`, and `password`.
+- `proxy` holds the optional proxy settings: `url`, `domain`, `user`, and `password`.
+- `services` is a list with one entry for each connector. Each entry needs a `name`, and
+  `"enabled": true` selects the connector for installation.
+
+The `name` of each connector is:
+
+| Connector | `name` | Other keys |
+| --- | --- | --- |
+| BMC Remedy | `bmc` | `url`, `user`, `password` |
+| Cherwell | `cher` | `url`, `user`, `password`, `clientid` |
+| Jira | `jira` | `url`, `user`, `token`, `filter`, `approvedstatuses`, `itemfields`, `startfield`, `endfield`, `timezone` |
+| ManageEngine ServiceDesk Plus | `mesd` | `authtype`, `url`, `apikey`, `clientid`, `clientsecret`, `authcode` |
+| Samanage | `samg` | `url`, `user`, `password` |
+| OpenText SMAX | `smax` | `url`, `tenant`, `user`, `password` |
+| ServiceNow | `snow` | `authtype`, `url`, `tokenurl`, `user`, `password`, `clientid`, `clientsecret` |
+| SunView ChangeGear | `sunv` | `url`, `user`, `password` |
+
+The following example installs the ServiceNow connector with basic authentication:
+
+```json
+{
+  "hub": {
+    "url": "https://<hub-server>/api",
+    "user": "<sync-service-user>",
+    "password": "$CT_SYNC_PASSWORD"
+  },
+  "services": [
+    {
+      "name": "snow",
+      "enabled": true,
+      "authtype": "0",
+      "url": "https://<instance>.service-now.com/api",
+      "user": "<service-account>",
+      "password": "$SNOW_PASSWORD"
+    }
+  ]
+}
+```
+
+A value that starts with `$` names an environment variable that the installer reads instead, so you
+don't need to store secrets in the file. To use a literal value that starts with `$`, write it as
+`$$`. The installer never writes these values to its setup log.
+
+A switch on the installer command line overrides the file. When you rerun the installer, the values
+stored by the previous installation take precedence over the file.
+
+:::note
+Select only one ITSM connector. Change Tracker supports a single instance of the Sync Service.
+:::
