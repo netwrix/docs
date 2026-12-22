@@ -103,7 +103,7 @@ A name with a part in angle brackets stands for one property for each value of t
 | `agents_<health>` | Whole number | `<health>`: `healthy`, `disk_pressure_warning`, `memory_pressure_warning`, `pid_pressure_warning`, `network_degraded`, `unhealthy`, `offline` | Agent nodes with this health, the appliance's own default node included. |
 | `ai_providers_<kind>` | Whole number | `<kind>`: `decisions`, `system_one` | AI providers of this kind. |
 | `ai_judgments_enabled` | True or false |  | Whether AI judgments are switched on. |
-| `ocr_enabled` | True or false |  | Whether OCR is switched on. |
+| `ocr_enabled` | True or false |  | Whether optical character recognition (OCR) is switched on. |
 | `mip_labeling_enabled` | True or false |  | Whether sensitivity labeling is switched on. |
 | `activity_monitor_agents` | Whole number |  | Activity Monitor agents enrolled. |
 | `api_clients` | Whole number |  | API clients. |
