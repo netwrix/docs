@@ -34,7 +34,12 @@ Manager.
 | Identity Risky Service Principal | Retrieve all risky service principals                      | IdentityRiskyServicePrincipal.Read.All      |
 | Identity Risky User              | Retrieve all risky users                                   | IdentityRiskyUser.Read.All                  |
 | Organization                     | Retrieve organization information                          | Organization.Read.All                       |
-| Role Assignment Schedule         | Read and write role assignment schedules in the directory  | RoleAssignmentSchedule.ReadWrite.Directory  |
-| Role Eligibility Schedule        | Read and write role eligibility schedules in the directory | RoleEligibilitySchedule.ReadWrite.Directory |
+| Role Assignment Schedule         | Read and write role assignment schedules in the directory  | RoleAssignmentSchedule.ReadWrite.Directory[^1]  |
+| Role Eligibility Schedule        | Read and write role eligibility schedules in the directory | RoleEligibilitySchedule.ReadWrite.Directory[^1] |
 | Role Management                  | Retrieve all role management data                          | RoleManagement.Read.All                     |
 | User                             | Retrieve all users                                         | User.Read.All                               |
+
+[^1]: Threat Manager needs to read role assignment and role eligibility schedule requests. Microsoft
+    blocks these reads unless the application has the ReadWrite permission. With only the Read
+    permission, Microsoft Graph rejects the request with a `PermissionScopeNotGranted` error. Netwrix
+    reported this to Microsoft, and Microsoft confirmed that this behavior is by design.
