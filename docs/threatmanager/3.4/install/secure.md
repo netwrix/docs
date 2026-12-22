@@ -47,7 +47,7 @@ the certificate list. The installer generates a certificate for you.
 
 :::warning
 A self-signed certificate is acceptable as a temporary step only. Browsers report a certificate
-warning to every user who visits the site, and the self-signed certificate must be installed on
+warning to every user who visits the site, and you must install the self-signed certificate on
 every remote service host. See the
 [Optionally Install the Action Service on Additional Servers](/docs/threatmanager/3.4/install/actionservice.md)
 topic for additional information.

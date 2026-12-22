@@ -41,12 +41,12 @@ page.
 
 In earlier versions, a threat triggered its configured email alert, SIEM alert, and playbook at any
 threat level. Starting in 3.4, threats at the Audit and Informational levels are quiet. They are
-recorded and can be viewed by selecting the level in the Level filter on the
+recorded, and you can view them by selecting the level in the Level filter on the
 [Threats](/docs/threatmanager/3.4/administration/threats/threats.md) page, but they don't trigger a
 response.
 
 A response is triggered only when the threat is at the Low, Medium, or High level. If a threat is
-raised from Audit or Informational to Low or higher, the response is triggered at the moment the threat is raised.
+raised from Audit or Informational to Low or higher, the response is triggered as soon as the threat is raised.
 
 **Action required:** If you rely on email alerts, SIEM alerts, or playbooks for threats that are set
 to the Audit or Informational level, such as first-time client use, those responses will only run after the escalation threshold is reached.

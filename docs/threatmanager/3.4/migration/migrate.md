@@ -19,7 +19,7 @@ the migration, you must re-enter the password for every credential profile.
 
 ## General Flow
 
-Complete the following steps in order. Each step links to its detailed instructions below, which
+Complete the following steps in order. Each step links to its detailed instructions in the following sections, which
 follow the same order.
 
 1. [Stop all Threat Manager services](#stop-all-threat-manager-services) on the old host.

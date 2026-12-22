@@ -29,7 +29,7 @@ The Processing tab contains the configuration options for processing the threat.
 - Threat Level – The relative severity level, or risk level, of the threat. Threat level controls
   the visibility of the threat and lets you sort, filter, and influence various dashboards and
   visualizations throughout the console. Apart from the Audit and Informational levels (see the
-  warning below), this setting doesn't influence the behavior of the threat response.
+  following warning), this setting doesn't influence the behavior of the threat response.
     - High – Indicates a serious threat that should be investigated immediately. The high threat
       level setting can be used as a filter on the [Threats Page](/docs/threatmanager/3.4/administration/threats/threats.md).
     - Medium – Indicates a potentially serious threat of activities leading to a serious threat that

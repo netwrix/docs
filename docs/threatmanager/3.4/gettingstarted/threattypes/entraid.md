@@ -15,7 +15,7 @@ application.
 
 | Application Permission Change |                                                                                                                                                                                                                                                                                                                                          |
 | ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Definition                    | Application permissions are usually granted to them at their creation time. In some cases, new permissions are required to be granted at a later stage. An attacker can exploit Microsoft Entra ID applications by adding the new permissions and using them for privilege escalation or persistence in your Microsoft Entra ID tenant. |
+| Definition                    | Application permissions are usually granted to them at their creation time. In some cases, an application needs new permissions later. An attacker can exploit Microsoft Entra ID applications by adding the new permissions and using them for privilege escalation or persistence in your Microsoft Entra ID tenant. |
 | Example                       | An application is given the "Directory.ReadWrite.All" permission or any permission that requires admin consent.                                                                                                                                                                                                                          |
 | Trigger                       | A threat is created when an application is granted admin consent to a permission.                                                                                                                                                                                                                                                        |
 
@@ -60,18 +60,18 @@ impossibly) logs in from another far away geographical location.
 
 | Impossible Travel |                                                                                                                               |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| Definition        | Highlights accounts associated with multiple authentications from different geographical locations in a short period of time. |
+| Definition        | Highlights accounts associated with multiple authentications from different geographical locations in a short time. |
 | Example           | A user logs in from a New York city, then 10 minutes later logs in from Moscow.                                               |
-| Trigger           | A threat is triggered when a user logs in from two distant locations within a short period of time.                           |
+| Trigger           | A threat is triggered when a user logs in from two distant locations within a short time.                           |
 
 ## New Applicaton Credentials
 
 If an application suddenly gets a new set of credentials/client secrets, Threat Manager raises an
-alarm as to why these credentials are added.
+alarm about the added credentials.
 
 | New Application Credentials |                                                                                                                                                                                                                                                                                                                                                              |
 | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Definition                  | Application credentials are usually provided at the time of application creation or when a secret is close to its expiry. New credentials can be added on need basis as well. An attacker can exploit Microsoft Entra ID applications by adding new credentials and using them for privilege escalation or persistence within an Microsoft Entra ID tenant. |
+| Definition                  | Application credentials are usually provided at the time of application creation or when a secret is close to its expiry. New credentials can also be added as needed. An attacker can exploit Microsoft Entra ID applications by adding new credentials and using them for privilege escalation or persistence within an Microsoft Entra ID tenant. |
 | Example                     | A new client secret was generated for an existing application and used for a cybersecurity product.                                                                                                                                                                                                                                                          |
 | Trigger                     | A client secret is added to an application.                                                                                                                                                                                                                                                                                                                  |
 
