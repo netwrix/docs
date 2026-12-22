@@ -150,6 +150,7 @@ Some features add outbound connections of their own after you configure them.
 | Domain controllers | TCP 389 | You add an Active Directory source. The connection uses LDAP (default port). |
 | File servers | TCP 445 | You add an SMB file server source (default port). |
 | Your mail server | TCP 587, or the port you set | You set a mail server for product email. Port 587 with STARTTLS is the default, and port 465 is for implicit TLS. See [The `mail` Commands](../install/installer-reference.md#the-mail-commands). |
+| Your security information and event management (SIEM) system's syslog receiver or Splunk HTTP Event Collector (HEC) | The port you configure, such as TCP 6514 (syslog over TLS) or TCP 8088 (Splunk HEC) | You set up [event forwarding](../integrations/event-forwarding/index.md). |
 
 The rows for sources apply to every host that can run a source's discovery, classification, and connection tests: the server and every agent, or, when the source's **Agent** setting names a label, only the agents that carry it. [Agent](../admin/discovery-and-classification/settings.md#agent) explains the setting, and [Agent labels](../configuration/agents/agent-labels.md) explains the labels. **Test connection** runs on the same hosts as the source's runs. A passing test shows only that the host it ran on can reach the source.
 
