@@ -169,4 +169,4 @@ To edit a threat:
 
 **Step 3 –** Click Submit to save the changes.
 
-Threats can also be edited from the [Threat Details Page](/docs/threatmanager/3.4/administration/threats/threatdetails/overview.md).
+You can also edit threats from the [Threat Details Page](/docs/threatmanager/3.4/administration/threats/threatdetails/overview.md).

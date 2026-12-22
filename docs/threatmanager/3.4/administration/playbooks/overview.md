@@ -9,7 +9,7 @@ sidebar_position: 60
 The first step in designating steps to run in response to a threat is to add a playbook. A playbook
 is used to tie a threat or "trigger type" to the steps you want to take in response to that threat.
 A threat response can be assigned to a playbook on the
-[Threat Detection Page](/docs/threatmanager/3.4/configuration/threatdetection/threatdetection.md). After a playbook has been created,
+[Threat Detection Page](/docs/threatmanager/3.4/configuration/threatdetection/threatdetection.md). After you create a playbook,
 steps that specify the action you want for the threat response are then added.
 
 :::info

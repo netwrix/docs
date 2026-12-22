@@ -80,8 +80,8 @@ The information displayed on this page is dependent upon the type of threat sele
   from the selected user
 - Submit – Click to update the workflow
 
-In the Threat Activity Diagram, click the user to view the [User Details Page](/docs/threatmanager/3.4/administration/threats/activedirectoryobjects/user.md) page. Click
-the host to view the [Host Details Page](/docs/threatmanager/3.4/administration/threats/activedirectoryobjects/host.md) page.
+In the Threat Activity Diagram, click the user to view the [User Details Page](/docs/threatmanager/3.4/administration/threats/activedirectoryobjects/user.md). Click
+the host to view the [Host Details Page](/docs/threatmanager/3.4/administration/threats/activedirectoryobjects/host.md).
 
 ## Threat Response Window
 

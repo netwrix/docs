@@ -25,7 +25,7 @@ Every investigation has the following options at the top of the page:
   [Add Subscription](/docs/threatmanager/3.4/administration/investigations/options/subscription.md) topic for additional information.
 - Export – The Export option provides choices for how you can export the report results for an
   investigation. The report can be exported in a specified format and can be downloaded, emailed, or
-  scheduled as desired. See the [Export Report](/docs/threatmanager/3.4/administration/investigations/options/export.md) topic for additional information.
+  scheduled. See the [Export Report](/docs/threatmanager/3.4/administration/investigations/options/export.md) topic for additional information.
 - Three vertical dot icon has the following options:
 
     - Copy link – The Copy link option copies the URL of the investigation to your clipboard, so

@@ -42,7 +42,7 @@ This banner contains a link to the page relevant to the issue.
 
 ## Home Page
 
-The Threat Manager [Home Page](/docs/threatmanager/3.4/administration/home.md) provides a summary overview of the possible threats
+The Threat Manager [Home Page](/docs/threatmanager/3.4/administration/home.md) provides a summary of the possible threats
 detected in an organization's environment for the past 24 hours. This is displayed with interactive
 graphs and a rollup count that allow tracking and response capabilities for new threats,
 and users with risky activity.

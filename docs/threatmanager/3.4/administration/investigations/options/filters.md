@@ -182,7 +182,7 @@ attribute:
 
     - Policy – The set of rules or configurations applied within the integration., which may require
       Netwrix Threat Preventiondatabase access to be configured on the NetwrixIntegrations page. See
-      the [Netwrix Integrations Page](/docs/threatmanager/3.4/integrations/netwrixintegrations.md) page
+      the [Netwrix Integrations Page](/docs/threatmanager/3.4/integrations/netwrixintegrations.md) topic
       for additional information
 
 ## Filter Operator Menu

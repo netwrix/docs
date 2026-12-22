@@ -77,8 +77,8 @@ when it detects specific activity. The following changes apply these rules.
 
 ### Informational threats no longer escalate on event count
 
-In earlier versions, threats configured to escalate could be raised to a higher level after they
-collected a set number of events, including Informational threats. Starting in 3.4, Informational
+In earlier versions, threats configured to escalate, including Informational threats, could be raised
+to a higher level after they collected a set number of events. Starting in 3.4, Informational
 threats don't escalate based on the number of events. An Informational threat is raised only when
 the threat detects specific activity that sets a higher level. For example, a threat that is
 normally Informational can set a higher level when the activity it detects involves a sensitive
