@@ -239,10 +239,11 @@ Usage data goes to PostHog only from the server. The web application loads no an
 
 ## Where Usage Data Goes
 
-The server sends usage data to PostHog, the product analytics service Netwrix uses, through its ingestion host in the United States, `us.i.posthog.com`, over HTTPS on TCP 443.
+The server sends usage data over HTTPS on TCP 443 to PostHog, the product analytics service Netwrix uses, in the United States. It tries `gateway.netwrix.com`, Netwrix's address for the service, first. If that host doesn't take a batch, the server sends the batch to PostHog's own host, `us.i.posthog.com`.
 
 - Usage data doesn't go through an HTTP proxy. An installation that reaches the internet only through a proxy sends nothing.
-- If your firewall allows outbound traffic only to listed hosts, allow `us.i.posthog.com` on TCP 443 from the server, or turn usage data off.
+- If your firewall allows outbound traffic only to listed hosts, allow `gateway.netwrix.com` and `us.i.posthog.com` on TCP 443 from the server, or turn usage data off.
+- Blocking only one of the two hosts doesn't stop usage data. To stop it, [turn usage data off](#turn-usage-data-off-or-on).
 - An air-gapped installation queues and sends nothing.
 
 Events wait in a queue on the server until PostHog accepts them. Every minute, the server sends the waiting events in batches of up to 100. The queue holds at most 10,000 events, and none older than 7 days. Past either limit, Access Analyzer drops the oldest events and counts them under **Dropped in the last 24 hours**. Besides deployment snapshots and the `scan_finished` and `upgrade_finished` events, Access Analyzer queues at most 10,000 page events and 20,000 other events a day, counted by UTC day, and drops and counts the rest of that day's events the same way. Page events have a limit of their own, so page events never use up the daily limit for sign-in and report events. Each user's page events also stop at 1,000 a day, so one user can't use up the page events of everyone else.
@@ -327,8 +328,8 @@ To narrow the list, use the **Outcome** filter. To download every batch of the l
 
 | Message begins with | What it means | What to do |
 |---|---|---|
-| "PostHog could not be reached" | The server couldn't connect to PostHog, so **Sent batches** lists no attempt. | Check that the server resolves `us.i.posthog.com` in DNS and that your firewall allows TCP 443 to it. An installation that reaches the internet only through a proxy can't send usage data. |
-| "PostHog did not answer" | The server sent the batch but got no answer. **Sent batches** shows **No answer**. | Nothing. Access Analyzer retries the events. |
+| "PostHog could not be reached" | The server couldn't connect to either host, so **Sent batches** lists no attempt. | Check that the server resolves `gateway.netwrix.com` or `us.i.posthog.com` in DNS and that your firewall allows TCP 443 to it. An installation that reaches the internet only through a proxy can't send usage data. |
+| "PostHog did not answer" | The server sent the batch but got no answer from PostHog. **Sent batches** shows **No answer**. | Nothing. Access Analyzer retries the events. |
 | "PostHog did not take the batch" | PostHog answered 408, 429, or 5xx. | Nothing. Access Analyzer retries the events. |
 | "PostHog refused the batch" | PostHog refused the batch with a 4xx status, and Access Analyzer dropped its events. | Nothing. The next batches go out as usual. |
 | "PostHog refused the project key" | PostHog answered 401, 403, or 410. Access Analyzer dropped the waiting events and queues and sends nothing until the time the message gives. | Nothing. Sending resumes on its own after 24 hours. |
