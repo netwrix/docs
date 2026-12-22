@@ -233,16 +233,16 @@ Usage data never includes:
 - The license key. Access Analyzer sends only its SHA-256 hash, `license_key_hash`.
 - Setting values. Access Analyzer sends only the keys of the settings changed from their defaults, `settings_overridden`.
 
-Every event asks PostHog to skip its location lookup (`$geoip_disable`) and to make no person profile (`$process_person_profile`). PostHog sees the IP address that each batch comes from, and Netwrix's PostHog project discards it.
+Every event asks PostHog to skip its location lookup (`$geoip_disable`) and to make no person profile (`$process_person_profile`). Cloudflare and PostHog see the IP address that each batch comes from, and Netwrix's PostHog project discards it.
 
 Usage data goes to PostHog only from the server. The web application loads no analytics script: it reports page events to the server, which checks and queues them with the rest.
 
 ## Where Usage Data Goes
 
-The server sends usage data over HTTPS on TCP 443 to PostHog, the product analytics service Netwrix uses, in the United States. It tries `gateway.netwrix.com`, Netwrix's address for the service, first. If that host doesn't take a batch, the server sends the batch to PostHog's own host, `us.i.posthog.com`.
+The server sends usage data over HTTPS on TCP 443 to PostHog, the product analytics service Netwrix uses, in the United States. It goes through `gateway.netwrix.com`, Netwrix's address for PostHog, which runs on Cloudflare's network. If that host doesn't take a batch, the server sends the batch to PostHog's own host, `us.i.posthog.com`.
 
 - Usage data doesn't go through an HTTP proxy. An installation that reaches the internet only through a proxy sends nothing.
-- If your firewall allows outbound traffic only to listed hosts, allow `gateway.netwrix.com` and `us.i.posthog.com` on TCP 443 from the server, or turn usage data off.
+- If your firewall allows outbound traffic only to listed hosts, allow `gateway.netwrix.com` on TCP 443 from the server, or turn usage data off. You can also allow `us.i.posthog.com`, which the server uses only when it can't use the first host.
 - Blocking only one of the two hosts doesn't stop usage data. To stop it, [turn usage data off](#turn-usage-data-off-or-on).
 - An air-gapped installation queues and sends nothing.
 
