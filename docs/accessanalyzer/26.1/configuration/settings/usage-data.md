@@ -177,7 +177,7 @@ The web application reports page events to the server every 10 seconds, and when
 
 ### Report Event Properties
 
-Access Analyzer reads report events from Metabase's usage records, so they arrive a few minutes after the user acts. Access Analyzer sends a report that it ships by its entity ID, which is the same on every installation. It sends a report made on the installation only as `custom`, without its ID or name.
+Access Analyzer reads report events from Metabase's usage records, so they arrive a few minutes after the user acts. For a report that it ships, Access Analyzer sends the report's entity ID, which is the same on every installation. It sends a report made on the installation only as `custom`, without its ID or name.
 
 `report_viewed` carries these properties:
 
