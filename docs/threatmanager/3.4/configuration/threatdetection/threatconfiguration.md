@@ -39,14 +39,14 @@ The Processing tab contains the configuration options for processing the threat.
       setting can be used as a filter on the [Threats Page](/docs/threatmanager/3.4/administration/threats/threats.md).
     - Audit – Indicates activity that isn't necessarily a threat, but should be monitored, such as
       first-time client use or first-time host use, which can be common events but may also
-      indicate a threat. The audit setting can be used as a filter on the [Threats Page](/docs/threatmanager/3.4/administration/threats/threats.md). Some threats will
+      indicate a threat. You can use the audit setting as a filter on the [Threats Page](/docs/threatmanager/3.4/administration/threats/threats.md). Some threats will
       auto-escalate from audit to a higher level, for example, threats with a high threat event
       count or if the perpetrators of the threat are sensitive users. Audit threats are hidden from
-      the threat timeline by default and appear when Audit is selected in the Level filter. Audit
+      the threat timeline by default and appear when you select Audit in the Level filter. Audit
       events are also shown on the [Home Page](/docs/threatmanager/3.4/administration/home.md).
     - Informational – Indicates activity that doesn't need follow-up. Informational threats don't
       escalate to a higher level based on the number of events. They are hidden from the threat timeline by default and appear
-      when Informational is selected in the Level filter.
+      when you select Informational in the Level filter.
 
 :::warning Change in Threat Manager 3.4
 Starting in Threat Manager 3.4, threats at the Audit and Informational levels no longer trigger email alerts, SIEM alerts, or playbook responses. A 

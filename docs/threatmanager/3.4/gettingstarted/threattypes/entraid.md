@@ -39,7 +39,7 @@ takes an action within your Microsoft Entra ID tenant.
 
 | Compromised User Activity |                                                                                                                                                                                                                                                           |
 | ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Definition                | The Compromised User activity threat involves detecting any activity from a user that was marked as "Confirmed Compromised" by Microsoft Entra ID. Any action taken by such users is considered potentially malicious and should be reviewed immediately. |
+| Definition                | The Compromised User activity threat involves detecting any activity from a user that was marked as "Confirmed Compromised" by Microsoft Entra ID. Treat any action taken by such users as potentially malicious and review it immediately. |
 | Example                   | A confirmed compromised user grants another user the "global administrator" role.                                                                                                                                                                         |
 | Trigger                   | A confirmed compromised user performs any action in your Microsoft Entra ID tenant.                                                                                                                                                                       |
 

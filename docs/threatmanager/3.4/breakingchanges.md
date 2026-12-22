@@ -49,7 +49,7 @@ A response is triggered only when the threat is at the Low, Medium, or High leve
 raised from Audit or Informational to Low or higher, the response is triggered as soon as the threat is raised.
 
 **Action required:** If you rely on email alerts, SIEM alerts, or playbooks for threats that are set
-to the Audit or Informational level, such as first-time client use, those responses will only run after the escalation threshold is reached.
+to the Audit or Informational level, such as first-time client use, those responses run only after the threat reaches its escalation threshold.
 Review these threats and, if you need a response, ask Netwrix Support for guidance.
 
 See [Fine Tune a Threat](/docs/threatmanager/3.4/configuration/threatdetection/threatconfiguration.md)
