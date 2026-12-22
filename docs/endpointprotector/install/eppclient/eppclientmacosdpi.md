@@ -87,6 +87,20 @@ and **allow** the Endpoint Protector Client Extension.
 
 The macOS Endpoint Protector Client installation is now complete.
 
+### Verify the network extension
+
+If a Deep Packet Inspection policy or a DPI domain deny list reached the Mac but websites still load, the macOS network extension that DPI depends on might not be approved yet. Without it, DPI doesn't intercept the traffic.
+
+**Step 1 –** Open **Terminal** and run `systemextensionsctl list`. The Endpoint Protector extension (`com.cososys.eppclient`) must show **activated enabled**. The state **activated waiting for user** means that macOS is still waiting for the approval.
+
+**Step 2 –** On newer macOS versions, go to **System Settings** > **General** > **Login Items & Extensions** > **Network Extensions**, and allow the Endpoint Protector transparent proxy. Enter the administrator credentials if prompted. On older versions, follow Steps 17 and 18.
+
+**Step 3 –** Run `systemextensionsctl list` again to confirm the state, and then test in the browser.
+
+:::tip
+A DPI domain deny list entry blocks only that domain. To block its subdomains as well, add an entry with a wildcard, for example `*.example.com`.
+:::
+
 :::note
 If EPPNotifier isn't visible or notifications don't display after you install or
 upgrade the Endpoint Protector Client on macOS, restart your machine. If you install and then uninstall the Endpoint Protector Client on

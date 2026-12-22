@@ -76,8 +76,7 @@ If you enable this setting, when the Server’s disk space reaches a certain per
 
 ![Enable the HDD Disk Space and Log Rotation.](diskspace.webp)
 
-From the System Alerts subsection, you can enable important alerts notifying the expiration of the
-APNS Certiﬁcate, Updates, and Support or Passwords.
+From the System Alerts subsection, you can enable the **Update and Support** and **Password Expiration** alerts.
 
 ![Enable important alerts ](systemalerts.webp)
 
@@ -87,82 +86,17 @@ From the System Backup subsection, you can enable the System Backup.
 
 ## Server Update
 
-From this section, you can apply the latest security and Endpoint Protector Server offline
-updates. Starting with version 2509, Endpoint Protector no longer offers the Live Update feature.
-
-:::note
-This feature communicates through port 80. Whitelist the liveupdate.endpointprotector.com
-(IP: 178.63.3.86) domain.
-:::
-
+From this section, you can apply Endpoint Protector Server Offline Patches and backend security updates. The full procedure, including prerequisites and troubleshooting, is in [Update the EPP Server](/docs/endpointprotector/install/update.md).
 
 ![Check and apply the latest security and  Server updates](ServerUpdatePage.png)
 
 ### Software Update
 
-Use the Oﬄine Patch upload option to select the oﬄine patches from your computer and successively
-install them to the latest Endpoint Protector version.
-
-:::note
-To request the Offline Patch, submit a support ticket through the
-[Netwrix Customer Portal](https://www.netwrix.com/sign_in.html?rf=my_products.html).
-:::
-
-
-![Select the oﬄine patches from your computer and successively install them to the latest](offlinepatch.webp)
-
-:::warning
-Before upgrading your Endpoint Protector server to the 5.7.0.0 server version from a
-pre-5206 version and adjacent OS image, you need to enable database partitions. For assistance,
-submit a support ticket through the
-[Netwrix Customer Portal](https://www.netwrix.com/sign_in.html?rf=my_products.html).[](https://support.endpointprotector.com/hc/en-us/requests/new)
-:::
-
+Use the Offline Patch upload option to select the Offline Patches from your computer and install them. See [Software Update](/docs/endpointprotector/install/update.md#software-update).
 
 ### Security Updates
 
-You can use this section to check and apply different types of security updates, view information on
-recent updates checked or installed, and a list of updates available.
-
-:::note
-The security update options will only be available for customer-hosted instances (e.g.
-AWS, Goggle, etc.) with the exception for Operating System and Kernel upgrades.
-:::
-
-
-:::note
-Netwrix doesn't test these updates beforehand; Endpoint Protector pulls them from the oﬃcial Linux repository.
-:::
-
-
-To ensure the updates will not harm the system, follow these actions:
-
-- test the updates in a test environment ﬁrst
-- make a VM snapshot
-- make a system backup from the System Maintenance, the System Backup v2 section
-
-Select one of the security updates type available and then click **Check Updates**:
-
-- Security – this will update all security-related updates of installed packages (Critical and High)
-- Other – this will download and apply any update available to 3rd party libraries, kernel, OS
-  packages and MySQL database
-- All Updates – this will download and apply Informational and Optional/Unclassiﬁed updates
-
-If there are updates available, click **Apply Updates**.
-
-![Applying Backend Security Updates](backendsecurityupdates.webp)
-
-:::note
-For history of applied Backend Updates go to admin action report and choose **Apply
-Updates** under Activity ﬁlter.
-:::
-
-
-:::note
-Due to patching nature, some updates may automatically restart the Endpoint Protector
-server or other sub-services in the background
-:::
-
+Use this section to check and apply backend security updates. See [Security Updates](/docs/endpointprotector/install/update.md#security-updates).
 
 ## Effective Rights
 

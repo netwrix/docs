@@ -108,6 +108,12 @@ Once deleted, a backup can't be recovered.
 The Endpoint Protector Server can't process backup files larger than 200 MB. If a created backup file exceeds this limit, contact Customer Support for assistance.
 :::
 
+### Backup size
+
+The system backup includes the dictionary files of your Denylists and Allowlists, including fingerprint sets. A large fingerprint set or very large dictionaries can make a backup much bigger. A backup larger than 200 MB can fail to restore or migrate.
+
+Check the size of your scheduled backups in the **List of Backups** table. A sudden jump in size, for example after you add a large fingerprint set, is an early warning. If a backup is larger than expected, check whether you recently added a large fingerprint set or dictionary, and remove it if you don't need it. A very large number of network printer records can also inflate the backup. If the backup stays above 200 MB, contact Netwrix Support. Check the size of the backup in advance if you plan a migration.
+
 :::note
 eDiscovery logs aren't included in the Audit Log Backup. eDiscovery scan results are
 exported through the **Reports and Analysis** > **Export Logs** section. When a scan action

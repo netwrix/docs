@@ -9,14 +9,14 @@ sidebar_position: 51
 
 eDiscovery policies are sets of rules that define what sensitive content to scan for on protected endpoints. Each policy specifies the content types to detect, the thresholds for reporting, and the computers or groups the policy applies to.
 
-You can create up to 40 eDiscovery policies. A performance advisory appears when more than five policies are active simultaneously since each additional policy increases scanning workload on endpoints.
+You can create up to 40 eDiscovery policies. The console shows a performance warning when you have more than five eDiscovery policies, active or not, because each additional policy increases the scanning workload on endpoints. In trial mode, you can create up to three policies.
 
 ## Policy views
 
 Policies can be displayed in two layouts:
 
-- **List view**—displays policies in a table with sortable columns for name, OS type, status, priority, and assigned entities
-- **Widget view**—displays policies as cards, providing a visual overview of all configured policies
+- **Grid view**—displays policies in a table
+- **Widget view**—displays policies as cards, providing a visual overview of all configured policies. This is the default view.
 
 ## Create a custom policy
 
@@ -33,21 +33,23 @@ To create a new eDiscovery policy:
 ![Policy Information in the eDiscovery policy, with thresholds, severity, and NDC labeling](edpolicyinformation.webp)
 
 - **OS Type**—select the operating system the policy applies to (Windows, macOS, or Linux)
-- **Policy Name**—enter a descriptive name for the policy
-- **Description**—enter a description of the policy's purpose
-- **Action**—select the action to take when sensitive content is detected
-- **Scan Type**—select the scan behavior
+- **Policy Name**—enter a descriptive name for the policy. The name must be unique, can have up to 50 characters, and can't contain the pipe character (`|`).
+- **Policy Description**—enter a description of the policy's purpose
+- **Limit Reporting eDiscovery**—turn on to set **Threat Threshold Range** and **File size threshold**. The toggle is off by default. When it's off, the policy reports every file that has at least one detection and ignores both thresholds.
 - **Severity**—select the severity of the events that the policy produces. See [Threshold ranges and severity](#threshold-ranges-and-severity).
 
 ### Thresholds
 
-Configure thresholds to control when the policy reports a detection:
+Turn on **Limit Reporting eDiscovery** to configure thresholds that control when the policy reports a detection:
 
 - **Threat Threshold Range**—set the lowest and highest number of content matches that cause a file to be reported. See [Threshold ranges and severity](#threshold-ranges-and-severity).
-- **File Size Threshold**—set a maximum file size. Files larger than the threshold are skipped.
-- **Threshold operator**—select **AND** or **OR** to control how the Threat Threshold Range and File Size Threshold interact:
-  - **AND**—both thresholds must be met for a file to be reported
-  - **OR**—either threshold being met causes the file to be reported
+- **File size threshold**—enter the minimum file size in MB (0 to 36,500). The policy reports a file only when the file is at least this size. It doesn't report smaller files.
+
+The policy reports a file only when both **Threat Threshold Range** and **File size threshold** are met.
+
+:::note
+You can't turn on **Limit Reporting eDiscovery** together with an individual **Threshold** in a Content Detection Rule. Turn off one of them before you save the policy.
+:::
 
 #### Threshold ranges and severity
 
@@ -65,25 +67,38 @@ For the validation rules and an example, see [Threshold ranges and severity](/do
 
 Unlike Content Aware Protection, eDiscovery scans have no reporting limit that restricts the **Max** value. The only limit is 100,000.
 
-### Policy exit points
+<a id="policy-exit-points"></a>
+
+### Scan targets
 
 Configure where the policy scans for content:
 
-- **Local Disk**—scan files on the endpoint's local storage (enabled by default)
-- **Removable Devices**—scan files on connected removable storage devices such as USB drives
+- **Local Disk(s)**—scan files on the endpoint's local storage (enabled by default)
+- **Removable Device(s)**—scan files on connected removable storage devices such as USB drives (disabled by default)
+
+If you select a **Scan Location** denylist, the policy scans only those locations. **Local Disk(s)** and **Removable Device(s)** are then turned off and can't be changed.
 
 ### Policy denylists and allowlists
 
 Define the content to detect and the content to ignore:
 
-- **Policy Denylists**—select the content types, file types, MIME types, predefined content patterns, regular expressions, dictionaries, and Fingerprint dictionaries to detect. See [Fingerprinting](#fingerprinting).
-- **Policy Allowlists**—define exceptions for content that should be ignored during scanning
+- **Policy Denylists**—select the items to detect on the denylist tabs: **File Type**, **Source Code**, **Predefined Content**, **Custom Content**, **File Name**, **Scan Location**, **Regular Expression**, **HIPAA**, **MIP Classification**, **NDC Classification**, and **Fingerprinting**. See [Fingerprinting](#fingerprinting).
+- **Policy Allowlists**—define exceptions for content that should be ignored during scanning. **MIME Type** is a global allowlist that is read-only in the policy. Select **Allowed Files** for each policy.
+
+In the **Custom Content** tab, the **Case Sensitive** and **Whole Words Only** options apply to the dictionaries that you select in the policy.
 
 For detailed information on configuring denylists and allowlists, see [Denylists and Allowlists](/docs/endpointprotector/configuration/denylistsallowlists/overview.md).
 
 ### Fingerprinting
 
 The denylists section includes a **Fingerprinting** tab. Select one or more Fingerprint dictionaries in **Fingerprint** to detect copies of whole documents, even when only part of the original is present. Set **Minimum Detection Confidence** for each dictionary. Click **Go to Fingerprinting Denylists** to manage the dictionaries. See [File Fingerprinting](/docs/endpointprotector/configuration/denylistsallowlists/fingerprinting.md).
+
+The **Minimum Detection Confidence** levels are:
+
+- **Any match**—triggers on any match, however small. Use it only for short-term troubleshooting, because it can generate a very large volume of log entries and many false positives.
+- **Low**—triggers on small or partial matches. It can produce false positives.
+- **Medium**—triggers on a moderate match. It balances coverage and accuracy.
+- **High**—triggers only on a strong match.
 
 ### Apply NDC labels
 
@@ -94,8 +109,11 @@ An eDiscovery policy can apply a Netwrix Data Classification (NDC) label to file
 
 You can configure the policy to target files based on their Last Modified date:
 
-- **Last Modified Date Range**—scan only files modified within a specific date range
-- **Last Modified Within Last n Days**—scan only files modified within the specified number of days
+- **Last Modified**—turn this toggle off to enable the filter. When the toggle is on, the filter is disabled.
+- **Date Range**—select **From** and **To** dates to scan only files modified within that range. The EPP Client applies the range only when both dates are set.
+- **Within Last n Days**—enter a number of days to scan only files modified within that period.
+
+Use either **Date Range** or **Within Last n Days**. The console shows "Please use either Date Range or Within Last n Days." if you use both.
 
 ### Content Detection Summary
 
@@ -119,7 +137,7 @@ Changes to contextual detection in an eDiscovery policy don't affect Content Awa
 
 ### Policy entities
 
-Assign the policy to specific departments, groups, or computers. Only endpoints in the selected entities are scanned by this policy.
+Assign the policy to specific departments, groups, or computers. Only endpoints in the selected entities are scanned by this policy. Under **Include**, select the departments, groups, or computers that the policy applies to. Under **Exclude**, select the ones that the policy skips.
 
 4. Click **Save** to create the policy.
 
@@ -133,7 +151,7 @@ To create a predefined policy:
 
 1. Navigate to **eDiscovery** > **Policies and Scans**.
 2. Click **Create Predefined Policy**.
-3. Select a predefined policy template from the list. Available templates include:
+3. On the **Windows**, **Mac**, or **Linux** tab, select a predefined policy template. Available templates include:
    - HIPAA
    - PCI DSS
    - GDPR (multiple regional variants)
@@ -142,8 +160,8 @@ To create a predefined policy:
    - FERPA
    - ITAR
    - NY Shield Act
-4. Review and adjust the policy settings as needed.
-5. Click **Save**.
+4. Click **Create**. Endpoint Protector creates the policy enabled, with **Limit Reporting eDiscovery** turned on and the threshold of the template.
+5. Open the policy to review it, assign entities, and adjust the settings.
 
 ## Manage scan operations
 
@@ -153,24 +171,28 @@ After creating a policy, you can assign scan actions from the **eDiscovery** > *
 |--------|-------------|
 | **Start clean scan** | Starts a new discovery scan, scanning all files matching the policy criteria |
 | **Start incremental scan** | Continues a previous scan, skipping files that were already scanned |
-| **Stop scan** | Stops the running scan without affecting the existing scan results |
+| **Stop** | Stops the running scan without affecting the existing scan results |
 | **Stop scan and clear logs** | Stops the scan, exports the eDiscovery logs to the Export Log List, and deletes the scan results |
+| **Inspect found items** | Opens **Scan Results and Actions**, filtered by the computer name. See [Inspect found items](edscanresults.md#inspect-found-items) |
 
 :::note
-Use **Global Stop and Clear** to stop all running eDiscovery scans and clear all logs at once.
+Use **Global Stop and Clear** to stop all running eDiscovery scans and clear all logs at once. The console blocks this action while a log export is running.
 :::
 
 ### Scan progress
 
-The eDiscovery Scans table displays the following information for each active scan:
+The eDiscovery Scans table displays the following information for each computer:
 
+- **Scanning Action**—the scan action sent most recently: **Clean scan**, **Incremental scan**, **Stopped scan**, or **Stopped scan and cleared logs**
 - **Scanning Status**—a progress bar showing the scan completion percentage
 - **Found Objects**—the number of content threats discovered by the scan
-- **Command Sent**—the scan action that was most recently sent to the endpoint
+- **Scanning**—the automatic scan schedule of the computer, if any
+
+The table lists only computers that an active eDiscovery policy of their own operating system applies to.
 
 eDiscovery policies continue to scan endpoints even when they're disconnected from the network. Scan results are saved locally on the endpoint and sent to the server when the connection is reestablished.
 
 ## Duplicate or delete a policy
 
-- To duplicate a policy, select the policy and click **Duplicate**. A copy of the policy is created with the same settings.
+- To duplicate a policy, select the policy and click **Duplicate**. The copy is named `Duplicate <policy-name>` and has the lowest priority. It keeps the status, entities, contextual detection rules, and NDC labels of the original. A duplicate counts toward the 40-policy limit.
 - To delete a policy, select the policy and click **Delete**.

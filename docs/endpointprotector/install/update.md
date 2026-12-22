@@ -6,7 +6,7 @@ sidebar_position: 60
 
 # Update the EPP Server
 
-The same options are available in the console under **System Configuration** > **Server Update**. See [System Configuration](/docs/endpointprotector/admin/systemconfiguration/overview.md#server-update).
+In the console, these options are under **System Configuration** > **Server Update**.
 
 From this section, you can check and apply the latest security and Endpoint Protector Server
 updates.
@@ -29,8 +29,10 @@ The latest patch is 2612.0.1.0, a cumulative hotfix for the 2611 platform. It ap
 Download the latest offline patches from the Netwrix My Products portal:
 [Netwrix Customer Portal](https://www.netwrix.com/sign_in.html?rf=my_products.html).
 :::
-Click the "Offline Patch Upload" button to begin the EPP Server patching procedure, and select the downloaded patch file.
+Click the **Offline Patch Uploader** button to begin the EPP Server patching procedure, and select the downloaded patch file.
 ![Select the oﬄine patches from your computer and successively install them to the latest](../admin/systemconfiguration/offlinepatch.webp)
+
+Only a Super Administrator can upload an Offline Patch. The server rejects a patch when it has no valid license ("Cannot apply updates for your Endpoint Protector Server! License is not valid!"), when the file can't be decrypted ("Failed to decrypt patch file!"), or when it's corrupted ("Invalid or corrupted patch file!").
 
 :::note
 Customers running EPP Server version 5.9.4.2 or older should review the [EPP Appliance migration guide](/docs/endpointprotector/migrationprocedure/migrationguide) for the current migration path to 2611, and follow [Migrating from a Legacy 5.x Server to 2611](/docs/endpointprotector/migrationprocedure/migration-legacy-5x) for the on-premises migration procedure.
@@ -121,3 +123,24 @@ server or other sub-services in the background
 :::note
 For the history of backend update events, go to the Admin action report and choose **Server Update** under the **UI Section** filter.
 :::
+
+### Troubleshoot backend security updates
+
+#### Updates are not applied
+
+If **Apply Backend Updates** returns **Updates are not applied**, or **Check Backend Updates** returns no result, the EPP Server most likely can't reach the update repositories.
+
+1. Make sure the firewall allows every URL and port in [Required network access](#required-network-access). One blocked host, for example `cdn.crate.io`, is enough to make the updates fail.
+2. If your network requires an HTTP proxy for outbound connections, contact Netwrix Support to set it up for the backend updates. Don't change the configuration from the backend console.
+3. After you fix the network, click **Check Backend Updates** and **Apply Backend Updates** again. The result of each attempt is in the Admin action report (**Server Update** under the **UI Section** filter).
+
+If the updates still fail, contact Netwrix Support.
+
+#### Servers without internet access
+
+Backend Security Updates need access to the update repositories. A server that can't reach them, for example in an isolated network or with outbound port 443 blocked, can't receive these updates through the web UI. The EPP Offline Patches don't deliver the Ubuntu operating system and PHP runtime fixes.
+
+To keep the server patched, use one of these options, in this order of preference:
+
+1. **Arrange individual firewall exceptions** through your change process, for the time of the update at least. Allow the EPP Server to reach the URLs and ports in [Required network access](#required-network-access) for the update window, apply the updates, and then remove the exceptions. Plan this window as a regular maintenance task.
+2. **If you can't allow the access at all, migrate to the latest EPP base image.** Deploy the latest base image and migrate your configuration to it. The base image includes updated operating system and runtime components. See [Migration Guides](/docs/endpointprotector/migrationprocedure/migrationguide.md).

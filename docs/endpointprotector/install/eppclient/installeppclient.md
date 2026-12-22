@@ -71,6 +71,11 @@ Use the following commands:
 
 
 ### Windows
+
+:::note
+On Windows 11, Windows verifies the code signature of the EPP Client files. An endpoint that can't download missing root or intermediate certificates, for example in an offline or restricted network, or during a script-based install such as with Intune, can be missing part of the certificate chain. The EPP Client then shows **Policies Update Failed**, reports **Client integrity failed**, or doesn't communicate with the EPP Server. Install the required certificates on the endpoints before you deploy the EPP Client. For the list and the steps, see [Policies Update Fails on Windows 11 EPP Client (Code Signature Verification Error)](/docs/endpointprotector/migrationprocedure/troubleshooting.md#policies-update-fails-on-windows-11-epp-client-code-signature-verification-error), and [Install GlobalSign and DigiCert Root Certificates on Windows](/docs/kb/endpointprotector/deployment-and-installation/install-globalsign-and-digicert-root-certificates-on-windows).
+:::
+
 You can also apply manual proxy settings using CLI commands:
 
 Example:
@@ -98,6 +103,15 @@ You can also use the following CLI commands to install Endpoint Protector Client
 - INSTALL_OUTLOOK_EXT – classic Outlook add-in (1 – install, the default; 0 – don't install). See [Classic Outlook add-in](#classic-outlook-add-in).
 
 :::note
+The department code applies when the EPP Client registers with the EPP Server. An upgrade keeps the department that the computer already has, so changing the code in the package doesn't move a computer that is already registered. To move a computer to another department, use one of these options:
+
+- Change the department in the web console. Go to **Device Control** > **Computers**, edit the computer, and select the new department.
+- Use the department code of the new department in the package, uninstall the EPP Client, and then install it again.
+
+Make sure that the department exists under **System Configuration** > **System Departments**. If the code is invalid, the computer joins the default department.
+:::
+
+:::note
 Starting with the 2511 Clients release, the install parameters "IPV6MAPPING," "SUPPRESSRD," and "DISABLECAP" will persist during the EPP Client upgrade process.
 :::
 
@@ -122,6 +136,10 @@ installer script, which lets you customize installation parameters.
 
 
 ### Linux
+
+:::warning
+Complete `options.sh` before you run the installation. The EPP Server address (`EPPCLIENT_WS_SERVER`) is mandatory, and the file also holds any other option that you need, such as the department code or the proxy. If you install with an incomplete or wrong file, the EPP Client can show wrong data in the console or not enforce your policies as expected. To fix it, correct the file, and then install the EPP Client again.
+:::
 
 For Linux, you can use CLI arguments only in the options.sh file to bypass proxy settings. To do so,
 follow these steps:
@@ -160,6 +178,7 @@ Additional CLI commands for Linux in specific mode:
 - #EPPCLIENT_SUPRESSRW - suppress FileRead/FileDelete events for NS and Removable devices
 - #EPPCLIENT_DISABLECAP - disabling loading of CAP drivers (CAP will not work)
 - #EPPCLIENT_COMSEC - validate the server certificate (1 – validate, 0 – skip, default 0)
+- #EPPCLIENT_DISABLE_VPN_SCAN - disable DPI interception for VPN tunnel interfaces (1 – disable, default 0). Traffic that goes through the VPN isn't inspected. If the VPN is the default route, none of the traffic is inspected.
 
 ## Bypass Proxy Settings
 

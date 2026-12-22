@@ -7,8 +7,7 @@ sidebar_position: 100
 
 # Alerts
 
-From this section, you can define email alerts for the main events Endpoint Protector detects:
-System Alerts, Device Control Alerts, Content Aware Alerts, Enforced Encryption Alerts, and Log Alerts.
+From this section, you can define email alerts for the main events Endpoint Protector detects. The **Alerts** menu has three entries: **System Alerts** for server events, **Log Alerts** for Device Control and Content Aware Protection events, and **EasyLock Alerts** for Enforced Encryption events.
 
 :::note
 Before creating alerts, ensure you've configured the Endpoint Protector email server
@@ -24,7 +23,7 @@ under the administrator details from **System Configuration** > **System Adminis
 
 ## System alerts
 
-From this section, you can create system alerts, including Apple Push Notification Service (APNS) certificate expiry, updates, and support expiry, endpoint licenses used, and others.
+From this section, you can create system alerts for the Endpoint Protector Server itself, such as updates and support status, endpoint licenses used, server disk space, and stored logs. Endpoint Protector evaluates system alerts once a day at 08:00 appliance time.
 
 ![System Alerts Settings](systemalerts.webp)
 
@@ -35,16 +34,30 @@ From this section, you can create system alerts, including Apple Push Notificati
    - **Event**—select the type of event that generates the alert:
      - **Updates and Support**—set an alert regarding each module's maintenance status (Device Control, Content Aware Protection, and eDiscovery)
      - **Endpoint Licenses**—set an alert for when the percentage of used Endpoint Licenses reaches 70%, 80%, or 90%
-     - **Client Uninstall**—set an alert each time someone uninstalls an Endpoint Protector Client
-     - **Server Disk Space**—set an alert for when disk space reaches 70%, 80%, or 90%. Select the monitored partitions from the available root, epp, and boot options
+     - **Client Uninstall**—set an alert each time an uninstall command that you send from the console reaches a Client. The Client receives the command at its next communication with the Server, and the alert is sent at that point, not when the uninstall finishes. A user's local uninstall attempt raises the Device Control event **Uninstall Attempt**. See [Log alerts](#log-alerts).
+     - **Server Disk Space**—set an alert for when disk space reaches 70%, 80%, or 90%. Select the partition to monitor (root, epp, or boot). To monitor several partitions, create one alert for each
      - **Device Control – Logs Amount**—set an alert when the number of Device Control logs stored reaches a specific amount
      - **Content Aware – Logs Amount**—set an alert when the number of Content Aware logs stored reaches a specific amount
-     - **Password Expiration**—set an alert when a password is about to expire (10, 5, or 1 day before expiration)
-     - **Not Seen Online**—set an alert when a protected endpoint hasn't come online within the specified timeframe
-     - **Unplanned Client Termination**—set an alert when a user tries to terminate the Endpoint Protector process
+     - **Not Seen Online**—set an alert when a protected endpoint hasn't come online within the number of days you select: 30, 60, 90, 120, 240, or 360, or a custom number of days
 
    :::note
    You can disable the Update and Support system alert from **General Dashboard** > **System Status**.
+   :::
+
+   :::note
+   Endpoint Protector automatically e-mails each administrator whose password is about to expire (10, 5, or 1 day before expiration). You don't create an alert for it. To get a notification when a Client stops unexpectedly, create a Device Control [log alert](#log-alerts) with the **Unplanned Client Termination** event.
+   :::
+
+   :::warning
+   Monitor the disk space of the EPP appliance, and create a **Server Disk Space** alert for each of the root and epp partitions, so that you're notified before the disk runs out of space. Endpoint Protector includes this alert, so you don't need an extra tool for it. Use the monitoring of your virtualization platform as well, to see how the disk usage grows over time.
+
+   When the disk is full, the Server can't work normally. For example:
+
+   - The log services (CrateDB and Redis) can't run properly. The Device Control and Content Aware log pages then show "Database connection failed", and the Server doesn't store new logs from the Clients.
+   - The Server can't receive and process the data that the Clients send, such as logs and file shadows.
+   - Backups, exports, and updates can fail.
+
+   Free up space or add disk space before the partition is full.
    :::
 
    :::note
@@ -64,68 +77,12 @@ auditing purposes.
 
 ![System Alerts History](systemalertshistory.webp)
 
-## Device Control alerts
-
-From this section, you can create Device Control alerts for events such as Connected, File Read,
-File Write, and Enforced Encryption successfully deployed.
-
-![Device Control Alerts](dcalerts.webp)
-
-### Create a Device Control alert
-
-1. Click **Create** and provide the required information:
-   - **Event**—select the event type that generates the alert
-   - **Alert Name**—enter a name for the alert
-   - **Device Type**—select the device type from the dropdown list
-   - **Devices**—select the specific device already available in the system
-   - **Monitored Entities**—select the groups, computers, or users that generate the event
-   - **Administrators**—select the administrators who will receive the alerts
-2. Click **Save**.
-
-![Creating a Device Control Alert](creatingdcalert.webp)
-
-### Device Control alerts history
-
-From this section, you can view a history of the Device Control alerts. Delete alerts you no longer
-need for auditing purposes.
-
-![Device Control Alerts History](dcalertshistory.webp)
-
-## Content Aware alerts
-
-From this section, you can create Content Aware alerts for events such as Content Threat Detected
-or Content Threat Blocked.
-
-![Content Aware Alerts](contentawarealerts.webp)
-
-### Create a Content Aware alert
-
-1. Click **Create** and provide the required information:
-   - **Event**—select the event type (Content Threat Detected, Content Threat Blocked, Content Remediation Session Active, Content Remediation Request Canceled by User, or DPI Bypassed Traffic)
-   - **Alert Name**—enter a name for the alert
-   - **Content Policy**—select a policy to apply the alert (this field isn't available if you select DPI Bypass Traffic)
-   - **Administrators**—select the administrators who will receive the alerts
-   - **Monitored Entities**—select the groups, computers, or users that generate the event
-2. Click **Save**.
-
-The alert email includes a CSV file with a report of the threats found.
-
-:::note
-Before creating the alert, ensure you've enabled the selected Content Aware policy on the
-chosen computer, user, group, or department.
-:::
-
-
-![Creating a Content Aware Alert](creatingcontentawarealertinfo.webp)
-
-![Creating a Content Aware Alert](creatingcontentawarealert.webp)
-
-### Content Aware alerts history
-
-From this section, you can view a history of the Content Aware alerts. Delete alerts you no longer
-need for auditing purposes.
-
-![Content Aware Alerts History](contentawarealertshistory.webp)
+<a id="device-control-alerts"></a>
+<a id="create-a-device-control-alert"></a>
+<a id="device-control-alerts-history"></a>
+<a id="content-aware-alerts"></a>
+<a id="create-a-content-aware-alert"></a>
+<a id="content-aware-alerts-history"></a>
 
 ## Log alerts
 
@@ -159,11 +116,20 @@ On each evaluation, if new log entries match the alert since the last notificati
 
 1. Navigate to **Alerts** > **Log Alerts**.
 2. Click **Create** and provide the required information:
-   - **Alert Name**—enter a descriptive name for the alert
-   - **Log Type**—select whether the alert applies to Device Control or Content Aware Protection logs
+   - **Alert Name**—enter a descriptive name for the alert (2 to 255 characters)
+   - **Log Type**—select whether the alert applies to Device Control or Content Aware Protection logs. The log type decides which events and fields are available.
+   - **Events**—select at least one event. Without one, the console shows "At least one event must be selected for the alert."
+   - **Device Types** and **Devices**—for Device Control alerts, limit the alert to specific device types or devices
+   - **Content Policies** and **Severity**—for Content Aware Protection alerts, limit the alert to specific policies or severities. See [Filter log alerts](#filter-log-alerts).
    - **Monitored Entities**—filter the alert by specific machine names, user names, or groups
    - **Administrators**—select the administrators who will receive the alert notifications
 3. Click **Save**.
+
+Device Control events include Connected, Disconnected, File Read, File Write, Uninstall Attempt, and Unplanned Client Termination. **Unplanned Client Termination** means that the EPP Client stopped without a regular shutdown, for example because someone ended the process or forced it to stop. Content Aware Protection events are Content Threat Detected, Content Threat Blocked, Content Remediation Session Active, Content Remediation Request Canceled by User, DPI Bypassed Traffic, and Application Start.
+
+:::note
+Before you create a Content Aware Protection alert, ensure that you've enabled the selected Content Aware policy on the chosen computer, user, group, or department.
+:::
 
 ### Filter log alerts
 
@@ -182,19 +148,21 @@ The Log Alerts History section provides a full audit trail of triggered alerts. 
 
 - View the date and time of each triggered alert
 - View the alert details and the matching log entries
-- Download the alert attachment (CSV report)
+- View the status of each run: **Success**, **Partial** (the e-mail reached only some recipients), **Failed**, or **Skipped** (for example, when the alert has no recipients)
+- Download the alert attachment (a ZIP file with the CSV report)
 - Delete alert history entries you no longer need
 
-The system automatically cleans up alert history entries after the configured retention period (default: 29 days).
+A cleanup job runs daily at 20:00 and deletes history entries older than the number of days set in **Keep Log Backups For (days)** in **System Configuration** > **System Settings** (1 to 29 days, default 29).
+
+The legacy Device Control and Content Aware alert histories appear only while **Show old logs structure** is on in **System Settings**.
 
 ### Migration from legacy alerts
 
-When the scalability architecture is active, Endpoint Protector automatically migrates existing Device Control and Content Aware alerts to the Log Alerts framework. The migration process runs in the background and preserves the original alert configurations.
+A one-time background job migrates the Device Control and Content Aware alerts of earlier versions to Log Alerts. The migration preserves the original alert configurations.
 
 ## Enforced Encryption alert
 
-From this section, you can create Enforced Encryption alerts for events such as password changes
-and messages sent.
+From this section (**Alerts** > **EasyLock Alerts**), you can create Enforced Encryption alerts for events such as password changes and messages sent.
 
 ![Enforced Encryption Alert](enforcedencryptionalert.webp)
 
