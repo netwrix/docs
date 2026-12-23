@@ -4,7 +4,7 @@ description: See what usage data Access Analyzer sends Netwrix, where it goes, a
 sidebar_position: 7
 ---
 
-Access Analyzer sends Netwrix usage data to help improve the product. Usage data is numbers, true-or-false values, and values from fixed lists that describe the size, setup, and health of an installation and how people use it: sign-ins, the pages and reports they open, and the scans and upgrades that finish. Events about a signed-in user identify the user only by a keyed hash, never by name or email address. Usage data never includes names that you choose, paths, host names, email addresses, IP addresses, or file content. Sending is on by default. On the **Usage data** page of Settings, Admins can turn it off, see every property Access Analyzer can send, and read each batch it sent in the last 7 days.
+Access Analyzer sends Netwrix usage data, also called telemetry, to help improve the product. It goes through PostHog, the product analytics service Netwrix uses. Usage data is numbers, true-or-false values, and values from fixed lists that describe the size, setup, and health of an installation and how people use it: sign-ins, the pages and reports they open, and the scans and upgrades that finish. Events about a signed-in user identify the user only by a keyed hash, never by name or email address. Usage data never includes names that you choose, paths, host names, email addresses, IP addresses, or file content. Sending is on by default. On the **Usage data** page of Settings, Admins can turn it off, see every property Access Analyzer can send, and read each batch it sent in the last 7 days.
 
 {/* TODO: add a screenshot of the Usage data page */}
 
@@ -66,7 +66,7 @@ An event that identifies a user also carries these properties. **Sent with every
 
 | Property | Type | Values | Description |
 |---|---|---|---|
-| `user_id_hash` | SHA-256 hash |  | The user, as an HMAC-SHA-256 of their internal ID keyed with a secret that never leaves the installation. The same on every sign-in by that user and different on another installation. It is also the event's distinct_id. |
+| `user_id_hash` | SHA-256 hash |  | The user, as an HMAC-SHA-256 of their internal ID keyed with a secret that never leaves the installation. The same on every sign-in by that user and different on another installation. It is also the event's `distinct_id`. |
 | `$session_id` | UUID |  | Random ID of the user's session, made at sign-in and changed after 24 hours or 30 idle minutes. It isn't derived from the user or the sign-in. |
 | `role` | One of the listed values | `administrator`, `viewer`, `user_admin`, `unknown` | The user's role. |
 
@@ -87,7 +87,7 @@ A name with a part in angle brackets stands for one property for each value of t
 | `disk_used_pct` | Number |  | Space in use now on the filesystem `disk_gb_total` measures, in percent. |
 | `clickhouse_data_gb` | Number |  | Data ClickHouse stores on disk, in GB, its own log tables included. |
 | `clickhouse_rows` | Whole number |  | Rows ClickHouse stores, its own log tables included. |
-| `sources_<source_type>` | Whole number | `<source_type>`: `file_server`, `active_directory`, `entra_id`, `sharepoint`, `custom` | Sources of this type. `custom` counts every source type made in this installation. |
+| `sources_<source_type>` | Whole number | `<source_type>`: `file_server`, `active_directory`, `entra_id`, `sharepoint`, `custom` | Sources of this type. `custom` counts the sources of every source type made on this installation. |
 | `processes_enabled_<source_type>_<process>` | Whole number | `<source_type>`: `file_server`, `active_directory`, `entra_id`, `sharepoint`, `custom`<br/>`<process>`: `discovery`, `classification` | Sources of this type with this process switched on. |
 | `objects_<source_type>` | Whole number | The same values as `sources_<source_type>`. | Objects found by the latest completed discovery of each source of this type, added up. |
 | `processes_overdue` | Whole number |  | Discoveries and classifications past their freshness window. |
@@ -137,7 +137,7 @@ A name with a part in angle brackets stands for one property for each value of t
 
 | Property | Type | Values | Description |
 |---|---|---|---|
-| `sign_in_provider` | One of the listed values | `local`, `ldap`, `ad`, `oidc`, `entra_oidc`, `saml`, `entra_saml`, `unknown` | How the user signed in, local for an account kept in Access Analyzer, otherwise the kind of identity provider set up for sign-in. |
+| `sign_in_provider` | One of the listed values | `local`, `ldap`, `ad`, `oidc`, `entra_oidc`, `saml`, `entra_saml`, `unknown` | How the user signed in: `local` for an account kept in Access Analyzer, otherwise the kind of identity provider set up for sign-in. |
 
 `user_sign_in_failed` carries no user, only this property:
 
@@ -147,13 +147,13 @@ A name with a part in angle brackets stands for one property for each value of t
 
 ### Page Event Properties
 
-The web application reports page events to the server every 10 seconds, and when its tab is hidden or closed. The server checks them against this page and queues them. A page left within a second of opening, such as one that redirects to another page, sends nothing unless the browser already reported its `$pageview`.
+The web application reports page events to the server every 10 seconds, and when its tab is hidden or closed. The server checks them against the lists on this page and queues them. A page left within a second of opening, such as one that redirects to another page, sends nothing unless the browser already reported its `$pageview`.
 
 `$pageview` carries these properties:
 
 | Property | Type | Values | Description |
 |---|---|---|---|
-| `$pathname` | Route pattern | `/home`, `/reporting/*`, `/configuration/sources`, `/configuration/sources/new`, `/configuration/sources/:ID/edit`, `/configuration/classifiers`, `/configuration/classifiers/new`, `/configuration/classifiers/:ID/edit`, `/runs`, `/runs/:ID/:tab?`, `/agents`, `/service-accounts`, `/settings/classification/:tab?/:sourceType?`, `/settings/retention`, `/settings/feature-flags`, `/settings/ai`, `/settings/activity-monitor/:tab?`, `/settings/backups/:tab?`, `/settings/updates`, `/settings/logs`, `/settings/event-forwarding`, `/settings/usage-data`, `/settings/api-access`, `/settings/users`, `/settings/authentication`, `/settings/certificates`, `/profile`, `/setup`, `/*` | The page's route pattern, such as /runs/:ID/:tab?, never its address. |
+| `$pathname` | Route pattern | `/home`, `/reporting/*`, `/configuration/sources`, `/configuration/sources/new`, `/configuration/sources/:id/edit`, `/configuration/classifiers`, `/configuration/classifiers/new`, `/configuration/classifiers/:id/edit`, `/runs`, `/runs/:id/:tab?`, `/agents`, `/service-accounts`, `/settings/classification/:tab?/:sourceType?`, `/settings/retention`, `/settings/feature-flags`, `/settings/ai`, `/settings/activity-monitor/:tab?`, `/settings/backups/:tab?`, `/settings/updates`, `/settings/logs`, `/settings/event-forwarding`, `/settings/usage-data`, `/settings/api-access`, `/settings/users`, `/settings/authentication`, `/settings/certificates`, `/profile`, `/setup`, `/*` | The page's route pattern, such as `/runs/:id/:tab?`, never its address. |
 | `$current_url` | URL | `https://app.invalid` followed by a `$pathname` value | https://app.invalid followed by the page's route pattern, so PostHog's page reports work without the real address. |
 | `product_area` | One of the listed values | `home`, `reporting`, `sources`, `classifiers`, `runs`, `agents`, `service_accounts`, `settings`, `profile`, `setup`, `other` | The part of the product the page belongs to. |
 
@@ -161,7 +161,7 @@ The web application reports page events to the server every 10 seconds, and when
 
 | Property | Type | Values | Description |
 |---|---|---|---|
-| `$pathname` | Route pattern | `/home`, `/reporting/*`, `/configuration/sources`, `/configuration/sources/new`, `/configuration/sources/:ID/edit`, `/configuration/classifiers`, `/configuration/classifiers/new`, `/configuration/classifiers/:ID/edit`, `/runs`, `/runs/:ID/:tab?`, `/agents`, `/service-accounts`, `/settings/classification/:tab?/:sourceType?`, `/settings/retention`, `/settings/feature-flags`, `/settings/ai`, `/settings/activity-monitor/:tab?`, `/settings/backups/:tab?`, `/settings/updates`, `/settings/logs`, `/settings/event-forwarding`, `/settings/usage-data`, `/settings/api-access`, `/settings/users`, `/settings/authentication`, `/settings/certificates`, `/profile`, `/setup`, `/*` | The page's route pattern, such as /runs/:ID/:tab?, never its address. |
+| `$pathname` | Route pattern | `/home`, `/reporting/*`, `/configuration/sources`, `/configuration/sources/new`, `/configuration/sources/:id/edit`, `/configuration/classifiers`, `/configuration/classifiers/new`, `/configuration/classifiers/:id/edit`, `/runs`, `/runs/:id/:tab?`, `/agents`, `/service-accounts`, `/settings/classification/:tab?/:sourceType?`, `/settings/retention`, `/settings/feature-flags`, `/settings/ai`, `/settings/activity-monitor/:tab?`, `/settings/backups/:tab?`, `/settings/updates`, `/settings/logs`, `/settings/event-forwarding`, `/settings/usage-data`, `/settings/api-access`, `/settings/users`, `/settings/authentication`, `/settings/certificates`, `/profile`, `/setup`, `/*` | The page's route pattern, such as `/runs/:id/:tab?`, never its address. |
 | `$current_url` | URL | `https://app.invalid` followed by a `$pathname` value | https://app.invalid followed by the page's route pattern, so PostHog's page reports work without the real address. |
 | `product_area` | One of the listed values | `home`, `reporting`, `sources`, `classifiers`, `runs`, `agents`, `service_accounts`, `settings`, `profile`, `setup`, `other` | The part of the product the page belongs to. |
 | `duration_seconds` | Whole number |  | Seconds the page was visible, up to 1800. |
@@ -174,7 +174,7 @@ The web application reports page events to the server every 10 seconds, and when
 |---|---|---|---|
 | `scan_type` | One of the listed values | `discovery`, `sensitive_data_scan`, `unknown` | The kind of run. |
 | `process` | One of the listed values | `discovery`, `classification`, `unknown` | The source process the run belongs to. |
-| `source_type` | One of the listed values | `file_server`, `active_directory`, `entra_id`, `sharepoint`, `custom`, `unknown` | The kind of source, custom for a source type made on this installation. |
+| `source_type` | One of the listed values | `file_server`, `active_directory`, `entra_id`, `sharepoint`, `custom`, `unknown` | The kind of source, `custom` for a source type made on this installation. |
 | `trigger` | One of the listed values | `manual`, `scheduled`, `unknown` | Whether someone started the run or its schedule did. |
 | `status` | One of the listed values | `completed`, `failed`, `stopped`, `cancelled` | How the run ended. |
 | `duration_seconds` | Number |  | Seconds from the run's start to its end, when it started. |
@@ -253,14 +253,21 @@ Usage data goes to PostHog only from the server. The web application loads no an
 
 ## Where Usage Data Goes
 
-The server sends usage data over HTTPS on TCP 443 to PostHog, the product analytics service Netwrix uses, in the United States. It goes through `gateway.netwrix.com`, Netwrix's address for PostHog, which runs on Cloudflare's network. If that host doesn't take a batch, the server sends the batch to PostHog's own host, `us.i.posthog.com`.
+The server sends usage data over HTTPS on TCP 443 to PostHog in the United States. It goes through `gateway.netwrix.com`, Netwrix's address for PostHog, which runs on Cloudflare's network. If that host doesn't take a batch, the server sends the batch to PostHog's own host, `us.i.posthog.com`.
 
 - Usage data doesn't go through an HTTP proxy. An installation that reaches the internet only through a proxy sends nothing.
 - If your firewall allows outbound traffic only to listed hosts, allow `gateway.netwrix.com` on TCP 443 from the server, or turn usage data off. You can also allow `us.i.posthog.com`, which the server uses only when it can't use the first host.
 - Blocking only one of the two hosts doesn't stop usage data. To stop it, [turn usage data off](#turn-usage-data-off-or-on).
 - An air-gapped installation queues and sends nothing.
 
-Events wait in a queue on the server until PostHog accepts them. Every minute, the server sends the waiting events in batches of up to 100. The queue holds at most 10,000 events, and none older than 7 days. Past either limit, Access Analyzer drops the oldest events and counts them under **Dropped in the last 24 hours**. Besides deployment snapshots and the `scan_finished` and `upgrade_finished` events, Access Analyzer queues at most 10,000 page events and 20,000 other events a day, counted by UTC day, and drops and counts the rest of that day's events the same way. Page events have a limit of their own, so page events never use up the daily limit for sign-in and report events. Each user's page events also stop at 1,000 a day, so one user can't use up the page events of everyone else.
+Events wait in a queue on the server until PostHog accepts them. Every minute, the server sends the waiting events in batches of up to 100. The queue holds at most 10,000 events, and none older than 7 days. Past either limit, Access Analyzer drops the oldest events and counts them under **Dropped in the last 24 hours**.
+
+Access Analyzer also queues at most this many events per UTC day, and drops and counts the rest the same way:
+
+- 10,000 page events for the installation, and 1,000 for each user, so one user can't use up the page events of everyone else
+- 20,000 other events, so page events never use up the limit for sign-in and report events
+
+Deployment snapshots, `scan_finished`, and `upgrade_finished` have no daily limit.
 
 ## Open the Usage Data Page
 
@@ -311,7 +318,7 @@ When nothing is sent, the line under **Sending** gives one of these reasons:
 
 The "Snapshot queued" message confirms the request, and the server sends the snapshot within a minute, with `trigger` set to `manual`. Access Analyzer records each request in the audit log.
 
-You can send one snapshot a minute. A line beside the button says why it's unavailable while usage data is off or paused, the installation is air-gapped, the build has no usage data key, or the last snapshot was less than a minute ago.
+You can send one snapshot a minute. A line beside the button says why it's unavailable while usage data is off or paused, the installation is air-gapped, the build has no project key, or the last snapshot was less than a minute ago.
 
 For example, after you add a File Server source, click **Send snapshot now**. When a new batch appears under **Sent batches**, click it: its `sources_file_server` count includes the new source.
 
@@ -342,9 +349,9 @@ To narrow the list, use the **Outcome** filter. To download every batch of the l
 
 | Message begins with | What it means | What to do |
 |---|---|---|
-| "PostHog could not be reached" | The server couldn't connect to either host, so **Sent batches** lists no attempt. | Check that the server resolves `gateway.netwrix.com` or `us.i.posthog.com` in DNS and that your firewall allows TCP 443 to it. An installation that reaches the internet only through a proxy can't send usage data. |
+| "PostHog could not be reached" | The server couldn't connect to either host, so **Sent batches** lists no attempt. | Check that the server resolves `gateway.netwrix.com` or `us.i.posthog.com` in DNS and that your firewall allows TCP 443 to that host. An installation that reaches the internet only through a proxy can't send usage data. |
 | "PostHog did not answer" | The server sent the batch but got no answer from PostHog. **Sent batches** shows **No answer**. | Nothing. Access Analyzer retries the events. |
 | "PostHog did not take the batch" | PostHog answered 408, 429, or 5xx. | Nothing. Access Analyzer retries the events. |
-| "Something other than PostHog answered" | A firewall or a proxy on the way answered in PostHog's place, for example with a page that says the site is blocked. | Allow `gateway.netwrix.com` or `us.i.posthog.com` on it. Access Analyzer retries the events until they're 7 days old. |
+| "Something other than PostHog answered" | A firewall or a proxy on the way answered in PostHog's place, for example with a page that says the site is blocked. | Allow `gateway.netwrix.com` or `us.i.posthog.com` on that firewall or proxy. Access Analyzer retries the events until they're 7 days old. |
 | "PostHog refused the batch" | PostHog refused the batch, and Access Analyzer dropped its events. | Nothing. The next batches go out as usual. |
-| "PostHog refused the project key" | PostHog doesn't accept the installed build's project key. Access Analyzer dropped the waiting events and queues and sends nothing until the time the message gives. | Nothing. Sending resumes on its own after 24 hours, or when an Admin turns usage data off and on again. |
+| "PostHog refused the project key" | PostHog doesn't accept the installed build's project key. Access Analyzer dropped the waiting events and queues and sends nothing until the time the message gives. | Nothing. Sending resumes on its own after 24 hours, when an Admin turns usage data off and on again, or when an upgrade brings a different key. |
