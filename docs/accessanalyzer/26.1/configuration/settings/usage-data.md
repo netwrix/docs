@@ -31,7 +31,7 @@ The server sends a deployment snapshot at these times, and the snapshot's `trigg
 - `daily`: every 24 hours after that.
 - `manual`: when an Admin clicks **Send snapshot now**.
 
-Access Analyzer queues only the events and properties that this page lists, and it checks each value against the list before it queues an event.
+Access Analyzer queues only the events and properties that this page lists, and it checks each value against the list before it queues an event. After an upgrade from a release without usage data, it sends nothing that happened before the upgrade.
 
 ### Event Fields
 
@@ -127,7 +127,7 @@ A name with a part in angle brackets stands for one property for each value of t
 | `backups_enabled_<target>` | True or false | `<target>`: `postgres`, `k3s`, `clickhouse` | Whether backups of this target are switched on. |
 | `settings_overridden` | List | Keys of Access Analyzer's own settings | Keys of the settings changed from their defaults, without their values. |
 | `log_errors_24h_<service>` | Whole number | `<service>`: `core_api`, `core_api_worker`, `nam_listener`, `connector_api`, `platform_service`, `classification`, `common_functions`, `connector_file_server`, `connector_active_directory`, `connector_entra_id`, `connector_sharepoint`, `webapp`, `metabase`, `zitadel`, `postgres`, `clickhouse`, `redis`, `nats`, `prometheus`, `postfix_relay`, `other` | Log entries at the error, fatal, or critical level this service wrote in the last 24 hours. A connector counts the jobs it runs, `common_functions` every common function, and `other` every service not listed. |
-| `log_panics_24h_<service>` | Whole number | The same values as `log_errors_24h_<service>`. | Go panics this service logged in the last 24 hours, recovered ones included, and Go runtime crashes in the collected output of its containers. |
+| `log_panics_24h_<service>` | Whole number | The same values as `log_errors_24h_<service>`. | Go panics this service recovered from and logged in the last 24 hours. A crash that ended its process is counted only for a third-party service, such as `zitadel` or `nats`. |
 | `telemetry_dropped_24h` | Whole number |  | Telemetry events dropped in the last 24 hours because the queue was full, the day's usage events passed their cap, or PostHog refused them. |
 | `telemetry_queue_depth` | Whole number |  | Telemetry events waiting to be sent. |
 
@@ -229,7 +229,6 @@ Access Analyzer reads report events from Metabase's usage records, so they arriv
 | `phase` | One of the listed values | `starting`, `preconditions`, `download`, `deploy`, `switch-source`, `wait-healthy`, `unknown` | For a failed run, the step it failed on. |
 | `exit_code` | Whole number |  | The run's exit code, when known. |
 | `duration_seconds` | Number |  | Seconds from the run's start to its end. |
-| `hold_reason` | One of the listed values | `media_release_missing`, `registry_unreachable`, `stopped_midway`, `start_failed` | Why the next automatic upgrade is held, when it is. |
 
 ## What Access Analyzer Never Sends
 
@@ -303,7 +302,7 @@ When nothing is sent, the line under **Sending** gives one of these reasons:
 | "Usage data is turned off here, so nothing is sent." | **Send usage data** is off. |
 | "This installation is air-gapped, and air-gapped installations send nothing." | The installation is air-gapped. |
 | "This build carries no usage data key, so nothing is sent." | The installed build has no PostHog project key to send with. |
-| "The usage data service refused this build's key." followed by when sending resumes | PostHog refused the project key. **Sending** shows **Paused** for 24 hours, and then sending resumes on its own. |
+| "The usage data service refused this build's key." followed by when sending resumes | PostHog refused the project key. **Sending** shows **Paused**. Sending resumes after 24 hours, when an Admin turns usage data off and on again, or when an upgrade brings a different key. |
 
 ## Send a Snapshot Now
 
@@ -324,14 +323,14 @@ For example, after you add a File Server source, click **Send snapshot now**. Wh
 |---|---|
 | **Attempted at** | When the server tried to send the batch. |
 | **Outcome** | **Sent**, **Failed**, or **Rejected**. |
-| **HTTP status** | The HTTP status code of PostHog's answer, or **No answer**. |
+| **HTTP status** | The HTTP status code of the answer, or **No answer**. |
 | **Events** | How many events the batch held. |
 
 | Outcome | What happened |
 |---|---|
-| **Sent** | PostHog accepted the batch with a 2xx status. Access Analyzer removes its events from the queue. |
-| **Failed** | PostHog answered 408, 429, or 5xx, or didn't answer. The events stay in the queue, and Access Analyzer retries them, waiting longer after each failure, up to an hour between attempts. |
-| **Rejected** | PostHog refused the batch with another 4xx status. Access Analyzer drops its events and counts them under **Dropped in the last 24 hours**. A 401, 403, or 410 also pauses sending for 24 hours. |
+| **Sent** | PostHog confirmed that it took the batch. Access Analyzer removes its events from the queue. |
+| **Failed** | PostHog answered 408, 429, or 5xx, nothing answered, or something other than PostHog answered, such as a firewall. The events stay in the queue, and Access Analyzer retries them, waiting longer after each failure, up to an hour between attempts. |
+| **Rejected** | PostHog refused the batch. Access Analyzer drops its events and counts them under **Dropped in the last 24 hours**. When PostHog refuses the project key, sending also pauses for 24 hours. |
 
 To see exactly what a batch carried, click its row. The dialog shows the batch's outcome, HTTP status, event count, and "The JSON that was sent, without the project key." The project key is the write-only key that lets the server add events to Netwrix's PostHog project.
 
@@ -346,5 +345,6 @@ To narrow the list, use the **Outcome** filter. To download every batch of the l
 | "PostHog could not be reached" | The server couldn't connect to either host, so **Sent batches** lists no attempt. | Check that the server resolves `gateway.netwrix.com` or `us.i.posthog.com` in DNS and that your firewall allows TCP 443 to it. An installation that reaches the internet only through a proxy can't send usage data. |
 | "PostHog did not answer" | The server sent the batch but got no answer from PostHog. **Sent batches** shows **No answer**. | Nothing. Access Analyzer retries the events. |
 | "PostHog did not take the batch" | PostHog answered 408, 429, or 5xx. | Nothing. Access Analyzer retries the events. |
-| "PostHog refused the batch" | PostHog refused the batch with a 4xx status, and Access Analyzer dropped its events. | Nothing. The next batches go out as usual. |
-| "PostHog refused the project key" | PostHog answered 401, 403, or 410. Access Analyzer dropped the waiting events and queues and sends nothing until the time the message gives. | Nothing. Sending resumes on its own after 24 hours. |
+| "Something other than PostHog answered" | A firewall or a proxy on the way answered in PostHog's place, for example with a page that says the site is blocked. | Allow `gateway.netwrix.com` or `us.i.posthog.com` on it. Access Analyzer retries the events until they're 7 days old. |
+| "PostHog refused the batch" | PostHog refused the batch, and Access Analyzer dropped its events. | Nothing. The next batches go out as usual. |
+| "PostHog refused the project key" | PostHog doesn't accept the installed build's project key. Access Analyzer dropped the waiting events and queues and sends nothing until the time the message gives. | Nothing. Sending resumes on its own after 24 hours, or when an Admin turns usage data off and on again. |
