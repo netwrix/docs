@@ -139,6 +139,8 @@ An **SELinux-enforcing** host also needs `api.github.com`, `rpm.rancher.io`, and
 
 An air-gapped install needs no outbound access at install time.
 
+After installation, the server sends usage data to `gateway.netwrix.com` on TCP 443 unless an Admin turns it off. It uses `us.i.posthog.com` only when it can't use that host. Usage data doesn't go through an HTTP proxy, and an air-gapped install sends none. See [Where Usage Data Goes](../configuration/settings/usage-data.md#where-usage-data-goes).
+
 Some features add outbound connections of their own after you configure them.
 
 | Host | Port | When you need it |
