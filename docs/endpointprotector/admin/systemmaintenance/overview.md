@@ -126,6 +126,10 @@ Log Backup itself receives no new log data from Endpoint Protector 2608 onward. 
 Backups are unaffected.
 :::
 
+:::note
+External Storage copies only the shadows that the EPP Server receives. If a File Shadow Repository is assigned to the department of an endpoint, the EPP Client sends the shadows directly to that repository, not to the Server, so External Storage doesn't copy them. To copy these shadows with External Storage, disable the File Shadow Repository for that department.
+:::
+
 You can enable the option to keep a copy of the ﬁles on the Endpoint Protector Server for all
 External Storage Types.
 

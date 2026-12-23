@@ -47,7 +47,7 @@ For more client install options, see [Install the EPP Client](/docs/endpointprot
 
 ## Client Software Upgrade
 
-From this section, you can upload the latest clients you downloaded from the **Client Software** section to upgrade
+From this section, you can upload Client versions to upgrade
 the Endpoint Protector and Enforced Encryption Client and manage the upgrade jobs. The Client Software Upgrade feature is available only
 for Windows and macOS Clients. To upgrade your Linux Clients, submit a request using the [online form](https://www.endpointprotector.com/linux).
 
@@ -75,6 +75,17 @@ Starting with release 2509.0.1.0, endpoints display Endpoint Protector Client ve
 :::
 
 
+### Upload a Client version
+
+Use **Upload Client** to add a Client version for upgrade jobs.
+
+- **Upload EPP Client**—select a ZIP file. For Windows, the ZIP contains `EPPClientSetup.<version>_x86_64.msi`, and optionally the `arm64` version, in a `kit` folder. For macOS, the ZIP contains `EndpointProtectorClient<version>.pkg`. Endpoint Protector reads the operating system and the version from these file names.
+- **Upload Signature File**—select the signed hash file that belongs to the package. Endpoint Protector verifies its GPG signature and the hash of the package before it accepts the upload.
+
+The upload fails with a message when something is wrong: "Upload failed! This is not an allowed file extension!" (only ZIP files are accepted), "Upload failed! Client version X already exists!", "Upload failed! Invalid client version format!", or "Upload failed! Please recheck client integrity!" (the signature check failed).
+
+**Upload EE Client** works in the same way for Enforced Encryption Clients. It requires a valid EasyLock Enforced Encryption license or the free trial.
+
 ### Create New Upgrade Job
 
 To upgrade your Endpoint Protector Client, create a new upgrade job:
@@ -100,10 +111,14 @@ Endpoint Protector upgrades only the computers.
 clicking **Start Upgrade job**. The upgrade appears as an entry in the Upgrade jobs section.
 
 :::note
-A dedicated cron drives the upgrade process for the Endpoint Protector Client.
-Running every 5 minutes, the cron sets the upgrade process status to Pending and every 15 minutes
-checks and updates process status to Completed or Completed with failures.
+A dedicated job drives the upgrade process. It runs every 5 minutes: it sets new upgrade jobs to **Pending** and updates their status. The server marks a computer as failed when it received the upgrade command but didn't apply the update within 15 minutes, unless the EPP Client already reported its own status.
 :::
+
+:::note
+The EPP Server limits how many computers receive the upgrade command per hour. The default on a new installation is 2000. The remaining computers receive it at their next contact, after the hourly counter resets.
+:::
+
+The EPP Client can report these statuses for a computer: **Installation Started**, **Download Failed**, **Package Signature Check Failed**, **Package Unpack Failed**, and **Installation Could Not Start**.
 
 
 ![Edit the default job title, add a description and conﬁrm the upgrade job details](../../admin/systemconfiguration/upgradejobdetails.webp)
@@ -121,8 +136,23 @@ If you deleted or archived a Client Upgrade job, the endpoints become available 
 selection in other jobs.
 :::
 
+In the job details, you can exclude a computer from the job.
+
+:::warning
+Deleting a Client version archives all pending upgrade jobs that use it. The console asks you to confirm.
+:::
+
 
 ![Manage Upgrade Jobs](../../admin/systemconfiguration/manageupgradejobs.webp)
+
+### Troubleshoot upgrade jobs
+
+Use these checks when an upgrade job stays on **Pending** or **Installation Started**, when the job looks successful but the EPP Client keeps its old version, or when endpoints are greyed out and can't be selected.
+
+- **Tamper mode is on (Windows).** With tamper mode enabled, the EPP Client folder is locked against administrators. On EPP Clients from 2608.1.1.3 up to the 2611 builds, the installer can't create its log file there, so the upgrade stops silently. The job looks normal on the EPP Server, but the Client stays on the old version. EPP Client 2611 Hotfix 1 (2611.x.2.x) fixes this, and the fix takes effect for upgrades that start from a Client that already contains it. Until the endpoints run that version, turn off tamper mode on the affected computers for the time of the upgrade, run the upgrade job, and then turn tamper mode on again. You can also upgrade those Clients manually with the installer package. See [Client Mode](/docs/endpointprotector/configuration/dc_module/globalsettings.md#client-mode).
+- **Windows is waiting for a restart.** Windows updates that are waiting for a restart can block the EPP Client upgrade until the computer restarts.
+- **Another installation is in progress (Windows).** Windows Installer runs one installation at a time. If another installation or update is running or pending on the computer, or an `msiexec.exe` process is stuck, the EPP Client upgrade can't start. ensure that no other installation is pending and that no other `msiexec.exe` process is occupying Windows Installer. Then start the upgrade job again.
+- **Endpoints are greyed out.** An older upgrade job holds the endpoints. Delete or archive the old job, and the endpoints become available for selection.
 
 ## Client Uninstall
 
@@ -133,6 +163,8 @@ If the computer is offline, it receives the uninstall command the first time it 
 When you press the uninstall button, the computers appear grayed out until the action completes.
 
 You can cancel the uninstall command if it hasn't already run.
+
+Uninstalling the EPP Client releases the license of the computer.
 
 ![Client Uninstall](../../admin/systemconfiguration/clientuninstall.webp)
 

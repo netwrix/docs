@@ -381,7 +381,7 @@ After the new VM starts, go to **Appliance → Server Information** and confirm 
 Netwrix recommends applying the 2612.0.1.0 hotfix patch right after you deploy the 2611 base image and before you restore your backup. The patch is cumulative for the 2611 platform and delivers security hardening and fixes. For details, see the [2612.0.1.0 release notes](https://community.netwrix.com/t/netwrix-endpoint-protector-server-version-2612-0-1-0-hotfix-released/166644) and [ADV-2026-032](https://community.netwrix.com/t/adv-2026-032-sql-injection-vulnerabilities-in-netwrix-endpoint-protector/166369).
 
 1. Download the Endpoint Protector 2612.0.1.0 offline patch from the [My Products portal on netwrix.com](https://customer.netwrix.com/sign_in.html?rf=my_products.html).
-2. Go to **System Configuration** → **Server Update** → **Software Update** and click **Offline Patch Upload**.
+2. Go to **System Configuration** → **Server Update** → **Software Update** and click **Offline Patch Uploader**.
 3. Select the 2612 patch file you downloaded and start the upload.
 
 ![System Configuration → Software Update — patch upload and version progression](../admin/systemconfiguration/softwareupdate.webp)
@@ -456,6 +456,7 @@ Complete all items in this checklist after you finish the migration.
 | Server version shows 2612.0.1.0 or later | Appliance → Server Information |
 | Server responds to browser access | `https://<server>:443` loads normally |
 | License imported successfully and active | System Configuration → System Licensing |
+| Server date and time are correct (NTP enabled) | Compare the server clock with a trusted time source |
 
 ![Appliance → Server Information — license](server_info_license.webp)
 
@@ -463,7 +464,7 @@ Complete all items in this checklist after you finish the migration.
 
 After you confirm the new server works correctly (responds normally, license is active, and
 endpoints check in), re-enable Two-Factor Authentication (2FA) for each administrator account you
-disabled before migration.
+disabled before migration. Verify the server clock first: the 2FA codes are time-based, and a clock that differs from real time by more than about 30 seconds makes every 2FA login fail. See [Two Factor Authentication](/docs/endpointprotector/admin/systemconfiguration/adminandaccess.md#two-factor-authentication).
 
 ### Restoring Client Connectivity
 
@@ -519,8 +520,8 @@ In rare cases, a Content Aware Protection (CAP) policy restored from a System Co
 If you use Content Aware Protection, Netwrix recommends this check after restore:
 
 1. Test each active CAP policy against a known-blocked transfer to confirm it still triggers.
-2. If a policy doesn't trigger, open it, edit it, and save it — even without changing anything — to redistribute it to endpoints.
-3. Re-test to confirm the policy now triggers correctly.
+2. If a policy doesn't trigger, open it, edit it, and save it — even without changing anything. Saving refreshes the cached policy in the policy builder, and the Clients receive the recalculated policy at their next communication interval.
+3. After the Clients communicate with the server again, re-test to confirm the policy now triggers correctly.
 
 ### Denylists and Allowlists Dictionary Verification
 
@@ -661,7 +662,7 @@ Don't start Audit Log Backup jobs immediately after migration. Allow the server 
 
 ### Backend Security Updates
 
-For on-premises servers, applying backend security updates (Ubuntu operating system patches and system components) is the customer's responsibility. After the migration is verified, open **System Configuration** → **Server Update** → **Security Updates**, apply any available updates, and make this a routine task. See [Security Updates](/docs/endpointprotector/admin/systemconfiguration/overview#security-updates).
+For on-premises servers, applying backend security updates (Ubuntu operating system patches and system components) is the customer's responsibility. After you verify the migration, open **System Configuration** → **Server Update** → **Security Updates**, apply any available updates, and make this a routine task. See [Security Updates](/docs/endpointprotector/install/update.md#security-updates).
 
 ### Performance Baseline Comparison
 

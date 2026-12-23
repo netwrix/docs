@@ -35,6 +35,8 @@ days, 5 days, 14 days, and 30 days or Custom.
 The Offline Temporary Password Duration offers a customized option, allowing the generation of
 time-based Offline Temporary Password Codes, with a Start Date/Time and an End Date/Time.
 
+In a custom time frame, the **Start Date/Time** can be at most 12 hours before the current time, and the **End Date/Time** can be at most 30 days and 12 hours after it. Otherwise, the console shows "Start Date/Time can be only 12 hours smaller than the current date." or "End Date/Time can be only 12 hours bigger than the 30 day timeframe."
+
 For large companies or multinationals that have the Endpoint Protector Server and the protected
 endpoints in different time zones, taking into consideration how the Server Time and Client Time
 work is essential.
@@ -49,13 +51,14 @@ difference in the time zone).
 
 For the predefined duration, this adjustment isn't necessary. The Offline Temporary Password
 Code will be valid for that specific amount of time, starting with the moment it was redeemed. The
-only thing to consider is that you must redeem the Offline Temporary Password Code the same day
-it was generated.
+only thing to consider is the redemption deadline: the user must redeem the Offline Temporary Password Code no later than 24 hours after its duration would end, counted from the moment you generated it. For example, a code that you generate for 1 hour stays redeemable for about 25 hours.
 
 :::note
 The Universal Offline Temporary Password feature can also be turned on. If enabled, it can
 be used by any user, on any computer, for any device or file transfers – it eliminates security
 restrictions for one hour. It can be used multiple times, by any user that knows it.
+
+When you enable the Universal Offline Temporary Password, the console warns "Previous generated Universal OTPs will be invalidated. Continue?" Endpoint Protector invalidates the Universal OTPs that you generated before.
 :::
 
 
@@ -232,7 +235,7 @@ You can also manage automatic requests with the EPP REST API. See [EPP REST API]
 
 The **Status** column of the **OTP Manual** panel shows whether a predefined password is still valid. A password created with a predefined duration shows **Active** while a user can still redeem it, and **Expired** after that time.
 
-The Client allows a 24-hour grace period. A user can redeem a predefined password at any time within 24 hours of its generation, and the password is no longer valid after that.
+The Client allows a 24-hour grace period. A user can redeem a predefined password until 24 hours after its duration would end, counted from its generation. For example, a 1-hour password stays redeemable for about 25 hours. Access never lasts beyond that time, even when the user redeems the password late.
 
 :::note
 The **OTP Manual** panel shows a warning at the top: "Warning: The time ranges shown here, which determine OTP code validity, are informational estimates — they're calculated based on the enforcement timestamp reported back by the Endpoint Protector Client."

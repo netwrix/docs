@@ -149,6 +149,14 @@ what file types or custom contents are checked inside the policy. Endpoint Prote
 This setting doesn't apply for File Name and File Location.
 :::
 
+:::warning
+For a file type detection, the EPP Client uses only the highest-priority policy that applies. If that policy has **Apply Policy if File Size Threshold is Matched** turned on and the file is smaller than the threshold, the EPP Client allows the file. A lower-priority policy, such as a Report only policy, doesn't report it.
+
+For example, you have a Block policy at priority 1 with a 2 MB threshold for Instant Messaging, and a Report only policy at priority 2 for all file types. A 142 KB PDF matches the Block policy by file type but is smaller than the threshold, so the EPP Client allows it, and the Report only policy doesn't report it. With two policies, you can't report every upload and block only the selected file types at 2 MB and above.
+
+To report the smaller files too, turn off **Apply Policy if File Size Threshold is Matched**. The threshold then works as a separate size rule: the EPP Client blocks every file at or above the threshold, whatever its type, and it blocks the selected file types at any size. The Report only policy reports the other files.
+:::
+
 - **Labeling**—apply one or more Netwrix Data Classification (NDC) labels to the files that trigger the policy. Turn on **NDC Labeling** and select the labels in **NDC Label(s)**. The list shows only the NDC entries of the denylists that have **Look for** set to **Both NDC name property + label value** or to **Keywords**. See [Apply NDC labels](#apply-ndc-labels).
 - **Policy Template**—select a custom notification from the dropdown list, or create one from System
   Parameters, Device Types and Notification,
@@ -237,13 +245,27 @@ The EPP REST API carries the same fields. Content Aware Protection and eDiscover
 
 A Content Aware Protection policy can apply a Netwrix Data Classification (NDC) label to a file when the policy triggers. The label stays with the file. Netwrix Data Classification and other tools that rely on the label recognize the file wherever it goes.
 
-The Endpoint Protector Client applies the label with the NDC SDK. This feature requires Endpoint Protector Client version 2611 or later and works on Windows, macOS, and Linux policies. The endpoint needs the Microsoft .NET 10 Runtime (x64 or Arm64, matching the Client) to apply labels. A newer major version also works. The Client setup doesn't install the runtime. The Windows installer shows a link to the download, and the macOS installer offers an "Install .NET runtime (for NDC functionality)" link. Install the runtime on Linux endpoints before you use labeling.
+The Endpoint Protector Client applies the label with the NDC SDK. This feature requires Endpoint Protector Client version 2611 or later and works on Windows, macOS, and Linux policies.
+
+:::note
+**Microsoft .NET 10 Runtime is required.** The endpoint needs the Microsoft .NET 10 Runtime (x64 or Arm64, matching the EPP Client) to apply labels. A newer major version also works. The EPP Client setup doesn't install the runtime:
+
+- **Windows:** the installer shows a link to the download.
+- **macOS:** the installer offers an "Install .NET runtime (for NDC functionality)" link.
+- **Linux:** install the runtime on the endpoints before you use labeling.
+
+If the runtime is missing, the EPP Client logs an "NDC Labeling Failed" event that includes the message "You must install .NET to run this application".
+:::
+
+:::warning
+**Limitation: Office and PDF files only.** The EPP Client labels only Word, Excel, PowerPoint, and PDF files: `.docx`, `.xlsx`, `.pptx`, and `.pdf` on all platforms, and the older `.doc`, `.xls`, and `.ppt` formats on Windows only. It doesn't label any other file type, even when the policy detects it.
+:::
 
 Before you turn on labeling, define the labels you want to apply under **Denylists** > **NDC Classification**. See [NDC Classification](/docs/endpointprotector/configuration/denylistsallowlists/denylists.md#ndc-classification).
 
 The **NDC Label(s)** list shows only the NDC entries that have **Look for** set to **Both NDC name property + label value** or to **Keywords**. An entry that has only the name property or only the label value doesn't appear. Labeling applies a complete label (both the name property and the label value) or a keyword. This keeps the labels compatible with the way other tools read them.
 
-The Client applies the labels to the files that trigger the policy, which are the files that the policy detects and reports or blocks. It labels only the supported file types that this section lists.
+The Client applies the labels to the files that trigger the policy, which are the files that the policy detects and reports or blocks. It labels only the supported file types. See the limitation at the beginning of this section.
 
 To apply labels from a policy:
 
@@ -256,11 +278,19 @@ To apply labels from a policy:
 
 If no NDC labels exist, the console shows the message "No NDC labels are defined. Go to Denylist → NDC Classification to create one before enabling NDC Labeling." You can't save a policy with **NDC Labeling** turned on and no label selected.
 
-The Client labels `.docx`, `.xlsx`, `.pptx`, and `.pdf` files on all platforms. It labels the older `.doc`, `.xls`, and `.ppt` formats on Windows only. The Client doesn't label other file types.
-
-Endpoint Protector logs every label it applies and every label that fails in the **Content Aware Protection Logs**, next to the policy event. If the .NET runtime is missing, the Client logs an "NDC Labeling Failed" event that includes the message "You must install .NET to run this application".
+Endpoint Protector logs every label it applies and every label that fails in the **Content Aware Protection Logs**, next to the policy event.
 
 The eDiscovery module has the same section. See [eDiscovery policies and scans](/docs/endpointprotector/configuration/ed_module/edpolicies.md#apply-ndc-labels).
+
+### Example: label documents and use the label in another policy
+
+You can build a multi-step process with labels:
+
+1. Under **Denylists** > **NDC Classification**, create an entry for the label, for example `cc_detected`, with **Look for** set to **Both NDC name property + label value**.
+2. Create a Content Aware Protection policy that detects documents with at least 10 credit card numbers. In **Policy Denylists**, select the credit card items under **Predefined Content**, and set a threshold of 10. See [Regular and Global Threshold Use Cases](#regular-and-global-threshold-use-cases).
+3. In the **Labeling** section of the policy, turn on **NDC Labeling**, select `cc_detected` in **NDC Label(s)**, and save the policy.
+4. When the policy triggers on a supported document, the EPP Client labels it with `cc_detected`.
+5. Create a second Content Aware Protection or eDiscovery policy, and select the `cc_detected` entry in its **NDC Classification** denylist. That policy now detects the labeled documents. For example, it can block the upload of labeled documents, or an eDiscovery scan can find them on your endpoints.
 
 ## Policy Exit Points
 
@@ -296,6 +326,14 @@ If your policy uses **All Applications** and new applications are introduced in 
 those applications will appear as selected but won't be enforced until the policy is re-saved.
 After upgrading, open any affected Content Aware Protection (CAP) policies and save them to apply
 monitoring to newly added applications.
+:::
+
+:::note
+Endpoint Protector can't inspect the traffic inside an SSH tunnel, such as the one that WinSCP, SCP, or SFTP clients create, because the tunnel is encrypted end to end. The EPP Client can monitor the files that these applications access, but a file access alone doesn't show whether the file goes through the tunnel or is opened for another reason. This can cause detections for files that never leave the computer. This is expected behavior.
+:::
+
+:::warning
+On Windows, the EPP Client doesn't scan a file that an application monitored by a Content Aware Protection policy has just downloaded. This is by design: scanning these files would make downloads fail or retry endlessly. Windows keeps the "freshly downloaded" status of the file and clears it on its own, and the EPP Server has no setting to reset it. As a result, a policy might not inspect the first transfer of such a file, whichever Policy Action the policy uses. Netwrix is working on a change for this behavior.
 :::
 
 ![Monitor transfers from the following exit points](policyexistpoints.webp)
@@ -659,6 +697,10 @@ The **Policy Denylists** section has one tab for each type of denylist:
 
   Many files, such as programming files, are plain text, so select **Text Files** carefully.
 
+  :::note
+  Content Aware Protection scans the content of archives, but it can't scan the content of a password-protected archive. To control archives that it can't inspect, select the archive types, including the password-protected ones, in the **File Type** tab. The policy then blocks or reports the whole archive, whatever it contains. You can't block only the archives that contain specific words.
+  :::
+
   ![File Type tab in Policy Denylists](capdenylistfiletype.webp)
 
 - **Source Code**—protect your intellectual property. Content Aware Protection detects source code written in more than 30 programming and scripting languages: Assembly, Batch File, C, C#, C++, CSS, Fortran, Go, Haskell, HTML, Java, JavaScript, Lisp, Lua, MATLAB, Objective-C, OCaml, Pascal, Perl, PHP, PowerShell, Python, R, Ruby, Scala, Shell Script, SQL, Swift, TeX, and Visual Basic Script. It also detects makefiles, C/C++ header files, and Android and iOS application packages. Select the languages that you want to protect.
@@ -748,3 +790,7 @@ The last step in creating a policy is to select the entities that the policy app
 ![Policy Entities with the Include and Exclude sections](capentities.webp)
 
 When a policy is already enforced on a computer, user, group, or department, selecting that entity highlights the related entities that the policy applies to. See [Policy Entities](/docs/endpointprotector/configuration/cap_module/contentdetection.md#policy-entities) and [Policy processing order](#policy-processing-order).
+
+## Troubleshoot a policy that doesn't apply
+
+If a Content Aware Protection policy doesn't apply as expected, for example after an upgrade or a migration, open the policy, and then click **Save** without changing anything. Saving refreshes the cached policy in the policy builder, and the Clients receive the recalculated policy at their next communication interval. After the Clients communicate with the server again, test the policy with a known transfer.

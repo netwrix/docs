@@ -6,6 +6,10 @@ sidebar_position: 10
 
 # Denylists
 
+:::tip
+Give dictionaries, regular expressions, custom applications, custom classes, and policies short, descriptive names that are easy to recognize in lists, and avoid special characters. Dictionary and regular expression names must have 2 to 128 characters, and they can't contain a slash (`/`). Very long names, especially names with non-Latin characters, can cause problems when the console shows them, for example on the policy edit page. If a dictionary or regular expression from an earlier version has a slash in its name, rename it.
+:::
+
 ## Custom Content
 
 Custom Content denylists are custom-defined lists of terms and expressions detected as sensitive
@@ -441,7 +445,7 @@ Endpoint Protector allows direct NDC label definition for Content Aware Protecti
 
 ### Configure an NDC label
 
-Each NDC entry in a denylist defines a single classification to match against Office document properties. Configure the following fields:
+Each NDC entry in a denylist defines a single classification to match against Office and PDF document properties. Configure the following fields:
 
 - **Name** — the name of the denylist entry.
 - **Description** — an optional description of the entry.

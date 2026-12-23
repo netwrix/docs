@@ -18,7 +18,7 @@ The eDiscovery module provides the following key capabilities:
 - **Policy-based scanning**—create up to 40 custom or predefined scan policies targeting specific content types, file types, and endpoints
 - **Flexible scan scheduling**—run one-time, weekly, or monthly scans with configurable priorities and resource-aware constraints
 - **User-initiated scans**—let end users start data-at-rest scans directly from endpoints
-- **Bulk remediation**—select and remediate multiple discovered files in a single action, with support for encryption, decryption, deletion, and quarantine
+- **Bulk remediation**—select and remediate multiple discovered files in a single action, with support for encryption, decryption, and deletion
 - **Contextual detection**—configure per-policy contextual detection rules for more targeted and accurate scanning
 - **CrateDB log storage**—eDiscovery stores scan results in CrateDB for fast queries and horizontal scalability
 
@@ -28,6 +28,8 @@ The eDiscovery module requires separate licensing from Device Control and Conten
 
 To activate the module, navigate to **eDiscovery** and click **Enable**. If you haven't previously provided the Main Administrator's contact details, the console prompts you to enter them.
 
+The activation page asks for **Company**, **Administrator**, **E-mail**, and **Phone**. All four are required. While a request is pending approval, or if the module can't be activated, the form is disabled and the page shows a message with the contact address.
+
 :::tip Apply the Offline Activation Patch first
 To activate this module, first apply the Offline Activation Patch that matches your server version. Servers on version 2611.0.1.x and later don't need the patch. You can get the patch from [Netwrix Endpoint Protector Support](https://www.netwrix.com/support.html).
 :::
@@ -35,6 +37,8 @@ To activate this module, first apply the Offline Activation Patch that matches y
 :::warning
 The eDiscovery module requires a separate license. Contact your Netwrix representative or visit the Netwrix website to obtain an eDiscovery license.
 :::
+
+When the eDiscovery license expires, the console shows "The eDiscovery feature Licenses have expired. Policies for the relating OS cannot be changed and the Endpoint Protector Client is enforcing the last saved settings. Policies can be disabled but they cannot be edited until renewal." You can disable policies, but you can't edit them until you renew the license.
 
 ![eDiscovery Activation](activation.webp)
 

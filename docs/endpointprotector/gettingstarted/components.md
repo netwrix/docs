@@ -92,6 +92,10 @@ This section describes how TLS encrypts communication between the Endpoint Prote
 - The Endpoint Protector Server enables TLS 1.2 and TLS 1.3 by default. Endpoint Protector always negotiates the highest TLS version available on both the Client and the Server, and selects the strongest cipher suite TLS 1.3 offers.
 - Netwrix Support can enable TLS 1.1 upon request for backward compatibility with older agents and appliances.
 
+:::warning
+The Endpoint Protector Client and the Endpoint Protector Server authenticate each other with certificates. A firewall, proxy, or secure web gateway that inspects (decrypts) SSL/TLS traffic between them breaks this communication. The Client can show **Online** and **Licensed**, while no logs reach the Server, and requests fail with HTTP errors such as 401 or 500. Exclude the traffic between the Endpoint Protector Clients and the Endpoint Protector Server from SSL/TLS inspection, for example with a "Do not inspect" or bypass rule for the Server address and port. See also [Recommendations for Endpoint Protector interaction with security vendors, proxies, CASBs, and browsers](/docs/kb/endpointprotector/features-and-operations/recommendations_for_endpoint_protector_interaction_with_security_vendors,_proxies,_casbs,_and_browse).
+:::
+
 ### Endpoint Protector Client TLS
 
 **TLS 1.3 Compatibility**

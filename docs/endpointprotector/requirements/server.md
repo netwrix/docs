@@ -48,6 +48,12 @@ CAP = Content Aware Protection <br />
 eD = eDiscovery <br />
 EE = Enforced Encryption <br />
 
+:::tip
+Adjusting the server sizing is the first troubleshooting step to take when the server is slow or unstable. If the server doesn't have enough RAM, it starts using swap, which slows down the processing and display of logs and can make the server slow or unresponsive. If you suspect this, contact Netwrix Support. To fix it, assign more RAM to the virtual machine, and then restart it.
+
+As a best practice, monitor the hardware utilization of the EPP appliance (CPU, RAM, swap, and disk) all the time, using your virtualization platform or monitoring tools. For disk space, you can also use the **Server Disk Space** system alert. See [Create a system alert](/docs/endpointprotector/admin/alerts.md#create-a-system-alert). Trends over time show whether a high load was a one-time peak or a constant load, and they tell you when to increase the resources before stability is affected.
+:::
+
 :::note
 If your deployment exceeds 20,000 endpoints, consult Netwrix Support to determine the appropriate server sizing for your environment.
 :::

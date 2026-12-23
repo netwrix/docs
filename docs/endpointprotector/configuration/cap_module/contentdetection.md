@@ -275,7 +275,6 @@ To remediate the threat, the user has to follow these steps:
 :::note
 You can manage more settings for the Self Remediate feature from System Preferences and
 [User Remediation](/docs/endpointprotector/admin/systempar.md#user-remediation) sections.
-[User Remediation](/docs/endpointprotector/admin/systempar.md#user-remediation) sections.
 :::
 
 

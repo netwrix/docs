@@ -34,6 +34,12 @@ When importing many entities, use Base Search Path to show only relevant informa
 
 To verify the information is correct, click Test.
 
+:::note
+If you use an encrypted connection type (SSL or TLS), the EPP Server must trust the certificate that the domain controller presents. For this, the public certificate of the certificate authority that issued it (the root and any intermediate certificates) must be in the certificate store of the EPP appliance. If the domain controller also validates the client certificate of the appliance (mutual TLS), the appliance needs a client certificate and its private key, issued by a certificate authority that the domain controller trusts. Deploying these certificates is done on the appliance back end. Contact Netwrix Support, who guide you through it.
+
+If you must secure the connection but don't specifically need LDAPS on port 636, you can use TLS (StartTLS) on port 389 instead. The same certificate requirements apply.
+:::
+
 After you create a new connection, it appears in the synchronization list, where you can edit it
 to include the required entities.
 

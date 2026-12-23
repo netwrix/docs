@@ -22,7 +22,7 @@ The page has these sections:
 
 **Verify the PHP security fix**
 
-The **PHP2Shell vulnerability status** field shows whether the appliance has the PHP security fix: **Fixed** or **Not fixed**. If the status is **Not fixed**, click **Update now** to open **Security Updates** in System Configuration and apply the update. See [Security Updates](/docs/endpointprotector/admin/systemconfiguration/overview.md#security-updates). The status field is available starting with version 2611.
+The **PHP2Shell vulnerability status** field shows whether the appliance has the PHP security fix: **Fixed** or **Not fixed**. If the status is **Not fixed**, click **Update now** to open **Security Updates** in System Configuration and apply the update. See [Security Updates](/docs/endpointprotector/install/update.md#security-updates). The status field is available starting with version 2611.
 
 
 ## Server Maintenance
@@ -38,9 +38,9 @@ operations and manage the SSH access.
 In this section you can set a preferential time zone and/or sync the appliance to an NTP source.
 
 - Time zone – select the zone and location from the dropdown lists
-- NTP Server – enter the server or keep the default entry
+- NTP Server – enter the server or keep the default entry. If the name doesn't resolve to an IP address when you click **Save**, Endpoint Protector replaces it with `pool.ntp.org`.
 - How often to synchronize – select a synchronization interval from the dropdown or keep the
-  default selection
+  default selection. The options are **Once a week**, **Once in five days** (every 100 hours), **Once in two days**, **Once a day**, and **Twice per day**.
 
 :::note
 By default, the appliances sync once a week with pool.ntp.org.
@@ -50,8 +50,7 @@ By default, the appliances sync once a week with pool.ntp.org.
 - Current server time – the ﬁeld displays the current server time
 - Automatic NTP Synchronization – opt in or out to trigger the NTP synchronization automatically
 - Click Save to keep all modiﬁcations without triggering the synchronization process
-- Click Synchronize Time to trigger the synchronization, which occurs within 5 minutes.
-  Endpoint Protector reports the Alerts and Logs after the 5 minutes in a format of your choice
+- Click **Synchronize Time** to queue a synchronization. The appliance picks it up within about a minute, using the NTP server that you last saved. **Synchronize Time** saves only the selected time zone. It doesn't save the NTP server, the interval, or **Automatic NTP Synchronization**, so click **Save** first.
 - Click Refresh Current Time to update the Current server time ﬁeld
 
 ![Set a preferential time zone and/or sync the appliance to an NTP source](timezone.webp)
@@ -72,6 +71,8 @@ the Endpoint Protector Administration and Reporting Tool with the new IP address
 
 :::warning
 Changing the server IP address affects every client and integration that uses the IP address to reach the server, including single sign-on (SSO) response URLs. Address the server by a fully qualified domain name (FQDN) instead, so that you update one DNS record rather than reconfigure each client and integration. See [Use an FQDN Instead of an IP Address](/docs/endpointprotector/install/overview#use-an-fqdn-instead-of-an-ip-address).
+
+When you save a new IPv4 or IPv6 address, Endpoint Protector regenerates the appliance certificates and deletes all client certificates.
 :::
 
 ![ Change the network settings for the appliance to communicate correctly in your network using IPV4](ipconfg.webp)
@@ -79,6 +80,8 @@ Changing the server IP address affects every client and integration that uses th
 Starting with version 2512, you can switch to IPV6 exclusively by turning on the IPV6 option.
 Doing so will disable the IPV4 option and vice versa.
 Always click Save after changing from one IP version to another to apply the configuration.
+
+While IPv6 is on, the IPv4 IP and DNS forms are hidden. The IPv6 form has **IPV6 Address**, **Gateway**, **Netmask** (a prefix from 1 to 128), and **DNS**.
 
 ![ Change the network settings for the appliance to communicate correctly in your network using IPV6](IPV6appliancesettings.png)
 
@@ -99,7 +102,7 @@ In such scenarios, the documentation doesn't officially support custom configura
 
 ### DNS Configuration
 
-In this section you can modify or add a DNS server address and then Save your changes.
+In this section you can modify or add a DNS server address and then Save your changes. **DNS 1** is required and must be an IPv4 address. **DNS 2** is optional. Configure at least one working DNS server, because the appliance needs DNS, for example to send e-mails. Saving the IP and DNS settings runs the same network job, so it has the effects described in the IP Configuration warning.
 
 ![Modify or add a DNS server address and then Save your changes](dnsconfg.webp)
 
@@ -147,7 +150,7 @@ The same CA must issue the client registration authentication certificate and th
 
 **Step 4 –** Click **Save**. Endpoint Protector applies the configuration within about a minute and restarts the web server, so the console and client connections drop briefly. Wait for the success message.
 
-**Step 5 –** Install the EPP Server certificate issued by the same CA in the **Server Certificate** section, as the console reminds you after you save. This section isn't available on hosted AMI or failover setups.
+**Step 5 –** Install the EPP Server certificate issued by the same CA in the [Server Certificate](#server-certificate) section, as the console reminds you after you save. This section isn't available on hosted AMI or failover setups.
 
 ![Register and then verify the Endpoint Protector Client certificate signature](clientregcert.webp)
 
@@ -155,6 +158,22 @@ The same CA must issue the client registration authentication certificate and th
 
 - New registrations and re-registrations require a client identity. Registered clients keep working until they must register again, for example after you change the Deep Packet Inspection certificate setting, which deletes the certificates the server issued.
 - To remove the feature, turn off **Enable custom certificate** and click **Save**. Endpoint Protector applies the change within a few minutes.
+
+### Server Certificate
+
+Use this section to replace the certificate that the EPP Server presents with one that your CA issued.
+
+**Step 1 –** Go to **Appliance** > **Server Maintenance** > **Server Certificate**.
+
+**Step 2 –** Paste the certificate body into the first text box, and the private key into the second.
+
+**Step 3 –** Click **Save**, and confirm "The server will not be accessible for around 1 minute. Are you sure you want to continue?"
+
+Endpoint Protector checks that the private key matches the certificate. If it doesn't, the console shows "Invalid Server Certificate." Otherwise, it backs up the previous certificate and key on the appliance, installs the new pair, and restarts the web server. The console is unavailable for about a minute. The change appears in **Admin Actions** as **SSL Certificate**.
+
+:::note
+This section isn't available on hosted AMI or failover setups.
+:::
 
 ### Server Certificate Validation
 
@@ -200,13 +219,13 @@ The installer sets the starting value with the **Increased Communication Securit
 
 ### Appliance Operations
 
-In this section you can perform appliance operations such as Reboot or Shutdown.
+In this section you can perform appliance operations. **Reboot** restarts the appliance, and **Shutdown the Hardware Appliance** shuts it down. Both ask for confirmation, and the console is unavailable meanwhile. On failover setups the buttons are **Reboot Master**, **Reboot Slave**, **Shutdown Master**, and **Shutdown Slave**. **Shutdown the Hardware Appliance** isn't available on hosted AMI setups.
 
 ![Perform appliance operations such as Reboot or Shutdown](applianceoperations.webp)
 
 ### SSH Server
 
-In this section you can manage user access to the Appliance through the SSH protocol.
+In this section you can manage user access to the Appliance through the SSH protocol. This section isn't available on hosted AMI setups.
 
 :::info
 Set this option to **Enable** before requesting Support access.
@@ -214,7 +233,7 @@ Set this option to **Enable** before requesting Support access.
 
 When this option is set to **Enable**, the SSH service on the Appliance runs, and you sign in over SSH with the `epproot` Linux user. This account is separate from the Endpoint Protector web console accounts. To change its password, see [How to Change epproot Password and Optimize Endpoint Protector On-Prem Appliance](/docs/kb/endpointprotector/deployment-and-installation/how_to_change_root_password). When you set the option to **Disable**, the SSH service stops.
 
-Use SSH access only as Netwrix Support instructs. Don't run update commands in the backend console. See [Security Updates](/docs/endpointprotector/admin/systemconfiguration/overview.md#security-updates).
+Use SSH access only as Netwrix Support instructs. Don't run update commands in the backend console. See [Security Updates](/docs/endpointprotector/install/update.md#security-updates).
 
 
 ![Manage user access to the Appliance through the SSH protocol](sshserver.webp)
@@ -224,6 +243,10 @@ Use SSH access only as Netwrix Support instructs. Don't run update commands in t
 Security information and event management (SIEM) tools are third-party tools that log and
 analyze the logs generated by network devices and software. The integration with SIEM technology
 enables Endpoint Protector to transfer activity events to a SIEM server for analysis and reporting.
+
+:::tip
+If the EPP Server stops sending events to your SIEM server, for example after a reboot, a migration, or after you change the protocol (UDP or TCP) or the address, open **SIEM Integration**, edit the SIEM server, and click **Save** again without changing anything. Saving rebuilds the SIEM configuration on the EPP Server. If the events still don't arrive, check that the SIEM server accepts the same protocol, and then contact Netwrix Support.
+:::
 
 In this section, you can add, edit, or delete an existing SIEM Server integration. To edit or delete
 a SIEM Server, select an available SIEM server integration.
@@ -238,12 +261,7 @@ You can conﬁgure a maximum of four SIEM Server integrations.
 To create a SIEM Server, click **Add New** and provide the following information:
 
 - SIEM Status – toggle switch to enable/disable the SIEM server
-- Disable Logging – toggle switch to enable/disable logging
-
-    :::note
-    If you disable logging, Endpoint Protector stores logs on the Endpoint Protector server or
-    on the SIEM server when you install SIEM.
-    :::
+- **Disable Logging**—turn on to disable the local Endpoint Protector logging for the log types that you select in **Log Types**. This is one setting for all SIEM servers, not a setting for each server. Endpoint Protector turns it off again when you save a SIEM server with **SIEM Status** off, when you delete the last SIEM server, and when you switch off the last enabled SIEM server. While it's on, the log pages show "A SIEM server is active. Several MySQL Logs are disabled!"
 
 
 - Server Name – add a server name
@@ -258,17 +276,18 @@ To create a SIEM Server, click **Add New** and provide the following information
 
 
 - Server Port – add a port
-- Exclude Headers - toggle switch to enable/disable log headers
-
-    :::note
-    If you disable log headers, you will only export data to SIEM.
-    :::
+- **Exclude Headers**—turn on to send the logs to the SIEM server without headers, just data. See [Message structure](#message-structure).
 
 
 - Log Types – select the logs to send to the SIEM Server from the available options. The options are
-  grouped in Device Control, Content Aware Protection, eDiscovery, and Other SIEM Logs. Other SIEM Logs include
+  grouped in Device Control, Content Aware Protection, eDiscovery, and Other SIEM Logs. Other SIEM Logs are
   AD Synchronization, Admin Actions, APNS certificate, Client Info Update, Client Integrity Fail, Client Integrity
-  OK, Client Uninstall, Content Aware - Logs Amount, Delete, Device Control - Logs Amount, and Endpoint Licenses.
+  OK, Client Uninstall, Content Aware - Logs Amount, Delete, Device Control - Logs Amount, Endpoint Licenses,
+  External Repository Upload, External Repository Upload Fail, Forced Uninstall Attempt, Migration FAILED,
+  Migration SUCCESS, Policies Received, Server Disk Space, Transfer Limit Reached, Uninstall Attempt, User Login,
+  and User Logout.
+
+**Server Name** and **Server Description** can have up to 50 characters. Endpoint Protector rejects a server name or an IP or DNS entry that another SIEM server already uses.
 
 ![SIEM Integration - Adding a New Server](siemintegrationnewserver2611.webp)
 
@@ -286,7 +305,7 @@ uploaded to the Endpoint Protector Server.
 
 The **Security Token** field is optional. Endpoint Protector uses the token only when you enable Encryption. Use it for SIEM
 services that expect a token in each message, such as Splunk HTTP Event Collector or Sumo Logic. The
-token can have up to 512 characters: letters, numbers, and the characters `. _ ~ + - = / @`. When you
+token can have up to 128 characters: letters, numbers, and the characters `. _ ~ + - = / @`. If you enter more, the console shows "The security token exceeds the maximum limit of 128 characters." When you
 enter a token, Endpoint Protector sends each message as `<PRI> [token] <message>`, without the other
 syslog header fields.
 
