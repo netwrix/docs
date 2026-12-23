@@ -526,6 +526,10 @@ administrators (with different access control levels) manually from the System A
 section.
 :::
 
+:::note
+**Sync AD Administrators** is a manual, one-time import. It doesn't run automatically, so click it again each time you add administrators to the Active Directory Administrators Group. The import creates only the users that don't exist yet in Endpoint Protector. It doesn't change the settings or the password of an existing user.
+:::
+
 
 ![Active Directory Authentication](activedirectoryauthentication.webp)
 

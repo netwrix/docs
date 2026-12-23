@@ -93,6 +93,10 @@ advance notice, not a functional issue.
 
 ![Configuring Privacy Peferences Policy Control](privacypreferences.webp)
 
+:::note
+On macOS 27 (Golden Gate), the PPPC profile can't grant the Bluetooth permission. The user must approve it. See [Granting the Bluetooth Permission on macOS 27](/docs/endpointprotector/install/jamf/bluetoothpermission.md).
+:::
+
 ## Allow EppNotifier Settings
 
 On the Privacy Preferences Policy Control section, click the **+ icon** to add a new policy and then

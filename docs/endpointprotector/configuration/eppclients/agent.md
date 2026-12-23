@@ -114,5 +114,9 @@ With tamper mode enabled:
 To enable tamper mode, see [Client Mode](../dc_module/globalsettings.md#client-mode).
 
 :::note
+Tamper mode can block EPP Client upgrades that you start from the EPP Server. See [Troubleshoot upgrade jobs](/docs/endpointprotector/configuration/eppclients/clientsoftware.md#troubleshoot-upgrade-jobs).
+:::
+
+:::note
 Requires EPP Client version 2605 hotfix 1 or later (2605.x.2.x) for the full feature set.
 :::

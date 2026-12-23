@@ -57,6 +57,20 @@ When should you choose Stealthy DPI over Regular DPI (Redirect-Based)?
 -   Third-Party DLP or Firewall Software: If third-party software has trouble handling or blocking network traffic originating from a local proxy, switch to Stealthy DPI.
 -   Security-Enhanced Applications: If certain applications experience connectivity issues with Regular DPI (Redirect-Based), opting for Stealthy DPI can resolve these issues.
 
+## Connection handling in Deep Packet Inspection
+
+Deep Packet Inspection is aware of the state of the connections it inspects. It doesn't apply an idle timer or a session timeout to them.
+
+The only connection setting that DPI takes into account is the TCP keep-alive idle time. DPI inherits it from the incoming connection, and how it handles it depends on the platform:
+
+- **Linux** – The EPP Client mirrors the TCP keep-alive settings across the inspected connection.
+- **Windows with Stealthy DPI** – DPI isn't involved in establishing the TCP connection, but it can influence the keep-alive packets.
+- **macOS, and Windows with Regular DPI (Redirect-Based)** – The TCP keep-alive settings aren't preserved on a connection that DPI intercepts.
+
+:::note
+On Windows with Stealthy DPI, the EPP Client also blocks datagram (QUIC) packets for Chrome in the firewall. This can affect video and sound streams, such as the ones camera applications use.
+:::
+
 ## The sslsplit process
 
 `sslsplit` (`sslsplit.exe` on Windows, `epp_sslsplit` on Linux) is the Endpoint Protector process behind Deep Packet Inspection. You see it in the process list of an endpoint while DPI is active. For its log, its paths, and the antivirus exclusions to configure for it, see [Security Exclusions](/docs/endpointprotector/requirements/client.md#security-exclusions).
@@ -192,6 +206,10 @@ Debian-based and Red Hat-based systems.
 :::note
 Download the cacert.pem certificate from the Endpoint Protector Server and configure it
 properly for your Linux distribution.
+:::
+
+:::note
+The EPP Client also adds the certificate to the certificate store of the Firefox, Chrome, and Chromium browsers of each user. A browser that the user has never started has no certificate store yet, so the EPP Client skips it. Start the browser once for each user. If the browser still shows certificate warnings, contact Netwrix Support.
 :::
 
 
@@ -340,6 +358,8 @@ In this section you can also manage the following settings:
     You can add up to five rows of allowed domains, and each row can have up to 256 characters. If a
     row exceeds the limit, the console shows "The allowed domains list has reached the maximum length of
     256 characters." The console also rejects an invalid domain and a duplicate domain.
+
+    The list is global: the EPP Server sends it to every endpoint that has an active Content Aware Protection policy, and you can't limit it to specific users, groups, or processes.
 
     :::warning
     Endpoint Protector will block access to all Google domains (business and private)

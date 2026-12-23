@@ -21,3 +21,7 @@ may not accurately represent the current interface or features. For the latest i
 the official resources from the product vendor.
 
 :::
+
+:::note
+On macOS 27 (Golden Gate), the user must approve the Bluetooth permission for the EPP Client. Deliver a managed prompt with a Jamf Blueprint. See [Granting the Bluetooth Permission on macOS 27](/docs/endpointprotector/install/jamf/bluetoothpermission.md).
+:::

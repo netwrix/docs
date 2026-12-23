@@ -17,6 +17,10 @@ the Enforced Encryption section.
 As an additional security measure, the Super Administrator can protect this section with an
 additional password from **System Configuration** > **System Security**.
 
+:::note
+A report search returns at most 200 records by default, to protect the performance of the EPP Server. To show more records, increase **Maximum no. of records returned in a report search** under **Device Control** > **Global Settings**. Use this setting carefully: large search results can affect the performance of the EPP Server, so consider increasing the server sizing as well. See [Server Sizing](/docs/endpointprotector/requirements/server.md).
+:::
+
 ## Device Control logs
 
 Device Control logs display events related to device connections, file transfers, and policy enforcement. When the scalability architecture is active, Endpoint Protector stores Device Control logs in CrateDB and displays them in an updated log view with improved filtering and sorting.

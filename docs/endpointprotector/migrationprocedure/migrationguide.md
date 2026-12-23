@@ -49,7 +49,7 @@ Servers that stay on 2608 still need the Offline Activation Patch to activate Co
 :::
 
 :::tip Keep a Routine for Backend Security Updates
-For on-premises servers, apply backend security updates (Ubuntu operating system patches and system components) as a routine, both before and after a migration. The new server doesn't update itself. See [Security Updates](/docs/endpointprotector/admin/systemconfiguration/overview#security-updates). Netwrix maintains SaaS-hosted servers, so this applies to self-hosted deployments only.
+For on-premises servers, apply backend security updates (Ubuntu operating system patches and system components) as a routine, both before and after a migration. The new server doesn't update itself. See [Security Updates](/docs/endpointprotector/install/update.md#security-updates). Netwrix maintains SaaS-hosted servers, so this applies to self-hosted deployments only.
 :::
 
 :::tip Apply the 2612 Hotfix Patch

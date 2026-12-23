@@ -343,6 +343,10 @@ In this section, you can manage the following settings:
 
 - Linux ignore VPN interfaces – excludes local VPN interfaces from DPI traffic inspection to prevent conflicts with VPN connectivity. This setting is off by default.
 
+    :::warning
+    Traffic that goes through a VPN interface isn't inspected, so Content Aware Protection policies don't apply to it. If the VPN is the default route of the computer, all the traffic of the computer goes through the VPN, so none of it is inspected. Enable this setting only if DPI breaks access to resources behind the VPN.
+    :::
+
 - Linux proxy loopback address – supports integration with custom VPN and proxy solutions. When you enable this setting, you can specify a custom loopback address, typically within the 127.0.0.0/8 range. This feature applies to Linux Clients with version 2509.x.x.x or later The setting requires Linux Client version 2509.x.x.x or later, and it isn't available when IPv6 is active.
 
 - Enable HTTP/2 - lets administrators enable support for HTTP/2 within DPI protocols, giving greater flexibility and control over HTTP/2 protocol usage. If negotiation fails, the protocol reverts to HTTP. This setting is off by default and requires EPP Clients released after 2508.x.x.
@@ -636,6 +640,10 @@ For your deployment, activate File Shadowing for not more than 15% of your total
 
 
 - Exclude Extensions from Tracing – you can disable File Tracing for specific file types.
+
+    :::note
+    On Windows, when File Tracing, File Hash, or File Shadowing is on, Microsoft Office can fail to save a document as a PDF (Save as PDF or Export to PDF). Office writes the PDF to a temporary `.tmp` file and reopens it right away, while the EPP Client is hashing that file. Netwrix is working on a fix. As a workaround, add `.tmp` to **Exclude Extensions from Tracing** (with the leading dot, in lower case, and separate several entries with `;`). The EPP Client then doesn't trace, shadow, or hash `.tmp` files, so PDF exports leave no File Tracing record. It traces all other files as before, and File Hash and File Shadowing can stay on.
+    :::
 
 - Exclude Extensions from Scanning – you can disable scanning for specific file types.
 - File Tracing Direction – this setting lets you monitor file transfers based on transfer
@@ -938,6 +946,10 @@ along with sslsplit logs.
 Use the Debug level mode, as it contains more than error and warning type information.
 :::
 
+:::warning
+Debug logs are verbose. They add extra logging activity and use disk space on the endpoint computer. Turn **Debug Mode** on only while you troubleshoot an issue, and turn it off when you finish.
+:::
+
 
 ![Use this feature to collect logs for a specific issue](debuglogging.webp)
 
@@ -1140,16 +1152,16 @@ This section configures the eDiscovery feature for [user-initiated scans](/docs/
 
 - **User-Initiated Scans** — Lets users scan their computers against company policies to assess and remediate data on their own. Users receive reports directly in the EPP Notifier.
 
-- **Number of Scans** — Retains a specified number of scan results (range: 1–10, default: 1).
-- **Number of Days** — Retains scan results for a specified number of days (range: 1–30, default: 1).
+- **Number of Scans** — Sets the maximum number of user-initiated scan results that the computer can hold (range: 1–10). When the computer holds that many, the EPP Client doesn't start a new user-initiated scan until the user deletes old ones. The field is empty by default.
+- **Number of Days** — Sets the maximum number of days that user-initiated scan results can span on the computer (range: 1–30). When the limit is reached, the EPP Client doesn't start a new user-initiated scan until the user deletes old ones. The field is empty by default.
 :::note
 These two settings are mutually exclusive—select one retention method.
 :::
 
 - **Send User-Initiated Scan Events** — Sending scan events can consume significant storage space. Reports can't distinguish these scans from administrator-initiated scans. Consider enabling only if needed.
 - **Prioritize Server-Initiated Scans** — When enabled, administrator-initiated scans automatically stop any running user-initiated scans.
-- **Log File Rollover Size (MB)** — Sets the maximum log file size, in MB, before EPP archives it automatically. Minimum: 0 MB, maximum: 10240 MB.
-- **Log Disk Space Threshold (%)** — Sets the maximum percentage of disk space log files can use before EPP archives them automatically. Minimum: 1%, maximum: 25%.
+- **Log File Rollover Size (MB)** — Turn on and enter a **Log File Size** to set the maximum size of the eDiscovery scan database on the computer. Minimum: 0 MB, maximum: 10240 MB. When the limit is reached, the EPP Client doesn't start a new user-initiated scan and stops a running one. Off by default.
+- **Log Disk Space Threshold (%)** — Turn on and enter a **Log Disk Space** percentage to set the minimum free disk space that the EPP Client requires on the drive that holds the eDiscovery logs. Minimum: 1%, maximum: 25%. When the free space drops below the threshold, the EPP Client doesn't start a new user-initiated scan and stops a running one. Off by default.
 
 ![eDiscovery User Initiated Scan](ediscovery_userscan.webp)
 

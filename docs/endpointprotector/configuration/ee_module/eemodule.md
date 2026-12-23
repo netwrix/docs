@@ -62,9 +62,11 @@ From this section, you can remotely manage Enforced Encryption encrypted devices
 
 In the Settings section, you can configure the Master Password, enable the Enforced Encryption File Tracing, and define the installation and execution of Enforced Encryption only on computers where the Endpoint Protector Client is present.
 
-For both the Master Password and the User Password, you can enforce complex rules. If you enable these, you can set the password lengths, minimum characters, validity, history, and other settings.
+For both the Master Password and the User Password, turn on **Enforce Complex Password** to allow only complex passwords. Use the preconfigured rules, or set your own: the minimum length (at least 6), the minimum number of lower case letters, upper case letters, numbers, and special characters, and whether consecutive and ascending characters are allowed. You can also set **Password Validity** (30, 60, 90, 180, or 365 days, or **Never expires**), **Password History**, and **Password Retries**.
 
 ![ Master Password Settings](masterpasswordsettings.webp)
+
+**EasyLock - Multi Server**—turn on to let Enforced Encryption run when more than one Endpoint Protector Server is present.
 
 Endpoint Protector allows tracing of files copied and encrypted on portable devices using Enforced
 Encryption. You can activate this option from inside the Settings window located under the Enforced
@@ -163,6 +165,10 @@ Enforced Encryption is supported for both Mac and Windows computers.
 **Deployment happens automatically** if you select **Allow Access if Trusted Device™ Level 1+**
 for USB Storage Devices. You can do this in Device Control, Global Rights section, or by using the quick links provided, as shown in the preceding image.
 
+:::note
+Automatic deployment requires the Enforced Encryption Clients for both Windows and macOS on the EPP Server. If a Client is missing, the console shows "No EE Clients uploaded. Please upload EE Clients to enable EasyLock functionality." Upload them with **Upload EE Client** in **Client Software Upgrade**. See [Upload a Client version](/docs/endpointprotector/configuration/eppclients/clientsoftware.md#upload-a-client-version).
+:::
+
 You can also deploy the Enforced Encryption Client directly on a USB stick through the EPP Client Notifier.
 
 ![Enforced Encryption deployment by EPP Client Notifier](deployment2.webp)
@@ -194,7 +200,7 @@ multiple partitions.
 
 ## Automatic Updates (Update EasyLock)
 
-The **Update EasyLock** toggle controls whether Enforced Encryption clients update automatically when a new version is available on the Endpoint Protector Server, instead of requiring users to manually redownload and redeploy Enforced Encryption on each USB storage device.
+The **Update EasyLock** toggle controls whether Enforced Encryption clients update automatically when a new version is available on the Endpoint Protector Server, instead of requiring users to manually redownload and redeploy Enforced Encryption on each USB storage device. The update starts when a Trusted Device™ Level 1+ policy is configured, or when the user starts it manually from the EPP Notifier.
 
 :::warning
 Since the **Endpoint Protector Server 2509** release, Enforced Encryption changed its communication logic with the Endpoint Protector Server. Regular EPP clients can remain on an older supported version for a period after a server migration, but **you must update EE clients to the latest version immediately** after the server migration completes — don't treat this as a lower-priority, staged rollout. Delaying the EE client upgrade can cause EE-protected drives to lose synchronization with the server or fail to communicate correctly.
@@ -216,6 +222,8 @@ The Clients list section lists all Enforced Encryption enforced devices. Selecti
 Manage Client Action displays a list of Actions History, along with options to manage devices by
 sending a message, changing the user’s password, resetting the device, resending the master
 password, and more.
+
+The list also shows the **EL Version** of each device and its **Migration Status** (**Pending Migration**, **Migration successful**, or **Migration failed**), with the start and completion times of the migration. Other actions are **Update Department**, **Reset Client Presence Hardening**, and **Cancel all pending actions**.
 
 ![Enforced Encryption Clients](clientslist.webp)
 

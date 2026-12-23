@@ -99,5 +99,5 @@ The following best practices come from the complete migration workflow and apply
 | 50 | If your environment uses eDiscovery with Scan Locations configured, edit, and re-save every such policy after migration — restored policies silently ignore Scan Locations and scan the full disk instead, with no error reported. |
 | 51 | Disable Two-Factor Authentication (2FA) for all administrator accounts before creating the System Configuration Backup, and re-enable it only after you confirm the new server works correctly. |
 | 52 | Review Denylists and Allowlists dictionaries after migration to confirm they imported correctly and that policies relying on them still apply as expected. |
-| 53 | For on-premises servers, make applying backend security updates a routine after the migration — the new server doesn't update itself. See [Security Updates](/docs/endpointprotector/admin/systemconfiguration/overview#security-updates). |
+| 53 | For on-premises servers, make applying backend security updates a routine after the migration — the new server doesn't update itself. See [Security Updates](/docs/endpointprotector/install/update.md#security-updates). |
 | 54 | After you deploy the 2611 base image, apply the 2612.0.1.0 hotfix offline patch before you restore your backup. 2612 is cumulative, so servers on 2608 that apply it also receive the 2611 changes. |

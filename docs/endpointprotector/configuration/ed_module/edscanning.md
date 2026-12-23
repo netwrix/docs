@@ -16,58 +16,71 @@ eDiscovery supports automatic scan scheduling, so you can run scans at regular i
 To configure automatic scanning:
 
 1. Navigate to **eDiscovery** > **Policies and Scans**.
-2. Select a policy and configure the automatic scanning options.
+2. In the **eDiscovery Scans** table, select one or more computers and click **Automatic Scanning**.
+3. Set **Run**, **Start date**, and the other options, and click **Schedule**.
+
+Each computer can have only one automatic scan. A new schedule replaces the existing one. A scheduled scan always starts as an incremental scan, and it starts up to two minutes after the start time.
 
 The following scheduling options are available:
 
 | Option | Description |
 |--------|-------------|
 | **One time** | The scan runs once at the specified date and time |
-| **Weekly** | The scan runs every seven days from the configured start date and time |
-| **Monthly** | The scan runs every 30 days from the configured start date and time |
+| **Weekly (every 7 days)** | The scan runs every seven days from the configured start date and time |
+| **Monthly (every 30 days)** | The scan runs every 30 days from the configured start date and time |
 
 ### Scan priorities
 
-When multiple scans are active simultaneously, scan priorities determine the execution order. Assign a higher priority to critical compliance scans to ensure they complete first.
+**Scheduled Scan Priority** accepts **Low**, **Medium**, and **High**. It sets the processing priority of the scan on the endpoint. **Low** has the least effect on users. **High** can finish the scan faster but can slow the computer. The EPP Server doesn't queue scans by priority. A manual **Start clean scan** runs at **Low** priority, without pause conditions.
 
 ### Resource-aware constraints
 
 To minimize disruption to endpoint users, you can configure the following resource-aware scan constraints:
 
-- **Pause on battery**—pauses the scan when the endpoint is running on battery power
-- **Stop when battery is below x%**—stops the scan when the battery level drops below the specified percentage
-- **Pause on user activity**—pauses the scan when the endpoint user is actively working
-- **User activity timeout**—resumes the scan after the user has been idle for the specified duration
+- **Pause on Battery Use**—pauses the scan while the computer isn't connected to AC power
+- **Pause When Battery is Below**—enter a percentage from 1 to 100. Required when **Pause on Battery Use** is on.
+- **Pause on User Activity**—pauses the scan while the user was active within the **User Activity Timeout**
+- **User Activity Timeout**—enter the number of seconds (1 to 3600)
+
+A paused scan resumes by itself when the condition clears. Each time a scan pauses, the Notifier shows one of these messages: "Warning! Please connect your power cable to continue your scan.", "Warning! Please charge your battery to at least N% to continue your scan!", or "Warning! User activity detected, scan suspended."
 
 ## User-initiated scan settings
 
-User-initiated scans let end users start data-at-rest scans directly from the Endpoint Protector agent on their endpoint. Configure user-initiated scan settings from **Device Control** > **Global Settings** > **eDiscovery Settings**.
+User-initiated scans let end users start data-at-rest scans directly from the Endpoint Protector Client on their endpoint. Configure user-initiated scan settings from **Device Control** > **Global Settings** > **eDiscovery: User-Initiated Scan Settings**.
+
+Turn on **User-Initiated Scans** to let users start scans from the endpoint. The toggle is off by default, and the other settings in this section appear only after you turn it on.
 
 ### Scan retention
 
-Control how long user-initiated scan results are kept on the endpoint:
+Limit how many user-initiated scan results the endpoint can hold:
 
-- **Number of Scans**—retain a specified number of scan results (range: 1–10, default: 1)
-- **Number of Days**—retain scan results for a specified number of days (range: 1–30, default: 1)
+- **Number of Scans**—enter a number from 1 to 10
+- **OR Number of Days**—enter a number from 1 to 30
 
-These two settings are mutually exclusive—select one retention method.
+Both fields are empty by default. When **User-Initiated Scans** is on, enter exactly one of them. The EPP Client doesn't start a new user-initiated scan when the scan database on the computer already holds that many scans, or that many days of scans. It shows "Maximum Number of Scans Reached! Please Delete Some Scans." or "Maximum Number of Days Reached! Please Delete Some Scans." The user must delete old scans before starting a new one.
 
-### Log rollover
+<a id="log-rollover"></a>
 
-Configure log rollover limits to prevent eDiscovery logs from consuming excessive disk space on endpoints:
+### Log size limits
 
-- **Rollover After**—rolls over the eDiscovery log when it reaches the specified size (range: 0–10,240 MB, default: 5,120 MB)
-- **Rollover When**—rolls over the eDiscovery log when it consumes the specified percentage of total disk space (range: 1–25%, default: 10%)
+Set limits that keep eDiscovery logs from filling the disk of the endpoint:
 
-Both rollover conditions are enabled by default.
+- **Log File Rollover Size (MB)**—turn on and enter a **Log File Size** from 0 to 10,240 MB. This is the maximum size of the eDiscovery scan database on the computer.
+- **Log Disk Space Threshold (%)**—turn on and enter a **Log Disk Space** percentage from 1 to 25. This is the minimum free disk space that the EPP Client requires on the drive that holds the eDiscovery logs.
+
+Both limits are off by default. The EPP Client doesn't start a new user-initiated scan when the scan database has reached the size limit ("Maximum Scan Database Size Reached! Please Delete Scans.") or when the free disk space is below the threshold ("Insufficient Disk Space! Please Delete Some Scans and/or Other Files."). A user-initiated scan that is already running stops when it reaches one of the limits, and the user sees the same message with "Scan Aborted!". The EPP Client doesn't archive or roll over the logs.
 
 ### Send events to server
 
-The **Send user-initiated eDiscovery scan event data to the server** toggle controls whether user-initiated scan results are sent to the EPP server. This setting is **off** by default.
+The **Send User-Initiated Scan Events** toggle controls whether user-initiated scan results are sent to the EPP server. This setting is **off** by default.
 
 :::warning
 User-initiated scans generate many event entries that consume significant database space. Enable this only if you need server-side visibility into user-initiated scan activity.
 :::
+
+### Server-initiated scan priority
+
+The **Prioritize Server-Initiated Scans** toggle is off by default. When it's off, a user-initiated scan takes precedence: a server scan that arrives while a user scan is running is ignored, and a user scan stops a running server scan. When it's on, a server scan stops a running user scan, and the user sees "A server-initiated scan is already in progress. Please wait for it to complete." if they try to start one meanwhile.
 
 ## Log rotation
 

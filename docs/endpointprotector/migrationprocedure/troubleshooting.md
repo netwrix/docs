@@ -54,9 +54,10 @@ A CPU spike following a mass reconnect event is expected behavior. It doesn't in
 **Symptom:** Backup upload fails due to file size limits.
 
 **Resolution:**
-1. Clean up the database using the Audit Log Backup feature, if possible (see [Audit Log Backup](/docs/endpointprotector/admin/systemmaintenance/overview.md#audit-log-backup)). This removes obsolete data and can reduce the backup file size below 200 MB.
-2. If the file is still over 200 MB, contact Netwrix Support and request the **5.9.4.2 backup export fix**. This script trims the backup file by dropping legacy tables that migration doesn't require. This is the preferred resolution and requires no backend access on your part.
-3. If the fix script still doesn't bring the file below 200 MB, contact Netwrix Support for the manual upload limit adjustment procedure.
+1. Check whether a large fingerprint set or very large dictionaries are the cause. Remove the ones you don't need under **Denylists and Allowlists**, and then create the backup again.
+2. Clean up the database using the Audit Log Backup feature, if possible (see [Audit Log Backup](/docs/endpointprotector/admin/systemmaintenance/overview.md#audit-log-backup)). This removes obsolete data and can reduce the backup file size below 200 MB.
+3. If the file is still over 200 MB, contact Netwrix Support and request the **5.9.4.2 backup export fix**. This script trims the backup file by dropping legacy tables that migration doesn't require. This is the preferred resolution and requires no backend access on your part.
+4. If the fix script still doesn't bring the file below 200 MB, contact Netwrix Support for the manual upload limit adjustment procedure.
 
 ---
 
@@ -65,6 +66,10 @@ A CPU spike following a mass reconnect event is expected behavior. It doesn't in
 **Symptom:** SIEM integration stops receiving events after restore.
 
 **Resolution:** SIEM functionality may require reconfiguration after migration. If the SIEM integration appears down, verify that the underlying `syslog-ng` service is running on the server.
+
+:::tip
+Open [SIEM Integration](/docs/endpointprotector/admin/appliance.md#siem-integration), edit the SIEM server, and click **Save** again without changing anything. Saving rebuilds the SIEM configuration on the EPP Server. If the events still don't arrive, check that the SIEM server accepts the same protocol, and then contact Netwrix Support.
+:::
 
 :::note
 The following commands require backend (SSH) access to the EPP Server. If you don't have backend access, contact Netwrix Support and request that they perform this check.
@@ -144,7 +149,7 @@ This caching behavior is specific to the legacy communication flow. The 2608 ser
 
 **Cause:** In rare cases, a CAP policy restored from a System Configuration Backup doesn't fully redistribute to endpoints, so the policy silently stops enforcing.
 
-**Resolution:** Edit and save each affected CAP policy (no actual change required) to redistribute it to endpoints. Verify with a test transfer afterward.
+**Resolution:** Edit and save each affected CAP policy (no actual change required). Saving refreshes the cached policy in the policy builder, and the Clients receive the recalculated policy at their next communication interval. Verify with a test transfer after the Clients communicate with the server again.
 
 ---
 

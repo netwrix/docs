@@ -74,7 +74,7 @@ For example, a Content Aware Policy classified the file named 'financial_report.
 (`\{fileName\}`) as 'Confidential' (`\{type\}`) because it contains confidential data.
 
 After you create the notification, you can associate it with a specific Content Aware Policy using
-the Notification Template dropdown menu.
+the Notification Template dropdown menu. Endpoint Protector doesn't delete a notification that a policy still uses. It shows "The item is used for Content Aware Protection and cannot be deleted! Please remove it first from the policies."
 
 To ensure notifications display correctly and securely, Endpoint Protector supports a limited set of
 HTML elements. The following list shows the supported elements you can use in your notifications.
@@ -83,14 +83,14 @@ HTML elements. The following list shows the supported elements you can use in yo
 
     - `<b></b>` (bold)
     - `<i></i>` (italic)
-    - `<u><u>` (underline)
+    - `<u></u>` (underline)
     - `</br>` (line break)
 
 - Text Styling:
 
     - `<span style="color: #rrggbb;">Text</span>` (color) - Replace `#rrggbb` with a hexadecimal
       color code (e.g., `style="color: red;"` for red text)
-    - `<span style="font-size: xxpx;">Text<span>` (font size) - Replace `xxpx` with the font
+    - `<span style="font-size: xxpx;">Text</span>` (font size) - Replace `xxpx` with the font
       size you want, in pixels (e.g., `style="font-size: 16px;"` for 16px font)
 
 - Links:
@@ -112,7 +112,7 @@ This section is available only if you enable the Device Control User Remediation
 [User Remediation](#user-remediation) section. In this section you can add, edit, and delete custom
 notiﬁcations for Device Control User Remediation.
 
-You can add a maximum of 100 custom notifications. You can't delete the default entry.
+You can add a maximum of 100 custom notifications. You can't delete the default entry. The title can have up to 65 characters, and the body up to 270. The default notification has the title `{deviceName} is {action}`. Endpoint Protector doesn't delete a notification that a setting still uses. It shows "The item is used and cannot be deleted! Please remove it first from the Settings."
 
 To add a new custom notification:
 
@@ -146,7 +146,9 @@ To configure contextual detection for a Content Aware Protection policy, go to
 tab. For eDiscovery policies, see [eDiscovery policies and scans](../configuration/ed_module/edpolicies.md).
 :::
 
-## Advanced Scanning Detection
+<a id="advanced-scanning-detection"></a>
+
+## Advanced Scanning Exceptions
 
 Because Windows and installed applications are constantly updated, you can allow specific applications and processes to prevent interference with the Endpoint Protector Client.
 
@@ -164,12 +166,32 @@ This feature applies globally to all Windows endpoints with the Advanced
 Printing and MTP Scanning features enabled.
 :::
 
+In **Application Process Name**, enter one or more application names, for example `AutoCAD` or `XenCenter`, separated by a new line, comma, or semicolon. Each name needs at least 2 characters. If some names are already in the list, Endpoint Protector adds the others and shows "Apps added to list with warnings: one or more apps already existed in the list!" The **Whitelisted Applications** list shows the entries. Endpoint Protector sends only the selected entries to the EPP Clients. The setting applies to Windows only.
 
-![Advanced Scanning Detection](advancedscanningexceptions.webp)
+
+![Advanced Scanning Exceptions](advancedscanningexceptions.webp)
 
 ## Rights
 
 This subsection displays a list of all access rights you can assign to devices.
+
+| Name | Description |
+| ---- | ----------- |
+| Deny Access | Deny Access |
+| Allow Access | Allow Access |
+| Allow Access and exclude from CAP Scanning | Allow Access and exclude from CAP Scanning |
+| Read Only Access | Read Only Access |
+| Allow Access if TD Level 1 | Allow Access if device is Trusted Device Level 1 |
+| Allow Access if TD Level 1+ | Allow Access if device is Trusted Device Level 1+ |
+| Allow Access if TD Level 2 | Allow Access if device is Trusted Device Level 2 |
+| Allow Access if TD Level 3 | Allow Access if device is Trusted Device Level 3 |
+| Allow Access if TD Level 3, otherwise Read Only | Allow Access if TD Level 3, otherwise Read Only |
+| Allow Access if TD Level 4 | Allow Access if device is Trusted Device Level 4 |
+| Block WiFi if wired network is present | Block WiFi if wired network connection is present |
+| Block USB Modem if wired network connection is present | Block USB Modem if wired network connection is present |
+| Allow Access if TD Level 1+, otherwise Read Only | Allow Access if TD Level 1+, otherwise Read Only |
+| Deny Access but Allow Charging | Deny Access but Allow Charging |
+| Allow access and include Custom Class in CAP scanning | Allow access and include Custom Class in CAP scanning |
 
 ![Displays a list of all access rights you can assign to devices](rights.webp)
 
@@ -178,6 +200,8 @@ This subsection displays a list of all access rights you can assign to devices.
 In this section, you can view, manage, and export the events list logged by Endpoint Protector. You
 can also edit event names and descriptions, or enable/disable logging for specific events from the
 Actions column.
+
+When you edit an event, **Event Name** and **Description** are required. Each must have 2 to 100 characters, and the event name must be unique ("This Event Name has already been used."). Logging is on by default for every event except **Content Remediation Request Canceled by User** and **Device Remediation Request Canceled by User**. The console doesn't list the **Enabled** and **Disabled** events. Their logging setting changes together with **Unblocked** and **Blocked**.
 
 ![View, manage, and export the events list logged by Netwrix Endpoint Protector](listofevents.webp)
 
@@ -244,6 +268,25 @@ For a detailed view of all events and their descriptions, see the following tabl
 | Unplanned Client Termination                 | Unplanned Client Termination | Logged when the EPP Client service stops or is terminated unexpectedly, but all component files, registry keys, and drivers are intact. |
 | Artifact Received                            | Artifact Received  |   |
 | DPI Bypassed Traﬃc                           | DPI Bypassed Traﬃc                                                                                                              |                         |
+| Offline Temporary Password Revoked | Offline Temporary Password Revoked | |
+| Application Start | Application Start | |
+| Server Certificate Validation Enabled | Server Certificate Validation Enabled | |
+| Server Certificate Validation Disabled | Server Certificate Validation Disabled | |
+| Server Certificate Validation Succeeded | Server Certificate Validation Succeeded | |
+| Server Certificate Validation Failed | Server Certificate Validation Failed | |
+| Migration SUCCESS | Migration SUCCESS | |
+| Migration FAILED | Migration FAILED | |
+| eDiscovery Full Scan Requested | User-initiated eDiscovery full scan requested | |
+| eDiscovery Incremental Scan Requested | User-initiated eDiscovery incremental scan requested | |
+| eDiscovery Scan Started | User-initiated eDiscovery scan started | |
+| eDiscovery Scan Stopped | User-initiated eDiscovery scan stopped | |
+| eDiscovery Clear Scan Completed | User-initiated eDiscovery clear scan completed | |
+| eDiscovery Scan Deleted | User-initiated eDiscovery scan deleted | |
+| Client Software Upgrade Job Status | Client Software Upgrade Job Status | |
+| Offline Temporary Password Used (Automatic) | Offline Temporary Password Used (Automatic) | |
+| NDC Labeling Applied | NDC labels written into a document (CAP / DPI / eDiscovery) | |
+| NDC Labeling Failed | NDC labels couldn't be written into a document (CAP / DPI / eDiscovery) | |
+| Fingerprint Dictionary Upload | Fingerprint Dictionary Upload | |
 
 
 ## User Remediation
@@ -258,9 +301,9 @@ restricted-access device.
 In this section, you can customize the User Remediation notification, manage settings, and enable User
 Remediation for Device Control.
 
-- Display Custom Logo – select a 200x200 pixels image to display on the pop-up notiﬁcation
+- Display Custom Logo – select an image in JPG, JPEG, PNG, or SVG format, up to 5 MB, to display on the pop-up notiﬁcation
 - Display Custom URL – add a URL to direct the end-user to a speciﬁc web page, and then add a label
-  for the URL
+  for the URL. The label can have up to 90 characters.
 
     :::note
     Endpoint Protector accepts the following URL formats:
@@ -291,7 +334,7 @@ Remediation for Device Control.
   Block and Remediated threat or restricted-access device
 
     :::note
-    The maximum time interval you can enter is 1440 minutes (24 hours).
+    The maximum time interval you can enter is 1440 minutes (24 hours). The default Time Interval is 15 minutes, and the default Maximum Time Interval is 30 minutes. The Time Interval can't be longer than the Maximum Time Interval.
     :::
 
 
@@ -302,6 +345,10 @@ Remediation for Device Control.
     Endpoint Protector disables the Enable User Remediation for Device Control setting by default. When you
     enable this feature, Endpoint Protector applies all the User Remediation settings to both
     the Content Aware Protection and Device Control modules.
+    :::
+
+    :::warning
+    While this setting is off, each time you save the User Remediation settings, Endpoint Protector clears **User Remediation** on all device rights, for devices, groups, computers, users, and custom classes. When you turn the setting on or off, Endpoint Protector also resets the Device Control User Remediation notification of all groups, computers, and users to the **Default** notification. The EPP Clients receive the changed rights and policies at their next contact.
     :::
 
 
@@ -315,6 +362,8 @@ represents the reason the end-user selects to justify the threat or device remed
 To add a new justiﬁcation, click **Add**, ﬁll in the mandatory ﬁelds and then click **Save**. You
 can add a maximum of 10 justiﬁcations. By default, Endpoint Protector already includes several
 justiﬁcations, but ensure that at least one justiﬁcation stays enabled at all times.
+
+Each justification has a **Justification** text (up to 200 characters), a status, and a **Reason is Required** option. **Minimum response character limit** (1 to 100, default 20) sets the minimum number of characters that a user must enter as the reason. By default, Endpoint Protector includes three justifications: "I have management approval to complete this action" and "This action does not include confidential information or business data", both enabled, and "Other", which is disabled and requires a reason.
 
 To enable and enforce the end-user to view User Remediation pop-up notiﬁcations, manage the option
 from Device Control, Global Settings, [Device Control](/docs/endpointprotector/configuration/dc_module/dcmodule.md).
