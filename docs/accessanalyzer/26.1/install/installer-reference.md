@@ -34,7 +34,7 @@ Run `nwxctl <command> --help` for what each command and flag does. Every command
 - Go back to an earlier release: `nwxctl downgrade`. See [Rolling back to a previous version](roll-back-to-a-previous-version.md).
 - Upgrade a registry install: `nwxctl` can't. Convert it first. See [Registry installs](convert-or-connect-an-install.md#registry-installs). {/* TODO(owner): confirm the wording for registry installs */}
 - Connect an air-gapped install that now has internet access: `nwxctl connect`. See [Convert or connect an install](convert-or-connect-an-install.md#connect-an-air-gapped-install).
-- Add an agent on a separate Linux host: `nwxctl agent install`. See [The `agent install` command](#the-agent-install-command).
+- Add an agent on a separate host: `nwxctl agent install`. See [The `agent install` command](#the-agent-install-command).
 - Replace or roll back the TLS certificate: `nwxctl cert update` and `nwxctl cert rollback`. See [Rotate the TLS certificate](rotate-the-tls-certificate.md).
 - Set the mail server Access Analyzer sends email through, or test it: `nwxctl mail`. See [The `mail` commands](#the-mail-commands).
 - Back up, change when backups run and how many are kept, or restore a database: `nwxctl backup`. See [The `backup` commands](#the-backup-commands).
@@ -475,7 +475,7 @@ Held:  a host upgrade paused automated sync for netwrix and has not turned it ba
 
 ## The `agent install` Command
 
-`nwxctl agent install` joins the host you run it on to an existing installation as an agent node. You don't write the command by hand: the **Add agent** panel generates it with a registration bundle, as [Deploy an agent](../configuration/agents/deploy-agent.md) describes. Run it as root on a separate Linux host, not on the Access Analyzer server.
+`nwxctl agent install` joins the host you run it on to an existing installation as an agent node. You don't write the command by hand: the **Add agent** panel generates it with a registration bundle, as [Deploy an agent](../configuration/agents/deploy-agent.md) describes. Run it as root on a separate host, not on the Access Analyzer server.
 
 ```bash
 sudo nwxctl agent install \

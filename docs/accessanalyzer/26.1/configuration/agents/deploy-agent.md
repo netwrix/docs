@@ -1,13 +1,13 @@
 ---
 title: Deploy an Agent
-description: Prepare a Linux host, generate an install command in the Add agent panel, run it on the host, and edit or remove the agent later.
+description: Prepare a host, generate an install command in the Add agent panel, run it on the host, and edit or remove the agent later.
 sidebar_position: 1
 ---
 
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
-You deploy an agent by running one command on the Linux host that becomes the agent. The **Add agent** panel generates the command. When you run it, the host joins the installation and registers itself under the name and labels you chose. The Access Analyzer server never connects to the host, so you don't give Access Analyzer a username, password, or SSH key for it.
+You deploy an agent by running one command on the host that becomes the agent. The **Add agent** panel generates the command. When you run it, the host joins the installation and registers itself under the name and labels you chose. The Access Analyzer server never connects to the host, so you don't give Access Analyzer a username, password, or SSH key for it.
 
 You need the Admin role for everything on this page. Viewers can see the Agents page but can't deploy, edit, or remove agents.
 
@@ -32,7 +32,7 @@ The panel text under the command tells you which case applies. For a server that
 
 ## Prepare the Host
 
-The agent host needs a Linux server of its own. You can't run `nwxctl agent install` on the Access Analyzer server.
+You can't run `nwxctl agent install` on the Access Analyzer server.
 
 | Requirement | Details |
 |---|---|
@@ -232,7 +232,7 @@ Exit code `30` means preflight failed or you didn't accept its warnings. If `nwx
 
 | Message or cause | What to do |
 |---|---|
-| `this host runs the DSPM k3s server: run nwxctl agent install on a separate host` | Run the command on a different Linux host. |
+| `this host runs the DSPM k3s server: run nwxctl agent install on a separate host` | Run the command on a different host. |
 | Exit code `3` | Run the command with `sudo`. |
 | `this host's architecture differs from the cluster's; its in-cluster registry holds no connector images for it` | Use a host with the server's CPU architecture. |
 | `the media's k3s is newer than the cluster's` | The release that the server runs from media moved k3s forward after you installed it. See [Agents can't join after a k3s change](#agents-cant-join-after-a-k3s-change). |

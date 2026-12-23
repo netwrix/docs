@@ -1,11 +1,11 @@
 ---
 title: Agents
-description: Agents are the Linux machines that run discovery and classification. Every installation has the System agent, and you can deploy more where needed.
+description: Agents are the machines that run discovery and classification. Every installation has the System agent, and you can deploy more where needed.
 ---
 
-An agent is a Linux machine that runs discovery and classification. Every installation has one from the moment setup finishes: the System agent, which runs on the Access Analyzer server itself. Until you deploy more agents, every run happens there.
+An agent is a machine that runs discovery and classification. Every installation has one from the moment setup finishes: the System agent, which runs on the Access Analyzer server itself. Until you deploy more agents, every run happens there.
 
-You can deploy more agents on other Linux hosts. You generate an install command in Access Analyzer and run it on the host. The host then installs the agent software and registers itself in the list. From then on, a source's runs can go to any agent, the System agent included, unless you pin the source to agents with a label. [Deploy an agent](deploy-agent.md) covers the host requirements and the procedure; [Agent labels and source routing](agent-labels.md) explains how a source chooses where to run.
+You can deploy more agents on other hosts. You generate an install command in Access Analyzer and run it on the host. The host then installs the agent software and registers itself in the list. From then on, a source's runs can go to any agent, the System agent included, unless you pin the source to agents with a label. [Deploy an agent](deploy-agent.md) covers the host requirements and the procedure; [Agent labels and source routing](agent-labels.md) explains how a source chooses where to run.
 
 ## The System Agent
 
