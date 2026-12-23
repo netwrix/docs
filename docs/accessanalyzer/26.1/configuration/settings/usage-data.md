@@ -116,9 +116,9 @@ A name with a part in angle brackets stands for one property for each value of t
 | `max_file_size_mb_<source_type>` | Whole number | `<source_type>`: `file_server`, `sharepoint` | Classification's file size limit for sources of this type, in MB. |
 | `classifier_choice_<choice>` | Whole number | `<choice>`: `all`, `classifiers`, `labels` | Sources with classification switched on that run every published classifier (`all`), the ones picked for the source (`classifiers`), or the ones that match labels (`labels`). |
 | `classifiers_built_in_used` | List | Names of built-in classifiers, such as `us-ssn` | Built-in classifiers that at least one source with classification switched on runs. |
-| `classifiers_built_in_unpublished` | List | The same values as `classifiers_built_in_used`. | Built-in classifiers an administrator unpublished, so no source runs them. |
+| `classifiers_built_in_unpublished` | List | The same values as `classifiers_built_in_used`. | Built-in classifiers an administrator unpublished, so no source runs them. One that a custom copy stands in for is listed only under `classifiers_built_in_replaced`. |
 | `classifiers_built_in_replaced` | List | The same values as `classifiers_built_in_used`. | Built-in classifiers a custom copy stands in for. |
-| `classifiers_custom` | Whole number |  | Custom classifiers. Access Analyzer never sends their names or rules. |
+| `classifiers_custom` | Whole number |  | Custom classifiers, and pattern groups that aren't classifiers yet. Access Analyzer never sends their names or rules. |
 | `classifiers_custom_used` | Whole number |  | Custom classifiers that at least one source with classification switched on runs. |
 | `activity_monitor_agents` | Whole number |  | Activity Monitor agents enrolled. |
 | `api_clients` | Whole number |  | API clients. |
