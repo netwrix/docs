@@ -14,6 +14,13 @@ the corresponding requirements (see the following table).
 You can use group Managed Service Account (gMSA) as data collecting account. See the
 [Using Group Managed Service Account (gMSA)](/docs/1secure/admin/datacollection/gmsa.md) topic for additional information.
 
+:::note
+For a Computer source, the data collecting account must be a member of the local Administrators group on
+the Netwrix Cloud Agent host. This requirement applies to both regular domain accounts and gMSAs. See the
+[Computer Auditing](/docs/1secure/admin/datacollection/computer/overview.md) topic for all the required
+permissions.
+:::
+
 The following data sources are supported:
 
 | Data source       | Provided connectors                               | Required rights and permissions:                                                                                                    |
