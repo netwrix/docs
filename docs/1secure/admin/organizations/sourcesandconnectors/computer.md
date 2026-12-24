@@ -77,6 +77,9 @@ the dropdown menu or click the **Add** icon.
 
     - Username – The name of a user account with the access rights to collect data from a computer
       or all computers in a domain. Provide the username in the Domain\UserAccount format.
+      The account must be a member of the local Administrators group on the Netwrix Cloud Agent host.
+      See the [Computer Auditing](/docs/1secure/admin/datacollection/computer/overview.md) topic for
+      all the required permissions.
     - Password – The password of the user account
     - Display Name – Specify a name to display for your credentials. The name appears on
       the Credentials tab of the Managed Organizations page.

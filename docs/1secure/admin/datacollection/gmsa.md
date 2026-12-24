@@ -90,3 +90,19 @@ To create a new gMSA in the root domain using PowerShell:
 
 To learn about the data collecting account, which collects data from the monitored items, go
 to [Data Collecting Account](/docs/1secure/admin/datacollection/overview.md) article.
+
+## Add the gMSA to the local Administrators group
+
+If you use the gMSA to collect data from a Computer source, add it to the local Administrators group
+on the Netwrix Cloud Agent host. Without this membership, 1Secure can't collect State-in-Time data
+from your file servers.
+
+For example, to add the **ncagmsa** account, run the following PowerShell command as an administrator
+on the Netwrix Cloud Agent host:
+
+```powershell
+Add-LocalGroupMember -Group "Administrators" -Member "MYDOMAIN\ncagmsa$"
+```
+
+See the [Computer Auditing](/docs/1secure/admin/datacollection/computer/overview.md) topic for the
+other permissions the account needs.
