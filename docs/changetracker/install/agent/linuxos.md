@@ -110,5 +110,3 @@ Remove the Gen 7 Agent files, located at:
 # rm -fr /var/nnt
 
 # rm -fr /opt/nnt
-
-Run the Agent UI. See the [Agent First Run](/docs/changetracker/install/agent/firstrun.md) topic for additional information.
