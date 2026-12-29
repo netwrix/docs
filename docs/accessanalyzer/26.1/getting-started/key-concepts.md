@@ -25,7 +25,7 @@ A Service Account is a saved credential that Access Analyzer uses to authenticat
 
 ## Agent and the System Agent
 
-An Agent is a Linux machine that runs discovery and classification. Every installation has the System agent, which runs on the Access Analyzer server and appears as **Default Agent** on the agents page; until you deploy more agents, every run happens there. Deploy more agents to reach segmented networks, keep collection traffic near the data, or reduce the load on the server. A source's runs can go to any agent unless you pin the source to an agent label. An agent named `agent-london` in the London office, with the London file servers pinned to its label, collects from them, so the traffic stays local. [Agents](../configuration/agents/index.md) explains when and how to add one.
+An Agent is a machine that runs discovery and classification. Every installation has the System agent, which runs on the Access Analyzer server and appears as **Default Agent** on the agents page; until you deploy more agents, every run happens there. Deploy more agents to reach segmented networks, keep collection traffic near the data, or reduce the load on the server. A source's runs can go to any agent unless you pin the source to an agent label. An agent named `agent-london` in the London office, with the London file servers pinned to its label, collects from them, so the traffic stays local. [Agents](../configuration/agents/index.md) explains when and how to add one.
 
 ## Label
 

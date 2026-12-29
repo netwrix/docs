@@ -7,7 +7,7 @@ slug: /
 
 ## What Access Analyzer Is
 
-Netwrix Access Analyzer is a self-hosted web application that you install on a Linux server you own. It scans your file servers and cloud storage platforms, and shows where sensitive data is stored and who can reach it. It belongs to the data security posture management (DSPM) category of products. [Key concepts](key-concepts.md) defines the terms used throughout.
+Netwrix Access Analyzer is a self-hosted web application that you install on a server you own. It scans your file servers and cloud storage platforms, and shows where sensitive data is stored and who can reach it. It belongs to the data security posture management (DSPM) category of products. [Requirements](../requirements/index.md) lists the supported operating systems and hardware, and [Key concepts](key-concepts.md) defines the terms used throughout.
 
 ![Access Analyzer Home page with the navigation sidebar, the Discovery summary tiles, System resources, and the Discovery and classification card with its running, queued, and paused counts and a source falling behind](/images/accessanalyzer/26.1/overview/home.webp)
 
@@ -24,7 +24,7 @@ Each source collects its own data through two processes:
 1. **Discovery** runs on every source. It inventories shares, folders, files (and their metadata), and sites with their permissions, or pulls users, groups, and memberships from a directory service.
 2. **Classification** runs on File Server and SharePoint Online sources. It reads each file's content, so it takes longer, and it starts after the source's first discovery run.
 
-You choose what each process collects when you add the source. There's no scan to create and no start time to pick: with automatic runs on, the default, each process starts its next run as soon as the previous one has finished. When the server can't run every source at once, the refresh interval you set decides which sources go first. Runs happen on agents: the System agent built into the Access Analyzer server and any agents you deploy on other Linux hosts. You can pin a source to agents by label. See [Discovery and classification](../admin/discovery-and-classification/index.md) and [Agents](../configuration/agents/index.md) for what they are and how to use them.
+You choose what each process collects when you add the source. There's no scan to create and no start time to pick: with automatic runs on, the default, each process starts its next run as soon as the previous one has finished. When the server can't run every source at once, the refresh interval you set decides which sources go first. Runs happen on agents: the System agent built into the Access Analyzer server and any agents you deploy on other hosts. You can pin a source to agents by label. See [Discovery and classification](../admin/discovery-and-classification/index.md) and [Agents](../configuration/agents/index.md) for what they are and how to use them.
 
 ### Sensitive Data
 
