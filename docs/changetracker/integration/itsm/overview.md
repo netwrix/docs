@@ -27,8 +27,8 @@ On each poll, the service:
 4. Reassesses any recent change events that fall within the Planned Change's scope, so
    it reclassifies events matching an approved change from unplanned to planned.
 
-Default polling interval is 30 seconds for most connectors. ManageEngine ServiceDesk
-Plus polls every 5 minutes. Both are configurable in the connector settings.
+Default polling interval is 30 seconds for most connectors. Jira polls every 60 seconds and
+ManageEngine ServiceDesk Plus polls every 5 minutes. Both are configurable in the connector settings.
 
 Each connector authenticates with the source system's REST API (OAuth or basic auth,
 depending on the platform), and stores its per-CR sync state on the Change Tracker Hub.
@@ -47,6 +47,8 @@ for details on how Change Tracker matches Planned Changes against change events.
 
 - BMC Remedy IT Service Management
 - Cherwell Service Management
+- Jira Cloud and Jira Data Center, including Jira Service Management. See
+  [Jira Integration](/docs/changetracker/integration/itsm/jira.md).
 - ManageEngine ServiceDesk Plus
 - OpenText Service Management Automation X (SMAX)
 - Samanage Service Platform
