@@ -38,5 +38,3 @@ for additional information on downloading the .xml file for agents.
 
 
 ![InstallAgentOperationFiles](/images/changetracker/install/agent/installagentoperationfiles.webp)
-
-Run the Agent UI. See the [Agent First Run](/docs/changetracker/install/agent/firstrun.md) topic for additional information.
