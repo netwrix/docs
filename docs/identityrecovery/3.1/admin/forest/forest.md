@@ -58,7 +58,7 @@ The adjacent pane displays the following information for a domain controller:
 ## Add Backup Configurations for a Domain Controller
 
 When you configure backup settings for a domain controller, the system automatically installs the
-Netwrix Server Backup Configuration agent on that domain controller.
+Netwrix Recovery Server Backup Agent on that domain controller.
 
 :::note
 Ensure that the domain controller has the firewall rules configured before configuring
@@ -79,8 +79,7 @@ Configuration wizard.
 **Step 2 –** The read-only Server field displays the domain controller to back up, in the
 following format: server.domain.com.
 
-**Step 3 –** Specify an account to validate the server, install the Netwrix Server Backup
-Configuration agent there, and perform server backups. This account must have read and write access
+**Step 3 –** Specify an account to validate the server, install the Netwrix Recovery Server Backup Agent there, and perform server backups. This account must have read and write access
 to a shared network location for storing the backups. (You will specify this network share location
 on the Options page of this wizard.)
 
@@ -150,6 +149,14 @@ disaster. The backup includes:
 - Log files
 - System hive of the registry
 - The sysvol container
+
+The agent runs as the **Netwrix Recovery Server Backup Agent** Windows service (service name `NetwrixRecoveryServerBackup`). The service starts automatically and runs under the Local System account.
+
+The agent saves the backup as a `.vhdx` file. By default, it captures the Active Directory data with a file snapshot of the domain controller's database, log, SYSVOL, and registry files. To choose a different capture method, set the `BackupMethod` attribute in the `RecoveryServer.config` file in the agent's installation folder:
+
+- `1` – Runs the `ntdsutil` install from media (IFM) command from a generated PowerShell script
+- `2` – Runs the `ntdsutil` IFM command directly
+- `3` – Takes a file snapshot. The agent also uses this method when the attribute is absent.
 
 ## Disable Server Backup for a Domain Controller
 

@@ -66,3 +66,23 @@ the Recovery application account.
 **Step 5 –** Enter the code in the Authentication code field and click **Verify**.
 
 The Recovery Console opens.
+
+## Account Lockout
+
+Identity Recovery locks an account after repeated failed sign-in attempts. By default, the account is locked after 3 failed attempts and stays locked for 5 minutes. The Recovery Console then displays the Lockout page with the message "This account has been locked out." and the number of minutes to wait. Each sign-in attempt that you make while the account is locked restarts the wait.
+
+To change the thresholds, add the following keys at the top level of the `appsettings.json` file in the `Web` folder of the Identity Recovery installation directory:
+
+| Key | Description | Default |
+| --- | --- | --- |
+| `NumberOfAllowedAttempts` | The number of failed sign-in attempts that locks the account | 3 |
+| `LockoutTimeInMinutes` | The number of minutes the account stays locked | 5 |
+
+If a key is missing, zero, or negative, Identity Recovery uses the default value. For example, to lock an account for 15 minutes after 5 failed attempts, add these keys:
+
+```json
+"NumberOfAllowedAttempts": 5,
+"LockoutTimeInMinutes": 15
+```
+
+Save the file, then restart the **Netwrix Recovery Web Console** service to apply the change.
