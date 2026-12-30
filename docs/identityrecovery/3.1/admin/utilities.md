@@ -39,3 +39,34 @@ Installer on a domain controller only when network or configuration restrictions
 installation, for example when firewall rules block the Server Message Block (SMB) file sharing or
 remote procedure call (RPC) traffic that Identity Recovery uses to copy and run the installer.
 :::
+
+## Recover a Forest with the Standalone Application
+
+Use the Netwrix Forest Recovery application to restore domain controllers from forest backups without the Recovery Console, including when no authentication mechanisms are available.
+
+**Step 1 –** Open Netwrix Forest Recovery on a machine that can access the backup files and reach the target servers.
+
+**Step 2 –** Click **Open Backup Data** and select the folder that contains the forest backups. The application reads the forest `.tree` files in that folder.
+
+**Step 3 –** Select a domain to list its domain controllers.
+
+**Step 4 –** Double-click a domain controller, or right-click it and select **Add to recovery playbook**.
+
+**Step 5 –** Provide the restore settings:
+
+- **Target server** – The server where you want to restore the domain controller
+- **Account** and **Password** – The credentials of an account on the target server
+- **Backup data** – The backup to restore
+- **Encryption password** – The password for an encrypted backup
+- **DSRM password** – The Directory Services Restore Mode password for the restored domain controller
+- **FSMO Roles** – Select **Acquire all roles**, or select individual roles
+
+Click **OK**.
+
+**Step 6 –** Repeat Steps 3 through 5 for each domain controller that you want to restore.
+
+**Step 7 –** Click **Start Forest Recovery**.
+
+The Status column shows **Running** while an entry is restoring, and **Finished** or **Error** when it ends. Double-click an entry to see each step with its start time, end time, and status.
+
+See the [Recover a Forest](/docs/identityrecovery/3.1/admin/forest/recover.md) topic for target server requirements.

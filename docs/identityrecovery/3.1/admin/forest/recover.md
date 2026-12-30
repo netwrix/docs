@@ -110,13 +110,14 @@ Password field. This would allow the recovery process to decrypt the backup.
 **Step 8 –** From the **Roles** dropdown menu, select the Flexible Single Master Operation (FSMO) roles the domain controller will
 acquire when you restore it. You can:
 
-- Select the Acquire All Roles option to assign all Flexible Single Master Operation (FSMO) roles to the domain controller.
+- Select **Assign All Roles** to assign all Flexible Single Master Operation (FSMO) roles to the domain
+  controller. This option is selected by default.
 - Select one or more FSMO roles to assign to the domain controller. All five roles are listed.
-- Select Restore original roles to retain the previously assigned roles that are defined in the
+- Select **Restore original roles** to retain the previously assigned roles that are defined in the
   backup.
-- Select Don't assign any roles if you don't want to assign any role to the domain controller.
-  This option is selected by default, because the first domain controller in your domain
-  automatically acquires all the FSMO roles.
+- Select **Do not assign any roles** if you don't want to assign any role to the domain controller.
+
+Selecting **Assign All Roles**, **Restore original roles**, or **Do not assign any roles** clears the other selections.
 
 **Step 9 –** In the DSRM Password field, set the Directory Services Restore Mode (DSRM) password for
 the domain controller you're restoring.
@@ -161,3 +162,16 @@ Notice that the Forest page displays the operations performed during the restore
 
 From here, you can proceed to restore additional domain controllers or promote new ones to the
 forest.
+
+## Server Restore Agent
+
+When you start the playbook, Identity Recovery installs the Server Restore agent on each target server with the target server account that you provided, so you don't install the agent manually. The agent has the following properties:
+
+| Property     | Value                                                     |
+| ------------ | --------------------------------------------------------- |
+| Service name | `NetwrixRecoveryServerRestore`                            |
+| Display name | Netwrix Recovery Server Restore Agent                     |
+| Log on as    | Local System                                              |
+| Startup type | Automatic                                                 |
+| Listens on   | TCP port 9010                                             |
+| Install path | `%ProgramFiles%\Netwrix\Netwrix Recovery Server Restore` |

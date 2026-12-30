@@ -29,6 +29,10 @@ the SQL Server Configuration page. Download the
 directly from Microsoft.
 :::
 
+:::note
+The Identity Recovery setup checks for the .NET 10 Desktop Runtime. If the runtime isn't installed, the setup installs it.
+:::
+
 
 **Step 1 –** Run the `NetwrixRecovery_Setup.exe` executable as an administrator to launch the
 Identity Recovery Setup wizard.

@@ -21,3 +21,13 @@ Configuration page of the Identity Recovery Setup wizard while installing the
 application, then that specific port is applicable here.
 
 :::
+
+## Firewall Rule for the Server Restore Agent
+
+During a forest recovery, Identity Recovery installs the Server Restore agent on each target server and connects to it to monitor the restore. When the agent starts, it creates an inbound Windows Firewall rule named **Netwrix Server Restore** for TCP port 9010.
+
+| Communication Direction           | Protocol | Ports | Description           |
+| --------------------------------- | -------- | ----- | --------------------- |
+| Recovery machine to Target Server | TCP      | 9010  | Inbound Communication |
+
+If a network firewall sits between the machine that runs the recovery and the target servers, allow this traffic.

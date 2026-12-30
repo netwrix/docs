@@ -20,7 +20,7 @@ an authenticator app—such as Google Authenticator or Microsoft Authenticator�
 ![Enable MFA page](/images/identityrecovery/3.1/product/mfa_enable.png)
 
 **Step 1 –** In the Recovery Console, click your profile icon in the top right corner of the page
-and select **Manage**. The MFA page opens.
+and select **Manage 2FA**. The MFA page opens.
 
 **Step 2 –** Click the **Add authenticator app** button. The Configure authenticator app page
 opens and shows the instructions for setting up the app.
@@ -47,7 +47,7 @@ Authenticator app every time you sign into Identity Recovery. See the
 ![Disable MFA page](/images/identityrecovery/3.1/product/mfa_disable.png)
 
 **Step 1 –** In the Recovery Console, click your profile icon in the top right corner of the page
-and select **Manage**. The MFA page opens.
+and select **Manage 2FA**. The MFA page opens.
 
 **Step 2 –** Click **Disable 2FA**. A confirmation message appears. Click **Disable 2FA** to
 disable multi-factor authentication or **Cancel** to leave it enabled.

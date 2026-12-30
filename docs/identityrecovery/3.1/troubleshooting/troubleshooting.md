@@ -80,9 +80,9 @@ Log files are available at the following locations:
 
 On the Identity Recovery server
 
-- ...\Netwrix\Recovery for Active Directory\Logs
-- ...\Netwrix\Recovery for Active Directory\ModuleEngine.exe.log
-- ...\Netwrix\Recovery for Active Directory\TaskServer.exe.log
+- ...\Netwrix\Identity Recovery\Logs
+- ...\Netwrix\Identity Recovery\ModuleEngine.exe.log
+- ...\Netwrix\Identity Recovery\Logs\TaskServer.log
 
 On the domain controllers for backups
 

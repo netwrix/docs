@@ -8,7 +8,8 @@ sidebar_position: 70
 
 The Audit Logs page provides an audit trail of the actions performed by users in Identity Recovery.
 
-Click **Audit Logs** in the left pane to open the Audit Logs page.
+Click **Auditing** in the left pane to open the Audit Logs page. Only users with the Administrator role
+see **Auditing** and can open the page.
 
 ![Audit Logs Page](/images/identityrecovery/3.1/product/auditing.png)
 

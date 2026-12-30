@@ -34,7 +34,7 @@ These are dependent upon the total number of Active Directory objects.
 
 Additional Server Requirements
 
-- The Identity Recovery installer checks if .NET 9.0.2 or higher is installed on the machine. If
+- The Identity Recovery installer checks if the .NET 10 desktop runtime is installed on the machine. If
   not, it is installed as part of the Recovery Application Server installation process.
 - Install the `msoledbsql.msi` to enable the application server to connect to the SQL Server prior
   to starting installation
