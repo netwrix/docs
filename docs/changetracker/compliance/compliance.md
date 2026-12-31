@@ -85,9 +85,12 @@ CIS-published specification version, such as the `(2.0.0)` in "NNT CIS Amazon We
 Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Version.
 
 The following tables include the CIS report updates released with Change Tracker 8.3.3. If you run an
-earlier release, your templates might show lower CIS Version numbers. To get the updated templates,
-download them from the Customer Portal and upload them as described in
-[Add a downloaded template](#add-a-downloaded-template).
+earlier release, your templates might show lower CIS Version numbers. To check a template's CIS
+Version, go to **Settings** > **Policy Templates** and look in the **Version** column.
+
+To get the updated templates, download them from the Customer Portal and upload them as described in
+[Add a downloaded template](#add-a-downloaded-template). Select the overwrite checkbox so that the
+new versions replace your existing templates.
 
 #### Cloud
 
@@ -478,11 +481,14 @@ the most severe.
 Oracle Database template names show what each template checks:
 
 - `RDBMS` templates check the relational database management system (RDBMS) itself. `Host OS`
-  templates check Oracle settings on the Linux or Windows host, such as listener settings.
+  and `RDBMS On Host OS` templates check Oracle settings on the Linux or Windows host, such as
+  listener settings.
 - `Traditional Auditing` and `Unified Auditing` refer to the Oracle auditing mode. Choose the
-  template that matches the mode your database uses.
-- The Oracle Database 12c `Linux` and `Windows` templates, at CIS Version 1.2.0.2, are based on an
-  earlier CIS benchmark than the 12c templates that name an auditing mode.
+  template that matches the mode your database uses. To check the mode, run
+  `SELECT VALUE FROM V$OPTION WHERE PARAMETER = 'Unified Auditing';`. `TRUE` means that the database
+  uses only unified auditing. `FALSE` means that traditional auditing is still available.
+- The Oracle Database 12c templates named only `Linux` or `Windows` are based on an earlier CIS
+  benchmark than the 12c templates that name an auditing mode.
 :::
 
 #### Network Devices
