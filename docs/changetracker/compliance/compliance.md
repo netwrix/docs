@@ -60,16 +60,34 @@ Tracker release, so you can adopt an updated benchmark without waiting for a pro
 After you download a template from the Customer Portal, upload it to Change Tracker:
 
 1. Go to **Settings** > **Policy Templates**.
-2. Click the **Action** button, then click **Upload Template**.
+2. Click **Actions**, then click **Upload Template(s)**.
 3. Browse to the downloaded XML file and select it.
-4. To replace an existing template that has the same name, select the checkbox that overwrites templates on upload.
-5. Click **Upload Template**.
+4. Click **Upload Template**.
+
+If a template with the same name already exists, Change Tracker compares the version numbers, which
+the **Version** column in **Policy Templates** shows. If the uploaded version is newer, it becomes the
+active version and the earlier version becomes inactive. Otherwise, Change Tracker keeps the existing
+template.
 
 Review the following for additional information:
 
 - [How to Upload a Compliance/Tracking Template to Change Tracker](/docs/kb/changetracker/configuration-and-setup/upload-compliance-template)
 - [Adding or Replacing Configuration and Compliance Report Templates](/docs/kb/changetracker/configuration-and-setup/add-replace-compliance-report-templates)
 - [Applying a Compliance Template to a Group for Automated Reporting](/docs/kb/changetracker/configuration-and-setup/apply-compliance-template-to-group)
+
+### Update templates after an upgrade
+
+When you upgrade Change Tracker, it adds the new versions of your existing templates but doesn't
+activate them. To activate them:
+
+1. Go to **Settings** > **Policy Templates**.
+2. To see which templates have a newer version, select the **Templates with Updates** filter.
+3. Use the other filters to show only the templates you want to update. To update every template, clear
+   the other filters.
+4. Click **Actions**, then click **Update All Templates**.
+
+To use updated templates without upgrading, download them from the Customer Portal and
+[upload them](#add-a-downloaded-template).
 
 ### CIS
 
@@ -84,6 +102,14 @@ of the underlying CIS benchmark document version — for example, some template 
 CIS-published specification version, such as the `(2.0.0)` in "NNT CIS Amazon Web Services
 Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Version.
 
+If you don't run the latest Change Tracker release, your templates might show lower CIS Version
+numbers than the following tables. To check a template's CIS Version, go to **Settings** >
+**Policy Templates** and look in the **Version** column.
+
+To get the versions in the tables, upgrade Change Tracker and
+[update your templates](#update-templates-after-an-upgrade), or
+[add a downloaded template](#add-a-downloaded-template).
+
 #### Cloud
 
 <table>
@@ -91,10 +117,10 @@ Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Ve
     <tr><th>Platform</th><th>Template</th><th>CIS Version</th></tr>
   </thead>
   <tbody>
-    <tr><td rowspan="1">Amazon Web Services</td><td>NNT CIS Amazon Web Services Foundations Benchmark (2.0.0)</td><td>1.0.0.2</td></tr>
+    <tr><td rowspan="1">Amazon Web Services</td><td>NNT CIS Amazon Web Services Foundations Benchmark (2.0.0)</td><td>7.1.0</td></tr>
     <tr><td rowspan="1">Google Cloud Platform</td><td>NNT CIS Google Cloud Platform Foundation Benchmark (1.2.0)</td><td>1.2.0</td></tr>
-    <tr><td rowspan="1">Microsoft 365</td><td>NNT CIS Microsoft 365 Foundations Benchmark (1.4.0)</td><td>1.4.0.1</td></tr>
-    <tr><td rowspan="1">Microsoft Azure</td><td>NNT CIS Microsoft Azure Foundations Benchmark (1.3.0)</td><td>1.0.0.1</td></tr>
+    <tr><td rowspan="1">Microsoft 365</td><td>NNT CIS Microsoft 365 Foundations Benchmark (1.4.0)</td><td>7.0.0</td></tr>
+    <tr><td rowspan="1">Microsoft Azure</td><td>NNT CIS Microsoft Azure Foundations Benchmark (1.3.0)</td><td>7.0.0</td></tr>
   </tbody>
 </table>
 
@@ -109,16 +135,26 @@ Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Ve
     <tr><td>NNT CIS Azure Compute Microsoft Windows Server 2022 Benchmark - Level 1 Member Server</td><td>1.0.0</td></tr>
     <tr><td>NNT CIS Azure Compute Microsoft Windows Server 2022 Benchmark - NxGen Security - Level 1 Domain Controller</td><td>1.0.0</td></tr>
     <tr><td>NNT CIS Azure Compute Microsoft Windows Server 2022 Benchmark - NxGen Security - Level 1 Member Server</td><td>1.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2022 Benchmark - Level 1 Domain Controller</td><td>5.1.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2022 Benchmark - Level 1 Member Server</td><td>5.1.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2022 Benchmark - Level 2 Domain Controller</td><td>5.1.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2022 Benchmark - Level 2 Member Server</td><td>5.1.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2022 Benchmark - NxGen Security - Domain Controller</td><td>5.1.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2022 Benchmark - NxGen Security - Member Server</td><td>5.1.0</td></tr>
-    <tr><td rowspan="4">Windows 10 Enterprise 1511</td><td>NNT CIS Microsoft Windows 10 Enterprise (Release 1511) Benchmark - Level 1</td><td>1.1.0.2</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 1511) Benchmark - Level 1 + Bitlocker</td><td>1.1.0.2</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 1511) Benchmark - Level 2</td><td>1.1.0.3</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 1511) Benchmark - Level 2 + Bitlocker</td><td>1.1.0.3</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2022 Benchmark - Level 1 Domain Controller</td><td>5.1.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2022 Benchmark - Level 1 Member Server</td><td>5.1.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2022 Benchmark - Level 2 Domain Controller</td><td>5.1.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2022 Benchmark - Level 2 Member Server</td><td>5.1.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2022 Benchmark - NxGen Security - Domain Controller</td><td>5.1.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2022 Benchmark - NxGen Security - Member Server</td><td>5.1.1</td></tr>
+    <tr><td rowspan="10">Windows 10 Enterprise</td><td>NNT CIS Microsoft Windows 10 Enterprise Benchmark - BitLocker</td><td>5.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Enterprise Benchmark - Level 1</td><td>5.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Enterprise Benchmark - Level 1 + BitLocker</td><td>5.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Enterprise Benchmark - Level 1 + BitLocker + NxGen</td><td>5.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Enterprise Benchmark - Level 1 + NxGen</td><td>5.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Enterprise Benchmark - Level 2</td><td>5.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Enterprise Benchmark - Level 2 + BitLocker</td><td>5.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Enterprise Benchmark - Level 2 + BitLocker + NxGen</td><td>5.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Enterprise Benchmark - Level 2 + NxGen</td><td>5.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Enterprise Benchmark - NxGen</td><td>5.0.0</td></tr>
+    <tr><td rowspan="4">Windows 10 Enterprise 1511</td><td>NNT CIS Microsoft Windows 10 Enterprise (Release 1511) Benchmark - Level 1</td><td>1.1.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 1511) Benchmark - Level 1 + Bitlocker</td><td>1.1.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 1511) Benchmark - Level 2</td><td>1.1.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 1511) Benchmark - Level 2 + Bitlocker</td><td>1.1.1</td></tr>
     <tr><td rowspan="4">Windows 10 Enterprise 1607</td><td>NNT CIS Microsoft Windows 10 Enterprise (Release 1607) Benchmark - Level 1</td><td>1.2.0.2</td></tr>
     <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 1607) Benchmark - Level 1 + Bitlocker</td><td>1.2.0.2</td></tr>
     <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 1607) Benchmark - Level 2</td><td>1.2.0.2</td></tr>
@@ -184,16 +220,16 @@ Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Ve
     <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 2004) Benchmark - Level 2 + BitLocker + NxGen</td><td>1.9.1.1</td></tr>
     <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 2004) Benchmark - Level 2 + NxGen</td><td>1.9.1.1</td></tr>
     <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 2004) Benchmark - NxGen</td><td>1.9.1.1</td></tr>
-    <tr><td rowspan="10">Windows 10 Enterprise 20H2</td><td>NNT CIS Microsoft Windows 10 Enterprise (Release 20H2) Benchmark - BitLocker</td><td>1.10.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 20H2) Benchmark - Level 1</td><td>1.10.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 20H2) Benchmark - Level 1 + BitLocker</td><td>1.10.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 20H2) Benchmark - Level 1 + BitLocker + NxGen</td><td>1.10.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 20H2) Benchmark - Level 1 + NxGen</td><td>1.10.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 20H2) Benchmark - Level 2</td><td>1.10.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 20H2) Benchmark - Level 2 + BitLocker</td><td>1.10.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 20H2) Benchmark - Level 2 + BitLocker + NxGen</td><td>1.10.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 20H2) Benchmark - Level 2 + NxGen</td><td>1.10.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 20H2) Benchmark - NxGen</td><td>1.10.0</td></tr>
+    <tr><td rowspan="10">Windows 10 Enterprise 20H2</td><td>NNT CIS Microsoft Windows 10 Enterprise (Release 20H2) Benchmark - BitLocker</td><td>1.10.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 20H2) Benchmark - Level 1</td><td>1.10.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 20H2) Benchmark - Level 1 + BitLocker</td><td>1.10.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 20H2) Benchmark - Level 1 + BitLocker + NxGen</td><td>1.10.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 20H2) Benchmark - Level 1 + NxGen</td><td>1.10.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 20H2) Benchmark - Level 2</td><td>1.10.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 20H2) Benchmark - Level 2 + BitLocker</td><td>1.10.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 20H2) Benchmark - Level 2 + BitLocker + NxGen</td><td>1.10.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 20H2) Benchmark - Level 2 + NxGen</td><td>1.10.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 20H2) Benchmark - NxGen</td><td>1.10.1</td></tr>
     <tr><td rowspan="10">Windows 10 Enterprise 21H1</td><td>NNT CIS Microsoft Windows 10 Enterprise (Release 21H1) Benchmark - BitLocker</td><td>1.11.0</td></tr>
     <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 21H1) Benchmark - Level 1</td><td>1.11.0</td></tr>
     <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 21H1) Benchmark - Level 1 + BitLocker</td><td>1.11.0</td></tr>
@@ -204,59 +240,59 @@ Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Ve
     <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 21H1) Benchmark - Level 2 + BitLocker + NxGen</td><td>1.11.0</td></tr>
     <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 21H1) Benchmark - Level 2 + NxGen</td><td>1.11.0</td></tr>
     <tr><td>NNT CIS Microsoft Windows 10 Enterprise (Release 21H1) Benchmark - NxGen</td><td>1.11.0</td></tr>
-    <tr><td rowspan="6">Windows 10 Standalone</td><td>NNT CIS Microsoft Windows 10 Standalone Benchmark - Level 1</td><td>2.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 10 Standalone Benchmark - Level 1 + BitLocker</td><td>2.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 10 Standalone Benchmark - Level 1 + BitLocker + NxGen</td><td>2.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 10 Standalone Benchmark - Level 2</td><td>2.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 10 Standalone Benchmark - Level 2 + BitLocker</td><td>2.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 10 Standalone Benchmark - Level 2 + BitLocker + NxGen</td><td>2.0.0</td></tr>
-    <tr><td rowspan="10">Windows 11 Enterprise</td><td>NNT CIS Microsoft Windows 11 Enterprise Benchmark - BitLocker</td><td>5.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 11 Enterprise Benchmark - Level 1</td><td>5.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 11 Enterprise Benchmark - Level 1 + BitLocker</td><td>5.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 11 Enterprise Benchmark - Level 1 + BitLocker + NxGen</td><td>1.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 11 Enterprise Benchmark - Level 1 + NxGen</td><td>1.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 11 Enterprise Benchmark - Level 2</td><td>5.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 11 Enterprise Benchmark - Level 2 + BitLocker</td><td>5.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 11 Enterprise Benchmark - Level 2 + BitLocker + NxGen</td><td>1.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 11 Enterprise Benchmark - Level 2 + NxGen</td><td>1.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 11 Enterprise Benchmark - NxGen</td><td>1.0.0</td></tr>
+    <tr><td rowspan="6">Windows 10 Standalone</td><td>NNT CIS Microsoft Windows 10 Standalone Benchmark - Level 1</td><td>5.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Standalone Benchmark - Level 1 + BitLocker</td><td>5.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Standalone Benchmark - Level 1 + BitLocker + NxGen</td><td>5.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Standalone Benchmark - Level 2</td><td>5.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Standalone Benchmark - Level 2 + BitLocker</td><td>5.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 10 Standalone Benchmark - Level 2 + BitLocker + NxGen</td><td>5.0.0</td></tr>
+    <tr><td rowspan="10">Windows 11 Enterprise</td><td>NNT CIS Microsoft Windows 11 Enterprise Benchmark - BitLocker</td><td>5.1.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 11 Enterprise Benchmark - Level 1</td><td>5.1.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 11 Enterprise Benchmark - Level 1 + BitLocker</td><td>5.1.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 11 Enterprise Benchmark - Level 1 + BitLocker + NxGen</td><td>5.1.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 11 Enterprise Benchmark - Level 1 + NxGen</td><td>5.1.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 11 Enterprise Benchmark - Level 2</td><td>5.1.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 11 Enterprise Benchmark - Level 2 + BitLocker</td><td>5.1.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 11 Enterprise Benchmark - Level 2 + BitLocker + NxGen</td><td>5.1.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 11 Enterprise Benchmark - Level 2 + NxGen</td><td>5.1.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 11 Enterprise Benchmark - NxGen</td><td>5.1.1</td></tr>
     <tr><td rowspan="5">Windows 7</td><td>NNT CIS Microsoft Windows 7 Benchmark - BitLocker</td><td>3.2.0.2</td></tr>
     <tr><td>NNT CIS Microsoft Windows 7 Benchmark - Level 1</td><td>3.2.0.2</td></tr>
     <tr><td>NNT CIS Microsoft Windows 7 Benchmark - Level 1 + BitLocker</td><td>3.2.0.2</td></tr>
     <tr><td>NNT CIS Microsoft Windows 7 Benchmark - Level 2</td><td>3.2.0.2</td></tr>
     <tr><td>NNT CIS Microsoft Windows 7 Benchmark - Level 2 + BitLocker</td><td>3.2.0.2</td></tr>
-    <tr><td rowspan="4">Windows 8.1 Workstation</td><td>NNT CIS Microsoft Windows 8.1 Workstation Benchmark - Level 1</td><td>2.3.0.2</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 8.1 Workstation Benchmark - Level 1 + BitLocker</td><td>2.3.0.2</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 8.1 Workstation Benchmark - Level 2</td><td>2.3.0.2</td></tr>
-    <tr><td>NNT CIS Microsoft Windows 8.1 Workstation Benchmark - Level 2 + BitLocker</td><td>2.3.0.2</td></tr>
+    <tr><td rowspan="4">Windows 8.1 Workstation</td><td>NNT CIS Microsoft Windows 8.1 Workstation Benchmark - Level 1</td><td>2.4.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 8.1 Workstation Benchmark - Level 1 + BitLocker</td><td>2.4.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 8.1 Workstation Benchmark - Level 2</td><td>2.4.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows 8.1 Workstation Benchmark - Level 2 + BitLocker</td><td>2.4.1</td></tr>
     <tr><td rowspan="1">Windows Server 2003</td><td>NNT CIS Microsoft Windows Server 2003 Benchmark - Level 1 Member Server</td><td>3.1.0.4</td></tr>
     <tr><td rowspan="4">Windows Server 2008</td><td>NNT CIS Microsoft Windows Server 2008 Benchmark - Level 1 Domain Controller</td><td>3.1.0.2</td></tr>
     <tr><td>NNT CIS Microsoft Windows Server 2008 Benchmark - Level 1 Member Server</td><td>3.1.0.2</td></tr>
     <tr><td>NNT CIS Microsoft Windows Server 2008 Benchmark - Level 2 Domain Controller</td><td>3.1.0.2</td></tr>
     <tr><td>NNT CIS Microsoft Windows Server 2008 Benchmark - Level 2 Member Server</td><td>3.1.0.2</td></tr>
-    <tr><td rowspan="4">Windows Server 2008 R2</td><td>NNT CIS Microsoft Windows Server 2008 R2 Benchmark - Level 1 Domain Controller</td><td>3.2.0.2</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2008 R2 Benchmark - Level 1 Member Server</td><td>3.2.0.2</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2008 R2 Benchmark - Level 2 Domain Controller</td><td>3.2.0.2</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2008 R2 Benchmark - Level 2 Member Server</td><td>3.2.0.2</td></tr>
-    <tr><td rowspan="4">Windows Server 2012</td><td>NNT CIS Microsoft Windows Server 2012 Benchmark - Level 1 Domain Controller</td><td>2.1.0.2</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2012 Benchmark - Level 1 Member Server</td><td>2.1.0.2</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2012 Benchmark - Level 2 Domain Controller</td><td>2.1.0.2</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2012 Benchmark - Level 2 Member Server</td><td>2.1.0.2</td></tr>
-    <tr><td rowspan="4">Windows Server 2012 R2</td><td>NNT CIS Microsoft Windows Server 2012 R2 Benchmark - Level 1 Domain Controller</td><td>2.4.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2012 R2 Benchmark - Level 1 Member Server</td><td>2.4.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2012 R2 Benchmark - Level 2 Domain Controller</td><td>2.4.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2012 R2 Benchmark - Level 2 Member Server</td><td>2.4.0</td></tr>
-    <tr><td rowspan="19">Windows Server 2016</td><td>NNT CIS Microsoft Windows Server 2016 Benchmark - Level 1 Domain Controller</td><td>3.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2016 Benchmark - Level 1 Member Server</td><td>3.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2016 Benchmark - Level 2 Domain Controller</td><td>3.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2016 Benchmark - Level 2 Member Server</td><td>3.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2016 Benchmark - NxGen Security - Domain Controller</td><td>3.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2016 Benchmark - NxGen Security - Member Server</td><td>3.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2016 RTM (Release 1607) Benchmark - Level 1 Domain Controller</td><td>1.1.0.2</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2016 RTM (Release 1607) Benchmark - Level 1 Member Server</td><td>1.1.0.2</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2016 RTM (Release 1607) Benchmark - Level 2 Domain Controller</td><td>1.1.0.2</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2016 RTM (Release 1607) Benchmark - Level 2 Member Server</td><td>1.1.0.2</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2016 RTM (Release 1607) Benchmark - NxGen Security</td><td>1.1.0.2</td></tr>
+    <tr><td rowspan="4">Windows Server 2008 R2</td><td>NNT CIS Microsoft Windows Server 2008 R2 Benchmark - Level 1 Domain Controller</td><td>3.3.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2008 R2 Benchmark - Level 1 Member Server</td><td>3.3.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2008 R2 Benchmark - Level 2 Domain Controller</td><td>3.3.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2008 R2 Benchmark - Level 2 Member Server</td><td>3.3.1</td></tr>
+    <tr><td rowspan="4">Windows Server 2012</td><td>NNT CIS Microsoft Windows Server 2012 Benchmark - Level 1 Domain Controller</td><td>3.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2012 Benchmark - Level 1 Member Server</td><td>3.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2012 Benchmark - Level 2 Domain Controller</td><td>3.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2012 Benchmark - Level 2 Member Server</td><td>3.0.0</td></tr>
+    <tr><td rowspan="4">Windows Server 2012 R2</td><td>NNT CIS Microsoft Windows Server 2012 R2 Benchmark - Level 1 Domain Controller</td><td>3.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2012 R2 Benchmark - Level 1 Member Server</td><td>3.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2012 R2 Benchmark - Level 2 Domain Controller</td><td>3.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2012 R2 Benchmark - Level 2 Member Server</td><td>3.0.0</td></tr>
+    <tr><td rowspan="25">Windows Server 2016</td><td>NNT CIS Microsoft Windows Server 2016 Benchmark - Level 1 Domain Controller</td><td>4.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2016 Benchmark - Level 1 Member Server</td><td>4.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2016 Benchmark - Level 2 Domain Controller</td><td>4.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2016 Benchmark - Level 2 Member Server</td><td>4.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2016 Benchmark - NxGen Security - Domain Controller</td><td>4.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2016 Benchmark - NxGen Security - Member Server</td><td>4.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2016 RTM (Release 1607) Benchmark - Level 1 Domain Controller</td><td>1.3.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2016 RTM (Release 1607) Benchmark - Level 1 Member Server</td><td>1.3.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2016 RTM (Release 1607) Benchmark - Level 2 Domain Controller</td><td>1.3.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2016 RTM (Release 1607) Benchmark - Level 2 Member Server</td><td>1.3.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2016 RTM (Release 1607) Benchmark - NxGen Security</td><td>1.3.0</td></tr>
     <tr><td>NNT CIS Microsoft Windows Server 2016 STIG Benchmark - Level 1 Domain Controller</td><td>1.0.0</td></tr>
     <tr><td>NNT CIS Microsoft Windows Server 2016 STIG Benchmark - Level 1 Member Server</td><td>1.0.0</td></tr>
     <tr><td>NNT CIS Microsoft Windows Server 2016 STIG Benchmark - Level 2 Domain Controller</td><td>1.0.0</td></tr>
@@ -265,21 +301,36 @@ Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Ve
     <tr><td>NNT CIS Microsoft Windows Server 2016 STIG Benchmark - Level 3 - STIG Member Server</td><td>1.0.0</td></tr>
     <tr><td>NNT CIS Microsoft Windows Server 2016 STIG Benchmark - NxGen Security - Domain Controller</td><td>1.0.0</td></tr>
     <tr><td>NNT CIS Microsoft Windows Server 2016 STIG Benchmark - NxGen Security - Member Server</td><td>1.0.0</td></tr>
-    <tr><td rowspan="6">Windows Server 2019</td><td>NNT CIS Microsoft Windows Server 2019 Benchmark - Level 1 Domain Controller</td><td>3.0.1</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2019 Benchmark - Level 1 Member Server</td><td>3.0.1</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2019 Benchmark - Level 2 Domain Controller</td><td>3.0.1</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2019 Benchmark - Level 2 Member Server</td><td>3.0.1</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2019 Benchmark - NxGen Security - Domain Controller</td><td>3.0.1</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2019 Benchmark - NxGen Security - Member Server</td><td>3.0.1</td></tr>
-    <tr><td rowspan="6">Windows Server 2025</td><td>NNT CIS Microsoft Windows Server 2025 Benchmark - Level 1 Domain Controller</td><td>1.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2025 Benchmark - Level 1 Member Server</td><td>1.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2025 Benchmark - Level 2 Domain Controller</td><td>1.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2025 Benchmark - Level 2 Member Server</td><td>1.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2025 Benchmark - NxGen Security - Domain Controller</td><td>1.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Windows Server 2025 Benchmark - NxGen Security - Member Server</td><td>1.0.0</td></tr>
+    <!-- vale Netwrix.FirstPerson = NO -->
+    <tr><td>NNT CIS Microsoft Windows Server 2016 STIG Benchmark - DC Severity CAT I</td><td>4.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2016 STIG Benchmark - DC Severity CAT II</td><td>4.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2016 STIG Benchmark - DC Severity CAT III</td><td>4.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2016 STIG Benchmark - MS Severity CAT I</td><td>4.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2016 STIG Benchmark - MS Severity CAT II</td><td>4.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2016 STIG Benchmark - MS Severity CAT III</td><td>4.0.0</td></tr>
+    <!-- vale Netwrix.FirstPerson = YES -->
+    <tr><td rowspan="6">Windows Server 2019</td><td>NNT CIS Microsoft Windows Server 2019 Benchmark - Level 1 Domain Controller</td><td>5.0.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2019 Benchmark - Level 1 Member Server</td><td>5.0.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2019 Benchmark - Level 2 Domain Controller</td><td>5.0.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2019 Benchmark - Level 2 Member Server</td><td>5.0.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2019 Benchmark - NxGen Security - Domain Controller</td><td>5.0.0</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2019 Benchmark - NxGen Security - Member Server</td><td>5.0.0</td></tr>
+    <tr><td rowspan="6">Windows Server 2025</td><td>NNT CIS Microsoft Windows Server 2025 Benchmark - Level 1 Domain Controller</td><td>2.1.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2025 Benchmark - Level 1 Member Server</td><td>2.1.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2025 Benchmark - Level 2 Domain Controller</td><td>2.1.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2025 Benchmark - Level 2 Member Server</td><td>2.1.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2025 Benchmark - NxGen Security - Domain Controller</td><td>2.1.1</td></tr>
+    <tr><td>NNT CIS Microsoft Windows Server 2025 Benchmark - NxGen Security - Member Server</td><td>2.1.1</td></tr>
     <tr><td rowspan="1">Windows XP</td><td>NNT CIS Microsoft Windows XP Benchmark</td><td>3.1.0.4</td></tr>
   </tbody>
 </table>
+
+:::note
+In the Windows Server 2016 STIG template names, `DC` means domain controller and `MS` means member
+server. `CAT I`, `CAT II`, and `CAT III` are the severity categories that the Defense Information
+Systems Agency (DISA) assigns to Security Technical Implementation Guide (STIG) rules. `CAT I` is
+the most severe.
+:::
 
 #### Linux
 
@@ -290,8 +341,8 @@ Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Ve
   <tbody>
     <tr><td rowspan="2">Amazon Linux 2</td><td>NNT CIS Amazon Linux 2 Benchmark - Level 1</td><td>1.0.0</td></tr>
     <tr><td>NNT CIS Amazon Linux 2 Benchmark - Level 2</td><td>1.0.0</td></tr>
-    <tr><td rowspan="2">Amazon Linux Server 2023</td><td>NNT CIS Amazon Linux 2023 Server Benchmark - Level 1</td><td>1.0.0</td></tr>
-    <tr><td>NNT CIS Amazon Linux 2023 Server Benchmark - Level 2</td><td>1.0.0.1</td></tr>
+    <tr><td rowspan="2">Amazon Linux Server 2023</td><td>NNT CIS Amazon Linux 2023 Server Benchmark - Level 1</td><td>2.0.0</td></tr>
+    <tr><td>NNT CIS Amazon Linux 2023 Server Benchmark - Level 2</td><td>2.0.0</td></tr>
     <tr><td rowspan="2">CentOS Linux Server 6</td><td>NNT CIS CentOS Linux 6 Server Benchmark - Level 1</td><td>2.0.2.2</td></tr>
     <tr><td>NNT CIS CentOS Linux 6 Server Benchmark - Level 2</td><td>2.0.2.2</td></tr>
     <tr><td rowspan="2">CentOS Linux Workstation 6</td><td>NNT CIS CentOS Linux 6 Workstation Benchmark - Level 1</td><td>2.0.2.2</td></tr>
@@ -308,12 +359,12 @@ Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Ve
     <tr><td>NNT CIS Debian Linux 10 Server Benchmark - Level 2</td><td>1.0.0.2</td></tr>
     <tr><td rowspan="2">Debian Linux Workstation 10</td><td>NNT CIS Debian Linux 10 Workstation Benchmark - Level 1</td><td>1.0.0.2</td></tr>
     <tr><td>NNT CIS Debian Linux 10 Workstation Benchmark - Level 2</td><td>1.0.0.2</td></tr>
-    <tr><td rowspan="2">Debian Linux 8</td><td>NNT CIS Debian Linux 8 Benchmark - Level 1</td><td>1.0.0.3</td></tr>
-    <tr><td>NNT CIS Debian Linux 8 Benchmark - Level 2</td><td>1.0.0.3</td></tr>
-    <tr><td rowspan="2">Debian Linux Server 8</td><td>NNT CIS Debian Linux 8 Server Benchmark - Level 1</td><td>2.0.1.2</td></tr>
-    <tr><td>NNT CIS Debian Linux 8 Server Benchmark - Level 2</td><td>2.0.1.2</td></tr>
-    <tr><td rowspan="2">Debian Linux Workstation 8</td><td>NNT CIS Debian Linux 8 Workstation Benchmark - Level 1</td><td>2.0.1.2</td></tr>
-    <tr><td>NNT CIS Debian Linux 8 Workstation Benchmark - Level 2</td><td>2.0.1.2</td></tr>
+    <tr><td rowspan="2">Debian Linux 8</td><td>NNT CIS Debian Linux 8 Benchmark - Level 1</td><td>2.0.2</td></tr>
+    <tr><td>NNT CIS Debian Linux 8 Benchmark - Level 2</td><td>2.0.2</td></tr>
+    <tr><td rowspan="2">Debian Linux Server 8</td><td>NNT CIS Debian Linux 8 Server Benchmark - Level 1</td><td>2.0.2</td></tr>
+    <tr><td>NNT CIS Debian Linux 8 Server Benchmark - Level 2</td><td>2.0.2</td></tr>
+    <tr><td rowspan="2">Debian Linux Workstation 8</td><td>NNT CIS Debian Linux 8 Workstation Benchmark - Level 1</td><td>2.0.2</td></tr>
+    <tr><td>NNT CIS Debian Linux 8 Workstation Benchmark - Level 2</td><td>2.0.2</td></tr>
     <tr><td rowspan="2">Debian Linux Server 9</td><td>NNT CIS Debian Linux 9 Server Benchmark - Level 1</td><td>1.0.1.2</td></tr>
     <tr><td>NNT CIS Debian Linux 9 Server Benchmark - Level 2</td><td>1.0.1.2</td></tr>
     <tr><td rowspan="2">Debian Linux Workstation 9</td><td>NNT CIS Debian Linux 9 Workstation Benchmark - Level 1</td><td>1.0.1.2</td></tr>
@@ -326,19 +377,19 @@ Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Ve
     <tr><td>NNT CIS Oracle Linux 7 Server Benchmark - Level 2</td><td>2.0.0.2</td></tr>
     <tr><td rowspan="2">Oracle Linux Workstation 7</td><td>NNT CIS Oracle Linux 7 Workstation Benchmark - Level 1</td><td>2.0.0.2</td></tr>
     <tr><td>NNT CIS Oracle Linux 7 Workstation Benchmark - Level 2</td><td>2.0.0.2</td></tr>
-    <tr><td rowspan="2">Oracle Linux Server 8</td><td>NNT CIS Oracle Linux 8 Server Benchmark - Level 1</td><td>3.0.0</td></tr>
-    <tr><td>NNT CIS Oracle Linux 8 Server Benchmark - Level 2</td><td>3.0.0</td></tr>
-    <tr><td rowspan="2">Oracle Linux Workstation 8</td><td>NNT CIS Oracle Linux 8 Workstation Benchmark - Level 1</td><td>3.0.0</td></tr>
-    <tr><td>NNT CIS Oracle Linux 8 Workstation Benchmark - Level 2</td><td>3.0.0</td></tr>
-    <tr><td rowspan="2">Oracle Solaris 10</td><td>NNT CIS Oracle Solaris 10 Benchmark - Level 1</td><td>5.1.0.5</td></tr>
-    <tr><td>NNT CIS Oracle Solaris 10 Benchmark - Level 2</td><td>5.1.0.5</td></tr>
+    <tr><td rowspan="2">Oracle Linux Server 8</td><td>NNT CIS Oracle Linux 8 Server Benchmark - Level 1</td><td>4.0.0</td></tr>
+    <tr><td>NNT CIS Oracle Linux 8 Server Benchmark - Level 2</td><td>4.0.0</td></tr>
+    <tr><td rowspan="2">Oracle Linux Workstation 8</td><td>NNT CIS Oracle Linux 8 Workstation Benchmark - Level 1</td><td>4.0.0</td></tr>
+    <tr><td>NNT CIS Oracle Linux 8 Workstation Benchmark - Level 2</td><td>4.0.0</td></tr>
+    <tr><td rowspan="2">Oracle Solaris 10</td><td>NNT CIS Oracle Solaris 10 Benchmark - Level 1</td><td>5.2.0</td></tr>
+    <tr><td>NNT CIS Oracle Solaris 10 Benchmark - Level 2</td><td>5.2.0</td></tr>
     <tr><td rowspan="2">Oracle Solaris 11</td><td>NNT CIS Oracle Solaris 11 Benchmark - Level 1</td><td>1.1.0.5</td></tr>
     <tr><td>NNT CIS Oracle Solaris 11 Benchmark - Level 2</td><td>1.1.0.5</td></tr>
     <tr><td rowspan="2">Red Hat Enterprise Linux Server 10</td><td>NNT CIS Red Hat Enterprise Linux 10 Server Benchmark - Level 1</td><td>1.0.1</td></tr>
     <tr><td>NNT CIS Red Hat Enterprise Linux 10 Server Benchmark - Level 2</td><td>1.0.1</td></tr>
     <tr><td rowspan="2">Red Hat Enterprise Linux Workstation 10</td><td>NNT CIS Red Hat Enterprise Linux 10 Workstation Benchmark - Level 1</td><td>1.0.1</td></tr>
     <tr><td>NNT CIS Red Hat Enterprise Linux 10 Workstation Benchmark - Level 2</td><td>1.0.1</td></tr>
-    <tr><td rowspan="2">Red Hat Enterprise Linux 5</td><td>NNT CIS Red Hat Enterprise Linux 5 Benchmark - Level 1</td><td>2.2.0.2</td></tr>
+    <tr><td rowspan="2">Red Hat Enterprise Linux 5</td><td>NNT CIS Red Hat Enterprise Linux 5 Benchmark - Level 1</td><td>2.2.1</td></tr>
     <tr><td>NNT CIS Red Hat Enterprise Linux 5 Benchmark - Level 2</td><td>2.2.0.2</td></tr>
     <tr><td rowspan="2">Red Hat Enterprise Linux Server 6</td><td>NNT CIS Red Hat Enterprise Linux 6 Server Benchmark - Level 1</td><td>2.0.2.2</td></tr>
     <tr><td>NNT CIS Red Hat Enterprise Linux 6 Server Benchmark - Level 2</td><td>2.0.2.2</td></tr>
@@ -348,26 +399,26 @@ Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Ve
     <tr><td>NNT CIS Red Hat Enterprise Linux 7 Server Benchmark - Level 2</td><td>2.2.0.3</td></tr>
     <tr><td rowspan="2">Red Hat Enterprise Linux Workstation 7</td><td>NNT CIS Red Hat Enterprise Linux 7 Workstation Benchmark - Level 1</td><td>2.2.0.3</td></tr>
     <tr><td>NNT CIS Red Hat Enterprise Linux 7 Workstation Benchmark - Level 2</td><td>2.2.0.3</td></tr>
-    <tr><td rowspan="2">Red Hat Enterprise Linux Server 8</td><td>NNT CIS Red Hat Enterprise Linux 8 Server Benchmark - Level 1</td><td>1.0.0.2</td></tr>
-    <tr><td>NNT CIS Red Hat Enterprise Linux 8 Server Benchmark - Level 2</td><td>1.0.0.2</td></tr>
-    <tr><td rowspan="2">Red Hat Enterprise Linux Workstation 8</td><td>NNT CIS Red Hat Enterprise Linux 8 Workstation Benchmark - Level 1</td><td>1.0.0.2</td></tr>
-    <tr><td>NNT CIS Red Hat Enterprise Linux 8 Workstation Benchmark - Level 2</td><td>1.0.0.2</td></tr>
-    <tr><td rowspan="2">Red Hat Enterprise Linux Server 9</td><td>NNT CIS Red Hat Enterprise Linux 9 Server Benchmark - Level 1</td><td>2.0.0</td></tr>
-    <tr><td>NNT CIS Red Hat Enterprise Linux 9 Server Benchmark - Level 2</td><td>2.0.0</td></tr>
-    <tr><td rowspan="2">Red Hat Enterprise Linux Workstation 9</td><td>NNT CIS Red Hat Enterprise Linux 9 Workstation Benchmark - Level 1</td><td>2.0.0</td></tr>
-    <tr><td>NNT CIS Red Hat Enterprise Linux 9 Workstation Benchmark - Level 2</td><td>2.0.0</td></tr>
-    <tr><td rowspan="2">Rocky Linux Server 8</td><td>NNT CIS Rocky Linux 8 Server Benchmark - Level 1</td><td>1.0.0</td></tr>
-    <tr><td>NNT CIS Rocky Linux 8 Server Benchmark - Level 2</td><td>1.0.0</td></tr>
-    <tr><td rowspan="2">Rocky Linux Workstation 8</td><td>NNT CIS Rocky Linux 8 Workstation Benchmark - Level 1</td><td>1.0.0</td></tr>
-    <tr><td>NNT CIS Rocky Linux 8 Workstation Benchmark - Level 2</td><td>1.0.0</td></tr>
+    <tr><td rowspan="2">Red Hat Enterprise Linux Server 8</td><td>NNT CIS Red Hat Enterprise Linux 8 Server Benchmark - Level 1</td><td>4.0.0</td></tr>
+    <tr><td>NNT CIS Red Hat Enterprise Linux 8 Server Benchmark - Level 2</td><td>4.0.0</td></tr>
+    <tr><td rowspan="2">Red Hat Enterprise Linux Workstation 8</td><td>NNT CIS Red Hat Enterprise Linux 8 Workstation Benchmark - Level 1</td><td>4.0.0</td></tr>
+    <tr><td>NNT CIS Red Hat Enterprise Linux 8 Workstation Benchmark - Level 2</td><td>4.0.0</td></tr>
+    <tr><td rowspan="2">Red Hat Enterprise Linux Server 9</td><td>NNT CIS Red Hat Enterprise Linux 9 Server Benchmark - Level 1</td><td>3.0.0</td></tr>
+    <tr><td>NNT CIS Red Hat Enterprise Linux 9 Server Benchmark - Level 2</td><td>3.0.0</td></tr>
+    <tr><td rowspan="2">Red Hat Enterprise Linux Workstation 9</td><td>NNT CIS Red Hat Enterprise Linux 9 Workstation Benchmark - Level 1</td><td>3.0.0</td></tr>
+    <tr><td>NNT CIS Red Hat Enterprise Linux 9 Workstation Benchmark - Level 2</td><td>3.0.0</td></tr>
+    <tr><td rowspan="2">Rocky Linux Server 8</td><td>NNT CIS Rocky Linux 8 Server Benchmark - Level 1</td><td>3.0.0</td></tr>
+    <tr><td>NNT CIS Rocky Linux 8 Server Benchmark - Level 2</td><td>3.0.0</td></tr>
+    <tr><td rowspan="2">Rocky Linux Workstation 8</td><td>NNT CIS Rocky Linux 8 Workstation Benchmark - Level 1</td><td>3.0.0</td></tr>
+    <tr><td>NNT CIS Rocky Linux 8 Workstation Benchmark - Level 2</td><td>3.0.0</td></tr>
     <tr><td rowspan="2">SUSE Linux Enterprise Server 12</td><td>NNT CIS SUSE Linux Enterprise 12 Server Benchmark - Level 1</td><td>2.0.0.3</td></tr>
     <tr><td>NNT CIS SUSE Linux Enterprise 12 Server Benchmark - Level 2</td><td>2.0.0.3</td></tr>
     <tr><td rowspan="2">SUSE Linux Enterprise Workstation 12</td><td>NNT CIS SUSE Linux Enterprise 12 Workstation Benchmark - Level 1</td><td>2.0.0.3</td></tr>
     <tr><td>NNT CIS SUSE Linux Enterprise 12 Workstation Benchmark - Level 2</td><td>2.0.0.3</td></tr>
-    <tr><td rowspan="2">SUSE Linux Enterprise Server 15</td><td>NNT CIS SUSE Linux Enterprise Linux 15 Server Benchmark - Level 1</td><td>2.0.1</td></tr>
-    <tr><td>NNT CIS SUSE Linux Enterprise Linux 15 Server Benchmark - Level 2</td><td>2.0.1</td></tr>
-    <tr><td rowspan="2">SUSE Linux Enterprise Workstation 15</td><td>NNT CIS SUSE Linux Enterprise Linux 15 Workstation Benchmark - Level 1</td><td>2.0.1</td></tr>
-    <tr><td>NNT CIS SUSE Linux Enterprise Linux 15 Workstation Benchmark - Level 2</td><td>2.0.1</td></tr>
+    <tr><td rowspan="2">SUSE Linux Enterprise Server 15</td><td>NNT CIS SUSE Linux Enterprise Linux 15 Server Benchmark - Level 1</td><td>3.0.0</td></tr>
+    <tr><td>NNT CIS SUSE Linux Enterprise Linux 15 Server Benchmark - Level 2</td><td>3.0.0</td></tr>
+    <tr><td rowspan="2">SUSE Linux Enterprise Workstation 15</td><td>NNT CIS SUSE Linux Enterprise Linux 15 Workstation Benchmark - Level 1</td><td>3.0.0</td></tr>
+    <tr><td>NNT CIS SUSE Linux Enterprise Linux 15 Workstation Benchmark - Level 2</td><td>3.0.0</td></tr>
     <tr><td rowspan="2">SUSE Linux Enterprise Server 11</td><td>NNT CIS SUSE Linux Enterprise Server 11 Benchmark - Level 1</td><td>1.0.0.2</td></tr>
     <tr><td>NNT CIS SUSE Linux Enterprise Server 11 Benchmark - Level 2</td><td>1.0.0.2</td></tr>
     <tr><td rowspan="2">Ubuntu 12.04</td><td>NNT CIS Ubuntu 12.04 - Level 1</td><td>1.0.0.2</td></tr>
@@ -384,18 +435,18 @@ Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Ve
     <tr><td>NNT CIS Ubuntu Linux 18.04 LTS  Server Benchmark - Level 2</td><td>1.0.0.3</td></tr>
     <tr><td rowspan="2">Ubuntu Linux LTS Workstation 18.04</td><td>NNT CIS Ubuntu Linux 18.04 LTS  Workstation Benchmark - Level 1</td><td>1.0.0.3</td></tr>
     <tr><td>NNT CIS Ubuntu Linux 18.04 LTS  Workstation Benchmark - Level 2</td><td>1.0.0.3</td></tr>
-    <tr><td rowspan="2">Ubuntu Linux LTS Server 20.04</td><td>NNT CIS Ubuntu Linux 20.04 LTS  Server Benchmark - Level 1</td><td>1.1.0</td></tr>
-    <tr><td>NNT CIS Ubuntu Linux 20.04 LTS  Server Benchmark - Level 2</td><td>1.1.0</td></tr>
-    <tr><td rowspan="2">Ubuntu Linux LTS Workstation 20.04</td><td>NNT CIS Ubuntu Linux 20.04 LTS Workstation Benchmark - Level 1</td><td>1.1.0</td></tr>
-    <tr><td>NNT CIS Ubuntu Linux 20.04 LTS Workstation Benchmark - Level 2</td><td>1.1.0</td></tr>
+    <tr><td rowspan="2">Ubuntu Linux LTS Server 20.04</td><td>NNT CIS Ubuntu Linux 20.04 LTS  Server Benchmark - Level 1</td><td>3.0.0</td></tr>
+    <tr><td>NNT CIS Ubuntu Linux 20.04 LTS  Server Benchmark - Level 2</td><td>3.0.0</td></tr>
+    <tr><td rowspan="2">Ubuntu Linux LTS Workstation 20.04</td><td>NNT CIS Ubuntu Linux 20.04 LTS Workstation Benchmark - Level 1</td><td>3.0.0</td></tr>
+    <tr><td>NNT CIS Ubuntu Linux 20.04 LTS Workstation Benchmark - Level 2</td><td>3.0.0</td></tr>
     <tr><td rowspan="2">Ubuntu Linux LTS Server 22.04</td><td>NNT CIS Ubuntu Linux 22.04 LTS Server Benchmark - Level 1</td><td>3.0.0</td></tr>
     <tr><td>NNT CIS Ubuntu Linux 22.04 LTS Server Benchmark - Level 2</td><td>3.0.0</td></tr>
     <tr><td rowspan="2">Ubuntu Linux LTS Workstation 22.04</td><td>NNT CIS Ubuntu Linux 22.04 LTS Workstation Benchmark - Level 1</td><td>3.0.0</td></tr>
     <tr><td>NNT CIS Ubuntu Linux 22.04 LTS Workstation Benchmark - Level 2</td><td>3.0.0</td></tr>
-    <tr><td rowspan="2">Ubuntu Linux LTS Server 24.04</td><td>NNT CIS Ubuntu Linux 24.04 LTS  Server Benchmark - Level 1</td><td>1.0.0</td></tr>
-    <tr><td>NNT CIS Ubuntu Linux 24.04 LTS  Server Benchmark - Level 2</td><td>1.0.0</td></tr>
-    <tr><td rowspan="2">Ubuntu Linux LTS Workstation 24.04</td><td>NNT CIS Ubuntu Linux 24.04 LTS  Workstation Benchmark - Level 1</td><td>1.0.0</td></tr>
-    <tr><td>NNT CIS Ubuntu Linux 24.04 LTS  Workstation Benchmark - Level 2</td><td>1.0.0</td></tr>
+    <tr><td rowspan="2">Ubuntu Linux LTS Server 24.04</td><td>NNT CIS Ubuntu Linux 24.04 LTS  Server Benchmark - Level 1</td><td>2.0.0</td></tr>
+    <tr><td>NNT CIS Ubuntu Linux 24.04 LTS  Server Benchmark - Level 2</td><td>2.0.0</td></tr>
+    <tr><td rowspan="2">Ubuntu Linux LTS Workstation 24.04</td><td>NNT CIS Ubuntu Linux 24.04 LTS  Workstation Benchmark - Level 1</td><td>2.0.0</td></tr>
+    <tr><td>NNT CIS Ubuntu Linux 24.04 LTS  Workstation Benchmark - Level 2</td><td>2.0.0</td></tr>
   </tbody>
 </table>
 
@@ -413,28 +464,52 @@ Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Ve
     <tr><td>NNT CIS Microsoft SQL Server 2016 Benchmark - Level 1 - Database Engine </td><td>1.4.0</td></tr>
     <tr><td>NNT CIS Microsoft SQL Server 2016 Benchmark - Level 1 - Windows</td><td>1.4.0</td></tr>
     <tr><td>NNT CIS Microsoft SQL Server 2016 Benchmark - Level 2 - Database Engine</td><td>1.4.0</td></tr>
-    <tr><td rowspan="3">Microsoft SQL Server 2017</td><td>NNT CIS Microsoft SQL Server 2017 Benchmark - Level 1 - AWS RDS</td><td>1.2.0</td></tr>
-    <tr><td>NNT CIS Microsoft SQL Server 2017 Benchmark - Level 1 - Database Engine </td><td>1.2.0</td></tr>
-    <tr><td>NNT CIS Microsoft SQL Server 2017 Benchmark - Level 1 - Windows</td><td>1.2.0</td></tr>
-    <tr><td rowspan="4">Microsoft SQL Server 2019</td><td>NNT CIS Microsoft SQL Server 2019 Benchmark - Level 1 - AWS RDS</td><td>1.5.2</td></tr>
-    <tr><td>NNT CIS Microsoft SQL Server 2019 Benchmark - Level 1 - Database Engine</td><td>1.5.2</td></tr>
-    <tr><td>NNT CIS Microsoft SQL Server 2019 Benchmark - Level 1 - Windows</td><td>1.5.2</td></tr>
-    <tr><td>NNT CIS Microsoft SQL Server 2019 Benchmark - Level 2 - Database Engine</td><td>1.5.2</td></tr>
-    <tr><td rowspan="4">Microsoft SQL Server 2022</td><td>NNT CIS Microsoft SQL Server 2022 Benchmark - Level 1 - AWS RDS</td><td>1.1.0</td></tr>
-    <tr><td>NNT CIS Microsoft SQL Server 2022 Benchmark - Level 1 - Database Engine</td><td>1.1.0</td></tr>
-    <tr><td>NNT CIS Microsoft SQL Server 2022 Benchmark - Level 1 - Windows</td><td>1.1.0</td></tr>
-    <tr><td>NNT CIS Microsoft SQL Server 2022 Benchmark - Level 2 - Database Engine</td><td>1.1.0</td></tr>
-    <tr><td rowspan="6">Oracle Database 12c</td><td>NNT CIS Oracle Database 12c Benchmark - Level 1 - Linux Host OS using Traditional Auditing</td><td>3.0.0</td></tr>
+    <tr><td rowspan="3">Microsoft SQL Server 2017</td><td>NNT CIS Microsoft SQL Server 2017 Benchmark - Level 1 - AWS RDS</td><td>1.3.1</td></tr>
+    <tr><td>NNT CIS Microsoft SQL Server 2017 Benchmark - Level 1 - Database Engine </td><td>1.3.1</td></tr>
+    <tr><td>NNT CIS Microsoft SQL Server 2017 Benchmark - Level 1 - Windows</td><td>1.3.0</td></tr>
+    <tr><td rowspan="4">Microsoft SQL Server 2019</td><td>NNT CIS Microsoft SQL Server 2019 Benchmark - Level 1 - AWS RDS</td><td>1.6.2</td></tr>
+    <tr><td>NNT CIS Microsoft SQL Server 2019 Benchmark - Level 1 - Database Engine</td><td>1.6.2</td></tr>
+    <tr><td>NNT CIS Microsoft SQL Server 2019 Benchmark - Level 1 - Windows</td><td>1.6.0</td></tr>
+    <tr><td>NNT CIS Microsoft SQL Server 2019 Benchmark - Level 2 - Database Engine</td><td>1.6.2</td></tr>
+    <tr><td rowspan="4">Microsoft SQL Server 2022</td><td>NNT CIS Microsoft SQL Server 2022 Benchmark - Level 1 - AWS RDS</td><td>1.3.2</td></tr>
+    <tr><td>NNT CIS Microsoft SQL Server 2022 Benchmark - Level 1 - Database Engine</td><td>1.3.2</td></tr>
+    <tr><td>NNT CIS Microsoft SQL Server 2022 Benchmark - Level 1 - Windows</td><td>1.3.0</td></tr>
+    <tr><td>NNT CIS Microsoft SQL Server 2022 Benchmark - Level 2 - Database Engine</td><td>1.3.2</td></tr>
+    <tr><td rowspan="8">Oracle Database 12c</td><td>NNT CIS Oracle Database 12c Benchmark - Level 1 - Linux Host OS using Traditional Auditing</td><td>3.0.0</td></tr>
     <tr><td>NNT CIS Oracle Database 12c Benchmark - Level 1 - Linux Host OS using Unified Auditing</td><td>3.0.0</td></tr>
     <tr><td>NNT CIS Oracle Database 12c Benchmark - Level 1 - RDBMS using Traditional Auditing</td><td>3.0.0</td></tr>
     <tr><td>NNT CIS Oracle Database 12c Benchmark - Level 1 - RDBMS using Unified Auditing</td><td>3.0.2</td></tr>
     <tr><td>NNT CIS Oracle Database 12c Benchmark - Level 1 - Windows Server Host OS using Traditional Auditing</td><td>3.0.0</td></tr>
     <tr><td>NNT CIS Oracle Database 12c Benchmark - Level 1 - Windows Server Host OS using Unified Auditing</td><td>3.0.0</td></tr>
-    <tr><td rowspan="3">Oracle Database 19c</td><td>NNT CIS Oracle Database 19c - Level 1 - RDBMS</td><td>2.0.0</td></tr>
-    <tr><td>NNT CIS Oracle Database 19c - Level 1 - RDBMS On Host OS - Windows</td><td>2.0.0</td></tr>
-    <tr><td>NNT CIS Oracle Database 19c - Level 1 - RDBMS On Host OS - Linux</td><td>2.0.0</td></tr>
+    <tr><td>NNT CIS Oracle Database 12c Benchmark - Linux</td><td>1.2.0.2</td></tr>
+    <tr><td>NNT CIS Oracle Database 12c Benchmark - Windows</td><td>1.2.0.2</td></tr>
+    <tr><td rowspan="9">Oracle Database 19c</td><td>NNT CIS Oracle Database 19c - Level 1 - RDBMS</td><td>2.0.1</td></tr>
+    <tr><td>NNT CIS Oracle Database 19c - Level 1 - RDBMS On Host OS - Windows</td><td>2.0.1</td></tr>
+    <tr><td>NNT CIS Oracle Database 19c - Level 1 - RDBMS On Host OS - Linux</td><td>2.0.1</td></tr>
+    <tr><td>NNT CIS Oracle Database 19c Benchmark - Level 1 - Linux Host OS using Traditional Auditing</td><td>2.0.2</td></tr>
+    <tr><td>NNT CIS Oracle Database 19c Benchmark - Level 1 - Linux Host OS using Unified Auditing</td><td>2.0.2</td></tr>
+    <tr><td>NNT CIS Oracle Database 19c Benchmark - Level 1 - RDBMS using Traditional Auditing</td><td>2.0.2</td></tr>
+    <tr><td>NNT CIS Oracle Database 19c Benchmark - Level 1 - RDBMS using Unified Auditing</td><td>2.0.2</td></tr>
+    <tr><td>NNT CIS Oracle Database 19c Benchmark - Level 1 - Windows Server Host OS using Traditional Auditing</td><td>2.0.2</td></tr>
+    <tr><td>NNT CIS Oracle Database 19c Benchmark - Level 1 - Windows Server Host OS using Unified Auditing</td><td>2.0.2</td></tr>
   </tbody>
 </table>
+
+:::note
+Oracle Database template names show what each template checks:
+
+- `RDBMS` templates check the relational database management system (RDBMS) itself. `Host OS`
+  and `RDBMS On Host OS` templates check Oracle settings on the Linux or Windows host, such as
+  listener settings.
+- `Traditional Auditing` and `Unified Auditing` refer to the Oracle auditing mode. To check the
+  mode, run `SELECT VALUE FROM V$OPTION WHERE PARAMETER = 'Unified Auditing';` in a SQL client such
+  as SQL\*Plus. `TRUE` means that the database uses only unified auditing, so choose a
+  `Unified Auditing` template. `FALSE` means that traditional auditing is still available. In that
+  case, choose a `Unified Auditing` template if you audit with unified audit policies, or a
+  `Traditional Auditing` template if you audit with the `AUDIT_TRAIL` parameter.
+- The Oracle Database 12c templates named only `Linux` or `Windows` are based on an earlier CIS
+  benchmark than the 12c templates that name an auditing mode.
+:::
 
 #### Network Devices
 
@@ -446,12 +521,12 @@ Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Ve
     <tr><td rowspan="3">F5</td><td>F5 Networks Compliance Report</td><td>1.0.0</td></tr>
     <tr><td>NNT CIS F5 Networks Benchmark - Level 1</td><td>1.0.0</td></tr>
     <tr><td>NNT CIS F5 Networks Benchmark - Level 2</td><td>1.0.0</td></tr>
-    <tr><td rowspan="2">Fortigate 7.4.x</td><td>NNT CIS Fortigate 7.4.x Benchmark - Level 1</td><td>1.0.1</td></tr>
-    <tr><td>NNT CIS Fortigate 7.4.x Benchmark - Level 2</td><td>1.0.1</td></tr>
-    <tr><td rowspan="2">Palo Alto Firewall 11</td><td>NNT CIS Palo Alto Firewall 11 Benchmark - Level 1</td><td>1.1.0.1</td></tr>
-    <tr><td>NNT CIS Palo Alto Firewall 11 Benchmark - Level 2</td><td>1.1.0.1</td></tr>
-    <tr><td rowspan="2">Fortigate 7.0.x</td><td>NNT Fortigate 7.0.x Benchmark - Level 1</td><td>1.3.0</td></tr>
-    <tr><td>NNT Fortigate 7.0.x Benchmark - Level 2</td><td>1.3.0</td></tr>
+    <tr><td rowspan="2">Fortigate 7.4.x</td><td>NNT CIS Fortigate 7.4.x Benchmark - Level 1</td><td>1.0.2</td></tr>
+    <tr><td>NNT CIS Fortigate 7.4.x Benchmark - Level 2</td><td>1.0.2</td></tr>
+    <tr><td rowspan="2">Palo Alto Firewall 11</td><td>NNT CIS Palo Alto Firewall 11 Benchmark - Level 1</td><td>1.2.1</td></tr>
+    <tr><td>NNT CIS Palo Alto Firewall 11 Benchmark - Level 2</td><td>1.2.1</td></tr>
+    <tr><td rowspan="2">Fortigate 7.0.x</td><td>NNT Fortigate 7.0.x Benchmark - Level 1</td><td>1.4.1</td></tr>
+    <tr><td>NNT Fortigate 7.0.x Benchmark - Level 2</td><td>1.4.1</td></tr>
     <tr><td rowspan="2">Juniper OS</td><td>NNT Juniper OS - Level 1</td><td>2.1.0</td></tr>
     <tr><td>NNT Juniper OS - Level 2</td><td>2.1.0</td></tr>
   </tbody>
@@ -464,7 +539,7 @@ Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Ve
     <tr><th>Device</th><th>Template</th><th>CIS Version</th></tr>
   </thead>
   <tbody>
-    <tr><td rowspan="1">Cisco Firewall</td><td>NNT CIS Cisco Firewall Benchmark</td><td>3.0.2.2</td></tr>
+    <tr><td rowspan="1">Cisco Firewall</td><td>NNT CIS Cisco Firewall Benchmark</td><td>4.1.0</td></tr>
     <tr><td rowspan="2">Cisco IOS 12</td><td>NNT CIS Cisco IOS 12 - Level 1</td><td>4.0.0.2</td></tr>
     <tr><td>NNT CIS Cisco IOS 12 - Level 2</td><td>4.0.0.2</td></tr>
     <tr><td rowspan="2">Cisco IOS 15</td><td>NNT CIS Cisco IOS 15 - Level 1</td><td>4.1.1</td></tr>
@@ -473,10 +548,10 @@ Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Ve
     <tr><td>NNT CIS Cisco IOS 16 - Level 2</td><td>2.0.0</td></tr>
     <tr><td rowspan="2">Cisco IOS 17.x</td><td>NNT CIS Cisco IOS 17.x - Level 1</td><td>2.0.0</td></tr>
     <tr><td>NNT CIS Cisco IOS 17.x - Level 2</td><td>2.0.0</td></tr>
-    <tr><td rowspan="2">Cisco IOS XE 17.x</td><td>NNT CIS Cisco IOS XE 17.x - Level 1</td><td>2.2.1</td></tr>
-    <tr><td>NNT CIS Cisco IOS XE 17.x - Level 2</td><td>2.2.1</td></tr>
-    <tr><td rowspan="2">Cisco NX-OS</td><td>NNT CIS Cisco NX-OS - Level 1</td><td>1.2.0</td></tr>
-    <tr><td>NNT CIS Cisco NX-OS - Level 2</td><td>1.2.0</td></tr>
+    <tr><td rowspan="2">Cisco IOS XE 17.x</td><td>NNT CIS Cisco IOS XE 17.x - Level 1</td><td>2.2.2</td></tr>
+    <tr><td>NNT CIS Cisco IOS XE 17.x - Level 2</td><td>2.2.2</td></tr>
+    <tr><td rowspan="2">Cisco NX-OS</td><td>NNT CIS Cisco NX-OS - Level 1</td><td>1.2.1</td></tr>
+    <tr><td>NNT CIS Cisco NX-OS - Level 2</td><td>1.2.1</td></tr>
   </tbody>
 </table>
 
@@ -489,6 +564,8 @@ Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Ve
   <tbody>
     <tr><td rowspan="2">IBM AIX 5.3-6.1</td><td>NNT CIS IBM AIX 5.3-6.1 Benchmark - Level 1</td><td>1.1.0.2</td></tr>
     <tr><td>NNT CIS IBM AIX 5.3-6.1 Benchmark - Level 2</td><td>1.1.0.2</td></tr>
+    <tr><td rowspan="2">IBM AIX 7.1</td><td>NNT CIS IBM AIX 7.1 Benchmark - Level 1</td><td>2.1.0</td></tr>
+    <tr><td>NNT CIS IBM AIX 7.1 Benchmark - Level 2</td><td>2.1.0</td></tr>
     <tr><td rowspan="2">IBM AIX 7.2</td><td>NNT CIS IBM AIX 7.2 Benchmark - Level 1</td><td>1.1.0</td></tr>
     <tr><td>NNT CIS IBM AIX 7.2 Benchmark - Level 2</td><td>1.1.0</td></tr>
     <tr><td rowspan="2">IBM AIX 7</td><td>NNT CIS IBM AIX 7 Benchmark - Level 1</td><td>1.2.0</td></tr>
@@ -503,8 +580,8 @@ Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Ve
     <tr><th>Operating System</th><th>Template</th><th>CIS Version</th></tr>
   </thead>
   <tbody>
-    <tr><td rowspan="2">Apple OSX 10.11</td><td>NNT CIS Apple OSX 10.11 Benchmark - Level 1</td><td>1.0.0.2</td></tr>
-    <tr><td>NNT CIS Apple OSX 10.11 Benchmark - Level 2</td><td>1.0.0.2</td></tr>
+    <tr><td rowspan="2">Apple OSX 10.11</td><td>NNT CIS Apple OSX 10.11 Benchmark - Level 1</td><td>1.1.0</td></tr>
+    <tr><td>NNT CIS Apple OSX 10.11 Benchmark - Level 2</td><td>1.1.0</td></tr>
   </tbody>
 </table>
 
@@ -520,8 +597,8 @@ Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Ve
     <tr><td rowspan="1">Microsoft Excel 2016</td><td>NNT CIS Excel 2016 Benchmark</td><td>1.0.0.2</td></tr>
     <tr><td rowspan="2">Google Chrome</td><td>NNT CIS Google Chrome Benchmark - Level 1</td><td>3.0.0</td></tr>
     <tr><td>NNT CIS Google Chrome Benchmark - Level 2</td><td>3.0.0</td></tr>
-    <tr><td rowspan="2">Microsoft Edge</td><td>NNT CIS Microsoft Edge Benchmark - Level 1</td><td>2.0.0</td></tr>
-    <tr><td>NNT CIS Microsoft Edge Benchmark - Level 2</td><td>2.0.0</td></tr>
+    <tr><td rowspan="2">Microsoft Edge</td><td>NNT CIS Microsoft Edge Benchmark - Level 1</td><td>5.0.1</td></tr>
+    <tr><td>NNT CIS Microsoft Edge Benchmark - Level 2</td><td>5.0.1</td></tr>
     <tr><td rowspan="1">Microsoft Internet Explorer 11</td><td>NNT CIS Microsoft Internet Explorer 11 Benchmark</td><td>1.0.0.2</td></tr>
     <tr><td rowspan="1">Mozilla Firefox 38 ESR</td><td>NNT CIS Mozilla Firefox 38 ESR Benchmark</td><td>1.0.0.2</td></tr>
     <tr><td rowspan="1">Microsoft Office 2013</td><td>NNT CIS Office 2013 Benchmark</td><td>1.0.0.2</td></tr>
@@ -545,16 +622,16 @@ Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Ve
     <tr><td>NNT CIS VMware ESXi 5.5 Benchmark - Level 2</td><td>1.2.0.2</td></tr>
     <tr><td rowspan="2">VMware ESXi 6.5</td><td>NNT CIS VMware ESXi 6.5 Benchmark - Level 1</td><td>1.0.0</td></tr>
     <tr><td>NNT CIS VMware ESXi 6.5 Benchmark - Level 2</td><td>1.0.0</td></tr>
-    <tr><td rowspan="4">VMware ESXi 6.7</td><td>NNT CIS VMware ESXi 6.7 Benchmark - Level 1</td><td>1.1.0</td></tr>
-    <tr><td>NNT CIS VMware ESXi 6.7 Benchmark - Level 2</td><td>1.1.0</td></tr>
+    <tr><td rowspan="4">VMware ESXi 6.7</td><td>NNT CIS VMware ESXi 6.7 Benchmark - Level 1</td><td>1.4.0</td></tr>
+    <tr><td>NNT CIS VMware ESXi 6.7 Benchmark - Level 2</td><td>1.4.0</td></tr>
     <tr><td>Netwrix CIS VMware ESXi 6.7 Benchmark v1.2.0 - Level 1</td><td>1.0.0.2</td></tr>
     <tr><td>Netwrix CIS VMware ESXi 6.7 Benchmark v1.2.0 - Level 2</td><td>1.0.0.2</td></tr>
-    <tr><td rowspan="4">VMware ESXi 7.0</td><td>NNT CIS VMware ESXi 7.0 Benchmark - Level 1</td><td>1.1.0</td></tr>
-    <tr><td>NNT CIS VMware ESXi 7.0 Benchmark - Level 2</td><td>1.1.0</td></tr>
+    <tr><td rowspan="4">VMware ESXi 7.0</td><td>NNT CIS VMware ESXi 7.0 Benchmark - Level 1</td><td>1.6.0</td></tr>
+    <tr><td>NNT CIS VMware ESXi 7.0 Benchmark - Level 2</td><td>1.6.0</td></tr>
     <tr><td>Netwrix CIS VMware ESXi 7.0 Benchmark v1.1.0 - Level 1</td><td>1.0.0.2</td></tr>
     <tr><td>Netwrix CIS VMware ESXi 7.0 Benchmark v1.1.0 - Level 2</td><td>1.0.0.2</td></tr>
-    <tr><td rowspan="2">VMware ESXi 8.0</td><td>NNT CIS VMware ESXi 8.0 Benchmark - Level 1</td><td>1.3.0</td></tr>
-    <tr><td>NNT CIS VMware ESXi 8.0 Benchmark - Level 2</td><td>1.3.0</td></tr>
+    <tr><td rowspan="2">VMware ESXi 8.0</td><td>NNT CIS VMware ESXi 8.0 Benchmark - Level 1</td><td>1.4.0</td></tr>
+    <tr><td>NNT CIS VMware ESXi 8.0 Benchmark - Level 2</td><td>1.4.0</td></tr>
   </tbody>
 </table>
 
@@ -569,8 +646,8 @@ Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Ve
     <tr><td>NNT CIS Apache HTTP Server 2.2 Benchmark - Level 2</td><td>3.6.0</td></tr>
     <tr><td rowspan="2">Apache HTTP Server 2.4</td><td>NNT CIS Apache HTTP Server 2.4 Benchmark - Level 1</td><td>2.3.0</td></tr>
     <tr><td>NNT CIS Apache HTTP Server 2.4 Benchmark - Level 2</td><td>2.3.0</td></tr>
-    <tr><td rowspan="2">Apache Tomcat 10.1</td><td>NNT CIS Apache Tomcat 10.1 Benchmark - Level 1</td><td>1.1.0.1</td></tr>
-    <tr><td>NNT CIS Apache Tomcat 10.1 Benchmark - Level 2</td><td>1.1.0.1</td></tr>
+    <tr><td rowspan="2">Apache Tomcat 10.1</td><td>NNT CIS Apache Tomcat 10.1 Benchmark - Level 1</td><td>1.2.0</td></tr>
+    <tr><td>NNT CIS Apache Tomcat 10.1 Benchmark - Level 2</td><td>1.2.0</td></tr>
     <tr><td rowspan="2">Apache Tomcat 5.5-6.0</td><td>NNT CIS Apache Tomcat 5.5-6.0 Benchmark - Level 1</td><td>1.0.0.9</td></tr>
     <tr><td>NNT CIS Apache Tomcat 5.5-6.0 Benchmark - Level 2</td><td>1.0.0.9</td></tr>
     <tr><td rowspan="2">Microsoft IIS 10</td><td>NNT CIS Microsoft IIS 10 Benchmark - Level 1</td><td>1.2.2</td></tr>
