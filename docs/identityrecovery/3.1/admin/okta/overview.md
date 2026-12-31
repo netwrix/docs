@@ -16,6 +16,14 @@ Click **Okta** in the left pane to open the Okta page.
 
 Select a tenant from the dropdown menu and expand it to view the supported object types.
 
+Identity Recovery backs up the following Okta object types:
+
+- Users
+- Groups
+- Devices
+- Applications
+- Authorization Servers
+
 The page displays the following information:
 
 - Name – The display name of the object
@@ -38,5 +46,3 @@ Rollback an Object
 
 Select and expand a tenant in the left pane and locate the object you want to rollback. Right-click
 this object and select **Rollback** on the menu. See the [Rollback Objects](/docs/identityrecovery/3.1/admin/okta/rollback.md) topic for additional information.
-
-

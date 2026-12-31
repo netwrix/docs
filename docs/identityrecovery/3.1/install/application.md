@@ -121,7 +121,11 @@ Click **Next**.
 
 **Step 10 –** On the Web Host page, specify the web host configuration for the Identity Recovery Console.
 
-- Port – Use the default port number or provide a unique one.
+- Server – The host name of the web console. The default is `localhost`. The name can contain only letters and digits; installation fails if it contains periods, hyphens, or other characters. The installer uses the Server,
+  Port, and Use HTTPS values to build the address for the **Netwrix Recovery Web Console** desktop and
+  Start menu shortcuts.
+- Port – The port for the web console. The default is 3005. Use the default port number or provide a
+  unique one.
 - Use HTTPS – To enable HTTPS encryption, select the Use HTTPS checkbox. This displays the
   Certificate section on the page. Click **Select certificate...**. The Certificates window is
   displayed.
@@ -129,8 +133,9 @@ Click **Next**.
 ![Installation Certificates Window](/images/identityrecovery/3.1/install/certificates.webp)
 
 - The Certificates window displays installed certificates on either the local machine or the current
-  user. Select the certificate you want and click **Use Selected Certificate**. This automatically
-  fills in the information for the Certificate section of the Web Host page.
+  user. Select the certificate you want and click **Use Selected Certificate**. This fills in the Subject Name, Store Name, and Location fields in the Certificate section of the Web
+  Host page. These fields are read-only. To use a different certificate, click **Select certificate...**
+  again.
 
 Click **Next**. Identity Recovery is ready to install.
 
@@ -146,3 +151,94 @@ installation is complete, click Finish to exit the wizard.
 
 The installer doesn't automatically open the Recovery Console web page after installation. The
 Recovery Console icon is located on the desktop. See the [First Launch](/docs/identityrecovery/3.1/install/firstlaunch.md) topic for the next step.
+
+## Edit web console settings after installation
+
+The installer saves the web console settings in the `appsettings.json` file in the `Web` folder of the
+installation directory. The default location is
+`C:\Program Files\Netwrix\Identity Recovery\Web\appsettings.json`. To change a setting, open the file
+in a text editor as an administrator, edit it, save it, and restart the **Netwrix Recovery Web Console**
+service.
+
+### Edit the listener endpoints
+
+The `Kestrel` section of `appsettings.json` defines the address and port that the web console listens on.
+The installer keeps one endpoint in this section, based on your choice on the Web Host page:
+
+- `Http` – Used when you don't select **Use HTTPS**. Its `Url` value is
+  `http://<server>:<port>`, for example `http://localhost:3005`.
+- `HttpsInlineCertStore` – Used when you select **Use HTTPS**. Its `Url` value is
+  `https://<server>:<port>`. Its `Certificate` section has the `Subject`, `Store`, and `Location` of the
+  certificate that secures the connection.
+
+The following example shows an HTTPS endpoint on the default port:
+
+```json
+"Kestrel": {
+  "Endpoints": {
+    "HttpsInlineCertStore": {
+      "Url": "https://<server>:3005",
+      "Certificate": {
+        "Subject": "<certificate-subject-name>",
+        "Store": "My",
+        "Location": "LocalMachine"
+      }
+    }
+  }
+}
+```
+
+To change the host name or port, edit the `Url` value. To switch from HTTP to HTTPS, replace the `Http`
+endpoint with an `HttpsInlineCertStore` endpoint like the one above. The shortcuts that the installer
+created keep the address you set during installation, so use the new address to open the Recovery Console
+after you change it.
+
+### Replace the HTTPS certificate
+
+**Step 1 –** Ensure the new certificate is in the certificate store of the Recovery Application Server
+and has an associated private key.
+
+**Step 2 –** Open `appsettings.json` and go to the `Certificate` section of the `HttpsInlineCertStore`
+endpoint.
+
+**Step 3 –** Update the `Subject`, `Store`, and `Location` values to match the new certificate.
+
+**Step 4 –** Save the file and restart the **Netwrix Recovery Web Console** service.
+
+### Configure session timeouts
+
+Two optional settings control how the Recovery Console handles an idle session. Add them at the top level
+of `appsettings.json`, next to the existing settings. Both values are in minutes.
+
+- `InactivityTimeout` – The time without mouse movement or key presses after which the Recovery Console
+  signs the user out. The default is 15 minutes. If the value isn't a whole number, the default applies.
+- `KeepAliveTimer` – How often the Recovery Console sends a keep-alive request to the web server while a
+  page is open. The default is 5 minutes. If the value isn't a whole number, the interval is 1 minute.
+
+The following example sets the sign-out time to 30 minutes and keeps the default keep-alive interval:
+
+```json
+"InactivityTimeout": 30
+```
+
+## Change the Recovery server port
+
+The Netwrix Recovery Server listens on the port you set on the Netwrix Recovery Server Configuration page
+during installation. The default is 9001. The installer saves the port in the `Port` attribute of the
+`TaskServer` element in the `TaskServer.config` file in the installation directory. If the attribute is
+empty or missing, the default applies.
+
+**Step 1 –** Stop the **Netwrix Recovery Server** service. Windows also stops the **Netwrix Recovery Web Console** service, which depends on it.
+
+**Step 2 –** Open `TaskServer.config` in a text editor as an administrator and change the value of the
+`Port` attribute on the `TaskServer` element.
+
+**Step 3 –** Save the file, then start the **Netwrix Recovery Server** service and the **Netwrix Recovery Web Console** service.
+
+**Step 4 –** The server creates an inbound Windows Firewall rule for the new port when it starts. Update any other firewall rules, such as those on network firewalls, to allow the new port. See the
+[Firewall Rules for Forest Server Backups](/docs/identityrecovery/3.1/requirements/firewallrules.md) topic
+for additional information.
+
+The RSAT Extension on a remote machine and the Netwrix Recovery Server Backup Agent on a domain controller
+connect to the Recovery server on the port you set when you install them. Set the new port for these
+components too.

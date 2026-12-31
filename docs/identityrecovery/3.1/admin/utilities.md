@@ -40,6 +40,33 @@ installation, for example when firewall rules block the Server Message Block (SM
 remote procedure call (RPC) traffic that Identity Recovery uses to copy and run the installer.
 :::
 
+## Install Netwrix Forest Recovery
+
+**Step 1 –** On the Utilities page, click **Download** on the Netwrix Forest Recovery card. Copy
+`Netwrix_Forest_Recovery_Installer.msi` to the machine where you want to run the application.
+
+**Step 2 –** Run `Netwrix_Forest_Recovery_Installer.msi` to start the Netwrix Forest Recovery for
+Active Directory setup wizard, and click **Next** on the welcome page.
+
+**Step 3 –** On the license agreement page, read the license agreement. Check the checkbox
+to accept the license terms and click **Next**.
+
+**Step 4 –** On the installation folder page, confirm the destination path or change it, and click
+**Next**. The default installation folder is `C:\Program Files\Netwrix\Forest Recovery\`.
+
+**Step 5 –** On the ready to install page, click **Install**. When the installation completes, click
+**Finish**.
+
+The installer adds a **Forest Recovery** shortcut to the Start menu and installs the application,
+`ForestRecovery.exe`, in the installation folder. It also copies the Server Restore installer,
+`NetwrixRecovery_Server_Restore_Installer.msi`, to the `Files` subfolder of the installation folder.
+The application uses that installer to set up the restore agent on the target server during a forest
+recovery, so don't move or delete it.
+
+If a newer version of the application is already installed, the installer stops with the message
+"A newer version of Netwrix Forest Recovery for Active Directory is already installed." You can run
+the installer again for the same version.
+
 ## Recover a Forest with the Standalone Application
 
 Use the Netwrix Forest Recovery application to restore domain controllers from forest backups without the Recovery Console, including when no authentication mechanisms are available.

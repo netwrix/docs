@@ -66,7 +66,9 @@ permissions necessary to perform backups, rollbacks, and recovery, see the
 [Least Privilege Access Model](/docs/identityrecovery/3.1/requirements/targetdomain.md#least-privilege-access-model)
 topic.
 
-**Step 5 –** Click **Next**.
+**Step 5 –** Click **Next**. Identity Recovery validates the domain and the account. By default, it then
+replaces the domain name you typed with the DNS name of the domain that it validated. To keep the name
+exactly as you typed it, see [Keep the typed domain name](#keep-the-typed-domain-name).
 
 ![Add Domain Configuration wizard - Backup Schedule page](/images/identityrecovery/3.1/product/configuration/active_directory/active_directory_configuration_page2.png)
 
@@ -132,3 +134,25 @@ Domain Configuration wizard opens.
 **Step 3 –** The Confirm page displays a summary of the settings you provided on the pages of the wizard. Use the Back button to return to a previous page and change any setting. Click **Done** to finish the wizard.
 
 The domain configuration is updated and backups will resume as scheduled.
+
+### Keep the typed domain name
+
+When you click **Next** on the first page of the Add Domain Configuration wizard, the Recovery Web Console
+validates the domain and then saves the validated DNS name of the domain in place of the name you
+entered. To save the name you entered instead, add the `UpdateWithValidatedDomainName` setting to the
+`appsettings.json` file of the web console.
+
+**Step 1 –** On the Recovery Application Server, open `appsettings.json` in a text editor as an
+administrator. The file is in the `Web` folder of the installation directory. The default location is
+`C:\Program Files\Netwrix\Identity Recovery\Web\appsettings.json`.
+
+**Step 2 –** Add the following setting at the top level of the file, next to the existing settings:
+
+```json
+"UpdateWithValidatedDomainName": "false"
+```
+
+**Step 3 –** Save the file and restart the **Netwrix Recovery Web Console** service.
+
+If the setting is missing or set to `true`, Identity Recovery saves the validated name. Any other value
+keeps the name you typed.

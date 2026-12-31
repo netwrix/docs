@@ -14,7 +14,19 @@ Click **Entra ID** in the left pane to open the Entra ID page.
 
 ![Entra ID page](/images/identityrecovery/3.1/product/entra_id/entra_id.png)
 
-Select a tenant from the dropdown menu and expand it to view the supported object types.
+Select a tenant from the dropdown menu and expand it to view the supported object types. The
+tenant contains the following containers:
+
+- Users
+- Groups
+- Administrative Units
+- Applications
+- Devices
+- Conditional Access Policies
+- Directory Roles
+- Roles and Administrators
+- Service Principals
+- Deleted Objects
 
 The page displays the following information:
 
@@ -41,5 +53,5 @@ this object and select **Rollback** on the menu. See the [Rollback Objects](/doc
 
 Recover Deleted Objects
 
-When you expand a tenant in the left pane, you'll see a Recycle Bin. This is a virtual container specific to Identity Recovery. Use the Recycle Bin to recover deleted objects in Entra. See the [Recover Objects](/docs/identityrecovery/3.1/admin/entraid/recover.md) topic for
+When you expand a tenant in the left pane, you'll see a Deleted Objects container. This is a virtual container specific to Identity Recovery. Use the Deleted Objects container to recover deleted objects in Entra. See the [Recover Objects](/docs/identityrecovery/3.1/admin/entraid/recover.md) topic for
 additional information.

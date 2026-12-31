@@ -20,3 +20,23 @@ for restoring deleted objects. Consider the following:
 
 You must register the RSAT Extension on the Recovery Application Server to add the Rollback and
 Restore options to the ADUC console.
+
+## Audit History and Activity
+
+When Identity Recovery is integrated with Netwrix Threat Prevention, the RSAT Extension adds the
+following options to the right-click menu in ADUC. The options don't appear until you configure the
+integration. See the [Netwrix Integrations Page](/docs/identityrecovery/3.1/configuration/integration.md)
+topic for additional information.
+
+- Show audit history – Lists the audit events for the selected object. Select one object to use this option.
+- Show activity – Lists the events performed by the selected account. Select one object that has a
+  security identifier (SID) to use this option. This option doesn't appear for groups.
+
+The audit dialog lists up to 100 events, newest first. Each event shows the following columns:
+
+- Perpetrator – The account that made the change
+- Object – The distinguished name of the changed object
+- Action – The name of the event
+- Event Time – The time Threat Prevention logged the event
+
+To see the full data for an event, select the event and click **Details**.
