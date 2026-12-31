@@ -60,19 +60,34 @@ Tracker release, so you can adopt an updated benchmark without waiting for a pro
 After you download a template from the Customer Portal, upload it to Change Tracker:
 
 1. Go to **Settings** > **Policy Templates**.
-2. Click the **Action** button, then click **Upload Template**.
+2. Click **Actions**, then click **Upload Template(s)**.
 3. Browse to the downloaded XML file and select it.
 4. Click **Upload Template**.
 
-If a template with the same name already exists, Change Tracker compares the version numbers. A newer
-version becomes the active version. If the uploaded version isn't newer, Change Tracker keeps the
-existing template.
+If a template with the same name already exists, Change Tracker compares the version numbers, which
+the **Version** column in **Policy Templates** shows. If the uploaded version is newer, it becomes the
+active version and the earlier version becomes inactive. Otherwise, Change Tracker keeps the existing
+template.
 
 Review the following for additional information:
 
 - [How to Upload a Compliance/Tracking Template to Change Tracker](/docs/kb/changetracker/configuration-and-setup/upload-compliance-template)
 - [Adding or Replacing Configuration and Compliance Report Templates](/docs/kb/changetracker/configuration-and-setup/add-replace-compliance-report-templates)
 - [Applying a Compliance Template to a Group for Automated Reporting](/docs/kb/changetracker/configuration-and-setup/apply-compliance-template-to-group)
+
+### Update templates after an upgrade
+
+When you upgrade Change Tracker, it adds the new versions of your existing templates but doesn't
+activate them. To activate them:
+
+1. Go to **Settings** > **Policy Templates**.
+2. To see which templates have a newer version, select the **Templates with Updates** filter.
+3. Use the other filters to show only the templates you want to update. To update every template, clear
+   the other filters.
+4. Click **Actions**, then click **Update All Templates**.
+
+To use updated templates without upgrading, download them from the Customer Portal and
+[upload them](#add-a-downloaded-template).
 
 ### CIS
 
@@ -91,15 +106,9 @@ If you don't run the latest Change Tracker release, your templates might show lo
 numbers than the following tables. To check a template's CIS Version, go to **Settings** >
 **Policy Templates** and look in the **Version** column.
 
-When you upgrade Change Tracker, it adds the new versions of your existing templates but doesn't
-activate them. To activate them:
-
-1. Go to **Settings** > **Policy Templates**.
-2. Filter the list to the templates you want to update. To update every template, clear the filters.
-3. Click **Actions**, then click **Update All Templates**.
-
-To use the updated templates without upgrading, download them from the Customer Portal and upload them
-as described in [Add a downloaded template](#add-a-downloaded-template).
+To get the versions in the tables, upgrade Change Tracker and
+[update your templates](#update-templates-after-an-upgrade), or
+[add a downloaded template](#add-a-downloaded-template).
 
 #### Cloud
 
@@ -495,8 +504,9 @@ Oracle Database template names show what each template checks:
 - `Traditional Auditing` and `Unified Auditing` refer to the Oracle auditing mode. To check the
   mode, run `SELECT VALUE FROM V$OPTION WHERE PARAMETER = 'Unified Auditing';` in a SQL client such
   as SQL\*Plus. `TRUE` means that the database uses only unified auditing, so choose a
-  `Unified Auditing` template. `FALSE` means that traditional auditing is still available, so choose
-  the template that matches how you configure your audit settings.
+  `Unified Auditing` template. `FALSE` means that traditional auditing is still available. In that
+  case, choose a `Unified Auditing` template if you audit with unified audit policies, or a
+  `Traditional Auditing` template if you audit with the `AUDIT_TRAIL` parameter.
 - The Oracle Database 12c templates named only `Linux` or `Windows` are based on an earlier CIS
   benchmark than the 12c templates that name an auditing mode.
 :::
