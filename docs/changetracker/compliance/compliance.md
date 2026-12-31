@@ -87,11 +87,11 @@ of the underlying CIS benchmark document version — for example, some template 
 CIS-published specification version, such as the `(2.0.0)` in "NNT CIS Amazon Web Services
 Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Version.
 
-The following tables include the CIS report updates released with Change Tracker 8.3.3. If you run an
-earlier release, your templates might show lower CIS Version numbers. To check a template's CIS
-Version, go to **Settings** > **Policy Templates** and look in the **Version** column.
+If you don't run the latest Change Tracker release, your templates might show lower CIS Version
+numbers than the following tables. To check a template's CIS Version, go to **Settings** >
+**Policy Templates** and look in the **Version** column.
 
-When you upgrade to 8.3.3, Change Tracker adds the new versions of your existing templates but doesn't
+When you upgrade Change Tracker, it adds the new versions of your existing templates but doesn't
 activate them. To activate them:
 
 1. Go to **Settings** > **Policy Templates**.
