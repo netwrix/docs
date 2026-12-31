@@ -62,8 +62,11 @@ After you download a template from the Customer Portal, upload it to Change Trac
 1. Go to **Settings** > **Policy Templates**.
 2. Click the **Action** button, then click **Upload Template**.
 3. Browse to the downloaded XML file and select it.
-4. To replace an existing template that has the same name, select the checkbox that overwrites templates on upload.
-5. Click **Upload Template**.
+4. Click **Upload Template**.
+
+If a template with the same name already exists, Change Tracker compares the version numbers. A newer
+version becomes the active version. If the uploaded version isn't newer, Change Tracker keeps the
+existing template.
 
 Review the following for additional information:
 
@@ -88,9 +91,15 @@ The following tables include the CIS report updates released with Change Tracker
 earlier release, your templates might show lower CIS Version numbers. To check a template's CIS
 Version, go to **Settings** > **Policy Templates** and look in the **Version** column.
 
-To get the updated templates, download them from the Customer Portal and upload them as described in
-[Add a downloaded template](#add-a-downloaded-template). Select the overwrite checkbox so that the
-new versions replace your existing templates.
+When you upgrade to 8.3.3, Change Tracker adds the new versions of your existing templates but doesn't
+activate them. To activate them:
+
+1. Go to **Settings** > **Policy Templates**.
+2. Filter the list to the templates you want to update. To update every template, clear the filters.
+3. Click **Actions**, then click **Update All Templates**.
+
+To use the updated templates without upgrading, download them from the Customer Portal and upload them
+as described in [Add a downloaded template](#add-a-downloaded-template).
 
 #### Cloud
 
@@ -483,10 +492,11 @@ Oracle Database template names show what each template checks:
 - `RDBMS` templates check the relational database management system (RDBMS) itself. `Host OS`
   and `RDBMS On Host OS` templates check Oracle settings on the Linux or Windows host, such as
   listener settings.
-- `Traditional Auditing` and `Unified Auditing` refer to the Oracle auditing mode. Choose the
-  template that matches the mode your database uses. To check the mode, run
-  `SELECT VALUE FROM V$OPTION WHERE PARAMETER = 'Unified Auditing';`. `TRUE` means that the database
-  uses only unified auditing. `FALSE` means that traditional auditing is still available.
+- `Traditional Auditing` and `Unified Auditing` refer to the Oracle auditing mode. To check the
+  mode, run `SELECT VALUE FROM V$OPTION WHERE PARAMETER = 'Unified Auditing';` in a SQL client such
+  as SQL\*Plus. `TRUE` means that the database uses only unified auditing, so choose a
+  `Unified Auditing` template. `FALSE` means that traditional auditing is still available, so choose
+  the template that matches how you configure your audit settings.
 - The Oracle Database 12c templates named only `Linux` or `Windows` are based on an earlier CIS
   benchmark than the 12c templates that name an auditing mode.
 :::
