@@ -151,7 +151,9 @@ The playbook displays the following information for a domain controller:
 
 ### Run the Recovery Playbook
 
-When your playbook is ready, click **Start** to initiate the forest recovery process. The machine
+When your playbook is ready, click **Start** to initiate the forest recovery process. A confirmation
+prompt asks whether you want to start the forest recovery process. Click **OK** to confirm, and Identity
+Recovery displays a message that forest recovery has started. The machine
 will reboot after the recovery process is complete
 
 Your new forest is ready for you to log in using any Administrator credentials from the forest.
@@ -162,6 +164,22 @@ Notice that the Forest page displays the operations performed during the restore
 
 From here, you can proceed to restore additional domain controllers or promote new ones to the
 forest.
+
+To monitor the restore, expand a domain controller row in the playbook. The expanded view lists each
+step of the restore with its status (Running, Success, or an error with the reason), start time, and
+end time. The Forest page doesn't refresh these steps automatically, so reload the page to see the
+latest status.
+
+### Cancel or close the recovery playbook
+
+The button next to the playbook depends on whether the recovery has started:
+
+- **Before you click Start** – The **Cancel** button is available when the playbook contains at
+  least one domain controller. Click **Cancel** and confirm the prompt asking whether you want to
+  cancel this forest recovery playbook. The Forest page then no longer displays the playbook.
+- **After you click Start** – The **Close** button replaces **Start** and **Cancel**. **Close** is
+  unavailable while the recovery is running. When the recovery finishes, reload the page, and then click **Close** to close the
+  playbook and clear it from the Forest page.
 
 ## Server Restore Agent
 
@@ -175,3 +193,16 @@ When you start the playbook, Identity Recovery installs the Server Restore agent
 | Startup type | Automatic                                                 |
 | Listens on   | TCP port 9010                                             |
 | Install path | `%ProgramFiles%\Netwrix\Netwrix Recovery Server Restore` |
+
+The agent runs the restore steps on the target server. It:
+
+- Renames the target server to the name of the source domain controller.
+- Attaches the virtual hard disk (VHDX) in the domain controller backup.
+- Installs Active Directory Domain Services.
+- Re-encrypts the Active Directory database from the backup with the target server's boot key.
+- Copies the Active Directory database, log files, and SYSVOL from the backup.
+- Updates the Local Security Authority (LSA) domain policy and the Active Directory database (NTDS)
+  registry settings.
+
+If a step fails, the expanded view of the domain controller in the playbook shows the step with an
+error, for example, that the agent couldn't rename the computer or update the boot key.

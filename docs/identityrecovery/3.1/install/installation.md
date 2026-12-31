@@ -32,7 +32,7 @@ the box to accept the terms, then click **Next**.
 **Step 5 –** On the Destination Folder page, specify the file path to install the RSAT Extension.
 The default path is:
 
-C:\Program Files\Netwrix\Identity Recovery RSAT Extension\
+C:\Program Files\Netwrix\Netwrix Identity Recovery RSAT Extension\
 
 ![RSAT Extension Installation Wizard - Netwrix Recovery Server Connection page](/images/identityrecovery/3.1/product/installers/rsat_page4.png)
 

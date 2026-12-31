@@ -49,10 +49,12 @@ The URL may need to be added to the browser's list of trusted sites.
 
 ![Recovery for Active Directory - Login page](/images/identityrecovery/3.1/product/login.png)
 
-**Step 2 –** Enter your credentials in the Username and Password fields. The username must be in the
-following format:
+**Step 2 –** Enter your credentials in the Username and Password fields. The format of the username
+depends on whether the Identity Recovery server is joined to a domain:
 
-- Domain\Username
+- Domain-joined server – Enter the username in the `Domain\Username` format.
+- Server not joined to a domain – Enter the name of a local Windows account on the Identity Recovery
+  server. Identity Recovery checks the credentials against the local account database.
 
 **Step 3 –** Click Log in.
 
@@ -86,3 +88,7 @@ If a key is missing, zero, or negative, Identity Recovery uses the default value
 ```
 
 Save the file, then restart the **Netwrix Recovery Web Console** service to apply the change.
+
+## Change the Web Console Host, Port, or Protocol
+
+To change the address of the Recovery Console after installation, see [Edit Web Console Settings After Installation](/docs/identityrecovery/3.1/install/application.md#edit-web-console-settings-after-installation).

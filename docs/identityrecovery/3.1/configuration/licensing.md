@@ -16,9 +16,12 @@ to open the Licensing page.
 The Licensing page displays the following information:
 
 - Product Version – The version of Identity Recovery
-- Forest Module – Whether the license includes the Forest module
+- Forest Module – Whether the license includes the Forest module. A green check mark means it does. A red X
+  means it doesn't.
 - Entra Module – Whether the license includes the Entra module
 - Expires On – The date the license expires. A license with no expiration date shows **never**.
+
+The 14-day trial license enables both the Forest and Entra modules.
 
 If the license isn't valid, the header of the Recovery Console displays a red banner that reads "The license for Netwrix Identity Recovery has expired".
 

@@ -36,7 +36,12 @@ The adjacent pane displays the following information for a domain controller:
 - Name – Name of the domain controller
 - Operating System – Operating system for the domain controller, for example, Windows Server 2019
   Standard
-- Agent Version – Version of the operating system
+- Agent Version – Version of the Netwrix Recovery Server Backup Agent installed on the domain
+  controller. It shows **Unknown version** when the agent hasn't reported its version, and it's blank for a domain
+  controller without a backup configuration. When the agent
+  is older than the product version, or the version shows **Unknown version**, the text appears as a link. See
+  the [Update the Server Backup Agent](#update-the-server-backup-agent) topic for additional
+  information.
 - Backup – Use the toggle button to enable or disable the backup for the domain controller. By
   default, it is disabled. When you enable it, the Server Backup Configuration wizard opens.
   See the
@@ -199,3 +204,20 @@ the following information:
 ## Forest Recovery
 
 See the [Recover a Forest](/docs/identityrecovery/3.1/admin/forest/recover.md) topic for information on how to recover a forest.
+
+## Update the Server Backup Agent
+
+The Agent Version column shows the version of the Netwrix Recovery Server Backup Agent on the
+domain controller. When the agent is older than the product version, or it hasn't reported its
+version, the column shows a link. Update the agent from the Forest page.
+
+**Step 1 –** On the Forest page, select a forest to view the domain controllers in it. To locate a
+domain controller in a specific domain, expand the forest in the left pane and select a domain.
+
+**Step 2 –** In the Agent Version column, click the version link for the domain controller.
+
+**Step 3 –** In the confirmation prompt, "Are you sure you want to update this backup agent?",
+confirm the update.
+
+The console displays the message "The backup agent update has been started". The update continues
+on the domain controller after the message appears.

@@ -20,6 +20,16 @@ Before you can rollback or recover an object using ADUC, you must meet the follo
 - At least one backup of the domain must be available in the Identity Recovery Console.
   See the [Domains Page](/docs/identityrecovery/3.1/configuration/domain.md) topic for additional information.
 
+## Deleted Objects View
+
+The Recycle Bin view in ADUC lists the deleted objects in the domain. It has the following columns:
+
+- Name – The name of the deleted object
+- Type – The object class, such as user or group
+- Deleted On – When the object was deleted
+- Last Known Parent – The container the object was in before deletion
+- Days Left Before Purge – The time remaining before Active Directory purges the object
+
 ## Restore an Object Using ADUC
 
 **Step 1 –** Open ADUC and select the Recycle Bin.
