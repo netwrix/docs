@@ -84,6 +84,9 @@ of the underlying CIS benchmark document version — for example, some template 
 CIS-published specification version, such as the `(2.0.0)` in "NNT CIS Amazon Web Services
 Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Version.
 
+The following tables include the CIS report updates announced in Change Tracker 8.3.3. Earlier
+releases might show lower CIS Version numbers.
+
 #### Cloud
 
 <table>
@@ -298,6 +301,13 @@ Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Ve
     <tr><td rowspan="1">Windows XP</td><td>NNT CIS Microsoft Windows XP Benchmark</td><td>3.1.0.4</td></tr>
   </tbody>
 </table>
+
+:::note
+In the Windows Server 2016 STIG template names, `DC` means domain controller and `MS` means member
+server. `CAT I`, `CAT II`, and `CAT III` are the severity categories that the Defense Information
+Systems Agency (DISA) assigns to Security Technical Implementation Guide (STIG) rules. `CAT I` is
+the most severe.
+:::
 
 #### Linux
 
