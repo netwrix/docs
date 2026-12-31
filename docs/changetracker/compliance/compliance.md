@@ -84,8 +84,10 @@ of the underlying CIS benchmark document version — for example, some template 
 CIS-published specification version, such as the `(2.0.0)` in "NNT CIS Amazon Web Services
 Foundations Benchmark (2.0.0)," which can differ from that template's own CIS Version.
 
-The following tables include the CIS report updates announced in Change Tracker 8.3.3. Earlier
-releases might show lower CIS Version numbers.
+The following tables include the CIS report updates released with Change Tracker 8.3.3. If you run an
+earlier release, your templates might show lower CIS Version numbers. To get the updated templates,
+download them from the Customer Portal and upload them as described in
+[Add a downloaded template](#add-a-downloaded-template).
 
 #### Cloud
 
@@ -471,6 +473,17 @@ the most severe.
     <tr><td>NNT CIS Oracle Database 19c Benchmark - Level 1 - Windows Server Host OS using Unified Auditing</td><td>2.0.2</td></tr>
   </tbody>
 </table>
+
+:::note
+Oracle Database template names show what each template checks:
+
+- `RDBMS` templates check the relational database management system (RDBMS) itself. `Host OS`
+  templates check Oracle settings on the Linux or Windows host, such as listener settings.
+- `Traditional Auditing` and `Unified Auditing` refer to the Oracle auditing mode. Choose the
+  template that matches the mode your database uses.
+- The Oracle Database 12c `Linux` and `Windows` templates, at CIS Version 1.2.0.2, are based on an
+  earlier CIS benchmark than the 12c templates that name an auditing mode.
+:::
 
 #### Network Devices
 
